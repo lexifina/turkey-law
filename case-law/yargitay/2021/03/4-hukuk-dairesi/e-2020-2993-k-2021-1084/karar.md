@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2020/2993 E. , 2021/1084 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 23/12/2013 gününde verilen dilekçe ile trafik kazası sonucu maluliyet nedeniyle maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın husumet nedeniyle reddine dair verilen 14/06/2016 günlü kararın Yargıtayda duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 09/03/2021 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davacı vekili Avukat ... ile karşı taraftan davalı vekili Avukat Dilara Güven geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hâkimi tarafından hazırlanan rapor ile dosya içerisindeki kâğıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalı yararına takdir olunan 3.050,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının davacıya yükletilmesine 09/03/2021 gününde oy birliğiyle karar verildi.
