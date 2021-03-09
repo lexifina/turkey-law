@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/32182 E. , 2021/2649 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın aldığı demir profiller karşılığından suça konu Türk Ekonomi Bankası A.Ş Florya Şubesi’ne ait, 30/08/2010 keşide tarihli, 2.800 bedelli, 6954177 seri numaralı, keşidecisinin elinden rızası dışından çıkmış, sahte keşideci imzalı çeki ciro ederek katılan ...’a verdiği, bu suretle haksız menfaat temin edip üzerine atılı suçu işlediğinin iddia edildiği olayda; katılanın kovuşturma aşamasındaki beyanında suça konu çeki malı teslim ettikten bir gün sonra aldığını belirtmesi, dosya kapsamında önceden doğan borç ilişkisini gösterir başkaca bir delilin bulunmaması karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde tespiti açısından, ödemenin çek ile yapılacağı hususunda taraflar arasında bir anlaşma bulunup bulunmadığının araştırılması, katılan ve sanığın bu konuda ayrıntılı ifadelerinin alınması, malın tesliminden önce veya teslimi sırasında ödemenin çek ile yapılacağı hususunda bir anlaşma bulunması halinde çek malın tesliminden sonra verilmiş olsa bile önceden doğan borçtan söz edilemeyeceği de gözetilerek sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ve araştırma sonucu yazılı şekilde beraat hükmü kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 09/03/2021 tarihinde oybirliğiyle karar verildi.
