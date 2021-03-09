@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2020/1755 E. , 2021/4215 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli yağma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Gerekçeli karar başlığında, 02.03.2012 olan suç tarihinin 03.11.2015 olarak gösterilmiş olması yerinde düzeltilebilir maddi yazım hatası olarak kabul edilmiştir.
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ve 15.04.2020 gün ve 13100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesiyle 5237 sayılı TCK’nın 53. maddesinde yapılan değişikliğin; 28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 6545 sayılı Yasanın 81. maddesiyle 5275 sayılı Yasanın 106. maddesinde yapılan değişiklik uyarınca, sanık hakkında hükmedilen adli para cezasını ödememesi halinde bu cezasının hapse çevrilemeyeceği gözetilmeden “…ödenmeyen adli para cezasının hapse çevrilmesine” dair karar verilmesi hususunun infaz aşamasında gözetilmesi mümkün görüldüğünden; bu husus bozma nedeni yapılmamıştır.
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve mahkemenin takdirine göre, suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usûl ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+T.C. Anayasası'nın 90. maddesinin son fıkrası ve Avrupa İnsan Hakları Sözleşmesi'nin 6/3-c maddesi ışığında, 5271 sayılı CMK'nin 150, 234 ve 239. maddeleri ile 5320 sayılı Yasa’nın 13. maddesine dayanılarak hazırlanan, Ceza Muhakemesi Kanunu Gereğince Müdafi ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usûl ve Esaslarına İlişkin Yönetmelik’in 8. maddesi gereğince, baro tarafından görevlendirilen zorunlu müdafi ücretinin sanıktan alınmasına hükmedilemeyeceği, bu ücretlerin Adalet Bakanlığı bütçesinde bu amaçla ayrılan ödenekten karşılanacağı gözetilmeden, yazılı şekilde zorunlu müdafii ücretinin sanıktan alınmasına hükmedilmesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle kısmen aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa’nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkralarının yargılama giderleri ile alakalı bölümünden “zorunlu müdafiilik ücreti 608,00 TL” ibaresinin çıkartılması suretiyle, eleştiri dışında diğer yönleri usûl ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.03.2021 gününde oy birliğiyle karar verildi.
