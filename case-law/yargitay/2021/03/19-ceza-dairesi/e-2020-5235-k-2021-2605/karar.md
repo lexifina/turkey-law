@@ -1,0 +1,17 @@
+19. Ceza Dairesi 2020/5235 E. , 2021/2605 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5187 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca temyiz sebepleri yerinde görülmemiştir.
+Ancak;
+1- Sabah Gazetesi ... ekinin 15/01/2015 tarihli nüshasının (1.) sayfasında "PARALELİN SON YÜZSÜZLÜĞÜ ve (3.) sayfasında PARALEL AVM'ye TEPKİLER ARTIYOR" başlığı ile kaleme alınan yazı nedeniyle ilgilisi ... vekilinin cevap ve düzeltme isteminin kabulü ile tekzip yazısının yayımlanmasına dair ... Batı 1. Sulh Ceza Hâkimliğinin 03/03/2015 tarihli ve 2015/699 değişik iş sayılı kararına yönelik itirazın reddine ilişkin merci ... Batı 2. Sulh Ceza Hâkimliğinin 02/04/2015 tarihli ve 2015/1079 değişik iş sayılı kararı aleyhine, Adalet Bakanlığı'nın 25/10/2018 gün ve 1238 sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası, Yargıtay Cumhuriyet Başsavcılığının 06/11/2018 gün ve KYB. 2018/89028 sayılı ihbarnamesi ile Dairemize gönderilmiş olup, Dairemizin 2018/7897 Esas, 2019/527 Karar numaralı ilamı ile 21/01/2019 tarihinde, Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemi yerinde görülerek ... Batı 2. Sulh ceza hâkimliğinin 02/04/2015 tarihli ve 2015/1079 değişik iş sayılı kararının 5271 sayılı CMK'nin 309/4. maddesi uyarınca bozulmasına, bozma sebeplerine göre; ... Batı 1. Sulh Ceza Hâkimliğinin 03/03/2015 tarihli ve 2015/699 değişik iş sayılı kararıyla yayımlanmasına karar verilen düzeltme ve cevap metninin yayımlanmamasına karar verildiği anlaşılmakla atılı suçun unsurları oluşmadığından sanıkların beraatlerine karar verilmesinde zorunluluk bulunması,
+2- Suç tarihinin gerekçeli karar başlığında 18/04/2015 yerine 17/04/2015 olarak yazılması
+Kabule göre de,
+Dairemizin 28.09.2020 tarihli 2020/1515 E. 2020/11589 K. sayılı kararında gerekçeleri belirtildiği üzere;
+Basit yargılama usulüne dair esasları düzenleyen ve hükümden sonra (24.10.2019 tarihinde) yürürlüğe giren 7188 sayılı Kanunla değişik 5271 sayılı "basit yargılama usulü" başlıklı CMK'nin 251/3. maddesinin sadece bir usul hükmü olmadığı, aynı zamanda maddi ceza hukukuna dair bir hüküm olduğu, bu nedenle basit yargılama usulünün yürürlük tarihini gösteren Geçici 5/(1)-d. maddesinde yazılı "hükme bağlanmış veya kesinleşmiş dosyalar yönünden" kısmının Anayasa ve uluslararası sözleşme metinlerinde düzenlenen "suç ve cezaların kanuniliği" ve "lehe kanun" ilkelerine aykırı olduğu, Anayasa'ya ve tarafı olduğumuz temel haklara dair uluslararası sözleşmelere (ve özellikle AİHS'ye) aykırı bu durumun Yüksek Yargıtay tarafından dikkate alınması gerektiği anlaşılmakla,
+Mahkemece sanıklar lehine sonuç doğurabilecek nitelikteki "basit yargılama usulünün" uygulanma şartları yönünden sanığın hukuki durumunun yeniden değerlendirilmesi mecburiyeti,
+Bozmayı gerektirmiş ve sanıklar müdafilerinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKÜMLERİN, tebliğnameye uygun olarak 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 09/03/2021 tarihinde oy birliğiyle karar verildi.
