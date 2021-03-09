@@ -1,0 +1,19 @@
+6. Ceza Dairesi 2020/6358 E. , 2021/4207 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Nitelikli hırsızlık, konut dokunulmazlığını ihlal, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık ... hakkında mala zarar verme suçundan kurulan hükmün incelenmesinde;
+14/04/2011 tarihinde yayınlanarak yürürlüğe giren 6217 sayılı Kanunun 26. maddesi ile 5320 sayılı Kanuna eklenen ek 2. madde uyarınca doğrudan verilen 3.000. TL'ye kadar olan adli para cezalarından ibaret mahkumiyet hükümleri kesin olup, sanık hakkında mala zarar verme suçundan dolayı tayin edilen 1.000 TL adli para cezasına ilişkin hükmün, cezanın türü ve miktarı itibariyle temyizi mümkün bulunmadığından, 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK'un 317. maddesi gereğince sanık ...’in temyiz itirazlarının tebliğnameye uygun olarak REDDİNE,
+II- Sanıklar ... ve ... hakkında mala zarar verme ve konut dokunulmazlığını ihlal suçlarından kurulan hükümlerin incelenmesinde;
+Sanıklar hakkında konut dokunulmazlığını ihlal ve mala zarar verme suçlarından 5271 sayılı CMK'nın 231/5. maddesi uyarınca verilen ''Hükmün açıklanmasının geri bırakılmasına'' ilişkin karara karşı, 5271 sayılı CMK'nın 231/12. maddesine 06.12.2006 tarih ve 5560 sayılı Yasa ile ek fıkrası uyarınca itiraz yolu açık olup, temyiz olanağı bulunmadığından, 5271 sayılı CMK'nın 264/1. maddesi uyarınca sanıklar ... ve ... müdafiileri ile katılan ...’un yasa yolu ile merciinde yanılması, haklarını ortadan kaldırmayacağından, sanıklar müdafiilerinin itiraz istemlerinin itiraz merciince değerlendirildiği buna karşılık katılanın itiraz talebi hakkında bir karar bağlanmamış olduğunun anlaşılması karşısında yetkili ve görevli mahkemeye iletilmek üzere, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+III-Sanık ... hakkında konut dokunulmazlığını ihlal suçundan, sanık ... hakkında ise nitelikli hırsızlık suçundan kurulan hükümlerin incelenmesinde;
+Nitelikli hırsızlık suçuna konu eşyanın önem ve değeri, meydana gelen zararın ağırlığı dikkate alınarak TCK'nın 61. maddesi uyarınca temel ceza belirlenirken alt sınırdan hüküm kurulması sanık ...’e yönelik hüküm bakımından aleyhe temyiz olmadığından bozma nedeni yapılmamış, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 Esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanması ise infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre sanık ... müdafii ile sanık ...’in temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+IV- Sanıklar ... ve ... hakkında nitelikli hırsızlık suçundan kurulan hükümlerin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak
+Suç tarihi 11.11.2015 tarihi itibariyle çalınan eşyaların toplam değeri 22.000TL olup, suça konu eşyanın önem ve değeri, meydana gelen zararın ağırlığı dikkate alınarak TCK'nın 61. maddesi uyarınca alt sınırdan makul bir oranda ayrılarak cezanın belirlenmesi yerine yazılı şekilde temel cezanın alt sınırdan verilmesi,
+Bozmayı gerektirmiş, sanıklar ... ve ... müdafiileri ile katılan ...’un temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 09/03/2021 tarihinde oy birliği ile karar verildi.
