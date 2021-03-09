@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2021/1657 E. , 2021/2597 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Bölge Adiye Mahkemesi kararının hüküm fıkrasının 1/a bendinin son cümlesinin “...3.744,22 TL.nin %20'si oranında tazminatın davalı alacaklıdan alınarak davacı borçluya verilmesi...” şeklinde yazılması yerine “ ...3.744,22 TL.nin %20'si oranında tazminatın davalı alacaklıdan alınarak davalı borçluya verilmesi...” şeklinde yazılması mahallinde düzeltilebilir maddi hata kabul edilmiştir.
+Yargıtay ilamında belirtilen bozma sebepleri çerçevesinde işlem yapılarak karar verilmiş, bozma ile kesinleşen hususların yeniden temyiz sebebi yapılmasına usul hükümleri elvermemiş bulunmasına ve temyiz edilen kararda yazılı gerekçelere göre yerinde olmayan temyiz itirazlarının reddiyle bozma gereğine ve usule uygun Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370. maddeleri uyarınca ONANMASINA, alınması gereken 59,30 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 09/03/2021 gününde oy birliğiyle karar verildi.
