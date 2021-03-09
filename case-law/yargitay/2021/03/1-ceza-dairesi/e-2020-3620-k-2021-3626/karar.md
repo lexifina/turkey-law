@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2020/3620 E. , 2021/3626 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Öldürmeye teşebbüs, silahla tehdit
+HÜKÜMLER : 1) Karşıyaka 2. Ağır Ceza Mahkemesinin 08.01.2019 tarih 2018/570 esas, 2019/12 karar sayılı sanık ...'nun, katılan sanık ...'a yönelik öldürmeye teşebbüs suçundan TCK.'nın 27/2 ve CMK'nın 223/3-c maddesi gereğince sanığa ceza verilmesine yer olmadığına, sanık ...'nun, katılan sanık ... ve katılan ...'ye yönelik zincirleme halinde silahla tehdit suçundan; 5237 sayılı TCK.'nın 106/2-a, 43/2-1, 29/1, 62/1, 53, 63, 51/1, 51/3-4-5-6-7-8 maddeleri gereğince neticeten 1 yıl 6 ay 22 gün hapis cezası ile cezalandırılması ve ertelenmesine dair kararı,
+2) İstinaf başvurularının esastan reddine dair ... Bölge Adliye Mahkemesi 4. Ceza Dairesinin 05.03.2019 tarih, 2019/630 Esas ve 2019/710 Karar sayılı kararı
+3) Katılan sanık ... müdafiinin ... Bölge Adliye Mahkemesi 4. Ceza Dairesinin 05.03.2019 tarih, 2019/630 Esas ve 2019/710 Karar sayılı esastan red kararına karşı temyiz isteminin reddine dair ... Bölge Adliye Mahkemesi 4. Ceza Dairesinin 01.04.2019 tarih, 2019/37 Esas ve 2019/367 Karar sayılı ek kararı.
+
+TÜRK MİLLETİ ADINA
+... Bölge Adliye Mahkemesi 4. Ceza Dairesinin 01.04.2019 tarih, 2019/37 Esas ve 2019/367 Karar sayılı ek kararının katılan sanık ...müdafii tarafından 5271 sayılı CMK.'nın 296/2. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Gereği görüşülüp düşünüldü;
+Katılan sanık ... hakkında katılan sanık ...'a yönelik öldürmeye teşebbüs suçundan TCK.'nın 27/2 ve CMK'nın 223/3-c maddesi gereğince ceza verilmesine yer olmadığına ve silahla tehdit suçundan kurulan mahkumiyet hükümlerine dair ilk derece mahkemesi kararına karşı istinaf kanun yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 4. Ceza Dairesinin 05.03.2019 tarih, 2019/630 Esas ve 2019/710 Karar sayılı "esastan red" kararına karşı katılan sanık ... müdafii tarafından temyiz isteminde bulunulduğu, ceza verilmesine yer olmadığına ilişkin kararın ve silahla tehdit suçundan kurulan mahkumiyet hükmünün ceza miktarı itibariyle kesin nitelikte olması gerekçesiyle bölge adliye mahkemesince temyiz isteminin reddine dair 01.04.2019 tarihli ek karar verildiği ve bu ek karara karşı katılan sanık ... müdafii tarafından CMK.'nın 296/2 maddesi uyarınca temyiz isteminde bulunulması üzerine, anılan ek kararın yapılan temyiz incelemesinde,
+... Bölge Adliye Mahkemesi 4. Ceza Dairesinin 01.04.2019 tarih, 2019/37 Esas ve 2019/367 Karar sayılı ek kararında bir isabetsizlik bulunmadığı ve hukuka uygun olduğu anlaşılmakla, CMK.'nın 296/2 ve 298. maddeleri uyarınca katılan sanık ... müdafiinin anılan ek karara dair itirazlarının REDDİ ile ek kararın ONANMASINA, 09.03.2021 gününde oy birliğiyle karar verildi.
