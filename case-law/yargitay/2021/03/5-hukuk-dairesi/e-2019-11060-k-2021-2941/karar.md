@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2019/11060 E. , 2021/2941 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki 2942 sayılı Kamulaştırma Kanununun 17. maddesi uyarınca kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda; İlk Derece Mahkemesince (... 16. Asliye Hukuk Mahkemesi 2017/113 Esas–2017/350 Karar) davanın kabulüne ilişkin olarak verilen karara karşı, davalı ... vd. vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesince HMK’nun 353/1-b-1 maddesi uyarınca esastan reddine dair hükmün duruşmalı olarak Yargıtayca incelenmesi davalı ... vd. vekili tarafından verilen dilekçe ile istenilmiş olmakla, duruşma için belirlenen 09/03/2021 günü temyiz eden bir kısım davalılar vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden aleyhine temyiz olunan diğer tarafların yokluklarında duruşmaya başlanarak bir kısım davalılar vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+1)... 2. Hukuk Mahkemesinin 1970/482-813 E/K. sayılı bedel artırım dosyası ilgili mahkemesinden getirtilip dosya içerisine konulduktan,
+2) ... İcra Memurluğu’nun 1969/5860 Esas ve Üsküdar İcra Müdürlüğü’nün 1971/758 Esas sayılı dosyalarının dosya arasına alındıktan
+3)Dava konusu taşınmaza ilişkin kıymet takdir raporu ile tespit edilen çekişmesiz bedelin bankaya bloke edilip edilmediği tespit edilerek, bloke edilmiş ise bloke edildiğine ilişkin makbuz, dekont vs. ilişkin belgeler ilgili idareden ve ilgili Bankadan getirtildikten;
+4) İdarece tanzim edilen Kıymet takdir Raporu üzerinde “No: 3002 – Ödendi-20.05.1969” şeklinde şerh bulunduğu görülmüş olup, varsa buna ilişkin bilgi ve belgelerin davalı idareden sorulduktan,
+5) Dava konusu taşınmazın kamulaştırılmasına ilişkin çekişmesiz bedel ile ... 2. Hukuk Mahkemesinin 1970/482-813 E/K. sayılı bedel artırım dosyası ile artırılmasına karar verilen kamulaştırma bedelinin kayıtsız ve şartsız olarak kamulaştırma tarihindeki malikler adına bankaya bloke edilip edilmediği davacı idareden sorulup, varsa çekişmesiz bedel ile artırılmasına karar verilen bedelin bloke edildiğine ilişkin banka dekontu davacı idareden ve ilgili banka şubesinden istenip dosya arasına konulduktan,
+Sonra, alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 09/03/2021 gününde oybirliğiyle karar verildi.
