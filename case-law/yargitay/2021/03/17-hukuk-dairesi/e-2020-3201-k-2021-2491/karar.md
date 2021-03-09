@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2020/3201 E. , 2021/2491 K.
+
+"İçtihat Metni"
+Davacılar ... (mirasçıları), ... ile davalılar ... Sigorta A.Ş, ..., birleşen davada davacı ..., birleşen davada davalılar ... Sigorta A.Ş., ..., Sosyal Güvenlik Kurumu arasındaki asıl dava hakkında İzmir 4.Asliye Hukuk Mahkemesinden verilen 30.01.2017 gün ve 2013/148 E - 2017/45 K sayılı hükmün Dairenin 16.12.2019 gün ve 2017/2852 E - 2019/12030 K sayılı kararı ile bozulmasına karar verilmiş olup asıl dava davacılar vekili tarafından süresi içinde kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+1-6100 sayılı HMK'nun geçici 3/2.maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2019 tarihinden itibaren 19.680,00 TL olarak belirlenmiştir.
+Dairemizin bozma ilam tarihi ve davacılar yönünden reddedilen manevi tazminat miktarları dikkate alındığında, davacılar vekilinin manevi tazminat yönünden karar düzeltme dilekçesinin miktar itibariyle REDDİNE,
+2-Maddi tazminatlar yönünden; dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK'nın geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK'un 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 520,95 TL para cezasının asıl davada davacılardan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 10,30 TL kalan red harcının karar düzeltme isteyen asıl davada davacılardan alınmasına 09/03/2021 tarihinde oybirliğiyle karar verildi.
