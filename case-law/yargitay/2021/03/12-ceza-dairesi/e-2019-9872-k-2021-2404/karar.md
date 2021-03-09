@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/9872 E. , 2021/2404 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 50/1-a, 52/4. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın ve katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Olay günü saat 09.30 sıralarında sanığın sevk ve idaresindeki otomobil ile meskun mahal dışında, iki yönlü, iki şeritli, 7 metre genişliğinde, virajlı, eğimli yolda seyir halindeyken ön ilerisinde yapıldığını gördüğü Jandarma Trafik Ekiplerinin denetimine girmemek amacıyla yol kenarında duraklama yaptıktan sonra tekrar harekete geçip biraz ilerledikten sonra geriye dönmeye çalıştığı sırada arkasından kendisiyle aynı yönde seyir halinde iken kendisini geçmeye başlamış bulunan katılan ...’ın idaresindeki kamyonetinin direksiyonunu sanığa çarpmamak için sola kırdığı, direksiyon hakimiyetini kaybederek yolun solundan yol dışına çıkarak devrildiği, katılanın aracında yolcu olarak bulunan diğer katılanların basit tıbbi müdahale ile giderilebilir şekilde yaralandıkları, kazanın meydana gelmesinde sanığın asli kusurlu, katılan ...’ın ise alt düzeyde tali kusurlu olduğunun tespit edildiği olayda;
+Sanık hakkında hükmedilen 365 gün hapis cezasının adli para cezasına çevrilmesi esnasında uygulama maddesinin gösterilmemesi suretiyle CMK’nın 232/6. maddesine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının (3.) paragrafında yer alan "bir gün karşılığının" ibaresinden sonra "TCK'nın 52/2. maddesi uyarınca" ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 09.03.2021 tarihinde oybirliğiyle karar verildi.
