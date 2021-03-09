@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2020/3805 E. , 2021/1069 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : Erzurum Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 21/10/2005 gününde verilen dilekçe ile kurum zararı nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 10/10/2017 günlü karara karşı tarafların istinaf başvuruları üzerine yapılan incelemede; davacı idare vekilinin Van 2. Asliye Hukuk Mahkemesinin 2005/698 esas, 2017/529 sayılı kararına yönelik istinaf başvurusunun HMK'nın 353/1-b.2 maddesi gereğince kabulü ile Van 2. Asliye Hukuk Mahkemesinin 2005/698-2017/529 sayılı kararının kaldırılmasına, kaldırılan kararın yerine yeniden hüküm tesisi ile davanın reddine ve vekalet ücreti yönünden düzeltilmesine dair 17/07/2018 günlü Erzurum Bölge Adliye Mahkemesi 1. Hukuk Dairesi kararının, Yargıtayca duruşmalı olarak incelenmesi davacı vekili, duruşmasız olarak incelenmesi de davalılar ... ve ... vekili tarafından süresi içinde istenilmekle, Dairemizin 25/02/2020 tarihli, 2018/5077 esas, 2020/858 karar sayılı ilamı ile onanmasına karar verilmiştir. Süresi içinde davalılar ... ve ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK'nun 440-442 maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+6100 sayılı HMK'nın 341 maddesinde istinaf yoluna başvurulabilen kararlar, HMK 361 ve 362 maddelerinde de temyiz edilebilen ve temyiz edilemeyen kararlar belirlenmiştir.
+Mahkemece karar düzeltme incelemesi için gönderilen dava dosyasında verilen karar, Bölge Adliye Mahkemelerinin faaliyete geçtiği tarihten sonra verilmiş olup, karar tarihi itibariyle uygulanması gereken 6100 sayılı HMK'da istinaf ve temyiz dışında başkaca bir olağan kanun yolu düzenlenmemiştir.
+6100 sayılı HMK'da ve başka özel yasalarda düzenlenmeyen kanun yolu incelemesi yapılması mümkün bulunmadığından davalılar ... ve ... vekilinin karar düzeltme istemli dilekçesinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalılar ... ve ...’un karar düzeltme istemli dilekçesinin REDDİNE ve peşin alınan harcın istek halinde geri verilmesine 09/03/2021 gününde kesin olarak oy birliğiyle karar verildi.
