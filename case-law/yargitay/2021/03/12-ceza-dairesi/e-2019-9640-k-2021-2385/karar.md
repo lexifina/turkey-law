@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/9640 E. , 2021/2385 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62/1, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın kusur durumuna ve sair nedenlere ilişkin temyiz itirazlarının reddine, ancak;
+Dosya içeriğine göre; olay günü saat 02.00 sıralarında katılanın ...'in idaresindeki kamyonet ile meskun mahal dışında, havanın karlı, yolun buzlu olduğu, bölünmüş yolda seyir halindeyken, kendi şeridine ters istikamette duran sanığa ait yolcu otobüsüne çarpması şeklinde meydana gelen olayda, Pınarbaşı Cumhuriyet Başsavcılığınca düzenlenen 13/07/2013 tarihli ve 2012/1160 soruşturma, 2013/254 esas, 2013/128 sayılı iddianame ile sanık hakkında taksirle birden fazla kişinin yaralanmasına neden olma ve trafik güvenliğini tehlikeye sokma suçlarından cezalandırılması istemiyle dava açıldığı anlaşılmakla somut olayda yaralanma neticesinin gerçekleşmiş olması nedeniyle zarar suçunun oluştuğu tehlike suçunun meydana gelen netice ile zarar suçuna dönüşmüş olması nedeniyle hükmün konusu olan iddiaya ilişkin trafik güvenliğini tehlikeye sokma suçundan ayrıca hüküm kurulmasına yer olmadığına karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükme "sanık hakkında trafik güvenliğini tehlikeye sokma suçundan açılan kamu davası nedeniyle hüküm verilmesine yer olmadığına" ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.03.2021 tarihinde oybirliğiyle karar verildi.
