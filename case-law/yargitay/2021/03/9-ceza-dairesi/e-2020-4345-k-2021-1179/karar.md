@@ -1,0 +1,15 @@
+9. Ceza Dairesi 2020/4345 E. , 2021/1179 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Suç : Tefecilik yapmak, tehdit
+Hüküm : Sanık ... hakkında tefecilik suçundan beraat,
+Sanık ... hakkında tehdit suçundan beraat, tefecilik suçundan mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+5237 sayılı Türk Ceza Kanununun 241. maddesinde düzenlenen tefecilik suçu kanunun "Topluma Karşı Suçlar" başlıklı üçüncü kısmının dokuzuncu bölümünde düzenlenmiş olup suçun mağduru tüm toplumdur. Tefecilik ilişkisinde faiz karşılığı ödünç para alan kişi, iradi olarak faiz ilişkisinin tarafı olmakta olup gerçek anlamda suçun pasif failidir. Ancak kanun koyucu izlediği suç siyaseti gereği tefecilik fiilinin aktif failinin kolayca tespitini sağlamak amacıyla ödünç para alan kişiyi cezalandırmamıştır. Bu halde tefecilik fiilinin pasif faili konumunda bulunan faiz karşılığı ödünç para alan kişinin suçun mağduru olarak kabulüne olanak yoktur. Bu kişilerin fail hakkında şikayetçi olmaları halinde açılan bir kamu davasındaki konumları ihbar eden niteliğindedir ve suçun doğrudan mağduru olmadıklarından davaya katılma hak ve yetkileri bulunmamaktadır. Bu nedenle sanıklar hakkında tefecilik suçundan açılan kamu davalarına 5271 sayılı Ceza Muhakemesi Kanunu'nun 237. maddesine göre suçtan doğrudan zarar görmeyen müştekilerin katılma hakkı olmadığı, yine mahkemece usulsüz olarak verilen katılma kararının da hükümleri temyiz hakkı vermeyeceği, bu itibarla hükümleri temyiz yetkisi bulunmadığından müşteki Ahmet vekilinin temyiz talebinin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 317. maddesi gereğince REDDİNE,
+İncelemenin katılan ... vekilinin sanık ... hakkında tehdit suçundan kurulan beraat hükmüne, sanık ... müdafiin ise müvekkili hakkında tefecilik suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+İddianame anlatımında yer alan, sanık ...'in katılan ...'i istediklerini yapmaması durumunda kendisini ve oğlunu bıçaklatacağını söyleyerek katılanın iç huzur ve güvenlik bilincini sarstığı, ruh dinginliğini bozduğu iddiası karşısında, tehdit olarak nitelenen eylemin sübutu halinde yağmaya teşebbüs suçunu oluşturabileceği anlaşılmakla, 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 12. maddesi uyarınca eylemleri nitelendirme ve kanıtları değerlendirme görevinin üst dereceli Ağır
+
+Ceza Mahkemesine ait olduğu, delillerin birlikte takdir edilmesi bakımından tefecilik suçundan açılan davanın da birlikte görülmesinde zorunluluk bulunduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde hükümler kurulması,
+Kanuna aykırı, katılan ... vekili ile sanık ... müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 09/03/2021 tarihinde oy birliğiyle karar verildi.
