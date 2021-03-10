@@ -1,0 +1,16 @@
+16. Ceza Dairesi 2020/7826 E. , 2021/2054 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62/1, 53/1-2-3, 58, 63 maddeleri uyarınca mahkumiyet kararına yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre TCK'nın 20. maddesine göre ''ceza sorumluluğu şahsi olup kimse bir başkasının fiilinden sorumlu olamayacağı'' nazara alındığında kardeşinin silahlı terör örgütüne üye olmak suçundan yargılandığı davanın sanığın mahkumiyetine esas alınamayacağı belirlenerek yapılan incelemede,
+Silahlı terör örgütüne üye olma suçu temadi eden suçlardan olup yakalanma ile temadi kesileceğinden İlk Derece Mahkemesi ve Bölge Adliye Mahkemesi karar başlıklarında suç tarihinin yakalama tarihi olan “13.02.2020" yerine “13.02.2019” olarak yazılması ve gözaltı tarihi olan “13.02.2020-14.02.2020" yerine “13.02.2019-14.02.2019” olarak yazılması mahallinde düzeltilebilir yazım hatası olarak kabul edilmiştir.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği
+
+aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçelerinde ileri sürdüğü sair nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+Örgüt mensubu olduğu kabul edilen sanık hakkında verilen cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak karar yerinde TCK’nın 58/9 maddesinin gösterilmesi gerekirken, TCK’nın 58. maddesi gereğince tekerrür uygulanmasına karar verilmesi,
+Kanuna aykırı, temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeple BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususun 5271 sayılı CMK'nın 303/1-c maddesi uyarınca düzeltilmesi mümkün bulunduğundan; tekerrür uygulanmasına ilişkin bölümler de hükümlerden çıkarılıp yerine "verilen cezanın TCK'nın 58/9. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra sanığın denetimli serbestlik tedbirine tabi tutulmasına," ibarelerinin yazılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Ankara 32. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 19. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.03.2021 tarihinde oybirliğiyle karar verildi.
