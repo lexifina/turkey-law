@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2020/22003 E. , 2021/3340 K.
+
+"İçtihat Metni"
+Mahkeme : BAKIRKÖY 40. Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkumiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+7201 sayılı Tebligat Kanununun 10/2. madde ve fıkrasının, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, öncelikle bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, Tebligat Kanununun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanunun 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından tebligata Tebligat Kanununun 23/1-8 ve Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, Tebligat Kanununun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği gözetilmeksizin, sanığın yokluğunda verilen 30/06/2011 tarihli hükmün açıklanmasının geri bırakılması kararının sanığın bildirdiği ve aynı zamanda MERNİS adresi olan adresine doğrudan Tebligat Kanununun 21/2. maddesi gereği tebliğ edildiğinin dolayısıyla tebligatın usulsüz olduğunun anlaşılması karşısında; bu kararın kesinleşmediği, buna bağlı olarak da sanığa verilen 13/06/2016 tarihli mahkûmiyet kararının hukuki değerden yoksun olduğu anlaşılmakla, sanığın temyiz dilekçesinin, 30/06/2011 tarihli hükmün açıklanmasının geri bırakılması kararına yönelik olduğu kabul edilerek yapılan incelemede;
+Hükmün açıklanmasının geri bırakılması kararlarının CMK'nın 231. maddesinin 12. fıkrası gereğince itiraz kanun yoluna tabi bulunması nedeniyle, dosyanın incelenmeksizin mahalline İADESİNE, 10/03/2021 tarihinde oy birliği ile karar verildi.
