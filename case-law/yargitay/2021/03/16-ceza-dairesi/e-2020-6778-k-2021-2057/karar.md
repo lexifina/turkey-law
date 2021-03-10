@@ -1,0 +1,16 @@
+16. Ceza Dairesi 2020/6778 E. , 2021/2057 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı Terör örgütüne üye olma, Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 3-5/1, TCK'nın 53/1-2-3, 58/9, 63 maddeleri uyarınca mahkumiyet kararına yönelik istinaf başvurusunun düzeltilerek esastan reddi.
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme isteminin, İlk Derece Mahkemesinde, silahların eşitliği ve çelişmeli yargılama ilkesi doğrultusunda, savunmaya yeterli imkanın sağlanması ve bu hakkın etkin şekilde kullandırılmış olması, temyiz denetiminde sınırsız şekilde yazılı savunma imkanının kullanılabilme olanağının bulunması karşısında savunma hakkının kısıtlanması söz konusu olmadığından, 01.02.2018 tarihli ve 7079 sayılı Kanunun 94. maddesi ile değişik CMK'nın 299/1. maddesi uyarınca takdiren REDDİNE,
+1- Kamu kurum ve kuruluşlarının zararına dolandırıcılık suçuna ilişkin sanık müdafinin temyiz talebinin incelenmesinde;
+
+Kamu kurum ve kuruluşlarının zararına dolandırıcılık suçu yönünden Bölge Adliye Mahkemesinin kararının, verilen cezanın tür ve süresine göre CMK'nın 286/2-a maddesi gereğince temyiz edilemez nitelikte olduğundan; ayrıca kamu kurum ve kuruluşlarının zararına dolandırıcılık suçunun 7188 sayılı Kanun kapsamında temyizi kabil suçlar arasında sayılmadığından sanık hakkında kamu kurum ve kuruluşlarının zararına dolandırıcılık suçundan kurulan hükme yönelik sanık müdafiinin temyiz istemlerinin aynı Kanunun 298. maddesi gereğince REDDİNE,
+2-Sanık müdafiinin silahlı terör örgütü üyeliği suçuna ilişkin temyiz istemine ilişkin;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, suç tarihi olarak kamu kurum ve kuruluşlarının zararına dolandırıcılık suçu yönünden "23.03.2015", silahlı terör örgütüne üye olma suçu yönünden "26.04.2017" yerine "26.03.2015" ve "15.11.2015" yazılması mahallinde düzeltilebilir yazım hatası olarak kabul edilerek yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçelerinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Ankara 25. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 22. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.03.2021 tarihinde oybirliğiyle karar verildi.
