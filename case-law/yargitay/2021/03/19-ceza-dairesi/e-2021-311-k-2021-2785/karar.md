@@ -1,0 +1,14 @@
+19. Ceza Dairesi 2021/311 E. , 2021/2785 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5809 Sayılı Kanuna Aykırılık
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Suçtan zarar gören kurumun, katılan sıfatını alabilecek surette zarar görmesi karşısında, CMK'nin 260/1. maddesi kapsamında hükmü temyize hakkı bulunduğu kabul edilerek yapılan incelemede;
+1-) Cumhuriyet Savcısı tarafından sunulan temyiz istemi yönünden;
+Her ne kadar da tebliğnamede bu hususta bir görüş belirtilmemişse de; UYAP kayıtlarında yapılan incelemede; o yer Cumhuriyet savcısınca, 27.06.2016 tarihinde görüldü işlemi yapılan hükmün, 1412 sayılı CMUK'nin 310. maddesinde öngörülen hüküm tarihinden itibaren bir aylık süre geçtikten sonra 02.08.2016 günü temyiz edildiği, ancak bu hususun inceleme sonucunu değiştirmeyeceği anlaşılmakla, TEMYİZ İSTEMİNİN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi uyarınca REDDİNE,
+2-) Suçtan zarar gören ve katılan vekillerinin sunmuş olduğu temyiz istemleri yönünden;
+5320 sayılı Kanun'un 8. maddesi gereğince hüküm tarihi itibariyle uygulanması zorunlu olan 1412 sayılı CMUK'nin 305. maddesi uyarınca “Yukarı sınırı onmilyar lirayı geçmeyen para cezasını gerektiren suçlardan dolayı verilen beraat hükümleri,” kesin olup, bu hükümler hakkında temyiz yoluna başvurulamayacağı,
+5809 sayılı Elektronik Haberleşme Kanunu'nun 63/10. maddesinde yer alan “Bu Kanunun 56 ncı maddesinin birinci fıkrası hükümlerine aykırı hareket edenler bin günden beş bin güne kadar; ikinci, üçüncü, dördüncü ve beşinci fıkralarına aykırı hareket ederek bu işi bizzat yapanlar elli günden yüz güne kadar adli para cezası ile cezalandırılır.” şeklindeki düzenleme ile 5237 sayılı TCK’nin 52/2. maddesindeki “En az yirmi ve en fazla yüz Türk Lirası olan bir gün karşılığı adlî para cezasının miktarı, kişinin ekonomik ve diğer şahsi halleri göz önünde bulundurularak takdir edilir.” hükmü birlikte dikkate alındığında, 5809 sayılı Kanun 63/10. maddesinde düzenlenen, sanığa atılı suçun üst sınırı 100 gün adli para cezası olup, TCK 52/2 gereğince bir gün karşılığı da en üst sınır olan 100 TL üzerinden adli para cezasına hükmedilmesi halinde dahi sonuç cezanın 10.000 TL adli para cezasını geçmeyeceği, dolayısıyla bu suçtan verilen beraat hükümlerinin 1412 sayılı CMUK'nin 305/1-2 maddesinde düzenlenen kesinlik sınırının altında kalacağı ve temyiz olanağının bulunmadığı anlaşılmakla,
+Katılan vekili ile suçtan zarar gören kurum vekilinin TEMYİZ NEDENLERİNİN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca, tebliğnameye uygun olarak REDDİNE, 10.03.2021 tarihinde oy birliğiyle karar verildi.
