@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/31074 E. , 2021/2735 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, Bilişim sistemindeki verileri bozma yok etme, erişilmez kılma, sisteme veri yerleştirme
+HÜKÜM : 1- Katılan ...'e yönelik eyleminden dolayı; TCK’nın 158/1-f, 168/2, 62, 52, 53, 58. maddeleri gereğince,
+2- Katılan ...'e yönelik eylemi nedeniyle; TCK’nın 158/1-f, 35/2, 62, 52, 53, 58. maddeleri gereğince,
+3- Katılan ...'ya yönelik eyleminden dolayı; TCK’nın 244/2, 62, 53, 58. maddeleri gereğince mahkumiyetine
+
+Nitelikli dolandırıcılık, nitelikli dolandırıcılığa teşebbüs ve bilişim sistemindeki verileri bozma yok etme, erişilmez kılma, sisteme veri yerleştirme suçlarından sanığın mahkumiyetine ilişkin hükümler sanık ve O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Sanığın, katılan ...’ya ait facebook isimli sosyal medya hesabının şifresini kırıp değiştirerek bu hesap üzerinden katılanın arkadaş listesinde bulunan katılan ...’e kendisini katılan ... gibi gösterdiği ve kendisine ait kredi kartı hesabına 150 TL tutarında para göndermesini istediği, katılan ...’in de sanığa ait kredi kartı hesabına 150 TL para gönderdiği, yine sanığın katılan ...’a da aynı yöntemle mesaj göndererek kendisine ait hesaba 250 TL para göndermesini istediği ancak katılan ...’in katılan ...’yı telefonla aradığında konuştuğu kişininin katılan ... olmadığını anladığı ve para göndermediği, bu suretle sanığın üzerine atılı suçları işlediğinin iddia edildiği olayda; sanığın ikrar içeren savunmaları, katılanların beyanları, suça konu mesaj çıktıları, ilgili banka ve Turksat cevabi yazıları, internet kayıtları ve tüm dosya kapsamına göre; atılı suçların sanık tarafından işlendiği sabit olmakla, bu gerekçelere dayanan mahkemenin kabül ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın yasaya aykırı hüküm kurulduğuna, O yer Cumhuriyet savcısının fazla ceza tayinine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 10/03/2021 tarihinde oy birliğiyle karar verildi.
