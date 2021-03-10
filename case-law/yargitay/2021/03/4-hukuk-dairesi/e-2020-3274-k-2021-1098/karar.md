@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2020/3274 E. , 2021/1098 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki manevi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 02/06/2020 gün ve 2020/7-2020/1501 sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hukuk Usulü Muhakemeleri Kanunu’nun 4236 sayılı Kanun ile eklenen Ek Madde 4’e göre karar düzeltmeye konu bölümünün 24.120,00 TL den az olması durumunda karar düzeltilmesi yoluna gidilemez. Somut olayda, davacının basın yolu ile kişilik haklarına saldırı nedeniyle 10.000 TL manevi tazminat ile kararın yayınlanmasını talep ettiği, mahkemece verilen 11/03/2003 tarihli kararla davacı yararına toplam 5000 TL manevi tazminata hükmedildiği, yayın talebinin reddedildiği ve bu kararın davacı tarafından temyiz edilmediği, davalıların temyizi üzerine Dairemizce 2004/9772 esas 2005/6806 sayılı ilamla bozma yapıldığı; bozma sonrası mahkemece talebin reddine dair verilen kararın davacının temyizi üzerine Dairemizce onandığı anlaşılmakla, davacının ilk kararı temyiz etmediğinden yayın talebinin temyiz konusu olmaktan çıktığı ve talebinin 5000 TL ile sınırlandığı anlaşılmakla, karar düzeltmeye konu olan tutar Dairemizin onama karar tarihi itibariyle karar düzeltme sınırı olan 24.120,00 TL'ye ulaşmadığından davacı vekilinin karar düzeltme dilekçesinin reddine 10/03/2021 gününde oy birliğiyle karar verildi.
