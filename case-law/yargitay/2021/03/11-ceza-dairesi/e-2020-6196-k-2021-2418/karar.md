@@ -1,0 +1,20 @@
+11. Ceza Dairesi 2020/6196 E. , 2021/2418 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+I- Sanık hakkında 2008 takvim yılında sahte fatura düzenleme suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafii ile katılan vekilinin temyiz taleplerinin incelenmesinde;
+Sanığa yüklenen “2008 takvim yılında sahte fatura düzenlemek” suçunun Kanun’daki cezasının türü ve üst sınırına göre 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafii ile katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanunun 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi gereğince DÜŞMESİNE,
+II- Sanık hakkında 2009 takvim yılında sahte fatura düzenleme suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafii ile katılan vekilinin temyiz taleplerinin incelenmesinde;
+Sanık hakkında "2009 takvim yılında sahte fatura düzenleme" suçundan açılan kamu davasında; sanığın savunmasında, suça konu sahte fatura düzenlenmesi konusunda bilgisinin bulunmadığını, kendisinin bilgisi dışında mükellefiyet kaydı açıldığını, iş yeri ile ilgili belgeleri kendisinin imzalamadığını beyan ettiği ve suça konu faturalar üzerinde imza incelemesinin yapılmadığının anlaşılması karşısında, maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+1-Sanığın düzenlediği iddia olunan kanaat oluşturacak sayıdaki fatura asıllarının, kullanan şirketlerden ve vergi dairesinden de sorulmak suretiyle temin edilerek dosyaya getirtilip sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını söylemesi halinde;
+2- Sanığın temin edilecek yazı ve imza örnekleri ile faturalardaki yazı ve imzaların kime ait olduğu hususunda bilirkişi incelemesi yaptırılması,
+3-Faturalardaki yazı ve imzaların sanığa ait olmadığının anlaşılması halinde ise;
+a)Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorulması, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+b)Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması, dava açılmış ise dosyalarının getirtilip incelenerek ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+c)Faturaları kullanan şirket yetkilileri veya kişilerin tanık sıfatıyla duruşmaya çağrılarak CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatıldıktan sonra sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıkları, sanığı tanıyıp tanımadıkları ve faturaların düzenlenmesi konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+d) 10.09.2008 tarihli yoklama tutanağında sanığın muhasebecisi olduğu belirtilen Uğur Üstüner’in tanık sıfatıyla dinlenerek, sanığın mükellefiyetiyle ilgili olarak kiminle muhatap olduğu, iş yerine ait belge ve defterlerin kim tarafından getirildiği, iş yerini fiilen kimin idare ettiği hususlarının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile hüküm kurulması,
+4- Kabule göre de; her takvim yılı içinde düzenlenen faturaların ayrı suçları oluşturması, ancak aynı takvim yılına ait birden fazla fatura düzenlenmesi halinde zincirleme suç hükümlerinin uygulanması gerektiği dikkate alınarak, sanık hakkında TCK'nin 43. maddesinin 1. fıkrasının uygulanması gerektiğinin gözetilmemesi,
+Yasaya aykırı, katılan vekili ile sanık müdafinin temyiz talepleri bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 10.03.2021 tarihinde oy birliği ile karar verildi.
