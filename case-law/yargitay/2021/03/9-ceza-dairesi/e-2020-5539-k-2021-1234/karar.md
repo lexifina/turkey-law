@@ -1,0 +1,12 @@
+9. Ceza Dairesi 2020/5539 E. , 2021/1234 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik yapmak
+Hüküm : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+1-Sanık hakkında 1000 gün olarak tayin olunan temel gün adli para cezasının, Türk Ceza Kanunu’nun 43. maddesi uyarınca 2/4 oranında arttırılması işleminde, hesapta hata ile 1500 gün yerine 2.000 gün olarak belirlenmesi sonucunda, adli para cezasının fazla tayini,
+2-28/06/2014 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren 6545 sayılı Yasa'nın 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesi hükmüne aykırı olarak infaz yetkisini kısıtlayacak şekilde ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına karar verilmesi ile sanık hakkında TCK'nın 53/1. maddesinin Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 sayılı iptal Kararı doğrultusunda uygulanması hususlarının infaz aşamasında nazara alınması mümkün görüldüğü,
+Kanuna aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanun'un 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, adli para cezasının uygulanmasına ilişkin hükmün 2 nolu fıkrasındaki “Ve 2000 gün adli para cezası ile cezalandırılmasına” ibaresinin çıkartılarak "Ve 1500 gün adli para cezası ile cezalandırılmasına”, ibaresinin eklenmesine, hükmün 5 nolu fıkrasındaki "Sanığa verilen 2000 günlük adli para cezasının TCK 52 gereğince sanığın ekonomik ve diğer şahsi halleri gözönünde bulundurularak takdiren alt sınırdan yani 20 TL'den olmak üzere para cezasına çevrilerek sanığın (2000x20) 40.000 TL adli para cezası ile cezalandırılmasına" ibaresinin çıkartılarak "Sanığa verilen 1500 günlük adli para cezasının TCK 52 gereğince sanığın ekonomik ve diğer şahsi halleri gözönünde bulundurularak takdiren alt sınırdan yani 20 TL'den olmak üzere para cezasına çevrilerek sanığın (1500x20) 30.000 TL adli para cezası ile cezalandırılmasına" ibaresinin eklenmek suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 10/03/2021 tarihinde oy birliğiyle karar verildi.
