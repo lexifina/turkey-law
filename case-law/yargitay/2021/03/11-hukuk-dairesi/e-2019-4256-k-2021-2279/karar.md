@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2019/4256 E. , 2021/2279 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Kırklareli 2. Asliye Hukuk Mahkemesi'nce verilen 19.04.2018 gün ve 2016/363 - 2018/212 sayılı kararı onayan Daire'nin 18.06.2019 gün ve 2018/3013 - 2019/4550 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1'inci maddesi uyarınca 01.01.2019 tarihinden itibaren karar düzeltme sınırı 19.680,00 TL'ye yükseltilmiştir. Somut olayda davacı, 19.266,45 TL'nin tahsilini istemiş, mahkemece davanın kısmen kabulü ile 15.130.- TL'nin davalıdan tahsiline dair verilen kararın davalı vekilince temyiz edilmesi üzerine karar, Dairemizin 18.06.2019 tarih ve 2018/3013 Esas - 2019/4550 Karar sayılı ilamı ile onanmıştır. Onama ilamına karşı davalı vekili tarafından karar düzeltme talebinde bulunulmuş ise de, dava değerinin yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kalmasına göre Dairemizin 18.06.2019 tarihli kararına yönelik davalı vekilinin karar düzeltme dilekçesinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalıya iadesine, 10/03/2021 tarihinde oybirliğiyle karar verildi.
