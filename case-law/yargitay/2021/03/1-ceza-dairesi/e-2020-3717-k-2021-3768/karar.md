@@ -1,0 +1,16 @@
+1. Ceza Dairesi 2020/3717 E. , 2021/3768 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Eşe karşı kasten öldürme, kasten yaralama
+HÜKÜMLER :SANIK ... HAKKINDA
+Maktule yönelik eşe karşı kasten öldürme suçundan, TCK 82/1-d, 29, 62,53 maddeleri uygulanmak suretiyle 15 yıl 10 ay hapis cezası ile mahkumiyetine dair; ... 7.Ağır Ceza Mahkemesinin 07.03.2019 tarih, 2016/342 E. 2019/103 Karar sayılı kararı ile bu karara yönelik istinaf başvurusunun esastan reddine dair Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesi'nin, 30/10/2019 tarih, 2019/1449 E. 2019/1923 K. sayılı kararı
+SANIK ... HAKKINDA
+Maktule yönelik kasten yaralama suçundan, TCK 86/2, 62 maddeleri uygulanmak suretiyle 4500 TL adli para cezası ile mahkumiyetine dair; ... 7. Ağır Ceza Mahkemesinin 07.03.2019 tarih, 2016/342 E. 2019/103 Karar sayılı kararı ile bu karara yönelik istinaf başvurusunun kabulü ile hükmün kaldırılarak davanın düşmesine dair Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesi'nin, 30/10/2019 tarih, 2019/1449 E. 2019/1923 K. sayılı kararı
+TÜRK MİLLETİ ADINA
+Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesi'nin, 30/10/2019 tarih, 2019/1449 E. 2019/1923 K. sayılı kararının, sanık ... müdafii eve katılan ... tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Sanık ... müdafii ile katılan ...'ın duruşmalı inceleme istemlerinin 696 sayılı Kanun Hükmünde Kararnamenin 100. maddesi ve 7079 sayılı Kanunun 94. maddesi ile değişik 5271 sayılı CMK’nin 299. maddesi uyarınca reddiyle incelemenin dosya üzerinden yapılması uygun görülmekle;
+Gereği görüşülüp düşünüldü;
+a)Sanık ... hakkında, eşe karşı kasten öldürme suçundan verilen hüküm yönünden yapılan temyiz incelemesinde
+Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesi'nin, dosya üzerinden yaptığı inceleme sonucu verdiği 30/10/2019 tarih, 2019/1449 E. 2019/1923 K. sayılı kararında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin kasta, eksik araştırma ile karar verildiğine ilişkin ve yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi uyarınca TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, hükmolunan ceza miktarı ve tutuklulukta geçen süre göz önüne alındığında sanık müdafiinin tahliye talebinin REDDİNE,
+b)Sanık ... hakkında, maktule karşı kasten yaralama suçundan verilen hüküm yönünden, katılan ...'ın temyizinin suç vasfına yönelik olduğu dikkate alınarak yapılan temyiz incelemesinde Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesi'nin, dosya üzerinden yaptığı inceleme sonucu verdiği 30/10/2019 tarih, 2019/1449 E. 2019/1923 K. sayılı kararında bir isabetsizlik görülmemiş olduğundan, katılan ...'ın, vasfa, katılan olarak şikayetçi olmalarına rağmen, sanık hakkında düşme kararı verilmesinin hukuka aykırı olduğuna ilişkin ve yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi uyarınca TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik CMK’nin 304/1. maddesi uyarınca "... 7. Ağır Ceza Mahkemesine", Yargıtay ilamının bir örneğinin ise "Gaziantep Bölge Adliye Mahkemesi 1.Ceza Dairesine" gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10/03/2021 gününde tebliğnamedeki düşünceye uygun olarak oy birliği ile karar verildi.
