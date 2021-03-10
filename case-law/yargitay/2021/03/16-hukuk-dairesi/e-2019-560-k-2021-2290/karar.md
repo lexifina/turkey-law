@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2019/560 E. , 2021/2290 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İlçesi ... Köyü çalışma alanında bulunan temyize konu 110 ada 50 parsel sayılı 1.184,30 metrekare yüzölçümündeki taşınmaz, devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu belirtilerek, davalı Hazine adına tespit ve tescil edilmiştir. Davacı "..." tapu kaydına dayanarak, taşınmazın bir bölümüne ilişkin tapu kaydının iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, temyize konu 110 ada 50 parsel sayılı taşınmazın fen bilirkişi tarafından hazırlanan 18.03.2015 havale tarihli rapor ve eki haritada (B) harfi ile gösterilen (19.33 metrekare) bölümünün tapu kaydının iptali ile davacıya ait olan 110 ada 49 nolu parsel ile birleştirilerek davacı adına tesciline, (B) harfi ile gösterilen bölüm çıktıktan sonra taşınmazın kalan bölümünün tapu maliki üzerinde bırakılmasına karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 10.03.2021 gününde oybirliği ile karar verildi.
