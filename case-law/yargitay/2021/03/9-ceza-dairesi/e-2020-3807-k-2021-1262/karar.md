@@ -1,0 +1,13 @@
+9. Ceza Dairesi 2020/3807 E. , 2021/1262 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik
+Hüküm : TCK'nın 241/1, 43/1 ve 2, 62/1, 52/2 ve 4, 53/1-a,b,c,d,e, 58/6 ve 7, 63 maddeleri gereğince 2 yıl 6 ay 15 gün hapis ve 3.100 TL APC
+
+Dosya incelenerek gereği düşünüldü:
+Dairemizce de benimsenen Ceza Genel Kurulunun 12/05/2015 tarihli ve 2014/4-655 Esas, 2015/152 Karar sayılı kararında da açıklandığı üzere, değişik zamanlarda birden fazla kişiye kazanç karşılığı ödünç para verilmesi halinde zincirleme tek tefecilik suçunun oluşacağı nazara alındığında; UYAP sisteminde yapılan sorgulamada, sanık hakkında aynı suçtan Altıntaş Asliye Ceza Mahkemesinin 2008/65 Esas sırasında kayıtlı kamu davasının açıldığının anlaşılması karşısında, anılan davanın akıbetinin araştırılması, derdest ise birleştirilmesi, karara çıkmış ve kesinleşmiş ise onaylı örneğinin getirtilerek incelenmesi sonrasında suç ve iddianame tarihlerine göre eylemler arasında hukuki kesinti oluşup oluşmadığının, zincirleme suç hükümlerinin uygulanıp uygulanmayacağının ve mükerrer dava olup olmadığının saptanması, ayrıca zincirleme suç hükümlerinin uygulanması gerektiğinin belirlenmesi halinde sanığa TCK'nın 241. maddesi gereğince verilecek cezadan aynı Kanun'un 43/1. maddesi uyarınca artırım yapıldıktan sonra kesinleşen dava dosyasından verilen cezanın mahsubu ile oluşur ise aradaki fark kadar cezaya hükmedilmesi, hukuki kesintinin gerçekleşmesi durumunda ise ayrı ceza verilmesi gerekirken, eksik araştırma ve yetersiz gerekçe ile yazılı şekilde hüküm kurulması,
+Kabule göre de;
+1-5237 sayılı TCK’nın 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08/10/2015 gün 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+2-Sanık hakkında hükmolunan adli para cezasının ödenmemesi halinde uygulanacak olan 5275 sayılı Kanun’un 106/3. maddesinde, 28/06/2014 tarihli Resmi Gazete'de yayımlanan 6545 sayılı Kanun'un 81. maddesiyle yapılan değişiklik gözetilmeden, ödenmeyen adli para cezasının hapse çevrilmesine karar verilmesi,
+3- Sanık ... hakkında tefecilik suçundan verilen mahkumiyet hükmünde temel ceza belirlenirken; TCK'nın 43/1-2 maddesi uyarınca artırım yapılarak sonuç cezanın '' 2 yıl 13 ay 15 gün'' ve bu ceza üzerinden TCK 62. maddesi gereğince 1/6 indirim yapılarak 2 yıl 7 ay 7 gün hapis yerine ''2 yıl 6 ay' 15 gün' hapis cezası belirlenmek suretiyle eksik cezaya hükmedilmesi,
+Bozmayı gerektirmiş, Cumhuriyet savcısının ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasa'nın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 10/03/2021 tarihinde oy birliği ile karar verildi.
