@@ -1,0 +1,19 @@
+16. Ceza Dairesi 2020/3175 E. , 2021/2069 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne bilerek ve isteyerek yardım etme
+Hüküm : TCK'nın 314/3 ve 220/7 maddesi delaletiyle 314/2, 220/7, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 54 maddeleri uyarınca mahkumiyetine ilişkin istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince silahlı terör örgütüne bilerek ve isteyerek yardım etme suçundan kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK'nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan kanuna eklenen geçici 5. maddenin 1/f bendinde belirtilen süre içinde temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme talebinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Suç örgütünün tanımlanıp yaptırıma bağlandığı 5237 sayılı TCK’nın 220. maddesinin 7. fıkrasında yardım fiiline yer verilmiştir. “Örgüt içindeki hiyerarşik yapıya dahil olmamakla birlikte, örgüte bilerek ve isteyerek yardım eden kişinin,
+örgüt üyesi olarak” cezalandırılacağı belirtilmiş, anılan normun konuluş amacı, gerekçesinde; “örgüte hakim olan hiyerarşik ilişki içinde olmamakla beraber, örgütün amacına bilerek ve isteyerek hizmet eden kişi, örgüt üyesi olarak kabul edilerek cezalandırılır.” şeklinde açıklanmıştır.
+Yardım fiilini işleyen failin örgütün hiyerarşik yapısına dahil olmaması, yardımda bulunduğu örgütün TCK’nın 314. maddesi kapsamında silahlı terör örgütü olduğunu bilmesi gereklidir. Yardımdan fiilen yararlanmak zorunlu değildir. Örgütün istifadesine sunulmuş olması ve üzerinde tasarruf imkanının bulunması suçun tamamlanması için yeterlidir.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde;
+BDDK’nın 29.05.2015 tarihli kararı ile temettü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen ve 22 Temmuz 2016 tarihli kararı ile de 5411 sayılı Bankacılık Kanunun 107. maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, FETÖ/PDY silahlı terör örgütü ile iltisaklı Asya Katılım Bankası AŞ'de gerçekleştirilen mutad hesap hareketlerinin örgütsel faaliyet ya da örgüte yardım etmek kapsamında değerlendirilemeyeceği gözetilmeden örgüt liderinin talimatı üzerine örgütün amacına hizmet eden ve bankanın yararına yapılan ödeme ve sair işlemleri olduğuna dair mahkumiyetini gerektirir her türlü şüpheden uzak yeterli delil de bulunmayan ve silahlı terör örgütü FETÖ/PDY'nin kamuoyunca da bilinen operasyonel eylemlerinden sonra kayda değer bir faaliyeti tespit edilemeyen, sanığın atılı suçtan beraati yerine delillerin değerlendirilmesinde düşülen yanılgı sonucu yazılı şekilde mahkumiyetine karar verilmesi,
+2)Kabul ve uygulamaya göre de;
+Sanığın çocuklarını örgütle iltisaklı okula göndermesi ve Zaman gazetesine abone olma eyleminin müsnet suç yönünden delil ya da örgütsel faaliyet olarak değerlendirilemeyeceğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebepten dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın İzmir 15. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.03.2021 tarihinde oybirliğiyle karar verildi.
