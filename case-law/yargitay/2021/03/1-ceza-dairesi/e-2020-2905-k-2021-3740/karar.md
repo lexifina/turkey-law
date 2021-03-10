@@ -1,0 +1,22 @@
+1. Ceza Dairesi 2020/2905 E. , 2021/3740 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Kasten öldürme, basit kasten yaralama
+HÜKÜMLER : 1) Sanık ...'ın öldürülen ...'a yönelik kasten öldürme suçundan 5237 sayılı TCK'nin 81/1, 62, 53 maddeleri uyarınca 25 yıl hapis cezasıyla mahkumiyetine; sanık ...'ın katılan ...'a yönelik basit kasten yaralama suçundan 5271 sayılı CMK'nin 223/2-d maddesi uyarınca beraatine dair; Tokat 1. Ağır Ceza Mahkemesinin 15/10/2018 tarih ve 2016/341 (E), 2018/307 (K) sayılı kararı
+2) Sanık ... hakkında basit kasten yaralama suçundan kurulan beraat hükmüne yönelik katılan ... vekilinin istinaf başvurusunun esastan reddine; sanık ... hakkında kasten öldürme suçundan kurulan mahkumiyet hükmüne yönelik istinaf başvurularının kabulü ile yeniden hüküm kurulması suretiyle sanık ...'ın kasten öldürme suçundan TCK'nin 81/1, 29, 53 maddeleri uyarınca 18 yıl hapis cezası ile mahkumiyetine dair; ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 11/12/2019 tarih ve 2019/1741 (E), 2019/3590 (K) sayılı kararı
+
+TÜRK MİLLETİ ADINA
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 11/12/2019 tarih ve 2019/1741 (E), 2019/3590 (K) sayılı kararının katılan sanık ... müdafileri ve katılanlar ...,...vekili tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü;
+Sanık ... müdafilerinin ve katılanlar ...,... vekilinin duruşmalı inceleme taleplerinin 696 sayılı Kanun Hükmünde Kararnamenin 100. maddesi ve 7079 sayılı Kanun'un 94. maddesi ile değişik 5271 sayılı CMK'nin 299. maddesi uyarınca reddiyle incelemenin dosya üzerinden yapılması uygun görülmekle;
+1)Sanık ... hakkında basit kasten yaralama suçundan kurulan hükme yönelik temyiz sebeplerinin incelenmesinde;
+Basit kasten yaralama suçundan verilen beraat kararının niteliği gözetildiğinde, 5271 sayılı CMK'nin 286/2-g maddesi uyarınca, on yıl veya daha az hapis cezasını veya adlî para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararları ile ilgili olarak istinaf başvurusunun esastan reddine dair kararların temyizi mümkün değil ise de;
+Yargıtay Ceza Genel Kurulunun 10/03/2009 tarih ve 2009/2-43 Esas, 2009/56 Karar sayılı kararında belirtildiği üzere; kesin nitelikteki hükümlerin, suç vasfına yönelik aleyhe temyiz yasa yoluna başvurulması halinde temyiz incelemesine konu olabilecekleri kabul edildiğinden, katılan vekili Av. ...'ın hükmü "suç vasfına" ilişkin aleyhe temyiz ettiği anlaşılmakla, kararın temyiz kanun yoluna tabi olduğu belirlenerek yapılan incelemede;
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 11/12/2019 tarih ve 2019/1741 Esas, 2019/3590 Karar sayılı "istinaf başvurusunun esastan reddine dair" hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; katılan vekillerinin kararın isabetsiz olduğuna, usul ve yasaya aykırı olduğuna, eksik incelemeye, suç vasfının tayininde hataya düşüldüğüne yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince isteme uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+2) Sanık ... hakkında kasten öldürme suçundan kurulan hükme yönelik temyiz sebeplerinin incelenmesinde;
+Sanık hakkında hükmedilen hapis cezasının beş yılın üzerinde olması nedeniyle, kararın temyize tabi olduğu belirlenerek yapılan incelemede;
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 11/12/2019 tarih ve 2019/1741 Esas, 2019/3590 Karar sayılı mahkumiyet hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanık müdafilerinin eksik incelemeye, meşru müdafaaya, haksız tahrik indiriminin azami hadden uygulanması gerektiğine, suç vasfına, TCK'nin 62. maddesinin uygulanmama gerekçesinin yetersiz olduğuna ve katılanlar vekilinin haksız tahrike, lehe hükümlerin uygulanmaması ve sanığın en üst sınırdan cezalandırılması gerektiğine yönelen ve yerinde görülmeyen temyiz
+sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince isteme uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, ceza miktarı ve sanığın tutuklulukta geçirdiği süre dikkate alınarak, sanık müdafilerinin tahliye taleplerinin REDDİNE,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Tokat 1. Ağır Ceza Mahkemesine, kararın bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.03.2021 gününde oy birliğiyle karar verildi.
