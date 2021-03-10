@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2021/625 E. , 2021/1351 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen davada;
+Davacı, dava konusu 2812 ada 15 kapı numaralı ... Vakfından icareli taşınmazın 12/192 payının... adına kayıtlı iken, .... 5. Asliye Hukuk Mahkemesinin 1997/527 Esas,1999/22 Karar sayılı ilamına istinaden, 24.02.2000 tarihinde Maliye Hazinesi adına tescil edildiğini, davalının söz konusu payı 5.000,00 TL bedelle dava dışı kişiye temlik ettiğini, taşınmazın satışı nedeniyle vakıf hakkının bedele dönüştüğünü ileri sürerek bedelin tahsiline karar verilmesini istemiştir.
+Davalı, taşınmazdaki payın devredildiğini, taviz bedelinin alıcı tarafından ödenerek vakıf şerhinin terkin edildiğini belirterek davanın reddini savunmuştur.
+Mahkemece, sûbut bulan davanın kabulüne dair verilen kararın Dairece, “...Hal böyle olunca; çekişme konusu taşınmazın kadastro tespitine dayanak belgeler getirtilmek suretiyle vakıf yoluyla meydana gelip gelmediklerinin saptanması, öte yandan yukarıda açıklanan ilkeler doğrultusunda taşınmazların “vakıf kültür varlığı” niteliğini haiz olup olmadıklarının 2863 Sayılı Yasa hükümleri de gözetilerek tabiat ve kültür varlıkları ile muhafazası gerekli tarihi veya mimari kıymeti haiz eski eserlerden ve vakıf mevzuatından anlayan, aralarında sanat tarihçisi veya arkeolog niteliğini haiz kişilerin de bulunduğu bilirkişi heyeti ile mahallinde keşif icra edilerek 5737 Sayılı Yasanın 30. maddesindeki koşulların gerçekleşip gerçekleşmediğinin ayrı ayrı değerlendirme yapılarak açıklığa kavuşturulması ve varılacak sonuç çerçevesinde karar verilmesi gerekirken anılan hususların gözardı edilmiş olması doğru değildir.” gerekçesiyle bozulması üzerine mahkemece bozma ilamına uyularak yapılan yargılama sonucunda, 5737 Sayılı Yasanın 30. maddesi koşullarının oluştuğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Karar, davalı vekili tarafından yasal süre içerisinde temyiz edilmiş olmakla, Tetkik Hakimi ...’un raporu okundu, düşüncesi alındı.Dosya incelendi, gereği görüşülüp, düşünüldü.
+-KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davalının yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13. maddesinin j. Bendi gereğince davalı Hazineden harç alınmasına yer olmadığına, 10.03.2021 tarihinde oybirliğiyle karar verildi.
