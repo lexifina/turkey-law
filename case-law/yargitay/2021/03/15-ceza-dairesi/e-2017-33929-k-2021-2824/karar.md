@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/33929 E. , 2021/2824 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/1-b, 168/1, 62, 52/2, 53, 58 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, temyiz dışı sanık ... ile fikir ve eylem birliği içerisinde hareket ederek, katılan ...'i telefonla arayıp, Manisa Celal Bayar Üniversite Hastanesi'nde yatarak tedavi görmekte olan torunu ...'un rahatsızlandığını, yoğun bakım ünitesinden aradıklarını, kanaması olduğunu ve acil ilaç kullanması gerektiğini söyleyerek 700 TL'lik ilacın alınmasını onaylayıp onaylamadığını sordukları, katılanın da torununun kurtarılması için ne gerekiyorsa yapmalarını istediği, bir süre sonra katılanın evine giden sanık ...'ın 700 TL parayı aldığı iddia edilen somut olayda, dosya kapsamında toplanan delillere göre sanığın üzerine atılı suçu işlediğinin sabit olduğuna ilişkin mahkemenin kabulünde uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanık hakkında fazla ceza tayini,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8.maddesi gereğince halen uygulanmakta olan1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından adli para cezasına ilişkin sırasıyla "90 gün", "30 gün", "25 gün" ve "500 TL" adli para cezası terimlerinin tamamen çıkartılarak yerlerine, sırasıyla "5 gün", "1 gün", "1 gün" ve "20 TL" adli para cezası ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11/03/2021 tarihinde oybirliğiyle karar verildi.
