@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2020/11468 E. , 2021/2784 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma (değişen suç vasfına göre güveni kötüye kullanma)
+HÜKÜM : TCK’nın 155/1, 167/2, 62/1-2, 52/2-4, 50/1-a ve 53. maddeleri uyarınca mahkumiyet
+
+Değişen suç vasfına göre güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+5271 sayılı CMK'nın 264. maddesine göre, kabul edilebilir bir başvuruda kanun yolunun ve merciinin belirlenmesinde yanılma, başvuranın hakkını ortadan kaldırmayacağından, sanık müdafiinin istinaf dilekçesinin, temyiz talebi niteliğinde olduğu ve dairemizin bozma ilamından sonra mahkemece dosyanın 09/01/2020 tarihinde uzlaşma bürosuna gönderildiği, taraflara 27/02/2020 tarihinde yapılan uzlaşma teklifleri üzerine sanığın katılanın edim talebini kabul etmemesi nedeniyle aynı tarihte uzlaşmanın sağlanamadığına ilişkin raporun düzenlenerek dosyanın 16/03/2020 tarihinde uzlaştırma bürosuna iade edildiği anlaşılmakla, Ceza Muhakemesi Uzlaştırma Yönetmeliği'nin 34.maddesindeki süreler gözetilerek yapılan incelemede;
+Sanığa yüklenen güveni kötüye kullanma suçunun gerektirdiği cezanın miktar ve nev’i itibariyle tabi olduğu 5237 sayılı TCK’nın 155/1, 66/1-e ve 67/4 maddelerinde öngörülen 12 yıllık olağanüstü dava zamanaşımı süresinin, 15/12/2008 olan suç tarihinden temyiz inceleme gününe kadar dolduğu anlaşıldığından; 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükmün BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK’nın 223/8. maddesi gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 11/03/2021 tarihinde oybirliğiyle karar verildi.
