@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2021/604 E. , 2021/1716 K.
+
+"İçtihat Metni" 14. Hukuk Dairesi
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki önalım hakkına dayalı tapu iptal tescil davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 20/10/2020 gün ve 2020/1069 Esas ve 2020/6444 Karar sayılı ilamıyla onanmasına karar verilmişti. Davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Dava, önalım hakkından kaynaklanan tapu iptal tescil davasıdır.
+Davacı vekili, müvekkilinin ... ili, ... ilçesi, ... Mahallesinde bulunan 636 ada 8 parsel sayılı taşınmazda 132/305 pay sahibi olduğunu, davalının dava dışı paydaş ...'den 28/305 payı 27/05/2016 tarihinde satın aldığını, önalım hakkı nedeni ile davaya konu davalı adına kayıtlı payın tapu kaydının iptali ile müvekkili adına tescilini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkeme 08/06/2017 tarihinde davanın reddine karar vermiştir. Davacı vekilinin istinaf başvurusunun ... Bölge Adliye Mahkemesinin 7. Hukuk Dairesince reddine ilişkin karar, davacı vekili tarafından temyiz edilmiş ve Dairemizin 2018/1565 Esas, 2019/2313 Karar ve 13/03/2019 tarihli kararı ile, Bölge Adliye Mahkemesi kararının kaldırılmasına ve ilk derece mahkemesinin kararının bozulmasına karar verilmiş, ilk derece mahkemesi tarafından bozma kararına uyulmasına karar verilerek davanın kabulüne karar verilmiştir. Hüküm, 6100 sayılı Hukuk Muhakemeleri Kanunu madde 373/4 uyarınca davalı vekili tarafından temyiz edilmiş ve Dairemizin 20/10/2020 gün ve 2020/1069 Esas, 2020/6444 Karar sayılı ilamıyla onanmasına karar verilmiştir.
+Davalı vekili tarafından kararın düzeltilmesi istenmiştir.
+6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi uyarınca; bölge adliye mahkemelerinin Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunacağı; bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26/09/2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunacağı belirtilmiştir.
+Bölge adliye mahkemelerinin 20/07/2016 tarihinde tüm yurtta göreve başlayacağı 29525 sayılı Resmi Gazete'de ilan edildiğinden, bu tarihten sonra verilen kararlar hakkında 6100 sayılı Kanunun kanun yollarına ilişkin hükümleri uygulanacaktır. 6100 sayılı Kanunun 341 ila 381. maddelerinde istinaf, temyiz ve yargılamanın iadesi kanun yollarına yer verilmiş, 1086 sayılı HUMK döneminde tanınmış olan karar düzeltme yoluna yer verilmemiştir. Bölge Adliye Mahkemesi kararının temyizi üzerine Dairemizce verilen ilama uyan ilk derece mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu madde 373/4 uyarınca temyizi sonucunda Dairemizce verilen kararlar aleyhine karar düzeltme yoluna gidilmesi mümkün olmadığından bu yöndeki dilekçenin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekili tarafından verilen karar düzeltme istemini içeren dilekçenin REDDİNE, peşin alınan harcın yatırana iadesine, 11/03/2021 tarihinde oy birliği ile karar verildi.
