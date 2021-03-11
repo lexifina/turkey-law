@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2018/6258 E. , 2021/2460 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+1- Suriye uyruklu sanık ...’ya ait nüfus kaydı ya da pasaportunun onaylı bir sureti ve adli sicil kaydının İnterpol Daire Başkanlığı aracılığı ile getirtilip bu kimlik bilgileri ve adli sicil kaydına göre hüküm kurulması gerektiği gözetilmeden, onaysız fotokopiden ibaret pasaport fotokopisine dayanılarak karar verilmesi,
+2- Ceza yargılanmasında sanığın sorgusu yapılmadan hüküm kurulabileceğine ilişkin kuralın, fiilin suç oluşturmaması veya yeni bir yasal düzenleme ile suç olmaktan çıkarılması gibi herhangi bir araştırmayı gerektirmeyen bir durumun varlığı hâlinde, başka bir deyişle derhal beraat kararı verilmesi ile sınırlı olarak uygulanabileceği, delillerin takdir ve tayini gereken durumlarda ise sanığın savunması alınmadan hüküm kurulamayacağı gözetilmeden, 5271 sayılı CMK'nin 193/2. maddesine yanlış anlam verilerek sanığın sorgusu yapılmadan hüküm kurulması,
+3- İstanbul Kriminal Polis Laboratuvarı Müdürlüğünün 08.01.2015 tarihli uzmanlık raporunda, ... adına düzenlenmiş suça konu ikamet kartının tamamen sahte olarak hazırlanıp düzenlenmiş olduğu, yapılan sahteciliğin ilk nazarda ve kolaylıkla fark edilemeyecek nitelikte olması nedeniyle ikamet kartının aldatma kabiliyetine haiz olduğunun belirtilmesi; dosya içinde bulunan suça konu ikamet kartı üzerinde heyetimizce yapılan gözlemde de, yapılan sahteciliğin objektif olarak ilk bakışta ve kolaylıkla fark edilebilecek nitelikte olmadığı, bu haliyle suça konu belgenin aldatıcılık niteliğinin bulunduğunun anlaşılması karşısında; sanığa yüklenen “resmi belgede sahtecilik” suçunun unsurları itibarıyla oluştuğu gözetilmeden, sanığın mahkumiyeti yerine isabetsiz gerekçeyle beraatine karar verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 11.03.2021 tarihinde oy birliği ile karar verildi.
