@@ -1,0 +1,13 @@
+10. Ceza Dairesi 2019/8015 E. , 2021/3438 K.
+
+"İçtihat Metni"
+Mahkeme : ADANA 2. Çocuk Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanık hakkında, suça konu 29/12/2014 tarihli eylemi nedeniyle, ilk olarak 6545 sayılı Kanunun 68. maddesi ile değişik 5237 sayılı TCK'nın 191. maddesinin 2 ve 3. fıkraları uyarınca 08/01/2015 tarihinde kamu davasının açılmasının ertelenmesi kararı ile birlikte tedavi ve denetimli serbestlik tedbiri kararı verildiği, kararın infaz için Denetimli Serbestlik Müdürlüğüne gönderildiği, sanığın usulüne uygun tebliğe rağmen infaz müdürlüğüne başvurmaması nedeniyle infaz dosyasının kapatılarak kamu davasının açılmasının ertelenmesi kararının kaldırıldığı ve açılan kamu davası üzerine yargılamaya devam edilerek sanığın mahkûmiyetine karar verildiği görülmüş ise de;
+Kullanmak için uyuşturucu madde bulundurma suçundan dolayı başlatılan soruşturmada TCK'nın 191. maddesinin 2. fıkrası uyarınca verilen kamu davasının açılmasının ertelenmesi kararı ile birlikte verilen tedavi ve denetimli serbestlik tedbiri kararının içeriğinde de sanığın bu karara itiraz hakkı bulunduğuna ilişkin, itiraz süresi ve merciinin de gösterilmesi suretiyle usulüne uygun bir yasa yolu bildirimi yapılmadığı gibi 7201 sayılı Tebligat Kanununun 10/2. maddesinindeki “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmüne aykırı olarak kamu davasının açılmasının ertelenmesi kararının, sanığın doğrudan MERNİS adresine Tebligat Kanunu 21/2. maddesine göre yapılan tebliğ işleminin usulsüz olduğu, bu nedenle öncelikle sanığa kamu davasının açılmasının ertelenmesi kararına karşı 15 gün içinde Sulh Ceza Hakimliğine itiraz hakkı bulunduğu ihtarı ile birlikte kararın yeniden öncelikle bilinen son adresine tebliğe çıkarılması, tebliğin iade gelmesi durumunda MERNİS adresine usulüne uygun tebliğ edilmesi gerektiğinden, 17/07/2014 tarihli kamu davasının açılmasının ertelenmesi kararının kesinleşmediği ve kovuşturma şartlarının oluşmadığı,
+Anlaşıldığından; 5271 sayılı CMK'nın 223/8. maddesi gereğince kovuşturma şartının gerçekleşmesini beklemek üzere, kamu davasının durmasına ve gerekli tebligat işlemlerinin tamamlanarak, kararın infazına devam edilmesi için dosyanın Cumhuriyet Başsavcılığına gönderilmesine karar verilmesi yerine, yargılamaya devam edilerek sanığın mahkûmiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, 11/03/2021 tarihinde oy birliği ile karar verildi.
