@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2021/380 E. , 2021/2326 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+3402 sayılı Kadastro Kanunu'nun Geçici 8. maddesine istinaden yapılan kadastro sırasında, ... İlçesi ... Mahallesi çalışma alanında bulunan 101 ada 62 ve 152 parsel sayılı 7.362,98 metrekare ve 6.417,95 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle meyve bahçesi vasfıyla davalı ... adına tespit edilmiştir. Davacı Hazine, çekişmeli taşınmazların devletin hüküm ve tasarrufu altındaki yerlerden olduğu ve zilyetlikle iktisap koşullarının davalı yararına gerçekleşmediği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 101 ada 62 parsel sayılı taşınmazın tespit gibi davalı ... adına tapuya tesciline, 101 ada 152 parsel sayılı taşınmazın ise kadastro tespitinin iptali ile orman vasfıyla Hazine adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından 101 ada 62 sayılı parsele yönelik olarak temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 11.03.2021 gününde oybirliğiyle karar verildi.
