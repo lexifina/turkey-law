@@ -1,0 +1,22 @@
+17. Hukuk Dairesi 2020/3857 E. , 2021/2580 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki hakem kararına itiraz davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı itirazın reddine dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, 21.08.2018 günü davacının yolcu olduğu davalı ... şirketine trafik sigorta poliçesi ile sigortalı aracın karıştığı tek taraflı trafik kazasında davacının yaralandığını belirterek şimdilik 5.000,00 TL daimi iş göremezlik maddi tazminatının davalıdan temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte tahsilini talep etmiş; 09.03.2020 tarihli dilekçesi ile talebini 203.107,98 TL' ye yükseltmiştir.
+Davalı vekili, başvurunun reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince, iddia, savunma ve toplanan kanıtlara göre; başvurunun kabulü ile 203.107,98 TL sürekli iş göremezlik zararının 19.09.2019 tarihinden itibaren işleyecek yasal faiz ile birlikte davalıdan tahsiline karar verilmiş; karara, davalı vekili tarafından itiraz edilmiştir. İtiraz Hakem Heyetince, itirazın esastan reddine karar verilmiş; itirazın reddine dair karar, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, itiraz hakem heyeti kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan cismani zarar nedeni ile maddi tazminat istemine ilişkindir.
+Uyuşmazlık Hakem Heyeti tarafından hükme esas alınan Katip Çelebi Üniversitesi Adli Tıp Anabilim Dalı Başkanlığının 26.08.2019 tarihli raporuna göre başvuru sahibinin geçici iş göremezlik süresinin 180 gün ve sürekli iş göremezlik oranının %22,2 oranında olduğu tespit edilmiştir. İtiraz Hakem Heyetince, davalı ... vekilinin hükme esas alınan maluliyet raporunun hatalı olduğuna dair yaptığı itiraz, maluliyet raporunun Erişkinler İçin Engellilik Değerlendirilmesi Hakkında Yönetmelik hükümlerine göre, davacının tıbbi evrakları incelenerek bizzat muayenesi yapılarak alındığı gerekçesi ile reddedilmiştir.
+Kaza tarihi 21.08.2018 tarihi itibariyle yürürlükte olan "Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik" hükümleri esas alınması gerekirken “Erişkinler İçin Engellilik Değerlendirilmesi Hakkında Yönetmelik” hükümlerine göre %22.2 oranında kalıcı maluliyet, 180 gün geçici iş göremezlik olduğuna dair raporun karara dayanak yapılması doğru olmamıştır.
+O halde, İtiraz Hakem Heyetince, Adli Tıp Kurumundan, kaza tarihinde yürürlükte bulunan "Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik" hükümlerine göre iş gücü kaybının tespiti yönünden rapor alınıp, sonucuna göre hüküm kurulması gerekirken yazılı şekilde eksik inceleme ile hüküm kurulması bozmayı gerektirmiştir.
+Kabule göre de;
+Somut olayda, Uyuşmazlık Hakem Heyeti tarafından davacı yararına davalı ... aleyhine toplam 22.667,00 TL vekalet ücretine hükmedilmiştir. Davalı ... vekilinin İtiraz Hakem Heyeti nezdinde vekalet ücretine dair yapmış olduğu itiraz reddedilmiştir.
+Sigortacılık Yasası 30/17 md. ve 19.01.2016 tarihli ve 29598 Resmi Gazetede yayımlanarak Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16. maddesinin 13. fıkrasına "(13) (Ek:RG-19/1/2016-29598) tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgari Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir." hükmü eklenmiştir.
+Uyuşmazlık Hakem Heyetince davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16.13 maddesinin uygulanması gerektiği göz önüne
+alınarak hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi gerekirken yazılı şekilde tam nispi vekalet ücretine hükmedilmesi ve İtiraz Hakem Heyetince davalı ... vekilinin bu yönleri amaçlayan itiraz başvurusunun reddi doğru değildir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile kararın BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 11/03/2021 gününde oybirliğiyle karar verildi.
