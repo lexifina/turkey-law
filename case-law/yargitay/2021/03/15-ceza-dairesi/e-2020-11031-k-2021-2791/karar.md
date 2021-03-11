@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2020/11031 E. , 2021/2791 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : İstanbul Anadolu 3.Ağır Ceza Mahkemesi’nin 18/03/2019 tarih ve 2011/62-2019/313 sayılı kararı ile nitelikli dolandırıcılık suçundan sanıkların beraatlerine ilişkin hükümlere yönelik yapılan istinaf başvurusunun esastan reddi
+EK KARAR : Temyiz isteminin CMK 296/1. maddesi uyarınca reddi
+
+Nitelikli dolandırıcılık suçundan sanıklar hakkında ilk derece mahkemesi tarafından verilen beraate ilişkin hükümlere yönelik katılan kurum vekili ve vekalet ücreti ile sınırlı olmak üzere sanıklar ... ve ... müdafii tarafından istinaf başvurusunda bulunulmasından sonra, İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesi tarafından istinaf başvurusunun esastan reddine hükmedildiği, atılı suçtan verilen istinaf başvurusunun esastan reddine dair hükmün katılan kurum vekili tarafından temyiz edilmesi üzerine, İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesi'nin temyiz isteminin reddine dair verdiği ek karar katılan kurum vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklara yüklenen nitelikli dolandırıcılık suçu için kanunda öngörülen cezanın türü ve miktarı gözetildiğinde, 5271 sayılı CMK'nın 286/2-g maddesi uyarınca, on yıl veya daha az hapis cezasını veya adlî para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararlarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararları kesin olup temyizi mümkün olmadığı anlaşılmakla, temyiz isteminin reddine dair 16/01/2020 tarih ve 2019/2733 Esas, 2019/2122 Karar sayılı ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik katılan kurum vekilinin temyiz isteminin 5271 sayılı CMK’nın 298. maddesi gereğince REDDİNE, 11/03/2021 tarihinde oybirliğiyle karar verildi.
