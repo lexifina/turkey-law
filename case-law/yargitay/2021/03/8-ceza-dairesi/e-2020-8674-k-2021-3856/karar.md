@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2020/8674 E. , 2021/3856 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+1-) Dosya ve UYAP sistemi üzerinden yapılan incelemede, sanığın, aynı mağdura yönelik gerçekleştirmiş olduğu aynı eyleme ilişkin Adana 6. Asliye Ceza Mahkemesi'nin 26/11/2015 tarih, 2015/402 Esas ve 2015/766 Karar sayılı ilamıyla resmi belgenin düzenlenmesinde yalan beyan suçundan mahkumiyet kararı verildiği ve verilen bu kararın temyiz edilmeden kesinleştiğinin anlaşılması karşısında, 5271 sayılı CMK.nın 223/7. maddesinde yer alan "Aynı fiil nedeniyle, aynı sanık için önceden verilmiş bir hüküm veya açılmış bir dava varsa, davanın reddine karar verilir." hükmü uyarınca, suça konu eylemin ve suç tarihinin aynı olması halinde mükerrer davanın söz konusu olacağı ve kesinleşmiş bir mahkumiyetin de bulunması nedeniyle açılan kamu davasının reddi gerekeceğinden, mükerrer cezalandırmayı önlemek bakımından söz konusu dava dosyası getirtilip incelenerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, eksik araştırma ile yazılı şekilde hüküm kurulması,
+2-) Kabule göre de,
+Sanığın, ikametinde kaldığı ev sahibi hakkında yürütülen soruşturma kapsamında eve gelen polislerin yaptıkları kimlik kontrolü sırasında sanığın, kimliğinin yanında olmadığını söyleyip kendisini kardeşi ...'ın kimlik bilgileri ile tanıtması akabinde parmak izi incelemesi neticesinde sanığın gerçek kimlik bilgilerinin ortaya çıktığı somut olayda, sanığın başkasının kimliğini ya da kimlik bilgilerini kullanarak kendisini suçsuz, diğer kişiyi ise işlemediği bir suçun faili olarak göstermediği anlaşılmakla, TCK.nın 268. maddesinde tanımlanan suçun unsurları oluşmayıp, eylemin TCK.nın 206. maddesinde düzenlenen ''Resmi belgenin düzenlenmesinde yalan beyan'' suçunu oluşturduğu gözetilmeden suç vasfında yanılgıya düşülerek yazılı biçimde hüküm kurulması,
+Yasaya aykırı, sanık müdafinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 11.03.2021 gününde oybirliğiyle karar verildi.
