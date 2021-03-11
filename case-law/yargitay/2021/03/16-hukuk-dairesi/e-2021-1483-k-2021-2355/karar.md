@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2021/1483 E. , 2021/2355 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İlçesi ... Köyü çalışma alanında bulunan 147 ada 51 ve 58 parsel sayılı sırasıyla 8.004,99 ve 17.696,29 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle, davalı ... adına tespit ve tescil edilmiştir. Davacı Hazine, çekişmeli taşınmazların mera vasfında olduğu iddiasına dayanarak, tapu iptali ve taşınmazların adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 147 ada 51 parsel sayılı taşınmazın 24.11.2014 tarihli bilirkişi raporunda (C) 147 ada 58 parsel sayılı taşınmazın (S) harfi ile gösterilen taşınmaz bölümlerine ilişkin talebin reddine, 147 da 51 parsel sayılı taşınmazın (D), 147 ada 58 parsel sayılı taşınmazın (R) harfi ile gösterilen taşınmaz bölümünün tapusunun iptali ile taşınmazlardan ifraz edilerek yeni parsel numaraları ile davacı Hazine adına tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 11.03.2021 gününde oybirliği ile karar verildi.
