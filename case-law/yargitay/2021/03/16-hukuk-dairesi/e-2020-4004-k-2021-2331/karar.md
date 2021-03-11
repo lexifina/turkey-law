@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2020/4004 E. , 2021/2331 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., Dulkadiroğlu İlçesi Dereli Köyü çalışma alanında bulunan ve 1970 yılında yapılan kadastro çalışmaları sırasında tespit harici bırakılan taşınmaz hakkında satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak, tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, fen bilirkişi raporuna ekli krokide (A) harfiyle gösterilen 5.554,93 metrekare yüzölçümündeki taşınmazın davacı adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+6100 sayılı HMK'nın, "hükmün kapsamı" başlığını taşıyan 297. maddesinin (b) bendinde, tarafların ve davaya katılanların kimlikleri ile T.C. kimlik numaraları, varsa kanuni temsilci ve vekillerinin ad soyadları ile adreslerinin karar başlığında gösterilmesi gerektiği belirtilmiştir. Eldeki dava, TMK'nın 713/1 maddesine dayalı tapusuz taşınmazın tescili isteğine ilişkin olup davada ... Büyükşehir Belediyesi davalı olarak taraf olduğu halde adı geçen Belediyenin 6100 sayılı HMK'nın 297. maddesine aykırı şekilde karar başlığında gösterilmemiş olması isabetsiz olup, temyiz itirazları açıklanan nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 11.03.2021 gününde oybirliğiyle karar verildi.
