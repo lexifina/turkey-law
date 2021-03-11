@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/2751 E. , 2021/2309 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 4. Asliye Ticaret Mahkemesi'nce verilen 24.03.2016 gün ve 2012/76 - 2016/246 sayılı kararı bozan Daire'nin 14.03.2019 gün ve 2017/3155 - 2019/2144 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, dava dışı malik ve işletici Lufthansa firmasına ait uçağın 04/05/2005 tarihinde Atatürk Havalimanı 24 sayılı pistten kalkarak Münih’e varması sonrasında bir dahaki uçuşa hazırlanmasıyla ilgili görsel kontrol sırasında arka yatay stabilize ile elevatöründe stabilize kaplamasında yırtıklar, stabilize ucunun deformasyonu ve 15x7 cm büyüklüğünde bir yırtıktan teşekkül eden önemli bir hasarın varlığının tespit edildiğini, bu durumun davalıya ait havalimanının 24 numaralı pistinin stopway (durma yolunun) gereği gibi yapılmamasından kaynaklandığını, kalkış sırasında oluşan zemin parçalarının hasara neden olduğunu, müvekkilinin hasar sigortacısı olarak zararı tazmin ettiğini ileri sürerek, 2.600.000 USD’nin tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, uyulan bozma ilamı ve tüm dosya kapsamına göre; davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 31,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 520,95 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 11.03.2021 tarihinde oybirliğiyle karar verildi.
