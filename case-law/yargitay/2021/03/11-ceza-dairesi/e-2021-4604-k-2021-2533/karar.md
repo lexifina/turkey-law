@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/4604 E. , 2021/2533 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Suç işlemek amacıyla örgüt kurma ve yönetme, suç işlemek amacıyla kurulan örgüte üye olma, ihaleye fesat karıştırma, kamu görevlisinin resmi belgede sahteciliği, resmi belgede sahtecilik, görevi kötüye kullanma, göreve ilişkin sırrın açıklanması, suç delillerini yok etme veya gizleme, 6136 sayılı yasaya muhalefet
+
+2797 sayılı Yargıtay Yasası'nın 6545 sayılı Yasa ile değişik 14. maddesine, 21.02.2018 tarih ve 30339 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun işbölümüne ilişkin 09.02.2018 tarih ve 2018/1 sayılı kararına, Ankara Cumhuriyet Başsavcılığı'nın 13.05.2011 ve 25.03.2013 tarihli iddianameleri ile Kayseri 1. Ağır Ceza Mahkemesinin 29.09.2015 tarihli hükümlerindeki nitelemeye, nitelenmedeki ağırlığa, dava ve hükmün konusunu oluşturan eylemlerin yoğun olarak Yüksek 5. Ceza Dairesinin görev alanına giren ve 5237 sayılı TCK'nin 235. maddesinde düzenlenen "ihaleye fesat karıştırma" suçu olmasına ve temyizin kapsamına göre ; temyiz inceleme görevi Yüksek 5. Ceza Dairesine ait olduğu gözetilerek Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmesine, 12.03.2021 tarihinde oy birliği ile karar verildi.
