@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2021/2762 E. , 2021/4002 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Neticesi sebebiyle ağırlaşmış yaralama
+HÜKÜMLER : 1) Sanığın neticesi sebebiyle ağırlaşmış yaralama suçundan mahkumiyetine dair; Ergani 2. Asliye Ceza Mahkemesinin 09.01.2018 tarih, 2016/70 Esas, 2018/3 Karar sayılı kararı
+2) İstinaf başvurusunun kabulü ile yeniden hüküm kurulmak sureti ile sanığın mahkumiyetine dair; Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesinin 28.02.2019 tarih, 2018/462 Esas, 2019/506 Karar sayılı kararıGaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesinin 28.02.2019 tarih, 2018/462 Esas, 2019/506 Karar sayılı kararının sanık tarafından CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+İlk derece mahkemesinin 5237 sayılı TCK’nin 86/1, 86/3-e, 87/1-d, 29, 62, 58. maddeleri uyarınca hükmettiği "1 yıl 10 ay 15 gün" hapis cezasına dair kararın, bölge adliye mahkemesince kaldırılarak sanığın TCK’nin 86/1, 86/3-e, 87/1-d, 87/1-son, 29, 62, 58 maddeleri uyarınca "3 yıl 1 ay 15 gün" hapis cezasına mahkum edilmiş olması nedeniyle 5271 sayılı CMK’nin 286/2-b maddesi gereğince hükmün temyiz kanun yoluna tabi olduğu belirlenerek yapılan incelemede;
+Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesinin 28.02.2019 tarih, 2018/462 Esas, 2019/506 Karar sayılı “istinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanığın neticesi sebebiyle ağırlaşmış yaralama suçundan mahkumiyetine ilişkin” hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanığın yerinde görülmeyen temyiz sebeplerinin reddiyle, CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Ergani 2. Asliye Ceza Mahkemesine, kararın bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.03.2021 gününde oy birliğiyle karar verildi.
