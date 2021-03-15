@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2020/2410 E. , 2021/1459 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacı, mirasbırakan ...'ın 937 parsel sayılı taşınmazını oğlu olan davalıların mirasbırakanı ...'a mirasçılardan mal kaçırma amaçlı ve muvazaalı olarak temlik ettiğini ileri sürerek davalılar adına olan tapu kaydının iptali ile miras payı oranında adlarına tescile karar verilmesini istemiş, yargılama sırasında ölümü ile mirasçıları tarafından dava takip edilmiştir.
+Davalılar, taşınmazın bedeli karşılığında satın alındığını belirterek davanın reddini savunmuşlardır.
+Mahkemece, muvazaa iddiasının ispatlandığı gerekçesiyle davanın kabulüne ilişkin verilen karar Dairece; “...Somut olayda, davacının eşi ... dışında dinlenen davacı tanıklarının temliğin muvazaalı olduğu yönünde bir beyanda bulunmadıkları, davalı tanıklarının ise temliğin gerçek satış olduğunu beyan ettikleri, ayrıca yine davacı tanıklarının mirasbırakanın diğer çocuklarından mal kaçırmasını gerektirir bir nedenin varlığını da bildirmedikleri sabittir. Kaldı ki, davalıların mirasbırakanı ...’in, mirasbırakan ... dışında taşınmazın paydaşlarından olan dayısı ...’in payını satın aldığı da görülmektedir. Bu durumda da, tanık ...’nin beyanlarına itibar edilemeyeceği, toplanan deliller ve yukarıda değinilen ilkeler birlikte değerlendirildiğinde temliğin gerçek satış niteliğinde olduğu sonucuna varılmaktadır. Hal böyle olunca, diğer davalılar kararı temyiz etmediğinden davalı ... yönünden davanın reddine karar verilmesi gerekirken, delillerin takdirinde yanılgıya düşülerek yazılı şekilde karar verilmiş olması doğru değildir.” gerekçesiyle bozulmuş, Mahkemece bozma ilamına uyularak yapılan yargılama sonunda, satışın gerçek olduğu, muvazaa bulunmadığı gerekçesi ile davanın reddine karar verilmiştir.
+Karar, taraf vekillerince süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'in raporu okundu,düşüncesi alındı. Dosya incelendi,gereği görüşülüp düşünüldü:
+-KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Tarafların yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 4.90TL. bakiye onama harcının temyiz eden davacılardan, 4.90TL. bakiye onama harcınında davalılardan alınmasına, 15.03.2021 tarihinde oybirliğiyle karar verildi.
