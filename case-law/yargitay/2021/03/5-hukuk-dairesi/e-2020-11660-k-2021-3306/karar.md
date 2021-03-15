@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/11660 E. , 2021/3306 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın reddine ilişkin ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... Asliye Hukuk Mahkemesinin 2015/169 E. - 2018/86 K. sayılı kararının Yargıtay'ca incelenmesi davacı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince kamulaştırmasız el atma nedeniyle tazminat davasınınreddine ilişkin olarak verilen karara karşı, davacı vekilince yapılan istinaf başvurusunun HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesine ilişkin olarak ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince verilen hüküm, davacı vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; davaya konu kök ... ada ... parsel sayılı taşınmazın 12/05/2015 tarihinde ifraz gördüğü, iki ayrı parsel numarası almak suretiyle ifrazen yeni taşınmazların oluştuğu, kök parselin ifrazı neticesinde tapu malikinin rızası ile 651,10 m2'lik kısmının ... lehine yol ve park alanı olarak rızaen bedelsiz olarak terk edildiği, bu kısımlar dışında davalı tarafça dava konusu taşınmaza herhangi bir el atma olmadığı gerekçesiyle, karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davacıya aşağıda yazılı fazla yatırılan temyiz harcının iadesine, peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 15/03/2021 gününde oybirliğiyle karar verildi.
