@@ -1,0 +1,22 @@
+16. Ceza Dairesi 2020/2431 E. , 2021/2120 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Sanığın TCK'nın 314/2, 3713 sayılı Kanunun 5/1,
+TCK'nın 62/1, 53/1, 2, 3, 58/9, 63 maddeleri gereğince mahkumiyetine ilişkin istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme talebinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+a)Mahkeme kararlarının Yargıtay denetimine olanak verecek biçimde, sanıkları, mağdurları, Cumhuriyet savcısı ve herkesi inandıracak şekilde olması, Yargıtayın tutarlılık denetimini yapabilmesi için kararın dayandığı tüm verilerin, bu verilere mahkeme tarafından ulaşılan sonuçların; iddia, savunma ve tanık anlatımlarına ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması, bu suretle dava konusu eylemin oluşup oluşmadığı, oluşmuş ise suç olarak tanımlanıp tanımlanmayacağı konusundaki mahkeme kabulünün duraksamaya yol açmayacak biçimde karar yerinde gösterilmesi gerekirken; İlk Derece Mahkemesinin gerekçeli
+
+kararında ''öğrencileri bu yapının evlerine yönlendirme amaçlı faaliyet yürüttüğü'' şeklindeki anılan ilkelere uymayarak hangi delillere dayandığını da tam olarak açıklamadan soyut bir kabul ile Avrupa İnsan Hakları Sözleşmesinin 6/1, T.C. Anayasasının 141/2, CMK'nın 34/1 ve 230/1-c maddelerine de aykırılık oluşturacak biçimde gerekçesiz hüküm kurulması,
+b) Ayrıntıları Dairemizin 20.12.2017 tarih ve 2017/1862 Esas 2017/5796 Karar sayılı ilamında belirtildiği üzere;
+Örgütün kurucusu, yöneticileri ve örgüt hiyerarşisinde üçüncü veya daha yukarı katmanlarda yer alan mensuplarının zaman sınırlaması olmaksızın örgütün nihai amacından haberdar oldukları yönünde kuşku bulunmamakta ise de, bir ve ikinci katmanlarda yer alanlar açısından; Devletin her kurumuna sızan mensupları vasıtasıyla kişi ve kurumlara yönelik,örgütün gerçek yüzünü ortaya koyan operasyonlara başlandığı, bu yapının kamuoyu ve medya tarafından tartışılır hale geldiği, üst düzey hükümet yetkilileri ve kamu görevlileri tarafından yapılan açıklamalarda “paralel yapı” veya “terör örgütü” olduğuna ilişkin tespitler ve uyarıların yapıldığı, Milli Güvenlik Kurulu tarafından da aynı değerlendirmelerin paylaşıldığı süreçten önce icra edilen faaliyetlerin, nitelik, içerik ve mahiyeti itibariyle silahlı terör örgütünün amacına hizmet ettiği sanık tarafından bilindiği somut delil ve olgularla ortaya konulmasının zorunlu olduğu, işlenen bir suçta gerçekleşebilecek unsur yanılgısının kastı ortadan kaldıracağı, bu durumun TCK’nın 30/1 maddesi kapsamında değerlendirilmesi gerektiği,yukarıda anılan tarihten sonra gerçekleşen ve örgütsel faaliyet olarak kabul edilen hareketlerin örgüt hiyerarşisine dahil olduğunu gösterir biçimde çeşitlilik, devamlılık ve yoğunluk içermemesi halinde kişinin örgüt üyesi olarak kabulü mümkün olmadığından;
+Dosya kapsamındaki deliller ve sanığın savunmasına göre;
+Suç tarihi itibariyle örgütsel bağını ortaya koyan herhangi bir kod adı veya örgütsel iletişim ağı kullandığı saptanamayan sanık ile ilgili, örgüt içerisinde etkin düzeyde olduğu ve sorumlu düzeyde faaliyet yürüttüğüne yönelik yapılan kabulün,her türlü delil veya tanık ifadeleriyle saptanamaması karşısında dosya içeriğiyle uyuşmadığı, yine sanık hakkında beyanda bulunan tanıkların anlatımlarının soyut ve 2014 yılı öncesine ilişkin olması, ayrıca sanığın “2005 yılında örgüt evinde kaldığına ve sonrasında örgütle herhangi bir iltisakının kalmadığına” yönelik samimi beyanı da nazara alındığında hakkında TCK’nın 30/1 maddesi hükümlerinin tatbik edilip edilmeyeceğinin karar yerinde tartışmasız bırakılması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan ve bu sebeplerden dolayı hükmün BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Çorum 2.
+
+Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Samsun Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.03.2021 tarihinde oybirliğiyle karar verildi.
