@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/32376 E. , 2021/2989 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/1-d, 52/2, CMUK 326/son, TCK 52/4, 53/1-2-3. maddeleri uyarınca mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, ... Oto Kiralama isimli iş yerine ... adına düzenlenmiş sahte kimlik ile müracaat ederek ...plakalı otomobili kiraladığı ve süresi dolduğunda iade ettiği, aynı gün sanıkla birlikte hareket eden temyiz dışı sanık ...'ün... adına düzenlenmiş sahte sürücü belgesi ile aynı iş yerinden araç kiralamak üzere müracaat ettiği, sanığın da... Oto Kiralama isimli işyerini işleten katılan ...'i sahte ... adı ile telefonla arayarak yeğeni...'e araba lazım olduğunu söyleyip daha önceden kendi kiraladığı otoyu... ...'e vermesini isteyerek ...plakalı aracın ...'e kiralanmasını sağladığı ve sanığın ... ile birlikte sahte kimliklerle kiralayıp teslim aldıkları aracı iade etmemek suretiyle dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanık savunması ve katılan beyanı ile tüm dosya kapsamından nitelikli dolandırıcılık suçunun sanık tarafından işlendiğine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Sanık hakkında nitelikli dolandırıcılık suçundan hüküm kurulduğu halde gerekçeli karar başlığında dolandırıcılık suçu yazılması mahallinde düzeltilebilir maddi hata olarak kabul edilmiştir.
+5237 sayılı TCK'nın 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın, tarafına haksız yere ceza verildiğine ilişkin, sanık müdafiinin eksik inceleme yanlış irdeleme ve değerlendirme neticesinde mahkumiyet hükmü kurulduğuna, hükmün hukuka, usule ve yasaya aykırı olduğuna ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükmün ONANMASINA, 15/03/2021 tarihinde oybirliğiyle karar verildi.
