@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/7748 E. , 2021/2598 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belge gizleme
+HÜKÜM : Beraat
+
+Sanığın defter ve belge gizleme suçunu işlediği iddia edilen kamu davasında ; defter ve belgeleri gizleme suçunun oluşabilmesi için, "varlığı noter tasdik kayıtları veya sair suretlerle sabit..." olan defter ve belgelerin, saklama zorunluluğu olan 5 yıllık süre içerisinde usulüne uygun olarak yapılan tebligata rağmen vergi incelemesi için yetkili memura ibraz edilmemesinin yeterli olduğu, 09.08.2004 tarihli ticaret sicil gazetesine göre sanığın mükellef şirketin ortağı ve 10 yıllığına temsilcisi olduğu, 19.12.2005 tarihli ticaret sicil gazetesine göre de hisselerini ... ve ... Meydan isimli şahıslara devir ettiği, ...’nın 1 yıllığına şirket müdürü olduğu, 2006 takvim yılına ait defter ve belgelerin ibrazının sanıktan istendiği, belirtilen takvim yılına ait noter tasdikli karar defterinin bulunduğu, ayrıca vergi inceleme raporunda mükellef şirkete ait karar defterinin bir başka soruşturma nedeniyle 30.05.2008 tarihinde yapılan aramada ele geçirildiğinin anlaşılması karşısında, sanığın hisse devri yaptığı ...’nın CMK’nin 48. maddesi uyarınca tanıklıktan çekinme hakkı hatırlatılarak şirkete ait defter ve belgelerin kendisine teslim edilip edilmediği, buna ilişkin tutanağın olup olmadığının sorulmasından sonra sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile beraat hükmü kurulması,
+Kabule göre de ; Defter ve belge isteme yazısının 26.08.2010 tarihinde tebliğ edilmesi ve 15 günlük sürenin sonu olan suç tarihinin 13.09.2010 yerine, gerekçeli karar başlığında 11.09.2010 olarak gösterilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 15.03.2021 tarihinde oy birliğiyle karar verildi.
