@@ -1,0 +1,15 @@
+3. Hukuk Dairesi 2020/5060 E. , 2021/2700 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde davacı vekili, katılma yoluyla davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içindeki kağıtlar okunup gereği düşünüldü.
+
+Y A R G I T A Y K A R A R I
+
+Mahkemece davanın kısmen kabulüne ilişkin verilen karar, davacı vekili tarafından adli yardım talepli olarak temyiz edilmiş, temyiz harçları yatırılmamış; davalı vekili tarafından katılma yoluyla temyiz edilmiş, istinaf harcı yatırılmıştır.
+1-Adli yardıma ilişkin usul ve esaslar 6100 sayılı HMK’nın 334-340. maddelerinde düzenlenmiş olup, aynı kanunun 336/3. maddesine göre adli yardım talebi kanun yollarına başvuru sırasında Yargıtay'a da yapılabilir ve talep hakkında duruşma yapılmaksızın karar verilebilir.
+Davacı vekilinin adli yardım talebini içeren dilekçesi ve dosya kapsamındaki belge ve bilgiler birlikte değerlendirildiğinde; adli yardımdan yararlanacak kişiler 6100 sayılı HMK'nın 334. maddesinde sayılmıştır. Anılan maddenin 1. bendine göre ancak gerçek kişiler, 2. bendine göre de ancak kamuya yararlı dernek ve vakıflar adli yardımdan yararlanabilir. Kamuya yararlı dernek ve vakıflar dışındaki tüzel kişilerin adli yardımdan yararlanmaları mümkün değildir. Davacı ticaret şirketi olup Yasa gereği adli yardımdan yararlanması mümkün bulunmadığından adli yardım talebi yerinde görülmediğinden talebin reddine karar vermek gerekmiştir.
+Bu durumda; hükmü temyiz eden davacı vekilince, alınması gerekli olan, temyiz harçları yatırılmadığından, müteakip işlem olan temyiz incelemesine başlanamayacaktır.
+Yukarıda açıklanan nedenlerle davacının, temyiz yoluna başvuru sırasında yaptığı adli yardım talebinin reddine karar verildiğinden 6100 sayılı HMK'nın 337. maddesi gereğince bu ret kararının davacıya tebliği ile tebliğden itibaren bir hafta içerisinde Dairemize dilekçe vermek suretiyle itiraz edebileceği, itiraz halinde itirazın Yargıtay 4. Hukuk Dairesi
+tarafından inceleneceği hususunda ihtarat yapılmasına, Dairemiz kararına karşı itiraz yoluna gidilmediği veya itiraz sonrası ret kararının kesinleşmesi halinde, temyiz eden davacının; kanun yoluna başvuru giderlerine dahil olan temyiz harçları ile posta masraflarını tamamlaması, HUMK’un 434. maddesine göre işlem yapılması için;
+2-Hükmü katılma yoluyla temyiz eden davalı tarafça yatırılması gereken harcın istinaf harcı olarak yatırıldığı anlaşılmakla ödenmesi gereken temyiz harçlarının alındığına dair dosyada herhangi bir bilgi ve belgeye rastlanılamamıştır. Harca tabi olmasına rağmen harç alınmadan temyiz defterine kaydedilen temyiz dilekçesi hakkında HMK'nın geçici 3. maddesi uyarınca uygulanmasına devam olunan HUMK'un 434. maddesi uyarınca işlem yapılması gerekir. Bu itibarla, anılan usul hükmü uyarınca işlem yapılmak üzere; dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 15/03/2021 tarihinde oy birliğiyle karar verildi.
