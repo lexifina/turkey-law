@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2018/14178 E. , 2021/3835 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 5607 sayılı Yasaya muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 29.11.2012 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın Tütün ve Alkol Piyasası Kurumu'na tebliğ edilmeden 29.01.2013 tarihinde kesinleştirildiği, akabinde sanığın 22.10.2013 tarihinde işlediği suç nedeniyle hükmün açıklanmasının geri bırakılmasına dair kararın açıklanması için mahkemesine bildirimde bulunulduğu, bunun üzerine sanık hakkında verilen önceki hükmün açıklanmasına karar verilerek temyize konu hükmün kurulduğu anlaşılmakla,
+Suç tarihi ve ele geçen eşyaların niteliği nazara alındığında, sanığın dava konusu kaçak içki ve nargile tütününe ilişkin eyleminin 4733 sayılı Yasaya muhalefet suçunu oluşturduğu, bu suçtan doğrudan zarar görenin ise Tütün ve Alkol Piyasası Düzenleme Kurumu olduğu, bu nedenle hükmün açıklanmasının geri bırakılmasına ilişkin 29.11.2012 tarihli hükme yönelik Tütün ve Alkol Piyasası Düzenleme Kurumu'nun itiraz hakkının bulunduğu, ancak söz konusu kararın anılan kuruma 27.12.2016 tarihinde tebliğ edildiği, hükmün açıklanmasının geri bırakılması kararının açıklanması için ihbar edilen suç tarihinin ise 22.10.2013 tarihi olduğu, bu tarihte hükmün açıklanmasının geri bırakılması kararının henüz kesinleşmediği, dolayısıyla sanığın denetim süresi içerisinde yeniden suç işlediğine ilişkin bildirim sonucunda sanık hakkında açıklanması geri bırakılan hükmün açıklanamayacağı gözetilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 15.03.2021 tarihinde oy birliğiyle karar verildi.
