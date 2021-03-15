@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2020/5751 E. , 2021/4077 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Kocaeli 1.Asliye Ceza Mahkemesi’nin 2013/129 Esas, 2013/338 Karar sayılı ilamıyla 26.06.2013 tarihinde "sanık ...’in 4733 sayılı Yasa uyarınca mahkumiyetine, suça konu kaçak eşyanın ve suçta kullanılan malen sorumlu ... adına kayıtlı olan 34 JKS 35 plakalı aracın müsaderesine" hükmedildiği, sanık temyizi üzerine Dairemizin 27.09.2017 tarihli 2015/2512 Esas, 2017/6850 Karar sayılı ilamı ile düzeltilerek onanmak suretiyle hükmün kesinleştiği, kesinleşmiş hüküm sonrası, mahkemece dava konusu nakil aracın müsaderesinin gerçekleşmemesi nedeniyle malen sorumlu ...’den aracın satış bedeli olarak tespit edilen 35.000TL’nin müsaderesine dair 16.07.2020 tarihinde dosya üzerinden ek karar ile verilen hükmün infaza yönelik olduğu, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 101/3. madde ve fıkrası uyarınca infaz aşamasında verilen kararların temyizi değil itirazı mümkün olduğu ve 5271 sayılı CMK'nun 264. maddesine göre de kanun yolunun ve merciin belirlenmesinde yanılma başvuranın hakkını ortadan kaldırmayacağından malen sorumlunun temyiz dilekçesi itiraz niteliğinde kabul edilerek itiraz merciince incelenmesi için, hükmün incelenmeksizin mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 15.03.2021 tarihinde oy birliğiyle karar verildi.
