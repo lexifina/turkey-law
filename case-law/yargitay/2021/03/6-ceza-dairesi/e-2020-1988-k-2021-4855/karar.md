@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2020/1988 E. , 2021/4855 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli yağma, kişiyi hürriyetinden yoksun bırakma
+HÜKÜMLER : İstinaf başvurusunun reddi
+
+Bölge Adliye Mahkemecinde verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek, sanıklar ..., ... müdafilerinin temyiz dilekçelerinde belirttikleri sebeplere yönelik ve 7226 sayılı yasanın Geçici 1/1-a. maddesi ve 2480 sayılı Cumhurbaşkanlığı Kararının 1. maddesi uyarınca temyiz istemlerinin süresinde olduğu kabul edilerek ve sanık ... müdafii duruşmalı inceleme isteminde bulunmuş ise de; 01.02.2018 tarihli ve 7079 sayılı Kanunun 94.maddesi ile değişik 5271 sayılı CMK’nin 299. maddesi uyarınca incelemenin takdiren duruşmasız olarak yapılmasına karar verilerek, yapılan incelemede;
+15.04.2020 gün ve 13100 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile 5237 sayılı TCK’nın 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Oluş ve dosya içeriğine göre, nitelikli yağma ve kişiyi hürriyetinden yoksun bırakma suçlarının yasal unsurlarının oluştuğu ve sanık ... hakkında nitelikli yağma ve kişiyi hürriyetinden yoksun bırakma; sanık ... hakkında kişiyi hürriyetinden yoksun bırakma suçlarından kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.
+Ayrıca dosyada CMK'nın 289. maddesinde sayılan hukuka kesin aykırılık hâllerinin herhangi birinin varlığı da tespit edilememiştir.
+Yapılan yargılamaya, dosya içeriğine göre, sanık ... hakkında nitelikli yağma ve kişiyi hürriyetinden yoksun bırakma; sanık ... hakkında kişiyi hürriyetinden yoksun bırakma suçlarından kurulan hükümlerde ileri sürülen temyiz sebepleri yönünden bir isabetsizlik
+bulunmadığı anlaşılmakla, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, sanıklar ..., ... müdafilerinin yerinde görülmeyen TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKÜMLERİN ONANMASINA, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine 15.03.2021 tarihinde oy birliğiyle karar verildi.
