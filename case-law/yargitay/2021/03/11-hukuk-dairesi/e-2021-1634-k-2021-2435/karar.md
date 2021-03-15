@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2021/1634 E. , 2021/2435 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 9. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Adana 1. Asliye Ticaret Mahkemesince verilen 14.02.2020 tarih ve 2018/963 E- 2020/180 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin usulden reddine dair Adana Bölge Adliye Mahkemesi 9. Hukuk Dairesi'nce verilen 12.11.2020 tarih ve 2020/1255 E- 2020/980 K. sayılı kararın Yargıtay'ca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Dava, menfi tespit istemine ilişkindir. Mahkemece, yapılan yargılama sonucunda davanın reddine karar verilmiş, davacı vekilinin istinaf başvurusu ise Bölge Adliye Mahkemesince istinaf başvurusunun süresinde yapılmadığı gerekçesiyle reddedilmiştir.
+Karar, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı gerektirici sebepler ile HMK'nın 352/1. maddesi uyarınca istinaf isteminin süresinde yapılmadığı yönündeki tespitin usul ve yasaya uygun olmasına göre Bölge Adliye Mahkemesi kararının onanması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan Bölge Adliye Mahkemesi kararının ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı bakiye 4,90 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 15.03.2021 tarihinde kesin olarak oybirliğiyle karar verildi.
