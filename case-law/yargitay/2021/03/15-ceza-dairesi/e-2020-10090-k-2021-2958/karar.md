@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2020/10090 E. , 2021/2958 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Yalova Ağır Ceza Mahkemesi'nin 12/03/2019 tarih ve 2018/484 E, 2019/173 K. sayılı ilam ile; sanığın TCK'nın 157/1, 52/2-4, 53, 58 maddeleri gereğince mahkumiyet hükmüne dair istinaf isteminin süre yönünden reddi yönündeki karara karşı temyiz isteminin reddine dair 19/03/2020 tarihli ek karar
+
+Dolandırıcılık suçundan verilen mahkumiyet hükmü hakkında sanık tarafından istinaf başvurusunda bulunulmasından sonra, Bursa Bölge Adliye Mahkemesi 8. Ceza Dairesi'nin istinaf başvurusunun reddine dair kurulan hükmün sanık tarafından temyiz edilmesi üzerine, Bursa Bölge Adliye Mahkemesi 8. Ceza Dairesi’nin temyiz talebinin reddine dair verdiği ek karar sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 279/1-b maddesinde yer alan “Bölge adliye mahkemesine başvurunun süresi içinde yapılmadığının, incelenmesi istenen kararın bölge adliye mahkemesinde incelenebilecek kararlardan olmadığının, başvuranın buna hakkı bulunmadığının anlaşılması hâlinde istinaf başvurusunun reddine karar verilir. Bu kararlar itiraza tabidir.” hükmü gereğince, istinaf başvurusunun süreden reddine ilişkin kararına itiraz yolu açık olup temyiz olanağı bulunmadığından, 5271 sayılı CMK'nın 264. maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda merciin belirlenmesinde yanılma, başvuran sanığın haklarını ortadan kaldırmayacağından temyiz dilekçesinin itiraz dilekçesi olarak kabulü ile görevli ve yetkili Bölge adliye mahkemesince itiraz konusunda inceleme yapılması için, dosyanın incelenmeksizin iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15/03/2021 tarihinde oybirliğiyle karar verildi.
