@@ -1,0 +1,11 @@
+14. Hukuk Dairesi 2020/668 E. , 2021/1794 K.
+
+"İçtihat Metni" 14. Hukuk Dairesi
+MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : Alanya 3. Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 23.11.2018 tarihinde verilen dilekçeyle önalım hakkına dayalı tapu iptali ve tescil talep edilmesi üzerine yapılan duruşma sonunda davanın kabulüne dair verilen 18.04.2019 tarihli hükmün istinaf yoluyla incelenmesi davalı vekili tarafından talep edilmiştir. Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesince istinaf talebinin kabulüne dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içeriğindeki tüm kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı vekili Av. ..., 12.03.2021 tarihli dilekçesi ile davadan feragat etmiş, dosyada mevcut 23.11.2018 tarihli ve 38189 yevmiye numaralı vekaletnamesinde davadan feragate yetkili bulunduğu anlaşılmıştır.
+SONUÇ: 28.07.2020 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren Hukuk Muhakemeleri Kanunu ile Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanunun 29. maddesinin 3. fıkrasıyla 6100 sayılı Hukuk Muhakemeleri Kanununun 310. maddesinde yapılan değişiklik uyarınca davacı vekilinin feragat dilekçesi hususunda ek karar verilmek üzere dosyanın tetkiksiz MAHKEMESİNE İADESİNE, 15.03.2021 tarihinde oy birliği ile karar verildi.
