@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2020/9918 E. , 2021/2906 K.
+
+"İçtihat Metni"
+
+Resmi belgede sahtecilik, özel belgede sahtecilik ve nitelikli dolandırıcılık suçlarından şüpheli ... hakkında yapılan soruşturma evresi sonunda Malatya Cumhuriyet Başsavcılığınca verilen 19/02/2020 tarihli ve 2020/4410 soruşturma, 2020/3267 sayılı kovuşturmaya yer olmadığına dair karara karşı müştekiler vekili tarafından yapılan itirazın reddine ilişkin mercii Malatya 2. Sulh Ceza Hâkimliğinin 17/03/2020 tarihli ve 2020/884 değişik iş sayılı kararı aleyhine, Yüksek Adalet Bakanlığınca verilen 22/09/2020 gün ve 94660652-105-44-10449-2020-Kyb sayılı kanun yararına bozma talebine dayanılarak soruşturma dosyası Yargıtay Cumhuriyet Başsavcılığının 02/10/2020 gün ve 2020/85535 sayılı tebliğnamesiyle Dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Malatya Cumhuriyet Başsavcılığınca olay hakkında vaki zamanaşımı nedeniyle kamu adına kovuşturmaya yer olmadığına dair karar verilip anılan karara karşı müştekiler vekili tarafından yapılan itirazın merciince reddine karar verilmiş ise de,
+5237 sayılı Türk Ceza Kanunu'nun 158/1-f maddesinde düzenlenen banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçunun üst sınırının 10 yıl olması nedeniyle, şikayete konu eylemlerin 2011-2014 yılları arasına ilişkin olduğu, şüpheli tarafından son işlem tarihinin 20/01/2014 olduğu ve zamanaşımı süresinin bu tarihten itibaren başlayacağı anlaşıldığından, anılan suça ilişkin dava zamanaşımı süresinin 5237 sayılı Kanun'un 66/1-d maddesi uyarınca 15 yıl olduğu ve bu sürenin karar tarihi itibariyle halen dolmadığı gözetilmeden, itirazın kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiştir.
+5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden, itirazın reddine ilişkin Malatya 2. Sulh Ceza Hâkimliğinin 17/03/2020 tarih ve 2020/884 D.İş sayılı kararının, 5271 sayılı CMK'nın 309. maddesi gereğince BOZULMASINA, aynı maddenin 4. fıkrasının (a) bendi uyarınca müteakip işlemlerin mahallinde merciince yerine getirilmesine, 15/03/2021 tarihinde oybirliğiyle karar verildi.
