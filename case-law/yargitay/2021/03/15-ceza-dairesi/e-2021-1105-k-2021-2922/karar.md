@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2021/1105 E. , 2021/2922 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : CMK'nın 223/2-c madde gereğince beraat
+
+Resmi belgede sahtecilik suçundan sanığın beraatine ilişkin hüküm O yer Cumhuriyet savcısı tarafından; nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler, katılan ve müşteki vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Katılan ...’nin sahibi olduğu müşteki May Agro Tohumculuk San. Tic. A.Ş.'nin işyerinden çalınan, Yapı Kredi Bankası Setbaşı Şubesi’ne ait 0108867 seri nolu boş çek yaprağının 1.900,00 TL meblağlı olarak doldurulup keşideci imzası taklit edilmek suretiyle sahte oluşturulduktan sonra çekin bir şekilde sanığın eline geçtiği, sanığın da bu sahte çeki cirosuz olarak önceden doğan borcunu ödemek için ...'a verdiği, ...'ın çeki tahsil amacıyla bankaya ibraz ettiğinde çekin sahte olduğunun tespit edildiği, bu suretle sanığın nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediği iddia edilen olayda;
+Sanığın, yetkili ve meşru hamil olduğunu ispatlayamadığı çeki, hakkında takipsizlik kararı verilen ... aracılığıyla aralarında gerçekte herhangi bir ticari ilişki bulunmadığı halde keşideciye ait hesabın müsait olması durumunda üzerinde yazılı bedelin tahsilini sağlamak amacıyla bankaya ibraz ettirdiği, ancak katılanın müracaatı üzerine hesap üzerine tedbir kararı konulduğundan bir ödeme yapılmadığı anlaşılmakla, sanığın keşideci hesap sahibine yönelik olarak nitelikli dolandırıcılığa teşebbüs ve resmi belgede sahtecilik suçlarından mahkumiyeti yerine, delillerin takdirinde hataya düşülerek, yazılı şekilde beraatine hükmedilmesi,
+Kanuna aykırı olup, O yer Cumhuriyet savcısı ile katılan ve müşteki vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, 15/03/2021 tarihinde oybirliğiyle karar verildi.
