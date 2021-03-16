@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/34851 E. , 2021/3077 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/1-e-son, 52, 53, 58 maddeleri gereğince mahkumiyet (2 kez)
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hükümler sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşüldü;
+Sanığın Bursa Karayolları Bölge Müdürlüğünün sosyal tesislerinde kendisini milletvekili yakını olarak tanıtıp kalmak istediğini söylemesi üzerine söz konusu misafirhanede konaklamasına izin verildiği ancak 8 gün konakladıktan sonra konaklama ücreti olan toplam 128 TL parayı ödemeden ayrıldığı, yine Bursa İl Özel İdaresi sosyal tesislerinde de kendisini milletvekili yakını olarak tanıtıp 26 gün konakladığı ve konaklama ücreti olan 650 TL parayı ödemeden ayrılıp gittiği, bu şekilde sanığın iki kez nitelikli dolandırıcılık suçunu işlediği iddia olunan olayda; sanık savunması, katılan beyanı ve tüm dosya kapsamı birlikte değerlendirildiğinde sanığın mahkumiyetine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Sanığın 26/03/2010 -21/04/2010 tarihleri arasında Bursa İl Özel İdaresinin sosyal tesislerinde konakladığı, 21/04/2010- 29/04/2010 tarihleri arasında ise Bursa Karayolları Bölge Müdürlüğü'nün misafirhanesinde konakladığı, nitelikli dolandırıcılık suçunun mağdurunun kamu kurum ve kuruluşları olduğu sanığın aynı suç işleme kararı ile Kanun’un aynı hükmünü değişik zamanlarda ve aynı mağdura karşı birden fazla kez ihlal etmesi halinde tek bir suçtan hüküm kurularak TCK’nın 43. maddesi kapsamında zincirleme suç hükümleri gereğince cezasının arttırılması gerektiği gözetilmeksizin iki ayrı nitelikli dolandırıcılık suçundan cezalandırılarak sanık hakkında fazla ceza tayini,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 16/03/2021 tarihinde oybirliğiyle karar verildi.
