@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2021/433 E. , 2021/2766 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+-K A R A R-
+
+5684 sayılı Sigortacılık Kanunu’nun 30/12. maddesinde “… Beş bin Türk Lirasının altındaki uyuşmazlıklar hakkında verilen hakem kararları kesindir. Beş bin Türk Lirası ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı kararın Komisyonca ilgiliye bildiriminden itibaren on gün içinde bir defaya mahsus olmak üzere Komisyon nezdinde itiraz edilebilir… İtiraz talebi münhasıran bu talepleri incelemek üzere Komisyon tarafından teşkil edilen hakem heyetlerince incelenir… Bu uyuşmazlıklar hakkında bu madde uyarınca yapılan itiraz üzerine verilen karar kesindir. Kırk bin Türk Lirasının üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebilir. Ancak, tahkim süresinin sona ermesinden sonra karar verilmiş olması, talep edilmemiş bir şey hakkında karar verilmiş olması, hakemlerin yetkileri dahilinde olmayan konularda karar vermesi ve hakemlerin, tarafların iddiaları hakkında karar vermemesi durumlarında her hâlükarda temyiz yolu açıktır…” hükmü düzenlenmiştir.
+Somut olayda, başvuran araçtaki hasarının 9.396,72 TL olduğunu belirterek şimdilik 10,00 TL olmak üzere fazlaya ilişkin hakkını saklı tutarak talepte bulunmuş, Sigorta Tahkim Komisyonunca başvuranın ıslah dilekçesine göre 486,00 TL'nın kabulüne karar verilmiştir. Anılan karar davalı vekili tarafından temyiz edilmiştir.
+Hakem heyeti kararlarına karşı itiraz taleplerinin Komisyon tarafından teşkil edilen itiraz hakem heyetince incelenmesi gerekli olup dosyada itiraz hakem heyeti kararı bulunmamaktadır. Temyiz incelemesi yapılabilmesi için öncelikle Tahkim Komisyonu İtiraz Hakem Heyetince bir karar
+verilmesi gerektiğinden, Hakem Heyetince verilen karara yönelik olarak Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince davacı vekilinin itirazı hakkında bir karar verilmesi, kararın temyiz edilmesi halinde temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Sigorta Tahkim Komisyonuna iletilmek üzere saklayan mahkemesine GERİ ÇEVRİLMESİNE 16/03/2021 tarihinde oybirliğiyle karar verildi.
