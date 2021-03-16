@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/5946 E. , 2021/2716 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : Sanık ... hakkında; TCK'nın 85/1, 62/1, 50/4, 50/1-a, 52/2-4, 53/6, 63. maddeleri uyarınca mahkumiyet
+Sanık ... hakkında; TCK'nın 85/1, 62/1, 50/4, 50/1-a, 52/2-4, 63. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkumiyetine ilişkin hüküm sanık ... müdafii, sanık ... müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre, olay günü gece vakti aydınlatmalı, meskun mahal içi 10 metre genişliğinde bölünmüş asfalt yolda sanık ...'in sevk ve idaresindeki otomobil ile yol çalışması nedeniyle trafik ışıkları faal olmayan dört yönlü kavşağa geldiği esnada, kavşak başında yer alan yaya geçidi üzerinde geçişini tamamlamak üzere olan yayaya çarptığı, çarpmanın etkisi ile yayanın yolun ortasına savrulduğu, daha sonra aynı yol üzerinde otomobili ile seyreden sanık ...'un yerde yatan yayanın üzerinden geçerek 10 metre sürüklediği, olay neticesinde yayanın hayatını kaybettiği olayda, Adli Tıp Kurumu Genel Kurulunun 16.04.2015 tarihli raporunda maktülün ölümünün her iki kazadaki yaralanmaların ortak etkisi sonucu meydana gelmiş olduğunun bildirildiği anlaşılmakla, sanık ...'in asli kusurlu, Sanık ...'un tali kusurlu olduğunun kabulü ile mahkumiyet kararı verilmesi bakımından mahkemenin takdirinde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafinin kusura, ceza miktarına, hükmün açıklanmasının geri bırakılması hükümlerinin uygulanması gerektiğine ve sair nedenlere ilişkin, sanık ... müdafiinin kusura, eksik incelemeye, illiyet bağının oluşmadığına ve sair nedenlere ilişkin, katılan vekilinin kusura, ceza miktarına, lehe hükümlerin uygulanmaması gerektiğine ve sair nedenlere ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA; 16/03/2021 tarihinde oybirliğiyle ile karar verildi.
