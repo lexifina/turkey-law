@@ -1,0 +1,18 @@
+11. Ceza Dairesi 2017/10834 E. , 2021/2667 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Beraat
+
+Sanık hakkında 2008-2011 yılları arasında sahte fatura düzenlediği iddiasıyla açılan kamu davasında sanığın, 2008-2010 tarihleri arasında ticari faaliyette bulunduğunu, daha sonra muhasebecisiyle birlikte vergi dairesine giderek mükellefiyete son verdiklerini, faturaları teslim ettiğini, sahte fatura düzenlemediğini savunması karşısında maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+1- Sanığın 2008, 2009, 2010 ve 2011 yıllarında düzenlediği iddia olunan faturaların kanaat oluşturacak sayıdaki asıllarının, bu faturaları kullanan mükelleflerden veya bu mükelleflerin ve sanığın bağlı bulunduğu vergi dairesinden sorulmak suretiyle getirtilip dosya içine konulması, faturalar sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması,
+2- Söz konusu faturaların kendisine ait olmadığını söylemesi hâlinde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanığa ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+3- Faturalardaki yazı ve imzaların sanığa ait olmadığının anlaşılması halinde ya da söz konusu faturalara ulaşılamaması halinde;
+a)Faturaları kullandığı belirlenen mükellefler hakkında dava açılıp açılmadığının araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+b) Faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların düzenlenmesi konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+4-Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için; faturaları düzenleyen sanığa ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgeler ile faturaları düzenleyen sanığın yeterli mal girişi veya üretimi olup olmadığına ilişkin belgelerin getirtilmesi, faturaları kullanan mükellefler ile sanığın ticari defter ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+5- Sanığın, vergi beyannamelerinin ve Ba-Bs bildirimlerinin ne şekilde verildiği vergi dairesinden sorulup e-beyanname ile internet üzerinden verildiğinin tespiti halinde GİB Merkezi sorgulamalar ekranından araştırma yapılarak belgelerin kim tarafından gönderildiğinin tespit edilmesi,
+6- Beyannamelerin muhasebeci tarafından verildiğinin anlaşılması halinde bu kişinin açık kimlik ve adres bilgilerinin tespiti ile tanık olarak duruşmaya çağrılması, CMK’nin 46/1-c. maddesi uyarınca çekinme hakkı hatırlatıldıktan sonra kendisinden sanığı tanıyıp tanımadığının ve beyannamelere konu faturaların sanık tarafından kendisine getirilip getirilmediğinin sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile hükümler kurulması,
+6- Kabule göre de; Her takvim yılı içinde düzenlenen faturaların ayrı suçları oluşturduğu gözetilmeden hangi yıldan hüküm kurulduğu belirtilmeden tek suçtan beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükümlerin bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken CMUK'nin 321. maddesi uyarınca BOZULMASINA, 16/03/2021 tarihinde oy birliği ile karar verildi.
