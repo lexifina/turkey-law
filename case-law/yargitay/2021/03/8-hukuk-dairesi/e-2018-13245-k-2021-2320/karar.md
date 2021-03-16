@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2018/13245 E. , 2021/2320 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Eski Hale Getirme Bedeli Ve Ecrimisil
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kısmen kabulüne karar verilmiş olup hükmün davacılar vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+K A R A R
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, ecrimisil hesaplanan süre ve miktarın dosya kapsamına uygun düştüğüne, eski hale getirme bedeli yönünden davacı tarafın Mahkeme aracılığıyla yaptırdığı 2010/108 D.İş sayılı tespit dosyasında belirlenen eski hale getirmeye konu hafriyatın metreküp miktarına (3.800 m3), davacı ve davalı tarafın ayrı ayrı sunmuş oldukları hafriyatın kendileri tarafından kaldırıldığına yönelik faturalara, belediye hafriyat kabul tutanaklarında düzenlenen miktarlara (davacı tarafın 2.000 m3, davalı tarafın 3.000 m3), davalı tarafın sunduğu faturayı ve hafriyat kabul tutanağını destekler tanık beyanına, ispat yükü üzerinde bulunan davacı tarafça hafriyatın kendileri tarafından kaldırıldığına ilişkin iddianın dosya kapsamında kanıtlayamadıkları anlaşıldığına ve uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu dairesinde hüküm tesis edildiğine göre davacılar vekilinin yerinde olmayan temyiz itirazlarının reddi ile Usul, Kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 35,90 TL peşin harcın onama harcına mahsubu ile kalan 23,40 TL'nin temyiz edenden alınmasına, 16.03.2021 tarihinde oy birliğiyle karar verildi.
