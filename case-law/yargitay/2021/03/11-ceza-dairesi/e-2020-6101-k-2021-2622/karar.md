@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2020/6101 E. , 2021/2622 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dairemizin 03.05.2018 tarihli, 2018/3435 Esas, 2018/4121 Karar sayılı bozma ilamına uyulmasına karar verilmiş olmasına rağmen, suç konusu mesleki yeterlilik eğitimi tamamlama belgelerinin muakayeseye esas olmak üzere orijinal örnekleri temin edilmeksizin hüküm kurulduğu anlaşılmakla, belgede sahtecilik suçlarında aldatma niteliğinin bulunup bulunmadığının takdirinin hakime ait olduğu gözetilerek; 5271 sayılı CMK'nin 217/1. maddesi de dikkate alınıp, Ulaştırma ve Altyapı Bakanlığından, Karayolu Taşımacılık Faaliyetleri Mesleki Yeterlilik Eğitimi Yönetmeliğinin 38. maddesine dayanarak eğitim merkezlerince onaylanarak, eğitimi tamamlayanlara verilen mesleki yeterlilik eğitimi tamamlama belgesinde 24.10.2009 tarihi itibarıyla bulunması gereken unsurların, matbu bir şablonun bulunup bulunmadığının, belge içeriğinin ilgili eğitim kurumu tarafından belirlenip belirlenmediğinin sorulması, beraat etmesi nedeniyle temyize gelmeyen ve kurs yetkilisi olan Metin Kurt, tanık sıfatıyla dinlenilerek, suç konusu belgelerin orjinalleriyle aynı özellikleri taşıyıp taşımadığının sorulması, 2009 yılında SRC belgesi vermeye yetkili eğitim kurumları belirlenip, suç konusu belgelerin orijinal örneklerinin temin edilerek, suç konu belgeler ile karşılaştırılmak suretiyle duruşmada incelenmesi, aldatıcılık niteliğinin ne şekilde oluştuğunun kararda tartışılıp değerlendirilmesi, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile hüküm kurulması,
+
+Yasaya aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 16.03.2021 tarihinde oy birliği ile karar verildi.
