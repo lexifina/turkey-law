@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2020/11703 E. , 2021/2672 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanık ...'ın mahkumiyetine ilişkin hüküm sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre; olay günü saat 17:50 sıralarında sanığın sevk ve idaresindeki yolcu otobüsü ile meskun mahal dışında, iki yönlü, yedi metre genişliğinde, hafif virajlı yolda seyir halindeyken, direksiyon hakimiyetini kaybederek gidiş yönüne göre sağdan, yoldan çıkarak şarampole doğru takla atarak devrilmesi şeklinde meydana gelen ve sanığın kusurlu olarak üç kişinin ölmesine ve birden fazla kişininde yaralanmasına sebebiyet verdiği olayda, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, kusurlu olarak meydana getirdirdiği kazada üç kişinin ölümü ile dokuz kişinin yaralanmasına neden olan sanık hakkında, adalet ve hakkaniyet kuralları uyarınca cezada orantılılık ilkesi gözetilerek alt sınırdan uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın eksik incelemeye, lehe hükümlerin uygulanması gerektiğine ve sair nedenlere ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 16.03.2021 tarihinde oybirliğiyle karar verildi.
