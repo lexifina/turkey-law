@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2020/7198 E. , 2021/3392 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+...
+
+İş kazası sonucu sigortalının sürekli iş göremezliğe uğraması nedeniyle maddi ve manevi zararlarının giderilmesi davasının yapılan yargılaması sonunda; (kapatılan) 21. Hukuk Dairesinin bozmasına uyularak ilâmda yazılı nedenlerle maddi tazminat isteminin kısmen kabulüne, birleşen davanın ise reddine ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davacı avukatınca istenilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 16.03.2021 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü duruşmalı temyiz eden davacı adına Av. ... ile davalı adına Av. ... geldiler. Duruşmaya başlanarak, hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dosyadaki yazılara, hükmün uyulan önceki Yargıtay bozma ilâmına uygun biçimde verilmiş olmasına, bozma ile kesinleşen ve karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin yeniden incelenmesine hukukça ve yasaca cevaz bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, davacı avukatı yararına takdir edilen 3.050,00 TL duruşma avukatlık parasının davalıya yükletilmesine, 16.03.2021 gününde oybirliğiyle karar verildi.
