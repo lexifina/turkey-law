@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2020/11738 E. , 2021/3046 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/1-f, 62/1, 52/2, 53, 58. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşüldü;
+Sanığın, 26/01/2017 tarihli dilekçesiyle, verilen mahkumiyet hükmünü tebliğ almadığından bahisle eski hale getirme talebiyle birlikte temyiz başvurusunda bulunduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken CMUK'un 311. maddesi hükmüne göre eski hale getirme talebi ile birlikte temyiz isteminde bulunulmuş olması halinde bu talebi inceleme merciinin Yargıtay'ın ilgili dairesi olduğu gözetilerek yapılan incelemede;
+Sanığın, satın aldığı 9 adet koyun karşılığında 1053999 numaralı ve 4.750-TL bedelli çeki katılana verdiği, bu şekildeki hileli hareketleriyle katılandan haksız menfaat temin ettiği iddia edilen somut olayda; sanık savunması, katılan beyanı ile diğer deliller ve tüm dosya kapsamına göre sanığın atılı nitelikli dolandırıcılık suçuna ilişkin eylemini sabit gören mahkeme kabulünde bir isabetsizlik görülmemiştir.
+Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Mahkemenin 10/05/2012 tarih, 2011/192 esas 2012/214 karar sayılı kararının sanık tarafından temyiz edilmesi üzerine, Dairemizin 17/10/2016 tarih, 2014/3553 esas 2016/7746 karar sayılı ilamı ile CMK'nın 326/son maddesi gereğince sanığın kazanılmış hakları gözetilerek kararın bozulmasına karar verildiği, 10/05/2012 tarihli karar aleyhine temiyiz bulunmamasına rağmen bozma sonrası sanık hakkında TCK'nın 58. maddesinin uygulanması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin kısmın hüküm fıkrasından tamemen çıkartılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 16/03/2021 tarihinde oybirliğiyle karar verildi.
