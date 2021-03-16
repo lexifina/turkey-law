@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2018/13884 E. , 2021/4026 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+a) Sanıklardan ...'ın aynı zamanda MERNİS adresi de olan bilinen en son adresine 7201 sayılı Tebligat Kanunu’nun 21/1. maddesine uygun tebligat çıkartılmadan doğrudan 7201 sayılı Tebligat Kanunu’nun 21/2. maddesine göre yapılan gerekçeli karar tebligatının usulsüz olduğu anlaşılmakla;
+b) 7201 sayılı Tebligat Kanunu'nun 10. maddesine 11/01/2011 tarih ve 6099 sayılı Kanunun 3. maddesi ile eklenen "Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır." hükmüne göre sanık ...'un yokluğunda verilen kararın dosyada bilinen son adresi olan "Yollarbaşı Kasabası, Camii Kebir Mah. No:11, Merkez/KARAMAN" adresine tebligata çıkartılmadan doğrudan MERNİS adresine yapılan tebligatın usulsüz olduğu, Yargıtay Cumhuriyet Başsavcılığı'nca bu durumun belirlenerek usule uygun tebligat için dosyanın mahaline iade edildiği, mahkemece kararın sanığın bilinen en son adresine adresine tebligat çıkartılması, tebligatın bila infaz iade edilmesi halinde ise bu defa güncel mernis adresine tebligat yapılması gerekirken sadece bilinen en son adresine tebligat yapılması ile yetinildiği, söz konusu tebligatın da bila infaz iade edildiği, bu haliyle gerekçeli karar tebligatının usulsüz olduğu anlaşılmakla;
+Kararın sanıklar ... ve ...'a 6099 sayılı Yasa ile değişik 7201 sayılı Yasa hükümlerine göre usulüne uygun olarak tebliği ile temyiz etmeleri halinde temyiz dilekçeleri eklendikten ve bu temyizlere ilişkin ek tebliğname de düzenlendikten sonra iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 16/03/2021 tarihinde oy birliğiyle karar verildi.
