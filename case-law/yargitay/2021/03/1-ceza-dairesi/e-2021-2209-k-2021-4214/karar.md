@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2021/2209 E. , 2021/4214 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, hakaret
+HÜKÜMLER : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık hakkında hakaret suçundan kurulan mahkumiyet hükmüne yönelik temyiz incelemesinde;
+Hükmolunan adli para cezasının tür ve miktarı, 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesiyle 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a eklenen geçici 2. maddesi uyarınca kesin nitelikte bulunduğundan, sanığın temyiz isteminin 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca istem gibi REDDİNE,
+2) Sanık hakkında kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz incelemesinde;
+Sanığın denetim süresi içerisinde kasıtlı bir suç işlediğinden bahisle ihbarda bulunulması üzerine, 5271 sayılı CMK'nin 231/11. maddesi gereğince hükmün açıklanmasına karar verilmiş ise de; ihbara konu Gediz Asliye Ceza Mahkemesinin 23.06.2015 tarihli, 2014/680 Esas - 2015/490 Karar sayılı ilamında, 5237 sayılı TCK'nin 106/1-1.cümlesi gereğince tehdit ve TCK'nin 125/1. maddesi gereğince hakaret suçlarından beraat hükmü kurulduğu ve 5237 sayılı TCK'nin 86/2. maddesi gereğince basit kasten yaralama suçundan mahkumiyet hükmü kurulduğu; basit kasten yaralama ve hakaret suçlarının uzlaştırmaya tabi olmayan TCK'nin 106/1-1. cümlesindeki tehdit suçu ile birlikte işlenmesi nedeniyle 5271 sayılı CMK'nin 253/3-son maddesi gereğince uzlaştırmaya tabi olmadığı; tehdit suçunun 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. maddesine göre uzlaştırma kapsamına alındığı ve tehdit
+suçundan beraat kararı verildiği, bu nedenlerle mahkumiyet hükmü kurulan basit kasten yaralama suçunun uzlaştırmaya tabi olmayan başka bir suç ile birlikte işlenmesi durumunun ortadan kalktığı anlaşılmakla; 5237 sayılı TCK'nin 2. ve 7. maddeleri de gözetilerek söz konusu ilama ilişkin uzlaştırma işlemi yapılıp yapılmadığı mahkemesinden sorularak, uzlaştırmanın sağlanması halinde, sanığın denetim süresi içerisinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre, açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 16.03.2021 gününde oy birliğiyle karar verildi.
