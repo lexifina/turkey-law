@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/34482 E. , 2021/3018 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/1-g, 62/1, 52/2, 53, CMK326/SON, 58/6.maddeleri
+gereğince mahkûmiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'nın toshiba marka bilgisayar satılacağı konusunda gazeteye ilan verdiği, ilanı görerek kendisiyle telefon irtibatına geçen mağdur ... ile yarısı önceden yarısı teslimden sonra ödenmek üzere 6000 TL karşılığında 12 adet laptop satışı konusunda anlaşma yaptığı, mağdurun 3000 TL parayı kendisine bildirilen banka hesabına havale etmiş olmasına, ertesi gün malların kargoya verildiğinin bildirilmesine rağmen sanığın siparişleri göndermediği gibi aldığı peşinatı da iade etmediği, bu şekilde sanığın üzerine atılı nitelikli dolandırıcılık suçunu işlediğinin iddia edildiği somut olayda; sanık savunmaları, katılan beyanları ve tüm dosya kapsamına göre; sanığın üzerine atılı nitelikli dolandırıcılık suçunu işlediği sabit olmakla, bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Sanığın tekerrüre esas alınan Samsun 2. Asliye Ceza Mahkemesinin 2002/701 Esas ve 2003/1144 Karar sayılı ilamın uzlaştırma kapsamındaki dolandırıcılık suçunu oluşturduğu anlaşılmakla; tekerrüre esas alınan ilam sebebi ile uyarlama yargılaması yapılıp yapılmadığının uyarlama yargılaması yapılmış ise sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanıp uygulanmayacağı hususu ile sanık hakkında, hükmolunan adli para cezasının ödenmemesi halinde 5237 sayılı TCK'nın 52/4. maddesi gereğince infazda yetkiyi kısıtlayacak şekilde "ödenmeyen adli para cezasının hapse çevrileceği" şeklinde karar verilmiş ise de, bu husus 5275 sayılı Kanunun 106/3. maddesi gereğince infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün ONANMASINA, 16/03/2021 tarihinde oy birliğiyle karar verildi.
