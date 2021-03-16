@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2020/11411 E. , 2021/3039 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Temyiz başvurusunun reddine dair ek karar
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından verilen beraat hükümleri hakkında katılan ... vekili, katılan ... vekili ve O yer Cumhuriyet savcısı tarafından istinaf başvurusunda bulunulmasından sonra, Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesi'nin sanık hakkında yapılan istinaf başvurusunun esastan reddine dair hükmünün katılan ... vekili ile katılan ... vekili tarafından temyiz edilmesi üzerine, Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesi'nin temyiz isteminin reddine dair verdiği ek karar katılan ... vekili ve katılan ... vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığa yüklenen nitelikli dolandırıcılık ve resmi belgede sahtecilik suçları için kanunda öngörülen cezaların türü ve miktarı gözetildiğinde, 5271 sayılı CMK'nın 286/2-g maddesi uyarınca, ilk derece mahkemelerinden verilen on yıl veya daha az hapis cezasını veya adlî para cezasını gerektiren suçlarla ilgili ilk derece mahkemesince verilen beraat kararlarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararları kesin olup temyizi mümkün olmadığından, katılan ... vekili ve katılan ... vekilinin 286/2-g bendi kapsamında kalan hükme ilişkin temyiz isteminin reddine dair 03/07/2020 tarihli Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesi’nin ek kararında bir isabetsizlik görülmediğinden; ek karara yönelik katılan ... vekili ile katılan ... vekilinin temyiz isteminin CMK 298. maddesi gereğince REDDİNE, 16/03/2021 tarihinde oybirliğiyle karar verildi.
