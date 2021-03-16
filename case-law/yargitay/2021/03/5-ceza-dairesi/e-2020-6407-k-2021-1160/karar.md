@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/6407 E. , 2021/1160 K.
+
+"İçtihat Metni"
+
+Devletin birliğini ve ülke bütünlüğünü bozma, yol kesmek suretiyle silahla birden fazla kişi ile yağma, cebir tehdit veya hile kullanarak kişiyi hürriyetinden yoksun kılma suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Batman 1. Ağır Ceza Mahkemesiyle Hakkari 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, sanıkların üzerine atılı suçların niteliğine, iddianamelerde olayların anlatılış biçimine ve suç tarihlerine göre; her iki mahkemenin dava dosyalarında sanıklar yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden Hakkari 1. Ağır Ceza Mahkemesinin 2017/410 Esas sayılı davası ile Batman 1. Ağır Ceza Mahkemesinin 2014/135 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Batman 1. Ağır Ceza Mahkemesinin 08/05/2020 gün ve 2014/135 Esas 2020/280 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 16/03/2021 tarihinde oybirliğiyle karar verildi.
