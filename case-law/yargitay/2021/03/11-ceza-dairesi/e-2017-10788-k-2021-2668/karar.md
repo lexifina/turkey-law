@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2017/10788 E. , 2021/2668 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Mahkumiyet
+
+1- Sanık hakkında “2009 takvim yılında sahte fatura kullanma” suçunu işlediği iddiasıyla açılan kamu davasında; sanığın, suça konu olan faturaların gerçek bir ticari ilişkiye dayandığını savunması karşısında; maddi gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından;
+a) Suç konusu faturaları düzenleyen EMF İletişim Tanıtım, Org.Hiz.ve İnş. Ltd.Şti.hakkında düzenlenen vergi inceleme raporlarının ilgili vergi dairelerinden getirtilmesi; aynı mükellefler hakkında sahte fatura düzenleme suçundan dava açılıp açılmadığının araştırılması, açılan dava dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin dosya içine alınması,
+b) Faturaları düzenleyen EMF İletişim Tanıtım, Org.Hiz.ve İnş. Ltd.Şti. yetkililerinin CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak verdiklerinin sorulması,
+c) Faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için; faturaları düzenleyen şirkete ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgelerin; faturaları kullanana ait yeterli mal girişi veya üretimi olup olmadığına, faturalara konu kumaşı kullanabilecek kapasitede işletme hacminin olup olmadığına ilişkin belgelerin getirtilmesi, daha sonra, faturaları düzenleyen şirket ile sanığın ticari defterleri ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması, sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması yasaya aykırı,
+2- Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 16/03/2021 tarihinde oy birliğiyle karar verildi.
