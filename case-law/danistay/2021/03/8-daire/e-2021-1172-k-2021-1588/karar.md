@@ -1,0 +1,15 @@
+Danıştay 8. Daire Başkanlığı 2021/1172 E. , 2021/1588 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2021/1172
+Karar No : 2021/1588
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ
+
+Davacı ... tarafından, 7179 sayılı Kanunun 33. maddesinin 1. fıkrası (ç(2)) bendine göre PKK/KCK Terör Örgütü ile bağlantılı olduğu gerekçesiyle "yedek astsubay olamaz" kararı ile zorunlu askerlik görevinin tamamlatılmasına dair Ulaştırma, Personel Okulu ve Eğitim Merkez Komutanlığı Yüksek Disiplin Kurulu'nun ... tarih ve E:... , K:... sayılı kararının onaylanmasına ilişkin Kara Kuvvetleri Komutanlığı'nın ... tarih ve ... sayılı işlemin iptali istemiyle Milli Savunma Bakanlığı'na karşı açılan dava dosyası incelendi.
+Uyuşmazlığın, davacının yedek olmakla birlikte astsubaylık statüsünün sonlandırılmasına ilişkin olduğu, 2577 sayılı Kanunun 33/2. maddesindeki yetki kuralı uyarınca uyuşmazlığın çözüm ve görümünde kamu görevlisi olan davacının görev yaptığı İzmir ilinin idari yargı yetkisi yönünden bağlı bulunduğu İzmir İdare Mahkemesi'nin yetkili olduğuna ilişkin Ankara ... İdare Mahkemesi'nin ... gün ve E:... , K:... sayılı yetki ret kararı ile dava konusu edilen ... tarih ve E:..., K:... sayılı Kara Kuvvetleri Komutanlığı Ulaştırma Personel Okulu ve Eğitim Merkez Komutanlığı Hukuk Hizmetleri Şube Müdürlüğü işleminin ... tarihli, ... sayılı Kara Kuvvetleri Komutanı Oluruyla kesinleştiği, dolayısıyla dava konusu işlemin Kara Kuvvetleri Komutanlığı tarafından tesis edildiği anlaşılmakta olup, uyuşmazlığın çözümünde yetkili mahkemenin, dava konusu işlemi tesis eden Kara Kuvvetleri Komutanlığının bulunduğu Ankara ilinin idari yargı yetkisi yönünden bağlı bulunduğu Ankara İdare Mahkemesi olduğu İzmir ... İdare Mahkemesi'nin ... gün ve E:... , K:... sayılı yetki ret kararıyla ortaya çıkan yetki uyuşmazlığı üzerine 2577 sayılı Kanunun 43. maddesi uyarınca oluşturulan dosya incelenerek gereği düşünüldü:
+2577 sayılı İdari Yargılama Usulü Kanununun 32. maddesinde, "Göreve ilişkin hükümler saklı kalmak şartıyla bu Kanunda veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesinin, dava konusu olan idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesidir." hükmü yer almaktadır.
+Olayda, ... tarih ve E:... , K:... sayılı Kara Kuvvetleri Komutanlığı Ulaştırma Personel Okulu ve Eğitim Merkez Komutanlığı Hukuk Hizmetleri Şube Müdürlüğü işleminin ... tarihli, ... sayılı Kara Kuvvetleri Komutanı Oluruyla kesinleştiği, dolayısıyla dava konusu işlemin Kara Kuvvetleri Komutanlığı tarafından tesis edildiği anlaşılmakta olup, uyuşmazlığın çözümünde yetkili mahkemenin, dava konusu işlemi tesis eden Kara Kuvvetleri Komutanlığının bulunduğu Ankara ilinin idari yargı yetkisi yönünden bağlı bulunduğu Ankara İdare Mahkemesi olduğu sonucuna varılmıştır.
+Açıklanan nedenlerle; dava konusu uyuşmazlığın görüm ve çözümünde Ankara İdare Mahkemesinin yetkili olduğunun belirlenmesine, dava dosyasının Ankara ... İdare Mahkemesine gönderilmesine, kararın birer örneğinin İzmir ... İdare Mahkemesi'ne ve taraflara bildirilmesine, 16/03/2021 tarihinde oy birliğiyle karar verildi.
