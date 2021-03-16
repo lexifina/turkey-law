@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/2890 E. , 2021/2495 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nce verilen 02.02.2017 gün ve 2016/671 - 2017/91 sayılı kararı bozan Daire'nin 07.02.2019 gün ve 2017/1828 - 2019/966 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkili şirket nezdinde nakliyat emtia sigorta poliçesi ile sigorta örtüsü altında bulunan dava dışı Atlantik Gıda Paz ve Tic. A.Ş’ye ait emtianın davalılardan Katar Taşımacılık Petrol Ürünleri San. ve Dış. Tic. Ltd. Şti.’nin maliki ve diğer davalının sürücüsü olduğu araca yüklendiğini, 06.02.2011 tarihinde araç seyir halindeyken balatalarının ısınması ve dorsenin lastiğinin patlaması sonucunda çıkan yangın nedeni ile emtianın tamamının zayi olduğunu, emtia bedelinin 211.209,75 TL olarak sigortalı Atlantik Gıda Paz. ve Tic. A.Ş'ye ödendiğini, müvekkilinin sigortalısının halefi durumuna geldiğini ileri sürerek 211.209,75 TL’nin faizi ile davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Davalılar davanın reddini savunmuştur.
+Mahkemece uyulan bozma ilamı sonrasında yapılan yargılamada iddia, savunma ve tüm dosya kapsamına göre davanın kabulüne dair verilen karar davalı ... vekilinin temyizi üzerine Dairemizce bozulmuştur.
+Bu kez davacı vekili karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 31,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 520,95 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 16.03.2021 tarihinde oybirliğiyle karar verildi.
