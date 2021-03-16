@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2021/4947 E. , 2021/4144 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, hakaret
+HÜKÜMLER : Mahkumiyet, beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanıklar ..., ..., ..., ..., ..., ... ..., ..., ..., ... ve ...hakkında verilen hükmün açıklanmasının geri bırakılması kararlarına yönelik yapılan itirazlar üzerine kararların itiraz merci tarafından incelenerek mahkemesince kesinleştirildiği, sanık ... hakkında mağdur ... Hiymen'e yönelik hakaret suçundan verilen düşme kararına yönelik temyiz talebinde bulunulmadığı belirlenerek yapılan incelemede;Sanık ... hakkında katılanlar ... ... ile ...'e yönelik kasten yaralama suçlarından kurulan mahkumiyet, sanıklar ..., ..., ..., ..., ..., ... ..., ... ve ... ... hakkında katılan ...'e yönelik kasten yaralama suçlarından kurulan beraat hükümlerine, sanık ... ile ... hakkında hakaret suçlarından verilen ceza verilmesine yer olmadığında dair kararlara ilişkin yapılan temyiz incelemesinde;
+Sanık ...'in katılanlar ... ... ile ...'e yönelik eylemleri, 5237 sayılı TCK’nin 86/2. maddesi kapsamında yer alan “Basit Kasten Yaralama” suçuna ilişkin ise de sanık hakkında Yayladağ Cumhuriyet Başsavcılığınca hazırlanan 2015/288 numaralı iddianame ile sanığın TCK'nin 86/1. maddesinden de cezalandırılması istemiyle dava açıldığı anlaşılmakla, 5271 sayılı CMK'nin 251/8. maddesinin "Basit yargılama usulü, bu kapsama giren bir suçun, kapsama girmeyen başka bir suçla birlikte işlenmiş olması hâlinde uygulanmaz." şeklindeki hükmü karşısında, sanık hakkında basit yargılama usulü uygulanamayacağından; tebliğnamenin bu husustaki bozma düşüncesine iştirak edilmemiştir.
+Sanık ... hakkında verilen hapis cezalarına yönelik olarak; Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas -2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de bu husus infaz aşamasında dikkate alınabileceğinden, bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanıkların, katılan sanık ... müdafiinin ve katılan ... vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 16.03.2021 gününde oy birliğiyle karar verildi.
