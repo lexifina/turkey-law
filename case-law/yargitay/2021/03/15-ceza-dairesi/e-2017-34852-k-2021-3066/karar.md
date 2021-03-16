@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/34852 E. , 2021/3066 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK’nın 158/1-a, 52/2, 4, 58/7 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşüldü;
+Sanık ...'in yanında açık kimlik bilgileri tespit edilemediği için hakkında soruşturma aşamasında tefrik kararı verilen bir kişiyle birlikte katılanın evine giderek mahalleye yeni taşındıklarını, camide mevlütlerinin olduğunu söyleyip sohbete başladığı, katılanın iradesini etkileyecek hileli hareketler gösterip kendisini dini yönden yetkin şekilde takdim ederek güven telkin ettiği, katılana bir bardak su getirmesi halinde düşmanlarını göstereceklerini söylediği, katılanı mutfağa çağırarak evde bulunan altınlarını bir bohçaya koymasını istediği, sonrasında da kapıyı kilitleyerek 40 taş toplamaya gittikleri, evin anahtarını sanığın yanında açık kimliği tespit edilemeyen kişinin aldığı, katılanın taş topladığı sırada sanığın ve yanındaki arkadaşının bir anda kaybolduğu, katılanın eve gelip bohçayı kontrol ettiğinde altınların bohçanın içinde olmadığını gördüğü , sanığın bu şekilde üzerine atılı suçu işlediği iddia olunan somut olayda sanık savunması, katılan beyanı , tanık anlatımı, teşhis tutanağı ve tüm dosya kapsamı birlikte değerlendirildiğinde sanığın mahkumiyetine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafinin sanığın üzerine atılı suçu işlemediğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 16/03/2021 tarihinde oy birliğiyle karar verildi.
