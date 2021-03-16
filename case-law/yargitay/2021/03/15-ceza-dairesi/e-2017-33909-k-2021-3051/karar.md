@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/33909 E. , 2021/3051 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılığa teşebbüs, özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılığa teşebbüs ve özel belgede sahtecilik suçlarından sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Sanıklardan...'un mağdurlar ... ve ...'den haricen satın almış olduğu arazileri kiralamış gibi iki adet kira sözleşmesi tanzim ettiği, bu sözleşmelere...ve ...'ın yerine imza attığı, sözleşmede kiracı olarak akrabası olan sanık ...'in imza attığı daha sonra bu sözleşmenin sanık ... tarafından köy karar defterine işlendiği ve sanık ... tarafından destekleme almak amacıyla 05/11/2013 tarihli dilekçesi ile Ulaş İlçe Gıda Tarım ve Hayvancılık Müdürlüğüne müracaatta bulunduğu, kurum tarafından yapılan incelemede destekleme ödemesi yapılmadığı sanıkların bu şekilde atılı suçları işledikleri iddia edilen olayda;
+Sanıkların savunmaları, mağdurlar ve katılan kurum vekilinin beyanları ile dosya kapsamından mahkemece suça konu edilen tarlaların haricen satılan...'un kullanımında olduğu sanık ...'in de suç tarihinde tarlaları kendisinin ekmiş olması bu durumun tüm taraflarca kabul edilmiş olması nedeniyle sahtecilik suçu yönünden sanıkların mağdurlara zarar verme kastlarının bulunmadığı ayrıca tarımsal destek almak için beyan edilen taşınmazlarda fiilen tarımsal faaliyette bulunulmasının yeterli olup, somut olayda tarım desteği almak için başvurulan taşınmazların fiilen ekilmiş olması nedeniyle sanıkların hakkında atılı suçlar yönünden bu gerekçelerle verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, sanıklara yüklenen özel belgede sahtecilik suçu yönünden suç kastlarının bulunmadığı gerekçesi ile nitelikli dolandırıcılık suçu yönünden ise yasal unsurlarının oluşmaması gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin atılı suçların sübut bulduğuna ilişkin temyiz itirazının reddiyle, hükümlerin ONANMASINA, 16/03/2021 tarihinde oybirliğiyle karar verildi.
