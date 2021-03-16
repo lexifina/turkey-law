@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2020/1768 E. , 2021/5003 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Birden fazla kişi tarafından birlikte silahla tehdit, iş yeri dokunulmazlığının ihlali
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle ve Yargıtay 4. Ceza Dairesinin 17.06.2020 tarihli görevsizlik kararı ile dosya Dairemize gönderilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Katılan ... ... ile sanıklar arasında alacak borç ilişkisinin bulunduğu, olay günü sanıklar ... ve ...'nun birlikte araç ile katılan ... ...'in sahibi olduğu akaryakıt istasyonune geldikleri, katılanlar ..., ... ve ...'a katılan ... ...'i sordukları, akabinde sinkaflı sözlerle hakarette bulundukları, bu sırada katılan ...'ün de yanlarına geldiği ve tarafların tartışmaya başladıkları, sanıkların sopalarla katılan ...'a vurdukları, ellerindeki sopa ve bıçakla katılanlara "...sizi öldürürüz" şeklinde tehditte bulundukları, akabinde yazıhanenin camını kırarak içeri girdikleri ve her üç katılana yönelik ölümle tehditte ve hakarette bulundukları iddiasıyla kamu davası açıldığının anlaşılması karşısında; sanık ...’ın eyleminin sübûtu hâlinde 5237 sayılı TCK'nın 149/1-d maddesine uyan yağma suçunu oluşturup oluşturmadığına ilişkin kanıtları takdir ve tartışma görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken duruşmaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle tebliğname gerekçesine aykırı olarak BOZULMASINA, 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK’un 326/son maddesi uyarınca kazanılmış hakkın korunmasına, 16.03.2021 gününde oy birliğiyle karar verildi.
