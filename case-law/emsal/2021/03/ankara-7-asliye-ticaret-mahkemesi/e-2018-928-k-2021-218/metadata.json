@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 7. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 7. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/928",
+  "karar_no": "2021/218",
+  "decision_date": "2021-03-16",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=665350800",
+  "source_id": "665350800",
+  "source_sha256": "74c0e4ba59bd5a7c28cd1fa750043995129e5ef2d6b30f8796d35bf52d130460",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:665350800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
