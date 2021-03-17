@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2020/16478 E. , 2021/5732 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Ümraniye Cumhuriyet Başsavcılığının 23/11/2012 tarihli iddianamesinde, sanık üzerine atılı iki eylem anlatılıp sanık hakkında TCK’nın 155/1, 43/1 maddeleri uyarınca cezalandırılması için Sulh Ceza Mahkemesine kamu davası açıldığı, ... ... 12. Sulh Ceza Mahkemesinin 04/06/2013 tarihli, 2012/2715 Esas, 2013/655 Karar sayılı kararı ile, sanık üzerine atılı ilk eylemin TCK’nın 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçunu, ikinci eylemin ise aynı Kanun’un 142/1-b. maddesinde düzenlenen hırsızlık suçunu oluşturma ihtimali nedeniyle görevsizlik kararı verilerek, dosyanın Asliye Ceza Mahkemesine gönderildiği, ... ... 6. Asliye Ceza Mahkemesinin 17/12/2015 tarihli, 2013/639 Esas, 2015/675 Karar sayılı kararında, sanık hakkında hizmet nedeniyle güveni kötüye kullanma ve hırsızlık suçlarından beraat kararlarının verildiği, katılan vekilinin 22/02/2016 tarihli gerekçeli temyiz dilekçesi içeriğinden, temyiz isteminin sadece hizmet nedeniyle güveni kötüye kullanma suçundan verilen beraat kararına ilişkin olduğu belirlenmekle;
+Tebliğnamenin, 6545 sayılı Kanun'un yürürlüğe girdiği 28/06/2014 tarihinden sonra düzenlenmiş olmasına, mahkûmiyet kararındaki nitelendirmeye, temyizin kapsamına, Yargıtay Kanunu'nun 14. maddesi ve Yargıtay Büyük Genel Kurulunun 23/01/2020 tarihli ve 2020/1 sayılı iş bölümüne ilişkin kararına göre, sanığa yüklenen TCK'nın 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçundan verilen beraat kararına yönelik temyiz incelemesinin Yargıtay 15. Ceza Dairesi'nin görevine dahil olduğu anlaşılmakla; dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye gönderilmesine, 17/03/2021 gününde oy birliğiyle karar verildi.
