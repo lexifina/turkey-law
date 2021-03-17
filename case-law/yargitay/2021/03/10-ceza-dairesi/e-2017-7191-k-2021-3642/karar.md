@@ -1,0 +1,24 @@
+10. Ceza Dairesi 2017/7191 E. , 2021/3642 K.
+
+"İçtihat Metni"
+Mahkeme : KAYSERİ 1. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1-Sanık ... hakkında verilen hükmün incelenmesinde:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-)Tekerrüre esas alınan Kayseri 6. Sulh Ceza Mahkemesi’nin 2010/1292 esas ve 2011/1218 karar sayılı ilamıyla hükmolunan cezanın, 04.12.2018 tarihli ek kararla uzlaşma nedeniyle düşürülmesi karşısında tekerrüre esas alınamayacağı, ancak; adli sicil kaydında yer alan ilamlardan tekerrüre esas oluşturan Kayseri 5. Asliye Ceza Mahkemesinin 2010/48 esas ve 2010/148 karar sayılı ilamının tekerrüre esas alınması gerektiğinin gözetilmemesi,
+2-)Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, CMUK’nın 321. maddesi gereğince hükmün BOZULMASINA; ancak bu aykırılıkların yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi uyarınca giderilmesi mümkün bulunduğundan;
+1-Hüküm fıkrasından tekerrüre ilişkin bölümünün çıkarılarak yerine "Kayseri 5. Asliye Ceza Mahkemesinin 2010/48 esas ve 2010/148 karar sayılı ilamı ile nitelikli hırsızlık suçundan verilen 1 yıl 8 ay hapis cezasının TCK’nın 58. maddesinin 6 ve 7. fıkraları uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezasının infazından sonra sanık hakkında denetimli serbestlik tedbirinin uygulanmasına; ancak sanığın kazanılmış hakkı nedeniyle infaz sırasında tekerrüre esas alınan hapis cezası miktarının 3 ay 10 gün olarak dikkate alınmasına”,
+2-TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesinin 08.10.2015 tarihli iptal kararı ile 7242 sayılı Kanunla yapılan değişiklikler sonrası oluşan durumuna göre, sanık hakkında TCK'nın 53. maddesinin 1. ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması suretiyle, hükmün DÜZELTİLEREK ONANMASINA,
+2-Sanık ... hakkında verilen hükmün incelenmesinde:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-)Sanığın 05/06/2014 tarihli eylemi sabit ise de; 11/06/2014 tarihinde sanığın ikametinde ve montunun cebinde ele geçirilen suç konusu maddelerin 05/06/2014 tarihinde ele geçirilen uyuşturucu maddelerin devamı niteliğinde olduğu ve sanık hakkında zincirleme suç hükümlerini uygulama şartları oluşmadığı halde, TCK'nın 43. maddesi uyarınca cezasında artırım yapılması,
+2-)Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde olduğundan, hükmün BOZULMASINA,
+3-Sanık ... hakkında verilen hükmün incelenmesinde:
+Hükümden sonra UYAP sistemi üzerinden MERNİS'ten alınarak dosyasına konulan nüfus kayıt örneğinde, sanığın 03/09/2015 tarihinde öldüğünün belirtilmesi karşısında; bu hususun araştırılarak, ölmüş olduğunun tespiti halinde hakkındaki kamu davasının 5237 sayılı TCK'nın 64/1. maddesi uyarınca düşmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, Cumhuriyet savcısının temyiz itirazı bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin hükmün BOZULMASINA, 17.03.2021 tarihinde oy birliği ile karar verildi.
