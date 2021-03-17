@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2020/1957 E. , 2021/2511 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Diyarbakır 2. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 25.04.2019 tarih ve 2019/66 E. - 2019/289 K. sayılı kararın Yargıtayca incelenmesinin davalı şirket vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin yolcu olarak bulunduğu davalılardan ...'un şoförlüğünü yaptığı diğer davalı adına çalıştırılan otobüsün tek taraflı yaptığı trafik kazasında müvekkilinin sol kolunun ampüte olduğunu, %64 oranında engelli hale geldiğini, henüz 21 yaşında bulunduğunu, kaza nedeniyle büyük bir üzüntü yaşadığını, psikolojisinin bozulduğunu ileri sürerek 40.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsile karar verilmesini istemiştir.
+Davalı ..., ceza davasının kesinleşmesinin gerektiğini savunarak davanın reddine karar verilmesini istemiştir.
+Davalı şirket vekili, ceza davasının sonucunun beklenmesi gerektiğini, ihbar olunan HDI Sigorta AŞ.'nin tazminattan sorumlu olması gerektiğini savunarak davanın reddine karar verilmesini istemiştir.
+Mahkemece, bozma ilamı ve tüm dosya kapsamına göre, kazanın meydana gelmesinde davacının bir kusurunun bulunmaması, kaza sonucu kolunun ampüte olması ve %64 oranında engelli olması, olay nedeniyle duyduğu acı ve elemin niteliği ve kapsamı nazara alındığında ve Yargıtay'ın 22.06.1966 tarihli ve 7/7 sayılı İçtihadı Birleştirme Kararı’ndaki ilkeler gözetildiğinde 40.000,00 TL manevi tazminatın yerinde olduğu gerekçesi ile davanın kabulüne, 40.000TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmiştir.
+Kararı, davalı şirket vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı şirket vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı şirket vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2.049,30 TL temyiz ilam harcının temyiz eden davalı şirketten alınmasına, 17.03.2021 tarihinde oybirliğiyle karar verildi.
