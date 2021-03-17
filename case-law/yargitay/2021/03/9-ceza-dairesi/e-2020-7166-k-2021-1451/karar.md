@@ -1,0 +1,6 @@
+9. Ceza Dairesi 2020/7166 E. , 2021/1451 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Hakkında dolandırıcılıktan mahkumiyet kararı verilen ilaç mümessili...’nın tanıklardan temin etmiş olduğu sağlık karneleri ile farklı tarihlerde sanık doktorun yanına geldiği, karne sahiplerinin gelemeyecek durumda olduğunu beyan ederek kendi firmasına ait “...” isimli ilacın getirdiği karnelere yazılmasını istediği iddia olunan somut olayda, karne sahiplerinin ifadelerinde sanık doktora muayene olmadıklarını ve söz konusu ilacı kullanmadıklarını beyan ettikleri, sanığın ise savunmasında bu tip ilaçların yatalak hastalara ve yanık yarası olan hastalara yazıldığını bildiği için ilaç mümessilinin ricasını kırmadığını beyan ettiğinin anlaşılması karşısında; sanığın suç kastının yoğunluğu da nazara alınarak eylemin bu haliyle kamu görevlisinin resmi belgede sahteciliği suçunu oluşturup oluşturmadığı tartışılmadan yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafii ve katılan kurum vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 17.03.2021 tarihinde oy birliği ile karar verildi.
