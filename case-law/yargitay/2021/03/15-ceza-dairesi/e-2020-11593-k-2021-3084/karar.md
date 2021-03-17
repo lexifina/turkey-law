@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2020/11593 E. , 2021/3084 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Tacir veya şirket yöneticileri ile kooperatif yöneticilerinin dolandırıcılığı
+HÜKÜM : 1-)Bilecik Ağır Ceza Mahkemesi’nin 17/10/2017 tarih ve 2016/282 E. 2017/199 K. sayılı kararı ile: TCK’nın 158/1-h, 62, 52. maddeleri gereğince mahkumiyet
+2-)Bursa Bölge Adliye Mahkemesi 8. Ceza Dairesi’nin 05/04/2018 tarih ve 2018/216 E. 2018/419 K. sayılı kararı ile; CMK’nın 280/1-a-c maddesi gereğince düzeltilerek istinaf başvurusunun esastan reddine, CMK’nın 286/2-a-h maddesi gereğince kesin olarak,
+3-)Bursa Bölge Adliye Mahkemesi 8. Ceza Dairesi’nin 01/09/2020 tarih ve 2018/216 E. 2018/419 K. sayılı ek kararı ile; Temyiz talebinin CMK’nın 296/1. maddesi gereğince reddi
+
+Nitelikli dolandırıcılık suçundan sanık hakkında verilen mahkumiyet hükmüne karşı sanık tarafından istinaf başvurusunda bulunulması üzerine Bursa Bölge Adliye Mahkemesi 8. Ceza Dairesi’nin verdiği hükmün düzeltilerek istinaf başvurusunun esastan reddine ilişkin karara yönelik temyiz talebinin reddine dair ek karar sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi gereğince, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, Bölge Adliye Mahkemesi’nin 01/09/2020 tarih ve 2018/216 E. 2018/419 K. sayılı temyiz isteminin reddine ilişkin ek kararında bir isabetsizlik görülmediğinden, bu karara yönelik sanığın temyiz itirazlarının 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE, dosyanın 28/02/2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1 maddesi gereğince Bilecik Ağır Ceza Mahkemesi’ne, kararın bir örneğinin Bursa Bölge Adliye Mahkemesi 8. Ceza Dairesi’ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na TEVDİİNE, 17/03/2021 tarihinde oybirliğiyle karar verildi.
