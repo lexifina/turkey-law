@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2021/4860 E. , 2021/4189 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+5237 sayılı TCK.nın 245/1. maddesinde düzenlenen başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçunun mağduru kart sahibi olup banka tarafından üretilmiş kredi kartlarının henüz sahibine teslim edilmeden kullanılması halinde suçun mağdurunun banka olduğu cihetle;
+UYAP'tan yapılan sorgulamada; sanığın 14.12.2011 tarihinde işlediği iddia olunan Garanti Bankası'ndan verilme kredi kartlarını kart sahiplerine henüz teslim edilmeden kullanması nedeniyle başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan 13.12.2012 tarihli iddianame ile kamu davası açılarak Ankara 10. Asliye Ceza Mahkemesinin 2020/1186 Esas sayılı dosyası üzerinden yapılan başka yargılamanın olduğu anlaşılmakla; sanığın mükerrer cezalandırılmasının önlenmesi bakımından incelemeye konu dosyanın getirtilip incelenerek ve başkaca dosyalarının bulunup bulunmadığı araştırılarak davaların birleştirilmesi, suç ve iddianame tarihleri nazara alınarak aynı mağdura karşı olan eylemleri arasında hukuki ve fiili kesinti bulunup bulunmadığı belirlendikten sonra ayrı suç mu oluşturduğu, yoksa zincirleme suç nedeniyle TCK.nın 43. maddesinin uygulanmasının gerekip gerekmeyeceğinin tespiti, mümkün olmadığında ise dosya içerisine alınıp bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya konulması, kesinleşen dava dosyaları olması halinde ise hukuki ve fiili kesintinin olmaması halinde bulunacak sonuç ceza ile kesinleşen hükümdeki sonuç ceza arasındaki fark kadar ek cezaya hükmolunması gerektiği gözetilmeksizin eksik araştırma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, 17.03.2021 gününde oybirliğiyle karar verildi.
