@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/31304 E. , 2021/5663 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+Sanık hakkında tekerrüre esas alınan ...(Kapatılan) 3. Sulh Ceza Mahkemesinin 17.11.2009 tarihli, 2009/155 E., 2009/1113 K. sayılı 10 ay hapis cezasına dair mahkumiyetinin, uyuşturucu madde bulundurmak suçuna ilişkin olup, 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile değişik 5237 sayılı TCK'nın 191. maddesi ile aynı Kanunla 5320 sayılı Kanun'a eklenen geçici 7/2. maddesi uyarınca koşulları oluştuğu takdirde "davanın düşmesi" ve "hükmün açıklanmasının geri bırakılması" seçeneklerine de yer verilmesi nedeniyle, lehe olan bu düzenleme ve TCK'nm 7/2. maddesi uyarınca sözü edilen hükümlülüğün tekerrüre esas alınamayacağı ve bu mahkumiyeti yerine adli sicil kaydında yer alan ... 11. Asliye Ceza Mahkemesinin 04.10.2011 tarihinde kesinleşen, 22.06.2011 tarihli, 2011/64 E., 2011/358 K. sayılı kararı ile trafik güvenliğini tehlikeye sokma suçundan verilen 500 TL. adli para cezasına ilişkin mahkumiyetinin tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin bu sebepten dolayı BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkralarından 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümlerin çıkarılmasına ve yerine'' ... 11. Asliye Ceza Mahkemesinin 04.10.2011 tarihinde kesinleşen, 22.06.2011 tarihli, 2011/64 E., 2011/358 K. sayılı kararı ile trafik güvenliğini tehlikeye sokma suçundan verilen 500 TL. adli para cezasına ilişkin mahkumiyet kararının mükerrirliğe esas alınarak, sanık hakkında mükerrirlere özgü infaz rejiminin ve infazdan sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi suretiyle,diğer yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 17/03/2021 tarihinde oybirliğiyle karar verildi.
