@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2020/321 E. , 2021/5390 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Cebir tehdit veya hile kullanarak kişiyi hürriyetinden yoksun kılma, nitelikli yağmaya teşebbüs
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ... müdafiinin duruşmalı inceleme talebi hükmolunan ceza miktarı yönünden 5320 sayılı Yasanın 8/1 maddesi aracılığıyla 1412 sayılı CMUK’nun 318. maddesi gereğince yerinde görülmeyerek yapılan incelemede;
+Katılanın olayın sıcağı sıcağına alınan beyanında özetle;olay günü sanıkların alacak-borç ilişkisini görüşmek üzere çay bahçesinde buluşmaya davet ettikleri, belirtilen adreste buluştuklarında, sanıkların birlikte hareket ederek kendisini işyerinin deposuna götürerek ellerini arkadan bağlayıp ele geçirilmeyen sopayla basit tıbbi müdahaleyle giderilebilecek şekilde yaraladıktan sonra 100.000 TL bedelli senet imzalattıklarını beyan ettiği olayda; sanıkların eyleminin tamamlanmış nitelikli yağma suçunu oluşturduğu düşünülmeden, koşulları bulunmadığı halde TCK’nın 35. maddesinin tatbiki ile noksan ceza tayini; sanıkların nitelikli yağma suçunu silahla, birden fazla kişi ile birlikte ve işyerinde işlediğinin anlaşılması karşısında, 5237 sayılı Yasanın 149. maddesinin 1. fıkrasının (c) bendinin yanı sıra (a.d) bentleri ile; kişiyi hürriyetinden yoksun bırakma suçu bakımından ise 109. maddesinin 1. fıkrasının (b) bendinin yanı sıra (a) bentleri ile de uygulama yapılması gerektiğinin düşünülmemesi, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+15.04.2020 gün ve 13100 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun'un 10. maddesi ile 5237 sayılı TCK'nun 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanıklar ... ve ... müdafiilerinin temyiz itirazları yerinde görülmediğinden reddine, eleştiri dışında, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 17.03.2021 tarihinde oybirliği ile karar verildi.
