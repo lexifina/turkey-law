@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2020/3150 E. , 2021/945 K.
+
+"İçtihat Metni"MAHKEMESİ:... Bölge Adliye Mahkemesi 27. Hukuk Dairesi
+
+K A R A R -
+Dava, eser sözleşmesinden kaynaklanan itirazın iptali ve takibin devamı istemine ilişkindir. İlk derece mahkemesince davanın kısmen kabulüne dair verilen hükmün davacı vekilince istinaf edilmesi üzerine, istinaf talebinin esastan reddine dair verilen karar, davacı vekili tarafından yasal süresi içinde temyiz edilmiştir.7201 sayılı Tebligat Kanunu'nun 11. ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 18. maddeleri gereğince vekil ile takip edilen işlerde, tebligatın vekile yapılması zorunludur. Somut olay incelendiğinde; davalı vekili Av.... 24.09.2020 tarihli dilekçesi ile istifa ettiğini bildirdiği halde, istinaf mahkemesi kararının ve davacı vekilinin temyiz dilekçesinin Av....’a tebliğ edildiği anlaşıldığından, 30.09.2020 tarihinde dosyaya davalı vekili olarak ... 28. Noterliği’nin 02.09.2020 tarih ve 6017 sayılı vekâletnamesini sunan Av....a istinaf mahkemesi kararı ile temyiz dilekçesinin tebliğ edilerek ve temyiz süresi de beklendikten sonra dosyanın Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 17.03.2021 gününde oy birliğiyle karar verildi.
