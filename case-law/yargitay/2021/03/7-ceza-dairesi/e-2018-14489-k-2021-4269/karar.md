@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2018/14489 E. , 2021/4269 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 ve 5809 sayılı Kanunlara muhalefet
+HÜKÜM : 5809 sayılı Kanuna muhalefetten beraat; 5607 sayılı Kanuna muhalefetten hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Katılan Gümrük İdaresi vekilinin sanık hakkında 5809 sayılı Yasaya muhalefet suçundan verilen beraat kararına yönelik temyiz istemine ilişkin incelemede;
+Suçun niteliğine göre, suçtan doğrudan zarar görmeyen Gümrük İdaresinin davaya katılan olarak kabulü hükmü temyize hak kazandırmayacağından, Gümrük İdaresi vekilinin temyiz isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+II-Katılan Gümrük İdaresi vekili ile sanık müdafiinin sanık hakkında 5607 sayılı Yasaya muhalefet suçundan verilen mahkumiyet kararına yönelik temyizlerine göre yapılan incelemede;
+Olay tutanağı ve dosya kapsamına göre evrakları tefrik edilen... ve ... isimli şahıslarda seyyar olarak satışa arz edilmiş klonlu ve kayıt dışı olduğu tespit edilen 4 adet kaçak cep telefonu ele geçirildiği, ...ve ...'nin sezonluk olarak Bursa'ya çalışmaya geldiklerini, hemşehrileri olan sanıktan elektronik eşya ve oyuncak alıp, seyyar olarak sattıklarını, bu telefonları da sanıktan aldıklarını beyan ederek sanık tarafından kesilmiş 2 adet irsaliyeli fatura ibraz ettikleri, faturalarda cep telefonlarının yer almadığı, sanık ...'ın aşamalarda değişmeyen savunmasında bu kişilerle aralarında ticari ilişki olduğunu kabul etmekle beraber cep telefonu satmadığını, sattığı eşyalara ilişkin olarak fatura kestiğini beyan etmesi ve faturalarda da cep telefonlarına ilişkin herhangi bir ibare bulunmaması karşısında, sanık hakkında... ve ... isimli şahısların atf-ı cürüm mahiyetindeki beyanlarından başka sanık ...'ın mahkumiyetini gerektirir her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmaması nedeniyle sanığın beraati yerine yazılı gerekçeyle mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, katılan Gümrük İdaresi vekili ile sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 17.03.2021 tarihinde oy birliğiyle karar verildi.
