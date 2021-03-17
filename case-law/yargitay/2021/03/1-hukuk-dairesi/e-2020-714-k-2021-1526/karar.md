@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2020/714 E. , 2021/1526 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada;
+Davacılar, mirasbırakan...’ün maliki olduğu 620 ada 155 parsel sayılı taşınmazdaki 1, 2, 8 ve 9 nolu bağımsız bölümleri davalı ikinci eşine satış suretiyle devrettiğini, temliklerin mirasçılardan mal kaçırma amaçlı, bedelsiz ve muvazaalı olduğunu ileri sürerek, taşınmazların temlik tarihlerindeki gerçek değerlerinden miras paylarına karşılık 47.812,00 TL’nin yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemişlerdir.
+Davalı, zamanaşımı def’inde bulunup muvazaanın söz konusu olmadığını, temlik tarihlerinde miras bırakanla evli olmadığını, satış işlemlerinin gerçek olduğunu belirterek, davanın reddini savunmuştur.
+Mahkemece, muvazaa olgusunun sabit olduğu gerekçesi ile davanın kısmen kabulüne ilişkin verilen karar, Dairece “...Hemen belirtilmelidir ki; mahkemece, muvazaa olgusu sabit görülerek davanın kabul edilmesinde ve miras bırakanın ölüm tarihinden itibaren faize hükmedilmesinde kural olarak bir isabetsizlik yoktur. Ne var ki; denetime elverişli olmayan bilirkişi raporu hükme esas alınarak sonuca gidilmiştir.Hal böyle olunca, taraflardan da sorulmak suretiyle emsal satışların sunulması halinde mukayeseli ve denetime elverişli bilirkişi raporu alınması ve ondan sonra bir karar verilmesi gerekirken yetersiz bilirkişi raporu hükme esas alınarak eksik inceleme ile sonucu gidilmesi doğru değildir.” gerekçesiyle bozulmuş, bozma ilamına uyularak yapılan yargılama sonucunda davanın kısmen kabulü ile 19.687,50 TL alacağın miras bırakanın ölüm tarihinden işleyecek faiziyle davalıdan tahsiline karar verilmiştir.
+Karar, davacılar ve davalı tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+-KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacılar ve davalının yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 100.70 TL. bakiye onama harcının temyiz eden davacıya iadesine, aşağıda yazılı 1.008.85 TL. bakiye onama harcının davalıdan alınmasına, 17/03/2021 tarihinde oybirliğiyle karar verildi.
