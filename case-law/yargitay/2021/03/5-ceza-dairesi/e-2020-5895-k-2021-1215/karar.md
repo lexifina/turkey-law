@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/5895 E. , 2021/1215 K.
+
+"İçtihat Metni"
+
+Çekle ilgili karşılıksızdır işlemi yapılmasına sebebiyet verme suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 8. İcra Ceza Mahkemesi, Ankara 11. İcra Ceza Mahkemesi ve İstanbul Nöbetçi İcra Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; İzmir 8. İcra Ceza Mahkemesinin yetkisizlik kararı ile dosyanın Ankara 11. İcra Ceza Mahkemesine gönderildiği, Ankara 11. İcra Ceza Mahkemesinin yetkisizlik kararı ile dosyayı İstanbul Nöbetçi İcra Ceza Mahkemesine göndermesi gerekirken dosyayı Yargıtaya gönderdiği, İstanbul Nöbetçi İcra Ceza Mahkemesi dosya üzerinde karar vermeden ve mahkemeler arasında karşılıklı yetkisizlik ihtilafı oluşmadan, İstanbul Nöbetçi İcra Ceza Mahkemesince usulüne uygun yetkisizlik kararı verilmeden dosyanın Dairemize gönderildiği, bu itibarla ortada çözümü gereken yetki uyuşmazlığının oluşmadığı anlaşıldığından, gereğinin sağlanması ve incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 17/03/2021 tarihinde oy birliğiyle karar verildi.
