@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2021/2443 E. , 2021/3131 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 52. maddeleri gereğince mahkumiyet
+
+Sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan Trabzon 2. Ağır Ceza Mahkemesinin 27/01/2014 tarih, 2013/67-2014/10 sayılı kararı ile CMK'nın 231/9.maddesi gereğince mağdura verilen zararın denetim süresince aylık taksitler halinde ödemek suretiyle tamamen giderilmesi koşuluyla hükmün açıklanmasının geri bırakılmasına ve 5 yıl denetim süresi belirlenmesine karar verildiği, söz konusu kararın 06/03/2014 tarihinde kesinleştiği, denetim süresi içinde sanığın 5 eşit taksitler halinde ödemesi gereken mağdurun uğramış olduğu zararın kalan 6.400 TL'sini ödemesi husususunda adına çıkarılan 20/10/2015 tarihli ödeme emrinin 27/10/2015 tarihinde usulüne uygun olarak tebliğ edilmesinden sonra ödeme emrinde belirtildiği gibi 30 gün içerisinde zararı gidermeye başladığına dair herhangi bir başvuruda bulunmadığından CMK'nın 231/11 maddesi gereğince; hükmün açıklanması ve sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığa yüklenen hizmet nedeniyle güveni kötüye kullanma suçu nedeniyle, 24/10/2019 tarih ve 30928 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun'un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 17/03/2021 tarihinde oybirliğiyle karar verildi.
