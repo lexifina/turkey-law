@@ -1,0 +1,17 @@
+7. Ceza Dairesi 2020/6904 E. , 2021/4300 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Anayasa'nın 40/2, 5271 sayılı CMK'nun 34/2, 231/2. ve 232/6. maddeleri uyarınca karar ve hükümlerde, başvurulabilecek yasa yolu, süresi, başvuru yapılacak mercii ve başvuru yönteminin tereddüde yer vermeyecek şekilde açıkça gösterilmesi gerektiği gözetilerek; Hükümde yasa yolu gösterilirken, sanığın gıyabında verilen kararda 7 günlük temyiz süresinin tebliğ tarihinden itibaren başlayacağının belirtilmesi gerekirken, yanıltıcı şekilde "tefhiminden veya tebliğden itibaren süresinde" denilmek suretiyle sanığın yasa yolunda yanıltıldığı anlaşılmakla, sanık ...'in temyiz istemi süresinde kabul edilerek yapılan incelemede;
+1-Mahkemece sanığın adli sicil kaydında bulunan Sivas 4. Asliye Ceza Mahkemesi'nin 2013/472 Esas, 2014/193 Karar sayılı ilamı ile 4733 sayılı Yasaya muhalefet suçundan verilen erteli 1 yıl 8 ay hapis cezasının tekerrüre esas teşkil ettiği gerekçesiyle 7242 sayılı Yasa ile değişik 5607 sayılı Yasanın 5/2. maddesinin uygulanmamasına karar verilmiş ise de; 5607 sayılı Yasanın 5/2. maddesi “Yedinci fıkra hariç, 3. maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek, soruşturma evresi sona erinceye kadar suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine ödediği takdirde, hakkında bu Kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında indirilir. Bu fıkra hükmü, mükerrirler hakkında veya suçun bir örgüt faaliyeti çerçevesinde işlenmesi halinde uygulanmaz" şeklinde düzenlenmiştir. Buna göre, maddenin ikinci fıkrası uyarınca ödemeye bağlı indirim sebebi olarak öngörülen etkin pişmanlık hükmünün uygulanabilmesi için;
+a-5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun, 7. fıkrası hariç olmak üzere 3. maddesinde tanımlanan suçlardan birinin işlenmiş olması,
+b-Soruşturma aşaması sona erinceye kadar suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar paranın Devlet Hazinesine ödenmesi,
+c-Failin kaçakçılık suçundan mükerrir olmaması,
+d-Kaçakçılık fiilinin bir örgütün faaliyeti çerçevesinde işlenmiş olmaması şartlarının birlikte gerçekleşmesi gerekmektedir..." şeklinde belirtildiği üzere, etkin pişmanlık hükümlerinden istifade şartı olarak failin kaçakçılık suçundan mükerrir olmaması gerektiği, sanığın tekerrüre esas ilamının 4733 sayılı Yasaya muhalefet suçu olduğu, kaçakçılık suçu olmadığı gözetilmeksizin yazılı şekilde hüküm tesisi,
+2-Sanık hakkında takdiri indirim uygulanırken uygulama maddesi olarak TCK'nun 62/1. madde ve fıkrası yerine TCK'nun 62. maddesinin gösterilmesi suretiyle CMK'nun 232/6. maddesine muhalefet edilmesi,
+3-Suç konusu kaçak eşyaların 5607 sayılı Yasanın 13/1. maddesi delaletiyle 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm tesisi,
+4-Kendisini vekil ile temsil ettiren katılan kurum lehine karar tarihindeki Avukatlık Asgari Ücret Tarifesine göre vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 17/03/2021 tarihinde oy birliğiyle karar verildi.
