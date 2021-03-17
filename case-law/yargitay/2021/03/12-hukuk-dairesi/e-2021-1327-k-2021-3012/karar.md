@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2021/1327 E. , 2021/3012 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı İlk Derece Mahkemesince verilen kararın müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte, borçlunun borca ve yetkiye itiraz ettiği, ilk derece mahkemesince yetki itirazının kabulüne, sair itirazın incelenmesine yer olmadığına karar verildiği, kararın alacaklı yanca istinaf edilmesi üzerine bölge adliye mahkemesince istinaf talebinin esastan reddine hükmedildiği, karara karşı alacaklı tarafından yapılan temyiz başvurusu üzerine Dairemizce, yetki itirazının reddi ve sair itirazın incelenmesi gerektiğinden bahisle, bölge adliye mahkemesi kararının kaldırıldığı ve ilk derece mahkemesi kararının kararın bozulduğu, 6100 sayılı HMK’nun 373/1. maddesi uyarınca dosyanın ilk derece mahkemesine gönderildiği görülmüştür.
+Somut olayda; ilk derece mahkemesince bozma ilamına uyulduğu ve itirazın esası incelenerek borca itirazın reddine karar verildiği, hükmün borçlu vekilinin yüzüne karşı 18.6.2020 tarihinde verildiği, borçlunun yasal süre geçtikten sonra 01.9.2020 tarihinde kararı temyiz ettiği anlaşılmıştır.
+Borçlunun, HMK’nun 373/4. maddesi uyarınca bozma ilamına uygun olarak verilen ilk derece mahkemesi kararına karşı süresinde temyiz talebinde bulunmadığı anlaşıldığından, temyiz başvuru talebinin SÜRE AŞIMINDAN REDDİNE, 17/03/2021 gününde oy birliğiyle karar verildi.
