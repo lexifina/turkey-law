@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2019/2514 E. , 2021/1266 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı-karşı davalı ... vekili Avukat ... tarafından, davalılar... İnternet Hizmetleri ve Yayıncılık Tic. Ltd. Şti. ve ... aleyhine 25/12/2012 gününde ve davalılar-karşı davacılar... İnternet Hizmetleri ve Yayıncılık Tic. Ltd. Şti. ve ... vekili Avukat ... Sezen tarafından davacı-karşı davalı ... aleyhine 12/04/2013 gününde verilen dilekçeler ile basın yoluyla kişilik hakları nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl davanın kısmen kabulüne, karşı davanın reddine dair verilen 01/10/2015 günlü kararın Yargıtayca incelenmesi taraf vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 59,30 TL'sinin davacı-karşı davalıya, 743,30 TL'sinin de davalı-karşı davacılara yükletilmesine, peşin alınan harçların bundan mahsubuna 17/03/2021 gününde oy birliğiyle karar verildi.
