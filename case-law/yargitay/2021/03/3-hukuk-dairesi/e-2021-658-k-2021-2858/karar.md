@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2021/658 E. , 2021/2858 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 36.HUKUK DAİRESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen menfi tespit davasında verilen hüküm hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelenmesi sonucunda; davalı tarafın istinaf başvurusunun esastan reddine dair verilen hüküm, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; bölge adliye mahkemesi tarafından ek kararla temyiz isteminin reddine karar verilmiş, bu kez davalı vekili tarafından ek karara karşı temyiz yoluna başvurulmuş olmakla, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+İstinaf yoluna başvurulan kararın, 6100 sayılı HMK’nın 341. maddesi uyarınca kesin olduğu bölge adliye mahkemesince saptanmış ve başvurunun reddine karar verilmiştir.
+Yukarıda açıklanan nedenlerle, davacı tarafın temyiz isteminin reddi ile yasaya uygun bulunan red kararının 6100 sayılı HMK'nın 370/1. maddesi uyarınca ONANMASINA, 4,90 TL bakiye temyiz harcının temyiz edene yükletilmesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 17/03/2021 tarihinde oy birliği ile karar verildi.
