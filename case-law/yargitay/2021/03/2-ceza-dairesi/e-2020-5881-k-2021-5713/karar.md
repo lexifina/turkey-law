@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/5881 E. , 2021/5713 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkındaki hapis cezası ile mahkumiyetin kanunu sonucu olarak, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında değerlendirilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında bulunan tekerrüre esas ilamlardan en ağırı olan ... 6. Asliye Ceza Mahkemesinin 21.05.2013 tarih, 2013/76 E. ve 2013/355 K. sayılı kararında TCK’nın 142/1-b maddesi gereğince verilen 1 yıl 11 ay 10 gün hapis cezasının tekerrüre esas alınması gerekirken, ... 1. Asliye Ceza Mahkemesinin 28/02/2013 tarih, 2013/121 E. ve 2013/74 K. sayılı kararının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında ... 6. Asliye Ceza Mahkemesinin 21.05.2013 tarih, 2013/76 E. ve 2013/355 K. sayılı kararında TCK’nın 142/1-b maddesi gereğince verilen 1 yıl 11 ay 10 gün hapis cezasının tekerrüre esas alınması, ancak aleyhe temyiz bulunmaması nedeniyle 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, ... 1. Asliye Ceza Mahkemesinin 28/02/2013 tarih, 2013/121 E. ve 2013/74 K. sayılı kararına konu 10 ay hapis cezası esas alınarak belirlenmesine karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17/03/2021 gününde oy birliğiyle karar verildi.
