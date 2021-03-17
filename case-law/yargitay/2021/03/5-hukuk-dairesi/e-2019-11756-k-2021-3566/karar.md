@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2019/11756 E. , 2021/3566 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine Samsun Bölge Adliye Mahkemesinin 6. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte Trabzon 2. Asliye Hukuk Mahkemesinin 2017/238 E. - 2019/198 K. sayılı kararın Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine İlişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, taraf vekillerince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesince verilen istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra Trabzon 2. Asliye Hukuk Mahkemesinin 2017/238 E.-2019/198 K. sayılı kararının incelenmesinde,
+Arsa niteliğindeki Ortahisar ilçesi Boztepe mahallesi 690 ada 33 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine bir isabetsizlik görülmemiştir. Bu nedenle davacı idare vekilinin tüm, davalı vekilinin ise aşağıdaki bentler dışında kalan sair temyiz itirazları yerinde değildir. Şöyle ki;
+1-Tespit edilen kamulaştırma bedelinin, derhal ödenmesine karar verilen 280.404,00 TL'lik kısmına karar tarihine kadar faiz işletilmesine, kalan fark 420.606,00 TL'nin ise 3'er aylık vadeli mevduatta nemalandırılmasına ve karar kesinleştikten sonra davalıya ödenmesine karar verilmiş olup, fark bedel davalıya karar tarihi itibariyle ödenemeyeceğinden, 2942 sayılı Kamulaştırma Kanununun 10/9. fıkrası uyarınca 420.606,00 TL'ye ise kararın kesinleşme tarihine kadar faiz işletilmesi gerektiği düşünülmeden tüm bedele karar tarihine kadar faiz işletilmesi,
+Doğru olmadığı gibi;
+2-Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alındığında davacı idare lehine vekalet ücretine hükmedilmemesi gerektiğinden,
+a)Gerekçeli kararın hüküm fıkrasının 2 numaralı bendinin hüküm fıkrasından çıkartılmasına, yerine (Tespit edilen kamulaştırma bedelinin davalıya derhal ödenmesine karar verilen 280.404,00 TL'sine 22.07.2017 tarihinden karar tarihi olan 19.03.2019 tarihine kadar, kalan 420.606,00 TL'ye 22.07.2017 tarihinden kararın kesinleşme tarihine kadar yasal faiz işletilmesine,) cümlesinin yazılmasına,
+b)Gerekçeli kararın hüküm fıkrasının; 8 numaralı bendinin hükümden çıkartılmasına, kalan bent sıralarının buna göre teselsül ettirilmesine,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi'ne GÖNDERİLMESİNE, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 17/03/2021 gününde oybirliğiyle karar verildi.
