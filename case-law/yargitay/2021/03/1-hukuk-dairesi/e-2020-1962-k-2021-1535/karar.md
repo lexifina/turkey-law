@@ -1,0 +1,15 @@
+1. Hukuk Dairesi 2020/1962 E. , 2021/1535 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacılar, mirasbırakan babaları ...’ün maliki olduğu 2536,1168,1459 ve 1460 parsel sayılı taşınmazlarını davalı oğlu ...’e satış suretiyle temlik ettiğini, temliklerin mirasçılardan mal kaçırmak amaçlı, bedelsiz ve muvazaalı olduğunu ileri sürerek tapu kayıtlarının iptali ile miras payları oranında adlarına tesciline karar verilmesini istemişlerdir.
+Davalı, dava konusu taşınmazları bedeli karşılığı satın aldığını belirterek davanın reddini savunmuştur.
+Mahkemece, temliklerin muvazaalı olduğu gerekçesiyle davanın kabulüne ilişkin karar, Dairece; "....temliklerin muvazaalı olduğu saptanarak davanın kabulüne karar verilmesinin doğru olduğu, ancak üç taşınmaz yönünden temlik edilen paydan fazlasının iptalinin karar verilmesi...3402 Sayılı Kanunun 22/A maddesi gereğince oluşan yeni parsel numaraları üzerinden hüküm kurulmaması....taşınmazların tamamının değeri üzerinden nisbi karar ve ilâm harcına hükmedilmesi... dava konusu taşınmazların keşfen belirlenen ve harcı tamamlanmayan toplam değeri üzerinden fazla vekalet ücreti takdir edilmesi... pay oranında iptal-tescil istenmesine rağmen mahkemece, mirasbırakan ... mirasçıları adına hisseleri oranında tescile karar verilmesi isabetsizdir.” gerekçeleriyle bozulmuş, bozma ilamına uyularak yapılan yargılama sonucunda mahkemece davanın kabulüne karar verilmiştir.
+Karar, davalı vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'ın raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+-KARAR-
+Dava muris muvazaası hukuksal nedenine dayalı pay oranında iptal tescil isteğine ilişkin olup, mahkemece hükmüne uyulan bozma ilamı gereğince yazılı şekilde karar verilmesinde isabetsizlik yoktur. Davalının diğer temyiz itirazlarının reddine.
+Ne varki; mirasbırakanın adı ... olduğu halde, hüküm fıkrasında ... olarak yazılmış olmasının maddi hataya dayalı olduğu ancak davacıların payları oranında iptal ve tescile karar verilerek kalan hisselerin davalı üzerinde bırakılması gerekirken davalı adına olan kaydın tescil sebebini değiştirecek şekilde hüküm kurulmuş olması doğru değil ise de bu hususların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün 1. bendinin çıkarılarak yerine 1. bent olarak;
+"1-Davanın KABULÜ ile;
+... İli ... İlçesi ... Köyü 311 ada 1 parsel ve 362 ada 6 parsel sayılı taşınmazlardaki davalı adına olan tam pay ile 343 ada 11 parsel ve 362 ada 5 parsel sayılı taşınmazlardaki davalı adına olan 41/72 pay yönünden ... Sulh Hukuk Mahkemesinin 2008/267 Esas, 2008/601 Karar sayılı vesayet ilamında belirlenen davacıların payları oranında tapu kayıtlarının iptali ile aynı oranda adlarına tesciline, kalan payın davalı üzerinde bırakılmasına” cümlesinin yazılmasına, hükmün bu şekli ile 6100 sayılı HMK’nin 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, alınan peşin harcın temyiz edene geri verilmesine, 17/03/2021 tarihinde oybirliğiyle karar verildi.
