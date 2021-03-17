@@ -1,0 +1,26 @@
+Danıştay 9. Daire Başkanlığı 2018/2380 E. , 2021/1963 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+DOKUZUNCU DAİRE
+Esas No : 2018/2380
+Karar No : 2021/1963
+
+TEMYİZ EDEN (DAVALI) : … Vergi Dairesi Müdürlüğü-…
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVACI) : … Süt ve Gıda Mamülleri San. ve Tic. A.Ş.
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : Davacı şirket adına, düzenlenen vergi inceleme raporuna istinaden 2013/Aralık döneminden 2014/Ocak dönemine devreden katma değer vergisinin azaltılması sonucu 2014/Şubat,Ağustos-Ekim dönemleri için re'sen tarh edilen katma değer vergisi ile tekerrür hükümleri uygulanmak suretiyle kesilen vergi ziyaı cezasının kaldırılması istemiyle açılan davayı kabul eden, ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı davalı tarafından yapılan istinaf başvurusunu reddeden ... Bölge İdare Mahkemesi Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+TEMYİZ EDENİN İDDİALARI: Davacı şirket yetkilisinin, finansal muhasebe ve maliyet muhasebesi kayıtlarının ibrazı bir yana, defalarca kez istenilmesine karşın üretim sürecine veya ürün gruplarına ilişkin herhangi bir bilgi vermediği, üretimi yapılan mamullerin kayıtlara, endüstriyel toz ürünleri gibi içeriği belli olmayacak şekilde kaydedildiği, Mahkeme kararında tarhiyatın dayanaklarının irdelenmediği, vergi inceleme sürecinde elde edilen tüm delillerin, herhangi bir gerekçe dahi belirtilmeksizin yok sayıldığı, kararda, diğer şirketlerin ürün yelpazesi, maliyet ve satışları, kârlılık oranı gibi hususlar araştırılmadan tarhiyat yapıldığı belirtilmiş ise de, davacı şirketin ne ürettiğini beyan etmemesi ve kayıtlarını gizlemesi karşısında zaten karşılaştırma yapılamayacağı, davacı şirketin günlük nakit ödeme tutarı, 26.206,22-TL iken, kasada tutulan günlük ortalama tutarın 6.139.262,71-TL olmasının muhasebe bilimi çerçevesinde izahının mümkün olmadığı, Mahkemece, spor aracın şirketin faaliyetleri için kullanılmadığının ispat edilmediği gerekçesiyle karar verilmiş ise de, bu hususun tespitinin bir yıla yaygın olması gerektiği dikkate alındığında mümkün olmayacağının açık olduğu iddialarıyla kararın bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI: Yasal dayanaktan yoksun olan temyiz isteminin reddi gerektiği yolundadır.
+
+DANIŞTAY TETKİK HAKİMİ … DÜŞÜNCESİ: Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Karar veren Danıştay Dokuzuncu Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+İleri sürülen iddialar temyize konu Bölge İdare Mahkemesi kararının bozulmasını sağlayacak durumda bulunmadığından, temyiz isteminin reddine ve kararın onanmasına, 2577 Sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, kararın taraflara tebliğini ve bir örneğinin de … Bölge İdare Mahkemesi ... Vergi Dava Dairesine gönderilmesini teminen dosyanın ... Vergi Mahkemesine gönderilmesine, 17/03/2021 tarihinde kesin olarak oybirliğiyle karar verildi.
