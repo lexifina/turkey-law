@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2021/65 E. , 2021/3513 K.
+
+"İçtihat Metni"KARAR
+
+... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ... arasındaki dava hakkında İslahiye 1. Asliye Hukuk (İş) Mahkemesinden verilen 12.01.2015 günlü ve 2010/572 E-2015/25 K sayılı hükmün, Dairemizin 07.03.2017 gün ve 2015/8664 E- 2017/1851K sayılı ilamı ile bozulmasına karar verilmiştir.
+Bozma sonrası, İslahiye 1. Asliye Hukuk (İş) Mahkemesinin verdiği 13/07/2020 gün ve 18/192 E-2020/236 K sayılı karar ile önceki kararında direnmiştir.
+6100 sayılı HMK’nın 24/11/2016 tarihli ve 6763 sayılı Kanunun 43 üncü maddesi ile değişik 73/5. Fıkraya göre “İlk derece mahkemesi veya bölge adliye mahkemesi kararında direnirse, bu kararın temyiz edilmesi durumunda inceleme, kararına direnilen dairece yapılır. Direnme kararı öncelikle incelenir. Daire, direnme kararını yerinde görürse kararını düzeltir; görmezse dosyayı Yargıtay Hukuk Genel Kuruluna gönderir.”
+Yine 6100 sayılı HMK’ya 6763 sayılı Kanunun 45. maddesi ile getirilen Geçici madde 4’e göre;
+“(1) Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlarla ilgili Yargıtay hukuk daireleri tarafından verilen bozma kararları üzerine mahkemelerce verilen direnme kararları, kararına direnilen daireye gönderilir.
+(2) Bu maddeyi ihdas eden Kanunun yürürlüğe girdiği tarih itibarıyla Yargıtay Hukuk Genel Kurulunda bulunan dosyalar, kararına direnilen daireye gönderilir.
+(3) Bu maddeyi ihdas eden Kanunun yürürlüğe girdiği tarih itibarıyla Yargıtay Hukuk Genel Kurulunda bulunan ve 30/1/1950 tarihli ve 5521 sayılı İş Mahkemeleri Kanununun geçici 2 nci maddesi uyarınca ilgili daire tarafından incelenen dosyalar, kararına direnilen daireye yeniden gönderilmez.
+(4) Daire, mümkün olan en kısa sürede direnme kararını inceler ve yerinde görürse kararını düzeltir; görmezse dosyayı Yargıtay Hukuk Genel Kuruluna gönderir.”
+6763 sayılı Kanunun yürürlük tarihi olan 02.12.2016 tarihinden sonra Yargıtaya gelen dosyalar yönünden yukarıda belirtilen yasal düzenlemeler yönünde inceleme yapılacaktır. Direnme kararının süresi içinde temyizen incelenmesi davacı vekilince talep edilmesi üzerine Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra incelendi, gereği konuşulup düşünüldü.
+Dava, kurum işleminin iptali, yersiz tahsil edilen tutarın iadesi istemine ilişkin olup, mahkemece davanın kabulüne karar verildiği, hükmün Dairemizce bozulduğu, mahkemece direnme kararı verildiği anlaşılmakla, bozma ilamı gerekçesindeki açıklamalar gözetildiğinde, mahkemenin direnme kararı yerinde görülmediğinden dosyanın Yargıtay Hukuk Genel Kuruluna gönderilmesi gerekmiştir.
+SONUÇ: Yukardaki sebepten ötürü Yargıtay incelemesine konu olan karar, eski hükümde direnmeye ilişkin olup direnme Dairemizce yerinde görülmediğinden ve bu durumda kararın inceleme yeri Yargıtay Hukuk Genel Kurulu olduğundan dava dosyasının Yargıtay Hukuk Genel Kuruluna sunulmak üzere Yargıtay Birinci Başkanlığına GÖNDERİLMESİNE, 17.03.2021 gününde oybirliğiyle karar verildi.
