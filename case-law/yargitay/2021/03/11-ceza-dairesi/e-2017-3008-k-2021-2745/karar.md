@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/3008 E. , 2021/2745 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri gizleme
+HÜKÜM : Mahkumiyet
+
+CMK'nin 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendiren mahkemenin takdir ve uygulamasında bir isabetsizlik görülmemiş olduğundan tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiş; 15/03/2007 tarih ve 5604 sayılı Mali Tatil İhdas Edilmesi Hakkında Kanun'un 1. maddesinde, her yıl Temmuz ayının biri ile yirmisi arasında mali tatil uygulanacağı ve son günü mali tatile rastlayan sürelerin, tatilin son gününü izleyen tarihten itibaren yedi gün uzamış sayılacağı öngörülmüştür. Defter ve belge isteme yazısının 26/06/2013 tarihinde tebliğ edilmesi ve 15 günlük sürenin mali tatil içinde dolması nedeniyle, süre tatilin son gününü izleyen tarihten itibaren yedi gün uzayacağından, karar başlığında “12.07.2013” olarak yanlış yazılan suç tarihinin "28.07.2013" olarak mahallinde düzeltilmesi ve 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde bir isabetsizlik bulunmadığı anlaşılmış, sanığın temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 17/03/2021 tarihinde oy birliğiyle karar verildi.
