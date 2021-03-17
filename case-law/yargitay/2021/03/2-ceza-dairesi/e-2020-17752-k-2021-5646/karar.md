@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/17752 E. , 2021/5646 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın adli sicil kaydında yer alan... 10. Asliye Ceza Mahkemesinin 11/04/2014 gün, 2013/100 Esas – 2014/176 Karar sayılı ilamına konu dolandırıcılık suçundan aldığı mahkumiyet hükmü tekerrüre esas alınarak, sanık hakkında TCK'nın 58. maddesi uygulanmış ise de; 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı Yasa'nın 34.maddesi ile değişik 5271 sayılı CMK'nın 253.maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanığın eylemine uyan TCK'nın 157/1. maddesinde düzenlenen dolandırıcılık suçunun uzlaşma kapsamına alındığı nazara alındığında ve sanığın başkaca tekerrüre esas alınabilecek sabıkası olmadığının anlaşılması karşısında, tekerrüre esas alınan bu ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanığın temyiz isteminin, katılanların borçlarına karşılık cep telefonlarını aldığına, aslı olmayan suç beyanında bulunduklarına, cezanın haksız olduğuna ilişkin olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanık hakkında hırsızlık suçundan kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, istinaf başvurusunun esastan reddine dair karar hukuka uygun bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan ... Bölge Adliye Mahkemesi 7. Ceza Dairesinin kararına yönelik istem gibi TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, 17/03/2021 gününde oybirliğiyle karar verildi.
