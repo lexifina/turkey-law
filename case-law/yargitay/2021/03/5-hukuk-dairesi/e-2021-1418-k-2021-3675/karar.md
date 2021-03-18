@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2021/1418 E. , 2021/3675 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Kısıtlı adayı hakkında vesayet hukukuna ilişkin olarak açılan davada Edremit Sulh Hukuk ve Ankara 11. Sulh Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar Bölge Adliye Mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı Bölge Adliye Mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verildiğinden ve 5235 sayılı Kanunun 36/3. maddesi gereğince Bölge Adliye Mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+KARAR
+Dava, 4721 sayılı TMK'nın 405. maddesi uyarınca vasi atanmasına ilişkindir.
+Edremit Sulh Hukuk Mahkemesi'nce kısıtlı adayının mernis adresinin “Ayvalı Mah. ... Cad. F Blok No:21F İç Kapı No:5 Keçiören/Ankara” olduğu; Ankara 11. Sulh Hukuk Mahkemesi'nce kısıtlı adayının işyeri adresinin “Edremit/Balıkesir” olması sebebiyle bu adreste ikamet ettiği gerekçesiyle yetkisizlik kararı verilmişse de kısıtlı adayının dava tarihinde nerede ikamet ettiğine dair kolluk vasıtasıyla araştırma yapılmamıştır. Bu nedenle kısıtlı adayının dava tarihinde nerede ikamet ettiğinin tespit edilebilmesi için kolluk vasıtasıyla, dosyada mevcut bütün adreslerde araştırma yaptırıldıktan sonra merci tayini incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için mahkemesine GERİ ÇEVRİLMESİNE, 18/03/2021 gününde oybirliğiyle karar verildi.
