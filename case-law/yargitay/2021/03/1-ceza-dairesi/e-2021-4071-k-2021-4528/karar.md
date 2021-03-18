@@ -1,0 +1,16 @@
+1. Ceza Dairesi 2021/4071 E. , 2021/4528 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1-Sanık ... hakkında müşteki ...'ye yönelik kasten yaralama suçundan verilen karara ilişkin temyiz sebeplerinin incelenmesinde;
+Sanık hakkında hükmolunan adli para cezasının tür ve miktarı, 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesiyle 5320 sayılı Ceza Muhakemesi Kanun'unun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a eklenen geçici 2. maddesi uyarınca kesin nitelikte bulunduğundan, sanığın ve o yer Cumhuriyet savcısının temyiz isteminin 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE,
+2)Sanık ... hakkında müşteki ....'e yönelik nitelikli kasten yaralama suçundan verilen karara ilişkin temyiz sebeplerinin incelenmesinde;
+Kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de infaz aşamasında dikkate alınabileceğinden bu husus bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın yerinde görülmeyen temyiz sebeplerinin reddiyle hükmün ONANMASINA,
+3)Sanık ... hakkında müşteki Yeliz'e yönelik nitelikli kasten yaralama suçundan verilen karara ilişkin temyiz sebeplerinin incelenmesinde ise; Yerinde görülmeyen diğer sebeplerinin reddine, ancak;
+Sanığın UYAP tan alınan adli sicil kaydına göre Alanya 1.Asliye Ceza Mahkemesinin 2009-767 Esas ve 2012-281 Karar sayılı ilamı ile hakkında verilen 1 yıl 8 ay hapis cezasının 23.01.2013 tarihinde kesinleştiği, dosyaya konu suç ile mükerrir olduğu, kasıtlı suçtan mahkumiyet kararı verildiği halde hakkında 5237 sayılı TCK'nin 58. maddesindeki tekerrür hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ve o yer Cumhuriyet savcısının temyiz talebi bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince hüküm fıkrasının sanık hakkında uygulanan 3. maddesine " Sanığın adli sicil kaydındaki ilamlardan Alanya 1. Asliye Ceza Mahkemesince verilen 29/11/2012 tarihli 2009/767 Esas- 2012/281 Karar sayılı ilamı ile 5237 sayılı Kanun'un 142/1-b maddelerinden verilen 23.01.2013 tarihinde kesinleşen hapis cezasına ilişkin mahkumiyetinin tekerrüre esas alınmasına, sanık hakkında hükmolunan cezanın 5237 sayılı TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, mükerrir olan sanık hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına," şeklinde cümlenin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 18.03.2021 gününde oy birliğiyle karar verildi.
