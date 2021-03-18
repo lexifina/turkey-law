@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2020/12247 E. , 2021/3697 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 4. Hukuk Dairesince istinaf isteminin davacı idare yönünden süresinde olmadığı gerekçesiyle reddine, davalı yönünden ise kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 4. Hukuk Dairesinin 2018/1557 E., 2020/1037 K. sayılı kararı kaldırıldıktan sonra;
+6100 sayılı HMK'nın 345. maddesi uyarınca ilk derece mahkemesince verilen nihai kararlara karşı istinaf süresi ve HMK'nun 348. maddesi uyarınca katılma yolu ile istinaf süresi iki haftadır. Davacı idare vekiline, ... 2. Asliye Hukuk Mahkemesinin 2017/258 E - 2018/183 K sayılı kararının 05.07.2018 tarihinde, davalı vekilinin istinaf dilekçesinin ise 24.07.2018 tarihinde tebliğ edildiği, karara karşı, davacı idare vekilince 20.07.2018 tarihinde istinaf talebinde bulunulduğu anlaşıldığından, katılma yolu ile kararın istinaf edildiğinin kabulü ile istinaf dilekçesinin süresinde olduğu anlaşılmakla, davacı idare vekilinin istinaf istemi incelendikten sonra,
+Birlikte gönderilmek üzere dosyanın ... Bölge Adliye Mahkemesi 4. Hukuk Dairesine GERİ ÇEVRİLMESİNE, 18/03/2021 gününde oybirliğiyle karar verildi.
