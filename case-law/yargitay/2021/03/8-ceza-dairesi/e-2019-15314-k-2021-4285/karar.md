@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2019/15314 E. , 2021/4285 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Yalan tanıklık
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair temyiz itirazlarının reddi, ancak;
+5271 sayılı Ceza Muhakemesi Kanunu’nun 231/11. maddesinde yer alan, “denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkûmiyet hükmü kurabilir.” şeklindeki düzenleme karşısında, sanık hakkında hükmün açıklanmasının geri bırakılmasına ilişkin İnegöl 1. Asliye Ceza Mahkemesinin 08.04.2013 tarihli ve 2011/204 Esas, 2013/166 Karar sayılı kararı itiraz edilmeksizin 23/05/2013 tarihinde kesinleştirilmiş ise de; hükmün sanığın yokluğunda verildiği sanığa yapılan 15/05/2013 tarihli tebligatın Yargıtay 4.Ceza Dairesinin 2014/41486 Esas numaralı dosyası incelenmesinde de belirtildiği üzere usulsüz olduğu ve sanığa usulüne uygun olarak tebliğ edildiği tarihin 25/02/2019 olduğu anlaşılmakla, deneme süresinin bu tarihten itibaren işlemeye başlayacağı, bununla birlikte deneme süresinde işlendiği iddia olunan Sinop Sulh Ceza Mahkemesinin 20.02.2014 tarihli ve 2014/33 Esas, 2014/86 Karar sayılı kararında belirtilen yeni suçun ise 29.12.2013 tarihinde işlendiği göz önüne alındığında, sanığın deneme süresi içerisinde işlediği bir suç bulunmadığı gözetilmeden sanık hakkında yazılı şekilde hükmün açıklanmasına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321 maddesi uyarınca BOZULMASINA, 18/03/2021 tarihinde oybirliğiyle karar verildi.
