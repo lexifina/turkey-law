@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/33706 E. , 2021/3162 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanığın beraatine ilişkin hüküm, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın... Kuyumculuk İnşaat ... Ltd. Şti. yetkilisi olduğu, Mamak Bahçeleriçi Mah. 37379 ada 11 nolu parselde bulunan taşınmaz sahipleri ile kat karşılığı inşaat sözlemesi yaptığı ve daha sonra da bu taşınmaza yapacağı binadaki 8 ve 11 nolu taşınmazları katılana satacağına ilişkin gayrimenkul satış vaadi sözleşmesi imzalayıp katılandan 100.000 TL para aldığı halde inşaatı yapmadığı iddia edilen somut olayda, sanığın suç işleme kastıyla hareket edip etmediğinin belirlenmesi ve gerçeğin kuşkuya yer vermeyecek şekilde tespiti amacıyla, sanığın suç tarihinde müteaahhit olarak çalışıp çalışmadığının, benzer şekilde inşaatlar yapıp yapmadığının, katılanın şikayetine konu inşaata başlayıp başlamadığının, arsa sahipleri ile sanık arasında düzenlenen kat karşılığı inşaat sözleşmesinin feshedilip edilmediğinin, feshedildiyse hangi koşullarda feshedildiğinin, fesih nedeniyle sanığa bir ödeme yapılıp yapılmadığının, ayrıca bu sözleşmede müteahhide ait olacağı belirtilen diğer dairelerin başka kişilere satılıp satılmadığının, satıldıysa benzer şekilde müracaatları olup olmadığının araştırılması, arsa sahipleri duruşmaya çağırılarak dosya kapsamında ifadelerinin alınması, sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 18/03/2021 tarihinde oybirliğiyle karar verildi.
