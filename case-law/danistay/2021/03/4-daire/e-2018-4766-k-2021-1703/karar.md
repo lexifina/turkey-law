@@ -1,0 +1,40 @@
+Danıştay 4. Daire Başkanlığı 2018/4766 E. , 2021/1703 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+DÖRDÜNCÜ DAİRE
+Esas No : 2018/4766
+Karar No : 2021/1703
+
+TEMYİZ EDEN (DAVALI) : … Vergi Dairesi Başkanlığı
+(… Vergi Dairesi Müdürlüğü)
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVACI) : … Akaryakıt Madeni Yağ LPG Sanayi ve Ticaret Limited Şirketi
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : …Bölge İdare Mahkemesi … Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı adına, 2014/Ocak-Mayıs dönemi işlemlerinin özel tüketim vergisi yönünden incelenmesi sonucunda düzenlenen vergi inceleme raporuna istinaden ihrakiye teslim lisansı ile satın alınan jet yakıtlarının uçaklara ikmal edilmeyip ihrakiye teslim lisansına aykırı bir şekilde yurt içinde motorinin muadili olarak satılması sonucu vergi kaybına neden olduğundan bahisle re'sen tarh edilen özel tüketim vergilerine atıfta bulunularak düzenlenen … tarih ve … sayılı Vergi İnceleme Raporu uyarınca, 2014/1-3 dönemi için re'sen tarh edilen vergi ziyaı cezalı geçici verginin kaldırılması istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: … Vergi Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; dava konusu vergi ziyaı cezalı kurumlar geçici vergisinin matrahı yönünden bağlı olduğu ve davacı adına aynı nedenlerle tarh edilen vergi ziyaı cezalı kurumlar vergisinin kaldırılması istemiyle açılan davada, Mahkemelerinin … tarih ve E:…, K:… sayılı kararıyla vergi ziyaı cezalı kurumlar vergisinin kaldırılmasına karar verilmiş olduğundan, dava konusu cezalı tarhiyatın da aynı hukuksal nedenlerle kaldırılması gerektiği sonucuna varılmıştır. Belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: Bölge İdare Mahkemesince; istinaf başvurusuna konu Vergi Mahkemesi kararının usul ve hukuka uygun olduğu ve davalı tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı kurum 15 yıl geçerli ihrakiye teslim lisansına sahip iken, bu lisansın EPDK tarafından 21/05/2014 tarih ve 5025 sayılı Kurul kararı ile iptal edildiği, kurumun 2014/Ocak-Mayıs döneminde satın aldığı 11.873.782 litre jet yakıtının tamamını aynı dönem içerisinde sattığı, satışların %98,26'lık kısmını … Petrol Ürünleri İhr. Nak. Tic. Ltd. Şti'ye yaptığı, şirketin jet A-1 yakıtını depolama ve nakliye yeterliliklerinin bulunmadığı, 2013 hesaplarında görülen stok miktarının ellerinde mevcut olmadığı, 06/02/2013 tarihinde EPDK tarafından lisansının iptal edildiği ve … Petrol Ürünleri İhr. Nak. Tic. Ltd. Şti'nin mükellefiyetinin 30/06/2014 tarihi itibariyle re'sen terk ettirildiği hususlarının tespit edildiği, düzenlenen vergi inceleme raporuna istinaden 4760 sayılı ÖTV Kanunu uyarınca … Petrol Ürünleri İhr. Nak. Tic. Ltd. Şti'ye motorinin muadili olarak satılan jet A-1 yakıtı için 1 kat vergi ziyaı cezası ile birlikte ÖTV'nin davacı kurum adına tarh edildiği, motorin muadili satışına konu jet A-1 yakıtının emsal bedel değerlemesinin yapıldığı, yakıtın %98,32'lik kısmı toptan, kalan 1,68'lik kısmı ise perakende satış olarak dikkate alındığı, %10 yanılma payları düşülmek suretiyle geçici vergi matrahları dönemler itibariyle yeniden oluşturulmuş ve bulunan matrah farkları üzerinden yapılan tarhiyatta hukuka aykırılık bulunmadığı ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Cevap verilmemiştir.
+
+TETKİK HÂKİMİ : …
+DÜŞÜNCESİ : Temyiz isteminin kabulü gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dördüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+Dava konusu 2014/1-3 dönemi geçici vergilerin dayanağı olan 2014 yılına ilişkin vergi ziyaı cezalı kurumlar vergisinin kaldırılması istemiyle açılan davanın kabulüne dair …Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kabul kararına yöneltilen istinaf başvurusunun reddine ilişkin … tarih E:…, K:.. kararının Danıştay Dördüncü Dairesinin 18/03/2021 tarih ve E:2018/4767, K:2021/1704 sayılı kararıyla bozulduğundan, söz konusu bozma kararı üzerine oluşan hukuki durum dikkate alınarak yeniden bir karar verilmesi gerekmektedir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Temyiz isteminin kabulüne,
+2. Temyize konu … Bölge İdare Mahkemesi … Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın anılan Vergi Dava Dairesine gönderilmesine, 18/03/2021 tarihinde oybirliğiyle karar verildi.
