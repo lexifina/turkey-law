@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2020/2473 E. , 2021/2971 K.
+
+"İçtihat Metni" Davacı ... ile davalılar ... Sigorta A.Ş, ... ve ... arasındaki asıl ve birleşen dava hakkında Devrekani Asliye Hukuk Mahkemesi’nden verilen 26.01.2018 gün ve 2017/83-2018/12 sayılı kararı Dairemiz’in 06.04.2017 gün ve 2014/14296-2017/3705 sayılı ilamı ile bozulmasına karar verilmiş olup, süresi içinde davacı vekili ile davalılar ... ve ... vekili tarafından karar düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK’nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK’nın 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan davacı vekili ile davalılar ... ve ... vekilinin karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 520,95'er TL para cezasının davacı ile davalılar ... ve ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 10,30'er TL kalan red harcının karar düzeltme isteyenler davacı ile davalılar ... ve ...'dan ayrı ayrı alınmasına 18/03/2021 tarihinde oybirliğiyle karar verildi.
