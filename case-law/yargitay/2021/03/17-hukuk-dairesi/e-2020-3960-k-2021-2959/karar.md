@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2020/3960 E. , 2021/2959 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında,İtiraz Hakem Heyetince verilen 20.11.2019 gün 2019/İHK.17360 sayılı kararın, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine İstanbul Anadolu 3. Asliye Ticaret Mahkemesi’nce Daire’mize gönderilmesi üzerine dosya incelendi. Gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı ... şirketi tarafından sigortalı davacıya ait işyerinde, 15.01.2019 tarihinde deposunun elektrikli kepenginin kırılarak içeri girilmesi sonucu hırsızlık olayı meydana gelmiştir. Karakol raporu,ödeme dekontları, faturalar ve sevk irsaliyeleri dahil olmak üzere tüm belgeler ile sigorta şirketine başvurulduğu haldebilgi verilmemiştir. 238.615,47 TL tutarındaki zararımın karşılanmasını talep ederim. 01.08.2019 tarihinde davasını ıslah ederek 238.615.47 TL nin risiko tarihi olan 15.01.2019 tarihinden itibaren ticari faiz ile ödenmesini talep etmiştir.
+Davalı vekili, işyerinde meydana gelen hırsızlığın şüpheli olduğunu, zararın ispat edilmesi gerektiğini belirterek talebin reddini savunmuştur.
+Sigorta tahkim komisyonu Hakem heyeti tarafından, başvuru sahibinin talebinin kabulü ile, 238.615,47 TL'nin hırsızlık rizikosu tazminatının 22/03/2009 tarihinden itibaren işleyecek ticari avans faizi ile birlikte ... Sigorta A.Ş.'den alınıp başvuru sahibine verilmesine karar verilmiş, sigorta şirketi tarafından hakem heyeti kararına karşı yapılan itiraz üzerine İtiraz hakem heyeti tarafından yapılan inceleme sonunda, sigorta şirketinin itrazının reddine karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan kararın ONANMASINA, aşağıda dökümü yazılı 12.078,32 TL kalan onama harcının temyiz eden davalıdan alınmasına, 18/03/2021 gününde oybirliğiyle karar verildi.
