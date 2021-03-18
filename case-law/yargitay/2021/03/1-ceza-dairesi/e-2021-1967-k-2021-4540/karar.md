@@ -1,0 +1,17 @@
+1. Ceza Dairesi 2021/1967 E. , 2021/4540 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, hakaret, mala zarar verme
+HÜKÜMLER : Hükmün açıklanmasının geri bırakılması, beraat, mahkumiyet, ceza verilmesine yer olmadığına
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanıklardan ... ve katılan sanık ... hakkında kasten yaralama suçlarından verilen hükmün açıklanmasının geri bırakılmasına dair kararlara yönelik temyiz sebeplerinin incelenmesinde;
+Yargıtay Ceza Genel Kurulunun 03.02.2009 gün 2009/13-12 sayılı kararı uyarınca, sanık hakkında verilen 5271 sayılı CMK'nin 231. maddesi gereğince hükmün açıklanmasının geri bırakılması kararının, CMK'nin 231/12. maddesi uyarınca itirazı kabil olup, temyizi mümkün bulunmadığından, itiraz mercii tarafından tetkik edilmek üzere, dosyanın temyizen incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2) Katılan sanık ... hakkında katılan ...'a yönelik hakaret suçundan, sanık ... hakkında katılan sanık ...'a yönelik kasten yaralama ve...'ye karşı mala zarar verme suçundan, sanık ... hakkında katılan sanık ...'ye karşı kasten yaralama ve mala zarar verme suçlarından, katılan sanık ... hakkında müşteki sanık ...'e karşı kasten yaralama suçundan verilen beraat kararları ile sanık ... hakkında hakaret suçundan verilen ceza verilmesine yer olmadığına dair karara yönelik temyiz sebeplerinin incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre katılan sanıklar müdafilerinin ve katılan vekilinin yerinde görülmeyen temyiz sebeplerinin ayrı ayrı reddiyle hükümlerin ONANMASINA,
+3) Katılan sanık ... hakkında müşteki sanık ...'e karşı silahla kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre katılan sanık müdafinin ve katılan vekilinin yerinde görülmeyen temyiz sebeplerinin reddiyle hükmün ONANMASINA,
+4) Katılan sanık ... hakkında katılan ...'a karşı kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde ise;
+5271 sayılı CMK'nin 253/3. maddesinin 2. cümlesinin 24.10.2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanun ile yapılan değişiklik ile aynı mağdura karşı işlenen suçlarla sınırlandırılması karşısında, aynı dosyada sanığın uzlaşma kapsamına girmeyen silahla kasten yaralama suçu ile birlikte işlenmesinin, katılan ...'a karşı işlenen TCK'nin 86/2.maddesi kapsamındaki basit kasten yaralama suçu yönünden uzlaşma hükümlerinin uygulanmasına engel olmadığı ve CMK'nin 253/3. maddesinin uygulanma koşullarının ortadan kalktığı anlaşılmakla, sanık ile katılan ... arasında 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaştırma işlemi yapılması için dosyanın uzlaştırma bürosuna gönderilmesi, uzlaştırma girişiminin başarısızlıkla sonuçlanması halinde yargılamaya devamla hüküm kurulması lüzumu,
+Bozmayı gerektirmiş, katılan sanık müdafinin ve katılan vekilinin temyiz sebepleri bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 18.03.2021 gününde oy birliğiyle karar verildi.
