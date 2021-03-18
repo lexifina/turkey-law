@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2021/4594 E. , 2021/4448 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanığın yargılama konusu eylemi, 5237 sayılı TCK’nin 86/2. maddesi kapsamında yer alan “Basit Kasten Yaralama” suçuna ilişkin ise de, aynı dosyada temyize konu olmayan sanık ... ve sanık ... hakkında ... Cumhuriyet Başsavcılığınca hazırlanan 2015/5251 numaralı iddianame ile TCK'nin 125/1-4 ve TCK'nin 106/2-c maddeleri gereğince dava açıldığı anlaşılmakla, 5271 sayılı CMK'nin 251/1. maddesinin "Asliye ceza mahkemesince, iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir." şeklindeki hükmü karşısında, sanık hakkında basit yargılama usulü uygulanamayacağından; tebliğnamenin bozma düşüncesine iştirak edilmemiştir.
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+Sanık hakkında 5237 sayılı TCK'nin 86/2 maddesi uyarınca ''kasten yaralama'', TCK'nin 125/1-4 maddesi gereği ''alenen hakaret'' ve TCK'nin 106/2.c uyarınca ''birden fazla kişi tarafından birlikte tehdit'' suçlarından kamu davası açıldığı ve yapılan yargılama sonucunda birden fazla kişi tarafından birlikte tehdit ve hakaret suçlarından beraat kararı verildiği, sanık hakkında uzlaşmaya engel olan birden fazla kişi tarafından birlikte tehdit suçundan beraat kararı verilmesi karşısında, basit yaralama suçu yönünden uzlaştırmaya engel olan 5271 CMK’nin 253/3. maddesindeki "Uzlaştırma kapsamına giren bir suçun, bu kapsama girmeyen bir başka suçla birlikte işlenmiş olması hâlinde de uzlaşma hükümleri uygulanmaz." şeklindeki düzenlemenin uygulama imkanı kalmayacağından bu hali ile basit yaralama suçu yönünden 5271 CMK’nin 253. maddesindeki esas ve usullere göre uzlaştırma işlemlerinin yerine getirilmesi için yargılama dosyasının uzlaştırma bürosuna gönderilmesi ve sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 18.03.2021 gününde oy birliğiyle karar verildi.
