@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2017/9840 E. , 2021/2800 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+1-2009 takvim yılında sahte fatura düzenleme suçundan verilen mahkumiyet hükmüne yönelik sanığın temyiz taleplerinin incelenmesinde;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 08/11/2018 tarihli 2018/427 Esas ve 2018/517 Karar sayılı ilamı ile sahte fatura düzenleme/kullanma suçlarında suça konu faturaların, 213 sayılı VUK’nin 230. maddesine göre yalnızca unsurlarının tespiti amacıyla incelenmesinde zorunluluk bulunmadığı anlaşıldığından tebliğnamedeki bu hususa yönelik bozma isteyen düşünceye iştirak edilmemiş, 5237 sayılı TCK'nin 53. maddesinin uygulanmasında, Anayasa Mahkemesi’nin 08.10.2015 tarih, 2014/140 esas ve 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde bir isabetsizlik bulunmadığı anlaşılmış, sanığın temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+2-2008 takvim yılında sahte fatura düzenleme suçundan verilen mahkumiyet hükmüne yönelik sanığın temyiz taleplerinin incelenmesinde;
+Sanığa yüklenen 2008 takvim yılında sahte fatura düzenleme suçunun Kanun’daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanunun 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi gereğince DÜŞMESİNE, 18.03.2021 tarihinde oy birliği ile karar verildi.
