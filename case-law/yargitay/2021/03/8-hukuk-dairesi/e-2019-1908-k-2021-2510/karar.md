@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2019/1908 E. , 2021/2510 K.
+
+"İçtihat Metni"DAVA TÜRÜ : Tapu İptali Ve Terkin (Kıyı Kanunundan Kaynaklanan)
+MAHKEMESİ : İznik Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda İznik Asliye Hukuk Mahkemesinin 05.07.2018 tarihli ve 2016/82 Esas, 2018/262 Karar sayılı kararıyla davanın reddine karar verilmiş, Mahkeme hükmüne karşı davacı vekili tarafından istinaf yoluna başvurulması üzerine Bursa Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurusunun HMK'nin 353/1-b-1 maddesi gereğince esastan reddine şeklinde hüküm kurulmuş olup, bu kez davacı vekilinin Bölge Adliye Mahkemesi kararını temyizi üzerine Dairece dosya incelendi, gereği düşünüldü:
+K A R A R
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA,18.03.2021 tarihinde oy birliğiyle karar verildi.
