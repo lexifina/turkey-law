@@ -1,0 +1,44 @@
+T.C.
+İZMİR
+3. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2020/293
+KARAR NO : 2021/266
+
+DAVA : İtirazın İptali
+DAVA TARİHİ : 26/06/2020
+KARAR TARİHİ : 19/03/2021
+
+Mahkememizde görülmekte olan İtirazın İptali davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili mahkememize sunduğu dava dilekçesinde; davacı banka ile ... Reklamcılık Basım ve Üretim Tic. Paz. Ltd. Şti. arasında genel kredi sözleşmesinin imzalandığını, bu sözleşmeyi ...'ın müteselsil kefil sıfatı ile imzaladığını, sözleşme gereğince kullanılan kredinin ödenmemesi üzerine davacı banka tarafından hesabın kat edildiğini, buna rağmen borcun ödenmemesi üzerine İzmir ... İcra Dairesinin ... Esas sayılı takibine girişildiğini, davalıların borca itirazı üzerine takibin durduğunu, itiraz üzerine dava şartı olan arabuluculuk başvurusunda bulunulduğunu, arabuluculuk görüşmelerinden sonuç alınamadığını, itirazın haksız olduğunu ileri sürerek, fazlayla ilişkin hakları saklı kalmak kaydıyla şimdilik takipte yer alan asıl alacak ve masraf kalemler toplamı olan 390.503,95-TL alacak için borca itirazın iptaline, takibin devamına, % 20'den aşağı olmamak üzere inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalılar vekili mahkememize sunduğu cevap dilekçesinde; hesap katına itiraz ettiklerini, haklı bir ihtarın bulunmadığını, müvekkillerinden ...'ın talep olunan miktar kadar bir bedel için kefalet imzası atmadığını, kredi sözleşmesi ibraz edildiğinde kefillerin kefil oldukları kredi limitinin olmadığının açıkça ortaya çıkacağını, dolayısıyla kefil olarak adlandırılan müvekkili açısından geçerli ve sonuç doğuracak bir sözleşmenin de mevcut olmadığını, müvekkili şirketin de davacıya borcunun bulunmadığı gibi temerrütünün de oluşmadığını, bu nedenle talebe konu asıl alacak, işlemiş faiz ve faiz oranını kabul etmediklerini, davanın reddine, %20'den aşağı olmamak üzere kötü niyet tazminatına hükmedilmesine karar verilmesini savunmuştur.
+Davalılar vekili cevap dilekçesinde belirtildiği üzere kredi sözleşmesine itiraz etmiş olmakla 18/12/2020 tarihli duruşmada kendisine kredi sözleşmesi aslı gösterilerek beyanı alınmıştır. Davalılar vekili beyanında 13/05/2015 tarihli genel nakdi ve gayri nakdi kredi sözleşmesi aslını duruşma salonunda incelediğini, kefalet limiti ve borçlu isimlerinin olduğu kısımların sözleşmenin tanzim edildiği sırada yazılıp yazılmadığının belli olmadığını bu hususları kabul etmediğini bildirmiştir.
+Davalı kefil ...'ın alacağa konu genel nakdi ve gayri nakdi kredi sözleşmesine açıkça hangi nedenle itiraz ettiğini ortaya koymadığından mahkememizce değerlendirilmesi gereken bir itirazın bulunmadığı, kredi sözleşmesi ile kefil sıfatıyla bağlı olduğu değerlendirilmiştir.
+Davacı tarafça dava şartı zorunlu arabuluculuk başvurusunda bulunulmuş, arabuluculuk görüşmesinde taraflar anlaşamamıştır.
+Taraflarca bildirilen deliller toplanmış, alacağa dayanak kredi sözleşmesi icra dosyası incelenmiş, bilirkişi görüşüne başvurulmuştur. Davalı tarafça hesap kat ihtarına itirazına ilişkin ihtarname örneği sunulmamıştır.
+İzmir ... İcra Dairesinin ... Esas sayılı dosyasının incelenmesinden, davacı banka tarafından ... Reklamcılık Basım ve Üretim Tic. Paz. Ltd. Şti. ile ... aleyhine 05.02.2020 tarihinde 386.448,54-TL asıl alacak, 15.762,15-TL işlemiş faiz, 788,10-TL temerrüt faizi, 4.055,41-TL diğer masraf alacağı olmak üzere toplam 407.054,20-TL'nin tahsili talebine ilişkin olduğu, ödeme emrinin tebliği üzerine borçlular tarafından borcun tamamına ve ferilerine itiraz nedeniyle takibin durduğu anlaşılmıştır.
+Bilirkişi ... sunduğu gerekçeli raporunda; T .. Bankası AŞ .... Şubesi ile davalı ... Reklamcılık Basım ve Üretim Tic. Paz. Ltd. Şti. arasında 13/05/2015 düzenleme tarihli 800.000,00-TL limitli genel nakdi ve gayri nakdi kredi sözleşmesi imzalandığını, davalı ...'ın sözleşmeyi 880.000,00-TL kefalet limitli olarak müteselsil kefil sıfatıyla imzaladığını, sözleşmeye istinaden davalı şirkete KGF teminatlı taksitli ticari krediler kullandırıldığını, kredi taksitlerinin ödenmemesi nedeniyle kredi hesaplarının kat edilerek davalılara ihtarname keşide edildiğini, ihtara rağmen ödeme yapılmadığından borçlular aleyhine İzmir ... İcra Dairesi'nin ... esas sayılı ilamsız icra takibine başlandığını, davalıların borca, faiz oranına ve ferilerine itirazı nedeniyle takibin durduğunu, takip tarihi itibariyle davacının 386.448,54-TL asıl alacak, 9.332,92-TL işlemiş akdi faiz, 466,64-TL BSMV, 4.055,41-TL masraf olmak üzere toplam 400.303,51-TL alacağı bulunduğunun tespit edildiğini, ancak dava dilekçesinde 386.448,54-TL asıl alacak ile 4.055,41-TL masraf olmak üzere 390.503,95-TL talep edildiğini, taleple bağlı kalınarak davacının 386.448,54-TL asıl alacak, 4.055,41-TL masraf olmak üzere toplam 390.503,95-TL alacağından davalı şirketin asıl borçlu sıfatıyla ...'ın tahsilinde tekerrür olmamak kaydıyla müteselsil kefil sıfatıyla sorumlu olduğunu, takip tarihinden itibaren 386.448,54-TL asıl alacağa sözleşme hükümleri gereği yıllık %48 oranında temerrüt faizi ve %5 BSMV uygulanabileceğini ortaya koymuştur.
+Davalılar vekilince hesap kat ihtarına itiraz edildiği, bilirkişinin bu konuyu değerlendirmediği ileri sürülerek bilirkişi raporuna itiraz edilmişse de bilirkişi tarafından yeterli teknik inceleme yapıldığından bu yöndeki itiraz kabule değer görülmemiştir.
+Toplanan tüm deliller karşısında; T... Bankası AŞ ... Şubesi ile davalı ... Reklamcılık Basım ve Üretim Tic. Paz. Ltd. Şti. arasında 13/05/2015 düzenleme tarihli 800.000,00-TL limitli genel nakdi ve gayri nakdi kredi sözleşmesi imzalandığı, davalı ...'ın sözleşmeyi 800.000,00-TL kefalet limitli olarak müteselsil kefil sıfatıyla imzaladığı, sözleşmeye istinaden davalı şirkete KGF teminatlı taksitli ticari krediler kullandırıldığı, kredi taksitlerinin ödenmemesi nedeniyle kredi hesaplarının kat edilerek davalılara ihtarname keşide edildiği, ihtara rağmen ödeme yapılmadığından borçlular aleyhine İzmir ... İcra Dairesi'nin ... esas sayılı ilamsız icra takibine girişildiği, davalıların borca, faiz oranına ve ferilerine itirazı nedeniyle takibin durduğu, takip tarihi itibariyle davacının 386.448,54-TL asıl alacak, 9.332,92-TL işlemiş akdi faiz, 466,64-TL BSMV, 4.055,41-TL masraf olmak üzere toplam 400.303,51-TL alacağının bulunduğunun tespit edildiği, ancak dava dilekçesinde 386.448,54-TL asıl alacak ile 4.055,41-TL masraf olmak üzere 390.503,95-TL alacak yönünden itirazın iptalinin talep edildiği, taleple bağlı kalınarak davacının 386.448,54-TL asıl alacak, 4.055,41-TL masraf olmak üzere toplam 390.503,95-TL alacağından davalı şirketin asıl borçlu sıfatıyla ...'ın tahsilinde tekerrür olmamak kaydıyla müteselsil kefil sıfatıyla sorumlu olduğu, asıl alacağa takip tarihinden itibaren %48 oranında temerrüt faizi ve %5 BSMV uygulanabileceği kanaatine varılmakla aşağıda belirtildiği üzere davanın kabulüne, İİK 67 maddesindeki şartlar oluşmakla alacağın %20'si oranındaki 78.100,79-TL inkar tazminatının davalılardan alınıp davacıya verilmesine karar vermek gerekmiştir.
+HÜKÜM :Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın kabulüne, davalıların İzmir ... İcra Dairesinin ... Esas sayılı takibinde borca itirazının kısmen iptaline, 386.448,54-TL asıl alacak, 4.055,41-TL masraf olmak üzere toplam 390.503,95-TL alacağın tahsili bakımından takibin devamına, asıl alacağa takip tarihinden itibaren yıllık % 48 oranında temerrüt faizi uygulanmasına, işleyecek faiz üzerinden % 5 BSMV nin icra müdürlüğünce hesaplanıp tahsiline,
+Hüküm altına alınan alacağın % 20 si oranındaki 78.100,79-TL inkar tazminatının davalılardan alınarak, davacıya verilmesine,
+2-Karar tarihi itibarı ile alınması gereken 26.675,32-TL harçtan peşin alınan 4.633,57-TL harç ile takip sırasında alınan 2.035,27-TL harcın mahsubu ile bakiye 20.006,48-TL harcın davalılardan müteselsilen tahsili ile hazineye gelir kaydına,
+-Dava şartı zorunlu arabuluculuk için devlet tarafından karşılanan 1.320,00-TL arabuluculuk ücretinin davalılardan müteselsilen tahsili ile hazineye gelir kaydına,
+3-Davacı kendisini bir vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesine ve davanın kabul edilen kısmına göre belirlenen 35.785,27-TL vekalet ücretinin davalılardan müteselsilen alınarak davacıya verilmesine,
+4-Davacı tarafından sarf olunan 883,00-TL yargılama gideri ile 4.633,57-TL peşin harç ve 54,40-TL başvurma harcı olmak üzere toplam 5.570,97-TL yargılama giderinin davalılardan müteselsilen alınarak davacıya verilmesine,
+-Davacı tarafça yatırılan ancak kullanılmayıp artan gider avansının karar kesinleştiğinde davacı tarafa iadesine,
+Dair, oybirliği ile verilen karar davacı vekilinin yüzüne karşı, davalı tarafın yokluğunda tebliğden itibaren iki haftalık süre içerisinde istinaf yolu açık olmak üzere açıkça okunup usulen anlatıldı.19/03/2021
+
+Başkan ...
+e -imzalıdır
+
+Üye ...
+e -imzalıdır
+
+Üye ...
+e -imzalıdır
+
+Katip ...
+e -imzalıdır
