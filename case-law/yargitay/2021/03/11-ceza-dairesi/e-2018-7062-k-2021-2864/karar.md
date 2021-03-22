@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2018/7062 E. , 2021/2864 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, gerekçeli kararda gösterilen delillere, mahkemenin kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanıkların müdafiilerinin yerinde görülmeyen sair temyiz taleplerinin reddine, ancak;
+1- Yargıtay Ceza Genel Kurulu ile Dairemizin yerleşmiş kararlarında açıklandığı üzere, yasa metninin tekrarı gerekçe olmadığı gibi yasalarda yer alan hükümler uygulanırken çelişkiye düşülmemesi ve gösterilen gerekçelerin dosya kapsamı ile uyumlu olması gerekir. Temel cezanın belirlenmesi sırasında teşdit gerekçelerinin somut olaya uygun ve denetime olanak verecek biçimde gösterilmemesi suretiyle yasa metninin tekrarı ile yetinilerek alt sınırdan uzaklaşılarak ceza tayin edilmesi,
+2-Yargılama sırasında tutanaklara yansıyan herhangi bir olumsuz davranışları olmayan sanıkların üzerlerine atılı suçu inkar ettikleri belirtilerek dosya kapsamına uymayan gerekçelerle ve yasa metni tekrar edilmek sureti ile takdiri indirim uygulanmaması,
+3-5271 sayılı CMK'nin 5728 sayılı Kanun ile değişik 231/5. maddesi uyarınca, mahkemece hükmolunan iki yıl veya daha az süreli hapis veya adli para cezasına ilişkin hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak, yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir.Dosya kapsamında herhangi bir somut maddi zarar bulunmadığı halde, engel sabıkası bulunmayan sanık ... hakkında gerekçe de gösterilmeden hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi, yasaya aykırı
+4- 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 22.03.2021 tarihinde oy birliğiyle karar verildi.
