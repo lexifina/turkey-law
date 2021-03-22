@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5837 E. , 2021/1258 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma, resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ... hakkında yapılan yargılama sırasında; İstanbul 30. Ağır Ceza Mahkemesiyle İzmir 21. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 30. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 21. Ağır Ceza Mahkemesinin 17/07/2020 gün ve 2020/103 E. 2020/144 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/03/2021 tarihinde oy birliğiyle karar verildi.
