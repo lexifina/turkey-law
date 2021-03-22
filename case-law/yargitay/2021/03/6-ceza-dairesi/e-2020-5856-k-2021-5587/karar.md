@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2020/5856 E. , 2021/5587 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Bölge Adliye Mahkemesi'nce verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, sanık lehine vekalet ücreti ödenmesi gerektiğine yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Kendisini avukat ile temsil ettiren sanık ... lehine maktu vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında sanığın mahkumiyetine karar verilen bölümden hemen sonra gelmek üzere “Sanık kendisini vekille temsil ettirdiğinden hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13/1. madde ve fıkrası uyarınca 2.180 TL maktu vekâlet ücretinin sanık ...’a ödenmesine” cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, CMK’nın 304/1. maddesi uyarınca dosyanın ... 54. Asliye Ceza Mahkemesi’ne, kararımızın bir örneğinin de ... Bölge Adliye Mahkemesi 8. Ceza Dairesi'ne gönderilmesine, 22.03.2021 gününde oy birliğiyle karar verildi.
