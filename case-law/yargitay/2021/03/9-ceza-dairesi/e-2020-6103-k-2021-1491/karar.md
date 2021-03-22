@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2020/6103 E. , 2021/1491 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik yapmak
+Hüküm : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü.
+Türk Ceza Kanunu'nun 241. maddesinde tanımlanan tefecilik suçunun oluşabilmesi için kazanç elde etmek amacıyla başkasına ödünç para verilmesinin yeterli oluşu, ayrıca birden fazla kişiye sistemli olarak faiz karşılığı ödünç para verilmesinin suçun unsuru olarak aranmaması, kişiler arasında doğmuş bir alacak borç ilişkisine dayanmayan kazanç elde etme amaçlı ödünç para verme eylemlerinin tefecilik suçu kapsamında bulunması ve aralarında yakın akrabalık bağı veya iş ilişkisi bulunmayan kişiler arasında günün ekonomik koşulları nazara alındığında yüksek sayılabilecek miktarda paranın karşılıksız verilmesinin hayatın olağan akışına uygun olmaması; bu bağlamda maddi gerçeğin hiçbir kuşkuya yer vermeyecek şekilde ortaya çıkarılması açısından, sanığın tefecilik yapıp yapmadığı hususunda kolluk araştırması yaptırılması, alacaklı olduğu icra takip dosyalarının tespitiyle varsa takip borçlularının tanık sıfatıyla dinlenmesi ve sanığın ekonomik kriz yaşadığı dönemde akrabaları ve arkadaşlarının maddi yardımda bulunmak için dükkanda kurulu pos cihazından kredi kartı geçirdiklerini ifade ettiği nazara alındığında, savunmada ileri sürülen hususların tespiti ve değerlendirilmesinin sağlanması amacıyla vergi tekniği raporunda ifadesine başvurulan tanıkların duruşmaya çağrılarak bizzat hakim huzurunda dinlenilmesinden sonra hukuki durumunun takdir ve tayini gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, katılan kurum vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, 22/03/2021 tarihinde oy birliğiyle karar verildi.
