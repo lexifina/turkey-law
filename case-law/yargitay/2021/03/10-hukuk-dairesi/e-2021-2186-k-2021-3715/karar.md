@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2021/2186 E. , 2021/3715 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+...
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle asıl davanın kısmen kabulüne; birleşen davanın kabulüne karar verilmiştir.
+Hükmün, asıl ve birleşen dava davalısı ... vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, 29.04.2005 tarihli trafik iş kazası sonucu sürekli iş göremezlik durumuna giren sigortalıya bağlanan gelir ile yapılan tedavi gideri ve geçici iş göremezlik ödemesinden oluşan sosyal sigorta yardımlarının, davalı sürücü ile sürücünün kullandığı aracın trafik Sigorta Şirketinden tahsili istemine ilişkin olup; Mahkemece, bozma ilamına uyularak asıl davanın kısmen kabulüne, birleşen davanın kabulüne karar verilmiş ise de, bozma ilamı ve geri çevirme kararlarının gereği yerine getirilmemiştir.
+Ayrıntıları Dairemiz bozma kararında belirtildiği üzere;
+Sürekli iş göremezlik derecesindeki düşmeye bağlı olarak değişime uğrayan gelir, yüksek iş göremezlik oranı nedeniyle bağlanmış olan başlangıçtaki gelir olup; gelir hesabındaki unsurlardan biri olan iş göremezlik oranındaki düşme karşısında, başlangıçtaki gelirin, değişen iş göremezlik oranına uyarlanması zorunluluğu bulunmaktadır.
+Bu durumda, peşin sermaye değerli gelirin başladığı tarih itibariyle düşen iş göremezlik oranına göre belirlenmesi zorunlu olup; başlangıçtaki yüksek iş göremezlik oranı nedeniyle fazladan (yüksek iş göremezlik oranı ile düşen iş göremezlik oranı arasındaki fark iş göremezlik nedeniyle) ödenen fark gelirlerin, yeni oran üzerinden belirlenmiş olan peşin sermaye değerli gelire ilavesi gereği bulunmaktadır.
+Dairemizin 05.10.2020 tarihli geri çevirme kararı sonrasında Kurum tarafından; %30,2 sürekli iş göremezlik oranı üzerinden hesaplanan, gelir başlangıç tarihi 29.04.2005 ve tahsis onay tarihi 01.06.2010 olan ilk peşin sermaye değerli gelir ve ilk peşin sermaye değerli sosyal yardım zammı miktarını gösteren peşin sermaye değeri hesapları tablosunun gönderildiği anlaşılmaktadır.
+Mahkemece yapılacak iş, 26.09.2007 tahsis onay tarihi ve 09.08.2006 gelire girme tarihi itibariyle, aynı tarihte geçerli bulunan peşin sermaye değeri hesap verileri gözetilerek %30,2 sürekli iş göremezlik oranı üzerinden hesaplanacak ilk peşin sermaye değerli gelir ile ilk peşin değerli sosyal yardım zammının miktarı davalı Kurumdan sorulup saptanarak; saptanacak bu miktara, 09.08.2006- 03.01.2008 tarihleri arası fark iş göremezlik (%35- %30,2 = %4,8) oranı nedeniyle fazladan yapılan ödeme miktarı ilave edilmek suretiyle gelirin ilk peşin sermaye değeri belirlenerek, varılacak sonuca göre karar verilmesi gerekirken, eksik inceleme ve araştırmayla yazılı şekilde karar tesisi usul ve yasaya aykırı olup bozma nedenidir.
+O halde, asıl ve birleşen dava davalısı ... vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, temyiz harcının istem halinde davalı ...'a iadesine, 22.03.2021 gününde oybirliğiyle karar verildi.
