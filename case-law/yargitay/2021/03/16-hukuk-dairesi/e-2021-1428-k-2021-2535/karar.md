@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2021/1428 E. , 2021/2535 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki günlü geri çevirme kararında, gerekçeli kararın davacılar ... ile davacı ... mirasçıları ..., ..., ... ve ...’a tebliğ edildiğine dair dosya arasında bilgi ve belge bulunmaması nedeniyle, karar adı geçenlere tebliğ edilmişse buna ilişkin tebliğ belgelerinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması istenildiği halde, Mahkemece temyize konu 23.06.2020 günlü gerekçeli karar yerine Kadastro Mahkemesinin (Kadastro Mahkemesince verilen görevsizlik kararına istinaden Asliye Hukuk Mahkemesine gelmiştir) 26.09.2019 tarih 2019/14 Esas, 2019/19 Karar sayılı görevsizlik kararının tebliğine ilişkin tebliğ belgelerinin dosya arasına alınmış olduğu ve böylelikle geri çevirme kararının gereğinin yerine getirilmediği anlaşıldığından;
+Mahkemenin temyize konu 23.06.2020 günlü gerekçeli kararının, aleyhine hüküm verilen davacılar ... ile davacı ... mirasçıları ..., ..., ... ve ...’a tebliğ edilip edilmediğinin araştırılması, tebliğ edilmişse buna ilişkin tebliğ belgelerinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemişse gerekçeli kararın, adı geçenlere 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 22.03.2021 gününde oybirliğiyle karar verildi.
