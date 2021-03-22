@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2020/7308 E. , 2021/4296 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İftira
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Sanık ...'nin suç tarihinde Cumhuriyet Savcısı olarak görev yapan katılan ... hakkında yaptığı katılanın kendisine sinkaflı küfredip tokat atıp kovduğu şeklindeki şikayeti ile ilgili Hâkimler ve Savcılar Kurulu'nun 27.12.2011 tarihli 2011/8570 sayılı yazısına göre soruşturma izni verilmesine yer olmadığına karar verildiği; ancak 2802 sayılı Kanun'un 76/3. maddesine göre, sadece disiplin cezasını gerektirecek mahiyette olan ihbar ve şikayetin kötü niyetle yapıldığı veya delillerin uydurulduğu anlaşılan hallerde, ilgililerin 5237 sayılı Türk Ceza Kanunu'nun 267. maddesi uyarınca yargılanabilmelerinin Bakanlığın iznine tabi tutulduğu, katılan hakkında öne sürülen hususların sübut bulması halinde ise ceza kovuşturmasını gerektirecek mahiyette bulunduğundan izne tabi isnatlardan olmadığı, bu hususta genel hükümler uyarınca yapılan yargılamanın Yasaya uygun olduğu anlaşılmakla, tebliğnamedeki 1 nolu bozma düşüncesine iştirak edilmemiştir.
+CMK.nın 231/11. maddesine göre hükmün açıklanmasına yönelik kararda; Türkiye Cumhuriyeti Anayasası'nın 141/3, CMK.nın 34 ve 230. maddeleri ve Ceza Genel Kurulu'nun 18.11.2014 gün, 2013/8-830 Esas ve 2014/502 kararı uyarınca hükmün gerekçesinde, iddia ve savunmada ileri sürülen görüşlerin yazılması, kanıtların tartışılarak değerlendirilmesi, hükme esas alınan ve reddedilen kanıtlar ile mahkemece ulaşılan kanaatin, sanığın suç oluşturduğu veya oluşturmadığı sabit görülen fiilin belirtilmesi ve bu fiilin nitelendirilmesinin yapılması suretiyle infazı kabil bir hüküm kurulması gerekirken gerekçesiz olarak hükmün açıklanmasına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nın 321. maddesi gereğince BOZULMASINA, 22.03.2021 gününde oybirliğiyle karar verildi.
