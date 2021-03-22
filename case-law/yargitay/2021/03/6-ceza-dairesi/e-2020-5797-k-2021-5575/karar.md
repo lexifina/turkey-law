@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2020/5797 E. , 2021/5575 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Suça konu işyeri hakkında 28.03.2014 tarihinde düzenlenen kaçak tespit tutanağında, harici hat ile kayıt dışı tüketim yapıldığının belirlendiği, sanığın aşamalardaki beyanlarında, suça konu iş yerinde ...’in çalıştığını beyan ettiği yine kolluk kuvvetlerine yapılan araştırmalar neticesinde suç tarihinde ... ve ...’in işyerinde bulunduğunun tespit edilmesi karşısında, ... ve ...hakkında suç duyurusunda bulunularak dava açıldığı taktirde bu yargılama ile birleştirilerek sonucuna göre sanık hakkında karar verilmesi gerekirken eksik inceleme ve araştırma sonucu sanık hakkında yazılı şekilde hüküm kurulması,
+2-Sanığın suç kastı ile hareket ettiğinin tespiti halinde ise, karşılıksız yararlanma suçu bakımından özel bir etkin pişmanlık düzenlemesi olan TCK' nun 168/5. maddesi gereğince ve kanun koyucunun amacı doğrultusunda katılan kurumun uğradığı zararı, vergisi dahil suç tutanağı ile belirlenmiş veya belirlenecek olan cezasız tutarı, ödemesi halinde hakkında kamu davası açılamayacağının, ödeme süresi ve yerinin soruşturma merciince sanığa bildirilmeden, bildirime ilişkin belge denetime esas şekilde dosyaya konmadan, sanığa dava açılmasını engelleme imkanı tanınmadan kamu davası açılması karşısında; bunun iddianamenin iadesi sebebi olduğu gözetilmeden kabul edilip yapılan yargılamada, bilirkişi raporu alınıp vergili ve cezasız bedele ilişkin hesaplama yapılarak, hesaplanan bedele dair sanığa belirtilen bildirimin yapılması ve sonucuna göre hakkında etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının takdiri gerekirken, eksik işlem ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 22.03.2021 gününde oy birliğiyle karar.verildi.
