@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2018/2333 E. , 2021/2492 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... Mahallesi çalışma alanında bulunan 244 ada 406 parsel sayılı 23.080,89 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle, davalılar ... ile ... adına tespit ve tescil edildikten sonra, 04.02.2011 tarihinde satış nedeniyle davalı ... adına tescil edilmiştir. Davacı Hazine, çekişmeli taşınmazların devletin hüküm ve tasarrufu altındaki yerlerden olduğunu ileri sürerek, tapu iptali ve adına tescili istemiyle dava açmıştır. Mahkemece, usule ilişkin bozma ilamına uyularak ve dava taşınmaz üzerinde ipotek hakkı bulunan ...' na yöneltilmek suretiyle yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın davalı ... adına olan tapu kaydının iptali ile davacı Hazine adına tapuya tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 22.03.2021 gününde oybirliği ile karar verildi.
