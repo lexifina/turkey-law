@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2021/2156 E. , 2021/3346 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 7258 Sayılı Kanuna Muhalefet
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1)Anayasa'nın 141/3, 5271 sayılı CMK’nun 34 ve 230. maddeleri uyarınca mahkeme kararlarının sanıkları, mağdurları, Cumhuriyet savcısı ile herkesi ikna edecek ve denetim muhakemesine imkan tanıyacak biçimde gerekçeli olması gerekir.
+Yargıtay'ın gerekçelerde tutarlılık denetimini yapabilmesi için; kararın dayandığı tüm olguların, bu olgular değerlendirilerek mahkemenin ulaştığı sonuçların, iddia, savunma ile mağdur ve tanık anlatımlarına ilişkin değerlendirmelerin, hangi beyanın ne gerekçe ile diğerine üstün tutulduğunun açık olarak hükmün gerekçesinde gösterilmesi ve mahkemece ulaşılan vicdani kanı sonucunda sanığın hangi fiillerinin suç olarak kabul edildiği açıklandıktan sonra kabul edilen bu fiillerin hukuki değerlendirilmesinin yapılması, cezada artırım ve indirim gerektiren nedenlerin kanuni bağlamda tartışılması gerekirken, açıklanan bu hususlara uyulmadan, hükmün açıklanmasının geri bırakılması kararına atıf yapılarak gerekçesiz hüküm kurulması,
+2)Hükmün açıklanmasına neden olan kasıtlı suçun, 5237 sayılı TCK’nin 106/1. (2. cümle) maddesinde düzenlenen basit tehdit suçu olması, bu suçun, hükümden sonra 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nin 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma kapsamına alınması karşısında, TCK'nin 2/1. ve 7/2. madde hükümleri de gözetilip, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması nedeniyle, bu suç yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılarak, uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip, sonucuna göre hükmün açıklanıp açıklanmayacağının değerlendirilmesi lüzumu,
+3)Sanığın sabit görülen eyleminin 7258 sayılı Kanunun 5. maddesinin hangi fıkrasına uyduğunun kabul edildiği gerekçesi de gösterilmek suretiyle belirlenmeden, yalnızca anılan madde gösterilerek hüküm kurulması,
+4)Kasıtlı suçtan kısa süreli olmayan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK’nun 53. maddesi uyarınca hak yoksunluklarına hükmedilmemesi,
+5)Aramada ele geçirilen, Samandağ Adli Emanetin 2012/71 sırasında kayıtlı eşyalarla ilgili bir karar verilmemesi,
+Kanuna aykırı olup, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, tebliğnameye uygun olarak, BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 22/03/2021 tarihinde oy birliğiyle karar verildi.
