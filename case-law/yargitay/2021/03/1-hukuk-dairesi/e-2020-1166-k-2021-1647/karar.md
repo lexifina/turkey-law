@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2020/1166 E. , 2021/1647 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TENKİS
+
+Taraflar arasında görülen davada;
+Davacı, dava dışı ... pay sahibi ...’den alacaklı olduğunu, hakkında yaptığı icra takiplerine itirazda bulunulması üzerine yapılan yargılamalar sonrası zamanaşımı nedeniyle icranın geri bırakılmasına karar verildiğini, bu kez borçlu aleyhine alacak davası açtığını, dava dışı borçlunun icra dosyalarında haczi kabil mal varlığının bulunmadığını ancak borçlunun mirasbırakan annesi...’nın düzenlediği vasiyetname ile taşınmazlarını davalı kızına bıraktığını, alacaklı olduğu dava dışı ...’in ... payının aşıldığını, dava dışı borçluya tenkis davası açması için ihtarname gönderilmesine rağmen dava açmadığını ileri sürerek, 4721 sayılı TMK.nun 562. maddesi gereğince dava dışı borçlunun ... payını aşan vasiyetnamenin alacağı kadarının tenkisine karar verilmesini istemiştir.
+Davalı, davanın bir yıllık hak düşürücü süre içerisinde açılmadığını, davacının elinde aciz belgesi olmadığını, icra dosyalarının da zamanaşımı nedeniyle hükümsüz hale geldiğini, mal kaçırma kastının bulunmadığını belirterek, davanın reddini savunmuştur.
+Mahkemece, iddianın sabit olduğu gerekçesiyle davanın kabulüne ilişkin olarak verilen karar Dairece; “...Somut olayda, mirasbırakan ... ölüme bağlı tasarrufta bulunmuştur. Vasiyetname 24.12.2009 tarihinde açılıp okunmuş, eldeki dava ise mirasçıya tanınan bir yıllık hak düşürücü süre geçtikten sonra davacı-alacaklı tarafından 25.02.2011 tarihinde açılmıştır. Hal böyle olunca, davanın bir yıllık hak düşürücü süre içerisinde açılmadığı gözetilerek davanın reddine karar verilmesi gerekirken yanılgılı değerlendirme ile davanın kabul edilmesi doğru değildir.” gerekçesiyle bozulmuş, bozma ilamına uyularak yapılan yargılama sonucunda bir yıllık hak düşürücü süre geçtikten sonra açılan davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü:
+-KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacının yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 4.90.-TL bakiye onama harcının temyiz eden davacıdan alınmasına, 22.03.2021 tarihinde oybirliğiyle karar verildi.
