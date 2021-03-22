@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/1811 E. , 2021/2889 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme, defter, kayıt ve belgeleri gizleme
+HÜKÜM : Beraat, mahkumiyet
+
+2007-2008 takvim yıllarında sahte fatura düzenleme suçları bakımından en aleyhe kabulle suç tarihlerinin "31/12/2007" ve "31/12/2008" olduğu belirlenerek yapılan incelemede:
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; Kartal Cumhuriyet Başsavcılığı‘nın 10/06/2009 tarihli 2009/10273 Esas sayılı iddianamesi ile sanıklardan ... hakkında defter, kayıt ve belgeleri gizleme suçundan kamu davası açılmadığı halde iddianame dışına çıkılarak sanık ... hakkında defter, kayıt ve belgeleri gizleme suçundan da beraat kararı verilmiş ise de;
+Sanıklara yüklenen "2007 ve 2008 takvim yıllarında sahte fatura düzenleme" ve "defter, kayıt ve belgeleri gizleme" suçlarının Kanun‘daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK‘nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz talepleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun‘un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun‘un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkında açılan kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 22/03/2021 tarihinde oy birliği ile karar verildi.
