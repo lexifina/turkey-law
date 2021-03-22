@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2020/10270 E. , 2021/2558 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., ... İlçesi ... (Merkez) Mahallesi çalışma alanında bulunan ve kadastro çalışmaları sırasında tespit harici bırakıldıktan sonra, 21.03.2014 tarihinde idari yoldan 658 parsel numarasıyla 101.613,98 metrekare yüzölçümlü olarak arsa vasfıyla davalı Hazine adına tapuya tescil edilen ve bilahare 28.03.2014 tarihinde imar uygulaması sonucunda 847 ada 6 parsel numarası ve 858,32 metrekare yüzölçümü ile Hazine adına tapuya tescil edilen taşınmaz hakkında, kazandırıcı zamanaşımı zilyetliğine dayanarak, tapu iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın davalı Hazine adına olan tapu kaydının iptali ile davacı adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 22.03.2021 gününde oybirliği ile karar verildi.
