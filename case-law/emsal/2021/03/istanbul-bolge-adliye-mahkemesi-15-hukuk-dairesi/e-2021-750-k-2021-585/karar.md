@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+15.HUKUK DAİRESİ
+DOSYA NO: 2021/750
+KARAR NO: 2021/585
+TÜRK MİLLETİ ADINA
+BÖLGE ADLİYE MAHKEMESİ KARARI
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL ANADOLU 8. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 21/01/2021
+NUMARASI: 2019/398 Esas, 2021/27 Karar
+DAVANIN KONUSU: İtirazın iptali
+KARAR TARİHİ: 22/03/2021
+Taraflar arasında görülen davanın yerel mahkemece yapılan yargılaması sonucunda verilen hükme karşı istinaf yoluna başvurulmuş olup, duruşmasız olarak dosya üzerinde yapılan inceleme ve istinaf talepleriyle sınırlı olarak yapılan değerlendirme sonunda;
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Davalı vekili, müvekkilinin davalıya ait inşaatın mobilya işlerinin yapımını üstlendiğini ayrıca davalıya ait konutun da lake işlerini yaptığını iş bedelinin ödenmediğini, icra takibine itiraz edildiğini belirterek itirazın iptaline karar verilmesini istemiş, davalı karşı davacı vekili ise asıl davanın reddi ile karşı davada zarar ve fazla ödemenin tahsili istemiştir. Mahkemece, davalı-karşı davacının gerçek kişi ticaret kaydının bulunmadığı, taraflardan biri için ticari sayılan işin değeri için de ticari iş sayılmayacağı, davalı-karşı davacının tacir olmadığı, uyuşmazlığın asliye hukuk mahkemelerinde görülmesi gerektiği gerekçesiyle mahkemenin görevsizliğine ve dosyanın İstanbul Anadolu Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine karar verilmiştir. Davalı-karşı davacı vekili istinaf dilekçesinde, davacının tacir sıfatının yaptığı işin bedeli sermayaden ziyade nakdi sermayeye dayanıp dayanmadığına ve gelirinin mevzuattaki sınırı aşıp aşmadığına göre değerlendirileceğini, nakdi sermaye unsurunun ağırlıkta olduğunu, yıllık kanunun belirlenen sınırı aşıp aşmadığının dosya kapsamından anlaşılamadığını davanın asliye ticaret mahkemesinin görev alanına girdiğini belirterek kararın kaldırılmasına karar verilmesini talep etmiştir. Dosya kapsamına göre davalı-karşı davacı şirket tacir ise de, davacı-karşı davalının tacir olup olmadığı anlaşılmadığından davada görevli mahkemenin belirlenebilmesi için davacı-karşı davalının tacir olup olmadığı hususunda ilgili tüm kurumlardan gerekli bilgi ve belgeler getirtilerek sonucuna göre karar verilmesi gerekirken, bu hususlar üzerinde durulmaksızın yazılı şekilde karar verilmesi hatalı olmuştur. Açıklanan nedenlerle, davalı-karşı davacı vekilinin istinaf talebinin kabulü ile usul ve yasaya uygun bulunmayan yerel mahkeme kararının 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince kaldırılarak yukarıda açıklanan şekilde inceleme ve araştırma yapıldıktan sonra oluşacak uygun sonuç dairesinde bir karar verilmesi için dosyanın yerel mahkemesine gönderilmesine karar verilmesi gerekmiştir.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı-karşı davacı vekilinin istinaf başvurusunun KABULÜNE,2-İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 21/01/2021 tarih, 2019/398 Esas, 2021/27 Karar sayılı kararının KALDIRILMASINA, 3-Dosyanın Dairemiz kararına uygun şekilde inceleme yapılarak yeniden bir karar verilmek üzere yerel mahkemesine GÖNDERİLMESİNE, 4-Davalı-karşı davacı tarafından yatırılan istinaf karar harcının istek halinde kendisine İADESİNE, 5-Davalı-karşı davacı tarafça yapılan istinaf yargılama giderinin ilk derece mahkemesince yeniden verilecek kararda DİKKATE ALINMASINA, 6-İstinaf yargılaması sırasında duruşma açılmadığından vekâlet ücreti takdirine YER OLMADIĞINA, Dair, dosya üzerinden yapılan inceleme sonucunda, 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince KESİN olmak üzere 22/03/2021 tarihinde oy birliğiyle karar verildi.
