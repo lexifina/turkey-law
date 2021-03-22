@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 12. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 12. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/157",
+  "karar_no": "2021/222",
+  "decision_date": "2021-03-22",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=673246600",
+  "source_id": "673246600",
+  "source_sha256": "a04077e8a407b67b5cf277ca29569843619f2872e3fdc280da51962861484615",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:673246600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
