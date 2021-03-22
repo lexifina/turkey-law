@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/7635 E. , 2021/2861 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri gizlemek
+HÜKÜM : Beraat
+
+Defter, kayıt ve belgeleri gizleme suçunun, varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunan defter ve belgelerin vergi incelemesine yetkili kimselere ibraz edilmemesi ile oluştuğu, defter ve belgeleri saklama sorumluluğunun şirket yetkilisine ait olduğu, bu yükümlülüğün vekaleten başkasına devredilemeyeceği, 213 sayılı VUK’nin 253. maddesi uyarınca defter ve belgelerin ait olduğu yılı takip eden takvim yılından başlamak üzere 5 yıl saklama ve istendiğinde ibraz edilme zorunluluğu bulunduğu ancak; 213 sayılı VUK'nin 139. maddesine göre vergi incelemesinin iş yerinde yapılması gerektiği somut olayda da ticari faaliyetine devam ettiği anlaşılan işyeri yetkilisi sanığa defter ve belgelerini ibraz etmesi için çıkarılan tebligatın ikametgah adresinde sanığın eşine yapıldığı dikkate alınarak; hesapların dairede incelenmesine imkan veren VUK'nin 139/2. maddesindeki istisnalardan birinin varlığının önceden belirlenip belirlenmediğinin, bağlı bulunduğu vergi dairesinden sorulması, işyeri dışında inceleme yapılmasına ilişkin bir tespit varsa belgesinin istenmesi, böyle bir tespit yoksa yapılan tebligatın hukuki sonuç doğurmayacağı ve suçun unsurunun oluşmayacağı gözetilmeden, eksik araştırma ve inceleme ile hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 22.03.2021 tarihinde oy birliğiyle karar verildi.
