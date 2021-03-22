@@ -1,0 +1,16 @@
+4. Ceza Dairesi 2020/12039 E. , 2021/10074 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+1- CMK'nın 231/11. maddesinde yer alan, "Denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek, cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkumiyet hükmü kurulabilir" şeklindeki düzenleme karşısında, denetim süresi içinde tekrar suç işleyen sanık hakkında, mahkemece duruşma açılıp, duruşmaya çağrılan, sanığa varsa diyecekleri sorularak aynı Kanunun 230. maddesi uyarınca hüküm fıkrasında bulunması gereken bütün hususlar da gözetilerek aynı hükmün yeniden kurulması ve açıklanması gerekirken, savunma hakkını kısıtlayacak biçimde duruşma açılmadan ve sanık duruşmaya davet edilmeden karar verilmesi,
+2- Türkiye Cumhuriyeti Anayasa'sının 141, 5271 sayılı CMK’nın 34/1, 230 ve 1412 sayılı CMUK’nın 308/7. maddeleri uyarınca mahkeme kararlarının, Yargıtay denetimine olanak verecek biçimde açık ve gerekçeli olması ve Yargıtayın bu işlevini yerine getirmesi için gerekçe bölümünde iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi ve ulaşılan kanaat, sanığın suç oluşturduğu sabit görülen fiilinin ve bunların nitelendirilmesinin belirtilmesi, delillerle sonuç arasında bağ kurulması gerektiği, hükmün CMK’nın 230. maddesine uygun şekilde gerekçe içermemesinin CMUK’nın 308/7. maddesinde kesin hukuka aykırılık hali olarak düzenlendiği gözetilmeden, önceki hükme atıf yapılarak gerekçesiz hüküm kurulması,
+3- Kabule göre de,
+17/10/2019 gün ve 7188 sayılı Kanun'un 24. maddesi ile 5271 sayılı CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK’ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yar alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14/01/2021 tarihli ve 2020/81 E. 2021/4 sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar vermesi karşısında, temyiz incelemesi yapılan ve CMK’nın 251/1. maddesi kapsamına giren suçlar yönünden; Anayasanın 38. maddesi ile 5237 sayılı TCK'nın 7 ve CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş, sanık ...’in temyiz nedenleri bu nedenle yerinde görüldüğünden tebliğnameye aykırı olarak, başkaca yönleri incelenmeksizin HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 22/03/2021 tarihinde oy birliğiyle karar verildi.
