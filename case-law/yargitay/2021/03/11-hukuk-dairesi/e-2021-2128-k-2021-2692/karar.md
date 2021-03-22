@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/2128 E. , 2021/2692 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 11. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Elmalı Asliye Hukuk Mahkemesi’nce verilen 10.04.2018 tarih ve 2014/245 E. - 2018/120 K. sayılı kararın davacılar vekili tarafından istinaf edilmesi üzerine, istinaf isteminin kabulüne dair Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesi’nce verilen 15.12.2020 tarih ve 2019/2342 E. - 2020/1639 K. sayılı kararın Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemece verilen hüküm davacılar vekiline 29.12.2020 tarihinde tebliğ edilmiş, mahkeme kararı davacılar vekili tarafından yasal süreden sonra 13.01.2020 tarihinde temyiz edilmiştir. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 tarihli ve 1989/3 E. – 1990/4 K. sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da karar verilebileceğinden, davacılar vekilinin temyiz süresi geçtikten sonra yapılan temyiz isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz isteminin süreden REDDİNE, işlem yapılmak üzere dava dosyasının Bölge Adliye Mahkemesine gönderilmesine, ödediği peşin temyiz harcının isteği halinde temyiz eden davacıya iadesine, 22.03.2021 tarihinde kesin olarak oybirliğiyle karar verildi.
