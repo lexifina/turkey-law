@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2017/33717 E. , 2021/3343 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık ve resmi belgede sahtecilik
+HÜKÜM : 1- TCK’nın 204/1, 62, 53. maddeleri gereğince mahkumiyet
+2- TCK’nın 158/1-f, 62, 52, 53. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, katılana ait şirketin çekini boş olarak ele geçirip bu çeki 20/01/2012 tarihinde 27.750 TL bedel yazmak suretiyle keşide ederek müşteki ...'a verdiği, müştekinin de çeki ciro ederek bankaya verdiği, çek ödenmeyince müşteki ... tarafından katılan aleyhine icra takibine konduğu ve katılan tarafından icra takibine itiraz edildiği olayda;
+Müşteki ...’in alınan beyanında sanığın kredi çektiği ve kendisinin bu kredide kefil olduğu, sanığın borcunu ödememesi nedeniyle suça konu çekin sanık tarafından kendisine verildiğinin beyanı karşısında, maddi gerçeğin hiç bir kuşkuya yer bırakmayacak şekilde ortaya çıkarılması açısından, sanığın bankadan kredi kullanıp kullanmadığının, kullanmış ise kredi çekme tarihi ile suça konu çekin müştekiye verildiği tarihin aynı olup olmadığı, kredi çekilip borcun ödenmemesi sebebiyle suça konu çekin sonradan verilmesi halinde sadece resmi belgede sahtecilik suçuna vücut vereceği dikkate alınarak belirtilen hususların araştırılarak sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik inceleme ve araştırma sonucu yazılı şekilde hüküm kurulması,
+Kabule göre,
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f), (j) ve (k) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerektiği gözetilmeksizin TCK'nın 158/1-f. son maddesi gereğince temel ceza belirlenirken, menfaat miktarının sahte çek miktarı olan 27.750 TL olduğu ve TCK 158/1-son md. uyarınca adli para cezası belirlenmeye bu miktar dikkate alınarak 2.750 gün üzerinden başlanması gerekirken 3000 gün üzerinden başlanmak sureti ile fazla ceza tayini,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 22/03/2021 tarihinde oybirliğiyle karar verildi.
