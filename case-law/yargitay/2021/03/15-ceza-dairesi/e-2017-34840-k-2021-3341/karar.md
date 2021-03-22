@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/34840 E. , 2021/3341 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : TCK.’nın 158/1-f-son, 62, 53, 52/2 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın katılan şirkete ait çek hesabından şirket yetkilisi katılan ...’ın rızası dışında elinden çıkmış bulunan Z 3419532 seri numaralı çeki suç tarihinde 5000 TL bedelli, hamiline yazılı doldurulmuş bir şekilde Akbank İzmir Şirinyer şubesine ibraz ettiği ve kendisine çek karşılığının ödendiği, yine aynı tarihte bu defa İzmir Göztepe şubesine Z 3419531 seri numaralı çeki 6.000 TL bedelli olarak ibraz ettiği, ancak çek hesabında karşılığın bulunmaması sebebiyle ödenemediği iddia olunan olayda; sanık savunmaları, katılan beyanları, tanık anlatımları, ... isimli şahsın açık kimlik ve adresini sanığın bildirmemiş olması, alınan nüfus kaydına göre tanık ...'in vefat ettiği anlaşıldığından ve çek arka yüzünde ... isimli şahsın cirosunun bulunmaması ve tüm dosya kapsamına göre; sanık hakkında verilen mahkumiyet hükmünde bir isabetsizlik görülmemiştir.
+Katılan ...’ın rızası dışında elinden çıkmış bulunan Z 3419532 seri numaralı çeki suç tarihinde 5000 TL bedelli, hamiline yazılı doldurulmuş bir şekilde Akbank İzmir Şirinyer şubesine ibraz ettiği ve kendisine çek karşılığının ödendiği, bilahare de İzmir Göztepe şubesine Z 3419531 seri numaralı çeki 6.000 TL bedelli olarak ibraz ettiği, ancak çek hesabında karşılığın bulunmaması sebebiyle ödenemediği ve bu eyleminin teşebbüs aşamasında kalması dikkate alınarak sanık aleyhine TCK 43. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma sebebi yapılmamıştır
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafinin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 22/03/2021 tarihinde oybirliğiyle karar verildi.
