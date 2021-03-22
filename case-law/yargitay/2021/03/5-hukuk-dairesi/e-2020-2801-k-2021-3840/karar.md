@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/2801 E. , 2021/3840 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırılan taşınmazın 2942 sayılı Kamulaştırma Kanununun 17. maddesine göre tescil davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince istinaf isteminin davalılar yönünden reddine, davacı idare yönünden kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırılan taşınmazın 2942 sayılı Kamulaştırma Kanununun 17. maddesine göre tescil istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekillerince yapılan istinaf başvurusunun davalılar vekili yönünden reddi, davacı idare vekili yönünden kabulü ile ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince HMK'nun 353/1-b-2 maddesi uyarınca ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmuş; bu karar, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, dava konusu taşınmazlar hakkındaki kamulaştırma işleminin adli ve idari yönden kesinleştiği gözetilerek ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun vekalet yönünden 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden karar verilmesinde bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, taraflardan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 22/03/2021 gününde oybirliğiyle karar verildi.
