@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2020/5979 E. , 2021/3650 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+...
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, bozmaya uyularak, ilâmında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteminin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Hükmün tefhiminin, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun Geçici 3'üncü maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 489'uncu maddesinin yollamada bulunduğu, aynı Kanunun 388'inci maddesindeki unsurları içerir biçimde yapılmadığı gibi, gerekçeli kararın davalı ...’e tebliğine ilişkin dosya içerisinde tebligat parçası bulunmadığı, UYAP sistemi üzerinden yapılan sorgulamada da tebliğ evrakı görülemediği anlaşıldığından, Anayasa Mahkemesi'nin 2012/1034 bireysel başvuru numaralı talep konusunda verdiği, 10 Mayıs 2014 tarihli ve 28996 sayılı Resmi Gazetede yayımlanan 20.03.2014 tarihli kararında yer alan “...başvurucuya ilk derece mahkemesi kararının gerekçesini bilerek ve bu gerekçeye karşı iddialarını sunacak şekilde temyiz başvurusu yapma imkânı verilmesinde hukuki yarar bulunduğu...” şeklindeki gerekçe de dikkate alınmak suretiyle; gerekçeli kararın, davalı ...’e yöntemince tebliğ edilip tebligat parçası dosyaya eklenerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki atıf gereği, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 22/03/2021 gününde oybirliğiyle karar verildi.
