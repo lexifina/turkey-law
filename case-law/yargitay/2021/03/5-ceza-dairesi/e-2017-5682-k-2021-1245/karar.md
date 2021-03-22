@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2017/5682 E. , 2021/1245 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Zimmet
+HÜKÜM : 1)Fethiye Ağır Ceza Mahkemesinin 08/09/2016 tarihli ve 2015/139 Esas, 2016/247 sayılı Kararı ile; atılı suçtan beraat
+2)İzmir Bölge Adliye Mahkemesi 10. Ceza Dairesinin 20/02/2017 tarihli ve 2017/215 Esas, 2017/237 sayılı Kararı ile; istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında zimmet suçundan kamu davası açıldığı, 3628 sayılı Yasanın 17 ve 18. maddelerine göre ilgili kamu kurum veya kuruluşlarının bu suçun zarar göreni oldukları, bu sıfatının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için S.S. 245 Nolu ... ... Hizmetleri Motorlu Taşıyıcılar Kooperatifinin dava ve duruşmalardan haberdar edilmesi gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada ilgili kooperatifin duruşmadan haberdar edildiğine ilişkin bilgi ve belgelere rastlanmadığının anlaşılması karşısında; evvela davanın ve hükmün S.S. 245 Nolu ...... ... Hizmetleri Motorlu Taşıyıcılar Kooperatifine bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlığının giderilmesi ile tebellüğ belgesinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın İzmir Bölge Adliye Mahkemesi 10. Ceza Dairesine gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/03/2021 tarihinde oy birliğiyle karar verildi.
