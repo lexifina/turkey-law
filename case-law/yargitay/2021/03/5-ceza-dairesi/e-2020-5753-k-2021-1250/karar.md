@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2020/5753 E. , 2021/1250 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zincirleme basit zimmet
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+CMK'nin 260/1. maddesine göre zimmet suçundan katılan sıfatını alabilecek surette zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükmün vekili tarafından temyiz edilmesi karşısında, 3628 sayılı Yasa'nın 18. maddesinin verdiği yetkiye dayanılarak CMK'nin 237/2. maddesi hükmü uyarınca katılma talebinin KABULÜNE karar verildikten sonra gereği düşünüldü:
+Hüküm fıkrasının ikinci paragrafında TCK'nin 43. maddesi gereğince artırım yapılırken ulaşılan hapis cezası miktarının 7 yıl 6 ay yerine 7 ay 6 ay olarak yazılması mahallinde düzeltilebilir yazım hatası kabul edilmiş, TCK'nin 53. maddesinin Anayasa Mahkemesinin 08/10/2015 tarihli ve E. 2014/140, K. 2015/85 sayılı iptal Kararı doğrultusunda uygulanmasının infaz sırasında nazara alınması mümkün bulunmuş, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+5237 sayılı TCK'nın 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle atılı suçu işleyen sanık hakkında aynı Kanun'un 53/5. madde ve fıkrası gereğince, ayrıca, cezasının infazından sonra başlamak üzere hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, katılanlar vekilleri ile sanık müdafin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak aynı Yasa'nın 322. maddesinin verdiği yetkiye dayanılarak bu hususun yeniden duruşma yapılmaksızın düzeltilmesi mümkün bulunduğundan hüküm fıkrasına mahkemenin sanık hakkındaki uygulama miktarına dair takdiri de gözetilerek "Sanığın yüklenen suçu 5237 sayılı TCK'nin 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği anlaşılmakla, aynı Yasa'nın 53/5. maddesi gereğince cezasının infazından sonra işlemek üzere takdiren 3 yıl 1 ay 15 gün süre ile anılan Kanun'un 53/1-a maddesinde belirtilen hak ve yetkileri kullanmaktan yasaklanmasına," ibaresinin eklenmesi suretiyle eleştiriler dışında sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA 22/03/2021 tarihinde oy birliğiyle karar verildi.
