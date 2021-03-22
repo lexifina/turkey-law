@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2021/108 E. , 2021/5999 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İşyeri dokunulmazlığını bozma, hakaret, kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1- Sanık hakkında hakaret ve kasten yaralama suçlarından kurulan hükümlere yönelik yapılan temyiz itirazlarının incelenmesinde;
+14.04.2011 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2.maddesi gereğince doğrudan hükmolunan 3.000,00 TL dahil adli para cezasına mahkûmiyet hükümlerinin temyizi mümkün olmadığından sanığın temyiz isteminin CMUK'nın 317. maddesi gereğince reddine ilişkin mahkemece verilen ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik temyiz itirazlarının REDDİYLE, temyiz isteminin reddine dair 14/01/2016 tarihli ek kararın istem gibi ONANMASINA,
+2- Sanık hakkında iş yeri dokunulmazlığını bozma suçundan kurulan hükme yönelik yapılan temyiz itirazlarının incelenmesinde;
+Sanık hakkında işyeri dokunulmazlığını bozma suçundan kurulan hükümde uygulama maddesinin TCK'nın 116/2 yerine TCK'nın 116/1 olarak yazılması mahallinde düzeltilebilir maddi hata olarak kabul edilmiştir.
+a- Hükmün açıklanmasının geri bırakılması kararından sonra denetim süresi içinde suç işleyen sanık hakkında yargılamaya devam edilerek sanığın tekrar dinlenip daha önce açıklanması geri bırakılan hükmün açıklanması gerekirken, sanığa duruşma günü bildirir davetiyenin sanığın sorgusunda bildirdiği bilinen son adresine aynı konutta birlikte oturan annesi Şaziye Bona'ya tebliğ edildiği ancak bu davetiyede sanığa duruşmaya gelmediği takdirde yokluğunda hükmün açıklanacağına dair ihtar yazılmaması nedeniyle geçersiz olan tebligata dayanılarak yokluğunda hükmün açıklanmasına karar vermek suretiyle savunma hakkının kısıtlanması,
+b-Türkiye Cumhuriyeti Anayasası'nın 141, CMK'nın 34/1., 230. maddeleri uyarınca mahkeme kararlarının Yargıtay denetimine olanak verecek biçimde açık ve gerekçeli olması ve Yargıtay'ın bu işlevini yerine getirmesi için gerekçe bölümünde iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi ve ulaşılan kanaat, sanığın suç oluşturduğu sabit görülen fiili ve bunun nitelendirilmesinin belirtilmesi, delillerle sonuç arasında bağ kurulması gerektiği gözetilmeden, sanık hakkında açıklanması geri bırakılan hükmün neden açıklandığına ilişkin gerekçeyle yetinilip yazılı şekilde gerekçesiz hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, 22/03/2021 gününde oybirliğiyle karar verildi.
