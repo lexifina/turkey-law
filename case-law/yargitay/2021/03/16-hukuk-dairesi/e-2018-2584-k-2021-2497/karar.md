@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2018/2584 E. , 2021/2497 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... İlçesi ... Köyü çalışma alanında bulunan 101 ada 690 ve 769 parsel sayılı taşınmazlardan ifraz, trampa ve kazandırıcı zamanaşımı zilyetliği nedeniyle 101 ada 690 sayılı parsel ölü ... adına, 101 ada 769 sayılı parsel sayılı taşınmaz ise ölü ... adına tespit edilmiş olup, Asliye Hukuk Mahkemesindeki sınıra ilişkin müdahalenin men'i davası nedeniyle yüzölçümleri açık bırakılmıştır. Davacı ... tarafından, davalı ... aleyhine Asliye Hukuk Mahkemesinde açılan müdahalenin men'i davası, davaya konu parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesince, usule ilişkin bozma ilamına uyularak ve çekişmeli parsellerin tutanakları ile aktarılan dava dosyası birleştirilerek yapılan yargılama sonunda davanın reddine, çekişmeli 101 ada 690 sayılı parselin 646.86 metrekare yüzölçümlü olarak ... mirasçıları adına, 101 ada 769 sayılı parselin 2.502,60 metrekare yüzölçümlü olarak ... mirasçıları adına tescillerine karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 22.03.2021 gününde oybirliği ile karar verildi.
