@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2018/511 E. , 2021/2481 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "taraflar arasındaki uyuşmazlık davacı Hazinenin payının tapu kaydında belirtilen pay miktarı kadar olup olmadığı noktasında olup, Hazinenin dayanağı olan tapu kaydının değişik paylara ilişkin birden fazla tesis kaydı bulunduğu ve tapu kaydının bir çok tedavül görerek pay oranlarının sürekli değiştiği dikkate alınarak; gerektiğinde pay dağılımına ilişkin olarak bilirkişiden de rapor alınmak sureti ile Hazine payının, tapudaki tüm paylar içerisinde ne kadara tekabül ettiğinin denetime elverişli bir şekilde belirlenmesi ve sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, tüm taşınmazların 1/72 payının davacı Hazine adına, kalan payların davalılar adlarına tapuya kayıt ve tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 22.03.2021 gününde oybirliği ile karar verildi.
