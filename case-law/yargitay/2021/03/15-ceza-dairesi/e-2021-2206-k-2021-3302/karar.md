@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2021/2206 E. , 2021/3302 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 35/2, 62/1, 50/1-a, 52. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dolandırıcılık suçundan sanık hakkında CMK’nın 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıl denetim süresine tabi tutulmasına dair karar verildiği, sanığın denetim süresi içinde yeniden işlediği ikinci suçtan dolayı mahkumiyetine karar verildiği ve bu kararın kesinleşmesiyle yapılan ihbar üzerine CMK'nın 231/11. maddesi gereğince geri bırakılan hükmün açıklanmasına ve sanığın atılı suçtan mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Şanlıurfa 9. Asliye Ceza Mahkemesi'nin 2014/1243 Esas, 2015/1142 Karar sayılı kararıyla yapılan ihbar üzerine hükmün açıklandığı, ancak ihbara konu olan kararda sanık hakkında TCK’nın 141/1. maddesi uyarınca hırsızlık suçundan hüküm kurulduğu, hırsızlık suçunun 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı kanun ile değişik 5271 sayılı CMK'nın 253. maddesine göre uzlaşma kapsamında kalması ve 6763 sayılı yasa ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma işleminin yapılması için dosyanın yeniden değerlendirilmesi lüzumu karşısında, ihbara konu suça ilişkin belirtilen işlemlerin akıbetinin mahkemesinden sorulup, olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçtan mahkum olup olmadığı tespit edilip sonucuna göre, hükmün açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 22/03/2021 tarihinde oybirliğiyle karar verildi.
