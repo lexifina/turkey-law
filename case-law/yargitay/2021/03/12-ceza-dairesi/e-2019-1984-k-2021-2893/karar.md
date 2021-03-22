@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2019/1984 E. , 2021/2893 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat talebinin dayanağı olan İstanbul Cumhuriyet Başsavcılığı Terör ve Örgütlü Suçlar Soruşturma Bürosunun 2015/81792 Soruşturma, 2015/74147 Karar sayılı soruşturma dosyası kapsamında, davacı hakkında Silahlı Terör Örgütüne Üye Olma suçundan telekomünikasyon yoluyla yapılan iletişimin denetlenmesi tedbiri ve teknik ve fiziki takip tedbiri uygulandığı gerekçesi ile 25.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece davanın reddine hükmedildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+1- Davacının kullanımında olduğu belirtilen 0533...1681 numaralı telefon hattı hakkında ilgili soruşturma kapsamında iletişimin tespiti tedbirinin uygulanıp uygulanmadığı, uygulanmış ise tedbir evraklarının aslı veya onaylı örneklerinin dosya arasına alınarak tedbir tarihinde yürürlükte bulunanan 5271 sayılı Ceza Muhakemesi Kanununun 135. maddesinde düzenlenen şartları taşıyıp taşımadığı araştırılmadan davacının talebinin CMK’nın 141. maddesinde sayılan sınırlı sebeplerden olmadığı gerekçesi ile davanın reddine karar verilmesi,
+2-Davacı tarafın 04.02.2016 tarihli dava dilekçesinde ileri sürdüğü iddialar 5271 sayılı CMK’nın 141/3. maddesinde düzenlenen hakimler ve Cumhuriyet savcılarının eylemlerinden ötürü tazminat istemine ilişkin olup, tazminata konu edilen eylemlerle ilgili olarak hakimler ve Cumhuriyet savcıları hakkında adli veya idari soruşturma yapılıp yapılmadığı, yapılmış ise akıbetinin ne olduğu Hakimler ve Savcılar Kurulundan sorulup, açıklığa kavuşturularak, sonucuna göre karar verilmesi gerektiği gözetilmeden, eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi,
+3-Gerekçeli karar başlığında, dava türü olarak, "Koruma tedbirleri nedeniyle tazminat'' yerine, ''Yakalama veya Tutuklama Sonrası KYO veya Beraat Kararı Verilmesi Halinde Tazminat'' ibaresine yer verilmesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 22.03.2021 tarihinde oybirliğiyle karar verildi.
