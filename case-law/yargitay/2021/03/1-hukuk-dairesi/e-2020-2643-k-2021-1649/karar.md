@@ -1,0 +1,14 @@
+1. Hukuk Dairesi 2020/2643 E. , 2021/1649 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTAL VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacı, maliki olduğu 17 ada 17 sayılı parseldeki 4 no'lu bağımsız bölümünü ... Noterliği'nin 23.08.2007 tarihli ölünceye kadar bakma akdi ile davalıya devrettiğini, davalının da anılan taşınmazı adına tescil ettirdiğini, davalı ...'ın 7 yıldan beri akdin yükümlülüklerini tam anlamıyla yerine getirmediğini, ihlal ettiğini, kendisi ile ilgilenmediği gibi görüşmekten dahi kaçtığını, sözleşmenin devamının çekilmez bir hale geldiğini ileri sürerek, akdin feshi ile çekişmeli bağımsız bölümün tapu kaydının iptali ile adına tescilini istemiştir.
+Davalı, iddiaların haksız ve yersiz olduğunu, akit yapılmadan önce de sonra da karşılık beklemeksizin davacı asile ve eşine her türlü yardım ve ihtimamı gösterdiğini, davacının Türkiye'de bulunduğu zamanlarda kamu kurumlarındaki iş ve işlemleri ile uğraştığını, evin temizliği, ısınması, tadilatı ile davacı ve eşinin sağlık, beslenme ve bakım ihtiyaçları dahil her şey ile ilgilendiğini bildirip, davanın reddini savunmuştur.
+Mahkemece, davalının ölünceye kadar bakım akdinden kaynaklanan yükümlülüklerini yerine getirdiği, aksinin kanıtlanamadığı gerekçesiyle davanın reddine ilişkin karar Dairece; "...Hemen belirtilmelidir ki, çekişmeli bağımsız bölümün maliki davalı olup, mülkiyet hakkına dayalı olarak taşınmaz üzerinde hukuk sınırı içerisinde tasarruf serbestine sahiptir. Mülkiyet hakkına dayanarak dava dışı Zekeriya ve ailesini hukuki yoldan dava konusu taşınmazdan çıkarması ve onlar hakkında suç duyurusunda bulunması doğal bir hakkı olup, bu hakkını kullanması davacı ile aralarında yaptıkları ölünceye kadar bakma akdinin tek başına ihlali sayılmaz.
+Ne var ki, olayların gelişimi ve dava tarihi itibariyle davacı ile davalı arasındaki ilişki değerlendirildiğinde, taraflar arasındaki ölünceye kadar bakma akdinin devamının imkansız hale geldiği, 6098 sayılı TBK'nin 617. maddesi uyarınca da taraflardan her birinin önel vermeksizin sözleşmeyi feshetme hakkının doğduğu, fesih geçmişe etkili (makable şamil) olmak üzere sözleşmeyi sona erdirdiğinden davacının da verdiği şeyi geri alabileceği açıktır.
+Hal böyle olunca, iptal ve tescile karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde karar verilmesi hatalıdır." gerekçesiyle bozulmuş, bozma ilamına uyularak yapılan yargılama sonucunda davanın kabulüne karar verilmiştir.
+Karar, davalı tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'nun raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü:
+-KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacının yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, harç peşin alındığından başkaca harç alınmasına yer olmadığına 22.03.2021 tarihinde oybirliğiyle karar verildi.
