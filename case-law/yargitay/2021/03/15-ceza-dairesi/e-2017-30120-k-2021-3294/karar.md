@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/30120 E. , 2021/3294 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Sanıklar hakkında CMK'nın 223/2-a maddesi gereği ayrı ayrı beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'nın sağlık güvenceleri olmayan kızı sanık ... ve damadı sanık ...'e kimliğini ilaç yazdırması için verdiği ve yazdırdıkları ilaçların küçük çocukları tarafından kullanıldığı, aynı şekilde sanık ...'in kimliğiyle yeğeni sanık ...'in, sanık...'ın kimliği ile eşinin kardeşi sanık...ve...'nin eşi sanık ...'in, evlenmelerine karşın babaları üzerinden sanıklar ... ve ...'in ilaç yazdırarak sağlık yardımından yararlandıkları, ayrıca sanık ...'in kimlik bilgilerini elde ettiği hastaların bilgisi dışında ilaç yazdırdığı, bu suretle sanıkların nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işledikleri iddia edilen olayda; suçta kullanılan kimlik belgesi ve sağlık karnelerinin başkasına ait olduğunun görevlilerce basit bir denetim sonucunda kolaylıkla tespit edilmesinin mümkün olduğu, sanıkların eyleminin aldatma özelliğinden yoksun olması nedeniyle hile boyutuna ulaşmadığı, ayrıca sosyal güvencesi olmayanların sağlık giderlerinin devlet tarafından karşılanacağı, bu nedenlerle nitelikli dolandırıcılık suçunun unsurlarının oluşmadığı anlaşılmakla, bu gerekçelere dayanan sanıklar hakkındaki beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, sanıklara yüklenen suçların unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, beraat hükmünün usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 22/03/2021 tarihinde oybirliğiyle karar verildi.
