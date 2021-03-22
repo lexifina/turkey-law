@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/4201 E. , 2021/2905 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabülü ile 5.393,07 TL maddi, 10.500,00 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Ankara (Kapatılan) 11. Ağır Ceza Mahkemesinin 2011/76 Esas – 2012/43 Karar sayılı ceza dosyası kapsamında, davacının Uyuşturucu veya Uyarıcı Madde Ticareti Yapma veya Sağlama suçundan 06.05.2008-24.03.2009 tarihleri arasında 321 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 08.03.2012 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142/2. maddesinde belirlenen yetkili ve görevli mahkemeye davanın açıldığı;
+Davacının 22.000,00 TL maddi, 35.000,00 TL manevi tazminatınödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 5.393,07 TL maddi, 10.500,00 TL manevi tazminatın davalıdan alınarak davacıya ödenmesine hükmedildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+5271 sayılı Ceza Muhakemesi Kanununun 142/1. maddesine göre, koruma tedbirleri nedeniyle tazminat taleplerinin kararın kesinleştiğinin ilgilisine tebliğinden itibaren üç ay ve her halde karar veya hükümlerin kesinleşme tarihini izleyen bir yıl içinde dava konusu edilebileceği, bu kapsamda dava dosyası incelendiğinde, tazminat talebinin dayanağı olan Ankara (Kapatılan) 11. Ağır Ceza Mahkemesinin 2011/76 Esas – 2012/43 Karar sayılı ceza dava dosyasında davacının (sanık) yokluğunda verilen beraat hükmünün 08.03.2012 tarihinde kesinleştiği, buna karşın tazminat davasının bir yıllık hak düşürücü süreden sonra 09.04.2015 tarihinde açılmış olduğunun anlaşılması karşısında, süresinde açılmayan davanın reddi yerine, yargılamaya devamla davacı lehine tazminata hükmedilmesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 22.03.2021 tarihinde oybirliğiyle karar verildi.
