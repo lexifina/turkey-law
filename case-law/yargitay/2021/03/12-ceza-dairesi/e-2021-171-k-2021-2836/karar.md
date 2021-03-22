@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2021/171 E. , 2021/2836 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Dava Tarihi : 27/04/2011
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 17.771,85 TL maddi ve 16.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında, suç, suç tarihi/saati ve suç yeri ibarelerine yer verilmesi mahallinde düzeltilmesi mümkün yazım yanlışlığı kabul edilerek yapılan incelemede;
+Tazminat talebinin dayanağı olan İstanbul 11. Ağır Ceza Mahkemesinin 2008/54 Esas – 2010/281 Karar sayılı ceza dosyası kapsamında, davacının uyuşturucu veya uyarıcı madde imal ve ticareti suçundan 03.12.2007 – 20.02.2009 tarihleri arasında 1 yıl 2 ay 17 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 19.10.2011 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 35.000 TL maddi, 30.000 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 17.771,85 TL maddi tazminatın gözaltına alınma tarihinden, 16.000 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmiş olup,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, davanın reddi gerektiğine, hükmedilen tazminat miktarının fazla olduğuna ilişkin tüm, davacı vekilinin, hükmedilen tazminat miktarının eksik olduğuna ilişkin sair temyiz itirazlarının reddine, ancak;
+Davacı tarafça, davalı tarafa da tebliğ edilen ıslah dilekçesi ile hükmedilen tazminat miktarlarına gözaltına alınma tarihinden yasal faiz işletilmesi talep edilmesine rağmen hükmedilen manevi tazminat miktarına dava tarihinden yasal faiz işletilmesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının (2) numaralı bendinde yer alan “27.04.2011” ibaresinin hükümden çıkarılması ve yerine “03.12.2007” ibaresinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 22.03.2021 tarihinde oybirliğiyle karar verildi.
