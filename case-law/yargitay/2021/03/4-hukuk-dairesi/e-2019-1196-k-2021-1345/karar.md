@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2019/1196 E. , 2021/1345 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 25. Hukuk Dairesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 14/02/2011 gününde verilen dilekçe ile alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; yargı yolunun caiz olmaması nedeniyle davanın usulden reddine dair verilen 19/01/2018 günlü karara karşı davacı vekilinin istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun reddine dair verilen 21/02/2019 günlü Ankara Bölge Adliye Mahkemesi 25. Hukuk Dairesi kararının Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK'nın 373. maddesi uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine 22/03/2021 gününde kesin olarak oybirliğiyle karar verildi.
