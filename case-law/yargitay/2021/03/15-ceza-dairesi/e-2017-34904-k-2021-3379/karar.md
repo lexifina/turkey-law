@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/34904 E. , 2021/3379 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dini inanç ve duygularının istismarı suretiyle dolandırıcılık
+HÜKÜM : TCK'nun 158/1-a, 52, ve 53. maddeleri ile CMK 326/son maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, bankadan para çekip evine gitmekte olan katılanın yanına yaklaşıp, hal hatır sorarak tanışıyormuş intiba verdiği ve annesinin öldüğünü söyleyip biriktirdiği 2.000 TL hac parasını yoksullara dağıtması için katılana verdiği, bu sırada yanlarına gelen iyi giyimli, konuşması düzgün olan, diğer sanığın da abisi olduğunu söyleyen temyiz dışı sanık ...'nın aynı şekilde hac parasını dağıtacaklarını söyleyerek katılanın itimadını sağladıkları, sanık ...'nın katılandan iki adet bileziğini isteyip annesinin hac parasıyla birlikte hocaya okutacaklarını söylediği, katılanın da sanık ...'e inanarak bileziklerini verdiği, sanık ...'nın katılanın yanından bilezikleri ve parayı alarak hocaya okutmak bahanesiyle uzaklaştığı, bu suretle sanığın üzerine atılı dolandırıcılık suçunu işlediği iddia olunan olayda; sanık savunması, katılan beyanları ve dosya kapsamından, sanığın katılana karşı dini inanç ve duyguların istismar edilmesi sureti ile dolandırıcılık suçu işlediği sabit olduğu gerekçelerine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın atılı suçu sanığın işlemediğine ve eksik incelemeye ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 23/03/2021 tarihinde oy birliğiyle karar verildi.
