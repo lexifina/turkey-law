@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2019/5154 E. , 2021/2795 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Kargı Asliye Hukuk Mahkemesi'nce verilen 06.03.2018 gün ve 2016/36 - 2018/22 sayılı kararı onayan Daire'nin 30.09.2019 gün ve 2018/4635 - 2019/5971 sayılı kararı aleyhinde davalı şirketler vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu’nun 5219 sayılı Kanun ile değişik 440/III-1'inci maddesi uyarınca 01.01.2019 tarihinden itibaren karar düzeltme sınırı 19.721,07 TL’ye yükseltilmiştir.
+Davacı vekili, 30.000,00 TL'nin davalılardan müştereken ve müteselsilen tahsilini talep etmiş; mahkemece, davanın kısmen kabulü ile 9.000,00 TL’nin davalı şirketlerden müştereken ve müteselsilen tahsiline, 9.000,00 TL’nin davalı ...’ndan tahsiline dair verilen kararın davalı ... vekili ve davalı şirketler vekilince temyizi üzerine karar Dairemizce 30/09/2019 gün ve 2018/4635 E.-2019/5971 K. sayılı kararla onanmıştır. Bu kez davalı şirketler vekili tarafından karar düzeltme isteminde bulunulmuş ise de davalı şirketlerin aleyhlerinde hükmedilen tutar yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kaldığından davalı şirketler vekilinin karar düzeltme dilekçesinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı şirketler vekilinin karar düzeltme dilekçesinin REDDİNE, ödedikleri karar düzeltme harcının istekleri halinde karar düzeltme isteyen davalı şirketlere iadesine, 23.03.2021 tarihinde oybirliğiyle karar verildi.
