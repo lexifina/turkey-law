@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2018/6990 E. , 2021/2904 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+Sanık müdafinin temyiz isteminin nitelikli dolandırıcılık suçundan verilen hükmün açıklanmasının geri bırakılması kararına yönelik olmadığı, bu kararın itiraz yoluna gidilmeksizin 29/04/2014 tarihinde kesinleştiği anlaşılmakla; sanık müdafinin resmi belgede sahtecilik suçundan verilen mahkumiyet hükmüne yönelik yapılan incelemede;
+Türkiye Vakıflar Bankası Burhaniye Şubesi’nin 20/12/2011 tarih ve 697 sayılı yazısı ile suça konu 26/09/2010 vade tarihli 13.000 TL bedelli senedin 13/04/2010 tarihinde, 05/12/2009 vade tarihli 32.000 TL bedelli senedin ise 16/09/2009 tarihinde tahsil amacıyla bankaya teslim edildiğinin belirtilmesi karşısında, TCK’nin 43/1. maddesinde düzenlenen zincirleme suç hükümlerinin uygulanmasına ilişkin Mahkemenin takdirinde bir isabetsizlik görülmemiş, tebliğnamedeki bu yönde bozma isteyen düşünceye iştirak edilmemiş, 5237 sayılı TCK'nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, fiile uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümde bir aykırılık bulunmadığı anlaşılmış; sanık müdafinin temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA, 23.03.2021 tarihinde oy birliğiyle karar verildi.
