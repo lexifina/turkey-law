@@ -1,0 +1,25 @@
+1. Ceza Dairesi 2021/1407 E. , 2021/4914 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık ... hakkında müşteki ...'e karşı kasten yaralama eylemi nedeniyle kurulan hükme yönelik temyiz sebeplerinin incelenmesinde :
+Yargıtay Ceza Genel Kurulunun 03.02.2009 gün 2009/13-12 sayılı kararı uyarınca, sanık hakkında 5271 sayılı CMK'nin 231. maddesi gereğince verilen hükmün açıklanmasının geri bırakılması kararlarının, CMK'nin 231/12. maddesi uyarınca itirazı kabil olup, temyizi mümkün bulunmadığından, itiraz mercii tarafından tetkik edilmek üzere, dosyanın temyizen incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2) Sanık ... hakkında müşteki ...'e karşı kasten yaralama eylemi nedeniyle kurulan hükme yönelik temyiz sebeplerinin incelenmesinde:
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas olduğu kabul edilen Çardak Sulh Ceza Mahkemesi'nin 22/12/2009 tarih, 2007/166 Esas ve 2009/171 Karar sayılı ilamı ile hükmolunan 2.000 TL adli para cezasının karar tarihi itibariyle kesin nitelikte olması nedeniyle tekerrüre esas alınamayacağı ve sanığın adli sicil kaydına konu tekerrüre esas olabilecek başka ilamının da bulunmadığı gözetilmeksizin mükerrir kabul edilerek, sanık hakkında 5237 sayılı TCK'nin 58. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA,
+3) Sanık ... hakkında müşteki ...'ye karşı kasten yaralama eylemi nedeniyle kurulan hükme yönelik temyiz sebeplerinin incelenmesinde :
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+a) İddianamede talep edilmediği halde, sanığa 5271 sayılı CMK'nin 226. maddesi uyarınca ek savunma hakkı tanınmadan TCK'nin 87/1-son maddesi uygulanmak suretiyle, Avrupa İnsan Hakları Mahkemesinin (Pelissier ve Sassi/Fransa, No:2544/94, P. 67, Sadak ve diğerleri/Türkiye No:29900/96, 29901/96, 29902/96, 29903/96, 17.07.2001) kararlarında belirtildiği üzere; Avrupa insan Hakları Sözleşmesinin "Adil yargılanma hakkı" başlıklı 6. maddesine, Türkiye Cumhuriyeti Anayasası'nın "Hak arama hürriyeti" başlıklı 36. maddesine ve CMK'nin 226. maddesine muhalefet edilerek sanığın savunma hakkının kısıtlanması,
+b) Sanığın, müştekiyi diğer sanıklar Kadir ve Ufuk ile birlikte iştirak halinde 5237 sayılı TCK'nin 6/1-f maddesi uyarınca silahtan sayılan tokmak ve silah kabzası ile yaraladığının, müşteki beyanı ile sabit olması karşında, sanık hakkında kurulan hükümde 5237 sayılı TCK'nin 86/3-e maddesinin uygulanmaması suretiyle eksik ceza tayin edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına,
+4) Sanık ... hakkında müşteki ...'ye karşı kasten yaralama eylemi nedeniyle kurulan hükme yönelik temyiz sebeplerinin incelenmesinde :
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+a) Sanığın, müştekiyi diğer sanık ... ile birlikte iştirak halinde yüzde sabit iz kalacak şekilde yaraladığının müştekinin beyanı ve adli raporu ile sabit olması karşısında sanık hakkında 5237 sayılı TCK'nin 87/1-c ve 87/1-son maddelerinin uygulanmaması suretiyle eksik ceza tayin edilmesi,
+b) Sanığın, müştekiyi diğer sanıklar ... ve Ufuk ile birlikte iştirak halinde 5237 sayılı TCK'nin 6/1-f maddesi uyarınca silahtan sayılan tokmak ve silah kabzası ile yaraladığının, müşteki beyanı ile sabit olması karşında, sanık hakkında kurulan hükümde 5237 sayılı TCK'nin 86/3-e maddesinin uygulanmaması suretiyle eksik ceza tayin edilmesi,
+c) Sanığın adli sicil kaydında yer alan ve tekerrüre esas olduğu kabul edilen Çardak Sulh Ceza Mahkemesi'nin 22/12/2009 tarih, 2007/166 Esas ve 2009/171 Karar sayılı ilamı ile hükmolunan 2.000 TL adli para cezasının karar tarihi itibariyle kesin nitelikte olması nedeniyle tekerrüre esas alınamayacağı ve sanığın adli sicil kaydına konu tekerrüre esas olabilecek başka ilamının da bulunmadığı gözetilmeksizin mükerrir kabul edilerek, sanık hakkında 5237 sayılı TCK'nin 58. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 23.03.2021 tarihinde oy birliğiyle karar verildi.
