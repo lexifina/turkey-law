@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2020/3741 E. , 2021/4931 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+HÜKÜM : Sanığın kasten öldürme suçundan TCK'nin 81, 29, 62. maddeleri gereğince 15 yıl hapis cezası ile mahkumiyetine dair; İstanbul 19. Ağır Ceza Mahkemesinin 03/03/2020 tarih ve 2019/590 Esas, 2020/154 Karar sayılı kararı
+
+TÜRK MİLLETİ ADINA
+
+İstanbul 19. Ağır Ceza Mahkemesinin 03/03/2020 gün, 2019/590 Esas ve 2020/154 Karar sayılı kararının, sanık müdafii tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Gerekçe kısmında, haksız tahrik uygulaması ile ilgili olarak TCK'nin 29. maddesi yerine TCK'nin 59. maddesi şeklinde ifadeye ve bozma sonrası yargılamaya konu olmayan suç delillerini gizleme suçuna ilişkin ifadelere yer verilmesi maddi hata olarak kabul edilmiş ve mahallinde düzeltilmesi mümkün görülmüştür.
+Sanık ... hakkında; maktul ...'ye yönelik kasten öldürme suçundan İstanbul 19. Ağır Ceza Mahkemesince kurulan mahkumiyet hükmüne karşı sanık müdafiinin istinaf talebi üzerine, İstanbul Bölge Adliye Mahkemesince, haklarındaki hükümler kesinleşen sanıklar .... ve...'ın da sanık ...'in suçuna iştirak ettikleri hususunda İstanbul Cumhuriyet Başsavcılığına ihbarda bulunulması, kamu davası açılması durumunda dosyaların birleştirilerek sanıkların hukuki durumlarının birlikte değerlendirilmesi gerektiğinin gözetilmemesi gerekçesiyle hükmün bozulmasına karar verildiği, İstanbul 19. Ağır Ceza Mahkemesince yeniden yapılan yargılama sonucunda sanığın TCK'nin 81, 62 maddeleri uyarınca 25 yıl hapis cezası ile cezalandırılmasına dair verilen mahkumiyet hükmünün sanık müdafii tarafından istinaf edilmesi üzerine istinaf talebinin esastan reddine dair kararın, Dairemizin 22/10/2019 tarih 2019/2829 Esas 2019/4478 Karar sayılı ilamıyla bozulmasına karar verilmiş, yapılan yargılama sonucunda sanık ...'in maktul ...'yi kasten öldürme suçundan TCK'nin 81, 29, 62. maddeleri uyarınca 15 yıl hapis cezası ile cezalandırılmasına ilişkin İstanbul Ağır Ceza Mahkemesinin 03/03/2020 gün ve 2019/590 Esas, 2020/154 Karar sayılı kararında bir isabetsizlik görülmemiş olduğundan; sanık müdafiinin verilen kararın yanlış olduğuna yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “İstanbul 19. Ağır Ceza Mahkemesine, kararın bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 1.Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23/03/2021 gününde oy birliği ile karar verildi.
