@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2021/1226 E. , 2021/1088 K.
+
+"İçtihat Metni"MAHKEMESİ:Ticaret Mahkemesi
+
+K A R A R -
+Davacı vekilince açılan, tazminat - menfi tespit davası sonucunda mahkemece asıl davanın kabulüne, birleşen davaların reddine karar verilmiş olup, verilen kararın asıl ve birleşen dosyalar davalısı vekilince temyiz edilmesi üzerine Dairemizce (kapatılan 23. Hukuk Dairesi) 2018/2378 Esas, 2020/3303 Karar sayısı ile yerel mahkeme kararının bozulmasına karar verilmiştir.Bu kez Dairemiz kararına karşı asıl ve birleşen dosyalar davalısı ve asıl ve birleşen dosyalar davacıları ... Seyahat Acenteliği ve Turizm A.Ş. ile ... vekilince karar düzeltme talebinde bulunulmuştur.Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiçbirisine uymayan karar düzeltme isteğinin REDDİNE, 10,30 TL harcın, asıl ve birleşen dosyalar davalısından alınmasına, karar düzeltme harcı asıl ve birleşen dosya davacılarından peşin alındığından yeniden harç alınmasına yer olmadığına, takdiren 490,00 TL para cezasının karar düzeltme isteyenlerden ayrı ayrı alınarak Hazineye gelir kaydedilmesine, 23.03.2021 gününde oy birliğiyle karar verildi.
