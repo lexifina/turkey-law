@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+8. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F MAHKEMESİ K A R A R I
+DOSYA NO : 2019/1657
+KARAR NO : 2021/535
+İNCELENEN KARARIN
+MAHKEMESİ : İSTANBUL ANADOLU 7. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 03/04/2019
+NUMARASI: 2017/1055 E. - 2019/397 K.
+DAVANIN KONUSU: Tazminat
+İSTİNAF KARAR TARİHİ: 23/03/2021
+Yukarıda yazılı ilk derece mahkemesi kararına karşı, istinaf yasa yoluna başvurulması üzerine yapılan inceleme sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili dava dilekçesinde özetle; 29.11.2016 kaza tarihinde davacıların eşi/babası olan ... davalı ... şirketinden Servis Araçları Koltuk Ferdi Kaza Sigortası yapılan dava dışı ... A.Ş. 'ne ait ... plakalı aracın karıştığı kazada hayatını kaybettiğini, davalı tarafından poliçe bedelinin müteveffanın mirasçılarına ödenebilmesi için İstanbul Anadolu ... İcra Müdürlüğünün ... E. sayılı dosyası ile icra takibi başlatıldığını, ancak davalının takibe kötü niyetli olarak itiraz ettiğini belirterek, yapılan itirazın iptali ile takibin devamına ve alacak tutarının % 20'si oranında icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.Davalı davanın reddini talep etmiştir. Mahkemece yapılan yargılama sonucunda; 1-Davanın kabulü ile davalının İst. And. .. İcra Md. nün ... E. sayılı dosyasına yapmış olduğu itirazın 175.000,00 TL asıl alacak üzerinden iptali ile takibin devamına, 2-Talep yargılama ile belirlendiğinden İİK 67/2 md. gereğince talep edilen tazminat talebinin reddine, karar verilmiştir. Davacılar vekili tarafından istinaf yoluna başvurulmuştur. Davacılar vekili istinaf dilekçesinde; kazaya karışan aracın Servis Araçları Koltuk Ferdi Kaza Sigortası poliçesi bulunduğunu, bu sigortanın meblağ sigortası olup, ödenecek tutarın belli olduğunu, alacağın likit olmasına rağmen icra inkar tazminatına hükmedilmemesinin hatalı olduğunu belirterek istinaf yoluna başvurmuştur. İstinaf edenlerin sıfatı ve istinaf sebepleri ile sınırlı olarak yapılan incelemede; 29.11.2016 kaza tarihinde davacıların eşi/babası olan ... davalı ... şirketinden Servis Araçları Koltuk Ferdi Kaza Sigortası yapılan dava dışı ... Ticaret A.Ş. 'ne ait ... plakalı aracın karıştığı kazada hayatını kaybettiği ve davacıların destekten yoksun kaldıkları anlaşılmıştır. Dava konusu kazada desteğin kusurunun davacı tanığının dinlenmesi ve yargılama sırasında alınan kusur bilirkişisi raporu ile belirlendiği, bu haliyle alacağın da varlığı ve yokluğunun yapılan yargılama sonucunda belirlenmesi nedeniyle alacağın likit bulunmadığını bu nedenle icra inkar tazminatına hükmedilmemesinde hata olmadığı anlaşıldığından davacı vekilinin istinaf talebinin HMK 353/1-b/1 maddesi uyarınca esastan reddi gerektiği sonuç ve kanaatine varılmıştır.
+HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve başlıkta yazılı bulunan mahkeme kararına yönelik davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE,(HMK.m.353/1-b/1)2- Alınması gereken 59,30-TL harçtan peşin yatırılan 44,40-TLnispi karar ilam harcının düşümü ile 14,90-TL nispi karar ilam harcının istinaf eden davacıdan tahsili ile hazineye gelir kaydına, 3-İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,4-Yasa yoluna başvuran davacı tarafından yapılan giderlerin üzerinde bırakılmasına,HMK. m. 353/1-b/1 hükmü uyarınca, dosya üzerinde yapılan inceleme sonucunda ve HMK. m. 362/1-a mad. gereğince, miktar itibariyle kesin olarak oy birliğiyle karar verildi.23/03/2021
