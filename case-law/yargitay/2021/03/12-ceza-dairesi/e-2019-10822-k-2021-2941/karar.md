@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/10822 E. , 2021/2941 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 73/4 ile CMK'nın 223/8. maddeleri gereğince düşme
+
+Taksirle yaralama suçundan sanık hakkında açılan kamu davasının şikayet yokluğu nedeniyle düşmesine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+Dosya içeriğine göre; olay günü müşteki ...'ın sevk ve idaresindeki araç ile meskun mahal içinde seyir halindeyken, kaza mahalli olan kontrolsüz dört yönlü kavşakta sanığın aracıyla çarpışması şeklinde meydana gelen ve sanığın tali kusurlu olarak müşteki ... ile 2010 doğumlu mağdur ...'ın basit tıbbi müdahale ile iyileşebilecek şekilde yaralanmalarına sebebiyet verdiği, müşteki ...'ın soruşturma aşamasında kendisi ve mağdur ... adına sanıktan şikayetçi olduğu ancak 18.11.2015 tarihli beyanında sanıktan şikayetçi olmadığını beyan ettiği olayda,
+Yargıtay Ceza Genel Kurulunun 27/11/2007 tarih ve 248/251 sayılı kararı ile uyum gösteren Genel Kurul ve Daire kararlarında açıklandığı üzere; mahkemeye gelmemiş sanık hakkında duruşma yapılamayacağına ilişkin temel kuralın istisnalarından biri olarak öngörülen ve 1412 sayılı CMUK'un 223/son maddesine paralel bir hüküm içeren 5271 sayılı CMK'nın 193/2. maddesinin ilk bakışta eylemin suç oluşturmayacağı ve derhal beraat kararı verilebilecek hallerle sınırlı olarak uygulanabileceği, “İddianamede tarif edildiği şekli ile fiilin suç teşkil etmemesi ve fiilin suç olmaktan çıkarılması halleri” dışında, delillerin takdir ve tayini gereken durumlarda sanığın sorgusu yapılıp savunması alınmadan hüküm verilemeyeceği gözetilmeden, derhal beraat kararı verilmesi gereken bir durum bulunmadığı halde eksik incelemeye dayalı olarak ve şikayetten vazgeçme beyanı hususunda sanığın kabulü sorulmadan yazılı şekilde düşme kararı verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenlerle yerinde görülüp, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 23/03/2021 tarihinde oybirliğiyle karar verildi.
