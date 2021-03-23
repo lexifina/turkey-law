@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2021/3362 E. , 2021/3152 K.
+
+"İçtihat Metni"
+Davacılar ..., ..., ..., ..., ..., ... ile davalılar ... Sigorta Kooperatifi, ..., ..., ... , ... arasındaki dava hakkında Yalova 2. Asliye Hukuk Mahkemesi (Ticaret Mahkemesi Sıfatıyla)'nin 07/11/2017 gün ve 2017/58-2017/412 sayılı hükmünün Dairemizin 14/10/2020 gün ve 2020/1786-2020/5597 sayılı ilamı ile onanmasına karar verilmiş, süresi içinde davacılar vekili ve davalı Mutlu (Poyraz) Nalbant tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.'nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 520,95'er TL para cezasının davacılar ve davalı ... (...) ... alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 10,30 TL kalan red harcının karar düzeltme isteyen davacılardan alınmasına, aşağıda dökümü yazılı 123,60 TL kalan red harcının karar düzeltme isteyen davalı ... (...) ... alınmasına 23/03/2021 tarihinde oybirliğiyle karar verildi.
