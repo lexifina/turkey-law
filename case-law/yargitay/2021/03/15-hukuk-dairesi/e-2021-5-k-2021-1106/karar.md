@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2021/5 E. , 2021/1106 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı olan bölge adliye mahkemesi hukuk dairesince verilen kararın temyizen tetkiki asıl ve birleşen dosya davalıları ... İnşaat İnşaat Malz. Doğalgaz Nak. Otomotiv Gıda ve Temizlik San. Tic. Ltd. Şti., ... Mobilya Day. Tük. Mal. Bilgi. İnş. San. ve Tic. Ltd. Şti. ile ... vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu, gereği konuşulup düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddedeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden ... İnşaat İnşaat Malz. Doğalgaz Nak. Otomotiv Gıda ve Temizlik San. Tic. Ltd. Şti., ... Day. Tük. Mal. Bilgi. İnş. San. ve Tic. Ltd. Şti. ile ...'ten alınmasına, 6100 sayılı HMK 373. madde hükümleri gözetilerek dosyanın ilk derece mahkemesine, karardan bir örneğin ise bölge adliye mahkemesi hukuk dairesine gönderilmesine, 23.03.2021 gününde oy birliğiyle karar verildi.
