@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/34546 E. , 2021/3441 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : TCK'nın 158/1-e, 52/2-4, 53. maddeleri gereğince mahkumiyet
+TCK'nın 204/1, 53. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşüldü;
+Sanığın temyiz dilekçesi içeriğinden hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmünü de temyiz ettiği, ancak bu hususta 07/10/2017 tarihli tebliğnamede görüş bildirilmediği ve sanığın üzerine atılı suçlardan zarar göreninin Hazine olduğu; bu sıfatın gereği olarak CMK’nın 234/b maddesi gereğince kovuşturma evresinde sahip oldukları davaya katılma ve diğer haklarını kullanabilmeleri için Maliye Hazinesi'ne iddianame ve yerine geçen belgelerin gönderilerek duruşmadan haberdar edilmesi gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre ‘’kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanların müdahil olmasalar dahi kanun yollarına başvurma haklarının bulunduğu’’ yönündeki düzenleme gereği dosyada Hazinenin duruşmadan haberdar edildiğine veya temyiz haklarını kullanabilmeleri için hükmün tebliğ edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; davanın Hazineye haber verildiğini veya hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise belgesinin eklenmesi aksi halde, gerekçeli kararın usulüne uygun olarak tebliğ edilmesi, buna ilişkin belge ile sunarlarsa temyiz dilekçeleri de eklendikten ve bu konu ile sanık hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmü hakkında ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 23/03/2021 tarihinde oy birliğiyle karar verildi.
