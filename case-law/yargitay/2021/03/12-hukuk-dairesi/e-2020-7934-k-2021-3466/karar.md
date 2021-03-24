@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2020/7934 E. , 2021/3466 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+02.03.2005 tarih ve 5311 sayılı Kanunun 24. maddesi ile değişik 2004 sayılı İcra ve İflas Kanunu'nun 363/1. maddesine göre, istinaf yoluna başvuru süresi, ilk derece mahkemesi kararının tefhim veya tebliğinden itibaren on gündür.
+Somut olayda, icra mahkemesi kararı istinaf yoluna başvurana 16.04.2019 tarihinde tefhim edildiği halde, istinaf dilekçesi belirli süre geçirildikten sonra, 29.04.2019 tarihinde verilip kaydettirilmiştir.
+O halde, Bölge Adliye Mahkemesince, İİK'nun 365/1-son maddesi gereğince alacaklının istinaf isteminin süre aşımından reddine karar verilmesi gerekirken, istinaf başvurusunun kabulü ile işin esasının incelenerek HMK'nun 353/1-b-2 maddesi gereğince Kahramanmaraş İcra Hukuk Mahkemesinin 16.04.2019 tarih ve 2017/728 Esas - 2019/361 Karar sayılı kararının kaldırılmasına karar verilmesi isabetsiz olup anılan Bölge Adliye Mahkemesi kararının bozulması gerekmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile, ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi’nin 14/09/2020 tarih, 2019/1734 E.- 2020/1209 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 371. maddeleri uyarınca (BOZULMASINA), HMK'nun 373/2. maddesi gereğince dosyanın kararı veren Bölge Adliye Mahkemesine gönderilmesine, 24/03/2021 tarihinde oybirliği ile karar verildi.
