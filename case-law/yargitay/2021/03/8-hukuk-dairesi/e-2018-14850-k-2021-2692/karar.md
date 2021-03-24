@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2018/14850 E. , 2021/2692 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+DAVA TÜRÜ : Tapu İptali Ve Tescil
+MAHKEMESİ : Bursa 7. Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Bursa 7. Asliye Hukuk Mahkemesinin 01.06.2017 tarihli ve 2016/580 Esas, 2017/350 Karar sayılı kararıyla davanın reddine karar verilmiş olup, Mahkeme hükmüne karşı davacı tarafından istinaf yoluna başvurulması üzerine İstanbul Bölge Adliye Mahkemesi 6. Hukuk Dairesince davacının istinaf başvurusunun kısmen kabulüne, karar verilmiş, kararın davacı tarafından temyizi üzerine İstanbul Bölge Adliye Mahkemesi 6. Hukuk Dairesince temyiz başvuru dilekçesinin reddine karar verilmiş, bu kez davacının Bölge Adliye Mahkemesi ek kararını temyizi üzerine Dairece dosya incelendi, gereği düşünüldü:
+KARAR
+Davacı vekili tarafından, harici satın almaya dayalı tapu iptal ve tescil istemiyle açılan davada, İlk Derece Mahkemesince verilen kesin hüküm nedeniyle davanın reddi kararına karşı, davacı tarafından istinaf yoluna başvurulmuş, Bölge Adliye Mahkemesince, İlk Derece Mahkemesinin gerekçesi düzeltilmek suretiyle istinaf talebinin esastan reddine karar verilmiş, ret kararının da davacı tarafından temyiz edilmesi üzerine, Bölge Adliye Mahkemesince 19.07.2018 tarihli ek kararla, verilen kararın kesin nitelikte olduğu belirtilerek temyiz dilekçesinin reddine karar verilmiş, anılan ek karar davacı tarafından temyiz edilmiştir.
+Bölge Adliye Mahkemesince verilen kararın, 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b.l bendi ile aynı Kanun'un 362. maddesi uyarınca kesin nitelikte olmadığı anlaşıldığından 19.07.2018 tarihli ek kararın kaldırılmasına karar verilerek Bölge Adliye Mahkemesinin 24.05.2018 tarihli kararının incelenmesine geçildi:
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi karannın 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, peşin harcın istek halinde temyiz edene iadesine 24.03.2021 tarihinde oybirliği ile karar verildi.
