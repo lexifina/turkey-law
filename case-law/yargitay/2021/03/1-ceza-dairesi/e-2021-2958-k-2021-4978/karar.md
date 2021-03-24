@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2021/2958 E. , 2021/4978 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten yaralama
+HÜKÜMLER :a)Sanık hakkında kasten yaralama suçundanmahkumiyetine dair, Doğubeyazıt Ağır Ceza Mahkemesinin 29/03/2018 gün ve 2016/313 Esas, 2018/120 Karar sayılı kararı
+b)Sanık müdafinin istinaf başvurusunun esastan reddine dair; Erzurum Bölge Adliye Mahkemesi 1. Ceza Dairesinin 19/10/2018 gün ve 2018/3182 Esas, 2018/2447 Karar sayılı kararı
+
+Erzurum Bölge Adliye Mahkemesi 1. Ceza Dairesinin 19/10/2018 gün ve 2018/3182 Esas, 2018/2447 Karar sayılı kararının sanık müdafi tarafından CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+Sanık hakkında tekerrüre esas alınan Erzincan 2. Asliye Ceza Mahkemesinin 06.02.2013 gün ve 2012/445 Esas, 2013/37 Karar sayılı ilamının 4733 sayılı Kanunu'nun 8/4. maddesi kapsamında kaldığı, ancak suç tarihinden sonra 11.04.2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6455 sayılı Kanun ile 4733 sayılı Kanun'un 8/4. maddesinin yürürlükten kaldırılarak atılı suça ilişkin düzenlemenin 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 3/18. maddesi kapsamı içine alındığı ve halen yürürlükte bulunan 6545 sayılı Kanun'la değişik 3/18. maddesi ile de aynı düzenlemenin korunduğundan cihetle, 5237 sayılı TCK'nin 7. maddesi ve 15.04.2020 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 63. ile 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na eklenen geçici 12. maddesindeki ''(1) Haklarında hüküm verilmiş olup da dosyası infaz aşamasında olanlar, bu maddenin yürürlüğe girdiği
+tarihten itibaren doksan gün içinde suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine ödedikleri takdirde Kanun'un 5 inci maddesinin ikinci fıkrasının (b) bendinde bu maddeyi ihdas eden Kanun'la yapılan düzenlemeden faydalanabilir.'' düzenlemesi gereğince, öncelikle uyarlama yargılaması yapılıp yapılmadığı mahkemesinden sorulmak suretiyle tespit edilerek, sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun değerlendirilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirdiğinden, sanık müdafinin yerinde görülen temyiz talebinin kabulü ile Erzurum Bölge Adliye Mahkemesi 1. Ceza Dairesinin 19/10/2018 gün ve 2018/3182 Esas, 2018/2447 Karar sayılı mahkumiyet hükmünün CMK'nin 302/2. maddesi gereğince isteme aykırı olarak BOZULMASINA, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “dosyanın Doğubeyazıt Ağır Ceza Mahkemesine, kararın bir örneğinin ise Erzurum Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.03.2021 gününde oy birliğiyle karar verildi.
