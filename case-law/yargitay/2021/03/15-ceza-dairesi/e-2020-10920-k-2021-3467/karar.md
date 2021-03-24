@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2020/10920 E. , 2021/3467 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanık ...'un mağdurlar ..., ...’e karşı eylemleri nedeniyle; TCK 157/1, 35, 62, 52, 53, 58 maddeleri gereğince mağdur sayısınca mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hükümler, sanık ve müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın mağdurları telefonla aradığı, mağdur ...’a kendisini Diyarbakır Vali Yardımcısı ... olarak, mağdur ...’ye Diyarbakır Vali Yardımcısı... olarak, mağdur ...’a Kars Vali Yardımcısı ... olarak, mağdur ...’a Giresun Vali Yardımcısı... olarak, mağdur ... ve ...’a Adana Vali Yardımcısı olarak tanıtıp bir çocuğun hastalığı nedeniyle yardım topladıklarını, eksik kalan miktar için yardım talep ettiği belirttiği ancak aranan kişilerin buna itibar etmeyerek para göndermedikleri, böylece sanığın kendisini çeşitli şehirlerin vali yardımcısı olarak tanıtmak suretiyle üzerine atılı suçu işlediğinin iddia edildiği somut olayda;
+Sanığın kendisini kamu görevlisi olarak tanıttığının iddia edilmesi karşısında, eylemlerinin hükümden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 14.maddesi ile 5237 sayılı TCK'nın 158/1.maddesine eklenen (L) bendi kapsamında öngörülen nitelikli dolandırıcılık suçunu oluşturup oluşturmadığına ilişkin delillerin takdiri ve değerlendirme yetki ve görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından sanığın kazanılmış hakkının saklı tutulmasına, 24/03/2021 tarihinde oy birliğiyle karar verildi.
