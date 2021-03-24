@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2020/7125 E. , 2021/1594 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik, güveni kötüye kullanma
+Hüküm : Sanıklar hakkında tefecilik suçundan CMK'nın 223/2-e maddesi uyarınca ve güveni kötüye kullanma suçundan CMK'nın 223/2-a maddesi uyarınca ayrı ayrı beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+İddianame içeriğinde yer alan; müştekinin ...Civata Ticaret Limited isimli şirketin ortağı ve yetkilisi olduğu, firmasının yaşadığı ekonomik sıkıntıdan dolayı başka bir firmadan aldıkları 9 adet toplam 138.690 TL bedelli çekleri, üzerinde yazılı keşide tarihinden önce nakit sağlamak amacıyla, belli bir organizasyon çerçevesinde, fikir ve eylem birliği içerisinde hareket eden sanıklara 8.000 TL komisyon karşılığında teslim ettiği, 8.000 TL'lik komisyonu şüphelilerin yanında çalışan tanık ...'ın hesabına havale ettiği, sanıkların çeklerin bedellerini ödemedikleri gibi çekleri de iade etmedikleri şeklindeki isnadın sübutu halinde eylemin bir bütün halinde TCK'nın 158/1-h maddesinde düzenlenen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağının delillerin topluca takdir yetkisinin 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 12. maddesi uyarınca eylemleri nitelendirme ve kanıtları değerlendirme görevinin Ağır Ceza Mahkemesine ait olduğu cihetle, görevsizlik kararı verilmesi gerektiği gözetilmeden yargılamaya devamla yazılı şekilde hükümler kurulması,
+Kanuna aykırı, katılanlar vekillerinin temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA,24/03/2021 tarihinde oy birliğiyle karar verildi.
