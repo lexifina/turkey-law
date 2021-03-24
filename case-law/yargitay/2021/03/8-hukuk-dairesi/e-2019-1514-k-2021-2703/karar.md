@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2019/1514 E. , 2021/2703 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+DAVA TÜRÜ : Temliken Tescil, Muhdesatın Tespiti
+KARAR
+Davacı vekili dava dilekçesinde; taşınmaz üzerindeki ev ve ağaçların vekil edenince meydana getirildiğini bildirerek muhdesatın tespiti ve muhdesatların değerinin arazinin değerinden fazla olması sebebi ile arazinin bedeli karşılığında müvekkili adına tescilini talep ve dava etmiş, İlk Derece Mahkemesince tapu iptali ve tescil istemi reddedilerek muhdesatın tespiti istemi kabul edilmiş davacı vekilinin istinaf başvurusu üzerine Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiş olup, bu karara karşı davacı vekilince tapu iptali ve tescil isteminin kabul edilmesi gerektiği sebebi ile temyiz yoluna başvurulmuştur.
+Uyuşmazlığın çözümünde temel sorunun; davacı vekilinin, bedeli karşılığında arazinin davalılar adına olan tapu kaydının iptali ile vekil edeni adına kaydedilmesi talebi olmasına ve Yargıtay başkanlar Kurulunun 10.01.2020 tarihli ve 1 sayılı kararı ile hazırlanan, 23.01.2020 tarihli 2019/1 sayılı Yargıtay Büyük Genel Kurulunca kabul edilip, 28.01.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren Hukuk Dairelerine ilişkin iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi Yargıtay (14.) Hukuk Dairesinin görevinde olmasına göre, dosyanın anılan Daire Başkanlığına GÖNDERİLMESİNE, 24.03.2021 tarihinde oy birliğiyle karar verildi.
