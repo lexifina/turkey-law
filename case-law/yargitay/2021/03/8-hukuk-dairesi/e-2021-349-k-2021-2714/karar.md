@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2021/349 E. , 2021/2714 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Muhdesatın Tespiti
+KARAR
+Dava, muhdesatın tespiti istemine ilişkin olup, Mahkemece, davacı ...'in davasının açılmamış sayılmasına, diğer davacıların davasının kısmen kabulüne dair verilen hüküm, bir kısım davalılar vekili tarafından temyiz edilmiştir.
+Dairemizin 17.06.2020 tarihli ve 2017/17214 Esas, 2020/3565 Karar sayılı geri çevirme kararı ile (3) bent halinde bir kısım davalılara yapılan tebligatların usulsüz olduğu ve adı geçen davalılara usulüne uygun tebligat yapılması istenmiş, mahkemece geri çevirme kararının (3) numaralı bendinde usulsüz tebligat yapıldığı belirtilen davalı ... adına mahkeme kararı tebliğe çıkartılmış olup geri çevirme kararının (1) ve (2) numaralı bentlerinde usulsüz tebligat yapıldığı belirtilen davalılar adına ise tebligat çıkartılmadan yani geri çevirme ilamının gereği tam olarak yerine getirilmeden dosya yeniden temyiz incelemesine gönderilmiştir.
+Buna göre, Dairemizin 17.06.2020 tarihli geri çevirme kararının (1) ve (2) numaralı bentlerinde davalılardan...e Tebligat Kanunu'nun 35. maddesine göre; ...'a ise doğrudan Tebligat Kanunu'nun 21/2. maddesine göre yapılan tebligatların usulsüz olduğu ayrıntıları ile açıklanmış olup usulsüz tebligat yapıldığı belirtilen davalılara mahkeme kararının 7201 sayılı Tebligat Kanunu ile Yönetmelik hükümleri uyarınca yöntemine uygun bir biçimde yapılması, yeniden noksan ikmaline sebebiyet verilmemesi açısından gerekli eksikliklerin giderildiği bizzat mahkeme hakimince denetlendikten sonra temyiz süreleri de beklenerek temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın Mahkemesine yeniden GERİ ÇEVRİLMESİNE, 24.03.2021 tarihinde oy birliğiyle karar verildi.
