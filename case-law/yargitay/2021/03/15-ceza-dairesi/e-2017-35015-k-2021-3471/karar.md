@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/35015 E. , 2021/3471 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : TCK'nın 158/1-e-son, 43, 62, 52, 53. maddeleri uyarınca mahkumiyet
+
+Kamu kurum ve kuruluşlarının zararına dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm katılan vekili ve sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, emekli olan babası ...'in rahatsızlığı nedeniyle maaşını alabilmek için onun sağlığında vekaletname çıkarttırdığı, babası 02/05/1991 tarihinde vefat etmesine rağmen bu durumu katılan kuruma bildirmediği gibi geçersiz olan vekaletnameyi kullanarak ve babasının sağ olduğuna dair gerçek dışı beyanlarda bulunup yoklama yaptırarak 31/12/2005 tarihine kadar babasının maaşını almaya devam ederek toplam 35.272,99 TL haksız menfaat temin ettiği, bu şekilde üzerine atılı suçu işlediği iddia edilen olayda; sanığın ikrara yönelik savunmaları, teftiş raporu, hesap dökümü ile dosya kapsamı itibariyle, sanığın mahkumiyetine yönelik mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Anayasa Mahkemesi'nin 08/10/2015 tarih ve 2014/140 E. 2015/85 K. sayılı, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK’nın 53. maddesinin 1. fıkrasının (b) bendinde düzenlenen "seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına" hükmünün iptal edilmesi karşısında, bu hususun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin, sanığa takdir edilen cezanın düşük olduğuna ve şartları bulunmadığı halde ceza indirimi uygulanmasının usul ve yasaya aykırı olduğuna; sanık müdafiinin, sanığa atılı suçun unsurlarının oluşmadığına, suç var ise de 765 sayılı TCK’nın yürürlükte olduğu tarihte oluştuğuna ve lehe hükümlerin uygulanması talebine yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 24/03/2021 tarihinde oybirliğiyle karar verildi.
