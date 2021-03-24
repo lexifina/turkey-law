@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2018/3148 E. , 2021/2660 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğü'nce 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca re' sen yapılan düzeltme işlemi sırasında, ... İli Meriç İlçesi ... Köyü çalışma alanında bulunan ve tapuda Hazine adına kayıtlı olan 4973 parsel sayılı 8.016,901 metrekare yüzölçümündeki taşınmaz, 6147 metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir. Davacı Hazine, düzeltme işlemi sırasında kendisine ait taşınmazın yüzölçümünün eksildiğini ve eksikliğin taşınmaza komşu tüm taşınmazlardan kaynaklandığını ileri sürerek, düzeltme işleminin iptali ile komşu taşınmazlara eklenen kısımların adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların kadastro müdürlüğünün düzeltme kararı gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, karar düzeltme yolu kapalı olmak üzere, 24.03.2021 gününde oybirliği ile karar verildi.
