@@ -1,0 +1,9 @@
+19. Ceza Dairesi 2020/6842 E. , 2021/3533 K.
+
+"İçtihat Metni"
+
+1593 sayılı Umumi Hıfzısıhha Kanunu’nun 282. maddesine aykırılık eyleminden dolayı kabahatli ... hakkında Efeler Kaymakamlığının 04/06/2020 tarihli ve 444 sayılı idarî para cezası karar tutanağı ile uygulanan 790,00 Türk lirası idari para cezasına yönelik başvurunun reddine dair Aydın 2. Sulh Ceza Hakimliğinin 30/06/2020 tarihli ve 2020/1876 değişik iş sayılı kararı aleyhine, Adalet Bakanlığı'nın 28.10.2020 gün ve 14499 sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası, Yargıtay Cumhuriyet Başsavcılığının 09.11.2020 gün ve KYB. 2020/97840 sayılı ihbarnamesi ile dairemize gönderilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre, kabahatli ...'nın Aydın Kadın Doğum ve Çocuk Hastalıkları Hastanesinde memur olarak görev yaptığı, kabahat fiilinin işlendiği 26/05/2020 tarihinde çalışmış olduğu kurumda nöbetçi olduğunun adı geçen kurum İdari ve Mali İşler Müdürü Ömer Çelik ve birim sorumlusu Hüseyin Salarış imzalı nöbet çizelgesi ile anlaşıldığı, Aydın İl Umumi Hıfzısıhha Meclisinin 20/05/2020 tarihli ve 2020/43 sayılı kararının 2/d ve 3/a maddeleri uyarınca adı geçen kabahatlinin sokağa çıkma yasağından istisna tutulan kişilerden olduğu hususları gözetilerek başvurunun kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla,
+Gereği görüşülüp düşünüldü:
+Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Aydın 2. Sulh Ceza Hakimliğinin 30/06/2020 tarihli ve 2020/1876 değişik iş sayılı kararının CMK'nun 309/4-d maddesi uyarınca kanun yararına BOZULMASINA, bozma nedenine göre; kabahatli hakkında uygulanan idari para cezasının kaldırılmasına, 24.03.2021 tarihinde oy birliğiyle karar verildi.
