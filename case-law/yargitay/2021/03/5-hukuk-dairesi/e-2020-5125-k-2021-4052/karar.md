@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2020/5125 E. , 2021/4052 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu muhdesat bedelinin tespiti ile davacı idare adına aidiyetinin tespiti davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte Kocaeli 2. Asliye Hukuk Mahkemesinin 2016/356 E. - 2018/207 K. sayılı kararın Yargıtay'ca incelenmesi davalı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu muhdesat bedelinin tespiti ile davacı idare adına aidiyetinin tespiti istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesince HMK'nun 353/1-b-1 maddesi uyarınca, esastan reddine karar verilmiş olup hüküm kurulmuş, hüküm davalı vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesinin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra Kocaeli 2. Asliye Hukuk Mahkemesinin 2016/365 E. 2018/207 K. Sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; İmar uygulaması nedeniyle yolda kalan davaya konu yapılara Bayındırlık Birim Fiyatları esas alınıp yapranma payı düşülmek suretiyle değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alındığında davacı idare lehine vekalet ücretine hükmedilmemesi gerektiğinden,
+Gerekçeli kararın hüküm fıkrasının, davacı lehine vekalet ücreti verilmesine ilişkin 8. paragrafının hükümden çıkartılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi'ne GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 24/03/2021 gününde oybirliğiyle karar verildi.
