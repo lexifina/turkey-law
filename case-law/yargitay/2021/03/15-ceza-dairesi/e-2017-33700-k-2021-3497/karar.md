@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/33700 E. , 2021/3497 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Sanığın hizmet nedeniyle güveni kötüye kullanma suçundan beraatına ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tepebaşı Eczanesinin sahibi ve yetkilisi olan katılanın, eczanesinde kalfa olarak çalışan sanığı eczaneyi temsil etmesi ve çek keşide etmesi açısından 2004 yılında vekil tayin ettiği, sanığın bu vekalete istinaden katılanın bilgisi ve rızası dışında toplam 40 adet çek keşide ederek piyasaya sürdüğü, bu şekilde atılı suçu işlediği iddia edilen olayda;
+Katılanın eczaneyi temsil etmesi ve çek keşide etmesi açısından 2004 yılında vekil tayin ettiği sanığı, 18/11/2008 tarihinde azlettiği, azilnamenin sanığa 24/11/2008 tarihinde tebliğ edildiği, sanığın suça konu çekleri azilname tarihinden önce vadeli olarak eczanenin nakit ihtiyacını karşılamak amacı ile, bir kısım çekleri ise vadeli olarak ecza depolarından alınan mal karşılığı düzenlediği, bu çeklerin düzenlendiğinin katılan tarafından bilindiği, çeklerin karşılığında alınan nakit paraların veya ecza depolarından alınan ilaçların sanık tarafından kendisinin yararına kullanıldığına ilişkin müştekinin soyut iddiasından başka yeterli ve kesin delil bulunmadığı, dinlenen tanık anlatımlarına ve dosya içerisinde bulunan suça konu çeklerle ilgili çeklerin tevdi teslim tutanak tarihlerine göre azilnameden önce düzenlendikleri anlaşılmakla; sanığın atılı suçu işlediğine dair mahkumiyetine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gerekçesiyle verilen beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, sanığa atılı suçun işlendiğinin sabit olmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik inceleme sonucu karar verildiğine ve atılı suçun sübut bulduğuna ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 24/03/2021 tarihinde oy birliğiyle karar verildi.
