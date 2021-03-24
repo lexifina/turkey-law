@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2021/501 E. , 2021/1371 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı Maliye Hazinesi vekili Avukat ... tarafından, davalılar Kamil Koç Otobüsleri AŞ ve diğerleri aleyhine 22/06/2007 gününde verilen dilekçe ile maddi hasarlı ve ölümlü trafik kazası nedeniyle davacı kurumun aracında meydana gelen hasardan dolayı maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 14/05/2015 günlü karara karşı davacı vekilinin temyiz başvurusu üzerine yapılan incelemede; Yargıtay 17. Hukuk Dairesinin 12/12/2018 tarih, 2016/2720 esas, 2018/12101 karar sayılı ilamı ile hükmün bozulmasına karar verilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 17/09/2020 günlü kararın Yargıtayca incelenmesi davalı ... AŞ vekili ve davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalıya yükletilmesine, peşin alınan harcın bundan mahsubuna 24/03/2021 gününde oy birliğiyle karar verildi.
