@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2020/5541 E. , 2021/4053 K.
+
+"İçtihat Metni"MAHKEMESİ : Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı ve pilon yeri bedelinin tespiti ve bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine Sakarya Bölge Adliye Mahkemesinin 4. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte Kocaeli 6. Asliye Hukuk Mahkemesinin 2019/204 E. - 2019/253 K. sayılı kararın Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı ve pilon yeri bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin verilen karara karşı taraf vekillerince yapılan istinaf başvurusunun Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesince HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş olup, hüküm taraf vekillerince temyiz edilmiştir.
+Aşağıda yazılan gerekçelerle Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesinin esastan ret kararı kaldırıldıktan sonra Kocaeli 6.Asliye Hukuk Mahkemesinin 2019/204 Esas ve 2019/253 Karar sayılı ilamının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki Kocaeli İli, İzmit İlçesi, ... Mahallesi 782 ada 10 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve aynı kanunun 11/son maddesi uyarınca taşınmaz malın niteliği, tamamının yüzölçümü, geometrik durumu ve enerji nakil hattı güzergahı dikkate alınarak değer düşüklüğü oranı belirtilmek suretiyle mülkiyet kamulaştırmasına konu olan pilon yeri bedeli ile irtifak hakkı karşılığının tespit edilmesine ve tespit edilen bedelin davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle davacı idare vekilinin temyiz itirazları yerinde değildir.
+Davalı vekilinin temyiz itirazlarına gelince;
+Tespit edilen kamulaştırma bedelinden acele el koyma kararı ile bloke edilen bedel mahsup edildikten sonra kalan fark bedele karar kesinleşinceye kadar yasal faiz işletilmesi gerektiğinin düşünülmemesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararda hüküm fıkrasının 1 nolu bendinde 8. paragrafında yer alan yer alan (karar tarihine) ibaresinin çıkartılmasına yerine (karar kesinleşinceye) ibaresinin yazılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi'ne GÖNDERİLMESİNE, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine, davacı idareden peşin alınan temyiz harcının ve taraflardan peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, 24/03/2021 gününde oybirliğiyle karar verildi.
