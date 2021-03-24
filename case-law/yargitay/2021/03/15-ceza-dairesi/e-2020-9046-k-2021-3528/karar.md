@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2020/9046 E. , 2021/3528 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Düşme
+
+Sanık hakkında dolandırıcılık suçundan kurulan uzlaşma nedeniyle bozmaya ilişkin hüküm, şikayetçi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık hakkında Adana 12. Asliye Ceza Mahkemesi tarafından hizmet nedeniyle güveni kötüye kullanma suçundan kurulan hükmün temyiz edilmesi üzerine, Dairemizin 25/06/2018 tarih ve 2015/7418 E, 2018/4647 K sayılı kararı ile sanığın eyleminin kişi sayısınca dolandırıcılık suçunu oluşturduğu gerekçesiyle yerel mahkeme hükmünün bozulmasına karar verildiği, iddianamede ..., ..., .., ..., ... ve ... isimli kişilerin faturalarını tahsil ettiği ve fatura bedellerini ödemediği belirtilmesine rağmen bozma ilamı sonrası yapılan yargılamada, sadece mağdurlar ... ve ... hakkında uzlaştırma işlemlerinin yapıldığı, bu nedenle Dairemizin 17/02/2020 tarih ve 2020/392 esas, 2020/2105 karar sayılı ilamı ile sanık hakkında adı geçen mağdurlara yönelik eylemleri nedeniyle yargılama yapılarak, uzlaştırma işlemlerinin tamamlanması ve sonucuna göre hüküm kurulması zamanaşımı süresi sonuna kadar mümkün görüldüğünden, dosyanın gereği yapılmak üzere mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına tevdii edildiği; ancak, ilk derece mahkemesi tarafından sadece uzlaştırma işlemi yapılarak dosyanın iade edildiği, kurulan bir hüküm olmadığı anlaşılmakla; adı geçen mağdurlara yönelik eylemler hakkında zamanaşımı süresi sonuna kadar bir hüküm kurulabileceği mümkün görülmüş olmakla, dosyanın incelenmeksizin İADESİNE, 24/03/2021 tarihinde oy birliğiyle karar verildi.
