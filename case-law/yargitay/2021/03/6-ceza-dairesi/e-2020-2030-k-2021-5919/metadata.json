@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "6. Ceza Dairesi",
+  "chamber_as_listed": "6. Ceza Dairesi",
+  "esas_no": "2020/2030",
+  "karar_no": "2021/5919",
+  "decision_date": "2021-03-25",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=657452900",
+  "source_id": "657452900",
+  "source_sha256": "7a915f18897c1b8158921bb876306d10e015e64a49177516bbe87bbd5b0bdc85",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:657452900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
