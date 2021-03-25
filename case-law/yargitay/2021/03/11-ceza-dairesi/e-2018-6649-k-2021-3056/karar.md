@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2018/6649 E. , 2021/3056 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : Mahkumiyet, beraat
+
+I- Sanıklar ... ve ... hakkında kamu görevlisinin resmi belgede sahteciliği suçundan kurulan beraat hükümlerine yönelik Cumhuriyet savcısının temyiz talebinin incelenmesi:
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, yüklenen suç açısından sanıkların kastının bulunmadığına ilişkin vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu verilere dayandırıldığı, kurulan hükümlerde bir aykırılık bulunmadığı anlaşılmış; Cumhuriyet savcısının temyiz nedenleri yerinde görülmemiş olduğundan, hükümlerin ONANMASINA,
+II- Sanık ... hakkında kamu görevlisinin resmi belgede sahteciliği suçundan kurulan mahkûmiyet hükmüne yönelik sanık müdafinin temyiz talebinin incelenmesi:
+Suçun 5237 sayılı TCK'nin 53/1-a maddesinde belirtilen kamu görevinin üstlenilmesi yetkisinin kötüye kullanılması suretiyle işlenmesine rağmen, sanık hakkında aynı Yasanın 53/5. madde ve fıkrası gereğince cezanın infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamış; 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, fiile uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümde eleştiri dışında bir aykırılık bulunmadığı anlaşılmış; sanık müdafinin temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA, 25/03/2021 tarihinde oy birliğiyle karar verildi.
