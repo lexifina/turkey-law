@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2020/4208 E. , 2021/2699 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Mahkemece yapılan araştırma, inceleme ve uygulamanın hüküm vermeye yeterli olmadığı belirtilerek, orman mühendisi, ziraat mühendisi ve fen bilirkişisinin katılımıyla yeniden keşif yapılması, taşınmazın orman sayılan yerlerden olup olmadığının belirlenmesi, taşınmazın orman olmadığının anlaşılması halinde zilyetlik araştırması yapılarak oluşacak sonuca göre karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, taşınmazın tespit gibi tesciline, üzerinde bulunan zeytin ağaçlarının 1/2'şer hisseli olarak davacılar ... ve ...'a aittir şerhinin yazılmasına ve bu şerhin de beyanlar hanesine tespit gibi tesciline karar verilmiş; hüküm, davacılar vekili ile davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının davacılardan alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 25.03.2021 gününde oybirliği ile karar verildi.
