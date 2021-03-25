@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2021/3131 E. , 2021/1195 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki asıl dava tapu iptali ve tescil-alacak, birleşen 2014/569 Esas sayılı dava sözleşmenin geriye etkili feshi-tapu iptali ve tescil davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik verilen hüküm davalılar ... ve Yapı Kredi Bankası A.Ş. vekillerince temyiz edilmiş, davalılar ... ile ... vekili tarafından duruşmalı temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacılar vekili Avukat ... ile davalı ... vekili Avukat ..., davalılar ..., ... ve ... vekili Avukat ..., davalı ...Ş. vekili Avukat ... geldi. Diğer davalılar vekili gelmedi. Duruşmaya başlanarak hazır bulunan taraf avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Bir önceki geri çevirme kararında, kararın yükleniciye tebliğ edilerek dosyanın gönderilmesi istenmiş ise de; yüklenici şirketin ticaret mahkemesince ihyasına karar verildiği, tasfiye memuru atandığı, ancak karar tebliğ yapılmadan önce tasfiye memurunun öldüğü dosyadaki nüfus kaydından anlaşıldığı bu haliyle usulüne uygun olarak kararın tebliğ edilmiş sayılamayacağı anlaşıldığından ihya kararını veren ilgili mahkemeden yüklenici şirkete tasfiye memuru atanması sağlanarak usulüne uygun olarak tebliğ sağlandıktan sonra dosyanın gönderilmesi için mahalline yeniden GERİ ÇEVRİLMESİNE, 25.03.2021 gününde oy birliğiyle karar verildi.
