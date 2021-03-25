@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2020/4241 E. , 2021/2702 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İlçesi ... Köyü çalışma alanında bulunan 103 ada 1 ve 103 ada 2 parsel sayılı sırasıyla 78 hektar ve 4.733,60 metrekare, 268 hektar ve 867,60 metrekare yüzölçümündeki taşınmazlar, orta malı mera vasfıyla tespit edilmiştir. Davacı ... ve arkadaşları, çekişmeli taşınmazların bir kısmının 13.07.1971 tarih ve 24 sıra numaralı tapu kaydı kapsamında kaldığını ve kendilerine ait olduğunu ileri sürerek, yapılacak keşif ile belirlenen kısmın kadastro tespitinin iptali ve adlarına tescili istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine ve taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 25.03.2021 gününde oybirliği ile karar verildi.
