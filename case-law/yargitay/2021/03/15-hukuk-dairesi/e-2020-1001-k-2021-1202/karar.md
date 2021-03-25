@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2020/1001 E. , 2021/1202 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+K A R A R -
+Davacı vekilince açılan, tazminat davası sonucunda mahkemece davanın maddi tazminat yönünden kabulüne, manevi tazminat yönünden reddine karar verilmiş olup, verilen kararın taraflar vekilince temyiz edilmesi üzerine kapatılan 23. Hukuk Dairesince 2016/5688 Esas, 2019/4127 Karar sayısı ile yerel mahkeme kararının bozulmasına karar verilmiştir.Bu kez Dairemiz kararına karşı davacı vekilince karar düzeltme talebinde bulunulmuştur.Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere ve özellikle mahkemece davaya takip ettiği 150.000 TL maddi tazminat miktarının ne kadarının eksik ve ayıplı iş bedeline ne kadarının gecikme tazminatı istemine ilişkin olduğunun açıklattırılmasından sonra bozma ilamının 1. bendi uyarınca inceleme yapılacağının tabii bulunmasına göre HUMK.nun 440. maddesinde sayılan nedenlerden hiçbirisine uymayan karar düzeltme isteğinin REDDİNE, HUMK’nın 440. maddesinde sayılan nedenlerden hiçbirisine uymayan davacı vekilinin karar düzeltme isteğinin reddine, 31,10 TL harç ve takdiren 490,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 25.03.2021 gününde oy birliğiyle karar verildi.
