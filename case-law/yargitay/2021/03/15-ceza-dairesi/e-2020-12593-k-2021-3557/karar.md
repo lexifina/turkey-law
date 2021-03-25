@@ -1,0 +1,7 @@
+(Kapatılan)15. Ceza Dairesi 2020/12593 E. , 2021/3557 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Sanık hakkında özel belgede sahtecilik suçundan 5271 sayılı CMK'nın 231. maddesine göre verilen ve davayı sonuçlandırıcı nitelikte olmayan "hükmün açıklanmasının geri bırakılmasına" ilişkin karara karşı aynı Kanunun 231/12. maddesine göre itiraz yolu açık olup temyiz olanağı bulunmadığı, bu karara karşı sanık müdafiinin itiraz, katılan vekilinin temyiz yoluna başvurması sonucu ilgili mercii tarafından 17/05/2016 tarihinde red karar verildiği ve bu karara karşı da herhangi bir şekilde temyiz yasa yoluna başvurulmadığı anlaşılmakla, sanığın nitelikli dolandırıcılık suçundan mahkumiyetine ilişkin hükme yönelik sanık müdafii ve katılan vekilinin temyiz istemleriyle sınırlı olarak yapılan temyiz incelemesi sonucunda, dosya incelenerek gereği düşünüldü;
+Sanığın hükümden sonra 15/03/2020 tarihinde öldüğünün UYAP sistemi aracılığıyla MERNİS'ten temin edilen nüfus kaydından anlaşılması karşısında, hakkında açılan kamu davasının 5237 sayılı TCK'nın 64/1. maddesi uyarınca düşürülmesine karar verilip verilmeyeceğinin mahkemesince değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin ve sanık müdafiiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 25/03/2021 tarihinde oybirliğiyle karar verildi.
