@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2021/134 E. , 2021/3118 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Asıl karar: Mahkumiyet
+Ek karar: Sanık ...'ın temyiz isteminin reddi
+
+I-Sanık ... hakkında verilen temyiz isteminin reddine dair ek karara yönelik sanığın temyiz nedenlerinin incelenmesinde:
+5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 311. maddesi hükmüne göre, eski hale getirme istemiyle birlikte temyiz talebinde de bulunulması halinde, inceleme mercii Yargıtay'ın ilgili dairesi olduğundan, mahkemenin 03.03.2016 tarihli ek kararı hukuki dayanaktan yoksun olduğundan yok hükmünde kabul edilerek yapılan incelemede;
+Sanığın yokluğunda verilip, usulüne uygun şekilde 29.01.2016 tarihinde tebliğ edilen hükmün, sanık tarafından yasal süresi geçtikten sonra 29.02.2016 havale tarihli dilekçe ile temyiz edildiği anlaşıldığından, koşulları oluşmayan eski hale getirme ve temyiz talebinin 5320 sayılı Kanun’un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK’nin 317. maddesi gereğince REDDİNE,
+II- Sanık ... (Çalışkan) hakkında özel belgede sahtecilik suçundan verilen mahkumiyet hükmüne yönelik sanık müdafinin temyiz nedenlerinin incelenmesine gelince;
+Hükümden önce 19.02.2014 tarih ve 28918 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanunun 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında; özel hüküm niteliğinde bulunan 5809 sayılı Elektronik Haberleşme Kanununun 56. maddesindeki düzenleme de gözetilip, ön ödeme önerisinde bulunularak sonucuna göre sanığın hukuki durumunun takdir ve tayininde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz talepleri bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu nedenden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, bozmanın temyizi süre yönünden reddedilen sanık ...'a da sirayet ettirilmesine, 25.03.2021 tarihinde oy birliğiyle karar verildi.
