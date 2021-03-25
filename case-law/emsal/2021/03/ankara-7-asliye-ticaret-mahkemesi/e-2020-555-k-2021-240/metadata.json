@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 7. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 7. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/555",
+  "karar_no": "2021/240",
+  "decision_date": "2021-03-25",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=654011500",
+  "source_id": "654011500",
+  "source_sha256": "6eec23ac89c2ad4565b5e61d5fb20115c57feab2de0cc5e6af09cf8d79005620",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:654011500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
