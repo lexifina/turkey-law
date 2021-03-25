@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2021/5994 E. , 2021/5223 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Basit yaralama
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+1) Sanık hakkında hüküm kurulurken, 5237 sayılı TCK'nin 86/2, 86/3-a ve 108. maddeleri gereğince belirlenen "8 ay" hapis cezası üzerinden, TCK'nin 62. maddesi gereğince (1/6) oranında indirim yapıldığında sonuç cezanın "6 ay 20 gün" yerine "7 ay 20 gün" olarak hatalı hesaplanması suretiyle fazla ceza tayini,
+2) Tekerrüre esas alınan Patnos Asliye Ceza Mahkemesinin 17.10.2012 tarihli 2012/192 Esas - 2012/681 Karar sayılı ilamının 4733 sayılı Kanun'un 8/4. maddesi kapsamında kaldığı, ancak suç tarihinden sonra 11.04.2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6455 sayılı Kanun ile 4733 sayılı Kanun'un 8/4. maddesinin yürürlükten kaldırılarak atılı suça ilişkin düzenlemenin 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 3/18. maddesi kapsamı içine alındığı ve halen yürürlükte bulunan 6545 sayılı Kanun'la değişik 3/18. maddesi ile de aynı düzenlemenin korunduğundan cihetle, 5237 sayılı TCK'nin 7. maddesi ve 15.04.2020 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 63. ve 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na eklenen geçici 12. maddesindeki ''(1) Haklarında hüküm verilmiş olup da dosyası infaz aşamasında olanlar, bu maddenin yürürlüğe girdiği tarihten itibaren doksan gün içinde suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine ödedikleri takdirde Kanun'un 5'inci maddesinin ikinci fıkrasının (b) bendinde bu maddeyi ihdas eden Kanun'la yapılan düzenlemeden faydalanabilir.'' düzenlemesi gereğince, öncelikle uyarlama yargılaması yapılıp yapılmadığı mahkemesinden sorulmak suretiyle tespit edilerek, sonucuna göre TCK'nin 58/6. maddesinde düzenlenen tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun değerlendirilmesi gerektiğinin gözetilmemesi,
+3) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 25.03.2021 tarihinde oy birliğiyle karar verildi.
