@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2017/6060 E. , 2021/2723 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi süresinde duruşmalı olarak istenmiştir. Yargıtay duruşması için gerekli tebligat giderlerinin ödenmemesi nedeniyle duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “Uyuşmazlığın çözümüne katkı sağlaması mümkün olan teknik bilirkişi, yerel bilirkişi ve tanıklarla ilgili giderler kalem kalem belirlenerek, bu giderler toplamını yatırması için ispat yükü kendisine düşen davacı tarafa makul süre verilmesi, dinlenmesi gereken yerel bilirkişi ve tanıklara davetiye çıkarılması, ara karara uymamanın sonuçlarının açıkça bildirilmesi, masraf yatırıldığında arazi başında keşif icra edilip, tarafların tüm delilleri değerlendirilerek sonucuna göre karar verilmesi” gereğine değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli 220 ada 58 ve 59 parsel sayılı taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 25.03.2021 gününde oybirliği ile karar verildi.
