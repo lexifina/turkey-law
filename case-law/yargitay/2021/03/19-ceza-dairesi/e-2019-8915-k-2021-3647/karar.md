@@ -1,0 +1,19 @@
+19. Ceza Dairesi 2019/8915 E. , 2021/3647 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet, Nakil Aracının İadesi
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yerel Mahkemece kurulan mahkumiyet hükmüyle birlikte, 5607 sayılı Kanun'un 13. maddesi ve 5237 sayılı Kanun'un 54. maddesindeki şartların gerçekleşmemesi sebebiyle, nakilde kullanılan aracın iadesine de karar verildiği, iade kararının, araç hakkında açılmış müsadere davasının konusu olması bakımından, bozma kararıyla birlikte aracın iadesi hükmünün de ortadan kalkacağı, bu durumda yeniden yapılacak yargılama sonucunda tekrar iade kararı verilmesi halinde, kanun yollarının tüketilmesi de dahil, bu kararın kesinleşmesinin uzun bir süre geçtikten sonra mümkün olacağı, kanun yolu denetiminde aracın iadesi kararının hukuka uygun bulunması halinde, bu süre zarfında şahsın, aracı üzerindeki hukuki tasarruf hakkından mahrum kalacağı, aksi durumun ise AİHS ek 1 protokolün 1. maddesi ve Anayasa'nın 35. maddesiyle güvence altına alınan mülkiyet hakkına haksız müdahale oluşturacağı, Yargıtayca bu aşamada yapılacak denetimin söz konusu sakıncaları ortadan kaldıracağı gibi, yargılamanın makul sürede bitirilmesi ilkesinin yerine getirilmesi bakımından da gerekli olduğu değerlendirilerek, temyize konu mahkeme hükmü ceza ve müsadere bakımından ayrı başlıklarda incelenmekle;
+1-) Nakil aracının iadesi kararına yönelik temyiz talebinin incelenmesinde;
+Nakilde kullanılan aracın iadesine ilişkin mahkeme gerekçesi yerinde olmakla, katılan vekilinin temyiz nedenleri yerinde görülmediğinden TEMYİZ İTİRAZLARININ REDDİYLE İADE KARARININ ONANMASINA,
+2-) Mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde ise;başkaca nedenler yerinde görülmemiştir.Ancak,
+a-)Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 62. maddesi ile değişik 5607 sayılı Kanun'un 5.maddesi uyarınca, kovuşturma aşamasında "etkin pişmanlık" hükümlerinin uygulanmasının olanaklı hale geldiği anlaşılmakla, ilgili hükümlerin uygulanma koşullarının bulunup bulunmadığı araştırılarak sonucuna göre sanığın hukuki durumunun yerel mahkemece yeniden değerlendirilmesi zorunluluğu,
+b- Temel cezanın belirlenmesine ilişkin TCK'nin 61. maddesi ile çelişecek şekilde yasal olmayan gerekçe ile tahsil edilmeyen gümrük vergileri miktarı gözetilerek, benzer olaylarla karşılaştırıldığında eylem ile ceza arasındaki dengeyi bozacak biçimde doğrudan hükmedilen adli para cezasında hakça oranda teşdit uygulanmadan karar verilmesi,
+c- Sanığa verilen gün para cezası, adli para cezasına çevrilirken 5237 sayılı TCK'nin 52/2. maddesinin gösterilmemesi ve takdiri indirim uygulanmasına ilişkin kanun maddesinin TCK'nin 62/1. fıkrası yerine 62/2. fıkrası olarak gösterilmek suretiyle CMK'nin 232/6. maddesine aykırı davranılması,
+d-Suç tarihi itibarıyla suçtan doğrudan doğruya zarar görmeyen ve katılma hakkı bulunmayan Tütün ve Alkol Piyasası Düzenleme Kurumu'nun davaya katılan olarak kabul edilip lehine vekalet ücretine hükmedilmesi,
+e-Suça konu gümrük kaçağı sigaraların 5607 sayılı Kanun'un 13/1. maddesi delaletiyle TCK'nin 54/4. maddesi gereğince müsaderesi gerekirken yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş ve sanık ile katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, HÜKMÜN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. Maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 25.03.2021 tarihinde oy birliğiyle karar verildi.
