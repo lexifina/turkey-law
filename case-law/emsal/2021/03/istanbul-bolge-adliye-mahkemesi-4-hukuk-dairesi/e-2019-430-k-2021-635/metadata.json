@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2019/430",
+  "karar_no": "2021/635",
+  "decision_date": "2021-03-25",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=642511000",
+  "source_id": "642511000",
+  "source_sha256": "bc8d9b124f8f4e6c6df0fe2a414b4ce36b10b46dee6b0fd01fd80ad210faf250",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:642511000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
