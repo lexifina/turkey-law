@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/2359 E. , 2021/1451 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... ve diğerleri hakkında yapılan yargılama sırasında; Isparta 1. Ağır Ceza Mahkemesiyle Afyonkarahisar 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, suç ve iddianame tarihlerine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Isparta 1. Ağır Ceza Mahkemesinin 2020/304 Esas sayılı davası ile Afyonkarahisar 1. Ağır Ceza Mahkemesinin 2020/411 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Afyonkarahisar 1. Ağır Ceza Mahkemesinin 27/01/2021 gün ve 2020/411 E. 2021/74 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Afyonkarahisar 1. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 25/03/2021 tarihinde oy birliğiyle karar verildi.
