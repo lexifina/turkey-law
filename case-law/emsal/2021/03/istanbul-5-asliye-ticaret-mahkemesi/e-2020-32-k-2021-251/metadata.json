@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 5. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 5. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/32",
+  "karar_no": "2021/251",
+  "decision_date": "2021-03-25",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=643027900",
+  "source_id": "643027900",
+  "source_sha256": "2e5815e487a48f79851091e4b24a3ba60c4e85293f47f579dd911326d3499cdd",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:643027900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
