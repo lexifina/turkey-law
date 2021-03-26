@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 9. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 9. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/95",
+  "karar_no": "2021/201",
+  "decision_date": "2021-03-26",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=653438500",
+  "source_id": "653438500",
+  "source_sha256": "32ca1c07453a0ad06f67321ea141ee3d2602d4ebaaf160ed2b15f48d08304029",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:653438500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
