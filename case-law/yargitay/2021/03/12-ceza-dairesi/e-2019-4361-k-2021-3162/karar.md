@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2019/4361 E. , 2021/3162 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat talebinin dayanağı olan ... 7. Ağır Ceza Mahkemesinin 2014/8 Esas - 2014/570 Karar sayılı ceza dosyası kapsamında, davacının dolandırıcılık suçundan 10/03/2009 - 02/10/2009 tarihleri arasında 6 ay 22 gün tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 12/02/2015 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 10.000 TL maddi, 20.000 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 3.800,79 TL maddi, 9.000 TL manevi tazminatın tutuklama tarihi olan 10/03/2009 tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmesinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, davanın süresinde açılmadığına, dava şartlarının oluşmadığına, tutuklamanın haksız olmadığına, davanın reddine karar verilmesi gerektiğine, hükmolunan tazminat miktarlarının fazla olduğuna, davalı lehine vekalet ücretine hükmedilmesi gerektiğine, faize ve sair nedenlere ilişkin tüm temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 29/03/2021 tarihinde oybirliğiyle karar verildi.
