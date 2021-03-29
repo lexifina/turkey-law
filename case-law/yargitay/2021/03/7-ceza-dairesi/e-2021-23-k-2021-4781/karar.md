@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2021/23 E. , 2021/4781 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. Sanığa, suça konu eşyanın gümrüklenmiş değerinin iki katı tutarını ödemesi için makul bir süre verilmesi ve sonucuna göre 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesinin yasal koşullarının oluşup oluşmadığının saptanması gerekirken, "bozma öncesi yargılamadaki savunmasında kamu zararı olan gümrük vergisi miktarını ödeyemeyeceğini bildirdiğinden" şeklindeki gerekçe ile sanık hakkında etkin pişmanlık hükmünün uygulanmaması,
+2. Suç tarihinde sanığın göndericisi olduğu kargo kolisi içerisinde toplamda 29 kg 750 gram gümrük kaçağı nargile tütünü ele geçirilmesi şeklinde gerçekleşen olayda, mahkemece 6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle 3/5. ve aynı Yasanın 3/10. maddeleri uyarınca temel ceza belirlendikten sonra, hüküm tarihinde yürürlükte bulunan 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması hâlinde ise üçte birine kadar indirilir." şeklindeki düzenleme uyarınca yakalanan kaçak eşya miktarına ve eşyanın pek hafif kabul edilen gümrüklenmiş değerine göre sanık hakkında yukarıda belirtildiği gibi cezada 2/3'üne kadar indirim yapılması gerekirken yazılı şekilde gerekçesiz olarak 1/2 oranında indirim yapılmak suretiyle fazla ceza tayini,
+Yasaya aykırı, katılan ... İdaresi vekili ile sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 29.03.2021 tarihinde oy birliğiyle karar verildi.
