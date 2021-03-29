@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2020/5885 E. , 2021/6094 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Sanık hakkında 19.10.2014 tarihinde sayaç ayar raporuna göre düzenlenen tutanakta sayacın şöntlendiği ve sayaca müdahale edildiğinin belirlendiği, bilirkişi raporunda ise tutanak öncesi aylık tüketim 175 kwh iken tutanak sonrası tüketimin 349 kwh’e yükselmesi karşısında, öncelikle sanığın suça konu meskende oturmaya başladığı tarih ve kaçak tüketimin başladığı tarih bilirkişi raporu ile tespit edilerek, kayıt dışı tüketim sanığın meskende oturduğu sırada başlamış ise sanığın mahkumiyetine karar verilmesi gerekirken eksik inceleme ve araştırma sonucu sanık hakkında yazılı şekilde hüküm kurulması,
+2-Sanığın suç kastı ile hareket ettiğinin tespiti halinde ise, karşılıksız yararlanma suçu bakımından özel bir etkin pişmanlık düzenlemesi olan TCK'nın 168/5. maddesi gereğince ve kanun koyucunun amacı doğrultusunda katılan kurumun uğradığı zararı, vergisi dahil suç tutanağı ile belirlenmiş veya belirlenecek olan cezasız tutarı, ödemesi halinde hakkında kamu davası açılamayacağının, ödeme süresi ve yerinin soruşturma merciince sanığa bildirilmeden, bildirime ilişkin belge denetime esas şekilde dosyaya konmadan, sanığa dava açılmasını engelleme imkanı tanınmadan kamu davası açılması karşısında; bunun iddianamenin iadesi sebebi olduğu gözetilmeden kabul edilip yapılan yargılamada, bilirkişi raporu alınıp vergili ve cezasız bedele ilişkin hesaplama yapılarak, hesaplanan bedele dair sanığa belirtilen bildirimin yapılması ve sonucuna göre hakkında etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının takdiri gerekirken, eksik işlem ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 29.03.2021 gününde oy birliğiyle karar verildi.
