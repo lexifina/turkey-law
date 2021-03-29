@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2018/5071 E. , 2021/11169 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, 6136 sayılı Kanuna muhalefet
+HÜKÜMLER : Mahkumiyet
+
+K A R A R
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-) 6136 sayılı Kanuna muhalefet suçundan kurulan mahkumiyet hükmü bakımından; Kanun koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, alt sınırdan uzaklaşmanın gerekçelerinin gösterilmesi, dayanılan gerekçelerin de yasal olması ve dosya içeriğiyle örtüşmesi gerektiği halde; sanık hakkında 6136 sayılı Kanun'un 13/1. maddesi uyarınca hüküm kurulurken, farklı gerekçe göstermeksizin, hapis cezasının alt sınırdan tayin edilmesi ve adli para cezasının belirlenmesi sırasında alt sınırdan çok fazla uzaklaşılarak kanunda öngörülen yasal sınırların da dışına çıkılması suretiyle 120 gün adli para cezasına hükmolunarak sanık hakkında fazla ceza tayini,
+2-)Sanığın sabıkasında görülen ilamın hükmün açıklanmasının geri bırakılmasına ilişkin olması, 6545 sayılı Yasanın 72. maddesiyle CMK'nın 231/8. maddesine değişiklik getiren ve hükmün açıklanmasının geri bırakılmasına bir kez karar verileceğine ilişkin düzenlemenin, suç tarihinde sonra 28/06/2014 tarihinde yürürlüğe girmesi dikkate alındığında; sanığın sabıkasında yer alan hükmün açıklanmasının geri bırakılmasına ilişkin kararın engel oluşturmaması karşısında silahla tehdit suçundan hükmedilen hürriyeti bağlayıcı cezanın yeniden suç işlemeyeceği kanaati oluşması sebebiyle TCK'nın 51. maddesi gereğince ertelenmesine rağmen, 6136 sayılı Kanuna muhalefet suçundan hükmedilen hürriyeti bağlayıcı cezanın ise TCK'nın 50/1. maddesi uyarıca adli para cezasına çevrilmesine rağmen, CMK'nın 231/5. maddesinin uygulanmasını talep eden sanık hakkında; ertelemeden ve seçenek yaptırımlardan daha lehe olan hükmün açıklanmasının geri bırakılması kurumu tartışılırken yeterli olmayan gerekçeler ile anılan kanun maddesinin uygulanmamasına karar verilmesi,
+3-)Silahla tehdit suçu bakımından kabule göre de; Anayasa Mahkemesi’nin karar tarihinden sonra 24/11/2015 günlü Resmi Gazete’de yayımlanan 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin kararın ve TCK'nın 53/1-c maddesinde düzenlenen hak yoksunluğunun uygulanma süresi ve şeklinin Kanunda öngörülen biçimde uygulanması zorunluluğu,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak, HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 29/03/2021 tarihinde oy birliğiyle karar verildi.
