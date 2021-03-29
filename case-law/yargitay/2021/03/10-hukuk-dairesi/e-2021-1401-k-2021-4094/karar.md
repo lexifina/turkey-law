@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2021/1401 E. , 2021/4094 K.
+
+"İçtihat Metni"
+
+... adına Av. ... ile 1-.... adına Av. ... 2- ... adına Av. ... arasındaki dava hakkında .... İş Mahkemesince verilen 13/12/2016 gün 2014/90-2016/377 sayılı davanın kabulüne dair karara karşı davalılar avukatları tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 34. Hukuk Dairesinin 10/10/2017 gün ve 2017/773-2017/996 sayılı hükmü ile istinaf isteminin esastan reddine dair verilmiş olan kararın Dairemizin 12/11/2019 gün ve 2017/6662-2019/8451 sayılı ilamı ile bozulmasına karar verilmiştir.
+Bozma sonrası, ... 17. İş Mahkemesinin verdiği 27.11.2020 gün ve 2019/652-2020/318 K sayılı karar ile önceki kararında direnmesi, davalılar avukatları tarafından temyiz yoluna başvurulması üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi:
+6100 sayılı HMK’nın 24/11/2016 tarihli ve 6763 sayılı Kanunun 43. üncü maddesi ile değişik 73/5. Fıkraya göre “İlk Derece Mahkemesi veya Bölge Adliye Mahkemesi kararında direnirse, bu kararın temyiz edilmesi durumunda inceleme, kararına direnilen dairece yapılır. Direnme kararı öncelikle incelenir. Daire, direnme kararını yerinde görürse kararını düzeltir; görmezse dosyayı Yargıtay Hukuk Genel Kuruluna gönderir.”
+Yine 6100 sayılı HMK’ya 6763 sayılı Kanunun 45. maddesi ile getirilen Geçici madde 4’e göre;
+“(1) Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlarla ilgili Yargıtay hukuk daireleri tarafından verilen bozma kararları üzerine mahkemelerce verilen direnme kararları, kararına direnilen daireye gönderilir.
+(2) Bu maddeyi ihdas eden Kanunun yürürlüğe girdiği tarih itibarıyla Yargıtay Hukuk Genel Kurulunda bulunan dosyalar, kararına direnilen daireye gönderilir.
+(3) Bu maddeyi ihdas eden Kanunun yürürlüğe girdiği tarih itibarıyla Yargıtay Hukuk Genel Kurulunda bulunan ve 30/1/1950 tarihli ve 5521 sayılı İş Mahkemeleri Kanununun geçici 2 nci maddesi uyarınca ilgili daire tarafından incelenen dosyalar, kararına direnilen daireye yeniden gönderilmez.
+(4) Daire, mümkün olan en kısa sürede direnme kararını inceler ve yerinde görürse kararını düzeltir; görmezse dosyayı Yargıtay Hukuk Genel Kuruluna gönderir.”
+
+Dava, hizmet tespiti istemine ilişin olup, ... 17. İş Mahkemesince ilamında belirtildiği şekilde, önceki kararında direnilmesine ve davanın kabulüne karar verildiği, hükmün Dairemizce bozulduğu, yapılan incelemeye ve mahkemenin direnme hükmünde dayandığı gerekçeye göre Dairemize ait anılan bozma ilamının ortadan kaldırılması gerektiği anlaşılmıştır.
+SONUÇ: 1-Mahkemece verilen direnme hükmünün yerinde bulunduğu anlaşıldığından, ... Bölge Adliye Mahkemesi 34. Hukuk Dairesi kararının kaldırılarak, ... 17. İş Mahkemesi’nin anılan kararının bozulmasına ilişkin Dairemizin 12/11/2019 gün ve 2017/6662-2019/8451 sayılı ilamımızın kaldırılmasına,
+2-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davalılar vekillerinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 29/03/2021 gününde oybirliğiyle karar verildi.
