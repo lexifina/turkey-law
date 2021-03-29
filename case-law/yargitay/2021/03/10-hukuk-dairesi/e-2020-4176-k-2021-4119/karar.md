@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2020/4176 E. , 2021/4119 K.
+
+"İçtihat Metni"Mahkemesi : İstanbul Bölge Adliye Mahkemesi 33. Hukuk Dairesi
+...
+
+Dava, ödeme emrinin iptali istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı vekili tarafından istinaf yoluna başvurulması üzerine, İstanbul Bölge Adliye Mahkemesi 33. Hukuk Dairesince istinaf başvurusunun esastan reddine, temyiz isteminin süre aşımı nedeniyle reddine karar verilmiştir.
+İstanbul Bölge Adliye Mahkemesi 33. Hukuk Dairesince verilen ek kararın, davalı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+7036 sayılı yasanın 7/3 fıkrası yollamasıyla uygulanan 6100 sayılı yasanın 366. ve 345. maddeleri uyarınca istinaf kararlarına karşı temyiz başvuru süresi, kararın tebliğinden itibaren iki haftadır. 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı gereğince temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır.
+Bölge Adliye Mahkemesinin, istinaf başvurusunun esastan reddine dair 27.02.2019 tarihli kararının davalı kuruma 27.05.2019 tarihinde usulüne uygun olarak tebliğ edildiği, davalı vekilinin 13.06.2019 tarihinde iki haftalık yasal süreden sonra temyiz isteğinde bulunduğu, Bölge Adliye Mahkemesince 25.06.2019 tarihinde verilen ek kararla davacının temyiz başvurusunun süresinde yapılmamış olması nedeniyle 7036 sayılı yasanın 7/3 maddesi gereğince reddine verildiği, davalı vekili tarafından ek kararın temyiz edildiği anlaşılmıştır.
+Yukarıda sözü edilen yasa ve İçtihadı Birleştirme Kararı hükmüne aykırı olarak hükmü temyiz eden davalı vekili tarafından temyiz dilekçesinin, yasal süresi içerisinde verilmediği, Mahkemece verilen ek kararın, 7036 sayılı yasanın 7/3 fıkrası yollamasıyla uygulanan 6100 sayılı yasanın 366. ve 345. maddeleri hükmüne uygun olduğu anlaşıldığından, davalı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan temyiz talebinin reddine ilişkin Bölge Adliye Mahkemesince verilen ek kararın onanması gerekmektedir.
+SONUÇ : Yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi Ek Kararının ONANMASINA, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, 29/03/2021 gününde oybirliğiyle karar verildi.
