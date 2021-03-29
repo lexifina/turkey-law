@@ -1,0 +1,29 @@
+T.C. BAKIRKÖY 3. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2021/55 Esas
+KARAR NO : 2021/244
+
+DAVA : Sözleşmenin Uyarlanması
+DAVA TARİHİ : 18/01/2021
+KARAR TARİHİ : 16/03/2021
+K. YAZIM TARİHİ : 29/03/2021
+
+Mahkememizde görülmekte olan Sözleşmenin Uyarlanması davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesi ve duruşmadaki beyanlarında özetle; müvekkilinin üyesi bulunduğu yat ve tekne endüstrisi derneği ile davalı şirket arasında 2019,2020 ve 2021 Yılları Şubat ayında ... Fuar Merkezinde 1.2.3.4.5.6.7.8 numaralı salonlarda (Hall) ... Fuarı’nın gerçekleştirilmesi ve organizasyonu amacı ile 29.05.2018 tarihinde bir sözleşme imzalandığını, anılan sözleşme hükümleri gereği Şubat/2019 ve Şubat/2020 yıllarında ... ve ... Fuar Organizasyonları gerçekleştirildiğini, Şubat/2021 tarihinde davalı şirketin organizasyonunda gerçek- leşecek ... Fuarına katılım için Şirketimiz ve davalı şirket arasında 15.10.2020 tarihinde fuar katılım sözleşmesi imzalandığını, Covid19 nedeniyle 11.03.2020 tarihinde Dünya Sağlık Örgütü kararı ile pandemi ilan edildiğini, pandemi ilanını takiben uluslararası düzeyde ve ülkemizde 18 Mart 2020 tarihinden itibaren iş ve sosyal hayata dair bir çok kısıtlama ve yasaklar getirildiğini, gerek seyahat,gerekse sosyal alandaki yasaklar bir çok organizasyonun yapılmasını imkansız kıldığını, 11 Mayıs 2020 tarihi itibari itibariyle ülkemizde diğer ülkeler ile paralel olarak normalleşme sürecine girilmesiyle öncesinde uygulanan seyahat kısıntıları,kapalı ve açık alanlardaki etkinlikler ile ilgili tedbirler, sokağa çıkma yasağı ile ilgili kısıtlamalar kaldırılarak büyük ölçüde tam normalleşme süreci yaşanıldığını, ülkemizin normalleşme sürecine girmesi ile birlikte müvekkilinin üyesi olduğu Dernek Yönetimi İle ... Fuarcılık A.Ş. arasında 29.05.2018 tarihli ana sözleşmeye ek nitelik taşıyan 20.08.2020 günlü protokol imzalandığını, 2021/Şubat ayı içerisinde gerçekleştirilmesi planlanan ... fuar organizasyonu ile ilgili fiyatlandırma ve diğer organizasyon süreçleri ile ilgili bir kısım ortak kararlar ile fuarın iptali anılan protokole konu edildiğini, fuara katılım için müvekkili şirket ile ... Fuarcılık A.Ş. arasında akdedilen sözleşmede yer alan edimler arasındaki denge Pandemi sürecinin beraberinde getirdiği aşırı ifa güçlüğü ile alt üst olduğunu, müvekkili şirketin iş bu sözleşme ile fuar sürecinde üstlendiği mali külfetin karşılığı, pandemi nedeniyle hiçbir şekilde kendilerine geri dönmeyeceğini, pandemiden kaynaklı uygulanan tedbirler sebebi ile fuar sürecinde amaçlanan ziyaretçi sayısına ulaşılamayacağı, yurt dışı ziyaretçilerin uçuş yasakları ve kapanma tedbirleri nedeniyle fuar sürecine iştirak edememeleri vb birçok olumsuz faktör müvekkili şirketin fuara katılımdan beklediği satış ve satış bağlantılarını gerçekleştiremeyeceğini açıklıkla ortaya koyduğunu, bu çerçevede sözleşmeden kaynaklı edimler arasındaki denge aşırı ölçüde ve açık bir şekilde bozulduğunu beyanla taraflar arasında imzalanan 15.10.2020 tarihli sözleşme hükümlerinin BK 136 ve 138. maddeleri kapsamında değişen yeni koşullara uygunluğunun sağlanması yönüyle öncelikle sözleşmeden dönme yolunda uyarlama ya yönelik müdehalede bulunulması, sözleşmeden dönme yolunda haklı nedenler bulunmadığının değerlendirilmesi halinde ... Fuar etkinliğinin 19.02.2022 açılış, 28.02.2022 kapanış olarak tarih bağlamında uyarlanmasına ilişkin sözleşmeye müdehale edilmesi, yargılama giderleri ile ücret-i vekaletin davalıdan alınıp davacıya verilmesini talep ve dava etmiştir.
+Davalı; dava dilekçesi ve duruşma gününün usulen tebliğine rağmen davaya cevap vermemiş, duruşmaya katılmamıştır.
+Dosya tüm deliller ile birlikte değerlendirildiğinde; taraflar arasındaki anlaşmazlık sözleşme hükümlerinin BK 136 ve BK 138 uyarınca yeni şartalar uyarlanmasının gerekip gerekmediği hususunda toplanmakta olup davacının dosyaya sunduğı dilekçe ve eklerinden anlaşıldığı gibi davacının talebi davalı tarafından gerçekleştirilmiş ve fuar tarihi ileri bir tarihe ertelenmiş olup davanın konusuz kaldığı anlaşılmakla konusuz kalan dava hakkında karar verilmesine yer olmadığına karar verilerek HMK madde 331/I gereğince davanın açıldığı tarihteki haklılık durumu dikkate alınarak yargılama giderlerine, Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 6. maddesinde “Anlaşmazlık, davanın konusuz kalması, feragat, kabul, sulh veya herhangi bir nedenle; ön inceleme tutanağı imzalanıncaya kadar giderilirse, Tarife hükümleriyle belirlenen ücretlerin yarısına, ön inceleme tutanağı imzalandıktan sonra giderilirse tamamına hükmolunur” hükmü uyarınca konusuz kalma durumunun ön inceleme duruşması yapılmadan meydana geldiği anlaşılmakla nispi vekalet (32.798) ücretinin yarısına(16.399) hükmedilerek aşağıdaki şekilde hüküm kurmak gerekmiştir.
+HÜKÜM : Yukarıda açıklanan nedenlerle;
+AÇILAN DAVANIN KONUSUZ KALMASI NEDENİ İLE KARAR VERİLMESİNE YER OLMADIĞINA,
+1-Harçlar Kanunu gereğince hesaplanan 59,30 TL karar ve ilam harcının peşin alınan 2.272,51 TL harçtan mahsubu ile Hazine'ye irat kaydına, bakiye 2.213,21 TL harcın karar kesinleştiğinde ve istek halinde davacıya iadesine,
+2- Davacı tarafından yatırılan 59,30-TL harcın davalıdan tahsili ile davacıya ödenmesine,
+3-Davacı tarafından yapılan tebligat müzekkere gideri toplamı 70,50-TL yargılama giderinin davalıdan tahsili ile davacıya ödenmesine,
+4-Davacı kendisini vekil ile temsil ettirdiğinden Avukatlık Ücret Tarifesinin 6 .maddesine göre 9.295,82 TL davalıdan tahsili ile davacıya verilmesine,
+5-Taraflarca yatırılıp harcanmayan masrafın karar kesinleştiğinde iadesine,
+Dair taraf vekillerinin yüzüne karşı HMK 394/5 ve 341/1 maddesi gereğince tebliğden itibaren 2 hafta içerisinde istinaf yolu açık olmak üzere verilen karar açıkça okunup, usulen anlatıldı. 29/03/2021
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
