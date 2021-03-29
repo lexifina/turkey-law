@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2021/1027 E. , 2021/4349 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki davada ... 2. İcra Hukuk ve ... 3. İcra Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar bölge adliye mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı bölge adliye mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+- K A R A R -
+Dava, ... 11. İcra Müdürlüğünün 2020/3261 Esas sayılı dosyasındaki ödeme emrinin iptali talebi için memur muamelesini şikayet istemine ilişkindir.
+... 2. İcra Hukuk Mahkemesince, davacı tarafça ... İcra Müdürlüğünün 2020/3261 Esas sayılı dosyasındaki ödeme emrinin iptaline karar verilmesinin talep edildiği gerekçesiyle yetkisizlik kararı verilmiştir.
+... 3. İcra Hukuk Mahkemesince ise, davacının borçlu olduğu ... 11. İcra Müdürlüğünün 2020/3261 Esas sayılı takip dosyasıyla ilgili olarak takibin ilam kesinleşmeden başlatıldığı iddiasıyla şikayette bulunulduğu, İİK'nun 4. maddesi gereğince; takip, hangi icra dairesinden başlamış ise bu takiple ilgili itiraz ve şikayetlerin takibin yapıldığı yer icra müdürlüğünün bağlı olduğu icra mahkemesinde çözümleneceği, bu hususun kamu düzenine ilişkin kesin yetki niteliğinde olduğu ve resen gözetilmesi gerektiği gerekçesiyle yetkisizlik kararı verilmiştir.
+İİK'nun 4. maddesi gereğince, takip hangi icra dairesinden başlamış ise bu takiple ilgili itiraz ve şikayetler, takibin yapıldığı yer icra müdürlüğünün bağlı olduğu icra mahkemesinde çözümlenir. Bu husus, kamu düzenine ilişkin, kesin yetki niteliğindedir. Kanunda, koşulları oluşması halinde İİK'nun 79 ve 360. maddeleri bu husustaki (yetki ile ilgili) istisnaları düzenler.
+Dosya kapsamından, davacı vekilinin talebinin dayanağı olan icra takibinin ... 11. İcra Müdürlüğünün 2020/3261 Esas sayılı dosyası olduğu anlaşılmaktadır. O halde uyuşmazlığın ... 2. İcra Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+Yukarıda açıklanan nedenlerle, 6100 sayılı HMK’nun 21 ve 22. maddeleri gereğince ... 2. İcra Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 29/03/2021gününde oybirliğiyle karar verildi.
