@@ -1,0 +1,11 @@
+19. Ceza Dairesi 2020/5616 E. , 2021/3781 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 6112 Sayılı Kanuna Aykırılık
+HÜKÜM : İlk Derece Mahkemesince Verilen Beraat Kararı Kaldırılarak 6112 Sayılı Kanunun 33/1. Maddesi Uyarınca Mahkumiyet
+Bölge Adliye Mahkemesi Ceza Dairesince verilen hüküm temyiz edilmekle; dosya incelendi, gereği görüşülüp düşünüldü:
+5271 sayılı CMK'nin 288 ve 294. maddelerinde yer alan düzenlemeler nazara alınıp aynı Kanun'un 289. maddesinde sayılan kesin hukuka aykırılık halleri ile sanığın temyiz dilekçesinde belirttiği sebepler de gözetilerek yapılan değerlendirmede,
+Dairemizin 28/09/2020 tarih, 2020/1515 E - 2020/11589 K sayılı kararında gerekçeleri belirtildiği üzere;
+Basit yargılama usulüne dair esasları düzenleyen CMK'nin 251/3. maddesinin sadece bir usul hükmü olmadığı, aynı zamanda maddi ceza hukukuna dair bir hüküm olduğu, bu nedenle basit yargılama usulünün yürürlük tarihini gösteren Geçici 5/(1)-d. maddesinde yazılı "hükme bağlanmış veya kesinleşmiş dosyalar yönünden" kısmının Anayasa ve uluslararası sözleşme metinlerinde düzenlenen "suç ve cezaların kanuniliği" ve "lehe kanun" ilkelerine aykırı olduğu, Anayasa'ya ve tarafı olduğumuz temel haklara dair uluslararası sözleşmelere (ve özellikle AİHS'ye) aykırı bu durumun Yüksek Yargıtay tarafından dikkate alınması gerektiği anlaşılmakla,
+Bölge Adliye Mahkemesince sanık lehine sonuç doğurabilecek nitelikteki "basit yargılama usulünün" uygulanma şartları yönünden sanığın hukuki durumunun yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, Adana Bölge Adliye Mahkemesi 10. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda verilen ilk derece Mahkemesinin kararının kaldırılarak sanığın 6112 sayılı Kanunun 33/1. maddesi uyarınca mahkumiyetine dair hükmünün, 5271 sayılı CMK'nın 302/2. maddesi uyarınca, tebliğnameye uygun olarak, BOZULMASINA, bozma kararı doğrultusunda işlem yapılmak üzere 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/2.a maddesi uyarınca, dosyanın gereği için Adana Bölge Adliye Mahkemesi 10. Ceza Dairesine GÖNDERİLMESİNE, 29/03/2021 tarihinde oybirliği karar verildi.
