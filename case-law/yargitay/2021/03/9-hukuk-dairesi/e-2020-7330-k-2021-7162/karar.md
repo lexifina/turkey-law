@@ -1,0 +1,33 @@
+9. Hukuk Dairesi 2020/7330 E. , 2021/7162 K.
+
+"İçtihat Metni"
+İLK DERECE
+MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, süresi içinde duruşmalı olarak temyizen incelenmesi davalı vekilince istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 30/03/2021 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı adına vekili Avukat ... geldi. Karşı taraf adına gelen olmadı. Duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin davalı ... Üniversitesinin İnşaat Bölümünü kurarak arkadaşlarının da kurucu üye olmalarını sağladığını, müvekkilinin çalışmaya başladığı 2004 yılından beri hiçbir ödeme almadığı gibi diğer üniversitelerden yapılan teklifleri de geri çevirdiğini, 2007-2008-2009 yılları içinde ders programına sözleşmesi bulunduğu halde alınmadığını, müvekkili ile davalı üniversite arasında imzalanan sözleşmelerin kendi üzerlerine düşen kısmı yerine getirmediğini belirterek maddi ve manevi tazminat talebinde bulunmuştur.
+Davalı Cevabının Özeti:
+Davalı vekili, davanın zamanaşımına uğradığını, davacının hiçbir ücret almadan çalıştığı iddiasının mesnetsiz olduğunu, şahsiyet haklarına herhangi bir saldırı bulunmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, yapılan yargılama sonucunda toplanan deliller ve bilirkişi raporuna dayanılarak, yazılı gerekçe ile davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Karar davalı vekili tarafından temyiz edilmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasında, işçilik alacaklarının zamanaşımına uğrayıp uğramadığı konusunda uyuşmazlık bulunmaktadır.
+Zamanaşımı, alacak hakkının belli bir süre kullanılmaması yüzünden dava edilebilme niteliğinden yoksun kalmasını ifade eder. Bu tanımdan da anlaşılacağı üzere zamanaşımı, alacak hakkını sona erdirmeyip sadece onu "eksik bir borç" haline dönüştürür ve "alacağın dava edilebilme özelliği"ni ortadan kaldırır.
+Bu itibarla zamanaşımı savunması ileri sürüldüğünde, eğer savunma gerçekleşirse hakkın dava edilebilme niteliği ortadan kalkacağından, artık mahkemenin işin esasına girip onu incelemesi mümkün değildir.
+Zamanaşımı, bir maddi hukuk kurumu değildir. Diğer bir anlatımla zamanaşımı, bir borcu doğuran, değiştiren ortadan kaldıran bir olgu olmayıp, salt doğmuş ve var olan bir hakkın istenmesini ortadan kaldıran bir savunma aracıdır. Bu bakımdan zamanaşımı alacağın varlığını değil, istenebilirliğini ortadan kaldırır. Bunun sonucu olarak da, yargılamayı yapan yargıç tarafından yürüttüğü görevinin bir gereği olarak kendiliğinden göz önünde tutulamaz. Borçlunun böyle bir olgunun var olduğunu, yasada öngörülen süre ve usul içinde ileri sürmesi zorunludur. Demek oluyor ki zamanaşımı, borcun doğumu ile ilgili olmayıp, istenmesini önleyen bir savunma olgusudur. Şu durumda zamanaşımı, savunması ileri sürülmedikçe, istemin konusu olan hakkın var olduğu ve kabulüne karar verilmesinde hukuksal ve yasal bir engel bulunmamaktadır.
+Hemen belirtmelidir ki, gerek İş Kanununda, gerekse Borçlar Kanununda, kıdem ve ihbar tazminatı alacakları için özel bir zamanaşımı süresi öngörülmemiştir.
+Uygulama ve öğretide kıdem tazminatı ve ihbar tazminatına ilişkin davalar, hakkın doğumundan itibaren, Borçlar Kanununun 125 inci maddesi uyarınca on yıllık zamanaşımına tabi tutulmuştur. 01.07.2012 tarihinde yürürlüğe giren Türk Borçlar Kanunu’nun 146 ıncı maddesinde de genel zamanaşımı 10 yıl olarak belirlenmiştir.
+Tazminat niteliğinde olmaları nedeni ile sendikal tazminat, kötüniyet tazminatı, işe başlatmama tazminatı, 4857 sayılı İş Kanununun; 5 inci maddesindeki eşit işlem borcuna aykırılık nedeni ile tazminat, 26/2 maddesindeki maddi ve manevi tazminat, 28 inci maddedeki belgenin zamanında verilmemesinden kaynaklanan tazminat, 31/son maddesi uyarınca askerlik sonrası işe almama nedeni ile öngörülen tazminat istekleri on yıllık zamanaşımına tabidir.
+Bu noktada, zamanaşımı başlangıcına esas alınan kıdem tazminatı ve ihbar tazminatı hakkının doğumu ise, işçi açısından hizmet aktinin feshedildiği tarihtir.
+Zamanaşımı, harekete geçememek, istemde bulunamamak durumunda bulunan kimsenin aleyhine işlemez. Bir hakkın, bu bağlamda ödence isteminin doğmadığı bir tarihte, zamanaşımının başlatılması hakkın istenmesini ve elde edilmesini güçleştirir, hatta olanaksız kılar.
+İşveren ve işçi arasındaki hukuki ilişki iş sözleşmesine dayanmaktadır. İşçinin sözleşmeye aykırı şekilde işverene zarar vermesi halinde, işverenin zararının tazmini amacı ile açacağı dava Borçlar Kanununun 125 inci maddesi (6098 Sayılı TBK 146) uyarınca on yıllık zaman aşımına tabidir.
+4857 sayılı Kanundan daha önce yürürlükte bulunan 1475 sayılı Yasada ücret alacaklarıyla ilgi olarak özel bir zamanaşımı süresi öngörülmediği halde, 4857 sayılı İş Kanunun 32/8 maddesinde, işçi ücretinin beş yıllık özel bir zamanaşımı süresine tabi olduğu açıkça belirtilmiştir. Ancak bu Kanundan önce tazminat niteliğinde olmayan, ücret niteliği ağır basan işçilik alacaklar, Borçlar Kanununun 126/1 maddesi (6098 Sayılı TBK 147) uyarınca beş yıllık zamanaşımına tabidir.
+Somut olayda, davacı taraf davalı Üniversitenin aralarında imzaladıkları iş sözleşmesi kapsamında kendi üzerine düşen kısmı yerine getirmediğini belirterek maddi tazminat talebinde bulunmuştur. Mahkemece davacının maddi tazminat olarak talep ettiği zararın ödenmeyen ücret alacaklarından kaynaklandığını, davacıya dava tarihine kadar hakettiği ücretlerin ödenmesi gerektiği gerekçesi ile maddi tazminat olarak ödenmeyen ücret alacakları hüküm altına alınmış, zamanaşımı yönünden ise maddi ve manevi tazminat alacaklarında zamanaşımı süresi on yıl olduğu ve dava tarihi itibariyle zamanaşımının sözkonusu olmadığı belirtilmiştir. Davacının maddi tazminat olarak talep ettiği alacağın ödenmeyen ücret alacağı olduğu sabittir. Hal böyle olunca davacının maddi tazminat olarak talep ettiği ödenmeyen ücret alacağının beş yıllık zamanaşımı süresine tabi olduğunun değerlendirilmesi gerekli iken yazılı gerekçe ile hüküm kurulması hatalı olup bozmayı gerektirmiştir.
+SONUÇ:Temyiz olanan hükmün yukarıda açıklanan sebepten BOZULMASINA, davalı yararına takdir edilen 3.050,00 TL duruşma vekalet ücretinin karşı tarafa yükletilmesine, 30/03/2021 tarihinde oybirliği ile karar verildi.
