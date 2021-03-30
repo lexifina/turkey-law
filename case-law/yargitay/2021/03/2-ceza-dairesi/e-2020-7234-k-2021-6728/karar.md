@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/7234 E. , 2021/6728 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş, diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın tekerrüre esas alınan ilamındaki suçun 5237 sayılı TCK'nın 106/1. maddesinin 1.cümlesinde yazılı tehdit suçuna ait olduğu ve CMK'nın 253. maddesinde 6763 Sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alınan bu suçtan dolayı uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekkerrür hükümlerinin uygulanması gerekeceği, ancak sanığın adli sicil kaydında yer alan Bakırköy 22. Asliye Ceza Mahkemesinin 2009/988 esas sayılı kararının tekerrüre esas olduğu belirlenerek bu mahkumiyetin tekerrüre esas alınması lüzumu,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan hükmün bu sebepten dolayı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılık yeniden yargılanmayı gerektirmediğinden, aynı Kanun'un 322. maddesi uyarınca hüküm fıkrasından TCK'nın 58. maddesinin uygulanmasına ilişkin bölüm çıkartılarak yerine Bakırköy 22. Asliye Ceza Mahkemesinin 2009/988 esas sayılı ilamı ile 1 yıl 8 ay hapis cezasını içeren ilamın tekerrüre esas alınmasına, ancak aleyhe değiştirmeme ilkesi gözetilerek, 5275 sayılı Yasa'nın 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın tekerrüre esas alınan Bakırköy 45. Asliye Ceza Mahkemesi ilamına konu 5 ay hapis cezası esas alınarak belirlenmesi suretiyle, diğer yönleri usul ve Kanun’a uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30/03/2021 gününde oy birliğiyle karar verildi.
