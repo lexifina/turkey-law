@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2020/910 E. , 2021/2938 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Alacak
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı ... tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+K A R A R
+Davacılar vekili, ecrimisil talebinde bulunmuş, Mahkemece, davanın kabulü ile her bir davacı için 2.000,00 TL olmak üzere toplam 10.000,00 TL’nin davalılardan tahsiline karar verilmiş olup, hüküm, davalı tarafından temyiz edilmiştir.
+Davacılar vekili, temyiz aşamasında dosyaya sundukları dilekçe ile davadan feragat ettiklerini bildirmişlerdir.
+Davadan feragat geniş kapsamlı bir beyan olup, HMK'nin 309. maddesi gereği kati bir hükmün neticelerini doğurur. Feragatin geçerliliği karşı tarafın muvafakatına da bağlı değildir. Feragat beyanı etkisini onu yapanın tek yönlü irade beyanı ile gösterir. 6100 sayılı HMK'nin 7251 sayılı Kanun ile değişik 310. maddesine göre davadan feragat, hüküm kesinleşinceye kadar her zaman yapılabilir. Feragat, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi dosya kanun yolu incelemesine gönderilmez ve İlk Derece Mahkemesi’nce feragat doğrultusunda ek karar verilir. Feragat dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat hususunda ek karar verilmek üzere hükmü veren Mahkemeye gönderir. HMK'nin 311. maddesine göre ise, feragat kesin hüküm gibi hukuki sonuç doğurur.
+Bu durumda, karar kesinleşinceye kadar davadan feragatin mümkün olduğu, temyiz aşamasında davacılar vekili tarafından verilen dilekçe ile usulüne uygun şekilde davadan feragat edildiği, davadan feragat hakkında karar verme yetkisi Yerel Mahkemeye ait bulunduğundan, temyiz incelemesi yapılmaksızın, davacılar vekilinin davadan feragat yetkileri kontrol edilerek feragat hususunda ek karar verilmesi için dosyanın Yerel Mahkemeye gönderilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın yukarıda açıklanan doğrultuda davadan feragate yönelik ek karar verilmesi için Yerel Mahkemeye GÖNDERİLMESİNE, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 30.03.2021 tarihinde oy birliğiyle karar verildi.
