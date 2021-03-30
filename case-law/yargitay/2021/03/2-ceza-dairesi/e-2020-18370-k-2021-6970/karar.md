@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2020/18370 E. , 2021/6970 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+1-Sanık ... hakkında hırsızlık suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelemesinde;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+2-Sanık ... hakkında hırsızlık suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelemesine gelince;
+UYAP'tan yapılan incelemede, sanığın hüküm tarihinde farklı yargı çevresinde bulunan Silivri 6 nolu L Tipi Kapalı Ceza İnfaz Kurumunda başka bir suçtan hükümlü olarak bulunduğu anlaşılmakla birlikte, sanığın Kalkandere Asliye Ceza Mahkemesindeki 06/12/2012 tarihli oturumda duruşmalardan bağışık tutulmayı talep ettiği anlaşıldığından, tebliğnamedeki CMK’nın 196. maddesine aykırı olarak savunma hakkının kısıtlandığına dair bozma düşüncesine iştirak edilmemiş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Fatih 1. Asliye Ceza Mahkemesi'nin 09/05/2011 tarihli ve 2008/114 Esas, 2011/395 Karar sayılı ilamından dolayı sanığın mükerrir olduğu belirtilmiş ise de, anılan ilamda birden fazla mahkumiyet hükmü bulunduğundan, 5275 sayılı Kanun'un 108/2.maddesi uyarınca daha ağır cezayı içeren hakaret suçundan verilen mahkumiyet hükmünden dolayı sanık hakkında tekerrür hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları, bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA; ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan; sanık hakkında kurulan hükümdeki tekerrür uygulamasına ilişkin bölümün çıkarılmasına, sanık hakkında Fatih 1. Asliye Ceza Mahkemesi'nin 09/05/2011 tarihli ve 2008/114 Esas, 2011/395 Karar sayılı hakaret suçundan verilen 1 yıl 5 gün hapis cezası tekerrüre esas alınarak 5237 sayılı TCK'nın 58/6. maddesi gereğince sanık hakkında hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 30.03.2021 tarihinde oybirliğiyle karar verildi.
