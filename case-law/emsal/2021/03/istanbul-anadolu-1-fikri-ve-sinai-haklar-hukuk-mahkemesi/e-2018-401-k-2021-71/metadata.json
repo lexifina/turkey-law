@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2018/401",
+  "karar_no": "2021/71",
+  "decision_date": "2021-03-30",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=676969400",
+  "source_id": "676969400",
+  "source_sha256": "b3cba43be53f28be0bf8f82bd3234154e1d288df92f8742709510d0eb31e420d",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:676969400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
