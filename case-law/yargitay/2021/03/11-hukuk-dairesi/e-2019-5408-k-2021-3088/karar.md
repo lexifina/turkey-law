@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/5408 E. , 2021/3088 K.
+
+"İçtihat Metni"MAHKEMESİ :1. FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul Anadolu 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 12.10.2017 gün ve 2017/2 - 2017/142 sayılı kararı onayan Daire'nin 16.09.2019 gün ve 2018/3720 - 2019/5404 sayılı kararı aleyhinde davacı-karşı davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili asıl davada, davacı adına TPMK nezdinde faydalı model olarak tescilli ''kasisli kapan tuzak'' isimli ürünün davacının izni olmaksızın davalılar tarafından taklit edilerek piyasaya sürüldüğünü ileri sürerek, tecavüzün önlenmesini ve maddi ve manevi tazminata hükmedilmesini istemiş, karşı davada faydalı modele konu ürünün yenilik unsuru taşıdığını savunarak, karşı davanın reddini istemiştir.
+Davalı-karşı davacılar vekili, faydalı model belgesine konu ürünün yenilik vasfına sahip olmadığını ileri sürerek asıl davanın reddine, karşı davada ise faydalı model belgesinin hükümsüzlüğüne ve sicilden terkinine karar verilmesini istemiştir.
+Mahkemece uyulan bozma ilamı sonrasında yapılan yargılamada iddia, savunma ve tüm dosya kapsamına göre karşı davanın kabulüne, asıl davanın reddine dair verilen karar davacı-karşı davalı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Davacı-karşı davalı vekili bu kez karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı-karşı davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı-karşı davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 31,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 520,95 TL para cezasının karar düzeltilmesini isteyen davacı-karşı davalıdan alınarak Hazine'ye gelir kaydedilmesine, 30.03.2021 tarihinde oybirliğiyle karar verildi.
