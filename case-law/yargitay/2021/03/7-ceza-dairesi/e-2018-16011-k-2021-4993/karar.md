@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2018/16011 E. , 2021/4993 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, HAGB, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Müşteki TAPDK davaya katılabilecek surette suçtan zarar gördüğünden CMK'nun 260. maddesi uyarınca hükmü temyize hakkı bulunduğu gözetilerek müşteki TAPDK'nun ve sanığın temyizleri üzerine yapılan incelenmede;
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Yasaya muhalefet suçunu oluşturup, bu suçtan doğrudan zarar gören kurumun ise TAPDK olduğu, bu anlamda hükmün açıklanmasının geri bırakılmasına ilişkin 18.03.2010 tarih, 2009/519 Esas ve 2010/166 Karar sayılı hükme yönelik anılan kurumun itiraz hakkının bulunduğu gözetilerek, yargılamaya katılma hakkı bulunan kurum olan TAPDK'na hükmün açıklanmasının geri bırakılmasına ilişkin mahkemenin bahse konu kararının tebliğ edilmemesi nedeniyle henüz kesinleşmediği cihetle, sanık hakkındaki dava zamanaşımının durmadığı gözetilerek;
+Suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nun 66. maddesinin 1. fıkrasının (e) bendine göre suç için asli dava zamanaşımı süresinin 8 yıl olduğu, zamanaşımını kesen en son işlem olan sanığın savunmasının alındığı 10.11.2009 tarihinden itibaren 8 yıllık asli dava zamanaşımının temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla, Müşteki TAPDK vekilinin ve sanığıın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanık hakkındaki davanın zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, ele geçen kaçak eşyaların 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince MÜSADERESİNE, 30/03/2021 tarihinde oy birliğiyle karar verildi.
