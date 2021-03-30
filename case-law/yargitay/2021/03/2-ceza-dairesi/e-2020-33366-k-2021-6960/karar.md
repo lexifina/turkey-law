@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2020/33366 E. , 2021/6960 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık, konut dokunulmazlığını, bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanık hakkında mala zarar verme suçundan kurulan hükme yönelik temyiz istemlerinin incelenmesinde;
+Sanık hakkında mala zarar verme suçundan verilen ve 5271 sayılı CMK'nın 272-3.a maddesine göre istinaf yoluna başvurulamayacak olan kesin nitelikteki 2.000,00 TL adli para cezası ile ilgili olarak Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesinin istinaf isteminin reddine dair kararına karşı aynı Kanun'un 279/1-b maddesi uyarınca itiraz kanun yoluna başvurulabileceğinden, sanığın mala zarar verme suçu ile ilgili kanun yolu başvurusu itiraz niteliğinde kabul edilerek itirazın merciince incelenmesi için dosyanın incelenmeksizin mahalline İADESİNE,
+2-Sanık hakkında konut dokunulmazlığını bozma suçundan kurulan hükme yönelik temyiz istemlerinin incelenmesinde;
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizinin mümkün olmaması sanık ve müdafiinin temyiz istemlerinin 5271 sayılı CMK'nın 298. maddesi uyarınca istem gibi REDDİNE,
+3-Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz istemlerinin incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanunun 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık ve müdafiinin temyiz istemlerinin “ mahkumiyet kararlarının usul ve yasaya aykırı olduğuna, GPS kayıtları gereğince varsayımlara dayanarak hüküm kurulduğuna, şüpheden sanık yararlanır ilkesinin göz ardı edildiğine, sanık lehine kesin deliller bulunduğu halde mahkumiyet kararı verildiğine, suça konu olay yerinde ele geçirilen parmak izlerinin sanığın parmak izleri ile örtüşmediğine, sanığın suç tarihi ve saatinde başka ilde bulunduğuna, tanıkların çelişkili ifadelerinin esas alındığına” yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla istinaf kararı hukuka uygun bulunduğundan, sanık ve müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesi’nin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, 30.03.2021 gününde oybirliğiyle karar verildi.
