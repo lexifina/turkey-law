@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2018/6387 E. , 2021/3272 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : Mahkumiyet
+
+Bozmaya uyularak yapılan yargılamada, Diyarbakır PTT Başmüdürlüğü’nde posta dağıtıcısı olarak görev yapan sanığın, Diyarbakır 2. Sulh Hukuk Mahkemesi’nin 2009/628 esas sayılı dosyasında, “Saylık” soy isimli davalılar adına aynı adrese gönderilen tebligatları, davalılardan ... dışındakilerin tebligatta belirtilen adreste bulunmamaları nedeniyle merciine iade etmesi gerekirken, tüm davalılara ait tebligatları bu adreste bulunan ...’a verip “muhatabın imzasına tebliğ edildi” biçiminde şerh yazarak imzalattırması nedeniyle hakkında açılan kamu davasında; sanığın savunmasında tebligatların tamamının üstünde aynı adresin yazdığını, bu nedenle adrese giderek orada bulunan ...’a tebligatları verdiğini, iş yoğunluğundan dolayı bizzat yapılmış gibi şerh düştüğünü beyan etmesi ve sanığın sahtecilik kastı ile hareket ettiğini gösterir mahkumiyetine yeterli delil bulunmaması nedeniyle eylemin görevinin gereklerine aykırı hareket ederek, kişilerin mağduriyetine veya kamunun zararına neden olmak ya da kişilere haksız bir menfaat sağlamak suretiyle görevi kötüye kullanma suçunu oluşturup oluşturmayacağının tartışılması gerektiği gözetilmeden suç vasfında yanılgıya düşülerek kamu görevlisinin resmi belgede sahteciliği suçundan hüküm kurulması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 31.03.2021 tarihinde oy birliği ile karar verildi.
