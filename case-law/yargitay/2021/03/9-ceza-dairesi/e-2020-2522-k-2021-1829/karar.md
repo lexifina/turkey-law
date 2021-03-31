@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2020/2522 E. , 2021/1829 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Görevi kötüye kullanma
+Hüküm : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında görevi kötüye kullanma suçundan kamu davaları açıldığı, 1163 sayılı Kooperatifler Kanunu'nun Ek 2/son maddesi gereğince de ilgili Bakanlığın kooperatifler ve üst kuruluşlarının yönetim ve denetim kurulu üyeleri ile memurları hakkında görevlerine ilişkin olarak işledikleri suçlardan dolayı açılan kamu davalarına katılma hakkına sahip olduğu, bu itibarla Ceza Muhakemeleri Kanunu'nun 234/1-b maddesi gereğince kovuşturma evresinde sahip oldukları davaya katılma ve öteki haklarını kullanabilmeleri için Tarım ve Orman Bakanlığının dava ve duruşmalardan haberdar edilmeleri gerektiği, diğer yandan aynı Kanun'un 260/1. maddesine göre kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada adı geçen Bakanlığın duruşmadan haberdar edildiğine ilişkin bilgi ve belgelere rastlanmadığının anlaşılması karşısında; evvela davaların ve hükümlerin ilgili Bakanlığa bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlıklarının giderilmesi ile tebellüğ belgelerinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükümlerin temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31/03/2021 tarihinde oy birliği ile karar verildi.
