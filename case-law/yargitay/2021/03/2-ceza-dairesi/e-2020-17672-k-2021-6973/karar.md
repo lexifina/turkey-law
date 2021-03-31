@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2020/17672 E. , 2021/6973 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 231. maddesinin 11. fıkrasında, “denetim süresi içinde kasten yeni bir suç işlenmesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranılması halinde, mahkemenin hükmü açıklayacağı, ancak mahkemenin, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkûmiyet hükmü kurabileceği” hükmünün yer aldığı; buna göre; somut olayda sanığın denetim süresi içinde kasten yeni bir suç işlemesi nedeniyle hükmün açıklandığı ve bu durumda hükmün değiştirilmeden aynen açıklanması gerektiği gözetilmeden, açıklanması geri bırakılan kararda TCK’nın 168/2. maddesi uyarınca 1/3 oranında indirim yapıldığı halde hüküm açıklanırken ½ oranında indirim yapılarak 1 yıl 3 ay hapis cezasına hükmedilmesi, karşı temyiz olmadığından bozma sebebi yapılmamış, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 31/03/2021 gününde oybirliğiyle karar verildi.
