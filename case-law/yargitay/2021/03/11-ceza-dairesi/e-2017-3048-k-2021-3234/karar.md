@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/3048 E. , 2021/3234 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+Sanık ... hakkında, 2011 takvim yılında sahte fatura düzenleme suçunu işlediği iddiasıyla açılan kamu davasında; UYAP üzerinde yapılan kontrolde, sanığın aynı mükellefiyeti nedeniyle 2011 takvim yılında sahte fatura düzenleme suçundan Giresun 1. Asliye Ceza Mahkemesinde 2014/407 Esas 2015/268 Karar sayılı dosyası ile yargılamasının yapılarak beraatine karar verildiği, dosyanın Yargıtay 11. Ceza Dairesi 2017/16046 esas sırasında kayıtlı olduğu anlaşılmakla, sanığın aynı mükellefiyeti ile aynı takvim yılında sahte belge düzenlediğine ilişkin tespitin yeni bir suçu oluşturmayıp, zincirleme suç içinde değerlendirilmesi gerekeceği cihetle; 2011 yılına ilişkin mükerrer yargılama yapılmaması ve eylemlerin zincirleme suç içinde kalıp kalmadığının değerlendirilmesi açısından, söz konusu dosya ile varsa aynı mükellefiyeti ve aynı yıllara ilişkin diğer dava dosyalarının da duruşmaya getirtilip incelenmesi, mümkün olması halinde davaların birleştirilmesi, aksi durumda davayı ilgilendiren delillerin onaylı örneklerinin dosya arasına alınmasından sonra sanığın eylemlerinin zincirleme suç niteliğinde olup olmadığı veya mükerrer dava açılıp açılmadığının belirlenmesi ile sonucuna göre sanığın hukuki durumunun takdir ve tayininde zorunluluk bulunması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, 31.03.2021 tarihinde oybirliği ile karar verildi.
