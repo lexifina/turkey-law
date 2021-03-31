@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2020/8140 E. , 2021/4431 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+Mahkemece, bozma kararına uyularak ıslah harcı tamamlatılmış ve davanın kısmen kabulü ile 117.244,60 TL'nin 12.06.2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosya incelemesinden, ... İli, ... İlçesi, ... Mahallesi, ... ada ... parsel sayılı 532,93 m² yüzölçümündeki taşınmaz, tapuda “arsa” vasfıyla davacıların murisi adına kayıtlı iken, Orman Yönetimi tarafından açılan tapu iptal ve tescil istemli dava nedeniyle ... 3. Asliye Hukuk Mahkemesinin 23/12/2011 tarih ve 2011/432 – 2011/532 sayılı kararı ile tapu kaydının iptali ile taşınmazın orman vasfıyla Hazine adına tesciline karar verilmiş, verilen bu karar temyiz edilmeksizin 12/06/2012 tarihinde kesinleşmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, davacıların, adlarına kayıtlı bulunan taşınmazlarının tapu kaydının iptaline ilişkin mahkeme kararının kesinleşmesinden itibaren 10 yıllık zamanaşımı süresi içerisinde eldeki davayı açmasında, tapu kaydı mahkeme kararı ile iptal edilen arsa niteliğindeki ... Mahallesi ... ada ... parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve TMK'nın 1007. maddesi gereğince davalı Hazineden tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün ONANMASINA, davacı Hazine harçtan muaf olduğundan harç alınmamasına, davalıdan aşağıda yazılı kalan harcın alınmasına ve peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 31/03/2021 gününde oybirliğiyle karar verildi.
