@@ -1,0 +1,16 @@
+9. Ceza Dairesi 2020/7753 E. , 2021/1847 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik
+Hüküm : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+CMK'nın 231/6-c maddesinde; suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın, aynen iade, suçtan önceki hale getirme veya tazmin suretiyle giderilmesi halinde, maddedeki diğer koşulların da varlığı halinde fail hakkında hükmün açıklanmasının geri bırakılmasına karar verilebileceği hüküm altına alınmıştır.
+Yargıtay Ceza Genel Kurulunun 17/02/2015 tarih ve 2014/7-297 Esas, 2015/3 Karar sayılı ilamında vurgulandığı üzere; mahkemece, failin işlediği suç nedeniyle mağdurun veya kamunun zararı tespit edilerek, ödeme iradesini ortaya koyup hükmün açıklanmasının geri bırakılmasına karar verilmesini talep eden sanığa bu miktar bildirilerek zararı karşılayıp karşılamayacağı açıkça sorulduktan sonra sonucuna göre hakkındaki hükmün açıklanmasının geri bırakılıp bırakılmayacağına karar verilmelidir.
+Yargıtay Ceza Genel Kurulunun 26/05/2015 tarih ve 2013/3-546 Esas, 2015/163 Karar ve 03/02/2009 tarih ve 2008/11-250 Esas, 2009/13 Karar sayılı kararlarında vurgulandığı üzere; CMK'nın 231. maddesinin uygulanmasında, suçun işlenmesi nedeniyle mağdurun oluşan zararının, kanaat verici basit bir araştırma ile belirlenecek maddi zararların esas alınması, manevi zararların bu kapsama dahil edilmemesi gerektiği kabul edilmiştir.
+Tefecilik suçunda; tefecilik yapan failden faiz, komisyon veya başka adlar karşılığında ödünç para alan kişiler, suçun doğrudan mağduru olmadıklarından, CMK'nın 231. maddesinin uygulanmasında bu kişilerin maddi zararlarının göz önüne alınamayacağı açıktır. Nitekim 6098 sayılı Türk Borçlar Kanunu'nun "Kesin hükümsüzlük" başlıklı 27. maddesi karşısında yasanın emredici normlarına aykırı olarak düzenlenen bir tefecilik sözleşmesi nedeniyle, sözleşme taraflarının doğrudan veya dolaylı olarak hukuki korumadan yararlanmaları olanaksızdır.
+Tefecilik suçu nedeniyle kamunun zararına ilişkin olarak ise; yukarıda vurgulanan Yargıtay Ceza Genel Kurulunun 26/05/2015 tarih ve 2013/3-546 Esas, 2015/163 Karar ve 03/02/2009 tarih ve 2008/11-250 Esas, 2009/13 Karar sayılı kararları karşısında, tefecilik fiili nedeniyle oluşan kamunun maddi zararının, kanaat verici basit bir araştırma ile tespit edilebilecek nitelikte olmadığından CMK'nın 231. maddesinin uygulanmasında göz önüne alınamayacaktır.
+Sonuç olarak; tefecilik suçlarından kurulan hükümlerde CMK'nın 231. maddesinin uygulanmasında, aynı Yasa'nın 231/6-c maddesindeki "Zararın giderilmesi" koşulunun aranması olanaksızdır.
+Bu açıklamalar ışığında dosya kapsamı, bilgi ve belgelere göre;
+Mahkemece sanığa hükmün açıklanmasının geri bırakılmasını kabul edip etmediğinin sorulması sonrasında, CMK'nın 231/5 ve 231/6-a-b madde ve bentleri kapsamında değerlendirme yapılması gerekirken "Devlet hazinesinin oluşan zararını gidermediği" gerekçesi ile sanık hakkında CMK'nın 231. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, katılan Hazine vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'nın 321. maddelesi uyarınca hükmün BOZULMASINA, 31/03/2021 tarihinde oy birliğiyle karar verildi.
