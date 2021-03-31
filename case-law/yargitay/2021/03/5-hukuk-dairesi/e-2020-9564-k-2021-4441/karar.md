@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/9564 E. , 2021/4441 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davalarından dolayı yapılan yargılama sonunda: Davanın reddine ilişkin ilk derece mahkemesinin kararına karşı asıl ve birleştirilen dosya davacıları vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 8. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 2. Asliye Hukuk Mahkemesinin 2014/374 E. - 2015/384 K. sayılı kararının Yargıtay'ca incelenmesi asıl ve birleştirilen dosya davacıları vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Asıl ve birleşen dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın reddine ilişkin olarak verilen karara karşı, asıl ve birleşen dosya davacı vekillerince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 8. Hukuk Dairesince HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine dair kurulan hüküm, asıl ve birleştirilen dosya davacıları vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; dava konusu taşınmazın davalı idarece kamulaştırılmasına karar verildiği, davacılar murisi ... tarafından kamulaştırma bedelinin artırılması davası açıldığı, davanın kabulüne karar verildiği, kararın Dairemiz 3800 E – 6032K. ilamı ile düzeltilerek onanma kararı üzerine kesinleşmesi ile kamulaştırma işleminin kesinleştiğinden bahisle davanın reddine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Asıl ve birleştirilen dosya davacıları vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 31/03/2021 gününde oybirliğiyle karar verildi.
