@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2020/5906 E. , 2021/3111 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 20. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Eskişehir 3. Asliye Hukuk Mahkemesince verilen 19.10.2018 tarih ve 2016/656 E. - 2018/951 K. sayılı kararın davacılar vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nce verilen 13.03.2020 tarih ve 2019/10 E- 2020/364 K. sayılı kararın Yargıtay'ca incelenmesi davacılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkillerine ait tasarımın davalı tarafça ayırt edilemeyecek derecede benzerinin kullanıldığını ileri sürerek tasarıma tecavüzün ve haksız rekabetin tespitine, menine, 5.000,00 TL maddi, 5.000,00 TL manevi tazminatın tahsiline karar verilmesini istemiştir.
+Davalı vekili, tecavüz iddiasına dayanak kullanımların müvekkiline ait olmadığını savunarak davanın pasif husumet yokluğundan reddine karar verilmesini istemiştir.
+İlk Derece Mahkemesince, tecavüz olduğu iddia edilen tabelanın davacıya ait olmadığı dolayısıyla davalının pasif husumet ehliyetinin bulunmadığı, gerekçesi ile davanın davalının pasif husumet ehliyeti yokluğundan reddine karar verilmiştir.
+Karar karşı davacılar vekilince istinaf isteminde bulunulmuştur.
+Bölge Adliye Mahkemesince, İlk Derece Mahkemesi ile aynı gerekçe ile davacı vekilinin istinaf isteminin esastan reddine karar verilmiştir.
+Kararı, davacılar vekili temyiz etmiştir.
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf başvurusunun HMK'nın 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davacılar vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı bakiye 4,90 TL temyiz ilam harcının temyiz eden davacılardan alınmasına, 31.03.2021 tarihinde kesin olarak oybirliğiyle karar verildi.
