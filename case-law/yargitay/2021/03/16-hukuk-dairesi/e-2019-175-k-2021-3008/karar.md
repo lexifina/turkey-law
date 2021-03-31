@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2019/175 E. , 2021/3008 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... İlçesi ... Köyü çalışma alanında bulunan 184 ada 11 parsel sayılı 15.256,39 metrekare yüzölçümündeki taşınmaz, irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle, ... ve müşterekleri adına tespit edilmiştir. Davacı ... ve arkadaşları, kazandırıcı zamanaşımı zilyetliğine dayanarak, kendilerine ait 184 ada 14 parsel sayılı taşınmazın bir bölümünün, davalılara ait çekişmeli 184 ada 11 parsel içerisinde tespit gördüğünü ileri sürerek, söz konusu bölüme ilişkin tespitin iptali ile adlarına tescili istemiyle dava açmışlardır. Mahkemece, usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli 184 ada 11 ile 14 parsel sayılı taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacı ... ve müşterekleri vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davacı vekilinin bilirkişi raporuna yönelik beyanında, fen bilirkişi raporunda (A) harfi ile gösterilen 170 metrekare bölümün davacı adına tespit edilen taşınmazın içinde kaldığını belirterek, bu bölümün davacı adına tespit edilmesini talep ettiğine göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacılardan alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 31.03.2021 gününde oybirliği ile karar verildi.
