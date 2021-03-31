@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2017/37413 E. , 2021/3842 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık hakkında TCK’nın 157/1 maddesi uyarınca da kamu davası açıldığı halde bu suçla ilgili herhangi bir hüküm kurulmadığı anlaşılmakla, sanık hakkında “Dolandırıcılık” suçundan zamanaşımı içinde karar verilmesi mümkün görülmüştür.
+Katılanlar ... ve ...'nin karı koca oldukları, genelde yurt dışında kaldıkları, yurda geldiklerinde sanık ile tanıştıkları, sanığın emlakçı olduğu , sanıkla katılanlar arasında katılanlara ait gayrimenkullerin tadilat ve kiralanması dolayısıyla ilişki bulunduğu, sanığın zaman içinde katılanların güvenini kazandığı ve katılanlara ait dairelerden birine kiracı olarak yerleştiği, söz konusu daire dolayısıyla birikmiş aidat borçları olduğunu sanığın katılanlara bildirdiği, bunun üzerine katılanların aidatlarını ödemek için 4.500 TL para verdikleri, sonradan yöneticinin katılanlardan birikmiş aidatları istediğinde, sanığa ödemesi için verdikleri 4.500 TL aidatın ödenmediğini öğrendiklerinin iddia olunduğu olayda;
+Sanığın, katılanlardan aidat bedelleri bulunduğundan bahisle 4.500 TL alıp bu borcu ödememesi karşısında, sanığın, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaşmaya tabi olan TCK'nın 155/1. maddesinde düzenlenen güveni kötüye kullanma suçundan mahkumiyeti yerine, yazılı şekilde sanığın beraatine hükmolunması,
+Kanuna aykırı olup katılanlar vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, 31.03.2021 tarihinde oybirliğiyle karar verildi.
