@@ -1,0 +1,17 @@
+6. Ceza Dairesi 2020/8042 E. , 2021/6417 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan kısmi iptal kararı gözetilmek suretiyle 5237 sayılı TCK' nın 53. maddesinin infaz aşamasında uygulanması mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1- Sanığın kamera görüntülerine göre hırsızlık eylemini saat 19.41 sıralarında gerçekleştirdiği, suç tarihinde güneşin Çayeli’nde saat 18.27’de batmış olması ile yaz saati uygulaması dikkate alındığında eylemin gece gerçekleştiğine dair kesin delil bulunmadığı halde, şüpheden sanık yararlanır ilkesi gereği hırsızlık eyleminin gündüz vakti işlendiğinin kabul edilmesi gerekirken 5237 sayılı TCK'nın 143. maddesince artırım yapılıp yazılı şekilde hüküm kurularak sanık hakkında fazla ceza tayin edilmiş olması,
+2- Açıklanan sebeplerle sanığın eyleminin, 5237 sayılı TCK'nın 141. maddesine uyduğu gözetilerek hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren, 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçunun uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanun’un 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanunu’n 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+3- Sanığın, soruşturma aşamasında çay kesme motoru ve aparatını bıraktığı iş yerini, kolluk görevlilerine söylemek suretiyle katılana iadesini sağladığının anlaşılması karşısında; 5237 sayılı TCK'nın 168. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanma olanağının karar yerinde tartışmasız bırakılması,
+
+Kabule göre de;
+4- Tekerrüre esas alınan ...Asliye Ceza Mahkemesi'nin 08/07/2010 tarih, 2010/78 esas, 2010/135 karar sayılı ilamına konu 5237 sayılı TCK'nın 157/1. maddesindeki dolandırıcılık suçunun, 24/11/2016 tarihinde kabul edilen 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi gereğince uzlaşma kapsamına alındığının anlaşılması karşısında; anılan ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre, sanık hakkında tekerrür hükümlerinin uygulanma koşullarının takdiri gerekliliği,
+Bozmayı gerektirmiş, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 31/03/2021 tarihinde oy birliği ile karar verildi.
