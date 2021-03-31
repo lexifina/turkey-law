@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2020/4437 E. , 2021/4523 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesinin 5. Hukuk Dairesinin istinaf isteminin kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca ilk derece mahkemesi kararı kaldırılarak esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca ilk derece mahkemesi kararı kaldırılarak yeniden esas hakkında karar verilmesine ilişkin olarak İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince verilen hüküm, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; kapama zeytinlik niteliğindeki Bursa İli, Nilüfer İlçesi, Büyükbalıklı Mahallesi 2011 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesine ilişkin ilk derece mahkemesinden verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince kısmen kabulü ile ilk derece mahkemesi tarafından %200 oranında uygulanan objektif değer artış oranı %230'a çıkartılmak suretiyle hesaplanan fark bedelin depo edilmesi suretiyle yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle; davacı idare vekilinin temyiz itirazları yerinde değildir.
+Davalı vekilinin temyizine gelince;
+3'er aylık vadeli mevduatta nemalandırılmasına karar verilen fark bedel 57.967,64-TL davalıya karar tarihi itibariyle ödenemeyeceğinden, 2942 sayılı Kamulaştırma Kanununun 10/9.fıkrası uyarınca işletilecek yasal faizin bitiş tarihinin kararın kesinleşme tarihi olması gerektiği düşünülmeden fark bedele karar tarihine kadar yasal faiz işletilmesine karar verilmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi kararının; (B) bendinin 2 nolu alt bendindeki (karar tarihi olan 27/02/2020 tarihine) ibaresinin hükümden çıkartılmasına, yerine (kesinleşme tarihine) ibaresinin eklenmesine ,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi'ne GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 31/03/2021 gününde oybirliğiyle karar verildi.
