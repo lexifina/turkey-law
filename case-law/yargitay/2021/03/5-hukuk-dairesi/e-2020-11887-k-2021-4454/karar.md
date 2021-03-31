@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2020/11887 E. , 2021/4454 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Dava, kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili istemine ilişkindir.Mahkemece, uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.Arsa niteliğindeki ... İli, ... İlçesi, ... Köyü 165 ada 3 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak,
+1-Bozma öncesi hükme esas alınan bilirkişi raporunda; dava konusu taşınmazın yüzölçümü, geometrik durumu ve enerji nakil hattının güzergahı dikkate alınarak taşınmazın tamamında meydana gelecek değer düşüklüğü oranının %0,7 olarak tespit edilip bedele yansıtılarak hesaplama yapıldığı ve bu husus bozma kapsamı dışında kaldığından bozma sonrası hükme esas ek bilirkişi raporunda %3,7 olarak tespit edilmek suretiyle davalı idarenin usuli kazanılmış hakkı ihlal edilerek fazla irtifak bedeli tespiti,
+2- Davacı ...’ın 29/10/2018 tarihinde vefat ettiği anlaşılmakla, gerekçeli karar başlığında muris yerine mirasçıların adlarının yazılması gerektiğinin düşünülmemesi,Doğru görülmemiştir.Hükmün yukarıda açıklanan gerekçelerle taraf vekillerinin temyiz istemlerinin kabulü ile BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 31/03/2021 gününde oybirliğiyle karar verildi.
