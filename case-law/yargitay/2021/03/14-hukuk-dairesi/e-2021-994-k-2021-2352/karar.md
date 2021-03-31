@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2021/994 E. , 2021/2352 K.
+
+"İçtihat Metni" 14. Hukuk Dairesi
+
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 20.10.2008 gününde verilen dilekçe ile asıl davada ortaklığın giderilmesi; birleştirilen davada ise İcra İflas Kanunu 121'inci maddesi uyarınca ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; asıl davanın kabulüne, birleştirilen davanın açılmamış sayılmasına dair verilen 11.02.2014 günlü hükmün Yargıtayca incelenmesi davalılardan Hazine vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Asıl dava, ortaklığın giderilmesi; birleştirilen dava ise İcra ve İflas Kanununun 121'inci maddesi uyarınca alınan yetki belgesine dayalı olarak açılan ortaklığın giderilmesi istemine ilişkindir.
+Davacı vekili, 1139 ada 48 parsel sayılı taşınmazdaki ortaklığın aynen taksim, mümkün olmazsa satış suretiyle giderilmesini talep etmiştir.
+Mahkemece, asıl davanın kabulü ile taşınmazdaki ortaklığın satış suretiyle giderilmesine; birleştirilen davanın ise açılmamış sayılmasına karar verilmiştir.
+Hükmü, davalı ... vekili temyiz etmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, tarafları için benzer sonuçlar doğuran davalardır.
+Paydaşlığın giderilmesi davasını paydaşlardan biri veya birkaçı diğer paydaşlara karşı açar. HMK'nın 27. maddesi uyarınca davada bütün paydaşların yer alması zorunludur. Paydaşlardan veya ortaklardan birinin ölümü halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Somut olayda; dava, ortaklığın giderilmesi davasıdır. Davanın açıklanan bu niteliğiyle, çekişmeli taşınmazın tapu kaydında malik olarak görünen kişilerin ve mirasçılarının tamamının davada taraf olarak yer alması gerekir. Ortaklığın giderilmesi davalarında paydaşların paylarını temlik etmeleri veyahut ölmeleri nedeniyle davacının tüm paydaşları tanıması ve bilmesi mümkün olmayabilir. Ölü kişi hakkında dava açılamaz ise de, ortaklığın giderilmesi davalarının özelliği ve usul ekonomisi dikkate alınarak ölü paydaşın mirasçılarının saptanması ve davanın belirlenen mirasçılara yöneltilmesinin sağlanması suretiyle taraf teşkili sağlanarak yargılamaya devam edilmesi gerekir. Dava konusu taşınmaz hissedarlarından ...’ın dava tarihinden (20.10.2008) önce 10.01.1984 tarihinde öldüğü ancak murisin davada taraf olarak gösterildiği anlaşılmaktadır. Mahkemece, hükümden sonra dosyaya ibraz edilen mirasçılık belgesi çerçevesinde ölü paydaş ...'ın tüm mirasçılarının davaya usulüne uygun katılımının sağlanmasından sonra yargılama sonucuna göre karar verilmesi gerekirken yazılı şekilde taraf teşkili sağlanmadan karar verilmesi doğru görülmemiş, bu sebeple hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA, sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, 31.03.2021 tarihinde oy birliği ile karar verildi.
