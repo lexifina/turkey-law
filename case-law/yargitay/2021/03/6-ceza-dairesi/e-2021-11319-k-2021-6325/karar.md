@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/11319 E. , 2021/6325 K.
+
+"İçtihat Metni"
+
+Sanıklar ..., ..., ... ve ... hakkında, hırsızlık, işyeri dokunulmazlığını ihlal ve mala zarar verme suçlarından dolayı yapılan yargılama sonucunda, ... 1. Asliye Ceza Mahkemesinin 26/02/2014 Tarih, 2011/678 Esas ve 2014/119 Karar sayılı kararı ile sanıklar hakkında verilen mahkumiyet hükümlerine yönelik temyizler üzerine, Yargıtay (Kapatılan) 13. Ceza Dairesinin 20/09/2018 Tarih, ...Karar sayılı ilamı ile sanıklar ..., ..., ... ve ... hakkında mala zarar verme suçu yönünden temyiz isteminin reddine, sanık ... hakkında işyeri dokunulmazlığını ihlal suçu yönünden hükmün onanmasına ve tüm sanıklar hakkında hırsızlık suçundan kurulan hükümlerin bozulmasına karar verilerek, dosyanın mahalline gönderildiği, ancak mahkemece düzenlenen 23/11/2020 tarihli ve 2018/428 Esas sayılı tutanak ile 2011/678 Esas ve 2014/119 Karar numarası yazılı dosyada sanıklar ..., ... ve ... hakkında işyeri dokunulmazlığı ihlal suçundan hüküm kurulduğu ve tebliğnamede görüş bildirildiği halde, maddi hata sonucu bu suç yönünden karar verilmediği; sanıklar ..., ... ve ... hakkında işyeri dokunulmazlığı ihlal suçu yönünden temyiz incelemesinin yapılması talebinde bulunulması üzerine dosya Dairemize gönderilmekle okunarak gereği görüşülüp düşünüldü:
+
+T Ü R K M İ L L E T İ A D I N A
+
+Sanıklar ..., ... ve ...'ın iştirak edip etmediği hususundaki mevcut şüphenin somut olayda giderilemediği anlaşılmakla, sanıkların tüm aşamalarda suçu kabul etmediği de göz önüne alındığında, diğer sanıklar ... ve ...ın atfı cürmü dışında sanıkların yüklenen işyeri dokunulmazlığını ihlal suçunu işlediklerine ilişkin hükümlülüklerine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı kanıt bulunmaması nedeniyle, sanıkların atılı suçtan ayrı ayrı beraatleri yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanıklar ..., ..., ...'un temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 31.03.2021 tarihinde oybirliği ile karar verildi.
