@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2020/10213 E. , 2021/4443 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkin olarak açılan davanın kabulüne dair verilen kararın, dava konusu taşınmazın tapu kaydındaki değişiklik sonucu infaza elverişli olmaması nedeniyle bu yönden tavzihi isteminden dolayı yapılan inceleme sonunda: Tavzih isteminin reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Talep, Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkin olarak açılan davanın kabulüne dair verilen kararın, dava konusu taşınmazın tapu kaydındaki değişiklik sonucu infaza elverişli olmaması nedeniyle hükmün bu yönden tavzihi istemine ilişkindir.
+Mahkemece, tavzih isteminin reddine karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.
+Yapılan incelemede; kesinleşen mahkeme kararı ile dava konusu taşınmazlardan ... Mahallesi ... parselin 71,77 m²'lik kısmının bedeline hükmedildiği ve bu kısımdaki tapunun iptal edildiği; ancak Kadastro Kanunu’nun 22/a maddesi gereğince dava konusu taşınmazın ... ada ... parsel olduğu ve yüzölçümünde meydana gelen değişiklik sebebiyle kararın infaz edilemediği anlaşılmıştır.
+HMK.nın 305.maddesinde yer alan; ''Hüküm yeterince açık değilse veya icrasında tereddüt uyandırıyor yahut birbirine aykırı fıkralar içeriyorsa icrası tamamlanıncaya kadar taraflardan her biri hükmün açıklanmasını veya tereddüt ya da aykırılığın giderilmesini isteyebilir'' hükmü gözetildiğinde, dava konusu taşınmazın tapu miktarı ile parsel numarasının değiştiği dikkate alındığında, tavzihin talebinin reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmamasına, 31/03/2021 gününde oybirliğiyle karar verildi.
