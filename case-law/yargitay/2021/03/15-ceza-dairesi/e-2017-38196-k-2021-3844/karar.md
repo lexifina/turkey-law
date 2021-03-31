@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2017/38196 E. , 2021/3844 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni Kötüye Kullanma
+HÜKÜM : 1- Sanık ... hakkında; CMK 223/2-e. maddesi uyarınca Beraat
+2- Sanık ... hakkında güveni kötüye kullanma suçundan TCK'nun 155/2, 62, 52/1-2-3, 51/3. maddeleri uyarınca mahkumiyet
+
+Güveni kötüye kullanma suçundan sanık ...'ın beraatine, sanık ...'un ise mahkumiyetine ilişkin hükümler O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ... hakkında mahkumiyet kararına hükmolunması sırasında kabul edilen gerekçeye göre, uygulanan yasa maddesinin TCK155/1. maddesi yerine, TCK 155/2. maddesi olarak gösterilmesinin mahallinde düzeltilmesi mümkün görülmüştür.
+Aynı araç içerisinde müşteki ile birlikte dolaşan sanıklardan ...'ın, oyun oynayacağını söyleyerek müştekiden telefonunu aldıktan sonra vermeyip ortalıktan kaybolduğu ve sanık ... ile müştekiye telefonu vermeyeceği yönünde haber gönderdiği, sonrasında ise suça konu telefonun sanık ...'ya ait sim kartı ile devam eden iki gün boyunca kullanıldığının iddia olunduğu olayda;
+1) Katılan ...'ın soruşturma aşamasında detaylı alınmayan ifadesine dayanılarak ve sanıkların aşamalarda değişen beyanlar arasındaki çelişkiler giderilmeden , yeterli olmayan gerekçe ile sanık ... hakkında beraat , sanık ... hakkında mahkumiyet kararı verilmesi,
+a) Sanık ..., katılana ait cep telefonunu katılanın rızası ile aldıysa, uzlaştırma kapsamında kalan TCK'nın 155/1. maddesi uyarınca sanığın; hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini zorunluluğu, diğer sanık ... eyleminin ise uzlaştırma kapsamındaki TCK 165 maddesinde düzenlenen suç eşyasının satın alınması veya kabul edilmesi suçuna temas ettiği gözetilmeden, yazılı şekilde hüküm tesisi,
+b) Sanık ..., katılana ait cep telefonunu almayıp, diğer sanık ... katılanın rızası ve haberi olmasızın suça konu telefonu araçtan aldıysa, sanık ...'nın , hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaşmaya tabi olan TCK'nın 141/1. maddesinde düzenlenen hırsızlık suçundan mahkumiyeti yerine, suç vasfında yanılgıya düşülerek yazılı şekilde güveni kötüye kullanma suçundan hüküm kurulması,
+Kanuna aykırı olup, O yer Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, 31.03.2021 tarihinde oybirliğiyle karar verildi.
