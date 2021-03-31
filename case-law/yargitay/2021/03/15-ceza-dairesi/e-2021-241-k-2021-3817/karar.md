@@ -1,0 +1,7 @@
+(Kapatılan)15. Ceza Dairesi 2021/241 E. , 2021/3817 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Sanık hakkında nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından ... Ağır Ceza Mahkemesi'nin 2011/230 esas ve 2012/87 karar sayılı ilamı ile verilen hükmün açıklanmasının geri bırakılması kararının kesinleşmesinden sonra beş yıllık denetim süresi içerisinde yeni bir suç işlemesi nedeniyle yeniden esasa kaydedilip, duruşma açılması üzerine, atılı suçlardan verilen sanığın mahkûmiyetine dair hükümler, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Anayasa'nın 141, 5271 sayılı CMK'nın 34/1, 230 maddeleri ile 1412 sayılı CMUK' un 308/7 maddeleri uyarınca, mahkeme kararlarının Yargıtay denetimine imkan verecek biçimde açık ve gerekçeli olması ve Yargıtay’ın bu işlevini yerine getirmesi için gerekçe bölümünde, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi, ulaşılan kanaat ve delillerle sonuç arasında bağ kurulması, mahkemece hükmün açıklanmasının geri bırakılmasına karar verilen ilk hükmün gerekçesiyle birlikte aynen açıklanması gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 31/03/2021 tarihinde oybirliği ile karar verildi.
