@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2018/6150 E. , 2021/3268 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Mahkumiyet
+
+1- Sanık ...’ın temyiz dışı sanık ... yerine motorlu taşıt sürücü adayları sınavına girip “Motorlu Taşıt Sürücü Adayları Sınav Cevap Kağıdını" doldurduğu, sınav bitiminde yapılan kontrolde yakalandığından bahisle resmi belgenin düzenlenmesinde yalan beyan suçundan açılan kamu davasında; 02/11/2013 tarihli tutanak içeriği ve sanık savunmasından, olayın cevap kağıdının doldurularak tüm soruların cevaplanması, sınav salonunda görevli olan salon başkanı ve sınav gözetmenine teslim edilip bu kişiler tarafından imzalanmasından sonra gelen denetmenlerce farkedilmesi ile ortaya çıktığının anlaşılması karşısında sanığın eyleminin TCK'nin 204/1. maddesinde düzenlenen resmi belgede sahtecilik suçunu oluşturacağı gözetilmeden suç vasfında yanılgıya düşülerek resmi belgenin düzenlenmesinde yalan beyan suçundan hüküm kurulması,
+2- Kabule göre de;
+a) Sanığa isnat edilen ve üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren “resmi belgenin düzenlenmesinde yalan beyan” suçundan dolayı kurulan hükümden sonra 19/08/2020 tarihinde 31218 sayılı Resmi Gazete’de yayımlanan Anayasa Mahkemesinin 25/06/2020 tarih ve 2020/16-2020/33 sayılı kararı ile 5271 sayılı Ceza Muhakemesi Kanunu’na 17/10/2019 tarihli 7188 sayılı Kanunun 31. maddesiyle eklenen geçici 5. maddesinin (d) bendinde yer alan “kovuşturma evresine geçilmiş” ibaresinin, aynı bentte yer alan “basit yargılama usulü” ibaresi bakımından Anayasa’ya aykırı bulunarak iptal edilmiş olması nedeniyle, sanığın hukuki durumunun yeniden değerlendirilmesi zorunluluğu,
+b) 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. gereğince gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, aleyhe temyiz olmadığından ceza miktarı itibarıyla kazanılmış hakkın saklı tutulmasına, 31/03/2021 tarihinde oybirliği ile karar verildi.
