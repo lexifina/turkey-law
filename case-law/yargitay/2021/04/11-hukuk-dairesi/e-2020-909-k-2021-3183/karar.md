@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2020/909 E. , 2021/3183 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 17. Asliye Ticaret Mahkemesi'nce verilen 16.10.2018 gün ve 2014/1106 - 2018/388 sayılı kararı bozan Daire'nin 27.11.2019 gün ve 2019/470 - 2019/7588 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili; müvekkilinin 03.07.2009 tarihinde Kadıköy-Avcılar-Büyükçekmece seferini yapan deniz otobüsünde yolcu olarak bulunduğunu, son durak olan Büyükçekmece'de inerken iniş platformunun çok dik ve inişe elverişsiz olması sebebiyle düşerek yaralandığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 500 TL maddi ve 20.000.-TL manevi tazminatın faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiş, 01.10.2018 tarihli ıslah dilekçesi ile talebini 24.936.-TL'ye yükseltmiştir.
+Davalı vekili; davaya bakma görevinin İstanbul Denizcilik İhtihasas Mahkemesi'ne ait olduğundan bahisle görevsizlik kararı verilmesini, deniz otobüsünden inen bir çok yolcu olmasına rağmen yaralanan tek yolcunun davacı olduğunu, davacının şahsi kusuru olduğunu savunarak davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizce bozulmuştur.
+Bu kez davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 10,30 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 520,95 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 01.04.2021 tarihinde oybirliğiyle karar verildi.
