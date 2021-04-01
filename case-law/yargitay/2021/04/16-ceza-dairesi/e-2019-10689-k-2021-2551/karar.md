@@ -1,0 +1,17 @@
+16. Ceza Dairesi 2019/10689 E. , 2021/2551 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1 maddesi, TCK’nın 62, 53, 58/9, 63. maddeleri uyarınca mahkûmiyet
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan inceleme sonunda;
+I) Sanık ... yönünden;
+Toplanan deliller suçun sübuta erdiği hususunda vicdani kanaatin oluşması için yeterli olup, şüpheye yer bırakmamış olması karşısında; sanığın ByLock kullanıp kullanmadığının tespiti için ayrıntılı ByLock tespit değerlendirme raporlarının beklenmemesi sonuca etkili görülmemiştir.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık ... ve müdafiinin temyiz
+dilekçelerinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükümlerin ONANMASINA,
+II) Sanık ... yönünden;
+ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını kullandığının kuşkuya yer vermeyecek teknik verilerle tespiti halinde, ByLock kullanıcısı olduğuna dair delilin atılı suçun sübutu açısından belirleyici nitelikte olması karşısında, ilgili birimlerden ayrıntılı ByLock tespit ve değerlendirme raporlarının yeniden istenmesi, bulunmaması durumunda CGNAT ve HTS kayıtları getirtilerek bu kayıtlar üzerinde uzman kişiler aracılığı ile bilirkişi incelemesi yaptırılarak sanığın ByLock kullanıp kullanmadığının tespit edilmesi, yine UYAP veri havuzundan araştırma yapılarak sanık hakkında herhangi bir itirafçı beyanı olup olmadığının saptanması halinde ifadelerinin dosya içerisine getirtilmesi, sanık hakkında düzenlenen veri inceleme raporuna dayanak delilin elde edilişine ilişkin "gizli tanık Garson" un daha önce hakim huzurunda verdiği ifadeye dair tutanaklar ve CMK'nın 134. maddesine göre alınan mahkeme kararı ve veri inceleme raporunun temin edilmesi, tüm bu delillerin CMK’nın 217. maddesi uyarınca duruşmada sanık ve müdafiine okunup diyeceklerinin sorulduktan sonra sanığın hukuki durumunun takdir ve tayini gerekirken yazılı şekilde eksik araştırmayla hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle BOZULMASINA, sanığın üzerine atılı suçun niteliği ve bozma sebeplerine göre tahliye talebinin reddi ile tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Çankırı Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 20. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.04.2021 tarihinde oy birliğiyle karar verildi.
