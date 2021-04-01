@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2020/8862 E. , 2021/4649 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nun 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nun 1007. maddesi uyarınca tazmini istemine ilişkindir.
+Mahkemece, bozma kararına uyularak ıslah harcı tamamlatılmış ve davanın kabulü ile 46.652,00 TL'nin kesinleşme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosyanın incelenmesinden, Samsun İli, Atakum İlçesi, ... Mahallesi, 2561 ada 9 parsel sayılı, 466,52 m² yüzölçümlü, arsa vasıflı taşınmazın 01.07.1996 tarihinde imar uygulaması sebebiyle 2369/2400 hisse ile Hazine, 31/2400 hisse ile dava dışı Metin Kurt adına tescil edildiği, davacının taşınmazın 31/2400 hissesini 01.11.1996 tarihinde satın aldığı, Orman Yönetimi tarafından açılan tapu iptali ve tescil davası sonucu Samsun 1. Asliye Hukuk Mahkemesinin 2009/76 esas, 2009/311 karar sayılı kararıyla taşınmazın tamamının tapu kaydının iptali ile orman vasfıyla Hazine adına tesciline karar verildiği, kararın temyiz incelemesinden geçerek 30/03/2010 tarihinde kesinleştiği, eldeki davanın 01/09/2014 tarihinde açıldığı anlaşılmaktadır.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, davacının, adına kayıtlı bulunan taşınmazının tapu kaydının iptaline ilişkin mahkeme kararının kesinleşmesinden itibaren 10 yıllık zamanaşımı süresi içerisinde eldeki davayı açmasında, tapu kaydı mahkeme kararı ile iptal edilen arsa niteliğindeki ... Mahallesi, 2561 ada 9 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve TMK'nun 1007. maddesi gereğince davalı Hazineden tahsiline karar verilmesinde bir isabetsizlik görülmemiştir. Bu nedenle davalı Hazine vekilinin sair temyiz itirazları yerinde değildir. Ancak;
+Davacı, tazminat istemine konu tapusu iptal edilen ... Mahallesi 2561 ada 9 parsel sayılı taşınmazın 31/2400 hissesinin maliki iken taşınmazın tamamının maliki imiş gibi taşınmazın tamamının değeri oranında tazminata karar verilmesi,
+Doğru görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olduğundan, hükmün açıklanan nedenlerle BOZULMASINA, 01/04/2021 gününde oybirliğiyle karar verildi.
