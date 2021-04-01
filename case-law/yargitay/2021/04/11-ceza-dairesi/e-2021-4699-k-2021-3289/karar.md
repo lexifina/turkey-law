@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2021/4699 E. , 2021/3289 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+Sanığın yokluğunda açıklanan hüküm, usulüne uygun olarak sanığa tebliğ edilmeden, sanık müdafii sıfatıyla Av. ...'nin öğrenme üzerine 21.01.2016 tarihinde verdiği temyiz dilekçesinin süresinde olduğu kabul edilerek yapılan incelemede;
+1-Hükmün açıklanmasının geri bırakılması kararının kesinleşmesinden sonra hükmün açıklanmasını gerektiren koşulların oluşup oluşmadığının tespiti bakımından, duruşma açılarak sanığa meşruhatlı davetiye çıkarılarak duruşmadan haberdar edilmesi gerektiği gözetilmeden ve duruşma açılmadan tensip zaptı ile dosya üzerinden yargılama yapılmak suretiyle sanığın savunma hakkının kısıtlanması,
+2-Ayrıntıları Yargıtay Ceza Genel Kurulu’nun 18.11.2014 tarihli 2013/830 Esas ve 2014/502 Karar sayılı ilamında belirtildiği üzere; CMK'nin 231/11. maddesine göre hükmün açıklanmasına dair kararda, Türkiye Cumhuriyeti Anayasası'nın 141/3, CMK'nin 34 ve 230. maddeleri uyarınca gerekçe bölümünde iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi, bu delillere göre ulaşılan sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması, delillerle sonuç arasında bağ kurulması gerektiğinden; somut olayda sanığın sabit kabul edilen fiilinin ne olduğu belirtilip buna dayanak olan deliller gösterilip tartışılmadan gerekçesiz hüküm kurulması,
+Yasaya aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Kanun‘nun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 01.04.2021 tarihinde oy birliğiyle karar verildi.
