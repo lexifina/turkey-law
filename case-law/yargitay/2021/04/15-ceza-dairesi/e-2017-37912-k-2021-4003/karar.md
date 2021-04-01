@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/37912 E. , 2021/4003 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Güveni kötüye kullanma suçundan sanıkların beraatine ilişkin hükümler, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılanın sanıklardan ...'ye olan 600,00 TL borcunu ödemek amacıyla kredi kartını yanında çalışan tanık ...'na vererek sanık ...'ın yanına gitmesini istediği, ancak sanık ...'ın yanında POS cihazı olmadığını söylemesi üzerine tanık ve sanık ...'ın diğer sanık ...'a ait olduğu iddia edilen iş yerine gittikleri, sanıkların 9.900 TL ekstra kredi adı altında kredi kartından para çektikleri, bu şekilde atılı suçu işledikleri iddia olunan somut olayda;
+Sanık ...'nin savunması ve tanık ...'nun beyanlarında suça konu kredi kartının teslim edildiği söylenen kişilerle ilgili yapılan suç duyurusu sonucu beklenilerek, haklarında dava açılması durumunda kamu davalarının mümkünse birleştirilmesi, sanıklar ... ve ... ile birlikte hareket edip etmediğinin değerlendirilmesi, katılanın kartından ne şekilde işlem yapıldığı hususunun ilgili banka nezdinde araştırılması, 600 TL 'nin ... Mutfak Mobilya Gaziantep POS cihazından çekildiğinin anlaşılması karşısında işlemin hangi şekilde ve kim tarafından yapıldığının belirlenmesi anlatımlarda geçen ... adresinde bulunduğu belirtilen .... Kömürcülük isimli işyerinin de araştırılarak maliye kaydı olup olmadığının, suç tarihi itibariyle kim tarafından hangi amaçla işletildiğinin kolluk ve ilgili vergi dairesinden sorularak tespiti, toplanan delillere göre sanıkların eylemlerinin TCK'nın 245/1.maddesinde yazılı suçu oluşturup oluşturmayacağının tartışılması gerekirken eksik araştırma sonucunda yazılı şekilde sanıkların beraatine hükmedilmesi,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 01/04/2021 tarihinde oybirliğiyle karar verildi.
