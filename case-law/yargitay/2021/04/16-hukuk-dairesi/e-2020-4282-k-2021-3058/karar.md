@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2020/4282 E. , 2021/3058 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Hüküm davacı ... ve davalı Hazine tarafından temyiz edilmiş olup, hükmü temyiz eden davacı ...’ın 28.06.2016 havale tarihli dilekçesi ile davadan feragat ettiğini bildirdiği anlaşılmakla; 6100 sayılı HMK'nın 310. maddesinde feragatın hüküm kesinleşinceye kadar her zaman yapılabileceği, 311. maddesinde de feragatın kesin hükmün sonuçlarını doğuracağı ifade edilmiştir. Buna göre, hükmün kesinleşmesinden önceki herhangi bir aşamada davadan feragat hukuken mümkündür. Ancak, hükümden sonra ortaya çıkan ve temyiz incelemesine usulen engel oluşturan feragat hakkında karar verme yetkisi hükmü veren mahkemeye ait olduğundan, 7251 sayılı Yasa'nın 29. maddesi ile 6100 sayılı HMK’nın 310. maddesine eklenen 3. fıkra uyarınca feragat hususunda ek karar verilmesi ve bundan sonra davacı ... ve davalı Hazinenin temyiz talepleri hakkında Dairemizce temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 01.04.2021 gününde oybirliğiyle karar verildi.
