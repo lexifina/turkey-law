@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/3513 E. , 2021/3177 K.
+
+"İçtihat Metni"MAHKEMESİ :.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 07.02.2017 gün ve 2016/95 - 2017/34 sayılı kararı onayan Daire'nin 23.05.2019 gün ve 2017/4940 - 2019/4104 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin Galatasaray Futbol Takımına ilişkin her türlü tanıtım vasıtalarının kullanılması hususunda Galatasaray Spor Kulübü Derneği ile 19 Eylül 2000 tarihinde imzaladığı sözleşme uyarınca 30 yıllığına sahibi bulunduğu münhasır lisans hakkına dayalı olarak üçüncü şahıslar ile alt lisans sözleşmeleri akdettiğini, davalının Galatasaray Spor Kulübü'nün renklerini, tescilli logo/amblem ve markasını taşıyan çizgi roman ürettiğini/ürettirdiğini, ithal ettiğini, pazarladığını, dağıtımını yaptığını ileri sürerek, davalı şirketin haksız rekabet yaratan eylemlerinin tespitini, önlenmesini ve müvekkilinin mahrum kaldığı kâr ve kazanç kaybı ile uğradığı zararın tazmini amacıyla 30.000.000.000 TL maddi, 5.000.000.000 TL manevi tazminatın tahsilini ve hükmün ilamını talep etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece uyulan bozma ilamına göre, davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 31,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 520,95 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 01.04.2021 tarihinde oybirliğiyle karar verildi.
