@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2017/33336 E. , 2021/3918 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : CMK'nın 223/2-a maddesi uyarınca ayrı ayrı beraat
+
+Nitelikli dolandırıcılık suçundan sanıklar hakkında verilen beraat hükümleri katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanık ...'ın, "...Sigorta" isimli sigorta işleri takip bürosunu işlettiği, katılan kurum tarafından sanıklardan Ahmet'in özel bina inşaatı işine ait işyeri ile ilgili sigorta giriş bildirgelerinde yapılan denetimde, söz konusu işyerinde 2009-2010 yılları arasında diğer sanıkların çalışmamalarına rağmen sanık ... tarafından işyerinde sigortalı olarak gösterildikleri, bu surette nitelikli dolandırıcılık suçunu işledikleri iddia olunan somut olayda,
+1-Sanıklar ..., ... ve ... haklarında nitelikli dolandırıcılık suçundan verilen beraat hükümlerine yönelik yapılan temyiz başvurusunun incelenmesinde;
+Suça konu iş yerinin gerçek bir iş yeri olduğu, işe giriş bildiriminde bulunulan kişilerin isim ve adres bilgilerinin Sosyal Güvenlik Kurumu'na bildirildiği, ilgili kurumun mevzuatı gereği söz konusu işyeri üzerinde denetim yetkisinin bulunduğu, sanıkların kurumun denetim imkanını ortadan kaldıracak mahiyette hileli bir hareketlerinin bulunmadığı ve sanıkların sigorta primlerini katılan kuruma yatırmış olması halinde, 5510 sayılı Kanun’un 89. maddesince primlerin irat kaydedileceği, aynı kanunun 96. maddesince yapılan sağlık harcamalarının da geri alınacağının düzenlendiği, primlerin yatırılmamış olması halinde ise katılan kurumun alacaklarını her zaman tahsil etme imkanının bulunduğu anlaşılmakla; sanıklar hakkında verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin suçun sübuta erdiğine ilişkin temyiz itirazlarının reddiyle beraat hükümlerinin ONANMASINA,
+2-Sanıklar ... ve ... hakkında nitelikli dolandırıcılık suçundan verilen beraat hükümlerine yönelik yapılan temyiz başvurusunun incelenmesinde;
+UYAP ortamından alınan nüfus kayıt örneğine göre, sanık ...'nın hüküm tarihinden sonra 23/04/2018 tarihinde; sanık ...'un hüküm tarihinden sonra 01/08/2020 tarihinde vefat ettikleri anlaşılmakla, TCK’nın 64/1. ve CMK'nın 223/8. maddeleri uyarınca, ölüm nedeniyle haklarında düşme kararı verilip verilmeyeceğinin yerel mahkemece değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca hükümlerin BOZULMASINA, 01/04/2021 tarihinde oybirliğiyle karar verildi.
