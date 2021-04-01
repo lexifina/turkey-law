@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/3960 E. , 2021/3333 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği, nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+14.02.2007 gün ve 26434 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren, suç tarihi ve iddianamenin düzenlendiği tarihte yürürlükte bulunan 5580 sayılı Özel Öğretim Kurumları Kanununun 9/son maddesindeki "Kurumlarda görev yapan yönetici, öğretmen, uzman öğretici ve usta öğreticiler, görevleri sırasında suç işlemeleri veya görevleri nedeniyle kendilerine karşı işlenen suçlardan dolayı 5237 sayılı Türk Ceza Kanununun uygulanması ve ceza kovuşturması bakımından kamu görevlisi sayılır.” amir hükmünün yer aldığı ayrıca anılan Yasanın 9. maddesinin 5. fıkrasının b bendi gereğince 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun hükümleri uyarınca soruşturma iznine tabi bulunduğu, dosya kapsamında Gönen Özel Yeni Altı Eylül Özel Eğitim ve Rehabilitasyon Merkezinde sınıf öğretmeni olarak görev yapan sanıklar ..., ...,... , ... ile kurum müdürü olan sanık ... hakkında soruşturma izni bulunmadığı, Gönen Kaymakamlığı’nın 16.10.2012 ve 31.10.2012 tarihi eylemlerin 4483 sayılı Yasa kapsamına girmediğine dair cevabi müzekkereleriyle yetinilerek, usulüne uygun soruşturma izni alınmadan, genel hükümlere göre açılan davaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 01.04.2021 tarihinde oy birliği ile karar verildi.
