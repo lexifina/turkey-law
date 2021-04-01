@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/2934 E. , 2021/4622 K.
+
+"İçtihat Metni"MAHKEMESİ : Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesince istinaf istemlerinin esastan reddi ile ilk derece mahkemesinin kararının harca ilişkin bendinin düzeltilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı taraf vekilleri tarafından yapılan istinaf başvurusunun Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesince bedel yönünden HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine, davalı idarenin harçtan muaf olduğundan bahisle HMK’nun 353-1-b-3 maddesi uyarınca yeniden esas hakkında hüküm kurmak suretiyle düzeltilerek karar verilmiş olup; hüküm, davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki Sakarya İli, Adapazarı İlçesi, ... Mahallesi 156 ada 30 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak değer biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline ilişkin ilk derece mahkemesince verilen karara karşı yapılan istinaf başvurusunun bedel yönünden HMK'nun 353/1-b-1 maddesi uyarınca esastan reddi ile harç yönünden HMK’nın 353/1-b-3 üncü maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davalı idare harçtan muaf olduğundan harç alınmamasına, 01/04/2021 gününde oybirliğiyle karar verildi.
