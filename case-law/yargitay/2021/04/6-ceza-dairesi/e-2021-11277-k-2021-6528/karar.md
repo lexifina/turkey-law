@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2021/11277 E. , 2021/6528 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜM : Mahkumiyet
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık müdafii duruşmalı inceleme isteminde bulunmuş ise de; 01.02.2018 tarihli ve 7079 sayılı Kanunun 94. maddesi ile değişik 5271 sayılı Ceza Muhakemeleri Kanunun 299. maddesi gereğince takdiren duruşmasız olarak yapılan incelemede;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık ... müdafiinin temyiz isteminin, lehe hükümlerin, indirim sebeplerinin uygulanmamasına, suçun unsurlarının oluşmadığına, delillerin mahkumiyete yeterli olmadığına, yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Oluş ve dosya içeriğine göre, olay tarihinde gündüz vakti sanık ...’ın annesi ...’tan para isteyip aldığı olumsuz yanıt üzerine mağduru darp edip yaraladığı, sonrası ise aldığı 25 lira ile yetinerek olay yerinden ayrıldığı,
+5237 sayılı TCK'nın 150. maddesinin 2. fıkrasındaki "Malın değerinin azlığı" kavramında yasa koyucunun amacı ve suçun işleniş biçimi, olayın özelliği ve sanığın özgülenen kastı da gözetilmek suretiyle, yalnızca gereksinimi kadar, değer olarak da gerçekten az olan şeylerin alınması durumunda, yasal ve gerekçeleri de açıklanarak uygulanabileceği; somut olayda Mağdur ...’ı darp edip para isteyen ve elde ettiği 25 lira yetinen sanık ... hakkında 5237 sayılı TCK’nın 150/2 maddesinin uygulama koşullarının oluştuğu gözetilmeden yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle CMK'nın 302/2. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, CMK’nın 304/2-a maddesi gereğince dosyanın gereğinin ifası için Gaziantep 11. Ağır Ceza Mahkemesi’ne gönderilmesine, 01.04.2021 tarihinde oybirliği ile karar verildi.
