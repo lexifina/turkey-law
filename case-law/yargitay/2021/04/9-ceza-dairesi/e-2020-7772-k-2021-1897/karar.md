@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2020/7772 E. , 2021/1897 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Görevi kötüye kullanma
+Hüküm : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+28/06/2014 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren 6545 sayılı Yasa'nın 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesi hükmüne aykırı olarak infaz yetkisini kısıtlayacak şekilde ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına karar verilmesi hususunun infaz aşamasında nazara alınması mümkün görülmüş, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazları da yerinde görülmemiştir, ancak;
+Sanığın adli sicil kaydında yer alan Manisa 2. Ağır Ceza Mahkemesinin 2014/137 Esas 2014/328 Karar sayılı hükmün açıklanmasının geri bırakılması kararının iş bu dava konusu suç tarihinden sonra kesinleştiği; yine Manisa Ağır Ceza Mahkemesinin 2008/444 Esas 2014/337 Karar sayılı hükmün açıklanmasının geri bırakılması kararının 25/06/2009 tarihinde kesinleştiği, bu itibarla 5 yıllık denetim süresi dolduktan sonra iş bu dava konusu suçun işlendiği nazara alınmadan, ilgili dosyaların yeniden ele alınmasının temini amacıyla mahkemesine ihbarda bulunulmasına karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yerinden duruşma yapılmaksızın aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak düzeltilmesi mümkün bulunduğundan "Sanığın sabıka kaydında görülen Manisa 2. Ağır Ceza Mahkemesinin 2014/137-328 esas ve karar sayılı, Manisa Ağır Ceza Mahkemesinin 2008/444-337 esas ve karar sayılı hükmün açıklanmasının geri bırakılması kararlarına ilişkin mahkememiz kararının kesinleşmesine müteakip mahkemesine ihbarda bulunulmasına," şeklindeki 4 nolu hüküm fıkrasının hükümden çıkarılması suretiyle eleştiri dışında sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA 01/04/2021 tarihinde oy birliğiyle karar verildi.
