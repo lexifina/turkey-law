@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2020/2321 E. , 2021/4526 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum vekili ve davalı ... tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, aşağıda belirtilen hususlar dışında kalan sair temyiz itirazlarının reddine,
+2-Davanın yasal dayanağı 5510 sayılı Kanunun 21/4 maddesi olup, anılan maddede “İş kazası, meslek hastalığı ve hastalık, üçüncü bir kişinin kusuru nedeniyle meydana gelmişse, sigortalıya ve hak sahiplerine yapılan veya ileride yapılması gereken ödemeler ile bağlanan gelirin başladığı tarihteki ilk peşin sermaye değerinin yarısı, zarara sebep olan üçüncü kişilere ve şayet kusuru varsa bunları çalıştıranlara rücû edilir.” hükmü getirilmiştir. Buna göre, davalı ...’in sorumluluğu 5510 sayılı Kanunun 21/4. fıkrası kapsamında olup, ilk peşin sermaye değerinin yarısının kusur karşılığı miktarı kadar sorumluluğunun bulunduğu gözetilmeksizin gerekçeli kararda davalının sorumluluk miktarı hatalı belirlenmiş ise de anılan yanlışlık talep ve hükmedilen miktar itibariyle, sonuca etkili olmayıp ileride açılacak ek davada değerlendirilmesinin mümkün bulunmasına göre bozma nedeni yapılmamıştır. Ayrıca, davacı kurumun davalı ... şirketinin hak sahiplerine zorunlu mali mesuliyet sigortasından kaynaklı yaptığı ödemeden haberinin olmaması sebebiyle, mahkemece sigorta şirketi yönünden dava açılmasında herhangi bir kusuru bulunmayan davacı kurum aleyhine vekalet ücretine hükmedilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu aykırılığın düzeltilmesi, yeniden yargılamayı gerektirmediğinden hüküm bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla uygulanmakta olan mülga 1086 sayılı Hukuk Usûlü Muhakemeleri Kanunu'nun 438’inci maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının 3. bendinin silinerek hüküm fıkrasından çıkarılmasına, hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalı ...'den alınmasına, 01.04.2021 gününde oybirliğiyle karar verildi.
