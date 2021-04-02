@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2020/6869 E. , 2021/3246 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Mahkemece yapılan inceleme ve araştırmanın, taşınmazın orman tahdidi içinde kalan ve dava konusu edilen kısmının öncesinin orman sayılan yerlerden olup olmadığını belirleme noktasında yeterli olmadığı belirtilerek, mahallinde yeniden keşif yapılmak suretiyle, çekişmeli taşınmazların eski tarihli memleket haritaları ve hava fotoğrafları üzerindeki konumu incelenerek orman sayılan yerlerden olup olmadıklarının belirlenmesi, komşu taşınmazlar hakkında aynı iddiayla açılan dava dosyalarının da getirilerek değerlendirilmesi ve sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, 112 ada 6 ve 13 parsellere ilişkin orman kadastrosunun iptali ile taşınmazların orman sınırları dışına çıkarılmasına karar verilmiş, hüküm davalı ... İdaresi vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 7139 sayılı Kanun'un 33. maddesi uyarınca Orman İdaresi'nden harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 02.04.2021 gününde oybirliğiyle karar verildi.
