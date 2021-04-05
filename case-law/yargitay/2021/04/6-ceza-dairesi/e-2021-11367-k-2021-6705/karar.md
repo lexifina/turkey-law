@@ -1,0 +1,16 @@
+6. Ceza Dairesi 2021/11367 E. , 2021/6705 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli yağma, kişiyi hürriyetinden yoksun bırakma, eziyet
+HÜKÜMLER : İade, esastan red
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek, sanıklar müdafileri duruşmalı inceleme isteminde bulunmuşlar ise de; 01.02.2018 tarihli ve 7079 sayılı Kanunun 94. maddesi ile değişik 5271 sayılı Ceza Muhakemeleri Kanunun 299. maddesi gereğince takdiren duruşmasız olarak ve sanıklar ..., ... müdafilerinin yağma suçundan kurulan hükümlere yönelik, sanıklar ..., ... müdafilerinin eziyet, kişiyi hürriyetinden yoksun bırakma ve yağma suçlarından kurulan hükümlere yönelik temyiz dilekçelerinde belirttikleri sebeplere dair yapılan incelemede;
+I-Sanıklar ..., ... hakkında eziyet suçundan kurulan hükümlere yönelik temyiz istemlerinin incelenmesinde;
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararlara karşı 5271 sayılı CMK'nın 231/12. maddesi uyarınca yalnızca itiraz yolu açık olup, temyiz yolu kapalı olduğundan sanıklar müdafilerinin bu hükümlere yönelik temyiz itirazları hakkında mahallince karar verilmesi gerektiğinden dosyanın incelenmeksizin mahalline İADESİNE,
+II-Sanıklar ..., ... hakkında kişiyi hürriyetinden yoksun bırakma suçundan kurulan mahkumiyet hükümlerinin incelenmesinde;
+Hükmolunan cezaların miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanıklar müdafilerinin temyiz itirazlarının 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE,
+III-Sanıklar ..., ..., ..., ... hakkında nitelikli yağma suçundan kurulan mahkumiyet hükümlerinin incelenmesinde;
+Oluş ve dosya içeriğine göre, nitelikli yağma suçunun yasal unsurlarının oluştuğu ve sanıklar hakkında nitelikli yağma suçundan kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.
+Ayrıca dosyada CMK'nin 289. maddesinde sayılan hukuka kesin aykırılık hâllerinden herhangi birinin varlığı da tespit edilememiştir.
+Yapılan yargılamaya, dosya içeriğine göre, sanıklar hakkında nitelikli yağma suçundan kurulan hükümlerde ileri sürülen temyiz sebepleri yönünden bir isabetsizlik bulunmadığı anlaşılmakla, 5271 sayılı CMK'nin 302/1. maddesi uyarınca, sanıklar ..., ..., ..., ... müdafilerinin yerinde görülmeyen TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile tebiğnameye uygun olarak HÜKÜMLERİN ONANMASINA, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 05.04.2021 tarihinde oy birliğiyle karar verildi.
