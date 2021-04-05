@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/5249 E. , 2021/3280 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 12. Asliye Ticaret Mahkemesi'nce bozmaya uyularak verilen 14.10.2019 tarih ve 2014/1448-2019/928 sayılı kararın Yargıtay'ca duruşmalı olarak incelenmesi davacı vekilince istenmiş ise de 18.03.2021 tarihinde davacı vekili tarafından verilen davadan feragat dilekçesi dikkate alınarak, temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya içerisindeki dilekçe ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Dava, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olduğundan davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacı vekilinin davadan feragatine ilişkin beyanı davaya son veren taraf işlemi niteliğinde olup, ayrıca vekaletnamesinde davadan feragate ilişkin yetkisinin bulunduğu görülmekle, HMK’nın 310/3. maddesi uyarınca dosyanın temyiz incelemesi yapılmaksızın feragate ilişkin ek karar verilmek üzere ilk derece mahkemesine tetkiksiz iade edilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının davadan feragate ilişkin ek karar verilmek üzere HMK’nun 310/3. maddesi uyarınca İstanbul 12. Asliye Ticaret Mahkemesi'ne TETKİKSİZ İADESİNE, ödediği peşin temyiz harcının isteği halinde temyiz eden davacıya iadesine, 05.04.2021 tarihinde oybirliğiyle karar verildi.
