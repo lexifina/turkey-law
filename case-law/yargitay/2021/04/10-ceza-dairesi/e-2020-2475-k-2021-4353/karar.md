@@ -1,0 +1,12 @@
+10. Ceza Dairesi 2020/2475 E. , 2021/4353 K.
+
+"İçtihat Metni"
+Mahkeme : ANTALYA Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+
+Bölge Adliye Mahkemesince verilen hükümler sanıklar ve müdafileri tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanıklar ve müdafilerinin dilekçelerindeki temyiz sebeplerinin hükümlerin hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede,
+Sanık ... hakkında ikinci kez tekerrür hükümlerinin uygulanması kabul edilmiş ise de; ikinci kez tekerrür uygulamasına esas alınan Isparta 2. Ağır Ceza Mahkemesinin 2016/97 esas ve 2016/159 karar sayılı ilamında tekerrür uygulamasına esas alınan Isparta 4. Asliye Ceza Mahkemesinin 2015/738 esas ve 2016/17 karar sayılı hükümlülüğün "hırsızlık'' suçuna ilişkin olduğu, 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK’nın 141/1. maddesinin 1. cümlesinde tanımı yapılan hırsızlık suçunun uzlaşma kapsamına alındığı anlaşılmış olup, bu ilam ile ilgili olarak yasal değişiklik sonrası bir uyarlama işlemi yapılıp yapılmadığının araştırılarak, yapılmadı ise yapılması sağlanarak bu ilam nedeniyle sanık hakkında ikinci kez tekerrür hükümlerinin uygulanıp uygulanmayacağının infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Sanıklar hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükümlere ilişkin istinaf taleplerinin esastan reddine dair Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesinin kararı hukuka uygun bulunduğundan sanıklar ve müdafilerinin yerinde görülmeyen temyiz isteklerinin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık... hakkındaki salıverilme talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Isparta 1. Ağır Ceza Mahkemesine; kararın bir örneğinin Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 05/04/2021 tarihinde oy birliği ile karar verildi.
