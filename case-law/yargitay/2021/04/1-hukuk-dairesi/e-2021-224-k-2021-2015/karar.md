@@ -1,0 +1,14 @@
+1. Hukuk Dairesi 2021/224 E. , 2021/2015 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL - TAZMİNAT
+
+Taraflar arasında görülen davada;
+Davacılar, mirasbırakan ...'nun 127, 164, 371, 384, 902, 905, 907, 839, 458 ve 485 parsel sayılı taşınmazları kız çocuklarından mal kaçırma amacıyla davalı oğlu İsmail lehine davalı ...’a temlik ettiğini, mirasbırakanın taşınmazları satma ihtiyacının olmadığını, davalı ...’ın da taşınmazları alacak ekonomik gücü bulunmadığını ileri sürerek, tapu, kayıtlarının iptali ile mirasçılar adına payları oranında tescilini, olmadığı takdirde bedelin tahsilini istemişlerdir.
+Davalılar, İsmail’in devrilerle ilgisi olmadığını,...’ın ise mirasbırakan ... ve oğlu ... ile hiç bir bağının olmadığını, dava konusu taşınmazları 1952 yılından itibaren ailesi kullandığı için satın aldığını, taşınmazları alacak ekonomik gücü olduğunu ve satışların gerçek olduğunu belirterek davanın reddini savunmuşlardır.
+Davanın kısmen kabulüne ilişkin olarak verilen karar Dairece...“davanın tereke adına açıldığı ve dava dışı ... isimli mirasçı bulunduğu halde, dava dışı mirasçının olurunun alınmadığı ya da miras şirketine temsilci atanmadığı, davanın görülebilirlik koşulunun gözardı edildiği" gerekçesiyle bozulmuş, mahkemece bozmaya uyularak yapılan yargılama sonucunda; davacıların taleplerini payları oranında tescili yönünde düzeltmeleri üzerine dava tarihinde davalı ...’in kayıt maliki olmadığı gerekçesiyle hakkındaki davanın husumet nedeniyle reddine, davacı ... yönünden mirasçı olmadığı gerekçesiyle davanın husumet nedeniyle reddine, diğer davacılar yönünden temliklerin muvazaalı olduğu gerekçesiyle davanın kabulüne ilişkin olarak verilen karar, bu kez Dairece; "...dinlenen davacı tanığı temlikin muvazaalı olduğu yönünde beyanda bulunmamış, davalı tanıklarının bir kısmı ise temlikin gerçek satış olduğunu beyan etmişlerdir. Mirasbırakanın diğer mirasçılardan mal kaçırmasını gerektirir somut bir olgu da ortaya konulamamıştır. Davacılar temlikin muvazaalı olduğu iddiasını yöntemince kanıtlayamamışlardır. Salt bedeller arasındaki oransızlık ise tek başına muvazaanın delili değildir.Hal böyle olunca, davanın reddine karar verilmesi gerekirken yanılgılı değerlendirme ile kabulüne karar verilmesi doğru değildir." gerekçesiyle bozulmuş, bozma ilamına uyularak yapılan yargılama neticesinde; ispatlanamayan davanın reddine karar verilmiştir.
+Karar, davacılar ... v.d. vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'in raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacıların yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 4,90. TL bakiye onama harcının temyiz eden davacılardan alınmasına, 05/04/2021 tarihinde oybirliğiyle karar verildi.
