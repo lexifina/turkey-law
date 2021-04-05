@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2021/1718 E. , 2021/4837 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasında görülen dava sırasında davalı vekili tarafından reddi hakim yoluna başvurulmuş, reddi hakim talebini inceleyen merci tarafından verilen “... hakimin reddi talebinin reddine...” ilişkin kararına karşı davalı vekili tarafından istinaf başvurusunda bulunulması üzerine Bursa Bölge Adliye Mahkeme 4. Hukuk Dairesinin, 03/09/2020 tarih, 2020/956 Esas - : 2020/812 Karar sayılı ilamı ile istinaf başvuru talebinin esastan reddine kesin olmak üzere karar verilmiş, davalı vekili tarafından temyiz yoluna başvurulması üzerine Bursa Bölge Adliye Mahkeme 4. Hukuk Dairesi 04/12/2020 tarihli kararla; “… daire kararı HMK 43/2 son cümle gereği kesin olduğundan, davalı vekilinin temyiz talebinin reddine “ karar verilmiş, verilen karar davalı vekili tarafından temyiz edilmiş olmakla dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, HMK'nın 43/2. ve 362. maddeleri uyarınca hâkimin reddine ilişkin merci kararları hakkında bölge adliye mahkemelerince verilen kararların kesin nitelikte olduğuna, temyizi kabil bulunmadığına göre davalının temyiz dilekçesinin REDDİNE, dava dosyasının Bursa Bölge Adliye Mahkemesi 4. Hukuk Dairesine GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 05/04/2021 gününde oybirliğiyle karar verildi.
