@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2017/5453 E. , 2021/2436 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 02.08.2004 gününde verilen dilekçe ile tapu iptali ve tescil talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 10.06.2015 günlü hükmün Yargıtayca incelenmesi davalı Iğdır Belediyesi vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Dava, kadastral mülkiyet durumunun ihyasına yönelik tapu iptali ve tescil istemine ilişkindir.
+Davacı vekili, mülkiyeti davacıya ait Iğdır ili, Söğütlü Mahallesinde kain 35 ada 91 parselde kayıtlı taşınmaza Iğdır Belediye Encümeninin 22.11.1999 tarih ve 1117 sayılı kararına istinaden imar uygulaması yapıldığını, yapılan uygulama sonucu davacıya ait taşınmazın 960 ada 2, 3, 4, 5, 6 parsel ve 961 ada 2 parsel, 970 ada 1 parsel, 973 ada 2 parsel olarak şuyulandırıldığını, imar uygulamasının Erzurum İdare Mahkemesinin 2000/1446 E.- 2001/1140 K. sayılı kararı iptal edildiğinden bahisle; 960 ada 2, 3, 4, 5, 6, parsel 961 ada 2 parsel , 970 ada 1 parsel, 973 ada 2 parsel sayılı taşınmazların tapu kayıtlarının iptali ile 35 ada 91 parselin ihyasına karar verilmesini talep ve dava etmiştir.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı ... vekili, dava konusu taşınmazın ihyası için geri dönüşüm işlemlerinin başladığı, davanın konusuz kalacağı gerekçesiyle temyiz etmiştir.
+20 Şubat 2020 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7221 sayılı Coğrafi Bilgi Sistemleri ile Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanunun 7. maddesiyle 3194 sayılı İmar Kanununun 18. maddesine yeni bir fıkra eklenmiştir.
+Eklenen bu hükme göre, 3194 sayılı Kanunun 18. maddesi kapsamında yapılmış imar uygulamalarının kesinleşmiş mahkeme kararlarıyla iptal edilmesi nedeniyle; davaya konu parselin imar planı kararları ile umumi ve kamu hizmetlerine ayrılan alanlara denk gelmesi veya iptal edilen uygulama ile tahsis ve tescil edilmiş parsellerde hak sahiplerince yapı yapılmış olması ve benzeri hukuki veya fiili imkânsızlıklar nedeniyle geri dönüşüm işlemleri yapılarak uygulama öncesi kök parsellere dönülemeyeceğinin parselasyon planlarını onaylamaya yetkili idarelerin onay merciince tespiti halinde, öncelikle davaya konu parselin hak sahiplerinin muvafakati alınmak kaydıyla uygulama sahası içerisinde idarece uygun bir yer tahsis edileceği veya anlaşma olmaması halinde davacı hak sahibinin kök parseldeki yeri dikkate alınarak uygulamadaki düzenleme ortaklık payı kesintisi düşüldükten sonraki taşınmazın rayiç bedeli üzerinden değerinin ödeneceği belirtilmiştir.
+3194 sayılı Yasa'ya eklenen bu hüküm uyarınca dava konusu uyuşmazlığın idareye başvuru yoluyla çözülmesi gerektiğinden, yasa değişikliği nedeniyle reddine karar verilmesi için yerel mahkeme hükmünün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 05.04.2021 tarihinde oy birliği ile karar verildi.
