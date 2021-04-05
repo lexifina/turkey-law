@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/2669 E. , 2021/3288 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 20. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Eskişehir 3. Asliye Hukuk Mahkemesince verilen - 08.01.2019 tarih ve 2017/220 E. - 2019/11 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesi’nce verilen 26.11.2020 tarih ve 2019/659 E. - 2020/1075 K. sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın incelenmesinde; davalı vekili Av. ... tarafından 28.12.2020 tarihli dilekçe ve ekinde 17.11.2020 tarihli azilname sunarak kendisinin vekalet görevinden azledildiğini bildirildiği, Bölge Adliye Mahkemesi’nin 23.10.2020 tarihli kararının davalı vekili olarak Av. ...’e 03.01.2021 tarihinde tebliğ edilmesine rağmen davacının temyiz dilekçesinin davalı vekili olarak vekaletten azledilen Av. ...’ya usulsüz olarak tebliği edildiği anlaşılmış olmakla, temyiz dilekçesinin tebliğine ilişkin tebligat eksikliğinin giderilerek temyize cevap süresinin beklenilmesi, her halükarda davacı vekilinin temyiz itirazları incelenmek üzere tekrar Dairemize gönderilmesi için dosyanın Bölge Adliye Mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksik hususun tamamlanması için dava dosyasının Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE, 05.04.2021 tarihinde oybirliğiyle karar verildi.
