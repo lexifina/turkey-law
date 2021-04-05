@@ -1,0 +1,15 @@
+6. Ceza Dairesi 2020/11764 E. , 2021/6689 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Nitelikli hırsızlık, konut dokunulmazlığını ihlal, mal zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında mala zarar verme suçundan kurulan hükme ilişkin temyiz isteminin incelenmesinde;
+Sanığın savunmasında atılı suçu işlemediğini söylediği, atılı suçu işlediğine ilişkin olarak; temyiz dışı sanık ...’nın kovuşturma aşamasında değiştirdiği soruşturma aşamasında alınan atfı cürüm niteliğindeki beyanları dışında her türlü şüpheden uzak, kesin ve inandırıcı, mahkumiyetine yeterli delil elde edilemediğinden atılı suçtan beraati yerine, hatalı değerlendirme sonucu yazılı şekilde mahkumiyetine karar verilmiş ise de, belirtilen bu hususun kanun yararına bozma yolu ile giderilmesi mümkün görülmüştür.
+14.04.2011 tarihinde yayımlanarak yürürlüğe giren 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Kanuna eklenen ek 2. madde uyarınca doğrudan verilen 3.000 TL'ye kadar olan adli para cezalarından ibaret mahkumiyet hükümleri kesin olup, sanık hakkında tayin edilen 2.000 TL adli para cezasına ilişkin hükmün, cezanın türü ve miktarı itibariyle temyizi mümkün bulunmadığından, 5320 sayılı Kanun’un 8/1. maddesi aracılığı ile 1412 sayılı CMUK'un 317. maddesi gereğince sanık ...’ün temyiz isteminin tebliğnameye uygun olarak REDDİNE,
+II-Sanık hakkında konut dokunulmazlığının ihlali suçundan verilen hükmün açıklanmasının geri bırakılması kararına ilişkin temyiz isteminin incelenmesinde;
+Sanık hakkında 5271 sayılı CMK'nın 231/5. maddesi uyarınca verilen “hükmün açıklanmasının geri bırakılması” kararına karşı, 19.12.2006 tarihinde yürürlüğe giren 5560 sayılı Kanun’un 23. maddesi ile eklenen CMK'nın 231/12. fıkrası uyarınca itiraz yasa yolu açık olup temyiz olanağı bulunmadığından, CMK’nın 264/1. maddesi uyarınca sanığın yasa yolu ile merciinde yanılması itiraz hakkını ortadan kaldırmayacağından, aynı maddenin 2. fıkrası uyarınca itirazı incelemeye görevli ve yetkili mahkemeye iletilmek üzere, dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı’na İADESİNE,
+III-Sanık hakkında nitelikli hırsızlık suçundan kurulan hükme ilişkin temyiz isteminin incelenmesine gelince;
+Sanığın savunmasında atılı suçu işlemediğini söylediği, atılı suçu işlediğine ilişkin olarak; temyiz dışı sanık ...’nın kovuşturma aşamasında değiştirdiği soruşturma aşamasında alınan atfı cürüm niteliğindeki beyanları dışında her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı halde, sanığın beraati yerine hatalı değerlendirme ile yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık ...’ün temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 5320 sayılı Kanun'un 8/1. maddesi aracılığı ile 1412 sayılı CMUK'un 325. maddesi uyarınca bozmanın hükmü temyiz etmeyen hükümlü ...’ye sirayetine, 05.04.2021 gününde oy birliğiyle karar verildi.
