@@ -1,0 +1,19 @@
+14. Hukuk Dairesi 2018/336 E. , 2021/2489 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 08/07/2014 gününde verilen dilekçe ile İcra ve İflas Kanununun 121. maddesi uyarınca ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 14/07/2016 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+_ K A R A R _
+
+Dava, İcra ve İflas Kanununun 121. maddesi uyarınca alınan yetki belgesine dayalı olarak, alacaklı tarafından açılan, ortaklığın giderilmesi istemine ilişkindir.
+Davacı vekili, Denizli İcra Hukuk Mahkemesinden alınan yetkiye istinaden davalı ve borçlu ...'e murisi ...'den intikal edecek olan ... ili, ... ilçesi, ... Köyü, 121 ada 8 parsel, 121 ada 4 parsel ve 121 ada 2 parsel sayılı taşınmazlar üzerindeki ortaklığın satış suretiyle giderilmesini istemiştir.
+Davalılar davaya cevap vermemişlerdir.
+Mahkemece, davanın kabulü ile; ... ili, ... ilçesi, ... Köyü, 121 ada, 8 parsel, 121 ada, 4 parsel ve 121 ada, 2 parsel sayılı taşınmazların üzerindeki muhtesat ve varsa yükümlülükleri ile birlikte satış suretiyle ortaklığının giderilmesine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+Borçlunun elbirliği halinde ortak olduğu taşınmazlarda borçlu ortağın alacaklısı icra hakimliğinden İcra İflas Kanununun 121. maddesine göre alacağı yetki belgesine dayanarak borçlunun ortağı olduğu taşınmaz için ortaklığın giderilmesi davası açabilir.
+İcra mahkemesinden alınan yetkiye dayalı olarak açılan davalarda kural olarak borçlu ortağın mülkiyet hakkının elbirliği mülkiyetine konu olması gerekir.
+Bu şekilde açılacak davalarda borçlu ortak (paydaş) dahil tüm ortakların (paydaşların) davaya dahil edilmeleri zorunludur.
+Ayrıca 6100 sayılı Hukuk Muhakemeleri Kanununun 330. maddesi uyarınca davayı vekil ile takip eden taraf yararına vekalet ücretine hükmedilmesi gerekmektedir. HMK’nin 332 /1 ve 2 maddesi gereği yargılama giderlerine mahkemece re’sen hükmedilir. Yargılama gideri tutarı, hangi tarafa ve hangi oranda yükletildiği ve dökümü hüküm altında gösterilir. Bu yargılama giderleri, hem davayı kazanan tarafça daha önce peşin olarak ödenen hem de dava sonunda ödenmesi gereken harç ve masraflar ile yargılama gideri olan vekalet ücretidir. Davada haklı çıkan taraf kendisini vekille temsil ettirmiş ise vekalet ücreti diğer yargılama giderleri gibi haksız çıkan taraftan alınarak haklı çıkan “Tarafa” verilir. Ancak paydaşlığın (ortaklığın) giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalar olup, sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden yargılama giderleri ve vekalet ücretinin “Taraflara” payları oranında yükletilmesi gerekir.
+Somut olayda; mahkemece davacı ...'in davada kendisini bir vekil ile temsil ettirdiği göz önüne alınarak 6100 Sayılı Hukuk Muhakemeleri Kanununun 330. maddesi uyarınca davayı vekil ile takip eden davacı yararına vekalet ücretine hükmedilmesi gerekirken yazılı şekilde karar verilmesi doğru görülmemiş ise de; bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden Hukuk Usulü Muhakemeleri Kanununun 438/7. maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm sonucuna 10 numaralı bent eklenerek "davacı taraf kendisini davada bir vekil ile temsil ettirdiğinden karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınca 1.500,00TL maktu vekalet ücretinin tapu kaydı ve mirasçılık belgesindeki payları oranında taraflardan tahsili ile davacıya verilmesine" ibaresinin eklenmesine, hükmün DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin yatırılan harcın yatırana iadesine, 05.04.2021 tarihinde oy birliğiyle karar verildi.
