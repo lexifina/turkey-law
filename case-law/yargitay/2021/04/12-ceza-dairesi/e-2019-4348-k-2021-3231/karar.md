@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/4348 E. , 2021/3231 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+.
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat talebinin dayanağı olan ... 6. Ağır Ceza Mahkemesinin 2014/378 Esas - 2016/8 Karar sayılı ceza dosyası kapsamında, davacının uyuşturucu veya uyarıcı madde imal ve ticareti ve suç işlemek amacıyla örgüt kurma suçlarından beraatine hükmedildiği, beraat hükmünün 21.01.2016 tarihinde kesinleştiği,
+Davacının 75.000 TL maddi, 100.000 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 7.537,92 TL maddi, 8.000 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, davanın reddi gerektiğine, davalı lehine vekalet ücretine hükmedilmesi gerektiğine ve sair nedenlere ilişkin temyiz itirazlarının reddine, ancak;
+1- Tazminat talebinin dayanağı olan ceza dosyasında davacı hakkında düzenlenen gözaltı, tutuklama ve tahliyeye ilişkin tüm tutanak, müzekkere ve belgelerin Yargıtay denetimine olanak verecek şekilde aslı ya da onaylı örnekleri dosya içine alınarak, tutuklama müzekkeresinin infaz edilip edilmediği, infaz edilmiş olması halinde infaz tarihleri ilgili ceza infaz kurumundan sorularak infaz edilen tutukluluk süresinin tereddüde mahal vermeyecek şekilde tespit edilmesi gerektiği gözetilmeden, eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi,
+2- Gerekçeli karar başlığında, ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün ''Yakalama veya Tutuklama Sonrası ... veya Beraat Kararı Verilmesi Halinde Tazminat'' olarak yazılması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 05.04.2021 tarihinde oybirliğiyle karar verildi.
