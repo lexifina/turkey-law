@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2017/34608 E. , 2021/4068 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : CMK'nın 223/2-a maddesi gereğince beraat
+
+Nitelikli dolandırıcılık suçundan sanığın beraatine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ve hakkında verilen beraat kararı kesinleşen sanık Hakan’ın, ortağı oldukları şirketle katılan şirket arasında, suç tarihinden önce devam eden bir ticari ilişki bulunduğu, bu ticari ilişki kapsamında, şirket çift imza ile temsil edilmesine rağmen, sanığın, suça konu 14/10/2008 keşide tarihli, 28.000 TL bedelli çeki tek başına ciro ettiği ve şirket kaşesini bastığı, katılan şirket tarafından çekin bankaya ibrazında karşılıksız çıktığı, böylece sanığın atılı suçu işlediğinin iddia edildiği olayda; katılan şirket yetkilisinin, suça konu çekin önceden veresiye alınan akaryakıt karşılığında kendilerine verildiği beyanı karşısında, sanığın önceden doğmuş borcuna karşılık çeki vermesi nedeniyle ayrıntıları Yargıtay Ceza Genel Kurulu'nun 03/03/1998 gün ve 6/8–69 sayılı kararında açıklandığı üzere, önceden doğmuş bir borç için hileli davranışlarda bulunulması halinde, zarar veya borç kandırıcı nitelikte davranışlar sonucu doğmayacağından dolandırıcılık suçunun yasal unsurlarının oluşmadığı gerekçesiyle mahkemece verilen beraat hükmünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 05/04/2021 tarihinde oybirliğiyle karar verildi.
