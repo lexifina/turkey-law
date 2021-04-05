@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2021/4335 E. , 2021/3419 K.
+
+"İçtihat Metni"
+Davacı ... ile davalılar ..., ... aralarındaki dava hakkında İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi’nden verilen 06/03/2018 gün ve 2017/1640-2018/329 sayılı kararın Dairemiz’in 12/02/2020 gün ve 2018/1926-2020/1315 sayılı kararı ile bozulmasına karar verilmiş olup, bu defa bozma ilamının maddi hata nedeniyle düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Dairemiz’in 12/02/2020 gün ve 2018/1926-2020/1315 sayılı ilamı ile istinaf başvurusunun esastan kabulüne dair verilen bölge adliye mahkemesi hükmünün kaldırılarak bozulmasına karar verildiği, dolayısıyla 6100 sayılı HMK'nın 373/2. maddesi gereği dosyanın bölge adliye mahkemesine gönderilmesi yerine, hükmün sonuç kısmında sehven HMK’nın 373/1. maddesi uyarınca dava dosyasının ilk derece mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesi’ne gönderilmesine karar verildiği anlaşılmakla, yapılan maddi hatanın düzeltilmesi gerekmiştir. Buna göre, Dairemiz’in 12/02/2020 gün ve 2018/1926-2020/1315 sayılı ilamının sonuç kısmındaki “373/1. maddesi uyarınca dava dosyasının ilk derece mahkemesine, kararın bir örneğinin” ibareleri hükümden çıkartılarak yerlerine “373/2. maddesi uyarınca dava dosyasının” ibarelerinin yazılması suretiyle MADDİ HATANIN DÜZELTİLMESİNE, 05/04/2021 gününde oybirliğiyle karar verildi.
