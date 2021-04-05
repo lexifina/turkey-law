@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/149 E. , 2021/5183 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın şoförlüğünü yaptığı, ... plakalı, ... Pet. Gıda Taş.Ltd. Şti adına kayıtlı, olay tarihinde posta izleme merkezinde bulunan araçta, yapılan şikayet üzerine usulüne uygun olarak yapılan numune alma işlemi neticesinde, 50 litre akaryakıt haline getirilmiş, dosyada mevcut 05/02/2014 tarihli ... raporuna göre %84,47 mineral yağ ve %15/53 oranında solvent karışımı ürün ele geçirilmesi nedeni ile sanık hakkında açılan davada;
+Sanığın savunmasında şirket yetkilisi ...'nın şirketin zarar görmemesi için suçu üstlenmesini istediğini belirttiği, tanık olarak dinlenen ...'ın bu hususu doğruladığı gerekçe gösterilerek sanık hakkında beraat kararı verilmiş ise de; mahkemece hakkında suç duyurusunda bulunulmasına hükmedilen ... hakkında suç duyurusu akıbeti araştırıldıktan sonra, kamu davası açılması halinde dosyaların birleştirilmesi, kovuşturmaya yer olmadığına dair karar verilmiş ise soruşturma evrakının onaylı örneğinin dosya arasına alınarak tüm deliller birlikte değerlendirilmek suretiyle sanık ...'in hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik inceleme ve araştırma sonucu yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 05.04.2021 tarihinde oy birliğiyle karar verildi.
