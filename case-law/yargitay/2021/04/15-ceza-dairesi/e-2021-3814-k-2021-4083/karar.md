@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2021/3814 E. , 2021/4083 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : CMK'nın 223/2-a-c maddesi uyarınca ayrı ayrı beraat
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, Asya Katılım Bankası'nın Kdz Ereğli Şubesi'ne ait çekin ön yüzündeki keşideci ibareleri ve seri numaralarını fiziksel yolla silip keşideci olarak " ... Tuhafiye İnş. Otom. Demir Çelik Dayk. Tük. Malz.Gıda San. Ltd. Şti." yazıp, 6500 TL bedelli doldurarak ciro edip tedavüle sürdüğü, bu suretle nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediği iddia edilen olayda,
+1-Sanık hakkında nitelikli dolandırıcılık suçundan kurulan beraat hükmüne ilişkin temyiz incelemesinde;
+Sanığa yüklenen nitelikli dolandırıcılık suçundan doğrudan doğruya zarar görmeyen Asya Katılım Bankası A.Ş.'nin bu suç yönünden kamu davasına katılma hakkı bulunmadığı, usulsüz verilmesinden dolayı hukuken geçersiz olan katılma kararının hükmü temyiz etme yetkisi vermeyeceğinden mevcut temyiz isteminin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 317. maddesi uyarınca REDDİNE,
+2-Sanık hakkında resmi belgede sahtecilik suçundan kurulan beraat hükmüne ilişkin temyiz incelemesinde;
+Sanığa yüklenen “resmi belgede sahtecilik” suçunun, 5237 sayılı TCK’nın 204/1 maddesinde belirtilen cezasının miktarı ve üst sınırı itibariyle tabi olduğu aynı Kanun'un 66/1-e ve 67/4 maddelerinde öngörülen 12 yıllık olağanüstü dava zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun'un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK'nın 223/8. maddeleri uyarınca DÜŞMESİNE, 05/04/2021 tarihinde oybirliğiyle karar verildi.
