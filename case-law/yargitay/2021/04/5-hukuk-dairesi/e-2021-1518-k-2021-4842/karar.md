@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2021/1518 E. , 2021/4842 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 17. Hukuk Dairesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtay'ca incelenmesi, davalı tarafından istenilmekle, dosya incelendi, gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava dilekçesinde, davalının kat malikleri kurulundan ya da site yönetim kurulundan izin almadan, site yönetim kuruluna bilgi vermeden, plan dışı olarak ve anagayrimekulün dış görünüşünü ve mimari yapısını ciddi olarak bozacak şekilde, bina dışına gizlice klima motoru monte ettirdiğini bu nedenle kat malikleri kurulu onayını almadan ana gayrimenkulün dış görünüşünü bozacak şekilde değişiklik yaparak diğer kat maliklerinin haklarına tecavüz eden davalının yaptığı tecavüzün önlenmesine, durumun eski hale getirilmesine karar verilmesi istenilmiştir.
+Mahkemece davanın kabulüne karar verilmiş, hükmün davalı tarafça istinaf edilmesi üzerine Ankara Bölge Adliye Mahkemesi 2018/1449 Esas, 2020/1181 Karar sayılı ilamı ile davalı tarafın istinaf başvurusunun esastan reddine karar vermiştir. Hüküm davalı tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK 302/5. ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesi Hukuk dairesine GÖNDERİLMESİNE, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 05/04/2021 gününde oybirliğiyle karar verildi.
