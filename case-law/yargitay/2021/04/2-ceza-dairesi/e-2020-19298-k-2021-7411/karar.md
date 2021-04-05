@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2020/19298 E. , 2021/7411 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Hükümlü ... müdafiinin, 26/02/2016 tarihli dilekçesindeki anlatımından temyiz başvurusu ile birlikte eski hale getirme isteminde de bulunduğunun anlaşılması ve eski hale getirme isteği hakkında karar verme yetkisinin 5271 sayılı CMK'nın 42/1.maddesi uyarınca Yargıtay'ın ilgili dairesine ait olması nedeniyle yapılan incelemede,
+1-5252 sayılı Kanun'un 9/1. maddesi, 01.06.2005 tarihinden önce kesinleşmiş hükümlerle ilgili olarak 5237 sayılı TCK’nın lehe olan hükümlerinin derhal uygulanabileceği hallerde duruşma yapılmaksızın da karar verilebileceğini öngörmüşse de; Yargıtay Ceza Genel Kurulunun 27.12.2005 gün ve 162/173 sayılı kararında açıklandığı gibi lehe olan yasanın belirlenmesi herhangi bir inceleme ve araştırma yapılmasını, takdir hakkının kullanılmasını gerektiriyorsa veya sonraki Yasa ile cezanın kişiselleştirilmesine ilişkin hükümlerin uygulanması olanağı doğmuşsa yargılamasının duruşmalı yapılması zorunludur. Evrak üzerinde inceleme yapılabilmesi ise ancak belirtilen bu haller dışında söz konusu olabilecektir. Hükümlü hakkında lehe olan Yasa'nın saptanabilmesi için takdir hakkının kullanılması gerekeceğinden duruşma açılıp uyarlama yargılaması yapılarak karar verilmesi gerekirken ek karar ile yazılı şekilde hüküm kurulması,
+2-5252 sayılı Kanun'un 9/3 maddesi uyarınca, hükümlü yararına olan hükmün, önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle bulunması gerektiği, hükümlünün, 5237 sayılı TCK gereğince geceleyin binadan hırsızlık suçu ile birlikte işyeri dokunulmazlığının ihlali ve mala zarar verme suçları yönünden de uygulanan kanun maddeleriyle verilmesi gereken cezalar ayrı ayrı tespit edilip, sonuç cezalar karşılaştırılarak lehe olan kanun belirlenerek uygulama yapılması gerektiği değerlendirilmeden, 5237 sayılı Kanun'un 142/1-e maddesinin sanık lehine olduğundan bahisle yazılı şekilde ek kararla hüküm kurulması,
+Bozmayı gerektirmiş, hükümlü müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 05/04/2021 gününde oy birliğiyle karar verildi.
