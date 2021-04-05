@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2020/3864 E. , 2021/3368 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği, görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Polatlı ilçesinde PTT dağıtıcı memuru olarak görev yapan sanığın, katılan ...’ın "Kevser Demir, Doğrama Sanayi Sitesi No: 12 Temelli-Sincan/Ankara" adresinde bulunan işyerine SGK Ankara Sosyal Güvenlik İl Müdürlüğü, Rüzgarlı Sosyal Güvenlik Merkezinden çıkartılan tebligat parçasını 11.11.2010 tarihinde gerçekte teslim etmediği aynı işyerinde çalışmayan ...’a "aynı işyerinde çalışır işçisi ...'a" tebliğ ettiğine dair şerh düşülerek gerçeğe aykırı olarak tebliğ yaptığı iddiası ile sanık hakkında 07.05.2013 tarihli iddianame ile görevi kötüye kullanma suçundan ve kamu görevlisinin resmi belgede sahteciliği suçlarından kamu davaları açıldığı; iddianame anlatımı ve tüm dosya kapsamından sanığın somut bir menfaatinin bulunmadığı, sahtecilik kastından söz edilemeyeceği, eyleminin kişilerin mağduriyetine veya kamunun zararına neden olduğu takdirde sanığa isnat olunan eylemin kül halinde TCK'nin 257. maddesinde tanımlanan ''görevi kötüye kullanma'' suçunu oluşturduğu ve sanığa yüklenen suçtan tek hüküm kurulması gerektiği gözetilmeden, sanığın eylemi ikiye bölünerek kamu görevlisinin resmi belgede sahteciliği ve görevi kötüye kullanmak suçlarından ayrı ayrı mahkumiyet hükümleri kurulması,
+Yasaya aykırı, Cumhuriyet savcısının ve sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 05.04.2021 tarihinde oy birliği ile karar verildi.
