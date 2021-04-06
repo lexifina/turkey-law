@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2020/7120 E. , 2021/4912 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen karar davalı idare vekilince temyiz edilmiş, mahkemece yatırılması gereken masrafların süresinde yatırılmadığından bahisle temyiz talebinin reddine dair verilen yukarıda gün ve sayıları yazılı ek kararının Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş olup; hüküm, davalı idare vekili tarafından temyiz edilmiş, mahkemece temyiz posta masrafı yatırılmadığı için davacı idare vekiline muhtıra tebliğ edilmiş, ancak usulüne uygun olarak tebliğ edilen muhtıraya rağmen süresinde yatırılması gereken masrafların yatırılmadığı anlaşıldığından 08.07.2020 tarihli ek karar ile mahkemece davacı idare vekilinin temyiz yoluna başvurma talebinin reddine karar verilmiş, bu ek karar davalı idare vekilince temyiz edilmiştir.
+H.UM.K.'nun 434. maddesinin 3. fıkrasında; "Temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme kararın temyiz edilmemiş sayılmasına karar verir. Bu kararın da temyiz edilmesi halinde 432 nci maddenin son fıkrası hükmü kıyasen uygulanır." hükmü yer almaktadır.
+Bu itibarla; dosyadaki bilgi ve belgelere ek kararın dayandığı gerekçelere göre davalı idare vekilinin temyiz başvurusunun reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davalı idare harçtan muaf olduğundan harç alınmamasına, 06/04/2021 gününde oybirliğiyle karar verildi.
