@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2018/1113 E. , 2021/3314 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1) Gerekçeli kararın, davacı ... adına “...Mahallesi 258 Sk. No:5 Merkez/ERZİNCAN” adresine tebliğe çıkartıldığı ve muhatabın tanınmadığından bahisle bila tebliğ iade edildiği anlaşıldığı gibi, aynı gün temyiz incelemesi yapılan diğer bir kısım dosyalardan ve UYAP üzerinden temin edilen nüfus kaydından, adı geçenin yerleşim yeri adresinin .../Almanya Federal Cumhuriyeti olduğu anlaşılmakta olup, gerekçeli kararın, davacı ...' ın yurtdışındaki adresine 7201 sayılı Tebligat Kanunu'nun 25/a maddesinde açıklanan tebligat usullerine uygun olarak tebliğ edilerek temyiz süresinin beklenilmesi,
+2) Gerekçeli kararın, aleyhine hüküm verilen davacı ...ve davacı ... ’ a tebliğine ilişkin dosyada her hangi bir belge veya bilgi bulunmadığından, gerekçeli karar davacı ... ve ...’a (ölmüş iseler mirasçılarına) tebliğ edilmiş ise buna ilişkin tebliğ belgesinin eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemiş ise 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 06.04.2021 gününde oybirliğiyle karar verildi.
