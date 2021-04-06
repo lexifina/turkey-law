@@ -1,0 +1,14 @@
+{
+  "court": "İzmir 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İzmir 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/1426",
+  "karar_no": "2021/348",
+  "decision_date": "2021-04-06",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=651589700",
+  "source_id": "651589700",
+  "source_sha256": "d29f0f884fa6aed47fae13b8433a257d8121f478733feb23ff7edb9a0b90e5d2",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:651589700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
