@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2019/11123 E. , 2021/3445 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : Mahkumiyet
+
+Diyarbakır Cumhuriyet Başsavcılığı'nın 17.03.2015 tarih 2015/2507 Esas sayılı iddianamesi ile sanık ... hakkında 5490 sayılı kanuna muhalefet suçundan dava açılmasına ve gerekçeli kararda bu suçtan cezalandırılmasına karar verildiği belirtilmesine rağmen hüküm fıkrasında bu suçtan hüküm kurulmadığı anlaşılmakla, belirtilen suç yönünden mahallinde hüküm kurulması mümkün görülmüştür.
+Sanık ...’in gayri resmi olarak beraber yaşadığı ...’dan olma .... adlı çocuğunu 02.07.2013 tarihinde ...’ten doğma göstererek, beyana dayalı şekilde nüfusa kaydettirdiği, ...’nın bu duruma karşı çıkması sonucu bu defa ... adıyla ana adı ... olacak şekilde yeniden bildirim yaptığı, mükerrer olan önceki kaydın silinmesi için Sanık ...’in köy muhtarı olan sanık ...’ı azmettirerek aslında ölmediğini bildikleri.... hakkında düzenlenen sahte MERNİS ölüm tutanağını imzalattırıp onaylatmak suretiyle kamu görevlisinin resmi belgede sahteciliği suçunu işledikleri iddia ve kabul edilen somut olayda; sanıkların sahtecilik bilinç ve iradesi ile hareket etmedikleri, görevinin gereklerine aykırı hareket eden sanık ...’ın eyleminin 5237 sayılı TCK'nin 257. maddesinde düzenlenen görevi kötüye kullanma suçunu, sanık ...’in eyleminin de bu suça azmettirmek olacağı gözetilmeksizin, suç vasfında hataya düşülerek kamu görevlisinin resmi belgede sahteciliği suçundan hükümler verilmesi,
+Yasaya aykırı, sanıkların temyiz nedenleri bu itibarla yerinde görüldüğünden, hükümlerin bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 06.04.2021 tarihinde oy birliği ile karar verildi.
