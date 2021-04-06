@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2020/5060 E. , 2021/1619 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhmali davranışla görevi kötüye kullanma
+HÜKÜM : Değişen suç vasfına göre; zincirleme basit zimmet suçundan mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+CMK'nin 260/1. maddesinin "Hakim ve mahkeme kararlarına karşı Cumhuriyet savcısı, şüpheli, sanık ve bu Kanuna göre katılan sıfatını almış olanlar ile katılma isteği karara bağlanmamış, reddedilmiş veya katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolları açıktır" hükmü gereğince, katılmalarına karar verildikten sonra 07/07/2020 günlü duruşmada haklarındaki katılma kararları kaldırılan ve 21/01/2019 tarihinde öldüğü anlaşılan ...'ın mirasçıları ile ..., ... ve ...’ın kanun yoluna başvurma haklarının bulunduğu nazara alınarak, yokluklarında verilen hükmün ... mirasçılarına, ... vekiline, ...'e ve ...'a ayrı ayrı tebliğinin gerektiği, ancak gerekçeli kararın adı geçenlere tebliğ edildiğini gösteren bilgi ve belgelerin dosya içerisinde bulunmadığı anlaşılmakla, öncelikle gerekçeli kararın tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde anılan tebligat noksanlıklarının giderilmesi ile tebellüğ belgelerinin ve verildiği takdirde ayrıntılı temyiz ve cevap dilekçelerinin eklenmesi, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesi sonrasında iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/04/2021 tarihinde oy birliğiyle karar verildi.
