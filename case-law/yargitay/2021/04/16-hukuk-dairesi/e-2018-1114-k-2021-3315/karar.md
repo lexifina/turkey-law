@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2018/1114 E. , 2021/3315 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1-Karar başlığında taraf olarak gösterilmemekle birlikte, hüküm fıkrasında açıkça davası reddedilen ... (Uluşan’a) gerekçeli kararın tebliğine ilişkin dosyada herhangi bir bilgi veya belge bulunmadığı ve aynı gün temyiz incelemesi yapılan diğer dosyalardan ve UYAP üzerinden temin edilen nüfus kaydından anılan davacının yerleşim yeri adresinin .../... Federal Cumhuriyeti olduğu anlaşıldığından, gerekçeli kararın davacı ... (...' ın) yurtdışı adresine 7201 sayılı Tebligat Kanunu'nun 25/a maddesinde açıklanan tebligat usullerine uygun olarak tebliğ edilerek temyiz süresinin beklenilmesi,
+2-Gerekçeli kararın, aleyhine hüküm verilen davacı ...'a tebliğine ilişkin de dosyada har hangi bir belge veya bilgi bulunmadığı anlaşıldığından, gerekçeli karar, davacı ...’a (ölmüş ise mirasçılarına) karar tebliğ edilmiş ise buna ilişkin tebliğ belgesinin eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması, tebligat yapılmamış ise 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 06.04.2021 gününde oybirliğiyle karar verildi.
