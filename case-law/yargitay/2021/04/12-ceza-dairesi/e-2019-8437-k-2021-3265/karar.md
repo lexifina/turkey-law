@@ -1,0 +1,6 @@
+12. Ceza Dairesi 2019/8437 E. , 2021/3265 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5237 sayılı Türk Ceza Kanununun 89/5. maddesinde yer alan, "Taksirle yaralama suçunun soruşturulması ve kovuşturulması şikâyete bağlıdır. Ancak, birinci fıkra kapsamına giren yaralama hariç, suçun bilinçli taksirle işlenmesi halinde şikâyet aranmaz." şeklindeki düzenleme karşısında, somut olayda beşinci fıkra kapsamına girecek şekilde bilinçli taksir halinin gerçekleşmediği, meydana gelen trafik kazasında yaralanan yaşı küçük ...’nın babası ...’un 12/05/2014 tarihli ilk kolluk ifadesinde şikayetçi olmadığını beyan ettiği, mağdurun annesi ...’ın ise 12/05/2014 tarihli eylem nedeniyle 31/12/2014 tarihinde 6 aylık süre geçtikten sonra şikayette bulunduğu anlaşılmakla; hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; sanık hakkındaki davanın TCK'nın 73/4. ve CMK'nın 223. maddeleri gereğince DÜŞMESİNE; 06/04/2021 tarihinde oybirliğiyle karar verildi.
