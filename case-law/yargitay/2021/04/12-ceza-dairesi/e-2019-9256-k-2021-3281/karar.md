@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2019/9256 E. , 2021/3281 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Genel Kurulunun 23/01/2018 tarih, 2017/463 Esas, 2018/20 Karar sayılı ve 23/01/2018 tarih, 2015/962 Esas, 2018/16 Karar sayılı ilamlarında vurgulandığı üzere, sanık hakkında hükmolunan adli para cezasının ödenmemesi halinin infaz aşamasında değerlendirilmesi gerektiği dikkate alındığında, 5237 sayılı TCK'nın 52/4. maddesine yönelik uygulama bozma nedeni yapılmamıştır.
+Olay günü gündüz vakti, meskun mahal dışı, 6 metre genişliğinde iki yönlü köy yolunda sanığın sevk ve idaresindeki otomobil ile seyri sırasında, iki aracın aynı anda geçemeyeceği iki yönlü 4 metre genişliğindeki köprüye seyir hızı ile girerek, köprüden geçmekte olan at arabasına çarpması neticesinde at arabasında bulunan iki katılanın basit tıbbi müdahale ile giderilebilir şekilde yaralanması ile sonuçlanan olayda, sanığın tam kusurlu olduğunun kabulü ile mahkumiyet kararı verilmesi bakımından mahkemenin takdirinde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın beraat kararı verilmesi gerektiğine, eksik incelemeye, kusura, hükmün açıklanmasının geri bırakılmasına hükmedilmesi gerektiğine ve sair nedenlere ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 06/04/2021 tarihinde oybirliğiyle karar verildi.
