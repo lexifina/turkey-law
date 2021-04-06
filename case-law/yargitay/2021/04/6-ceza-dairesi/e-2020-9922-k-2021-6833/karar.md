@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2020/9922 E. , 2021/6833 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli yağma
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Sanık ...'nin üzerine atılı nitelikli yağma suçundan 06.05.2013 tarihinde tutuklandığı ve 22.01.2014 tarihinde tahliye edildiği ancak sanık hakkında duruşmaları takip şartı ile yurtdışına çıkış yasağı konulduğu, sanık hakkında verilen hükmün temyizi üzerine Dairemizce kararın bozulduğu, bozma üzerine Mahkemece sanığın İskilip Açık Ceza İnfaz Kurumunda olduğundan bahisle duruşma günü dinlenmesi amacıyla tensiple cezaevine müzekkere yazılmasına karar verildiği, bu müzekkere ve cevabının dosya içerisinde bulunmadığı sadece 07.10.2019 tarihli müzekkerenin Uyapta bulunduğu ancak sanığa tebliğ edilip edilmediğinin anlaşılamadığı, yine Uyap kayıtlarına göre sanığın 06.11.2019 tarihinde tahliye edildiği, bozma üzerine karar verilen 14.01.2010 tarihli ilk celse; "Başka suçtan tutuklu sanık ... tutuklu bulunduğu ceza infaz kurumu aracılığıyla SEGBİS sistemi ile hazır edilemedi." şeklindeki açıklamanın duruşma tutanağına yazıldığı, bu itibarla sanığın bilinen en son adresine tebligat çıkartılarak duruşmadan haberdar edilmesi ve bozmaya karşı diyeceklerinin sorulması gerektiği gözetilmeden 1412 sayılı CMUK'nun 326/2. maddesine aykırı davranılmak suretiyle savunma hakkının kısıtlanması,
+2-Mahkemece sanık ...'nin karar tarihinde başka suçtan tutuklu bulunduğunun kabul edilmesi durumunda ise, kovuşturma evresinde başka yargı çevresi içerisinde İskilip Açık Ceza İnfaz Kurumunda başka suçtan hükümlü olarak bulunan sanığın duruşmadan vareste tutulma talebi bulunmadığı ve bu hususta bir karar alınmadan yokluğunda yargılamaya devamla hüküm açıklanmak suretiyle CMK'nın 196. maddesine aykırı olarak savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanıklar müdafiilerinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, diğer hususları incelenmeyen hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 06.04.2021 tarihinde oybirliği ile karar verildi.
