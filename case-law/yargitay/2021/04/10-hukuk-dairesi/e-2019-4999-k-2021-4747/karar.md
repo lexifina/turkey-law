@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2019/4999 E. , 2021/4747 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozmaya uyularak, ilamında belirtilen gerekçelerle davanın kabulüne dair karar verilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Rücu davalarında faiz başlangıcı, gelirler yönünden gelir bağlama kararının Kurumun yetkili organınca onaylandığı tarih, geçici iş göremezlik ödeneği yönünden ödeme tarihi, tedavi giderleri için sarf tarihidir. Davacı Kurumun dava dilekçesi ve ıslah dilekçesi ile talep ettiği miktarlar yönünden onay, ödeme ve sarf tarihlerinden itibaren faize hükmedilmesi gerekirken, yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozma nedenidir.
+Eldeki davada, Mahkemece davanın kabulüne dair yaklaşım yerinde ve isabetli ise de, davalı Kurumca sigortalının vefatından sonra hak sahibi olan ...’a bağlanan gelirler bakımından gelen tablolara göre ilk peşin değerli gelirin 3.545,99 TL olmasına rağmen dava dilekçesine ekli olan gelir tablosundaki 1.890,30 TL’nin esas alınması usul ve yasaya aykırı olduğu gibi, kurumca yapılan ödemelerin faiz başlangıç tarihleri uygun belirlense de, infaza elverişli şekilde faize hükmedilmemesi de isabetsizdir.
+Ne var ki, bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle; hükmün 1. bendinin tamamen silinmesi ile yerine;
+“1-Davanın kabulü ile hak sahibi ... için 19.835,71 TL, hak sahibi ... için(evlenmesi nedeniyle gelirden çıkana kadar) 1.213,28 TL, hak sahibi ... için 3.545,99 TL’ilk peşin değerli gelir bağlandığı, ayrıca 289,00 TL cenaze gideri, 196,80 TL hastane masrafı olmak üzere toplam 25.080,78 TL Kurum zararından, davalının %80 kusur oranına tekabül eden 20.064,62 TL'den davacı Kurumun talebine bağlı kalınarak 12.403,00 TL'nin sarf, onay ve ödeme tarihinden itibaren davalıdan alınarak davacıya verilmesine” hükmünün yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 06.04.2021 gününde oybirliğiyle karar verildi.
