@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2020/2375 E. , 2021/3345 K.
+
+"İçtihat Metni"MAHKEMESİ :TÜKETİCİ MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Eskişehir Tüketici Mahkemesi’nce verilen 05.03.2020 gün ve 2019/479- 2020/188 sayılı hükmün Yargıtayca incelenmesi davacı vekili ve davalı vekili tarafından istenilmekle dava konusu meblağ 40.415 TL'nin altında bulunduğundan 6100 sayılı Kanun'un geçici 3/2. maddesi delaletiyle uygulanması gereken HUMK 3156 sayılı Kanunla değişik 438. maddesi gereğince duruşma isteğinin reddiyle incelemenin dosya üzerinde yapılmasına karar verildikten sonra
+dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava, off shore bankasına aktarılan paranın davalı bankadan tahsili istemine ilişkin olup, mahkemece davanın kısmen kabulüne karar verilmiştir. 5219 sayılı Kanun ile yapılan değişiklik sonucu karar tarihinde yürürlükte bulunan HUMK 427. maddesinde öngörülen kesinlik sınırı, 5236 sayılı Kanun'un 19. maddesiyle HUMK'a eklenen Ek-Madde 4'te öngörülen yeniden değerleme oranı da dikkate alındığında, 2020 yılı için 3.965,34 TL'dir. Mahkemece, talep edilen alacağın 3.911,75-TL’si yönünden kabul, 338,25TL’si yönünden ret kararı verildiği anlaşılmakla, temyize konu yapılan miktarlar yukarıda anılan madde hükmüne göre temyiz sınırının altında kaldığından, davacı vekili ile davalı vekilinin temyiz istemlerinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekili ile davalı vekilinin temyiz istemlerinin miktardan REDDİNE, ödediği peşin temyiz harcının isteği halinde temyiz eden davalıya iadesine, 06.04.2021 tarihinde oybirliğiyle karar verildi.
