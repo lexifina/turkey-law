@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2021/3024 E. , 2021/4176 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanıklar hakkında Bakırköy 6. Ağır Ceza Mahkemesi'nin 2016/369 esas, 2018/290 karar sayılı mahkumiyet hükümlerine yönelik istinaf başvurusunun esastan reddine dair hükme yönelik sanıkların temyiz talebinin reddine dair ek kararlar
+
+Dolandırıcılık suçundan sanıklar hakkında ilk derece mahkemesi tarafından verilen mahkumiyet hükümlerine yönelik sanıklar müdafii ve sanık ... tarafından istinaf başvurusunda bulunulmasından sonra, İstanbul Bölge Adliye Mahkemesi 21. Ceza Dairesi'nin istinaf başvurusunun esastan reddine yönelik hükmü sanıklar tarafından temyiz edilmesi üzerine, İstanbul Bölge Adliye Mahkemesi 21. Ceza Dairesi'nin temyiz isteminin reddine dair verdiği ek kararlar sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi gereğince, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizinin mümkün olmadığı ve mahkumiyet hükmünün 7188 sayılı Yasa'nın 29. maddesi ile CMK'nın 286/3. fıkrası olarak eklenen temyiz edilebilecek suçlardan olmadığı anlaşılmakla, temyiz isteminin reddine dair 04/11/2020 ve 24/09/2020 tarihli ek kararlarda bir isabetsizlik görülmediğinden, bu kararlara yönelik sanıkların temyiz itirazının CMK 298. maddesi gereğince REDDİNE, 06/04/2021 tarihinde oybirliğiyle karar verildi.
