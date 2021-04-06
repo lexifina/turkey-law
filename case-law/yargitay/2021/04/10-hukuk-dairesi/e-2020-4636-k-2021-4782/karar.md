@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2020/4636 E. , 2021/4782 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, emekli maaşına haciz konulmasına dair Kurum işleminin iptali istemine ilişkindir.
+Davanın açıldığı Muğla İcra Hukuk Mahkemesince yapılan inceleme neticesinde, 22.06.2016 günlü ve 2016/72 E. 2016/242 K. sayılı karar ile görevsizlik kararı verilmiş olup, iş bu görevsizlik kararının temyizi üzerine, Yargıtay 12. Hukuk Dairesinin 22.01.2018 tarih 2016/26794 E. - 2018/391 K. sayılı ilamı ile görevsizlik kararının onanmasına karar verilmiştir.
+Dosyanın yetkili Muğla 1. Asliye Hukuk Mahkemesine (İş Mahkemesi sıfatıyla) gönderilmesi üzerine, davanın esası yönünden yargılaması yapılarak 07.12.2018 günlü ve 2018/102 E. - 2018/820 K. sayılı kararı ile davanın reddine karar verilmiştir.
+İş bu kararın, davacı vekili tarafından temyiz edilmesi ve dosyanın dairemize gönderilmesi üzerine, Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6100 sayılı HMK'nun 373/4 maddesi; ''Yargıtay'ın bozma kararı üzerine İlk Derece Mahkemesince bozmaya uygun olarak karar verildiği takdirde, bu karara karşı temyiz yoluna başvurulabilir.'' hükmünü, geçici 3/2 maddesi; "Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26.09.2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ila 454 üncü madde hükümlerinin uygulanmasına devam olunur. Bu kararlara ilişkin dosyalar Bölge Adliye Mahkemelerine gönderilemez.'' hükmünü içermektedir.
+Yukarıda açıklanan yasa maddelerinin düzenleniş amacı, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlara karşı Yargıtaya yapılmakta olan temyiz Kanun yoluna başvurulmasını ve karar kesinleşinceye kadar iki dereceli Kanun yolu denetiminin Yargıtay tarafından yapılmasını sağlamaktadır.
+Diğer bir anlatımla, Yargıtay'ın verdiği bozma kararları üzerine verilen kararların tekrar Yargıtay denetiminden geçmesi, başka bir deyişle Yargıtay kararının istinaf yolu ile denetlenmesinin önüne geçilmesi amaçlanmıştır.
+Somut uyuşmazlıkta, Muğla İcra Hukuk Mahkemesi’nin görevsizlik kararı Yargıtay 12. Hukuk Dairesince onanmış, Yargıtay dosyadan elini çekmiştir. Bu aşamadan sonra, görevli mahkeme tarafından esasa ilişkin yargılama yapılıp karar verilmiştir.
+Aleyhine kanun yoluna gidilen kararla ilgili olarak Yargıtay'ın esas yönüyle herhangi bir denetimi söz konusu değildir.
+Bu itibarla, Mahkemenin esas yönünden verdiği ve daha önce Yargıtay denetiminden geçmeyen kararın kanun yolu denetimi ''İstinaf'' olup, görevli merciinin Bölge Adliye Mahkemesi olduğu anlaşıldığından, dosyanın Bölge Adliye Mahkemesi'ne gönderilmek üzere ilk derece mahkemesine İADESİNE, 06.04.2021 günü oybirliği ile karar verildi.
