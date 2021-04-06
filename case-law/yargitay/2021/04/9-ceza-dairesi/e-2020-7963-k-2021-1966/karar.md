@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2020/7963 E. , 2021/1966 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik yapmak
+Hüküm : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+TCK'nın 241. maddesinde tanımlanan tefecilik suçunun oluşabilmesi için kazanç elde etmek amacıyla başkasına ödünç para verilmesinin yeterli oluşu, ayrıca birden fazla kişiye sistemli olarak faiz karşılığı ödünç para verilmesinin suçun unsuru olarak aranmaması, kişiler arasında doğmuş bir alacak borç ilişkisine dayanmayan kazanç elde etme amaçlı ödünç para verme eylemlerinin tefecilik suçu kapsamında bulunması ve aralarında yakın akrabalık bağı veya iş ilişkisi bulunmayan kişiler arasında günün ekonomik koşulları nazara alındığında yüksek sayılabilecek miktarda paranın karşılıksız verilmesinin hayatın olağan akışına uygun olmaması gözönüne alınarak sanık hakkında tefecilik suçundan beraat kararı verilmiş ise de; dosyadaki mevcut delillerin hüküm kurmaya yeterli olmadığı nazara alınarak, maddi gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması bakımından, alacaklısı olduğu icra dosyalarındaki borçlularının ve ifadesine başvurulmayan senet borçlularının sanıktan faiz karşılığında ödünç para alıp almadıkları hususunda tanık sıfatıyla dinlenilmesinden ve sanığa ait ticari defter ve kayıtların temin edilerek savunmasının doğruluğunun tarafsız bir bilirkişi marifetiyle tetkik edilmesinden sonra hasıl olacak sonuca göre hukuki durumunun tayin ve takdir edilmesi gerektiği gözetilmeden eksik inceleme ve yetersiz gerekçeyle yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasa'nın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 06/04/2021 tarihinde oy birliğiyle karar verildi.
