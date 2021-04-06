@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/33037 E. , 2021/4152 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ :Nitelikli dolandırıcılık
+HÜKÜM :Beraat
+
+Nitelikli dolandırıcılık suçundan sanıklar hakkında verilen beraat hükümleri katılan tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Katılan ...'a ait Üzümlü Beldesi sınırlarında bulunan taşınmazın sahte vekaletname ile satılması konusunda sanıklar ... ile ...'in anlaşıp katılan ... adına düzenlenen doğum tarihli sahte nüfus cüzdanı ile Kartal 13.Noterliğine gidilerek sanıklardan ... adına 6.8.2007 tarih ve 9869 yevmiye nolu düzenleme şeklindeki Muğla ili hudutları dahilindeki taşınmazların satışı konusunda vekaletnamenin düzenlettirip Fethiye 3.Noterliğine gidilerek bu vekaletnameye onay işleminin yaptırıldığı, bu şekilde onaylanan vekaletname sureti ile sanıkların Üzümlü beldesinde bulunan taşınmazın satışı için gerekli olan emlak beyan değerine ilişkin belgeyi almak amacı ile Üzümlü Belediyesi’ne geldikleri ancak katılanı tanıyan memur tanık ...'ın olaydan şüphelenip prosedüre göre vekaletname aslı veya kişinin kendisinin müracaat etmesinin gerekmesi nedeniyle işlemi gerçekleştiremedikleri, satış için emlak değer beyannamesinin de zorunlu olması karşısında eylemin hazırlık hareketi aşamasında kalması nedeniyle dolandırıcılık suçunun unsurlarının oluşmadığı gerekçesine dayanan mahkemenin kabullerinde isabetsizlik bulunmamış, sanıkların üzerine atılı nitelikli dolandırıcılık suçu uzlaştırma kapsamındaki suçlardan olmadığından bozma talep eden teblignamedeki düşünceye iştirak edilmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılanın temyiz itirazlarının reddi ile hükümlerin ONANMASINA, 06/04/2021 tarihinde oybirliğiyle karar verildi.
