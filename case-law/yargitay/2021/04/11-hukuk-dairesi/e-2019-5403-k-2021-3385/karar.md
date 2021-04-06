@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2019/5403 E. , 2021/3385 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 20. Asliye Hukuk Mahkemesi'nce verilen 06.03.2014 gün ve 2012/282 - 2014/84 sayılı kararı onayan - bozan Daire'nin 09.09.2019 gün ve 2019/3117 - 2019/5113 sayılı kararı aleyhinde davalı şirket vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1'inci maddesi uyarınca 01.01.2019 tarihinden itibaren karar düzeltme sınırının 19.680,00 TL'ye yükseltilmiş olmasına ve somut olayda ise, davacı tarafça 3.900 ABD zararın tazmini için açılan iş bu davada mahkemece davalı ... yönünden davanın reddine, davalı Güneş Sigorta A.Ş yönünden 3.703,99 USD bakımından kısmen kabulüne dair verilen karar taraf vekillerinin temyizi üzerine Dairemizce kısmen onanmış kısmen bozulmuştur. Karar düzeltme talep eden davalı şirket aleyhine hükmedilen döviz cinsi bedelin dava tarihindeki harca esas TL değeri yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kaldığından, Dairemizin 09.09.2019 tarihli kararına yönelik davalı şirket vekilinin karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı şirket vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalı şirkete iadesine, 06.04.2021 tarihinde oybirliğiyle karar verildi.
