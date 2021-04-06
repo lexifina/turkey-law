@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2021/300 E. , 2021/1458 K.
+
+"İçtihat Metni"MAHKEMESİ:Tüketici Mahkemesi
+
+- K A R A R -
+Mahkemenin 06.10.2020 tarihli karar Davalı ... vekili Avukat ... tarafından temyiz edilmiş ise de; temyiz harcının yatırılmaması sebebiyle tamamlanmasına dair muhtıra davalı ... vekiline 06.02.2021 tarihinde tebliğ edilmiş ise de, muhtırada belirtilen eksik harç ve giderleri yatırılmadan dosya temyiz incelemesi yapılmak üzere dairemize gönderilmiştir.Temyiz eden davalı ... vekili tarafından verilen süre içerisinde temyiz harç ve giderlerinin tamamlanıp tamamlanmadığı ve bu duruma göre mahkeme kararının temyiz edilmemiş sayılmasına karar verilip verilmeyeceği hususunda karar verme yetkisi 05.04.1949 gün 32/1 sayılı Yargıtay İçtihadı Birleştirme kararına göre Yargıtay'a değil, mahkemeye ait olduğundan, mahkemece 6100 sayılı HMK'nın 366/1. maddesi dolayısı ile uygulanması gereken 346. maddesi uyarınca Bölge Adliye Mahkemesi'nce kararın temyiz konusunda bir karar verilip, temyiz eden davalıya usulüne uygun olarak tebliğ edilmesi, bu ek kararın temyiz edilmesi halinde dosyanın Dairemize gönderilmesi bakımından dosyanın mahalline GERİ ÇEVRİLMESİNE, 06.04.2021 gününde oy birliğiyle karar verildi.
