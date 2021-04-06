@@ -1,0 +1,42 @@
+Danıştay 13. Daire Başkanlığı 2016/4491 E. , 2021/1214 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONÜÇÜNCÜ DAİRE
+Esas No:2016/4491
+Karar No:2021/1214
+
+TEMYİZ EDEN (DAVACI) : … Çevre Hizmetleri A.Ş.
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVALI) : … Kurumu
+VEKİLİ : Av. …
+
+İSTEMİN_KONUSU : ... İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Kıyı Emniyeti Genel Müdürlüğü Malzeme Dairesi Başkanlığı'nca 30/07/2015 tarihinde açık ihale usulü ile yapılan "2 Adet Liman Römorkörü" ihalesine yönelik olarak davacı tarafından yapılan itirazen şikâyet başvurusunun reddine ilişkin 23/03/2016 tarih ve 2016/UM.II-862 sayılı Kamu İhale Kurulu (Kurul) kararının iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesi'nce verilen kararda; ihaleyi yapan idarece, ihaleye konu "2 adet Liman Römorkörü" alım ihalesi için 2015 yılı ödeneğinin 19.000.000,00-TL olarak yatırım programına alındığı, idarece yaklaşık maliyet tutarının 28.007.447,00-TL olarak tespit edildiği, bununla birlikte bu işe yönelik kullanılabilir ödenek tutarının 21.000.000,00-TL olması sebebiyle ihalenin ödenek yetersizliği sebebiyle iptaline karar verildiği, ihaleye ilişkin ödeneğin yetersiz olması ve ödeneği bulunmayan iş için ihaleye çıkılamayacağı anlaşıldığından, itirazen şikâyet başvurusunun reddine ilişkin dava konusu Kurul kararında hukuka aykırılık bulunmadığı sonucuna varılmıştır.
+Belirtilen gerekçelerle dava konusu işlem hukuka uygun bulunarak davanın reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı tarafından, ödenek artırma suretiyle ihale sürecinin tamamlanabileceği, ihalenin davacı şirkete bırakılmayarak ihalenin keyfi gerekçelerle iptaline karar verilmesinin hukuka uygun olmadığı ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından, ihale komisyonunca yapılan değerlendirme neticesinde geçerli teklif olarak belirlenen teklif bedellerinin kullanılabilir ödenek miktarının üzerinde olması sebebiyle ihalenin iptal edilmesi yönünde tesis edilen işlemin hukuka uygun olduğu belirtilerek istemin reddi gerektiği savunulmuştur.
+
+DANIŞTAY TETKİK HÂKİMİ …'IN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onüçüncü Dairesi'nce, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME :
+İdare ve vergi mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Davacının temyiz isteminin reddine,
+2. Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından anılan Mahkeme kararının ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına,
+4. Posta giderleri avansından artan tutarın davacıya iadesine,
+5. Dosyanın anılan Mahkeme'ye gönderilmesine,
+6. 2577 sayılı Kanun'un 20/A maddesinin ikinci fıkrasının (i) bendi uyarınca kesin olarak (karar düzeltme yolu kapalı olmak üzere), 06/04/2021 tarihinde oybirliğiyle karar verildi.
