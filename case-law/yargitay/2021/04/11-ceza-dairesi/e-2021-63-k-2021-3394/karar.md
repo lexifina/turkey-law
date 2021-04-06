@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2021/63 E. , 2021/3394 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Asıl karar; Mahkumiyet
+Ek karar; temyiz talebinin reddi
+
+5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 311. maddesi hükmüne göre, eski hale getirme istemiyle birlikte temyiz talebinde de bulunulması halinde, inceleme mercii Yargıtay'ın ilgili dairesi olduğundan, sanığın 18.01.2016 tarihli temyiz başvuru dilekçesi eski hale getirme talepli olduğundan, mahkemenin 19.01.2016 tarihli temyiz isteminin reddine dair ek kararının yok hükmünde olduğunun kabulü ile sanığın yokluğunda verilen hükmün bilinen son adresine Tebligat Kanunu’nun 21/1. maddesi gereğince tebliğ edilmesi gerekirken doğrudan MERNİS adresine Tebligat Kanunu'nun 21/2. maddesi gereğince tebliğ edilmesi usulsüz olup temyiz süresini başlatmayacağından, sanığın 18.01.2016 tarihli temyiz dilekçesinin öğrenme üzerine süresinde verilmiş olduğu kabul edilerek yapılan incelemede;
+5271 sayılı CMK’nin 231. maddesinin 8. fıkrasının son cümlesi hükmü uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 14.09.2011 tarihinden itibaren deneme süresi içinde işlenen ikinci suç tarihi olan 02.04.2012 tarihine kadar dava zamanaşımının durduğu anlaşılmış ise de;
+Sanığa yüklenen suçların Kanun'daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz talepleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanunun 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi gereğince DÜŞMESİNE, 06.04.2021 tarihinde oy birliği ile karar verildi.
