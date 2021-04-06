@@ -1,0 +1,6 @@
+12. Ceza Dairesi 2017/4846 E. , 2021/3256 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+2863 sayılı Kanuna aykırılık suçundan sanık ...’nin mahkumiyetine ilişkin hüküm sanık ... tarafından, sanık ...’nın mahkumiyetine ilişkin hüküm sanık ... tarafından, sanık ... Okutulmuş’un temyiz isteminin reddine ilişkin 07/04/2015 tarihli ek karar sanık ... Okutulmuş tarafından, sanık ...’in mahkumiyetine ilişkin hükümler sanık ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Kanununun 28. ve Yargıtay İç Yönetmeliği'nin 37. maddeleri gereğince yerel mahkemelerce verilen kararların temyiz yolu ile incelenmesinde Yargıtay ... Başsavcılığınca o konudaki hukuki görüşün açıklandığı bir tebliğname düzenlenmesi gerekmekte olup, sanık ... müdafii tarafından 28/01/2015 havale tarihli dilekçe ile ... Asliye Ceza Mahkemesinin 24/12/2014 tarihli ve 2014/125 Esas, 2014/466 Karar sayılı ilamına karşı temyiz isteminde bulunulduğu, ancak, 17/09/2017 tarihli tebliğnamede sanık ... müdafiinin temyiz istemi ile ilgili olarak görüş belirtilmediği anlaşıldığından; sanık ... müdafinin temyiz istemi ile ilgili görüş bildirilmek ve düzenlenecek ek tebliğname ile birlikte gönderilmek üzere dosyanın Yargıtay ... Başsavcılığına TEVDİİNE, 06/04/2021 tarihinde oybirliğiyle karar verildi.
