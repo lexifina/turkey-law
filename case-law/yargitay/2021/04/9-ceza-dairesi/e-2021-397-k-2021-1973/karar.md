@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2021/397 E. , 2021/1973 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yağma suçundan da dava açıldığı, mahkemece hüküm kurulmadığı anlaşılmış olup, zamanaşımı süresi içerisinde mahkemesinde karar verilmesi mümkün görülmüştür.
+1-Sanık ... hakkında resmi belgede sahtecilik suçundan verilen beraat hükmüne yönelik temyiz itirazlarının incelenmesinde,
+Resmi belgede sahtecilik suçundan Hazinenin zarar gören sıfatı bulunmadığından, Hazine vekilinin sanık hakkında resmi belgede sahtecilik suçundan kurulan beraat hükmüne yönelik temyiz isteminin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'nın 317. maddesi uyarınca REDDİNE,
+2-Sanık ... hakkında tefecilik suçundan verilen beraat hükmüne yönelik temyiz itirazlarının incelenmesinde,
+TCK'nın 241. maddesinde tanımlanan tefecilik suçunun oluşabilmesi için kazanç elde etmek amacıyla başkasına ödünç para verilmesinin yeterli oluşu, ayrıca birden fazla kişiye sistemli olarak faiz karşılığı ödünç para verilmesinin suçun unsuru olarak aranmaması ve aralarında yakın akrabalık bağı veya iş ilişkisi bulunmayan kişiler arasında günün ekonomik koşulları nazara alındığında yüksek sayılabilecek miktarda paranın karşılıksız verilmesinin hayatın olağan akışına uygun olmaması, bu bağlamda maddi gerçeğin tereddüde yer bırakmayacak şekilde ortaya çıkarılması ve suç tarihinin tespiti açısından, icra dairelerinden sanığın alacaklı olduğu icra dosyalarının sorulup, var ise aslı veya onaylı suretleri getirtilip borçlu gözüken kişilerin faiz karşılığı sanıktan ödünç para alıp almadıkları konusunda tanıklıklarına müracaat edilmesi, sanığın tefecilik yapıp yapmadığı hususunda kolluk araştırması yaptırılması, sanığın ikamet ve iş yeri çevresine göre kullanabileceği banka şubelerine müzekkere yazılarak sanığın suç dönemi ve bir süre öncesini kapsayacak şekilde hesap hareketlerinin sorulması, tüm bu hususların sonucuna göre hukuki durumunun takdir ve tayini gerekirken, eksik inceleme sonucu yazılı şekilde sanığın beraatine karar verilmesi,
+Kanuna aykırı, katılan Hazine vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 06/04/2021 tarihinde oy birliğiyle karar verildi.
