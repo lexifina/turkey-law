@@ -1,0 +1,32 @@
+T.C. ANKARA 10. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: 2020/534 Esas - 2021/217
+TÜRK MİLLETİ ADINA
+T.C.
+ANKARA
+10. ASLİYE TİCARET MAHKEMESİ GEREKÇELİ KARAR
+
+ESAS NO : 2020/534 Esas
+KARAR NO : 2021/217
+
+DAVA : İtirazın İptali (Hizmet sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 04/11/2020
+KARAR TARİHİ : 06/04/2021
+
+Mahkememize açılan İtirazın İptali (Hizmet sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ :
+Davacı vekili dava dilekçesinde özetle; davalı şirkete ait araçların Yavuz Sultan Selim Köprüsü ve Kuzey Çevre Otoyolu nun işletmesi müvekkili şirket tarafından yürütülmekte olan Otoyoldan davalı şirkete ait araçların 25.01.2018-06.04.2018 tarihleri arasında ücret ödemeden ihlalli geçiş yaptığını, kanunlar, yönetmelikler çerçevesinde ihlalli geçiş ücretini ihlalli geçiş tarihini takip eden 15 (on beş) gün içerisinde cezasız ödeme imkanı verilmiş ise de davalı ihlalli geçiş ücretlerini kanuni süre içerisinde ödemediği tespit edilmiş ve cezalı duruma düştüğünü, geçiş ücretinin süresi içerisinde ödenmemesi üzerine ... Müdürlüğü'nün ... esas sayılı dosyası ile takip yapıldığını, davalı tarafın itiraz ettiğini belirterek davalının itirazının iptali ile %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
+Davalı adına usulüne uygun meşruhatlı davetiye tebliğ edilmiş olmasına rağmen davalının duruşmalara katılmadığı, süresi içerisinde cevap dilekçeside sunmadığı görülmüş, 6100 sayılı HMK'nın 128. Maddesinde belirtildiği üzere dava dilekçesinde ileri sürülen vakıaların tamamını inkar etmiş sayılmıştır.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE :
+İcra dosyasının incelenmesinde; davacı şirket tarafından davalıya 4828,45 Asıl alacak( geçiş ücreti para cezası) 29,25 TL faiz, 5,26 TL KDV olmak üzere toplam 4.862,96 TL üzerinden takip yapıldığı, davalının adresinin Bakırköy , geçiş yaptığı bölgenin Küçük Çekmece yetki alanında olduğundan yetkisizlik itirazında bulunduğu anlaşılmıştır.
+Dava, otoyol geçiş ücreti ödenmeksizin ihlalli geçiş para alacağı ve para cezaları nedeniyle alacağın tahsili için Ankara ..İcra Müdürlüğünün ... esas sayılı dosyasında yapılan icra takibine davalının yapmış olduğu itirazının iptali ile %20 icra inkar tazminatı istemine ilişkindir.
+Davanın dayanağını oluşturan 6001 sayılı Karayolları Genel Müdürlüğünün Hizmetleri Hakkında Kanun’un 30/5. maddesi “4046, 3465 ve 3996 sayılı kanunlar çerçevesinde işletme hakkı verilen veya devredilen otoyollar veya erişme kontrolünün uygulandığı karayollarından geçiş ücretlerini ödemeden geçiş yapan araç sahiplerinden, işletici şirket tarafından geçiş ücreti ödemeden giriş çıkış yaptığı mesafeye ait geçiş ücreti ile birlikte, bu ücretin dört katı tutarında ceza, genel hükümlere göre tahsil edilir. (Mülga ikinci ve üçüncü cümle: 16/5/2018-7144/18 md.)” hükmünü içermektedir.
+İtirazın iptali davaları, yapılan takibe itiraz üzerine duran takibin devam etmesini sağlamak amacıyla açılan davalardır. Yasal dayanağını 2004 sayılı İcra ve İflas Kanunu’nun (İİK'nın) 67. maddesinden alan itirazın iptali davası, alacaklının icra takibine karşı borçlunun yaptığı itirazın iptali ile İİK’nın 66. maddesine göre itiraz üzerine duran takibin devamını sağlamayı amaçlamaktadır. İcra takiplerinde yetki hususu, 2004 sayılı İİK’nın 50. maddesi yollaması ile usul kanunu hükümlerine göre yapılmaktadır. Yetki itirazı esas hakkındaki itirazla birlikte yapılır. İcra mahkemesi tarafından önce yetki meselesi tetkik ve kati surette karara raptolunur.
+6098 sayılı Türk Borçlar Kanunu'nun 89/1-1 bendi gereğince; para borçları, alacaklının ödeme zamanındaki yerleşim yerinde ifa edilir. Takip ve dava konusu olan geçiş ücretinden kaynaklanan tutar ile birlikte para cezasının alacaklının ödeme zamanındaki yerleşim yerinde ödenecek para borçlarından biri olarak kabul etmek mümkün değildir. Zira, 6001 sayılı Kanun'un 30/5.maddesinde, sadece geçiş ücreti değil aynı zamanda geçiş ücretinin dört katı tutarında para cezası öngörülmüştür. Para cezasından kaynaklanan bir borcun Türk Borçlar Kanunu'nun 89.maddesinde düzenlenen borçlardan değildir.
+İtirazın iptâli davasının görülebilmesi, geçerli bir icra takibinin varlığına bağlıdır. Ortada geçerli takip yoksa itirazın iptâli davasının görülebilmesine usulen olanak yoktur. İcra dairesinin yetkisine itiraz halinde bu itiraz usulünce incelenip sonuçlandırılmadığı sürece geçerli bir takibin varlığından söz edilemez. İlâmsız icrada genel yetkili icra dairesi borçlunun ikametgahındaki icra dairesidir. Diğer yandan ihlalli geçişin yapıldığı para cezasına konu eylemin gerçekleştirildiği yerdeki icra dairesi de özel olarak yetkilidir. (Aynı yönde Ankara Bölge Adliye Mahkemesi 25. Hukuk Dairesi 03.02.2021 tarih 2019/2329 E ve 2021/180 K sayılı kararı)
+Somut olayda, davalı borçlunun adresinin İstanbul olduğu ve ihlalli geçişten kaynaklanan para cezasına konu eylemin gerçekleştirildiği yerin de Ankara yargı çevresinin dışında olduğu anlaşılmaktadır. Bu durumda, yetkili icra dairesi davalının ikametgahının bulunduğu yer yada ihlalli geçişten kaynaklanan para cezasına konu eylemin gerçekleştiği yerdir. Davalının icra dairesinin yetkisine yapmış olduğu itirazı usul ve yasaya uygundur. İşbu dava dayanağı olan icra takibinin ise yetkisiz icra müdürlüğünde başlatıldığı, davalının süresinde borca ve icra dairesinin yetkisine itiraz etmesi sonucu takibin durduğu, usulüne uygun başlatılmış geçerli bir icra takibi bulunmadığından HMK'nın 115/2 maddesi gereği dava şartı yokluğundan davanın usulden reddine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+1.-Yetkili icra dairesinde takip yapılmadığından davanın usulden REDDİNE,
+2.-492 Sayılı Harçlar Kanunu gereğince, alınması gereken 59,30 TL nispi karar ve ilam harcından, peşin alınan 59,08 TL'nin mahsubu ile noksan olan 0,22 TL’nin davacıdan tahsiline,
+3.-Arabuluculuk aşamasında harcanan 1.320,00 TL giderin ara buluculuk kanunu 18/A maddesi gereği mazeretsiz ilk toplantıya katılmayan davalıdan tahsiline,
+3.-Davacı tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına;
+4.-Davacı tarafından yatırılan gider avansının kullanılmayan kısmının karar kesinleştiğinde iadesine,
+Dair, davacı vekilinin ve davalının yüzlerine karşı, kararın tebliğinden itibaren iki hafta içinde Ankara Bölge Adliye Mahkemesinde İstinaf yolu açık olmak üzere 06/04/2021 tarihinde karar verildi.
