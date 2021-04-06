@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2020/456 E. , 2021/3394 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Bakırköy 5. Asliye Ticaret Mahkemesi'nce verilen 15.02.2018 gün ve 2017/576 E. - 2018/114 K. sayılı kararı bozan Daire'nin 11.11.2019 gün ve 2019/316 E. - 2019/7083 K. sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davalının 15.09.2010-11.07.2011 tarihleri arasında müvekkil şirkette medikal araştırmacı olarak görev yaptığını, rekabet yasağı ve gizlilik taahhütnamesi isimli sözleşmeleri imzaladığını, davalının iki sene boyunca İstanbul, Kocaeli, Tekirdağ, Sakarya bölgelerinde aynı iş dalında faaliyette bulunmamayı kabul ettiğini, görev yaptığı süre içinde şirketin hangi maddeler üzerinde araştırma yaptığını, gelecek planlarını, araştırmalarda hangi yöntemlerin kullanıldığını ve ticari sır niteliğindeki bilgilere vakıf olduğunu, davada 818 sayılı BK'nın 348, 349, 351 ve 352. maddesinde düzenlenen şartların bulunduğunu, davalının sözleşme hükümlerine rağmen dava dışı Mustafa Nevzat İlaç A.Ş'de aynı görev ile çalışmaya başladığını ileri sürerek, şimdilik 1.000.- TL cezai şartın tahsilini talep etmiş; ıslahla talebini 21.946,28 TL’ye çıkarmıştır.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece davanın açılmamış sayılmasına dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Bu kez davalı vekili karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 10,30 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 520,95 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 06.04.2021 tarihinde oybirliğiyle karar verildi.
