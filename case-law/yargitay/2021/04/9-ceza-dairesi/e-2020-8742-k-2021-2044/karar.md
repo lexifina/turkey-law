@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2020/8742 E. , 2021/2044 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik yapmak
+Hüküm : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü.
+Tefecilik suçunda suç tarihinin kazanç elde etmek için ödünç paranın verildiği tarih, zincirleme suçlarda ise son suçun işlendiği gün olduğu Dairemizce de benimsenen Ceza Genel Kurulunun 12/05/2015 tarihli ve 2014/4655 Esas, 2015/152 sayılı Kararında da açıklandığı üzere, değişik zamanlarda birden fazla kişiye kazanç karşılığı ödünç para verilmesi halinde zincirleme tefecilik suçunun oluşacağı nazara alındığında; UYAP kayıtlarına göre sanık ... hakkında suç tarihi 16/01/2014 olan tefecilik suçundan ... 8. Asliye Ceza Mahkemesinin 2016/697 Esas sayılı dosyasının açık olduğunun anlaşılması karşısında, anılan davanın akıbetinin araştırılması, derdest ise bu dava ile birleştirilmesi, karar verilmiş ve kesinleşmiş ise onaylı örneklerinin getirtilerek incelenmesinden sonra suç ve iddianame tarihlerine göre eylemler arasında hukuki kesintinin oluşup oluşmadığının ve zincirleme suç hükümlerinin uygulanıp uygulanmayacağının saptanması, zincirleme suç hükümlerinin uygulanması gerektiğinin belirlenmesi halinde sanığa Türk Ceza Kanunu'nun 241. maddesi gereğince verilecek cezadan aynı Kanun'un 43. maddesi uyarınca artırım yapıldıktan sonra kesinleşen davada verilen cezanın mahsubu ile oluşur ise aradaki fark kadar cezaya hükmedilmesi, hukuki kesintinin gerçekleşmesi halinde ise ayrı ceza verilmesi gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde karar verilmesi,
+Kanuna aykırı, kurum vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek Ceza Muhakemeleri Usulü Kanunu'nun 321 maddesi uyarınca BOZULMASINA, 07/04/2021 tarihinde oy birliğiyle karar verildi.
