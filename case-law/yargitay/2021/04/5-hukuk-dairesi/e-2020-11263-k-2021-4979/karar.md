@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2020/11263 E. , 2021/4979 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine Samsun Bölge Adliye Mahkemesinin 6. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte Vezirköprü 1. Asliye Hukuk Mahkemesinin 2019/243 E. - 2020/29 K. sayılı kararın Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusu Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesince 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş olup, hüküm davalı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesinin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra Vezirköprü 1. Asliye Hukuk Mahkemesinin 2019/243 Esas, 2020/29 Karar sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki Samsun İli, ... İlçesi, Cumhuriyet Mahallesi, 199 ada 28 parsel sayılı taşınmaza kamulaştırmasız el atma nedeniyle tazminat bedelinin taraflar arasında görülüp kesinleşen Vezirköprü 1. Asliye Hukuk Mahkemesinin 2017/175 Esas-2018/282 karar sayılı davada tespit edilen bedel esas alınmak suretiyle davanın kabulüne karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Davada vekille temsil olunan davacı lehine asıl ve ek davada hükmedilen miktar üzerinden karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesinin 12/2. maddesi gereğince hesaplanacak nispi vekalet ücretinin, asıl davada takdir edilen vekalet ücretinden mahsup edilerek bakiyeye karar verilmesi gerekirken fazla vekalet ücreti takdir edilmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Vezirköprü 1. Asliye Hukuk Mahkemesinin 2019/243 Esas, 2020/29 Karar sayılı kararının hüküm fıkrasının 4 nolu bendinde yer alan (84.595,38) rakamının hükümden çıkartılmasına, yerine (79.745,39) rakamının yazılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi'ne GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 07/04/2021 gününde oybirliğiyle karar verildi.
