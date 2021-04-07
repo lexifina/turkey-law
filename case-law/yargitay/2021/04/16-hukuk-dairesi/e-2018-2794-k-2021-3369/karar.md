@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2018/2794 E. , 2021/3369 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 07.04.2021 gün ve saatte temyiz eden taraftan gelen olmadı. Aleyhine temyiz istenilen ... geldi. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda, ... İlçesi ... Mahallesi çalışma alanında bulunan 35 ada 4 parsel sayılı 73,00 metrekare yüzölçümündeki taşınmaz, tapu kaydı uyarınca 14944/27648 payla ..., 2496/27648 payla ... ve 10208/27648 payla ... adına tespit ve 07.08.1967 tarihinde tescil edilmiştir. Davacı ... ve arkadaşları, dava konusu taşınmazın önce babaları ... tarafından, onun ölümüyle de kendileri tarafından eklemeli olarak 80 yıldır kullanıldığını ileri sürerek, taşınmazın tamamının adlarına tescili istemiyle 06.04.2015 tarihinde dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın 3402 sayılı Kadastro Kanunu’nun 12/3. maddesi uyarınca 10 yıllık hak düşürücü sürenin geçmesi nedeni ile reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 07.04.2021 gününde oybirliği ile karar verildi.
