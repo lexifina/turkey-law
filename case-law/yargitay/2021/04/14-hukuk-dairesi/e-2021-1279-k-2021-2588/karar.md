@@ -1,0 +1,13 @@
+14. Hukuk Dairesi 2021/1279 E. , 2021/2588 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 08/09/2015 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 22/06/2016 günlü hükmün Yargıtayca incelenmesi davalılardan ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, ortaklığın giderilmesi isteğine ilişkindir
+Davacılar vekili, 25 adet taşınmaz üzerindeki ortaklığın mümkünse aynen taksim, olmadığı takdirde satış suretiyle giderilmesini talep etmiştir.
+Mahkemece, davanın kabulü ile 25 adet taşınmazdaki ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davalılardan ... vekili temyiz etmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, tarafları için benzer sonuçlar doğuran davalar olup, sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden yargılama giderleri ve vekalet ücretinin taraflara payları oranında yükletilmesi gerekir.
+Somut olayda; vekil ile temsil olunan davalı ... yararına Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücreti takdir olunmaması doğru görülmemiştir. Ayrıca dava konusu taşınmazlardan 132 ada 37, 38 ve 39 parsel sayılı taşınmazların hükümde 102 ada 37, 38 ve 39 parsel olarak gösterilmesi de doğru değildir. Ancak bu hususlar kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438/7. maddesi gereğince hüküm sonucunun aşağıdaki şeklinde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı ... vekilinin temyiz itirazlarının kabulü ile; hüküm fıkrasının 1. bendindeki "102 ada 37, 102 ada 38 ve 102 ada 39" ibarelerinin "132 ada 37, 132 ada 38 ve 132 ada 39" olarak değiştirilmesi ile hüküm fıkrasına ayrı bir bent olarak "Davalı ... kendisini vekil ile temsil ettirdiğinden hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’ne göre 1.500,00TL maktu vekalet ücretinin tapu kaydı ve mirasçılık belgesindeki payları oranında taraflardan tahsili ile adı geçen davalıya verilmesine," ibaresinin eklenmesine, hükmün DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin alınan harcın yatırana iadesine, 07/04/2021 tarihinde oy birliği ile karar verildi.
