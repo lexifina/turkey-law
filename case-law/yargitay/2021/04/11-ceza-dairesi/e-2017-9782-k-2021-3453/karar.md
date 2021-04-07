@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/9782 E. , 2021/3453 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter belge gizleme
+HÜKÜM : Beraat
+
+Defter ve belgeleri gizleme suçunun varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunan defter ve belgelerin vergi incelemesine yetkili kimselere ibraz edilmemesi ile oluştuğu; sanık hakkında, 2006-2007-2008-2009 takvim yıllarına ait defter ve belgelerini yapılan tebligata rağmen süresinde ibraz etmediği iddiasıyla açılan kamu davasında; defter ve belgelerin ibrazı istemini içerir yazının sanığa 10.02.2010 tarihinde tebliğ edilmesine rağmen, varlığı tespit edilen bastırılmış faturaların bir kısmını 15 günlük süre içerisinde yetkili vergi inceleme görevlilerine ibraz etmeyen sanığın defter ve belgeleri vergi müfettişine teslim ettiğini savunmasına karşı, 02.03.2010 tarihinde müfettişlikte düzenlenen tutanakta ibraz edilmeyen belgeleri aramasına rağmen bulamadığını beyan ettiği anlaşılmakla, suça konu defter ve belgeleri saklama ile istendiğinde ibraz etme yükümlülüğünün mükellefe ait olması, sanığın savunmasının kanunun aradığı anlamda kastı kaldıran mücbir sebep oluşturmaması karşısında, sanığın üzerine atılı suçun sübut bulduğu gözetilmeden, suçu işlediğinin sabit olmadığı şeklindeki isabetsiz gerekçe ile beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 07.04.2021 tarihinde oy birliği ile karar verildi.
