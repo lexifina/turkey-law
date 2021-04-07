@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2020/10305 E. , 2021/7028 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Katılanın mahkeme aşamasında alınan beyanında olay günü kamyonetiyle mal bırakmaya kapalı garaj kısmına girdiğini, aracın dükkanın içinde olduğunu, araç kapılarını kilitlemeden mal indirdiği sırada cep telefonun olmadığını fark ettiğini beyan etmesi karşısında, suçun niteliğinin tespiti açısından, olay yerinde keşif yapılarak eylemin TCK'nın 142/2-h veya 141/1 maddelerinde düzenlenen suçlardan hangisinin oluştuğunun belirlenmesi gerektiği gözetilmeden eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi;
+2-Kabule göre de,
+Sanık hakkında tekerrüre esas alınan Bakırköy 6.Asliye Ceza Mahkemesinin 2013/163 Esas 2014/112 Karar sayılı ilamındaki mahkumiyeti, TCK'nın 141. maddesinde düzenlenen hırsızlık suçuna ilişkin olması ve hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçunun uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilip hakkında bahsedilen ilamın esas alınarak TCK'nın 58. maddesinin uygulanıp uygulanmayacağının uzlaşmanın sonucuna göre değerlendirilmesi gerektiği halde, yazılı şekilde uygulama yapılması,
+Bozmayı gerektirmiş, sanık ...’un temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK’un 326/son maddesi uyarınca ceza miktarı yönünden sanığın kazanılmış hakkının korunmasına, 07.04.2021 tarihinde oybirliği ile karar verildi.
