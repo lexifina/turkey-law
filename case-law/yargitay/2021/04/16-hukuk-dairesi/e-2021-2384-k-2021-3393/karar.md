@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2021/2384 E. , 2021/3393 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki tarihli geri çevirme kararının gerekleri tam olarak yerine getirilmediği anlaşıldığından, dava konusu taşınmazların tespitine esas tapu kayıtlarının geldi kayıtlarından olan T. Evvel 302 tarih 16 ve 17 sıra numaralı tapu kayıtlarının tesisinden itibaren tüm tedavüllerini gösterir şekilde ayrıntılı kayıtları (eksiksiz ve tedavülleri birbiriyle bağlantılı olacak ve bilgisayar ya da daktilo ile yazılı şekilde) ile varsa kroki ve haritasının onaylı örneklerinin mahalli Tapu Müdürlüğünden (eski yazı tapu kayıtlarının Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından) ayrı ayrı sorulup getirtilmesi,
+2- Dava konusu taşınmazlara komşu olan 115 ada 185 parsel sayılı taşınmaza kadastro sırasında revizyon gördüğü anlaşılan Temmuz 1965 tarih 55 sıra numaralı tapu kaydı ile, yine çekişmeli taşınmazlara komşu 126 ada 43 parsel sayılı taşınmaza kadastro sırasında revizyon gördüğü anlaşılan Temmuz 1965 tarih 52 sıra numaralı tapu kaydının tesisinden itibaren tüm tedavüllerini gösterir şekilde ayrıntılı kayıtları (eksiksiz ve tedavülleri birbiriyle bağlantılı olacak ve bilgisayar ya da daktilo ile yazılı şekilde) ile varsa kroki ve haritasının onaylı örneklerinin mahalli Tapu Müdürlüğünden (eski yazı tapu kayıtlarının Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından) ayrı ayrı sorulup getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 07.04.2021 gününde oybirliğiyle karar verildi.
