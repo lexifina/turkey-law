@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/6075 E. , 2021/1668 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Alaşehir Ağır Ceza Mahkemesi, ... 1. Ağır Ceza Mahkemesiyle Ankara 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, Ankara 9. Ağır Ceza Mahkemesi ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Alaşehir Ağır Ceza Mahkemesinin 21/09/2020 gün ve 2020/143 E. 2020/15 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/04/2021 tarihinde oy birliğiyle karar verildi.
