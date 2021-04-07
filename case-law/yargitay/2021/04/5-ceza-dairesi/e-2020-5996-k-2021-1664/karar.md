@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5996 E. , 2021/1664 K.
+
+"İçtihat Metni" İdari para cezasına itiraz üzerine yapılan yargılama sırasında; Kayseri 2. Sulh Ceza Hakimliğiyle Ankara 3. Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Ankara 3. Sulh Ceza Hakimliğinin yetkisizlik kararı üzerine dosyayı ele alan Kayseri 2. Sulh Ceza Hakimliğinin yetkisizlik kararıyla dosyanın Niğde Sulh Ceza Hakimliğine gönderilmesine karar verildiği, Niğde Sulh Ceza Hakimliğince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 07/04/2021 tarihinde oy birliğiyle karar verildi.
