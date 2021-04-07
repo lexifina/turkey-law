@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2017/37860 E. , 2021/4245 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, tehdit
+HÜKÜM : 1- Sanık ... ve katılan sanık ... hakkında;
+TCK’nın 157/1,52,53. maddeleri uyarınca mahkumiyet
+2- Sanık ... hakkında tehdit suçu yönünden; beraat
+
+Dolandırıcılık suçundan sanık ... ve katılan sanık ...’nun mahkumiyetlerine ilişkin hükümler sanık ... ve katılan sanık ..., tehdit suçundan sanık ...’ın beraatine ilişkin hüküm katılan sanık ... tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık ...’ın, temyiz dışı sanık ve katılan sanık ... ile birlikte hareket etmek suretiyle katılanı telefonla aradıkları, kendilerini başkomiser olarak tanıttıkları, katılana, nüfus cüzdanı ile kuyumculardan altın çekildiğini, bu şahısları yakalayacaklarını, evde ne kadar altın varsa askerlik şubesinin arkasında bulunan köprünün karşısındaki çöp konteynırına bırakmasını söyledikleri, katılanın evde bulunan 120.000 TL değerindeki altını söylenen yere bıraktığı, sanık ...’ın aynı zamanda, katılan sanık ...’yu olayı polise bildirmemesi ve kendileriyle birlikte çalışmaya devam etmesini sağlamak amacıyla değişik zamanlarda “ailene zarar veririm” diyerek tehdit ettiği, bu şekilde sanık ve katılan sanığın üzerlerine atılı suçları işledikleri iddia olunan olayda; katılanı telefonla arayan kişinin kendisini kamu görevlisi olarak tanıttığının iddia edilmesi karşısında, sanık ve katılan sanığa isnat edilen eylemin, hükümden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 14. maddesi ile 5237 sayılı TCK'nın 158/1 maddesine eklenen (l) bendinde öngörülen nitelikli dolandırıcılık suçu ile birlikte sanık ...’a isnat edilen tehdit suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ve katılan sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin bu nedenlerle 5320 sayılı Kanun’un 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, aynı Kanun’un 326/son maddesi uyarınca dolandırıcılık suçu bakımından ceza miktarı yönünden kazanılmış hakların saklı tutulmasına, 07/04/2021 tarihinde oybirliğiyle karar verildi.
