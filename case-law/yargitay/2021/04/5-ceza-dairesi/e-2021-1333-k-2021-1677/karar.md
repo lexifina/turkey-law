@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/1333 E. , 2021/1677 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma suçundan sanık ... ve Terörizmin Finansmanının Önlenmesi Hakkındaki Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 2. Ağır Ceza Mahkemesiyle sanık ... yönünden Bursa 8. Ağır Ceza Mahkemesi, sanık ... yönünden İstanbul 22. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Adana 2. Ağır Ceza Mahkemesinin 2020/54 Esas sayılı davası ile sanık ... yönünden Bursa 8. Ağır Ceza Mahkemesinin 2019/400 E. ve sanık ... yönünden İstanbul 22. Ağır Ceza Mahkemesinin 2019/370 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Adana 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/04/2021 tarihinde oy birliğiyle karar verildi.
