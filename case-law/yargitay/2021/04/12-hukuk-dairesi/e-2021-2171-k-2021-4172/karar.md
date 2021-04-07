@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2021/2171 E. , 2021/4172 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 03/07/2019 tarihli ve 2019/7946 Esas - 2019/11738 Karar sayılı daire ilamının tashihen tetkikinin mirasçı ... tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1086 sayılı HUMK'nun 440/I-1. maddesi uyarınca kural olarak kararı temyiz etmeyen taraf, karar düzeltme talebinde bulunamaz. Ancak hukuki yararının bulunması halinde, yani, diğer tarafın temyizi üzerine hükmün aleyhine bozulması ya da düzeltilerek onanması halinde karar düzeltme isteminde bulunabilir.
+Somut olayda, borçluların ihalenin feshi talebi üzerine mahkemece şikayetin kısmen kabul kısmen reddine hükmedildiği, şikayetçi borçlu ...’ın mirasçılarından Seher Tarakçıo tarafından mahkeme kararının temyiz edilmesi üzerine, Dairemizce kararın onandığı görülmektedir. Bu durumda, adı geçen borçlunun mirasçılarından olan ve kararı temyiz etmemiş olan ...’ın anılan karara yönelik olarak kararın düzeltilmesini istemekte hukuki yararı bulunmamaktadır. Belirtilen nedenlerle mirasçının karar düzeltme dilekçesinin (REDDİNE), 07/04/2021 gününde oy birliğiyle karar verildi.
