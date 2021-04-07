@@ -1,0 +1,14 @@
+1. Hukuk Dairesi 2021/31 E. , 2021/2094 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacılar, 8 parsel sayılı taşınmazdaki kargir evin mirasbırakanları ...adına kayıtlı iken ölümü ile mirasçılarına intikal ettiğini, mirasçıların da paylarını anneleri ...ye temlik ettiklerini, daha sonra Peruze’nin taşınmazın çıplak mülkiyetini muvazaalı olarak kızı olan davalı ...'a satış suretiyle devrettiğini, maddi dururmu iyi olan mirasbırakanın taşınmazı bağış amacıyla temlik ettiğini ileri sürerek diğer mirasçı ... adına terekeye temsilci atanması için dava açmaları konusunda kendilerine yetki verilmesi ile tapu kaydının iptaline ve miras payları oranında tesciline karar verilmesini istemişlerdir.
+Davalı, babaları ...öldükten sonra kardeşleri ...ve ....’ın kendisini yanlarına çağırarak annelerine baktığı için taşınmazı sen al dediklerini, ...’ye 1 milyar para ile 25 gram bilezik, ...’a ise 600 TL vererek paylarını satın aldığını ve feragat sözleşmesi düzenlenildiğini, ancak sözleşmenin taşınmazı anneleri almış gibi hazırlandığını, mirasbırakana 1984 yılından 2014 yılına kadar kendisinin baktığını belirterek davanın reddini savunmuştur.
+Mahkemece, temlikin muvazaalı olduğu gerekçesiyle davanın kabulüne ilişkin olarak verilen karar Dairece; ‘‘...muris muvazaası hukuksal nedenine dayalı davalarda mirasbırakanın kastının açık bir şekilde saptanması gerekmektedir. Bu kapsamda, temlikin mirasçılardan mal kaçırma amacıyla yapıldığını ispat külfeti 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 190. maddesi ile TMK'nin 6. maddesi gereği davacı tarafa aittir. Somut olayda, dinlenen davacılar tanıkları temlikin muvazaalı olduğu yönünde bir beyanda bulunmadıkları gibi davacılar tarafından mirasbırakanın diğer mirasçılardan mal kaçırmasını gerektirir somut bir neden de ortaya konulamamıştır. Dolayısıyla, davacılar temlikin muvazaalı olduğu iddiasını kanıtlamış değillerdir.
+Hal böyle olunca, davacıların iddialarını HMK’nin 190. ve TMK’nin 6. maddeleri gereği kanıtlayamadıkları gözetilerek davanın reddine karar verilmesi gerekirken yanılgılı değerlendirme ile davanın kabulüne karar verilmesi doğru değildir....’’ gerekçesi ile bozulmuş,bozma ilamına uyularak yapılan yargılama sonucunda davanın reddine karar verilmiştir.
+Karar, davacılar vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'in raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü:
+-KARAR-
+
+Hükmüne uyulan bozma kararında gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacıların yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 4,90. TL bakiye onama harcının temyiz eden davacılardan alınmasına, 07.04.2021 tarihinde oybirliğiyle karar verildi.
