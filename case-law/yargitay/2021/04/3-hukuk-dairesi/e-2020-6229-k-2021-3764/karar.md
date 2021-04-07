@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2020/6229 E. , 2021/3764 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 13. HUKUK DAİRESİ
+İLK DERECE
+MAHKEMESİ : ... 7. TÜKETİCİ MAHKEMESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen ayıplı maldan kaynaklı misli ile değişim davasının yapılan yargılaması neticesinde davanın kabulüne dair verilen karar hakkında bölge adliye mahkemesince yapılan istinaf incelemesi sonucunda; davalıların istinaf talebinin kısmen kabulüne, ... 7. Tüketici Mahkemesinin 22/03/2018 günlü 2016/995 esas ve 2018/228 karar sayılı kararının kaldırılmasına, davanın kabulü ile, Davalı ... A.Ş'den 06/02/2015 tarih 508149 seri numarası ile alınan ... plakalı aracın ayıpsız misli ile değiştirilmesine, kararın infazı sırasında İcra İflas Kanunu 24. Maddesinin icra müdürlüğünce res'en nazara alınmasına, aracın davacı tarafından davalıya iadesine, 4.000,00 TL değer kaybının davacıdan tahsili ile davalılara verilmesine, yönelik olarak verilen kararın süresi içinde davalı ... A.Ş vekili ve davalı ... A.Ş vekili tarafından duruşmalı olarak temyiz edilmesi üzerine; davalı ... A.Ş vekilinin duruşma talebinin miktar itibariyle reddine karar verilerek davalı ... A.Ş ve davalı ... A.Ş vekilinin ayrı ayrı temyiz dilekçelerinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere ve özellikle dava konusu aracın takyidatlardan ari olarak davalıya verileceğinin anlaşılmasına göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan bölge adliye mahkemesi kararının 6100 sayılı HMK’nun 370/1. maddesi uyarınca ONANMASINA, 4.346,10 TL bakiye temyiz harcının temyiz eden davalı ...'ne, 4.293,70 TL bakiye temyiz harcının temyiz eden davalı... A Ş.' ne yükletilmesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 07/04/2021 tarihinde oybirliği ile karar verildi.
