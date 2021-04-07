@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2020/11449 E. , 2021/7656 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Yargıtay Ceza Genel Kurulu'nun 30.03.2010 tarih, 2010/11-17 E., 2010/65 K. sayılı ilamı ve özel dairenin istikrarlı kararlarında da belirtildiği gibi, TCK'nın 245. maddesinde düzenlenen banka veya kredi kartlarının kötüye kullanılması suçunun yasadaki düzenleniş şekli göz önüne alındığında bileşik suç olarak düzenlenmediği,banka veya kredi kartının hukuka aykırı olarak ele geçirilmesi durumunda oluşabilecek hırsızlık, yağma, güveni kötüye kullanma, dolandırıcılık gibi suçlar ile banka veya kredi kartlarını kötüye kullanma suçu arasında gerçek içtima kuralı uygulanarak failin her bir suçtan ayrı ayrı cezalandırılabileceği, yasa maddesinde geçen “her ne surette olursa olsun” ifadesi banka veya kredi kartlarının sadece hukuka uygun yollardan ele geçirilmesini kapsadığı, bunun sonucu olarak somut olay incelendiğinde; sanığın müşteki ile birlikte aynı işyerinde çalıştığı ve olay günü işyerinde müştekinin çantasının içinde bulunan şifresini daha önceden bildiği kredi kartını alıp müştekiye ait kart ile ATM'den para çektiğinin anlaşılması karşısında, sanığın müştekiye ait banka kartını müştekinin rızasına aykırı olarak elinde tutmuş olması, ekonomik değeri bulunduğu konusunda kuşku bulunmayan menkul mal niteliğindeki banka kartı ile başka bir ATM cihazına gidip para çekmesi şeklinde gerçekleştirdiği eylemlerinde banka veya kredi kartının kötüye kullanılması suçu yanında hırsızlık suçu da oluşacağı gözetilmeyip sanığın hırsızlık suçundan mahkumiyeti yerine, yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün açıklanan sebeplerden dolayı istem gibi BOZULMASINA, 07.04.2021 tarihinde oybirliğiyle karar verildi.
