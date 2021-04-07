@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2021/2755 E. , 2021/4250 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık (değişen suç vasfı ile dolandırıcılık)
+HÜKÜM : TCK’nın 157/1, 52, 53. maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın, katılana SGK’dan aradığını, ölen babasının birikmiş 14.862 TL parasının bulunduğunu, bu paranın alınabilmesi için vergi olarak para yatırılması gerektiğini söyleyerek katılan tarafından bildirdiği hesaba 655 TL yatırılmasını sağladığı, bu şekilde haksız menfaat temin ettiği iddia edilen olayda; sanığa isnat edilen eylemin hüküm tarihinden sonra, 02/12/2016 tarih ve 29906 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 14. maddesi ile 5237 sayılı TCK’nın 158/1 maddesine eklenen (l) bendi kapsamında kaldığı anlaşılmış ise de, suç tarihinde 5237 sayılı TCK’nın 158/1-l maddesinin yürürlükte bulunmaması nedeniyle eylemin sanık lehine olan aynı sayılı TCK’nın 157/1 maddesi kapsamında kaldığı dikkate alınarak, sanığa yüklenen dolandırıcılık suçu nedeniyle, hüküm tarihinden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK’nın 253. ve 254. maddeleri gereğince uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 07/04/2021 tarihinde oybirliğiyle karar verildi.
