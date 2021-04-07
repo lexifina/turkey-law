@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2021/115 E. , 2021/5045 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtay'ca incelenmesi, davacı vekili tarafından istenilmekle, dosya incelendi, gereği görüşülüp düşünüldü:
+- K A R A R -
+Davacı vekili, davacının Samsun İli, İlkadım İlçesi, ... Mh., 7279 ada, 22 parselde kayıtlı binada kat maliki olduğunu, binayı davacının inşa ettiğini ve kat mülkiyeti kurduğunu, daha sonra yaklaşık 20 yıl önce (1997-1998) binada kaçak olarak 3. katı yaptığını ve 3. kat için, 7143 sayılı Kanun ile 3194 sayılı İmar Kanununa eklenen geçici 16. maddeye göre yapı kayıt belgesi aldığını belirterek, 3. kat yönünden kat mülkiyeti kurulması için davalıların yasanın aradığı onayı vermemeleri sebebiyle kat mülkiyetinin kurulabilmesi için hakimin müdahalesini istemiştir.
+Mahkemece, 634 sayılı KMK. nun 44. maddesi gereğince bağımsız bölüm ilavesi koşullarının oluşmadığı gerekçesi ile davanın reddine karar verilmiştir. Davacı vekili istinaf başvurusunda bulunmuş, Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesince başvurunun esastan reddine karar verilmiştir. Hüküm, davacı vekili tarafından temyiz edilmiştir.
+Kat mülkiyeti veya kat irtifakı kurulu anataşınmazda bağımsız bölüm ilavesi için, 634 sayılı Kat Mülkiyeti Kanununun 44.maddesinde aranan şartların yerine getirilmesi gerekir. Mahkemece, bağımsız bölüm ilavesi için kat maliklerinin yerine geçilerek karar verilemeyeceği anlaşılmakla; dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, verilen kararda bir isabetsizlik bulunmadığından yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 07/04/2021 gününde oybirliğiyle karar verildi.
