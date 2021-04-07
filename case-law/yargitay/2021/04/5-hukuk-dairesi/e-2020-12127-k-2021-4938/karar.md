@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2020/12127 E. , 2021/4938 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince istinaf isteminin davacı vekili yönünden esastan reddi, davalı vekili yönünden ise kısmen kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun davacı vekili yönünden reddi, davalı vekili yönünden Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince kısmen kabulü ile, gerekçeli kararın hüküm fıkrasının faiz hükmünün HMK'nun 353/1-b-2 maddesi uyarınca düzeltilmesine ilişkin hüküm davacı vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki Şereflikoçhisar İlçesi,... Mahallesi 391 ada 5 parsel sayılı taşınmazın 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesine ve tespit edilen bedelin bloke ettirilerek davalı tarafa ödenmesine ilişkin ilk derece mahkemesinden verilen karara karşı, taraf vekilleri yapılan istinaf başvurusunun Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince davalı vekili yönünden kısmen kabulü ile gerekçeli kararın hüküm fıkrasının faize ilişkin bendinin HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Tespit edilen kamulaştırma bedeline 09.01.2018 tarihinden itibaren faiz işletilmesi gerekirken, faiz başlangıç tarihinin 09.01.2017 olarak belirtilmesi,
+2-Dava konusu taşınmazın tapu kaydındaki ipotek şerhinin hükmedilen bedele yansıtılmaması
+Doğru değil ise de, bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesinin 2019/1712 Esas, 2020/947 Karar sayılı kararının;
+a)2 nolu bendinde yer alan (09.01.2017) rakamlarının çıkarılarak yerine (09.01.2018) rakamlarının yazılmasına
+b)Hüküm fıkrasına ayrı bir bent olarak (Dava konusu taşınmazın tapu kaydında bulunan ipotek şerhinin hükmedilen bedele yansıtılmasına,) cümlesinin yazılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi'ne GÖNDERİLMESİNE, 07/04/2021 gününde oybirliğiyle karar verildi.
