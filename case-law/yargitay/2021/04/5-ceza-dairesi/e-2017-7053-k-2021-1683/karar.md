@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2017/7053 E. , 2021/1683 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Rüşvet alma ve rüşvet verme
+HÜKÜM : Sanık ... hakkında rüşvet alma suçundan mahkumiyet, sanık ... hakkında rüşvet verme suçundan ceza verilmesine yer olmadığına
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Dairemizce de benimsenen Ceza Genel Kurulunun 14/02/2017 tarihli ve 2015/5-95 Esas, 2017/71 sayılı ve benzer Kararlarında da belirtildiği üzere "suçtan zarar görme" kavramının "suçtan doğrudan doğruya zarar görmüş bulunma hali" olarak anlaşılması gerektiği, sanıklardan ...'in kamu görevlisi olmadığı ve hakkında rüşvet verme suçundan kamu davası açıldığının anlaşılması karşısında, adı geçen sanık hakkında atılı suçtan açılan kamu davasına CMK'nin 237. maddesine göre suçtan doğrudan zarar görmeyen Emniyet Genel Müdürlüğünün katılma hakkı olmadığı anlaşılmakla, vekilinin sanık ... hakkında kurulan hükme yönelik temyiz isteminin 5320 sayılı Yasa'nın 8/1. maddesi de gözetilerek CMUK'un 317. maddesi gereğince REDDİNE, incelemenin sanık ... hakkında verilen mahkumiyet hükmüne yönelik sanık ve müdafi ile suçtan zarar gören vekilinin temyiz itirazlarıyla sınırlı yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanığın üzerine atılı rüşvet alma suçunun zarar göreni olan Emniyet Genel Müdürlüğünün, bu sıfatının gereği olarak CMK'nin 233 ve 234. maddeleri gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için duruşmadan haberdar edilmesi gerektiği halde, usulen dava ve duruşmalar bildirilmeden, davaya katılma ve Ceza Muhakemesi Kanunu'nun mağdur ve katılanlar için öngördüğü haklardan yararlanma olanağı sağlanmadan yargılamaya devam edilerek yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık ... ve müdafi ile suçtan zarar gören ... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321. maddesi uyarınca BOZULMASINA 08/04/2021 tarihinde oy birliğiyle karar verildi.
