@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/4325 E. , 2021/3418 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “Davalı ... ’ın dayandığı vergi kaydı ve 30.06.1957 tarihli satış senedinin yapılacak keşifte uygulanması, çekişmeli taşınmazı kapsayıp kapsamadığının belirlenmesi, teknik bilirkişiden keşfi ve uygulamayı izleme olanağı veren rapor alınması ve harita çizdirilmesi, bundan sonra toplanan deliller birlikte değerlendirilip sonucuna göre hüküm kurulması” gereğine değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli 3072 parsel sayılı taşınmazın miras payları oranında ... mirasçıları adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 08.04.2021 gününde oybirliği ile karar verildi.
