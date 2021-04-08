@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2020/8309 E. , 2021/7092 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I- O yer Cumhuriyet Savcısının temyiz isteminin incelenmesinde;
+1412 sayılı CMUK'un 310, 5235 sayılı Kanun’un 20/1, 5271 sayılı CMK'nın 38, 260/3 ve 291. maddeleri gereğince, yokluğunda karar verilen “görüldü savcısı”nın, 05.08.2017'den önce verilen o yer veya mülhakat asliye ceza mahkemesi kararlarını temyiz süresinin, kararı temyize hakkı olan diğer süjelerle eşit biçimde ve tebliğden itibaren bir hafta; 05.08.2017 ve sonrasında verilen kararlarda ise tebliğden itibaren onbeş (15) gün olması ve inceleme konusu olayda 17/03/2016 tarihinde Asliye Ceza Mahkemesi tarafından o yer Cumhuriyet Savcısının yokluğunda verilen kararın 25.03.2016 tarihinde görüldü savcısına tebliğ edilmesi ve o yer Cumhuriyet Savcısı tarafından 04.04.2016 tarihinde temyiz edilmesi karşısında, o yer Cumhuriyet savcısının temyiz isteminin süresinde olmadığından 1412 sayılı CMUK'un 317. maddesi gereğince tebliğnameye aykırı olarak REDDİNE,
+II- Sanığın temyiz isteminin incelenmesine gelince;
+Hükümden sonra 24/10/2019 tarihinde 30928 sayılı Resmî Gazete’de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı TCK'nın 165. maddesinde tanımı yapılan suç eşyasının satın alınması veya kabul edilmesi suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanun’un 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukukî durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 08/04/2021 tarihinde oy birliğiyle karar verildi.
