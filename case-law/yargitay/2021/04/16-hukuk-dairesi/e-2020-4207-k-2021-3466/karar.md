@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2020/4207 E. , 2021/3466 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dosya arasında bulunan 143 harita numaralı belge suretleri de eklenmek suretiyle İl Özel İdaresine müzekkere yazılarak; davalının dayandığı kaydın oluşumuna esas olan 1943 yılında 15 nolu Toprak Tevzii Komisyonu tarafından yapılan 27.04.1943 tarih 33 tevzi defter numarası verilen çalışmaların kesinleşip kesinleşmediği, yapılan çalışmanın Valilik onayına sunulup sunulmadığı, sunulmuş ise Valilik onayının alınıp alınmadığı, mülkiyet belgesine dönüşüp dönüşmediği, toprak tevzii çalışmaları neticesinde ... adına tapu kaydı oluşup oluşmadığı hususlarının sorulması ve Valilik Oluru ile toprak tevzi çalışmalarının kesinleştiğini gösterir belgeler ile işleme dayanak tüm belgelerin (belirtmelik tutanakları, Toprak ve İskan İşleri Genel Müdürlüğü'nün tablendikatif listesi ve tevzi paftası dahil) getirtilerek dosya arasına konulması, çalışmalar neticesi tapu kayıtları oluşmuşsa oluşan tapu kaydının tesis tarihinden itibaren tüm tedavülleri ve revizyon durumu ile birlikte Tapu Müdürlüğü'nden sorularak getirtilmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.04.2021 gününde oybirliğiyle karar verildi.
