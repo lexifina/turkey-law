@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2020/5654 E. , 2021/2136 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Dairemizin 17/11/2020 tarihli 2020/4628 Esas, 2020/2031 Karar sayılı kararında ayrıntılı olarak açıklandığı üzere; POS tefeciliğinde failin kastı, tefecilik suretiyle yarar sağlamaya dönük olup, amaç suç tefeciliktir. Fail, amaçladığı bu suçu işleme yolunda birden fazla hareket gerçekleştirmekte ve bu hareketlerden alacağını teminatlı hale getirmeye dönük bir kısım hareketlerle 5464 sayılı Kanun'un 36. maddesinde tanımlanan suçu da işlemekte ise de söz konusu birden fazla hareket, hukuksal anlamda "Tek bir fiili" oluşturmaktadır. Türk Ceza Kanunu'nun 44. maddesi ile kanun koyucu "Erime sistemini" benimsemiş olup, POS tefeciliğinde failin suç yolunda gerçekleştirdiği bir kısım hareketlerle işlediği 5464 sayılı Kanun'un 36. maddesine muhalefet suçu, kastının dönük olduğu tefecilik fiilindeki teklik nedeniyle, bu fiilin içinde erimektedir. Bu açıklamalar ışığında, 5464 sayılı Kanun'a muhalefet suçundan da kamu davası açıldığı halde bu suçtan "Ceza verilmesine yer olmadığına" karar verilmesi gerektiği gözetilmeden bu suç yönünden hüküm kurulmadığı anlaşılmakla, zamanaşımı süresi içinde mahallinde her zaman hüküm kurulması mümkün görülmüştür.
+Sanıklar hakkında tefecilik suçundan kurulan beraat hükümlerine yönelik temyiz itirazlarının incelenmesinde ise;
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan katılan kurum vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 08/04/2021 tarihinde oy birliğiyle karar verildi.
