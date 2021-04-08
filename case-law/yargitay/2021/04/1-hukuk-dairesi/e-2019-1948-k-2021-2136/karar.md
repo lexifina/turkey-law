@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2019/1948 E. , 2021/2136 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı ... Bölge Adliye Mahkemesi 1.Hukuk Dairesince verilen 19.02.2019 gün ve 2100-280 sayılı karar davalılar vekilince süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 08.03.2021 Perşembe günü için yapılan tebligat üzerine temyiz eden davalılar vekili Avukat ... geldi, davetiye tebliğine rağmen temyiz edilen davacılar ... vd. vekili Avukat gelmedi, yokluğunda duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekilin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+-KARAR-
+Dava, muris muvazaası hukuksal nedenine dayalı pay oranında tapu iptali-tescil isteğine ilişkin olup, davanın kısmen kabulü hakkındaki mahkeme kararına karşı yapılan istinaf başvurusu Bölge Adliye Mahkemesince esastan reddedilmiş; karar, davalılar tarafından temyiz edilmiştir.
+Bilindiği üzere; 6100 sayılı HMK.'nın 362.maddesinde bölge adliye mahkemelerinin temyiz olunamayan kararları düzenlenmiş, 1/a bendinde de miktar veya değeri kırkbin Türk lirasını (bu tutar dahil) geçmeyen davalara ilişkin kararlar" hükmüne yer verilmiş, 2019 yılı itibarıyla HMK.'nın 362/1-a bendinde belirtilen 40.000.00 TL’lik kesinlik sınırı 58.8000,00 TL olarak uygulanmaya başlanmıştır.
+Hemen belirtilmelidir ki, pay oranında açılan muris muvazaası hukuksal nedenine dayalı tapu iptali-tescil davalarında davacılar arasında zorunlu dava arkadaşlığı bulunmayıp ihtiyari dava arkadaşlığı bulunduğundan, dava değerinin davayı açan mirasçı veya mirasçıların her birinin payına isabet eden değer olacağı kuşkusuzdur.
+Somut olayda, kabul kararı verilen davaya konu iki parça taşınmazın keşfen saptanan toplam 273.757,00 TL değeri üzerinden her bir davacının 2/12′şer payına karşılık gelen değer 45.626,16TL olup, anılan değerin 2019 yılı itibarıyla temyiz kesinlik sınırı olan 58.8000,00TL’nin altında kaldığı anlaşılmaktadır.
+Diğer taraftan, temyiz kesinlik sınırı içinde kalması nedeniyle temyiz kabiliyeti bulunmayan kararlar hakkında 01.06.1990 gün ve 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtayca da bir karar verilebileceği açıktır.
+Yukarıda açıklanan nedenden ötürü temyiz kesinlik sınırı içinde kaldığı anlaşılan eldeki dava yönünden davalıların temyiz dilekçesinin değerden REDDİNE, peşin alınan harcın istek halinde temyiz eden tarafa geri verilmesine, 08.04.2021 tarihinde oybirliğiyle karar verildi.
