@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2020/2100 E. , 2021/5127 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın davalı ... yönünden reddine, davalı ... yönünden kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı ... vekilinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesinin 39. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte İstanbul Anadolu 4. Asliye Hukuk Mahkemesinin 2017/88 E. - 2017/589 K. sayılı kararın Yargıtay'ca incelenmesi davalı ... vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davalı ... hakkında açılan davanın husumet yokluğundan reddi, davalı ... hakkında açılan davanın kabulüne ilişkin olarak verilen karara karşı, davalı ... vekilince yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesinin 39. Hukuk Dairesince HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş, hüküm davalı ... vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle, İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesince verilen istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra İstanbul Anadolu 4. Asliye Hukuk Mahkemesinin 2017/88 Esas, 2017/589 Karar sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki İstanbul İli, Sancaktepe İlçesi, ... Mahallesi, 6829 ada 11 parsel sayılı taşınmaza Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve alınan rapor uyarınca bedelinin tahsiline ilişkin ilk derece mahkemesinden verilen karara karşı davalı ... vekilince yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Davalı ... harçtan muaf olduğu halde yargılama giderleri içerisinde harçtan sorumlu tutulması,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının 8 nolu bendinin hükümden çıkartılmasına yerine (Yazışma, tebligat ve bilirkişi ücreti olan toplam 2.346,90 TL yargılama giderinin davalı ... Müdürlüğünden tahsili ile davacılara verilmesine, idare harçtan muaf olduğundan davacı tarafça yatırılan harçların talıp halinde davacı tarafa iadesine) cümlesinin yazılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi'ne GÖNDERİLMESİNE, 08/04/2021 gününde oybirliğiyle karar verildi.
