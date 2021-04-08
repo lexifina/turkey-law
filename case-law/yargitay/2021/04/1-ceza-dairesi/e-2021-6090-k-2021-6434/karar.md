@@ -1,0 +1,21 @@
+1. Ceza Dairesi 2021/6090 E. , 2021/6434 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, 6136 sayılı Kanun'a muhalefet
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında müşteki ...'e karşı kasten yaralama ve 6136 sayılı Kanun'a muhalefet suçlarından verilen mahkumiyet hükümlerine yönelik temyiz talebinin incelenmesinde;
+Sanığın yaralama eylemini silahla gerçekleştirmiş olması karşısında, TCK'nin 86/1 maddesi ile belirlenen temel cezanın TCK'nin 86/3-e maddesi ile 1/2 oranında artırılması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından,
+Karşılıklı kavga şeklinde gerçekleşen olayda kavganın kim tarafından başlatıldığının tespit edilememesi karşısında, Yargıtay Ceza Genel Kurulunun 22.10.2002 tarih ve 2002/4-238 Esas - 367 Karar sayılı kararı ve bu kararla uyumlu Ceza Dairelerinin yerleşmiş ve süreklilik gösteren içtihatlarında benimsendiği üzere, ilk haksız hareketin kimden kaynaklandığının şüpheye yer bırakmayacak şekilde belirlenemediği hallerde, sanık lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik indirimi uygulanırken, TCK'nin 3. maddesinde belirtilen cezada orantılılık ilkesi gereğince asgari hadden (1/4) oranında indirim yapılması gerekirken, (1/2) oranında indirim yapılmak suretiyle sanık hakkında eksik ceza tayini, aleyhe temyiz olmadığından,
+Kasti suçlardan verilen hapis cezalarına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin yerinde görülmeyen temyiz sebeplerinin reddiyle hükümlerin istem gibi ONANMASINA,
+
+2) Sanık hakkında mağdur ...'i kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+a) Sanığın, aralarında husumet bulunmayan ve aynı iş yerinde çalışan arkadaşı mağdur ...'in de tarafları ayırmak için olay yerinde bulunduğu esnada, sanığın tartışma ve kavga ortamında alkolünde etkisiyle yere doğru silahla ateş etmesi üzerine mağdurun da yaralandığı olayda; sanık hakkında bu eylem nedeniyle "olası kast" hükümlerini düzenleyen TCK'nin 21/2 maddesinin uygulanması gerektiğinin gözetilmemesi,
+b) Sanığın yaralama eylemini silahla gerçekleştirmiş olması karşısında, TCK'nin 86/1 maddesi ile belirlenen temel cezanın TCK'nin 86/3-e maddesi ile 1/2 oranında artırılması gerektiğinin gözetilmemesi,
+c) Karşılıklı kavga şeklinde gerçekleşen olayda kavganın kim tarafından başlatıldığının tespit edilememesi karşısında, Yargıtay Ceza Genel Kurulunun 22.10.2002 tarih ve 2002/4-238 Esas - 367 Karar sayılı kararı ve bu kararla uyumlu Ceza Dairelerinin yerleşmiş ve süreklilik gösteren içtihatlarında benimsendiği üzere, ilk haksız hareketin kimden kaynaklandığının şüpheye yer bırakmayacak şekilde belirlenemediği hallerde, sanık lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik indirimi uygulanırken, TCK'nin 3. maddesinde belirtilen cezada orantılılık ilkesi gereğince asgari hadden (1/4) oranında indirim yapılması gerekirken, (1/2) oranında indirim yapılmak suretiyle sanık hakkında eksik ceza tayini,
+d) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 08.04.2021 gününde oy birliğiyle karar verildi.
