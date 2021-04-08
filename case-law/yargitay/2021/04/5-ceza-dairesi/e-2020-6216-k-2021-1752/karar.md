@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/6216 E. , 2021/1752 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ... hakkında yapılan yargılama sırasında; Kula Asliye Ceza Mahkemesiyle Simav Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nin 18/2. maddesi hükmüne ve Kula Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Simav Asliye Ceza Mahkemesinin 31/12/2019 gün ve 2019/520 E. 2019/637 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/04/2021 tarihinde oy birliğiyle karar verildi.
