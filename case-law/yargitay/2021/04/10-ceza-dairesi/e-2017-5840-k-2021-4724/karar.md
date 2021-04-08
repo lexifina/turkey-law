@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2017/5840 E. , 2021/4724 K.
+
+"İçtihat Metni"
+Mahkeme : ADIYAMAN 1. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Hakkında uyuşturucu madde ticareti yapma suçundan mahkûmiyet hükmü verilen diğer sanık ...'in yokluğunda verilen mahkûmiyetine ilişkin gerekçeli kararın ilk olarak tebliğ mazbatası üzerine doğrudan MERNİS adresi yazılarak tebligat yapıldığı anlaşılmış olup; 7201 sayılı Tebligat Kanunu'nun 10/2. maddesinin, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntemin benimsenmiş olması karşısında, öncelikle bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, Tebligat Kanunu'nun 21/1. maddesine göre tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanunun 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek; merci tarafından yapılacak tebligata Tebligat Kanunu'nun 23/1-8 ve Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, Tebligat Kanunu'nun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği nazara alındığında sanık ...'e yapılan gerekçeli karar tebliğinin usulsüz olduğu anlaşılmakla, gerekçeli kararın usulüne uygun olarak sanık ...'e tebliğ edilmesi, temyiz edildiği takdirde sanık ... hakkında ek tebliğname düzenlenerek Dairemize iade edilmek üzere dosyanın mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08/04/2021 tarihinde oy birliği ile karar verildi.
