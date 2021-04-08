@@ -1,0 +1,13 @@
+9. Ceza Dairesi 2020/6946 E. , 2021/2146 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik yapmak
+Hüküm : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık hakkında tefecilik suçundan açılan kamu davasına CMK'nın 237. maddesine göre suçtan doğrudan zarar görmeyen müşteki ...'ın katılma hakkı olmadığı, yine mahkemece usulsüz olarak verilen katılma kararının da hükmü temyiz hakkı vermeyeceği, bu itibarla hükmü temyiz yetkisi bulunmadığından müşteki ... vekilinin temyiz talebinin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'nın 317. maddesi gereğince REDDİNE,
+Yüklenen suçtan katılan sıfatını alabilecek surette suçtan zarar görmüş olan ve 17/11/2015 havale tarihli dilekçe ile katılma talebi hakkında herhangi bir karar verilmeyen şikayetçi Hazinenin 5271 sayılı CMK'nın 260/1. madde ve fıkrası uyarınca yasa yollarına başvurma hakkı bulunması ve hükmün vekili tarafından temyiz edilmiş olması karşısında, aynı Kanun'un 237/2. maddesi uyarınca şikayetçi Hazinenin katılan olarak davaya kabulüne karar verilerek yapılan incelemede:
+01/06/2005 tarihinde yürürlüğe giren 5237 sayılı TCK'nın 241. maddesinde tanımlanan tefecilik suçunun oluşabilmesi için kazanç elde etmek amacıyla başkasına ödünç para verilmesinin yeterli oluşu, ayrıca birden fazla kişiye sistemli olarak faiz karşılığı ödünç para verilmesinin suçun unsuru olarak aranmaması, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 12/05/2015 gün ve 2014/4-655 Esas, 2015/152 sayılı Kararında da açıklandığı üzere kişiler arasında doğmuş bir alacak borç ilişkisine dayanmayan kazanç elde etme amaçlı ödünç para verme eylemlerinin tefecilik suçu kapsamında bulunması ve aralarında yakın akrabalık bağı veya iş ilişkisi bulunmayan kişiler arasında günün ekonomik koşulları nazara alındığında yüksek sayılabilecek miktarda paranın karşılıksız verilmesinin hayatın olağan akışına uygun olmaması nazara alındığında; müşteki ve soruşturma aşamasındaki tanıkların beyanları ile tüm dosya kapsamından sanığın kazanç sağlamak için zincirleme tefecilik fiilini işlediği, yüklenen suçun tüm unsurlarıyla oluştuğu gözetilmeden, mahkumiyeti yerine dosya kapsamı ve oluşa uygun düşmeyen gerekçelerle yanılgılı değerlendirme sonucu yazılı şekilde beraat kararı verilmesi,
+Dosya içeriğine göre en son faizle alınan borç tarihi 01/07/2013 olan suç tarihinin gerekçeli
+karar başlığında 2010 olarak gösterilmesi suretiyle CMK'nın 232/2-c maddesine muhalefet edilmesi,
+Kanuna aykırı, katılan Hazine vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 08/04/2021 tarihinde oybirliğiyle karar verildi.
