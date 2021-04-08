@@ -1,0 +1,6 @@
+9. Ceza Dairesi 2020/8328 E. , 2021/2126 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında 5464 sayılı Kanun'a muhalefet suçundan da kamu davası açıldığı, sanığın iş yerinde ele geçen POS cihazlarının ait olduğu bankaların 5464 sayılı Yasa'ya muhalefet suçunun zarar göreni olduğu, bu sıfatlarının gereği olarak 5271 sayılı Ceza Muhakemesi Kanunu'nun 233 ve 234. maddeleri gereğince kovuşturma evresinde sahip oldukları davaya katılma ve öteki haklarını kullanabilmeleri için dava ve duruşmalardan haberdar edilmeleri gerektiği, ancak dosyada ilgili bankaların duruşmadan haberdar edildiğine ve temyiz haklarını kullanabilmeleri için hükmün tebliğ edildiğine ilişkin bilgi ve belgeye rastlanmadığı anlaşıldığından, davanın haber verildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlıkları giderilerek alınacak tebligat parçaları ile bunlara dair belgelerin eklenmesinden ve temyiz vaki olursa bu hususta ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08/04/2021 tarihinde oy birliğiyle karar verildi.
