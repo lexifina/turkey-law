@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/6195 E. , 2021/1710 K.
+
+"İçtihat Metni"Bedelsiz senedi kullanma suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Uşak 3. Ağır Ceza Mahkemesiyle Simav Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Uşak 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Simav Asliye Ceza Mahkemesinin 17/10/2019 gün ve 2018/333 E. 2019/519 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/04/2021 tarihinde oy birliğiyle karar verildi.
