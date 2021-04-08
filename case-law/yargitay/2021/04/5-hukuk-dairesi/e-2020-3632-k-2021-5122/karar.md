@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2020/3632 E. , 2021/5122 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesinin 5. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte Gaziosmanpaşa 2. Asliye Hukuk Mahkemesinin 2016/342 E. - 2018/78 K. sayılı kararın Yargıtay'ca incelenmesi davalı ... vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı ... vekili tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince HMK’nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş; hüküm, davalı ... vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesinin esastan ret kararı kaldırıldıktan sonra, Gaziosmanpaşa 2. Asliye Hukuk Mahkemesinin 2016/342 Esas - 2018/78 Karar sayılı kararının incelenmesinde; 5216 sayılı Büyükşehir Belediyesi Kanununun Büyükşehir ilçe ve ilk kademe belediyelerinin görev ve sorumluluklarına ilişkin 7. maddesinde 12/11/2012 tarih ve 6360 sayılı Yasa ile yapılan düzenleme uyarınca "mabedlerin" yapım, bakım ve onarım görevi ilçe Belediyelerine ait olduğundan, dava konusu taşınmaz üzerindeki cami ve eklentilerine ilişkin davada büyükşehir belediyesine sorumluluk yüklenemeyeceğinden davalı hakkında açılan davanın pasif husumetten reddine karar verilmesi gerektiğinden düşünülmemesi,
+
+Doğru görülmemiştir.
+Hükmün yukarıda açıklanan gerekçelerle davalı idare vekilinin temyiz isteminin kabulü ile Gaziosmanpaşa 2. Asliye Hukuk Mahkemesinin 2016/342 Esas, 2018/78 Karar sayılı hükmünün HMK'nun 371. maddesi uyarınca BOZULMASINA, HMK’nun 373/1. maddesi uyarınca kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi'ne GÖNDERİLMESİNE, davalı ... Başkanlığından peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 08/04/2021 gününde oybirliğiyle karar verildi.
