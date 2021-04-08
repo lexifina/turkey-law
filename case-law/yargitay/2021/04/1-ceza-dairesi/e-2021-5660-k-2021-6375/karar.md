@@ -1,0 +1,17 @@
+1. Ceza Dairesi 2021/5660 E. , 2021/6375 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, mala zarar verme
+HÜKÜMLER : Mahkumiyet, düşme
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ... (Yıldırım) Durkaya hakkında mala zarar verme suçundan kurulan düşme hükmüne yönelik temyiz sebeplerinin incelenmesinde;
+a) Müşteki ...'nın soruşturma aşamasında şikayetçi olduğu ve kovuşturma aşamasında şikayetinden vazgeçtiğini bildirmediği anlaşılmakla, müştekinin şikayetten vazgeçmesinden söz edilerek, 5237 sayılı Kanun'un 73/4. maddesine aykırı şekilde yasal olmayan gerekçe ile düşme kararı verilmesi,
+b) 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nin 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nin 151/1. maddesi kapsamındaki mala zarar verme suçu da uzlaştırma kapsamına alınmış olup, sanık ile şikayetçi arasında 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaştırma işlemi yapılması için dosyanın uzlaştırma bürosuna gönderilmesi, uzlaştırma girişiminin başarısızlıkla sonuçlanması halinde yargılamaya devamla hüküm kurulması lüzumu,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA,
+
+2) Sanık ... hakkında kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde;
+a) Sanık hakkında uygulama dışı bırakılan ancak tekerrüre esas alınabilecek, Muğla 2. Asliye Ceza Mahkemesinin 09.06.2011 tarihli 2010/454 Esas-2011/236 Karar sayılı ilamıyla sanığın 5237 sayılı TCK'nin 86/1. maddesindeki kasten yaralama suçunun 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nin 253. maddesi gereğince uzlaşma kapsamına alındığı anlaşılmakla; TCK'nin 2 ve 7. maddeleri de gözetilerek, anılan hükümde uzlaştırma işlemi uygulanıp uygulanmadığı araştırılarak sonucuna göre TCK'nin 58. maddesinde düzenlenen tekerrür hükümlerinin uygulanıp uygulanmayacağının değerlendirilmesinde zorunluluk bulunması,
+b) Tarafların ilk haksız hareketin hangi taraftan geldiği hususunda farklı beyanlarda bulunduğu ve oluş, tüm dosya içeriği ile kabule göre, karşılıklı kavga şeklinde gerçekleştiği anlaşılan olayda; Yargıtay Ceza Genel Kurulunun 22.10.2002 tarih ve 2002/4 - 238 Esas - 367 Karar sayılı Kararı uyarınca ve bu kararla uyumlu ceza dairelerinin yerleşmiş ve süreklilik gösteren kararlarında kabul edildiği üzere, karşılıklı kavgada ilk haksız hareketin kimden kaynaklandığının şüpheye yer bırakmayacak şekilde belirlenemediği durumlarda, sanık lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin asgari oranda uygulanması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 08.04.2021 gününde oy birliğiyle karar verildi.
