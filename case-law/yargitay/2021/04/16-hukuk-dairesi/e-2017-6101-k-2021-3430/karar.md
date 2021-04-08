@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2017/6101 E. , 2021/3430 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... İlçesi ... Köyü çalışma alanında bulunan temyize konu 149 ada 10 parsel sayılı 8.610,41 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle, davalı ... adına tespit edilmiştir. Davacı ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak, tespitin iptali ile taşınmazın kendisi ve kardeşleri adına tescili istemiyle dava açmıştır. Mahkemece, "davalı tarafça 11.07.2011 tarihinde yatırılan keşif avansı kullanılarak mahallinde keşif icra edilip, davalının delillerinin de toplanması ve sonucuna göre karar verilmesi" gereğine değinilen bozma ilamına uyularak yapılan yargılama sonunda, çekişmeli 149 ada 10 parsele yönelik davanın kabulüne, taşınmazın tespitinin iptali ile miras payları oranında davacının murisi ... mirasçıları adına tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 08.04.2021 gününde oybirliği ile karar verildi.
