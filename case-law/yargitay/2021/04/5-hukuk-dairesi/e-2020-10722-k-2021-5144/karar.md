@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/10722 E. , 2021/5144 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine İzmir Bölge Adliye Mahkemesinin 5. Hukuk Dairesince uyulan bozma kararı uyarınca ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmasına dair verilen yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesince uyulan bozma kararı gereğince yapılan inceleme ve işlem sonucunda tespit edilen fark bedelin blokesi için verilen kesin sürelere rağmen davacı idarece bedelin bloke edilmemesi nedeniyle davanın reddine karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, 12.03.2020 tarihli celsede bilirkişilerce tespit edilen 454.554,21 TL fark kamulaştırma bedelinin depo edilmesi için davacı idareye süre 15 günlük süre verildiği, bedelin bloke edilmemesi üzerine 02.07.2020 tarihli celsede bedelin blokesi için ikinci kez 15 günlük kesin süre verildiği ve verilen bu kesin süreye rağmen davacı idarece bedelin bloke edilmediğinden bahisle davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 08/04/2021 gününde oybirliğiyle karar verildi.
