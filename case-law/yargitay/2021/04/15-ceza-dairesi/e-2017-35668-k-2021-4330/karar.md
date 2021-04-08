@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2017/35668 E. , 2021/4330 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/2, 52/2-4, 53 ve CMUK'nın 326/son maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tarım ve Köy İşleri Bakanlığından emekli olan sanığın, katılanın akrabası olan tanık ...'e, ...'ın şoförü olduğunu ve bakanlıkta sözleşmeli işçi olarak işe yerleştirme yapabileceğini söylediği, tanık İsa'nın da bu teklifi katılana iletmesi üzerine katılanın, nüfus cüzdanı, sürücü belgesi ve diploma fotokopileri ile masraf olarak 600 TL ücreti sanığa verdiği halde sanığın, katılanı işe yerleştirmediği ve parayı da iade etmemek suretiyle dolandırıcılık suçunu işlediğinin iddia edildiği olayda, dosya kapsamında toplanan delillere göre sanığın üzerine atılı suçu işlediğinin sabit olduğuna ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın yerinde görülmeyen temyiz itirazlarının reddine ancak,
+Sanığa verilen adli para cezasının ödenmesi konusunda tebliğ olunan ödeme emri üzerine belli süre içerisinde adli para cezasını ödememesi ya da taksitlerden birini ödememesi halinde, diğer taksitlerin tamamı üzerinden Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek sanığın 2 saat çalışması karşılığı 1 gün olmak üzere kamuya yararlı bir işte çalıştırılmasına hükmedilmesi suretiyle infaz yetkisinin kısıtlanması,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8.maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından sanığa verilen adli para cezasının ödememesi halinde, Cumhuriyet savcısının kararı ile kamuya yararlı bir işte çalıştırılmasına hükmedilmesine ilişkin bölümün tamemen çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08/04/2021 tarihinde oybirliğiyle karar verildi.
