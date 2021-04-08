@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2019/3125 E. , 2021/4338 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 52, 53, CMK 307/son maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Dairemizin bozma ilamı doğrultusunda dosyanın uzlaştırma bürosuna gönderildiği, ancak uzlaştırmanın sağlanamadığı belirlenerek yapılan incelemede:
+Sanığın aynı dershanede öğretmen olarak çalışan katılan ...' dan ucuza telefon getirmek suretiyle 6000TL ve katılan ...' nun amcası katılan ...' dan yine ucuza telefon getireceği suretiyle 350.000 TL para aldığı, telefonları getirmediği gibi parayı geri ödemediği ve kendisine ulaşılamadığı, sanığın dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanık savunması, katılanların beyanları ve dosya kapsamı birlikte değerlendirildiğinde sanığın eyleminin 5237 sayıl TCK' nın 157/1 maddesi kapsamında basit dolandırıcılık suçunu oluşturduğu ve sanığın dolandırıcılık suçunun işlediğinin sabit olduğu gerekçesine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın ve katılanın mahkeme kararının usül ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle,
+5320 sayılı Kanun'un 8/1 maddesi uyarınca Bölge Adliye Mahkemeleri'nin göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulan kararlar hakkında kesinleşinceye kadar CMUK 322/4, 5 ve 6. fıkraları hariç olmak üzere 305 ila 326. Maddelerinin uygulanacağının yazılı olması karşısında, sanık hakkında aleyhe hüküm kurma yasağı dikkate alınarak sonuç ceza indirilirken CMUK 326/son hükmü yerine CMK 307/4 hükmünün yazılması, yasaya aykırı olduğundan, hükmün CMUK’nun 321 nci maddesi gereğince BOZULMASI, ancak bu husus yeniden yargılanmayı gerektirmediğinden, aynı yasanın 322 nci maddesi uyarınca, hükümü fıkrasındaki "CMK 307/4" kısmının çıkartılıp, yerine "CMUK 326/son" yazılmak suretiyle hükmün DÜZELTİLEREK ONANMASINA, 08/04/2021 tarihinde oybirliğiyle karar verildi.
