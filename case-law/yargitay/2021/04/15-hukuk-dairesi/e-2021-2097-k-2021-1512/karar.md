@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2021/2097 E. , 2021/1512 K.
+
+"İçtihat Metni"MAHKEMESİ:Ticaret Mahkemesi
+
+Taraflar arasındaki genel kurul kararının iptali davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik verilen hüküm davacılar vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili Avukat ... ile davalı vekili Avukat ... 'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle dava konusu genel kurul kararının davacı ortakları doğrudan ilgilendirir nitelikte olması nedeniyle davacıların işbu davayı açabilecekleri ancak dosyadaki ve gerekçedeki diğer olgular dikkate alındığında davanın reddinde isabetsizlik bulunmamasına göre, yerinde olmayan bütün temyiz itirazlarının reddi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle, davacılar vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, Yargıtay duruşmasında vekille temsil olunan davalı yararına takdir olunan 3.050,00 TL duruşma vekalet ücretinin davacılardan alınarak davalıya verilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 08.04.2021 tarihinde oy birliğiyle karar verildi.
