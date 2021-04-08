@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2017/2219 E. , 2021/3450 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- ... İlçesi ... Köyü 1405 ve 1407 parsel sayılı taşınmazların kadastro tespitlerinin hangi tarihte ve ne şekilde (itirazsız, komisyon kararı ya da hükmen) kesinleştiği Tapu Müdürlüğü ve Kadastro Müdürlüğünden ayrı ayrı sorularak alınacak yazı cevaplarının, taşınmazların tespitlerinin itirazsız olarak kesinleştiğinin bildirilmesi halinde kesinleşme tarihini gösterir şekilde kadastro tespit tutanaklarının, komisyon kararı sonucu kesinleşmiş iseler komisyon kararı ve ekleri ile hükmen kesinleşmiş iseler tescillerine esas dava dosyalarının asıllarının,
+2- Sözü edilen 1405 ve 1407 parsel sayılı taşınmazları komşu taşınmazlarla bir arada gösterir şekilde birleşik krokilerinin (kadastro paftasının),
+3- v İlçesi ... Köyü 1414 ve 1416 parsel sayılı taşınmazların ne şekilde oluştukları araştırılarak mevcutsa kadastro tespit tutanaklarının; kadastro komisyon kararı ile başka parsellerin ifrazı sonucu oluşmuş iseler, hangi parsel ya da parsellerin ifrazı neticesinde oluştukları tespit edilerek, bu parsellere ait kadastro tespit tutanaklarının ve komisyon kararı ve ekleri ile hangi tarihte ve ne şekilde kesinleştikleri de sorularak buna ilişkin yazı cevabının,
+4- ... İlçesi ... Köyü 1407 parsel sayılı taşınmazın ifrazına ilişkin tüm bilgi ve belgenin, ilgili yerlerden getirtilerek bu dosya arasına konulması, geri çevirme gereklerinin eksiksiz olarak yerine getirildiğinin mahkeme hakimi tarafından kontrol edildikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.04.2021 gününde oybirliğiyle karar verildi.
