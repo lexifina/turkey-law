@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/6212 E. , 2021/1748 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Sakarya 6. Ağır Ceza Mahkemesiyle Karabük Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karabük Ağır Ceza Mahkemesinin 13/12/2019 gün ve 2019/531 E. 2019/630 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/04/2021 tarihinde oy birliğiyle karar verildi.
