@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2021/1490 E. , 2021/2649 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : Bursa 8. Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 11.07.2016 tarihinde verilen dilekçeyle mirasın hükmen reddi talep edilmesi üzerine yapılan duruşma sonunda davanın kabulüne dair verilen 21.01.2020 tarihli hükmün Bursa Bölge Adliye Mahkemesince istinaf yoluyla incelenmesi bir kısım davalılar tarafından talep edilmiştir. Bursa Bölge Adliye Mahkemesi 1. Hukuk Dairesince istinaf talebinin esastan reddine dair verilen kararın bir kısım davalılar vekili tarafından temyiz edilmesi üzerine dosya ve içeriği incelenerek gereği görüşülüp düşünüldü.
+
+KARAR
+
+Dava, mirasın hükmen reddinin tespiti istemine ilişkindir.
+Yerel mahkemece davanın kabulüne karar verilmiştir.
+Bir kısım davalılar vekilince istinaf talebinde bulunulması üzerine Bursa Bölge Adliye Mahkemesi 1. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+Bu karar bir kısım davalılar vekili tarafından temyiz edilmiştir.
+6100 sayılı HMK'nın 341. maddesinde istinaf yoluna başvurulabilen kararlar, 361 ve 362. maddelerinde de temyiz edilebilen ve temyiz edilmeyen kararlar belirlenmiştir.
+Dosya içeriğine göre, dava değeri 48.861,77TL olarak gösterilmiş ve bu miktar üzerinden harçlandırılarak karar verilmiştir. Dava değeri ve hükme esas alınan miktar karar tarihi itibariyle geçerli olan (2020 yılı için 72.070TL) temyiz kesinlik sınırının altında kaldığından bir kısım davalılar vekilinin temyiz hakkının bulunmadığı anlaşılmış, bu nedenle temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle HMK'nın 362/1-a ve 362/2 maddeleri uyarınca bir kısım davalılar vekilinin TEMYİZ TALEBİNİN REDDİNE, dosyanın mahalli mahkemeye İADESİNE, peşin yatırılan harcın yatıranlara iadesine, 09.04.2021 tarihinde oy birliğiyle karar verildi.
