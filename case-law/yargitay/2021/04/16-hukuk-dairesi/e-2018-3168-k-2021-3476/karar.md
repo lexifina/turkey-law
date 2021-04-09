@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2018/3168 E. , 2021/3476 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 09/04/2021 gün ve saatte temyiz eden ... vekili Avukat ... ile aleyhine temyiz istenilen ... vs. vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1-Çekişmeli 79 ada 32, 33, 34, 35, 36 ve 37 parsel sayılı taşınmazlara kadastro sırasında revizyon gören tapu kayıtlarının tesislerinden itibaren tüm tedavüllerini gösterir şekilde ayrıntılı kayıtlar (eksiksiz ve tedavülleri birbiriyle bağlantılı olacak ve bilgisayar ya da daktilo ile yazılı şekilde) ile varsa kroki ve haritalarının onaylı örneklerinin mahalli Tapu Müdürlüğünden, eski yazı tapu kayıtlarının Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından ayrı ayrı sorulup getirtilmesi,
+2-Çekişmeli 79 ada 32, 33, 34, 35, 36 ve 37 parsel sayılı taşınmazların kadastro tutanaklarının onaylı örnekleri ile kadastro sonucu oluşumlarından itibaren tüm tedavüllerini gösterir şekilde tapu kayıtları ve tapu kütük sayfalarının onaylı örneklerinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 09.04.2021 gününde oybirliğiyle karar verildi.
