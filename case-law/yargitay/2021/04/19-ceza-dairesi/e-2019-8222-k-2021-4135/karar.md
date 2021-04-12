@@ -1,0 +1,20 @@
+19. Ceza Dairesi 2019/8222 E. , 2021/4135 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet, Nakil Aracının İadesi
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, Başkaca temyiz sebepleri yerinde görülmemiştir.
+Ancak;
+I-Katılan Vekilinin suçta kullanılan nakil aracının iadesine yönelik olduğu kabul edilen temyiz isteminin incelenmesinde;
+Sanık ...'in suçta kullanılan aracı zulalı bir şekilde satın aldığını beyan etmesi, kayden malik ...'nin benzer suçlardan yargılandığı, aracın 30.08.2012 tarihinde suçta kullanıldığı, böylelikle iyi niyetli üçüncü kişiye ait olduğundan söz edilemeyeceği, dava konusu eşyanın değeri ve nakil vasıtasının değeri dikkate alındığında nakil aracının müsaderesinin işlenen suça nazaran daha ağır sonuçlar doğurmayacağı, bu nedenle TCK'nin 54/3. maddesi uyarınca hakkaniyete de aykırı olmadığı ve aracın suça tahsis edildiği gözetilerek müsaderesi yerine yazılı şekilde iadesine karar verilmesi,
+II-Mahkumiyet hükümlerine yönelik sanıkların temyiz istemlerinin incelenmesinde;
+1-Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 62. maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nin 7. maddesi ve 7242 sayılı Kanun'un 63. maddesi ile 5607 sayılı Kanun'a eklenen geçici 12. maddenin 2. fıkrası mucibince ilgili hükümlerin uygulanma koşullarının bulunup bulunmadığı araştırılarak sonucuna göre sanıkların hukuki durumunun yerel mahkemece yeniden değerlendirilmesi zorunluluğu,
+2-Suça konu gümrük kaçağı sigaraların miktarı göz önünde bulundurularak sanık hakkında hükmolunan cezada alt sınırdan uzaklaşılarak mahkumiyet hükmü kurulması gerektiğinin gözetilmemesi,
+3- UYAP ortamında yapılan araştırmada, sanık ... hakkında temyiz davasına konu olan (aynı) suçtan açılan başka bir kamu davasında Gürpınar Asliye Ceza Mahkemesince 2014/93 E. sayılı dosyada verilen mahkumiyet hükmü temyiz edilerek Yargıtay 7. Ceza Dairesinin 2021/1916 Esas sayılı dosyasında kayıtlı olduğunun anlaşılması karşısında;
+Yerel mahkemece; UYAP kayıtları taranarak, sanık hakkında aynı suçtan açılmış başkaca ceza davası dosyalarının bulunup bulunmadığı da tespit edilip hukuki kesintinin iddianamenin düzenlenmesiyle gerçekleşeceği gözetilmek suretiyle bu dosyalar arasında TCK'nin 43/1. maddesinin uygulanması gerekip gerekmediğinin tartışılması ve ulaşılacak sonuca göre yargılama süreçlerinin akıbeti ile sanığın hukuki durumunun tayin ve takdir edilmesi zorunluluğu,
+4-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanıklar hakkında 5237 sayılı TCK'nın 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+5- Atılı suçun niteliğine ve suç tarihine göre suçtan zarar görmeyen TAPDK'in davaya katılmasına karar verilerek lehine vekalet ücretine hükmedilmesi,
+Kanuna aykırı, sanıkların ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKÜMLERİN tebliğnameye aykırı olarak, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, CMK'nin 326/son maddesi gereğince sanıkların kazanılmış haklarının saklı tutulmasına, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 12/04/2021 tarihinde oy birliğiyle karar verildi.
