@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2020/8219 E. , 2021/5263 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki çekişmeli taşınmazın kesinleşen orman tahdidi içinde bırakılması sonucu tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, çekişmeli taşınmazın kesinleşen orman tahdidi içinde bırakılması sonucu tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+Mahkemece, bozma kararına uyularak davanın kabulü ile toplam 308.202,40-TL tazminat bedelinin 22.10.2013 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacılara verilmesine karar verilmiş; hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Dosyanın incelenmesinden, dava konusu Samsun İli, Atakum İlçesi, ... Köyü 2019 parsel sayılı 11.820,00 m² yüzölçümlü arsa vasıflı taşınmazın 1974 yılında yapılan arazi kadastrosu sebebiyle davacılar adına tespit ve tescil edildiği Orman Genel Müdürlüğü tarafından açılan dava sonucunda Samsun 2. Asliye Hukuk Mahkemesinin 2012/231 E. - 2013/8 K. sayılı ilamı ile taşınmazın 9.172,69 m2’lik kısmın tapusunun iptali ile orman vasfı ile Hazine adına tesciline karar verildiği, kararın temyiz incelemesinden geçerek 22.10.2013 tarihinde kesinleştiği, eldeki davanın 26.05.2015 tarihinde 10 yıllık zamanaşımı süresi içerisinde açıldığı anlaşılmaktadır.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, tapu kaydı mahkeme kararı ile iptal edilen arsa niteliğindeki Samsun İli, Atakum İlçesi, ... Köyü 2019 parsel sayılı taşınmaza emsal karşılaştırması yapılarak tazminata hükmolunmasında bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, 12/04/2021 gününde oybirliğiyle karar verildi.
