@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2019/12553 E. , 2021/3449 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık sürücü ... sevk ve idaresindeki otomobil ile yerleşim yeri içinde bulunan azami hız limitinin 50 km olduğu, bölünmüş, üç şeritli, tek yönlü, karayolu üzerine kendi istikametine göre orta şeritten şeyri sırasında sağa dönüş yapmak için sinyal vererek sağ şeride geçip seyrine devam edeceği esnada, emniyet şeridi üzerinde aynı yönde seyir halinde olan katılan sürücü ... ve idaresindeki motosikleti ile sanığın kullandığı otomobilin arkasından gelerek aracın sağından geçiş yaptığı esnada kendi aracının dengesini kaybederek yolun sağında bulunan korkuluklara çarparak, kendi asli kusurlu eylemi sonucu basit tıbbi müdahale ile giderilemez, yaşamını tehlikeye sokmaz ve kırığın hayati fonksiyonları üzerine etkisi ağır (4) derece olacak nitelikte yarlanması şeklinde gerçekleşen olayda,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin sübuta, kusur atfına ve kararın hukuka uygun olmadığına ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 12/04/2021 tarihinde oybirliğiyle karar verildi.
