@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2021/2064 E. , 2021/3529 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... İlçesi ... Köyü çalışma alanında bulunan 102 ada 140 parsel sayılı 5.157,30 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle, davalı ... adına tespit edilmiştir. Davacı ... İdaresi, taşınmazın orman sayılan yerlerden olduğunu ileri sürerek, tespitin iptali ile taşınmazın orman vasfıyla Hazine adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, dava konusu taşınmazın 21.01.2013 tarihli fen bilirkişi raporuna ekli krokisinde (A) harfi ile gösterilen 1.323,94 metrekarelik bölümü ile (C) harfi ile gösterilen 479,04 metrekarelik bölümünün tespitinin iptali ile orman vasfıyla Hazine adına, (B) harfi ile gösterilen 3.354,32 metrekarelik bölümünün tespit gibi davalı adına tapuya tesciline karar verilmiş; hüküm, davacı ... İdaresi tarafından (B) harfi ile gösterilen bölüme yönelik olarak temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 7139 sayılı Kanun'un 33. maddesi uyarınca Orman İdaresi'nden harç alınmasına yer olmadığına
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 12.04.2021 gününde oybirliği ile karar verildi.
