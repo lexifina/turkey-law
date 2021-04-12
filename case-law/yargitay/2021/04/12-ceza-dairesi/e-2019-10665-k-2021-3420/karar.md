@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2019/10665 E. , 2021/3420 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 19:48 sıralarında ... ilçesi ... Mahallesi ... ... Petrol içerisinde park halinde bulunan otomobilin teybini kapatmak için hakkında hükmün açıklanmasının geri bırakılması kararı verilen ve kesinleşen sanık ...'un kontağı çevirmesiyle aracın harekete geçip yaklaşık 25 metre ilerleyerek sandalyede oturan sanık ... ile ...'e çarpıp, mağdur ...’i aracın altında alıp oturduğu sandalye ile birlikte 23 metre sürüklenerek hayatını kaybettiği olayda, sanık ...' un ... halindeki otomobilin el frenini çekmeyip gerekli güvenlik önlemini almadığı, park halindeki ve el freni çekili olmayan aracını viteste bırakarak aracın hareket etmesine ve akabinde kendisi ile ...’e çarpmasına ortam hazırladığı anlaşıldığından meydana gelen kazada dikkat ve özen yükümlülüklerine aykırı davranışlarıyla asli kusurlu olduğu anlaşılmakla,
+Sanık hakkında tayin edilen 2 yıl 1 ay hapis cezanın adli para cezasına çevrilmesi sırasında hesap hatası sonucu 15.200 TL yerine 15.000 TL adli para cezasına hükmedilmek suretiyle eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusur durumuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 12.04.2021 tarihinde oy birliğiyle karar verildi.
