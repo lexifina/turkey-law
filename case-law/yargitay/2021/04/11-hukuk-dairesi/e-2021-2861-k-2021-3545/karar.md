@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/2861 E. , 2021/3545 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Ankara 20. Asliye Hukuk Mahkemesince verilen 18.04.2019 gün ve 2015/2-2019/244 sayılı hükmün Yargıtayca incelenmesi davalılar ..., ... vekilleri tarafından duruşmalı, davacı vekili ve davalılar ..., ... vekilleri tarafından duruşmasız olarak istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın incelenmesinde; hükmü temyiz eden ... vekiline eksik temyiz harç ve giderlerini yatırması konusunda muhtıra hazırlanarak 21.02.2021 tarihinde tebliğ edilmesine rağmen süresi içinde eksik harç ve giderlerin yatırılmadığı, mahkemece bu davalı hakkında HUMK 434/3 maddesindeki diğer işlemlerin yerine getirilmediği, yine hükmü temyiz eden davalı ... vekilinin nispi temyiz harcı yatırması gerekirken maktu temyiz karar harcını yatırdığı, anılan davalı vekiline eksik yatırılan nispi temyiz karar harcı ile ilgili olarak 434/3. maddesi uyarınca muhtıra gönderilip sonucuna göre işlem yapılmadığı anlaşılmış olmakla, Dairemizce temyiz incelemesinin yapılabilmesi için davalılar ... ve ...’nın temyiz talebi ile ilgili HUMK 434/3. maddesinde belirtilen tüm işlemlerin eksiksiz olarak tamamlanması için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının yerel mahkemesine GERİ ÇEVRİLMESİNE, 12.04.2021 tarihinde oybirliğiyle karar verildi.
