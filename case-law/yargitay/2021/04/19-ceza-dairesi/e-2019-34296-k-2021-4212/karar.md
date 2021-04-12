@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2019/34296 E. , 2021/4212 K.
+
+"İçtihat Metni"
+
+5809 sayılı Elektronik Haberleşme Kanunu'na muhalefet suçundan sanık ...’ın, anılan Kanun'un 63/10, 5237 sayılı Türk Ceza Kanunu'nun 62 ve 52/2. maddeleri gereğince 820,00 Türk Lirası adlî para cezası ile cezalandırılmasına dair Ceyhan 4. Asliye Ceza Mahkemesinin 29/05/2019 tarihli ve 2019/12 esas, 2019/726 sayılı kararı aleyhine Adalet Bakanlığının 11/11/2019 gün ve 94660652-105-01-15458-2019-Kyb sayılı kanun yararına bozma istemini içeren yazısı ekinde bulunan dava dosyası Yargıtay Cumhuriyet Başsavcılığının 15/11/2019 gün ve KYB-2019/110353 sayılı ihbarnamesi ile daireye gönderilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre, sanığın üzerine atılı suçun cezasının adlî para cezası olması ve uygulanan kanun maddesi nazara alındığında, 5237 sayılı Kanunun 75. maddesi kapsamına girip ön ödemeye tabi bulunduğu, mahkemece sanığa usulüne uygun şekilde ön ödeme ihtarı yapılıp sonucuna göre sanığın hukuki durumunun takdir ve değerlendirilmesi gerekirken yazılı şekilde karar verilmesinde isabet görülmediği gerekçesiyle 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla, gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Ceyhan 4. Asliye Ceza Mahkemesinin 29/05/2019 tarihli ve 2019/12 esas, 2019/726 sayılı kararının CMK’nun 309/4-a maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine, 12/04/2021 tarihinde oy birliğiyle karar verildi.
