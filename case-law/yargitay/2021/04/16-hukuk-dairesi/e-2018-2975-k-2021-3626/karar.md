@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2018/2975 E. , 2021/3626 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğünce, 3202 parsel sayılı taşınmazın maliki ...'nun başvurusu üzerine 3402 sayılı Yasa'nın 41. Maddesi uyarınca yapılan düzeltme işlemi sonucunda, ... Köyü çalışma alanında ve tapuda ... adına tapuda kayıtlı bulunan 3201 parsel sayılı 2.040,00 metrekare yüzölçümündeki taşınmazın yüzölçümünün 1.460,00 metrekare olarak düzeltilmesine karar verilmiştir. Davacı ... , söz konusu düzeltme işleminin hatalı olduğunu ileri sürerek, işlemin iptali istemiyle dava açmıştır. Mahkemece, usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 12.04.2021 gününde oybirliği ile karar verildi.
