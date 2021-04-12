@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/5378 E. , 2021/3551 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Gebze 4. Asliye Hukuk Mahkemesi’nce verilen 09.10.2019 gün ve 2017/63 E. - 2019/218 K. sayılı hükmün Yargıtayca incelenmesi davalı ...Ş. vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın heyetçe yapılan ilk incelemesinde, davalı Mesut Tüp Gaz.. Ltd. Şti’nin 30.12.2015 tarihinde tasfiye edilerek ticaret sicilinden terkin edildiği, mahkemece bu hususun tespiti üzerine gerekçeli kararın adı geçen şirketin kurucuları olduğu anlaşılan şahıslara tebliğ edildiği ve dosyanın bu haliyle Dairemize gönderildiği anlaşılmıştır. Ancak şirket kurucularına yapılan tebligatın şirkete yapılmış olarak kabulü mümkün olmadığından yapılan bu işlem usulsüzdür. Bu itibarla, temyiz incelemesinin yapılabilmesi için mahkemece, davacı yana adı geçen şirketin ihyası için dava açmak üzere önel verilmesi, bu suretle şirketin ihyası sağlandıktan sonra gerekçeli kararın şirkete tebliğ edilmesi, yasal temyiz süresi beklenildikten sonra ve her halükarda davalı ...vekilinin temyiz itirazlarının incelenmesi için dosyanın Dairemize gönderilmesi gerektiğinden dosyanın mahal mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahal mahkemesine İADESİNE, 12.04.2021 tarihinde oybirliğiyle karar verildi.
