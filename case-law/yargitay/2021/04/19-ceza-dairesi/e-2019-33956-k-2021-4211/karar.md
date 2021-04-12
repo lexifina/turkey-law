@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2019/33956 E. , 2021/4211 K.
+
+"İçtihat Metni"
+
+5809 sayılı Elektronik Haberleşme Kanunu’na muhalefet suçundan sanık ...'ın anılan Kanun'un 56/4 maddesi delaletiyle 63/10 ve 5237 sayılı Türk Ceza Kanunu'nun 52/2. maddeleri gereğince 1.000,00 Türk Lirası adlî para cezası ile cezalandırılmasına dair Aydın 1. Asliye Ceza Mahkemesinin 16/04/2019 tarihli ve 2018/1301 esas, 2019/485 sayılı kararı aleyhine Adalet Bakanlığının 14/10/2019 gün ve 94660652-105-09-12472-2019-Kyb sayılı kanun yararına bozma istemini içeren yazısı ekinde bulunan dava dosyası Yargıtay Cumhuriyet Başsavcılığının 22/10/2019 gün ve KYB-2019/100886 sayılı ihbarnamesi ile daireye gönderilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre, Aydın Cumhuriyet Başsavcılığının 2018/9045 esas sayılı iddianamesinde suç tarihinin 23/09/2017-25/09/2917 tarihleri olarak gösterildiği, sanığın 31/01/2019 ve 16/04/2019 tarihli celselerde yaptığı savunmalarda suç tarihinde askerde olduğunu belirttiği, sanığa yüklenen suçun sübutu hususunda mutlak etkisi bulunan bu delilin toplanmasında zaruret bulunduğu gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediği gerekçesiyle 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla, gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Aydın 1. Asliye Ceza Mahkemesinin 16/04/2019 tarihli ve 2018/1301 esas, 2019/485 sayılı kararının CMK’nun 309/4-a maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine, 12/04/2021 tarihinde oy birliğiyle karar verildi.
