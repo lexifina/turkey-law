@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2021/454 E. , 2021/5040 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, bozmaya uyularak yapılan yargılama sonrasında ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, 506 sayılı Kanunun 79/10. (5510 sayılı Kanun’un m. 86/9.) maddesi uyarınca açılmış hizmet tespiti davasıdır. Maddeye göre, “Yönetmelikle tespit edilen belgeleri işveren tarafından verilmeyen veya çalıştıkları Kurumca tespit edilemeyen sigortalılar, çalıştıklarını hizmetlerinin geçtiği yılın sonundan başlayarak 5 yıl içerisinde mahkemeye başvurarak alacakları ilam ile ispatlayabilirlerse, bunların mahkeme kararında belirtilen aylık kazanç toplamları ile prim ödeme gün sayıları nazara alınır.”
+Hizmet akdi ile bir veya birden fazla işveren tarafından çalıştırılanların hizmetlerinin tespitine ilişkin davalar, kamu düzenine ilişkindir. Bu nedenle özel bir duyarlılıkla ve özenle yürütülmesi zorunludur. Bu çerçevede hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyerek, gerekli araştırmaların re'sen yapılması ve kanıtların toplanması gerektiği göz önünde bulundurulmalıdır.
+Davaya konu somut olayda; davalılardan ... Gıda Tekstil Ltd. Şti. işyerinin 26.05.1998 tarihinde ticaret siciline tescil edildiği görülmekte ise de, işyerinin market olduğu anlaşıldığından, davacı murisinin iddiası kapsamında araştırma yapılarak şirket olarak tüzel kişilik kazanmadan önce şirket ortakları ... ve ... adına aynı mahiyette vergi kaydı olup olmadığı, şirket olarak tüzelkişilik kazanmasından önce ortakları adına fiilenişyeri bulunup bulunmadığı, dava konusu dönemde davacının çalışma olgusunun var ise şirket ortakları bünyesinde mevcut olup olmadığı araştırılarak, dava dışı ortakların tespiti istenen dönemde işveren olduğu anlaşıldığı takdirde Hukuk Muhakemeleri Kanunu'nun 124'üncü maddesi de nazara alınıp, yasal yöntemine uygun biçimde davaya katılımı sağlanmalı, göstereceği tüm kanıtlar toplandıktan sonra yapılacak değerlendirme üzerine elde edilecek sonuca göre hüküm kurulmalıdır.
+Mahkemece, bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, eksik inceleme ve araştırma sonucu yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 12/04/2021 gününde oybirliğiyle karar verildi.
