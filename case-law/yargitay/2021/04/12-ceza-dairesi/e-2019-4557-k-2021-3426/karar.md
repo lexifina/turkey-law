@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/4557 E. , 2021/3426 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Hüküm : Davacının tazminat talebinin kısmen kabülü ile 250,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile davalı Hazineden alınarak davacıya verilmesine
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan ... 1. Ağır Ceza Mahkemesinin 2014/429 Esas – 2016/22 Karar sayılı ceza dosyası kapsamında, davacının Silahlı Terör Örgütüne Üye Olmak suçundan 09.10.2014-10.10.2014 tarihleri arasında 1 gün gözaltında kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 22.01.2016 tarihinde kesinleştiği, gözaltına alınma tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Gerekçeli karar başlığında, ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün ''yakalama veya tutuklama sonrası ... veya beraat kararı verilmesi halinde tazminat'' olarak yazılması, mahallinde düzeltilebilir yazım hatası olarak değerlendirilmiştir.
+Davacının 3.300,00 TL maddi (yargılama sırasında vekalet ücreti olarak ödenen), 5.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece maddi tazminat talebinin reddi ile, 250,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmesinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin, serbest meslek makbuzunda yer alan vekalet ücretinin maddi tazminat olarak ödenmesi gerektiğine, hükmedilen manevi tazminat miktarının az olduğuna ilişkin tüm temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 12.04.2021 tarihinde oybirliğiyle karar verildi.
