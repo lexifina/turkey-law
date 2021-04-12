@@ -1,0 +1,14 @@
+1. Hukuk Dairesi 2021/775 E. , 2021/2204 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında birleştirilerek görülen davada;
+Asıl ve birleştirilen davada davacı, Mahalli İskan Komisyonu’nun 10.07.2007 tarih ve 5 sayılı kararıyla 2510 sayılı Kanun uyarınca davalıların hak sahibi sayılmasına karar verilip 2755 parsel sayılı taşınmazın davalılar adlarına tahsisen tescil edildiğini, bilahare Mahalli İskan Komisyonu’nun 22.03.2012 tarih ve 144 sayılı kararı ile, başvuru veya hak sahipliği karar tarihinden önce davalıların SGK kayıtlarının bulunması ve daha önceden devlet eliyle topraklandırıldıkları gerekçeleriyle hak sahipliklerinin iptaline karar verildiğini, davalıların hak sahipliğinin iptali kararının iptali istemiyle açtıkları davanın Hatay İdare Mahkemesinin 2012/997 Esas, 2012/980 sayılı kararı ile reddedilip kesinleştiğini, kaydın hukuki dayanağının kalmadığını ileri sürerek, tapu kaydının iptali ile Hazine adına tescilini istemiştir.
+Asıl ve birleştirilen davada davalılar, hak sahipliği kararının iptaline ilişkin işlemin idari istikrar ve idareye güven ilkelerine aykırı olduğunu belirtip davanın reddini savunmuşlardır.
+Mahkemece, davalılar adına oluşan kaydın yolsuz olduğu gerekçesiyle davanın kabulüne ilişkin olarak verilen karar, Dairece; ‘’Hal böyle olunca, her ne kadar idare mahkemesinde açılan iptal davasının reddine karar verilmiş ise de, 12.07.2013 tarihinde kabul edilen 6945 sayılı ile Kanun 5543 sayılı İskan Kanunu’na eklenen Geçici 7/3.maddesinde yer alan düzenleme dikkate alındığında davalıların hak sahipliklerinin kayıtsız şartsız devam edeceği gözetilerek davanın reddine karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde karar verilmesi doğru değildir.Kabule göre de; davalar birleştirilse de, ayrı dava olma özelliklerini koruduklarından her bir dava hakkında ayrı ayrı hüküm kurulması gerekirken yazılı olduğu üzere karar verilmesi de isabetsizdir.‘’gerekçesiyle bozulmuş,bozma ilamına uyularak yapılan yargılama neticesinde; 6945 sayılı ile Kanun 5543 sayılı İskan Kanunu’na eklenen Geçici 7/3.maddesi kapsamında davalılara temlik yapıldığı ve davalıların hak sahipliklerinin kayıtsız şartsız devam ettiği gerekçesiyle davanın reddine karar verilmiştir.
+Karar, asıl ve birleştirilen davada davacı Hazine vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'in raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+
+-KARAR-
+
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Asıl ve birleştirilen davada davacı Hazine'nin yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13. maddesinin j. Bendi gereğince Hazineden harç alınmasına yer olmadığına tarihinde 12/04/2021 oybirliğiyle karar verildi.
