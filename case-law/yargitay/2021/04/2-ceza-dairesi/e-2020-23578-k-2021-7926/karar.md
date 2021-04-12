@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2020/23578 E. , 2021/7926 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, mala zarar verme, kişilerin huzur ve sükununu bozma
+HÜKÜMLER : Mahkumiyet, beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mahkemenin 11.02.2014 tarihli gerekçeli kararı incelendiğinde; katılan sanık ... hakkında hakaret suçundan beraat, mala zarar verme suçundan 2700 TL adli para cezasına hükmedildiği, katılan sanık ... hakkında ise yaralama suçundan beraat, kişilerin huzur ve sükununu bozma suçundan 3000 TL adli para cezasına hükmedildiği, hükümlerin katılan sanık ... tarafından temyiz edildiği ancak temyiz dilekçesi içeriğinde katılan sanık ... hakkında verilen mala zarar verme suçunu, kendi hakkında ise verilen kişilerin huzur ve sükununu bozma suçunu temyiz ettiğinin anlaşıldığı, hakaret suçundan verilen beraat kararının temyiz edilmediğinin görüldüğü, mahkemece 14.04.2014 tarihinde ek karar ile mala zarar verme ve kişilerin huzur ve sükununu bozma suçundan verilen adli para cezalarının kesin nitelikte olması nedeniyle reddine karar verildiği, ek kararın kararı temyiz etmiş olan katılan sanık ...'e usulüne uygun tebliğ edildiği ve temyiz edilmediği anlaşılmakla; katılan sanık tarafından temyiz edilen mala zarar verme ve kişilerin huzur ve sükununu bozma suçlarının verilen ek kararın temyiz edilmemesi sonucu kesinleştiği ve hakaret suçundan verilen beraat kararının da temyiz edilmediği sonucuna varıldığından Dairemiz tarafından incelenecek hüküm bulunmaması nedeniyle dosyanın mahkemesine gönderilmesi amacıyla İNCELENMEKSİZİN İADESİNE, 12.04.2021 tarihinde oy birliği ile karar verildi.
