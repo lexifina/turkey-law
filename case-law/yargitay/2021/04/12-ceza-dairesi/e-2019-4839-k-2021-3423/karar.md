@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/4839 E. , 2021/3423 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan ... Cumhuriyet Başsavcılığının 2015/4237 soruşturma sayılı dosyası kapsamında, davacının Rüşvet suçundan 06.01.2016-08.02.2016 tarihleri arasında 2 gün gözaltında kaldığı, yapılan soruşturma sonunda 11.01.2016 tarihinde kovuşturmaya yer olmadığına karar verildiği, kararın kesinleştiği, gözaltı tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu,
+Davacının 10.000,00 TL maddi, 10.000,00 TL manevi tazminatın ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 600,00 TL maddi, 2.000,00 TL manevi tazminatın davalıdan alınarak davacıya ödenmesine hükmedildiği anlaşılmakla;
+Kovuşturmaya yer olmadığına dair kararın verildiği tarihte yürürlükte olan Avukatlık Asgari Ücret Tarifesinde ceza soruşturması evresinde takip edilen işler için belirlenen vekalet ücreti miktarının maddi tazminat kapsamında davacıya ödenmesine karar verilmesinde bir isabetsizlik görülmediğinden tebliğnamedeki bozma isteyen görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, sair temyiz itirazlarının reddine, ancak;
+1-Nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, gözaltına alınmasına neden olan olayın cereyan tarzı, gözaltında kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar davacının elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, davacı lehine belirlenen ölçütlere uymayacak miktarda fazla manevi tazminata hükmolunması,
+2-Gerekçeli karar başlığında dava adının "Koruma Tedbirleri Nedeni İle Tazminat" yerine ''Maddi ve manevi tazminat istemi'' şeklinde yazılması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 12.04.2021 tarihinde oybirliğiyle karar verildi.
