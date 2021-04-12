@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2019/12344 E. , 2021/3445 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+22.08.2012 günü saat 20:30 sıralarında sanık sürücünün sevk ve idaresindeki otomobil ile şerit ihlali yaparak karşı şeritte ilerlemekte olan katılan ...'nun sevk ve idaresindeki katılanlar ... ve ...'ın yolcu olarak bulundukları motorsiklete çarpması sonucu meydana gelen trafik kazasında, sanığın asli kusurlu olarak katılan ...'nun basit tıbbi müdahale ile giderilemeyecek, hayati tehlike geçirecek ve vücudundaki kemik kırıklarının hayati fonksiyonlara etkisi ağır (5) derece olacak şekilde, katılan ...'nin basit tıbbi müdahale ile giderilemeyecek, hayati tehlike geçirecek ve vücudundaki kemik kırıklarının hayati fonksiyonlara etkisi ağır (5) derece olacak şekilde, katılan ...'ın ise basit tıbbi müdahale ile iyileşebilecek şekilde yaralanmasına neden olduğu olayda;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılan ... vekilinin cezanın eksik belirlendiğine ve sair nedenlere ilişkin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 12/04/2021 tarihinde oybirliğiyle karar verildi.
