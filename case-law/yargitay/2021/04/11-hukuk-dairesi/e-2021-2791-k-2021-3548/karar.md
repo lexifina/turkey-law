@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/2791 E. , 2021/3548 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Kocaeli 1. Asliye Ticaret Mahkemesince verilen 24.11.2020 gün ve 2019/261- 2020/499 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın incelenmesinde; davalı ... tarafından Gebze 4. Noterliğinin 04.08.2012 tarihli ve 163380 yevmiye numaralı vekaletnamesi ile Av. ...’nun vekil olarak tayin edildiği, Av. ... tarafından verilen 10.02.2014 tarihli dilekçe ile Deniz Kılavızlık A.Ş.’nin kendilerini vekillikten azlettiklerinin belirtildiği, ancak davalı ... tarafından da azlediklerine dair dosyada herhangi bir evrak bulunmadığı halde temyize konu gerekçeli karar ve davacının temyiz başvuru dilekçesi davalı ...’in kendisine tebliğ edildiği görülmektedir. 7201 sayılı Tebligat Kanununun 11. maddesi gereğince vekil ile takip edilen işlerde tebligatların vekile yapılması gerekmektedir. Bu durumda davalı ...’in vekaletnamede veya yetki belgesinde belirtilen vekillerinden birine usulüne uygun olarak gerekçeli karar ile temyiz dilekçesinin tebliğinin sağlanması ve yasal süreler beklenildikten sonra dosyanın temyiz incelemesi yapılmak üzere tekrar Dairemize gönderilmesi için dosyanın ilk derece mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksik hususun tamamlanması için dava dosyasının ilk derece mahkemesine GERİ ÇEVRİLMESİNE, 12.04.2021 tarihinde oybirliğiyle karar verildi.
