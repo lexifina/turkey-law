@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2020/9227 E. , 2021/5420 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 3402 sayılı Kadastro Kanununun 41.maddesi gereğince yapılan düzeltme nedeniyle uğranılan zararın 4721 sayılı TMK'nun 1007.maddesi uyarınca tazmini davasının kısmen kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davacılar vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 13/04/2020 günü temyiz eden taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, sözlü açıklamaları da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 3402 sayılı Kadastro Kanununun 41.maddesi gereğince yapılan düzeltme nedeniyle uğranılan zararın 4721 sayılı TMK'nun 1007.maddesi uyarınca tazmini istemine ilişkindir.
+Mahkemece bozma ilamı gereğince inceleme ve işlem yapılarak davanın kısmen kabulune, karar verilmiş; hüküm taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelerden; davacıların tapu kaydında 165.200 metre kare olarak taşınmazı satın aldıkları, Kadastro Müdürlüğünce arazi toplulaştırma ve TİGH kapsamında 2010 yılında yapılan incelemelerde, taşınmazın pafta kontrolü ve sayısallaştırma kapsamında yüzölçümünün 46284,77 m2 olması gerektiği tespit edilerek, yüzölçümünün düzeltilmesi için 3402 sayılı Kadastro Kanununun 41. maddesi uyarınca işlem yapıldığı ve 02.07.2012 tarihinde düzeltme işleminin tapuya tescil edildiği, davacının yapılan bu işlem sonrasında, taşınmazın yüzölçümünde meydana gelen azalma nedeniyle uğradığı zararın tazminini istediği eldeki dava 05.07.2013 tarihinde 10 yıllık zamanaşımı süresi içinde açıldığı anlaşılmıştır.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçeye göre; arazi niteliğindeki Diyarbakır ili, Yenişehir ilçesi, Tanışık köyü 31 parsel sayılı taşınmazın Kadastro Müdürlüğünce Kadastro Kanununun 41.maddesi nedeniyle yapılan düzeltme nedeniyle yüzölçümünün azalması nedeniyle, net geliri esas alınarak değer biçilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle davalı Hazine vekilinin tüm, davacılar vekilinin aşağıdaki bent kapsamı dışındaki temyiz itirazları yerinde değildir. Ancak;
+Dava konusu taşınmaza 02.07.2012 tarihine göre değer biçildiğinden, bu tarihten itibaren faize hükmedilmesi gerektiğinin düşünülmemesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının 1.bendinin a, b, c, d fıkralarında yazılı (05.07.2013) tarihlerinin ayrı ayrı çıkarılmasına, yerine ayrı ayrı (02.07.2012) tarihinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, davacılardan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, temyiz eden davacılar yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 3.050,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 13/04/2021 gününde oybirliğiyle karar verildi.
