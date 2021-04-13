@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2020/11393 E. , 2021/3482 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetine ilişkin hükümler, sanık ..., sanık ... ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+A-Katılan ... Belediye Başkanlığı vekilinin temyiz talebinin incelenmesinde;
+Katılan ... Belediye Başkanlığı vekilinin, 2863 sayılı Kanuna aykırılık suçundan tesis edilen hükmü temyiz etme hak ve yetkisi bulunmadığı anlaşılmakla, ... Belediye Başkanlığının temyiz isteminin 1412 sayılı CMUK'un 317. maddesi uyarınca isteme aykırı olarak REDDİNE,
+B- Sanık ... ve sanık ...’nün temyiz taleplerinin incelenmesinde ise;
+1-Dosya kapsamı içerisinde fiziki olarak bulunan, üzerinde, görüldü Cumhuriyet savcısının imzası ve görüldü şerhi, altında katibin ıslak imzası ve mühür bulunan gerekçeli kararın gerekçe kısmı ile, UYAP sistemi üzerinde kayıtlı olup, yalnızca mahkeme hakiminin e-imzası ile imzalanmış olan gerekçeli kararın gerekçe kısmı arasında farklılık bulunduğu, aynı zamanda dosya kapsamında fiziki olarak mevcut olan gerekçeli kararın gerekçe kısmında sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verildiği belirtilmesine rağmen, hüküm kısmında sanıklar hakkında hükmün açıklanmasının geri bırakılmasına karar verilmediği, dosya kapsamında mühür bozma suçundan açılan bir dava olmamasına ve bu yönde hüküm kurulmamasına rağmen; gerekçe kısmında, mühür bozma suçunun sabit olduğunun belirtildiği, bu hali ile, dosya içerisinde fiziki olarak bulunan gerekçeli kararın gerekçe kısmı ile hüküm kısmı arasında ve dosya içerisinde fiziki olarak bulunan gerekçeli kararın gerekçe kısmı ile UYAP sisteminde kayıtlı gerekçeli kararın gerekçe kısmı arasında çelişkiye neden olunması,
+2-Sanık ...’nün savunması alınmadan, duruşmada hazır bulunmayan sanık hakkında mahkumiyetine ilişkin karar verilmesi suretiyle CMK’nın 193. maddesine aykırı davranılması,
+Kanuna aykırı olup, sanık ..., sanık ...’nün temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8. maddesi ve halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 13/04/2021 tarihinde oybirliğiyle karar verildi.
