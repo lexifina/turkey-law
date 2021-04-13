@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2020/9825 E. , 2021/3657 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarıda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Karar düzeltme isteminde bulunan davacı ...; davada Av. ... tarafından temsil edilmekte olup; adı geçen vekil tarafından hükmün temyiz edilmesi üzerine Dairemizin Karar Düzeltme istemine konu 04.12.2019 tarih ve 2016/13455-2019/8106 Esas, Karar sayılı ilamı ile hükmün onanmasına karar verildiği; Yargıtay ilamının, davacı ... vekiline elektronik tebligat yoluyla 12.01.2020 tarihinde tebliğ edildiği; vekilin süresi içerisinde karar düzeltme isteminde bulunmadığı; (dosya içerisinde ve uyap üzerinden yapılan incelemede vekalet ilişkisinin sona erdiğine dair bir bilgi ve belge de bulunmadığı) davacı asilce verilen karar düzeltme isteminin de 15 günlük yasal süreden sonra 30.09.2020 tarihinde olduğu hususları bir bütün olarak değerlendirildiğinde süresinde olmayan karar düzeltme isteminin REDDİNE, peşin yatırılan karar düzeltme harcının talep halinde temyiz edene iadesine, 13.04.2021 gününde oybirliği ile karar verildi.
