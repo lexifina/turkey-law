@@ -1,0 +1,14 @@
+{
+  "court": "Karşıyaka Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Karşıyaka Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/176",
+  "karar_no": "2021/221",
+  "decision_date": "2021-04-13",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=652315900",
+  "source_id": "652315900",
+  "source_sha256": "54e66f93fbf3ebfc773de29f45e12d493851cbff1615fb44140036804514479f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:652315900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
