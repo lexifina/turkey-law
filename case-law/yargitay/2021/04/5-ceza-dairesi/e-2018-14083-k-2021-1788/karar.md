@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2018/14083 E. , 2021/1788 K.
+
+"İçtihat Metni"MAHKEMESİ : Kara Kuvvetleri Komutanlığı Dağ, Komando Okulu ve Eğitim Merkezi Komutanlığı Isparta Askeri Mahkemesi
+SUÇ : Rüşvet alma, zimmet, görevi kötüye kullanma, Askeri Ceza Kanunu'nun 143. maddesine muhalefet
+HÜKÜM : Beraat, mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Bir kısım sanıklar hakkında rüşvet alma ve zimmet suçlarından kamu davası açıldığı, 3628 sayılı Yasa'nın 17 ve 18. maddelerine göre Hazine ile ilgili kamu kurum veya kuruluşlarının bu suçların zarar göreni oldukları, bu itibarla CMK'nin 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için Maliye Bakanlığı Baş Hukuk Müşavirliği ve Muhakemat Genel Müdürlüğünün dava ve duruşmalardan haberdar edilmesi gerektiği, diğer yandan aynı Kanun'un 260/1. maddesine göre kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada Hazinenin duruşmadan haberdar edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; evvela davanın Hazineye bildirildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlığının giderilerek tebellüğ belgesinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/04/2021 tarihinde oy birliğiyle karar verildi.
