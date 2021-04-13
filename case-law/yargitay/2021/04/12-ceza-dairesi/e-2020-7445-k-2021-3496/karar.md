@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2020/7445 E. , 2021/3496 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma, hakaret
+Karar : Eski hale getirme talebinin kabulü
+
+Dairemizin 11/10/2018 tarihli, 2017/8683 Esas ve 2018/9589 Karar sayılı ilamı ile sanığın eski hale getirme talebinin kabulüne karar verilerek, sanığın, talimat mahkemesince savunmasının alındığı 26/12/2011 tarihli duruşmada bildirdiği ......” adresi yerine, mernis adresine çağrı kağıdı çıkarıldığı, gerekçeli kararın da sanığın başka bir Mernis adresine tebliğ edildiği, çağrı kağıdı ve gerekçeli kararın sanığın mahkemede bildirdiği son adresi yerine, 7201 sayılı Tebligat Kanununun 10. maddesine aykırı olarak doğrudan Mernis adresine tebliğ edilmesinin usule aykırı olduğu ve bu suretle sanığın savunma hakkı kısıtlandığından temyiz itirazları yerinde görülerek.... Asliye Ceza Mahkemesinin 22/08/2014 tarihli ek kararının sair yönleri incelenmeksizin bozulduğu, mahkemece usul ve yasaya uygun bulunan bozma ilamına uyulmasına karar verilmekle birlikte, bozma ilamı doğrultusunda bir hüküm tesis edilmediği, dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderildiği anlaşılmakla, bu aşamada Dairemizce incelenecek bir hüküm bulunmadığından, dosyanın isteme uygun olarak incelenmeksizin mahalline iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 13/04/2021 tarihinde oybirliğiyle karar verildi.
