@@ -1,0 +1,16 @@
+4. Ceza Dairesi 2018/6041 E. , 2021/13106 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, kişilerin huzur ve sükunu bozma
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+Yerel Mahkemece bozma üzerine verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Sanığın, aynı kast altında önce katılan ...'a mesaj çekmek suretiyle tehdit ettiği, sonra katılanlar...ve ...'u gıyabında tehdit ettiğinin kabul edilmesi karşısında; temel ceza üzerinden TCK'nın 43/1. uyarınca arttırım yapıldıktan sonra yine temel ceza üzerinden aynı Kanunun 43/2. maddesi uyarınca artırım yapılarak bulunacak miktarın önceki cezaya ilavesiyle sonuç cezanın saptanması gerektiği gözetilmeden, sanık hakkında tehdit suçundan iki kez hüküm kurulması,
+2-Sanığın sabıkasında görülen ilamın hükmün açıklanmasının geri bırakılmasına ilişkin olması, CMK’nın 231/8. maddesine 28.06.2014 tarihli ve 6545 sayılı Yasanın 72. maddesiyle “Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez.” cümlesi eklenmiş ise de, suç tarihi itibariyle anılan düzenlemenin yürürlükte olmaması nedeniyle daha önce verilen hükmün açıklanmasına geri bırakılmasına dair kararın engel oluşturmaması karşısında, sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işleyip işlemeyeceği hususunda ulaşılacak kanaate göre hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerekirken, " daha önceden 5231 sayılı CMK'nun 231. maddesinin uygulanmasına karar verilip yasal süresi içinde suç işlediği" şeklindeki yasal olmayan gerekçe ile CMK'nın 231. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+3-17/10/2019 gün ve 7188 sayılı Kanunun 24. maddesiyle değişik CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK'ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14/01/2021 tarihli ve 2020/81 Esas, 2021/4 Karar sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK'nın 251/1. maddesi kapsamına giren suçlar yönünden; Anayasa'nın 38. maddesi ile 5237 sayılı TCK'nın 7 ve CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+4-5237 sayılı TCK'nin 52/4. maddesi gereğince adli para cezalarının eşit taksitte ödenmesine karar verilirken infazda duraksamaya yol açacak şekilde taksit aralığının gösterilmemesi,
+Kanuna aykırı ve sanık ... müdafiinin temyiz nedenleri yerinde görülmekle, tebliğnameye aykırı olarak, HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 13/04/2021 tarihinde oy birliğiyle karar verildi.
