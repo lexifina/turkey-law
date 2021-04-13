@@ -1,0 +1,7 @@
+9. Ceza Dairesi 2020/8553 E. , 2021/2228 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre 30/11/2009 olan suç tarihinin gerekçeli karar başlığında 2009 olarak gösterilmesi mahallinde düzeltilebilir yazım hatası kabul edilmiş, 28/06/2014 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren 6545 sayılı Yasa'nın 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3 maddesi hükmüne aykırı olarak infaz yetkisini kısıtlayacak şekilde ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına karar verilmesi hususunun infaz aşamasında nazara alınması mümkün görülmüş, bir suç işleme kararının icrası kapsamında atılı 213 sayılı Kanun'a muhalefet suçunu birden fazla kez işleyen sanık hakkında zincirleme suç hükümlerini içeren TCK'nın 43/1. maddesinin uygulanmaması, aleyhe temyiz olmadığından bozma nedeni de yapılmamıştır.
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp sanığın suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, incelenen dosyaya göre verilen hükümlerde eleştirilen husus dışında bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 13/04/2021 tarihinde oy birliğiyle karar verildi.
