@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/2755 E. , 2021/1834 K.
+
+"İçtihat Metni"
+Hak yoksunlukları için uyarlama talebine ilişkin yapılan yargılama sırasında; İstanbul 1. Ağır Ceza Mahkemesiyle İstanbul İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+5235 sayılı Adli Yargı İlk Derece Mahkemeleriyle Bölge Adliye Mahkemelerinin Kuruluş Görev ve Yetkileri Hakkında Kanunun 37/2. maddesi gereğince aynı yargı çevresi içerisinde bulunan adli yargı ilk derece ceza mahkemeleri arasındaki görev uyuşmazlıklarının çözüm yerinin bölge adliye mahkemeleri ceza daireleri olduğu, dosyanın itirazen incelemesini yapan İstanbul 2. Ağır Ceza Mahkemesince Bölge Adliye Mahkemesine gönderilmek üzere dosyanın infaz hakimliğine iadesine karar verildiği, ancak sehven Dairemize gönderildiği anlaşılmakla; incelenmeyen dosyanın İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/04/2021 tarihinde oy birliğiyle karar verildi.
