@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2020/8148 E. , 2021/5362 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+Mahkemece, bozma kararına uyularak davanın kabulü ile toplam 105.097,56 TL tazminat bedelinin dava tarihinden işleyecek yasal faizi ile birlikte davalıdan alınarak davacılara verilmesine karar verilmiş, hüküm davalı Hazine vekilince temyiz edilmiştir.
+Dosyanın incelenmesinden, dava konusu İzmir İli, ... İlçesi 3832 parsel sayılı 11.640,00 m² yüzölçümlü, zeytinlik vasıflı taşınmazın 1969 yılında yapılan arazi kadastrosu sebebiyle ... ... adına tespit ve tescil edildiği, 1976 yılında davacı ...’a satış yoluyla devredildiği, Hazine tarafından karşı dava olarak açılan tapu iptali davası İzmir 9. Asliye Hukuk Mahkemesinin 1999/171 Esas, 2002/315 Karar sayılı ilamı ile taşınmazın öncesinde Hazine adına tapulu olması itibariyle mükerrer kayıt nedeniyle taşınmazın tamamının tapusunun iptaline karar verildiği, kararın temyiz incelemesinden geçerek 17.03.2003 tarihinde kesinleştiği, eldeki davanın 19.02.2013    tarihinde 10 yıllık zamanaşımı süresi içerisinde açıldığı anlaşılmaktadır.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, bozma ilamına uyularak yapılarak inceleme sonucunda tapu kaydı mahkeme kararı ile iptal edilen zeytinlik niteliğindeki İzmir İli, ... İlçesi 3832 parsel sayılı taşınmaza, gelir metodu esas alınarak tazminata hükmolunmasında bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, 13/04/2021 gününde oybirliğiyle karar verildi.
