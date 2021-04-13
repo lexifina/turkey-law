@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2020/5959 E. , 2021/2187 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Türk Ceza Kanunu'nun 241. maddesinde tanımlanan tefecilik suçunun oluşabilmesi için kazanç elde etmek amacıyla başkasına ödünç para verilmesinin yeterli oluşu, ayrıca birden fazla kişiye sistemli olarak faiz karşılığı ödünç para verilmesinin suçun unsuru olarak aranmaması ve aralarında yakın akrabalık bağı veya iş ilişkisi bulunmayan kişiler arasında günün ekonomik koşulları nazara alındığında yüksek sayılabilecek miktarda paranın karşılıksız verilmesinin hayatın olağan akışına uygun olmaması, bu bağlamda maddi gerçeğin tereddüde yer bırakmayacak şekilde ortaya çıkarılması bakımından, sanık hakkında tefecilik yapıp yapmadığına dair kolluk marifetiyle ayrıntılı ve gizli araştırma yaptırılması, sanığın icra müdürlüğünde alacaklı göründüğü dosyalarda borçlu sıfatı bulunan şahısların mahkemeye celbi ile beyanlarının alınmasından ve iş yeri faaliyetinde faiz geliri elde edip etmediği konusunda bilirkişi incelemesi yaptırılmasından sonra hasıl olacak sonuca göre hukuki durumunun takdir ve tayin edilmesi gerektiği gözetilmeden, eksik inceleme sonucu yazılı şekilde karar verilmesi,
+Kabule göre de;
+24/11/2015 günlü Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı Türk Ceza Kanunu'nun 53. maddesinin iptal edilen bölümleri doğrultusunda sanıkların hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek Ceza Muhakemeleri Usulü Kanunu'nun 321 ve 326/son maddeleri uyarınca hükmün BOZULMASINA, 13/04/2021 tarihinde oy birliğiyle karar verildi.
