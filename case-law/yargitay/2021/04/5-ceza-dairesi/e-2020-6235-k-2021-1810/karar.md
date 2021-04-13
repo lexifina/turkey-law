@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/6235 E. , 2021/1810 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma, nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Muş 2. Ağır Ceza Mahkemesiyle Uşak 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Muş 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Uşak 2. Ağır Ceza Mahkemesinin 02/06/2020 gün ve 2020/142 E. 2020/122 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/04/2021 tarihinde oy birliğiyle karar verildi.
