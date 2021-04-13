@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2020/8745 E. , 2021/2165 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik yapmak
+Hüküm : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Dosya kapsamından anlaşılan duruma göre 14/05/2012 olan suç tarihinin gerekçeli karar başlığında "18/04/2014" olarak gösterilmesi mahallinde düzeltilebilir yazım hatası olarak kabul edilmiş, TCK'nın 53/1 maddesinin 24/11/2015 tarih ve 29542 mükerrer sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararındaki iptal edilen hususlar ile 15/04/2020 gün ve 13100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile 5237 sayılı TCK'nın 53. maddesinde yapılan değişikliklerin infaz aşamasında nazara alınması mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazları da yerinde görülmemiştir. Ancak;
+Sanık hakkında Diyarbakır 3. Çocuk Mahkemesi'nin 08/07/2013 kesinleşme tarihli, 2013/125 Esas ve 2013/276 Karar sayılı kararı ile hükmün açıklanmasının geri bırakılmasına karar verildiği ve denetim süresinin temyize konu işbu dosyada suçun işlenmesinden sonra başladığı nazara alınmadan ilgili dosyanın yeniden ele alınmasının temini amacıyla mahkemesine ihbarda bulunulmasına karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yerinden duruşma yapılmaksızın aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak düzeltilmesi mümkün bulunduğundan "Sanığın Diyarbakır 3. Çocuk Mahkemesinin 08/07/2013 kesinleşme tarihli 2013/125 Esas, 2013/276 Karar nolu ilamı ile verilen cezanın deneme süresi içerisinde suç işlediği anlaşıldığından CMK'nın 231/11 maddesi gereğince mahkemesine "İHBARDA BULUNULMASINA" şeklindeki A bendindeki hüküm fıkrasının son paragrafının hükümden çıkarılması suretiyle eleştiri dışında sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 13/04/2021 tarihinde oy birliği ile karar verildi.
