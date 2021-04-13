@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2020/5719 E. , 2021/2169 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Tayin olunan cezanın miktarına göre koşulları bulunmadığından sanık müdafiinin duruşma isteminin 5320 sayılı Yasa'nın 8/1. maddesi de gözetilerek CMUK'nın 318. maddesi uyarınca REDDİNE,
+İncelemenin duruşmasız olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 81. maddesiyle değişik 5275 sayılı Yasa'nın 106/3. maddesi hükmüne aykırı olarak infaz yetkisini kısıtlayacak şekilde ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına karar verilmesi ile TCK'nun 53. maddesinin Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı doğrultusunda uygulanması hususlarının infaz aşamasında nazara alınması mümkün görülmüştür.
+Kendisini vekil ile temsil ettiren Hazine yararına karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesine göre belirlenen maktu vekalet ücretine hükmolunması gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafii ve Hazine vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki "Katılan ... kendisini bir vekille temsil ettirdiğinden AAÜT'ye göre kabul ve takdir edilen 1500TL'nin sanıktan alınarak katılana verilmesine" ibaresinin çıkartılarak "Katılan Hazine kendisini vekil ile temsil ettirdiğinden hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre takdir edilen 1.500,00 TL maktu vekalet ücretinin sanıktan alınarak katılana verilmesine,” ibaresinin eklenmek suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA,13/04/2021 tarihinde oybirliğiyle karar verildi.
