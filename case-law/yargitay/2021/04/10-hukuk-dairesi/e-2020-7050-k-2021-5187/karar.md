@@ -1,0 +1,31 @@
+10. Hukuk Dairesi 2020/7050 E. , 2021/5187 K.
+
+"İçtihat Metni"Mahkemesi : Ankara Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+No : 2019/869-2019/3285
+
+Dava, iş kazasından kaynaklanan maddi ve manevi tazminat istemlerine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı davalılar vekilleri tarafından istinaf yoluna başvurulması üzerine, Ankara Bölge Adliye Mahkemesi 8. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+Ankara Bölge Adliye Mahkemesi 8. Hukuk Dairesince verilen kararın, davalılardan ... vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+A. Manevi tazminat istemlerine ilişkin hükümler yönünden
+Mülga 5521 sayılı İş Mahkemeleri Kanunu'nun 20.07.2016 tarihinden itibaren uygulanan 8. maddesinin 3. fıkrasına göre, “Bölge Adliye Mahkemesinin para ile değerlendirilemeyen dava ve işler hakkındaki kararları ile miktar veya değeri beşbin lirayı geçen davalar hakkındaki nihaî kararlara karşı tebliğ tarihinden başlayarak sekiz gün içinde temyiz yoluna başvurulabilir.” Bu fıkradaki “beşbin” ibaresi 6763 sayılı Kanunun 5. maddesi ile “kırk bin Türk Lirası” şeklinde değiştirilmiştir.
+Mülga 5521 sayılı Kanunun, 6763 sayılı Kanun 5. maddesi ile değişik beşinci fıkrasına göre parasal sınırların, her takvim yılı başından geçerli olmak üzere Maliye Bakanlığınca her yıl tespit ve ilan edilen yeniden değerleme oranında artırılması suretiyle uygulanacağı öngörülmüştür.
+25.10.2017 tarihinde yürürlüğe giren 7036 sayılı İş Mahkemeleri Kanununun 8. maddesinde “temyiz edilemeyen kararlar” sayılmış ancak miktar itibariyle kesinliğe bu maddede yer verilmemiş, 7/3. maddede, 6100 sayılı HMK’nın kanun yollarına ilişkin hükümlerinin, iş mahkemelerince verilen kararlar hakkında da uygulanacağı belirtilmiştir.
+6100 sayılı HMK’nın 362/1-a maddesi uyarınca, Bölge adliye mahkemelerinin miktar veya değeri kırk bin Türk Lirasını (bu tutar dâhil) geçmeyen davalara ilişkin kararların temyiz yoluna başvurulamayacağı hükme bağlanmıştır. HMK Ek madde 1 hükmüne göre de, 362. maddedeki parasal sınırların, her takvim yılı başından geçerli olmak üzere, Maliye Bakanlığınca her yıl tespit ve ilan edilen yeniden değerleme oranında artırılması suretiyle uygulanacağı belirtilmiştir.
+HMK 362/2. maddesine göre “Birinci fıkranın (a) bendindeki kararlarda alacağın bir kısmının dava edilmiş olması durumunda, kırk bin Türk Liralık kesinlik sınırı alacağın tamamına göre belirlenir. Alacağın tamamının dava edilmiş olması hâlinde, kararda asıl talebinin kabul edilmeyen bölümü kırk bin Türk Lirasını geçmeyen tarafın temyiz hakkı yoktur. Ancak, karşı taraf temyiz yoluna başvurduğu takdirde, diğer taraf da düzenleyeceği cevap dilekçesiyle kararı temyiz edebilir”
+HMK 366. maddenin yollaması ile temyiz yolunda da uygulanan 346. madde uyarınca, temyiz dilekçesi kesin olan bir karara ilişkin olursa, kararı veren mahkeme temyiz dilekçesinin reddine karar verir. Ancak temyiz edilen karar kesin olduğu halde bu konuda inceleme yapılıp karar verilmeksizin dosya Yargıtay’a gönderilmiş ise, 01.06.1990 tarih, 1989/3 E. - 1990/4 K. sayılı içtihadı birleştirme kararı gereğince dosyanın mahalline çevrilmesine gerek olmaksızın Yargıtay tarafından temyiz talebinin reddine karar verebilecektir.
+Yukarıda belirtildiği şekilde, iş mahkemelerinin kararlarının istinaf incelenmesi sonucu Bölge adliye mahkemelerince verilen kararlarda karar tarihine göre kesinlik sınırı: 20.07.2016 - 01.12.2016 tarihleri arasında 5.000,00 TL; 02.12.2016 tarihi sonrası için 40.000,00 TL; 01.01.2017 sonrası için 41.530,00 TL ve 01.01.2018 tarihi sonrası için 47.530,00 TL, 01.01.2019 tarihi sonrası için ise 58.800,00 TL’dir.
+Somut olay incelendiğinde, davacıların manevi tazminat istemleri hakkındaki hükümlerin miktar yönünden yukarıda değinilen temyiz (kesinlik) sınırının altında bulunduğu anlaşılmakla, davalının anılan hükümlere yönelik temyiz itirazlarının kesinlik nedeniyle reddine karar vermek gerekmiştir.
+B. Davacı kazalının maddi tazminat istemine ilişkin hüküm yönünden;
+6100 sayılı HMK’nın 297/1-b maddesine göre hüküm tarafların ve davaya katılanların kimlikleri ile Türkiye Cumhuriyeti kimlik numarası, varsa kanuni temsilci ve vekillerinin ad ve soyadları ile adreslerini içermelidir.
+Somut olayda davacı eş ve çocukların bölge adliye mahkemesi karar ilamı başlığında ve ilk derece mahkemesi gerekçeli karar başlığında gösterilmemiş olmaları isabetsiz olduğu gibi, hem bölge adliye mahkemesi karar ilamı başlığında ve hem de ilk derece mahkemesi gerekçeli karar başlığında davalı şirketin ticaret ünvanının hatalı ve eksik gösterilmesi doğru olmamıştır.
+Ne var ki bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle, ankara bölge adliye mahkemesi 8. hukuk dairesi’nin 12/12/2019 tarih, 2019/869 esas, 2019/3285 karar sayılı kararının kaldırılmasına, ... iş mahkemesi’nin 27/04/2017 tarih ve 2014/511 esas, 2017/168 karar sayılı hükmünün karar başlığında yeralan;
+a) Davacı kısmının tamamen silinerek yerine geçmek üzere, davacılar:
+1-...-[TCKN] ... Köyü no:181/1 İç Kapı No:1 Merkez/ ...,
+2-...-[TCKN] ... Köyü no:181/1 İç Kapı No:1 Merkez/ ...,
+3-...-[TCKN] ... Köyü No:181/1 İç Kapı No:1 Merkez /...,
+4-... ...-[TCKN] ... Köyü No:181/1 İç Kapı No:1 Merkez/ ...,
+5-...-[TCKN] ... Köyü No:181/1 İç Kapı No:1 Merkez/ ...,
+6-...-[TCKN] ... Köyü No:181/1 İç Kapı No:1 Merkez/...,
+7-...-[TCKN] ... Köyü No:181/1 İç Kapı No:1 Merkez/ ..." rakam ve sözcüklerinin yazılmasına,
+b)Davalı kısmında yeralan “davalı: 1- .... Tem. İnş. Tur Gıda Pey Taş. A.Ş.” sözcüklerinin silinerek yerine geçmek üzere “davalı:1- Trenkwalder Ebru Med. Ve Tem. İnş. Tur. Gıda Pey. Taş. A.Ş." sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, dosyanın ilk derece mahkemesine, karardan bir örneğin bölge adliye mahkemesine gönderilmesine, temyiz harcının istek halinde davalı ...’na iadesine, 13/04/2021 gününde oybirliğiyle karar verildi.
