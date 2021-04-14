@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2021/409 E. , 2021/8259 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Ankara 18. Asliye Ceza Mahkemesinin 21.01.2013 tarihli ve 2013/1 E., 2013/50 K. sayılı kararı ile sanık hakkında hırsızlık suçundan kurulan mahkûmiyet hükmünün sanık müdafii tarafından temyiz edilmesi üzerine dosyanın Yargıtay 13. Ceza Dairesinin 13.01.2015 tarihli ve 2014/16105 E., 2015/369 K. sayılı ilamı ile incelenerek onama kararı verilmesi ve konut dokunulmazlığını bozma suçu yönünden zamanaşımı süresi içinde işlem yapılmasının olanaklı görüldüğünün belirtilmesi üzerine Ankara 18. Asliye Ceza Mahkemesince sanık hakkında konut dokunulmazlığını bozma suçundan yapılan suç duyurusu üzerine açılan kamu davası sonucu Ankara 37. Asliye Ceza Mahkemesinin 05.11.2015 tarihli ve 2015/316 E., 2015/1335 K. sayılı kararıyla konut dokunulmazlığını bozma suçundan kurulan mahkumiyet hükmü yönünden ise dosyanın Dairemize temyiz incelemesine geldiği anlaşılmakla; dosyalar arasında bulunan bağlantı sebebiyle sanık hakkında konut dokunulmazlığını bozma suçu yönünden temyiz talebinin de aynı daire tarafından incelenmesi uygun görüldüğünden temyiz incelemesi yapma görevinin Yüksek 13. Ceza Dairesine ait olduğu, ancak Yargıtay Birinci Başkanlık Kurulu’nun 03.11.2020 tarihli kararı ile 13. Ceza Dairesi’nin 01.12.2020 tarihinde kapatılmasına ve bakmakta olduğu tüm işlerin 6. Ceza Dairesi’ne devredilmesi nedeniyle dosyanın Yargıtay Yüksek 6. Ceza Dairesine GÖNDERİLMESİNE 14.04.2021 gününde oybirliğiyle karar verildi.
