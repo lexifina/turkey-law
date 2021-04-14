@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2020/31475 E. , 2021/8297 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkalarına ait kimlik veya kimlik bilgilerinin kullanılması, hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-Soruşturma ve kovuşturma evraklarının eksik ve onaysız suretten ibaret olup, sanık ...’ın, kardeşi ...’ın kimlik bilgilerini kullandığı iddiası üzerine ... hakkında hırsızlık suçundan yapılan yargılamanın yenilenmesine ilişkin Çorlu 3. Asliye Ceza Mahkemesinin 2015/43 Esas, 2015/600 Karar sayılı dava dosyası ile ... hakkında mala zarar verme suçundan Çorlu 3. Asliye Ceza Mahkemesinin 2014/208 Esas, 2014/657 Karar sayılı dava dosyası içerisinde soruşturma ve kovuşturma evraklarının aslının bulunabileceği de dikkate alınarak, tüm soruşturma ve kovuşturma evraklarını da içerir şekilde belirtilen dava dosyalarının asılları veya onaylı okunaklı suretlerinin denetime olanak verecek şekilde dosya içerisine konulduktan sonra incelenmek üzere iadesinin mahalli mahkemesince sağlanması ile;
+2-Yargıtay Cumhuriyet Başsavcılığının 11/11/2020 tarihli, 2016/172363 sayılı tebliğanamesinin başlık kısmında, hırsızlık ve başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçlarının belirtilmesi ve açıklama kısmının ilk bölümünde de sanığın temyiz isteminin hırsızlık ve başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçlarından kurulan hükümlere ilişkin olduğunun belirtilmesine rağmen, atılı suçlardan görüş bildirilmeyip, “İnfaz kurumuna veya tutukevine yasak eşya sokma suçu ile ilgili olarak” görüş belirtildiği anlaşıldığından, sanık hakkında hırsızlık ve başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçlarından kurulan mahkumiyet hükümlerine yönelik sanığın temyiz istemiyle ile ilgili ek tebliğname düzenlenerek Dairemize gönderilmesi için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 14/04/2021 gününde oy birliğiyle karar verildi.
