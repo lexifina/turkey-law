@@ -1,0 +1,14 @@
+9. Ceza Dairesi 2020/8673 E. , 2021/2258 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik yapma, defter ve belgeleri gizleme, sahte fatura düzenleme
+Hüküm : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+A) Sanık hakkında tefecilik suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde:
+Gerekçeli karar başlığında hatalı olarak gösterilen suç tarihinin, tefecilik suçu açısından suça konu eylemlerin en son gerçekleştirilme tarihi olan 2012 Haziran olarak mahallinde düzeltilmesi ve 28.06.2014 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren 6545 sayılı Yasa'nın 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3 maddesi hükmüne aykırı olarak infaz yetkisini kısıtlayacak şekilde ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına karar verilmesi ile adı geçen sanık hakkında TCK'nın 53/1. maddesinin Anayasa Mahkemesinin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı doğrultusunda uygulanması hususlarının infaz aşamasında nazara alınması mümkün görülmüştür.
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı artırıcı ve azaltıcı sebebin niteliği takdir kılınmış, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+B) Sanık hakkında 2011 ve 2012 takvim yıllarında sahte fatura düzenleme ve defter belge gizleme suçlarından verilen mahkumiyet hükümlerine yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde:
+Mahkeme tarafından 2011 ve 2012 takvim yıllarında sahte belge düzenleme suçlarından hüküm kurulduğu kabul edilerek yapılan incelemede:
+Gerekçeli karar başlığında hatalı olarak gösterilen suç tarihlerinin sırasıyla, sahte belge düzenlemek suçu yönünden 2011-2012, defter belge ibraz etmemek suçu yönünden 14.04.2013 olarak mahallinde düzeltilmesi ve 5237 sayılı TCK’nın 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı artırıcı ve azaltıcı sebebin niteliği takdir kılınmış, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 14.04.2021 tarihinde oy birliği ile karar verildi.
