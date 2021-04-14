@@ -1,0 +1,18 @@
+4. Ceza Dairesi 2018/3304 E. , 2021/13281 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret, kasten yaralama
+HÜKÜMLER : Mahkumiyet
+
+K A R A R
+Yerel Mahkemece bozma üzerine verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Sanık ... hakkında tehdit,kasten yaralama ve hakaret suçlarından kurulan hükümler yönünden;
+a-CMK'nın 253. maddesinin dördüncü fıkrasında, büro tarafından görevlendirilen uzlaştırmacının, şüpheli ile mağdur veya suçtan zarar görene uzlaşma teklifinde bulunacağı, uzlaştırmacının, uzlaşma teklifini açıklamalı tebligat veya istinabe yoluyla da yapabileceği düzenlenmiş, şüpheli, mağdur veya suçtan zarar görenin, kendisine uzlaşma teklifinde bulunulduktan itibaren üç gün içinde kararını bildirmediği takdirde teklifi reddetmiş sayılacağı belirtilmiştir. Eğer uzlaştırmacı taraflara ulaşamamış ise ancak açıklamalı tebligat veya istinabe yoluyla uzlaşma teklifinde bulunabilecektir. Uzlaştırmacının tarafların bulunduğu yerdeki uzlaştırma bürosuna talimat yazma hak ve yetkisi bulunmamaktadır. Uzlaştırmanın yargı işlemi niteliğinde olduğu nazara alındığında anılan fıkrada sözü edilen açıklamalı tebligat, kazai mercilerce yapılacak tebligatı düzenleyen 7201 sayılı Tebligat Kanunu hükümlerine göre yapılacak olan tebligattır ve normal posta yoluyla bu işlem gerçekleştirilemeyecektir. Açıklamalı tebligat ya da istinabe işlemi ancak uzlaştırmacıya görev veren uzlaştırma bürosu aracılığıyla yerine getirilebilecektir.
+Bu açıklamalar karşısında, uzlaşma teklif formlarının katılanlara kargo gönderisi biçiminde gönderildiği anlaşılmakla, uzlaşma teklifinin taraflara yasaya uygun şekilde ve yöntemince yapılmadığı gözetilmeden, yargılamaya devamla sanığın mahkumiyetine hükmolunması,
+b-Kabule göre de; sanık ... hakkında tehdit ve hakaret suçlarından kurulan hükümlerde TCK'nın 62. maddesinin uygulanması sırasında hesap hatası yapılması nedeniyle sonuç cezaların, tehdit suçunda 6 ay 7 gün hapis cezası yerine 3 ay 10 gün hapis cezası olarak, hakaret suçundan kurulan hükümde ise 2 ay 27 gün hapis cezası yerine 2 ay 10 gün hapis cezası olarak eksik belirlenmesi,
+2-Sanık ... hakkında kasten yaralama suçlarından kurulan mahkumiyet hükümleri yönünden;
+17/10/2019 gün ve 7188 sayılı Kanunun 24. maddesiyle değişik CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK'ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14/01/2021 tarihli ve 2020/81 Esas, 2021/4 Karar sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK'nın 251/1. maddesi kapsamına giren suçlar yönünden; Anayasa'nın 38. maddesi ile 5237 sayılı TCK'nın 7 ve CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş, sanıklar ... ve ...'in temyiz nedenleri yerinde görülmekle, tebliğnameye aykırı olarak HÜKÜMLERİN BOZULMASINA, sanık ... yönünden yeniden hüküm kurulurken 5320 sayılı Kanunun 8. maddesi gereğince yürürlükte olan 1412 sayılı CMUK'nın 326/son maddesi uyarınca cezayı aleyhe değiştirme yasağının gözetilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 14.04.2021 tarihinde oy birliğiyle karar verildi.
