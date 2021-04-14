@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2020/349 E. , 2021/5313 K.
+
+"İçtihat Metni"Mahkemesi : ... Bölge Adliye Mahkemesi 9. Hukuk Dairesi
+No : 2019/651-2019/1801
+
+Dava, hizmet tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 9. Hukuk Dairesince istinaf başvurusunun esastan reddine, karar verilmiştir.
+... Bölge Adliye Mahkemesi 9. Hukuk Dairesince verilen kararın, davalı ile feri müdahil Kurum vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Vekil ile takip edilen davalarda vekaletnamenin ibrazını düzenleyen 6100 sayılı HMK’nun 76. vekaletnamesiz dava açılması ve işlem yapılması halini düzenleyen HMK’nun 77. ve dava şartlarını düzenleyen HMK’nun 114/f maddeleri uyarınca usûlüne uygun düzenlenmiş vekaletnamenin dosya içerisinde bulunması zorunludur.
+Davalı ... İlaç San. ve Tic. A.Ş. vekili olarak ... Bölge Adliye Mahkemesi 9. Hukuk Dairesi kararının tebliğ edildiği Av. ... adına düzenlenmiş vekaletnamenin 31.12.2017 tarihine kadar süreli olduğu ve anılan kararın avukata 28.11.2019 tarihinde tebliğ edildiği anlaşılmakla; Hukuk Muhakemeleri Kanunu’nun 77. maddesi gereğince; adı geçen avukata, davalı ... İlaç San. ve Tic. A.Ş. vekili olduğuna ilişkin yeni vekaletnamesini ibrazı için kesin süre içerir muhtıra tebliğ edilip, vekaletname ibrazı halinde aynen; ibraz edilmemesi halinde ise hükmün davalı şirkete yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usûlü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra ve bir daha geri çevirmeye mahal vermeyecek şekilde gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 14.04.2021 gününde oybirliğiyle karar verildi.
