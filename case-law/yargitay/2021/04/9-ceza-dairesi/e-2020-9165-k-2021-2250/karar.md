@@ -1,0 +1,13 @@
+9. Ceza Dairesi 2020/9165 E. , 2021/2250 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN;
+Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik Yapmak
+Hüküm : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+TCK'nın 241. maddesinde tanımlanan tefecilik suçunun oluşabilmesi için kazanç elde etmek amacıyla başkasına ödünç para verilmesinin yeterli oluşu, ayrıca birden fazla kişiye sistemli olarak faiz karşılığı ödünç para verilmesinin suçun unsuru olarak aranmaması karşısında; dava konusu olaya ilişkin maddi gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması açısından, dosyadaki mevcut delillerin hüküm kurmaya yeterli olmadığı nazara alınarak, maddi gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması bakımından dosya kapsamından vergi mükellefi olduğu anlaşılan ve hakkında soruşturma aşamasında vergi inceleme raporu düzenlenen sanık hakkında mahkeme tarafından teknik takip neticesinde düzenlenen kolluk fezlekesinde sanığın iş yerinde bulunan POS cihazlarından gerçek mal veya hizmet alım satımına dayanmayacak şekilde komisyon karşılığı birden çok kişiye ait kredi kartlarından çekim yaptığı hüküm gerekçesine esas alınmasına rağmen bu konuda ek vergi incelemesi yaptırılmadan sanığın cezalandırılmasına karar verildiği; POS tefeciliği yoluyla sanıktan faizle para alan şahısların yargılama aşamasında tanık olarak dinlenilmesi ayrıca soruşturma aşamasına dinlenen tanık ... ile sanığın çek temin ettiği mahkemece kabul edilen tanık ...'ın tanıklığına başvurulması ile sanığın icra dairelerinden alacaklı olduğu icra dosyalarının sorulup var ise aslı veya onaylı suretleri getirtilip borçlu gözüken kişilerin faiz karşılığı sanıktan para alıp almadıkları konusunda tanıklıklarına müracaat edilmesi ve sanığın tefecilik yapıp yapmadığı hususunda ayrıntılı kolluk araştırması yaptırıldıktan sonra hasıl olacak sonuca göre sanığın hukuki durumunun takdir ve tayini yerine, eksik araştırma ve yetersiz gerekçelerle yazılı şekilde hüküm kurulması,
+Kabule göre de;
+1-TCK'nın 53/1 maddesinin 24/11/2015 tarih ve 29542 mükerrer sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi’nin 08/10/2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı kararındaki iptal edilen hususlar ile 15/04/2020 gün ve 13100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile 5237 sayılı TCK'nın 53. maddesinde yapılan değişikliklerin yeniden değerlendirilmesinde zorunluluk bulunması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'nın 321. ve 326/son maddeleri uyarınca BOZULMASINA, 14/04/2021 tarihinde oy birliği ile karar verildi.
