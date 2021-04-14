@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2021/7299 E. , 2021/3735 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme ve kullanma
+HÜKÜM : Mahkumiyet
+
+1- Sanık hakkında 2009 takvim yılında sahte fatura düzenleme ve kullanma suçlarından açılan kamu davasında; sanığın savunmasında suçlamaları kabul etmediğini, aldığı faturaların gerçek bir ticari ilişki karşılığında alındığı ve sahte fatura düzenlemediğini beyan etmesi karşısında, maddi gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından;
+a) Sanığın kullandığı faturaları düzenleyen ve düzenlediği faturaları kullanan mükellef/mükellefler hakkında tanzim edilen vergi inceleme raporlarının ilgili vergi dairesinden getirerek, aynı mükellefler hakkında ilgili takvim yılında "sahte fatura düzenleme ve kullanma" suçlarından kamu davaları açılıp açılmadığının araştırılması; dava açıldığının tespiti halinde, dosyaların getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin dosyaya eklenmesi,
+b) Gerektiğinde, düzenlenen ve kullanılan faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için; faturaları düzenleyen ve kullanan mükellefe ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgeler ile faturaları düzenleyen ve kullanan mükellefin yeterli mal girişi veya üretimi olup olmadığına ilişkin belgelerin getirtilmesi; faturaları düzenleyen mükellef/ler ile kullanan mükellef/lerin ticari defter ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+c) Faturaları kullanan ve düzenleyen şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmeleri; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının ve kime verdiklerinin sorulması, sonucuna göre sanığın hukuki durumunun tespiti yerine eksik araştırma ve inceleme ile mahkumiyet hükmü verilmesi,
+2- Kabul göre de;
+a) Sahte fatura düzenleme ve kullanma suçlarının birbirlerinden ayrı ve bağımsız suçları oluşturduğu gözetilmeden, sanık hakkında 2009 takvim yılında sahte fatura düzenleme ve kullanma eylemleri nedeniyle zincirleme şekilde tek suç olarak kabul edilmesi suretiyle eksik ceza tayin edilmesi,
+b) 5237 sayılı TCK'nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, ceza miktarı itibarıyla sanığın kazanılmış hakkının saklı tutulmasına, 14/04/2021 tarihinde oy birliğiyle karar verildi.
