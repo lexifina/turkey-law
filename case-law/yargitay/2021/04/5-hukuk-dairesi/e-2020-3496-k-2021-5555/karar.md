@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2020/3496 E. , 2021/5555 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Asıl ve birleştirilen davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesinin 5. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte İstanbul Anadolu 19. Asliye Hukuk Mahkemesinin 2016/75 E. - 2018/411 K. sayılı kararın Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Asıl ve birleştirilen davalar, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davalı idare vekilince temyiz edilmiştir.
+4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 14/3.maddesi uyarınca kamulaştırma davalarında paydaşlar arasında zorunlu dava arkadaşlığı yoktur.
+Karar tarihinde yürürlükte bulunan 6100 sayılı HMK'nun 362/1-a maddesi gereğince miktar ve değeri her paydaş için 72.070,00-TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamaz.
+Bu nedenle; davacılardan ..., ..., ..., ..., ..., ..., ... ve ... dışındaki davacılar payları yönünden davalı idare vekilinin temyiz dilekçesinin reddine karar verildikten sonra, adı geçen davacılar payı yönünden yapılan incelemede;
+Aşağıda açıklanan gerekçelerle İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesinin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra İstanbul Anadolu 19. Asliye Hukuk Mahkemesinin 2016/75 E. - 2018/411 K. sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki İstanbul ili, Kartal ilçesi, ... mahalle 2199 ada 215 parsel sayılı taşınmazın dava tarihindeki değerinin biçilmesine ve alınan rapor uyarınca bedelinin davalı idareden tahsiline karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Dava konusu taşınmazda fiilen el atılan kısımdan arta kalan ve bedeline hükmedilen kısmın davalı idare adına tesciline karar verilmesi gerekirken yol olarak terkinine ilişkin hüküm kurulması,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının; terkine ilişkin, asıl davada (A-2), birleştirilen davada (B-2) bentlerindeki (Türk Medeni Kanunun 999. maddesi gereğince) kelimelerinden sonra gelmek üzere (fen bilirkişi raporu ve ekli krokisinde A harfi ile gösterilen 470,00 m2'lik kısmının davacıların hisseleri oranında) kelimelerinin yazılmasına, aynı bentlerdeki (terkinine) kelimesinden sonra (kalan 200,00 m2'lik kısmın davacıları hissesi oranında davalı idare adına tapuya tesciline,) kelimelerinin eklenmesine,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi'ne GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 14/04/2021 gününde oybirliğiyle karar verildi.
