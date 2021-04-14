@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2020/3601 E. , 2021/5566 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atma nedeniyle uğranılan zararın tazmini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine Gaziantep Bölge Adliye Mahkemesi 5. Hukuk Dairesince istinaf isteminin kısmen kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atma nedeniyle uğranılan zararın tazmini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun Gaziantep Bölge Adliye Mahkemesi 5. Hukuk Dairesince kısmen kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmiş olup; hüküm, davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki taşınmazlara net gelir metoduna göre değer biçilerek tespit edilen zarar bedelinin ve Aşağıkoymat köyü, 4 parsel sayılı taşınmazdaki su kuyusunun bedelinin davalı idareden tahsiline karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kısmen kabulü ile 4 parsel sayılı taşınmazda davacının 1/2 payı bulunduğu ve taşınmazın tamamının kullanıldığına ilişkin delil sunulmadığından tamamı üzerinden zarar bedeline hükmedilmesi doğru görülmeyerek bu taşınmaz yönünden hissesi oranında zarar bedeline hükmedilmesi gerektiğinden bahisle HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.Ancak;
+Değerlendirme dava tarihine göre yapıldığından, hükmedilen bedelin tamamına dava tarihinden faiz yürütülmesi gerekirken, yazılı şekilde faize hükmedilmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gaziantep Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 2019/1263E- 2020/251K sayılı ilamının (II-1) bendindeki (05.03.2012) tarihinin hüküm fıkrasından çıkartılmasına, yerine (dava) kelimesinin yazılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin Gaziantep Bölge Adliye Mahkemesi 5. Hukuk Dairesi'ne GÖNDERİLMESİNE, 14/04/2021 gününde oybirliğiyle karar verildi.
