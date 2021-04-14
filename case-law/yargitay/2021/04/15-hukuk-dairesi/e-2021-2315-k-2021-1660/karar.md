@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2021/2315 E. , 2021/1660 K.
+
+"İçtihat Metni"MAHKEMESİ :... Bölge Adliye Mahkemesi 11. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı olan bölge adliye mahkemesi hukuk dairesince verilen kararın temyizen tetkiki asli müdahiller ... A.Ş., ... Varlık Yönetimi A.Ş., Türkiye Halk Bankası A.Ş., ... A.Ş., Yapı ve Kredi Bankası A.Ş. vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu, gereği konuşulup düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve 6100 sayılı HMK 355. maddedeki, kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve özellikle tedbirle birlikte iflas erteleme kurumundan yararlandığı anlaşılan davacı şirketin 5 yıllık süre sonunda da borca batıklığının devam etmesi halinde İİK'nın 179/b-7 maddesi uyarınca iflas kararı verilmesinin tabi olmasına göre verilen kararda bir isabetsizlik görülmemiş olduğundan yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden asli müdahillerden ayrı ayrı alınmasına, 6100 sayılı HMK 373. madde hükümleri gözetilerek dosyanın ilk derece mahkemesine, karardan bir örneğin ise bölge adliye mahkemesi hukuk dairesine gönderilmesine, 14.04.2021 gününde oy birliğiyle karar verildi.
