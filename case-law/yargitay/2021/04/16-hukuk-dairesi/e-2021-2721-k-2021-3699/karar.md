@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2021/2721 E. , 2021/3699 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava tescil davası olarak açılmış ise de, yargılama sırasında kısmen ıslahı ile tapu iptali ve sebepsiz zenginleşmeden kaynaklanan tazminat davasına dönüştürülmüş olup; davalı Hazine, tazminat yönünden verilen hükme yönelik olarak temyiz isteminde bulunmuş olup, temyiz inceleme görevi Yargıtay Birinci Başkanlık Kurulu'nun Hukuk Daireleri arasındaki iş bölümüne ilişkin 23.01.2020 tarih 1 sayılı kararı ile Yargıtay 3. Hukuk Dairesine ait ise de; Yargıtay Hukuk İş Bölümü İnceleme Kurulu'nun 31.03.2021 tarih ve 2021/159-159 Esas, Karar sayılı kararı ile dosyanın temyiz incelemesi yapmakla görevli Yargıtay 3. Hukuk Dairesi Başkanlığı'na gönderilmesi gerekirken, maddi hata sonucu Dairemize gönderildiği anlaşılmakla, dosyanın temyiz incelemesi yapmakla görevli Yargıtay 3. Hukuk Dairesi Başkanlığı'na gönderilmek üzere Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 15.04.2021 gününde oybirliğiyle karar verildi.
