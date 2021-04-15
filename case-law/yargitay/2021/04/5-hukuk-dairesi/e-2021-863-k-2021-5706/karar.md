@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2021/863 E. , 2021/5706 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı ... vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Davalı ...'ın vekil ...'a vermiş olduğu vekaletnameye dosya arasında rastlanmamıştır.
+Adı geçen davalının vekile vermiş olduğu vekaletname var ise dosya arasında alındıktan; yok ise, adı geçen davalıya gerekçeli karar ve davacı idare vekilinin temyiz başvuru dilekçesi tebliğ edilip temyiz süresi de beklenildikten sonra,
+Birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 15/04/2021 gününde oybirliğiyle karar verildi.
