@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2020/4499 E. , 2021/3710 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 11. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Malatya 3. Asliye Hukuk Mahkemesi'nce verilen 11.01.2018 tarih ve 2016/2053 E- 2018/12 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair Gaziantep Bölge Adliye Mahkemesi 11. Hukuk Dairesi’nce verilen 13/06/2019 tarih ve 2018/1049 E- 2019/847 K. sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmekle bazı noksanlıkların ikmali için mahalline gönderilen dosyanın eksikliklerin giderilmesinden sonra gönderildiği anlaşılmakla,
+dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+HMK'nın 6763 sayılı Kanunun 42. maddesi ile değişik 362/1-a maddesi hükmüne göre, Bölge Adliye Mahkemelerinin miktar veya değeri 40.000,00 TL'yi geçmeyen davalara ilişkin verdiği kararlar aleyhine temyiz yoluna başvurulamaz. Bu miktar, HMK'nın Ek 1. maddesi uyarınca, Bölge Adliye Mahkemesince verilen hüküm tarihi itibarile 58.800.-TL'dir. Davacı vekilince yapılan temyiz istemi, reddedilen 10.870,85 TL yönünden olup istemin yukarıda anılan madde hükmüne göre temyiz sınırının altında kaldığı anlaşılmaktadır. HMK'nın 366. maddesi delaletiyle kıyasen uygulanması gereken aynı kanunun 346/2. maddesi hükmü uyarınca, kesin olan kararların temyiz istemleri hakkında Bölge Adliye Mahkemesince bir karar verilmesi gerekmekle birlikte, Yargıtay tarafından da bu yolda karar verilebileceğinden, davacı vekilinin davacı yönünden kesin olan karara yönelik temyiz isteminin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle Gaziantep Bölge Adliye Mahkemesince verilen hükme yönelik temyiz isteminin REDDİNE, işlem yapılmak üzere dava dosyasının ilk derece mahkemesine gönderilmesine, ödediği peşin temyiz harcının isteği halinde temyiz eden davacıya iadesine,
+15.04.2021 tarihinde kesin olarak oybirliğiyle karar verildi.
