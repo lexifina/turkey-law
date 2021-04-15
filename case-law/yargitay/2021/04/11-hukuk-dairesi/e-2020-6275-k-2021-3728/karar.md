@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2020/6275 E. , 2021/3728 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Gebze 1. Asliye Hukuk Mahkemesince bozmaya uyularak verilen 16.01.2020 tarih ve 2018/475-2020/5 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı şirket emtiasının davacı şirkete ait antrepoda muhafaza edildiğini, depo bedellerine ilişkin faturaların davalıya tebliğ edilmesine rağmen iade edildiğini ileri sürerek dört adet fatura bedeli olan 24.247,00 YTL'nin dava tarihinden itibaren işleyecek en yüksek ticari avans faizi ile birlikte tahsiline karar verilmesini istemiştir.
+Davalı vekili, taraflar arasında herhangi bir sözleşme bulunmadığını, faturalara süresinde itiraz edildiğini, malların ardiyeye davalı tarafından teslim edilmediğini, herhangi bir hizmet talep edilmediğini, malların davalıya ait olmadığını savunarak davanın reddine karar verilmesini istemiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılamada iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, taraflar arasında yazılı bir sözleşme bulunmadığı, sadece davacı tarafından kesilen faturaların bedellerine göre hesap yapılmasının doğru bulunmadığı, emsal ücret araştırması yapılarak alacak miktarının tespit edildiği gerekçesiyle davanın kabulü ile, 24.247,00 TL'ye dava tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsili ile davacıya verilmesine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1.241,31 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 15.04.2021 tarihinde oybirliğiyle karar verildi.
