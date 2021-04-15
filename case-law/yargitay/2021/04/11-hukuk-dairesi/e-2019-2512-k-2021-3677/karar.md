@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/2512 E. , 2021/3677 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 1. Asliye Ticaret Mahkemesi'nce verilen 10.11.2016 gün ve 2013/33 - 2016/792 sayılı kararı onayan Daire'nin 05.03.2019 gün ve 2017/2669 - 2019/1815 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davalılardan ..., ..., ..., ... ve ...'nın müvekkili bankanın genel müdür ve yönetim kurulu üyesi olarak görev yaptıkları dönemde kredi tesisinde, kredi kullandırılmasında ve teminata bağlanmasında bankacılık teamüllerine ve bankalar yasasına aykırı hareket ederek banka öz kaynaklarını riske atmak suretiyle banka zararına yol açtıkları ileri sürerek 654.415,94 TL ve 9.262.435 USD tutarındaki zararın faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama, iddia, savunma ve tüm dosya kapsamına göre, davanın zamanaşımı nedeniyle reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere ve 5411 sayılı Bankacılık Kanunu'nun Geçici 13. maddesi kapsamındaki bankalar arasındaki T.H. Emlak Bankası A.Ş.'nin de sayılmış olmasına, ancak uygulanacak maddeler arasında, bu kanundan kaynaklanan fon alacaklarına ilişkin dava ve takiplerde zamanaşımının 20 yıl olacağını düzenleyen 141. maddenin bulunmamasına göre davacı vekilinin HUMK'nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme istemlerinin HUMK'nın 442. maddesi uyarınca REDDİNE, davacıdan harç ve ceza alınmasına yer olmadığına, 15.04.2021 tarihinde oybirliğiyle karar verildi.
