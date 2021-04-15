@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/5355 E. , 2021/5611 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atma bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesince istinaf isteminin davacı yönünden kabulüne, davalı idare yönünden kısmen kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atma bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kısmen kabulüne ilişkin olarak verilen karara karşı, taraf vekilince yapılan istinaf başvurusunun Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesince kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca yeniden hüküm kurulmak suretiyle tesis edilen karar, davalı idare vekili tarafından temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki Antalya İli, Kepez İlçesi, ... Mahallesi 8344 ada 13 parsel ve 27437 ada 1 parsel sayılı taşınmazların alınan rapor uyarınca bedelinin tahsil edilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kabulü ile davacı yönünden 27437 ada 1 parsel sayılı taşınmazın proje bütünlüğü gereği tamamının bedeline hükmedilmesi gerektiği ve davalı yönünden kısmen kabulü ile davalı idarenin harçtan muaf olduğundan aleyhine harca hükmedilmemesi gerektiğinden bahisle 6100 sayılı HMK’nın 353-1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davalı idare harçtan muaf olduğundan harç alınmamasına, 15/04/2021 gününde oybirliğiyle karar verildi.
