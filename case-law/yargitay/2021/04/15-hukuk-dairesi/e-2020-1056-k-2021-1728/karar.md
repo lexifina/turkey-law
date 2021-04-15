@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2020/1056 E. , 2021/1728 K.
+
+"İçtihat Metni"MAHKEMESİ:... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki asıl ve birleşen davada tapu iptali ve tescil davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı asıl ve birleşen dosyada vekalet ücreti yönünden istinaf başvurmanın reddine, esasa ilişkin istinaf başvurmanın kabulüne davanın yönelik verilen hüküm davalılar ... ve ... vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacılar vekili Avukat ... gelmiş, diğer taraftan gelen olmadığı anlaşılmakla onların yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+K A R A R -
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddedeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 3.050,00 TL duruşma vekâlet ücretinin davalılardan alınarak Yargıtay'daki duruşmada vekille temsil olunan davacıya verilmesine,
+aşağıda yazılı onama harcının temyiz eden davalılardan alınmasına, 6100 sayılı HMK 373. madde hükümleri gözetilerek dosyanın ilk derece mahkemesine, karardan bir örneğin ise bölge adliye mahkemesi hukuk dairesine gönderilmesine, 15.04.2021 gününde oy birliğiyle karar verildi.
