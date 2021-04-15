@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/4427 E. , 2021/5615 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın ... ile ... yönünden husumetten reddine, davalı ... yönünden ise kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı ... vekilinin istinaf başvurusu üzerine Antalya Bölge Adliye Mahkemesinin 5. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte Antalya 7. Asliye Hukuk Mahkemesinin 2016/524 E. - 2019/155 K. sayılı kararının Yargıtay'ca incelenmesi davalı ... vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın, davalılar ..., ... yönünden husumetten reddine, davalı ... bakımından ise kabulüne ilişkin verilen kararına karşı, davalı ... vekili tarafından yapılan istinaf başvurusunun Antalya Bölge Adliye Mahkemesi 5.Hukuk Dairesince 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesine ilişkin hüküm, davalı davalı ... vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; mahallinde yapılan keşif sonucu Antalya İli, Muratpaşa İlçesi, ... Mahallesi, 10634 ada 3 parsel sayılı taşınmazın dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin davalı ... Bakanlığından tahsiline, diğer davalılar Muratpaşa Belediye Başkanlığı ve ... yönünden ise husumetten reddine karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı davalı ... vekili tarafından yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı ... vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davalı ... haçtan muaf olduğundan harç alınmamasına, 15/04/2021 gününde oybirliğiyle karar verildi.
