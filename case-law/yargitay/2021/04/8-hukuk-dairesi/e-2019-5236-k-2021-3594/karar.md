@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2019/5236 E. , 2021/3594 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+DAVA TÜRÜ : Asıl Dava: Harici Satışa Dayalı Batış Bedelinin ve Taşınmaza Yapılan Giderlerin Sebepsiz Zenginleşme Gereğince Yasal Faiziyle Birlikte Tahlisi
+Birleşen Dava: Elatmanın Önlenmesi, Tahliye ve Ecrimisil
+İLK DERECE
+MAHKEMESİ : ... 2. Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda ... 2. Asliye Hukuk Mahkemesinin 31.10.2018 tarihli ve 2015/1305 Esas, 2018/1099 Karar sayılı kararıyla asıl davanın kısmen kabulü ile 39.600,16 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine, birleşen davanın kısmen kabulü ile davacının müdahalenin men'i talebinin davalıya taşınmaz üzerinde hapis hakkı tanınmak suretiyle kabulü ile 39.600,16 TL bedelin davacı tarafından davalıya ödendiğinde davaya konu ... ili, ... ilçesi, ... mahallesinde bulunan 711 ada 1 parsel sayılı taşınmaz üzerindeki binanın FG-4 A Blok 6. kat 14 nolu bağımsız bölümüne davalının müdahalesinin men'ine, davacının ecrimisil talebinin reddine karar verilmiş olup, Mahkeme hükmüne karşı davacı-karşı davalı vekilinin ve davalı-karşı davacı vekilinin istinaf başvurusunda bulunması üzerine ... Bölge Adliye Mahkemesi 1. Hukuk Dairesince taraf vekillerinin istinaf başvurularının ayrı ayrı HMK'nin 353/1-b.1 maddesi gereğince esastan reddine şeklinde hüküm kurulmuş olup, bu kez asıl davanın davacısı-birleşen davanın davalısı vekilinin Bölge Adliye Mahkemesi kararını temyizi üzerine Dairece dosya incelendi, gereği düşünüldü:
+K A R A R
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 688,37 TL peşin harcın onama harcına mahsubu ile kalan 6.870,13 TL'nin temyiz edenden alınmasına 15.04.2021 tarihinde oy birliğiyle karar verildi.
