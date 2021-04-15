@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2020/4856 E. , 2021/5421 K.
+
+"İçtihat Metni"Mahkemesi : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+No : 2018/2732-2019/1567
+
+Dava, hizmet tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı ile feri müdahil Kurum tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın, feri müdahil Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-5510 sayılı Kanun'un Geçici 7. maddesi yollamasıyla uygulanan mülga 506 sayılı Kanun'un 60/G maddesinde "Bu maddenin uygulanmasında; 18 yaşından önce malullük, yaşlılık ve ölüm sigortalarına tabi olanların sigortalılık süresi, 18 yaşını doldurdukları tarihte başlamış kabul edilir. Ancak bu tarihten önceki süreler için ödenen malullük, yaşlılık ve ölüm sigortaları primleri prim ödeme gün sayılarının hesabına dahil edilir" hükmü öngörülmüştür.
+Eldeki davada, davanın kabulüne ilişkin karar yerinde olmakla birlikte; davacının 10/11/1966 doğumlu olduğu, tespitini talep ettiği 16/07/1984-31/07/1984 tarihinde 17 yaşında olduğu anlaşılmakla; ilgili yasa hükmü gereğince sigortalılık başlangıç tarihinin 10/11/1984 olduğu ve 18 yaşından önceki malullük, yaşlılık ve ölüm sigortaları primlerinin, prim ödeme gün sayısı hesabına eklenmesi yönünde hüküm tesis edilmesi gerekirken davacının talep konusu dönemdeki yaşı gözetilmeksizin yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01/10/2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun 370. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: İlk Derece Mahkemesi'nin "çalıştığının tespitine" sözcüğünden sonra gelmek üzere “sigorta başlangıç tarihinin 10/11/1984 tarihi olduğunun tespitine, 18 yaşından önceki malullük, yaşlılık ve ölüm sigortaları primlerinin, prim ödeme gün sayısı hesabına eklenmesine” sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesi ile kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 15/04/2021 gününde oybirliğiyle karar verildi.
