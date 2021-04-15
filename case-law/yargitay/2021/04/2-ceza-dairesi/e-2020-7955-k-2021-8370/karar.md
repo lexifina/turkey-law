@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2020/7955 E. , 2021/8370 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında, her ne kadar iddianame ile 5237 sayılı TCK’nın 152/1-a maddesi uyarınca kamu malına zarar verme suçundan dava açılmış ve mahkemece aynı Kanun’un 151/1. maddesi uyarınca mala zarar verme suçundan hüküm kurulmuş ise de; sanığın Karayolları 4. Bölge Müdürlüğü 47. Şube Şefliği'nin deposunun kapı kilidini kırmak suretiyle zarar vermesi şeklinde gerçekleşen eyleminin 5237 sayılı TCK'nın 152/1-a maddesinde düzenlenen kamu malına zarar verme suçunu oluşturması nedeniyle, katılan sıfatını alabilecek şekilde suçtan zarar gören, davaya katılma hakkı bulunan Karayolları Genel Müdürlüğü’nün CMK'nın 260/1. maddesi uyarınca yasa yollarına başvurma hakkının bulunduğu, Karayolları Genel Müdürlüğü’ne kovuşturma evresinde CMK'nın 234/1-b-1. maddesi uyarınca duruşma gününü bildiren tebligatın yapılmadığı, bu nedenle müşteki kurumun sanık hakkında kamu malına zarar verme suçundan açılan davadan usulüne uygun olarak haberdar edilmediği ve davaya katılabilmesi için olanak tanınmadığının anlaşılması karşısında, yasa yollarına başvurma hakkı bulunan ve yokluğunda hüküm verilen müşteki kuruma hükmün tebliğinin gerektiği gözetilerek, gerekçeli kararın müşteki kuruma usulüne uygun olarak tebliğ edilmesi, tebligat belgesi ve sunması halinde temyiz dilekçesi de eklenerek, ek tebliğname düzenlendikten sonra incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 15/04/2021 tarihinde oybirliğiyle karar verildi.
