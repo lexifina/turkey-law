@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2020/2655 E. , 2021/7035 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Sincan Kadın Kapalı Ceza İnfaz Kurumunda hükümlü olarak bulunan ...'un, gereksiz olarak marş söylemek veya slogan atmak eylemi nedeniyle 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun’un 42/2-e ve 48/2. maddeleri gereğince 1 aydan 3 aya kadar ile ziyaretçi kabulünden yoksun bırakılma cezası ile cezalandırılmalarına dair anılan Ceza İnfaz Kurumu Müdürlüğü Disiplin Kurulu Başkanlığının 27/03/2019 tarihli ve 2019/409 sayılı kararına karşı yapılan şikayetin reddine ilişkin ... 1. İnfaz Hâkimliğinin 28/05/2019 tarihli ve 2019/1153 esas, 2019/1657 sayılı kararına yönelik itirazın reddine dair ... 1. Ağır Ceza Mahkemesinin 27/06/2019 tarihli ve 2019/2035 değişik iş sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre, hükümlü hakkında gereksiz olarak marş söylemek veya slogan atmak eylemi nedeniyle başlatılan soruşturmada, hukuki güvenirlik, belirlilik ve orantılılık ilkeleri çerçevesinde hükümlü için uygulanacak disiplin cezasının kanuni sınırlar içinde ay ve gün olarak belirli bir süre şeklinde tayin edilmesi gerektiği cihetle, itirazın bu yönden kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmediğinden bahisle 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 17/03/2020 gün ve 94660652-105-06-17477-2019-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, ... 1. Ağır Ceza Mahkemesinin 27/06/2019 tarihli ve 2019/2035 değişik iş sayılı kararının 5271 sayılı CMK'nın 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16/04/2021 gününde oy birliğiyle karar verildi.
