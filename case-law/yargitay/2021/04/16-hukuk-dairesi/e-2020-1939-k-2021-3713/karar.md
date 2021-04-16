@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2020/1939 E. , 2021/3713 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki tarihli geri çevirme kararı yerine getirilmemiştir. Bu nedenle;
+1- Davacının dayandığı Ağustos 1312 tarih, 4 sıra sayılı tapu kaydının kadastro sırasında uygulanıp uygulanmadığı belirlenerek varsa, revizyon gördüğü taşınmazların tespitlerinin kesinleşme durumunu da belirtir şekilde kadastro tespit tutanaklarının ve kadastro sonucu oluşan tapu kayıtlarının onaylı örneklerinin,
+2- Dava konusu taşınmazın kadastro tespitine uygulanan ve gitti kayıtlarında yer alan Şubat 1935 tarih ve 4 sıra numaralı, Mayıs 1947 tarih ve 54 sıra numaralı tapu kayıtlarının ilk tesislerinden itibaren tüm tedavüllerini gösterir şekilde ayrıntılı kayıtlar (eksiksiz ve tedavülleri birbiriyle bağlantılı olacak ve bilgisayar ya da daktilo ile yazılı şekilde) ile varsa kroki ve haritalarının, sözü edilen tapu kayıtlarının (varsa tedavül kayıtlarının) kadastro sırasında revizyon görüp görmedikleri araştırılarak, varsa revizyon gördüğü parsellere ait tespitlerin kesinleşip kesinleşmediğini de gösterir şekilde ilgili parsellere ait onaylı tutanak örnekleri ile kesinleşmiş olanlar var ise bunlara ilişkin onaylı mahkeme karar örneklerinin, Yargıtay denetiminden geçenlere ait ilgili Yargıtay ilamlarının onaylı örneklerinin getirtilerek dosya arasına konulması, eksikliklerin ikmal edildiğinin yetkili hakim tarafından denetlenmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 16.04.2021 gününde oybirliğiyle karar verildi.
