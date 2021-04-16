@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2021/3059 E. , 2021/3733 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "117 ada 57 sayılı parselin dava konusu olan krokide (a) harfi ile gösterilen 1.504,04 metrekare yüzölçümündeki bölümünün kesinleşmiş orman tahdidi içinde kaldığı iki kişilik uzman orman bilirkişi kurulu tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırma ile belirlendiğine göre, Mahkemece, davacı ... Yönetiminin davasının kabulü ile krokide (a) harfi ile gösterilen bölümün tapu kaydının iptaliyle, bu bölümün orman vasfıyla Hazine adına tapuya kayıt ve tesciline karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, 117 ada 57 parselin 30.04.2012 tarihli kadastro bilirkişisi raporunda (a) harfi ile gösterilen 1.504,04 metrekarelik kısmının tapu kaydının iptali ile orman vasfıyla Hazine adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz eden davalıdan alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 16.04.2021 gününde oybirliği ile karar verildi.
