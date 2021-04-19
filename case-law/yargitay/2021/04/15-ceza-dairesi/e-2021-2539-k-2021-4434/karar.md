@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2021/2539 E. , 2021/4434 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kişinin, kendisini kamu görevlisi veya banka, sigorta, kredi kurumlarının çalışanı olarak tanıtması veya bu kurumlarla ilişkili olduğunu söylemesi suretiyle dolandırıcılık
+HÜKÜM : Konya 3. Ağır Ceza Mahkemesi'nin 11/06/2019 tarih, 2018/520 Esas ve 2019/345 Karar sayılı TCK'nın 158/1-L-son, 43, 62 , 53, 52/2-4 maddeleri uyarınca mahkumiyet,
+Konya Bölge Adliye Mahkemesi 8. Ceza Dairesi'nin 03/06/2020 tarih, 2020/429 Esas, 2020/383 Karar sayılı istinaf talebinin esastan reddine dair kararının temyizi üzerine temyiz talebinin CMK'nın 296/1 maddesi uyarınca reddine ilişkin 01/12/2020 tarihli ek karar
+
+Nitelikli dolandırıcılık suçundan verilen mahkumiyet hükmü hakkında sanık tarafından istinaf başvurusunda bulunulmasından sonra Konya Bölge Adliye Mahkemesi 8. Ceza Dairesi'nin istinaf başvurusunun esastan reddine dair hükmünün sanık tarafından temyiz edilmesi üzerine, Konya Bölge Adliye Mahkemesi 8. Ceza Dairesi'nin temyiz isteminin reddine dair verdiği ek karar sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi gereğince, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizinin mümkün olmadığı ve mahkumiyet hükmünün 7188 sayılı Kanun'un 29. maddesi ile CMK'nın 286/3. fıkrası olarak eklenen temyiz edilebilecek suçlardan olmadığı anlaşılmakla, temyiz isteminin reddine dair Konya Bölge Adliye Mahkemesi 8. Ceza Dairesi'nin 01/12/2020 tarihli ek kararında bir isabetsizlik görülmediğinden, bu karara yönelik sanığın temyiz isteminin CMK'nın 298/1. maddesi gereğince REDDİNE, 19/04/2021 tarihinde oybirliğiyle karar verildi.
