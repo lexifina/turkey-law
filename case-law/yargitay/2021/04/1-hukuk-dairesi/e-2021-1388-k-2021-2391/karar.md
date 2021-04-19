@@ -1,0 +1,10 @@
+1. Hukuk Dairesi 2021/1388 E. , 2021/2391 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU KAYDINDA DÜZELTİM
+
+Taraflar arasındaki davadan dolayı .... Asliye Hukuk Mahkemesinden verilen 22.09.2016 gün ve 2015/449 Esas - 2016/361 Karar sayılı hükmün bozulmasına ilişkin olan 28.10.2020 gün ve 5378 Esas - 5531 Karar sayılı kararın düzeltilmesi süresinde davalı vekili tarafından istenilmiş olmakla, dosya incelendi gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Karar düzeltme dilekçesinde yazılı nedenler HUMK'nun 440. maddesinde gösterilen dört halden hiçbirine uymamaktadır. Bu nedenle, 6100 sayılı Yasanın geçici 3. maddesi yollamasıyla karar düzeltme isteklerinin REDDİNE, davalıdan harç ve para cezası alınmasına yer olmadığına, 19/04/2021 tarihinde oybirliğiyle karar verildi.
