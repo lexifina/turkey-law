@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2019/131 E. , 2021/3795 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Davacı tarafa 6360 sayılı Yasa gereğince davasını ... Büyükşehir Belediye Başkanlığı’na da yöneltmesi için süre verilmesi, 4721 sayılı Medeni Kanunu'nun 713/4. maddesi gereğince, yasal ilanlar yapılarak itiraz süresinin beklenmesi, bundan sonra iddia ve savunma çerçevesinde inceleme ve araştırma yapılarak sonuca göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, 28.04.2014 tarihli fen bilirkişi raporunda kırmızı renk ile gösterilen taşınmaz bölümünün davacıya ait 116 ada 19 parsel sayılı taşınmaza ilave edilmek suretiyle davacı adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 19.04.2021 gününde oybirliği ile karar verildi.
