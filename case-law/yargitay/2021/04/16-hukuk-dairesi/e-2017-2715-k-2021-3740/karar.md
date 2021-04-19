@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/2715 E. , 2021/3740 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... İli ... İlçesi ... Mahallesi çalışma alanında 2859 sayılı Yasa uyarınca yapılan yenileme kadastrosu sırasında, davacı Hazine adına kayıtlı bulunan eski 431 parsel sayılı 117.600,00 metrekare yüzölçümündeki taşınmaz, 158 ada 1 parsel numarasıyla ve Kadastro Komisyon Kararı uyarınca 120.984,61 metrekare yüzölçümlü olarak tespit edilmiştir. Davacı Hazine, yenileme kadastrosu sırasında adına kayıtlı yeni 158 ada 1 parsel sayılı taşınmaz ile komşu parsellerin sınırlarının yanlış tespit edildiğini ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, dava konusu taşınmazın yenileme tespiti gibi tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 19.04.2021 gününde oybirliği ile karar verildi.
