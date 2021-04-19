@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2019/1646 E. , 2021/3774 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Sair temyiz itirazlarının yerinde olmadığı açıklandıktan sonra, lehine tescil kararı verilen ...’ın ölü olduğu belirtilerek, ölü kişi lehine tescil kararı verilmesinin isabetsizliğine" değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli eski 666 yeni 106 ada 16 parsel, eski 46 yeni 138 ada 6 parsel, eski 1419 yeni 131 ada 80 parsel sayılı taşınmazların ... kızı ...'ın mirasının tamamı 80 pay kabul edilerek; 16’şar payının ... , ..., ..., ..., 4 payının ... , 3’er payının ..., ..., ... ve ... adlarına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı ... vekili ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davalıdan alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 19.04.2021 gününde oybirliği ile karar verildi.
