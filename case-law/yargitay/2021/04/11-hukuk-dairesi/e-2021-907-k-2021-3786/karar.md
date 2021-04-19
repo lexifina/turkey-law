@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/907 E. , 2021/3786 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 6. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Konya 3. Asliye Ticaret Mahkemesince verilen 26.03.2019 tarih ve 2018/112 E. - 2019/189 K. sayılı kararın davalı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin kabulüne dair Konya Bölge Adliye Mahkemesi 6. Hukuk Dairesi’nce verilen 10/07/2020 tarih ve 2019/1100 E. - 2020/685 K. sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Karar tarihi olan 10.07.2020 itibariyle Bölge Adliye Mahkemesi temyiz kesinlik sınırı 72.070,00 TL olup bu meblağın altında kalan hükümler 6100 sayılı HMK'nın 362/1-a. bendi uyarınca kesin niteliktedir. Davacının ıslah ile birlikte toplam talep ettiği 32.580,00 TL’nin temyiz sınırının altında kaldığı anlaşılmaktadır. 6100 sayılı HMK'nın 366. maddesi delaletiyle kıyasen uygulanması gereken aynı Kanun'un 346/2. maddesi hükmü uyarınca, kesin olan kararların temyiz istemleri hakkında Bölge Adliye Mahkemesince bir karar verilmesi gerekmekle birlikte, Yargıtay tarafından da bu yolda karar verilebileceğinden, davacı vekilinin temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin miktar yönünden REDDİNE, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, ödediği peşin temyiz harcının isteği halinde temyiz eden davacıya iadesine, 19.04.2021 tarihinde oybirliğiyle karar verildi.
