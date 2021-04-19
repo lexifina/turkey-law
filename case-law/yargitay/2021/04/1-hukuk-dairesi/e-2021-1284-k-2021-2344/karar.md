@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2021/1284 E. , 2021/2344 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL-SENEDİN İPTALİ-ELATMANIN ÖNLENMESİ
+
+Taraflar arasında birleştirilerek görülen davalardan dolayı .... Asliye Hukuk Mahkemesince verilen 26.09.2018 gün ve 200-330 sayılı kararın Yargıtayca incelenmesi asıl ve birleştirilen 2012/85 Esas sayılı davada davacılar-birleştirilen 2005/372 Esas sayılı davada davalılar tarafından istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+
+-KARAR-
+
+Asıl dava, çaplı taşınmaza elatmanın önlenmesi,birleştirilen davalar ise, tapu iptali ve tescil ile harici satış senedinin iptali isteklerine ilişkin olup, mahkemece asıl dava ve harici satış senedinin iptali isteğine ilişkin olan birleştirilen 2012/85 E. sayılı davanın reddine,tapu iptali ve tescil isteğine ilişkin olan birleştirilen 2005/372 Esas sayılı davanın kabulüne karar verilmiş, hüküm asıl ve birleştirilen 2012/85 Esas sayılı davanın davacıları-birleştirilen 2005-372 Esas sayılı davanın davalıları tarafından hem asıl, hem de birleştirilen davalar yönünden süresinde temyiz edilmiştir.
+Ne var ki, Dairenin 14.01.2021 tarihli geri çevirme kararından sonra reddedilen 2012/85 Esas sayılı davada hükmü temyiz eden davacılardan ve kabul edilen 2005/372 Esas sayılı davada hükmü temyiz eden davalılardan temyiz başvuru harçlarının alınması yönünden, asıl ve birleştirilen 2012/85 Esas sayılı davada davacılar-birleştirilen 2005/372 Esas sayılı davada davalılar vekili Av....’ya muhtıra çıkarıldığı ve verilen 7 günlük kesin süre içerisinde muhtıra gereğinin yerine getirilmediği takdirde temyiz isteminden vazgeçilmiş sayılacağının ihtar edildiği,anılan muhtıranın adı geçen vekile 23.02.2021 tarihinde tebliğ edilmesine rağmen 7 günlük kesin süre içinde Dairenin 14.01.2021 tarihli geri çevirme kararında belirtilen eksik harçların yatırılmadığı anlaşılmıştır.
+Hâl böyle olunca, anılan eksik temyiz harçlarının muhtıraya rağmen yatırılmaması nedeniyle HUMK'nın 434/3. maddesi uyarınca birleştirilen 2015/85 E sayılı davada hükmü temyiz eden davacıların-birleştirilen 2005/372 E. sayılı davada hükmü temyiz eden davalıların temyiz isteği hakkında yerel mahkemece ek karar verilmesi, anılan ek kararın talep halinde taraflara tebliği ile diğer temyiz edilen 2015/200 Esas sayılı dosya için davacıların temyiz talebinin incelenebilmesi amacı ile tekrar daireye gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 19.04.2021 tarihinde oybirliğiyle karar verildi.
