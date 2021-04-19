@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2021/3143 E. , 2021/7055 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Neticesi sebebiyle ağırlaşmış yaralama
+HÜKÜMLER : 1) Sanıkların, katılan ...'a yönelik neticesi sebebiyle ağırlaşmış yaralama suçundan mahkumiyetlerine ve sanıklar ... ve ...'in, katılan ...'a yönelik neticesi sebebiyle ağırlaşmış yaralama suçundan mahkumiyetlerine dair; İstanbul 21. Asliye Ceza Mahkemesinin 07.11.2017 tarih, 2017/12 Esas, 2017/335 Karar sayılı kararı
+2) İstinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanıkların atılı suçlardan beraatlerine dair; İstanbul Bölge Adliye Mahkemesi 10. Ceza Dairesinin 13.09.2018 tarih, 2018/335 Esas, 2018/2146 Karar sayılı kararı Ceza Dairesinin 13.09.2018 tarih, 2018/335 Esas, 2018/2146 Karar sayılı kararının katılanlar tarafından CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Sanıkların haklarında 5237 sayılı TCK’nin 37/1, 86/1, 87/3, 53/1-2 ve 37/1, 86/1, 87/1-c, 53/1 maddeleri gereğince cezalandırılmaları talebiyle açılan kamu davasında ilk derece mahkemesince sanıkların TCK'nin 86/1, 87/3, 62, 50/1-a, 52/2-4 maddeleri uyarınca 7.000 TL adli para cezalarına ve TCK'nin 86/1, 87/1-c, 87/1-son ve 62. maddeleri uyarınca 2 yıl 6 ay hapis cezalarına mahkumiyetlerine, İstanbul Bölge
+
+Adliye Mahkemesi 10. Ceza Dairesi tarafından ise sanıkların atılı suçlardan beraatlerine karar verildiği, Yargıtay Ceza Genel Kurulunun 20.03.2018 tarih ve 2018/11-38 Esas ve 2018/113 Karar sayılı kararı uyarınca ilk derece mahkemesince verilen mahkumiyet kararı istinaf mercii tarafından beraat kararı verilerek hüküm türü değiştirildiğinden, hükmün temyizi kabil kararlardan olduğu belirlenerek yapılan incelemede;
+İstanbul Bölge Adliye Mahkemesi 10. Ceza Dairesinin 13.09.2018 tarih, 2018/335 Esas, 2018/2146 Karar sayılı “istinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanıkların kasten yaralama suçlarından beraatlerine ilişkin” hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; katılanların yerinde görülmeyen temyiz sebeplerinin reddiyle, CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “İstanbul 21. Asliye Ceza Mahkemesine, kararın bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 10. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.04.2021 gününde oy birliğiyle karar verildi.
