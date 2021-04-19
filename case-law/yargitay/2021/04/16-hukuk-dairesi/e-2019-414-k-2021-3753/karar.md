@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2019/414 E. , 2021/3753 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sırasında, ... İlçesi ... Mahallesi çalışma alanında ve tapuda ... ve müşterekleri adına kayıtlı bulunan eski 71 parsel sayılı 71.000,00 metrekare yüzölçümündeki taşınmaz, 109 ada 34 parsel numarasıyla ve 57.354,34 metrekare yüzölçümlü olarak tespit ve tescil edilmiştir. Davacı ... Müdürlüğüne İzafeten 7. Bölge Müdürlüğü vekili, dava konusu taşınmazın yol, inşaat ve emniyet sahası içerisinde kalan bir bölümünün, ... adına kamulaştırma sonucunda yola terkin edildiği halde, kadastro çalışmaları sırasında özel mülkiyete tahdit ve tespit edildiğini ileri sürerek, söz konusu taşınmaz bölümünün tespitinin iptali ile yola terkinine karar verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 19.04.2021 gününde oybirliğiyle karar verildi.
