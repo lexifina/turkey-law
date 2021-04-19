@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/6965 E. , 2021/3788 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 17. Asliye Ticaret Mahkemesi'nce bozmaya uyularak verilen 25.09.2019 tarih ve 2016/369-2019/374 sayılı kararın Yargıtayca duruşmalı olarak incelenmesi davacı Zurich Sigorta A.Ş. vekili ve davalı vekilince, ayrıca duruşmasız olarak incelenmesi davacı Akel Tekstil San. ve Tic. A.Ş.vekilince istenmiş ise de davacıların tamamının vekilleri tarafından UYAP üzerinden gönderilen davadan feragat dilekçeleri dikkate alınarak, temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla, dosya içerisindeki dilekçe ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Dava, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olduğundan davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacılar vekillerinin davadan feragate ilişkin beyanları davaya son veren taraf işlemi niteliğinde olup, ayrıca vekaletnamelerinde davadan feragate ilişkin yetkilerinin bulunduğu görülmekle, HMK’nın 310/3. maddesi uyarınca dosyanın temyiz incelemesi yapılmaksızın feragate ilişkin ek karar verilmek üzere mahkemesine tetkiksiz iade edilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının davadan feragate ilişkin ek karar verilmek üzere HMK’nun 310/3. maddesi uyarınca mahkemesine TETKİKSİZ İADESİNE, 19.04.2021 tarihinde oybirliğiyle karar verildi.
