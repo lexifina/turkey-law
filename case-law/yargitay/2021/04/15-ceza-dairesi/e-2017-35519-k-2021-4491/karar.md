@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2017/35519 E. , 2021/4491 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Sanık ... hakkında; dolandırıcılık suçundan CMK'nın 223/2-a maddesi gereğince beraat
+Sanık ... ... hakkında; suç eşyasının satın alınması veya kabul edilmesi suçundan CMK'nın 223/2-e maddesi gereğince beraat
+
+Sanık ...’in dolandırıcılık, sanık ... ...’nün suç eşyasının satın alınması veya kabul edilmesi suçundan beraatlerine ilişkin hükümler, katılan tarafındaın
+Sanık ...’in, katılan şirketten daha önceleri ufak miktarlarda kaynak makinalarından peşin alış veriş yaparak firmanın güvenini kazandıktan sonra firmaya 70.000 TL civarında makina almak istediğini söylediği, firma çalışanlarının peşin çalıştıklarını söylemeleri üzerine sanığın bunu kabul edip nakliye aracına malları yüklettiği, sanık ...’in paranın kendi dükkanında olduğunu ödemeyi orada yapacağını söylemesi üzerine firma çalışanları ... ve ...'in malların yüklendiği aracı arkasından takip ettikleri, sanık ...’in kendisini arkasından takip eden firma yetkililerinden kurtularak malları götürdüğü, sanık ... ...’nün de suça konu makinalardan 1000 tanesinin satımını kabul ettiği, bu suretle sanıkların atılı suçu işlediklerinin iddia edildiği somut olayda; sanık ... ile katılan arasındaki ihtilafın hukuki mahiyet niteliğinde olduğu, malların yüklendiği aracın ayrılması anına ilişkin müşteki ve tanık anlatımları farklılık arzettiği gibi sanığın somut bir hilesinin de sabit olmadığı, sanık ... ...’nün de suça konu malların, suçun işlenmesinden elde edildiğine dair herhangi bir bilgiye sahip olmadan satın alması nedeniyle bu suçu işlediği yönünde savunmasının aksine her türlü şüpheden uzak delil bulunmadığı gerekçelerine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 19/04/2021 tarihinde oybirliğiyle karar verildi.
