@@ -1,0 +1,21 @@
+3. Hukuk Dairesi 2021/2273 E. , 2021/4346 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 3. HUKUK DAİRESİ
+İLK DERECE
+MAHKEMESİ : ... 2. ASLİYE HUKUK (TİCARET)MAHKEMESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen alacak davasının konusuz kaldığından karar verilmesine yer olmadığına dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davalı tarafın istinaf başvurusunun esastan reddine yönelik olarak verilen kararın, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı; davalı şirketin elektrik abonesi olduğunu, davalı tarafından düzenlenen faturalar ile kendisinden haksız ve hukuka aykırı olarak kayıp-kaçak, dağıtım, iletim, sayaç okuma, perakende satış hizmet bedeli adı altında fazladan ücret tahsil edildiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 2.100 TL’nin ödeme tarihlerinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiştir.
+Davalı, davanın reddini istemiştir.
+İlk derece mahkemesince; dava tarihinden sonra yürürlüğe girmiş bulunan 6719 sayılı Kanun ile 6446 sayılı Elektrik Piyasası Kanunu'nda yapılan değişiklikler gözetildiğinde, yürürlük tarihi öncesi dönemde geçerli olan EPDK kararlarına dayanılarak alınmış olan ve dava konusu yapılan kayıp- kaçak, dağıtım, iletim, sayaç okuma, perakende satış hizmet bedeli ile ilgili olarak açılan ve halen devam eden davalarda da geçmişe etkili olacak şekilde uygulanması gereken hükümler içerdiği, 6446 sayılı Elektrik Piyasası Kanunu'nun 17., geçici 19. ile 20. maddeleri hükümleri gereğince anılan bedellerin iadesinin talep edilemeyeceği, davanın konusuz kaldığı gerekçesiyle, konusuz kalan davcanın esası hakkında karar verilmesine yer olmadığına (davacı tarafından yapılan yargılama giderlerinin davalıdan tahsiline, davacı lehine 4.080 TL maktu vekalet ücreti takdirine) karar verilmiştir.
+İlk derece mahkemesinin kararına karşı, davalı vekili tarafından istinaf yoluna başvurulmuştur.
+Bölge adliye mahkemesince; davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1) Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle temyiz olunan bölge adliye mahkemesi kararında yazılı gerekçelere göre, davalı vekilinin sair temyiz itirazlarının reddi gerekir.
+2) Dava, elektrik abonelerinden tahsil edilen kayıp-kaçak, dağıtım, iletim, psh ve sayaç okuma bedellerin istirdadı istemine ilişkindir.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesi uyarınca; konusu para olan veya para ile değerlendirilebilen bir şey olan davalarda avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin ikinci kısmında belirtilen maktu ücretlerin altında olmamak kaydıyla nispi olarak belirlenir. Ancak, hükmedilen ücret kabul veya reddedilen miktarı geçemez.
+Somut olayda; ilk derece mahkemesince, yukarıda açıklanan tarife hükmü uyarınca, yargılamada kendisini vekille temsil ettiren davacı lehine dava değeri gözetilerek 2.100 TL vekalet ücreti takdir edilmesi gerekirken; 4.080 TL maktu vekalet ücretine hükmedilmiş olması, usul ve yasaya aykırı olup, bozmayı gerektirir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, temyiz olunan bölge adliye mahkemesi kararının kaldırılması ve ilk derece mahkemesi kararının düzeltilerek onanması, HMK'nın 370/2 maddesi hükmü gereğidir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE, ikinci bentte açıklanan nedenlerle temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA, ilk derece mahkemesi kararının hüküm fıkrasının (4) numaralı bendinin çıkarılarak yerine, “ Davacı yargılama sırasında kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT'nin 13. maddesi gereğince hesaplanan 2.100 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine," ifadesinin yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 20/04/2021 tarihinde oy birliği ile karar verildi.
