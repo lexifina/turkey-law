@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+40. HUKUK DAİRESİ
+TÜRK MİLLETİ ADINA
+BÖLGE ADLİYE MAHKEMESİ KARARI
+DOSYA NO: 2021/234
+KARAR NO: 2021/608
+İNCELENEN KARARIN
+MAHKEMESİ : İSTANBUL 11. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 15/12/2020
+NUMARASI : 2017/541 Esas - 2020/896 Karar
+DAVANIN KONUSU: Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat)
+KARAR TARİHİ: 20/04/2021
+Yukarıda yazılı İlk Derece Mahkemesi kararına karşı istinaf yasa yoluna başvurulması üzerine Dairemiz Heyetince yapılan müzakere sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:Dava ve uyuşmazlık, trafik kazası nedeniyle maddi tazminat istemine dayanmaktadır. İlk Derece Mahkemesince, "davanın kabulüne" karar verilmiştir. Dava dosyası istinaf incelemesi için Dairemizde bulunduğu esnada, vekaletnamesinde davadan feragat yetkisi bulunan davacı vekilinin feragat dilekçesi 29/03/2021 tarihinde İlk Derece Mahkemesi tarafından Dairemize gönderilerek davadan feragat edildiği bildirilmiştir. Davalı vekilinin yargılama gideri ve vekalet ücreti talebi olmadığına dair beyan dilekçesi İlk Derece Mahkemesi tarafından 09/03/2021 tarihinde Dairemize gönderilmiştir. HMK’nın 307. maddesine göre feragat, davacıların talep sonucundan kısmen veya tamamen vazgeçmesidir. HMK'nın 309 ve 310. maddelerine göre davadan feragat; dava hakkında verilen kararın kesinleşmesine kadar her zaman yapılabilir ve feragat davayı neticelendiren tek taraflı hukuki işlemlerden olup karşı tarafın kabulüne bağlı değildir. HMK’nın 311/1. maddesine göre ise feragat kesin hüküm gibi hukuki sonuç doğurur. Bu çerçevede, HMK'nın 353/1-b-2 maddesi gereğince İlk Derece Mahkemesi kararının kaldırılmasına ve HMK'nın 307 vd. maddeleri gereğince feragat nedeniyle davanın reddine, istinaf talebi konusuz kaldığından, davacı vekilinin istinaf başvurusu hakkında karar verilmesine yer olmadığına karar verilmesi gerektiği kanaatine varılarak, aşağıdaki şekilde karar verilmiştir.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere ; A- İlk Derece Mahkemesinin yukarıda tarih ve numarası yazılı kararının, HMK'nın 353/1-b-2. maddesi uyarınca KALDIRILMASINA,Buna göre: 1-HMK'nın 307 vd. maddeleri uyarınca başvurunun FERAGAT NEDENİYLE REDDİNE, 2-Harçlar Kanunu'nun 22. maddesi ve aynı kanunda belirtilen 1 no'lu Harçlar Tarifesi uyarınca, karardan sonra davadan feragat edildiği dikkate alınarak alınması gereken 39,53 TL ilam harcının, dava açılışında alınan 31,40 TL, tamamlama harcı olarak alınan 70,90 TL ve ıslah harcı olarak alınan 470,00 TL'den mahsubu ile bakiye 532,77 TL harcın, istek halinde İlk Derece Mahkemesince davacıya iadesine, 3-Davalı vekili vekalet ücreti talep etmediğini beyan ettiğinden, lehine vekalet ücreti verilmesine yer olmadığına,4-Yargılama giderlerinin davacı üzerinde bırakılmasına,B-İSTİNAF TALEBİ BAKIMINDAN ;1-İstinaf talebi konusuz kaldığından, davalının istinaf başvurusu hakkında karar verilmesine yer olmadığına, 2-İstinaf başvurusu için yatırılan karar harcının istek halinde mahkemesince yatırana iadesine,3-İstinaf aşamasında yapılan masrafların istinaf eden üzerinde bırakılmasına, artan gider avansının İlk Derece Mahkemesince istinaf talebinde bulunana iadesine,4-İstinaf incelemesi duruşmalı yapılmadığından, vekalet ücreti hükmedilmesine yer olmadığına, Dair, dosya üzerinden yapılan inceleme sonunda, HMK'nin 361'inci maddesi uyarınca gerekçeli kararın tebliği tarihinden itibaren iki haftalık süre içerisinde, dairemize ya da bulunulan yer bölge adliye mahkemesi hukuk dairesine veya ilk derece mahkemesine verilecek dilekçeyle Yargıtayda temyiz yolu açık olmak üzere oy birliği ile karar verildi. 20/04/2021
