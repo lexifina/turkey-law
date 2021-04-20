@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2017/5694 E. , 2021/1950 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimme (...), 1163 sayılı Kanun'a muhalefet (sanık ... hakkında)
+HÜKÜM : Düşme (sanık ... hakkında), beraat (sanıklar ..., ve ... hakkında), mahkumiyet (sanık ... hakkında)
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında zimmet ve 1163 sayılı Kanun'a muhalefet suçlarından kamu davası açıldığı, 3628 sayılı Yasa'nın 17 ve 18. maddelerine göre ilgili kamu kurum veya kuruluşlarının zimmet suçunun zarar göreni oldukları, bu sıfatının gereği olarak CMK'nin 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için S.S. Yoğunoluk Tarımsal Kalkınma Kooperatifinin dava ve duruşmalardan haberdar edilmesi gerektiği, diğer yandan aynı Kanun'un 260/1. maddesine göre kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada ilgili kooperatifin duruşmadan haberdar edildiğine ilişkin bilgi ve belgelere rastlanmadığının anlaşılması karşısında; evvela davanın ve hükmün S.S. Yoğunoluk Tarımsal Kalkınma Kooperatifi tüzel kişiliğine bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlığının giderilmesi ile tebellüğ belgesinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/04/2021 tarihinde oy birliğiyle karar verildi.
