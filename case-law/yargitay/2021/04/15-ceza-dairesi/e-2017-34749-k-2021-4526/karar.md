@@ -1,0 +1,16 @@
+(Kapatılan)15. Ceza Dairesi 2017/34749 E. , 2021/4526 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık , resmi belgede sahtecilik
+HÜKÜM : Sanıklar hakkında ayrı ayrı;
+TCK’nın 158/1-d,43/1,62,52/2,53. maddeleri gereğince mahkumiyet
+TCK’nın 204/1,43/1,62,53. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların mahkumiyetine ilişkin hükümler, sanıklar müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanıkların katılan ... ve ... isimli şirkette liman operasyon görevlisi olarak çalıştıkları sırada şirketin müşterileri adına TCDD İzmir Liman İşletmesi'nden aldıkları gümrük hizmetleri nedeniyle müşteriler adına yapılan tahakkuk evrakı üzerinde ek hizmetler yazıp sanki bu ilaveleri işletme memurları olan müştekiler ... ve ... tarafından yapılmış gibi onların adına sahte kaşelerini basıp imza atarak katılan şirket tarafından ödenmesi gereken bedeli daha fazla gösterdikleri, böylece katılan şirketten ödenmesi gerekenden daha fazla bedeli alıp uhdelerine gerçirmek suretiyle atılı suçları işledikleri iddia edilen olayda;
+1-Sanıklar hakkında atılı resmi belgede sahtecilik suçundan verilen mahkumiyet hükümlerine yönelik yapılan incelemede;
+Sanıkların savunmaları, katılan, müşteki ve tanıkların beyanları, bilirkişi raporu ile dosya kapsamından mahkemece sanıklar hakkında verilen verilen mahkumiyet hükümleri ve uygulamalarında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafinin sanıkların atılı suçu işlemediklerine, beraat kararı verilmesi gerektiğine dair temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2-Sanıklar hakkında atılı nitelikli dolandırıcılık suçundan verilen mahkumiyet hükümlerine yönelik yapılan incelemede;
+Sanıkların savunmaları, katılan, müşteki ve tanıkların beyanları, bilirkişi raporu ile dosya kapsamından, sanıkların katılan ... ve ... isimli şirkette liman operasyon görevlisi olarak çalıştıkları, farklı tarihlerde şirketin müşterileri adına TCDD İzmir Liman İşletmesi'nden aldıkları gümrük hizmetleri nedeniyle müşteriler adına yapılan tahakkuk belgeleri üzerinde ek hizmetler yazıp tahrifat yaparak katılan şirketten gerçek fatura bedelinden fazla parayı uhdelerine geçirmiş oldukları anlaşılmakla, sanıklar ile katılan şirket arasında hizmet ilişkisi bulunması karşısında; sanıkların eylemlerinin hükümlerden sonra 24/10/2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma kapsamında kalan ve TCK'nın 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğu gözetilmeyerek suç vasfında hataya düşülerek yazılı şekilde hükümler kurulması,
+Kanuna aykırı olup sanıklar müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 Sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken CMUK'un 321. maddesi gereğince BOZULMASINA, 20/04/2021 tarihinde oybirliğiyle karar verildi.
