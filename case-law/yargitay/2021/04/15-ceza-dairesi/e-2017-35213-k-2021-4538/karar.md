@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2017/35213 E. , 2021/4538 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık ve resmi belgede sahtecilik
+HÜKÜM : Sanığın üzerine atılı suçlardan ayrı ayrı beraatine
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Özlemler İnşaat Gıda ve İht. Mad. San ve Tic. Ltd. Şti yetkilisi olan sanığın, katılan şirket tarafından yetkilisi olduğu şirkete teminat olarak verilen 50.000- TL bedelli senedin vade tarihi doldurduktan sonra ödenmesi için bankaya ibraz ettiği, katılan şirketin bu durumdan protesto sonucu haberdar olduğu ve şikayetçi olduğu, yaptırılan bilirkişi incelemesinde senet üzerinde bulunan imzanın sanığın eli ürünü olmadığı ancak diğer yazıların eli ürünü olduğunun saptandığı sanığın bu şekilde resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işlediğinin iddia ediliği olayda; sanığın savunması, katılan beyanları, bilirkişi raporu, sözleşmeler ve tüm dosya kapsamına göre; katılan şirket ile sanığın şirketi arasında imzalanmış taşeron sözleşmesindeki katılan şirket yetkilisinin imzası ile dava konusu senetteki imza karşılaştırıldığında bu imzanın katılan şirket yetkilisine ait olduğunun basit bir inceleme ile anlaşıldığı, sanığın savunmasının aksine mahkumiyetine yeter, her türlü şüpheden uzak kesin delil elde edilemediği anlaşılmakla; sanıklar hakkında verilen beraat hükümlerinde bir isabetsizlik görülmemiştir
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 20/04/2021 tarihinde oybirliğiyle karar verildi.
