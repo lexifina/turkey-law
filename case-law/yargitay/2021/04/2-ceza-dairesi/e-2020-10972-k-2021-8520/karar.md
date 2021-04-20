@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2020/10972 E. , 2021/8520 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Adli sicil kaydına göre, İstanbul 2. Ağır Ceza Mahkemesinin 21/05/2012 gün, 2012/55 Esas – 2012/111 Karar sayılı ilamı ile tekerrüre esas teşkil eden mahkumiyeti bulunan sanık hakkında hükmolunan hapis cezasının 5237 sayılı TCK'nın 58/6-7. maddesi uyarınca, mükerrirlere özgü infaz rejimine göre çektirilmesine ve mükerrir hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamış, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 13100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş,dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1.Dosya içerisinde mevcut tutanakta, saat 22:20 sıralarında sanığın müştekinin cebindeki parayı çaldığı, UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre, yaz saati uygulaması da dikkate alındığında suç tarihinde gece vaktinin saat 20:27’de başladığı, eyleminin gece gerçekleştirildiğinin kabulü gerektiği gözetilmeden, sanık hakkında hırsızlık suçundan hükmolunan cezada TCK'nın 143. maddesi gereğince artırım yapılması gerektiğinin gözetilmemesi,
+2.05/09/2014 tarihli tutanağa göre, suç tarihinde sanığın tramvayda yolculuk eden müştekinin cebinde bulunan parayı çaldığı esnada polis memurlarınca yakalandığının anlaşılması karşısında, hırsızlık suçunun teşebbüs aşamasında kaldığı gözetilerek hakkında TCK'nın 35. maddesinin uygulanması gerektiği halde yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün istem gibi BOZULMASINA, bozma sonrası kurulacak hükümde 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, 20/04/2021 gününde oybirliğiyle karar verildi.
