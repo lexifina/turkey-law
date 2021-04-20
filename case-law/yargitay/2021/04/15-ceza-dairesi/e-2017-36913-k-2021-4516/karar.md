@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2017/36913 E. , 2021/4516 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan sanığın beraatine ilişkin hüküm, katılan tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığın, ...’dan haricen satın aldığı ... plakalı aracı katılana yine haricen 21.000 TL’ye sattığı, katılanın sanığa toplamda 9.000 TL verdiği ancak sanığın aracı satın almış olduğu ...’a vermiş olduğu çekin karşılıksız çıkması nedeniyle araç katılanın kullanımında iken emniyet ekipleri tarafından bağlandığı ve ...’a teslim edildiği sanığın bu şekilde atılı suçu işlediği iddia edilen olayda;
+Katılanın beyanında, sanığın araç sahibi ile görüşerek aracı bağlatmış olduğu ve araç bedelini kendisine ödemediği gibi bunun karşılığı olarak verdiği senetlerdeki borçlu şirketin de gerçekte olmadığını savunmuş olması yine mahkemenin katılan tarafından senetlerin mahkemeye ibraz edilmemiş olması ve bu senetlerin gerçekten var olup olmadığının belirlenememesi nedeniyle beraat kararı verilmiş ise de, katılanın 18/02/2014 tarihli celsede senetlerle ilgili ayrıntılı beyanda bulunduğu, mahkemece bu senetleri ibraz etmesi yönünde katılana bir ihtarda bulunulmadığı anlaşılmakla gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkartılması açısından...’ın çağrılarak olayla ilgili olarak beyanına başvurulması, mahkemece senetlerin akıbetinin araştırılarak sanıktan bu senetlere dair savunmasının alınması, senetlerin sahteliğinin iddia edilmesi halinde resmi belgede sahtecilik suçu yönünden de suç duyurusunda bulunulması ve toplanan delillerin sonucuna göre sanığa atılı eylemin sübutu halinde basit dolandırıcılık suçunun 6763 sayılı Kanun ile uzlaşma kapsamına alınmış olmasıda göz önünde bulundurularak hüküm kurulması gerekiken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 20/04/2021 tarihinde oybirliğiyle karar verildi.
