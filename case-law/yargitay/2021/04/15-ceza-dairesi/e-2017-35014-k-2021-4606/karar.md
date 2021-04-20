@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2017/35014 E. , 2021/4606 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşları, vb.tüzel kişiliklerin araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK’nın 158/1-d, 204/1, 43/1, 52/1, 53 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların mahkumiyetine ilişkin hükümler, sanık ... ve müdafi, sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+İştirak halinde hareket eden sanıklardan Satılmış'ın, yanında kimliği tespit olunamadığından hakkındaki evrak tefrik edilen diğer suç ortağı ile katılanın iş yerine giderek, adına düzenlenmiş ve sonradan diğer sanık ...'in üzerinde ele geçen sahte SGK personel kimlik kartları ile kendilerini SGK görevlisi olarak tanıtıp iş yerindeki usulsüz çalışma koşullarından bahsedip ceza kesilmesi gerektiğinden bahsederek katılanın kendilerine para ödenmesini sağladıkları, daha sonra yine benzer şekilde bu eylemi tekrarlayan sanıkların bu suretle resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işledikleri iddia ve kabul olunan somut olayda; sanıkların savunmaları, katılan beyanı, tanık anlatımları ve tüm dosya kapsamına göre; sanıkların üzerine atılı suçları işlediklerinin sabit olduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+5237 sayılı TCK'nın 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıklar ve sanık ... müdafiinin, eksik incelemeye, suç vasfının belirlenmesinde hataya düşüldüğüne, fazladan ceza tayin edildiğine ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 20/04/2021 tarihinde oybirliğiyle karar verildi.
