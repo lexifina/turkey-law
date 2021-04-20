@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2018/5571 E. , 2021/4561 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : a-)TCK.nın 158/1-f-son, 62/1, 52/2, 53. maddeleri gereğince mahkumiyet (ayrı ayrı)
+b-)TCK.nın 204/1, 43/1,62/1, 53. maddeleri gereğince mahkumiyet (ayrı ayrı)
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların mahkumiyetine ilişkin hükümler, sanık ... müdafii, sanık ... ve sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'ın babası mütevaffa sanık .... ile birlikte .... Çay ilçesinde ... Tarım isimli işyerini açtıkları, sanık ...'ı tanıdığı sanık ... aracılığı ile söz konusu işyerine sanık ... adına sabit telefon abonelik sözleşmesi yapıldığı, söz konusu işyerine müşteki ...'den alınan mallar karşılığında verilen 11.250 TL bedelli çekin karşılıksız çıkması üzerine yerine suça konu 18.750 TL bedelli çekin gönderildiği ve 18.750 TL bedelli çekin keşideci şirket gözüken ....Medikal Sis. San. ve Tic.Ltd. Şti.nin şikayetçi olduğu, bu suretle sanıkların nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediği iddia edilen olayda; sanıklar savunması, müşteki beyanı ve tüm dosya kapsamından, sanıkların fikir ve eylem birliği içinde gerçekte olmayan şirket açmaları ve kısa süre sonra da kiraladıkları işyerini kapatmaları sanıkların dolandırıcılık amacıyla hareket etmek suretiyle nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işledikleri gerekçelerine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık ... müdafii, sanık ... ve sanık ...'in atılı suçu işlemediklerine ve eksik incelemeye ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 20/04/2021 tarihinde oy birliğiyle karar verildi.
