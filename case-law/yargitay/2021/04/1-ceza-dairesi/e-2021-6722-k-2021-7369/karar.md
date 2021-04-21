@@ -1,0 +1,16 @@
+1. Ceza Dairesi 2021/6722 E. , 2021/7369 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, hakaret, tehdit, 6136 sayılı Kanun'a aykırılık
+HÜKÜMLER : Mahkumiyet, ceza verilmesine yer olmadığına
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında katılanlar ... ve ...'e karşı kasten yaralama suçundan kurulan mahkumiyet hükümlerine yönelik temyiz sebeplerinin incelenmesinde;
+Hükmolunan adli para cezalarının tür ve miktarı, 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesiyle 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a eklenen geçici 2. maddesi uyarınca kesin nitelikte bulunduğundan, sanığın ve katılan ... vekilinin temyiz isteminin 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca istem gibi REDDİNE,
+2) Sanık hakkında katılanlar ..., ... ......'e karşı kasten yaralama, 6136 sayılı Kanun'a aykırılık, katılanlar ..., ... ... ve ...'a karşı silahla tehdit suçlarından kurulan mahkumiyet hükümlerine ve katılan ...'a karşı hakaret suçundan kurulan ceza verilmesine yer olmadığına dair hükme yönelik temyiz sebeplerinin incelenmesinde;
+Sanık hakkında katılan ...'ye karşı kasten yaralama suçundan kurulan hüküm yönünden; sanığın eylemi neticesinde, katılanın yaşamını tehlikeye sokacak şekilde yaralandığı aynı zamanda hayat fonksiyonlarını orta (3.) derecede etkileyen kemik kırığının meydana geldiği olayda, birden fazla nitelikli hal ihlaline neden olan sanık hakkında TCK'nin 86/1. maddesince temel cezaya
+hükmedilirken meydana gelen zararın ağırlığı ve kastının yoğunluğu da dikkate alınarak TCK'nin 61. maddesindeki ölçütler ve TCK'nin 3. maddesindeki orantılılık ilkesi gözetilerek sonuca etkili olacak şekilde alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından;
+Sanık hakkında kasten yaralama ve tehdit suçlarından kurulan hükümler yönünden; sanığın cezalarında 5237 sayılı TCK'nin 29. maddesi uyarınca gerekçesiz bir şekilde (1/2) oranında haksız tahrik indirimi yapılması, aleyhe temyiz olmadığından;
+Hapis cezalarına ilişkin mahkumiyet hükümleri yönünden; Anayasa Mahkemesinin, 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren, 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nin 53. maddesinde yer alan bazı ibarelerin iptal edilmiş olması ve 15/04/2020 tarihinde yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile 5237 sayılı TCK’nin 53. maddesinin 3. fıkrasının 1. cümlesine “ertelenen veya” ibaresinden sonra gelmek üzere eklenen “denetimli serbestlik tedbiri uygulanarak cezası infaz edilen” ibarelerinin infaz aşamasında dikkate alınabileceği anlaşıldığından, bu hususlar bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın ve katılan vekilinin yerinde görülmeyen temyiz sebeplerinin reddiyle hükümlerin istem gibi ONANMASINA, 21.04.2021 gününde oy birliğiyle karar verildi.
