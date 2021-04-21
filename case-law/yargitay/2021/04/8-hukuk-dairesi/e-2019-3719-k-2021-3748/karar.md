@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2019/3719 E. , 2021/3748 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın Önlenmesi, Ecrimisil
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın elatmanın önlenmesi talebinin reddine, ecrimisil talebinin kısmen kabulüne karar verilmiş olup hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+Davacı vekili; dava konusu dairenin vekil edenine ait olduğu kesinleşen mahkeme kararı ile sabit olmasına rağmen, davalının işgaline son vermediğini bildirerek, elatmanın önlenmesi ve ecrimisile karar verilmesini talep ve dava etmiştir.
+Davalı vekili; davanın reddini savunmuştur.
+Mahkemece elatmanın önlenmesi isteminin reddine, ecrimisil isteminin kısmen kabulüne karar verilmiş olup; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dava; 21 nolu arsa nitelikli ancak üzerinde iki blok halinde bina mevcut olan parselde, dava dışı müteahhit ve arsa sahipleri arasında imzalanan kat karşılığı inşaat sözleşmesi sonucu; müteahhitten gayrimenkul satış vaadi sözleşmesi ile 5.kat 12 nolu bölümü satın alan ve daha sonra bu sözleşmeye dayalı açtığı tapu iptali ve tescil davasında 21 nolu parselde 5.kat 12 nolu bölüm karşılığı olarak pay sahibi olan davacı ile arsa sahiplerinden gayrımenkul satış vaadi sözleşmesi ile ana taşınmazda 1/20 hisse satın alan ve halen 7/240 pay sahibi olan davalı arasında elatmanın önlenmesi ve ccrimisil istemlerine ilişkindir.
+Somut olayda davacı; evvelce Şişli 4. Asliye Hukuk Mahkemesinin 1993/753 Esasında görülen ve eldeki davada dava dışı olan müteahhite karşı açmış olduğu davada gayrımenkul satış vaadi sözleşmesine dayalı olarak 21 nolu parselde 5.kat 12 nolu bölümün karşılığı olarak pay sahibi olmuştur. Yine dosya arasına alınmış olan aynı parsele ilişkin davaların incelenmesinde (İstanbul 12. Asliye Hukuk Mahkemesi 2010/123 Esas ve 2011/707 Karar, 2010/124 Esas ve 2011/708 Karar) müteahhitten gayrimenkul satış vaadi sözleşmesi ile hangi kat ve hangi bölüm olduğu belirlenmek suretiyle pay satın alan davacının hakkına, arsa sahiplerinden pay satın alan davalıların hakkı karşısında üstünlük sağlanarak, davacının elatmanın önlenmesi ve ecrimisil istemlerine yönelik kabul kararı verildiği ve bu kararların Yargıtay denetiminden geçerek kesinleştiği görülmüş; dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu dairesinde hüküm tesis edildiğine, temyiz edenin sıfatına ve az yukarda açıklanan emsal dosyalara göre yerinde olmayan temyiz itirazlarının reddi ile Usul, Kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA, HUMK'un 440/III-1, 2, 3 ve 4. bentleri gereğince ilama karşı karar düzeltme yolu kapalı bulunduğuna, 742,00 TL peşin harcın onama harcına mahsubu ile kalan 740,00 TL'nin temyiz eden davalıdan alınmasına, 21.04.2021 tarihinde oy birliğiyle karar verildi.
