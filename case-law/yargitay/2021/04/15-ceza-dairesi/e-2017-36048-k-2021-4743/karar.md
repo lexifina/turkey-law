@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/36048 E. , 2021/4743 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, Tehdit
+HÜKÜM : Beraat
+
+Dolandırıcılık ve tehdit suçlarından sanığın beraatine ilişkin hükümler, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ile katılanın olay tarihi öncesinde arkadaş oldukları, evlenmeye yönelik düşüncelerinin bulunduğu, sanığın kendisini bekar olarak tanıtıp acil paraya ihtiyacı olduğunu söylediği, katılanın evlenme beklentisi nedeniyle 04/07/2011 tarihinde Türkiye Finansbank Kaynarca Şubesinden 10.000 TL kredi çekip sanığa verdiği, sanığın katılana kredi taksitlerini ödeyeceğini söylemesine rağmen ödemediği ayrıca bilgisayara ihtiyacı olduğunu söyleyerek katılanı Kaynarca'da bulunan Metin Alışveriş Merkezine götürüp adına senet düzenlettirip bilgisayar aldığı ve hiçbir ödeme yapmadığı, ödemede zorluğa düşen katılanın durumu ailesine anlatacağını söylemesi üzerine de sanığın konuştuğu taktirde katılanı ve ailesini öldüreceğini söyleyerek katılanı tehdit ettiği, sonrasında telefonlarına çıkmadığı, ortadan kaybolduğu ve bu şekilde atılı suçları işlediğinin iddia edildiği olayda; sanıkla katılan arasındaki kredi çekme olayından kaynaklanan ilişkinin hukuki boyutta olduğu ve dolandırıcılık suçunun yasal unsurlarının oluşmadığı, sanığın katılanı ölümle tehdit ettiğine dair ise katılanın soyut iddiaları dışında her türlü şüpheden uzak somut, kesin ve inandırıcı delil elde edilemediği gerekçeleriyle verilen mahkemenin beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılanın bir nedene dayanmayan temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 21/04/2021 tarihinde oybirliğiyle karar verildi.
