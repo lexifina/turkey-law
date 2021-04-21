@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/5457 E. , 2021/3929 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Beraat
+
+Ümraniye (Kapatılan) Cumhuriyet Başsavcılığının 27.07.2012 tarih ve 2012/2223 sayılı iddianamesi ile, sanık ... hakkında 2007 ve 2008 takvim yıllarında, sanık ... hakkında 2008 takvim yılında sahte fatura düzenleme suçlarından kamu davası açıldığı, sanık ... yönünden suç tarihlerinin 31.12.2007 ve 10.03.2008, sanık ... yönünden suç tarihinin 31.07.2008 olduğu kabul edilerek yapılan incelemede:
+Sanık ...’a yüklenen "2007 ve 2008 takvim yıllarında sahte fatura düzenleme" suçlarının Kanun’daki cezalarının türü ve üst sınırlarına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar; sanık ...’e yüklenen "2008 takvim yılında sahte fatura düzenleme" suçunun Kanun’daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi gereğince DÜŞMESİNE, 21.04.2021 tarihinde oy birliğiyle karar verildi.
