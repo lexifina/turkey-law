@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/3532 E. , 2021/2008 K.
+
+"İçtihat Metni"
+Vergi Usul Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Mersin 1. Ağır Ceza Mahkemesiyle Konya 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayların anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ... suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Mersin 1. Ağır Ceza Mahkemesinin 2014/12 Esas sayılı davası ile Konya 11. Asliye Ceza Mahkemesinin 2019/511 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Mersin 1. Ağır Ceza Mahkemesinin 2014/12 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/04/2021 tarihinde oy birliğiyle karar verildi.
