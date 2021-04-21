@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2020/4351 E. , 2021/6068 K.
+
+"İçtihat Metni"MAHKEMESİ : Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine Sakarya Bölge Adliye Mahkemesinin 4. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte Gebze 5. Asliye Hukuk Mahkemesinin 2019/311 E. - 2019/221 K. sayılı kararın Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davacı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesinin esastan ret kararı kaldırıldıktan sonra, Gebze 5.Asliye Hukuk Mahkemesinin 2018/311 Esas – 2019/221 Karar sayılı kararının incelenmesinde;
+Dosyadaki bilgi ve belgelere göre; temyiz incelemesi sırasında Sağlık Market Sağlık Ürünleri İthalat Pazarlama Sanayi ve Ticaret Limitet Şirketi temsilcisi ... ... tarafından verilen 25/11/2020 havale tarihli dilekçe ve eklerinden dava konusu Kocaeli İli, Gebze İlçesi, ... Mahallesi 139 ada 16 parsel sayılı taşınmazı Gebze İcra Dairesince yapılan açık artırma sonucu 06/10/2020 tarihinde kesinleşen ihale ile adı geçen şirketin edindiği anlaşılmaktadır.
+Bu durumda 6100 sayılı HMK’nun 125/1. maddesinde yer alan “Davanın açılmasından sonra, davalı taraf, dava konusunu üçüncü bir kişiye devrederse, davacı aşağıdaki yetkilerden birini kullanabilir:
+a) İsterse, devreden tarafla olan davasından vazgeçerek, dava konusunu devralmış olan kişiye karşı davaya devam eder. Bu takdirde dava davacı lehine sonuçlanırsa, dava konusunu devreden ve devralan yargılama giderlerinden müteselsilen sorumlu olur.
+b) İsterse, davasını devreden taraf hakkında tazminat davasına dönüştürür..” hükmü uyarınca yargılama yapılarak sonucuna göre karar verilmesi gerekir.
+Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K'nun 428. maddesi gereğince şimdilik sair hususlar incelenmeksizin BOZULMASINA, HMK’nun 373/1. maddesi uyarınca kararın bir örneğinin Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi'ne GÖNDERİLMESİNE, 21/04/2021 gününde oybirliğiyle karar verildi.
