@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2020/2069 E. , 2021/3810 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK' nın 179/3-2, 53/1-3. maddelerine göre mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından eski hale getirme talebiyle temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın “Eski Hâle Getirme” başlıklı 40. maddesinin birinci fıkrasında; kusuru bulunmaksızın bir süreyi geçirmiş olan kişinin eski hale getirme isteminde bulunabileceği, aynı maddenin ikinci fıkrasında; kanun yoluna başvuru hakkı kendisine bildirilmemesi halinde de, kişinin kusursuz sayılacağı belirtilmiştir.
+Temyiz istemine konu kararda, “...sanığın yokluğunda kararın tebliğinden itibaren 7 gün içerisinde mahkememize hitaben verilecek bir dilekçe veya Zabıt Katibine beyanda bulunmak suretiyle Yargıtay’da temyiz yoluna başvurmaları mümkün olmak üzere verildi, okundu, anlatıldı.” şeklinde, başvurulacak yasa yolu, süresi, başvuru yapılacak merci ile başvuru şekli anlaşılabilir nitelikte açıkça gösterildiğinden ve sanık tarafından bu konuda bir itiraz da ileri sürülmediğinden, eski hale getirme talebi, 5271 sayılı CMK'nın 40. maddesinin birinci fıkrası kapsamında değerlendirilmelidir.
+Sanığın mahkemece savunması alınırken tebligat adresi olarak “... Sokak No:8 Merkez Kars” adresini bildirdiği, yokluğunda verilen kararın sanığın bildirdiği adresinde hükümlü ile birlikte oturan eşi ...'e 08/01/2015 tarihinde usulüne uygun olarak tebliğ edildiği, yapılan tebligatın kanuna uygun olduğu, bildirdiği adresine yapılan tebliğin usulüne uygun olduğu anlaşıldığından eski hale getirme talebi yerinde görülmemiştir.
+Açıklanan gerekçelerle, sanığın yokluğunda verilen hükmün, sanığın kovuşturma aşamasında bildirdiği en son adresinde 08.01.2015 tarihinde usulüne uygun olarak tebliğ edildiği, sanığın da hükmü CMUK’un 310/1. maddesinde öngörülen yasal bir haftalık süre geçtikten sonra 23.05.2016 tarihinde temyiz ettiğinin anlaşılması karşısında; 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 317. maddesi gereğince temyiz isteminin ve geçerli bir sebebe dayanmayan eski hale getirme talebinin isteme uygun olarak REDDİNE; 21.04.2021 tarihinde oybirliğiyle karar verildi.
