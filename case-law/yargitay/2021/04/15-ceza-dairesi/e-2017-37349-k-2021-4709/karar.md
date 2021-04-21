@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2017/37349 E. , 2021/4709 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : Beraat
+
+Kamu kurum ve kuruluşlarının zararına dolandırıcılık suçundan sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli kararda hükme karşı istinaf yasa yolunun açık olduğunun belirtilmesi yanında 5271 sayılı CMK'nın 264. maddesindeki kabul edilebilir bir başvuruda kanun yolunun veya merciin belirlenmesinde yanılma, başvuranın haklarını ortadan kaldırmaz hükmü uyarınca katılan vekilinin dilekçesinin temyiz talebi niteliğinde olduğu belirlenerek yapılan incelemede;
+Sanık ...'ın serbest muhasebeci olarak çalıştığı, eşi Hatice Arslan ve sanık ... Avcar'ı çalışmadıkları halde Ersin Karakaş'a ait işyerinde sigortalı olarak gösterdiği ve Sosyal Güvenlik Kurumuna bildirim yaptığı, bu durumun 02/11/2009 tarihinde SGK kontrol memuru tarafından tespit edildiği, sanık ...'a bu nedenle 6.323 TL analık ödemesi yapıldığının belirlendiği, Sosyal Güvenlik Kurumunun şikayetçi olduğu ve sanıkların bu şekilde üzerlerine atılı suçu işlediklerinin iddia edildiği olayda; katılan ... Kurumunun, belgelerin gerçeği yansıtıp yansıtmadığı hususunu araştırmak, denetlemek ve denetim sonrası işlemleri iptal etme yetkisinin bulunduğu, primlerin tahsil edilip edilmemesinin işveren ile Sosyal Güvenlik Kurumu arasında hukuksal bir sorun teşkil edeceği, sanıkların eylemlerinin aldatma kabiliyetinin bulunmadığı ve atılı suçun unsurlarının oluşmadığı gerekçesiyle verilen mahkemenin beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin, sanıkların kamu kurumunu açıkça dolandırdığına, tüm sorumluluğun kuruma atfedilmesinin hatalı olduğuna ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 21/04/2021 tarihinde oybirliğiyle karar verildi.
