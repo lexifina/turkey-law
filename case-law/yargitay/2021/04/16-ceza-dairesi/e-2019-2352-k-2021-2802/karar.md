@@ -1,0 +1,25 @@
+16. Ceza Dairesi 2019/2352 E. , 2021/2802 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+21.09.2016( Diğer sanıklar yönünden)
+Hüküm : Sanıkların TCK'nın 314/2, 3713 sayılı Kanunun 3-5, TCK'nın 62, 53/1-2-3, 58/9, 63. maddeleri gereğince mahkumiyetlerine ilişkin istinaf başvurularının esastan
+reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Ceza süresi yönünden yasal şartları oluşmadığından; sanıklar ..., ..., ... ve ... müdafilerinin duruşmalı inceleme istemlerinin CMK'nın 299. maddesi uyarınca REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+I-) Sanıklar ..., ..., ..., ..., ..., ... ve ... hakkında kurulan mahkumiyet hükümlerinin temyiz incelemesinde;
+
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık ... ve sanıklar müdafilerinin temyiz dilekçelerinde ileri sürdüğü sair nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davalarının esastan reddine, ancak;
+Sanıklara silahlı terör örgütüne üye olma suçundan verilen temel cezaların 3713 sayılı Kanunun 5/1. maddesi ile artırılması sırasında artırım oranlarının doğru uygulanmasına karşın uygulanan kanun maddelerinin fıkra belirtilmeksizin aynı Kanunun 5. maddesi olarak gösterilmesi,
+Bozmayı gerektirmiş, sanık ... ve sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenle BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmeden CMK'nın 303/1-c maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümlerin 3713 sayılı yasanın tatbik edildiği kısımlarında yer alan "5. maddesi” ibarelerinin çıkarılması ve yerlerine "5/1. maddesi" ibarelerinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+II-) Sanık ... hakkında kurulan mahkumiyet hükmünün temyiz incelemesinde;
+1- Yargıtay Ceza Genel Kurulunun 26.09.2017 tarih, 2017/16-956 Esas ve 2017/370 sayılı kararı ile onanarak kesinleşen, Dairemizin İlk Derece Mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas, 2017/3 sayılı kararında; "Bylock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bir suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren delil olacağı"nın kabul edildiği gözetilmekle,
+ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, ByLock kullanıcısı olduğuna dair delilin atılı suçun sübutu açısından belirleyici nitelikte olması karşısında, ilgili birimlerden ayrıntılı ByLock tespit ve değerlendirme raporu getirtilip, UYAP’ta oluşturulan örgütlü suçlar bilgi bankasında araştırma yapılarak sanık hakkında herhangi bir beyan yahut bilgi olup olmadığı araştırılıp bulunması halinde temin edilmesi, gerekirse bu şahısların da tanık olarak beyanlarının alınması, hükümden sonra geldiği anlaşılan dijital materyal inceleme raporu ile birlikte CMK’nın 217. maddesi uyarınca duruşmada okunup tartışılmasından sonra sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden sanığın ByLock kullanıcısı olduğuna dair yetersiz ByLock sorgu tutanaklarına dayanılarak eksik araştırma ile yazılı şekilde hüküm kurulması,
+
+2- Kabule ve uygulamaya göre de;
+Sanığa silahlı terör örgütüne üye olma suçundan verilen temel cezanın 3713 sayılı Kanunun 5/1. maddesi ile artırılması sırasında artırım oranının doğru uygulanmasına karşın uygulanan kanun maddesinin fıkra belirtilmeksizin aynı Kanunun 5. maddesi olarak gösterilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı CMK'nın 302/2. maddesi uyarınca hükmün BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Antalya 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.04.2021 tarihinde oy birliğiyle karar verildi.
