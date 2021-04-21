@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/11326 E. , 2021/8725 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK’nın 53. maddesinde öngörülen hak yoksunlukları uygulanırken, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydına konu olan ve tekerrüre esas alınan Küçükçekmece 4. Asliye Ceza Mahkemesinin 09/05/2013 tarih, 2011/702 Esas – 2013/627 Karar sayılı ilamı ile hırsızlık suçundan verilen 2 yıl hapis cezasının suç tarihinden sonra 18/06/2013 tarihinde kesinleştiğinin anlaşılması nedeniyle TCK'nın 58/1. maddesi uyarınca tekerrüre esas esas alınamayacağı, ancak sanığın adli sicil kaydında yer alan Bakırköy 25. Asliye Ceza Mahkemesinin 13/09/2011 tarih, 2010/647 Esas – 2011/645 Karar sayılı ilamı ile verilip 02/12/2011 tarihinde keşinleşen 10 ay hapis cezasının tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı 1412 sayılı CMUK'nın 321.maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkralarından sanık hakkında tekerrür hükmünün uygulanmasına ilişkin bölümlerin çıkartılarak yerine “Bakırköy 25. Asliye Ceza Mahkemesinin 13/09/2011 tarih, 2010/647 Esas – 2011/645 Karar sayılı ilamı ile verilen 10 ay hapis cezasını içeren mahkumiyet hükmünün tekerrüre esas olduğu anlaşılmakla, 5237 sayılı TCK'nın 58/6. maddesi gereğince sanığa hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına” ibaresinin eklenmesine karar verilmesi suretiyle, diğer yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 21/04/2021 gününde oybirliğiyle karar verildi.
