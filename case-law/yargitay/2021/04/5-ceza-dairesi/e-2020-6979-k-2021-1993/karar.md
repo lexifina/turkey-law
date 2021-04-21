@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2020/6979 E. , 2021/1993 K.
+
+"İçtihat Metni"
+Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Van 4. Ağır Ceza Mahkemesiyle Ankara 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Van 4. Ağır Ceza Mahkemesinin 2017/134 Esas sayılı davası ile Ankara 2. Ağır Ceza Mahkemesinin 2017/433 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Van 4. Ağır Ceza Mahkemesinin 11/04/2018 gün ve 2017/134 E. 2018/208 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Van 4. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/04/2021 tarihinde oy birliğiyle karar verildi.
