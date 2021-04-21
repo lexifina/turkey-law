@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2021/2282 E. , 2021/3862 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Mahkemece yapılan değerlendirmenin dosya kapsamına uygun düşmediği, dava konusu taşınmazın kadastro tespiti 1953 yılında yapıldığına ve davalı ...' in taşınmaz üzerinde 1940'lı yıllardan itibaren zilyet olduklarını iddia ettiğine göre, zilyetlik süresinin tespit tarihi itibariyle 20 yıla ulaşmadığı belirtilerek; iktisap koşullarının oluşmaması nedeniyle kabulü gereken davanın reddine karar verilmesinin isabetsizliğine" değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 510 parsel sayılı taşınmazın davacı ... tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 21.04.2021 gününde oybirliği ile karar verildi.
