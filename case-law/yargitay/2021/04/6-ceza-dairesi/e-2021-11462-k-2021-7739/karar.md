@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/11462 E. , 2021/7739 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli yağma, kişiyi hürriyetinden yoksun kılma
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanıkların müdafilerinin talebinin; 5237 sayılı TCK’nin 39. maddesi gereğince hüküm kurulması gerektiği, lehe hükümlerin uygulanmadığı, hukuka ve dosya kapsamına aykırı kararın bozulmasına dair olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+15.04.2020 gün ve 31100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesi ile 5237 sayılı TCK’nin 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Oluş ve dosya içeriğine göre, sanıklar ..., ... ve ... hakkında nitelikli yağma suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla sanıkların müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nin 302/1. maddesi uyarınca, usul ve yasaya uygun olan İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesinin 10.12.2020 günlü, 2020/1470 Esas, 2020/2390 Karar sayılı “İstinaf Başvurusunun Esastan Reddi” kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKÜMLERİN ONANMASINA, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 21.04.2021 tarihinde oy birliğiyle karar verildi.
