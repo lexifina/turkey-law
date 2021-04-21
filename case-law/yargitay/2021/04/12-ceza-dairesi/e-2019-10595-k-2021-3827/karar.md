@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2019/10595 E. , 2021/3827 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Gece vakti, saat 01:30 sıralarında katılan ... idaresindeki otomobil ile bölünmüş yolda seyir halinde iken ışık kontrollü kavşağa geldiğinde ikaz mahiyetinde yanan fasılalı ışık yanmakta iken geçiş yaptığı esnada aracının sol ön kısımları ile seyir istikametine göre sol tarafındaki yoldan sarı fasılalı ışık yanmakta iken giren sanık ... idaresindeki otomobilin kavşak içerisinde çarpışması neticesinde Adli Tıp raporlarına göre katılanın aracındaki bir yolcu, basit tıbbi müdahale ile giderilebilecek şekilde, katılan sürücü ve yanındaki iki yolcunun vücudunda travmatik bulgu tarif edilmediği,ancak geçici adli muayene raporlarında vücutlarında ağrı tarif etmeleri,yaralandıklarını belirtmeleri nedeniyle basit tıbbi müdahale ile yaralandıkları, kaza tespit tutanağı ve Adli Tıp İstanbul Trafik İhtisas Dairesi raporu ile sanığın asli kusurlu olduğunun tespit ve kabul edildiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin ve katılanlar vekilinin bir nedene dayanmayan temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 21.04.2021 tarihinde oybirliğiyle karar verildi.
