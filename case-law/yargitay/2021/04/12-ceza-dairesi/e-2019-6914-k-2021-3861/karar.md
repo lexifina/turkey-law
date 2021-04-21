@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2019/6914 E. , 2021/3861 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini ihlal suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...’ın, mağdur ... tarafından aralarındaki arkadaşlık ilişkisinin sona erdirilmesine tepki olarak, mağdurun tek başına ya da kendisi ile beraber çektirdiği başkalarınca görülmesini istemeyeceği özel yaşam alanına ilişkin fotoğrafları, bir suç işleme kararının icrası kapsamında, değişik zamanlarda, kullanıcısı olduğu twitter hesabından yayımlayarak, TCK'nın 134/2. madde ve fıkrasındaki görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini ihlal suçunu zincirleme şekilde işlediğine dair yerel mahkemenin kabulünde dosya kapsamına göre bir isabetsizlik görülmemiştir.
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının değerlendirilmesi gerekliliğinin, infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin usul ve yasaya aykırı olan hükmün bozulması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 21.04.2021 tarihinde oybirliğiyle karar verildi.
