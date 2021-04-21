@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2021/11202 E. , 2021/8788 K.
+
+"İçtihat Metni"MAHKEMESİ : Hava Kuvvetleri K.lığı Askeri Mahkemesi(Kapatılan)
+SUÇ : Hırsızlık
+HÜKÜM : Görevsizlik
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında hırsızlık suçundan yapılan yargılamada Hava Kuvvetleri Komutanlığı Askeri Mahkemesi’nin 19/01/2017 tarihli kararı ile 27/07/2016 tarihli ve 29783 sayılı 2. Mükerrer Resmi Gazete’de yayımlanan 668 sayılı KHK ile 2803 sayılı Kanun’un 15/d maddesinde yapılan değişiklik uyarınca Jandarma Genel Komutanlığı personelinin kazandığı yeni statü itibariyle, sanık hakkındaki yargılamada Askeri Mahkemenin görevinin sona erdiğinden bahisle görevsizlik kararı verilerek dosyanın Sarayönü Asliye Ceza Mahkemesine gönderildiği, 14/03/2017 tarihli dilekçe ile sanığın verilen görevsizlik kararını temyiz ettiği, Sarayönü Asliye Ceza Mahkemesi’nce de sanığın görevsizlik kararını temyiz ettiğinden bahisle dosyanın temyiz incelemesi için Yargıtay’a gönderilmiş olduğu, görevsizik kararından sonra Hakimler ve Savcılar Kurulunun 31/05/2017 tarihli ve 831 sayılı kararı ile 6771 sayılı Kanunun 17/e maddesi uyarınca faaliyetlerine son verilerek kaldırılmasına karar verilen askeri mahkemelerin dosyalarının karar tarihi itibari ile asliye ceza mahkemelerine devredileceğinin hüküm altına alındığı, Hava Kuvvetleri Komutanlığı Askeri Mahkemesi’nin 19/01/2017 tarihli kararının Hakimler ve Savcılar Kurulunun 31/05/2017 tarihli kararından daha önce verildiği ve verilen görevsizlik kararının temyize tabi olduğu belirlenerek yapılan incelemede;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün ONANMASINA, 21/04/2021 gününde oy birliğiyle karar verildi.
