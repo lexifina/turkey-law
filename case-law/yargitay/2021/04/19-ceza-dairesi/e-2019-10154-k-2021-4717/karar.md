@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2019/10154 E. , 2021/4717 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet, Nakil Aracının İadesi
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+İddianamede sanık hakkında ayrıca mühür bozma suçu ile cezalandırılması talep edilmiş ise de bu konuda hüküm kurulmadığı anlaşılmakla 5607 Sayılı Kanunun 17. Maddesine göre kaçakçılık suçları başka suçlar ile birlikte görülemeyeceğinden mühür bozma suçu ile ilgili davanın tefrik edilerek görevli mahkemeye gönderilmek suretiyle mahallinde karar verilmesi mümkün görülmüştür.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre 6455 sayılı Kanunla değişik 5607 sayılı Kanunun 3/18. maddesi ile 6545 sayılı Kanunla değişik 5607 sayılı Kanunun 3/18. maddesi delaleti ile aynın Kanunun 3/5,3/10 ve 3/22. Maddeleri arasında lehe aleyhe kanun değerlendirmesinde; suça konu gümrük kaçağı sigaraların gümrüklenmiş değerinin fahiş olması halinde 6455 sayılı Kanunla değişik 5607 sayılı Kanunun 3/18. maddesinin lehe sonuç doğurduğu ve buna göre hüküm kurulması gerektiği kabul edilerek yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 62. maddesi ile değişik 5607 Sayılı Kanun'un 5.maddesi uyarınca, kovuşturma aşamasında "etkin pişmanlık" hükümlerinin uygulanmasının olanaklı hale geldiği anlaşılmakla, ilgili hükümlerin uygulanma koşullarının bulunup bulunmadığı araştırılarak sonucuna göre sanığın hukuki durumunun yerel mahkemece yeniden değerlendirilmesi zorunluluğu,
+2-Sanıktan 19.278 karton kaçak sigara ele geçirilen olayda; 5237 sayılı TCK'nin 61. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesi kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar ve tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurları dikkate alınması gerekmekte olup, dosya kapsamına göre benzer olaylarla karşılaştırıldığında fiilin kabul edilmesi gereken önemi sebebiyle daha fazla oranda teşdit uygulanması gerektiğinin gözetilmemesi,
+3- İddianamede nakil aracının müsaderesinin talep edilmediği anlaşılmakla, müsaderesinin gerekip gerekmediğinin tespiti için dava açılmak üzere Cumhuriyet savcılığına ihbarda bulunulması gerekirken müsadere talebinin reddi ile nakil aracının iadesine karar verilmesi,
+4- Dava konusu gümrük kaçağı eşyanın 5607 sayılı Kanun’un 13/1. maddesi delaleti ile TCK’nin 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken TCK’nin 54/1 maddesi gereğince müsaderesine karar verilmesi,
+Bozmayı gerektirmiş ve katılan vekili ile sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, HÜKÜMLERİN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. Maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 21.04.2021 tarihinde oy birliğiyle karar verildi.
