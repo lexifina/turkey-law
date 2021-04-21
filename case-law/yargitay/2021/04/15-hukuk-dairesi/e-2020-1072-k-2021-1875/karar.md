@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2020/1072 E. , 2021/1875 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+- K A R A R -
+Davacı vekilince açılan, asıl ve birleşen dava 2004/765 esas sayılı alacak, birleşen dava 2001/1185 esas sayılı davada borçlu bulunmadığının tespiti davası sonucunda mahkemece asıl ve birleşen 2004/1185 esas sayılı davanın kabulüne, birleşen dava 2004/765 esas sayılı davanın reddine karar verilmiş olup, verilen kararın asıl davada davalı, birleşen davada davacı ... Genel Müdürlüğü vekilince temyiz edilmesi üzerine Dairemizce 2019/1370 Esas, 2019/5125 Karar sayılı ilamı ile yerel mahkeme kararının onanmasına karar verilmiştir.Bu kez Dairemiz kararına karşı birleşen davada davacı ... Genel Müdürlüğü vekilince karar düzeltme talebinde bulunulmuştur.Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiçbirisine uymayan karar düzeltme isteğinin REDDİNE, fazla yatırılan harcın istek halinde karar düzeltme talebinde bulunan İller Bankası Genel Müdürlüğü'ne iadesine ve takdiren 490,00 TL. para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 21.04.2021 gününde oy birliğiyle karar verildi.
