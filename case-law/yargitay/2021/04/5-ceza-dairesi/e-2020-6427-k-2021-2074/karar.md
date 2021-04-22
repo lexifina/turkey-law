@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/6427 E. , 2021/2074 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İzmir 22. Ağır Ceza Mahkemesiyle Giresun 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 22. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Giresun 1. Ağır Ceza Mahkemesinin 24/06/2020 gün ve 2020/223 E. 2020/202 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/04/2021 tarihinde oy birliğiyle karar verildi.
