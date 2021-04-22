@@ -1,0 +1,19 @@
+1. Ceza Dairesi 2021/3336 E. , 2021/7443 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, mala zarar verme, tehdit
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+5271 sayılı CMK’nin 231/5. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılması kararlarının aynı Kanun'un 231/12. maddesi uyarınca itirazı kabil olup temyizinin mümkün olmadığı, sanıklar ..., ... ve ... tarafından yapılan itiraz neticesinde ... 7. Ağır Ceza Mahkemesinin 11.02.2020 tarihli ve 2020/101 D. iş sayılı kararı ile itirazın reddine karar verilerek kesinleşmiş olduğu anlaşılmakla, dosyanın incelenmeksizin mahalline iadesine için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+1) Sanıklar ... ve ... hakkında kasten yaralama suçlarından verilen hükmün açıklanmasının geri bırakılması hükümlerine yönelik temyiz talebinin incelenmesinde;
+Yargıtay Ceza Genel Kurulunun 03.02.2009 gün 2009/13-12 sayılı kararı uyarınca, sanık hakkında verilen 5271 sayılı CMK'nin 231. maddesi gereğince hükmün açıklanmasının geri bırakılması kararının, CMK'nin 231/12. maddesi uyarınca itirazı kabil olup, temyizi mümkün bulunmadığından, itiraz mercii tarafından tetkik edilmek üzere, dosyanın temyizen incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2) Sanıklar ... ve ... hakkında katılan ...'yi kasten yaralama suçlarından verilen mahkumiyet hükümlerine yönelik temyiz talebinin incelenmesinde;
+Kasti suçlardan verilen hapis cezalarına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanıkların yerinde görülmeyen temyiz sebeplerinin reddiyle hükümlerin istem gibi ONANMASINA,
+3) Sanık ... hakkında katılan ...'yi kasten yaralama; sanık ... hakkında katılanlar ..., ..., ..., ..., ... ve ...'ı kasten yaralama; sanıklar ... ve ... hakkında katılan ...'ye karşı mala zarar verme; sanık ... hakkında katılan ...'yü tehdit suçlarından verilen mahkumiyet hükümlerine yönelik temyiz talebinin incelenmesinde;
+Oluşa ve tüm dosya içeriğine göre, sanıklar ... ..., ..., ..., ..., ... ve ...'nün aynı fikir ve eylem birliği içerisinde katılan ...'a ellerinde sopa ile saldırmak suretiyle katılanı iştirak halinde vücudunda 2. derece kemik kırığı oluşacak şekilde yaraladıklarının anlaşılması karşısında, sanıklar ve sanık ... hakkında, 5237 sayılı TCK'nin 37/1. maddesi delaletiyle 86/1, 86/3-e, 87/3 maddeleri gereğince cezalandırılması gerektiği gözetilmeden, yazılı şekilde hüküm kurulması suretiyle sanık ... hakkında eksik ceza tayini, aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+Kısa süreli hapis cezası ertelenen sanıklar hakkında, 5237 sayılı TCK'nin 53/4. maddesi gereğince, TCK'nin 53/1. maddesindeki hak yoksunluklarına karar verilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılan sanıkların temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi uyarınca, hükümler fıkrasında TCK’nin 53/1. maddesindeki hak yoksunluklarının uygulanmasına ilişkin paragrafların hükümlerden çıkarılması suretiyle hükümlerin istem gibi DÜZELTİLEREK ONANMASINA, 22.04.2021 gününde oy birliğiyle karar verildi.
