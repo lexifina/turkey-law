@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/6378 E. , 2021/2057 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Konya 2. Ağır Ceza Mahkemesiyle Van 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 7. Ağır Ceza Mahkemesinin 25/12/2019 gün ve 2019/356 E. 2019/183 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/04/2021 tarihinde oy birliğiyle karar verildi.
