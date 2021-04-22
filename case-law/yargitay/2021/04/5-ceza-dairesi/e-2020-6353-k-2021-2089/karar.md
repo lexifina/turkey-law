@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/6353 E. , 2021/2089 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama ve dolandırıcılık suçlarından sanık ... hakkında yapılan yargılama sırasında; Gölbaşı (Ankara) 1. Asliye Ceza Mahkemesiyle Edremit 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gölbaşı (Ankara) 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Edremit 4. Asliye Ceza Mahkemesinin 12/08/2020 gün ve 2020/363 E. 2020/154 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/04/2021 tarihinde oy birliğiyle karar verildi.
