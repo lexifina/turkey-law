@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2021/529 E. , 2021/3923 K.
+
+"İçtihat Metni"MAHKEMESİ : SAMSUN BÖLGE ADLİYE MAHKEMESİ 2. HUKUK DAİRESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ... , davalılar aleyhine tapu iptali ve miras payı oranında adına tescili istemiyle dava açmış ve Mahkemece verilen davanın kısmen kabulüne ilişkin karar, ... Bölge Adliye Mahkemesi 2. Hukuk Dairesi tarafından kaldırılarak davanın kısmen kabulüne yönelik yeniden hüküm kurulmuş ve iş bu hüküm, davalı Ahmet Küçükkaya vekili tarafından temyiz edilmiş ise de, davacı ... vekilinin, 07.04.2021 tarihli dilekçesi ile davadan feragat ettiğini bildirdiği anlaşılmakla;
+6100 sayılı HMK'nın 310. maddesinde feragatın hüküm kesinleşinceye kadar her zaman yapılabileceği, 311. maddesinde de feragatın kesin hükmün sonuçlarını doğuracağı ifade edilmiştir. Buna göre, hükmün kesinleşmesinden önceki herhangi bir aşamada davadan feragat hukuken mümkündür. Ancak, hükümden sonra ortaya çıkan ve temyiz incelemesine usulen engel oluşturan feragat hakkında karar verme yetkisi hükmü veren mahkemeye ait olduğundan, 7251 sayılı Yasa'nın 29. maddesi ile 6100 sayılı HMK’nın 310. maddesine eklenen 3. fıkra uyarınca feragat hususunda ek karar verilmek üzere dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 22.04.2021 gününde oybirliğiyle karar verildi.
