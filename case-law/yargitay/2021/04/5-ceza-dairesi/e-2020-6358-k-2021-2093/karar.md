@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/6358 E. , 2021/2093 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 6. Ağır Ceza Mahkemesiyle Ankara 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 8. Ağır Ceza Mahkemesinin 22/09/2020 gün ve 2017/299 E. 2020/271 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/04/2021 tarihinde oy birliğiyle karar verildi.
