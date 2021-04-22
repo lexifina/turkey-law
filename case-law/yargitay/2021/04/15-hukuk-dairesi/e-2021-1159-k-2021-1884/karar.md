@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2021/1159 E. , 2021/1884 K.
+
+"İçtihat Metni"MAHKEMESİ:...Bölge Adliye Mahkemesi 11. Hukuk Dairesi
+
+- K A R A R -
+... Bölge Adliye Mahkemesi 11. Hukuk Dairesi tarafından verilen karar dava şartı yokluğu nedeniyle davanın usulden reddine dair yerel mahkeme kararının kaldırılmasına ve dosyanın yeniden bir karar verilmek üzere ilk derece mahkemesine gönderilmesine ilişkin olup, bu karar 6100 sayılı HMK’nın 353/1-a/4-6 maddesinde sayılan kesin nitelikteki kararlardan olup temyizi kabil değildir.
+Temyiz dilekçesi kesin bir karara ilişkin olarak verilirse kararı veren Bölge Adliye Mahkemesi Hukuk Dairesince temyiz dilekçesinin reddine karar verir. Temyiz edilen kararın kesin olmasına rağmen Bölge Adliye Mahkemesince red kararı verilmeden dosya Yargıtay’a gönderilmiş ise 01.06.1990 tarih 1989/3 Esas 1990/4 karar sayılı İçtihadı Birleştirme Kararı gereğince dosyanın mahalline çevrilmesine gerek olmaksızın Yargıtay tarafından da temyiz talebinin reddine karar verilebilir. Bu içtihadı birleştirme kararı HUMK hükümleri nedeniyle verilmiş olsa da benzer düzenlemeler nedeniyle HMK hükümlerine göre temyiz yönünden de uygulanması gerektiğinden temyiz isteminin reddine karar vermek gerekmiştir.SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin ... Bölge Adliye Mahkemesi 11. Hukuk Dairesinin kararının HMK 353/1-a/4-6 maddesinde sayılan kesin nitelikte kararlardan olması nedeniyle REDDİNE, peşin alınan harcın istek halinde iadesine, 22.4.2021 günü oybirliğiyle karar verildi.
