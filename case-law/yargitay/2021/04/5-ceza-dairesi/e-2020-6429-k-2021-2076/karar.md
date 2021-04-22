@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/6429 E. , 2021/2076 K.
+
+"İçtihat Metni"Hakaret, tehdit, kişisel verileri hukuka aykırı olarak verme veya ele geçirme, kişilerin huzur ve sükununu bozma suçlarından sanık ... hakkında yapılan yargılama sırasında; Kaynarca Asliye Ceza Mahkemesiyle Muğla 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Muğla 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kaynarca Asliye Ceza Mahkemesinin 28/07/2020 gün ve 2020/112 E. 2020/97 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/04/2021 tarihinde oy birliğiyle karar verildi.
