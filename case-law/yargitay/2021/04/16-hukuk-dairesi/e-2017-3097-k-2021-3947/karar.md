@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/3097 E. , 2021/3947 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... İlçesi ... Köyü çalışma alanında bulunan temyize konu 150 ada 8 ve 151 ada 2 parsel sayılı 1.788,03 ve 1.053,43 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle, ... adına tespit edilmiştir. Davacı ..., miras yoluyla gelen hakka dayanarak dava açmış ve yargılama sırasında müdahiller ... ve arkadaşları, aynı nedene dayanarak davaya katılmışlar, davalı ... ’ın müdahale talebi ise reddedilmiştir. Mahkemece, usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davalı ... vekili tarafından müdahale talebinin reddine ilişkin karar yönünden temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere ve usulünce harçlandırılmış müdahale dilekçesi bulunmadığına göre, yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 22.04.2021 gününde oybirliği ile karar verildi.
