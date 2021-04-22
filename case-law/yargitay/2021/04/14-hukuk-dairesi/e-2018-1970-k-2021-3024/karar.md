@@ -1,0 +1,10 @@
+14. Hukuk Dairesi 2018/1970 E. , 2021/3024 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki geçit hakkı tesisi davasından dolayı mahal mahkemesinden verilen hüküm davalı ... vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R
+Temyize konu karar davalı ... vekili tarafından temyiz edilmiş ise de; temyiz dilekçesi üzerindeki havale kaydı ile dosya içerisinde bulunan temyiz formunda temyiz tarihinin 27.09.2018 olarak yazılı olduğu, temyiz yoluna başvurma ve karar harcına ait tahsilat makbuzunun 29.11.2017 tarihine ait olduğu, temyiz harcının ödenmesi yönünde davalı vekiline tebliğe çıkarılan muhtıraya ait tebligat parçasının dosya içerisinde yer almadığı anlaşılmakla;
+Davalı vekili tarafından, süresinde temyiz dilekçesinin verilip verilmediği ve harcın yatırılıp yatırılmadığı belirlenerek, harç süresinde yatırılmış ise muhtıraya ait tebligat parçası eklenmeli, harç yatırılmamış ise temyiz tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi yollamasıyla “Hukuk Usûlü Muhakemeleri Kanununun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadi Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren hâkim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.” maddesinde öngörülen prosedür işletildikten sonra,
+
+Temyiz dilekçesinin reddi yönüne gidilirse davalı vekiline tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan temyiz incelemesi için Dairemize gönderilmesi için dosyanın MAHKEMESİNE İADESİNE, 29.04.2021 tarihinde oy birliği ile karar verildi.
