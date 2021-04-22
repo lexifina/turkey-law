@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2021/2015 E. , 2021/3987 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 01.10.2020 tarih, 2016/14217 Esas, 2020/3861 Karar sayılı geri çevirme ilamı ile "Davacılar adına aynı köy çalışma alanında belgesiz zilyetlik nedeniyle tespit edilen taşınmazların kadastro tutanak örnekleri ile çekişmeli taşınmazlara tüm yönlerden komşu taşınmazların kadastro tutanak örnekleri ile dayanak belgelerinin getirtilerek dosya içerisine konulması" istendiği halde, geri çevirme kararının gereğinin yerine getirilmediği anlaşılmakla;
+1- Dava konusu 11, 14, 34, 35, 91, 124 ve 134 parsel sayılı taşınmazlara tüm yönlerden komşu taşınmazların tutanak örnekleri ile dayanağı kayıtların, kadastro tespitleri kesinleşmişse kadastro sonucunda oluşmuş sicil kayıt örneklerinin,
+2- Davacılar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ile murisleri ..., ..., ... ile murisleri ... ve ... adına ... köyü çalışma alanı içerisinde kadastro sırasında belgesiz zilyetlik nedeniyle tespit edilen taşınmazların kadastro tutanak örneklerinin (kesinleşip kesinleşmediklerini gösterir şekilde) Tapu Müdürlüğünden getirtilerek dosya içine konulması, dosyanın eksiklik nedeniyle 2. kez geri çevrildiği dikkate alınarak tekrar geri çevirmeye mahal vermemek için istenen belgelerin doğru ve eksiksiz şekilde geldiği bizzat mahkeme hakimi tarafından titizlikle denetlendikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 22.04.2021 gününde oybirliğiyle karar verildi.
