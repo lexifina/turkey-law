@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2021/4377 E. , 2021/4827 K.
+
+"İçtihat Metni"
+
+... 1. Ağır Ceza Mahkemesi'nin 16/07/2019 tarih, 2018/201 Esas, 2019/822 Karar sayılı hükmü ile bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...'ın mahkumiyetine ilişkin hükümlerin, sanık müdafii ve katılan vekilinin temyiz istemi üzerine Yargıtay Cumhuriyet Başsavcılığı'nın 16/02/2020 tarih ve 2019/104472 sayılı tebliğnamesi ile ... 1. Ağır Ceza Mahkemesi hükümlerinin bozulması istemiyle dairemize gönderilmiş, Dairemizin 29/12/2020 gün ve 2020/1272 Esas, 2020/13005 Karar sayılı kararıyla sanık hakkında verilen mahkumiyet hükümlerinin onanmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK'nın 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığı'ndan dairemizin mahkumiyet hükmünün onanmasına yönelik yapılan itiraz üzerine dosya incelenerek gereği düşünüldü;
+Dairemizin onama kararında herhangi bir isabetsizlik bulunmadığı anlaşılmakla, Yargıtay Cumhuriyet Başsavcılığı'nın itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden İTİRAZIN REDDİNE,
+Dairemizin 29/12/2020 gün ve 2020/1272 Esas, 2020/13005 Karar sayılı kararıyla sanık hakkında verilen mahkumiyet hükümlerinin onama kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığı'na GÖNDERİLMESİNE, 22/04/2021 tarihinde oybirliğiyle karar verildi.
