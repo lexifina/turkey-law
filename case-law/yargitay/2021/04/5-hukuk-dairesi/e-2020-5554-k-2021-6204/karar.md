@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2020/5554 E. , 2021/6204 K.
+
+"İçtihat Metni"MAHKEMESİ : Kayseri Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davalı ... aleyhine açılan davanın husumet yokluğundan reddine, davalı ... aleyhine açılan davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacılar ile davalı ... vekillerinin istinaf başvurusu üzerine Kayseri Bölge Adliye Mahkemesinin 3. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte Kayseri 1. Asliye Hukuk Mahkemesinin 2017/401 E. - 2019/374 K. sayılı kararının Yargıtay'ca incelenmesi davacılar ile davalı ... vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davalı ... aleyhine açılan davanın husumet yokluğundan reddine, davalı ... aleyhine açılan davanın kabulüne ilişkin olarak verilen karara karşı, davalı ... ve davacılar vekillerince yapılan istinaf başvurusunun Kayseri Bölge Adliye Mahkemesi 3. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davalı ... ve davacılar vekillerince temyiz edilmiştir.
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 14/3. maddesi uyarınca kamulaştırma davalarında paydaşlar arasında zorunlu dava arkadaşlığı yoktur.
+Karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanununun 362/1-a maddesi gereğince, miktar veya değeri her paydaş için 72.070,00-TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamaz.
+Bu nedenle; davacılar ... ve ... yönünden temyiz isteminin reddine karar verildikten sonra ... yönünden davalı idare ve davacılar vekillerinin temyiz itirazlarının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki Kayseri ili,Melikgazi İlçesi, ... Mahallesi, 1253 ada 1103,1074,1148,1147,1146,1102 parsel sayılı taşınmazların dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacılar ile davalı ... vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davacılar ile davalı ...'ndan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 22/04/2021 gününde oybirliğiyle karar verildi.
