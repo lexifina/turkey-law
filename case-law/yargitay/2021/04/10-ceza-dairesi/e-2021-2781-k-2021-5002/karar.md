@@ -1,0 +1,39 @@
+10. Ceza Dairesi 2021/2781 E. , 2021/5002 K.
+
+"İçtihat Metni"Mahkeme : MANİSA 1. Ağır Ceza Mahkemesi
+Suçlar : 1- Uyuşturucu madde ticareti yapma (Tüm sanıklar hakkında)
+2- Kenevir ekme (..., ..., ..., ... ve ... hakkında)
+Suç Tarihleri : 29/08/2014, 03/10/2014
+Hüküm : Mahkûmiyet
+
+Temyiz incelemesi, sanık ... yönünden duruşmalı, sanıklar ... ve ... müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteminin, hükmolunan cezaların süresine göre, 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1, 1412 sayılı Ceza Muhakemeleri Usulü Kanununun 318. ve 5271 sayılı Ceza Muhakemesi Kanununun 299. maddeleri uyarınca reddine karar verilerek duruşmasız, yöntemine uygun davetiye tebliğine rağmen müdafii gelmeyen sanıklar ... ve ... ile duruşmalı inceleme talebi olmayan diğer sanıklar yönünden duruşmasız olarak yapıldı.
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A- Sanıklar ..., ..., ... ve ... hakkında “uyuşturucu madde ticareti yapma” suçundan verilen mahkûmiyet hükümlerinin incelenmesinde:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlerin sanıklar tarafından gerçekleştirildiğinin saptandığı, eylemlere uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanıkların müdafilerinin yerinde görülmeyen temyiz itirazları ile sanık ... müdafiinin duruşmadaki sözlü savunmalarının reddiyle, sanıklar ..., ... ve ... yönünden re’sen de temyize tabi olan hükümlerin ONANMASINA,
+B- Sanıklar ..., ..., ... ve ... hakkında “kenevir ekme” suçundan verilen mahkûmiyet hükümlerinin incelenmesinde:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, eylemlere uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanıkların müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA,
+C- Sanıklar ..., ... ve ... hakkında “uyuşturucu madde ticareti yapma” suçundan verilen mahkûmiyet hükümlerinin incelenmesinde:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipinin doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Sanıkların TCK’nın 37/1. maddesi gereğince asli fail olarak suçu işlediklerinin kabulünden sonra, eylemleri yardım eden sıfatı ile gerçekleştirdikleri gerekçesiyle cezalarından TCK’nın 39. maddesi gereğince indirim yapılarak hükmün karıştırılması,
+2- Kabule göre; TCK'nın 188/5. maddesinin uygulanması için müşterek faillerin 'aynı yönde' hareket etmeleri ve bir olay üzerinde aynı amaç doğrultusunda üç sanığın da iradelerinin TCK’nın 37. maddesi kapsamında fail olarak birleşmesi gerektiği, somut olayda sanıkların eylemlerinin, asli fail konumunda olan sanıklar ..., ..., ... , ... ve ...’e yardım niteliğinde olduğunun kabul edilmesine rağmen, sanıklar hakkında hükmolunan cezaların TCK'nın 188/5. maddesi uyarınca artırılması,
+Yasaya aykırı, sanıkların müdafilerinin temyiz itirazları bu nedenlerle yerinde olduğundan, hükümlerin BOZULMASINA,
+D) Sanık ... hakkında “uyuşturucu madde ticareti yapma” suçundan verilen mahkûmiyet hükmünün incelenmesinde:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Sanığın TCK’nın 37/1. maddesi gereğince asli fail olarak suçu işlediğinin kabulünden sonra, eylemi yardım eden sıfatı ile gerçekleştirdiği gerekçesiyle cezasından TCK’nın 39. maddesi gereğince indirim yapılarak hükmün karıştırılması,
+2- Suça konu uyuşturucu maddenin ele geçirilmesinden sonra, aleyhinde yeterli delil bulunmadığı aşamada ikrarı ile kendi suçunun ortaya çıkmasına yardım eden sanık hakkında TCK'nın 192/3. maddesindeki etkin pişmanlık hükmünün uygulanması gerektiğinin gözetilmemesi,
+3- Kabule göre; TCK'nın 188/5. maddesinin uygulanması için müşterek faillerin 'aynı yönde' hareket etmeleri ve bir olay üzerinde aynı amaç doğrultusunda üç sanığın da iradelerinin TCK’nın 37. maddesi kapsamında fail olarak birleşmesi gerektiği, somut olayda sanığın eyleminin, asli fail konumunda olan sanıklar ..., ..., ... , ... ve ...’e yardım niteliğinde olduğunun kabul edilmesine rağmen, sanık hakkında hükmolunan cezanın TCK'nın 188/5. maddesi uyarınca artırılması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde olduğundan, hükmün BOZULMASINA,
+E- Sanıklar ..., ... ve ... hakkında “uyuşturucu madde ticareti yapma” suçundan verilen mahkûmiyet hükümlerinin incelenmesinde:
+Sürücülüğünü yaptığı araçta suç konusu uyuşturucu madde ele geçirilen sanık ...’in eyleminin TCK’nın 37. maddesi anlamında fail olduğu gözetilmeden, yardım eden kabul edilerek cezasından TCK'nın 39/1. maddesi uyarınca indirim yapılması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile sanık ...’e ait hükme yönelik eleştiri dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanıkların müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA,
+F- Sanık ... hakkında “uyuşturucu madde ticareti yapma” suçundan verilen mahkûmiyet hükmünün incelenmesinde:
+Olay tutanağı içeriği ve dosyadaki bilgi ve belgelere göre; kendisinde uyuşturucu ya da uyarıcı madde ele geçmeyen sanığın savunmalarının aksine, ele geçirilen uyuşturucu maddelerle ilgisi olduğuna veya diğer sanıkların eylemlerine iştirak ettiğine ilişkin kuşku sınırlarını aşan yeterli ve kesin delil bulunmadığı gözetilmeden beraati yerine mahkûmiyetine karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA,
+G- Sanık ... hakkında “uyuşturucu madde ticareti yapma” ve “kenevir ekme” suçlarından verilen mahkûmiyet hükümlerinin incelenmesinde:
+Hükümlerden sonra UYAP aracılığı ile MERNİS'ten çıkarılarak dosyaya konulan nüfus kaydında sanığın 11.02.2021 tarihinde öldüğü belirtildiğinden, bu hususun kesin olarak belirlenip sonucuna göre hüküm kurulmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin, hükümlerin BOZULMASINA,22/04/2021 tarihinde oy birliği ile karar verildi.
+
+TEFHİM TUTANAĞI
+
+22.04.2021 tarihinde verilen bu karar Yargıtay Cumhuriyet savcısı ...'ın katılımıyla ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Av. ... 'nun yokluğunda, 22.04.2021 tarihinde, açık olarak okundu.
