@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2021/770 E. , 2021/3889 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... İli ... İlçesi'nde Kadastro Kanunu’nun Geçici 8. maddesi uyarınca yapılan kadastro sırasında, ... Köyü çalışma alanında bulunan 204 ada 2 parsel sayılı 14.645,32 metrekare yüzölçümündeki taşınmaz, irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle, tarla vasfıyla davalı ... adına tespit edilmiştir. Davacı Hazine, çekişmeli taşınmazın orman sayılan yerlerden olduğunu ve davalı yararına zilyetlikle kazanma koşullarının oluşmadığını ileri sürerek, kadastro tespitinin iptali ve taşınmazın adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 22.04.2021 gününde oybirliği ile karar verildi.
