@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2019/1450 E. , 2021/3939 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İli Merkez İlçesi ... Köyü çalışma alanında bulunan 146 ada 24 parsel sayılı 6.539,17 metrekare yüzölçümündeki taşınmaz, hibe ve kazandırıcı zamanaşımı zilyetliğiyle ... adına; 146 ada 33 ve 108 ada 77 parsel sayılı sırasıyla 2.981,87 ve 52.455,90 metrekare yüzölçümündeki taşınmazlar ise kazandırıcı zamanaşımı zilyetliği nedeniyle sırasıyla ... ve ... adına tespit ve tescil edilmiştir. Davacı ..., miras yoluyla gelen hakka dayanarak, tapu iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda, davalılar ... , ... ve ... yönünden dosyanın tefrikine; diğer davalılar ... ve Hazine yönünden davanın pasif husumet yokluğu nedeniyle reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre, yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 22.04.2021 gününde oybirliği ile karar verildi.
