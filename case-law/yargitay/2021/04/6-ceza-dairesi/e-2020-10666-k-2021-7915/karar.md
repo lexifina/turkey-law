@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2020/10666 E. , 2021/7915 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM: Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık Casım Korkmaz ile iştirak halinde suç işlediğinden bahisle Ümit Büyükkaplan ve Faruk Özkaplan hakkında kamu davası açıldıktan sonra sorgusu yapılamayan sanık ...'ın dosyası ayrılarak adı geçenler hakkında Suruç Asliye Ceza Mahkemesinin 05/07/2011 tarih, 2010/752 esas ve 2011/313 karar sayılı ilamı ile verilen mahkumiyet kararının temyizi üzerine Yargıtay 17. Ceza dairesinin 28.12.2015 tarih 2015/10458 Esas ve 2011/416 - 2016/6 karar sayılı ilamı ile bozulmasına karar verildiği, her iki dosya arasında hukuki ve fiili bağlantı bulunduğundan Suruç 1. Asliye Ceza Mahkemesinin 07.01.2016 tarih 2014/1036 esas 2015/17 karar sayılı ilamına ilişkin temyiz incelemesinin de Yargıtay 17. Ceza Dairesi'nce yapılması gerekliliği doğmuş ise de; Yargıtay Kanununun 14. maddesi ile Yargıtay Birinci Başkanlık Kurulunun 07/07/2020 tarihli ve 173 sayılı, 08/07/2020 tarihinde 31179 sayılı Resmî Gazete yayınlanarak yürürlüğe giren, “17.Ceza Dairesinin 26.09.2020 tarihinden geçerli olmak üzere kapatılmasına, 28.01.2020 tarih ve 31022 sayılı Resmi Gazetede yayınlanan Yargıtay Büyük Genel Kurulunun 23.01.2020 tarih ve 2020/1 sayılı işbölümü kararı ile 17.Ceza Dairesine verilen ve bu dairenin arşivinde bulunan işlerin 26.09.2020 tarihi itibariyle 2.Ceza Dairesine UYAP bilişim sistemi üzerinden devrine,’’ şeklindeki kararı üzerine işin incelenmesi Yargıtay 2. Ceza Dairesi'ne ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 22.04.2021 tarihinde oy birliğiyle karar verildi.
