@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2019/962 E. , 2021/5456 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın 16.02.2021 tarihli temyiz hakkından feragat dilekçesi ile temyiz talebinden vazgeçtiği anlaşılmakla, katılan ... İdaresi vekilinin temyizine hasren inceleme yapılmıştır.
+I- Katılan ... İdaresi vekilinin "suçta kullanılan nakil aracının iadesi" kararına yönelik temyizine göre yapılan incelemede;
+Yakalanan kaçak eşya miktarı dikkate alınarak 5607 sayılı Yasanın 13/1 ve 5237 sayılı TCK'nun 54. maddelerine göre aracın iadesine ilişkin yerel mahkeme kararı usul ve yasaya uygun bulunduğundan, katılan ... İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle iade kararının ONANMASINA,
+II- Katılan ... İdaresi vekilinin mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+1.Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2. Sanık hakkında takdiri indirim uygulama maddesinin 5237 sayılı TCK'nun 62/1. maddesi yerine fıkra numarası gösterilmeksizin TCK'nun 62. maddesinin yazılması suretiyle CMK'nun 232/6. maddesine aykırı davranılması,
+3. 5237 sayılı TCK.nun 51/7.maddesi gereğince sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilmesi gerektiği halde infazı kısıtlayacak şekilde sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen cezanın tamamen infaz kurumunda çektirilmesine karar verilmesi,
+4. Hapis cezası ertelenen sanık hakkında TCK'nun 51/8. maddesi gereğince denetim süresinin iyi halli olarak geçirilmesi halinde cezanın infaz edilmiş sayılacağının ihtarına karar verilmemesi,
+5. Suça konu kaçak eşyanın 5607 sayılı Kanunun 13/1. maddesi delaletiyle 5237 sayılı TCK’nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 26.04.2021 tarihinde oy birliğiyle karar verildi.
