@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2020/4086 E. , 2021/4020 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... İli Merkez ... Köyü çalışma alanında bulunan 164, 165, 166, 167, 184, 189 ve 190 parsel sayılı taşınmazlar Hazine adına tespit ve tescil edildikten sonra, satış yoluyla davalı ... adına tapuya tescil edilmiştir. Davacı ... İdaresi, taşınmazların kesinleşen orman sınırları içerisinde kaldığını ileri sürerek, tapu kayıtlarının iptali ve orman vasfıyla Hazine adına tescili istemiyle dava açmıştır. Mahkemece, “tapu kaydında lehine ipotek şerhi bulunan ....’nin davaya dahil edilmesi” gereğine değinilen bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, dava konusu taşınmazların orman vasfıyla Hazine adına tesciline, taşınmazlar üzerinde bulunan tüm ipotek ve hacizlerin terkinine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 59.30 TL temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 26.04.2021 gününde oybirliği ile karar verildi.
