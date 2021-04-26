@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/6577 E. , 2021/2132 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İnegöl Ağır Ceza Mahkemesiyle Denizli 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İnegöl Ağır Ceza Mahkemesinin 18/02/2020 gün ve 2019/171 E. 2020/45 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/04/2021 tarihinde oy birliğiyle karar verildi.
