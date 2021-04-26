@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2020/3542 E. , 2021/2537 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TENKİS-TEREKEYE İADE
+
+Taraflar arasında görülen davada;
+Davacı, mirasbırakan ...’nin mirasçıdan mal kaçırmak amacıyla 1745 ada 5 parsel sayılı taşınmazı hibe suretiyle oğlu davalıya temlik ettiğini, saklı payının ihlal edildiğini ileri sürerek tenkis talebiyle dava açmış, yargılama sırasında ıslah suretiyle, hibeye konu taşınmazın 743 sayılı Türk Kanunu Medenisinin 603. (4721 sayılı Türk Medeni Kanunu'nun (TMK) 669.) maddesi gereğince terekeye iade edilmesini istemiştir.
+Davalı, dava konusu taşınmazı murisin mal paylaştırma amacıyla kendisine devrettiğini, davacıya da yer verdiğini, mal kaçırmanın söz konusu olmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, çekişme konusu taşınmazı murisin davalıya temlikinin mal kaçırma amaçlı olmadığı, murisin çocukları arasında mal paylaştırma niyetliyle devri yaptığı gerekçesiyle davanın reddine ilişkin verilen karar Dairece; “...Somut olayda, davacı ve davalının murisin çocukları olduğu, dava dışı başka mirasçı bulunmadığı, murisin eşi...nin muristen önce 11.12.2000 tarihinde öldüğü, mirasbırakanın çekişme konusu 1745 ada 5 parsel sayılı taşınmazı bağış suretiyle oğlu davalıya temlik ettiği, davacı oğluna ise yapmış olduğu bir kazandırmanın dosya kapsamına göre bulunmadığı görülmektedir. O hâlde, murisin mirasçıları arasında hak dengesini gözetir ve kabul edilebilir bir paylaştırma yaptığından söz etme imkanı olmadığı açıktır. Aksi yöndeki mahkeme kabulü ise doğru değildir. Hâl böyle olunca; mahkemece, işin esasına girilerek yukarıda açıklanan ilke ve olgular doğrultusunda terekeye iade ve tenkis isteği bakımından gerekli araştırma ve incelemenin yapılması, hasıl olacak sonuca göre bir karar verilmesi gerekirken noksan soruşturma ile yetinilerek somut olaya uygun düşmeyen gerekçe ile yazılı olduğu üzere hüküm tesisi isabetsizdir.” gerekçesiyle bozulmuş, mahkemece bozma ilamına uyularak yapılan yargılama sonunda, iddianın ispatlandığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Karar, taraf vekillerince süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...’in raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+-KARAR-
+
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Tarafların yerinde bulunmayan temyiz itirazlarının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 4.90. TL bakiye onama harcının temyiz eden davacıdan alınmasına, 7.846.91. TL bakiye onama harcının da temyiz eden davalıdan alınmasına, 26/04/2021 tarihinde oybirliğiyle karar verildi.
