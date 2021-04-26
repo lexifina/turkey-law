@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2020/11361 E. , 2021/6257 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesinin 5. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte Çatalca 1. Asliye Hukuk Mahkemesinin 2017/440 E. - 2018/486 K. sayılı kararın Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı taraf vekillerince yapılan istinaf başvurusunun kabulü ile dosyanın mahkemesine iade edilmesinden sonra yeniden yapılan yargılamada davanın kabulüne ilişkin olarak verilen karara karşı davacı idare vekilince yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince esastan reddine karar verilmiş, hüküm, davacı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesinin istinaf başvurusunun kararı kaldırıldıktan sonra Çatalca 1. Asliye Hukuk Mahkemesinin 2017/440-2018/486 E/K sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; davanın kabulü ile arsa niteliğindeki Çatalca ilçesi ... mahallesi 2122 parsel sayılı taşınmaza emsal karşılaştırması yapılarak, ağaçlara yaş, cins ve verim durumuna göre maktuen, yapılara resmi birim fiyatları esas alınıp yıpranma payı düşülerek değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Davalı ...’ın hisse bedeli 202.881 TL tespit edildiği gözetilerek, davalının hissesine düşen 202.881 TL’nin ödenmesine karar verilmesi gerekirken, 115.932 TL’nin derhal, fark 115.932 TL’nin ise karar kesinleştiğinde olmak üzere toplamda 231.864 TL’nin ödenmesine karar verilmesi,
+Doğru değilse de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının; 3-b ve 4-b bentlerindeki (115.932) rakamlarının hükümden çıkartılmasına, yerine (86.949) rakamlarının yazılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi'ne GÖNDERİLMESİNE, 26/04/2021 gününde oybirliğiyle karar verildi.
