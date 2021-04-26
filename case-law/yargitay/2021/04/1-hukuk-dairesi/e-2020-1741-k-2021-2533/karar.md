@@ -1,0 +1,17 @@
+1. Hukuk Dairesi 2020/1741 E. , 2021/2533 K.
+
+"İçtihat Metni"MAHKEMESİ : ...BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacılar, mirasbırakan babaları ...’ın 167 ada 2 parsel sayılı taşınmazdaki 1/2 payını oğlu ...’nın damadı olan dava dışı ...’e temlik ettiğini, İhsan’ın da taşınmazı ...’nın oğlu olan davalı ...’e devrettiğini, temliklerin mal kaçırma amacıyla ve muvazaalı olarak yapıldığını, devir için bedel ödenmediğini ileri sürerek tapu kaydının iptali ile miras payları oranında adlarına tesciline karar verilmesini istemişlerdir.
+Davalı, davanın mesnetsiz olduğunu, taşınmazı mirasbırakandan satın almadığını, iyi niyetli üçüncü kişi konumunda olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiş, davalı vekilinin istinafı üzerine ...Bölge Adliye Mahkemesi 1. Hukuk Dairesi tarafından istinaf talebinin esastan reddine karar verilmiştir.
+Karar, davalı vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+
+-KARAR-
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptali ve tescili isteğine ilişkindir.
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına göre yazılı şekilde karar verilmiş olmasında bir isabetsizlik yoktur. Davalı vekilinin aşağıdaki bent dışındaki temyiz itirazları yerinde olmadığından reddine.
+Bilindiği ve 6100 sayılı HMK’nin 297/2 maddesinde düzenlendiği üzere (1086 sayılı HUMK’nin 388/son md.) hüküm sonucu kısmında; “istek sonuçlarından her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, birer birer, açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.” düzenlemesine yer verilmiştir. Yasa maddesinin bu açık hükmünün sonucu olarak, mahkemelerce kurulan hükümler infaz sırasında tereddüt ve şüphe yaratmayacak nitelikte olmalıdır.
+Somut olayda, mirasbırakan tarafından ara malik ...’e taşınmazın ½ payının temlik edildiği, taşınmazın diğer ½ payının ise dava dışı ... tarafından ara malike temlik edildiği, İhsan’ın da taşınmazın tamamını davalı ...’e temlik ettiği dikkate alınarak mirasbırakandan intikal eden ½ paydan davacıların miras paylarına (1/5’er) isabet eden pay üzerinden davacılar adına tescile hükmedilmesi gerekirken taşınmazın tamamı 5 pay kabul edilerek davacılara taşınmazın tamamı üzerinden pay verilmesi ile hükmün kabule ilişkin kısmında davacının miras payı oranında iptale ve tescile karar verilmesi gerekirken yazılı olduğu şekilde davalı adına da tescil hükmü kurulmuş olması doğru değildir.
+Ne var ki, bu hususlar yeniden yargılama yapılmasını gerektirmediğinden; ...5. Asliye Hukuk Mahkemesinin 14.11.2019 tarih, 2018/424 E. ve 2019/445 K. sayılı hükmünün 1. bendinin hükümden çıkarılarak yerine 1. bent olarak “1-Davanın Kabulü ile; ...İli, Altınekin İlçesi, Yenikuyu Köyü, 167 ada 2 parsel sayılı taşınmazın davalı adına olan tapu kaydının 3/10 oranında iptali ile 1/10 payın davacı ..., 1/10 payın davacı ... Ayan, 1/10 payın davacı ... adına tesciline,” cümlesinin yazılmasına, davalı vekilinin temyizi üzerine yapılan inceleme sonucu hükmün bu şekliyle 6100 sayılı HMK’nin 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, alınan peşin harcın temyiz edene geri verilmesine, 26/04/2021 tarihinde oybirliğiyle karar verildi.
