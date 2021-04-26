@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2021/5019 E. , 2021/6250 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 39. Hukuk Dairesince esastan reddine karar verilmiş, bu karar davacı idare vekilince temyiz edilmiş, ... Bölge Adliyesi Mahkemesi 39. Hukuk Dairesince karar kesin olduğundan temyiz talebinin reddine dair verilen yukarıda gün ve sayıları yazılı EK kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun, esastan reddine karar verilmiş olup; karar, davacı idare vekilince temyiz edilmiştir.
+Kararın temyizi üzerine ... Bölge Adliye Mahkemesi 39. Hukuk Dairesince 19/02/2021 tarihli ek karar ile istinaf incelemesine konu edilen mahkeme kararının kesin olarak verilmiş olduğu gerekçesiyle temyiz dilekçesinin reddine karar verilmiş, ek karar süresi içerisinde davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan bilgi ve belgelere göre, karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanununun 362/1-a maddesi gereğince, miktarı veya her paydaş için değeri 72.070-TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamayacağından, ek karar ile temyiz dilekçesinin reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmamasına, 26/04/2021 gününde oybirliğiyle karar verildi.
