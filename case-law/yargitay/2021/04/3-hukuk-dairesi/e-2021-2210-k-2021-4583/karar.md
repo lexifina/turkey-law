@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2021/2210 E. , 2021/4583 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki alacak davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Kapatılan T.C. Yargıtay 13. Hukuk Dairesi nin 19/12/2019 tarih 2019/830 esas-2019/12881 karar sayılı geri çevirme kararı ile ‘davalılardan ...'ın yargılama devam ederken 01.01.2015 tarihinde vefat ettiği, nüfus kaydına göre diğer mirasçıların eldeki davada davalı olarak yer aldıkları, ancak ... adlı bir çocuğunun daha bulunduğu anlaşılmakla, Mahkemece, davalı ...'ın mirasçılık belgesinin temini ile ...'ın mirasçı olduğunun anlaşılması halinde gerekçeli kararın tebliğinin sağlanması ve gerekli yasal sürelerin beklenmesi’ ne karar verilmiştir
+Mahkeme dosyasına, davalılardan ... a ait Gemlik ... Noterliği nin 18.02.2020 tarih ve 1225 yevmiye numaralı veraset ilamının sunulduğu ve incelenen veraset ilamında Adife Mahmutların adı geçenin mirasçısı olduğu anlaşılmıştır
+Dosya içerisindeki bilgi ve belgelerin incelenmesinde; ... Kaymakamlığı İlçe Nüfus Müdürlüğü’nün 04.03.2021 tarih 678 sayılı yazısında ‘ ... için ... İlçe Emniyet Müdürlüğü tarafından ölüm tahkikatı araştırılması tamamlanmış olup yakınlarının ifadelerine göre ölüm tarihi bilinemediğinden ...TC kimlik numaralı Adife Mahmutların durumu sonuçlandırılamayan ölüm tespiti işlemi olarak 2021/134 tescil numarası ile tescil edilmiştir’ şeklinde belirtilmiştir
+Mahkemece sonuçlandırılamayan ölüm tespiti işleminin sonuçlandırılmasına ilişkin davacıya yetki verilmek suretiyle bu yöndeki işlemlerin tamamlatılması, adı geçenin ölüm halinin tespit edilmesi halinde ise mirasçılarının tespit edilerek ve gerekli evrakların temini ile dosyaya eklendikten sonra , mahkeme kararı ile davacı yan temyiz dilekçesinin tebligat yasası hükümlerine uygun olarak tebliğinin yapılması ve yasal süreler geçirildikten sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 26/04/2021 tarihinde oy birliği ile karar verildi.
