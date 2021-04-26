@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2020/5984 E. , 2021/6349 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine Bursa Bölge Adliye Mahkemesinin 8. Hukuk Dairesince istinaf isteminin davalı yönünden esastan reddine, davacı yönünden kısmen kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava konusu taşınmazın değerlendirme tarihi olan 13.06.2017 tarihi itibariyle imar planı içerisinde olup olmadığı, imar planı içerisinde ise tarihi, ölçeği ve türlü (1/1000, 1/5000, 1/25000, Uygulama, nazım...) araştırılarak 1/1000 ölçekli imar planı içerisinde olmadığının tespiti durumunda belediye veya mücavir alan sınırları dahilinde bulunup bulunmadığı, belediye hizmetlerinden yararlanıp yararlanmadığı ve etrafının meskun olup olmadığı diğer ölçekli plan dahilinde ise plandaki konumu, plan kapsamında alınma amacı, yerleşim yerine uzaklığı, şehrin gelişme istikametinde olup olmadığı hususları ilgili Belediye Başkanlığından sorulduktan sonra,
+Alınacak cevapla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 26/04/2021 gününde oybirliğiyle karar verildi.
