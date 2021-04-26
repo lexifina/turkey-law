@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/3580 E. , 2021/2122 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Kilis Ağır Ceza Mahkemesiyle Bayburt Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kilis Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bayburt Ağır Ceza Mahkemesinin 03/03/2021 gün ve 2021/38 E. 2021/29 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/04/2021 tarihinde oy birliğiyle karar verildi.
