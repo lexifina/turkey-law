@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/2168 E. , 2021/2142 K.
+
+"İçtihat Metni"Trafik kazası tespit tutanağında belirtilen kusura itiraz üzerine yapılan yargılama sırasında; İstanbul 3. Sulh Ceza Hakimliğiyle İstanbul 14. Sulh Hukuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve İstanbul 3. Sulh Ceza Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 14. Sulh Hukuk Mahkemesinin 28/10/2020 gün ve 2020/88 Değişik İş Esas, 2020/92 Değişik İş Karar sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/04/2021 tarihinde oy birliğiyle karar verildi.
