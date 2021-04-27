@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2019/10700 E. , 2021/4061 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık idaresindeki çekiciyle, gece vakti, meskun mahal dışı, aydınlatmanın bulunduğu, üç şeritli, asfalt kaplama otoyolda orta şeritte seyrederken, aniden ve kontrolsüzce sol şeride manevra yaptığı esnada, aracının sol ön kısımlarıyla, sol şeritte önünde seyreden sürücü ... idaresindeki otomobilin sağ arka kısmına çarpması neticesinde sürüklenen otomobilin bariyerlere çarparak durduğu, sanığın hemen arkasında seyreden sürücü ... idaresindeki kamyonuyla, kazayı fark ederek fren tedbirine başvurmasına karşın, kamyonun ön kısmıyla, sanığın aracının sağ arka kısmına çarptığı, sanığın manevra kurallarına uymayarak asli kusuruyla, bir kişinin vücudundaki kemik kırıklarının hayat fonksiyonlarını 4.dereceden etkileyecek ve yaşamı tehlikeye girecek şekilde, dört kişinin ise basit tıbbi müdahale ile giderilebilir şekilde yaralanmasına sebebiyet verdiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanık müdafiinin eksik inceleme sonucu hüküm kurulduğuna ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 27/04/2021 tarihinde oybirliğiyle karar verildi.
