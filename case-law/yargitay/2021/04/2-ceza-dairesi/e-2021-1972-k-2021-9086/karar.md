@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2021/1972 E. , 2021/9086 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Kamu malına zarar verme suçu bakımından katılan sıfatını alabilecek şekilde suçtan zarar gören, davaya katılma hakkı bulunan Ortaköy (Çorum) Belediye Başkanlığı'nın CMK'nın 260/1. maddesi uyarınca yasa yollarına başvurma hakkının bulunduğu, müşteki kuruma kovuşturma evresinde yöntemine uygun şekilde CMK'nın 234/1-b-1 maddesi uyarınca duruşma gününü bildiren tebligatın yapılmadığı, bu nedenle müşteki kurumun sanık hakkında açılan davadan usulüne uygun olarak haberdar edilmediği ve davaya katılabilmesi için olanak tanınmadığının anlaşılması karşısında; yasa yollarına başvurma hakkı bulunan ve yokluğunda hüküm verilen müşteki kuruma hükmün tebliğinin gerektiği gözetilerek, gerekçeli kararın müşteki kuruma usulüne uygun olarak tebliğ edilmesi, tebligat belgesi ve sunması halinde temyiz dilekçesi eklenerek ve ek tebliğname de düzenlenerek incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 27/04/2021 tarihinde oybirliğiyle karar verildi.
