@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 18. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 18. Hukuk Dairesi",
+  "esas_no": "2018/3145",
+  "karar_no": "2021/864",
+  "decision_date": "2021-04-27",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=655708200",
+  "source_id": "655708200",
+  "source_sha256": "6795d828d8b0c9709e5bd52f0d15f624aaf7eedb4f1d0f6398b7bd80c5f81805",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:655708200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
