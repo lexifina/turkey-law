@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2019/7513 E. , 2021/4005 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm katılanlar vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre; 27.11.2014 günü saat 05:25 sıralarında ölenin idaresindeki yolcu otobüsü ile meskun mahal dışı, aydınlatmanın mevcut olmadığı, tek yönlü, iki şeritli, düz ve eğimsiz asfalt yolda seyir halindeyken, direksiyon hakimiyetini kaybederek sağ tarafta kalan düşük bankete girerek otobüsü ön kısımları ile Yükseler Ahşap Deposu önünde ve yol dışında sanık tarafından getirilerek boşluk alanda park halinde durmakta olan çekiciye bağlı römorkun sol arka kısımlarına çarpması şeklinde meydana gelen ve iki kişinin ölümü ile bir kişinin yaralanmasıyla sonuçlanan olayda, 20.05.2015 tarihli keşfe binaen tanzim edilen bilirkişi raporu ile 03.07.2015 tarihli Adli Kurumu tarafından alınan raporda ölenin asli ve tamamen kusurlu olduğu yönünde tanzim edilen ve dosya kapsamı ile oluşa uygun olduğu ve sanığa yüklenebilecek bir kusurun bulunmadığı anlaşılmakla , mahkemenin kabul ve takdirinde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suç açısından sanığın taksirinin bulunmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanlar vekillerinin kusur durumuna , eksik incelemeye ve sair nedenlere ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 27.04.2021 tarihinde oybirliğiyle karar verildi.
