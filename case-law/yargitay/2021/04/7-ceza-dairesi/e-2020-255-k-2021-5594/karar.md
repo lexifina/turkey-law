@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2020/255 E. , 2021/5594 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükümde yasa yolu gösterilirken, 7 günlük temyiz süresinin yanıltıcı şekilde 15 gün olarak gösterilmesi suretiyle, temyiz süresinde yanıltıldığı anlaşılan sanığın eşinin temyizinin süresinde olduğu ve 5271 sayılı CMK'nun 260. maddesi gereğince, katılan sıfatını alabilecek surette suçtan zarar gören Gümrük İdaresinin yokluğunda verilen kararı temyiz hakkı olduğu kabul edilerek sanığın eşi ve suçtan zarar gören Gümrük İdaresi vekilinin temyiz taleplerinin incelenmesinde;
+Sanık hakkında açılan kamu davasının yapılan yargılaması neticesinde, 10/04/2012 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği, bu kararın kendisini vekille temsil ettirmediği tespit edilen sanık ...'a tebliğ edilmediği cihetle, 10/04/2012 tarihli hükme yönelik adı geçen sanığın da itiraz hakkı bulunduğundan sanığa usulüne uygun tebliğ edilmeyen hükmün henüz kesinleşmediği ve sanık hakkındaki denetim süresi başlamadığı halde, denetim süresinde suç işlendiğinden bahisle yeni esasa kaydedilen dosyada sanık hakkında verilen önceki hükmün açıklanmasına karar verilerek yazılı şekilde hüküm tesisi mümkün değil ise de;
+Zamanaşımını kesen en son işlemin sanık hakkında kurulan 27/11/2007 tarihli ilk mahkumiyet hükmü olduğu, karar tarihinden itibaren asli dava zamanaşımının bozma sonrası kurulan 26/12/2017 tarihli hükümden önce tamamlanmış bulunduğu gözetilmeden yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın eşi ve suçtan zarar gören Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK'nun 321. maddesi uyarınca
+BOZULMASINA, sanık ... hakkında açılan kamu davasının zamanaşımı nedeniyle 5237 sayılı TCK'nun 66/1-e ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 27/04/2021 tarihinde oy birliğiyle karar verildi.
