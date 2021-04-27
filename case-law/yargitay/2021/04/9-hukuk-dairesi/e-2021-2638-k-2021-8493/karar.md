@@ -1,0 +1,32 @@
+9. Hukuk Dairesi 2021/2638 E. , 2021/8493 K.
+
+"İçtihat Metni"BÖLGE ADLİYE MAHKEMESİ : ... 30. Hukuk Dairesi
+DAVA TÜRÜ : ALACAK
+İLK DERECE MAHKEMESİ : ... 32. İş Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen kararın, süresi içinde duruşmalı olarak temyizen incelenmesi davalı vekilince istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 27/04/2021 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı adına vekili Avukat Özkan Özgen ile karşı taraf adına vekili Avukat İsmail Akçaoğlu geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin davalının Türkmenistan şantiyesinde 31.05.2013- 22.03.2016 tarihleri arası elektrik mühendisi olarak aylık net 4.500 ABD Doları ücretle çalıştığını, davacının ücretinin bir kısmının bankadan bir kısmının elden ödendiğini, öğle yemeği ve ulaşım sağlandığını, davacının aylık net ücretinin Türkiye İş Kurumu nezdinde 2.500 ABD Doları gösterildiğini, davacının iş sözleşmesini, hak ettiği ücretlerinin ödenmemesi, sigorta priminin eksik gösterilmesi nedenleriyle haklı nedenle feshettiğini, davalı firmaya davacının fazla mesailerin karşılığının hiçbir zaman ödenmemesine rağmen bankaya yatırılan tutarların davacının ücret ve fazla mesailerinin karşılığı ödenmiş gibi gösterildiğini, davacının gerçek ücretinin gizlendiğini, davacının bir tam yıl çalışması koşulu yerine her altı aylık çalışması karşılığında davacıya 14 günlük yıllık ücretli izin kullandırmayı kabul ve taahhüt ettiğini, davacının yıllık ücretli izinlerini tam olarak kullanmadığını, bunların karşılığını da tam olarak alamadığını beyanla kıdem tazminatı, yıllık ücretli izin, fazla mesai, ulusal bayram genel tatil ücreti, hafta tatili ücreti alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı tarafça davaya cevap dilekçesi verilmemiştir.
+İlk Derece Mahkemesi Kararının Özeti:
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, yazılı gerekçe ile davanın kısmen kabulüne karar verilmiştir.
+İstinaf Başvurusu:
+İlk Derece Mahkemesinin kararına karşı, davalı vekili tarafından istinaf kanun yoluna başvurulmuştur.
+Bölge Adliye Mahkemesi Kararının Özeti :
+Bölge Adliye Mahkemesince, davalı vekilinin istinaf başvuru talebinin kabulü ile Hukuk Muhakemeleri Kanunu’nun 353/1-b-2 maddesine göre İlk Derece Mahkemesi kararı ortadan kaldırılarak davanın esası hakkında yeniden karar verilmiştir.
+Temyiz:
+Bölge Adliye Mahkemesinin kararına karşı, davalı temyiz başvurusunda bulunmuştur.
+Gerekçe:
+1-Dosya kapsamının birlikte değerlendirilmesiyle yapılan inceleme sonucunda, uyuşmazlığa uygulanması gereken hukuk kurallarına göre, İlk Derece Mahkemesi kararının aşağıdaki bendin kapsamı dışında kalan yönleri usul ve kanuna uygun görülmüştür.
+2-Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp ispatlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda iş yeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, iş yeri iç yazışmaları, delil niteliğindedir. Ancak, fazla çalışmanın bu tür yazılı belgelerle ispatlanamaması durumunda tarafların dinletmiş oldukları şahit beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada gözönüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille söz konusu olabilir. Buna karşın, bordroların imzalı ve ihtirazi kayıtsız olması durumunda dahi, işçinin geçerli bir yazılı belge ile bordroda yazılı olandan daha fazla çalışmayı yazılı delille ispatlaması gerekir. Bordrolarda tahakkuk bulunmasına rağmen bordroların imzasız olması halinde ise, varsa ilgili dönem banka ve tüm ödeme kayıtları celp edilmeli ve ödendiği tespit edilen miktarlar yapılan hesaplamadan mahsup edilmelidir.
+Fazla çalışmanın yazılı delil ya da tanıkla ispatı imkan dahilindedir. İşyerinde çalışma düzenini bilmeyen ve bilmesi mümkün olmayan tanıkların anlatımlarına değer verilemez.
+Yukarıda fazla çalışmanın ispatı konusunda anlatılan ilkeler, hafta tatili ile ulusal bayram ve genel tatil günlerinde yapılan çalışmaların ispatı açısından da geçerlidir.
+Somut olayda, davacı işçinin davalı işyerinde 31.05.2013-22.03.2016 tarihleri arası dönemde hafta tatili, fazla mesai ve ulusal bayram ve genel tatil ücreti alacakları; davacı tanık beyanlarına göre bir hafta 6 gün 08.00-19.00 saatleri arası ara dinlenme sonrası haftada 15 saat, diğer hafta 7 gün 08.00-19.00 saatleri arası ara dinlenme sonrası haftada 17,5 saat fazla mesai yaptığı, ayda 2 hafta tatili günü ile dini bayramların 2 günü ile 1 Ocak dışındaki resmi tatil günlerinde çalıştığı kabulü ile hesaplanmıştır.
+Söz konusu alacaklarının ispatı konusunda, dosya içerisinde, işyerindeki çalışma düzenini gösterir kayıt bulunmadığı, davacının hafta tatili, fazla mesai ile ulusal bayram ve genel tatil çalışmalarının davacı tanık beyanlarına göre tespit edildiği, dinlenen tanıklarının çalıştıklarını beyan ettikleri sürelere göre hafta tatili, fazla mesai ile ulusal bayram ve genel tatil çalışması hesaplanan dönemin tamamında çalışma koşullarını bilemeyecekleri anlaşılmış olup davacı tanıklarının davacıyla birlikte çalıştıklarını beyan ettikleri 01.01.2014 tarihi sonrası dönem ile sınırlı olarak anılan alacaklar hesaplanmalıdır. Eksik inceleme ile yazılı şekilde karar verilmesi isabetli olmamıştır.
+SONUÇ: Temyiz olunan Bölge Adliye Mahkemesi kararının, yukarıda yazılı sebepten dolayı BOZULMASINA, dosyanın kararı veren Bölge Adliye Mahkemesine gönderilmesine, davalı yararına takdir edilen 3.050,00 TL duruşma vekalet ücretinin karşı tarafa yükletilmesine, peşin alınan temyiz karar harcının istek halinde ilgiliye iadesine, 27.04.2021 tarihinde oybirliğiyle karar verildi.
