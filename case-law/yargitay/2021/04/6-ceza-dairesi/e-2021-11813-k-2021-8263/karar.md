@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/11813 E. , 2021/8263 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkumiyet, temyiz isteminin reddine
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Kararın sanığın yüzüne karşı tefhim edildiği tarihte sanığın cezaevinde olduğu ve karar eteğinde “Tutuklu bulunduğu ceza infaz kurumu ve tutukevi müdürüne beyanda bulunmak suretiyle veya bu hususta bir dilekçe vererek kanun yollarına başvurabileceği” açıklanıp kendisine bildirilmeyerek 5271 sayılı CMK'nın 291/1. maddesi yollamasıyla 263/1. maddesine aykırı davranılarak sanığın yanıltıldığı, bu itibarla; sanığın öğrenme üzerine 15.06.2016 tarihinde verdiği temyiz dilekçesinin süresinde olduğunun kabulü gerektiğinden, temyiz isteminin reddine dair 13.06.2016 tarih ve 2014/513-298 E.-K. sayılı ek kararın kaldırılarak, 28.04.2015 tarihli asıl karara yönelik esastan yapılan temyiz incelemesinde;
+02.12.2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise failin lehine olan kanun uygulanır ve infaz olunur'' hükmü de gözetilerek 6763 sayılı Kanun’un 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanun’un 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’in temyiz itirazı bu nedenle yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenle 1412 sayılı CMUK’nın 321. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, 27.04.2021 gününde oy birliğiyle karar verildi.
