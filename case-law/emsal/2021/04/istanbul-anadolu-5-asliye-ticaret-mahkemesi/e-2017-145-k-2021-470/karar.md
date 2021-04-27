@@ -1,0 +1,14 @@
+T.C. İstanbul Anadolu 5. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2017/145 Esas
+KARAR NO : 2021/470
+DAVA: Kayıt Kabul
+DAVA TARİHİ : 06/02/2017
+KARAR TARİHİ : 27/04/2021
+İş bu davanın 26/01/2021 tarihinde işlemden kaldırıldığı anlaşılmakla, dosya ele alınıp incelendi.
+HÜKÜM:
+1-İş bu dava 26/01/2021 tarihinde işlemden kaldırıldığı, yasal süre içerisinde yenilenmediğinden davanın HMK 150/5. maddesi gereğince AÇILMAMIŞ SAYILMASINA;
+2-Alınması gerekli olan 59,30-TL maktu harçtan davacı tarafından peşin olarak yatırılan 31,40-TL nin mahsubu ile bakiye 27,90-TL harcın davacıdan tahsili ile hazineye irad kaydına,
+3-Yapılan yargılama giderlerinin davacı üzerinde bırakılmasına,
+4-Taraflarca mahkemeler veznesine yatırılan gider avansından artacak kısmın karar kesinleştiğinde talep halinde ilgili tarafa iadesine,
+5-Davalı taraf kendini vekil ile temsil ettirdiğinden A.A.Ü.T. Tarifesine göre hesaplanan 4.080,00 -TL maktu vekalet ücretinin davacıdan tahsili ile davalıya verilmesine,
+Dair, dosya üzerinde yapılan inceleme sonucunda kararın tebliğinden itibaren 2 haftalık kesin süre içinde -------- Adliye Mahkemesi İstinaf yasa yolu açık olmak üzere karar verildi.. 27/04/2021
