@@ -1,0 +1,51 @@
+Danıştay 4. Daire Başkanlığı 2016/21189 E. , 2021/2533 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+DÖRDÜNCÜ DAİRE
+Esas No : 2016/21189
+Karar No : 2021/2533
+
+TEMYİZ EDEN (DAVALI) : … Vergi Dairesi Başkanlığı
+(… Vergi Dairesi Müdürlüğü)
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVACI) : … Nakliyat İnşaat Malzemeleri Pazarlama Sanayi ve
+Ticaret Limited Şirketi
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı tarafından, 19/06/2015 tarihli borç sorgulama işlemi sonucunda adına tarh edildiği öğrenilen vergi ve cezaların kaldırılması istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: Vergi Mahkemesince verilen kararda; dava konusu vergi ve cezaların beş yıllık zamanaşımı süresi içerisinde olmak üzere en geç 2008 yılına ait olanlar için 31/12/2013 ve 2009 yılına ait olanlar için 31/12/2014 tarihinde davacıya tebliğ edilmesi gerekirken bu süre içerisinde tebliğ edilmeyen vergi ve eczaların davacı tarafından 03/06/2015 tarihinde öğrenildiğinin görüldüğü, zamanaşımına uğrayan dava konusu cezalı tarhiyatlarda hukuka uyarlık bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Yapılan işlemin yerinde ve hukuka uygun olduğu ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Cevap verilmemiştir.
+
+TETKİK HÂKİMİ : …
+
+DÜŞÜNCESİ : Temyiz isteminin kabulü gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dördüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 2. maddesinin 1/a bendinde; idari işlemler hakkında yetki, şekil, sebep, konu ve maksat yönlerinden biri ile hukuka aykırı olduklarından dolayı iptalleri için menfaati ihlal edilenler tarafından iptal davası açılabileceği belirtilmiştir.
+Aynı Kanunun 14. maddesinde dava dilekçelerinin kesin ve yürütülmesi gereken bir işlem olup olmadığı yönünden inceleneceği, 15/1-b maddesinde ise, dava konusu edilebilecek bir işlem bulunmadığı takdirde davanın reddedileceği hüküm altına alınmıştır.
+Dava konusu olayda, davacı tarafından hakkında açılan vergi suçu soruşturması sırasında 03/06/2015 tarihinde öğrendiği ve dava konusu yapılan vergi ve cezalardan 19/06/2015 tarihinde borç döküm listesiyle haberdar olunması üzerine bakılmakta olan davanın açıldığı anlaşılmaktadır.
+Vergi mahkemesinde dava açmaya yetkili olanları belirleyen 213 sayılı Vergi Usul Kanunu'nun 377. maddesinin 1. fıkrasında; mükellefler ve kendilerine vergi cezası kesilenlerin, tarh edilen vergilere ve kesilen cezalara karşı vergi mahkemesinde dava açabilecekleri belirtildikten sonra, 378. maddesinde de; vergi mahkemesinde dava açabilmek için verginin tarh edilmesi, cezanın kesilmesi, tadilat ve takdir komisyonları kararlarının tebliğ edilmiş olması, tevkif yoluyla alınan vergilerde istihkak sahiplerine ödeme yapılmış veya ödemeyi yapan taraftan verginin kesilmiş olması gerektiği hüküm altına alınmıştır.
+Buna göre vergi mahkemelerinde dava konusu edilebilecek kesin ve yürütülmesi zorunlu idari işlemler, tesis sebepleri, şekli, doğuracağı hukuki sonuçları vergi kanunlarıyla belirlenmiş tahakkuk fişi, vergi/ceza ihbarnameleri, vergi tevkifatı yapılması, aleyhe yapılan düzeltme işlemleri, düzeltme ve şikayet yoluyla düzeltme taleplerinin yetkili makamlarca reddi, 6183 sayılı Amme Alacaklarının Tahsili Usulü Hakkında Kanun'un uygulanmasına ilişkin ödeme emri, haciz, ihtiyati tahakkuk, ihtiyati haciz gibi işlemlerdir.
+Mükelleflerin vergi idaresine olan borçlarını gösterir bilgilendirici mahiyette olan borç sorgulama ekranından öğrenilen borç döküm listeleri idari davaya konu olabilecek kesin ve icrai nitelikte işlem olmadıklarından, borç sorgulama ekranı ile öğrenilen vergi ve cezanın kaldırılması istemiyle açılan davanın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 15/1-b maddesi uyarınca esasının incelenmesine olanak bulunmadığından incelenmeksizin reddi gerekmekte iken, uyuşmazlığın esasını inceleyerek hüküm kuran Mahkeme kararında hukuki isabet bulunmamaktadır.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Temyiz isteminin kabulüne,
+2. Temyize konu … Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın anılan Vergi Mahkemesine gönderilmesine,
+4. 2577 sayılı İdari Yargılama Usulü Kanunu'nun (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen onbeş (15) gün içinde kararın düzeltilmesi yolu açık olmak üzere, 27/04/2021 tarihinde oyçokluğuyla karar verildi.
+
+(X) KARŞI OY :
+Temyize konu olayda davacı tarafından borç döküm listesinin iptali istemiyle değil, borç döküm listesi içeriğinde yer alan vergi ve cezaların kaldırılması istemiyle dava açıldığı anlaşılmakta olup, bu haliyle söz konusu işlemin davaya konu olabilecek kesin ve icrai nitelikte bir işlem olduğu görülmektedir.
+Açıklanan nedenle Vergi Mahkemesince verilen kararın esastan incelenmesi gerekirken, davanın incelenmeksizin reddi gerektiği belirtilerek verilen Dairemiz bozma kararına katılmıyorum.
