@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/1824 E. , 2021/4064 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+5271 sayılı CMK’nin 231/8-son cümlesi uyarınca, 12.08.2005 olan suç tarihinden hükmün açıklanmasının geri bırakılması kararının kesinleştiği 15.01.2010 tarihine kadar bazı kesintilerle dava zamanaşımı süresinin işlediği, bu tarihten sonra denetim süresi içinde işlenen kasıtlı suçtan dolayı verilen ve 25.11.2014 tarihinde kesinleşen mahkûmiyet hükmü nedeniyle ihbar üzerine dosyanın yeniden ele alındığı, böylelikle hükmün açıklanmasının geri bırakılması kararının kesinleştiği 15.01.2010 tarihinden itibaren, deneme süresi içinde işlenen ikinci suçun suç tarihi olan 12.11.2013 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde bir isabetsizlik bulunmadığı anlaşılmış, sanık müdafinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 27.04.2021 tarihinde oy birliğiyle karar verildi.
