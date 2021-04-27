@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/6566 E. , 2021/2171 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 12. Ağır Ceza Mahkemesiyle Bandırma Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Bandırma Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan İzmir 12. Ağır Ceza Mahkemesince verilen yetkisizlik kararı ile dosyanın Karşıyaka Ağır Ceza Mahkemesi yerine Dairemize gönderildiği, Karşıyaka Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 27/04/2021 tarihinde oy birliğiyle karar verildi.
