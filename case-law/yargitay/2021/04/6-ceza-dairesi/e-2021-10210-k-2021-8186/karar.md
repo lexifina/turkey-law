@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2021/10210 E. , 2021/8186 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Nitelikli hırsızlık, konut dokunulmazlığını ihlal
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Suç tarihinde yürürlükte bulunan 5271 sayılı CMK'nın 231/6-a maddelerine göre, sanığın denetim süresi içersinde yeniden suç işlemesi halinde hükmün açıklanabilmesi için bahse konu yeni suçtan mahkum olması gerektiği, sonradan işlendiğinden bahisle ihbara konu Ankara 45.Asliye Ceza Mahkemesinin 2014/862E - 2014/1188K sayılı kararında belirtilen tehdit ve hakaret suçları bakımından hükümlerden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesine eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenerek 106/1-1. cümlesinde tanımı yapılan tehdit suçunun uzlaşma kapsamına alındığı; aynı yasanın 125/1. maddesinde düzenlenen hakaret suçu yönünden ise uzlaşma önerisinin yapıldığı tarihte CMK’nın 253/3. maddesinde engel bulunduğu gözetilerek yeni düzenleme karşısında sanığa hakaret suçu yönünden de uzlaşma önerisinde bulunulması gerektiği anlaşılmış olmakla; 5237 sayılı TCK'nın 2. ve 7. maddeleri de gözetilerek, sanık ile mağdur arasında 6763 sayılı yasa ile değişik 5271 sayılı CMK' nın 253. ve 254. maddeleri gereğince uzlaştırma işlemi yapılması için dosyanın yeniden değerlendirilmesi lüzumu karşısında, ihbara konu suça ilişkin belirtilen işlemlerin akıbetinin mahkemesinden sorulup sonucuna göre hükümlerin açıklanıp açıklanamayacağının tartışılması zorunluluğu,
+Bozmayı gerektirmiş, O yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin açıklanan nedenle 1412 sayılı CMUK’un 321. maddesi uyarınca, tebliğnameye uygun olarak BOZULMASINA, 27/04/2021 tarihinde oy birliği ile karar verildi.
