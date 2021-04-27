@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2020/10424 E. , 2021/9133 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal, başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+I. Sanık hakkında başkasına ait kimlik veya kimlik bilgilerini kullanmak suçundan kurulan mahkumiyet hükmüne yönelik temyiz istemlerinin incelenmesinde,
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak,
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan ... 4. Asliye Ceza Mahkemesinin 2015/185 Esas, 2015/727 Karar sayılı ilamında, birden fazla suçtan verilmiş cezalar olduğu gözetilerek, bu cezalardan en ağırının tekerrüre esas alınması gerektiği gözetilmeden, ilamın tamamının tekerrüre esas alınması suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları, bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan sanık hakkında ... 4. Asliye Ceza Mahkemesinin 2015/185 Esas, 2015/727 Karar sayılı ilamındaki TCK’nın 142/1-e maddesi kapsamındaki hırsızlık suçundan verilen 3 yıl 9 ay hapis cezasının tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve infazdan sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+II. Sanık hakkında hırsızlık ve konut dokunulmazlığını ihlal suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz istemlerinin incelenmesinde,
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak,
+1. Müşteki, tanık ve sanık beyanlarına göre; sanığın olay günü saat 18:30’da müştekiye ait motosikleti çalmaya teşebbüs ettiği esnada yakalandığının ve UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre, suç tarihinde yaz saati uygulaması da dikkate alındığında gece vaktinin, saat 19:11’den itibaren başladığının anlaşılması karşısında; suçun gece işlendiğine ilişkin kanıtlar denetime olanak verecek şekilde değerlendirilmeden, sanık hakkında TCK'nın 143. ve 116/4. maddelerinin uygulanması suretiyle fazla ceza tayini,
+2. Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan ... 4. Asliye Ceza Mahkemesinin 2015/185 Esas, 2015/727 Karar sayılı ilamında, birden fazla suçtan verilmiş cezalar olduğu gözetilerek, bu cezalardan en ağırının tekerrüre esas alınması gerektiği gözetilmeden, ilamın tamamının tekerrüre esas alınması suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, 27.04.2021 gününde oybirliğiyle karar verildi.
