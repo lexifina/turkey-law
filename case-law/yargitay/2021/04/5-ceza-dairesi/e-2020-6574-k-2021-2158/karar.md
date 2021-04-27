@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/6574 E. , 2021/2158 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Kdz. Ereğli 3. Asliye Ceza Mahkemesiyle İslahiye 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kdz. Ereğli 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İslahiye 1. Asliye Ceza Mahkemesinin 20/01/2020 gün ve 2019/404 E. 2020/12 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/04/2021 tarihinde oy birliğiyle karar verildi.
