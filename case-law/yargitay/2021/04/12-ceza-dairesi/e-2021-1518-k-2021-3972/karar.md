@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2021/1518 E. , 2021/3972 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+2863 sayılı Kanuna aykırılık suçundan sanık ...’ın beraatine, Sanık ... hakkında açılan kamu davasının zamanaşımı nedeniyle düşürülmesine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+... ili, ... ilçesi, ... ... mahallesindeki, 313 ada 2 parseldeki eski eser niteliğindeki tescilli binada, sanık ...'ın 1 ve 2 nolu bağımsız bölümlerin, sanık ...'nın da, 4 nolu bağımsız bölümün maliki olduğu, sanıkların üzerine atılı suçlamayı kabul etmedikleri, mahkemece mahallinde icra edilen keşif neticesinde alınan bilirkişi raporunda; sanık ...’un malik olduğu bağımsız bölümün onaylı projeye uygun olduğu, sanık ...’nın maliki olduğu 4 nolu bağımsız bölümün onaylı proje uygun olmadığının tespit edildiği, mahkemece dinlenen tanığın; sanık ...’nın dava konusu yeri aldığında şimdiki hali gibi olduğunu beyan ettiği anlaşılan dosya kapsamında;
+1- Sanık ...’ın beraatine ilişkin hükme yönelik temyiz talebinin incelenmesinde;
+Yapılan yargılama sonunda, yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, kararın usul ve yasaya aykırı olduğuna, sanığın cezalandırılmasına karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme uygun olarak ONANMASINA,
+2-Sanık ... hakkında açılan kamu davasının zamanaşımı nedeniyle düşürülmesine ilişkin hükme yönelik temyiz talebinin incelenmesinde ise ;
+Yapılan yargılama sonunda, sanık hakkında açılan kamu davasının, suç tarihinden itibaren 765 sayılı TCK’nın 102/4, 104/2. maddelerinde öngörülen olağanüstü zamanaşımı süresinin karar tarihi itibariyle dolduğu, gerekçeleri gösterilerek mahkemece düşmesine karar verilmesinde isabetsizlik bulunmadığından, katılan vekilinin, kararın usul ve yasaya aykırı olduğuna, sanığın cezalandırılmasına karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, davanın düşmesine ilişkin hükmün isteme uygun olarak ONANMASINA, 27/04/2021 tarihinde oybirliğiyle karar verildi.
