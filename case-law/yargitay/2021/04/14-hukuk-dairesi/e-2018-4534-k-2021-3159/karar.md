@@ -1,0 +1,31 @@
+14. Hukuk Dairesi 2018/4534 E. , 2021/3159 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 29.06.2012 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 23.06.2016 günlü hükmün Yargıtayca incelenmesi bir kısım davalılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Davacı vekili, 634 parsel sayılı taşınmaz üzerindeki ortaklığın aynen taksim mümkün olmadığından satılarak giderilmesini istemiştir.
+Davalı ... vd. vekili, dava konusu taşınmazda bina olduğunu ve binada bulunan 12 adet dairenin 12 ayrı müvekkili davalıya ait olduğunu belirtmek suretiyle davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile dava konusu taşınmaz üzerindeki ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davalılardan ... vd. vekili temyiz etmiştir.
+Paydaşlığın (Ortaklığın) giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (Ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, tarafları için benzer sonuçlar doğuran davalardır.
+Paydaşlığın giderilmesi davasını paydaşlardan biri veya birkaçı diğer paydaşlara karşı açar. HMK'nın 27. maddesi uyarınca davada bütün paydaşların yer alması zorunludur. Paydaşlardan veya ortaklardan birinin ölümü halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Taraf teşkili kamu düzenine ilişkin olup re’sen yargılamanın her aşamasında gözönünde bulundurulması gerekir.
+
+6100 sayılı Hukuk Muhakemeleri Kanununun, “Dava konusunun devri” başlıklı 125. maddesinde;
+“(1) Davanın açılmasından sonra, davalı taraf, dava konusunu üçüncü bir kişiye devrederse, davacı aşağıdaki yetkilerden birini kullanabilir;
+a) İsterse, devreden tarafla olan davasından vazgeçerek, dava konusunu devralmış olan kişiye karşı davaya devam eder. Bu takdirde davacı davayı kazanırsa, dava konusunu devreden ve devralan yargılama giderlerinden müteselsilen sorumlu olur.
+b) İsterse, davasını devreden taraf hakkında tazminat davasına dönüştürür.
+(2) Davanın açılmasında sonra, dava konusu davacı tarafından devredilecek olursa, devralmış olan kişi, görülmekte olan davada davacı yerine geçer ve dava kaldığı yerden itibaren devam eder”, hükümlerine yer verilmiştir.
+Öte yandan;
+Paydaşlığın (ortaklığın) satış suretiyle giderilmesine ilişkin davalarda taşınmaz üzerinde bulunan bina, ağaç v.s. gibi bütünleyici parçaların (muhdesat) kime ait olduğu konusunda uyuşmazlık olup da bunlar üzerinde bazı paydaşların (ortaklar) hak iddia etmeleri ve öncelikle bu uyuşmazlığın giderilmesini istemeleri halinde o paydaşa görevli mahkemede dava açmak üzere HMK'nın 165. maddesi uyarınca uygun bir süre verilmelidir. Mahkemece verilen süre içerisinde dava açıldığı takdirde sonucunun beklenmesi, açılmadığı takdirde o konuda uyuşmazlık yokmuş gibi davaya devam edilmesi gerekir.
+Paydaşlığın (Ortaklığın) satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç v.s. gibi bütünleyici parçalar (Muhdesat) varsa bunların arzla birlikte satılması gerekir. Ancak muhdesatın bir kısım paydaşlara (Ortaklara) ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının muhdesata isabet ettiği yüzdelik (%...) oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesi de bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (Ortaklara) dağıtılır.
+Somut olaya gelince;
+1-Yargılama devam ederken dava konusu 634 parsel sayılı taşınmaz üzerinde bulunan binaya ilişkin 12 adet dairede temyiz eden davalılarca hak sahibi oldukları ileri sürülmüş olmasına rağmen yukarıda belirtilen ilkeler uyarınca mahkemece, tarafların bu hususta ittifak edip etmedikleri üzerinde durulmamış, ittifak etmiyorlarsa bu konuda davalılara dava açmak üzere süre verilmemiştir.
+
+Bu durumda mahkemece, öncelikle tüm tarafların muhtesat iddasını kabul edip etmediklerine dair beyanlarının tespit edilmesi, muhtesat konusunda ihtilaf bulunması halinde, muhtesat iddiasında bulunan davalılara muhtesatın aidiyeti konusunda dava açmak için uygun bir süre verilmesi, açıldığı takdirde sonucunun beklenmesi, tüm tarafların muhtesat iddiasını kabul etmesi veya muhtesatın aidiyeti davası açılıp da muhtesatın davalılara aidiyetine karar verilmesi halinde; yukarıda açıklanan ilkeler gözetilerek bilirkişiden rapor alınmak suretiyle satış bedelinden ne kadarının muhdesata isabet ettiğinin yüzdelik oran kurulmak suretiyle belirlenerek, muhdesata isabet eden kısmın muhdesat sahibi paydaşa, geri kalan bedelin payları oranında paydaşlara dağıtılması ve dağıtım oranlarının hükümde açıkça gösterilmesi; mahkemece verilen süre içerisinde dava açılmadığı takdirde o konuda uyuşmazlık yokmuş gibi davaya devam edilmesi gerekirken, noksan soruşturmayla yetinilerek yazılı şekilde hüküm kurulması doğru değildir.
+2-Dava konusu taşınmazın tapu kaydının UYAP sisteminden incelenmesinde, davalılardan ..., ..., ..., ..., ... ve ...’nın tapudaki hisselerini hükümden önce dava dışı 3. kişilere devrettiği anlaşılmaktadır.
+Bu durumda mahkemece; sonradan pay satın alan paydaşların davaya dahil edilmesi, taraf teşkili sağlandıktan sonra işin esası hakkında karar verilmesi gerekirken taraf teşkili sağlanmaksızın yazılı şekilde hüküm kurulması doğru değildir.
+Belirtilen sebeplerle hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın yatıranlara iadesine, 28.04.2021 tarihinde oy birliği ile karar verildi.
