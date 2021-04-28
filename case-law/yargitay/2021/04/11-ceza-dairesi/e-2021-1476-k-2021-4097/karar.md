@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/1476 E. , 2021/4097 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Sanığın babası ...'dan kalan iştirak halindeki tarım arazileriyle ilgili doğrudan gelir desteği almak için müşteki kardeşi ...'in imzasını taklit ederek düzenlediği 27.02.2009 ve 13.09.2013 tarihli muvafakatnameleri ... İlçe Gıda, Tarım ve Hayvancılık Müdürlüğüne vermek suretiyle özel belgede sahtecilik suçunu işlediği iddiasıyla açılan kamu davasında, sanığın arazileri kendisinin ekip biçtiğini, tüm mirasçıların bundan haberdar olduğunu savunması karşısında; taşınmazların mirasçıları arasında fiili taksim olup olmadığı,taşınmazları fiilen sanığın kullanıp kullanmadığı, faaliyette bulunup bulunmadığı, diğer mirasçıların bundan haberdar olup olmadıkları, sanığın doğrudan gelir desteğinden yararlanma koşulları taşıyıp taşımadığı araştırılıp, yararlanma hakkının olması halinde eylemin faydasız sahtecilik niteliğinde veya TCK'nin 211. maddesinde düzenlenen gerçek bir durumun belgelenmesi amacıyla belgede sahtecilik suçu kapsamında kalıp kalmadığı değerlendirilmeden eksik araştırma ile hüküm kurulması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 28.04.2021 tarihinde oy birliği ile karar verildi.
