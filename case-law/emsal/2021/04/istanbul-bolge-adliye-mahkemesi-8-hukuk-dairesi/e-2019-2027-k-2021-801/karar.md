@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+8. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F MAHKEMESİ K A R A R I
+DOSYA NO: 2019/2027
+KARAR NO: 2021/801
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 3. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 18/12/2018
+NUMARASI: 2015/549 E. - 2018/1256 K.
+DAVANIN KONUSU: Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat
+İSTİNAF KARAR TARİHİ: 28/04/2021
+Yukarıda yazılı ilk derece mahkemesi kararına karşı, istinaf yasa yoluna başvurulması üzerine yapılan inceleme sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:Davacı vekili dava dilekçesinde özetle : 13/03/2015 kaza tarihinde davacının sürücüsü olduğu ... plaka sayılı motosiklete davalının ZMMS sigortacısı olduğu ... plaka sayılı aracın çarpması sonucu davacının yaralanarak malul kaldığını belirterek, fazlaya ilişkin haklarının saklı kalmak kaydıyla şimdilik kalıcı iş gücü 100,00-TL, mutad iştigalinden geri kalan ve çalışamayarak gelir kaybına uğrayan müvekkili için şimdilik 100,00-TL toplam 200,00-TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak müvekkiline verilmesini talep ve dava etmiştir. Davalı, davanın reddini talep etmiştir. Mahkemece; Davanın kabulüne, 40.484,26-TL'nin dava tarihinden itibaren işleyecek yasal faiziyle davalıdan alınarak davacıya verilmesine, karar verilmiştir. Davalı vekili tarafından istinaf yoluna başvurulmuştur. Davalı vekili istinaf dilekçesinde; davacının maluliyetinin ATK bilirkişi raporunda %3,3 olarak belirlenmesine rağmen aktüerya bilirkişi raporunda %5 olarak alındığını, aktüerya bilirkişinin hazine listesinden seçilmediğini belirterek istinaf yoluna başvurmuştur. İstinaf edenlerin sıfatı ve istinaf sebepleri ile sınırlı olarak yapılan incelemede; 13/03/2015 kaza tarihinde davacının sürücüsü olduğu ... plaka sayılı motosiklete davalının ZMMS sigortacısı olduğu ... plaka sayılı aracın çarpması sonucu davacının yaralanarak malul kaldığı anlaşılmıştır. Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, davacının aktüerya bilirkişi raporuna itirazında maluliyet oranının hesaplamada hatalı olarak alındığını belirtmemesine, bu durumun ise davacı lehine usulü kazanılmış hak oluşturmasına, özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve maddi tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davalı vekilinin istinaf taleplerinin HMK 353/1-b/1 maddesi uyarınca esastan reddi gerektiği sonuç ve kanaatine varılmıştır.
+HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü gereğince ESASTAN REDDİNE, 2-İstinaf yasa yoluna başvuran davalıdan karar tarihinde yürürlükte bulunan Harçlar Kanunu hükümleri uyarınca alınması gereken 2.765,47-TL nispi istinaf karar ve ilam harcından, istinaf yasa yoluna başvuru sırasında peşin olarak yatırıldığı anlaşılan harçların toplamı olan 735,77-TL'nin düşümü ile kalan 2.029,70-TL harcın davalıdan alınarak Hazine'ye gelir kaydedilmesine; 3-İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, 4-İstinaf yasa yoluna başvuran davalı tarafından yapılan giderlerin üzerlerinde bırakılmasına, HMK. m.353/1-b/1 hükmü uyarınca, dosya üzerinde yapılan inceleme sonucunda ve HMK.m.362/1-a hükmü gereğince miktar itibariyle kesin olmak üzere, oy birliğiyle karar verildi. 28/04/2021
