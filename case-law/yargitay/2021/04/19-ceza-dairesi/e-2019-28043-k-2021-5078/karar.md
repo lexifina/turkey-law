@@ -1,0 +1,10 @@
+19. Ceza Dairesi 2019/28043 E. , 2021/5078 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 2.Fikrî ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+HÜKÜM : Düşme
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+5846 sayılı Kanun'un, 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanun ile değişik soruşturma ve kovuşturma usulünü düzenleyen 75. maddesindeki; "...71 ve 72. maddelerde sayılan suçlardan dolayı soruşturma ve kovuşturma yapılması şikayete bağlıdır. Yapılan şikayetin geçerli kabul edilebilmesi için hak sahiplerinin veya üyesi oldukları meslek birliklerinin haklarını kanıtlayan belge ve sair delilleri Cumhuriyet Başsavcılığına vermeleri gerekir. Bu belge ve sair delillerin şikayet süresi içinde Cumhuriyet Başsavcılığına verilmemesi halinde kovuşturmaya yer olmadığı kararı verilir...” şeklindeki düzenlemeye göre, temyiz eden meslek birliklerinin şikayet ve katılma dilekçelerine ekledikleri belge ve delillerin incelenmesi sonucunda;
+Şikayetçi ... Meslek Birliğinin yabancı meslek birliği GEMA ile "karşılıklı temsil sözleşmesi" imzaladığı, ancak suça konu yabancı eserlerin hak sahibi olan gerçek veya tüzel kişilerin şikayet ve temsil haklarını, adı geçen yabancı birliğe devrettiklerine dair hukuken geçerli ve yeterli belgeleri kanuni süresi içinde dosyaya sunamadığı,
+Şikayetçi ... Meslek Birliğinin, Merkez Müzik Grubu Tic. Ltd. Şti. ile "üyelik ve temsil sözleşmesi" imzaladığı, Merkez Müzik Grubu Tic. Ltd. Şti.'nin ise yabancı uyruklu Kobalt Musıc Publıshıng Lımıted ile "alt yayımcılık sözleşmesi" imzaladığı, ancak suça konu yabancı eserlerin hak sahibi olan gerçek veya tüzel kişilerin, şikayet ve temsil haklarını adı geçen yabancı meslek birliğine devrettiklerine dair hukuken geçerli ve yeterli belgelerin kanuni süresi içinde dosyaya sunulmadığı anlaşıldığından, 5320 sayılı Kanun'un 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nın 317. maddesi uyarınca, tebliğnameye aykırı olarak, şikayet eden Meslek Birlikleri vekilinin TEMYİZ İSTEMİNİN REDDİNE, 28/04/2021 tarihinde oy birliğiyle karar verildi.
