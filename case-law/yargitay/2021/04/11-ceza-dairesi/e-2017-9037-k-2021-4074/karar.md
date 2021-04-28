@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2017/9037 E. , 2021/4074 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+A) Sanık hakkında verilen hükmün açıklanmasının geri bırakılması kararına yönelik sanığın temyiz nedenlerinin incelenmesinde;
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların 5560 sayılı Kanun ile değişik 5271 sayılı CMK’nin 231/12. maddesi uyarınca temyizi mümkün olmayıp itiraz yoluna tabi olduğundan sanığın temyiz talebinin itiraz dilekçesi olarak kabulü ile merciinde incelenmek üzere dosyanın incelenmeksizin mahalline İADESİNE,
+B) Sanık hakkında 2010, 2011, 2012 takvim yıllarında sahte fatura düzenleme suçlarından verilen mahkumiyet hükümlerine yönelik sanığın temyiz nedenlerinin incelenmesinde;
+Aynı takvim yılı içinde birden fazla sahte fatura düzenleme eyleminin zincirleme suç oluşturduğu ve sanık hakkında her bir yıl için TCK'nin 43. maddesi hükümlerinin uygulanması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni sayılmamış, 5237 sayılı TCK'nin 53. maddesinin uygulanmasında, Anayasa Mahkemesi’nin 08.10.2015 tarihli, 2014/140 esas ve 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen diğer temyiz nedenlerinin reddine, ancak;
+Sanık hakkında "2010, 2011, 2012 takvim yıllarında sahte fatura düzenlemek" suçundan kamu davası açıldığı, "sahte fatura düzenlemek" ve "sahte fatura kullanmak" suçlarının birbirinden ayrı ve bağımsız suçlar oluşturduğu halde hüküm fıkrasında ayrıca "kullanmak" ibaresine yer verilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Kanunun 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından "kullanmak" ibaresinin çıkartılmak suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 28.04.2021 tarihinde oy birliği ile karar verildi.
