@@ -1,0 +1,16 @@
+1. Ceza Dairesi 2021/6195 E. , 2021/7793 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanığın adli sicil kaydında tekerrüre esas mahkumiyet hükmü olduğu halde, sanık hakkında tayin olunan cezaların 5237 sayılı TCK'nin 58/6. maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi gerektiğinin gözetilmemesi aleyhe temyiz olmadığından, bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak ;
+1) Ulusal Yargı Ağı Bilişim Sistemi (UYAP) aracılığıyla temin edilen kayıtlar ile dosya kapsamına göre, kısa kararın açıklandığı celsede ... E Tipi Kapalı Ceza İnfaz Kurumunda başka suçtan hükümlü olduğu anlaşılan sanığa savunmasının alındığı celsede duruşmadan bağışık tutulmak isteyip istemediği sorulmadan, son celseye getirtilmeden ya da SEGBİS sistemi aracılığıyla duruşmada hazır edilmeksizin hakkında mahkumiyet hükmü kurulması suretiyle, Avrupa İnsan Hakları Mahkemesinin (Ludi/İsviçre, B. No: 12433/86, 15/06/1992 P. 49/50; Artico/İtalya, B. No: 6694/74, 13/5/1980 P. 33; Sejdovic/İtalya, B. No: 56581/00, 1/3/2006 P. 81) kararlarında belirtildiği üzere savunma hakkı kısıtlanarak Avrupa İnsan Hakları Sözleşmesinin “Adil yargılanma hakkı” başlıklı 6. maddesine, Türkiye Cumhuriyeti Anayasası'nın “Hak arama hürriyeti” başlıklı 36. maddesi ile 5271 sayılı CMK'nin 193 ve 196. maddelerine muhalefet edilerek, sanığın savunma hakkının kısıtlanması,
+2) Mağdur ... hakkında düzenlenen ... Devlet Hastanesinin 27.12.2014 tarihli geçici raporunda mağdurda meydana gelen yaralanmanın basit tıbbi müdahale giderilebilir nitelikte olduğunun belirtilmesine rağmen aynı hastanenin ortopedi uzmanı tarafından düzenlenen raporda yaralanmanın basit tıbbi müdahale giderilebilir nitelikte olduğunun belirtildiği, bu hali ile mağdurun yaralanmasına ilişkin alınan raporlar arasında çelişki olduğu ve hem ... hakkında hem de mağdur ... hakkında
+
+düzenlenen raporların içeriklerinin yetersiz olduğu anlaşılmakla, mağdurlar ... ve ...'ya ait tüm tedavi evrakları, filmler, grafiler, geçici ve kat'i raporları ile birlikte en yakın Adli Tıp Kurumu Şube Müdürlüğüne sevkinin yapılarak, 5237 sayılı TCK’nin 86. ve 87. maddelerindeki tüm unsurları kapsayacak şekilde raporunun aldırılmasından sonra sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden yetersiz ve çelişkili raporlara dayanılarak yazılı şekilde eksik inceleme ile hüküm tesisi,
+3) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, CMUK'un 326/son maddesi uyarınca sanığın kazanılmış hakkının dikkate alınmasına, 28.04.2021 gününde oy birliğiyle karar verildi.
