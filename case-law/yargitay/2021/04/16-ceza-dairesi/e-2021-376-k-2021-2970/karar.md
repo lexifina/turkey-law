@@ -1,0 +1,11 @@
+16. Ceza Dairesi 2021/376 E. , 2021/2970 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Terör örgütüne üye olmamakla birlikte örgüt adına suç işlemek, Yetkili makamlardan izin almaksızın izinsiz patlayıcı madde bulundurmak, 2911 sayılı Kanuna muhalefet
+Hüküm : 1- İlk Derece Mahkemesince sanıkların TCK'nın 314/3. ve 220/6. maddeleri yollamasıyla 314/2, 220/6, 3713 sayılı Kanunun 5. maddesi, TCK'nın 62. maddeleri gereğince 3 yıl 1 ay 15 gün hapis cezası ile cezalandırılmaları, TCK'nın 58/9.maddesi gereğince mükerrirlere özgü infaz rejiminin ve denetimli serbestlik tedbiri ile TCK'nın 53. maddesi gereğince hak yoksunluğunun uygulanmasına dair kararı,
+2- İlk Derece Mahkemesince sanıkların TCK'nın 37/1 maddesi delaletiyle TCK'nın 174/1, 174/2, 3713 sayılı Kanunun 5. maddesi, TCK'nın 62, 52/2. maddeleri gereğince 4 yıl 2 ay hapis 100 TL adli para cezası ile cezalandırılmaları, TCK'nın 58/9. maddesi gereğince mükerrirlere özgü infaz rejiminin ve denetimli serbestlik tedbiri ile TCK'nın 53. maddesi gereğince hak yoksunluğunun uygulanmasına dair kararı,
+3- İlk Derece Mahkemesince sanık Hacı Özel hakkında 2911 sayılı Kanuna muhalefet suçundan açılan kamu davasının 6352 sayılı Kanunun 1/1-B maddesi gereğince ertelenmesine dair kararı
+
+Dosya incelenerek gereği düşünüldü:
+Sanıklar müdafiinin 03.03.2017 tarihli dilekçesinin eski hale getirme ve temyiz istemi niteliğinde olduğu, CMK'nın 42/1. maddesi uyarınca eski hale getirme isteğinin inceleme yetkisi bu taleple birlikte temyiz itirazları da yapılmış olduğundan Dairemize ait bulunup yerel mahkemece verilen 09.03.2017 tarihli ek karar hukuken geçersiz ve yok hükmünde olduğu kabul edilerek yapılan incelemede;
+Sanıklar müdafiine gerekçeli kararın usulüne uygun olarak tebliğ edildiği, ancak CMUK'nın 310. maddesinde belirlenen süreden sonra hükmü temyiz ettiği ve eski hale getirme sebebi de bulunmadığı anlaşıldığından, eski hale getirme ve temyiz talebinin, anılan Kanunun 317. maddesi uyarınca REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Bakırköy 2. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.04.2021 tarihinde oybirliğiyle karar verildi.
