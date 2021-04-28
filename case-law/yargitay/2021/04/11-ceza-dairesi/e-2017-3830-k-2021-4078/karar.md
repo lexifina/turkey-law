@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2017/3830 E. , 2021/4078 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Sanık hakkında 2010 ve 2011 takvim yıllarında sahte fatura kullandığı iddiasıyla açılan kamu davasında; vergi suçu ve ekindeki raporlarda 2010 yılında 2 mükelleften aldığı 54.909,00 TL miktarlı 8 fatura ile 2011 takvim yılında da 6 mükelleften 13 faturayı vergi indiriminde kullandığı, faturaları düzenleyen iki mükelefin sahte fatura düzenleyicisi olduğu yönünde haklarında vergi tekniği raporları düzenlendiği ancak diğer mükelleflerin faturalarının taklit edildiğinin tespit edildiği, sanığın suça konu olan faturaların gerçek bir ticari ilişkiye dayandığını, faturaları kendileini firma temsilcisi olarak beyan eden kişilerden aldıklarını, bedelini nakden ödediklerini savunması karşısında, suç unsurlarının ve maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından,
+1-Suça konu olan faturaları düzenleyen mükellefler hakkında sahte fatura düzenleme suçundan dava açılıp açılmadığının araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+2- Faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için;
+a) Faturayı düzenleyen şirkete ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgelerin; faturaları kullananlara ait yeterli mal girişi veya üretimi olup olmadığına ilişkin belgelerin getirtilmesi,
+b) Daha sonra, faturaları düzenleyen mükelefler ile kullanan mükellefin ticari defterleri ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+Sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken, delilleri serbestçe takdir etmek ilkesini uygulayan ceza hakimini bağlamayan Vergi Mahkemesi kararları ile bilirkişinin yetersiz bilirkişi raporuna dayanılarak eksik inceleme sonucu ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz talepleri bu nedenle yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 28.04.2021 tarihinde oy birliğiyle karar verildi.
