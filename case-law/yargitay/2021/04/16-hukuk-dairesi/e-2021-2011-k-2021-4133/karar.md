@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2021/2011 E. , 2021/4133 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Mahkemece yapılan araştırma ve incelemenin hüküm vermek için yeterli olmadığı belirtilerek; çekişmeli taşınmaz hakkında yöntemince mera araştırması yapılması, 3402 sayılı yasanın 14. maddesi uyarınca aynı çalışma alanı içinde zilyetlikle edinilebilecek taşınmaz mal miktarının göz önünde bulundurulması, bundan sonra toplanmış ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 111 ada 162 parsel sayılı taşınmazın kadastro tespitinin iptali ile mera vasfıyla sınırlandırılarak özel siciline yazılmasına karar verilmiş; hüküm, davalı ...vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 28.04.2021 gününde oybirliği ile karar verildi.
