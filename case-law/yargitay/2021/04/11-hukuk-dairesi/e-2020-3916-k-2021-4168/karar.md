@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2020/3916 E. , 2021/4168 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı İstanbul 10. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 18.10.2018 gün ve 2016/478-2018/1111 sayılı hükmün Yargıtayca incelenmesi davacı ... Bilgisayar Yazılım ve Özel Eğt. Hiz. San. ve Tic. A.Ş. vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın incelenmesinde, gerekçeli kararın ve davacı ... Bilgisayar Yazılım ve Özel Eğt. Hiz. San. ve Tic. A.Ş. vekilinin temyiz dilekçesinin davalı müflis Datron Bilg. San. ve Tic. Ltd. Şti.’ye T.K. m. 35’e göre tebliğ edildiği anlaşılmıştır.
+Kadıköy 1. Asliye Ticaret Mahkemesi’nin 2009/163 esas sayılı dosyasından 22.12.2009 tarihinde davalı Datron Bilg. San. ve Tic. Ltd. Şti.’nin iflasına karar verilmiştir. Kadıköy 3. İcra Müdürlüğü’nce, müflis davalı Datron Bilg. San. ve Tic. Ltd. Şti.’nin tasfiye işlerinin basit tasfiye usulü ile Kadıköy 3. İcra Müdürlüğü’nün 2009/57 iflas sayılı dosyası üzerinden İcra Dairesince yürütüldüğü dosyaya bildirildiğinden, gerekçeli karar ve davacı ... Bilgisayar Yazılım ve Özel Eğt. Hiz. San. ve Tic. A.Ş. vekilinin temyiz dilekçesinin Kadıköy 3. İcra Müdürlüğü’ne usulen tebliğ edilip, yasal süreler beklendikten sonra, herhalükarda davacı ... Bilgisayar Yazılım ve Özel Eğt. Hiz. San. ve Tic. A.Ş. vekilinin temyiz itirazlarının incelenmek üzere Dairemize gönderilmesi gerektiğinden, dosyanın mahalline geri çevrilmesine karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksik hususun tamamlanması için dava dosyasının mahkemesine GERİ ÇEVRİLMESİNE, 28.04.2021 tarihinde oybirliğiyle karar verildi.
