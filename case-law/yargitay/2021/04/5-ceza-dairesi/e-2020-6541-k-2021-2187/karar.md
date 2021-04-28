@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/6541 E. , 2021/2187 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Çarşamba Ağır Ceza Mahkemesiyle Uşak 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Paranın gönderildiği yerin uyuşmazlığın tarafı olmadığı gözetilerek yapılan incelemede; incelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çarşamba Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Uşak 3. Ağır Ceza Mahkemesinin 12/06/2020 gün ve 2020/143 E. 2020/95 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 28/04/2021 tarihinde oy birliğiyle karar verildi.
