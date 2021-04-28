@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2017/7726 E. , 2021/4075 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Vergi suçu raporunda sanığın iş yerindeki faaliyetini 13.06.2011 tarihinde terk ettiğinin belirtildiği; sanığın, iş yerini kapattığını beyan ettiği; 2008 takvim yılına ait defter ve belgelerin incelenmek üzere ibraz edilmesi için, istem yazısının ikamet adresinde mükellefin kendisine 01.02.2013 tarihinde tebliğ edildiği, sanığın kargaşa nedeniyle ibraz edemediğini beyanı karşısında, Vergi Usul Kanunu'nun 253. maddesine göre ilgili bulundukları yılı takip eden yıldan başlayarak beş yıl süre ile muhafaza edilmesi mecburiyeti bulunulan varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunulan defter ve belgelerin vergi incelemesi için istenmesine dair tebliğine rağmen yasal süresi içinde her hangi bir haklı mazeret belirtmeksizin ibraz etmediğinin ve iş yerinin kapalı olmasının anlaşılmasına göre sanığın sübut bulan defter ve belge gizleme suçundan mahkumiyeti yerine beraatine hükmedilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 28.04.2021 tarihinde oy birliğiyle karar verildi.
