@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2021/1860 E. , 2021/9440 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, hakaret, trafik güvenliğini tehlikeye sokma, görevi yaptırmamak için direnme
+
+Dosya incelenerek gereği düşünüldü:
+I- Görevi yaptırmamak için direnme suçundan verilen beraat kararına ilişkin sanığın temyiz isteminin incelenmesinde;
+Sanığın, hakkında verilen beraat kararını temyizde hukuki menfaatinin bulunmadığı ve gerekçeye yönelik de herhangi bir temyiz itirazı bulunmadığından, sanığın temyiz isteminin 1412 sayılı CMUK'nın 317. maddesi uyarınca isteme aykırı olarak REDDİNE,
+II- Hakaret suçundan kurulan mahkumiyet hükmüne ilişkin sanığın temyiz isteminin incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15/04/2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+III- Kamu malına zarar verme ve trafik güvenliğini tehlikeye sokma suçlarından kurulan mahkumiyet hükümlerine ilişkin sanığın ve müşteki vekilinin temyiz istemlerinin incelenmesinde;
+Kamu malına zarar verme suçu yönünden katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan ve 5271 sayılı CMK'nın 260/1. maddesi uyarınca hükmü temyiz hakkı bulunduğu belirlenen müşteki İçişleri Bakanlığının, duruşmadan usulüne uygun haberdar edilmediği, yapılan iade işlemi üzerine müşteki ... vekilinin 10/12/2020 tarihli dilekçesi ile hükmü temyiz ettiği anlaşılmakla, müşteki kurumun 5271 sayılı CMK'nın 260/1. madde ve fıkrası uyarınca yasa yollarına başvurma hakkı bulunduğu belirlenerek yapılan incelemede;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15/04/2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Kamu malına zarar verme suçu yönünden suçtan zarar gören kurumun duruşmadan haberdar edilip iddia ve delillerini sunma ve davaya katılma olanağı sağlanarak, sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, iddia hakkı kısıtlanmak suretiyle CMK’nın 233 ve 234. maddelerine aykırı davranılması,
+2- Sanığın kısa kararın açıklandığı 26/05/2015 tarihli oturumda, hakkında lehe hükümlerin uygulanmasına dair isteğinin, 5237 sayılı TCK'nın 50. maddesi uyarınca tayin olunan kısa süreli hapis cezasının seçenek tedbirlere çevrilmesi talebini de içerdiği halde, bu konuda olumlu yada olumsuz bir karar verilmemesi,
+Bozmayı gerektirmiş, sanığın ve müşteki vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan kamu malına zarar verme suçu yönünden diğer yönleri incelenmeyen hükümlerin bu sebeplerden dolayı kısmen istem gibi BOZULMASINA, 28/04/2021 gününde oy birliğiyle karar verildi.
