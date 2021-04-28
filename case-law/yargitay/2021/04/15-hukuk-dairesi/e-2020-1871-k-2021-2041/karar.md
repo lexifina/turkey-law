@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2020/1871 E. , 2021/2041 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi 27. Hukuk Dairesi
+
+Taraflar arasındaki itirazın iptali, alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik verilen hüküm davalı-karşı davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde asıl davada davalı-karşı davada davacı asil ... ve vekili Avukat ... ile asıl ve birleşen davada davalı vekili Avukat ...'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan davalı-karşı davada davacı asil ve ... ve taraf avukatlarının sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+K A R A R -
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddedeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 3.050,00 TL duruşma vekâlet ücretinin davalı-karşı davacıdan alınarak Yargıtay'daki duruşmada vekille temsil olunan davacı-karşı davalıya verilmesine,
+aşağıda yazılı onama harcının temyiz edenden alınmasına, 6100 sayılı HMK 373. madde hükümleri gözetilerek dosyanın ilk derece mahkemesine, karardan bir örneğin ise bölge adliye mahkemesi hukuk dairesine gönderilmesine, 28.04.2021 gününde oy birliğiyle karar verildi.
