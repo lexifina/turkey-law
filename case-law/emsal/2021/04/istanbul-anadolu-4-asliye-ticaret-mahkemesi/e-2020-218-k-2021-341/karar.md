@@ -1,0 +1,46 @@
+T.C. İstanbul Anadolu 4. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2020/207 Esas
+KARAR NO: 2021/459
+DAVA: İtirazın İptali (Ticari Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 18/06/2020
+KARAR TARİHİ: 29/06/2021
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ :
+Davacı vekili dava dilekçesinde özetle; Davalı şirketin davacı şirketten icraya konu faturalar karşılığında işletmesi için düzenli ve sürekli yemek aldığını, akabinde davalı tarafın süreç içerisinde davacı şirketten fatura ve sevk irsaliyesi ile kendisine telim edilen bakiye yemek bedeli olan alacağı ödemekten imtina ettiğini, Davalının ödemeden kaçınması nedeniyle alacağı temin için ------icra dosyası ile takip yapılmış ise de davalı şirket yapılan takibe süresinde itiraz ederek takibi durdurduğunu, bu nedenle için huzurdaki davayı açma gereğinin hasıl olduğunu, izah edilen nedenlerle icra takibine vaki itirazın iptali ile takibin devamına davalının %20 icra inkar tazminatına mahkum edilmesine, yargılama giderleri ile ücreti vekâletin davalı üzerinde bırakılmasına karar verilmesini talep ve dava etmiş, bu talebini duruşmada tekrar etmiştir.
+Taraflara tebligat yapılarak taraf teşkili sağlanmıştır.
+Davalı taraf duruşmaya gelmedeği gibi her hangi bir cevap vermeyerek davayı inkar yolunu seçmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE :Dava,taraflar arasında akdedilen ticari hizmet sözleşmesine dayalı kurulan açık hesap ilişkisinde muhtelif tarihli faturalar nedeni ile itirazın iptali istemine ilişkindir.
+İtirazın iptali davası icra takibine sıkı sıkıya bağlı, itiraz üzerine duran icra takibinin devam edebilmesini sağlayan ve takip hukuku içinde olmakla birlikte, maddi hukuk ilişkisinin incelenerek uyuşmazlığı kesin hükümle sonuçlandıran bir davadır. Davanın takibe bağlılığı alacağın miktarı bakımından söz konusu olduğu gibi alacağın kaynağı bakımından da geçerlidir.Bu noktada icra takip dosyası irdelendiğinde davacı tarafından davalı aleyhine genel haciz yolu ile icra takibine girişildiği,davalı borçluya-----tarihinde ödeme emrinin tebliğ edildiği, 7 günlük itiraz süresi içersinde ------ tarihinde davalı borca itirazı üzerine takibin durmasına karar verilmesi nedeni ile davacı tarafından eldeki davanın mahkememize ikame edildiği anlaşılmıştır.
+Açık hesap ilişkisi; önceki borçlar tahsil edilmemesine rağmen, taraflar arasındaki ticari ilişkinin devam etmesi durumudur. Açık hesap ilişkisinde, taraflar tek taraflı ya da karşılıklı olarak alacaklarını hesaba kaydedip belirli hesap dönemlerine bağlı kalmaksızın hesaplaşma yaptıklarından, bu ilişkiye TTK.’ndaki cari hesaba ilişkin hükümleri uygulanamaz.
+Davalı tarafından ibraz edilen borca itiraz dilekçesi irdelendiğinde davalının borcu bulunmadığından bahisle itiraz edildiği anlaşılmıştır.
+Türk Medeni Kanunun 6. maddesinde “Kanunda aksine bir hüküm bulunmadıkça, taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür.”
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun “İspat yükü” başlıklı 190. maddesinde ise bu düzenlemeye paralel hüküm ihdas edilmiştir. Anılan maddede “İspat yükü, kanunda özel bir düzenleme bulunmadıkça, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir.” denilmiştir.
+Doktrinde fatura; satılan emtia ve yapılan iş karşılığında müşterinin borçlandığı tutarı göstermek üzere emtiayı satan veya iş yapan tacir tarafından müşteriye verilen ticari vesikadır, tek başına mal veya hizmet verildiğini ispatlamaya yeterli değildir. Nitekim "bir akdin icra safhasına taalluk eden fatura, mutlaka mevcut ve evvelce tamamlanmış bir anlaşmaya dayalı olması gerektiğinden, bir icap bile değildir. Kaldı ki icabı reddetmemek kabul niteliğinde de değildir.-----
+Yine fatura sözleşmenin kurulması safhasıyla ilgili olmayıp ifasına ilişkin olduğundan öncelikle temel bir borç ilişkisinin bulunması gerekir.-------
+Davacının iddiaları ve davalının savunmaları bu esaslarda incelendiğinde takibe konu açık hesabın konusu teşkil eden faturalardaki isteminin haklılığını davacının davalıdan sadır irsaliye ve teslim fişi ile vb. somut yazılı belgelerle veya tarafların ticari defter ve kayıtları gibi kesin deliller ile ispat yükünü yerine getirmesi gerektiği anlaşılmıştır.
+6102 sayılı Türk Ticaret Kanunu'nun 18. Maddesi "Tacir, ... bu Kanun hükümleri uyarınca gerekli ticari defterleri tutmakla da yükümlüdür
+TTK'nun "Defter tutma yükümlülüğü" başlıklı 64/1 maddesi gereğince de;
+a)Her tacir, ticari defterleri tutmak ve defterlerinde, ticari işlemleriyle ticari işletmesinin iktisadi ve mali durumunu, borç ve alacak ilişkilerini ve her hesap dönemi içinde elde edilen neticeleri, bu Kanuna göre açıkça görülebilir bir şekilde ortaya koymak zorundadır.
+b)Ticari defterler, üçüncü kişi uzmanlara, makul bir süre içinde yapacakları incelemede işletmenin faaliyetleri ve finansal durumu hakkında fikir verebilecek şekilde tutulmalıdır.
+c)İşletme faaliyetlerinin oluşumu ve gelişmesi ticari defterlerden izlenebilmelidir."
+Yasal düzenlemeleri ile bir ticari işletmeyi, kısmen de olsa, kendi adına işleten kişi yani tacir ticari işletmesinin gerektirdiği ticari defterleri 6102 Sayılı TTK'nun 65 ve devamı maddelerine göre tutmak zorundadır.
+6102 sayılı TTK 83. Maddesine göre “Ticari uyuşmazlıklarda mahkeme, yabancı gerçek veya tüzel kişi bile olsalar, tarafların ticari defterlerinin ibrazına, resen veya taraflardan birinin istemi üzerine karar verebilir.”
+6100 sayılı HMK 222. maddesinin birinci fıkrasında “Mahkeme, ticari davalarda tarafların ticari defterlerinin ibrazına kendiliğinden veya taraflardan birinin talebi üzerine karar verebilir.” düzenlemeleri ile hem TTK hem de HMK düzenlemelere göre ticari davalarda uyuşmazlığın çözümü için tarafların talebi ile yada mahkemenin kendiliğinden ticari defterlerin incelenmesi amacı ile mahkemeye ibrazına karar verebileceği düzenlenmiştir.
+Yine Hukuk Muhakemeleri Kanunun------İkinci fıkrada belirtilen şartlara uygun olarak tutulan ticari defter kayıtlarının sahibi ve halefleri lehine delil olarak kabul edilebilmesi için, diğer tarafın aynı şartlara uygun olarak tutulmuş ticari defterlerindeki kayıtların bunlara aykırı olmaması veya diğer tarafın ticari defterlerini ibraz etmemesi yahut defter kayıtlarının aksinin senet veya diğer kesin delillerle ispatlanmamış olması gerekir.
+Diğer tarafın ikinci fıkrada yazılan şartlara uygun olarak tutulan ticari defterlerinin, ilgili hususta hiçbir kayıt içermemesi hâlinde ticari defterler, sahibi lehine delil olarak kullanılamaz. Bu şartlara uygun olarak tutulan defterlerdeki sahibi lehine ve aleyhine olan kayıtlar birbirinden ayrılamaz. Şeklindedir.
+Tarafların tacir olması nedeni ile ticari defter ve kayıtlar kesin delil teşkil ettiğinden taraf ticari defter ve kayıtlarının mali müşavir bilirkişiden hizmetin verilip verilmediği hususunun tespiti noktasında rapor tanzimi istenilmiştir.
+Bu noktada belirlenen inceleme günü davacı veekiline davalı şirkete ayrı ayrı tebliğ edilmiş ise de davalı tarafından ticari defter ve kayıtlar HMK 222.Madde ihtarına rağmen Mahkememize tevdi edilmemiştir.
+Mali Müşavir bilirkişinin raporu ile de taraflar arasında açık hesap ilişkisi bulunduğu, davacı ticari defterlerinde davalı adına açılmış muavin defterde davalı kayıtlarının tutulduğu, davacı ticari defterlerinde davacının takip tarihi itibari ile davalıdan---- alacaklı olduğu tespit edilmiştir.
+Yine davacı ile davalı arasında ---- dönemi için BA/BS formu mutabakat evrakının davalı kaşesi ve imzası olduğu ve bu mutabakatta davalının ----- bedelle mutabık olduğu beyan evrakı görülmüş ve bu hususa rapor içeriğinde yer verilmiş bilirkişi tarafından tanzim edilen rapor davalıya tebliğ edilmiş ancak davalı tarafından rapor içeriğine yönelen her hangi bir itiraz da ileri sürülmemesine göre davacı tarafından ikame edilen davanın kabulüne karar verilerek aşağıdaki şekilde hüküm tesis edilmiştir.
+H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere;
+Davanın KABULÜ ile;
+1a)Davalı borçlunun --- sayılı takip dosyasına vaki itirazının iptali ile takibin ---- asıl alacak üzerinden DEVAMINA,
+1b)--- asıl alacağının ---- İcra inkar tazminatının davalıdan tahsili ile davacıya ÖDENMESİNE,
+1c----- asıl alacağı takip tarihinden tahsil tarihine değin uyuşmazlığın ticari hizmet sözleşmesinden doğması nedeniyle 3095 sayılı yasa 2/2 maddesi gereğince değişen oranlarda avans faizi İŞLETİLMESİNE,
+2-Alınması gerekli 234,00 TL harçtan peşin alınan 58,53 TL harcın mahsubu ile bakiye 175,50 TL'nin davalılardan tahsili ile HAZİNEYE GELİR KAYDINA,
+Davacı tarafından yatırılan 58,53 TL harcın davalıdan alınarak DAVACIYA ÖDENMESİNE,
+3-Davacı tarafça sarf edilmiş, toplam 857,50 TL yargılama giderinin davalıdan alınarak DAVACI TARAFA VERİLMESİNE,
+4-Davacı taraf kendisini vekil ile temsil ettirdiğinden AAÜT uyarınca 3.426,00 TL vekalet ücretinin davalılardan alınarak DAVACI TARAFA VERİLMESİNE,
+5-Bakiye gider avansının karar kesinleştiğinde ve talep halinde yatırana İADESİNE,
+6-Arabulucuk gideri olan 1.320,00 TL'nin davalı taraftan alınarak HAZİNEYE İRAT KAYDINA,
+Dair, HMK 341. Md. Gereğince miktar itibari ile kesin olmak üzere davacı vekilinin yüzüne karşı verilen karar okunup, ana hatları ile anlatıldı. 29/06/2021
