@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2020/10473 E. , 2021/6719 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın davalı DSİ Genel Müdürlüğü yönünden husumet yokluğundan reddine, ... yönünden ise kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı ... vekilinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesinin 5. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte Büyükçekmece 4. Asliye Hukuk Mahkemesinin 2017/436 E. - 2018/394 K. sayılı kararının Yargıtay'ca incelenmesi davalı ... vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın davalı DSİ Genel Müdürlüğü yönünden husumet yokluğundan reddine, ... yönünden ise kabulüne ilişkin olarak verilen karara karşı davalı ... vekilince yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesinin 5. Hukuk Dairesince HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş, hüküm davalı ... vekilince temyiz edilmiştir.
+4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 14/3 maddesi uyarınca kamulaştırma davalarında paydaşlar arasında zorunlu dava arkadaşlığı yoktur.
+Karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanununun 362/1-a maddesi gereğince, miktarı veya her paydaş için değeri 72.070,00-TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamaz.
+Bu nedenle; davacı ... dışında kalan davacılar yönünden davalı idare vekilinin temyiz dilekçesinin reddine karar verildikten sonra, davacı ... yönünden yapılan incelemede;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, davanın DSİ Genel Müdürlüğü yönünden reddine, dava konusu ... Köyü 7964 parsel sayılı taşınmaza değer biçilmesinde ve bedelinin davalı ... Başkanlığından tahsiline ilişkin ilk derece mahkemesinde verilen karara karşı yapılan İstinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı ... Başkanlığının temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davalı ... Başkanlığından aşağıda yazılı kalan harcın alınmasına, peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 29/04/2021 gününde oybirliğiyle karar verildi.
