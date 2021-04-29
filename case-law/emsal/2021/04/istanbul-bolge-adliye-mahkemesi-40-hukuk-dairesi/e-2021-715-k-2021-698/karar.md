@@ -1,0 +1,18 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+40. HUKUK DAİRESİ
+TÜRK MİLLETİ ADINA
+BÖLGE ADLİYE MAHKEMESİ KARARI
+DOSYA NO : 2021/715
+KARAR NO : 2021/698
+İNCELENEN KARARIN
+MAHKEMESİ : İSTANBUL 1. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 16/12/2020
+NUMARASI : 2018/535 Esas - 2020/598 Karar
+DAVANIN KONUSU: Maddi Tazminat (Trafik Kazasından Kaynaklanan)
+KARAR TARİHİ: 29/04/2021
+Yukarıda yazılı İlk Derece Mahkemesi kararına karşı istinaf kanun yoluna başvurulması üzerine, Dairemiz Heyetince yapılan müzakere sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ Dava ve uyuşmazlık, 5684 sayılı Sigortacılık Kanunu'nun 14. maddesi ve TBK'nın 54. maddesi kapsamında yaralamalı trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
+İlk Derece Mahkemesince; "Davanın kabulü ile; geçici iş göremezlikten kaynaklanan 8.893,44 TL ve daimi iş göremezlikten kaynaklanan 21.997,90 TL olmak üzere toplam 30.891,34 TL'nin 06/10/2015 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, karar tarihinde yürürlükte bulunan Harçlar Tarifesi gereğince hesaplanan 2.110,14 TL nispi karar harcının, 68,31 TL peşin harç ve 95,27 TL ıslah harcı toplamı 163,58 TL harçtan mahsubu ile noksan kalan 1.946,56 TL harcın davalıdan tahsili ile hazineye gelir kaydına, " karar verilmiştir.Bu karara karşı, davalı vekili istinaf kanun yoluna başvurmuştur. İstinaf kanun yoluna başvuran davalının, 492 sayılı Harçlar Kanunu uyarınca işlemin yapılmasından önce peşin ödenmesi gereken 552,53 (30.891,34X068,31/4=552,53) TL istinaf nispi karar ve ilam harcından 105,50 TL yatırdığı anlaşılmıştır.HMK'nın 344. maddesinde "İstinaf dilekçesi verilirken istinaf kanun yoluna başvurma harcı ve tebliğ giderleri de dahil olmak üzere tüm giderler ödenir. Bunların hiçbiri ödenmediği veya eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren mahkeme tarafından verilecek bir haftalık kesin süre içerisinde tamamlanması, aksi halde başvurudan vazgeçilmiş sayılacağı hususu başvuruna yazılı olarak bildirilir. Verilen kesin süre içerisinde harç ve giderler tamamlanmadığı takdirde, mahkeme başvurunun yapılmamış sayılmasına karar verir. Bu karara karşı istinaf yoluna başvurulması halinde, 346. maddenin ikinci fıkrası hükmü kıyas yoluyla uygulanır" hükmü yer almaktadır.492 sayılı Harçlar Kanunu'na bağlı (I) sayılı tarifenin yargı harçları başlığını taşıyan bölümünün karar ve ilam harcı başlıklı III. kısmının 1. fıkrasında, konusu belli bir değerle ilgili bulunan davalarda esas hakkında karar verilmesi halinde hüküm altına alınan anlaşmazlık konusu değer üzerinden tarifede gösterilen oranda nispi karar ve ilam harcı; 2-a fıkrasında ise, 1. fıkra dışında kalan davalarla, taraf teşkiline imkan bulunmayan davalarda verilen esas hakkındaki kararlar ve davanın reddi kararlarında maktu karar ve ilam harcı; IV. kısmında da, istinaf başvuru harcı alınacağı hükme bağlanmıştır. Yukarıda açıklamalar doğrultusunda; istinaf başvurusunda bulunan davalının HMK'nın 344. maddesi uyarınca eksik yatırılan 447,03 (yatırılması gereken 552,53-yatırılan 105,50=447,03) TL nispi karar ve ilam harcının bir haftalık kesin süre içerisinde tamamlanması, aksi halde başvurudan vazgeçmiş sayılacağına ilişkin muhtıra tebliğ edilerek, süresinde harcın yatırılmaması halinde İlk Derece Mahkemesince istinaf başvurusunun yapılmamış sayılmasına karar verilmesi, yatırılması halinde ise dosyanın istinaf incelenmesi için dairemize gönderilmesi gerektiğinden, Mahkemesine geri çevrilmesine karar verilmiştir.
+KARAR : Gerekçesi yukarıda açıklandığı üzere;Yukarıda esas ve karar numarası belirtilen dava dosyasının, HMK'nın 352. maddesi uyarınca Mahkemesine GERİ ÇEVRİLMESİNE, Dosya üzerinde yapılan inceleme sonucunda, HMK'nın 352. maddesi uyarınca kesin olmak üzere, oy birliği ile karar verildi.29/04/2021
