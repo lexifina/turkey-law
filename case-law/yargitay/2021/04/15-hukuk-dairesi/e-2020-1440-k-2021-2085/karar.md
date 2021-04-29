@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2020/1440 E. , 2021/2085 K.
+
+"İçtihat Metni"MAHKEMESİ:... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki asıl davada alacak, birleşen davada itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın asıl davanın kısmen kabulüne, birleşen davanın reddine yönelik verilen hüküm taraf vekilleri tarafından duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde asıl davada davalılar birleşen davada davacılar vekili Av. ... geldi. Tebligata rağmen başka gelen olmadığından duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçeleri süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+K A R A R -
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle ileri sürelen temyiz sebeplerine göre delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, Yargıtay duruşmasında vekille temsil olunmayan asıl davada davacı birleşen davada davalı ... yararına vekalet ücreti takdirine yer olmadığına, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine, 29.04.2021 gününde oy birliğiyle karar verildi.
