@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/6784 E. , 2021/2209 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Silivri 3. Asliye Ceza Mahkemesiyle Karşıyaka 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Silivri 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karşıyaka 7. Asliye Ceza Mahkemesinin 21/01/2020 gün ve 2019/1121 E. 2020/20 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/04/2021 tarihinde oy birliğiyle karar verildi.
