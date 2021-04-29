@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2021/1120 E. , 2021/4219 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarıda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dava konusu 128 ada 9 parsel sayılı taşınmazın kadastro tespit tutanağının edinme sebebi sütununda, tespite esas alınan 10.08.1936 tarih 98 nolu tapu kayıt maliklerinin bir kısmının nüfus yazımından önce öldükleri belirtilmek suretiyle tespiti yapılmış olup, anılan tapu kaydının iskanen oluştuğu anlaşıldığına göre, iskan kaydının oluştuğu tarih itibariyle maliklerinin sağ olmaları ve nüfusa kaydedilmiş olmaları gerektiğinden;
+1- Öncelikle dayanak tapu kaydının bir örneği ile tapu maliklerinden 1976 yılında ölen Hasibe Kıran’ın nüfus kaydı da eklenmek suretiyle, bu tapu kaydının dayanağı olan iskan kayıt ve belgelerinin Tapu Müdürlüğü, Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığı ve ve Devlet Arşivleri Genel Müdürlüğünden ayrı ayrı istenilmesi,
+2- Bu yolla getirtilen kayıt ve belgelerin birer örneği ile yine tapu kaydı ve tapu maliklerinden Hasibe Kıran’ın nüfus kaydının örneği de eklenerek, Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü' nden diğer tapu maliklerinin nüfus kayıtlarının istenilmesi, dosyanın geçirdiği safahat ta dikkate alınarak, yapılacak yazışmaların ve gelen yazı cevaplarının ilgili hakim tarafından bizzat kontrol edilerek eksikliğe sebebiyet verilmemesi, tüm kayıt ve belgelerin dosya arasına getirtilmesinden sonra karar düzeltme incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 29.04.2021 gününde oybirliğiyle karar verildi.
