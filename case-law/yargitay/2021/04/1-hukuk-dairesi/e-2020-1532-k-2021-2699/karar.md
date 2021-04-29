@@ -1,0 +1,9 @@
+1. Hukuk Dairesi 2020/1532 E. , 2021/2699 K.
+
+"İçtihat Metni"MAHKEMESİ : ADANA BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+Taraflar arasındaki davadan dolayı Adana Bölge Adliye Mahkemesi 1. Hukuk Dairesi’nden verilen 07/11/2019 gün ve 2019/986 Esas-2019/1190 karar sayılı kararın Yargıtayca incelenmesi davacı Hazine vekili tarafından istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+
+-KARAR-
+1-)Dava konusu Hatay İli, Reyhanlı İlçesi, Göverada Mahallesinde kain 21 parsel sayılı taşınmazın ifrazı ile oluşan 36, 37, 38 ve 39 parsel sayılı taşınmazın ilk kez tapuya tesciline dayanak olan tapulama, kadastro tutanaklarının, bu tapulama, kadastro tutanaklarının dayanak belgelerinin, ilgililerinin hangi devletin vatandaşlığında olduklarına ve kimlik bilgilerine dair Tapu Sicil Müdürlüğündeki belgelerin, söz konusu taşınmazların tapuya ilk tescili tarihinden itibaren davalı ...’na temlikine kadar yapılan tüm taşınmaz devir ve temliklerini eksiksiz gösteren Tapu Sicil Müdürlüğünce düzenlenen resmi senetlerin (...’na yapılan temlik dahil), bu resmi senetlerde vekaletnameye dayanarak yapılmış işlem var ise tüm bu dayanak vekaletnamelerin her sayfasının okunaklı, sayfaların tamamını eksiksiz gösteren belgeler ile ifraz, ada, parsel numarası değişikliği, imar uygulaması, kamulaştırma şerhi ya da işlemi gibi gördüğü tüm işlemleri ve bu işlemlerin tarihlerini, taraflarını gösteren belgelerin dayanak ve ilgili belgeleri de dahil her sayfa okunaklı, sayfaların tamamını eksiksiz gösteren fotokopilerin,
+2-)Reyhanlı Tapu Sicil Müdürlüğü’nün 10/07/1997 tarihli, 980 yevmiye numaralı “Tapu Sicil Müdürlüklerince Düzenlenen Resmi Senet” başlıklı satış işlemine dair belgenin (satıcı ...,, alıcılar ... evlatları ...,...,...,..., ve ...,..., görünmektedir) her sayfasının okunaklı, sayfaların tamamını eksiksiz gösteren fotokopilerin gönderilmesi için Mahkemesi’ne GERİ ÇEVRİLMESİNE, 29/04/2021 tarihinde oybirliğiyle karar verildi.
