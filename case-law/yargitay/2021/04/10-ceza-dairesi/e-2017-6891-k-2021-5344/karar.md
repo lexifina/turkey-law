@@ -1,0 +1,18 @@
+10. Ceza Dairesi 2017/6891 E. , 2021/5344 K.
+
+"İçtihat Metni"Mahkeme : NİĞDE 1. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkumiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesinde yer alan “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir...” şeklindeki düzenleme ve TCK‘nın 52/4. maddesinde yer alan “...ödenmeyen adli para cezasının hapse çevrileceği belirtilir.” ibaresi birlikte dikkate alındığında, mevcut yasal düzenlemelerle çelişmediği ve infazı kısıtlamadığı halde tebliğnamenin “ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına” kısmının hüküm fıkrasından çıkartılmasına ilişkin görüşe iştirak edilmemiştir.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipinin doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-)Hükmedilen gün para cezasının adli para cezasına çevrilmesine karar verilmesi sırasında uygulanan kanun maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine aykırı davranılması,
+2-)TCK'nın 53. maddesinin uygulanması ile ilgili olarak hükümden sonra 15/04/2020 tarihinde yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile yapılan değişiklikler nedeniyle sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+3-)Kayseri Kriminal Polis Laboratuvarı'nda bulunan suça konu uyuşturucu maddeden alınan tanık numunelerin 5237 Sayılı TCK’nın 54/4 maddesi uyarınca müsaderesine karar verilmesi gerektiği gözetilmeden, numune uyuşturucunun imhası için karar kesinleştiğinde karardan bir suretin Kayseri Polis Kriminal Laboratuarına gönderilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz istemi bu nedenlerle yerinde görülmüş olduğundan, CMK'nın 302. maddesi gereğince hükmün BOZULMASINA, ancak bu aykırılıkların yeniden duruşma yapılmaksızın aynı Kanunun 303. maddesi gereğince düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesi hükmünün;
+1-)Hükmün gün adli para cezasının paraya çevrildiği bölümde bulunan “bir gün karşılığı adli para cezasının 20 TL olarak tespiti ile” ibaresinden önce gelmek üzere “TCK’nın 52/2. maddesi gereğince” ibaresinin eklenmesi,
+2-)TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesi'nin 08/10/2015 tarihli iptal kararından ve 7242 sayılı Kanun'un 10. maddesinde yapılan değişiklikten sonra oluşan durumuna göre, sanık hakkında, TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması,
+3-)Hüküm fıkrasının 3. maddesinde yer alan “Karar kesinleştiğinde ekspertiz raporu ile alıkonulan uyuşturucu madde numunelerini imhası için müzekkere yazılmasına” ibaresinin çıkartılarak yerine “Kayseri Polis Kriminal Laboratuarınca inceleme sonucu alıkonılan şahit numunenin, 5237 sayılı TCK.nun 54. maddesi gereğince müsaderesi ile imhası için karar kesinleştiğince Kayseri Polis Kriminal Laboratuarına karar örneğinin eklenerek müzekkere yazılmasına" ibaresinin eklenmesi,
+Suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 29.04.2021 tarihinde oy birliği ile karar verildi.
