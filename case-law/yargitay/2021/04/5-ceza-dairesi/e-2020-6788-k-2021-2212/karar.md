@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/6788 E. , 2021/2212 K.
+
+"İçtihat Metni"Hükümlü veya tutuklunun kaçması suçundan sanık ... hakkında yapılan yargılama sırasında; Gümüşhacıköy Asliye Ceza Mahkemesiyle Silivri 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Gümüşhacıköy Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silivri 5. Asliye Ceza Mahkemesinin 16/01/2020 gün ve 2019/322 E. 2020/51 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/04/2021 tarihinde oy birliğiyle karar verildi.
