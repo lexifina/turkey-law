@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/6781 E. , 2021/2206 K.
+
+"İçtihat Metni"Karşılıksız çek düzenleme suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 11. İcra Ceza Mahkemesiyle Afyonkarahisar 2. İcra Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 11. İcra Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Afyonkarahisar 2. İcra Ceza Mahkemesinin 09/05/2019 gün ve 2018/1163 E. 2019/474 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/04/2021 tarihinde oy birliğiyle karar verildi.
