@@ -1,0 +1,42 @@
+T.C. ANKARA 9. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+T.C.
+ANKARA
+9. ASLİYE TİCARET MAHKEMESİ GEREKÇELİ KARAR
+
+ESAS NO : 2020/336 Esas
+KARAR NO : 2021/289
+
+DAVA : İtirazın İptali (Bankacılık İşlemlerinden Kaynaklanan)
+DAVA TARİHİ : 23/07/2020
+KARAR TARİHİ : 29/04/2021
+KARAR YAZIM TARİHİ : 03/05/2021
+
+Mahkememizde görülmekte olan İtirazın İptali (Bankacılık İşlemlerinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+DAVA:
+Davacı vekili dava dilekçesinde özetle; Müvekkili banka ile ... Elektrik İnş.San. Ve Tic.Ltd.Şti. arasında bağıtlanan 24.02.2017 tarihli genel kredi sözleşmesi gereğince, borçlu ... Elektrik İnş.San. Ve Tic.Ltd.Şti. 'e kredi kullandırıldığını, Davalı ...'ın 600.000,00-TL tutara kadar müteselsil kefaletle sorumlu olmak kaydıyla söz konusu kredi sözleşmesine kefalet verdiğini, ...'ın sözleşmenin imza edildiği tarihte ... Elektrik İnş.San. Ve Tic.Ltd.Şti. 'nin yetkilisi/ortağı olup ticari krediye müteselsil kefaletle kredi verildiğini, Sözleşme borçlusu ... Elektrik İnş.San. Ve Tic.Ltd.Şti.'nin sözleşme hükümlerini yerine getirmemesi ve biriken borçlarını ödememesi nedeniyle, Ankara ... Noterliği'nin 06.08.2019 tarih ve ... yev. numaralı hesap kat ve borcu ödeme ihtarnamelerinin hem asıl borçluya hem kefilllere gönderildiğini, Borçlunun sözleşme hükümlerini yerine getirmemesi ve biriken borçlarını ödememesi nedeniyle borçlu ve kefilleri aleyhine ... Müdürlüğü'nün ... E. Sayılı dosyası ile takip başlatıldığını, ... Müdürlüğü'nün ... E. Sayılı dosyası ile başlatılan takipte; 56.841,64-TL Asıl alacak, 3.009,19-TL İşlemiş faiz, 339,19-TL BSMV Alacağı, + _127,30-TL_Yapılandırma Komisyonu olmak üzere toplam 60.317,32 - TL Tutarındaki toplam alacağın tahsilde tekerrür olmamak şartıyla takip tarihinden itibaren Asıl alacağa (ASIL ALACAK) - YILLIK (%23,40) oranında ve değişen oranlarda işleyecek Sabit Oranlı Faizi, işleyecek faizin %5 i oranında BSMV'si ile icra gideri ve vekalet ücreti ile birlikte tahsilinin talep ediliğini, (Fazlaya dair ve faiz oranlarındaki artıştan doğan talep hakkımız saklıdır)TBK. 100.mad. gereğince kısmi ödemeler öncelikle varsa işlemiş faiz, masraf ve ferilere mahsup edileceğini, ...; 600.000,00-TL'YE KADAR MÜTESELSİL KEFİL OLMAK KAYDIYLA, ÖMER ÜNAL; 600.000,00-TL'YE KADAR MÜTESELSİL KEFİL OLMAK KAYDIYLA, Ödeme emrini tebliğ alan davalı ...'ın 27.09.2019 tarihinde borca haksız şekilde itiraz ettiğini, İcra Müdürlüğü tarafından 30.09.2019 tarihli tensip ile takibin borçlu ... yönünden durdurulduğu... Hususları belirtilerek ; fazlaya ilişkin her türlü talep ve dava hakları saklı kalmak kaydıyla; Öncelikle kötüniyetli olarak takibi sürüncemede bırakmak isteyen davalılar hakkında teminatsız olarak ihtiyati haciz kararı verilmesini, Bilahare yapılacak olan yargılama sonucunda davamızın KABULÜ ile davalının Ankara ... İcra Müdürlüğünün ... E. sayılı dosyasına yapılan itirazının iptali ile takibin takip talebinde yazılı şartlarla devamına; Davalı kötüniyetli itirazı ile alacağın tahsilini geciktirdiğinden itiraza konu alacağın %20‘sinden aşağı olmamak üzere İCRA İNKAR tazminatına mahkum edilmesine, yargılama giderleri ile vekalet ücretinin davalıya yükletilmesine karar verilmesi talep edilmiştir.
+CEVAP:
+Davalı davaya cevap vermemiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ, GEREKÇE VE KABUL:
+Dava, dava dışı borçluya davacı banka tarafından kullandırılan kredi sözleşmesine istinaden davalı kefile yönelik takibe itirazın iptali isteminden ibarettir.
+Davacı taraf, müvekkili banka ile dava dışı ... Elektrik... Ltd Şti arasında 24/02/2017 tarihli genel kredi sözleşmesi imzalanarak dava dışı asıl borçluya kredi kullandırıldığını, davalı ...'ın ise bu krediye 600.000,00 TL'ye kadar müteselsil kefalet ile kefalet verdiğini, borcun ödenmemesi nedeniyle ... Müdürlüğü'nün 20109/12747 esas sayılı dosyasında takibe geçildiğini, davalının haksız itirazı ile takibin durduğunu ileri sürmektedir.
+Davalı taraf davaya cevap vermemiştir.
+Mahkememizce davacı delilleri toplanarak banka şubesinde yerinde bilirkişi incelemesi yaptırılmasına karar verilmiş, bankacı bilirkişi Ayşe Serpil ATAMAN'ın dosyaya sunduğu 15/03/2021 tarihli bilirkişi raporunda özetle; Davaya konu uyuşmazlığından dava dışı firmaya davalının kefaleti ile kullandırılan taksitli ticari kredi alacağının tahsili amacıyla başlatılan icra takibine vaki itirazın iptali talebinden kaynaklandığını, davacı banka ile dava dışı firma arasında imzalanan 24.02.2017 tarihli 500.000,00 TL limitli Genel Kredi Sözleşmesi'ne ve davalı ...'ın 600.00,00 TL lik kefaletine istinaden, dava dışı firmaya davacı Bankanın Kazımkarabekir Şubesi nezdinde taksitli ticari kredi tahsis edildiğini, 55.213,13 TL Asıl alacak, 1.782,67 TL İşlemiş faizi, 89,13 TL %5 BSMV, Toplam 57.084,13 TL alacağını, 127,30 TL 'nin belgelendirilmesi halinde yapılandırma komisyonunu( davacı banka şubesince tarafıma belgelendirilmeyen) , Takip tarihi itibariyle 55.213,13 TL olan asıl alacak kısmına ise takip tarihinden tahsiline kadar geçen günler için % 20.15 temerrüt faizi ve faizin % 5 gider vergisiyle hesaplanacak tutarın talep edilebileceğinin bildirildiği görülmüştür.
+Tüm dosya kapsamı ve deliller, banka kayıtları, bilirkişi incelemesi kapsamı, icra takip dosyası hep birlikte değerlendirildiğinde; Davaya konu uyuşmazlığın dava dışı firmaya davalının kefaleti ile kullandırılan taksitli ticari kredi alacağının tahsili amacıyla başlatılan icra takibine vaki itirazın iptali talebinden kaynaklandığı, davacı banka ile dava dışı firma arasında imzalanan 24.02.2017 tarihli 500.000,00 TL limitli Genel Kredi Sözleşmesi'ne ve davalı ...'ın 600.00,00 TL lik kefaletine istinaden, dava dışı firmaya davacı Bankanın Kazımkarabekir Şubesi nezdinde taksitli ticari kredi tahsis edildiği, kredinin asıl borçlu dava dışı ... Elektrik... Şİrketi tarafından ödenmemesi üzerine usulünce ihtarnameler gönderilerek borçlular hakkında ... Müdürlüğü'nün ... esas sayılı dosyasında takip başlatıldığı, davalı kefilin takibe itiraz ettiği, bankacı bilirkişi tarafından düzenlenen bilirkişi raporu kapsamına göre davacı bankanın davalı kefilden 55.213,13 TL Asıl alacak, 1.782,67 TL İşlemiş faizi, 89,13 TL %5 BSMV, Toplam 57.084,13 TL alacağı bulunduğu, 127,30 TL yapılandırma komisyonunu ise davacı bankanın belgelendirilemediği, takip tarihi itibariyle 55.213,13 TL olan asıl alacak kısmına ise takip tarihinden tahsiline kadar geçen günler için % 20.15 temerrüt faizi ve faizin % 5 gider vergisiyle hesaplanacak tutarı talep edebileceği, davalı kefilin TBK 583 maddesi uyarınca düzenlenen kefalet sözleşmesinin geçerliliğine yönelik şekil şartlarının verdiği kefalet yönünden taşıdığı, kefalet sözleşmesinin geçerli olduğu açıkça anlaşılarak davanın kısmen kabulüne yönelik aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-Davanın KISMEN KABULÜNE,
+Davalının ... Müd.'nün ... esas sayılı takip dosyasına vaki itirazının iptali ile takibin, 55.213,13 TL asıl alacak, 1.782,67 TL işlemiş faiz, 89,13 TL %5 BSMV olmak üzere toplam 57.084,13 TL alacak üzerinden devamına,
+Fazlaya ilişkin istemin reddine,
+Asıl alacağa (55.213,13 TL) takip tarihinden geçerli olmak üzere %20,15 temerrüt faizi ile faizin %5'i gider vergisi yürütülmesine,
+Hükmedilen alacağın (57.084,13 TL) %20'si oranında taktir edilen icra inkar tazminatının davalıdan alınarak davacıya verilmesine,
+Bu karar nedeniyle alınması gerekli 3.899,42 TL harçtan peşin alınan 728,48 TL harcın mahsubu ile bakiye 3.170,94 TL. harcın davalıdan alınarak hazineye gelir kaydına,
+HUAK 18A/13 maddesi ile HUAK yönetmeliği 26/2 maddesi gereğince yargılama giderlerinden sayılan 1.320,00 TL zorunlu arabuluculuk giderinin davalıdan tahsili ile hazineye irat kaydına,
+Davacı iş bu davada kendisini vekil ile temsil ettirdiğinden AAÜT gereğince hesaplanan 8.220,94 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+Davacı tarafından yapılan 1.051,00 TL yargılama gideri ile 54,40 TL başvurma, 728,48 TL peşin harç toplamı 3.611,42 TL yargılama giderinin davalıdan alınarak davacıya verilmesine, artan kısmın davacı üzerinde bırakılmasına,
+Davacı tarafından yatırılan ve kullanılmayan gider avansının karar kesinleştiğinde davacıya İADESİNE,
+Davalı tarafından yapılan yargılama gideri bulunmadığından bu konuda karar verilmesine yer olmadığına,
+Dair, Davacı Vekili Av. ... ...'ın yüzlerine karşı kararın tebliğinden itibaren 2 haftalık süre içerisinde Ankara Bölge Adliye Mahkemesinde İstinaf yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.29/04/2021
+
+Katip ...
+
+Hakim ...
