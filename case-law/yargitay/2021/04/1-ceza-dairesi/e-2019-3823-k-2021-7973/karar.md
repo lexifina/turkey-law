@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2019/3823 E. , 2021/7973 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+30.10.2019 tarihli ve 94660652-105-34-14845-2019-Kyb sayılı kanun yararına bozma istem yazısında ve Yargıtay Cumhuriyet Başsavcılığının 06.11.2019 tarihli ve 2019/106085 sayılı tebliğnamesinde hükümlü ... hakkında düzenlendiği bildirilen Kocaeli Cumhuriyet Başsavcılığının 12.02.2019 tarihli ve 2019/5-1122, 1123 sayılı müddetnamenin ...’e ait olmayıp hükümlü ...’ya ait olduğu gibi bu müddetnameye itiraz edeninde hükümlü ... vekili olduğu, itiraz üzerine verilen ... 14. Ağır Ceza Mahkemesinin 15/05/2019 tarihli ve 2015/241 esas, 2017/165 sayılı ek kararın ve bu karara karşı yapılan itiraz üzerine verilen ve kanun yararına bozmaya konu yapılan ... 15. Ağır Ceza Mahkemesinin 12/06/2019 tarihli ve 2019/714 değişik iş sayılı kararının da hükümlü ... ile ilgili olduğu anlaşılmakla;
+Kanun yararına bozma isteminin hangi hükümlü hakkında verilen karara ilişkin olarak yapıldığı konusunda oluşan tereddütün giderilmesini temin amacıyla dosyanın gereği yapılmak üzere Adalet Bakanlığı Ceza İşleri Genel Müdürlüğüne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30/04/2021 gününde oy birliğiyle karar verildi.
