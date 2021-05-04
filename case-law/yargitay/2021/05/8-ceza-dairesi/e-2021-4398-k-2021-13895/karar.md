@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2021/4398 E. , 2021/13895 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Tüm dosya kapsamına göre; sanığın kayınbabasından kalan suça konu tabancayı eve getirdiğinin anlaşılması karşısında; sanığın 6136 sayılı yasanın 13/1. maddesi uyarınca cezalandırılması yerine 6136 sayılı yasanın 13/3. maddesi uyarınca cezalandırılmasına karar verilmesi;
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. ve 326/son maddeleri gereğince, BOZULMASINA, 04.05.2021 gününde oybirliğiyle karar verildi.
