@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2020/12854 E. , 2021/14061 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hükümlü veya tutuklunun kaçması
+HÜKÜM : Beraat
+Gereği görüşülüp düşünüldü:
+Dosya kapsamına göre, sanığın hükümlü bulunduğu Torbalı Açık Ceza İnfaz Kurumundan 27.08.2015-31.08.2015 tarihleri arasında 4 günlük özel izne ayrıldığı, izin bitiminden sonraki 2 günlük süre içinde de kuruma dönmediği, çıkarılan yakalama emrine istinaden 15.10.2015 tarihinde yakalanarak infaz kurumuna teslim edildiği anlaşılması karşısında; 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun ''izinden dönmeme, geç dönme'' başlıklı 97. maddesinde yer alan ''İzinden dönmeyen veya iki günden fazla bir süre geçtikten sonra dönen hükümlüler hakkında Türk Ceza Kanununun 292 nci ve izleyen maddelerinde yazılı hükümler uygulanır." şeklindeki düzenleme uyarınca sanığın mahkumiyeti yerine beraatine karar verilmesi yasaya aykırı,
+Kabule göre de; Dairemizin 2020/2463 Esas sayılı dosyasında 01.10.2020 tarihli kararla, somut norm denetimi yoluyla iptal istemli başvuru üzerine Anayasa Mahkemesinin 14.01.2021 gün ve 2020/81 Esas, 2021/4 sayılı Kararı ile 5271 sayılı Ceza Muhakemesi Kanununa 17.10.2019 tarih ve 7188 sayılı Kanunun 31. maddesiyle eklenen geçici 5. maddesinin "01.01.2020 tarihi itibariyle... hükme bağlanmış ve kesinleşmiş dosyalarda .... basit yargılama usulü uygulanmaz" bölümündeki hükme bağlanmış" ibaresinin Anayasanın 38. maddesine aykırı olduğuna ve iptaline karar verilmiştir.
+2709 sayılı Türkiye Cumhuriyeti Anayasasının 38. maddesinde suçun kanuniliği ve cezanın kanuniliği güvence altına alınmıştır. Avrupa İnsan Hakları Sözleşmesinin 7/1. maddesinde de aynı güvencelere yer verilerek "lehe kanunun uygulanması ilkesi" benimsenmiştir.
+Maddi ceza hukukuna ilişkin hükümler içeren basit yargılama usulünün "hükme bağlanmış dosyalarda" uygulanmasını engelleyen 5271 sayılı CMK.nın geçici 5. maddesinin (d) bendindeki "hükme bağlanmış" ibaresinin basit yargılama usulü yönünden Anayasa Mahkemesi tarafından iptal edilmesi nedeniyle temyiz davasına konu dosyalarda lehe hükümler içeren CMK.nın 251/3. maddesinin uygulanması imkanının doğması ve bu konuda mahkemesince yeniden değerlendirme yapılması zorunluluğu,
+
+Bozmayı gerektirmiş, Üst Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 04.05.2021 gününde oybirliğiyle karar verildi.
