@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2020/12164 E. , 2021/6984 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesi
+
+Taraflar arasındaki 4721 sayılı TMK'nın 1007. maddesi uyarınca tazminat davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı Hazine ile ihbar olunanlar vekillerinin istinaf başvuruları üzerine İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesince ihbar olunanlar vekilinin istinaf isteminin reddine, davalı Hazine vekilinin istinaf isteminin kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı kaldırılarak yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacılar vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, 4721 sayılı TMK'nın 1007. maddesi uyarınca tazminat istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, ihbar olunanlar vekili tarafından yapılan istinaf başvurusunun istinaf etme hakkı bulunmadığından reddine, davalı Hazine vekilinin istinaf başvurusunun ise kabulü ile İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesince ilk derece mahkemesi kararı kaldırılmak suretiyle yeniden esas hakkında karar verilmiş olup; hüküm, davacılar vekilince temyiz edilmiştir.
+Dosyadaki bilgi ve belgelere, kararın dayandığı gerekçelere göre; tapu memurlarının eylemi ile meydana gelen zarar arasında uygun illiyet bağının mevcut olduğu kanaatiyle davanın kabulüne ilişkin ilk derece mahkemesinden verilen karara karşı, ihbar olunanlar vekili tarafından yapılan istinaf başvurusunun istinaf etme hakları bulunmadığından reddine, davalı Hazine vekilinin istinaf başvurusunun ise kabulü ile tapu sicilinin yanlış tutulmasından kaynaklı bir zarar söz konusu olmadığı gerekçesi ile TMK'nın 1007.maddesi uyarınca tazminat istemine ilişkin koşullar oluşmadığından davanın reddine karar verilmek suretiyle yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacılar vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 17/05/2021 gününde oybirliğiyle karar verildi.
