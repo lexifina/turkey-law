@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2017/36238 E. , 2021/5183 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Nitelikli dolandırıcılık suçundan sanıkların beraatlerine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıkların, ... adlı derginin yazı işleri müdürü olan katılan adına sahte ''....'' elektronik posta adresi oluşturarak ... isimli şahısa kendilerini derginin yazı işleri direktörü ve iç mimar olarak tanıtıp Tepe Home, Teka, Serflor, Marshall gibi ünlü firmalar sponsorluğu ile evinin yenileneceğini, karşılığında ise evininin fotoğraflarının çekileceğini ve söz konusu derginin nisan ayında yayınlanacağını söyleyerek söz konusu dergi isminin toplumda yarattığı güveni kullanmak suretiyle dolandırıcılığa teşebbüs suçunu işlediklerinin iddia edildiği olayda;
+Elektronik posta adresinin sanık ... tarafından alındığı, sanığın ifadesinde, arkadaşı olan ...’e şaka yapmak amacı ile hareket ettiğini beyan ettiği ve olayda mağdurun veya bir başkasının zararına, kendisinin ya da bir başkasının yararına haksız çıkar sağlama kastıyla hareket ettiğine dair delil bulunmadığı, sanık Resul Serkan Aslan’ın ise elektronik posta adresinin alındığı bilgisayar kursu sahibi olduğu ve olaydan haberinin bulunmadığı anlaşılmakla, sanıkların beraatlerine yönelik mahkemenin kabulünde isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 17/05/2021 tarihinde oy birliğiyle karar verildi.
