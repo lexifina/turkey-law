@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/3095 E. , 2021/9061 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır'', aynı Kanun’un 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir'' ve aynı Kanun’un 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar'' şeklinde düzenlendiği de gözetilerek sanık ...’un temyiz isteminin katılan kurumun katılan sıfatının bulunmadığına ve hakkında verilen hapis cezasının paraya çevrilmesi, ertelenmesi ve hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine yönelik olduğu belirlenerek yapılan incelemede;
+Sanığın, sevk ve idaresindeki araçla çarparak kırdığı iddia edilen araç girmesini engellemek amacıyla konulmuş bariyerin Bursa Büyükşehir Belediyesi’ne ait olduğunun anlaşılması karşısında, kamu malına zarar verme suçundan katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan Bursa Büyükşehir Belediye Başkanlığı davadan haberdar edilmeden, suçtan zarar görmeyen Osmangazi Belediyesi Başkanlığı davaya dahil edilerek 5271 sayılı CMK.nun 234/1b-1 maddesine muhalefet edilmesi suretiyle hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...'un temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün öncelikle bu nedenle CMK'nın 302/2. maddesi uyarınca tebliğname aykırı olarak BOZULMASINA, CMK’nın 304/2-a maddesi gereğince dosyanın gereğinin ifası için Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesi’ne gönderilmesine, 17/05/2021 tarihinde oy birliğiyle karar verildi.
