@@ -1,0 +1,13 @@
+19. Ceza Dairesi 2019/12266 E. , 2021/5329 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak,
+1-Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanunun 61. maddesi ile 5607 sayılı Yasa'nın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içerdiği, yine aynı Yasa’nın 62.maddesi ile değiştirilen 5607 sayılı Yasa'nın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nin 7. maddesi ve 7242 sayılı Yasa’nın 63. maddesi ile 5607 sayılı Yasa'ya eklenen geçici 12. maddenin 2. fıkrası mucibince ilgili hükümlerin uygulanma koşullarının bulunup bulunmadığı araştırılarak sonucuna göre sanığın hukuki durumunun yerel mahkemece yeniden değerlendirilmesi zorunluluğu,
+2-Sanığın sevk ve idaresi altında bulunan açık kasa kamyon cinsindeki araçta, arama kararına istinaden yapılan aramada, kolluk tutanağına göre, standart dışı ek depodan ve aracın kasasının tabanına boylu boyuna yapılan gizli bölmeden toplam 2750 litre gümrük kaçağı akaryakıt ele geçirilmesi şeklinde gerçekleşen olayda;
+Suça konu araca yönelik aldırılan bilirkişi raporunda, aracın sağında ve solunda kaçak akaryakıt bulunduğu belirtilen standart dışı depodan bahsolunup, kasa tabanında gizli bölme bulunup bulunmadığı hususunda açıklık bulunmadığı anlaşılmakla; araç kasasının tabanında suçun işlenmesini kolaylaştıracak nitelikte bir gizli bölme olup olmadığı konusunda bilirkişiden ek rapor veya yeniden rapor aldırılarak gizli bölme bulunmadığı takdirde aracın iadesine, gizli bölme bulunduğu takdirde aracın müsaderesine karar verilmesi gerekirken eksik kovuşturma ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 17/05/2021 tarihinde oy birliğiyle karar verildi.
