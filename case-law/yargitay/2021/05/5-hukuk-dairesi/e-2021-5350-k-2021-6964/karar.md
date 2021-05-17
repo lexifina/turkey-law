@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2021/5350 E. , 2021/6964 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki 4721 sayılı TMK'nın 1007. maddesi uyarınca tazminat davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesince istinaf isteminin esastan reddine davacılar vekilinin istinaf talebinin kabulüne karar verilmiş; bu karar, davalı Hazine vekilince temyiz edilmiş, Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesince hükmün miktar itibariyle kesin olduğundan bahisle temyiz talebinin reddine dair verilen yukarıda gün ve sayıları yazılı ek kararının Yargıtay'ca incelenmesi davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4721 sayılı TMK'nın 1007. maddesi uyarınca tazminat istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusu üzerine, davalı Hazine vekilinin istinaf başvurusunun esastan reddine, davacılar vekilinin istinaf talebinin kabulüne karar verilmiş olup; hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Kararın temyizi üzerine Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesince 09/03/2021 tarihli ek karar ile istinaf incelemesine konu edilen mahkeme kararının her bir davalının payına düşen miktar itibarıyle kesin olarak verilmiş olduğu gerekçesiyle temyiz dilekçesinin reddine karar verilmiş, ek karar süresi içerisinde davalı Hazine vekilince temyiz edilmiştir.
+Dosyada bulunan bilgi ve belgelere göre, karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanununun 362/1-a maddesi gereğince, miktarı veya her paydaş için değeri 78.630-TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamayacağından, ek karar ile temyiz dilekçesinin reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, 17/05/2021 gününde oybirliğiyle karar verildi.
