@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2018/17599 E. , 2021/5743 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, erteleme, müsadere, aracın sahibine iadesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- 5271 Ceza Muhakemesi Kanunu'nun 175/4. maddesinde iddianame ve çağrı kağıdının sanıklara tebliğ tarihi ile duruşma günü arasında en az 1 hafta sürenin olması gerektiği belirtildiği halde sanıklara duruşmada bu husus hatırlatılmadan ve muvafakatleri de alınmadan savunmalarının alınması suretiyle CMK'nun 175/4. maddesine aykırı şekilde savunma haklarının kısıtlanması,
+Kabule göre ise,
+2- Tüm dosya kapsamının incelenmesinde olay günü ... KOM Şube Müdürlüğü ekiplerince Suriye sınır hattında yürütülen faaliyet neticesinde sınır hattına gelen ... plakalı aracın Suriye ülkesinden yasadışı yollarla getirilen küçükbaş hayvanların yüklenmesinin ardından takibe alınarak devriye noktasında durdurulması üzerine suça konu 17 adet küçükbaş hayvanla yakalanması şeklinde gerçekleşen olayda; kaçağa konu eşyanın, gümrük kapısı dışından sınırdan yurda sokulmak istenirken ya da hemen sonrasında veya bu eylemlerin kesintiye uğramadan devamı sırasında yakalanması halinde, eylemin 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 3/1.2. cümlesi maddesi kapsamında kalacağı gözetilmeden yazılı şekilde hüküm tesisi,
+3- 5607 sayılı Yasanın 4/2. maddesinde belirtilen toplu kaçakçılık suçunun üç veya daha fazla kişi tarafından işlenebileceğinin belirtilmiş olması karşısında, sanıkların birlikte işledikleri iddia olunan fiilden dolayı eylemlerinin toplu kaçakçılık olarak değerlendirilip sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerekirken, suç vasfında yanılgıya düşülerek eylemin bireysel kaçakçılık olarak nitelendirilmesi ile yazılı şekilde hüküm kurulmak suretiyle eksik ceza tayini,
+4-Ele geçen kaçak eşyanın, nakil aracının taşıma kapasitesine göre miktar veya hacim bakımından ağırlıklı bölümünü oluşturduğu, araç ve eşyanın değeri itibarıyla nakil vasıtasının müsaderesinin hakkaniyete aykırılık oluşturmayacağı nazara alınarak, malen sorumlu dinlenerek iyiniyetli 3. kişi durumunda olup olmadığı tespit edilerek sonucuna göre müsadere hususunda bir karar verilmesi gerekirken, eksik araştırma ile aracın iadesine hükmedilmesi,
+5-Haklarında hükmedilen kısa süreli hapis cezaları ertelenen sanıklar hakkında TCK'nun 53/1 maddesinde belirtilen hakları kullanmaktan yoksun bırakılmalarına karar verilmesi suretiyle aynı yasanın 53/4 .maddesine aykırı davranılması,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 17.05.2021 tarihinde oy birliğiyle karar verildi.
