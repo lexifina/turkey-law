@@ -1,0 +1,19 @@
+4. Ceza Dairesi 2020/21601 E. , 2021/13733 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, kasten yaralama
+HÜKÜMLER : Mahkumiyet, beraat, ceza verilmesine yer olmadığı
+
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, sanık ... hakkında kasten yaralama, tehdit ve hakaret suçlarından verilen hükmün açıklanmasının geri bırakılması kararlarına karşı yalnızca itiraz yolu açık olup, bu yasa yolunun da tüketildiği, temyize gelen suçların sanık ... hakkında verilen ceza verilmesine yer olmadığı, sanıklar ... ile ... hakkında hakaret ve kasten yaralama suçlarından verilen beraat ile sanık ... hakkında kasten yaralama suçundan verilen mahkumiyet hükümlerine yönelik olduğu belirlenerek, dosya görüşüldü:
+1-Sanık ... hakkında verilen ceza verilmesine yer olmadığı kararı ile sanıklar ... ile ... hakkında kasten yaralama ve hakaret suçlarından verilen beraat kararlarının temyiz incelemesinde,
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Eylemlere ve yükletilen suçlara yönelik, katılanlar... ile vekili ve ... ve... ’nün, tebliğnameye uygun olarak TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA,
+2- Sanık ... hakkında kasten yaralama suçundan kurulan hükmün temyiz incelemesinde ise, başkaca nedenler yerinde görülmemiştir.
+Ancak,
+a) Sanığın aşamalarda, katılanla karşılaştıklarında katılanın kendisine hakaret edip vurduğu şeklinde savunmada bulunması karşısında, olayın çıkış nedeni ve gelişmesi değerlendirilerek sonucuna göre TCK'nın 29. maddesinde düzenlenen haksız tahrik hükümlerinin uygulanıp uygulanmayacağının tartışılmaması,
+b) 6545 sayılı Kanun’un 72. maddesiyle, CMK’nın 231/8. maddesinde yapılan değişikliğin suç tarihi itibariyle yürürlükte olmaması nedeniyle, CMK'nın 231. maddesinin uygulanmasına engel mahkumiyeti bulunmayan ve yargılama sürecindeki gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği konusunda olumlu kanaat oluşması sebebiyle cezası ertelenen sanık hakkında, kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak, yeniden suç işleyip işlemeyeceği konusunda bir değerlendirme yapılıp, sonucuna göre bir karar verilmesi gerektiği gözetilmeden, "Sanığın, adli sicil kaydına göre hakkında daha önce yapılan yargılamalar sonucunda hagb kararı verildiği, sanığın denetim süresi içerisinde kasıtlı suç işlediği anlaşıldığından yasal şartları oluşmadığı için sanık hakkında 5271 sayılı CMK'nın 231. maddesinin uygulanmasına yer olmadığına” şeklindeki kanuni olmayan gerekçeyle sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+c)Kabule göre de,
+17/10/2019 gün ve 7188 sayılı Kanun'un 24. maddesiyle değişik CMK’nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK’ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “ hükme bağlanmış” ibaresinin Anayasa Mahkemesinin 14/01/2021 tarihli ve 2020/81 esas, 2021/4 sayılı kararıyla “basit yargılama usulü” yönünden Anayasa’nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK’nın 251/1. maddesi kapsamına giren suçlar yönünden Anayasa’nın 38. maddesi ile 5237 sayılı TCK’nın 7 ve CMK’nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirdiğinden, sanık ... ile müdafisinin temyiz nedenleri bu nedenlerle yerinde görülmekle, tebliğnameye uygun olarak, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 17/05/2021 tarihinde oy birliğiyle karar verildi.
