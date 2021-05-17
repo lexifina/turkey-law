@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2020/10603 E. , 2021/6906 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince istinaf isteminin esastan reddi ile tapu kaydındaki takyidatın yansıtılması yönünden düzeltilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvuru talebinin İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine, tapu kaydındaki takyidatın yansıtılması yönünden HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında hüküm kurulmasına dair verilen karar, davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki İstanbul İli, ... İlçesi, ... Mahallesi, 4826 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde isabetsizlik görülmemiştir. Ancak;
+Enerji nakil hattının taşınmazdan geçirildiği tarihin açık ve net bir şekilde tespiti ile dava konusu taşınmazda bulunan yapının yapım tarihinin belgelendirilmek suretiyle el atma tarihinden sonra yapıldığının anlaşılması halinde, yapı bedeline hükmedilemeyeceği, yapının el atma tarihinden önce yapıldığının anlaşılması halinde ise, dava konusu taşınmazın belirlenen zemin bedeline, üzerindeki yapının resmi birim fiyatlarına göre yıpranma payı da düşülmek suretiyle tespit edilecek bedelinin ilave edilip, bedellerin toplamı üzerinden irtifak hakkından kaynaklanan değer düşüklüğü hesaplanıp, sonucuna göre karar verilmesi gerektiği düşünülmeden eksik araştırma ve inceleme sonucunda karar verilmesi,
+Doğru görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle HMK'nun 371. maddesi uyarınca BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 17/05/2021 gününde oybirliğiyle karar verildi.
