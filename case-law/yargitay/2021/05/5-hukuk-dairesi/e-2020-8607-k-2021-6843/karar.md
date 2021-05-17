@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2020/8607 E. , 2021/6843 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın, 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın, 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+Mahkemece, bozma kararına uyularak davanın kısmen kabulü ile toplam 57.685,49-TL tazminat bedelinin yasal faiziyle ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Dosya içeriği ve toplanan delillerden; ... ilçesi, ... mevkiinde bulunan 970 parsel sayılı taşınmazın 1958 yılında yapılan kadastro sırasında; 1000 m2 yüzölçümü ve tarla vasfı ile davacıların murisi ... adına tespit ve tescil edildiği, Orman Yönetimi tarafından açılan dava sonucu Yalova 1. Asliye Hukuk Mahkemesinin 2009/295 E. - 2010/70 K. sayılı ilamıyla taşınmazın tamamının tapusunun iptaline ve orman vasfı ile tesciline karar verildiği, yenileme kadastrosu sırasında taşınmazın 487 ada 1 parsel sayısı, 969,83 m2 yüzölçümü ve orman vasfı ile Hazine adına tescil edildiği, tapu iptal ve tescil hükmünün 20/12/2010 tarihinde kesinleştiği, 14/05/2015 tarihinde ise eldeki dava açıldığı anlaşılmıştır.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, tapu kaydı mahkeme kararı ile iptal edilen arazi niteliğindeki Yalova İli, ... İlçesi, ... Mahallesi Kamburdere mevkii 970 parsel sayılı taşınmaza gelir metodu esas alınarak tazminata hükmolunmasında bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davalı idare harçtan muaf olduğundan harç alınmamasına, davacılardan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 17/05/2021 gününde oybirliğiyle karar verildi.
