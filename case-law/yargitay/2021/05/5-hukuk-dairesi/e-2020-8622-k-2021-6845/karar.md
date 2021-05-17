@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2020/8622 E. , 2021/6845 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydının iptali nedeniyle uğranılan zararın TMK’nun 1007. maddesi gereğince tazmini istemli asıl dava ile tapu iptali ve tescil kararının kesinleşme tarihinden itibaren yasal faize hükmedilmesi istemli birleşen davalardan dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Asıl dava, tapu kaydının iptali nedeniyle uğranılan zararın TMK’nun 1007. maddesi gereğince tazmini, birleşen dava ise tapu iptali ve tescil kararının kesinleşme tarihinden itibaren yasal faize hükmedilmesi istemine ilişkindir.
+Mahkemece, uyulan bozma ilamı gereğince inceleme ve işlem yapılarak karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+Dosya içeriği ve toplanan delillerden;1957 yılında yapılan kadastro sırasında ... ilçesi ... mevkii 552 parsel sayılı 13.800 m2 yüzölçümündeki taşınmazın 4753 sayılı Kanun uyarınca oluşan tapu kaydı uygulanarak tarla niteliği ile ... adına tespit ve tescil edildiği, daha sonra imar uygulamasıyla 4260 ila 4281 parsellere ifraz edildiği, 4267 parsel sayılı 311,70 m2 yüzölçümündeki taşınmazın arsa niteliği ile 03.01.1990 tarihinde yapılan satış yoluyla ...'e geçtiği, daha sonra 3402 sayılı Kanunun 22/2-a uygulaması sonucu 489 ada 48 parsel numarasını aldığı, Orman Yönetiminin, çekişmeli 4267 parsel sayılı taşınmazın kesinleşen tahdit içinde kaldığından tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tescili ve davalının el atmasının önlenmesine karar verilmesi istemiyle karşı dava açtığı, Yalova 1. Asliye Hukuk Mahkemesinin 2006/193 E. -2007/270 K. sayılı ilamla Orman Yönetiminin davasının kabulüne, dava konusu 4267 parsel sayılı taşınmazın tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tesciline karar verildiği, temyiz incelemesinden geçerek 02.06.2008 tarihinde kesinleştiği, eldeki davanın 29.01.2014 tarihinde açıldığı anlaşılmaktadır.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, arsa niteliğindeki ... İlçesi, ... Mevkii 4267 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, 17/05/2021 gününde oybirliğiyle karar verildi.
