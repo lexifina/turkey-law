@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2020/9384 E. , 2021/7021 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesince istinaf isteminin davalı Hazine yönünden reddine, davacı yönünden ise kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+İlk derece mahkemesince davanın    kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun davacı yönünden kabulü ile Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesince 6100 sayılı HMK’nun 353/1-b-2 maddesi gereğince yeniden esas hakkında karar verilmiş olup; hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Dosyada bulunan bilgi ve belgelere, kararın dayandığı gerekçelere göre; dava konusu Kayseri İli, ... Mahallesi 1651 parsel sayılı 7.220,00 m2 yüzölçümlü, bağ vasıflı taşınmazın 03.01.2003 tarihinde satış yoluyla davacıya devredildiği, Orman Genel Müdürlüğü tarafından açılan dava sonucunda Kayseri 4. Asliye Hukuk Mahkemesinin 2010/270 Esas, 2013/356 Karar sayılı ilamı ile taşınmazın tamamının tapusunun iptali ile orman vasfı ile Hazine adına tesciline karar verildiği, kararın temyiz incelemesinden geçerek 01.02.2014 tarihinde kesinleştiği, eldeki davanın 05.06.2017 tarihinde 10 yıllık zamanaşımı süresi içerisinde açıldığı anlaşılmıştır.
+Taşınmaz  bedelinin TMK'nun 1007. maddesi gereğince davalı Hazineden tahsiline karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurularının davacı yönünden kabulü ile taşınmazın sulu bağ niteliğinde olduğu kabul edilmek suretiyle 20.01.2019 tarihli ek bilirkişi raporu doğrultusunda gerçek bedelinin davalı idareden tahsili yönünde 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, 18/05/2021 gününde oybirliğiyle karar verildi.
