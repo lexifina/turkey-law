@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2021/2764 E. , 2021/8288 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten yaralama
+HÜKÜMLER : 1) Sanık hakkında kasten yaralama suçundan mahkumiyete dair; Afyonkarahisar 1. Ağır Ceza Mahkemesinin 10/07/2018 gün ve 2017/447 (E) ve 2018/351 (K) sayılı kararı
+2) İstinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanığın kasten yaralama suçundan mahkumiyetine dair; ... Bölge Adliye Mahkemesi 4. Ceza Dairesi’nin 06/12/2018 gün ve 2018/2234 (E) ve 2018/2960 (K) sayılı kararı
+
+... Bölge Adliye Mahkemesi 4. Ceza Dairesi’nin 06/12/2018 gün ve 2018/2234 (E) ve 2018/2960 (K) sayılı kararının sanık ve müdafii tarafından CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+İlk derece mahkemesinin sanık hakkında 5237 sayili TCK’nin 86/2, 62/1 ve 53/1. maddeleri gereği verdiği “3 ay 10 gün” hapis cezasına dair kararın bölge adliye mahkemesince kaldırılarak, sanığın TCK’nin 37/1, 86/1, 86/3-e, 87/1-d, 62/1 ve 53/1. maddeleri gereği “4 yıl 2 ay” hapis cezasına mahkum edilmiş olması nedeniyle 5271 sayılı CMK’nin 286/2-b maddesi gereğince hükmün temyizi kabil kararlardan olduğu belirlenerek yapılan incelemede;
+Suç tarihinde müşteki ...’la aralarında önceye dayalı alacak meselesinden anlaşmazlık bulunan inceleme dışı sanık ...’in sanık ... ve tanıklar ... ve ... ile birlikte müştekiyi aracına aldıkları, araçta ... ve ... arasında çıkan tartışmanın kavgaya dönüştüğü, sonrasında araçtan indiklerinde, sanık ...’in de kavgaya dahil olarak müşteki ...'ın üstüne yürüdüğü ve ona devamlı şekilde vurarak fiil üzerinde tam bir hakimiyet kurduğu, bu sırada ...’in sanık ...'in mağdur üzerinde kurmuş olduğu fiili hakimiyetten yararlanarak müştekiyi bıçaklayarak yaşamsal tehlike geçirmesine neden olduğu, sanık ...’in inceleme dışı sanık ...’le fikir ve eylem birliği içerisinde, eylem üzerinde ortak hakimiyet kurarak ve birlikte öldürme eylemini doğrudan birlikte işledikleri anlaşılmakla;
+... Bölge Adliye Mahkemesi 4. Ceza Dairesi’nin 06/12/2018 gün ve 2018/2234 (E) ve 2018/2960 (K) sayılı “istinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanığın mahkumiyetine” dair hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanık ve müdafiinin yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Afyonkarahisar 1. Ağır Ceza Mahkemesine, kararın bir örneğinin ise ... Bölge Adliye Mahkemesi 4. Ceza Dairesi'ne gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.05.2021 tarihinde oy birliğiyle karar verildi.
