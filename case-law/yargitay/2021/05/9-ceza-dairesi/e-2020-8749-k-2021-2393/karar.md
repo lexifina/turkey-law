@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2020/8749 E. , 2021/2393 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık hakkında tefecilik suçundan kurulan mahkumiyet hükmünde 5 gün karşılığı adli para cezası paraya çevrilirken uygulama maddesinin TCK'nın 52/2. maddesi yerine TCK'nın 50. maddesi yazılmasının mahallinde düzeltilmesi mümkün görülmüştür.
+Tayin olunan temel cezada zincirleme suç nedeni ile artırım yapıldıktan sonra takdiri indirim uygulanırken sonuç cezanın 2 yıl 2 ay 20 gün hapis cezası olması gerekirken yazılı şekilde 1 yıl 14 ay 20 gün hapis cezasına hükmolunmak suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Sanık hakkında sahte fatura düzenleme suçunda, her takvim yılında işlenen eylemlerin birbirinden ayrı ve bağımsız suçları oluşturduğu, ancak aynı takvim yılı içerisinde farklı zamanlarda sahte faturalar düzenlenmesi halinde, eylemlerin bir bütün halinde zincirleme şekilde sahte fatura düzenleme suçunu oluşturacağı; somut olayda, sanığın her takvim yılındaki eylemlerinin ayrı ayrı zincirleme biçimde işlenmiş suçları oluşturacağı gözetilmeden, hangi takvim yılından hüküm kurulduğu da belirtilmeksizin tek hüküm kurulması aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+5237 sayılı Türk Ceza Kanunu'nun 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08/10/2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 18/05/2021 tarihinde oy birliğiyle karar verildi.
