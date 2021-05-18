@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/10550 E. , 2021/7127 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare ile bir kısım davalar vekilleri ile davalı ... ve ...'nun vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece bozma ilamı gereğince inceleme ve işlem yapılarak davanın kabulune karar verilmiş, hüküm, davacı idare ile bir kısım davalılar vekilleri ile davalılardan ... ve ... tarafından temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki Rize İli, ... İlçesi, ... Mahallesi 1523 ada 26 parsel sayılı taşınmazın zeminine emsalin üstün ve eksik yönleri belirlenip kıyaslama yapılarak, üzerindeki yapıya aynı kanunun 11/1-h maddesi uyarınca resmi birim fiyatları esas alınıp yıpranma payı düşülerek değer biçilmesinde bir isabetsizlik görülmediği gibi dava konusu taşınmazın 26 nolu bağımsız bölümde intifa hakkı sahibi yönünden kayyım tayini kararı Trabzon Bölge Adliye Mahkemesi 2. Hukuk Dairesince kaldırılmış ise de mahkemenin gerekçeli kararı intifa hakkı sahibine tebliğ edildiği ve mahkemece bozma kararı gereği yerine getirildiğinden ayrıca bozma nedeni yapılmamıştır.
+Davacı idare ile bir kısım davalılar vekilleri ve davalılardan ... ile ...'nun temyiz itirazları yerinde görülmediğinden usul ve yasaya uygun olan hükmün ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmamasına, davalılardan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 18/05/2021 gününde oybirliğiyle karar verildi.
