@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/8297 E. , 2021/9238 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dairemizce kabul edildiği üzere, yokluğunda karar verilen "görüldü savcısı"nın, 05.08.2017'den önce verilen o yer veya mülhakat asliye ceza mahkemesi kararlarını temyiz süresi, kararı temyize hakkı olan diğer süjelerle eşit biçimde ve tebliğden itibaren bir haftadır. 05.08.2017 ve sonrasında verilen kararlarda ise bu süre; tebliğden itibaren onbeş (15) gündür. Somut olayda 04.02.2016 tarihinde verilen kararın görüldü savcısına tebliğine ilişkin belgeye dosya içerisinde rastlanmadığından o yer Cumhuriyet Savcısının temyizi süresinde kabul edilerek yapılan incelemede;
+Hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçunun uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; "Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur." hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle, 1412 sayılı CMUK’nun321. maddesi uyarınca, tebliğnameye aykırı olarak BOZULMASINA, 18.05.2021 tarihinde oybirliği ile karar verildi.
