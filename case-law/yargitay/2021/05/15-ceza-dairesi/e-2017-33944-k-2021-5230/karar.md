@@ -1,0 +1,7 @@
+(Kapatılan)15. Ceza Dairesi 2017/33944 E. , 2021/5230 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Nitelikli dolandırıcılık suçundan sanıklar hakkında verilen beraat hükümleri katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Yargıtay Ceza Genel Kurulu'nun 25.03.2014 tarih ve 2013/12-74-2014/140 E-K sayılı ilamı ile istikrarlı diğer kararlarında da vurgulandığı üzere; ceza yargılanmasında sanığın sorgusu yapılmadan hüküm kurulabileceğine ilişkin kuralın, fiilin suç oluşturmaması veya yeni bir yasal düzenleme ile suç olmaktan çıkarılması gibi her hangi bir araştırmayı gerektirmeyen bir durumun varlığı halinde, başka bir deyişle derhal beraat kararı verilmesi ile sınırlı olarak uygulanabileceği, delillerin takdir ve tayini gereken durumlarda ise sanığın savunması alınmadan hüküm kurulamayacağı ancak yerel mahkemece sanıklar ..., ... ve ...’ın ... müfettişi huzurunda verdiği ifadesi ile yetinilerek mahkeme huzurunda savunması alınmaksızınhüküm kurulmakla, beyanları tüm sanıkların hukuki durumlarını etkileyebilecek olan sanıklar hakkında 5271 sayılı CMK'nın 193. maddesi gereği sorguları yapılmadan eksik kovuşturma ile yazılı şekilde hükümlerin kurulması,
+Kanuna aykırı olup, katılan vekilinin sübuta dair temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 18/05/2021 tarihinde oybirliğiyle karar verildi.
