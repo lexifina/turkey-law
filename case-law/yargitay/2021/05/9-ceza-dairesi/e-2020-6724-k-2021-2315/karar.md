@@ -1,0 +1,15 @@
+9. Ceza Dairesi 2020/6724 E. , 2021/2315 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Katılan sanık ... müdafiinin temyiz itirazının sanık ... hakkında basit yaralama ve özel belgeyi yok etme suçlarından kurulan beraat hükümlerine yönelik, katılan Hazine vekilinin temyiz itirazının ise sanıklar ..., ... ve katılan sanık ... hakkında tefecilik suçundan kurulan beraat hükümlerine yönelik olduğu gözetilerek yapılan incelemede;
+1-Sanıklar ... ve ... hakkında tefecilik suçundan kurulan beraat hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan yerinde görülmeyen katılan Hazine vekilinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2-Sanık ... hakkında basit yaralama ve özel belgeyi yok etme suçlarından kurulan beraat hükümlerine yönelik temyizi itirazlarının incelenmesinde;
+Sanığın hükümden sonra 24/07/2020 tarihinde öldüğü UYAP sisteminden temin edilen nüfus kaydından anlaşıldığından, bu husus mahallinde araştırılarak sonucuna göre 5237 sayılı TCK'nın 64 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca bir karar verilmesi lüzumu,
+Bozmayı gerektirmiş, katılan sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA,
+3-Katılan sanık ... hakkında tefecilik suçundan kurulan beraat hükmüne yönelik temyiz itirazlarının incelenmesinde;
+TCK'nın 241. maddesinde tanımlanan tefecilik suçunun oluşabilmesi için kazanç elde etmek amacıyla başkasına ödünç para verilmesinin yeterli oluşu, ayrıca birden fazla kişiye sistemli olarak
+faiz karşılığı ödünç para verilmesinin suçun unsuru olarak aranmaması, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 12/05/2015 gün ve 2014/4-655 Esas, 2015/152 sayılı Kararında da açıklandığı üzere kişiler arasında doğmuş bir alacak borç ilişkisine dayanmayan kazanç elde etme amaçlı ödünç para verme eylemlerinin tefecilik suçu kapsamında bulunması ve aralarında yakın akrabalık bağı veya iş ilişkisi bulunmayan kişiler arasında günün ekonomik koşulları nazara alındığında yüksek sayılabilecek miktarda paranın karşılıksız verilmesinin hayatın olağan akışına uygun olmaması nazara alındığında; müşteki ve tanıklarının aşamalardaki beyanları, sanığın borç verdiğine ilişkin tevil yollu beyanı ve kamera ve ses çözüm raporu ile tüm dosya kapsamından sanığın kazanç sağlamak için tefecilik fiilini işlediği, yüklenen suçun tüm unsurlarıyla oluştuğu gözetilmeden, mahkumiyeti yerine dosya kapsamı ve oluşa uygun düşmeyen gerekçelerle yanılgılı değerlendirme sonucu yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı, katılan Hazine vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 18/05/2021 tarihinde oy birliğiyle karar verildi.
