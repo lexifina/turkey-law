@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2020/5915 E. , 2021/2402 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü
+1-Sanık ... hakkında verilen mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş,incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafii'nin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Sanık ... hakkında verilen mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Ceza yargılaması sonucunda mahkumiyet kararının verilebilmesi için suç oluşturan fiilin sanıklar tarafından işlendiğinin hukuka uygun olarak toplanan deliller kapsamında, hiçbir kuşkuya yer bırakmayacak, herkesi inandıracak biçimde kanıtlanması ve şüphenin masumiyet karinesinin gereği olarak sanıklar lehine değerlendirilmesi gerektiği (Anayasa m.38/4, İnsan Hakları Avrupa Sözleşmesi m. 6/2, İnsan Hakları Evrensel Beyannamesi m. 11, Medeni ve Siyasi Haklar Sözleşmesi m.14/2), sanık ...'un aksi kanıtlanamayan savunmaları, yapılan kolluk araştırması, faiz anlaşması sırasında diğer sanığın eylemine iştirak ettiğine dair dosyada bir delil bulunmaması ve dosya kapsamı bir bütün olarak değerlendirildiğinde sanığın tefecilik yaptığı iddiasının şüpheli kaldığı, atılı suçu işlediğini gösteren soyut iddaa dışında mahkumiyetine yeterli somut, her türlü şüpheden uzak kesin, inandırıcı ve yeterli delil bulunmadığı gözetilmeden beraati yerine yazılı gerekçelerle mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasa'nın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA,18/05/2021 tarihinde oy birliği ile karar verildi.
