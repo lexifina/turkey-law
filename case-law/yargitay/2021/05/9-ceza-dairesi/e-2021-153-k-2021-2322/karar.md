@@ -1,0 +1,7 @@
+9. Ceza Dairesi 2021/153 E. , 2021/2322 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık hakkında TCK'nın 241. maddesi uyarınca tefecilik suçundan hapis cezasına mahkumiyetin yanında aynı madde uyarınca adli para cezasına da hükmedilmesi gerektiğinin gözetilmemesi ile bir suç işleme kararının icrası kapsamında değişik zamanlarda birden fazla kez atılı tefecilik suçunu işlediği kabul edilen sanık hakkında TCK'nın 43/1. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni sayılmamış, sanık hakkında TCK'nın 53/1. maddesinin Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 sayılı iptal Kararı doğrultusunda uygulanması hususlarının infaz aşamasında nazara alınması mümkün görülmüş, suç tarihinin gerekçeli karar başlığında "2010" tarihi yerine "2010, 06/01/2014" olarak belirtilmesi mahallinde düzeltilebilir yazım hatası olarak kabul edilmiştir.
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp sanığın suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, incelenen dosyaya göre verilen hükümlerde eleştirilen hususlar dışında bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA 18/05/2021 tarihinde oy birliğiyle karar verildi.
