@@ -1,0 +1,18 @@
+10. Hukuk Dairesi 2021/4080 E. , 2021/6439 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+No : 2019/191-2019/238
+
+Dava, iş kazasından kaynaklanan maddi ve manevi tazminat istemlerine ilişkindir.
+Mahkemece, bozmaya uyularak ilamda belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalı Tarım İşletmeleri Genel Müdürlüğü vekili ile ... vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre; davalı ... ile hakkındaki dava tefrik edilmesine karşın hakkında hüküm kurulan ...’nın aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+Dosya kapsamından Yargıtay(Kapatılan) 21. Hukuk Dairesi’nin 18/02/2019 tarihli bozma ilamından sonra davacılar vekilinin 31/05/2019 tarihli dilekçesi ile davalı ... dışındaki davalılar ilgili davalarını müracaata bıraktıkları yönünde beyanda bulunduğu, mahkemenin de takip eden 09/07/2019 tarihli celsede HMK’nın 167. maddesi gereğince yargılamanın iyi bir şekilde yürütülmesini sağlamak için dosyanın diğer davalılar açısından tefriki ile yeni esasa kaydına karar verildiği anlaşılmaktadır.
+Bir davada hüküm ancak davanın tarafları arasında kurulur, bunun yanında 492 sayılı Harçlar Kanunu'nun, (1) sayılı tarifesinin A.III.1.a maddesinde konusu belli bir değerle ilgili bulunan davalarda esas hakkında karar verilmesi halinde hüküm altına alınan anlaşmazlık konusu değer üzerinden binde 68,31 oranında karar ilâm harcı alınacağı düzenlenmiştir.
+Somut olayda TİGEM dışındaki davalılar yönünden tefrik kararı verildiği açık olduğuna göre bu davalıların karar başlığında gösterilmeleri hatalı olduğu gibi ... yönünden hüküm kurulması da isabetsizdir. Ayrıca davalı ... yönünden karar ve ilam harcının hatalı hesaplanması da doğru olmamıştır.
+O halde davalı ... ile hakkındaki dava tefrik edilmesine karşın hakkında hüküm kurulan ...’nın bu yönleri amaçlayan temyiz itirazları kabul edilmelidir.
+Ne var ki; bu aykırılıkların giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle ... Asliye Hukuk Mahkemesi’nin 2019/191 Esas, 2019/238 Karar sayılı kararının
+A.Karar başlığı kısmında yer alan „Davalı : 2- ... - Vekili : Av.... - Ş... Mh. 160. Sk. ... İş Merkezi Kat:3 No:5 .../ ...Davalılar: 3- ... -[TCKN] ... Mah. A...Ahmet Sk. No:5 İç Kapı No:2 .../ ..., 4- ... -[TCKN] A... Mah. ... Cad. No:30 İç Kapı No:6 .../..., 5- ... -0333009751800010 ... Kuyumcular Çarşısı Karşısı No.2 .../..., 6- ... -0452012594100014 ... Mah. ... Sok. Aktaş Apt. Kat:1 No:2 .../...“ rakam ve sözcüklerinin silinmesine ve gerekçeli karar başlığından çıkarılmasına,
+B. Hüküm fıkarısının hakkındaki davanın tefrikine karar verilen ...’ya ilişkin 7 ve 9 numaralı bentlerinin tamamen silinerek hükümden çıkarılmasına
+C.Hüküm fıkrasının karar ve ilam harcına ilişkin 15 numaralı bendinin tamamen silinerek yerine geçmek üzere „15-Alınması gerekli 14,00 TL başvuru harcı ile 36.392,66 TL karar ve ilam harcının davalı ...'den alınarak Hazineye irat kaydına,“ rakam ve sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, temyiz harcının istek halinde davalı Tarım İşletmeleri Genel Müdürlüğü’ne iadesine, 18/05/2021 gününde oybirliğiyle karar verildi.
