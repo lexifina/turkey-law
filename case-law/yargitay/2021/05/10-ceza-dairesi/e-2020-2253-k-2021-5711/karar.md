@@ -1,0 +1,27 @@
+10. Ceza Dairesi 2020/2253 E. , 2021/5711 K.
+
+"İçtihat Metni"Mahkeme : GAZİANTEP Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : a)Mahkûmiyet; Kahramanmaraş 1. Ağır Ceza Mahkemesi’nin 12/03/2019 tarihli 2019/1095 esas ve 2020/236 sayılı kararı
+b)Düzeltilerek istinaf başvurularının esastan reddi; Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesi’nin 21/02/2020 tarihli 2019/1095 esas ve 2020/236 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm sanıklar müdafileri tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A-Sanık ... hakkında verilen hükmün incelenmesinde :
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri de dikkate alınarak sanık müdafiinin dilekçesindeki temyiz sebeplerinin hükmün hukuki yönlerine ilişkin olduğu belirlenerek anılan sebeplere göre yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+1-Sanığa verilen adli para cezasının TCK’nın 52/4. maddesi uyarınca taksitlendirilmesine karar verildikten sonra kararda “ödenmeyen para cezasının hapse çevrileceği” belirtilmeyerek TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+2-Hükümden sonra TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz istemi bu nedenlerle yerinde olduğundan, CMK'nın 302. maddesi gereğince hükmün BOZULMASINA, ancak bu durumların yeniden duruşma yapılmaksızın aynı Kanunun 303. maddesi gereğince düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesi hükmünün;
+1-Hüküm fıkrasının, sanığa verilen adli para cezasının taksitlendirilmesine ilişkin (C) harfi ile gösterilen bölümün 7. paragrafına “...geri kalan kısmın tamamının tahsil edilmesine” ibaresinden sonra gelmek üzere “ve ödenmeyen para cezasının hapse çevrileceğinin ihtarına” ibaresinin eklenmesi,
+2-TCK'nın 53. maddesinin uygulanması ile ilgili (C) harfi ile gösterilen bölümün 9. paragrafına “...iptal kararı” ibaresinden sonra gelmek üzere “ve 7242 sayılı Kanun'la yapılan değişiklikler” ibaresinin yazılması,
+Suretiyle, diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükmünün DÜZELTİLEREK TEMYİZ İSTEMİNİN ESASTAN REDDİNE,
+B-Sanık ... hakkında verilen hükmün incelenmesinde :
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri de dikkate alınarak sanık müdafiinin dilekçesindeki temyiz sebeplerinin hükmün hukuki yönlerine ilişkin olduğu belirlenerek anılan sebeplere göre yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+1-Dosyadaki bilgi ve belgelere göre; sanığın, hakkında kullanmak için uyuşturucu madde bulundurma suçundan işlem yapılan ...'ya 22.01.2018 tarihinde uyuşturucu madde sattığı sabit ise de, uyuşturucu madde ticareti yaptığına dair ikinci bir eylemi tesbit edilemediği gibi, aynı tarihte diğer sanık ...'un, hakkında kullanmak için uyuşturucu madde bulundurma suçundan işlem yapılan ...'ya uyuşturucu madde satma eylemine iştirak ettiğine ilişkin her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı, bu nedenle tek olan eyleminin bir suç oluşturduğu ve zincirleme suçun söz konusu olmadığı gözetilmeden, sanık hakkında TCK'nın 43. maddesi uygulanarak artırım yapılması suretiyle fazla ceza tayini,
+2-Sanığa verilen adli para cezasının TCK’nın 52/4. maddesi uyarınca taksitlendirilmesine karar verildikten sonra kararda “ödenmeyen para cezasının hapse çevrileceği” belirtilmeyerek TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+3-Hükümden sonra TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görüldüğünden hükmün BOZULMASINA,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Kahramanmaraş 1. Ağır Ceza Mahkemesine, kararın bir örneğinin Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesi'ne gönderilmesine, sanıklar hakkındaki tahliye taleplerinin reddine, 18.05.2021 tarihinde oy birliği ile karar verildi.
