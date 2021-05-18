@@ -1,0 +1,18 @@
+19. Ceza Dairesi 2020/6966 E. , 2021/5480 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5941 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Bölge Adliye Mahkemesi ilgili Ceza Dairesince kurulan hükümler temyiz edilmekle, başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü;
+28.02.2019 tarihinde yürürlüğe giren 7165 sayılı Kanunla değişik CMK'nin 286/2-d. maddesi uyarınca, sanık hakkında ilk kez Bölge Adliye Mahkemesi Ceza Dairesince kurulan ve CMK'nin 272/3. maddesi kapsamı dışında kalan mahkumiyet hükmüne karşı 5271 sayılı CMK'ye göre temyiz yolunun açık olduğu, CMK'nin 294. maddesi gereği, temyiz isteminin gerekçeli olduğu görülmekle, başkaca temyiz isteğinin reddi nedenleri de bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, dosya üzerinden yapılan incelemede;
+Anayasa Mahkemesi de 26.07.2017 tarihli, 2016/191 esas ve 2017/131 karar sayılı kararında;
+09.08.2016 tarihinde yürürlüğe giren değişiklikle itiraza konu edilen kurallarda karşılıksız çeki keşide eden kişinin değil, kanuni ibraz süresi içinde karşılıksızdır işlemi yapılmasına sebebiyet veren kişi veya kişilerin cezalandırılmasının öngörüldüğü, çek karşılığını bulundurmakla yükümlü olan kişinin çek hesabının sahibi olduğu, çek hesabı sahibinin tüzel kişi olması halinde bu tüzel kişinin bu konuda görevlendirdiği kişi olduğu, herhangi bir görevlendirme yapılmamışsa tüzel kişinin yönetim organını oluşturan gerçek kişi veya kişiler olduğu, bu yükümlülüğü yerine getirmeyen kişilerin cezai yaptırıma tabi tutulmasının ise cezaların şahsiliği ilkesine aykırılık teşkil etmediği, karşılıksızdır işlemi yapılmasına sebebiyet verme suçunun kanuni ibraz süresi içinde ibraz edildiğinde karşılığının olmadığına dair işlemin yapılması ile tamamlandığı, kuralın yürürlüğe girdiği tarihten sonra "karşılıksızdır" işlemi yapılmasına sebebiyet veren kişilerin cezalandırılmasının öngörüldüğü, dolayısıyla geçmişe yönelik bir cezalandırmanın söz konusu olmadığı yönündeki gerekçeyle; yapılan Anayasa'ya aykırılık başvurusunun reddine karar verildiği,
+Dairemizin 05.11.2018 tarihli 2018/6510 E. 2018/11325 K. sayılı "Bölge Adliye Mahkemeleri Ceza Daireleri Arasındaki Karar Uyuşmazlığının Giderilmesine Dair Karar"ında;
+09.08.2016 tarihinde yürürlüğe giren 6728 sayılı Kanun'un 63. maddesi ile değişik 5941 sayılı Kanun'un 5. Maddesine göre; değişikliğin yürürlük tarihi öncesinde düzenlenip, keşide tarihi olarak 09.08.2016 günü sonrası bir tarih yazılan çekin kanuni ibraz süresi içinde bankaya ibrazında "karşılıksızdır" işlemine tabi tutulması eyleminin suç oluşturması gerektiğine, hükmedildiği anlaşılmakla,
+Yükletilen suçun sanık tarafından işlendiğinin, kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanun'da öngörülen suç tipine uyduğu,
+Cezanın kanuni bağlamda uygulandığı,
+CMK'nin 289. maddesinde yer alan hukuka kesin aykırılık hallerinin bulunmadığı ve Bölge Adliye Mahkemesinin temyiz olunan hükmünün hukuka uygun bulunduğu,
+Anlaşıldığından, sanık müdafiinin temyiz nedenleri yerinde görülmediğinden, tebliğnameye uygun olarak, CMK'nin 302/1. maddesi gereği TEMYİZ İSTEMİNİN ESASTAN REDDİNE, CMK'nin 304/1. maddesi gereği, dosyanın Konya 1. İcra Ceza Mahkemesine, kararın bir örneğinin ise ... Bölge Adliye Mahkemesi 23. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.05.2021 tarihinde oy birliğiyle karar verildi.
