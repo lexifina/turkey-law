@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2020/11155 E. , 2021/7149 K.
+
+"İçtihat Metni"MAHKEMESİ : Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine Sakarya Bölge Adliye Mahkemesinin 4. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte Gebze 5. Asliye Hukuk Mahkemesinin 2019/103 E. - 2020/12 K. sayılı kararın Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı vekili tarafından yapılan istinaf başvurusunun Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davacı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesinin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra Gebze 5. Asliye Hukuk Mahkemesinin 2019/103 E.- 2020/12 K. sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... İlçesi, Tavşanlı Mahallesi ... ada ... parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve tespit edilen bedelin davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak,
+Kıymet takdirinde belirlenen ve davalılara ödenmesine karar verilen bedele 24.05.2019 tarihinden 11.02.2020 karar tarihine, fark bedele ise karar kesinleşinceye kadar yasal faiz işletilmesi gerektiği halde tüm bedele karar kesinleşinceye kadar faiz işletilmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;
+Gerekçeli kararın hüküm fıkrasının;
+Faiz hükmüne ilişkin 2 nolu bendinin b fıkrasının hüküm fıkrasından çıkartılmasına, yerine (Tespit edilen bedelin kıymet takdir raporunda belirlenen ve derhal ödenmesine karar verilen 27.885,00 TL'sine 24.05.2019 tarihinden karar tarihi olan 11.02.2020 tarihine kadar, üçer aylık vadeli hesapta nemalandırılmasına karar verilen bakiye 126.286,68 TL'sine ise 24.05.2019 tarihinden kararın kesinleşme tarihine kadar yasal faiz işletilmesine,) cümlesinin yazılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi'ne GÖNDERİLMESİNE, 18/05/2021 gününde oybirliğiyle karar verildi.
