@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2021/3837 E. , 2021/8247 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Kasten yaralama, hakaret, mala zarar verme
+HÜKÜMLER : 1) Sanığın kasten yaralama, hakaret ve mala zarar verme suçlarından beraatine dair; Karaman 5. Asliye Ceza Mahkemesinin 08/05/2017 tarih, 2015/590 Esas ve 2017/511 Karar sayılı kararına karşı katılan vekilinin istinaf başvurusunun esastan reddine dair; ... Bölge Adliye Mahkemesi 1. Ceza Dairesi’nin 05/04/2018 tarih, 2018/331 Esas ve 2018/647 Karar sayılı kararı
+2) Sanığın kasten yaralama suçundan mahkumiyetine dair; Karaman 5. Asliye Ceza Mahkemesinin 08/05/2017 tarih, 2015/590 Esas ve 2017/511 Karar sayılı kararına karşı katılan vekilinin istinaf başvurusunun düzeltilerek esastan reddine dair; ... Bölge Adliye Mahkemesi 1. Ceza Dairesi’nin 05/04/2018 tarih, 2018/331 Esas ve 2018/647 Karar sayılı kararına karşı katılan vekilinin temyiz isteminin reddine dair; 19/11/2019 tarihli ek karar
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesi’nin 05/04/2018 tarih, 2018/331 Esas ve 2018/647 Karar sayılı kararı ile 19/11/2019 tarihli ek kararının katılan vekili tarafından CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+1) Sanık ... hakkında katılan ...'e karşı kasten yaralama, hakaret ve mala zarar verme suçlarından verilen beraat kararlarına yönelik temyiz isteminin incelenmesinde;
+Hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nin 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları, miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, katılan vekilinin temyiz isteminin 5271 sayılı CMK'nin 298/1. maddesi uyarınca REDDİNE,
+2) Sanık ... hakkında katılan ...'e karşı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik yönelik temyiz isteminin incelenmesinde;
+Hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nin 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları, miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, ... Bölge Adliye Mahkemesi 1. Ceza Dairesi'nin 19/11/2019 tarihli temyiz isteminin reddine dair ek kararının hukuka uygun olduğu anlaşıldığından; katılan vekilinin yerinde görülmeyen temyiz talebinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, ek karara yönelik TEMYİZ İSTEMİNİN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Karaman 5. Asliye Ceza Mahkemesine, kararın bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.05.2021 tarihinde oy birliğiyle karar verildi.
