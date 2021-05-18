@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2020/8563 E. , 2021/7033 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+Mahkemece, bozma kararına uyularak, mülkiyet bedeli olarak toplam 158.200,38 TL tazminat bedelinin davalı Hazineden alınarak davacıya verilmesine, karar verilmiş, hüküm davalı Hazine vekilince temyiz edilmiştir.
+Davacı 898 parsel sayılı taşınmazdaki hissesini dava tarihinden önce sattığı ve ıslah dilekcesinde de bu parsel yönünden dava ve ıslah taleplerinin bulunmadığını belirterek 900 ve 902 parsel yönünden ıslah talebinde bulunulduğu ve ıslah doğrultusunda karar verildiği halde hükmün gerekcesinde 898 parsele yönelik pay bedelinin belirtilerek taleple bağlı kalınarak hüküm kurulduğu kabul edilmişse de, ıslah doğrultusunda bedele hükmedildiğinden bu husus bozma nedeni yapılmamıştır.
+Dosyanın incelenmesinden, dava konusu Samsun İli, ... İlçesi, ... Köyü 898 ve 900 ve 902 parsel sayılı arazi ve kapama fındıklık vasıflı taşınmazlardan 898 ve 900 parsel sayılı taşınmazlara intikalen paydaş olarak 17.08.2011 tarihinde, 902 parsel sayılı taşınmaza ise 17.04.1985 tarihinde tam pay olarak satış suretiyle davacı adına tespit ve tescil edildiği, Orman Genel Müdürlüğü tarafından açılan Samsun 2. Asliye Hukuk Mahkemesinin 2012/688 Esas- 2013/665 Karar sayılı olup 26.06.2014 tarihinde kesinleşen kararı gereği 902 parsel sayılı taşınmazın tamamı, Samsun 2. Asliye Hukuk Mahkemesinin 2012/210 Esas- 2012/459 Karar sayılı olup 02.04.2013 tarihinde kesinleşen kararı gereği 898 ve 900 parsel taşınmazların kısmen tapularının iptali ile orman vasfı ile Hazine adına tesciline karar verildiği eldeki davanın 26.05.2015   tarihinde 10 yıllık zamanaşımı süresi içerisinde açıldığı anlaşılmaktadır.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, bozma ilamına uyularak yapılarak inceleme sonucunda tapu kayıtları mahkeme kararı ile iptal edilen arazi ve kapama fındıklık niteliğindeki Samsun İli, ... İlçesi, ... Köyü 900 ve 902 parsel taşınmazlara, gelir metodu esas alınarak değer biçilmesinde bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, 18/05/2021 gününde oybirliğiyle karar verildi.
