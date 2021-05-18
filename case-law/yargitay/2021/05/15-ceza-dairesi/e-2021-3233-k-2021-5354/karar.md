@@ -1,0 +1,7 @@
+(Kapatılan)15. Ceza Dairesi 2021/3233 E. , 2021/5354 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Yargıtay Ceza Genel Kurulu'nun 25/03/2014 tarih ve 2013/12-74-2014/140 E-K sayılı kararı ile uyum gösteren Genel Kurul ve Daire kararlarında açıklandığı üzere; mahkemeye gelmemiş sanık hakkında duruşma yapılamayacağına ilişkin temel kuralın istisnalarından biri olarak öngörülen ve 1412 sayılı CMUK'nın 223/son maddesi ile aynı mahiyette bir hüküm içeren 5271 sayılı CMK'nın 193/2.maddesinin ilk bakışta eylemin suç oluşturmayacağı ve derhal beraat kararı verilebilecek hallerle sınırlı olarak uygulanabileceği "iddianamede tarif edildiği şekli ile fiilin suç teşkil etmemesi ve fiilin suç olmaktan çıkarılması halleri" dışında, delillerin takdir ve tayini gereken durumlarda sanıkların sorgusu yapılıp savunması saptanmadan hüküm kurulamayacağı gözetilmeden, 5271 sayılı CMUK'nın 193. maddesine yanlış anlam verilerek sanıkların sorgusu yapılmadan yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321.maddesi uyarınca, sair yönleri incelenmeyen hükümlerin BOZULMASINA, 18/05/2021 tarihinde oybirliğiyle karar verildi.
