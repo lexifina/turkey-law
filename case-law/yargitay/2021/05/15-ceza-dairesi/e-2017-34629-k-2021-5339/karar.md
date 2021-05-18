@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2017/34629 E. , 2021/5339 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK’nın 158/1-f, 62, 52/2-4, 53. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, katılandan satın almış olduğu mallar karşılığında bir şekilde ele geçirdiği suça konu 4.000 TL bedelli çeki ciro ederek verdiği, çekin bankaya ibrazında sahte olduğunun belirtildiği bu şekilde sanığın nitelikli dolandırıcılık suçunu işlediği iddia ve kabul edilen olayda;
+Sanığın savunması, katılan ve müşteki beyanları, bilirkişi raporu ile dosya kapsamından mahkemece sanığa atılı suç yönünden vermiş olduğu mahkumiyet hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, sanığın savunmasının doğrulanmamış olması ve mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f) (j), (k) ve (l) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerekirken, 5 gün üzerinden belirlenip, 62. madde gereğince indirim yapılarak belirlenen gün adli para cezasının doğrudan haksız menfaatin iki katına çıkartılarak sanık hakkında fazla adli para cezası;
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8.maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; ilgili hüküm fıkrasından adli para cezasına ilişkin sırasıyla “5 gün”, “4 gün”, “80 TL” ve ''8000 TL'' adli para cezası terimlerinin tamamen çıkartılarak yerine sırasıyla “400 gün”, “333 gün” “6.660 TL" ve “6.660 TL” ibarelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 18/05/2021 tarihinde oybirliğiyle karar verildi.
