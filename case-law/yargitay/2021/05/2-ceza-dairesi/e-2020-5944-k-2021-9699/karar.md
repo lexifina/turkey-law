@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/5944 E. , 2021/9699 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet, beraat
+
+Dosya incelenerek gereği düşünüldü:
+Sanık ... müdafiinin sanık hakkındaki beraat hükmüne ilişkin temyiz isteminin hükmün gerekçesine ilişkin ve temyiz isteminde hukuki yararı olduğu belirlenerek yapılan incelemede;
+Sanığın kuyumculuk yapan müştekinin iş yerinden yüzük bakma bahanesi ile bir adet yüzüğü çaldığının iddia edildiği olayda, iş yeri çalışanı olan tanık ...’ın kovuşturma aşamasındaki beyanında, sanık ...’in yüzükleri denemeye başladığını, yüzüklerden birisini denerken yerine koymayarak avucunun içine aldığını ve sağ bel ve kalça arasına götürdüğünü gördüğünü beyan etmesi, yine mahkemece duruşma tutanağına olayın gelişimi ile ilgili olarak “bilirkişinin görüntüyü yakınlaştırması işlemi netliği azalttığından videonun ham halinde camekan üzerinde önce hiç yüzük bulunmadığı, sonra tek yüzük bulunduğu, daha sonra iki adet yüzük bulunduğu akabinde sanığın yüzüğü alma eylemi bilirkişi incelemesine gerek olmaksızın açıkça görüldüğünün” belirtilmesi karşısında, oluş ve dosya içeriğine uygun olan mahkemenin sanık ... hakkında suçun sübut bulduğuna ilişkin kabulünde bir isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiş; 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin ... Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının sanık ... hakkında uygulanmasının 15/04/2020 gün ve 31100 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin kısmen istem gibi ONANMASINA, 18/05/2021 gününde oy birliğiyle karar verildi.
