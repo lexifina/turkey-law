@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2020/7382 E. , 2021/7080 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince HMK'nun 353/1-b-3 maddesi uyarınca esas hakkında yeniden karar verilmiş, bu karar davalı idare vekilince temyiz edilmiş, İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince hükmün kesin olduğundan bahisle temyiz talebinin reddine dair verilen yukarıda gün ve sayıları yazılı EK kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmiş olup;bu kararın davalı idare vekilinin temyizi üzerine aynı Dairenin 05/08/2020 tarihli temyiz başvurusu değerlendirme kararı ile İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 23/06/2020 tarih ve 2018/3874 E.- 2020/832K. sayılı kararının kesin olduğundan bahisle HMK’nun 362/1-a maddesi gereğince temyiz talebinin reddine dair verilen karar yine davalı idare vekilince süresi içerisinde temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 23/06/2020 tarih ve 2018/3874 E.- 2020/832 K. sayılı kararına karşı yapılan temyiz isteminin 6100 sayılı HMK'nun 362/1-a maddesi uyarınca miktar yönünden reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 05/08/2020 tarih ve 2018/3874 E.- 2020/832 K. sayılı temyiz başvurusu değerlendirme kararının HMK'nun 370. maddesi gereğince ONANMASINA, davalı idare harçtan muaf olduğundan harç alınmamasına, 18/05/2021 gününde oybirliğiyle karar verildi.
