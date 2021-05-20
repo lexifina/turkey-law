@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2020/8926 E. , 2021/7329 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+Mahkemece, davanın kısmen kabulü ile 120.304,80 TL tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya dair talebin reddine karar verilmiş, hüküm davalı Hazine vekilince temyiz edilmiştir.
+Dosyanın incelenmesinden, Samsun ili, ... İlçesi, ... Mahallesi, 2524 parsel sayılı, 1.023,00 m² yüzölçümlü, tarla vasıflı taşınmazın 16/03/1974 tarihinde ifraz sebebiyle tescil edildiği, davacının taşınmazı 01/02/2001 tarihinde satın aldığı, tapu kaydının beyanlar hanesine 07/12/2006 tarihinde taşınmazın orman sınırlarında kaldığına dair şerh konulduğu, Orman Genel Müdürlüğü tarafından açılan tapu iptali ve tescil davası sonucunda Tekkeköy (Kapatılan) Asliye Hukuk Mahkemesinin 2008/199 esas, 2010/146 karar sayılı ilamıyla taşınmazın tamamının tapu kaydının iptali ile orman vasfıyla Hazine adına tesciline karar verildiği, kararın temyiz incelemesinden geçerek davacı açısından 28/06/2012 tarihinde kesinleştiği, eldeki davanın 16/01/2013 tarihinde 10 yıllık zamanaşımı süresi içerisinde açıldığı anlaşılmaktadır.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, tapu kaydı mahkeme kararı ile iptal edilen arsa niteliğindeki Samsun ili, ... İlçesi, ... Mahallesi, 2524 parsel sayılı taşınmaza emsal karşılaştırması yapılarak tazminata hükmolunmasında bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, 20/05/2021 gününde oybirliğiyle karar verildi.
