@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2017/37765 E. , 2021/5512 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/1-f-son, 62, 52/2-4 ve 53/1-2-3. maddeleri gereğince mahkumiyet
+
+Sanığın nitelikli dolandırıcılık suçundan mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılan ...'ın, www.sahibinden.com isimli internet sitesinde gördüğü satılık laptop ilanı üzerine, ilanın sahibi olan sanığı arayarak sanıkla irtibat kurduğu ve iki adet laptop siparişi verdiği, satış bedeli olan 840 TL'yi de sanığın bildirdiği hesap numarasına havale ettiği; ancak, sanığın laptopu katılana göndermediği anlaşılmakla; bilişim sistemlerinin aynı anda bir çok kişiye ulaşmasındaki çabukluk ve sağladığı kolaylığa dayanarak sanığın eyleminin, Yargıtay Ceza Genel Kurulu'nun 08/03/2016 gün ve 2015/1100-2016/110 sayılı kararında da belirtildiği üzere, 5237 sayılı TCK'nın 158/1-f maddesinde düzenlenen "bilişim sistemlerinin araç olarak kullanılması suretiyle dolandırıcılık" suçunu oluşturduğuna yönelik kabul ve uygulamada bir isabetsizlik görülmemiş; Anayasa Mahkemesi'nin 08/10/2015 tarihli, 2014/140 Esas, 2015/85 Karar sayılı, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayınlanan kısmi iptal kararı uyarınca 5237 sayılı TCK'nın 53. maddesinin 1. fıkrasının (b) bendinde düzenlenen "seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına" hükmünün iptal edilmesi karşısında, bu hususun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, dolandırıcılık kastıyla hareket etmediğine ve katılanın zararını giderdiğine ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 20/05/2021 tarihinde oy birliğiyle karar verildi.
