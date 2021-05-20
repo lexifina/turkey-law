@@ -1,0 +1,16 @@
+1. Ceza Dairesi 2021/8269 E. , 2021/8640 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, hakaret
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında hakaret ve basit yaralama suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz sebeplerinin incelenmesinde;
+Hükmolunan adli para cezalarının tür ve miktarı, 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesi ile 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a eklenen geçici 2. madde uyarınca kesin nitelikte bulunduğundan sanık müdafiinin temyiz isteminin 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca isteme uygun olarak REDDİNE,
+2) Sanık hakkında kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde;
+a) Sanık hakkında hüküm kurulurken, Avrupa İnsan Hakları Mahkemesinin (Hadjianastassiou/Yunanistan, 16.12.1992; ... de Hurk/Hollanda, 19.04.1994; Hiro Balani/İspanya 09.12.1994; Ruiz Torija/İspanya, 09.12.1994) kararlarında, Türkiye Cumhuriyeti Anayasası'nın 141/3. maddesinde, 5271 sayılı CMK'nin 34, 230 ve 289. maddeleri ile Yargıtay Ceza Genel Kurulunun 05/05/2015 tarih ve 2014/145 Esas sayılı kararı uyarınca, mahkeme kararlarının Yargıtay denetimine olanak sağlayacak şekilde açık olması ve Yargıtayın bu işlevini yerine getirebilmesi için, sonuca etkili tüm argümanların, kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı
+
+sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması gerekirken bu ilkelere uyulmadan gerekçeden yoksun olarak yazılı şekilde hüküm kurulması,
+b) Müşteki ... hakkında Prof. Dr. A. İlhan Özdemir Hastanesi tarafından 30.07.2015 tarihli adli raporda “sağ el grafisinde 5. metakarp kırığının hayati fonksiyonlarına orta derecede etkiler nitelikte olduğu”nun bulunduğunun ifade edildiği ve fakat söz konusu kırığın hayat fonksiyonlarına etki derecesinin net olarak belirtilmediği, adli tıp kriterleri açısından kemik kırıklarının hayat fonksiyonlarına etkisinin hafif (1), orta (2-3), ağır (4-5-6) derece şeklinde sınıflandırılması ve 5237 sayılı TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarına etkisine göre cezanın en fazla (1/2)'ye kadar artırımının öngörülmüş olması karşısında, katılan hakkında düzenlenen bahse konu adli raporun hüküm kurmaya elverişli bulunmadığı dikkate alınarak, katılana ait tüm tedavi evrakları, film ve grafileri ile geçici ve kesin raporlarının temini ile meydana gelen kemik kırığının hayat fonksiyonlarına etki derecesini de belirtir şekilde en yakın adli tıp kurumundan rapor alınması gerektiği gözetilmeden eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerden 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 20.05.2021 gününde oybirliğiyle karar verildi.
