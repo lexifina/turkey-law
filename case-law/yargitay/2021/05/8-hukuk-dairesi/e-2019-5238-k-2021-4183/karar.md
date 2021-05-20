@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2019/5238 E. , 2021/4183 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 16. Hukuk Dairesi
+DAVA TÜRÜ : Muhdesatın Tespiti, Tapu İptali ve Tescil
+İLK DERECE
+MAHKEMESİ : Aydın 3. Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Aydın 3. Asliye Hukuk Mahkemesinin 15.12.2017 tarihli ve 2016/218 Esas, 2017/445 Karar sayılı kararıyla davanın reddine karar verilmiş, Mahkeme hükmüne karşı davacı vekili tarafından istinaf yoluna başvurulması üzerine İzmir Bölge Adliye Mahkemesi 16. Hukuk Dairesince istinaf başvurusunun 6100 sayılı HMK'nin 353/(1)-b/2 ve 355.maddeleri uyarınca kabulü ile, Aydın 3. Asliye Hukuk Mahkemesi kararının kaldırılmasına; davanın muhdesat tespiti talebi yönünden reddine, tapu iptali ve tescil talebi yönünden, davalı ...'ın kabulü nedeniyle, davalı ... yönünden kabulüne, diğer davalılar yönünden reddine, 1936 ada 9 parsel sayılı taşınmazda 1037/2400 oranındaki muris ... payının, davalı ...'ın 1/6 oranındaki miras payı oranında iptali ile muris ... payının 6222/14400 hisseye itibar olunarak; 2074/14400 payının davacı ..., 1037/14400 payının davalı ..., 1037/14400 payının davalı ..., 1037/14400 payının davalı ..., 1037/14400 payının davalı ... adına müşterek mülkiyet hükümlerine göre tapuya kayıt ve tesciline şeklinde hüküm kurulmuş olup, bu kez davacı vekilinin Bölge Adliye Mahkemesi kararını temyizi üzerine Dairece dosya incelendi, gereği düşünüldü:
+K A R A R
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine ve temyiz edenin sıfatına göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 44,40 TL peşin harcın onama harcına mahsubu ile kalan 14,90 TL'nin temyiz edenden alınmasına 20.05.2021 tarihinde oy birliğiyle karar verildi.
