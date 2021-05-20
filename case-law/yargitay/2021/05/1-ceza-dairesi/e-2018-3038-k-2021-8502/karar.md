@@ -1,0 +1,20 @@
+1. Ceza Dairesi 2018/3038 E. , 2021/8502 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Tasarlayarak ve bir suçu gizlemek için öldürme, nitelikli mala zarar verme
+HÜKÜMLER : A-) Sanık ...; nitelikli mala zarar verme suçundan: TCY'nın 37/1 maddesi yollamasıyla 151/1, 6545 sayılı Yasa ile değişik 152/2-a, 53, 58/9. maddeleri gereğince 1 yıl 15 ay hapis cezasına, hak yoksunluklarına, mükerrirlere özgü infaz rejimi ile infazdan sonra denetimli serbestlik tedbirinin uygulanmasına,
+B-) Sanık ...; nitelikli mala zarar verme suçundan : TCY'nın 37/1 maddesi yollamasıyla 151/1, 6545 sayılı Yasa ile değişik 152/2-a, 62, 53, 58/9. maddeleri gereğince 1 yıl 10 ay 15 gün hapis cezasına, hak yoksunluklarına, mükerrirlere özgü infaz rejimi ile infazdan sonra denetimli serbestlik tedbirinin uygulanmasına,
+C-) Sanık ...; nitelikli mala zarar verme suçundan: TCY'nın 37/1 maddesi yollamasıyla 151/1, 6545 sayılı Yasa ile değişik 152/2-a, 62, 53, 58/9. maddeleri gereğince 1 yıl 10 ay 15 gün hapis cezasına, hak yoksunluklarına, mükerrirlere özgü infaz rejimi ile infazdan sonra denetimli serbestlik tedbirinin uygulanmasına,
+D-) Sanık ...; nitelikli mala zarar verme suçundan: TCY'nın 37/1 maddesi yollamasıyla 151/1, 6545 sayılı Yasa ile değişik 152/2-a, 62, 53, 58/9. maddeleri gereğince 1 yıl 10 ay 15 gün hapis cezasına, hak yoksunluklarına, mükerrirlere özgü infaz rejimi ile infazdan sonra denetimli serbestlik tedbirinin uygulanmasına,
+E-) Sanık ...; 1-) Tasarlayarak ve bir suçu gizlemek için öldürme suçundan: TCY'nın 37/1'nci maddesi yollamasıyla 82/1-a,h, 62, 53, 58/9. maddeleri uyarınca müebbet hapis cezasına, hak yoksunluklarına, mükerrirlere özgü infaz rejimi ile infazdan sonra denetimli serbestlik tedbirinin uygulanmasına, tutukluluk halinin devamına,
+2-) Nitelikli mala zarar verme suçundan: TCY'nın 37/1 maddesi yollamasıyla 151/1, 6545 sayılı Yasa ile değişik 152/2-a, 62, 53, 58/9. maddeleri gereğince 1 yıl 10 ay 15 gün hapis cezasına, hak yoksunluklarına, mükerrirlere özgü infaz rejimi ile infazdan sonra denetimli serbestlik tedbirinin uygulanmasına,
+F-) Sanık ...; Tasarlayarak ve bir suçu gizlemek için öldürme suçundan: TCY'nın 37/1 maddesi yollamasıyla 82/1-a,h, 62, 53, 58/9. maddeleri uyarınca müebbet hapis cezasına, hak yoksunluklarına, mükerrirlere özgü infaz rejimi ile infazdan sonra denetimli serbestlik tedbirinin uygulanmasına, tutukluluk halinin devamına,
+
+TÜRK MİLLETİ ADINA
+
+Mahalli mahkemece bozma üzerine verilen hükümler temyiz edilmekle evrak okunarak:
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Sanık ... müdafii duruşmalı temyiz istemi üzerine duruşma günü belirlenerek sanık müdafine meşruhatlı davetiye çıkartılmasına karşın belirlenen gün ve saatte hazır bulunmadığı anlaşıldığından duruşmasız olarak yapılan temyiz incelemesinde;
+Sanık ...'in süresinden sonra gerçekleşen duruşmalı inceleme isteminin CMUK'un 318. maddesi gereğince REDDİNE karar verilmiştir.
+Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...'in, maktul ...'a karşı nitelikli kasten öldürme, sanıklar ..., ..., ..., ... ve ...'in nitelikli mala zarar verme suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç nitelikleri tayin, sanıklar ..., ..., ..., ... ve ... yönünden takdire ilişen cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, bozma üzerine verilen hükümde bir isabetsizlik görülmediğinden, sanıklar ... ve ... müdafilerinin sanıkların öldürme eyleminde iştirakleri bulunmadığına, sanık ...'in mala zarar verme eyleminde iştiraki bulunmadığına, sanık ... ve müdafinin sanığın adil yargılanmadığına, sanık ... müdafinin sanığın suç işleme kastının bulunmadığına, sanık ... müdafinin kararın usul ve yasalara aykırı olduğuna, sübuta ve eksik kovuşturma yapıldığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, sanıklar ... ve ...'a hükmolunan ceza miktarı ve sanıkların tutuklulukta geçirdiği süre dikkate alınarak sanık müdafilerinin tahliye talebinin REDDİNE, 20/05/2021 gününde oy birliğiyle karar verildi.
