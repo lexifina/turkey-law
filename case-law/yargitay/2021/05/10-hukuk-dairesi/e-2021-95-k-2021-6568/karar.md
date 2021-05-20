@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2021/95 E. , 2021/6568 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+No : 2018/328-2020/45
+
+Dava, rücuen tazminat, istemine ilişkindir.
+Mahkemece, bozma kararından sonra davanın kısmen kabulüne karar verilmiştir.
+Hükmün davacı kurum ve davalı ... Ltd. Şti.’i vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı ... Ltd. Şti.’i vekilinin temyiz itirazlarının reddi gerekir.
+2-6098 sayılı Türk Borçlar Kanununun, birden çok kimsenin birlikte neden oldukları zarardan sorumluluklarını düzenleyen 61. maddesinde de; “ Birden çok kişi birlikte bir zarara sebebiyet verdikleri veya aynı zarardan çeşitli sebeplerden dolayı sorumlu oldukları takdirde, haklarında müteselsil sorumluluğa ilişkin hükümler uygulanır.” hükmü yer almıştır. Anılan Kanun'un 163. maddesinde de davacının, zararının tümünü müteselsil sorumlulardan biri aleyhine açacağı tek bir dava ile isteyebileceği gibi sorumluların hepsi aleyhine açacağı tek bir dava ile de talep edebileceği öngörülmüştür. Eldeki davada; Kurumca açılan davada, dava dilekçesinde açıkça müteselsil sorumluluktan söz edilmiş ve Kurumun uğradığı zarar nedeniyle davalılardan müştereken ve müteselsilen tahsil isteminde bulunulmuş olduğu görülmesine karşın, talebe uygun bir şekilde hüküm kurulmayarak, davalıların sorumlu olduğu tutarların ayrı ayrı belirtilip hüküm tesisi, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : 1- Hükmün (1.) fıkrasının silinerek yerine “Davanın Kısmen Kabulü ile, 29.600,67 TL peşin sermaye değerli gelirin, tahsis onay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine” cümlesinin yazılmasına ve hükmün bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 20.05.2021 gününde oybirliğiyle karar verildi.
