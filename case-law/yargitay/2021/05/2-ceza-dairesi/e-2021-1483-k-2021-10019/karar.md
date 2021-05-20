@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2021/1483 E. , 2021/10019 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İş yeri dokunulmazlığının ihlali
+
+Dosya incelenerek gereği düşünüldü:
+... Asliye Ceza Mahkemesinin 31/03/2010 tarihli ve 2009/160 E., 2010/154 K. sayılı kararı ile hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından sanıklar ... ve ... hakkında mahkûmiyete, sanık ... hakkında ise hırsızlık ve mala zarar verme suçundan mahkumiyete, iş yeri dokunulmazlığının ihlali suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği, sanıklar ... ve ... tarafından haklarındaki mahkûmiyet hükümlerinin daha önce temyiz edilmesi üzerine dosyanın Yüksek Yargıtay 13. Ceza Dairesinin 15/04/2013 tarihli ve 2011/34911 E., 2013/10830 K. sayılı ilamı ile incelenerek onandığı, iş yeri dokunulmazlığının ihlali suçundan hakkında hükmün açıklanmasının geri bırakılmasına karar verilen sanık ... yönünden ihbar üzerine yapılan yargılama sonucu açıklanan hüküm bakımından ise dosyanın Dairemize temyiz incelemesine geldiği anlaşılmakla; dosyalar arasında bulunan hukuki ve fiili bağlantı sebebiyle sanık ... yönünden temyiz talebinin de aynı daire tarafından incelenmesinin uygun görüldüğü, ancak Yargıtay Birinci Başkanlık Kurulunun 03.11.2020 tarihli ve 245 sayılı kararıyla 13. Ceza Dairesinin kapatılarak dosyalarının 6. Ceza Dairesine devredilmesi nedeniyle dosyanın Yüksek Yargıtay 6. Ceza Dairesine GÖNDERİLMESİNE, 20/05/2021 gününde oybirliğiyle karar verildi.
