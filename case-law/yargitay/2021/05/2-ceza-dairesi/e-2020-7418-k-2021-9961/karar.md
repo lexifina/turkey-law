@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/7418 E. , 2021/9961 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanığa ait adli sicil kaydında yazılı olan ve tekerrüre esas alınan Konya 3. Asliye Ceza Mahkemesin’in 2010/561esas, 2012/404 karar sayılı ilamı uyarınca verilen 1 yıl 3 ay hapis cezasına konu suçun TCK'nın 141/1. maddesinde düzenlenen hırsızlık suçuna ait olduğu, CMK'nın 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alındığının anlaşılması karşısında bu suçtan uyarlama yargılaması yapılarak sanık hakkında tekerrür hükümlerinin uygulanması gerekeceği ancak sanığın adli sicil kaydında yer alan, Konya 16. Asliye Ceza Mahkemesinin 13/02/2015 tarihinde kesinleşen 2014/217 esas ve 2015/61 sayılı kararı ile TCK’nın 86/2 maddesi gereğince verilen 6 ay hapis cezasına ilişkin mahkumiyet kararının tekerrüre esas olduğu belirlenerek bu mahkumiyetin tekerrüre esas alınması lüzumu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bölümün çıkartılarak Konya 16. Asliye Ceza Mahkemesinin 2014/217 esas ve 2015/61 sayılı kararının tekerrüre esas alınmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 20/05/2021 gününde oybirliğiyle karar verildi.
