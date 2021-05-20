@@ -1,0 +1,23 @@
+Danıştay 9. Daire Başkanlığı 2021/735 E. , 2021/3079 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+DOKUZUNCU DAİRE
+Esas No : 2021/735
+Karar No : 2021/3079
+
+Kararın Düzeltilmesini İsteyen Taraflar: 1- …
+Vekili : Av. …
+2- … Bakanlığı-…
+Vekili : Av. …
+
+İstemin Özeti : Danıştay Dokuzuncu Dairesinin 17/11/2020 tarih ve E:2019/4420, K:2020/5106 sayılı kararının; dilekçelerde ileri sürülen sebeplerle karşılıklı olarak düzeltilmesi istenilmektedir.
+
+Cevapların Özeti : Taraflarca cevap verilmemiştir.
+
+Tetkik Hakimi …'in Düşüncesi : Karar düzeltme istemlerinin reddi gerekeceği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Hüküm veren Danıştay Dokuzuncu Dairesince işin gereği görüşüldü:
+Danıştay Dava Daireleri ile İdari veya Vergi Dava Daireleri Kurulları tarafından verilmiş olan kararlar hakkında kararın düzeltilmesi isteminin kabulü ancak, 2577 sayılı İdari Yargılama Usulü Kanunu'nun (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinde yazılı sebeplerden birinin bulunması ile mümkündür. Dilekçe sahiplerinin ileri sürdüğü sebepler bunlardan hiçbirine uymadığından yerinde olmayan karar düzeltme istemlerinin reddine, 20/05/2021 tarihinde oybirliğiyle karar verildi.
