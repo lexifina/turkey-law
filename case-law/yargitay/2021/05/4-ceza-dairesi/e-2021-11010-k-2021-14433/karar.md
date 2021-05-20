@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2021/11010 E. , 2021/14433 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tefecilik, suç işlemek amacıyla örgüt kurma, suç işlemek amacıyla kurulan örgüte üye olma
+HÜKÜMLER : Mahkumiyet, beraat
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü;
+Sanıklar ... (Kök), ... hakkında suç işlemek amacıyla kurulan örgüte üye olma ve tefecilik suçlarından ayrı ayrı beraat kararları verildiği, sanıklar ..., ... hakkında ise suç işlemek amacıyla örgüt kurma suçundan beraat kararı, tefecilik suçundan ise ayrı ayrı mahkûmiyet kararları verildiği, Gelir İdaresi Başkanlığı vekilinin, tüm sanıklar hakkında işledikleri iddia olunan suç işlemek amacıyla örgüt kurma, suç işlemek amacıyla kurulan örgüte üye olma suçlarına yönelik temyiz talebi bulunmaktaysa da, suç işlemek amacıyla örgüt kurma, suç işlemek amacıyla kurulan örgüte üye olma suçlarının niteliği itibariyle Gelir İdaresi Başkanlığının doğrudan ve/veya dolaylı zarar görmesinin söz konusu olamayacağı, bu itibarla Gelir İdaresi Başkanlığının anılan suçlara yönelik temyiz yetkisinin bulunmadığı, bu açıklamalar ışığında Yargıtay Büyük Genel Kurulu'nun 13/01/2020 tarih, 2020/1 sayılı yayımlanan iş bölümüne ilişkin kararına göre; ''Temyiz Kanun yoluna tabi olmaması nedeniyle ilk bakışta reddedilecek temyiz talepleri görevli dairenin belirlenmesinde göz önünde bulundurulmaz.'' şeklinde düzenlemeye dikkate alındığında, suç işlemek amacıyla örgüt kurma, suç işlemek amacıyla kurulan örgüte üye olma suçlarından verilen beraat kararlarının temyiz kapsamının dışında olduğu ve tefecilik suçundan mahkumiyet hükümlerine yönelik temyiz incelemesinin 2797 sayılı Yargıtay Kanunu'nun 14. maddesi uyarınca yetkili ve görevli olan Yargıtay 9. Ceza Dairesince yapılması gerektiği anlaşıldığından, meydana gelen görev uyuşmazlığının çözülmesi için dosyanın Yüksek Ceza Daireleri Başkanlar Kurulu'na GÖNDERİLMESİNE, 20/05/2021 tarihinde oy birliğiyle karar verildi.
