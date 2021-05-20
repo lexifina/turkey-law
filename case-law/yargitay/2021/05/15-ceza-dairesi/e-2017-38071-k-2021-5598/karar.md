@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2017/38071 E. , 2021/5598 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim Sistemleri Banka veya Kredi KurumlarınınAraç Olarak Kullanılması Suretiyle DolandırıcılığaTeşebbüs
+HÜKÜM : TCK'nın 158/1-f-son, 35/1-2, 62/1, 52/2, 53/1. maddeleri uyarınca mahkumiyet
+
+Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılığa teşebbüs suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, sahibinden.com isimli internet sitesine ... adına oto satış ilanı verdiği, ...'ün ilanı görüp telefonla irtibata geçmesi üzerine sanığın kendisini doktor olarak tanıtarak 300 TL kapora isteyip hesap numarası bildirdiği ancak ...'ün şüphelenerek şikayetçi olduğu ve sanığın bu şekilde atılı suçu işlediğinin iddia edildiği olayda, sanık savunması ve katılan beyanı ile tüm dosya kapsamından bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılığa teşebbüs suçunun sanık tarafından işlendiğine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Sanık hakkında bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılığa teşebbüs suçundan hüküm kurulduğu halde gerekçeli karar başlığında bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçunun yazılması mahallinde düzeltilebilir maddi hata olarak kabul edilmiş ve 5237 sayılı TCK'nın 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın, lehe olan hükümlerin uygulanmadığına ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükmün ONANMASINA, 20/05/2021 tarihinde oybirliğiyle karar verildi.
