@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2021/2601 E. , 2021/9426 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçunun da uzlaşma kapsamına alındığı anlaşılmakta ise de; hırsızlık suçunun gece vakti işlenmesi halinde eylemin nitelikli hırsızlık suçuna dönüşeceği ve eylemi uzlaşma kapsamı dışına çıkaracağı gözetilip yüklenen suçu gece vakti işlediği anlaşılan sanık hakkında uzlaşma hükümleri uygulanamayacağı belirlenerek yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-) Oluş ve dosya kapsamına göre; sanığın suç tarihinde saat 22:30 sıralarında katılanın iş yerine giderek cep telefonunu satmak istediğini söylediği, katılanın nakit parasının olmadığını belirterek, cep telefonunu alabilecek arkadaşı Şahin Tikiz'i aradığı, Şahin Tikiz'in telefonu alabileceğini söylemesi üzerine müştekinin tezgahındaki telefonları toplayıp çantasına koyduğu ve sanığın aracına binerek Şahin Tikiz'in Sultanbeyli'deki evine geldikleri, müştekinin çantasını araçta bırakarak Şahin Tikiz'in evine gittiği, cep telefonunu Şahin Tikiz'e sattıktan sonra geri döndüğü ve sanığa sattığı telefonun parasını verdikten sonra kendisine ait çantayı alarak sanığın yanından ayrıldığı olayda; suçun geceden sayılan zaman diliminde işlendiğinin anlaşılması karşısında; sanık hakkında hırsızlık suçundan kurulan hükümde belirlenen temel cezadan 5237 sayılı TCK'nın 143’ncü maddesi uyarınca artırım yapılması gerektiği gözetilmeden hüküm kurulmak suretiyle eksik ceza tayini,
+2-) Sanık hakkında hırsızlık suçundan temel ceza belirlenirken suça konu eşyaların değeri gözetilerek, TCK’nın 61. maddesi uyarınca alt sınırdan orantılı şekilde ayrılmak gerekirken, yazılı şekilde alt sınırdan uygulama yapılması,
+Bozmayı gerektirmiş, katılan vekili ile o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğname gerekçesine aykırı olarak BOZULMASINA, 20/05/2021 tarihinde oy birliğiyle karar verildi.
