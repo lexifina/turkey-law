@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2017/36591 E. , 2021/5600 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşları vb. Tüzelkişiliklerin araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Sanıklar hakkında ayrı ayrı; TCK'nın 158/1-d, 62, 52, 53/1-2-3, CMUK 326, TCK 52/4. maddeleri uyarınca mahkumiyet
+
+Kamu kurum ve kuruluşları vb. tüzelkişiliklerin araç olarak kullanılması suretiyle dolandırıcılık suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...'ın, kendisini ... olarak tanıtarak Bursa ilinde ...'den kiraladığı ... plakalı aracı, ...'nin nüfus cüzdanına kendi fotoğrafını yapıştırarak Sultanbeyli ilçesinde katılan ...'a sattığı, katılan ...'nin de ...'e sattığı, ...'in aracı üzerine devralmak istediğinde aracın Bursa ilinden çalıntı olduğunun tespit edildiği, sanık ...'ın da kendisini ... olarak tanıtıp sanık ...'in eylemlerine iştirak ettiği, yapılan işlemlerde tanık olarak imza attığı ve sanıkların bu şekilde üzerlerine atılı suçları işlediklerinin iddia edildiği olayda; sanıkların savunması ve katılan beyanı ile tüm dosya kapsamından nitelikli dolandırıcılık suçunun sanıklar tarafından işlendiğine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık ...'ın olayla bir alakası olmadığına, sadece arkadaşının yanında bulunduğu için haksız bir ceza verildiğine ilişkin, sanık ...'ın samimi ikrarda bulunduğuna, pişman olduğuna ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 20/05/2021 tarihinde oybirliğiyle karar verildi.
