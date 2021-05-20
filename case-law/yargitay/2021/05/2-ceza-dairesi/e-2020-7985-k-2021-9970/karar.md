@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2020/7985 E. , 2021/9970 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yargıtay CGK'nın 26.03.2013 günlü, 2012/6-1232 esas ve 2013/106 karar sayılı içtihatında belirtildiği üzere, çalınan malın 3. kişiye satılması halinde 5237 sayılı TCK'nın 168. maddesinin uygulanabilmesi için hırsızlık suçunun failinin, sattığı yeri veya kişiyi söyleyerek çalınan malın, hırsızlık suçunun mağduruna iadesini sağlaması yetmez. Failin bizzat pişmanlık göstererek, satın alan iyiniyetli ise sattığı yeri veya kişiyi söyleyerek çalınan malın hırsızlık suçunun mağduruna iadesini sağlaması yanında aynen geri verme veya tazmin suretiyle satın alanın zararını da gidermesi; kötü niyetliyse satın alandan elde ettiği para veya sağladığı menfaati, kazanç müsaderesine konu edilmek üzere soruşturma makamlarına teslim etmesi gerektiği, somut olayda sanığın suça konu laptopu sattığı kişiyi söylemesi ve sahibine iade edilmesi yeterli görülerek TCK’nın 168/1. maddesi gereğince sanığın cezasında indirim yapılması aleyhe temyiz bulunmadığından bozma sebebi yapılmamış; 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA, 20.05.2021 gününde oybirliğiyle karar verildi.
