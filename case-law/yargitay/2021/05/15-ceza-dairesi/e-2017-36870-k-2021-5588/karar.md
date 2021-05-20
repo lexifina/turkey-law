@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2017/36870 E. , 2021/5588 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, katılana ait ... Sağlık Hiz. Tur. İnş. Ltd. Şti. tarafından işletilen İstanbul Ortopedi Merkezinde hastane müdürü olarak çalıştığı dönemde T.C. Başbakanlık Vakıflar Genel Müdürlüğünce Beşiktaş İlçesi 1. Levent mevkiinde bulunan ... pafta ve ... parsel sayılı mülkiyeti Hazine-i Evkaftan mazbut, Sultan Mecit Sıhhat-i Vakfına ait taşınmazın hastane yapılmak üzere ihale yolu ile kiraya verileceğini, şahsi ilişkilerini kullanarak ihale için gerektiği ön şartları oluşturacağını ve ihalede bildirilen taşınmazı katılana ait şirkete kiralayabileceğini beyan edip katılandan paralar aldığı, parayı almak için de paraflı ihale şartnamesi getirdiği, ancak sanığın getirdiği şartnamenin Başbakanlık Vakıflar Genel Müdürlüğünün şartnamesi olmadığı, sanığın hileli davranışlarla katılanı aldatıp kendisine menfaat temin ettiğinin iddia edildiği olayda; katılanın, sanığın tüm iş ve işlemlerini denetleme imkanına sahip olduğu, dosyadaki şartnamenin kim tarafından ve ne maksatla hazırlandığı anlaşılamamakla birlikte katılanın böyle bir ihalenin gerçekte var olup olmadığını araştırması imkanını sanığın ortadan kaldırdığına ilişkin bir iddia ve delilin bulunmadığı, sanığa atılı suçun unsurları itibariyle oluşmadığı gerekçesiyle verilen mahkemenin beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 20/05/2021 tarihinde oybirliğiyle karar verildi.
