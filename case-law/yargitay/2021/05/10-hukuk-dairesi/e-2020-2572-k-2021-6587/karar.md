@@ -1,0 +1,27 @@
+10. Hukuk Dairesi 2020/2572 E. , 2021/6587 K.
+
+"İçtihat Metni"Mahkemesi : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+No : 2018/353-2019/1866
+Mahkemesi : Dörtyol 1. İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı taraf vekilleri tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince başvurunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın, davalı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra gereği düşünüldü ve aşağıdaki karar tespit edildi.
+I-İSTEM
+Davacı vekili, iş kazası sebebiyle oluşan kurum zararının tazmini talep etmiştir.
+II-CEVAP
+Davalı vekili, davacının talebini kabul etmeyerek, davanın reddini savunmuştur.
+III-MAHKEME KARARI
+A-İLK DERECE MAHKEME KARARI
+Mahkemece, davanın kabulüne karar verilmiştir.
+B-BÖLGE ADLİYE MAHKEMESİ KARARI:
+Özetle; ilk derece mahkemesi tarafından verilen hükmün hukuka ve yasaya uygun olduğu gerekçesiyle davacı ve davalı taraf istinaf başvurularının esastan reddine karar verilmiştir.
+IV-TEMYİZ KANUN YOLUNA BAŞVURU VE NEDENLERİ:
+Davalı vekili kararın bozulmasını istemiştir.
+V-İLGİLİ HUKUK KURALLARI VE İNCELEME:
+Davacı Kurum, 26.11.2014 tarihinde meydana gelen iş kazası nedeniyle hak sahiplerine bağlanan gelir ve sigortalıya yapılan masraflar nedeniyle oluşan kurum zararının tahsilini talep etmiş olup davanın Yasal dayanağı 5510 sayılı Kanununun 21. Ve 76 . maddeleridir.
+5510 sayılı Kanun'un “İş Kazası ve Meslek Hastalığı İle Hastalık Bakımından İşverenin ve Üçüncü Kişilerin Sorumluluğu” başlıklı 21. maddesine göre; İş kazası ve meslek hastalığı, işverenin kastı veya sigortalıların sağlığını koruma ve iş güvenliği mevzuatına aykırı bir hareketi sonucu meydana gelmişse, Kurumca sigortalıya veya hak sahiplerine bu Kanun gereğince yapılan veya ileride yapılması gereken ödemeler ile bağlanan gelirin başladığı tarihteki ilk peşin sermaye değeri toplamı, sigortalı veya hak sahiplerinin işverenden isteyebilecekleri tutarlarla sınırlı olmak üzere, Kurumca işverene ödettirilir. Anılan madde ile işveren davalının, Kurumun rücu alacağından sorumluluğu ancak kusurunun varlığı halinde mümkündür.
+Kusur raporlarının, 5510 sayılı Kanun'un 21. maddesi ile iş kazası tarihinde yürürlükte bulunan 6331 sayılı İş Sağlığı ve Güvenliği Kanununa uygun olarak düzenlenmesi gerekir. Anılan kanunlarda; İşverenler işyerlerinde iş sağlığı ve güvenliğinin sağlanması için gerekli her türlü önlemi almak, araç ve gereçleri noksansız bulundurmak, işçiler de iş sağlığı ve güvenliği konusunda alınan her türlü önleme uymakla yükümlüdürler. 6331 sayılı Kanunun "Çalışanların yükümlülükleri" başlıklı 19. maddesinde, "Çalışanların, iş sağlığı ve güvenliği ile ilgili aldıkları eğitim ve işverenin bu konudaki talimatları doğrultusunda, kendilerinin ve hareketlerinden veya yaptıkları işten etkilenen diğer çalışanların sağlık ve güvenliklerini tehlikeye düşürmemekle yükümlü oldukları ve çalışanların işveren tarafından verilen eğitim ve talimatlar doğrultusunda; a)İşyerindeki makine, cihaz, araç, gereç, tehlikeli madde, taşıma ekipmanı ve diğer üretim araçlarını kurallara uygun şekilde kullanmak, bunların güvenlik donanımlarını doğru olarak kullanmak, keyfi olarak çıkarmamak ve değiştirmemek. b)Kendilerine sağlanan kişisel koruyucu donanımı doğru kullanmak ve korumak. c)İşyerindeki makine, cihaz, araç, gereç, tesis ve binalarda sağlık ve güvenlik yönünden ciddi ve yakın bir tehlike ile karşılaştıklarında ve koruma tedbirlerinde bir eksiklik gördüklerinde, işverene veya çalışan temsilcisine derhal haber vermek. ç)Teftişe yetkili makam tarafından işyerinde tespit edilen noksanlık ve mevzuata aykırılıkların giderilmesi konusunda, işveren ve çalışan temsilcisi ile iş birliği yapmak. d)Kendi görev alanında, iş sağlığı ve güvenliğinin sağlanması için işveren ve çalışan temsilcisi ile iş birliği yapmak" yükümlülüğü bulunduğu belirtilmiştir.
+Yukarıdaki maddi ve hukuki olgular dikkate alınarak, davaya konu kazada, sigortalının tecrübeli çalışan olması, arkadaşları tarafından sepete girmesi ve uygun hortumun kullanılması hususlarında uyarılmasına rağmen ısrar etmesi sonucu olaya sebebiyet verdiği anlaşılmakla, sigortalıya verilen kusur oranının oluşa uygun olmadığı, daha fazla kusurunun bulunduğu dikkate alınarak dava konusu olaya ilişkin dosya kapsamında bulunan denetmen raporunda taraflara verilen kusur oranlarının olaya daha uygun olduğu anlaşılmakla, denetmen raporundaki kusur oranlarının esas alınarak karar verilmesi gerekirken oluşa uygun olmayan kusur raporuna göre yazılı şekilde hüküm tesisi bozmayı gerektirir.
+O halde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve ... Bölge Adliye Mahkemesi 10.Hukuk Dairesinin istinaf başvurusunun esastan reddine ilişkin kararının kaldırılarak İlk Derece Mahkemesince verilen hüküm bozulmalıdır.
+SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi kararının HMK'nın 373/1. maddesi gereğince kaldırılarak temyiz edilen ilk derece mahkemesi hükmünün yukarıda açıklanan nedenlerle BOZULMASINA, dosyanın kararı veren İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 20.05.2021 gününde oybirliğiyle karar verildi.
