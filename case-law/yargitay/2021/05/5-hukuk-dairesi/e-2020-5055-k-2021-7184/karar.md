@@ -1,0 +1,21 @@
+5. Hukuk Dairesi 2020/5055 E. , 2021/7184 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesinin 5. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte İstanbul Anadolu 5. Asliye Hukuk Mahkemesinin 2017/426 E. - 2018/345 K. sayılı kararın Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, taraf vekillerince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesinin esastan ret kararı kaldırıldıktan sonra, İstanbul Anadolu 5. Asliye Hukuk Mahkemesinin 2017/426 Esas - 2018/345 Karar sayılı kararının incelenmesinde;
+Arsa niteliğindeki İstanbul İli, Sancaktepe İlçesi, ... Mahallesi , ... ada... parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle davacı idare vekilinin temyiz itirazı yerinde değildir.
+Davalı vekilinin temyizine gelince;
+1-2942 sayılı Kamulaştırma Kanununun 7139 sayılı Yasa ile değişik 10/9.maddesi uyarınca tespit edilen bedelin davacı idarenin kıymet takdir komisyonu raporunda belirlenen kısmının hükmün kesinleşmesi beklenmeden, kalan kısmının ise kesinleşen karara göre davalı tarafa ödenmek üzere üçer aylık vadeli hesapta nemalandırılmasına karar verildiğinden ve fark bedel davalı tarafa karar tarihi itibariyle ödenemeyeceğinden, bu kısım için işletilecek yasal faizin bitiş tarihinin kararın kesinleşme tarihi olması gerektiği düşünülmeden, yazılı şekilde karar tarihine kadar yasal faiz işletilmesine karar verilmesi,
+2-Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alındığında davacı idare lehine vekalet ücretine hükmedilmemesi gerektiğinin düşünülmemesi,
+Doğru değil ise de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının;
+a-3 numaralı bendinin hükümden çıkarılarak yerine (Toplam kamulaştırma bedelinin 399.914,50 TL olarak TESPİTİ ile idarece kıymet takdir raporunda tespit edilen bedel olan 270.212,50 TL’ye 28/02/2018 tarihinden karar tarihi olan 09/10/2018 tarihine kadar, faiz işletilerek davalıya derhal ödenmesine; idarenin kıymet takdir raporundaki bedel ile mahkemece tespit edilen bedel arasındaki fark olan 3'er aylık vadeli hesapta nemalandırılmasına karar verilen 129.702,00 TL'ye ise 28/02/2018 tarihinden kararın kesinleşme tarihine kadar geçen süre için yasal faiz işletilmesine, karar kesinleştiğinde nemalandırılmış tutarın davalıya ödenmesi hususunda ilgili bankaya müzekkere yazılmasına, tapu kaydındaki takyidatların bedele yansıtılmasına,) cümlelerinin yazılmasına,
+b-Davacıya vekalet ücreti verilmesine ilişkin 6. paragrafının hükümden çıkarılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi'ne GÖNDERİLMESİNE, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine, davacı idareden peşin alınan temyiz ve taraflardan peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, 20/05/2021 gününde oybirliğiyle karar verildi.
