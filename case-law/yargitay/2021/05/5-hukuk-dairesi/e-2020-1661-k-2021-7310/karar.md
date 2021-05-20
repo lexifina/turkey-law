@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2020/1661 E. , 2021/7310 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda; İlk Derece Mahkemesince (Kocaali Asliye Hukuk Mahkemesi 2017/20 Esas–2018/45 Karar) davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesinin 5. Hukuk Dairesince HMK’nun 353/1-b-1 maddesi uyarınca esastan reddine dair hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davalı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 20/05/2021 günü temyiz eden davalı vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davacı idare vekilinin yokluğunda duruşmaya başlanarak davalı vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekilince yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince HMKnun 353/1-b-1 maddesi uyarinca esastan reddine ilişkin karar verilmiş olup; hüküm, taraf vekillerince temyiz edilmiştir.
+İlk derece mahkemesince verilen karara karşı, davalı vekilince istinaf başvuru harcı yatırılmak suretiyle süresinde istinaf kanun yoluna başvurulduğu ancak İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince davalı vekilinin istinaf başvuru dilekçesi hakkında bir inceleme yapılmadığı anlaşıldığından,
+Taraf vekillerinin temyiz istemlerinin kabulü ile hükmün sair hususlar incelenmeksizin BOZULMASINA, HMK’nun 373/1. maddesi uyarınca kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi'ne GÖNDERİLMESİNE, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, temyiz eden davalı yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 3.050,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 20/05/2021 gününde oybirliğiyle karar verildi.
