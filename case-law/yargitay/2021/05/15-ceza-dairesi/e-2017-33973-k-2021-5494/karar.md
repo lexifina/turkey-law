@@ -1,0 +1,15 @@
+(Kapatılan)15. Ceza Dairesi 2017/33973 E. , 2021/5494 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 1)TCK.nın 158/1.f, 62, 52, 53. maddeleri gereğince mahkumiyet
+2)TCK.nın 204/1, 62, 51, 53. maddeleri gereğince mahkumiyet
+
+Banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetlerine ilişkin hükümler sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın aynı olayla ilgili, hakkında resmi belgede sahtecilik, nitelikli dolandırıcılık suçlarından ...2. Ağır Ceza Mahkemesinin 2011/96-2011/200 sayılı dosyasında yargılaması yapılan ve bu suçlardan cezalandırılmasına dair kararların kesinleştiği ... ile birlikte ortak hareket ederek, keşidecisi ...'in kaybettiği 6500 TL bedelli sahte çeki katılana fıstık alışverişi karşılığında vererek üzerine atılı banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediği iddia edilen olayda;
+1)Sanık hakkında resmi belgede sahtecilik suçundan kurulan hükme yönelik temyiz incelemesinde;
+Sanığın üzerine atılı resmi belgede sahtecilik suçunun gerektirdiği cezanın miktar ve nevi itibariyle, TCK'nın 204/1, 66/1-e ve 67/4 maddelerine göre hesaplanan 12 yıllık dava zamanaşımı süresinin, suç tarihi olan 30/10/2005 ile inceleme tarihleri arasında 30/10/2017 tarihinde dolduğu anlaşıldığından, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükmün BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak kamu davasının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK’nın 223/8. maddesi uyarınca DÜŞMESİNE,
+2)Sanık hakkında nitelikli dolandırıcılık suçundan kurulan hükme yönelik temyiz incelemesinde;
+
+Sanığın savunması, katılan ve tanık beyanları, tutanaklar, ekspertiz raporları ile dosya kapsamından sanığın üzerine atılı suçu işlediğine yönelik mahkemece verilen mahkumiyet hükmü ve uygulamasında bir isabetsizlik görülmemiş, adli para cezasının ödenmemesi halinde hapse çevrileceğinin ihtar edilmesi hususunun, Yargıtay Ceza Genel Kurulu'nun 23/01/2018 karar tarihli 2015/962 esas ve 2018/16 karar numaralı ilamında da belirtildiği üzere; 5237 sayılı TCK'nın 52/4. maddesindeki düzenlemeye aykırı olmaması ve 5275 sayılı Kanun'un 106/3. maddesinde 6545 sayılı Kanun ile yapılan değişikliğin infaz aşamasında gözetilmesinin mümkün olması nedeniyle bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin verilen kararın usul ve yasaya aykırı olduğuna, sübuta, delillerin takdirine yönelik temyiz itirazının reddiyle hükmün ONANMASINA, 20/05/2021 tarihinde oybirliğiyle karar verildi.
