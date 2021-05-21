@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2017/35430 E. , 2021/5730 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanıkların beraatine ilişkin hüküm, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Selekler Sigorta ve Aracılık Hizmetleri Limited Şirketinin sanık ... ve eşi ...'e ait iken 25/11/2009 tarihinde diğer sanık ...'ya devredildiği. şirketi devralan ...'nın şirketin ismini ... Otomativ Gıda İnşaat Sanayi ve Ticaret Limited Şirketi olarak değiştirdiği, sanık ...'nın bankadan aldığı çek koçanını sanık ...'e verdiği, ...'in de şirketin isminin Selekler olarak başlaması nedeniyle soyisim benzerliğini de kullanarak katılan şirketten mal aldığı, kendisini ... Otomativ Gıda İnşaat Sanayi ve Ticaret Limited Şirketinin yetkilisi olarak tanıttığı ve çekleri keşide ederek verdiği, çek bedelleri ödenmeyip icra takipleri başlatılınca bu sefer sanık ...'nın imzanın kendisine ait olmadığını belirterek takiplere itiraz ettiği, sanıkların bu şekilde katılan şirkete karşı nitelikli dolandırıcılık suçunu işledikleri iddia olunan somut olayda;
+Mahkemece Yargıtay 23. Ceza Dairesinin 14/11/2016 tarih ve 2015/9744-2016/9597 sayılı bozma ilamına uyma kararı verilmesine rağmen, bozma ilamında belirtilen, suça konu çeklerin hangi ticari ilişkiye dayanılarak katılana verildiği, o anki alım satım veya daha önceden doğmuş borcun ödemesi için verilip verilmediği hususu katılan ve sanıktan ayrıntılı şekilde sorulmadan, ihtilaf halinde ve gerektiğinde aralarındaki ticari ilişkiye ait kayıt ve belgeler araştırılmadan eksik araştırma ve inceleme ile yazılı şekilde sanıkların beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenlerle 5320 sayılı Kanun’un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 21/05/2021 tarihinde oybirliğiyle karar verildi.
