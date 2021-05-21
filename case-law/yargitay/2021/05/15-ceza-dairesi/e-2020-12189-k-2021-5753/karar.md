@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2020/12189 E. , 2021/5753 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1., 52/1-2-3., 53. maddeleri gereğince mahkumiyet (3 kez)
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle gereği düşünüldü.
+5320 sayılı kanunun 8/1. maddesi gereğince uygulanması gereken CMUK'un 311. maddesi hükmüne göre eski hale getirme talebi ile birlikte temyiz isteminde bulunulmuş olması halinde bu talebi inceleme merciinin Yargıtay'ın ilgili dairesi olması karşısında, mahkemenin sanık hakkında temyiz talebinin reddine ilişkin verdiği 18/08/2020 tarihli ek kararın hukuki değerden yoksun bulunduğu kabul edilip bu karar kaldırılmak suretiyle yapılan incelemede,
+7201 sayılı Kanunun 10. maddesine göre, tebligat yapılacak kişinin bilinen en son adresine yapılan tebligatın elverişli olmadığının anlaşılması veya bu kişiye tebliğ yapılamaması durumunda muhatabın adres kayıt sisteminde bulunan yerleşim yerine yapılacağının esas alındığı, ancak bilinen son adres ile yerleşim yeri adresinin aynı olması durumunda, bu husus belirtilmek suretiyle aynı kanunun 21/2. maddesine göre tebliğ yapılabileceğinden hareketle somut olayda; sanığın yokluğunda verilen 26/12/2018 tarihli hükmün, sanığın en son bildirdiği " ... mah ... Ekim Cad No... , İzmir"adresine tebligat çıkarıldığı, iade edilmesi üzerine mernis adresi olan "... mah ... sok no ... Bornova İzmir" adresine TK 21/1 maddesine göre tebliğe çıkarıldığı, iade edilmesi üzerine halen mernis adresi olan bu adrese TK 21/2 maddesine göre 11/03/2019 tarihinde tebligatın gerçekleştirildiği anlaşıldığından, sanığın eski hale getirme talebinin ile yasal süresi geçtikten sonra yaptığı 06/08/2020 günlü temyiz inceleme başvurusunun, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi uyarınca REDDİNE, 21/05/2021 tarihinde oybirliğiyle karar verildi.
