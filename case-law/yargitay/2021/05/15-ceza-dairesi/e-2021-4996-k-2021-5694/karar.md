@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2021/4996 E. , 2021/5694 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Hükmün açıklanması ile, sanık hakkında dolandırıcılık suçundan, TCK'nın 157/1, 62/1,52/2 ve 53. maddeleri uyarınca mahkumiyet
+
+Sanık hakkında dolandırıcılık suçundan İstanbul 23. Asliye Ceza Mahkemesi’nin 20/06/2012 tarih ve 2011/9 E. 2012/634 K. sayılı kararı ile zararın aylık taksit halinde ödenmesi koşuluyla hükmün açıklanmasının geri bırakılmasına ve sanığın 5 yıl süreyle denetimli serbestlik tedbirine tabi tutulmasına karar verildiği, söz konusu kararın 11/09/2012 tarihinde kesinleştiği, denetim süresi içinde 24/02/2013 tarihinde işlediği "Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama" suçundan dolayı İstanbul 1.Ağır Ceza Mahkemesi’nin 2013/217-224 E.K. sayılı ilamı ile mahkumiyetine hükmedildiği ve bu hükmün 28/08/2013 tarihinde kesinleşmesiyle yapılan ihbar üzerine CMK'nın 231/11 maddesi gereğince; hükmün açıklanmasına ilişkin İstanbul 23.Asliye Ceza Mahkemesi'nin 21/06/2016 tarih, 2013/370 E. 2016/287 K. sayılı kararı ile dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığa yüklenen ve 5237 sayılı TCK’nın 157/1 maddesinde düzenlenen dolandırıcılık suçu nedeniyle, hüküm tarihinden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA,21/05/2021 tarihinde oybirliğiyle karar verildi.
