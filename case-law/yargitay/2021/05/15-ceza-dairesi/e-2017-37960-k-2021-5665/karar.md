@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2017/37960 E. , 2021/5665 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Sanık hakkında TCK maddesi 158/1-h, 62, 52, 53. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığın, ... Otomotiv Ticaret Limited Şirketinin %90 hissesine sahip ortağı olduğu, 19/11/2011 tarihinde sözleşme yaptığı komşusu olan katılana 2012 model sıfır kilometre Opel Astra Sports marka araç satmayı taahhüt ettiği, katılanın bu amaçla sanığa banka yoluyla 50.000 TL ödediği ancak parayı alan sanığın aracı anlaşılan tarihte teslim etmediği ve katılana her defasında aracın gümrükten çıkmadığını, irsaliyesinin yanlış düzenlendiğini, gönderilen aracın otomatik vites olmayıp düz vites olduğunu, istenilen renkte araç gönderilmeyip farklı renkte gönderildiğini ileri sürerek oyaladığı, gecikmenin yaşandığı süreç içerisinde sanığın kendi şirketine ait tabelayı kaldırarak farklı isimde bir tabelayı işyerine astığı, tüm bu hileli davranışlarının baştan itibaren katılanı dolandırmaya yönelik olduğu ve katılanın 50.000 TL parasını almak suretiyle haksız menfaat sağladığı bu şekilde sanığın nitelikli dolandırıcılık suçunu işlediği iddia olunan olayda; Sanığın savunması, katılan beyanları ve tüm dosya kapsamından sanığın üzerine atılı suçu işlediğine yönelik mahkeme kabulünde bir isabetsizlik görülmemiştir.
+Bozma sonrasında yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın verilen kararın usul ve yasaya aykırı olduğuna, sübuta yönelik temyiz itirazının reddiyle hükmün ONANMASINA, 21.05.2021 tarihinde oybirliğiyle karar verildi.
