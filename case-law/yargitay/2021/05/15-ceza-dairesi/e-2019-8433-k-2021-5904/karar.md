@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2019/8433 E. , 2021/5904 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : CMK'nın 223/2-e maddesi gereğince beraat
+
+Güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Hüküm fıkrasına uygulama maddesinin CMK'nın "223/2-e" olarak mahallinde eklenmesi mümkün görülmüştür.
+... kargonun ...şubesine ... Merkez şubesinden gönderilen göndericisi...Teknoloji Ürünleri A.Ş olan, alıcısı ...Bilgisayar A.Ş olan içinde 12 adet cep telefonu bulunan kargonun çalındığından bahisle şikayetçi olunduğu, ... Kargo ... bölge müdür yardımcısı olarak görev yapan ...’in kaybolduğu iddia edilen 12 adet cep telefonunun bulunduğu koliyi 09/11/2010 tarihinde ...şubesi tarafından alıcısı ...Bilgisayar görevlisi sanığa teslim edildiğini beyan ettiği, kargo aracılığıyla kendisine gönderilen paketi aldığı halde almadığını iddia eden sanığın güveni kötüye kullanma suçunu işlediğinin iddia edildiği somut olayda; katılan şirket vekili cep telefonlarının sanığın görev yaptığı ...Bilgisayara teslimi aşamasında düzenlenen makbuzların aynı tarihte ... Bilgisayar firmasına düzenlenen makbuzlarla karıştırıldığını beyan etmiş ise de bu iddianın ispatına ilişkin üzerinde düzeltme yapılmış evraklar haricinde a telefonların ...Bilgisayara teslim edildiğine dair belge sunamadığı, suça konu cep telefonlarını kullanan tanıkların telefonları ikinci el olarak alıp ...bilgisayardan almadıklarını beyan ettikleri, ...Bilgisayarda da söz konusu telefonların firmanın kayıtlarına girdiğine dair herhangi bir kayıt elde edilemediği, ...Bilgisayar ve ... Bilgisayar firmalarına teslim edilecek evrakların çapraz olarak yanlışlıkla her iki firma yetkililerine imzalatılması haricinde suça konu telefonların sanığa teslim edilip sanığında güveni kötüye kullanıp mal edindiğine ilişkin iddiadan başkaca mahkumiyetine yetecek derecede delil bulunmadığı gerekçesiyle verilen beraat hükmünde bir isabetsizlik bulunmamıştır.
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 24/05/2021 tarihinde oybirliğiyle karar verildi.
