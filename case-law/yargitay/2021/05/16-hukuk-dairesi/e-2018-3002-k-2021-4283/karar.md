@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2018/3002 E. , 2021/4283 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO TESPİTİNE İTİRAZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 24.05.2021 gün ve saatte temyiz eden ... vekili Avukat ... ile aleyhine temyiz istenilen ... vs. vekili Avukat ...geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Dava dilekçesinde iddianın ileri sürülüş biçimi itibariyle çekişmeli taşınmazın kök muristen geldiği ve terekesinin taksim edildiği iddiasına dayanıldığı, ancak dosya kapsamından davacı tarafın iddiasının kanıtlanamadığı anlaşıldığından davanın reddine karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli 119 ada 23 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... vekili ile bir kısım davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden ayrı ayrı alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 24.05.2021 gününde oybirliği ile karar verildi.
