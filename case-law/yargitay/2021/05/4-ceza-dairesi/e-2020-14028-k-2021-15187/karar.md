@@ -1,0 +1,21 @@
+4. Ceza Dairesi 2020/14028 E. , 2021/15187 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, görevi yaptırmamak için direnme, trafik güvenliğini tehlikeye sokma
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi, kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, yapılan incelemede;başkaca nedenler yerinde görülmemiştir.
+Ancak,
+1) Dairemizce de benimsenen Ceza Genel Kurulu'nun 2013/13-293 esas, 2013/297 karar sayılı ve 11/06/2013 tarihli kararında da kabul edildiği üzere TCK'nın 43. maddesinin ikinci fıkrası; "Aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi durumunda da, birinci fıkra hükmü uygulanır" hükmünü içermekte olup, zincirleme suçtan farklı bir müessese olan ve aynı neviden fikri içtima olarak kabul edilen bu durumda, fiil yani hareket tektir ve bu fiille aynı suç birden fazla kişiye karşı işlenmektedir. Burada, hareket tek olduğu için, fail hakkında bir cezaya hükmolunacağı, ancak bu cezanın Kanun'un 43/1. maddesine göre artırılacağı öngörülmüştür.
+Ancak burada kastedilen, fiil ya da hareketin, doğal anlamda değil hukuki anlamda tekliğidir. Hakaret suçunun farklı mağdurlara karşı tek fiille gerçekleştirildiğinden söz edilebilmesi için hakaretin mutlaka ortak söz veya davranışlarla gerçekleştirilmiş olması şart değildir. Her bir mağdura veya mağdurlardan bazılarına özel olarak hitap edilerek hakaret içeren sözler söylenmiş veya davranışlarda bulunmuş olsa bile objektif bir gözlemcinin bakış açısıyla bakıldığında failin hareketlerinin tek bir iradi karara dayalı olduğu, aralarında yer ve zaman bakımından bağlantı bulunduğu, bu nedenle bir bütünlük oluşturduğu sonucuna ulaşılması durumunda, fiilin hukuken tek olduğu kabul edilmelidir.
+Yukarıdaki açıklamalar ışığında somut olayda, sanığın ... ile ...’a hakaret ettikten kısa bir süre sonra polis memurları olan mağdurlar ile şikayetçilere de hakarette bulunduğunun anlaşılması karşısında, aynı olayın devamı kapsamında aynı yer ve zaman dilimi içerisinde gerçekleştirilen hakaret suçunun, hukuken tek bir fiille gerçekleştirildiği, sanık hakkında, TCK’nın 125/3-a maddesi uyarınca tek ceza verilip, bu cezanın aynı Kanun'un 43. maddesi uyarınca arttırılması gerektiğinin gözetilmemesi,
+2- Kabule görede,
+a) Kamu görevlisi olmayan mağdurlar ... ile ...’ya yönelik hakaret suçunda TCK’nın 125/1. maddesi gereğince hüküm kurulması gerektiği gözetilmeden, CMK'nın 226. maddesi gereğince, sanığa ek savunma hakkı da verilmeden,TCK'nın 125/3-a maddesinin uygulanması,
+b) Takibi şikayete bağlı hakaret suçuna ilişkin olarak, mağdurlar ... ile ...’nın 14/10/2014 günlü duruşmada, şikayetten vazgeçtiğini beyan etmesi karşısında, TCK'nın 73/6. maddesi uyarınca sanığa, şikayetten vazgeçmeyi kabul edip etmediği sorularak sonucuna göre TCK’nın 73/4 ve CMK’nın 223/8. maddeleri uyarınca kamu davasının düşmesine karar verilip verilmeyeceğinin değerlendirilmesi gerektiğinin gözetilmemesi,
+3) Sanığın birden fazla görevliye direnmesine karşın, hakkında TCK'nın 43/2. maddesinin uygulanmaması,
+4) 6545 sayılı Kanun’un 72. maddesiyle, CMK’nın 231/8. maddesinde yapılan değişikliğin suç tarihi itibariyle yürürlükte olmaması nedeniyle, CMK'nın 231. maddesinin uygulanmasına engel mahkumiyeti bulunmayan sanık hakkında, kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak, yeniden suç işleyip işlemeyeceği konusunda bir değerlendirme yapılıp, sonucuna göre bir karar verilmesi gerektiği gözetilmeden," sanığın aynı tür suçtan sabıkasının bulunması ve denetim süresi içerisinde yeniden suç işlemesi nedeniyle hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanık ... müdafisinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye aykırı olarak, HÜKÜMLERİN BOZULMASINA, yeniden hüküm kurulurken 5320 sayılı Kanunun 8. maddesi gereğince yürürlükte olan 1412 sayılı CMUK'nın 326/son maddesi uyarınca cezayı aleyhe değiştirme yasağının gözetilmesi, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 24/05/2021 tarihinde oy birliğiyle karar verildi.
