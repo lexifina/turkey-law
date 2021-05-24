@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2020/3576 E. , 2021/1576 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Deri Sanayi ve Tic. Ltd. Şti. vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 06/03/2009 gününde verilen dilekçe ile haksız el koyma nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 21/11/2017 günlü kararın Yargıtayca incelenmesi davacı vekili ve davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın fiziken ve UYAP sistemi üzerinde yapılan incelemesinde; davacı ... Deri Sanayi ve Ticaret Limited Şirketi tarafından Avukat ...’a verilmiş vekaletnamenin dosya içeriğinde bulunmadığı anlaşılmakla, davacı şirket tarafından adı geçen avukata verilmiş vekaletname bulunup bulunmadığının araştırılması, var ise dosya içerisine alınması, vekaletname yoksa gerekçeli karar ve davalı taraf temyizinin davacı asıla usulüne uygun olarak tebliğ edilerek, temyiz süresi beklenildikten sonra dosyanın gönderilmesi için geri çevirme kararı verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlanıp gerekli temyiz süresi beklendikten sonra, temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 24/05/2021 gününde oy birliğiyle karar verildi.
