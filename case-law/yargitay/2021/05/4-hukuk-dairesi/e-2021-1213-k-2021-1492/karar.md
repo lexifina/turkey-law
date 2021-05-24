@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2021/1213 E. , 2021/1492 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Marmaris 2. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki İlk Derece Mahkemesinde görülen tasarrufun iptali davasında verilen davanın feragat nedeniyle reddine ilişkin hüküm hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; esas yönünden istinaf isteminin reddine ilişkin kararın, süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine; temyiz dilekçelerinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü.
+-K A R A R-
+Davacılar vekili; davacıların davalının iş yerinde işçi olarak çalıştıklarını, ihtarnameye rağmen yasal haklarının kendilerine ödenmediğini, Marmaris İş Mahkemesinde 11/03/2016 tarihinde her dört alacaklı için de tazminat davaları açıldığını ve 07/12/2017 tarihinde tazminatların ödenmesi konusunda karar verildiğini, ...'ün Mahkeme kararından sonra 19/02/2018 tarihinde şirketini ...'ye devrettiğini, şirketinin içinin boşaltıldığını, borçlarını ödememek için bu yola başvurduklarını belirterek şirketin bir başkasına devrini önlemek için ihtiyati tedbir/haciz konulması ve tasarrufun iptaline karar verilmesini talep ve dava etmiştir.
+Davalılar; davanın reddini savunmuştur.
+Mahkemece, davanın feragat nedeniyle reddine karar verilmiş; hüküm, davacılar vekili tarafından istinaf edilmiştir.
+İzmir Bölge Adliye Mahkemesince, tüm dosya kapsamına göre, davacılar vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince esastan reddine karar verilmiş, Bölge Adliye Mahkemesi kararı, davacılar vekili tarafından temyiz edilmiştir.
+İlk Derece Mahkemesince verilen karara yönelik olarak davacılar vekilince yapılan istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda, Bölge Adliye Mahkemesince verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nın 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, Dairemiz karar örneğinin ise Bölge Adliye Mahkemesine gönderilmesine ve aşağıda dökümü yazılı 14,90 TL kalan onama harcının temyiz eden davacılardan alınmasına 24/05/2021 gününde oybirliğiyle karar verildi.
