@@ -1,0 +1,10 @@
+15. Hukuk Dairesi 2021/640 E. , 2021/2152 K.
+
+"İçtihat Metni"MAHKEMESİ:... Bölge Adliye Mahkemesi 17. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı olan bölge adliye mahkemesi hukuk dairesince verilen kararın temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı, konkordatonun tasdikini istemiş, mahkemece, talebin reddiyle, davacı şirketin iflasına karar verilmiş, bu karara karşı davacının yaptığı istinaf başvurusunu inceleyen bölge adliye mahkemesi hukuk dairesince başvurunun esastan reddine karar verilmiştir.
+Karar, davacı vekilince temyiz edilmiştir.
+1-İİK’nın 287/5. maddesinin yollaması ile 292/son fıkrası gereğince “Mahkeme, bu madde uyarınca karar vermeden önce borçlu ve varsa konkordato talep eden alacaklı ve alacaklılar kurulunu duruşmaya davet eder; diğer alacaklıları ise gerekli görürse davet eder.” hükmünü içermektedir. Somut olayda, konkordato talep eden davacı şirketin yetkili temsilcisinin yargılama sırasında mahkemeye çağrılarak dinlenmediği, kanunun amir hükmünün yerine getirilmediği dosya kapsamından anlaşılmıştır. Bu durumda, konkordato talep eden davacı şirket yetkilisi mahkemeye çağrılarak dinlenmeden yazılı şekilde karar verilmesi doğru görülmemiştir.
+2-Bozma nedenine göre, davacı vekilinin diğer temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile temyize konu...Bölge Adliye Mahkemesi 17. Hukuk Dairesinin 24.01.2019 tarih ve 2018/2974 E., 2019/65 K. sayılı kararının HMK'nın 371. maddesi uyarınca BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle, bozma nedenine göre davacı vekilinin diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, dosyanın kararı veren ilk derece mahkemesine, kararın bir örneğinin de ... Bölge Adliye Mahkemesi 17. Hukuk Dairesine gönderilmesine, peşin alınan harcın istek halinde iadesine, 24.05.2021 gününde oy birliğiyle karar verildi.
