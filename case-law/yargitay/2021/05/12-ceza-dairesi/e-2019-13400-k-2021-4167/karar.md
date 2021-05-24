@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2019/13400 E. , 2021/4167 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabülü ile 9.862,01 TL maddi, 10.000,00 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan ... 1. Ağır Ceza Mahkemesinin 2015/66 Esas – 2016/42 Karar sayılı ceza dosyası kapsamında, davacının Uyuşturucu veya Uyarıcı Madde Ticareti Yapma veya Sağlama suçundan 21.02.2015-17.12.2015 tarihleri arasında 299 gün tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 02.03.2016 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu,
+Gerekçeli karar başlığında, suç, suç yeri, suç tarihi ibarelerine yer verilmesi mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Davacının 25.000,00 TL maddi, 10.000,00 TL manevi tazminatın ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 9.862,01 TL maddi, 10.000,00 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmiş olup,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, davanın reddi gerektiğine, hükmedilen tazminat miktarının fazla olduğuna, reddedilen miktar üzerinden davalı lehine vekalet ücreti ödenmesi gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+Davacı tarafça dava dilekçesinde, hükmolunacak tazminata yasal faiz talep edilmediği halde, davacı lehine hükmedilen tazminata tutuklama tarihinden yasal faiz işletilmesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının 1. paragrafında yer alan yasal faiz uygulanmasına ilişkin “haksız olarak tazyik hapsinde kaldığı gün itibariyle yasal faizi ile birlikte ” ibaresinin hükümden çıkarılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24.05.2021 tarihinde oybirliğiyle karar verildi.
