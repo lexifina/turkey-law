@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/3500 E. , 2021/4352 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 4. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Fethiye 1. Asliye Hukuk Mahkemesi’nce verilen 20.03.2019 tarih ve 2018/343 E. - 2019/168 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair İzmir Bölge Adliye Mahkemesi 4. Hukuk Dairesi’nce verilen 25.12.2020 tarih ve 2020/1628 E. - 2020/1812 K. sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+İstinaf mahkemesi karar ilamı davacı vekiline 13.01.2021 tarihinde tebliğ edilmiş ve davacı vekili tarafından 31.01.2021 tarihinde harcı yatırılarak UYAP’tan temyiz dilekçesi sunulmuştur. Ancak, bu tarih itibariyle HMK’nın 361. maddesinde öngörülen iki haftalık yasal temyiz süresi geçmiş bulunmaktadır. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 tarihli ve 1989/3 E. – 1990/4 K. sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da karar verilebileceğinden, davacı vekilinin süresi geçtikten sonra yapılan temyiz isteminin reddi gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin süreden REDDİNE, dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, ödediği peşin temyiz harcının isteği halinde temyiz eden davacıya iadesine, 24.05.2021 tarihinde oybirliğiyle karar verildi.
