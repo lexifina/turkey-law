@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2019/11019 E. , 2021/4133 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK’nın 89/4, 62, 50/1-a, 52/2, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanık müdafiinin şüpheden sanık yararlanır ilkesinin ihlal edildiğine, mahkumiyet kararının hatalı olduğuna, CMK’nın 231. maddesinin uygulanmamasına ilişkin sair temyiz itirazlarının reddine, ancak;
+Olay günü saat 13.50 sıralarında sanığın sevk ve idaresindeki otomobil ile meskun mahalde, bölünmüş, tek yönlü yolda seyir halindeyken, olay mahalli ışık kontrollü kavşağa geldiğinde, sola dönüşte kırmızı ışık yanmasına ve sol şeritte durmakta olan başka bir araca rağmen bu aracı geçerek sola dönüş yaptığı esnada karşı yönden gelmekte olan otomobil ile çarpışması sonucu tamamen kusurlu olarak iki kişinin yaralanmasına neden olduğunun tespit ve kabul edildiği olayda,
+1-Kırmızı ışık ihlali yapan sanık hakkında TCK'nın 22/3. maddesinde tanımlı bilinçli taksir hükümlerinin uygulanmaması;
+2-Yargıtay Ceza Genel Kurulunun 05.03.2020 tarihli ve 2018/12-399 Esas-2020/154 Karar sayılı ilamında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (f) bendinde yer alan ''failin kasta dayalı kusurunun ağırlığı'' gerekçesine dayanılamayacağının gözetilmemesi;
+3-5237 sayılı TCK'nın 53/6. maddesinde, belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkumiyet hâlinde, üç aydan az ve üç yıldan fazla olmamak üzere, bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebileceği düzenlendiği; sanık ...’ın sürücü belgesi bilgilerinin incelendiğinde, aynı belge numarası adı altında hem A2 sınıfı hem de B sınıfı sürücü belgesinin bulunduğu, sanık hakkında bu madde hükümlerinin uygulanmasına karar verilirken, yargılamaya konu kazayı idaresindeki otomobil ile yaptığı ve bu nedenle sanığın somut olaya konu taksirle yaralama suçu sebebiyle A2 sınıfı sürücü belgesinin geri alınamayacağı gözetilmeden, sanığa ait B-A2 sınıfı sürücü belgesinin ilgili madde hükmünün amacına aykırı şekilde geri alınmasına karar verilmesi;
+
+Kanuna aykırı olup; sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı yönünden sanığın kazanılmış hakkının saklı tutulmasına, 24.05.2021 tarihinde oybirliğiyle karar verildi.
