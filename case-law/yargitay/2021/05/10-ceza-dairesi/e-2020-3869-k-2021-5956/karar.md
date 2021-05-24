@@ -1,0 +1,15 @@
+10. Ceza Dairesi 2020/3869 E. , 2021/5956 K.
+
+"İçtihat Metni"Mahkeme : ANKARA Bölge Adliye Mahkemesi 18. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Mahkûmiyet; Ankara 5. Ağır Ceza Mahkemesinin 18.10.2018 tarihli, 2018/405 esas ve 2018/533 sayılı kararı
+2- Hükümlerin düzeltilerek istinaf başvurularının esastan reddi;Ankara Bölge Adliye Mahkemesi 18. Ceza Dairesinin31.01.2020 tarihli, 2018/2502 esas ve 2020/32 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edenlerin sıfatı, başvuruların süresi, kararların niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık ... müdafii süresinde duruşma talebinde bulunmuş ise de; dosya kapsamı dikkate alınarak 5271 sayılı CMK'nın 299. maddesinin 1. fıkrası uyarınca sanık hakkındaki inceleme takdiren duruşmasız olarak yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanıklar ve müdafilerinin temyiz dilekçelerinde belirttikleri temyiz sebeplerinin hükümlerin hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+Sanıklara verilen adli para cezalarının TCK’nın 52/4. maddesi uyarınca ''birer aylık sürelerle 20 eşit taksitte ödenmesine, taksitlerden birinin zamanında ödenmemesi halinde tamamının tahsil edileceğine” karar verildikten sonra kararda “ödenmeyen adli para cezasının hapse çevrileceği” belirtilmeyerek TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+Bozmayı gerektirmiş, sanıklar ve müdafilerinin temyiz istemleri bu nedenlerle yerinde olduğundan, CMK'nın 302. maddesi gereğince hükümlerin BOZULMASINA, ancak bu durumun yeniden duruşma yapılmaksızın aynı Kanunun 303. maddesi gereğince düzeltilmesi mümkün bulunduğundan, İlk Derece Mahkemesi hükümlerinin; hüküm fıkrasının, sanıklara verilen adli para cezalarının taksitlendirilmesine ilişkin A-6 ve B-6 bölümlerinde yer alan “geri kalan kısmın tahsil edileceğinin” ibarelerinden sonra “ve ödenmeyen adli para cezasının hapse çevrileceğinin'' ibaresinin ayrı ayrı eklenmesi, suretiyle, diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükümlerinin DÜZELTİLEREK TEMYİZ İSTEMLERİNİN ESASTAN REDDİNE,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Ankara 5. Ağır Ceza Mahkemesine, kararın bir örneğinin Ankara Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmesine, 24/05/2021 tarihinde oy birliği ile karar verildi.
