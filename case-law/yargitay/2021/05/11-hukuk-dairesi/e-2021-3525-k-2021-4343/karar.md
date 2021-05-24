@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/3525 E. , 2021/4343 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Bakırköy 5. Asliye Ticaret Mahkemesi’nce verilen 21.01.2015 gün ve 2014/383-2015/33 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın incelenmesinden, gerekçeli karar ve davacı temyiz başvuru dilekçesinin davalılardan ...’a tebliğ edilmediği, davalı olarak ... isimli bir kişiye gerekçeli karar ve davacı temyiz dilekçesi tebliğ edilmişse de bu kişinin davalılar arasında yer almadığı, TC kimlik numarası yazmamakla birlikte İstanbul 13. Noterliğinin 08.05.2006 tarihli ve 7562 numaralı vekaletnamesinde yer alan ...’ın ... olduğunu tevsik eder bir belgenin de dosyada bulunmadığı, davacı vekilleri Av. ... ve Av. ...’nın vekaletnamelerinin dosyada olmadığı, davalı Mehmet Uzan’a ilişkin nüfus kayıt örneğinin dosyada bulunmadığı anlaşıldığından, bahsedilen evrakın tebliğine ilişkin eksiklik ve vekaletnameler ile nüfus kayıt örneğine ilişkin eksiklikler tamamlandıktan ve yasal süreler beklenildikten sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için mahal mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksik hususun tamamlanması için dava dosyasının ilk derece mahkemesine GERİ ÇEVRİLMESİNE, 24.05.2021 tarihinde oybirliğiyle karar verildi.
