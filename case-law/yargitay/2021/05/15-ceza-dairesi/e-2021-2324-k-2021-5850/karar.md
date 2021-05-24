@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2021/2324 E. , 2021/5850 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : 1- Katılan ...'e karşı eylem nedeniyle; TCK'nın 158/1 son, 52, 53 maddeleri uyarınca mahkumiyet2- Katılan ...'e karşı eylem nedeniyle; TCK'nın 158/1- son, 35, 52, 53 maddeleri uyarınca mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hükümler, O yer Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun 25.03.2014 tarih ve 2013/12-74-2014/140 E-K sayılı ilamı ile istikrarlı diğer kararlarında da vurgulandığı üzere; ceza yargılanmasında sanığın sorgusu yapılmadan hüküm kurulabileceğine ilişkin kuralın, fiilin suç oluşturmaması veya yeni bir yasal düzenleme ile suç olmaktan çıkarılması gibi her hangi bir araştırmayı gerektirmeyen bir durumun varlığı halinde, başka bir deyişle derhal beraat kararı verilmesi ile sınırlı olarak uygulanabileceği, mahkumiyet hükümlerinde ise sanığın savunması alınmadan hüküm kurulamayacağı ancak, yerel mahkemece sanık hakkında soruşturma aşamasında çıkarılıp Ordu 1.Sulh Ceza Hakimliği’nce infaz edilen yakalama kararının döndüğü ve sehven mahkemece çıkarılan yakalama kararının infaz edildiği kabul edilmek sureti ile CMK 193/2 maddesi gözetilerek sanığın savunması alınmaksızın sanık hakkında 5271 sayılı CMK'nın 193. maddesine yanlış anlam verilerek sanığın sorgusu yapılmadan eksik kovuşturma ile yazılı şekilde hükümlerin kurulması,
+Bozmayı gerektirmiş, O yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 24/05/2021 tarihinde oybirliğiyle karar verildi.
