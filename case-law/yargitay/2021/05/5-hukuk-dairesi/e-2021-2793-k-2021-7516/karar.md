@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2021/2793 E. , 2021/7516 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davacı idare vekilince temyiz edilmiştir.
+Kapama ayva bahçesi niteliğindeki ... mahallesi 106 ada 4 parsel ve sulu tarla niteliğindeki aynı yer 107 ada 1 parsel sayılı taşınmaza gelir metodu esas alınarak ve 107 ada 1 parsel sayılı taşınmaz üzerindeki yapıya Çevre ve Şehircilik Bakanlığınca yayınlanan yapı yaklaşık birim maliyetleri hakkındaki tebliğe göre m² birim fiyatı uygulanıp yıpranma payı düşülerek; ağaçlara ise yaş, cins ve verim durumlarına göre değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Bozma ilamı öncesi ilk kararla tespit edilen 120.390,66-TL bedele 15.09.2015 tarihinden ilk karar tarihi olan 27.11.2015 tarihine kadar, bozma ilamı sonrası tespit edilen bedelden ilk kararla tespit edilen bedelin mahsubu sonrası fark bedel 15.206,84-TL’ye 15.09.2015 tarihinden son karar tarihine kadar yasal faiz işletilmesi gerekirken infazda tereddüt oluşturacak şekilde tüm bedele son karar tarihine kadar faiz işletilmesi,
+Doğru olmadığı gibi,
+2-Anayasa Mahkemesinin 27/11/2020 gün 31317 sayılı Resmi Gazete'de yayımlanan 16/07/2020 tarih 2018/104 Esas 2020/39 Karar sayılı kararı ile 7139 sayılı Kanunla Değişik Kamulaştırma Kanunun 10/8. fıkrasının dördüncü cümlesi; “idarenin kıymet takdir komisyonunca tespit edilen bedelden az olması durumunda hâkim tarafından tespit edilen bedel, fazla olması durumunda idarenin kıymet takdir komisyonunca tespit ettiği bedel, peşin ve nakit olarak hak sahibi adına, kalanı ise bedele ilişkin kararın kesinleşmesine kadar üçer aylık vadeli hesapta nemalandırılmak ve kesinleşen karara göre hak sahibine verilmek üzere” bölümü ile yedinci cümlesinde yer alan “idarenin kıymet takdir komisyonunca tespit ettiği bedelden fazla olması halinde fazla olan tutarın bloke edildiğine” ibaresinin Anayasa’ya aykırı olduğu ve iptal edildiği nazara alınarak kamulaştırma bedelinin derhal ödenmesi gerektiğinden,
+Gerekçeli kararın hüküm fıkrasının;
+a) 2 numaralı bendindeki (TESPİTİNE) kelimesinden sonra gelen kısmının çıkartılmasına, yerine
+(Bozma ilamı öncesi ilk kararla tespit edilen 120.390,66-TL bedele 15.09.2015 tarihinden ilk karar tarihi olan 27.11.2015 tarihine kadar, bozma ilamı sonrası tespit edilen bedelden ilk kararla tespit edilen bedelin mahsubu sonrası fark bedel 15.206,84-TL’ye 15.09.2015 tarihinden son karar tarihi 27.11.2020 tarihine kadar yasal faiz işletilmesi,) cümlesinin yazılmasına,
+b) 5 numaralı bendindeki ( Hak sahipleri adına yatırılan bedel yönünden 7139 sayılı kanun ile yapılan değişiklik hükümlerine göre işlem yapılmasına,) cümlesinin çıkartılarak yerine (Mahkemece bozma ilamı sonrası tespit edilen kamulaştırma bedelinden, bozma ilamı öncesi ilk kararla tespit edilen bedelin mahsubu sonrası kalan fark bedel 15.206,84-TL‘nin 3‘er aylık vadeli hesapta işlemiş nemaları ile birlikte davalı tarafa derhal ödenmesine,bu hususta ilgili bankaya müzekkere yazılmasına,) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmamasına, 24/05/2021gününde oybirliğiyle karar verildi.
