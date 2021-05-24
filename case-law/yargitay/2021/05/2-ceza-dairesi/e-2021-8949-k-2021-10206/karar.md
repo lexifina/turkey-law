@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2021/8949 E. , 2021/10206 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Gerekçeli kararın, gerekçe kısmında sevk maddesinin 5237 sayılı TCK’nun 142/1-b maddesi yerine aynı Yasa’nın 142/2-b maddesi olarak belirtilmesi, suç adı doğru belirtildiğinden ve hüküm kısmında sevk maddesi doğru uygulandığından, ayrıca bozma ilamının uyulması kararı verilirken ilamın yanlış belirtilmesi bozma ilamına uygun karar verildiğinden mahallinde düzeltilmesi mümkün yazım hataları olarak kabul edilmiştir.
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Sanık hakkında 53. madde uygulanırken 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte değerlendirilmesi gerekliliği,
+2-Bozma ilamı öncesinde belirtilen yargılama giderlerinden sanığın payına düşen miktarın tahsil edilmesi gerektiğinin gözetilmemesi,
+3-Vekalet ücretinin ne şekilde tahsil edileceğinin belirtilmemesi,
+Bozmayı gerektirmiş, sanık ... ve müdafii, katılan ... vekili, o yer Cumhuriyet Savcısı’nın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, yukarıda anılan değişiklik sebebiyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümden çıkartılması ile yerine "5237 sayılı TCK'nın 53. maddesinin, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin T.C. Anayasa Mahkemesi’nin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı kararı ve 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklik gözetilmek suretiyle uygulanmasına", hükümden yargılama giderine ilişkin kısım çıkartılarak yerine "Bozma kararı öncesi, kararda belirtilen yargılama giderleri açısından sanık ... ve temyiz dışı diğer sanığın birlikte sebebiyet verdikleri yargılama giderlerinden ayrı ayrı, ortak yargılama giderlerinden ise eşit olarak sorumlu tutulmalarına, bozma kararı sonrası yapılan yargılama giderlerinin ise sanıktan tahsiline, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan daha az olması halinde Devlet Hazinesi üzerinde bırakılmasına", hükümden vekalet ücreti kısmının çıkarılarak yerine “Belirlenen vekalet ücretinin sanık ... ve temyiz dışı sanıktan eşit olarak tahsiline” cümlelerinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24.05.2021 tarihinde oy birliğiyle karar verildi.
