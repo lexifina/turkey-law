@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2021/4330 E. , 2021/7399 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atmadan kaynaklanan tazminat ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın davalı Bakanlık yönünden kabulüne, davalı ... yönünden reddine ilişkin verilen ilk derece mahkemesinin kararına karşı davalı ... vekilinin istinaf başvurusu üzerine Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince ilk derece mahkemesinin kararı istinaf sınırının altında kaldığı gerekçesiyle reddine ilişkin karara karşı temyiz isteminin reddine dair verilen yukarıda gün ve sayıları yazılı ek karar ile kararın Yargıtay'ca incelenmesi davalı ..., Denizcilik ve Haberleşme Bakanlığı vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, kamulaştırmasız el atmadan kaynaklanan tazminat ve ecrimisil istemine ilişkindir.
+İlk derece mahkemesince davanın davalı bakanlık açısından kabulüne, büyükşehir belediyesi açısından reddine ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun mahkeme kararının kesinlik sınırı olarak belirlenen 5.390,00 TL'den aşağı olduğu gerekçesiyle davalı idare vekilinin istinaf başvuru dilekçesinin reddine kesin olarak karar verilmiş olup; hüküm, davalı idare vekilince temyiz edilmiştir.
+Kararın temyizi üzerine Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince 26/02/2021 tarihli ek karar ile istinaf incelemesine konu edilen mahkeme kararı ile hüküm altına alınan bedel her bir davacının payına düşen miktar yönünden HMK'nın 341/2. maddesinde kesinlik sınırı olarak belirlenen 5.390,00 TL'den aşağı olduğu gerekçesiyle temyiz dilekçesinin reddine karar verilmiş, ek karar süresi içerisinde davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan bilgi ve belgelere göre, karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanununun 362/1-a maddesi gereğince, miktarı veya her paydaş için değeri 78.630-TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamayacağından, ek karar ile temyiz dilekçesinin reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davalı idare harçtan muaf olduğundan harç alınmamasına, 24/05/2021 gününde oybirliğiyle karar verildi.
