@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2018/17433 E. , 2021/6570 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan ... vekilinin temyizine yönelik yapılan incelemede;
+Kaçağa konu eşyanın, gümrük kapıları dışından ülkeye sokulmak istenirken ya da hemen sonrasında veya bu eylemlerin kesintiye uğramadan devamı sırasında yakalanması nedeniyle, eylemin suç tarihinde yürürlükte bulunan 5607 sayılı Kaçakçılıkla Mücadele Kanunu kapsamında kaldığı gözetilerek sanıklara yüklenen eylemin işleniş biçimine göre suçtan doğrudan zarar görmeyen EPDK'nun davaya katılma ve hükmü temyize yetkisinin bulunmadığı gibi katılmasına karar verilmesi de hükmü temyiz yetkisi vermeyeceğinden, EPDK vekilinin vaki temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II) Katılan ... İdaresi vekili ve sanık ...'in temyiz istemlerine yönelik yapılan incelemede;
+1. Olay günü İran sınırından yasal olmayan yollardan yurda giriş yapmaya çalışan bir grup atlının görüldüğü, şahısların dur ihtarına uymayarak kaçtıkları, olay yerinde altı adet ve 48 adet jelikan içerisinde 960 litre kaçak akaryakıt ele geçirildiği, sanıkların aşamalarda bireysel amaçlarla hareket ettiklerini belirttikleri olayda;
+Suç tarihinde yürürlükte bulunan 5607 sayılı Yasanın 4/2. maddesi "Bu kanunda tanımlanan suçların ve kabahatlerin, üç veya daha fazla kişi tarafından birlikte işlenmesi halinde, verilecek ceza yarı oranında arttırılır" hükmünü içermektedir. Madde metninde yer alan "birlikte" ibaresinden müşterek failliğin anlaşılması gerektiği, suçun birden fazla kişinin birlikte suç işleme iradesi ile işlenmesi halinde müşterek failliğin varlığından bahsedilebileceği,
+Bu açıklamalar karşısında somut olaya baktığımızda sanıkların kendi nam ve hesaplarına hareket ettikleri, birlikte suç işleme iradelerinin olmadığı, eylemin münferit kaçakçılık suçu kapsamında kaldığı halde toplu kaçakçılık suçundan hüküm kurulması,
+
+2. Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin ve sanık ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 24/05/2021 tarihinde oy birliğiyle karar verildi.
