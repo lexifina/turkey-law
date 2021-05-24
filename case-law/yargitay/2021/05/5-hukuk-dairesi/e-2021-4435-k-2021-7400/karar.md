@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2021/4435 E. , 2021/7400 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı ... vd. vekilinin istinaf başvurusu üzerine Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesince ilk derece mahkemesinin kararı istinaf sınırının altında kaldığı gerekçesiyle reddine ilişkin karara karşı temyiz isteminin reddine dair verilen yukarıda gün ve sayıları yazılı ek karar ile kararın Yargıtay'ca incelenmesi davalı ... vd. vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, bir kısım davalılar vekilince yapılan istinaf başvurusunun Sakarya Bölge Adliye Mahkemesi 6. Hukuk Dairesince dosyada hükmedilen kamulaştırma bedelinden kabul ve reddedilen miktarlar dikkate alındığında her bir davalıya isabet eden miktarın istinaf sınırının altında kaldığı gerekçesiyle 6100 sayılı HMK'nın 352. maddesi gereğince reddine karar verilmiş olup; bu hüküm,bir kısım davalılar vekilince temyiz edilmiştir.
+Kararın temyizi üzerine Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesince 26/03/2021 tarihli ek karar ile Dairece verilen karar HMK ‘nın 352. maddesi gereğince kesin nitelikte olduğu olduğu gerekçesiyle temyiz talebinin reddine karar verilmiş, ek karar süresi içerisinde bir kısım davalılar vekilince temyiz edilmiştir.
+Dosyada bulunan bilgi ve belgelere göre, karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanununun 362/1-a maddesi gereğince, miktarı veya her paydaş için değeri 78.630,00-TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamayacağından, ek karar ile temyiz dilekçesinin reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Bir kısım davalılar vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 24/05/2021 gününde oybirliğiyle karar verildi.
