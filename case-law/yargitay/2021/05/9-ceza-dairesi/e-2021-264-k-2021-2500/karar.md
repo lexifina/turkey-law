@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2021/264 E. , 2021/2500 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+Sanık hakkında iddianame yerine geçen görevsizlik kararı ile ihaleye fesat karıştırma suçundan kamu davası açılması karşısında; CMK'nın 260/1. maddesine göre ihaleye fesat karıştırma suçundan katılan sıfatını alabilecek surette zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükmü vekili tarafından temyiz edilmesi karşısında, 3628 sayılı Kanun'un 18. maddesindeki "...Hazine avukatının yazılı başvuruda bulunması halinde Maliye Bakanlığı, başvuru tarihinde müdahil sıfatını kazanır." düzenlemesinin verdiği yetkiye ve CMK'nın 237/2. maddesine dayanılarak Hazinenin kamu davasına katılan olarak kabulüne, suçtan zarar gören ...’nın 30/01/2015 tarihinde tebliğ olunan hükmü, CMUK'nın 310. maddesinde öngörülen bir haftalık yasal süreden sonra 25/03/2015 tarihinde temyiz etmiş olduğu anlaşılmakla, temyiz isteminin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'nın 317. maddesi uyarınca REDDİNE,
+İncelemenin sanık müdafii ve katılan Hazine vekilinin temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Yüklenen suçu TCK'nın 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işleyen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında aynı Kanunun 53/5. maddesi gereğince hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin, kazanılmış hakka konu olmaması nedeniyle infaz aşamasında her zaman gözetilmesi mümkün görülmüştür.
+Delillerle iddia ve savunma, yapılan yargılama göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış
+bulunduğundan yerinde görülmeyen sanık müdafi ile katılan Hazine vekilinin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 25/05/2021 tarihinde oy birliğiyle karar verildi.
