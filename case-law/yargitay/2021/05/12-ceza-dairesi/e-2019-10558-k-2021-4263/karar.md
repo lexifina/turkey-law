@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/10558 E. , 2021/4263 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre katılanlar vekilinin eksik inceleme sonucu hüküm kurulduğuna ilişkin temyiz itirazlarının reddine, ancak;
+Sanığın idaresindeki kamyonla, meskun mahalde, gündüz vakti, bölünmüş, asfalt kaplama caddede seyrederken, ışık kontrollü kavşağa geldiğinde, kırmızı ışıkta durakladığı esnada, 30 metre ilerideki yaya geçidini kullanmayarak, gidiş yönüne göre sağından soluna doğru geçişe başlayan yayaya, trafik ışığının yeşile dönmesiyle hareket eden kamyonun sol ön köşe kısmıyla çarpmasıyla yere düşen yayanın üstünden geçmesi sonucu ölümüyle neticelenen olayda,
+Sanığın aşamalardaki beyanlarında yayayı kamyonun yüksekliğinden ötürü görmediğini, görmesinin de mümkün olmadığını belirttiği dikkate alındığında, sanığın beyanındaki gibi görüşün mümkün olup olmadığı hususunun aydınlatılması için mahallinde keşif yapılarak kazaya karışan kamyonla, ölenin geçişi canlandırılmasının ardından kusur durumu tayini yapılabilmesi için dosyanın bir kez de Adli Tıp Kurumu Trafik İhtisas Dairelerinden birine gönderilerek, sanığın kusur durumuna ilişkin rapor aldırıldıktan sonra hukuki durumunun tayin ve tespitinin yapılması gerektiği gözetilmeyerek eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 25/05/2021 tarihinde oybirliğiyle karar verildi.
