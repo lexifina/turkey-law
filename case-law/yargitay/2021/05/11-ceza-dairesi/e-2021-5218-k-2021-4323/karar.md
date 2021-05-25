@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/5218 E. , 2021/4323 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+
+Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sonucunda; İstanbul Anadolu 7. Ağır Ceza Mahkemesince verilen 20.10.2015 tarihli 2014/574 Esas ve 2015/341 Karar sayılı hükmün sanık müdafi tarafından vekalet ücretine yönelik sınırlı temyizi üzerine Yargıtay 11.Ceza Dairesinin 26.01.2021 tarihli ve 2019/11282 Esas ve 2021/681 Karar sayılı “onama” kararına karşı Yargıtay Cumhuriyet Başsavcılığının 24.02.2021 tarihli dilekçesi ile sanık lehine itiraz yasa yoluna başvurulması üzerine Dairemize gönderilen dava dosyası ve ekleri yeniden incelenerek gereği görüşüldü:
+Avukatlık Asgari Ücret Tarifesi'nin vekâlet ücretinin tayininde davacı veya sanıkların adedini ya da bir sanığın birden çok suç işlemiş olmasını değil, usulünce açılan ve avukat tarafından takip olunan dava dosyalarının sayısını esas ve ilke olarak alması, taraflara yükletilecek avukatlık ücretinin her dava dosyası için ayrı ayrı tayinini öngörmesi, ayrı ayrı dava açılmadıkça vekâlet ücretinin de ayrı ayrı belirlenmesinin mümkün bulunmaması nedeniyle Yargıtay Cumhuriyet Başsavcılığı'nın itirazı yerinde görülmediğinden KARARIN DÜZELTİLMESİNE YER OLMADIĞINA, 6352 sayılı Yasa ile değişik 5271 sayılı CMK'nin 308/3. maddesi uyarınca itiraz konusunda karar verilmek üzere dosyanın YARGITAY CEZA GENEL KURULUNA gönderilmesine, 25.05.2021 tarihinde oy birliği ile karar verildi.
