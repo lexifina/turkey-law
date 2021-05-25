@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2021/11690 E. , 2021/9624 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Mala zarar verme, kasten yaralama
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hükümden sonra 02.12.2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 3. fıkrasında yer alan “etkin pişmanlık hükümlerine yer verilen suçlar ile” ibaresinin madde metninden çıkarıldığı, 5237 sayılı TCK'nın 7/2. maddesi uyarınca; “suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur” hükmü de gözetilerek sanığın eylemine uyan 5237 sayılı TCK'nın 151. maddesinde tanımı yapılan “mala zarar verme” suçunun uzlaşma kapsamına alındığı, ayrıca aynı Kanun’un 86/2. maddesinde düzenlenen “kasten yaralama” suçu yönünden ise anılan yasa değişikliği öncesinde 5271 sayılı CMK’nın 253/3. maddesinde engel bulunduğu gözetilerek yeni düzenleme karşısında sanığa kasten yaralama suçu yönünden de uzlaşma önerisinde bulunulması gerektiği anlaşılmış olmakla; TCK'nın 2. ve 7. maddeleri de gözetilerek, atılı suçlar yönünden 6763 sayılı Kanun’un 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanun’un 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’in temyiz itirazı bu bakımdan yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin açıklanan nedenle 1412 sayılı CMUK’un 321. maddesi uyarınca, tebliğnameye uygun olarak BOZULMASINA, 25.05.2021 gününde oy birliğiyle karar verildi.
