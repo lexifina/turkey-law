@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2020/3768 E. , 2021/1607 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve HDI Sigorta AŞ aleyhine 21/07/2010 gününde verilen dilekçe ile trafik kazasında yaralanma nedeniyle maddi tazminat istenmesi üzerine mahkemece bozmaya uyularak yapılan yargılama sonunda; herhangi bir işlem yapılmaksızın dosya esasının bu şekilde kapatılmasına, Anayasa Mahkemesi kararının Finike Asliye Hukuk Mahkemesinin 2010/299-2011/95 karar sayılı dosyasının arasına alınarak yeni bir esas alınmasına dair verilen 18/12/2019 günlü kararın ve tavzih talebinin reddine dair verilen 30/07/2020 günlü kararın Yargıtayca incelenmesi davacı murisleri vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 4,90 TL kalan onama harcının temyiz eden davacıdan alınmasına 25/05/2021 gününde oy birliğiyle karar verildi.
