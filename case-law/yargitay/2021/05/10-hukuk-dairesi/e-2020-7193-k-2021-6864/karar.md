@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2020/7193 E. , 2021/6864 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, menfi tespit istemine ilişkindir.
+Mahkemece, (kapatılan) 21. Hukuk Dairesinin bozmasına uyularak ilâmında belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, taraf avukatları tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6100 sayılı Hukuk Muhakemesi Kanunu'nun Geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usûlü Muhakemeleri Kanunu'nun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması hâlinde, Harçlar Kanunu’nun 32. maddesine göre müteakip işlemler yapılmaz. Karar veren Hâkim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi hâlde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği hâlde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.
+Somut olayda, davanın reddine dair hükmü temyiz eden davalı ...‘dan alınması gereken maktu temyiz harcı ile temyiz yoluna başvuru harcının yatırılmadığı anlaşılmaktadır.
+Hal böyle olunca 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3’üncü maddesi gereğince, Hukuk Usulü Muhakemeleri Kanunu’nun anılan (434) maddesinde öngörülen prosedür, alınması gereken harçların davalı ...’dan alınması için işletildikten sonra, bu süreçte şayet temyiz dilekçesinin reddi yönüne gidilirse temyiz talebi reddedilen davalıya bu yöndeki ek karar tebliğ edilerek temyiz süresi geçtikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 25.05.2021 gününde oybirliğiyle karar verildi.
