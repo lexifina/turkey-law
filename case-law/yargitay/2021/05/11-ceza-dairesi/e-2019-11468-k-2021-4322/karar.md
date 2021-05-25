@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2019/11468 E. , 2021/4322 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : Mahkumiyet
+
+1- Suç tarihinde Posta Telgraf Teşkilatı Bahçelievler Dağıtım ve Toplama Merkezinde posta dağıtıcısı olarak görev yapan sanığın, gerçekte katılana teslim etmediği tebligatı, katılana teslim etmiş gibi taahhütlü gönderi teslim listesi düzenlemek suretiyle kamu görevlisinin resmi belgede sahteciliği suçunu işlediğinin iddia edildiği olayda, sanığın evrak ve eşyaların ilgilinin kendisine veya yakınına teslim ettiğini, teslim edilecek kimse bulamadığında ise iade işlemleri yaptığını ve suç kastının olmadığını savunması karşısında; maddi gerçeğin kuşkuya yer bırakmayacak biçimde belirlenmesi bakımından, taahhütlü gönderi teslim listesindeki diğer imzalar ile katılan adına atılı imzanın aynı el mahsulü olup olmadığına ilişkin bilirkişi raporu alınması, tebligat tarihinde katılan ...’a ait adreste katılan adına tebligatı kabul edecek bir yakınının ikamet edip etmediğinin araştırılması, gönderi teslim listesinde tebligat yapılan kişilerden ... isimli kişinin katılanın yakını olup katılan adına tebligat alıp almadığına ilişkin tanık sıfatıyla beyanının alınmasından sonra elde edilen tüm deliller ışığında sanığın sahtecilik kastı ile hareket edip etmediği ve eyleminin görevi kötüye kullanma suçunu oluşturup oluşturmayacağının gerekçeli kararda tartışılması gerektiği gözetilmeden, kamu görevlisinin resmi belgede sahteciliği suçundan mahkûmiyet hükmü kurulması yasaya aykırı,
+2- Kabule göre de;
+5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 25.05.2021 tarihinde oy birliği ile karar verildi.
