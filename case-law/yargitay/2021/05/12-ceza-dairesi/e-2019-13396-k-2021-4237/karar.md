@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2019/13396 E. , 2021/4237 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Olay günü saat 05:00 sıralarında sanığın, ... ve katılan ...’ü ticari aracına yolcu olarak aldığı, ...'ün aracın ön yolcu koltuğuna, katılan ...'ün ise aracın arka yolcu koltuğuna oturduğu, sanığın yanındaki yolcularla birlikte sevk ve idaresindeki ticari araçla meskun mahalde, sisli havada, iki yönlü, iki şeritli, aydınlatmalı, virajlı, kuru yolda seyrederken direksiyon hakimiyetine kaybettiği, karşı yön istikametine yönelerek yolun sol tarafında muntazam şekilde park halinde bulunan kamyonete önden çarptığı, kaza nedeniyle ...’ün öldüğü, katılanın ise basit tıbbi müdahale ile giderilebilir şekilde yaralandığı, kazanın meydana gelmesinde sanığın asli ve tam kusurlu olduğunun tespit edildiği, sanığın görüşün açık olmadığı sisli havada olağanın üzerinde hızla, uykusuz ve yorgun şekilde araç kullanarak bilinçli taksirle hareket ettiğinin kabul edildiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik incelemeye, kusura ve sair nedenlere ilişkin temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 25.05.2021 tarihinde oy birliği ile karar verildi.
