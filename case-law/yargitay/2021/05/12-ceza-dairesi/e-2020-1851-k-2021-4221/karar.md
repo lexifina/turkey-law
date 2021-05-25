@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2020/1851 E. , 2021/4221 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : CMK'nın 223/2-c maddesi gereğince beraat, istinaf başvurusunun esastan reddine dair karara karşı yapılan isteminin reddine ilişkin ek karar
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin ... 1. Asliye Ceza Mahkemesinin 13.02.2018 tarihli, 2016/1147 Esas, 2018/166 Karar sayılı ilamına yönelik istinaf başvurusunun esastan reddine dair ... Bölge Adliye Mahkemesi 14. Ceza Dairesinin 29.11.2019 tarihli 2018/2329 Esas, 2019/4493 karar kesin hüküm olması sebebiyle temyiz talebin reddine dair kararın katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın kusur durumuna ve sair nedenlere ilişkin temyiz itirazlarının reddiyle, usul ve Kanuna uygun bulunan ... Bölge Bölge Adliye Mahkemesi 14. Ceza Dairesinin 29.11.2019 tarih, 2018/2329 Esas, 2019/4493 Karar sayılı istinaf başvurusunun esastan reddine ilişkin karara karşı yapılan temyiz isteminin isteme uygun olarak 5271 sayılı CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için ... 1. Asliye Ceza Mahkemesine; kararın bir örneğinin de ... Bölge Adliye Mahkemesi 14 Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 25.05.2021 tarihinde oybirliğiyle karar verildi.
