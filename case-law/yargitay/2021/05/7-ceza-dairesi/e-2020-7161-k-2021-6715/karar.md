@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2020/7161 E. , 2021/6715 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Sanık hakkında ticari amaçla bandrlossüz ve kaçak sigara bulundurmak ve satmak suçlarından açılan kamu davalarında ana dosyada suç tarihinin 15/10/2015, iddianame düzenleme tarihinin ise 11/01/2016 olduğu, birleşen 2016/40 Esas sayılı dosyada suç tarihinin 21/12/2015, iddianame düzenleme tarihinin ise 18/01/2016 olduğu, Dairemizce de kabul gören Yargıtay Ceza Genel Kurulu'nun 08.04.2014 tarihli ve 2013/7-591 Esas, 2014/171 Karar ve 16.05.2017 tarih ve 2015/398 Esas, 2017/272 Karar sayılı ilamlarında ayrıntıları belirtildiği gibi; olaylar arasında hukuki kesinti oluşmadığı ve sanık hakkında zincirleme suç hükümlerinin uygulanma şartlarının oluştuğu gözetilmeksizin yazılı şekilde ayrı ayrı hüküm tesisi,
+2- Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen " Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 25.05.2021 tarihinde oy birliğiyle karar verildi.
