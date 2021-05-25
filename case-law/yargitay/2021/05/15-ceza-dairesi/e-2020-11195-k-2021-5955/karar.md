@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2020/11195 E. , 2021/5955 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kişinin, kendisini kamu görevlisi veya banka,sigorta,kredi kurumlarının çalışanı olarak tanıtması veya bu kurumlarla ilişkili olduğunu söylemesi suretiyle dolandırıcılık
+HÜKÜM : ... Ağır Ceza Mahkemesi'nin 10/10/2018 tarih, 2018/150 esas ve 2018/174 karar sayılı sanığın TCK 158/1-L, 52 ve 53 md.leri uyarınca 4 yıl hapis ve 90.000 TL adli para cezası ile cezalandırılmasına, hak mahrumiyetine dair hükmüne yönelik istinaf isteminin esastan reddine dair karara yönelik temyiz isteminin reddine dair 18/09/2020 tarihli ek karar
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin ... Ağır Ceza Mahkemesi'nin 10/10/2018 tarih, 2018/150 esas ve 2018/174 karar sayılı hükmüne yönelik sanık müdafii tarafından istinaf yoluna gidilmesi üzerine ... Bölge Adliye Mahkemesi 8. Ceza Dairesi'nin kararı ile istinaf başvurusunun reddine dair verdiği ek karar sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının temyizi mümkün olmadığından, temyiz isteminin reddine dair 12/10/2020 tarih, 2018/89 Esas, 2020/841 Karar sayılı ek kararında bir isabetsizlik görülmediğinden; bu karara yönelik sanığın temyiz itirazlarının temyiz isteminin 5271 sayılı CMK’nın 298. maddesi uyarınca REDDİNE, 25/05/2021 tarihinde oy birliğiyle karar verildi.
