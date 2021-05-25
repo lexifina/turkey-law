@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2021/3207 E. , 2021/1695 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen kararın davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili; 05/10/2014 tarihinde meydana gelen trafik kazasında davacının yaralanması sebebiyle bakiye 41.000 TL tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince iddia, savunma, toplanan delillere göre, başvurunun kısmen kabulü ile 35.730,00 TL'nin 20/01/2016 tarihinden itibaren işleyecek yasal faizi ile sigorta şirketinden tahsiline karar verilmiş, İtiraz Hakem Heyeti’nce Uyuşmazlık Hakem Heyeti kararına karşı davacı vekilinin itirazının vekalet ücreti yönünden kısmen kabulüne karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, hakem heyeti kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin aşağıdaki bentlerin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava trafik kazası nedeniyle cismani zarardan kaynaklı tazminat talebine ilişkindir.
+Davacı kaza tarihinde İşletme Fakültesi Turizm İşletmeciliği bölümünde öğrencidir. Mahkemece hükme esas alınan hesap bilirkişi raporunda asgari ücret üzerinden maluliyet tazminatı hesaplaması yapılmış, davacı tarafça hesap raporuna süresi içerisinde itiraz edilmiştir. Davacının üniversite mezunu olması halinde, asgari ücretin üzerinde gelir elde edeceğinin kabulü gerekir. Eksik inceleme ile hüküm kurulamaz. Bu durumda İtiraz Hakem Heyetince mezun olacağı/olduğu tarihin ilgili öğrenim kurumundan sorulması; ilgili meslek odaları ve meslek kuruluşlarından mezuniyetinden itibaren ne kadar sürede iş bulabileceği, emsal gelirinin ne kadar olacağı gibi hususların sorulması; bu tespitlerden sonra toplanan ve toplanacak deliller birlikte değerlendirilerek tazminat hesabının yapılması için, rapor düzenleyen bilirkişiden ek rapor alınarak oluşacak sonuca göre karar verilmesi gerekirken, eksik incelemeyle hüküm tesisi doğru görülmemiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile kararın BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 25/05/2021 gününde oybirliğiyle karar verildi.
