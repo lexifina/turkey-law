@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/6310 E. , 2021/2322 K.
+
+"İçtihat Metni"
+
+5607 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Nusaybin 1. Asliye Ceza Mahkemesiyle Siverek 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Nusaybin 1. Asliye Ceza Mahkemesinin 2018/189 Esas sayılı davası ile Siverek 1. Asliye Ceza Mahkemesinin 2019/659 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Nusaybin 1. Asliye Ceza Mahkemesinin 05/12/2019 gün ve 2018/189 E. 2019/1059 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Nusaybin 1. Asliye Ceza Mahkemesinin 2018/189 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 25/05/2021 tarihinde oy birliğiyle karar verildi.
