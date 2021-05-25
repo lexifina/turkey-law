@@ -1,0 +1,7 @@
+9. Ceza Dairesi 2021/445 E. , 2021/2495 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Suç tarihinde Kooperatif Yönetim Kurulu Başkanı ve Zümrüt Köyü Muhtarı olarak görev yapan sanıklar hakkında iddianame anlatımında yer alan, kooperatife ait karar defterinin 27. sayfasındaki tarihler üzerinde oynamalar yapıldığı şeklindeki isnadın sübutu ve eylemin iğfal kabiliyetinin bulunması halinde 5237 sayılı Türk Ceza Kanunu'nun 204/2. maddesinde düzenlenen resmi belgede sahtecilik suçunu oluşturabileceği, sanıklara isnat olunan görevi kötüye kullanma niteliğindeki diğer eylemlerin de hukuki ve fiili bağlantı nedeniyle birlikte değerlendirilmesi gerektiği anlaşılmakla, delillerin takdir ve tartışmasının, davaya bakmanın 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 12. maddesi uyarınca Ağır Ceza Mahkemesinin görevi kapsamında bulunduğu gözetilip görevsizlik kararı verilmesi yerine yargılamaya devamla yazılı şekilde hükümler kurulması,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321 ve 326/son maddeleri uyarınca BOZULMASINA, 25/05/2021 tarihinde oy birliğiyle karar verildi.
