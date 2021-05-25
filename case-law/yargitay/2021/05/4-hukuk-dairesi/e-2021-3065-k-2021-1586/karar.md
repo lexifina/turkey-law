@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2021/3065 E. , 2021/1586 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine Sigorta Tahkim Komisyonunda açılan trafik kazasından kaynaklı maddi tazminat davasınının yapılan yargılaması sonunda; İtiraz Hakem Heyetince itirazın kabulü ile Uyuşmazlık hakem kararının kaldırılarak başvurunun reddine dair verilen 23.02.2018 tarih ve 2020/İHK-1183 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde davacının içinde yolcu olduğu kazaya karışan ... plakalı ancak plakasının takılı olmadığı aracın, trafikten men edildiği, araç maliki olduğunu beyan eden ...'ün kolluktaki ifadesinde ve 01.03.2014 tarihli Jandarma tutananağında belirtildiği ancak aracın tescil dosyasının getirtilmediği analaşılmakla, aracın kaza tarihinde tescil kaydının silinip silinmediğinin, silinmiş ise silinme sebebinin ve yeniden tescilinin yapılıp yapılmadığı ile kaza tarihinde trafikten men edildi ise sebebinin sorulması varsa trafikten çekme belgesinin temin edilmesi ve araca ait trafik tescil dosyasının tamamının(aracın ilk tescil kaydından itibaren) ilgili merciden getirtilmesi ondan sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın İtiraz Hakem Heyetine iletilmek üzere Saklayan İstanbul 2. Asliye Ticaret Mahkemesine GERİ ÇEVRİLMESİNE 25.05.2021 tarihinde oybirliği ile verildi.
