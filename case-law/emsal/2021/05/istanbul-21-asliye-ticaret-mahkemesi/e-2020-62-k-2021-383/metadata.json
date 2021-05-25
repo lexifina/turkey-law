@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 21. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 21. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/62",
+  "karar_no": "2021/383",
+  "decision_date": "2021-05-25",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=660499200",
+  "source_id": "660499200",
+  "source_sha256": "2fae1d9f23da0a06b3cf28bdfddc12f380ac879495f9e5eda5e991a2a938abcf",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:660499200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
