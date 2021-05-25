@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2021/3481 E. , 2021/6900 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+No : 2011/109-2020/225
+
+Dava, iş kazası sonucunda sürekli işgöremezliğe uğrayan sigortalının maddi ve manevi tazminat istemine ilişkindir.
+Davanın açıldığı ... Asliye Hukuk (İş Mahkemesi Sıfatıyla) Mahkemesince yapılan inceleme neticesinde, 07/05/2009 gün, 2007/13 Esas -2009/137 Karar sayılı karar ile davanın kısmen kabulü kararı verilmiş olup, iş bu kararının temyizi üzerine Kapatılan 21. Hukuk Dairesince yapılan inceleme neticesinde 29.11.2010 gün, 2009/12241 Esas- 2010/11688 Karar sayılı ilam ile kararının bozulmasına karar verilmiştir.
+Dosyanın ilk derece Mahkemesine gönderilmesi üzerine, davanın esas yönünden yargılaması yapılarak 18/10/2020 tarih ve 2011/109 Esas - 2020/225 Karar sayılı kararı ile açılan davanın kısmen kabulüne karar verilmiştir.
+İş bu kararın, davacı ile davalı ... vekili tarafından temyiz edilmesi ve dosyanın dairemize gönderilmesi üzerine, düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6100 sayılı HMK'nun 373/4 maddesi; ''Yargıtay'ın bozma kararı üzerine ilk derece mahkemesince bozmaya uygun olarak karar verildiği takdirde, bu karara karşı temyiz yoluna başvurulabilir.'' hükmünü,
+Geçici 3/2 maddesi; "Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26.9.2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ila 454 üncü madde hükümlerinin uygulanmasına devam olunur. Bu kararlara ilişkin dosyalar Bölge Adliye Mahkemelerine gönderilemez.'' hükmünü içermektedir.
+Yukarıda açıklanan yasa maddelerinin düzenleniş amacı, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlara karşı Yargıtaya yapılmakta olan temyiz Kanun yoluna başvurulmasını ve karar kesinleşinceye kadar iki dereceli Kanun yolu denetiminin Yargıtay tarafından yapılmasını sağlamaktadır.
+Diğer bir anlatımla, Yargıtay'ın verdiği bozma kararları üzerine verilen kararların tekrar Yargıtay denetiminden geçmesi, başka bir deyişle Yargıtay kararının istinaf yolu ile denetlenmesinin önüne geçilmesi amaçlanmıştır.
+Somut uyuşmazlıkta,... Asliye Hukuk Mahkemesinin ( İş Mahkemesi Sıfatıyla) davanın kısmen kabulü kararı Kapatılan 21. Hukuk Dairesince “ davalı ... San. Tic. Ltd. Şti.nin ihyasının sağlanması ve tasfiye memuru atanması için dava açmak üzere davacı tarafa uygun bir önel vermek, ihya yapıldığı ve tasfiye memuru atandığı taktirde usulüne uygun şekilde taraf teşkilinin sağlanması, söz konusu şirketin sunacağı delilleri de topladıktan sonra işin esası hakkında bir karar verilmesi gerektiği“ gerekçesiyle bozulmuş, Yargıtay dosyadan elini çekmiştir. Bu aşamadan sonra, mahkeme tarafından esasa ilişkin yargılama yapılıp karar verilmiştir.
+Aleyhine kanun yoluna gidilen kararla ilgili olarak Yargıtay'ın esas yönüyle herhangi bir denetimi söz konusu değildir.
+Bu itibarla, Mahkemenin esas yönünden verdiği ve daha önce Yargıtay denetiminden geçmeyen kararın kanun yolu denetimi ''İstinaf'' olup, görevli merciinin Bölge Adliye Mahkemesi olduğu anlaşıldığından, dosyanın ilgili Bölge Adliye Mahkemesi'ne gönderilmek üzere ilk derece mahkemesine İADESİNE, 25/05/2021 gününde oybirliğiyle karar verildi.
