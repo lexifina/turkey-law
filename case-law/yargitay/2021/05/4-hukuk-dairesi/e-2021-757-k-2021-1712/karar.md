@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/757 E. , 2021/1712 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : Bakırköy 1. Asliye Hukuk Mahkemesi
+
+Davacı ...-3 İletişim Teks. .... Turz. Yatçılık ve Tekne San. Tic. Ltd. Şti. vekili Avukat ... tarafından, davalı ... aleyhine 07/09/2020 gününde verilen dilekçe ile kamu görevlisinin kusuru nedeniyle tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; dava dilekçesinin usulden reddine dair verilen 14/09/2020 günlü karara karşı davacı vekilinin istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun esastan reddine dair verilen 21/01/2021 günlü İstanbul Bölge Adliye Mahkemesi 4. Hukuk Dairesi kararının Yargıtayca incelenmesi taraf vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre tarafların yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK'nın 373. maddesi uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine ve aşağıda dökümü yazılı 59,30 TL temyiz peşin harcın onama harcına mahsubuna, 492 Sayılı Harçlar Yasasının 13/J maddesi uyarınca davalıdan harç alınmamasına, 25/05/2021 gününde kesin olarak oybirliğiyle karar verildi.
