@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2021/3265 E. , 2021/1617 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, kararda yazılı nedenlerden dolayı başvurunun kabunüne dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili, davacıya ait araçla davalının sigortalısı olduğu aracın karıştığı kazada davacının aracı hasar gördüğünden fazlaya ilişkin hakları saklı kalmak kaydıyla 10,00 TL hasar bedeli, 256,00 TL ekspertiz ücretinin avans faizi ile birlikte temerrüt tarihinden itibaren tahsilini talep etmiş, Islah ile talebini 580,14 TL ye yükseltmiştir.
+Davalı vekili talebin reddini savunmuştur.
+Sigorta Uyuşmazlık Hakem Heyetince; başvurunun kabulü ile bilirkişi raporuna göre tesbit edilen 580,14 TL tazminatın 13.12.2019 olarak belirlenen temerrüt tarihinden itibaren yasal faizi ile davalı sigorta şirketinden tahsili ile başvurana ödenemesine karar verilmiş; karar davalı vekili tarafından temyiz edilmiştir.
+14.06.2007 tarih, 26552 Sayılı Resmi Gazete'de yayımlanan ve aynı tarihte yürürlüğe giren 5684 sayılı Sigortacılık Kanunu’nun 30. maddesinin 12. fıkrasında; "Beş bin Türk Lirasının altındaki uyuşmazlıklar hakkında verilen hakem kararları kesindir. Beş bin Türk Lirası ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı kararın Komisyonca ilgiliye bildiriminden itibaren on gün içinde bir defaya mahsus olmak üzere Komisyon nezdinde itiraz edilebilir. (Ek cümle: 3/4/2013-6456/45 md.)... Beşbin Türk Lirası ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararları bu madde uyarınca süresinde itiraz başvurusunda bulunulmaması hâlinde kesinleşir. (Ek cümle: 3/4/2013-6456/45 md.) Bu uyuşmazlıklar hakkında bu madde uyarınca yapılan itiraz üzerine verilen karar kesindir. (Ek cümle: 3/4/2013-6456/45 md.) Kırk bin Türk Lirasının üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebilir." hükümleri yer almaktadır.
+Buna göre beş bin Türk Lirasının altındaki uyuşmazlıklar hakkında verilen uyuşmazlık hakem heyeti kararları kesin olup ancak; İtiraz Hakem Heyetlerince kırk bin Türk Lirasının üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebilir.
+Eldeki dosyada; Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen kararın temyizi kabil değildir. Bu nedenle, davalı vekilinin uyuşmazlık hakem heyeti kararının temyiz etmekte hukuki yararı bulunmadığından, temyiz isteminin hukuki yarar yokluğu nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin REDDİNE ve peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 25/05/2021 gününde oybirliğiyle karar verildi.
