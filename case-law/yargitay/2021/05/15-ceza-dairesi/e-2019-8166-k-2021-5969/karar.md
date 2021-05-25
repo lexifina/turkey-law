@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2019/8166 E. , 2021/5969 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşüldü;
+Sanığın, vida imalatı ve toptan satışı üzerine faaliyet gösteren katılana müşteri çevresinin geniş olduğunu söyleyerek ortaklık teklifinde bulunduğu, katılanın bu teklifi kabul etmesi üzerine sanığın suça konu Akbank ... Şubesine ait 26/02/2010 tarih ve 14.000 TL bedelli hakkında ödeme yasağı kararı alınmış çeki, Asya Katılım Bankası... Şubesine ait 15/07/2010 tarih ve 5.800 TL bedelli ikiz sahte çeki ve Asya Katılım Bankası Beylikdüzü Şubesine ait 30/03/2010 tarih ve 13.300 TL bedelli sahte çeki müşteri çekleri olduğunu söyleyerek katılana verip bedelleri karşılığında ürün aldığı, bu şekildeki hileli hareketlerle katılandan haksız menfaat temin ettiği ve resmi belgede sahtecilikte bulunduğu iddia edilen somut olayda; sanık savunması, katılan ve tanık beyanları ile diğer deliller ve tüm dosya kapsamına göre katılanın birleşen dosyada sanık konumunda olduğu, sanık ...'in aşamalarda değişmeyen tüm beyanları ile üzerine atılı suçlamaları reddettiği, suça konu çekler üzerinde cirosunun bulunmadığı, çelişkili beyanlar nedeniyle atılı suçlar üzerinde şüphe halinin bulunduğu, mahkumiyete yeterli başkaca delil bulunmadığı gerekçelerine dayanan mahkemenin bereaat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin herhangi bir gerekçeye dayanmamış ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 25/05/2021 tarihinde oybirliğiyle karar verildi.
