@@ -1,0 +1,24 @@
+19. Ceza Dairesi 2019/12151 E. , 2021/5680 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+1-Suçtan zarar gören Gümrük İdaresinin nakil aracına yönelik temyiz isteminin incelenmesinde:
+Suçtan zarar gören Gümrük İdaresine duruşma günü bildirilmediği ancak tensip ile belirlenen keşfe katıldığı ve böylelikle yargılamadan haberdar olduğu halde hüküm verilinceye kadar usulüne uygun katılma talebinde bulunmadığı, 5271 sayılı CMK'nin 237 ve 238. maddeleri uyarınca usulüne uygun olarak kamu davasına katılmayan suçtan zarar gören Gümrük İdaresi vekilinin nakil aracı hakkında kurulan hükmü temyize hakkı bulunmadığından, Gümrük İdaresi vekilinin temyiz isteminin 1412 sayılı CMUK'nin 317. maddesi uyarınca, tebliğnameye aykırı olarak REDDİNE,
+B-) Sanığın temyiz talebinin incelenmesinde ise;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Yerel Mahkemece kurulan mahkumiyet hükümleriyle birlikte, 5607 sayılı Kanun'un 13. maddesi ve 5237 sayılı Kanun'un 54. maddesindeki şartların gerçekleşmemesi sebebiyle, nakilde kullanılan aracının iadesine de karar verildiği, iade kararının, araç hakkında açılmış müsadare davasının konusu olması bakımından, bozma kararıyla birlikte aracın iadesi hükmünün de ortadan kalkacağı, bu durumda yeniden yapılacak yargılama sonucunda tekrar iade kararı verilmesi halinde, kanun yollarının tüketilmesi de dahil, bu kararın kesinleşmesinin uzun bir süre geçtikten sonra mümkün olacağı, kanun yolu denetiminde aracın iadesi kararının hukuka uygun bulunması halinde, bu süre zarfında şahsın, aracı üzerindeki hukuki tasarruf hakkından mahrum kalacağı, aksi durumun ise AİHS ek 1 protokolün 1. maddesi ve Anayasa'nın 35. maddesiyle güvence altına alınan mülkiyet hakkına haksız müdahale oluşturacağı, Yargıtayca bu aşamada yapılacak denetimin söz konusu sakıncaları ortadan kaldıracağı gibi, yargılamanın makul sürede bitirilmesi ilkesinin yerine getirilmesi bakımından da gerekli olduğu değerlendirilerek, temyize konu mahkeme hükmü ceza ve müsadere bakımından ayrı başlıklarda incelenmekle;
+A-) Nakil aracının iadesi kararına yönelik temyiz talebinin incelenmesinde;
+Nakilde kullanılan aracının iadesine ilişkin mahkeme gerekçesi yerinde olmakla, İADE KARARININ ONANMASINA,
+B-) Sanık hakkında kurulan mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde; başkaca nedenler yerinde görülmemiştir.
+Ancak,
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanunun 61. maddesi ile 5607 sayılı Kanun'nun 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine 7242 sayılı Kanun’nun 62.maddesi ile değiştirilen 5607 sayılı Kanun'nun 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK' nin 7. maddesi ve 7242 sayılı Kanun'un 63. maddesi ile 5607 sayılı Kanun'a eklenen geçici 12. maddenin 2. fıkrası gözetilerek sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması,
+Kabule göre de;
+1- Ele geçirilen kaçak eşyanın miktarına göre, temel cezada TCK'nin 61. maddesi uyarınca hapis cezasında teşdit uygulanarak alt sınırdan uzaklaşılması suretiyle hüküm kurulması gerektiğinin gözetilmemesi,
+2- Suç tarihi itibarıyla uygulanması gereken 6455 sayılı Kanun ile değişik 5607 sayılı Kanun kapsamında TAPDK’nin davaya katılma hakkı bulunmadığı gözetilmeksizin lehine vekalet ücretine hükmedilmesi,
+3-TCK'nin 52/4. maddesi gereğince taksitlerden birisinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edilebileceğinin ve ödenmeyen adli para cezasının hapis cezasına çevrilebileceğinin ihtarı ile yetinilmesi gerekirken taksitlerden birisinin süresinde ödenmediği takdirde kalan kısmının tamamının tahsiline ve adli para cezasının ödenmemesi halinde hapis cezasına çevrilmesine karar verilerek infaz yetkisinin de kısıtlanması,
+4-Dava konusu kaçak eşyanın müsaderesine karar verilmesi ile yetinilmesi gerekirken infazı kısıtlar şekilde söz konusu eşyanın tasfiyesine de hükmolunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 25/05/2021 tarihinde oy birliğiyle karar verildi.
