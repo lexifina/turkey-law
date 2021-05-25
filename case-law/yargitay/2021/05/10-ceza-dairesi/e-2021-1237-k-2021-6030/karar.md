@@ -1,0 +1,15 @@
+10. Ceza Dairesi 2021/1237 E. , 2021/6030 K.
+
+"İçtihat Metni"Mahkeme : VAN Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç : Uyuşturucu madde ithal etme
+Hükümler : 1- Mahkûmiyet; Van 3. Ağır Ceza Mahkemesinin 15/09/2020 tarih, 2019/86 esas ve 2020/202 sayılı kararı
+2- Hükümlerin düzeltilerek istinaf başvurularının esastan reddi; Van Bölge Adliye Mahkemesi 3. Ceza Dairesinin 24/11/2020 tarih, 2020/2055 esas ve 2020/1503 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenlerin sıfatı, başvuruların süresi, kararların niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık ... müdafii süresinde duruşma talebinde bulunmuş ise de; dosya kapsamı dikkate alınarak 5271 sayılı CMK'nın 299. maddesinin 1. fıkrası uyarınca takdiren duruşma talebinin reddine karar verilerek ve sanık ... yönünden de duruşma talebi bulunmadığından temyiz incelemesi sanıklar yönünden duruşmasız olarak yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanıklar müdafileri ve sanık ...'ın temyiz dilekçelerinde belirttikleri temyiz sebeplerinin hükümlerin hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlerin sanıklar tarafından gerçekleştirildiğinin saptandığı, eylemlere uyan suç tipi ile aşağıda belirtilen dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Tüm dosya kapsamına göre; sanık ...'ın suça konu uyuşturucu madde ile yakalanmasından sonra gümrük görevlilerine uyuşturucu maddelerin bulunduğu valizi sanık ....'in kendisine verdiğini ve kendisinden önce gümrükten geçtiğini beyan etmesi neticesinde sanık Vahid'in yakalanmasını sağlayarak suç ortağını ortaya çıkardığının, sanık ....'in de söz konusu uyuşturucu maddeleri birlikte naklettiklerini beyan ederek kendi suçunu ortaya çıkardığının anlaşılması karşısında sanıklar hakkında ayrı ayrı TCK'nın 192/3. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanıklar müdafilerinin ve sanık ...'ın temyiz itirazları bu nedenlerle yerinde olup, Van Bölge Adliye Mahkemesi 3. Ceza Dairesinin 24/11/2020 tarih, 2020/2055 esas ve 2020/1503 sayılı kararı hukuka aykırı bulunduğundan, 5271 sayılı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, tutukluluk süresi ve tutuklama koşullarında değişiklik bulunmadığından sanıklar hakkındaki tahliye taleplerinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Van 3. Ağır Ceza Mahkemesine, kararın bir örneğinin Van Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine 25/05/2021 tarihinde oy birliği ile karar verildi.
