@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/1159 E. , 2021/1734 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Alanya 1. Asliye Hukuk Mahkemesi
+
+Davacı ... AŞ vekili tarafından, davalılar ... ve ... aleyhine açılan tasarrufun iptali davasında ilk derece mahkemesince yapılan yargılama sonunda davanın kabulüne dair verilen 20.09.2018 günlü karara karşı davalı ... vekilinin istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun kabulüne, kararın kaldırılmasına, hükmün HMK’nın 353/1-b-2 madde ve bendi uyarınca yeniden oluşturulmasına, davanın esastan reddine dair verilen 10.07.2019 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+- KA R A R -
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına, göre davacı vekilinin yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK'nın 373. maddesi uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine ve aşağıda dökümü yazılı 14,90 TL kalan onama harcının temyiz eden davacıdan alınmasına 26.05.2021 gününde oy birliğiyle karar verildi.
