@@ -1,0 +1,8 @@
+14. Ceza Dairesi 2020/3095 E. , 2021/3704 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Çocuğun kaçırılması ve alıkonulması
+HÜKÜM : Hükmün açıklanmasının geri bırakılması kararının ortadan kaldırılması
+
+İlk derece mahkemesince verilen karar temyiz edilmekle başvurunun muhtevası nazara alınıp, Dairemizin 2019/6610 esasında kayıtlı bağlantılı dosyayla birlikte aynı gün yapılan incelemede gereği görüşüldü:
+Sanıklar haklarında çocuğun kaçırılması ve alıkonulması suçundan dolayı 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince verilen hükmün açıklanmasının geri bırakılmasına dair kararların aynı Kanunun 231/12. maddesi gereğince itirazı kabil kararlardan olup temyiz yeteneğinin bulunmadığı ve mağdureler vekillerinin anılan kararlara yönelik itirazlarının merciince kabul edilerek hükmün açıklanmasının geri bırakılmasına dair kararın kaldırılarak yeni hüküm kurulması için dosyanın gönderildiği mahkemece sanıklar haklarında bağlantılı olan Dairemizin 2019/6610 Esas sayılı dosyasında kişiyi hürriyetinden yoksun kılma suçundan beraat kararları verilmesi karşısında, sehven tek eylemden dolayı sanıklarla ilgili iki ayrı suçtan beraat ve mahkumiyet kararları verildiği, esasen çocuğun kaçırılması ve alıkonulması suçundan ayrıca açılmış kamu davaları bulunmadığı gerekçesiyle hükmün açıklanmasının geri bırakılmasına dair verilen kararların her iki sanık yönünden ortadan kaldırılmasına dair verilen karar temyiz edilmiş ise de, anılan kararın 5271 sayılı CMK'nın 223. maddesinde sınırlı sayıda düzenlenip temyizi mümkün olan hükümler arasında yer almaması karşısında, esası incelenmeyen dosyanın mahkemesine İADESİNE, 26.05.2021 tarihinde oy birliğiyle karar verildi.
