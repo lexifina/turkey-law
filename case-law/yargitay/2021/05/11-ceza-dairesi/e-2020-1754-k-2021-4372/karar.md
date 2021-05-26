@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2020/1754 E. , 2021/4372 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Ret, Düşme
+
+Bozmaya uyularak yapılan yargılamada; sanık hakkında 2005 takvim yılında sahte fatura kullanma suçundan başka bir mahkemede dava açıldığına ilişkin kapsamlı araştırma yapılmadan davanın mükerrer olduğu gerekçesi ile davanın reddine, 2006 takvim yılında sahte fatura kullanma suçundan komisyon mütalaasının bulunup bulunmadığı hususunda akıbeti hakkında araştırma yapılmadan mütalaa bulunmadığından bahisle düşmesine karar verilmesi yasaya aykırı, ise de; zamanaşımının olumsuz bir muhakeme şartı olarak kovuşturmaya engel olduğunun anlaşılması karşısında;
+Sanığa yüklenen “2005-2006 Takvim Yılında Sahte Fatura Kullanma” suçlarının Kanun’daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden hüküm tarihine kadar gerçekleştiği gözetilmeden, yargılamaya devamla hüküm kurulması yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 26.05.2021 tarihinde oy birliğiyle karar verildi.
