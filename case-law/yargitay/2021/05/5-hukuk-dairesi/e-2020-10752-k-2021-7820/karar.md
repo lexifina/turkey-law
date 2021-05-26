@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2020/10752 E. , 2021/7820 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı vekilinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesinin 39. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte Gebze 2. Asliye Hukuk Mahkemesinin 2018/76 E. - 2018/391 K. sayılı kararın Yargıtay'ca incelenmesi davalı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı davalı vekili tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davalı vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesinin esastan ret kararı kaldırıldıktan sonra, Gebze 2. Asliye Hukuk Mahkemesinin 2018/76 Esas – 2018/391 Karar sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; davanın kabulü ile arsa niteliğindeki ... ilçesi, ... mahallesi 678 ada 5 parsel sayılı taşınmaza emsal karşılaştırması yapılarak, yapılara resmi birim fiyatı esas alınıp yıpranma payı düşülerek değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-)3'er aylık vadeli mevduatta nemalandırılmasına karar verilen fark bedel davalılara karar tarihi itibariyle ödenemeyeceğinden, 2942 sayılı Kamulaştırma Kanununun 10/9. fıkrası uyarınca işletilecek yasal faizin bitiş tarihinin kararın kesinleşme tarihi olması gerektiği düşünülmeden tespit edilen kamulaştırma bedelinin tamamına karar tarihine kadar yasal faiz işletilmesine karar verilmesi,
+2-)Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alındığında davacı idare lehine vekalet ücretine hükmedilmesi,
+Doğru değil ise de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+a-)Gerekçeli kararın 3.bendinden (09.07.2018 karar tarihine) kelimelerinin çıkarılmasına, yerine (karar kesinleşinceye kadar) kelimelerinin yazılmasına,
+b-)Gerekçeli kararın hüküm fıkrasının vekalet ücretine ilişkin (7) numaralı bendinin hükümden tamamen çıkartılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi'ne GÖNDERİLMESİNE, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 26/05/2021 gününde oybirliğiyle karar verildi.
