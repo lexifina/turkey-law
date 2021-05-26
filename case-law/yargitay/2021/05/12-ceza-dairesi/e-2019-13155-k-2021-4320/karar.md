@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2019/13155 E. , 2021/4320 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Kasten yaralama suçundan sanığın beraatine ilişkin hüküm, sanık müdafii ile katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+... Kanununun Ceza Dairelerinin görevini düzenleyen 14/3. madde ve fıkrasının (a) bendi; “Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır.” hükmü dikkate alınarak yapılan incelemede,
+Sanık müdafii ile katılan vekili tarafından temyiz incelemesine konu edilen eyleme ilişkin iddianamedeki sevk ve nitelendirmeye göre, 28.06.2014 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 31. maddesiyle değişik ... Kanununun 14. maddesi uyarınca hazırlanıp, 28.01.2020 tarihli ve 31022 sayılı Resmi Gazete'de yayımlanarak, 01.02.2020 tarihinde yürürlüğe giren ve tebliğname tarihine göre uygulanması gereken 23.01.2020 tarihli ve 2020/1 sayılı ... Büyük Genel Kurul kararı gereğince temyize konu kasten yaralama suçundan açılan ve mahkemece kasten yaralama suçundan kurulan beraat hükmünün incelenmesi görevi ... 3. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, ... 3. Ceza Dairesinin kapatılması ile anılan daireye ait işlerin ... 1. Ceza Dairesine devrine karar verilmesinden dolayı dosyanın görevli ... 1. Ceza Dairesine GÖNDERİLMESİNE; 26/05/2021 tarihinde oybirliğiyle karar verildi.
