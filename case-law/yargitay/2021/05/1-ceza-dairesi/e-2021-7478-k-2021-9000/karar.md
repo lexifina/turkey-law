@@ -1,0 +1,19 @@
+1. Ceza Dairesi 2021/7478 E. , 2021/9000 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, konut dokunulmazlığını ihlal etme
+HÜKÜMLER : Mahkumiyet, beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ... hakkında konut dokunulmazlığını ihlal etme suçundan verilen beraat kararına yönelik o yer Cumhuriyet savcısının temyiz sebeplerinin incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre o yer Cumhuriyet savcısının yerinde görülmeyen temyiz sebeplerinin reddiyle hükmün isteme uygun olarak ONANMASINA,
+2) Sanık ... hakkında müşteki Mehmet'e karşı kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik sanığın temyiz taleplerinin incelenmesinde;
+Sanığın yargılama konusu eylemi, 5237 sayılı TCK’nin 86/2. maddesi kapsamında yer alan “Basit Kasten Yaralama” suçuna ilişkin ise de, dosyada bulunan diğer sanık ... hakkında Eskil Cumhuriyet Başsavcılığınca hazırlanan 2014/413 numaralı iddianame ile TCK'nin 86/1, 86/3-e. maddeleri gereğince cezalandırılması istemiyle dava açıldığı anlaşılmakla, 5271 sayılı CMK'nin 251/1. maddesinin "Asliye ceza mahkemesince, iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir." şeklindeki hükmü karşısında, sanık hakkında basit yargılama usulü uygulanamayacağından; tebliğnamenin bozma düşüncesine iştirak edilmemiştir.
+Sanığın adli sicil kaydında tekerrüre esas mahkumiyet bulunması nedeniyle, TCK'nin 58/3. maddesi gereğince, TCK'nin 86/2. maddesinde belirtilen seçimlik cezalardan hapis cezasının seçilerek sonuçta TCK'nin 58/1. maddesi gereğince mükerrirlere özgü infaz rejimi uygulanması gerekirken, TCK’nin 86/2. maddesi gereğince seçimlik cezalardan adli para cezasına hükmolunarak sonuç ceza itibariyle
+
+tekerrür hükümlerinin uygulama imkanının ortadan kaldırılması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın yerinde görülmeyen temyiz sebeplerinin reddiyle hükmün isteme aykırı olarak ONANMASINA,
+3) Sanık ... hakkında müşteki ...'e karşı kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik sanığın temyiz taleplerinin incelenmesinde;
+UYAP kayıtlarına göre, sanık hakkında tekerrüre esas alınan Aksaray Ağır Ceza Mahkemesinin 19.04.2007 tarih 2005/76 Esas - 2007/96 Karar sayılı ilamının sanığa ait olmadığı bu nedenle tekerrüre esas alınamayacağı, ancak bu ilam yerine sanığın adli sicil kaydında yer alan Eskil Asliye Ceza Mahkemesinin 14.11.2012 tarih 2012/126 Esas - 2012/275 Karar sayılı ilamı ile tayin edilen "5 ay hapis cezası"nın tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK’un 322. maddesi gereğince, hüküm fıkrasının tekerrür uygulanmasına ilişkin kısmının çıkartılarak yerine "Eskil Asliye Ceza Mahkemesinin 14.11.2012 tarih 2012/126 Esas - 2012/275 Karar sayılı ilamı ile verilen 5 ay hapis cezasına ilişkin mahkumiyet hükmünün tekerrüre esas alınmasına, sanık hakkında 5237 sayılı TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimi ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına" cümlesinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 26.05.2021 gününde oy birliğiyle karar verildi.
