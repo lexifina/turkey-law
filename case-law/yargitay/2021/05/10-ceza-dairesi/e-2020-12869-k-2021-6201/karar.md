@@ -1,0 +1,17 @@
+10. Ceza Dairesi 2020/12869 E. , 2021/6201 K.
+
+"İçtihat Metni"Mahkeme : ANTALYA Bölge Adliye Mahkemesi 12. Ceza Dairesi
+Suç : Uyuşturucu veya uyarıcı madde ithal etme
+Hükümler : 1-) Mahkûmiyet; Denizli 6.Ağır Ceza Mahkemesi
+05.11.2019 tarihli 2019/70 esas ve 2019/480 sayılı kararı
+2-) İstinaf başvurularının düzeltilerek esastan reddi, Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesi 28.01.2020 tarih,
+2019/1879 esas ve 2020/147 karar
+
+Bölge Adliye Mahkemesince verilen hüküm sanık ve müdafii tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ve müdafiinin temyiz dilekçesinde belirttiği; sanık hakkında TCK’nın 62. maddesinin uygulanmaması usul ve yasaya aykırı olduğuna dair temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-) Tüm dosya kapsamına göre; İran’dan uyuşturucu madde getireceğine dair yapılan ihbar sonrası sanık hakkında soruşturma başlatıldığı ve olay tarihinde sanığın Çınar Meydanında görülmesi üzerine kimlik bilgilerinin tespitinin ardından emniyete götürüldüğü sanığın kendi rızası ile çantasında bulunan 36 adet uyuşturucu özellik taşımayan METADON hapları polislere teslim ettiği yine devamında sanığın yutmak suretiyle de midesinde yaklaşık 40 gram uyuşturucu madde olduğunu belirtmesi üzerine savcılıktan CMK’nun 75. maddesi gereğince iç beden muayenesi kararı alınarak ameliyatla sanığın midesinden uyuşturucu maddelerin çıkarıldığı somut olayda sanığın kollukta müdafii huzurunda alınan savunmasında; bu maddeleri İran’dan uçağa binmeden önce yutarak midesinde getirdiğini beyan etmesi karşısında uyuşturucu maddelerin Türkiye'ye getirildiğine ilişkin herhangi soyut ihbar dışında bir delil bulunmadığı aşamada, sanığın suç konusu uyuşturucu maddeleri İran’dan yutmak suretiyle getirdiğini söylerek ithal suçunu kendi beyanı ile ortaya çıkarması nedeniyle 5237 sayılı TCK' nın 192. maddesinin 1. fıkrası gereğince “uyuşturucu madde ithal etme” suçundan ceza verilemeyeceği ancak sanığın sabit olan eyleminin “uyuşturucu madde ticareti yapma” suçunu oluşturduğu gözetilmeden TCK'nın 188. maddesinin 3. fıkrası yerine 1. fıkrası ile mahkûmiyet hükmü kurulması
+2-) Hükümden sonra yürürlüğe giren TCK'nın 53. maddesinin uygulanması ile ilgili 7242 sayılı Kanunla yapılan değişikliklere göre sanığın hukuki durumunun belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün BOZULMASINA,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik CMK'nın 304/1. fıkrası uyarınca dosyanın Denizli 6.Ağır Ceza Mahkemesine, kararın bir örneğinin Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesine gönderilmesine, 26/05/2021 tarihinde oy birliği ile karar verildi.
