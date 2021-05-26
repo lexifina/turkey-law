@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2020/9775 E. , 2021/7816 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı bir kısım davalılar vekilinin istinaf başvurusu üzerine Ankara Bölge Adliye Mahkemesinin 14. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte Ankara (Batı) 3. Asliye Hukuk Mahkemesinin 2016/253 E. - 2017/22 K. sayılı kararının Yargıtay'ca incelenmesi bir kısım davalılar vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne dair verilen karara karşı, bir kısım davalılar vekilince yapılan istinaf başvurusunun Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, bir kısım davalı vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesinin esastan ret kararı kaldırıldıktan sonra, Ankara(Batı) 3.Asliye Hukuk Mahkemesinin 2016/253 Esas – 2017/122 Karar sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki Ankara ili, Sincan ilçesi, ... mahallesi ... parsel sayılı taşınmazın zeminine 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak; üzerindeki yapıya aynı kanunun 11/1-h maddesi uyarınca resmi birim fiyatları esas alınıp yıpranma payı düşülerek, ağaçlara ise yaş, cins ve verim durumu dikkate alınmak suretiyle değer biçilmesine ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-)Tespit edilen kamulaştırma bedeline karar tarihine kadar faiz işletilmesi gerekirken, infazda tereddüt oluşturacak şekilde faiz bitiş tarihinin gösterilmemesi,
+2-)Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alınarak davacı idare lehine vekalet ücretine hükmedilmemesi gerektiğinin düşünülmemesi,
+Doğru değil ise de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;
+a-)Gerekçeli kararın hüküm fıkrasının; 1 numaralı bendinin son paragrafındaki (tarihinden) kelimesinden sonra gelen kısmın çıkartılmasına, yerine (karar tarihi olan 28.03.2017 gününe kadar yasal faiz uygulanmasına) cümlesinin yazılmasına,
+b-)Gerekçeli kararın hüküm fıkrasının vekalet ücretine ilişkin (3) numaralı bendinin hükümden tamamen çıkartılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi'ne GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 26/05/2021 gününde oybirliğiyle karar verildi.
