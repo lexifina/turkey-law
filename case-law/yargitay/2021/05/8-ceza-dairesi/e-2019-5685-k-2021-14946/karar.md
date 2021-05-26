@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/5685 E. , 2021/14946 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Dosya kapsamına göre, kayden 01.06.1998 doğumlu olup suç tarihinde onbeş yaşını doldurmamış olan mağdure ...'ın 30.10.2012 tarihinde arkadaşı ... ile birlikte ... ilçesinde bulundan evlerini terk ederek otobüsle ... İlçesine geldikleri, burada sanıklar ... ve ... ile buluştukları, sanıkların mağdure ve arkadaşına kalacak yer ayarlamak maksadıyla onları ... İlçesine götürerek burada sanık ...’nun daha önceden kiralık olarak oturduğu eve yerleştirdikleri, dört gün süreyle mağdure ve arkadaşının burada tek başlarına kaldıkları ve bu süre zarfında yemek ihtiyaçlarının zaman zaman ikamete gelen sanıklar ... ve ... tarafından karşılandığı, 03.11.2012 günü mağdur ...'un babası katılan ... tarafından durumun ihbar edilmesi üzerine ikamete giden polisler tarafından mağdur ... ve arkadaşı ...’nin evde bulunarak ailelerine teslim edildiği olayda; 15 yaşından küçük çocuğun rızasının hukuken geçerli olmadığı dikkate alınarak sanıklara yüklenen kişiyi hürriyetinden yoksun kılmak suçunun yasal unsurları oluştuğu anlaşılmakla; sanığın mahkumiyetine karar verilmesi gerektiği gözetilmeksizin yazılı şekilde hükümler kurulması,
+Yasaya aykırı, Cumhuriyet Savcısı ve mağdur ... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nm 321. maddesi gereğince BOZULMASINA, 26.05.2021 günü oybirliğiyle karar verildi.
