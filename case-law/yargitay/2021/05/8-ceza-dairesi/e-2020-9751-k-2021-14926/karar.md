@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2020/9751 E. , 2021/14926 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Mahkemenin 13/06/2014 gün , 2012/10 (E) ve 2014/45 (K)sayılı hükmü ile hükümlünün "Genel güvenliği taksirle tehlikeye sokacak şekilde yangına neden olma" suçundan cezalandırılmasına karar verildiği ve bu kararın Yargıtay 8. Ceza Dairesi'nin 15.06.2016 tarih, 2016/2336 Esas, 2016/7999 Karar sayılı ilamıyla onanması suretiyle kesinleştiği, infaz sırasındaki Yasa değişikliği uyarınca Cumhuriyet Savcılığının talebi üzerine mahkemenin 21.05.2018 tarihli Ek kararı ile infazı durdurularak dosya ele alınıp 24.12.2019 tarihli karar ile hükümlü hakkında "CMK'nın 75/3.maddesi delaletiyle 75/2 maddesi uyarınca kamu davasının DÜŞÜRÜLMESİNE" dair karar verildiği, bu karar infaza ilişkin olup, kesinleşen hüküm nedeniyle verilen uyarlama kararına bağlı olarak verilen kararlarda 5275 sayılı Yasanın 98, 101. maddeleri uyarınca itiraza tabi olup temyizi mümkün olmadığından, katılan vekilinin 31.12.2019 tarihli temyiz isteminin CMUK.nın 317. maddesi uyarınca REDDİNE, CMK.nın 264 maddesine göre kanun yolunun belirlenmesinde yanılma, başvuranın hakkını ortadan kaldırmayacağından gereğinin mahallinde takdir ve ifasına, 26.05.2021 gününde oybirliğiyle karar verildi.
