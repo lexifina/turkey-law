@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2020/30744 E. , 2021/10617 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Bozma öncesi verilen 04/12/2013 tarihli kararda, sanığın adli sicil kaydında yer alan ... Asliye Ceza Mahkemesi’nin 2005/790 Esas ve 2007/339 Karar sayılı kararının tekerrüre esas olduğu ve bu ilamda da TCK’nın 58. maddesinin uygulanmış olması nedeniyle sanığın ikinci kez mükerrir sayılması gerektiği gözetilmeden, tekerrür hükümlerinin uygulanmadığı ... 27. Asliye Ceza Mahkemesi'nin 2005/1817 Esas, 2005/647 Karar sayılı ilamının tekerrüre esas alındığı, bu kararın sadece sanık tarafından temyiz edilmesi üzerine bozma sonrası kurulan hükümde, sanığın ikinci kez mükerrir sayıldığı ancak koşullu salıverilme süresi yönünden kazanılmış hakkının gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK’nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkarılmasına ve yerine ''... ... Asliye Ceza Mahkemesi’nin 2005/790 Esas ve 2007/339 Karar sayılı ilamından dolayı ikinci kez mükerrir sayılmasına , ancak karşı temyiz bulunmaması nedeniyle 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrer olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, ... 27. Asliye Ceza Mahkemesi'nin 2005/1817 Esas, 2005/647 Karar sayılı ilamına konu hırsızlık suçundan verilen 2 yıl 13 ay 15 gün hapis cezası esas alınarak belirlenmesine karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 26/05/2021 gününde oybirliğiyle karar verildi.
