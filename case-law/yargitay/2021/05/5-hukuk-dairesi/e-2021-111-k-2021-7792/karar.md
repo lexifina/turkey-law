@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2021/111 E. , 2021/7792 K.
+
+"İçtihat Metni"MAHKEMESİ : Van Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine Van Bölge Adliye Mahkemesi 1. Hukuk Dairesince istinaf isteminin kısmen kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekillerince yapılan istinaf başvurusunun kısmen kabulü ile Van Bölge Adliye Mahkemesi 1. Hukuk Dairesince HMK'nun 353/1-b-2 maddesi uyarınca bedel ve objektif değer artışı yönünden düzeltilerek yeniden karar verilmiş olup; hüküm, davalı vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki Muş İli, ... İlçesi, ... Köyü, 563 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesine ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun bedel ve objektif değer artışı yönünden kabulü ile 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Kamulaştırılan taşınmaz üzerinde bulunan ağaç ve duvar bedelinin belirlenen bedele dahil edilmeyerek eksik bedel belirlenmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının; B-(1) nolu bendinde yer alan (231.854,81) rakamlarının çıkarılarak yerine (235.104,62) rakamlarının yazılmasına, (146.061,08) rakamlarının çıkarılarak yerine (142.811,27) rakamlarının yazılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin Van Bölge Adliye Mahkemesi 1. Hukuk Dairesi'ne GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 26/05/2021 gününde oybirliğiyle karar verildi.
