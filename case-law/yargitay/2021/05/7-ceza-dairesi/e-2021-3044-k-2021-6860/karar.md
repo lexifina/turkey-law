@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2021/3044 E. , 2021/6860 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : 09/03/2016 tarihli kararla sanıklar hakkında hükümlülük, müsadere; 28/04/2016 tarihli ek kararla sanık ...'in eksi hale getirme talebinin reddine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık ...’in 25.04.2016 tarihli temyiz dilekçesinin eski hale getirme talebi olarak kabulü ile 5271 sayılı CMK'nun 42. maddesi uyarınca temyiz talebini de içeren eski hale getirme istemi konusunda karar verme yetkisinin Dairemize ait olduğundan bu konuda verilen 28.04.2016 tarihli ek karar kaldırılarak yapılan incelemede;
+Gıyabi kararın sanığın dosya kapsamına göre bilinen en son adresi olan ve yargılama aşamasında bildirilen adresine 7201 sayılı Yasanın 10. maddesi hükmüne uygun olarak tebliğ edilmesi, bu adrese çıkartılacak tebligatın bila-tebliğ edilmesi, halinde ise 6099 sayılı Yasa ile değişik 7201 sayılı Yasanın 21/2. maddesi uyarınca MERNİS adresine tebligat yapılması gerekirken, doğrudan mernis adresine yapılan tebligatın usulüne uygun olmadığı anlaşılmakla, eski hale getirme talebinin kabulü ile öğrenme üzerine sanığın temyiz isteği süresinde kabul edilerek yapılan incelemede;
+1. Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanıklar lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2. Katılan ... idaresi lehine maktu vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+3. Suça konu araçla ilgili yatırılan teminat bedeline ilişkin bir karar verilmemesi,
+Yasaya aykırı, sanıklar ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 26/05/2021 tarihinde oy birliğiyle karar verildi.
