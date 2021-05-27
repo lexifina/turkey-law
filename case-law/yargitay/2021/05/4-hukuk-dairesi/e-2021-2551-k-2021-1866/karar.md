@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/2551 E. , 2021/1866 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi
+İLK DERECEMAHKEMESİ : İstanbul Anadolu 1. Asliye Ticaret Mahkemesi
+
+Davacı ... vekili Av.... tarafından, davalı ... AŞ aleyhine tazminat istenmesi üzerine hakem heyeti tarafından yapılan inceleme sonunda talebin kabulüne dair karara, davacı vekili ve davalı vekilince itiraz edilmesi üzerine; itiraz hakem heyetince davalı vekilinin itirazının reddine, davacı vekilinin itirazının kısmen kabul, kısmen reddine verilen kararın davalı vekili tarafından süresi içinde temyizi istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+-K A R A R-
+1- Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulunun 19.06.2020 tarih, 2019/4-2019/1 sayılı kararı ile 5684 Sayılı Sigortacılık Kanununun 30. maddesi ile kurulan sigorta tahkim komisyonu itiraz hakem heyetinin bölge adliye mahkemelerinin faaliyete başladığı 20.07.2016 tarihinden sonra itiraz üzerine verilen kararlarının temyiz kanun yoluna tabi olduğu kararlaştırıldığından, İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesinin 09/12/2019 tarih, 2019/222 esas, 2019/659 karar sayılı kararının kaldırılarak karşı davalı vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik temyiz isteminin incelenmesi gerekmiştir.
+2- Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesinin 09/12/2019 tarih, 2019/222 esas, 2019/659 karar sayılı kararının KALDIRILMASINA, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının reddi ile itiraz hakem heyeti kararının ONANMASINA ve aşağıda dökümü yazılı 5.776,19 TL kalan onama harcının temyiz eden davalıdan alınmasına, 27/05/2021 gününde oy birliğiyle karar verildi.
