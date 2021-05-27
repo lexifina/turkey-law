@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/2529 E. , 2021/1867 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Başvuru Sahipleri (davacılar) ..., ..., ... vekili Av. ... tarafından, karşı taraf (davalı) .... Sigorta AŞ ve ... aleyhine tazminat istenmesi üzerine hakem heyeti tarafından yapılan inceleme sonunda talebin kısmen kabulüne dair karara, davalı ... AŞ vekilince itiraz edilmesi üzerine; itiraz hakem heyetince davalı vekilinin itirazının kabulüne dair verilen kararın davacılar vekili tarafından hazırlanan rapor ile dosya içeresindeki kağıtlar incelenerek gereği görüşüldü.
+-K A R A R-
+1-Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulunun 19.06.2020 tarih, 2019/4-2019/1 sayılı kararı ile 5684 Sayılı Sigortacılık Kanununun 30. maddesi ile kurulan sigorta tahkim komisyonu itiraz hakem heyetinin Bölge Adliye Mahkemelerinin faaliyete başladığı 20.07.2016 tarihinden sonra itiraz üzerine verilen kararlarının temyiz kanun yoluna tabi olduğu kararlaştırıldığından, İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 06/02/2020 tarih, 2018/968 esas, 2020/153 karar sayılı kararının kaldırılarak davacılar vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik temyiz isteminin incelenmesi gerekmiştir.
+2-Dosya içeresindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacılar vekilinin tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 06/02/2020 tarih, 2018/968 esas, 2020/153 karar sayılı kararının KALDIRILMASINA, (2) numaralı bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının reddi ile itiraz hakem heyeti kararının ONANMASINA ve aşağıda dökümü yazılı 4,90 TL kalan onama harcının temyiz eden davacılardan alınmasına 27/05/2021 gününde oybirliğiyle karar verildi.
