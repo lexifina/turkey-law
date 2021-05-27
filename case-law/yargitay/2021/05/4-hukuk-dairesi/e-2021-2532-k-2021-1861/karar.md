@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/2532 E. , 2021/1861 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi
+İLK DERECEMAHKEMESİ : İstanbul Anadolu 7. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davası üzerine Hakem Heyeti tarafından yapılan inceleme sonunda talebin kabulüne dair karara, davalı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyetince itirazın kabulü ile başvurunun reddine dair verilen kararın davacılar vekili tarafından süresi içinde temyizi istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+- K A R A R -
+1-Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 19.06.2020 tarih, 2019/4-2019/1 sayılı kararı ile 5684 Sayılı Sigortacılık Kanunu’nun 30. maddesi ile kurulan sigorta tahkim komisyonu itiraz hakem heyetinin bölge adliye mahkemelerinin faaliyete başladığı 20.07.2016 tarihinden sonra itiraz üzerine verilen kararlarının temyiz kanun yoluna tabi olduğu kararlaştırıldığından, İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesinin 28/11/2019 tarih, 2019/197 Esas-2019/566 Karar sayılı kararının kaldırılarak davacılar vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik temyiz isteminin incelenmesi gerekmiştir.
+2-Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacılar vekilinin tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesinin 28/11/2019 tarih, 2019/197 Esas-2019/566 sayılı kararının KALDIRILMASINA, (2) numaralı bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının reddi ile İtiraz Hakem Heyeti kararının ONANMASINA dosyanın İlk Derece Mahkemesine, Dairemiz karar örneğinin Bölge Adliye Mahkemesine gönderilmesine ve aşağıda dökümü yazılı 4,90 TL kalan onama harcının temyiz eden davacılardan alınmasına 27/05/2021 gününde oybirliğiyle karar verildi.
