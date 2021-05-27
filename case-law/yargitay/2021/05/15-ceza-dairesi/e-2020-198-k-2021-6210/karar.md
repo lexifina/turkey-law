@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2020/198 E. , 2021/6210 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62, 52/2 ve 53. maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanık hakkında verilen mahkumiyet hükmü sanık tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın üzerine atılı dolandırıcılık suçunun uzlaştırma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna gönderildiği, ancak taraflar arasında uzlaşma sağlanamadığı belirlenerek yapılan incelemede;
+Katılanın üzerine kayıtlı...plakalı Toyoto marka 2007 model arabasını satmak üzere internet üzerinden ilan verdiği, ilanı gören sanık ...'ın suça konu araca talip olduğu ve katılanın talep ettiği 35.000.TL'yi ödemeyi kabul ettiği, bu amaçla katılanı ...ilçesinde bulunan işyerine davet ettiği ve 5.000.TL nakit para verdiği, geri kalan parayı bankadan çekeceği, ancak zaman kaybetmemek adına katılanı temyiz kapsamı dışında bulunan diğer sanık ... ile birlikte notere gönderdiği, katılanın aracı sanık ...'a devrettiği, işyerine döndüklerinde sanık ...'ın kimliğini kaybettiği için parayı çekemediği, ancak araca müşteri çıkması nedeniyle hemen sattıklarını söyleyerek olaya hukuki görünüm kazandırmak maksadıyla kalan miktar için senet verdiği, ancak senedi ödemediği gibi adresi de değiştirerek katılanın kendisine ulaşmasını engellediği, suça konu aracı da kısa aralıklarla başka şahıslara devrettiği, bu surette sanığın dolandırıcılık suçunu işlediği iddia edildiği somut olayda, dosya kapsamında toplanan delillere göre sanığın üzerine atılı suçu işlediğinin sabit olduğuna ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Adli sicil kaydına göre tekerrüre esas sabıkası bulunan sanık hakkında 5237 sayılı TCK'nın 58. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmaması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın suçun yasal unsurlarının oluşmadığına ve eksik incelemeye yönelik yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 27/05/2021 tarihinde oybirliğiyle karar verildi.
