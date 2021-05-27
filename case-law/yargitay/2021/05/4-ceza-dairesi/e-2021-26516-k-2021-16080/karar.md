@@ -1,0 +1,17 @@
+4. Ceza Dairesi 2021/26516 E. , 2021/16080 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İmar kirliliğine neden olma
+HÜKÜM : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir;
+Ancak;
+1) 3194 sayılı İmar Kanunu'nun 21/3. maddesine göre "derz, iç ve dış sıva, boya, badana, oluk, dere, doğrama, döşeme ve tavan kaplamaları, elektrik ve sıhhi tesisat tamirleri ile çatı onarımı ve kiremit aktarılması ve yönetmeliğe uygun olarak mahallin hususiyetine göre belediyelerce hazırlanacak imar yönetmeliklerinde belirtilecek taşıyıcı unsuru etkilemeyen diğer tadilatlar ve tamiratlar ruhsata tabi değildir". Planlı Alanlar Tip İmar Yönetmeliği'nin 14 ve 3030 sayılı Kanun Kapsamı Dışında Kalan Belediyeler Tip İmar Yönetmeliği'nin 16. maddesine göre esaslı tadilat, "yapılarda taşıyıcı unsuru etkileyen ve/veya inşaat alanını ve ruhsat eki projelerini değiştiren işlemler" şeklinde tanımlanarak, esaslı tadilatın, ruhsata tabi olduğu ifade edilmiştir.
+Somut olayda; bağımsız bölüm içindeki iç bölme duvarlarının kaldırıldığı ve bağımsız bölümlerin birleştirildiğinin tespiti karşısında, yapı tatil zaptında belirtilen değişikliklerin, taşıyıcı unsuru etkileyen işlemler olup olmadığı hususlarında bilirkişiden rapor alınması, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik inceleme ve yetersiz gerekçeyle yazılı şekilde karar verilmesi,
+2) Sanık hakkında, 28/06/2016 tarihli celsede tefhim edilen ve hükmün esasını oluşturan kısa kararda cezanın ertelenmesine karar verilmesine karşın, gerekçeli kararda hükmün açıklanmasının geri bırakılmasına karar verildiği yazılmak suretiyle, kısa kararla gerekçeli karar arasında çelişkiye neden olunması,
+3) (1) numaralı bozmaya uyulması ve imar kirliliğine neden olma suçunun oluştuğunun tespiti halinde ise; hükümden sonra 18 Mayıs 2018 tarihinde 30425 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7143 sayılı Kanun'un 16. maddesi ile 3194 sayılı İmar Kanunu'na eklenen geçici 16. maddesi uyarınca sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş ve O Yer Cumhuriyet Savcısının temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 27/05/2021 tarihinde oy birliğiyle karar verildi.
