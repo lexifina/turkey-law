@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2021/4884 E. , 2021/5830 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Sanığa verilen temel cezanın miktarının doğru olması ve 5846 sayılı Kanun’un 71/son maddesinde, hukuka aykırı olarak üretilmiş, işlenmiş, çoğaltılmış, dağıtılmış veya yayımlanmış bir eseri, icrayı, fonogramı veya yapımı “satışa arz eden, satan veya satın alan” kişilerin, kovuşturma evresinden önce bunları kimden temin ettiğini bildirerek yakalanmalarını sağladığı takdirde haklarında etkin pişmanlık hükümlerinin uygulanabileceğinin belirtilmesi nedeniyle sanığa ait iş yerinde katılan ... birliğinin hak sahibi olduğu suça konu müzik eserinin umuma iletilmesi biçimindeki olayda etkin pişmanlık hükümlerinin uygulanmasının mümkün olmadığı ve bu nedenle sanığın eyleminin 6763 sayılı Kanun ile yapılan değişiklikten önce de uzlaşma kapsamında bulunup tarafların uzlaşmayı kabul etmediği anlaşılmakla, tebliğnamedeki bu hususa ilişkin bozma düşüncesine iştirak edilmemiştir.
+Mahkemece hüküm kurulduktan sonra yargılamadan el çekilmiş olacağı, bu aşamadan sonra ek kararla vekalet ücretine hükmedilemeyeceği gözetilmeksizin verilen 29/07/2016 tarihli ek kararın kaldırılmasına karar verilerek, vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca temyiz sebepleri yerinde görülmemiştir.
+Ancak;
+1-Sanığın sorumlusu olduğu işyerinde yapılan tespitte ve bilirkişi raporunda, söz konusu müzik yayınının hangi teknik araçla yapıldığı hususunun açıklanmadığı ve sanığın müzik eserlerinin müzik setinden dinlenildiğini savunması karşısında, bilirkişinin ve tutanak mümzilerinin beyanları da alınarak işletmede yapılan müzik yayınının, sanığın yayın akışını kendisinin kontrol ettiği eserler ile mi yoksa uydu,radyo vs. aracılığıyla yapılan bir yayından yararlanarak mı yapıldığı hususunun kuşkuya yer vermeyecek şekilde tespiti ile sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik kovuşturmayla yetinilerek yazılı şekilde hüküm tesisi,
+2-Gerekçeli karar başlığında suç tarihinin ''20/11/2012'' yerine ''2012'' olarak gösterilmiş olması,
+3-Şikayetçi vekilinin dava konusu materyal ile ilgili olarak 6 aylık kanuni şikayet süresi içerisinde hak sahibi olduğunu kanıtlayan belgeleri usulüne uygun şekilde ibraz etmediği gözetilmeden, anılan meslek birliğinin davaya katılmasına karar verilmesi,
+Kanuna aykırı ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca, tebliğnameye aykırı olarak, BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 27/05/2021 tarihinde oy birliğiyle karar verildi.
