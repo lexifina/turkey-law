@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/548 E. , 2021/1915 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : İzmir 1. Asliye Ticaret Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ..., ..., ... aleyhine 24/03/2006 ve 24/03/2008 günlerinde verilen dilekçeler ile muvazaa iddiasına dayalı işlemin iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; dava hakkında karar verilmesine yer olmadığına ve diğer taleplerin reddine dair verilen 01/11/2016 günlü karara karşı davacı vekili ve davalılar vekilinin istinaf başvuruları üzerine yapılan incelemede; istinaf başvurularının esastan reddine dair verilen 21/03/2017 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK'nın 373. maddesi uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine ve 492 Sayılı Harçlar Yasasının 13/J maddesi uyarınca davacıdan harç alınmamasına 27/05/2021 gününde kesin olarak oy birliğiyle karar verildi.
