@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2017/37913 E. , 2021/6177 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Nitelikli dolandırıclık suçundan; TCK’nın 158/1-f-son, 52/2, 53 ve 58. maddeleri gereğince mahkumiyet,
+Resmi belgede sahtecilik suçundan; TCK’nın 204/1, 53 ve 58. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Suç tarihinde sanığın tamamen sahte olarak düzenlenmiş suça konu çeki, ... isimli şirketin ... Bölge Müdürü olan katılana vererek ve kendisine ait olmayan bir vergi levhası fotokopisini de göstermek suretiyle katılanın güvenini kazanarak, 2.593,46TL’lik ürün alarak haksız menfaat temin ettiği, katılanın zararın karşılanmadığı, bu şekilde sanığın üzerine atılı banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediği iddia olunan somut olayda; sanık savunması, katılan beyanı, tanık anlatımı, bilirkişi raporları ve tüm dosya kapsamına göre, sanığın savunmasında; kendisinin ... ilçesinde kasap dükkanı olduğunu, o tarihlerde katılanın müdürü olduğu ... şirketinden mal aldığını ve dava konusu çeki verdiğini, çekin sahte olduğunu bilmediğini, çeki ... isimli kişiden aldığını, katılana gönderdiği vergi levhasını da arkadaşından temin ettiğini, belediyeden ruhsat almak amaçlı dükkanına astığını beyan ettiği, dosya kapsamına göre sanığın savunmasının cezadan kurtulmaya yönelik olduğundan itibar edilmesinin mümkün olmadığı ve sanığın üzerine atılı eylemlerin sabit olduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiş, Anayasa Mahkemesinin TCK'nın 53. maddesine ilişkin olup, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, infaz aşamasında gözetilmesi mümkün görülmüştür.
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın; herhangi bir gerekçe içermeyen temyiz itirazının reddiyle hükümlerin ONANMASINA, 27.05.2021 tarihinde oy birliğiyle karar verildi.
