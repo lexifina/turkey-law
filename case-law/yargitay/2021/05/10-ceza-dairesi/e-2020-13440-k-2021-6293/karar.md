@@ -1,0 +1,19 @@
+10. Ceza Dairesi 2020/13440 E. , 2021/6293 K.
+
+"İçtihat Metni" Mahkeme : SAMSUN Bölge Adliye Mahkemesi 7. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : a)Mahkûmiyet; Samsun 1. Ağır Ceza Mahkemesinin10/10/2019 tarihli, 2018/742 esas ve 2019/962 sayılı kararı
+b)İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesi’nce verilen hüküm sanık ... müdafii, sanık ... ve müdafii tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanıklar müdafilerinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin taleplerinin, 08/03/2018 tarihli Resmi Gazete'de yayınlanarak yürürlüğe giren 7079 sayılı Kanun'un 94. maddesi ile 5271 sayılı CMK'nın 299/1-1. cümlesine getirilen değişiklik uyarınca takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile, 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ... müdafii, sanık ... ve müdafiinin temyiz istemlerinin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+1)Sanıklara verilen adli para cezasının TCK’nın 52/4. maddesi uyarınca 24 eşit taksit halinde birer ay aralıklarla sanıklardan tahsiline ve taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceğine karar verildikten sonra kararda “ödenmeyen adli para cezasının hapse çevrileceği” belirtilmeyerek TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+2)Hükümden sonra TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanıkların durumlarının yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafii, sanık ... ve müdafiinin temyiz istemleri bu nedenlerle yerinde olduğundan, CMK'nın 302. maddesi gereğince hükmün BOZULMASINA, ancak bu durumların yeniden duruşma yapılmaksızın aynı kanunun 303. maddesi gereğince düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesi hükmünün;
+1)Hüküm fıkrasının, sanıklara verilen adli para cezasının taksitlendirilmesine ilişkin paragrafına “...tamamının tahsil edileceğinin” ibaresinden sonra gelmek üzere “ve ödenmeyen adli para cezasının hapse çevrileceğinin” ibaresinin eklenmesi,
+2)TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesi'nin 08.10.2015 tarihli iptal kararından ve 7242 sayılı Kanun'la yapılan değişiklikten sonra oluşan durumuna göre, sanıklar hakkında, TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin eklenmesi,
+Suretiyle, diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükmünün DÜZELTİLEREK TEMYİZ İSTEMİNİN ESASTAN REDDİNE,Hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanıklar hakkındaki tahliye talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı 304/1. maddesi uyarınca dosyanın Samsun 1. Ağır Ceza Mahkemesi'ne; kararın bir örneğinin Samsun Bölge Adliye Mahkemesi 7. Ceza Dairesi'ne gönderilmesine, 27/05/2021 tarihinde oy birliği ile karar verildi.
