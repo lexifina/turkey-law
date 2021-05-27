@@ -1,0 +1,66 @@
+T.C. ANKARA 3. FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+TÜRK MİLLETİ ADINA KARAR VERMEYE YETKİLİ
+T.C.
+ANKARA
+3. FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+GEREKÇELİ KARAR
+
+ESAS NO : 2020/383
+KARAR NO : 2021/192
+
+DAVA : TÜRKPATET YİDK Marka Kararı İptali, Hükümsüzlük
+DAVA TARİHİ : 08/12/2020
+KARAR TARİHİ : 27/05/2021
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 07/06/2021
+İDDİA:
+Davacı vekili 08/12/2020 harç tarihli dava dilekçesi ve duruşmadaki beyanlarında özetle; müvekkili şirketin "..." esaslı ibareli tanınmış markalarının sahibi olduğunu, davalının, bu markalar ile karıştırma ihtimali bulunacak derecede benzer nitelikteki "... kimya+şekil” ibaresini 02, 03, 07, 16, 40, 42.sınıflarda marka olarak tescil ettirmek üzere davalı TÜRKPATENT’e başvuruda bulunduğunu, ... kod numarasını alan başvurunun 5/1-ç maddesi gereğince 42.sınıftaki hizmetler yönünden reddine karar verilerek, Resmi Marka Bülteninde ilanı üzerine müvekkili tarafından Markalar Dairesi Başkanlığına itirazda bulunulduğunu, itirazın kısmen kabul edilerek başvuru kapsamından 16 ve 40.sınıftaki emtianın çıkartılmasına, kalan emtia yönünden ise itirazlarının yerinde görülmeyerek reddedildiğini, bu kararın yeniden incelenmesi talebinin de kısmen kabul edilerek 02.sınıftaki emtianın çıkartılmasına, kalan emtia yönünden ise itirazlarının nihai olarak YİDK tarafından reddedildiğini, oysa, müvekkili şirketin "..." markalarının tanınmış olduğunu, "..." markasının davalı tarafından kullanılmasının sulandırma, itibara zarar verme ve haksız yararlanmaya neden olacağını, müvekkilinin "..." markalarıyla davalının "... kimya" ibareli başvurusunun ayırt edilemeyecek kadar benzer olduğunu, markaların esaslı unsurlarının ... olduğunu, markaların aynı emtiayı kapsadığını, markalar
+birebir aynı olmasa bile 6/1 kapsamında olduğunu, "... kimya" markasına yapılan eklemelerin markaya ayırt edicilik katmadığını, ... ibaresini içeren birçok marka hakkında itirazlar edildiğini, davalar açıldığı, başvurunun aynı zamanda SMK m. 6/3, 6/6 kapsamında da reddinin belirterek, TÜRKPATENT YİDK'nun ... sayılı kararın iptali ile dava konusu ... başvuru numaralı "... kimya+şekil” ibareli markanın hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+
+SAVUNMA:
+Davalı TÜRKPATENT vekili cevap dilekçesinde özetle; müvekkili kurum tarafından alınan kararların usul ve yasaya uygun olduğunu savunarak, davanın reddini istemiştir.
+Davalı ... Zinzir vekili cevap dilekçesinde özetle; markaların ve kapsamlarındaki emtianın benzer olmadığını SMK m. 6/1’in şartlarının bulunmadığını, SMK m. 6/3’ün şartlarının olmadığını, SMK m. 6/4’ün şartlarının olmadığını, SMK m. 6/5 kapsamında “bilinirliğin” tek başına markanın tesciline engel olmadığını maddedeki şartların da gerçekleşmesi gerektiğini süt ve süt ürünleri kapsamında olan davacı yan markalarının SMK m. 6/5 anlamında tescil engeli yaratmayacağını, başvurunun kötü niyetli olmadığının izahtan vareste olduğunu, savunarak, davanın reddini istemiştir.
+YARGILAMA VE DELİLLER :
+Tarafların sav ve savunmaları dinlenmiş, TÜRKPATENT’den davalı şahsa ait ... sayılı marka başvurusu işlem dosyası ile itiraza dayanak marka tescil belgesi getirtilmiş, sunulan deliller incelenmiş, çözümü teknik ve özel bilgiyi gerektirdiği düşünülen konularda bilirkişi incelemesi yaptırılmış, alınan rapor ve teknik yönlerden mahkememizin aşağıdaki kabulü doğrultusunda yararlanılmış; iltibas değerlendirmesi bir bütün olarak hukuki mesele olduğundan, rapordaki bu yönlere ilişen aksi görüş değerlendirmelere aşağıdaki gerekçelerle itibar edilmemiştir.
+GEREKÇE:
+Uyuşmazlıgın Tespiti ve Uygulanacak Hükümler,Delillerin Tartışılması ve Kabul
+Dava TÜRKPATENT YİDK’nun ... sayılı kararının iptali ve tescili halinde davalı şahsa ait ... sayılı “... kimya+şekil” ibareli markanın hükümsüzlüğü ve sicilden terkini istemlerine ilişkindir. İptali istenen YİDK kararının davacıya 09.10.2020 tarihinde tebliğ edildiği, 07.12.2020 tarihinde açılan açılan davanın, 5000 sayılı kanunun 15/c maddesinde belirlenen iki aylık hak düşürücü süre içerisinde olduğu anlaşılmış ve işin esasına geçilmiştir.
+Mahkememize uzman bilirkişi heyetinden alınan 29/04/2020 havale tarihli raporda konu ayrıntılı irdelenmiş olup özetle; "Davacının esaslı unsurları ... olan markaları ile başvuru konusu olan ... KİMYA arasında işaret benzerliği bulunduğu, Markalar arasında emtia benzerliği bulunmadığı, Markalar arasında karıştırılma ihtimali bulunmadığı, ... markası tanınmış olsa da ilgili maddedeki üç durumun gerçekleşeceği yönünde bir kanaat doğmadığı, Kötü niyet konusundaki takdirin Mahkemede olduğu, YİDK kararının iptali ile hükümsüzlük koşullarının oluşmadığı," ifade edilmiştir.
+Davada uyuşmazlığın özü, davacıya ait ... sayılı ve "....ibareli markalarının, davalının ... sayılı “... kimya+şekil” ibareli başvurusu yönünden SMK’nun 6/1, 6/4, 6/5, 6/9 hükümleri çerçevesinde tescil engeli olup olmadığı ve sonucuna göre ... sayılı YİDK kararının hukuka uygun bulunup bulunmadığına ilişkindir.
+TÜRKPATENT’den getirtilen ... sayılı marka başvuru işlem dosyası incelendiğinde, davalı şahsın 05/07/2019 tarihinde “... kimya+şekil” ibaresinin marka olarak tescili istemiyle davalı TÜRKPATENT’e başvuruda bulunduğu, tescil kapsamında 02, 03, 07, 16, 40, 42.sınıftaki bir kısım emtiaların yer aldığı, Markalar Dairesi Başkanlığınca 5/1-ç maddesi gereğince 42.sınıftaki hizmetler yönünden başvurunun reddine karar verilerek kalan emtialar yönünden Resmi Marka Bülteninde ilan edildiği, ilana davacının ... sayılı ve ...." ibareli markaları ile benzerlik arz ettiğinden ve tanınmışlık iddiasıyla itirazda bulunduğu, itirazın kısmen kabul edilerek başvuru kapsamından 16 ve 40.sınıftaki emtianın çıkartılmasına, kalan emtia yönünden ise itirazlarının yerinde görülmeyerek reddedildiğini, bu kararın yeniden incelenmesi talebinin de kısmen kabul edilerek 02.sınıftaki emtianın çıkartılmasına, kalan emtia yönünden ise itirazlarının YİDK’nun ... sayılı kararı ile nihai olarak reddine karar verildiği, bu kararın iptali istemiyle mahkememiz önündeki davanın yasal süresinde açıldığı anlaşılmaktadır.
+6769 sayılı SMK m.6/1 hükmü kısaca, bir marka başvurusunun daha önce yapılmış başvuru veya tescilli bir marka ile “karıştırılma ihtimali” bulunması ve önceki marka ya da başvuru sahibinin itiraz etmesi koşuluyla başvurunun reddini öngörmektedir. Şu halde, iltibas ya da karıştırma riskinin varlığı için, tescil kapsamındaki mal/hizmetlerin ve aynı zamanda başvuru ve markanın (işaretlerin) karıştırma ihtimali bulunacak derecede aynı yada benzer olması gerekir; karıştırma ihtimalinin değerlendirilmesinde somut olayın tüm özellikleri dikkate alınarak bütüncül bir yaklaşımla değerlendirilmelidir. İlke olarak mal ve hizmet benzerliği ile değerlendirmeye başlanır. Mal ve hizmetlerin benzerliği değerlendirilirken de çekişme konusu mal ve hizmetlerin ortalama tüketici kitlesi, doğal yapısı, kullanım amacı, fiyatı, alım sıklığı, üretim dağıtım ve satış kanalları ile yerleri, rekabet, ikame veya tamamlama ilişkisi olup olmadığı gibi bütün faktörler dikkate alınmalıdır.
+Buna göre dava konusu başvuru'nun ... sayılı “... kimya” ibaresinden oluştuğu, kapsamında dava konusunu oluşturan çekişmeli 02, 03, 07.sınıftaki "02 İşlenmemiş doğal reçineler. 03 Beyazlatma ve temizlik amaçlı maddeler: deterjanlar, çamaşır suları, çamaşır yumuşatıcıları, leke çıkarıcılar, bulaşık yıkama maddeleri. Parfümeri; kozmetik ürünleri, kişisel kullanım amaçlı koku vericiler (insan ve hayvanlar için deodorantlar dahil;ilaç ihtiva eden kozmetikler hariç). Sabunlar (ilaç ihtiva eden sabunlar hariç). Diş bakımı ürünleri: diş macunları, diş parlatma ve beyazlatma maddeleri, tıbbi amaçlı olmayan ağız gargaraları. Deri, vinil, metal ve ahşap için parlatma ve bakım ürünleri: cilalar, bakım kremleri, cilalama amaçlı vaks. 07 Boya makineleri, otomatik boya püskürtme tabancaları, elektrikli, hidrolik ve pnömatik zımbalama makineleri ve tabancaları, elektrikli yapıştırıcı tabancalar, basınçlı hava veya sıvı püskürtücü makineler için tabancalar, elektrikli el matkapları, motorlu el testereleri, dekupaj makineleri, spiral makineler, basınçlı hava üreticiler, kompresörler, araç yıkama makineleri ve yukarıda sayılan makine ve araçlarla aynı işleve sahip robotlar." mal ve hizmetlerin bulunduğu, itiraza dayanak markaların ise sınıftaki 05, 16, 21, 28, 29, 30, 31, 32, 35, 38, 39, 40, 41, 42, 43, 44. Sınıftaki mal ve hizmetlerin yer aldığı, gözlenmektedir.
+Buna göre, açıklanan kriterler çerçevesinde yapılan değerlendirmede, başvuru kapsamında kalan dava konusunu oluşturan çekişmeli 02, 03, 07.sınıftaki malların davacının itiraza mesnet markaları ile farklı oldukları tespit ve kabul edilmiştir.
+İşaretlerin benzerliğine gelince, bu değerlendirmede, önceki markanın ayırt edicilik düzeyi, tescil kapsamındaki mal/hizmetler yönünden tanımlayıcılığı ve bu nedenle zayıflığı ya da kullanımla sonradan yüksek ayırt edicilik veya tanınmışlık kazanıp kazanmadığı önemli bir faktördür. İşaretler de parçalara ayrılmadan ve bütüncül olarak değerlendirmeli, ancak markayı oluşturan dominant yada ayırt edici unsurlar akılda tutulmalıdır. Görsel, sescil ve kavramsal benzerlik ya da farkların, markanın genel izleniminde bıraktığı etki esas alınmalıdır.
+Somut olayda çekişmeli başvuru standart karekterle yazılmış “... kimya+şekil” ibaresinden oluşurken; itiraza dayanak markanın standart karekterle yazılı "...." ibarelerinden oluştuğu görülmektedir.
+Markaların Benzerliği:
+Markalar arasındaki benzerlik değerlendirmesi görsel, duysal ve kavramsal açıdan en önemlisi potansiyel müşterinin bakış açısından yapılır... Önceki markaların esaslı unsuru “...” sonraki markanın esaslı unsuru ise “...”dır. Markaların benzerliği hususunda taraflar arasında bir uyuşmazlık yoktur. YİDK kararında da markaların benzer olduğu açıkça ifade edilmiştir.
+Tescil edilmiş veya tescil için başvurusu yapılmış markanın, toplumda ulaştığı tanınmışlık düzeyi nedeniyle haksız bir yararın sağlanabileceği, markanın itibarına zarar verebileceği veya tescil için başvurusu yapılmış markanın ayırt edici karakterini zedeleyici sonuçlar doğurabileceği durumda, tescil edilmiş veya tescil için başvurusu daha önce yapılmış bir marka sahibinin itirazı üzerine, farklı mal veya hizmetlerde kullanılacak olsa bile, sonraki markanın tescil başvurusu reddedilir denilmektedir. Bu anlamda tanınmışlık için; yukarıda sayılan koşullara ek olarak ulusal tescil şartı, niteliksel tanınmışlık ve markanın ününden haksız yararlanma olguları da aranır.
+Bir markanın tanınmışlıktan yararlanması için yukarıda sayılan şartların gerçekleşmiş olması gerektiği, somut olay açısından ise davaya konu markayı gören tüketicilerin aklına davacının gelmesi ve tüketicilerin mezkûr markayı davacının seri markalarından birisi zannetmesi veya davacı ile bir bağlantısı olduğu yanılgısına düşmeleri, davalının haksız bir kazanç sağlaması, markanın daha kolay hatırlanır olması yahut markanın itibarına zarar verilmesi, özellikle “...” ibaresinin ayırt ediciliğinin düşmesi tehlikesi olduğu düşünülmektedir. Bu kapsamda SMK 6/5. Madde kapsamında tescil engeli olduğu, tanınmışlığın tüm marka kapsamındaki mallara sirayet ettiği kanaatine varılmıştır. (Yargıtay 11. H.D 06.04.2016 tarih 2015/8986 esas 2016/3735 karar)
+
+Somut olayda, davalı şahıs tarafından yapılan marka başvurusunun kötü niyetli olduğuna ilişkin somut veriler dosya kapsamında bulunmamakla ve markanın kullanılış amacı ve fonksiyonlarına aykırı bir şekilde, davacı veya iyiniyetli üçüncü kişileri baskı altında tutma, onlara şantaj yapma veya engelleme amacına ilişkin herhangi bir olgu ve olay söz konusu olmadığından, davalı şahsın kötü niyetli olmadığı kanaatine varılmıştır.
+Taraflarca sunulan belgeler ile tüm deliller incelenmiş, alınan rapor ile tüm dosya kapsamı birlikte değerlendirilmiş olup yukarıda açıklanan gerekçelerle, davanın kabulüne karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM:
+1-Davanın KABULÜNE,
+2-TÜRK PATENT YİDK'nun ... sayılı kararının iptaline,
+3-Dava konusu marka henüz tescil edilmemiş olduğundan hükümsüzlük talebi ile ilgili karar verilmesine yer olmadığına,
+4-Alınması gereken 59,30 TL harçtan peşin alınan 54,40 TL harcın mahsubu ile bakiye 4,90 TL karar harcının davalılardan alınarak Hazineye gelir kaydına,
+5-Davacı vekili için 5.900,00-TL vekalet ücretinin davalılardan alınarak davacıya verilmesine,
+6- Davacı tarafından yapılan aşağıda dökümü gösterilen 2.354,85 TL yargılama giderlerinin davalılardan alınarak davacıya verilmesine,
+7-Tarafların yatırdıkları gider avanslarından kalan tutarın HMK 333/1 uyarınca karar kesinleştiğinde iade işlemi yapılmak üzere tebliğden itibaren 15 gün içinde, banka hesap numarası bildirildiğinde hesaba aktarılmasına, aksi halde PTT aracılığı ile adreste ödemeli olarak gönderilmesine,
+Dair verilen karar, taraf vekillerinin yüzüne karşı 6100 sayılı HMK'nun 341. ile 345. Maddelerine göre tebliğinden itibaren iki haftalık süre içinde Ankara Bölge Adliye Mahkemesine İstinaf Kanun Yoluna dilekçe ile başvurulabileceğine yönelik karar açıkça okunup, usulen anlatıldı.27/05/2021
+Katip ...
+¸
+
+Hakim ...
+¸
+
+¸Bu belge 5070 sayılı Elektronik İmza Kanunu gereğince
+DYS üzerinden E-İmza ile imzalanmış olup,
+Ayrıca fiziki olarak imzalanmayacaktır.
+
+Davacı Masraf Dökümü:
+İlk Masraf 116,60.-TL
+Posta Masrafı 138,25.-TL
+Bilirkişi Ücreti 2.100,00.-TL
+Toplam 2.354,85.-TL
