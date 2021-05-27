@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2020/1115 E. , 2021/6211 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Nitelikli dolandırıcılık, resmi belgede sahtecilik ve banka veya kredi kartlarının kötüye kullanılması suçlarından sanığın mahkumiyetlerine ilişkin hükümler sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yargıtay Büyük Genel Kurulu'nun 23/01/2020 tarih ve 2020/1 sayılı kararının Yargıtay Ceza Daireleri işbölümünü düzenleyen II nolu bölümün, ortak hükümler başlığının 4. Bendinde,"Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır. İşin birden fazla dairece temyiz incelemesinin yapıldığı hâllerde ise temyiz incelemesi, işi daire dışına en son gönderen dairece yapılır.” hükmüne yer verilmiştir.
+... 3.Ağır Ceza Mahkemesi'nin 14/10/2014 tarih ve 2011/70 E. 2014/331 K. sayılı ilamı ile "Banka veya kredi kartlarının kötüye kullanılması, Resmi belgede sahtecilik ve Nitelikli dolandırıcılık" suçlarından dolayı verilen 2011/70 E. 2014/331 K. sayılı 14/10/2014 tarihli dosyasında yapılan temyiz incelemesi üzerine; Yargıtay 8. Ceza Dairesi'nin 09.10.2017 tarih ve 2016/10360 E. 2017/10939 K. sayılı kararı ile bozularak mahalline gönderildiği, bozma üzerine yapılan yargılama sonucunda aynı suçlardan verilen hükümlerin temyiz edildiği anlaşılmakla;
+Temyizin kapsamına ve suçun niteliğine göre, Yargıtay Kanunu'nun Değişik 14. maddesi ve Yargıtay Büyük Genel Kurulu'nun 23/01/2020 tarih ve 2020/1 sayılı kararı gereğince temyiz incelemesinin Yüksek (8.) Ceza Dairesi'nin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daire'ye TEVDİİNE, 27/05/2021 tarihinde oybirliğiyle karar verildi.
