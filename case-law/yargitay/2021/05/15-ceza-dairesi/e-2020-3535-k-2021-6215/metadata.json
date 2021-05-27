@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "15. Ceza Dairesi",
+  "chamber_as_listed": "15. Ceza Dairesi",
+  "esas_no": "2020/3535",
+  "karar_no": "2021/6215",
+  "decision_date": "2021-05-27",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=703993100",
+  "source_id": "703993100",
+  "source_sha256": "10d73450ee7895470c80a4f05a3b355f55d75a3e292fe3a2b13551589eb973bc",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:703993100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
