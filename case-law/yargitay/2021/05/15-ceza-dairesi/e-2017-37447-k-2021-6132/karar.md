@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2017/37447 E. , 2021/6132 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanın, ortağı ve yetkilisi olduğu ... İthalat İhracaat ve Ticaret Ltd. Şirketini sanığa 15/10/2012 tarihinde satıp devrettiği ve devir esnasında da şirkete ait kullanılmayan 198101 ile başlayıp 195150 de biten ve 198151 ile başlayıp 195200 ile biten 2 cilt faturaları sanığa teslim ettiği, sanığın bu faturaların bir kısmını devir tarihinden önceki bir tarihi atmak suretiyle kullanması nedeniyle katılan aleyhine vergi borcu tahakkuk ettiği iddia edildiği somut olayda, sanığın faturaların teslimine ilişkin tutanaktaki imzanın kendisine ait olduğunu ancak faturaları kendisinin kullanmadığını, dosyaya sunduğu kullanılmış fatura koçanlarını katılanın kendisine verdiği belgeler içerisinde bulduğunu beyan etmesi karşısında gerçeğin kuşkuya yer vermeyecek şekilde tespiti amacıyla, dosyaya sunulan bu fatura koçanlarının namına kesildiği firma yetkililerinin tanık olarak duruşmaya çağırılıp, kim tarafından düzenlenerek verildiğinin sorulması, varsa buna ilişkin bilgi ve belgelerin dosya arasına alınması, katılan aleyhine hangi belgelerle gerçekleştirilen faaliyet nedeniyle vergi vb. yükümlülük tahakkuk ettiği de belirlenip sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenle 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 27/05/2021 tarihinde oybirliğiyle karar verildi.
