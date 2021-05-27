@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2021/9657 E. , 2021/10780 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+Dosya incelenerek gereği düşünüldü:
+I- Sanık hakkında iş yeri dokunulmazlığını bozma ve mala zarar verme suçlarından kurulan hükümlere yönelik yapılan temyiz istemlerinin incelenmesinde;
+Hükmolunan cezaların miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık ve müdafiinin temyiz istemlerinin 5271 sayılı CMK'nın 298. maddesi uyarınca istem gibi REDDİNE,
+II- Sanık hakkında hırsızlık suçundan kurulan hükme yönelik yapılan temyiz istemlerinin incelenmesine gelince;
+Yargıtay Ceza Genel Kurulu'nun 22.11.2016 gün, 2016/950 Esas ve 2016/436 Karar sayılı kararında da belirtildiği gibi 5237 sayılı TCK'nın 142/2-h,f ve 143. maddeleri gereğince cezalandırılması istemiyle yargılanan sanığa, 5271 sayılı CMK'nın 150/3. maddesi uyarınca zorunlu müdafii atanmasına gerek olmadığı gözetilerek, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık ve müdafiinin temyiz istemlerinin, mahkumiyet hükmü kurulmasına yeterli ölçüde somut, inandırıcı ve kesin bir delil bulunmadığına, eksik inceleme sonucu delillerin değerlendirilmesinde hataya düşmek suretiyle hukuken hatalı bir hüküm kurulduğuna, üst hadden ceza verildiğine ilişkin olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede; sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla istinaf mahkemesinin verdiği karar hukuka uygun bulunduğundan, sanık ve müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan İstanbul Bölge Adliye Mahkemesi 29. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN isteme aykırı olarak ONANMASINA, 27/05/2021 gününde oybirliğiyle karar verildi.
