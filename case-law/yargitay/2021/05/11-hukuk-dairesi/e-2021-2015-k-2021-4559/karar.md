@@ -1,0 +1,16 @@
+11. Hukuk Dairesi 2021/2015 E. , 2021/4559 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Konya 1. Asliye Ticaret Mahkemesince bozmaya uyularak verilen 02.12.2020 tarih ve 2020/365-2020/990 sayılı kararın Yargıtayca incelenmesi davacı vekili ve davalı şirket vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı şirket temsilcilerinin yüksek faiz verileceği ve parasını istediği zaman geri alabileceği taahhüdünde bulunmaları üzerine müvekkilinin belge karşılığında davalılara para verdiğini, kısa bir süre sonra müvekkilinin parasını istediğini, ancak bu güne kadar kendisine ödeme yapılmadığını, hisse senetlerinin izinsiz olarak halka arz edildiğini, Kombassan Grubu tarafından yapılan usulsüzlüklerin SPK ve diğer resmi kurum raporlarında açıklandığını, davalılar hakkında çeşitli suçlardan suç duyurusu yapıldığını, müvekkilinin şirket ortağı yapılmasının hukuken mümkün olmadığını, kanuna uygun bir ortaklık ilişkisinin kurulmadığını, davalı ... ile yönetim kurulu üyesi olarak diğer davalıların zarardan sorumlu olduklarını ileri sürerek, davacı ile davalı şirket arasında geçerli bir ortaklık ilişkisi bulunmadığının tespiti ile 40.690 DM'den 20.804,46 Euro karşılığı 35.945,94 TL’nin 02/05/2000 tarihinden itibaren işleyecek ticari faiziyle birlikte müvekkiline ödenmesine ve geçerli bir ortaklık ilişkisinin bulunmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Dairemizin bozma ilamına uyan mahkemece, 7194 sayılı Kanun'un 41. maddesi ile 25.03.1987 tarihli ve 3332 sayılı Sermaye Piyasasının Teşviki, Sermayenin Tabana Yaygınlaştırılması ve Ekonomiyi Düzenlemede Alınacak Tedbirler ile 5422 sayılı Kurumlar Vergisi Kanunu, 213 sayılı Vergi Usul Kanunu ve 3182 sayılı Bankalar Kanun'unda Değişiklik Yapılması Hakkında Kanuna eklenen geçici 4. madde gerekçesiyle karar verilmesine yer olmadığına karar verilmiştir.
+Kararı, davacı vekili ve davalı ... AŞ. vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve 7194 sayılı Yasa'nın 41.maddesiyle 3332 sayılı Yasa'ya eklenen geçici 4.maddesi gereğince dava hakkında karar verilmesine yer olmadığına dair karar vermekle yetinilmesi gerekirken davalı tarafın ileri sürdüğü zamanaşımı def’inin ve hak düşürücü süre itirazının incelenmesinin sonuca etkili olmamasına göre, davalılar vekilinin bütün temyiz itirazlarının reddiyle kararın onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekili ve davalı şirket vekilinin temyiz itirazlarının reddiyle kararın ONANMASINA, aşağıda yazılı bakiye 4,90 TL temyiz ilam harcının temyiz eden davacı ve davalı şirket'ten ayrı ayrı alınmasına, 31.05.2021 tarihinde oyçokluğuyla karar verildi.
+
+KARŞI OY
+
+Dairemizin 17.12.2019 tarih ve 2019/4566 E. sayılı bozma ilamına ekli karşıoyda belirtilen ve halen korumakta olduğum kanaate dayalı olarak çoğunluğun onama kararına katılamıyorum.
+...
