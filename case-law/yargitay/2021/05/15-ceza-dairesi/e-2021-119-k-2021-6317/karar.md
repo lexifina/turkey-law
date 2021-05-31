@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2021/119 E. , 2021/6317 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi Belgede Sahtecilik, Kamu Kurum ve Kuruluşlarının Zararına Dolandırıcılık
+HÜKÜM : Beraat
+Resmi belgede sahtecilik ile kamu kurum ve kuruluşlarının zararına dolandırıcılık suçlarından sanığın beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, bilgisayar ortamında ...Ruh ve Sinir Hastalıkları Hastanesinden verilmiş gibi görünen 07/08/2011 tarihli raporu hazırladığı ve 25/10/2011 tarihinde bu raporla ... İlçe Devlet Hastanesine müracaat ederek Dahiliye doktoruna reçete düzenlettirdiği, reçetede yazılı ilacı alabilmek için ise ... ili Eczacılar Birliğine müracaat ettiği ancak raporun sahte olduğunun anlaşılması neticesi sanığa ilacın verilmediği, sanığın olayda kullandığı ve sahte olduğu ikrarı ile de anlaşılan raporun aslına ulaşılamadığı bu nedenle sahteliğe konu rapor üzerinde kriminal inceleme yapılamadığı, sanığın beyanından önceki tarihlerde de bu şekilde sahte raporlar ile reçete yazdırıp ilaçlar aldığının anlaşılması nedeniyle ... Sosyal Güvenlik İl Müdürlüğü ile yapılan yazışmalardan sanığın yine dosyada aslı bulunmayıp fotokopisi bulunan ...Ruh ve Sinir Hastalıkları Hastanesinden verilmiş gibi görünen 07/10/2009 tarihli raporu hazırlayıp bu rapora istinaden aldığı 23/12/2009 tarihli reçete ile Ritalin 10mg. 30 tablet adında ilaç alımı gerçekleştirdiğinin anlaşıldığı ve bu şekilde zincirleme olarak atılı suçları işlediğinin iddia edildiği olayda; sanığın zincirleme olarak işlediği iddia olunan resmi belgede sahtecilik ve kamu kurum ve kuruluşlarının zararına dolandırıcılık suçlarının maddi ve manevi unsurları itibariyle oluşmadığı gerekçesiyle verilen mahkemenin beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin, sanığın suçlarının sabit olup kararın usul ve yasaya aykırı olduğuna ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 31/05/2021 tarihinde oybirliğiyle karar verildi.
