@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2021/4819 E. , 2021/6332 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın işletmekte olduğu ... Eczanesinde, ..., ... ve ... isimli sağlık sigortası bulunan hastalar adına hastaların bilgisi dışında düzenlenmiş olan reçetelere ilişkin faturalandırma işlemleri yapıldığı ve katılan kurumdan 4.959,59 TL haksız kazanç elde edildiği, bu suretle sanığın nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda;
+Sanığın ifadesinde suçlamayı kabul etmediği, mahkeme tarafından incelemede, reçetelerin, şeklen resmi görevi haiz hekim tarafından hastanede yapılan tıbbi muayene ve incelemeler sonucunda konulan teşhis ve uygun görülen tedavi neticesinde kullanılması gereken ilaçların yazılması suretiyle düzenlendiklerinin tespit edildiği, çok sayıda reçete kabul eden bir eczacının bütün reçeteleri ve reçetelerde yazılı ilaçları kimin aldığını hatırlamasını beklemenin mümkün olamayacağı, yaşlılıkları, meşguliyetleri ve diğer mazeretleri sebebiyle hastaların eczaneye gitmeden aile fertlerine ve tanıdıklarına ilaç aldırmalarının yaygın karşılaşılan bir durum olduğu anlaşılmakla, sanığın beraatine yönelik mahkemenin kabulünde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 31/05/2021 tarihinde oy birliğiyle karar verildi.
