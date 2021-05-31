@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2021/1813 E. , 2021/4622 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 13. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada İstanbul Bölge Adliye Mahkemesi 13. Hukuk Dairesi'nce verilen 20.02.2019 gün ve 2018/442 - 2019/248 sayılı kararı onayan Daire'nin 03.12.2020 gün ve 2019/1907 - 2020/5668 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ise de davacı vekili 19.04.2021 tarihli karar düzeltme talebinden feragat ettiğini bildirdigi gözlenmiş olmakla, dosya re'sen ele alındı, gereği görülüşülüp düşünüldü:
+Karar düzeltme talebine konu olan ilam, Bölge Adliye Mahkemesi kararının temyizi üzerine Dairemizce verilmiş olan onama kararına ilişkindir. Yargıtay’ın temyiz incelemesi sonucunda vermiş olduğu bir kısım kararlara yönelik 1086 sayılı HUMK döneminde tanınmış olan “karar düzeltme” hakkına, istinaf müessesesini getiren 6100 sayılı Hukuk Muhakemeleri Kanunu'nda yer verilmediğinden ve davacı vekilinin karar düzeltme talebinden feragat dilekçesinin de dosyaya eklendiği anlaşılmış olmakla, davacı vekilinin 2018/236 esas ve 2019/5442 karar sayılı ve 05.12.2019 tarihli Dairemiz kararına yönelik karar düzeltme dilekçesinin REDDİNE, dosyanın İlk Derece Mahkemesine gönderilmesine, 31.05.2021 tarihinde oybirliğiyle karar verildi.
