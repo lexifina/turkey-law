@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2021/5285 E. , 2021/6285 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanıklar hakkında ayrı ayrı; TCK’nın 157/1, 53, 52 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun 03/04/2018 tarih, 2014/851 Esas ve 2018/144 Karar sayılı kararı uyarınca aynı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan ve Yargıtay Ceza Genel Kurulu'nun 15/11/2018 tarih, 2018/339 Esas ve 2018/536 Karar sayılı kararı uyarınca farklı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan, asıl mahkemesince yapılan sorgusu sırasında duruşmadan bağışık tutulma isteğinde bulunmayan sanığın hükmün açıklandığı son oturumda hazır bulundurulmayıp yokluğunda yargılama yapılarak mâhkumiyetine karar verilmesi savunma hakkının sınırlandırılması niteliğinde olduğu” şeklindeki kararları uyarınca; UYAP sisteminden yapılan sorgulamaya göre sanıkların, hükümler tarihinde Maltepe 2 no.lu L Tipi Kapalı Ceza İnfaz Kurumu Müdürlüğü'nde tutuklu bulunduklarının anlaşılması karşısında; sanıkların alınan savunmalarında duruşmalardan vareste tutulmak isteyip istemediği sorulmadan ve bu hususta bir karar alınmadan, hükümler tarihinde sanıkların yargılandığı yer dışındaki cezaevinde tutuklu olmasına karşın kısa kararın okunduğu oturumda hazır edilmeksizin ya da ses ve görüntü bilişim sistemi (SEGBİS) aracılığı ile savunmaları alınmaksızın hükümlülüğüne karar verilmesi suretiyle, 5271 sayılı CMK'nın 196. maddesine aykırı olarak savunma hakklarının kısıtlanması,
+Kabule göre de;
+Sanığa yüklenen dolandırıcılık suçu nedeniyle, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34.maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini zorunluluğu,
+
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin hükümlerin BOZULMASINA, 31/05/2021 tarihinde oybirliğiyle karar verildi.
