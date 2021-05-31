@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2021/3817 E. , 2021/9286 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Kasten yaralama, hakaret, mala zarar verme
+HÜKÜMLER : 1) Sanığın kasten yaralama, hakaret ve mala zarar verme suçlarından mahkumiyetine dair; Tavşanlı 1. Asliye Ceza Mahkemesinin 02/05/2017 gün ve 2014/173 Esas, 2017/146 Karar sayılı kararları
+2) Hakaret ve mala zarar verme suçlarından istinaf başvurularının kesinlikten reddine, kasten yaralama suçundan istinaf başvurusunun esastan reddine dair; ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 09/01/2018 gün ve 2018/45 Esas, 2018/53 Karar sayılı kararları... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 09/01/2018 gün ve 2018/45 Esas, 2018/53 Karar sayılı kararlarının sanık müdafii tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süreden sonra temyiz edildiği anlaşılmıştır.
+
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+1) Hakaret ve mala zarar verme suçlarından verilen kararlara yönelik temyiz isteminin incelenmesinde;
+Sanık hakkında hakaret ve mala zarar verme suçlarından hükmolunan adli para cezalarına yönelik istinaf başvurusunun 5271 sayılı CMK’nin 279/1-b maddesi uyarınca kesinlik nedeniyle reddine dair ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 09.01.2018 tarihli kararının temyizi kabil olmayıp, bu kararın 5271 sayılı CMK’nin 279/1. maddesinin son cümlesi uyarınca itiraza tabi olduğu anlaşılmakla; 5271 sayılı CMK’nin 264/1. maddesi uyarınca yasa yolu ile merciinde yanılma, başvuranın haklarını ortadan kaldırmayacağından, aynı maddenin 2. fıkrasına göre itirazı incelemeye yetkili ve görevli mahkemeye iletilmek üzere dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+2)Kasten yaralama suçundan verilen karara yönelik temyiz isteminin incelenmesinde;
+Hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nin 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları, miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizinin mümkün olmaması ve 7188 sayılı Kanun'un 29. maddesi ile değişik CMK'nin 286/3. maddesinde yapılan düzenlemenin sanığın cezalandırılmasına ilişkin suçları kapsamaması ve sanık müdafiine 01.02.2018 tarihinde tebliğ edilen hükmü, 5271 sayılı CMK’nin 291. maddesi gereğince onbeş günlük yasal temyiz süresinden sonra 06.11.2019 havale tarihli dilekçe ile temyiz ettiği de anlaşılmakla; sanık müdafiinin temyiz isteminin 5271 sayılı CMK'nin 298/1. maddesi uyarınca isteme uygun olarak REDDİNE,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Tavşanlı 1. Asliye Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesi'ne gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.05.2021 gününde oy birliğiyle karar verildi.
