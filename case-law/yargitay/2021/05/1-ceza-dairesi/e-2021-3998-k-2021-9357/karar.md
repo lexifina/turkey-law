@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2021/3998 E. , 2021/9357 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Neticesi sebebiyle ağırlaşmış yaralama
+HÜKÜMLER :1) Sanığın neticesi sebebiyle ağırlaşmış yaralama suçundan mahkumiyetine dair; İnegöl 3. Asliye Ceza Mahkemesinin 02.10.2018 tarih, 2016/240 Esas, 2018/432 Karar sayılı kararı
+2) İstinaf başvurularının kabulü ile yeniden hüküm kurulmak sureti ile mahkumiyetine dair; ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 27.09.2019 tarih, 2018/2957 Esas, 2019/2075 Karar sayılı kararı... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 27.09.2019 tarih, 2018/2957 Esas, 2019/2075 Karar sayılı kararının sanık tarafından CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+İlk derece mahkemesinin 5237 sayılı TCK’nin 86/1, 87/3, 29, 62, 51/1 ve 58. maddeleri uyarınca verdiği 6 ay 20 gün hapis cezasına dair kararın, bölge adliye mahkemesince kaldırılarak sanığın TCK’nin 86/1, 87/1-a, 87/1-son, 29 ve 62 ve 58. maddeleri uyarınca 1 yıl 8 ay hapis cezasına mahkum edilmiş olması nedeniyle 5271 sayılı CMK’nin 286/2-b maddesi gereğince hükmün temyizi kabil kararlardan olduğu belirlenerek yapılan incelemede; ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 27.09.2019 tarih, 2018/2957 Esas, 2019/2075 Karar sayılı “istinaf başvurusunun kabul edilerek yeniden hüküm kurulması suretiyle sanığın neticesi sebebiyle ağırlaşmış yaralama suçundan mahkumiyetine dair” kararına yönelik sanığın temyiz dilekçesinde 5271 sayılı CMK'nin 294/2. maddesine göre hükmün hukuki yönüne ilişkin temyiz nedeni bildirilmediği anlaşıldığından; sanığın temyiz talebinin 5271 sayılı CMK’nin 298. maddesi gereğince isteme aykırı olarak REDDİNE, Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “İnegöl 3. Asliye Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.05.2021 gününde oy birliğiyle karar verildi.
