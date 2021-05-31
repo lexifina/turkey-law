@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2020/3407 E. , 2021/4390 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK’ nın 223/2-a maddesi uyarınca beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın sevk ve idaresindeki aracı ile 0,89 promil alkollü vaziyette Korkuteli Antalya istikametinde seyir halinde olduğu sırada olay mahalli olan kavşakta direksiyon hakimiyetini kaybetmesiyle tek taraflı trafık kazasına sebebiyet verdiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, mahalli Cumhuriyet savcısının sair temyiz itirazlarının reddine, ancak;
+1-Olay günü kazadan 7 dakika sonra saat 02:37’de yapılan ölçümde 0.89 promil alkollü olduğu doktor raporu ile tespit edilen sanığın, 2918 sayılı Karayolları Trafik Kanununun 48/7. maddesindeki "Hususi otomobil sürücüleri bakımından 0,50 promilin, diğer araç sürücüleri bakımından 0,20 promilin üzerinde alkollü olan sürücülerin trafik kazasına sebebiyet vermesi halinde, ayrıca TCK'nın ilgili hükümlerinin uygulanacağı" şeklindeki düzenleme karşısında, atılı suçun yasal unsurlarının oluştuğu gözetilmeksizin, sanığın mahkumiyeti yerine, yazılı şekilde beraatine karar verilmesi,
+2-Bozma ilamına uyulduğu takdirde sanığa isnat edilen trafik güvenliğini tehlikeye sokma suçu için TCK'nın 179. maddesinin 2. fıkrasında öngörülen temel ceza miktarı itibariyle, 5271 sayılı CMK'nın, 17.10.2019 tarihli ve 7188 sayılı Kanunun 24. maddesi ile yeniden düzenlenmiş olan ve 251. maddesinin 1. fıkrasında yer alan ''Basit yargılama usulü'' düzenlemesine tabi olacağı; Anayasa Mahkemesinin 19.08.2020 tarihli ve 31218 sayılı Resmi Gazete'de yayımlanan, 25.06.2020 tarihli ve 2020/16 Esas-2020/33 Karar sayılı iptal kararı ile, kovuşturma evresine geçilmiş olan ve basit yargılama usulü uygulanabilecek dosyalar yönünden 7188 sayılı Kanunun 5. maddesinin 1-d bendinde yer alan düzenlemenin iptal edildiği anlaşıldığından; Anayasa Mahkemesinin anılan iptal kararı doğrultusunda CMK'nın 251. maddesi hükümlerinin değerlendirilmesi gerekmesi;
+Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, hükmün isteme uygun olarak BOZULMASINA, 31.05.2021 tarihinde oy birliğiyle karar verildi.
