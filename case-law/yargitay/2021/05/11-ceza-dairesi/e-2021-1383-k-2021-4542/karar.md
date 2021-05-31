@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/1383 E. , 2021/4542 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Suç tarihinin, suça konu sürücü belgesinin ele geçirildiği “23/12/2011” tarihi olduğu belirlenerek yapılan incelemede;
+Sanık hakkında tekerrür uygulamasına esas alınan Turgutlu 1. Asliye Ceza Mahkemesi’nin 23/12/2008 tarihli 2007/486 Esas ve 2008/685 Karar sayılı ilamının, TCK’nin 157/1. maddesinde düzenlenen “dolandırıcılık” suçuna ilişkin olması ve hükümden sonra 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 34. maddesi ile değişik CMK’nin 253/1. maddesi uyarınca, 5237 sayılı TCK’nin 157/1. maddesinde düzenlenen dolandırıcılık suçunun uzlaşma kapsamına alınması sonrası, UYAP üzerinden yapılan incelemede Mahkemenin 22/03/2017 tarihli ek kararı ile taraflar arasında uzlaşma gerçekleştiğinden bahisle hükmün ortadan kaldırılmasına karar verildiğinin anlaşılması karşısında; söz konusu ek kararın kesinleşip kesinleşmediği tespit edilerek ve sanığın diğer adli sicil kayıtları esas alınarak TCK'nin 58. maddesinin uygulanıp uygulanmayacağı ile 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesi'nin 08/10/2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde bir isabetsizlik bulunmadığı anlaşılmış, sanık ve müdafinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 31/05/2021 tarihinde oy birliğiyle karar verildi.
