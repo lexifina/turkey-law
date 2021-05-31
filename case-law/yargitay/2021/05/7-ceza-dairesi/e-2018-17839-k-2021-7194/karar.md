@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2018/17839 E. , 2021/7194 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Gümrük İdaresi vekilinin temyiz istemine yönelik yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen Gümrük İdaresi'nin davaya katılma ve hükmü temyize yetkisi bulunmadığı gibi katılmasına karar verilmesi de hükmü temyiz yetkisi vermeyeceğinden, Gümrük İdaresi vekilinin temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK'nun 317. maddesi uyarınca REDDİNE,
+II- Şikayetçi Tütün ve Alkol Piyasası Düzenleme Kurumu kamu davasından haberdar edilmemiş ise de, 5271 sayılı CMK'nun 260. maddesi gereğince katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için yasa yollarının açık olduğu gözetilip şikayetçi kurumun suçtan zarar görme olasılığına göre, hükmü temyize hakkı bulunduğu belirlenerek şikayetçi Tütün ve Alkol Piyasası Düzenleme Kurumu vekili ile birlikte o yer Cumhuriyet Savcısı’nın ve sanıklar müdafinin temyiz istemlerine göre yapılan incelemede,
+1- Sanık ...’in aşamalardaki savunmasında; kardeşi olan sanık ... ile birlikte araçla markete geldikleri sırada tezgahtaki sigaralardan içmek amacıyla 10 karton sigara aldığını beyan etmesi, sanık ...’in de bu savunmayı doğrulaması, kovuşturma aşamasında tanık olarak dinlenilen '...nun tezgahtaki sigaraları satışa arzettiği sırada sanık ...’e 5 karton sigara sattığını, polisleri görünce kaçtığını, dava konusu sigaraların kendisine ait olduğunu beyan etmesi karşısında; hakkında hüküm ile birlikte suç duyurusunda bulunulan ... hakkında dava açılıp açılmadığı araştırılarak, açılmış dava bulunması halinde sanıklar hakkındaki dava ile
+birleştirilmesi, ... hakkında açılmış bir dava bulunmaması halinde, Cumhuriyet Başsavcılığına bildirimde bulunularak, kovuşturmaya yer olmadığına dair karar verilmesi halinde, ilgili soruşturma evrakının incelenerek belge örneklerinin dosya arasına alınması ve bu durumda gerektiğinde ...'nun dinlenilmesi ile sonucuna göre sanıkların hukuki durumunun değerlendirilmesi gerektiği gözetilmeden eksik inceleme ve araştırma sonucu yazılı şekilde hüküm tesisi,
+2- Dava konusu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanıklar müdafi ile şikayetçi Tütün ve Alkol Piyasası Düzenleme Kurumu vekili ve o yer Cumhuriyet Savcısı’nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 31.05.2021 tarihinde oy birliği ile karar verildi.
