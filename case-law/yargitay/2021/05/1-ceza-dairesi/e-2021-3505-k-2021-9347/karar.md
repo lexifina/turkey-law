@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2021/3505 E. , 2021/9347 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Neticesi sebebiyle ağırlaşmış yaralama
+HÜKÜMLER : 1) Sanıklar hakkında basit kasten yaralama suçundan şikayetten vazgeçme nedeniyle kamu davasının düşürülmesine dair; ... 8. Asliye Ceza Mahkemesinin 2015/161 Esas, 2017/207 Karar sayılı kararı
+2) İstinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanıkların mahkumiyetine dair; Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesinin 20.06.2019 tarih, 2017/2222 Esas, 2019/1381 Karar sayılı kararı Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesinin 20.06.2019 tarih, 2017/2222 Esas, 2019/1381 Karar sayılı kararının sanıklar ve sanık müdafii tarafından CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Sanıkların haklarında 5237 sayılı TCK’nin 86/1, 87/1-d, 87/1-son, 87/3, 53 maddeleri gereğince cezalandırılması talebiyle açılan kamu davasında ilk derece mahkemesince sanıkların TCK'nin 86/2 maddesi uyarınca şikayetten vazgeçme nedeniyle kamu davasının düşürülmesine, Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesi tarafından ise sanıkların TCK’nin 86/1, 87/1-d, 29, 62, 53 maddelerinden mahkumiyetlerine verildiği, Yargıtay Ceza Genel Kurulunun 20.03.2018 tarih ve 2018/11-38 Esas ve 2018/113 Karar sayılı kararı uyarınca ilk derece mahkemesince verilen düşme kararları istinaf mercii tarafından mahkumiyet kararları verilerek hüküm türü değiştirildiğinden, hükümlerin temyizi kabil kararlardan olduğu belirlenerek yapılan incelemede;
+Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesinin 20.06.2019 tarih, 2017/2222 Esas, 2019/1381 Karar sayılı “istinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanıkların neticesi sebebiyle ağırlaşmış yaralama suçundan mahkumiyetlerine ilişkin” hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanık müdafii ve sanıkların yerinde görülmeyen temyiz sebeplerinin reddiyle, CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “... 8. Asliye Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.05.2021 gününde oy birliğiyle karar verildi.
