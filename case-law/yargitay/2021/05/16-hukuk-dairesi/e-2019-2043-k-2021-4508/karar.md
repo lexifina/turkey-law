@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2019/2043 E. , 2021/4508 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : UYGULAMA KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sırasında ... İli ... İlçesi ... - ... Köyü çalışma alanında bulunan ve tapuda ... adına kayıtlı bulunan eski 2038 parsel sayılı 7.850,00 metrekare yüzölçümündeki taşınmaz, 174 ada 36 parsel numarasıyla ve 8.582,51 metrekare yüzölçümlü olarak tespit edilmiştir. Davacı ... Müdürlüğüne ... 7. Bölge Müdürlüğü vekili, dava konusu taşınmazın yol, inşaat ve emniyet sahası içerisinde kalan bölümünün Karayolları adına yapılan kamulaştırma sonucunda yola terkin edildiği halde, kadastro çalışmaları sırasında özel mülkiyete tahdit ve tespit edildiğini ileri sürerek, söz konusu taşınmaz bölümünün tespitinin iptali ile yola terkinine karar verilmesi istemiyle Kadastro Mahkemesinde dava açmıştır. Kadastro Mahkemesince, davanın mülkiyete ilişkin olduğu gerekçesiyle Asliye Hukuk Mahkemesine görevsizlik kararı verilmiştir. Asliye Hukuk Mahkemesince yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 31.05.2021 gününde oybirliği ile karar verildi.
