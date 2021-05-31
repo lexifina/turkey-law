@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2020/2704 E. , 2021/7308 K.
+
+"İçtihat Metni"Mahkemesi : İstanbul Anadolu 8. İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı tüm taraf vekilleri tarafından istinaf yoluna başvurulması üzerine, İstanbul Bölge Adliye Mahkemesi 33. Hukuk Dairesince davacı Kurum ve davalı ... vekillerinin istinaf başvurularının ayrı ayrı reddine, diğer davalıların istinaf başvurularının kabulüne, yerel mahkeme kararının kaldırılmasına denilmek suretiyle yeniden hüküm kurulmuştur.
+İstanbul Bölge Adliye Mahkemesi 33. Hukuk Dairesince verilen kararın, davacı vekili tarafından temyiz edilmesi üzerine yine İstanbul Bölge Adliye Mahkemesi 33 Hukuk Dairesi tarafından temyiz isteminin kesinlik nedeniyle reddine dair verilen ek kararın, davacı ... vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Temyize konu toplam kurum zararı ile kabul edilen kısım gözetildiğinde, davacı kurum vekilinin temyiz isteminin karar tarihi itibariyle 72.070,00 TL' lik temyiz kesinlik sınırı altında kaldığı belirgin olduğundan, davacı vekilinin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan İstanbul Bölge Adliye Mahkemesinin "temyiz yoluna başvuru dilekçesinin kesinlik nedeniyle reddine" ilişkin 11.03.2020 tarihli EK KARARININ ONANMASINA, dosyanın kararı veren İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 31/05/2021 gününde oybirliğiyle karar verildi.Başkan
