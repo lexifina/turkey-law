@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2021/1678 E. , 2021/2912 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ :TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacı, mirasbırakanları...’ın 118 ada 83 parsel sayılı taşınmazını satış göstermek suretiyle önce dava dışı ... isimli şahsa temlik ettiğini, dava dışı ... tarafından ise yine satış yolu ile davalıya devredildiğini, mirasbırakanın ölünceye kadar bu taşınmazda yaşamaya devam ettiğini, işlemin mirastan mal kaçırma amaçlı ve muvazaalı olduğunu ileri sürerek tapu kaydının ¼ oranında iptali ile adına tesciline karar verilmesini istemiştir.
+Davalı, dava konusu taşınmazı üçüncü kişiden bedeli karşılığında annesinin oturması için iyiniyetli olarak satın aldığını, pek çok sağlık problemi olan mirasbırakanın çekişme konusu taşınmazı satmak zorunda kaldığını, mirasbırakanın tüm bakım ve gözetim ve tedavi masrafları ile ilgilendiğini belirterek davanın reddini savunmuştur.
+Mahkemece, temliki işlemlerin muvazaalı olduğu gerekçesi ile davanın kabulüne ilişkin olarak verilen karar Dairece; “... tüm dosya içeriği itibari ile dava dışı üçüncü kişi ...’e yapılan ilk temlikin muvazaalı olduğu hususunun kanıtlanamadığı, öte yandan yine dava dışı ... Tarım Ürünleri Besicilik ve Nakliyat Sanayi ve Ticaret Ltd.Şti ile davalı arasındaki ilginin belirlenemediği, ayrıca mirasbırakan adına kayıtlı başkaca taşınmazlarının da bulunduğu, bu taşınmazlardan bir kısmının mirasçılarına intikal ettiği, murisin mal kaçırma amacı olsaydı diğer taşınmazların da davalıya temlik edilebileceği, dolayısıyla dosya kapsamındaki tüm deliller birlikte değerlendirildiğinde, yukarıda değinilen ilkeler uyarınca muvazaa iddiasının davacı tarafından ispat edilemediği sonucuna varılmaktadır. Hal böyle olunca, davanın reddine karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde karar verilmiş olması doğru değildir.” gerekçesiyle bozulmuş, bozma ilamına uyularak yapılan yargılama sonucunda davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından yasal süre içerisinde temyiz edilmiş olmakla; Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü:
+-KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacının yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, harç peşin alındığından başkaca harç alınmasına yer olmadığına, 31/05/2021 tarihinde oybirliğiyle karar verildi.
