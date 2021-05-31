@@ -1,0 +1,23 @@
+16. Ceza Dairesi 2020/1853 E. , 2021/3442 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+
+tarih ve 2018/661- 2019/17 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 62, 53, 58/9, 63, 3713 sayılı
+Kanunun 5/1. maddeleri uyarınca mahkumiyet
+kararına yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme talebinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE,
+Gerekçeli kararın sanığa 02.04.2019 tarihinde tebliğ edildiği, sanık tarafından 30.10.2019 tarihinde kararın temyiz edildiği böylelikle sanığın 15 günlük yasal süresinden sonra hükmü temyiz ettiği anlaşılmakla, sanık müdafiinin temyiz talebinin incelenmesinde;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+PKK/KCK sözde yürütme konseyinin öz yönetimden başka seçenek kalmadığına yönelik çağrısı üzerine, terör örgütünün amaca ulaşmak için gerçekleştirdiği stratejik hamlelerin en önemlilerinden birisi olan, yoğun olarak Güneydoğu Anadolu Bölgesinde ve Ülkemizin değişik yörelerinde hakimiyet alanları oluşturmak için güvenlik güçlerine ve kamu binalarına topluca saldırı girişiminde
+
+bulunmak kararı kapsamında, PKK/KCK terör örgütünün şehirlerdeki milisleri ve kırsal alandaki örgüt mensuplarının silahları ile şehir merkezlerine gizlice girerek halkın arasına karıştıkları, zaman zaman bir kısım belediyelerin araç ve gereçlerini de kullanmak suretiyle insanların yoğun olarak yaşadıkları sokaklara, mahallelere hendekler kazarak el yapımı bomba ve düzenekleri yerleştirdikleri, umumun kullandığı karayollarına mayın döşeyerek patlamaya hazır hale getirdikleri, tonlarca patlayıcı yüklü kamyonlar, iş makineleri ve diğer araçlarla canlı bomba saldırıları hedefledikleri, güvenlik güçlerinin kamu düzenini ve bu yörede yaşayan vatandaşların güvenliğini sağlamak için operasyon yapma zorunluluğu sonucunda, örgüt mensuplarıyla güvenlik güçleri arasında çıkan çatışmalar sırasında daha önce yerleştirilen patlayıcıların infilak ettirilmesi ve bireysel ya da araçlarla gerçekleştirilen canlı bomba saldırılarıyla çok sayıda sivil vatandaş, kamu görevlisi ve güvenlik güçlerinin ölüm ve yaralanmasına sebebiyet verdikleri, bu süreçte yöre halkının oturduğu evleri terk etmelerini cebren engelleyerek canlı kalkan yaptıkları, yerleşim alanlarının teröristlerden ve patlayıcılardan temizlenmesi için sürdürülen operasyonların haftalarca sürdüğü, çok sayıda özel konut ve işyeri, okul, hastane gibi kamu konutları ve şehrin alt yapı tesislerinin ağır hasar görerek kullanılamaz duruma geldiği, bölge halkının büyük bir çoğunluğunun terör örgütünün yasalara ve devlet otoritesine itaatsizlik çağrısına itibar etmemesiyle, silahlı çatışmaya giren birçok örgüt mensubunun etkisiz hale getirilerek, yerleşim alanlarının, örgütün işgalinden ve patlayıcılardan temizlenerek, kamu düzeninin sağlandığı bilinen bir gerçektir.
+Dosya kapsamı, mahkeme kabulüne alınan tanık beyanları ve diğer deliller nazara alındığında; PKK/KCK silahlı terör örgütünün YDGH ve YPS yapılanmaları içerisinde aktif olarak faaliyet yürüten sanık ile ilgili olarak tanıklar ... ve Eyüp Bilge'nin soruşturma aşamasında alınan ifadelerinde; "2015 yılında sanığın Tekel, Mescit ve Konak mahallelerinde kazılan hendek eylemlerinde kaleşnikof marka silah taşıdığını ve mevziide nöbet tuttuğunu" belirtmeleri karşısında, sanığın eyleminin ayrıca öldürme ve yaralama suçlarına iştirak ettiği kanıtlanamasa da TCK'nın 302. maddesinde düzenlenen Devletin birliği ve ülke bütünlüğünü bozma suçunu oluşturacağı gözetilmeden delillerin hatalı değerlendirilmesi ile suç vasfında düşülen yanılgı sonucu yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan bu sebepten dolayı hükmün BOZULMASINA, CMK'nın 307/4 maddesi uyarınca sonuç ceza miktarı yönünden sanığın kazanılmış hakkının saklı tutulmasına, sanığın tutuklulukta geçirdiği süre, atılı suç için kanun maddelerinde öngörülen ceza miktarı, mevcut delil durumu ve bozma nedeni gözetilerek tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın Diyarbakır 8. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için
+
+Gaziantep Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.05.2021 tarihinde oybirliğiyle karar verildi.
