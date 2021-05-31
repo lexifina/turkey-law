@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2018/3017 E. , 2021/6268 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : CMK'nın 223/2-e maddesi gereği beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanın, verdiği toplam 145 gram ağırlığındaki hurda bileziklerin yerine yeni bilezikler almak üzere ... ili ... ilçesi Kapalı Çarşı Kuyumcular...'nde kuyumculuk yapan sanıkla anlaştığı, ancak sanığın bilezikleri vermediği ve ortadan kaybolduğu, bu suretle hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda; sanığın soruşturma aşamasında hurda bilezikleri paraya çevirerek borçlarını ödediğini beyan etmesi; kovuşturma aşamasında bilezikleri yaptıracağı atölyeye borcu olduğundan katılandan aldığı altınları atölyenin borcuna saydığını ve bilezikleri kendisine vermediği yönündeki aşamalarda çelişen beyanları karşısında; katılanla sanık arasında TCK'nın 155/2 maddesinde tanımlanan mahiyette hizmet ilişkisi bulunmadığı, sanığın katılandan aldığı bilezikleri zilyetliğin devri amacı dışında tasararufta bulunarak uhdesine geçirmesi şeklinde sübut bulan eyleminin, TCK'nın 155/1 maddesinde düzenlenen ve hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34.maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma kapsamında kalan güveni kötüye kullanma suçunu oluşturduğu gözetilmeksizin, mahkumiyeti yerine beraatine hükmedilmesi,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 31/05/2021 tarihinde oybirliğiyle karar verildi.
