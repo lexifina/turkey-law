@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2019/906 E. , 2021/4417 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "6360 sayılı Yasa gereği ... Büyükşehir Belediye Başkanlığı ve ... Belediye Başkanlığı’nı davaya dahil etmesi için davacı tarafa süre verilmesi, 4721 sayılı Medeni Kanunu'nun 713/4. maddesi gereğince yasal ilanlar yapılarak itiraz süresinin beklenmesi ve bundan sonra iddia ve savunma çerçevesinde inceleme ve araştırma yapılarak sonucuna göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece, usule ilişkin bozma sonrası yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın fen bilirkişi tarafından hazırlanan 18.12.2014 tarihli rapor ve eki krokide (A), (B), (C) ve (D) harfleriyle gösterilen 16.560,75 metrekare yüzölçümündeki bölümünün hali arazi vasfıyla Hazine adına tapuya tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 31.05.2021 gününde oybirliği ile karar verildi.
