@@ -1,0 +1,49 @@
+T.C. BAKIRKÖY 1. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2020/690 Esas
+KARAR NO : 2021/562
+
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 15/10/2020
+KARAR TARİHİ : 31/05/2021
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 01/06/2021
+
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Müvekkil ile davalı şirket arasında bir ticari satım ilişkisi olduğunu, cari hesap alacağına ilişkin Küçükçekmece ... İcra Müdürlüğünde davalı aleyhine icra takibi başlatıldığını, takibin faturaya dayalı olduğunu ve davalının icra takibine itirazı üzerine takibin durdurulduğunu, arabuluculuğa gidildiğini fakat anlaşma sağlanamadığını, takibe konu alacağın muaccel ve likit bir alacak olduğunu, bu nedenlerle haksız itirazın iptali ile takibin devamına, alacağın %20 den az olmamak üzere icra inkar tazminatına hükmedilmesine, yargılama giderleri ile vekalet ücretinin davalı üzerinde bırakılmasına karar verilmesini talep ve dava etmitşir.
+Davalıya mahkememizce tebligat çıkarıldığı 06/11/2020 tarihinde usulüne uygun olarak tebliğ edildiği ancak süresi içerisinde davaya cevap dilekçesi sunmadığı anlaşıldı.
+Dava, 2004 sayılı İcra İflas Kanunu' nun 67. maddesine dayalı itirazın iptali isteminden ibarettir.
+Dava konusu, taraflar arasındaki ticari satım ilişkisi nedeniyle fatura alacağının tahsili için davacı tarafça davalı hakkında başlatılan icra takibine vaki davalının itirazının iptali ile icra inkar tazminatının davalıdan tahsili istemine ilişkin olduğu görülmüştür.
+Dava konusu Küçükçekmece .... İcra Dairesi'nin ... Esas sayılı takip dosyasının incelenmesinde; 13.468,85 TL alacak takip tarihinden itibaren faiziyle tahsili talep edilmiştir. Davalıya ödeme emri tebliğ edilmiş, davalı borçlu borca itiraz ettiğini belirtmiştir. İtiraz üzerine takibin durduğu ve süresinde iş bu davanın açıldığı görülmüştür.
+Taraflar tacir olup delil olarak ticari defterlere dayanıldığından TTK'nun 83 ile 85 ve HMK'nun 222'nci maddeleri uyarınca tarafların ticari defter ve belgeleri üzerinde bilirkişi incelemesi yaptırılmasına karar verilmiştir.
+Davacının incelemeye konu ticari defterlerinin yasal şartları taşıdığı ve davacı lehine delil niteliğinin olduğu dosya kapsamı içeriğinden anlaşılmıştır.
+Davalı taraf ticari defterlerini dosya içerisine sunmamıştır.
+Taraflar arasındaki ticari ilişkinin varlığı fatura ve ticari defter ve ticari kayıtlar içeriğinden anlaşılmaktadır.
+Davacının ticari defterler ve kayıtlarının ve Bilirkişi ... ın hazırlamış olduğu 10/02/2021 havale tarihli rapor içeriğinin incelenmesinde;
+- İcra takibine konu 7 adet faturadan kaynaklı olarak 13.468,85 TL davalıdan alacağının olduğu görülmüştür.
+- Davalının davacının defterlerindeki bu ispatı ortadan kaldıracak, aksini gösterir herhangi bir kesin (yazılı) delil sunmadığı görülmüştür.
+- İcra takibine konu 7 adet faturadan kaynaklı olarak ayrı ayrı yasal sınır altında kaldığından tarafların BS ve BA bildirim formu düzenleme yükümlülüklerinin bulunmadığı anlaşılmıştır.
+6100 sayılı Hukuk Muhakemesi Kanunu' nun 222/3. maddesinin 22/07/2020 tarih ve 7251 sayılı yasa ile değiştirilmeden önceki hali " İkinci fıkrada belirtilen şartlara uygun olarak tutulan ticari defter kayıtlarının sahibi ve halefleri lehine delil olarak kabul edilebilmesi için, diğer tarafın aynı şartlara uygun olarak tutulmuş ticari defterlerindeki kayıtların bunlara aykırı olmaması veya ilgili hususta hiçbir kayıt içermemesi yahut defter kayıtlarının aksinin senet veya diğer kesin delillerle ispatlanmamış olması gerekir. Bu şartlara uygun olarak tutulan defterlerdeki sahibi lehine ve aleyhine olan kayıtlar birbirinden ayrılamaz. " şeklindedir.
+6100 sayılı Hukuk Muhakemesi Kanunu' nun 222/3. maddesinin 22/07/2020 tarih ve 7251 sayılı yasa ile değiştirildikten sonraki hali " İkinci fıkrada belirtilen şartlara uygun olarak tutulan ticari defter kayıtlarının sahibi ve halefleri lehine delil olarak kabul edilebilmesi için, diğer tarafın aynı şartlara uygun olarak tutulmuş ticari defterlerindeki kayıtların bunlara aykırı olmaması veya diğer tarafın ticari defterini ibraz etmemesi yahut defter kayıtlarının aksinin senet veya diğer kesin delillerle ispatlanmamış olması gerekir. Diğer tarafın ikinci fıkrada yazılan şartlara uygun olarak tutulan ticari defterlerinin ilgili hususta hiçbir kayıt içermemesi halinde ticari defterler, sahibi lehine delil olarak kullanılamaz. Bu şartlara uygun olarak tutulan defterlerdeki sahibi lehine ve aleyhine olan kayıtlar birbirinden ayrılamaz." şeklindedir.
+7251 sayılı yasanın 6100 sayılı Hukuk Muhakemesi Kanunu' nun 222/3. maddesindeki değişikliği düzenleyen 23. maddesine ait Türkiye Büyük Millet Meclisi gerekçesi " Maddeyle, Kanunun ticari defterlerin ibrazı ve delil olmasına ilişkin 222 nci maddesinde değişiklik yapılmaktadır. Mevcut metne göre diğer tarafın defter kayıtlarında ilgili hususta hiçbir kayıt bulunmaması halinde, ibraz eden tarafın ticari defterindeki kayıtlar, sahibi lehine delil olarak kabul edilebilmektedir. Ticari defteri ibraz edenin tek taraflı işlemiyle oluşturduğu kayıtların, bu kayıtlardan hiçbir şekilde haberi olmayan karşı taraf aleyhine delil teşkil ediyor olması hakkaniyete aykırı sonuçlar doğurabileceği gibi hukuk güvenliği ilkesine de aykırılık teşkil edebilmektedir. Bu sebeple maddede yapılan değişiklikle, ticari defter kayıtlarının sahibi ve halefleri lehine delil olarak kabul edilebilmesi için öngörülen unsurlardan biri olan, diğer tarafın ticari defterlerindeki kayıtların “ilgili hususta hiçbir kayıt içermemesi” hali, madde metninden çıkarılmaktadır. Kural tersine çevrilmekte ve karşı tarafın maddede belirtilen usule uygun olarak tuttuğu ticari defterini ibraz ettiği halde ileri sürülen hususta hiçbir kayıt içermemesi halinde ticari defterin, sahibi lehine delil olarak kullanılamayacağı açıkça hükme bağlanmaktadır. Madde metni dışına çıkarılan “ilgili hususta hiçbir kayıt içermemesi” durumunun yerine, “diğer tarafın ticari defterlerini ibraz etmemesi” durumu maddeye ilave edilmektedir. Buna göre ticari defterde yer alan herhangi bir kaydın, sahibi lehine delil teşkil edebilmesi için diğer tarafın ticari defterini ibraz etmemesi gerekecektir. Bu düzenlemenin hakkaniyete ve hukuk güvenliği ilkesine uygun olduğu düşünülmektedir. Zira ticari defteri ibraz edenin defterinde yer alan ve diğer tarafı muhatap alan kayıt, diğer tarafa sunulmakta ve diğer tarafın kendi defterindeki kayıtlara dayanarak karşı delilini ileri sürmesi beklenmektedir. Diğer tarafın ticari defterini ibraz etmemesi hali, ileri sürülen delili hükümden düşürecek başka herhangi bir kayda sahip olmadığı anlamına gelecektir. Belirtilmelidir ki defter ibraz etmeyen tarafın, diğer tarafın ticari defterindeki kayıtların aksini senet veya diğer kesin delillerle ispatlama hakkı saklıdır." şeklindedir.
+Kanun değişikliği sonrasında madde gerekçesi içeriğinden anlaşıldığı üzere, davalı defterlerini sunmayarak davacının ticari defter kayıtlarının HMK'nın 222/3. maddeye göre lehine delil oluşturup oluşturmadığının tam olarak incelenebilmesine 4721 sayılı Türk Medeni Kanunu 2. maddesi ile 6100 sayılı HMK' nın 29. maddesi kapsamında dürüstlük-hakkaniyet ilkesine aykırı bir şekilde engel olduğundan, sunulmayan ticari defterlerinde de davacının alacaklı olduğuna dair kayıtların mevcut olduğu halde sunulmadığının, davacı tarafça ileri sürülen delili hükümden düşürecek başka herhangi bir kayda sahip olmadığının ve bunun sonucunda da davacı incelenen defter kayıtlarının davacı lehine delil oluşturduğunun kabulü gerekir.
+Bu durumda davacının ticari defter kayıtları ile alacağın varlığının ispatlandığı, fatura teslim olgusunun artık ispatının gerekmeyeceği kabul edilerek (Ankara Bölge Adliye Mahkemesi 27. Hukuk Dairesinin 25.12.2020 Tarih ve 2020/1170 E. - 2020/1325 K. Sayılı ilamı.) açılan davanın bilirkişi raporunda belirlenen miktar kapsamında kısmen kabulüne karar verilmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+Yaptırılan bilirkişi incelemesine göre alacağın ticari defterlerde belli olduğu, yani likit olduğu anlaşıldığından, davalının ayrıca icra inkar tazminatına da mahkum edilmesine karar vermek gerekmiş ve aşağıdaki gibi hüküm fıkrası oluşturulmuştur
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-Davacının davasının kabulüne,
+2-Küçükçekmece ...İcra müdürlüğü'nün ... esas sayılı dosyasına davalı borçlu tarafından yapılan itirazın iptali ile takibin 13.468,85 TL asıl alacak üzerinden kaldığı yerden aynen devamına,
+3-İşlemiş faiz alacağı talebinin reddine,
+4-Alacağın %20'si olan 2.697,20 Tl icra inkar tazminatının davalıdan alınarak davacıya verilmesine,
+5-Alınması gerekli ¨920,05 karar ve ilam harcının davacı tarafından yatırılan ¨162,68 TL peşin harç ve 67,34 TL icra dosyasına yatırılan harcın mahsubu ile 690,03 TL harcın davalıdan alınarak hazineye İRAD KAYDINA,
+6- Arabuluculuk sonuç tutanağı tarihi itibariyle yürürlükte bulunan tarifeye göre tahakkuk eden 1.320,00 TL arabuluculuk ücretinin davalıdan tahsili ile hazineye irat kaydına,
+7-Davacı tarafça yapılan 54,40 TL başvuru harcı, 162, 68 TL peşin harç, 67,34 TL icra dosyasına yatırılan peşin harç, 97,60 TL posta gideri, 700,00 TL bilirkişi ücreti olmak üzere toplam 1.082,02 TL yargılama giderinin davalıdan alınarak davacıya ödenmesine,
+8-Davacı kendisini bir vekil ile temsil ettirdiği anlaşıldığından karar tarihinde yürürlükte bulunan AAÜT'ne göre kabul edilen miktar üzerinden hesap edilen 4.080,00 ücreti vekaletin davalıdan tahsili ile davacıya VERİLMESİNE,
+9-Kalan gider avansının karar kesinleştiğinde talep halinde yatıran tarafa iadesine,
+Dair; 6100 sayılı HMK.'nun 341. ve devamı maddeleri gereğince gerekçeli kararın tebliğinden itibaren 2 haftalık süre içerisinde İstanbul Bölge Adliye Mahkemesi nezdinde İSTİNAF kanun yolu açık olmak üzere davacı vekilinin yüzüne karşı verilen karar açıkça okunup usulen anlatıldı. 31/05/2021
+
+Katip ...
+¸e-imza
+
+Hakim ...
+¸e-imza
