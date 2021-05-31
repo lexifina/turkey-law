@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2020/5664 E. , 2021/4354 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının maddi tazminat talebinin reddi, manevi tazminat talebinin kısmen kabulü ile 12.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının maddi tazminat talebinin reddi, manevi tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Burhaniye 1. Ağır Ceza Mahkemesinin 2014/82 Esas – 2015/57 Karar sayılı ceza dosyası kapsamında, davacının suç işlemek amacıyla kurulan örgüte üye olma suçundan 02.02.2010 – 21.09.2010 tarihleri arasında 7 ay 19 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 15.04.2015 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu,
+Davacının 50.000 TL maddi, 100.000 TL manevi tazminatın ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece maddi tazminat talebinin reddine, 12.000 TL manevi tazminatın davalıdan alınarak davacıya ödenmesine hükmedildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, hükmedilen tazminat miktarının fazla olduğuna ilişkin tüm, davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+1- Davacının tutuklandıktan sonra emekli olduğunun anlaşılması karşısında, emekli olduğu tarih ile tahliye olduğu tarih arasındaki süre için Çalışma ve Sosyal Güvenlik Bakanlığınca 16 yaşından büyükler için belirlenen net asgari ücret miktarları üzerinden hesaplanacak miktarın maddi tazminat olarak hükmolunması yerine maddi tazminat talebinin reddine karar verilmesi,
+2- Nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, davacı lehine belirlenen ölçütlere uymayacak miktarda eksik manevi tazminata hükmolunması,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 31.05.2021 tarihinde oybirliğiyle karar verildi.
