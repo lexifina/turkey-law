@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/130 E. , 2021/2491 K.
+
+"İçtihat Metni"
+
+İdari para cezasına itiraz üzerine yapılan yargılama sırasında; Ulukışla Sulh Ceza Hakimliğiyle Pozantı Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Ulukışla Sulh Ceza Hakimliğiyle Pozantı Sulh Ceza Hakimliği arasında oluşan yetki ihtilafının Dairemizin 03/11/2020 tarihli ve 2020/4281 Esas, 2020/13224 Karar sayılı ilamı ile Ulukışla Sulh Ceza Hakimliğinin yetkisizlik kararının kaldırılması suretiyle çözüldüğü, söz konusu dosyanın Ulukışla Sulh Ceza Hakimliğince sehven gönderilmesi üzerine 27/12/2020 tarihli tebliğname düzenlenerek yeniden dairemize gönderildiği ancak halen geçerliliğini sürdüren 10/06/1942 gün ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 23/05/2000 gün ve 111-117; 27/12/2011 gün ve 2010/1-158 E. 2011/296 K. sayılı kararlarında vurgulandığı gibi merci tayini kararları kesin nitelikte olup yetki hususu tekrar değerlendirme konusu yapılamayacağından ve dosyanın sehven gönderildiği anlaşıldığından dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 31/05/2021 tarihinde oy birliğiyle karar verildi.
