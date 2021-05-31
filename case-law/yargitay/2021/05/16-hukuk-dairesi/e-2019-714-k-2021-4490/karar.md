@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2019/714 E. , 2021/4490 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Mahkemece, çekişmeli taşınmazın davacının kullanımında olduğu gerekçe gösterilerek yazılı şekilde hüküm kurulmuş ise de, taşınmaza ait kadastro tespitinin 272 parsel numarasıyla 06.07.2000 gününde kesinleştikten sonra, 11.01.2012 gününde ifraz yoluyla 420 parsel numarasıyla aynı kullanıcılar lehine şerh verilerek tespit edildiği, ifraz işlemiyle kullanıcıların değişmediği ve davacı, kadastro tespit tarihinden önce taşınmazda zilyet olduğunu ileri sürerek dava açtığına göre, davacının kesinleşen kadastro tespitinden önceki nedene dayandığının kuşkusuz olduğu, davanın açıldığı 25.02.2013 günü itibariyle de 3402 sayılı Kadastro Kanunu’nun 12/3. maddesinde düzenlenen 10 yıllık hak düşürücü sürenin geçmiş olduğu anlaşılmakla, Mahkemece davanın reddine karar verilmesi gerekirken, yazılı şekilde hüküm kurulmasının isabetsizliğine" değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın hak düşürücü süre nedeniyle reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 31.05.2021 gününde oybirliği ile karar verildi.
