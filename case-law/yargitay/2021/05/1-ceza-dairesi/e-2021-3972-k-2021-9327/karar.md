@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2021/3972 E. , 2021/9327 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten yaralama
+HÜKÜMLER :1)Sanık hakkında... ve ...’a yönelik kasten yaralama suçundan mahkumiyete dair; ... 9. Ağır Ceza Mahkemesinin 14/05/2018 gün ve 2018/108 Esas, 2018/203 Karar sayılı kararı
+2)İstinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanığın... ve ...’a yönelik kasten yaralama eyleminden mahkumiyetine dair; ... Bölge Adliye Mahkemesi 1.Ceza Dairesinin 15/10/2019 gün ve 2018/2934 Esas, 2019/2014 Karar sayılı kararı ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 15.10.2019 gün ve 2018/2934 Esas, 2019/2014 Karar sayılı kararının sanık müdafii, katılanlar vekili tarafından CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+İlk derece mahkemesinin sanık hakkında...’e yönelik TCK’nin 86/1, 86/3-e, 87/3, 29. maddeleri gereği verdiği 1 yıl 8 ay 7 gün hapis cezasına dair kararın bölge adliye mahkemesince kaldırılarak, sanığın TCK’nin 86/1, 86/3-e, 87/1-a, 29. maddeleri gereği 4 yıl 6 ay hapis cezasına, ...’a yönelik eylemde ise TCK’nin 86/1, 86/3-e, 87/1-d, 29. maddeleri gereği verdiği 3 yıl hapis cezasına dair kararın bölge adliye mahkemesince kaldırılarak, sanığın TCK’nin 86/1, 86/3-a-e, 87/1-a-d, 29. maddeleri gereği 5 yıl 3 ay hapis cezasına mahkum edilmiş olması nedeniyle 5271 sayılıCMK’nin 286/2-b maddesi gereğince hükümlerin temyizi kabil kararlardan olduğu belirlenerek yapılan incelemede;
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 15.10.2019 gün ve 2018/2934 Esas, 2019/2014 Karar sayılı “istinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanığın... ve ...’a yönelik kasten yaralama eylemlerinden mahkumiyetine dair” dair hükümlerinin tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanık müdafii ile katılanlar vekilinin yerinde görülmeyen temyiz sebeplerinin reddiyle, CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “... 9. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.05.2021 gününde oy birliğiyle karar verildi.
