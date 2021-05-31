@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/8508 E. , 2021/4558 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Beraat
+
+Sanık hakkında 213 sayılı VUK'nin 367. maddesi gereğince dava şartı olan mütalaanın “2006 ve 2007 takvim yıllarında sahte fatura kullanma” suçuna ilişkin olmasına karşın, Tuzla Cumhuriyet Başsavcılığı'nın 15/12/2011 tarih ve 2011/3004 Esas sayılı iddianamesi ile vergi incelemesi ve mütalaa konusu yapılmayan “sahte fatura düzenleme” suçundan dava açılması yasaya aykırı ise de, zamanaşımının olumsuz bir muhakeme şartı olarak kovuşturmaya engel olduğu anlaşılmakla; sanığa yüklenen suçların Kanun’daki cezalarının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi gereğince DÜŞMESİNE, 31/05/2021 tarihinde oy birliğiyle karar verildi.
