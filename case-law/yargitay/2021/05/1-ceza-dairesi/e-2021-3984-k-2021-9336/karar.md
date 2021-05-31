@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2021/3984 E. , 2021/9336 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten yaralama
+HÜKÜMLER :1)Sanık hakkında kasten yaralama suçundan açılan davanın uzlaşma nedeniyle düşürülmesine dair; Sorgun Asliye Ceza Mahkemesinin 31/01/2018 gün ve 2017/69 Esas, 2018/70 Karar sayılı kararı
+2) İstinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanığın kasten yaralama suçundan mahkumiyetine dair; ... Bölge Adliye Mahkemesi 2. Ceza Dairesinin 18/10/2019 gün ve 2018/1304 Esas, 2020/2097 Karar sayılı kararı ... Bölge Adliye Mahkemesi 2. Ceza Dairesinin 18.10.2019 gün ve 2018/1304 Esas, 2020/2097 Karar sayılı kararının sanık tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Sanık hakkında TCK’nin 86/2, 53. maddeleri gereğince cezalandırılması talebiyle açılan kamu davasının ilk derece mahkemesince uzlaşma nedeniyle düşürülmesine, ... Bölge Adliye Mahkemesi 2. Ceza Dairesi tarafından sanığın TCK’nin 86/1, 87/3 maddeleri gereğince mahkumiyetine karar verildiği, Ceza Genel Kurulunun 20.03.2018 tarihli, 2018/11-38 Esas ve 2018/113 Karar sayılı kararı uyarınca yerel mahkemece verilen beraat kararı istinaf mercii tarafından mahkumiyet kararı verilerek hüküm türü değiştirildiğinden kararın temyiz kanun yoluna tabi olduğu belirlenerek yapılan incelemede; ... Bölge Adliye Mahkemesi 2. Ceza Dairesinin 18.10.2019 gün ve 2018/1304 Esas, 2020/2097 Karar sayılı “istinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanığın kasten yaralama suçundan mahkumiyetine dair” kararına yönelik sanığın temyiz dilekçesinde 5271 sayılı CMK'nin 294/2. maddesine göre hükmün hukuki yönüne ilişkin temyiz nedeni bildirilmediği anlaşıldığından; temyiz talebinin 5271 sayılı CMK’nin 298/1. maddesi gereğince istem gibi REDDİNE,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/2. maddesi gereğince “Sorgun Asliye Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.05.2021 gününde oy birliğiyle karar verildi.
