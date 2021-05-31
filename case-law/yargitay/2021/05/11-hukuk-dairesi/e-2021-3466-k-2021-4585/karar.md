@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2021/3466 E. , 2021/4585 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Konya 3. Asliye Hukuk Mahkemesince verilen 25.10.2018 gün ve 2016/631-2018/532 sayılı hükmün Yargıtayca incelenmesinin davacı vekili ve davalı ...Üntar İlaç. Bil. Tar. Mak. San. Tic. Ltd. Şti. vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın yapılan tetkikinde; davanın 2013/635 esas numarası ile 26.12.2013 tarihinde açıldığı, 09.09.2014 tarihinde aynı mahkemenin 2013/538 esas sayılı dosyası ile birleştirilmesine karar verildiği, bu kez yargılama sırasında 13.10.2016 tarihinde tefrik kararı verilerek dosyanın 2016/631 esas numarasına kaydının yapılıp bu esas numarası üzerine yargılamanın bitirilip sonuçlandırıldığı anlaşılmaktadır.
+5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkındaki Kanun'un 25 ve geçici 2'nci maddeleri uyarınca kurulan ve yargı çevreleri belirlenen Bölge Adliye Mahkemeleri, 20.07.2016 tarihinde göreve başlamış olup, mahkemece verilen nihai nitelikteki kararın Bölge Adliye Mahkemelerinin faaliyete geçtiği tarihten sonra verildiği ve öncesinde dosyanın Yargıtay temyiz incelemesinden de geçmediği açıktır. Belirtilen sebeple, mahkemece verilen 25.10.2018 tarihli kararın istinaf incelemesi için ilgili Bölge Adliye Mahkemesine gönderilmek üzere İlk Derece Mahkemesine geri çevrilmesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, kanun yolu değerlendirmesi yapılmak üzere dosyanın mahalline İADESİNE, 31.05.2021 tarihinde oybirliğiyle karar verildi.
