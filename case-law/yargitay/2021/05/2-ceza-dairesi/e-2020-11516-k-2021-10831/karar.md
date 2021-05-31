@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2020/11516 E. , 2021/10831 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-Müştekinin ikametinin önünde bulunan aracının 13.05.2015 te çalınması üzerine başlatılan soruşturma kapsamında 18.05.2015 tarihinde suça konu araç üzerinde sahte trafik belgesi, muayene belgesi, sigorta poliçesi, taksi çalışma ruhsatnamesi, mesleki yeterlilik belgesi ile yakalanan sanığın üzerine atılı suçu kabul etmeyerek kolluk aşamasında cezaevinden tanıdığı ... veya ...isimli şahsın tanıştırdığı ... isimli kişinin kiralık taksi verdiğini ve belgelerini kendisinin çıkaracağını ifade etmesi üzerine suça konu aracı kiraladığını, belgeleri de onun düzenlediğini ifade ettiği, duruşmada da benzer beyan ile ... ... isimli kişiden suça konu aracı kiraladığını ifade ettiğinin anlaşılması karşısında; sanığın beyanlarında geçen kişinin ayrıntılı kimlik ve adres bilgilerinin sanıktan sorulması neticesinde sanığın beyanlarında geçtiği hali ile ilgili ... veya ...isimli kişinin araştırılarak tespiti halinde tanık sıfatıyla olaya ilişkin bilgisinin sorulması ile tüm araştırma sonucuna göre sanığın eyleminin hırsızlık suçu veya suç eşyasının satın alınması veya kabul edilmesi suçunu oluşturup oluşturmadığının değerlendirilerek sonucuna göre karar verilmesi gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde suç eşyasının satın alınması veya kabul edilmesi suçundan hüküm kurulması,
+2- Kabule göre de;
+24/10/2019 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun'un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanığın eylemine uyan TCK'nın 165/1. maddesinde düzenlenen suçun uzlaşma kapsamına alındığı nazara alınarak, uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, bozma sonrası kurulacak hükümde 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, 31.05.2021 tarihinde oybirliğiyle karar verildi.
