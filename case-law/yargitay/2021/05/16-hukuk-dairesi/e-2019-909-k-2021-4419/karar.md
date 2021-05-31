@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2019/909 E. , 2021/4419 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., İlçesi ... Mahallesi çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmaz bölümünün, adına kayıtlı 111 ada 23 ve 26 parsel sayılı taşınmazların devamı niteliğinde olduğunu ileri sürerek, dava konusu taşınmaz bölümünün bu taşınmazlara eklenmek suretiyle adına tescili istemiyle, Hazine ve ... aleyhine dava açmış ve yargılama sırasında davasını ...' na da yöneltmiştir. Mahkemece, usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, 14.05.2015 tarihli teknik bilirkişi raporunda belirtilen ve eki krokide kırmızı renge boyalı alan olarak (A) harfi ile gösterilen 202,94 metrekarelik alanın davacı adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davacı ..., davalı Hazine vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı fazla yatırılan bakiye temyiz karar harcının temyiz eden davacıya iadesine, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 31.05.2021 gününde oybirliği ile karar verildi.
