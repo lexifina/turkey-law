@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2020/4111 E. , 2021/4600 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 1. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 20.11.2019 tarih ve 2019/104-2019/913 sayılı kararın Yargıtay'ca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, taraflar arasında ticari ilişki bulunduğunu, cari hesap borcunun ödenmemesi üzerine icra takibi başlatıldığını, davalının haksız olarak takibe itiraz ettiğini ileri sürerek, itirazın iptalini ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı ile 10.12.2013 tarihli sözleşme ile davalı şirkete ait fabrikada şebeke suyundan imalat kullanım suyu temini işini üstlendiğini, sistemin kurulduğu günden beri tam randımanla çalışmadığını, 10.03.2014 tarihinde davacıya ihtarname gönderilerek kurulan sistemin tam çalışması sağlanana dek ödeme yapılmayacağının davacıya bildirildiğini, davalının temerrüde düşürülmediğini, gecikme zammı ve faiz talep edilemeyeceğini belirterek, davanın reddini ve kötüniyet tazminatına karar verilmesini talep etmiştir.
+Mahkemece bozmaya uyularak yapılan yargılamaya, bilirkişi raporu ve tüm dosya kapsamına göre; dava konusu alacağın temelinin davacının davalıya cihaz satımından kaynaklandığı, davalı tarafın cihazın arızalı olduğu iddiası ile borcu ödemediği, cihazın arızalı olarak kabul edilemeyeceği, davalının 5.705 TL borçlu olduğu gerekçesiyle davanın kısmen kabulüne, itirazın kısmen iptaline ve icra inkar tazminatına karar verilmiştir.
+Karar davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 292,30 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 31.05.2021 tarihinde oybirliğiyle karar verildi.
