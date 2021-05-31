@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2020/7745 E. , 2021/7295 K.
+
+"İçtihat Metni"Mahkemesi : İzmir 9. İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı, davalı ve feri müdahil Kurum vekilleri tarafından istinaf yoluna başvurulması üzerine, İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesince davalı vekilinin istinaf başvurusunun esastan reddine, fer'i müdahil SGK Başkanlığının istinaf başvurusunun kabulüyle ilk derece mahkemesi kararının kaldırılmasına davanın kısmen kabulüne karar verilmiştir.
+İzmir Bölge Adliye Mahkemesi 10.Hukuk Dairesince verilen kararın davalı ve fer'i müdahil Kurum vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki kayıt ve belgelerin incelenmesinde; 13.06.2016 tarihinde açılan eldeki davaya ilişkin olarak, davacının 01.07.2012 ile 11.12.2015 tarihleri arasında davalıya ait işverenlik nezdindeki eksik bildirilen çalışmalarının tespitini istediği, davacının yargılama aşamasında 09.05.2017 tarihinde 5992368 varide no’lu dilekçe ile davaya konu talepleri yönünden Kuruma başvuruda bulunduğu anlaşılmakla, davacının 09.05.2017 tarihli şikayet dilekçesine ilişkin olarak Kurumca bir tahkikat yapılıp yapılmadığı Kurumdan sorulmak suretiyle, mevcut olması halinde, ilgili bilgi ve belgelerin ikmal edilerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 31.05.2021 gününde oybirliğiyle karar verildi.
