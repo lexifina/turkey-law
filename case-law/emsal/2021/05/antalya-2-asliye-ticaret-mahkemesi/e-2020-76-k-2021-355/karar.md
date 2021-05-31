@@ -1,0 +1,35 @@
+T.C.
+ANTALYA
+2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2020/76 Esas
+KARAR NO : 2021/355
+DAVA : İtirazın İptali (Bankacılık İşlemlerinden Kaynaklanan)
+DAVA TARİHİ : 06/02/2020
+KARAR TARİHİ : 31/05/2021
+
+Mahkememizde görülmekte bulunan İtirazın İptali (Bankacılık İşlemlerinden Kaynaklanan) davasının yapılan açık yargılamasının sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle: Müvekkili banka ile davalı borçlu ... LTD. ŞTİ arasında imzalanan ... tarihli kredi çerçeve sözleşmesinin diğer davalı ...’nin de müşterek borçlu müteselsil kefil sıfatıyla imzaladığını ve ... .-TL için kefalet verdiğini; kullandırılan kredinin geri ödemesinin yapılmaması üzerine hesa- bın ... tarihinde kat edilip kat tarihi itibarıyla belirlenen ....-TL nin öden- mesi için gönderilen kat ihtarnamesi ile borcun 1 gün içinde ödenmesinin istendiğini, öden- memesi üzerine icra takibine girişildiğini, davalıların sözleşmedeki imzalarını da inkar etmek suretiyle takibe itiraz ettiklerini, imzaların şirket yetkilisi ve kefil sıfatıyla ... ta- rafından imzalandığını belirterek itirazın iptaline ve tazminata hükmedilmesini talep etmiştir.
+Yapılan tebligata rağmen davalılar duruşmaya katılmadığı gibi herhangi bir cevap dilekçesi de sunmamışlardır.
+İcra dosyası incelendiğinde: Davacı banka tarafından ... tarihinde davalı borçlular ... LTD. ŞTİ ve ... ile diğer dava dışı bir kısım borçlu hakkında genel haciz yoluyla girişilen icra takibinde ....-TL si asıl alacak, ...-TL si faiz olmak üzere toplam ....-TL alacak için takibe girişildiği, girişilen takibe davalı- ların borca ve fer’ileri ile takibe dayanak belgedeki imzalara yaptıkları itiraz üzerine takibin durduğu görülmüştür.
+Mahkememizce dosya bankacı bilirkişiye tevdi edilmiş, alınan raporda özetle: Dava- cı banka ile davalılardan ... LTD. ŞTİ arasında ... tarihinde ....-TL limitli genel kredi sözleşmesi imzalandığı, sözleşmeyi diğer davacı ...’nin müş- terek borçlu müteselsil kefil sıfatıyla imzaladığı, kefaletin kanunun aradığı şartları taşıdığı, davacı banka tarafından borçlu şirket ve davalı kefile ... tarihli hesap kat ihtarna- mesi gönderildiği, bilinen adreslerine çıkarılan tebligatın ... tarihinde iade edildiği, bankanın kat ihtarından sonra kredileri kesmeyerek akdi ilişki içinde tahsilat yapmaya devam ettiği, bu durumda temerrüd tarihinin ihtarnamede belirtilen ödeme tarihi değil, takip tarihi olarak ele alınması gerektiği, bankanın her ne kadar akdi faiz oranın %38, temerrüd faiz ora- nını ise %57 üzerinden uygulama girişimi söz konusuysa da fiilen uyguladığı akdi faiz oranı- nın %20,66 olduğu, %50 fazlası olan %31 oranının ise temerrüd faizi olabileceği bankanın takibinde gider vergisi talep etmediği, buna göre takip tarihi itibarıyla banka alacağının ....-TL si asıl alacak, ....-TL si işlemiş faiz olmak üzere ....-TL ola- cağı ve takip tarihinden itibaren uygulanması gereken temerrüd faizi oranın da %31 olacağı belirtilmiş ayrıca davacı bankanın takip tarihinden sonra ve fakat dava tarihinden önce bu kredi borcu ile ilgili tahsilat yaptığı, yaptığı tahsilatların faizi ile birlikte mahsubu halinde ... dava tarihi itibarıyla talep edebileceği asıl alacak miktarının ...lemiş faizinin ....-TL olmak üzere ....-TL olacağı, dava tarihinden sonra da tahsilat yapıldığı belirtilmiştir.
+Mahkememizce yapılan değerlendirmede: Davalılar her ne kadar dayanak kredi sözleşmesindeki imzayı da inkar etmişseler de bu itirazları daha önce hesap kat ihtarına teb- liği üzerine süresinde bir itirazda bulunmamaları karşısında sonuca etkili değildir. Bu yüzden ayrıca imza incelemesine gidilmemiştir.
+Taraflar arasındaki sözleşmenin 2.4.maddesinde temerrüd halinde TCMB’ye bildiri- len en yüksek cari akdi faiz oranının %50’sinin temerrüd faizi olarak uygulanacağının belir- tildiği, bankanın Merkez Bankasına bildirdiği en yüksek cari faiz oranının %38 olduğu ancak bankanın fiilen uyguladığı akdi faiz oranının %20,66 olduğu bilirkişi raporundan anlaşıl- maktadır. Davacı bu faiz oranına itiraz etmekte ise de önemli olan bankanın Merkez Bankası- na bildirdiği miktar değil, fiilen uyguladığı miktar olduğundan bilirkişi raporuna bu yönden yapılan itiraz mahkememizce yerinde bulunmamıştır. Davacı bankanın temerrüd tarihinin hesap kat ihtarının tebliğ tarihi itibarıyla belirlenmesi gerektiğine ilişkin itirazı da mahkeme- mizce alınan bilirkişi raporunda davacı bankanın sanki hesabı kat etmemiş gibi akdi ilişki içinde tahsilat yapmaya devam ettiğinin anlaşılması karşısında bu itiraz da yerinde bulunma- mıştır.
+Bilirkişi tarafından bankanın takip tarihinden sonra yaptığı tahsilatlar mahsup edil- mek suretiyle yeni bir hesaplama yapılmış ise de davanın itiraza bağlı olması, bu tahsilatların davacının beyanına göre kredi garanti fonundan yapılan tahsilatlar olması karşısında mah- kememizce alacak miktarının belirlenmesinde hükme esas alınmamıştır. Bu durumda bilirki- şi raporuna göre aşağıdaki şekilde davanın kısmen kabulüne karar vermek germiştir.
+H Ü K Ü M : Gerekçesi yukarıda açıklandığı üzere,
+Davanın kısmen kabulü ile;
+Davacı banka tarafından davalı borçlular hakkında Antalya ... İcra Müdürlüğünün ... esas sayılı dosyası yönünden girişilen takibe davalıların yaptığı itirazın kısmen iptali ile takibin ....-TL asıl alacak, ....-TL işlemiş faiz olmak üzere ....-TL üzerinden ve asıl alacağa takip tarihinden itibaren %31 oranında temerrüt faizi uygulanmak suretiyle ve takipte belirtilen diğer şartlarla takibin aynen devamına, fazlaya dair talebin reddine,
+Alacağın likit, itirazın haksız bulunması ve davacının talebi gözetilerek asıl alacağın %20'si oranındaki ....-TL tazminatın davalılardan alınarak davacıya verilmesine,
+Arabuluculuğa ilişkin dava şartı nedeniyle Adalet Bakanlığı Bütçesinden ödenen ....-TL yargılama giderinin 6325 Sayılı Hukuk Uyuşmazlıklarında Arabuluculuk K.nun 18/a-13 maddesi gereğince davada kabul ve reddedilen miktar dikkate alınarak ....- TL'sinin davalıdan, ....-TL'sinin davacıdan alınarak hazineye irat KAYDEDİLMESİNE,
+Alınması gerekli ....-TL harçtan, peşin olarak alınan ....-TL harcın mahsubu ile kalan ....-TL harcın davalıdan ALINMASINA,
+Davacı tarafça yapılan dava ilk masrafı ....-TL, tebligat masrafı ....-TL, bilir- kişi ücreti ....-TL, olmak üzere toplam ...-TL yargılama masrafının davada kabul ve reddedilen miktar dikkate alınarak hesaplanan ...-TL ve mahkememizde peşin olarak alınan harç gideri ....-TL olmak üzere toplam ....-TL'nin davalıdan alınarak davacıya VERİLMESİNE, fazlasının davacı üzerinde BIRAKILMASINA,
+Davacı tarafça yatırılan gider avansından arta kalanının karar kesinleştiğinde talebi halinde davacıya İADE EDİLMESİNE,
+Avukatlık Asgari Ücret tarifesi uyarınca davada kabul edilen miktar dikkate alınarak hesap edilen ....-TL vekâlet ücretinin davalıdan alınarak davacı tarafa VERİLMESİ- NE,
+Dair, davacı vekilinin yüzüne karşı davalı tarafın yokluğunda HMK'nun 345 maddesi uyarınca gerekçeli kararın taraflara tebliğinden itibaren iki haftalık süre içinde Antalya Bölge Adliye Mahkemesi ilgili hukuk dairesinde istinaf kanun yoluna açık olmak üzere verilen karar açıkça okunup usulünce anlatıldı.31/05/2021
+
+Katip ...
+~e-imzalı~
+
+Hakim ...
+~e-imzalı~
