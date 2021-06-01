@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 19. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 19. Hukuk Dairesi",
+  "esas_no": "2021/1329",
+  "karar_no": "2021/1089",
+  "decision_date": "2021-06-01",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=657443700",
+  "source_id": "657443700",
+  "source_sha256": "37b77e6c7263152a135f0008df82309d96af63d078a9350c5ea5f618b52615f3",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:657443700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
