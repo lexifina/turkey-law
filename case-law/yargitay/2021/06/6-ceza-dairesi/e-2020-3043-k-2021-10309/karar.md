@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2020/3043 E. , 2021/10309 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hukuki alacağın tahsili amacıyla tehdit
+HÜKÜMLER : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-)Sanıklar ... ve ... hakkında kurulan hükümlere ve sanık ... hakkında kurulan beraat hükmüne yönelik incelemede:
+Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye ve takdire göre, katılanlar vekilinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun ve takdire dayalı bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+II-)Sanık ... hakkında kurulan hükme yönelik incelemede:
+1-Oluş ve dosya içeriğine göre; parasını tahsil edebilmek amacıyla tehditte bulunan sanığın eyleminin 5237 sayılı Yasanın 150/1. delaletiyle 106/1-1. maddesindeki tehdit suçunu oluşturduğu, 24.11.2016 tarihinde kabul edilen 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi gereğince suçun uzlaşma kapsamında kaldığı gözetilerek, taraflara usulünce uzlaşma önerisinde bulunularak sonucuna göre işlem yapılmasında zorunluluk bulunması,
+2-Sanık hakkında tekerrüre esas alınan Bozdoğan Asliye Ceza Mahkemesinin 11/06/2014 tarih 2013/218 ve 2014/124 Esas-Karar sayılı ilamındaki mahkumiyetin, 5237 sayılı TCK'nın 157/1. maddesinde düzenlenen dolandırıcılık suçuna ilişkin olması ve hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 157/1. maddesinde tanımı yapılan dolandırıcılık suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilip hakkında bahsedilen ilamın esas alınarak TCK'nın 58. maddesinin uygulanıp uygulanmayacağının belirlenmesi zorunluluğu,
+Bozmayı gerektirmiş, katılanlar vekilinin ve sanık ... ... müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenlerle değişik gerekçe ile tebliğnameye uygun olarak BOZULMASINA, 01.06.2021 tarihinde oy birliği ile karar verildi.
