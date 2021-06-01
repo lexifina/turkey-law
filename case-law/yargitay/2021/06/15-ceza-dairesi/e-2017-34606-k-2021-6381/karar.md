@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2017/34606 E. , 2021/6381 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ :Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM :TCK 204/1,62,53, TCK 158/1-f-son,62,52,53 md mahkumiyet
+
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık hakkında verilen mahkumiyet hükümleri sanık müdafi tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın suça konu Vakıfbank ...Şubesine ait ... seri numaralı 34.300 TL bedelli 02.02.2012 tarihli tamamen sahte oluşturulmuş çeki bu özeliğini bilerek faktoring sözleşmesi karşılığında katılan kuruluşa verip bedelini alarak resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işlediği iddia olunan olayda; sanığın alkollü içki satışı yaptığı dükkanlarının kendi üzerine kayıtlı olduğu ancak davaya konu çeki eşinin daha önce de mal satmış olduğu kişiye sattığı mal karşılığında teslim aldığını beyan etmesi ve eşinin konu ile ilgili beyanının alınmamış olması, 09.09.2011 tarihli dosya arasında bulunan fatura karşılığı sattıkları görünen malları hangi adrese kime teslimini yaptıklarının ve bu adresteki kişilerin araştırılmaması karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından sanığın eşi olan ...nun daha önce mal sattığı kişinin kim olduğu, malların nereye tesliminin sağlandığı da dahil sorularak konu ile ilgili beyanının alınması, malların teslim edildiği adresin ve kişilerin araştırılmasından sonra sanığın kastı ve hukuki durumunu tayin ve takdir edilerek akabinde hüküm kurulması gerekirken eksik inceleme ve araştırma ile hükümlerin kurulması,
+Kanuna aykırı olup, sanık müdafinin sübuta dair temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 01/06/2021 tarihinde oybirliğiyle karar verildi.
