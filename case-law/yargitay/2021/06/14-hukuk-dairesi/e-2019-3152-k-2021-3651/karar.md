@@ -1,0 +1,8 @@
+14. Hukuk Dairesi 2019/3152 E. , 2021/3651 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 2. Hukuk Dairesi
+
+Davacı vekili tarafından, davalılar aleyhine 07/04/2016 tarihinde verilen dilekçeyle tapu iptali ve tescil, ikinci kademede tazminat talep edilmesi üzerine yapılan duruşma sonunda; davanın kısmen kabulüne dair verilen 25/01/2018 tarihli hükmün istinaf yoluyla incelenmesi davacı vekili tarafından talep edilmiştir. ... Bölge Adliye Mahkemesi 2. Hukuk Dairesince istinaf talebinin esastan reddine dair verilen kararın Yargıtayca duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle tayin olunan 01/06/2021 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... geldi. Karşı taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içeriğindeki tüm kağıtlar incelenerek gereği düşünüldü.
+
+KARAR
+Yapılan yargılamaya, toplanan delillere, dosya içeriğine, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, 3.050,00TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalı ...'ya verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesi Dairesine GÖNDERİLMESİNE, 01/06/2021 tarihinde oy birliği ile karar verildi.
