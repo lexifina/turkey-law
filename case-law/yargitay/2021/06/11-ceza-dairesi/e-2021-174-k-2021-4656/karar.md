@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/174 E. , 2021/4656 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Sanık ... hakkında ... Cumhuriyet Başsavcılığının 18.02.2010 tarihli, 2010/114 Esas sayılı iddianamesi ile resmi belgede sahtecilik ve dolandırıcılık suçlarından kamu davası açıldığı, ... Asliye Ceza Mahkemesinin 08.07.2010 tarihli, 2010/54 Esas, 2010/185 Karar sayılı ilamı ile sanığın dolandırıcılık suçundan beraatine, resmi belgede sahtecilik suçundan ise mahkumiyetine karar verildiği, Cumhuriyet savcısının sanık ... hakkında dolandırıcılık suçundan verilen beraat hükmüne yönelik temyizi üzerine Dairemizin 23.12.2014 tarihli, 2013/814 Esas, 2014/2251 Karar sayılı kararı ile Ağır Ceza Mahkemesine görevsizlik kararı verilmesi gerektiğinden bahisle kararın bozulduğu, bozma üzerine yapılan yargılamada ... Asliye Ceza Mahkemesinin 20.03.2015 tarihli, 2015/51 Esas, 2015/366 Karar sayılı ilamı ile görevsizlik kararı verilerek dosyanın Ağır Ceza Mahkemesine gönderildiği, ... 1. Ağır Ceza Mahkemesi tarafından, sanık ...’nın üzerine atılı dolandırıcılık suçu ile sınırlı olarak karar verilmesi gerekirken, daha önce ... Asliye Ceza Mahkemesinin 08.07.2010 tarihli, 2010/54 Esas, 2010/185 Karar sayılı ilamı ile sanığın mahkumiyetine karar verilen ve temyiz edilmeksizin kesinleşen resmi belgede sahtecilik suçu yönünden verilen hükmün HUKUKEN YOK HÜKMÜNDE olduğu ve temyizi kabil hüküm niteliğinde bulunmadığı anlaşıldığından dosyanın mahalline İADESİNE, 01.06.2021 tarihinde oy birliği ile karar verildi.
