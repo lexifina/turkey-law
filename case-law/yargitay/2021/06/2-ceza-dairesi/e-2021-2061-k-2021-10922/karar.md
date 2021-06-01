@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2021/2061 E. , 2021/10922 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü:
+Sanık ...’ın duruşmada bildirdiği adrese ... şerhli olarak yapılan gerekçeli karar tebliğinin usulsüz olduğunun anlaşılması karşısında, sanığın bilinen en son adresi olan adresine gerekçeli kararın tebliğe çıkartılması, (bu adresin halen ... adresi olması halinde, ... şerhsiz olarak tabligatın yapılarak) bu adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde ise sanığın adres kayıt sisteminde bulunan yerleşim yeri adresi (... adresi) belirlenerek gerekçeli kararın bu adrese tebliği ile buna ilişkin tebliğ evrakı ile birlikte, verilmesi halinde temyiz dilekçesi de eklenerek ve bu hususta ek tebliğname düzenlenerek;
+Ayrıca katılanın temyiz isteminin, sanık ... hakkında iş yeri dokunulmazlığının ihlali suçundan verilen hükmün açıklanmasının geri bırakılmasına dair kararı ve hırsızlık suçundan verilen mahkumiyet kararını da kapsadığı halde, bu suçlar yönünden verilen kararlara ilişkin tebliğnamede görüş belirtilmediği anlaşıldığından, sanık ... hakkında iş yeri dokunulmazlığının ihlali suçundan verilen hükmün açıklanmasının geri bırakılmasına dair karara ve hırsızlık suçundan verilen mahkumiyet kararına yönelik katılanın temyiz istemi ile ilgili ek tebliğname düzenlenerek Dairemize gönderilmesi için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE, 01/06/2021 gününde oy birliğiyle karar verildi.
