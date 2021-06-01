@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2020/5779 E. , 2021/7115 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Beraat, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın yetkilisi olduğu ... Hazır Beton firmasına ait işletme sahasında yapılan marker denetiminde; yağ tankı ile yanında akaryakıt pompası olduğu, yağ tankından şirkete ait ... plakalı çekicinin yakıt deposuna aktarım yapıldığının tespiti üzerine Aksaray Cumhuriyet Başsavcılığınca gecikmesinde sakınca bulunan hal kapsamında verilen yazılı arama emri ile iş yerinde yapılan aramada yağ tanklarında 3800 litre ürünün ele geçirildiği, 04/05/2015 tarihli Tübitak Mam Raporunda incelenen numunenin mineral yağ, bitkisel yağ ve motorin karşımından oluştuğunun belirtildiği, sanığın savunmasında; tanklarda bulunan madeni yağı üretimin yanı sıra yakıt sarfiyatını düşürmek maksadıyla şirkete ait araçlarda kullandıklarını, tanklardaki yağa motorin karıştırmadıklarını, eylemin suç olduğunu bilmediğini belirttiği olayda, miktar itibariyle de ticari mahiyette olan dava konusu marker uygulamasına tabi motorin karışımlı akaryakıtın ticari maksatla kullanıldığının sabit olduğu, bu haliyle sanığın eyleminin 6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 11/son maddesi yollamasıyla aynı Yasanın 3/5. maddesi uyarınca temel ceza belirlendikten sonra 3/10. madde ve fıkrası gereğince uygulama yapılması gerekliği gözetilmeden yazılı şekilde dosya kapsamına uygun düşmeyen gerekçe ile sanığın beraatine karar verilmesi;
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 01/06/2021 tarihinde oy birliğiyle karar verildi.
