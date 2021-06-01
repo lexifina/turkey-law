@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2018/3532 E. , 2021/6397 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ :Dolandırıcılık
+HÜKÜM : TCK'nın 157/1,52,53 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle dosya incelenerek gereği düşüldü;
+Hükmolunan ceza miktarlarına nazaran, sanık müdafiinin duruşmalı inceleme talebinin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 318. maddesi uyarınca reddine ve sanığın üzerine atılı dolandırıcılık suçunun uzlaştırma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna gönderildiği ancak taraflar arasında uzlaşma sağlanamadığı belirlenerek yapılan incelemede,
+Katılanı arayan bir erkek şahsın kendisini polis olarak tanıtıp katılanın banka hesabından terör örgütüne para aktarıldığını söyleyerek hesabında bulunan parayı vermiş oldukları hesaba yatırmasını istediği katılanın sanığın hesabına 27.000 TL gönderdiği, sanığın bu parayı hesabından çekerek dolandırıcılık suçunu işlediğinin iddia edildiği olayda; katılanın beyanı, sanığın tevil yollu ikrarı, olay tutanakları, güvenlik kamerası kayıtları, banka dekontları ve tüm dosya kapsamı birlikte değerlendirildiğinde; kimliği belirlenemeyen başka şahıs veya şahıslarla fikir ve eylem birliği içerisinde hareket eden sanığın eyleminin suç tarihinde 5237 sayılı TCK'nın 158/1-L maddesinin yürürlükte bulunmaması nedeniyle, sanık lehine olan aynı sayılı TCK'nın 157/1 maddesi kapsamında basit dolandırıcılık suçunu oluşturduğu ve uzlaşmanın da sağlanamadığı, sanığın dolandırıcılık suçunu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafinin kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 01/06/2021 tarihinde oybirliğiyle karar verildi.
