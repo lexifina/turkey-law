@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2020/3674 E. , 2021/8118 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasının reddine dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi davacı idare vekili tarafından verilen dilekçe ile istenilmiş; davalı vekili de temyize cevap dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 01/06/2021 günü aleyhine temyiz olunan davalı vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davacı idare vekilinin yokluğunda duruşmaya başlanarak davalı vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece bozma ilamına uyularak,verilen sürelere rağmen kamulaştırma bedeli davacı idarece depo edilmediğinden bahisle davanın reddine karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; tespit edilen fark kamulaştırma bedelinin verilen süre içerisinde depo edilmediğinden davanın reddine karar verilmiş ise de; Kamulaştırma Kanununun 10. maddesinin 8. fıkrasında mahkemece tespit edilen kamulaştırma bedeli için "...10 uncu maddeye göre mahkemece yapılacak davetiye ve ilanda belirtilen bankaya yatırılması ve yatırıldığına dair makbuzun ibraz edilmesi için idareye on beş gün süre verilir. Gereken hallerde bu süre bir defaya mahsus olmak üzere mahkemece uzatılabilir." ifadesi yer almakta olup, Yasada belirtilen on beş günlük süre yerine iki haftalık kesin süre verildiği gibi, ikinci kez süre verilmemesi nedeniyle Yasaya uygun verilmiş bir süre olmadığından, davacı idare vekiline tespit edilen kamulaştırma bedelinin depo edilmesi için on beş gün süre verilmesi, tespit edilen bedel bloke edilmez ise ikinci kez on beş günlük süre verilmesi gerektiği düşünülmeden, yazılı gerekçe ile davanın reddine karar verilmesi,
+Doğru görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenle, bozmanın niteliğine göre sair yönler incelenmeksizin HUMK'nun 428. maddesi gereğince BOZULMASINA, 01/06/2021 gününde oybirliğiyle karar verildi.
