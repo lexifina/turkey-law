@@ -1,0 +1,15 @@
+8. Ceza Dairesi 2020/10184 E. , 2021/15189 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 20.11.2020 tarih, 2019/2 Esas ve 2020/3 sayılı kararında da vurgulandığı üzere;
+7201 sayılı Tebligat Kanunu'nun 10/2. maddesinin, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsendiği, muhatabın bilinen en son adresine çıkartılan tebligatın iade edilmesi ve adres kayıt sistemindeki yerleşim yeri adresinin bilinen adresten farklı olması hâlinde; adres kayıt sistemindeki yerleşim yeri adresine “Mernis adresi” şerhi verilerek Tebligat Kanunu‘nun 21/2. maddesi uyarınca doğrudan tebligat çıkartılması yeterli olup, öncelikle bu adrese normal bir tebligat çıkartılması gerekmemektedir.
+İncelenen dosyada , sanığın bilinen son adresininin 25.04.2012 tarihli celsede beyan ettiği “Meydan Sokak Gül Apt. No:3-12 Antalya” olmasına karşın gıyabi hükmün bu adreslerden farklı olan iki ayrı adrese tebliğe çıkartıldığı ve tebligatların iade olmasına karşın MERNİS adresine usulüne uygun tebligat yapılmadığı, bu nedenle hükmün açıklanmasının geri bırakılmasına dair kararın kesinleştiğinden bahsedilemeyeceği, Yargıtay Ceza Genel Kurulu'nun 04.10.2018 tarihli ve 2017/8-952 Esas, 2018/403 sayılı kararında da açıklandığı üzere; verilen hükmün açıklanmasının geri bırakılması kararının kesinleşmemesi nedeniyle zamanaşımının durmayacağı ve denetim süresinin başlamayacağı, denetim süresi başlamadığı için de denetim süresi içerisinde kasıtlı bir suç işlendiğinden bahsedilemeyeceği ve açıklanması geri bırakılan hükmün açıklanma koşullarının bulunmadığı cihetle, yerel mahkemece verilen hükmün
+./..
+
+S/2
+
+açıklanmasına ilişkin kararın hukuki değerden yoksun olduğu, hukuki değerden yoksun olan mahkûmiyet kararının dava zamanaşımını kesmeyeceği, bu nedenle dava zamanaşımını kesen son işlemin, sanığın 25.04.2012 tarihli sorgusunun olduğu ve 5237 sayılı TCK'nın 66/1-e, maddesinde öngörülen 8 yıllık olağan dava zamanaşımının sorgu tarihinden inceleme tarihine kadar gerçekleştiği anlaşılmakla; sanığın temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nın 66/1-e ve CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 01.06.2021 tarihinde oybirliğiyle karar verildi .
