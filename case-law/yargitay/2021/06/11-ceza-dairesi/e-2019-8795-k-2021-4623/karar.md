@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2019/8795 E. , 2021/4623 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+5271 sayılı CMK’nin 231/8. fıkrası gereğince, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 06.01.2010 tarihinden deneme süresi içinde işlenen ikinci suçun işlendiği 02.05.2010 tarihine kadar dava zamanaşımı süresinin durduğu gözetilerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “resmi belgede sahtecilik ve dolandırıcılık” suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nin 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, yüklenen suç tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta 1412 sayılı CMUK'nin 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davaslarının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK'nin 102/4, 104/2 ve 5271 sayılı CMK'nin 223/8. maddeleri uyarınca DÜŞMESİNE, 01.06.2021 tarihinde oybirliğiyle karar verildi.
