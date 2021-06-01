@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/4131 E. , 2021/2549 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma, tehlikeli maddelerin izinsiz olarak bulundurulması veya el değiştirmesi, görevi yaptırmamak için direnme, 2911 sayılı Kanuna muhalefet suçlarından sanık ... hakkında yapılan yargılama sırasında; Diyarbakır 5. Ağır Ceza Mahkemesiyle İstanbul 22. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Diyarbakır 5. Ağır Ceza Mahkemesinin 2021/89 Esas sayılı davası ile İstanbul 22. Ağır Ceza Mahkemesinin 2019/523 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Diyarbakır 5. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, Diyarbakır 5. Ağır Ceza Mahkemesinin 08/03/2021 gün ve 2021/89 E. 2021/82 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/06/2021 tarihinde oy birliğiyle karar verildi.
