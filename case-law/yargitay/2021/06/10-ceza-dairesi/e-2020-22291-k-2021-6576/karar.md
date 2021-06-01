@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2020/22291 E. , 2021/6576 K.
+
+"İçtihat Metni"Mahkeme :...Bölge Adliye Mahkemesi 4. Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanık müdafii süresinde duruşma talebinde bulunmuş ise de; dosya kapsamı dikkate alınarak 5271 sayılı CMK'nın 299. maddesinin 1. fıkrası uyarınca takdiren duruşma talebinin reddine karar verilerek duruşmasız olarak yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin temyiz dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Hükme esas alınan, hakkında kullanmak için uyuşturucu madde bulundurma suçundan ayrı soruşturma yapılan ...'ta ele geçirilen maddelere ilişkin Adli Tıp Kurumu veya Kriminal Polis Laboratuvarından alınmış bir ekspertiz raporunun dosyada bulunmadığı anlaşılmakla; bu maddelerin "uyuşturucu madde niteliğini taşıyıp taşımadığına" ilişkin analiz raporunun aslı ya da onaylı suretlerinin dosya arasına konulması; ele geçirilen maddeye ilişkin analiz raporu yok ise, maddelerin Adli Emanetten temini ile "uyuşturucu madde niteliğini taşıyıp taşımadığına" ilişkin uzmanlık raporu aldırılarak, sanığa okunup diyeceklerinin sorulması ve sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken eksik araştırma ile hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde olup, İstanbul Bölge Adliye Mahkemesi 4. Ceza Dairesinin 02/11/2020 tarih, 2019/4436 esas ve 2020/2215 sayılı kararı hukuka aykırı bulunduğundan, 5271 sayılı CMK'nın 302/2. maddesi uyarınca diğer yönleri incelenmeksizin hükmün BOZULMASINA,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın İstanbul 5. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmesine 01/06/2021 tarihinde oy birliği ile karar verildi.
