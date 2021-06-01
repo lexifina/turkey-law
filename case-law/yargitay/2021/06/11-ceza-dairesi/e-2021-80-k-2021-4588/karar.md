@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/80 E. , 2021/4588 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Katılan vekilinin temyiz isteminin, sanık hakkında kurulan mahkûmiyet hükmü nedeniyle katılan lehine vekalet ücreti tayin edilmesi gerektiğine yönelik olduğu anlaşıldığından, vekâlet ücretiyle sınırlı olarak yapılan incelemede;
+Kendisini vekil ile temsil ettiren katılan lehine karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesine göre 3600-TL avukatlık ücretinden 09.03.2012 tarihli, hükmün açıklanmasının geri bırakılmasına ilişkin kararla verilen maktu vekalet ücreti mahsup edilerek ek vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi'ne göre hesap edilen 3600-TL maktu vekalet ücretinden, hükmün açıklanmasının geri bırakılması kararında hükmedilen 2400.00-TL maktu vekalet ücretinin mahsup edilmesi sonucunda, 1.200-TL maktu vekalet ücretinin sanıktan alınarak katılana verilmesine” ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 01.06.2021 tarihinde oy birliğiyle karar verildi.
