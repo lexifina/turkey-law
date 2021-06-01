@@ -1,0 +1,45 @@
+Danıştay 4. Daire Başkanlığı 2016/10842 E. , 2021/2857 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+DÖRDÜNCÜ DAİRE
+Esas No : 2016/10842
+Karar No : 2021/2857
+
+TEMYİZ EDEN (DAVALI) : ...Vergi Dairesi Başkanlığı
+(...Vergi Dairesi Müdürlüğü)
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVACI) : ...
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : .... Vergi Mahkemesinin ...tarih ve E:..., K:...sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacının, 2008 ve 2009 yıllarına ilişkin olarak katma değer vergisi iade talebinin reddine dair işlemin iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: Vergi Mahkemesince verilen kararda; davacının katma değer vergisi iade isteminin süresinde yapılmadığına ilişkin kısım yönünden, söz konusu kısıtlamanın mülkiyet hakkının usuli şartlarla kısıtlanması anlamına geleceği ve bu şekliyle hukuka aykırı olduğu dolayısıyla işlemin bu kısmında ve yapı ruhsatının münhasıran kooperatif adına düzenlenmesi gerektiğinden bahisle reddedilen kısım yönünden ise söz konusu kısıtın açıkça düzenlenmemiş olduğu gerekçesiyle dava konusu işlemde hukuka uyarlık bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+TEMYİZ EDENİN İDDİALARI : Davalı idare tarafından, idarece yapılan işlemlerin hukuka uygun olduğu aksi yöndeki kararın bozulması gerektiği ileri sürülmektedir.
+KARŞI TARAFIN SAVUNMASI : Cevap verilmemiştir.
+TETKİK HÂKİMİ : ...
+DÜŞÜNCESİ : Temyiz isteminin kabulü gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dördüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+3065 sayılı KDV Kanunu'nun 29/2. maddesinde 'Bir vergilendirme döneminde indirilecek katma değer vergisi toplamı, mükellefin vergiye tâbi işlemleri dolayısıyla hesaplanan katma değer vergisi toplamından fazla olduğu takdirde, aradaki fark sonraki dönemlere devrolunur ve iade edilmez. Şu kadar ki, 28 inci madde uyarınca Bakanlar Kurulu tarafından vergi nispeti indirilen teslim ve hizmetlerle ilgili olup teslim ve hizmetin gerçekleştiği vergilendirme döneminde indirilemeyen ve tutarı Bakanlar Kurulunca tespit edilecek sınırı aşan vergi, bu mükelleflerin vergi ve sosyal sigorta prim borçları ile genel ve katma bütçeli idareler ile belediyelere olan borçlarına ya da döner sermayeli kuruluşlar ile sermayesinin % 51'i veya daha fazlası kamuya ait olan veya özelleştirme kapsamında bulunan işletmeler ile organize sanayi bölgelerinden temin ettikleri mal ve hizmet bedellerine ilişkin borçlarına mahsuben ödenir.Yılı içinde mahsuben iade edilemeyen vergi izleyen yıl içinde talep edilmesi şartıyla nakden veya mükellefin yukarıda sayılan borçlarına mahsuben iade edilir. Bakanlar Kurulu, vergi nispeti indirilen mal ve hizmet grupları ile sektörler itibarıyla, iade hakkını kısmen veya tamamen ya da amortismana tabi iktisadi kıymetler dolayısıyla yüklenilen katma değer vergisi ile sınırlı olmak üzere kaldırmaya; Maliye Bakanlığı, bu fıkranın uygulanmasına ilişkin usul ve esasları belirlemeye yetkilidir.' düzenlemesine yer verilmiştir.
+Buna göre; iade talebinin süre kısıtı kanunla konulmuş olup söz konusu kısıt tüm taraflar için bağlayıcı olmakla birlikte ilgili hükmün uygulanması suretiyle davacının 2008 yılına ilişkin talebinin reddine dair işlemde hukuka aykırılık görülmemiştir.
+Kararın 2009 yılına ilişkin kısmına yönelik temyiz istemine gelince;
+3065 sayılı Katma Değer Vergisi Kanunu'nun 28.maddesinde "katma değer vergisi oranı, vergiye tabi herhangi bir işlem için %10'dur. Bakanlar Kurulu bu oranı dört katına kadar arttırmaya, %1'e kadar indirmeye, bu oranlar dahilinde muhtelif mal ve hizmetler ile bazı malların perakende safhası için farklı vergi oranları tespit etmeye yetkilidir." 29/2.maddesinde ise "Bir vergilendirme döneminde indirilecek katma değer vergisi toplamı, mükellefin vergiye tabi işlemleri dolayısıyla hesaplanan katma değer vergisi toplamından fazla olduğu takdirde, aradaki fark sonraki dönemlere devrolunur ve iade edilmez...Yılı içinde mahsuben iade edilemeyen vergi nakden iade edilir. Maliye Bakanlığı bu fıkranın uygulanmasına ilişkin usul ve esasları tespit etmeye yetkilidir." hükümleri yer almıştır.
+Diğer taraftan, 3065 sayılı Kanunun 28.maddesinin verdiği yetkiye dayanılarak çıkarılan 2002/4480 sayılı Bakanlar Kurulu Kararı ile I sayılı listenin 12.sırasında yer alan konut yapı kooperatiflerine yapılan inşaat taahhüt işlerinde katma değer vergisi oranının %1 olarak belirlendiği ve 3065 sayılı Kanunun 29/2.maddesinden doğan duraksamaları gidermek üzere duyurulan ve olay tarihi,nde yürürlükte bulunan KDVK-5/2003-5 sayılı Katma Değer Vergisi Sirkülerinin "Giriş" başlıklı bölümünde yapılan "3065 sayılı katma değer vergisi istisnasından veya 2002/4480 sayılı Bakanlar Kurulu Kararı eki I sayılı listenin 12.sırasında yer alan indirimli oranda katma değer vergisi uygulamasından yararlanabilmek için inşaat ruhsatının münhasıran konut yapı kooperatifi adına düzenlenmiş olması gerekmektedir...İnşaat yapı ruhsatı münhasıran konut yapı kooperatifi adına düzenlenmemiş ise yapılan inşaat taahhüt işlerinin istisnadan veya indirimli oranda katma değer vergisinden yararlanması mümkün değildir" düzenlemesi, 07/05/2010 tarihinde yürürlüğe giren 56 No'lu Sirküler ve 08/08/2011 tarihinde yürürlüğe giren 60 No'lu Sirkülerle bir kısım ilavelerle aynı yönde tekrar edilmiştir.
+Türk Medeni Kanunu'nun; taşınmaz mülkiyetinin konusunu arazinin, tapu kütüğünde ayrı sayfalarda kaydedilen bağımsız ve sürekli haklar ile kat mülkiyetine geçilmiş bağımsız bölümlerin oluşturduğuna ilişkin 704. maddesi; malikin, hukuk düzeninin sınırları içinde o şey üzerinde dilediği gibi kullanma, yararlanma ve tasarrufta bulunmaya yetkili olduğuna ilişkin 683'üncü maddesi ve o şey yok edilmedikçe, zarara uğratılıp, yapısı değiştirilmedikçe ayrılmasına olanak bulunmayan bütünleyici parçalarına da malik olacağı yönündeki 684. maddesi ile arazi üzerindeki mülkiyetin, kullanılmasında yarar bulunduğu ölçüde arz katmanlarını da kapsayacağı ve bu mülkiyetin kapsamına, yasal sınırlamalar saklı kalmak üzere yapıların da gireceğine ilişkin 718. maddesi; arazi veya arsa üzerine inşaat yapma yetkisinin taşınmaz malikine tanındığını göstermektedir.
+3194 sayılı İmar Kanunu'nun 20. maddesi yapının, kendisine ait tapusu bulunan kimseler tarafından arazi, arsa veya parsellerde, imar planı, yönetmelik, ruhsat ve eklerine uygun olarak yapılabileceğini; 22. maddesi ise, yapı ruhsatı almak için başvurunun, yapı sahipleri veya kanuni vekilleri tarafından dilekçe ile yapılmasını öngördüğünden, inşaat ruhsatının da Türk Medeni Kanunu'nun taşınmaz malikini yetkili kıldığı tasarruf yetkisinin kapsamına girmesi nedeniyle taşınmaz maliki tarafından ve onun adına verilmesi olanaklıdır.
+Taşınmaz maliki herkese ve resmi mercilere karşı da ileri sürülebilecek, bu yönüyle mutlak haklardan olan bir ayni hakka sahip olmasına karşın; malike karşı yapı inşaı taahhüdünü içeren sözleşmenin kişisel hak yaratacağı ve müteahhidin, tapu sicil müdürlüğü veya belediye ve valiliklerde malik adına ve onun tanıdığı özel yetkiye dayanarak işlem yapabileceği açıktır. Bu nedenle arazi veya arsa maliki ile arsa payı karşılığı yapı taahhüdünü yüklenen kooperatifin bu taahhüdü, yaptığı ikinci bir sözleşme ile bir inşaat şirketi aracılığıyla yerine getirmesi halinde de yapının bütünü üzerindeki tasarruf yetkisi, arsa veya arazi malikinde kalacaktır. Arsa sahiplerinin onayı olmadıkça yapıdaki herhangi bir bağımsız bölümün veya yapının belli bölümlerinin kooperatif tüzel kişliği adına tesciline olanak kalmayacağından kooperatifin, ortaklarına mülkiyetini intikal ettirebileceği herhangi bir irtifak payının varlığından söz edilemeyecektir. Arsa payı karşılığı inşaat sözleşmesinin yerine getirilmemesinden dolayı sözleşmenin tarafları arasında çıkabilecek herhangi bir uyuşmazlık halinde kooperatif, ancak arsa üzerine inşa olunan yapı maliyetinden doğan alacaklarını talep edebilecektir.
+Yukarıda değinilen düzenlemeler uyarınca, indirimli oranda katma değer vergisi uygulanabilmesinin, inşaatın yapıldığı arsanın tapu sicilinde inşaat taahhüt hizmetini alan kooperatif tüzel kişiliği adına tescil edilmiş ve inşaat ruhsatının kooperatife verilmiş olması aranarak tesis edilen dava konusu işlemde yasaya aykırılık bulunmadığı sonucuna varıldığından, kararın belirtilen gerekçeyle kabulüne ilişkin mahkeme kararının bu kısmında da hukuka uyarlık görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Temyiz isteminin kabulüne,
+2. Temyize konu ...Vergi Mahkemesinin ...tarih ve E:..., K:...sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın anılan Vergi Mahkemesine gönderilmesine,
+4. 2577 sayılı İdari Yargılama Usulü Kanunu'nun (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen onbeş (15) gün içinde kararın düzeltilmesi yolu açık olmak üzere, 01/06/2021 tarihinde oybirliğiyle karar verildi.
