@@ -1,0 +1,16 @@
+1. Ceza Dairesi 2021/4205 E. , 2021/9464 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Kasten yaralama, görevi yaptırmamak için direnme, hakaret
+HÜKÜM : 1) Sanığın kasten yaralama, görevi yaptırmamak için direnme, hakaret suçlarından mahkumiyetine dair;Konya 7. Asliye Ceza Mahkemesinin 12/04/2019 gün ve 2019/150 Esas, 2019/384 Karar sayılı kararı
+2) İstinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanığın kasten yaralama, görevi yaptırmamak için direnme, hakaret suçlarından mahkumiyetine dair; Konya Bölge Adliye Mahkemesi 1. Ceza Dairesi'nin 25/12/2019 gün 2019/1866 Esas ve 2019/2586 Karar sayılı kararı Konya Bölge Adliye Mahkemesi 1. Ceza Dairesinin 25/12/2019 gün 2019/1866 Esas ve 2019/2586 Karar sayılı kararının sanık müdafi tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında kasten yaralama ve görevi yaptırmamak için direnme suçlarından verilen mahkumiyet hükümlerine yönelik temyiz sebeplerinin incelenmesinde;
+İlk derece mahkemesinin sanık hakkında TCK’nin 86/1, 62, 53. maddeleri gereği verdiği 10 ay hapis ve TCK'nin 265/1, 62, 53. maddeleri gereğince verdiği 5 ay hapis cezalarına dair kararın bölge adliye mahkemesince kaldırılarak, sanığın TCK’nin 86/1, 86/3-a, 62, 53. maddeleri gereği 1 yıl 3 ay hapis ve TCK'nin 265/1, 43/2, 62, 53. maddeleri gereğince verdiği 6 ay 7 gün hapis cezalarına mahkum edilmiş olması nedeniyle 5271 sayılı CMK’nin 286/2-b maddesi gereğince hükmün temyizi kabil kararlardan olduğu belirlenerek yapılan incelemede;
+Konya Bölge Adliye Mahkemesi 1. Ceza Dairesinin 25/12/2019 gün 2019/1866 Esas ve 2019/2586 Karar sayılı “istinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanığın mahkumiyetine” dair hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanık müdafinin yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA,
+2) Sanık hakkında hakaret suçundan verilen mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde;
+Kamu görevlisine hakaret suçu yönünden; karardan önce 24/10/2019 tarihinde yürürlüğe giren 7188 sayılı Kanun'un 29. maddesi ile değişik CMK'nın 286. maddesi gereğince, kamu görevlisine hakaret suçundan verilen hükmün temyiz edilebilir hale geldiği anlaşılmakla yapılan incelemede;
+Konya Bölge Adliye Mahkemesi 1. Ceza Dairesinin 25/12/2019 gün 2019/1866 Esas ve 2019/2586 Karar sayılı “istinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanığın mahkumiyetine” dair hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanık müdafinin yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Konya 7. Asliye Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Konya Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.06.2021 gününde oy birliğiyle karar verildi.
