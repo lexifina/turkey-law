@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2020/3166 E. , 2021/4438 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık ve ... Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre;
+20.12.2014 tarihinde saat 00.02 sıralarında sanığın sevk ve idaresindeki otomobil ile seyir halindeyken, direksiyon hakimiyetini kaybederek tek taraflı trafik kazasına sebebiyet verdiği, trafik kazası sonrası, saat 01.13'te yapılan ölçümde 0.24 promil alkollü olduğunun tespit edildiği olayda; 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Kanunun 19. maddesi ile değişik 2918 sayılı Karayolları Trafik Kanununun 48/7. maddesinde yer alan, ''... otomobil sürücüleri bakımından 0.50 promilin, diğer araç sürücüleri bakımından 0.20 promilin üzerinde alkollü olan sürücülerin trafik kazasına sebebiyet vermesi halinde, ayrıca Türk Ceza Kanununun ilgili hükümleri uygulanır'' şeklindeki düzenleme karşısında; trafik güvenliğini tehlikeye sokma suçunun unsurlarının oluşmadığı gözetilmeden, sanığın üzerine atılı suçtan beraati yerine mahkumiyetine dair hüküm tesisi,
+Kanuna aykırı olup, sanığın ve ... Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 01.06.2021 tarihinde oybirliğiyle karar verildi.
