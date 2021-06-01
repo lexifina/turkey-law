@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2020/3008 E. , 2021/10370 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlığa teşebbüs
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın eyleminin 765 sayılı TCK'nın 493/1, 62, 522 ve 5237 sayılı TCK'nın 142/1-b, 143/1, 35; 116/4, 119/1-c maddelerinde tanımlanan suçu oluşturduğu, eylemine uyan 765 sayılı TCK'nın 493/1-son, 62, 102/3, 104/2. maddelerinin ve hükümden sonra 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK'nın 6545 sayılı Yasayla yapılan değişiklikten önceki aynı suça uyan 142/1-b, 143/1, 35, 66/1-e, 67/4. maddelerinin ayrı ayrı ve bir bütün olarak uygulanması sonucu, anılan Yasanın 7/2, 5252 sayılı Yasa'nın 9/3. maddeleri ışığında, zamanaşımı bakımından 765 sayılı TCK'nın daha lehe olduğu ve sanık hakkında hükmün açıklanmasının geri bırakılmasına dair kararın kesinleştiği tarih ile denetim süresi içinde suç işlediği tarih arasında geçen 2 yıl 9 ay 17 gün gün süre içerisinde zamanaşımı süresinin işlemediği hususu da gözetildiğinde, bu suç için öngörülen cezanın miktarına göre 15 yıllık zamanaşımı süresinin henüz dolmadığı gözetilerek yapılan incelemede;
+15.04.2020 gün ve 31100 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesi ile 5237 sayılı TCK’nın 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+5252 sayılı Yasa'nın 9/3. maddesi uyarınca, sanık yararına olan hüküm önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle bulunacağından, her iki Yasaya göre denetime olanak sağlayacak şekilde uygulanan yasa maddeleriyle, verilmesi gereken cezalar ayrı ayrı tespit edilip, sonuç cezalar karşılaştırılarak lehe olan yasa belirlenerek uygulama yapılması gerekirken, yazılı şekilde hüküm kurulması sonuca etkili olmadığından; bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanığın temyiz itirazı yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usûl ve kanuna uygun bulunan hükmün tebliğnameye aykırı olarak ONANMASINA, 01.06.2021 gününde oy birliğiyle karar verildi.
