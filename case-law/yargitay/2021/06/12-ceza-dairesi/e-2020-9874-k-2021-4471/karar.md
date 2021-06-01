@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2020/9874 E. , 2021/4471 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında açılan kamu davasının zamanaşımı nedeniyle düşmesine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya kapsamında mevcut 18/11/2015 tarihli inşaat bilirkişi raporunda, dava konusu yapının, yaklaşık 15-20 yıl önce inşaa edildiğinin tespit edilmesi ve sanığın da savunmasında suça konu binanın yaklaşık 15 yıl önce yapıldığını belirtmesi karşısında, suç tarihinin “2000 yılı” olarak kabulünde zorunluluk bulunduğu anlaşılmakla, gerekçeli karar başlığında suç tarihinin “26/09/2013” şeklinde gösterilmesi, mahallinde düzeltilebilir yazım yanlışlığı olarak kabul edilmiştir.
+Yapılan yargılama sonunda, sanık hakkında açılan kamu davalarının, suç tarihinden itibaren 765 sayılı TCK'nın 102/4. ve 104/2. 5237 sayılı TCK’nın 66/1-e, 66/4. maddelerinde öngörülen dava zamanaşımı sürelerinin iddianame tarihleri itibariyle dolduğu, gerekçeleri gösterilerek mahkemece düşmesine karar verilmesinde isabetsizlik bulunmadığından, katılan vekilinin, verilen kararın usul ve yasaya aykırı olduğuna, sadece sanığın savunmalarına dayanılarak hüküm kurulduğuna, eksik inceleme yapıldığına ilişkin temyiz itirazlarının reddiyle, davanın düşmesine ilişkin hükmün isteme aykırı olarak ONANMASINA, 01/06/2021 tarihinde oybirliğiyle karar verildi.
