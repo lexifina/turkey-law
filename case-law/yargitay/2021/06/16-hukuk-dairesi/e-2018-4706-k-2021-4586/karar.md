@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2018/4706 E. , 2021/4586 K.
+
+"İçtihat Metni"MAHKEMESİ:KADASTRO MAHKEMESİ
+DAVA TÜRÜ: KADASTRO TESPİTİNE İTİRAZ
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ: Yargıtay bozma ilamında özetle; “Mahkemece, davalının duruşmadaki "yerin müşterek olması" yönündeki beyanı okunmak suretiyle belirtilen ifadenin ne anlama geldiği, taşınmazın davacılar ile müşterek olduğunu kabul niteliğinde olup olmadığı sorulup tutanağa geçirilerek, imzası ile de beyanının belgelendirilmesi ve bundan sonra bu beyanın davanın esasına etkisinin ne olacağı da değerlendirilerek sonucuna göre karar verilmesi” gereğine değinilmiştir. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 136 ada 2 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... ve müşterekleri vekili tarafından temyiz edilmiştir.Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 01.06.2021 gününde oybirliği ile karar verildi.
