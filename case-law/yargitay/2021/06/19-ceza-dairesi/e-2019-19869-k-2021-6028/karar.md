@@ -1,0 +1,9 @@
+19. Ceza Dairesi 2019/19869 E. , 2021/6028 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Dosya kapsamına göre, sanık ...'ün 01/12/2014 tarihli süre tutum dilekçesinde gerekçeli kararın tarafına tebliğ edilmesini talep ettiği anlaşılmakla,
+7201 sayılı Tebligat Kanunu'nun 21/1. maddesinde; "...Kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde, tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilir. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır..." şeklindeki düzenleme karşısında; somut olayda, sanık ...'e gönderilen gerekçeli karar, sanığın "çarşıya gittiği" şerhiyle tebligat muhtara teslim edilmiş ise de; anılan Kanunun 21/1. maddesinde belirtilen esaslara uyulmadığı, adreste bulunmayan sanığa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine bildirmesi gerektiği, ihbarnamenin en yakın komşuya haber verildiğine dair bilgi bulunmadığı ve tebligatın komşu kimliği belirlenmeden yapıldığı, bu itibarla sanığa yapılan tebligatın usulsüz olduğu anlaşılmakla, kararın usulüne uygun tebliğinden sonra Dairemize iade edilmesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01/06/2021 tarihinde oy birliğiyle karar verildi.
