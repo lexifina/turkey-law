@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2018/2343 E. , 2021/6394 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılana ait Vitello marka motosikletin plakasız olması nedeniyle kolluk tarafından trafikten men edilerek el konulup sanığın işlettiği ...Lojistik Yed-i emin isimli yediemi deposuna teslim edildiği, birkaç gün sonra katılanın suça konu motosikleti sanığa ait işyerinde araştırdığında motosikletinin işyerinde olmadığını tespit ettiği, bu suretle sanığın kendisine teslim edilen motosiklet üzerinde devir amacının dışında tasarrufta bulunarak üzerine atılı suçu işlediğinin iddia edildiği olayda; sanığın savunmalarında suça konu motosikletin anahtarının bulunmaması nedeniyle işyerindeki kapalı bölüme alamadıklarını, dış kapı girişinde bıraktığını ve sonrasında motosikletin hırsızlandığını belirtmesi karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde tespiti açısından, suça konu motosikletin akibetinin araştırılarak olay tarihinden sonra tescil kaydının yapılıp yapılmadığının araştırılması, sonucuna göre, el konulup sanığa teslim edilen motosikleti dikkat ve özen yükümlülüğüne aykırı davranması nedeniyle gereği gibi muhafaza etmeyerek kaybolmasına sebebiyet verdiği gözetilerek 5237 sayılı TCK'nın 289/3. maddesinde tarif edilen muhafaza görevini kötüye kullanma suçunu oluşturup oluşturmacağının tartışılarak sanığın hukuki durumunun tayin ve takdiri gerekirken, yazılı şekilde eksik inceleme ile hüküm kurulması,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 01/06/2021 tarihinde oy birliğiyle karar verildi.
