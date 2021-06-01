@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2021/3529 E. , 2021/2534 K.
+
+"İçtihat Metni"KARAR
+
+Suç işlemek amacıyla örgüt kurma ve kurulan örgüte üye olma ve 5015 sayılı Yasaya muhalefet suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; İstanbul Anadolu 7. Asliye Ceza Mahkemesiyle Kocaeli 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; 21/01/2021 tarihli kararla Kocaeli 1. Asliye Ceza Mahkemesinin 2020/319 Esas sayılı dosyasının Gebze 1. Asliye Ceza Mahkemesinin 2016/968 Esas sayılı dosyasında birleştirilmesine karar verildiği, İstanbul Anadolu 7. Asliye Ceza Mahkemesinin ise 02/02/2021 tarihli kararla 2013/20 Esas sayılı dosyasının Kocaeli 1. Asliye Ceza Mahkemesinin 2020/319 Esas sayılı dosyasında birleştirilmesine karar verdiği, mevcut durum nazara alındığında her iki mahkemenin dava dosyaları arasında birleştirme olanağı kalmadığı görülmekle, İstanbul Anadolu 7. Asliye Ceza Mahkemesinin 2013/20 Esas sayılı davası ile Kocaeli 1. Asliye Ceza Mahkemesinin 2020/319 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, İstanbul Anadolu 7. Asliye Ceza Mahkemesinin 02/02/2021 gün ve 2013/20 E. 2021/68 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/06/2021 tarihinde oy birliğiyle karar verildi.
+
+...
