@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/735 E. , 2021/2165 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 8. Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalıTarım ve Orman Bakanlığı aleyhine 07/07/2015 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 02/07/2015 günlü karara karşı davalı tarafın istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına, HMK'nın 353/1-b-2 maddesi uyarınca yeniden hüküm tesisi ile esas hakkında karar verilmesine yer olmadığına dair verilen 12/01/2021 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş olmasına, dava şartları, delillerin toplanması ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK’nun 370/1. maddesi gereğince ONANMASINA, HMK'nın 373. maddesi uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine ve 492 Sayılı Harçlar Yasasının 13/J maddesi uyarınca davalıdan harç alınmamasına,
+01/06/2021 gününde kesin olarak oybirliğiyle karar verildi.
