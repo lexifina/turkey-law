@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2020/31111 E. , 2021/10932 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü:
+1-Sanıklar ... ve ... hakkında hırsızlık, konut dounulmazlığının ihlali ve mala zarar verme suçundan kurulan mahkumiyet hükümlerine yönelik sanıkların temyiz istemlerinin incelenmesinde;
+5271 sayılı CMK'nın 294. maddesinde düzenlenen, ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır.'' şeklindeki düzenlemede gözetilerek, sanıkların temyiz dilekçesinde herhangi bir temyiz sebebi göstermediklerinin anlaşılması karşısında; sanıkların temyiz istemlerinin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE,
+2-Sanık ... hakkında hırsızlık, konut dounulmazlığının ihlali ve mala zarar verme suçundan kurulan mahkumiyet hükümlerine yönelik sanığın temyiz isteminin incelenmesinde;
+Yargıtay Ceza Genel Kurulu’nun 22.11.2016 gün ve 2016/950 Esas, 2016/436 Karar sayılı kararı ile 5237 sayılı TCK'nın 142. maddesinde 6545 sayılı Kanun'un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, TCK'nın 142/2-h, 143. maddeleri gereğince cezalandırılması istemiyle yargılanan sanığa, 5271 sayılı CMK'nın 150/3. maddesi uyarınca zorunlu müdafii atanmasına gerek olmadığına karar verildiği de gözetilerek, tebliğnamede bu husustaki bozma düşüncesine iştirak edilmemiştir.
+5271 sayılı CMK'nın 288. maddesinin "Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır." ve aynı Kanun’un 294. maddesinin ise; "Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir." şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin dosya kapsamındaki deliller itibariyle atılı suçların sübut bulmadığına, hakkında beraat hükmü kurulması gerektiğine yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanık hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, ... Bölge Adliye Mahkemesi 8. Ceza Dairesi’nin kararı hukuka uygun bulunduğundan, sanığın yerinde görülmeyen temyiz itirazının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan ... Bölge Adliye Mahkemesi 8. Ceza Dairesi’nin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA, 01/06/2021 gününde oy birliğiyle karar verildi.
