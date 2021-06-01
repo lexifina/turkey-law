@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2018/2208 E. , 2021/6393 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemleri, banka veya kredi kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Sanık ...’nin her iki suçtan beraatine, sanık ...’nın TCK'nın 158/1-f-son, 204/1, 62, 53/1. maddeleri gereğince mahkumiyetine
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...’nin beraatine, sanık ...’nın mahkumiyetine ilişkin hükümler, sanık ... ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılan ...'nun aracından çalındığı anlaşılan suça konu Yapı ve Kredi Bankası ...Şubesi’nden verilme, 05/11/2009 keşide tarihli, 2480 TL bedelli, ... seri numaralı çekin sanıklar tarafından bir şekilde ele geçirilerek sahte olarak düzenlendikten sonra ciro silsilesi oluşturularak katılan ...’den aldıkları tekstil ürünleri karşılığında verdikleri, bu suretle üzerlerine atılı suçları işlediklerinin iddia edildiği olayda;
+Yargıtay Ceza Genel Kurulu'nun 03/04/2018 tarih, 2014/851 Esas ve 2018/144 Karar sayılı kararı uyarınca aynı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan ve Yargıtay Ceza Genel Kurulu'nun 15/11/2018 tarih, 2018/339 Esas ve 2018/536 Karar sayılı kararı uyarınca farklı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan, asıl mahkemesince yapılan sorgusu sırasında duruşmadan bağışık tutulma isteğinde bulunmayan sanığın hükmün açıklandığı son oturumda hazır bulundurulmayıp yokluğunda yargılama yapılarak mâhkumiyetine karar verilmesi savunma hakkının sınırlandırılması niteliğinde olduğu” şeklindeki kararları uyarınca başka suçtan ...Açık Cezaevi’nde hükümlü olan ve duruşmalardan vareste tutulmaya dair bir talebi de bulunmayan sanık ...’nın kısa kararın okunduğu oturuma getirtilmeyerek savunma hakkının kısıtlanması suretiyle 5271 sayılı CMK'nun 196. maddesine aykırı davranılması,
+
+Bozmayı gerektirmiş, sanık ... ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesine istinaden uygulanması gereken 1412 Sayılı CMUK.un 321. maddesi uyarınca BOZULMASINA, 01/06/2021 tarihinde oybirliğiyle karar verildi.
