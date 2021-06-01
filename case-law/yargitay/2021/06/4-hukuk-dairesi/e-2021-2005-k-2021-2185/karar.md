@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/2005 E. , 2021/2185 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Büyükçekmece 5. Asliye Hukuk Mahkemesi
+
+Davacı ...Ş. vekili Av ... tarafından, davalılar ... Tekstil Ürünleri San. Ve Tic. A.Ş. ve Ocakteks Tekstil Sanayi Ve Ticaret Ltd.Şti aleyhine 30.03.2015 gününde verilen dilekçe ile davalılar arasındaki tasarrufun iptalinin istenmesi üzerine mahkemece yapılan yargılama sonunda; açılan davanın kabulüne dair verilen 10.05.2017 günlü kararın istinaf incelemesinde; davalılar vekillerinin istinaf başvurusunun esastan kabulü ile davanın reddine dair verilen 27.12.2018 günlü İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi kararının Yargıtay'ca incelenmesi davacı ...Ş. vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+- K A R A R -
+Dosyadaki yazılara, kanuna uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve özellikle davalılar arasında davaya konu tasarruftan önce de ticari ilişki bulunmasına göre, verilen kararda bir isabetsizlik görülmemiş olduğundan yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK’nın 373. maddesi uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine, aşağıda dökümü yazılı 14,90 TL kalan onama harcının temyiz eden davacıdan alınmasına, 01/06/2021 gününde oybirliğiyle karar verildi.
