@@ -1,0 +1,18 @@
+4. Hukuk Dairesi 2021/3292 E. , 2021/2130 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkındaki Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 08/12/2017 tarih 2017/İHK 5161 sayılı kararının davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+Davacı vekili müvekkiline ait aracın 05.05.2017 tarihinde ... sevk ve idaresindeyken sola dönüş yaptığı sırada aşırı hızla gelen ... plakalı aracın müvekkiline ait araca çarpması sonucu maddi hasarlı kaza meydana geldiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 75.000,00 TL hasar bedelinin temerrüt tarihinden itibaren işleyecek avans faizi ile davalıdan tahsilini talep etmiştir.
+Davalı vekili davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, iddia, savunma ve toplanan delillere göre,Davacının talebinin reddine karar verilmiş; davacı vekilinin itirazı üzerine itiraz hakem heyeti nce Başvuru sahibi vekilinin itirazının kabulü ile UHH nin 5.9.2017 tarih 2017/E34772 K 2017/42183 sayılı kararının kaldırılmasına, Başvuran vekilinin başvurusunun kısmen kabulü ile 56.000,00 TL tazminatın 18.05.2017 temerrüt tarihinden itibaren işleyecek avans faizi ile davalı ... şirketinden alınarak davacıya verilmesine başvuran vekilinin 19.000,00 TL'lik talebinin reddine,
+Karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bent dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2- Dava, kasko sigorta sözleşmesinden kaynaklanan maddi tazminat istemine ilişkindir.
+Somut olayda, İtiraz Hakem Heyetince; 56.000,00 TL maddi tazminatın davalıdan tahsiline ve kendisini vekille temsil ettiren davacı yararına 9.150,00 TL vekalet ücreti hükmedilmiştir.
+5684 Sayılı Sigortacılık Kanunu 30/17 md. ve 19.01.2016 tarihli ve 29598 sayılı Resmi Gazetede yayımlanan Sigortacılıkta Tahkime İlişkin Yönetmelikte Değişiklik
+Yapılmasına Dair Yönetmeliğin 6. maddesi ile Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16. maddesinin 13. fıkrasına "(13) (Ek:RG-19/1/2016-29598) tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir." hükmü eklenmiştir.
+İtiraz Hakem Heyetince verilen 08/12/2017 tarihli kararda davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16.13 maddesinin uygulanması gerektiği gözönüne alınarak AAÜT'nin 13. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi ve karar tarihinde yürürlükte bulunan AAÜT'nin 17/2. maddesi de dikkate alınarak karar verilmesi gerekirken yazılı şekilde vekalet ücretine hükmedilmesi doğru değil bozma sebebi ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden, kararın HUMK. 438/7 Maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin sair temyiz itirazlarının REDDİNE; (2) nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 08.12.2017 tarihli 2017/İHK 5161 sayılı hükmünün 3. bendindeki "6.510,00 TL" ibaresinin hükümden çıkartılarak, yerine "1.980,00 TL " ibaresinin yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 01/06/2021 gününde oybirliğiyle karar verildi.
