@@ -1,0 +1,6 @@
+12. Ceza Dairesi 2021/1776 E. , 2021/4503 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+6831 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili ve ... Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan vekili ve ... Cumhuriyet savcısı tarafından temyiz incelemesine konu edilen eyleme ilişkin iddianamedeki sevk ve anlatıma, tebliğname tarihinde yürürlükte bulunan 6545 sayılı Kanunun 31. maddesi ile değişik ... Kanununun 14. maddesindeki; "Ceza dairelerinde: a)Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır, b) Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir" hükmüne göre, tebliğname tarihi itibariyle esas alınması gereken ve ... Kanununun 14. maddesi uyarınca hazırlanan 23/01/2020 gün ve 2020/1 sayılı ... Büyük Genel Kurul kararı gereğince temyize konu hükmün incelenmesi ... 19. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE; dosyanın görevli daireye gönderilmesine, 01/06/2021 tarihinde oybirliğiyle karar verildi.
