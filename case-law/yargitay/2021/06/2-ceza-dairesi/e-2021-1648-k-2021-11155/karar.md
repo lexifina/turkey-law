@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2021/1648 E. , 2021/11155 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, hakaret tehdit, yaralama
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Katılan ...’nın 30.04.2015 tarihli talimat duruşmasında alınan beyanında bildirdiği en son adresinin “ ... Mahallesi ... Sokak No:144 Kat:1 Merkez/... ” olduğu halde, gerekçeli kararın katılan ...’nın “ ... Mahallesi ... Sokak No:2 İç Kapın No:4 Merkez/... ” adresine ... şerhi ile 7201 sayılı Tebligat Kanunu 21/2. maddesine göre tebliğ edildiği, suçlardan zarar gören ve hakkında katılma kararı alınmayan şikayetçi ...’ın 15.01.2015 tarihli talimat duruşmasında alınan beyanında bildirdiği en son adresinin “ ... Caddesi ... Apartmanı Kat:5 No:6 ... Merkez/... ” olduğu halde, gerekçeli kararın ...’ın “ Merkez Mahallesi ... Caddesi No:246 İç Kapı No:8 ... Merkez/... ” adresine tebliğe çıkarıldığı 04.12.2015 tarihinde tebligatın iade edilmesinin akabinde yine aynı adrese ... şerhi ile Tebligat Kanunu 21/2. maddesine göre 05.02.2016 tarihinde tebliğ edildiği anlaşılmakla, öncelikle katılan ... ile suçlardan zarar gören ...’ın bildirdiği ve bilinen son adresine gerekçeli kararın tebliğe çıkarılması, bu adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde ise katılan ... ile suçlardan zarar gören ...’ın adres kayıt sisteminde bulunan yerleşim yeri adresi (... adresi) belirlenerek gerekçeli kararın bu adrese tebliği ile buna ilişkin tebliğ evrakı ile birlikte, verilmesi halinde temyiz dilekçesi de eklenerek dosyanın temyiz incelemesi için Dairemize gönderilmesi amacıyla, mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 01.06.2021 tarihinde oy birliğiyle karar verildi.
