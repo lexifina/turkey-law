@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2020/12123 E. , 2021/11112 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydına göre, ... Asliye Ceza Mahkemesinin 21/07/2009 tarihli ve 2008/185 E., 2009/277 K. sayılı ilamına konu hırsızlık suçundan verilmiş 5 yıl hapis cezasının daha ağır olması sebebiyle tekerrüre esas alınması gerektiği gözetilmeden, ... Asliye Ceza Mahkemesinin 25/09/2012 tarihli ve 2010/1330 E., 2012/944 K. sayılı suçtan mahkumiyet kararı bulunan ilamın tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı Kanun'un 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, sanık hakkında Siirt 2. Asliye Ceza Mahkemesinin 2008/185 E. -2009/277 K. sayılı ilamında yer alan hırsızlık suçundan verilip 24.06.2013 tarihinde kesinleşen 5 yıl hapis cezasının tekerrüre esas alınmasına, ancak aleyhe temyiz bulunmaması nedeniyle 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, Karşıyaka 4. Asliye Ceza Mahkemesinin 2010/1330 E. 2012/944 K. sayılı ilamındaki 3 ay 3 gün hapis cezası esas alınarak belirlenmesine karar verilmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2-Sanık hakkında işyeri dokunulmazlığını ihlal suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+a- Hırsızlık eyleminin, işyerinin açık olduğu zaman diliminde, rızaya ihtiyaç duyulmadan girilmesi mutad saatte gerçekleştirilmesi karşısında, işyeri dokunulmazlığının ihlali suçunun unsurlarının oluşmayacağı gözetilmeden bu suçtan da yazılı şekilde mahkumiyet kararı verilmesi,
+b-Kabule göre de;
+Sanığın adli sicil kaydına göre, .... Asliye Ceza Mahkemesinin 21/07/2009 tarihli ve 2008/185 E., 2009/277 K. sayılı ilamına konu hırsızlık suçundan verilmiş 5 yıl hapis cezasının daha ağır olması sebebiyle tekerrüre esas alınması gerektiği gözetilmeden, ... Asliye Ceza Mahkemesinin 25/09/2012 tarihli ve 2010/1330 E., 2012/944 K. sayılı suçtan mahkumiyet kararı bulunan ilamın tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan sebepten dolayı istem gibi BOZULMASINA, 01/06/2021 gününde oy birliğiyle karar verildi.
