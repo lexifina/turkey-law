@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2019/10406 E. , 2021/4425 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü, sanığın eşi ile birlikte ehliyet kursuna yazıldıkları, bu nedenle de ziyaret için geldikleri köylerinde direksiyon çalışmak için eşi yanında iken araba kullanmaya başladığı, seyir esnasında gündüz vakti, meskun mahal içi, 3.30 metre genişliğinde iki yönlü toprak sokakta viraja gelen sanığın direksiyon hakimiyetini kaybederek köy kahvehanesinin önünde oynayan katılanlara çarptığı, çarpma neticesinde bir katılanın duyu ve organlardan birinin işlevinin sürekli zayıflamasına neden olacak 5. derece kemik kırığı ile, diğer katılanın ise basit tıbbi müdahale ile giderilemeyecek şekilde yaralandığı olayda, araba kullanmayı bilmediği halde yayaların bulunduğu mahalde araç kullanması nedeniyle bilinçli taksirle hareket eden sanığın asli kusurlu olduğunun kabulü ile mahkumiyet kararı verilmesi bakımından mahkemenin takdirinde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın lehe hükümlerin uygulanması gerektiğine dair temyiz itirazının reddi ile hükmün isteme uygun olarak ONANMASINA; 01/06/2021 tarihinde oybirliğiyle karar verildi.
