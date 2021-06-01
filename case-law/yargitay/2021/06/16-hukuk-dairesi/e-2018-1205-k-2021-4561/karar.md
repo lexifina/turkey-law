@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2018/1205 E. , 2021/4561 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... İlçesi Çardaklı Köyü çalışma alanında bulunan 124 ada 21 parsel sayılı 163,15 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle, davalı ... adına tespit edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak, kadastro tespitinin iptali ile taşınmazın adına tescili istemiyle dava açmıştır. Mahkemece, "taraf tanıklarının davetiye ile keşif mahalline çağrılmaları suretiyle dinlenmesi ve sonucuna göre karar verilmesi" gereğine değinen bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişme konusu 124 ada 21 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 59.30 TL temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 01.06.2021 gününde oybirliği ile karar verildi.
