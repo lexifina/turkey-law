@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2017/5864 E. , 2021/4666 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... İlçesi ... Köyü çalışma alanında bulunan 129 ada 35 ve 140 ada 3 parsel sayılı 8.565.00 ve 8.500.00 metrekare yüzölçümündeki taşınmazlar, tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle, ölü olduğu beyanlar hanesine şerh verilen ... adına tespit edilmiştir. Davacı ..., taşınmazların muris ...'dan geldiğini ve murisin terekesinin taksim edilmesi sonucu babası ...'na kaldığını ileri sürerek, tespitin iptali ile kardeşi ... ile birlikte adına tescili istemiyle dava açmıştır. Mahkemece usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın pasif husumet yokluğu nedeniyle reddine karar verilmiş; hüküm, davacı vekili, bir kısım davalılar vekili ve bir kısım davalılar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 59.30 TL temyiz karar harcının temyiz edenlerden ayrı ayrı alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 02.06.2021 gününde oybirliği ile karar verildi.
