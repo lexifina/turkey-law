@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2020/2994 E. , 2021/10466 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağmaya teşebbüs
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı kanunun 301. maddesinin ''yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık müdafisinin talebinin; katılanın soyut iddiaları ile hüküm kurulduğu, sanık ile katılan annesi arasında ihtilaf bulunması nedeniyle kendisine iftira atıldığı, herkes tarafından kolayca satın alınacak bıçağın suç unsuru olarak gösterildiği, hukuka ve dosya kapsamına aykırı kararın bozulmasına dair olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+15.04.2020 gün ve 31100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile 5237 sayılı TCK’nın 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Oluş ve dosya içeriğine göre, sanık ... hakkında nitelikli yağmaya teşebbüs suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla sanık müdafisinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Gaziantep Bölge Adliye Mahkemesi 7.Ceza Dairesinin 03.10.2019 günlü, 2018/3283 E – 2019/1373 K sayılı “İstinaf Başvurusunun Esastan Reddi” kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKMÜN ONANMASINA, mahalline gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına 02.06.2021 tarihinde oy birliğiyle karar verildi.
