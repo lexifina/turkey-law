@@ -1,0 +1,7 @@
+9. Ceza Dairesi 2020/5183 E. , 2021/2740 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Oluşa ve dosya kapsamına göre, olay günü olan 09/03/2012 tarihinde katılanın hisseli taşınmaz alımını kapsamayan ...'ya vermiş olduğu düzenleme şeklindeki vekaletname uyarınca, Bodrum ilçesi Turgutreis Beldesi 5415 parsel nolu yerde bulunan taşınmazın katılan ... adına hisseli olarak tapuya tescil ettirildiği, bahsi geçen tescil işlemini olay tarihinde Bodrum Tapu Müdürlüğü'nde görevli memur sanık ... ve müdür yardımcısı sanık ... (...)'nın gerçekleştirdiği, vekaletname incelendiğinde, vekaletnamede taşınmaz alımı yetkisinin hissesiz ve ipoteksiz olduğunun ayrıntılı bir şekilde ifade edildiği, bununla birlikte bahsi geçen vekaletnameye rağmen sanıkların katılan adına hisseli taşınmazın tescilini yaptıkları, bu olay nedeniyle katılanın, maddi açıdan mağdur olduğu anlaşılan olayda ihmal suretiyle görevi kötüye kullanma suçunun tüm unsurlarıyla oluştuğu gözetilmeden, oluşa uygun düşmeyen gerekçe ve yanılgılı değerlendirme sonucu sanıkların mahkumiyetleri yerine yazılı şekilde beraatlerine karar verilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321. maddesi uyarınca BOZULMASINA, 02/06/2021 günü oy birliği ile karar verilmiştir.
