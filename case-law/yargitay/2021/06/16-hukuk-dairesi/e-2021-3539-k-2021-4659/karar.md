@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2021/3539 E. , 2021/4659 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki geri çevirme kararında açıkça, çekişmeli taşınmazın kadastro tutanağında bahsi geçen 649 sayılı belirtmelik parselinin hangi tevzi parseline karşılık geldiğinin ve bu tevzi parselinin kimin adına kayıtlı olduğunun belirlenmesi gereğine değinildiği halde Mahkemece, yalnızca geri çevirme kararında yer almayan vergi tahrir kayıtlarının dosya arasına eklendiği, diğer hususlara ilişkin belgelerin getirtilerek dosyaya konulmadığı anlaşılmaktadır.
+Yukarıda açıklanan nedenle Toprak Tevzi Komisyonu tarafından tanzim edilen belgelerin hangi kurumda bulunduğu tespit edildikten sonra, çekişmeli 104 ada 109 parsel sayılı taşınmazın oluşumuna dayanak teşkil eden, Toprak Tevzi Komisyonu'nun 649 numaralı belirtmelik parseline karşılık gelen tevzi parseli belirlenerek, bu tevzi parselinin kimin adına kayıtlı olduğu hususu araştırılıp sonucuna ilişkin cevabi yazının ve ölçekli pafta örneğinin getirtilerek dosya arasına konulması, geri çevirme kararında belirtilen eksikliklerin ikmal edildiğinin bizzat yetkili hakim tarafından denetlenmesi ve bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 02.06.2021 gününde oybirliğiyle karar verildi.
