@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2021/77 E. , 2021/8149 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 6. Hukuk Dairesince istinaf isteminin davalı vekili yönünden esastan reddine, davacı idare yönünden kabulüne, kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, davacı idare Hazine vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince esastan reddine, davacı idare vekili tarafından yapılan istinaf başvurusunun kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca yeniden esas hakkında karar verilmiş olup; hüküm, davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki ... ili, ... ilçesi, ... köyü, 287 ada 1 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Tespit edilen 85.394,40 TL kamulaştırma bedeli ile ilk kararda hükmedilen ve davacı idarece depo edilen 93.068,28 TL bedel arasındaki fark olan ve idarece fazla depo edilen toplam 7.173,88 TL'nin davacı idareye iadesine karar verilmesi gerekirken, sadece acele el koyma dosyasında bloke edilen ile arasındaki farkın iadesine karar verilmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin 2020/1823E-2020/2221K sayılı ilamının (B) harfli kısmının 2 numaralı bendinin sonuna gelmek üzere, ( ilk kararda karar kesinleştiğinde davalıya ödenmesine karar verilen ve üçer aylık vadeli hesapta bloke edilen 6.763,94 TL'nin ise işlemiş nemaları ile birlikte davacı idareye iadesine,) cümlesinin yazılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'ne GÖNDERİLMESİNE, 02/06/2021 gününde oybirliğiyle karar verildi.
