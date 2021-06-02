@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/556 E. , 2021/2295 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl ve birleşen davada davacılar ... ve diğerleri vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 02/11/2005 ve14/12/2009 günlerinde verilen dilekçeler ile trafik kazasına bağlı ölüm nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece bozmaya uyularak yapılan yargılama sonunda; asıl ve birleşen davada davalılardan ... Reklam ve Tan. Dan. Hiz. Paz. Tic. Ltd. Şti. yönünden davanın feragat nedeniyle reddine; asıl ve birleşen davada davalılardan ... Otomotiv Tur. San. Tic. AŞ yönünden talebin pasif husumet yokluğu nedeniyle usulden reddine; asıl ve birleşen davada diğer davalılar yönünden asıl ve birleşen davanın kabulüne dair verilen 09/09/2020 günlü kararın Yargıtayca incelenmesi davalılardan ... ve ... Paz. Dağ. Tur. ve Tic. AŞ vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Birleşen dosya dava tarihinin 14/12/2009 olması gerekirken, 24/07/2013 tarihi olarak yazılması mahallinde düzeltilebilir maddi hata olarak görülmekle bozma sebebi yapılmamıştır.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda dökümü yazılı 1.466,62 TL kalan onama harcının temyiz eden davalılar ... ve ... Paz. Dağ. Tur ve Tic. AŞ'den alınmasına 02/06/2021 gününde oy birliğiyle karar verildi.
