@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/6777 E. , 2021/2585 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Denizli 4. Ağır Ceza Mahkemesiyle Söke 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosyaların içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olayları ve suç tarihleri yönünden hukuki, fiili ve şahsi irtibat bulunmadığı, varsa ortak delillerin onaylı örneklerinin temininin de mümkün bulunmasına göre bu aşamada davaların birlikte yürütülmesinde yarar görülmediğinden Denizli 4. Ağır Ceza Mahkemesinin 2018/275 E. sayılı davası ile Söke 1. Ağır Ceza Mahkemesinin 2019/318 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, Denizli 4. Ağır Ceza Mahkemesinin 08/10/2020 gün ve 2018/275 E. 2020/369 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyaların mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/06/2021 tarihinde oy birliğiyle karar verildi.
