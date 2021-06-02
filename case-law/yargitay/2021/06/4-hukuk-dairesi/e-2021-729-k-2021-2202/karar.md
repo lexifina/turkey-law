@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2021/729 E. , 2021/2202 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve ...Gazete Dergi Basım AŞ aleyhine 11/02/2013 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 17/10/2019 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara ve mahkemece uyulan bozma gereğince karar verilmiş olmasına göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazlarına gelince:
+Dava, basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 10/1. maddesinde manevi tazminat davalarında avukatlık ücretinin, hüküm altına alınan miktar üzerinden Tarifenin üçüncü kısmına göre belirleneceği, 3. fıkrasında ise bu davaların tamamının reddi durumunda avukatlık ücretinin, Tarifenin ikinci kısmının ikinci bölümüne göre belirleneceği düzenlenmiştir.
+Şu halde mahkemece, davacının manevi tazminat istemi tümden reddedildiğine göre davalı yararına AAÜT'nin 10/3. maddesi gereği maktu 2.725,00 TL vekalet ücreti takdir edilmesi gerekirken, 23.950,00 TL nispi vekalet ücreti takdir edilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen "Geçici madde 3" atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın yukarıda (2) no’lu bentte gösterilen nedenlerle hüküm fıkrasının 5. bendinde yer alan “…23.950,00 TL…” rakam ve yazı dizisinin çıkartılarak yerine “2.725,00” rakam ve yazı dizisinin yazılmasına, davacının diğer temyiz itirazlarının (1) no’lu bentte gösterilen nedenlerle reddiyle kararın bu şekilde DÜZELTİLEREK ONANMASINA ve peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 02.06.2021 gününde oy birliğiyle karar verildi.
