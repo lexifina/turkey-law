@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2020/332 E. , 2021/2766 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Görevi kötüye kullanma
+Hüküm : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+TCK'nın 53/5 maddesinde düzenlenen "Belli bir hak ve yetkinin kötüye kullanılması suretiyle işlenen kasıtlı suçlar dolayısıyla bu hak ve yetkinin kullanılmasının yasaklanmasına" dair yaptırımın bir güvenlik tedbiri olması nedeniyle 1412 sayılı CMUK'nın 326/son maddesi kapsamında aleyhe bozma yasağına konu olmayacağı, diğer bir ifade ile söz konusu maddenin hükümde uygulanmamasının sanık yararına kazanılmış hak oluşturmayacağından tebliğnamede yer alan bu husustaki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Yüklenen suçu TCK'nın 53/1-e maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işleyen sanık hakkında aynı Kanun'un 53/5. maddesi gereğince hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi yerine, adli para cezasının tümüyle infazından sonra işlemek üzere TCK'nın 53/5. maddesinin 1. cümlesi uyarınca 45 gün süreyle bu hak ve yetkilerini kullanmasının yasaklanmasına karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, "Sanığın mesleğinin sağladığı hak ve yetkilerini kötüye kullanmak suretiyle müsnet suçu işlediği anlaşılmakla, adli para cezasının tümüyle infazından sonra işlemek üzere TCK'nın 53/5. maddesinin 1. cümlesi uyarınca 45 gün süreyle bu hak ve yetkilerini kullanmasının yasaklanmasına" ibaresinin "TCK'nın 53/1-e maddesindeki hak ve yetkileri kötüye kullanmak suretiyle atılı suçu işleyen sanığın, 53/5. maddesi gereğince cezasının infazından sonra işlemek üzere 45 gün süre ile bu hak ve yetkileri kullanmaktan yasaklanmasına," şeklinde değiştirilmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 02/06/2021 tarihinde oy birliğiyle karar verildi.
