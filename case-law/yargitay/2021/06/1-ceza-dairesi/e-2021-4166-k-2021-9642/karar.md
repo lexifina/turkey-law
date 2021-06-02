@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2021/4166 E. , 2021/9642 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten yaralama
+HÜKÜMLER : 1)Sanığın basit kasten yaralama ve mala zarar verme suçlarından beraatlerine dair; ... 4. Asliye Ceza Mahkemesinin 25/12/2018 tarih ve 2017/257 Esas, 2018/796 Karar sayılı kararı
+2)İstinaf başvurusu kabul edilerek yeniden hüküm kurulması suretiyle sanığın, kasten yaralama suçundan TCK'nin 86/2, 53. maddeleri uyarınca 4 ay hapis cezası ve mala zarar verme suçundan TCK'nin 151/1. maddesi uyarınca 4 ay hapis cezası ile mahkumiyetine dair; İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesinin 19/02/2020 tarih ve 2019/494 Esas, 2020/433 Karar sayılı kararı
+İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesinin 19/02/2020 tarih ve 2019/494 Esas, 2020/433 Karar sayılı kararının sanık tarafından CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+İlk derece mahkemesince sanığın beraatine, İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesi tarafından ise sanığın mahkumiyetlerine karar verildiği, Yargıtay Ceza Genel Kurulunun 20.03.2018 tarihli, 2018/11-38 Esas ve 2018/113 Karar sayılı kararı uyarınca, yerel mahkemece verilen beraat kararı istinaf mercii tarafından mahkumiyet kararı verilerek hüküm türü değiştirildiğinden ve yine sanık hakkında basit kasten yaralama ve mala zarar verme suçlarından verilen kararın türü ve karar tarihi gözetildiğinde, 28.02.2019 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 7165 sayılı Kanun ile yeniden düzenlenen 5271 sayılı CMK'nin 286/2-d maddesi uyarınca, ilk defa bölge adliye mahkemesince mahkumiyet kararı verildiğinden, kararların temyiz kanun yoluna tabi olduğu belirlenerek yapılan incelemede;
+İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesinin 19/02/2020 tarih ve 2019/494 Esas, 2020/433 Karar sayılı “sanığın basit kasten yaralama ve mala zarar verme suçlarından mahkumiyetlerine dair” hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanığın yerinde görülmeyen temyiz sebeplerinin reddiyle, CMK’nin 302/1. maddesi gereğince TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “... 4. Asliye Ceza Mahkemesine, kararın bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.06.2021 gününde oy birliğiyle karar verildi.
