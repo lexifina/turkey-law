@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2020/6276 E. , 2021/4674 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Şırnak Asliye Hukuk Mahkemesi'nce verilen 21.02.2017 gün ve 2015/78 - 2017/133 sayılı kararı onayan Daire'nin 13.11.2019 gün ve 2019/2442 -2019/5116 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, bazı noksanlıkların ikmali için mahalline gönderilen dosyanın eksikliklerin giderilmesinden sonra gönderildiği anlaşılmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davalının başlattığı icra takibine dayanak olan matbu olarak tanzim edilmiş taahhütname ve borçlanma sözleşmelerini davacının imzalamadığını belirterek Şırnak İcra Müdürlüğü'nün 2009/960-975-1001 esas sayılı icra takiplerinden dolayı davalıya borçlu olmadığının tespitine, % 40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı banka vekili, taahhütname ve borçlanma sözleşmelerindeki imzaların davacıya ait olduğunu belirterek davanın reddine, %40 tazminata karar verilmesini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama ve benimsenen bilirkişi raporu doğrultusunda icra takiplerinin dayanağı olan taahhütname ve borçlanma sözleşmelerindeki imzaların davacının el ürünü olmadığı, dolayısıyla davacının sözleşmelerden kaynaklanan borçtan sorumlu olmadığı gerekçesiyle davanın kabulüne dair verilen karar Dairemizce onanmıştır.
+Bu kez davalı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 10,30 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 520,95 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 02.06.2021 tarihinde oybirliğiyle karar verildi.
