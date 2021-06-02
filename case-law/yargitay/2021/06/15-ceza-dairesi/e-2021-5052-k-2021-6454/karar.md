@@ -1,0 +1,7 @@
+(Kapatılan)15. Ceza Dairesi 2021/5052 E. , 2021/6454 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Kamu kurum ve kuruluşlarının zararına dolandırıcılık suçundan sanık hakkında açılan davanın reddine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, 29/11/2012 tarihinde satmak için Arkeoloji müzeleri müdürlüğüne sikke getirdiği ve satmak istediği, getirdiği sikkelerin içinde 1 tanesinin Threkia Kralı Lysimakhos döneminin sahtesi olduğunun tespit edildiği, kurumun fark etmesinden dolayı eylemin teşebbüs aşamasında kaldığı, bu suretle sanığın üzerine atılı kamu kurum ve kuruluşlarının zararına dolandırıcılığa teşebbüs suçunu işlediği iddia edilen olayda; sanıkla ilgili aynı eylem nedeniyle ... 2. Ağır Ceza Mahkemesinin 01/04/2014 tarih, 2013/332-2014/83 sayılı ilamı ile karar verildiği anlaşıldığından, mükerrer yargılama nedeniyle davanın reddine dair hükümde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre aynı fiil nedeniyle, aynı sanık için önceden verilmiş bir hüküm olduğu gerekçe gösterilerek mahkemece kabul ve takdir kılınarak davanın reddine karar verilmiş olduğundan, katılan vekilinin kararın usul ve yasaya aykırı olduğuna, sanığın cezalandırılması gerektiğine yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 02/06/2021 tarihinde oybirliğiyle karar verildi.
