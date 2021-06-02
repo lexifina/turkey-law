@@ -1,0 +1,14 @@
+19. Ceza Dairesi 2021/3612 E. , 2021/6134 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Marka Hakkına Tecavüz
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-CMK'nin 231/11. maddesi uyarınca sanık tarafından denetim süresi içinde kasten yeni bir suç işlenmesi veya denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getirmemesi halinde duruşma açılarak, ,sanığın duruşmaya gelmediği takdirde yokluğunda duruşmaya devam edilerek hükmün açıklanacağına ilişkin ihtarı içeren meşruhatlı davetiye ile duruşmadan haberdar edilip, geldiği takdirde savunmasının alınması gerektiği gözetilmeksizin, sanığın yokluğunda hüküm kurulması suretiyle savunma hakkının kısıtlanması,
+2- 02.12.2016 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle Ceza Muhakemesi Kanunu’nun 253. maddesinde değişiklik yapılarak madde içeriğinden “etkin pişmanlık hükümlerine yer verilen suçlar ile” ibaresinin çıkarılması nedeniyle özel bir etkin pişmanlık hükmü olan (suç ve karar tarihinde yürürlükte bulunan) 556 sayılı Kanun Hükmünde Kararnamenin 61/7. maddesinin aynı Kanun Hükmünde Kararnamenin 61/A maddesinde düzenlenen satışa arz etme veya satma suçu yönünden de uzlaştırma kurumunun uygulanmasına engel teşkil etmemesi, uzlaştırmanın soruşturma ve kovuşturmalarda mutlaka öncelikle uygulanması zorunlu bir maddi ceza hukuku ve ceza muhakemesi hukuku kurumu olması karşısında, sanık hakkında 6763 sayılı Kanun'un 34. maddesiyle değişik CMK’nun 253. ve 254. maddelerinin uygulanması zorunluluğu,
+3- Sanığa ait iş yerinde aynı gün yapılan aramada farklı firmalar adına tescilli markaların taklidi olan ürünlerin ele geçirilmesi karşısında, tayin olunan cezanın TCK'nın 43/2. maddesi gereğince artırılmaması suretiyle eksik ceza tayini,
+4-Açıklanması geri bırakılan hükümde suça konu eşyaların müsaderesine karar verilmesine rağmen, denetim süresi içinde yeniden kasıtlı suç işlenmesi nedeniyle hüküm açıklandığında, suça konu ürünlerin müsaderesi hususunda olumlu veya olumsuz bir karar verilmemesi
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye uygun olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, CMUK'nun 326/son maddesi uyarınca ceza miktarı itibariyle sanığın kazanılmış hakkının saklı tutulmasına, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 02/06/2021 tarihinde oy birliğiyle karar verildi.
