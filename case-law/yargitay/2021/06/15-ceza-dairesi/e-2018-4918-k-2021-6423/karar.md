@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2018/4918 E. , 2021/6423 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK’nın 157/1, 52/2, 53, 58 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanık hakkında verilen mahkumiyet hükmü, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığa atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK’nın 253. ve 254. madde fıkraları gereğince uzlaştırma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdii edildiği ancak; sanığın edimini gerçekleştirmemesi nedeniyle uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın, katılanın internet sitesine verdiği ilan üzerinden aracına talip olduğu, aracın satışını ...’ın üzerine verdiğinde parayı vereceğini söyleyerek katılanı ikna ettiği, katılanın aracın satışını yaptıktan sonra sanığa ait iş yerine gittiğinde sanığın ödeme yapmadığı ve aracı iade etmeyip ortadan kaybolduğu bu surette sanığın üzerine atılı dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanığın savunması, katılan ve tanık beyanları ile tüm dosya kapsamına göre suçun sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik görülmemiş, sanığın tekerrüre esas alınan ilamına konu dolandırıcılık suçunun 02/12/2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı kanun ile değişik 5271 sayılı CMK'nin 253. maddesine göre uzlaştırma kapsamına alındığı anlaşılmakla; tekerrüre esas alınan ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin sanığın araçla ilgisi olmadığı ve hukuki ihtilaf içerdiğine ilişkin temyiz itirazlarının reddi ile hükmün ONANMASINA, 02/06/2021 tarihinde oybirliği ile karar verildi.
