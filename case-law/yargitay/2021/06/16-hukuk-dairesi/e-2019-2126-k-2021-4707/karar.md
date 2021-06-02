@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2019/2126 E. , 2021/4707 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1-Davacı ... adına ... Köyü ve ... Köyü çalışma alanları içerisinde kadastro sırasında belgesiz zilyetlik nedeniyle tespit edilen başka taşınmaz bulunup bulunmadığı Hukuk Mahkemeleri Yazı İşleri Müdürlüğü ile Kadastro ve Tapu Müdürlükleri'nden sorularak, mevcut ise adı geçen kişiler adına tespit edilen miktarı gösterir senetsiz defterinin onaylı örneği eklenerek toplam miktarın açıkça bildirilmesi ve bu taşınmazlara ait kadastro tutanak örneklerinin (kesinleşip kesinleşmediklerini gösterir şekilde) getirtilerek dosya içine konulması,
+2- Çekişmeli taşınmazın imar planı sınırları içinde kalıp kalmadığı, imar planı sınırları içinde kalıyorsa imar planının kesinleşme tarihi ile ilk olarak imar planı sınırları içine alındığı tarihin, dosyadaki fen bilirkişi raporunun onaylı sureti yazılacak müzekkereye eklenmek suretiyle, ... Belediye Başkanlığı ve ...'ndan ayrı ayrı sorularak alınacak yazı cevabının ve buna ilişkin tüm plan ve haritalarının getirtilerek dosya arasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 02.06.2021 gününde oybirliğiyle karar verildi.
