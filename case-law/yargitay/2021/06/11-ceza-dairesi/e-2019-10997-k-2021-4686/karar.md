@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2019/10997 E. , 2021/4686 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+I- Sanıklar ... ve ... hakkında kurulan hükümlere yönelik sanıklar müdafinin temyiz taleplerinin incelenmesinde;
+TCK'nin 53/1-a. maddesindeki hak ve yetkileri kötüye kullanmak suretiyle atılı suçu işlediği kabul edilen sanıklar hakkında, aynı Kanun'un 53/5. maddesi gereğince cezanın infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar memuriyet hak ve yetkilerini kullanmaktan yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi isabetsizliği, aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanıklar tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümlerde eleştiri dışında bir isabetsizlik bulunmadığı anlaşılmış, sanıklar müdafinin temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA,
+
+II- Sanıklar ..., ..., ... ve ... hakkında verilen beraat kararlarına yönelik sanıklar müdafinin vekalet ücretine hasren yaptığı temyiz talebinin incelenmesine gelince;
+1136 sayılı Kanun'un 168 ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesinin 5. fıkrası uyarınca, beraat eden ve kendisini vekil ile temsil ettiren sanıklar lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanıklar müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı Yasanın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "Kendilerini vekil ile temsil ettiren sanıklar lehine, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 3.000 TL vekalet ücretinin hazineden alınarak sanıklara verilmesine" ibaresinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+02/06/2021 tarihinde oy birliği ile karar verildi.
