@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2020/4345 E. , 2021/4596 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; ''Dava konusu ... İli ... İlçesi ... mahallesi çalışma alanında bulunan 33 parsel sayılı taşınmazın, 1979 yılında yapılan orman kadastro çalışmaları sırasında tamamının orman sınırları içerisine alındığı, orman kadastrosu işlemine karşı süresinde itiraz edilmediğinden orman tahdidinin kesinleştiği, davacı ... İdaresinin kesinleşin tahdide göre dava açtığı belirtilerek; davacı ... İdaresinin davasının kabulüne karar verilmesi'' gereğine değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, dava konusu 33 parsel sayılı taşınmazın tapu kaydının iptali ile orman vasfıyla Hazine adına tapuya tesciline karar verilmiş; hüküm, davalılar ..., ... ve ... ... Defterdarı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 02.06.2021 gününde oybirliği ile karar verildi.
