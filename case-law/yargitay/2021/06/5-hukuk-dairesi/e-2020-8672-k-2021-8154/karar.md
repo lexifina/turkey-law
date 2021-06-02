@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2020/8672 E. , 2021/8154 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nun 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı ... vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+1-Dava konusu ... Köyü 11 parsel sayılı taşınmaza ait ilk tesisinden itibaren tedavüllü tapu kayıtları ile tüm maliklerini, takyidatlarını, şerhlerini ve edinme sebeplerini gösterir şekilde (davacının dilekçe ekinde sunmuş olduğu 01.04.1993 tarih 263 yevmiye numaralı ve resmi senedi düzenleyen görevli memur ...'in imzası bulunan satış akit tablosu ile birlikte) tescile esas dayanak tüm belgelerinin ilgili Tapu Müdürlüğünden istenildikten,
+2-Dava konusu taşınmazın imar uygulaması gördüğü belirtilmiş olmakla imar uygulamasına ait encümen kararı, şuyulandırma ve dağıtım cetvelleri ilgili Belediye Başkanlığından istenildikten,
+3- Dava konusu taşınmazın dava tarihi itibariyle imar planı içerisinde olup olmadığı, imar planı içerisinde ise tarihi, ölçeği ve türlü (1/1000, 1/5000, 1/25000, Uygulama, nazım...) araştırılarak 1/1000 ölçekli imar planı içerisinde olmadığının tespiti durumunda belediye veya mücavir alan sınırları dahilinde bulunup bulunmadığı, belediye hizmetlerinden yararlanıp yararlanmadığı ve etrafının meskun olup olmadığı diğer ölçekli plan dahilinde ise plandaki konumu, plan kapsamında alınma amacı, yerleşim yerine uzaklığı, şehrin gelişme istikametinde olup olmadığı hususları ilgili Belediye Başkanlığından sorulduktan,
+Sonra alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 02/06/2021 gününde oybirliğiyle karar verildi.
