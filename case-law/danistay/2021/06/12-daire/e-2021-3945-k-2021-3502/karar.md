@@ -1,0 +1,43 @@
+Danıştay 12. Daire Başkanlığı 2021/3945 E. , 2021/3502 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2021/3945
+Karar No : 2021/3502
+
+TEMYİZ EDEN TARAFLAR : 1- (Davacı) …
+2- (Davalı) … Genel Müdürlüğü
+VEKİLİ : Hukuk Müşaviri …
+
+İSTEMİN KONUSU : … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Edirne İl Emniyet Müdürlüğünde … sınıf emniyet müdürü olarak görev yapan davacının, 3201 sayılı Emniyet Teşkilatı Kanunu'nun geçici 27. maddesi uyarınca re'sen emekliye sevk edilmesine ilişkin … tarih ve … sayılı Emniyet Genel Müdürlüğü Yüksek Değerlendirme Kurulu kararının iptali ile 04/04/2015 tarih ve 29316 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6638 sayılı Kanun'un 32. maddesi ile 3201 sayılı Emniyet Teşkilat Kanunu'na eklenen geçici 27. maddenin ve 6638 sayılı Kanun'un 22. maddesi ile değişik 3201 sayılı Kanun'un 55/3. maddenin iptali için Anayasa Mahkemesine başvurulmasına karar verilmesi istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesince, Danıştay Beşinci Dairesinin 07/07/2020 tarih ve E:2017/5642, K:2020/3218 sayılı bozma kararına uyulmak suretiyle verilen … tarih ve E:…, K:… sayılı kararla; görevine devam ettirilen personelin, kimi zaman sicil not ortalaması yüksek olmasına rağmen ödül ve takdirnameler, eğitim ve öğrenimle kazanılan bilgi, beceri bakımından re'sen emekli edilen personelin gerisinde kaldığı, bir personelin görevine devam edebilmesi için önünde engel olan bir fiilin diğer bir personel açısından engel olarak görülmediği, dolayısıyla, davalı idarece yapılan değerlendirmede dikkate alındığı belirtilen; personelin geçmiş hizmetleri, haklarındaki soruşturma ve cezalar, performans puanları, temsil ve yöneticilik yetenekleri, özgüveni, verimlilik ve benzeri özellikleri yönünden eşit, objektif ve istikrarlı bir uygulamanın söz konusu olmadığı, bunlardan birine öncelik verilmiş ise bunun gerekçelerinin açıklanmadığı anlaşıldığından, dava konusu işlemde hukuka uyarlık bulunmadığı; öte yandan, davalı idarece, davacının re'sen emekliye sevk edilip edilmeyeceği konusunda, açıklanan gerekçeler dikkate alınarak yeniden bir değerlendirme yapılacağından, bu kararın, davacının doğrudan görevine başlatılması sonucunu doğurmayacağı sonucuna varıldığı gerekçesiyle, dava konusu işlemin iptaline karar verilmiştir.
+
+TEMYİZ EDENLERİN İDDİALARI :
+Davalı idare tarafından; dava konusu işlemin hukuka uygun olduğu ileri sürülmektedir.
+Davacı tarafından; İdare Mahkemesi tarafından verilen dava konusu işlemin iptaline yönelik kararın gerekçesinin düzeltilmesi gerektiği ileri sürülmektedir.
+
+KARŞI TARAFLARIN SAVUNMASI :
+Davalı idare tarafından; davacının temyiz istemine karşı savunma verilmemiştir.
+Davacı tarafından; davalı idarenin temyiz istemine karşı savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ: …
+DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onikinci Dairesince; dosya incelendi ve tekemmül ettiği anlaşıldığından, davalı idarenin yürütmenin durdurulması istemi hakkında bir karar verilmeksizin işin gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME :
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 6545 sayılı Kanun ile değişik 50. maddesinin 4. fıkrasında, Danıştayın bozma kararına uyulduğu takdirde, bu kararın temyiz incelemesinin bozma kararına uygunlukla sınırlı olarak yapılacağı hükmüne yer verilmiştir.
+Temyizen incelenen kararda, İdare Mahkemesince bozma kararında belirtilen esaslara uyulduğu anlaşılmış olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Tarafların temyiz isteminin reddine,
+2. Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA,
+3. Temyiz giderlerinin istemde bulunanlar üzerinde bırakılmasına,
+4. Dosyanın anılan mahkemeye gönderilmesine,
+5. 2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin birinci fıkrası uyarınca, bu kararın tebliğ tarihini izleyen günden itibaren 15 (onbeş) gün içinde karar düzeltme yolu açık olmak üzere, 03/06/2021 tarihinde oybirliğiyle karar verildi.
