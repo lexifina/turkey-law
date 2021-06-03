@@ -1,0 +1,24 @@
+1. Ceza Dairesi 2020/3738 E. , 2021/9798 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+KATILANLAR : ..., Aile ve Sosyal Hizmetler Bakanlığı
+SUÇ : Nitelikli Kasten Öldürme
+HÜKÜM : 1) İlk derece mahkemesi yönünden;
+Sanık hakkında “nitelikli kasten öldürme” suçundan, 5237 sayılı TCK’nin 82/1-f, 53, 63. maddeleri uyarınca ağırlaştırılmış müebbet hapis cezası ile mahkumiyete dair; Midyat Ağır Ceza Mahkemesinin, 26/09/2019 gün ve 2019/47 Esas, 2019/202 Karar sayılı kararı,
+2) Bölge adliye mahkemesi yönünden;
+Sanık hakkında kurulan mahkumiyet hükmüne yönelik sanık müdafii ve katılan Kurum vekilinin istinaf başvurularının, 5271 sayılı CMK’nin 280/1-a maddesi gereği esastan reddine dair, ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 20/11/2019 gün ve 2019/129 Esas, 2019/111 Karar sayılı kararı.
+TEMYİZ EDENLER : Sanık müdafii, katılan Kurum vekili
+
+TÜRK MİLLETİ ADINA
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 20/11/2019 gün ve 2019/129 Esas, 2019/111 Karar sayılı kararına karşı, sanık müdafii ve katılan Kurum vekili tarafından 5271 sayılı CMK'nin 291/1. maddesinde belirtilen kanuni süre içinde temyiz isteminde bulunulduğu anlaşılmakla;
+01/02/2018 tarih ve 7079 sayılı Kanun’un 94. maddesi ile değişik 5271 sayılı CMK’nin 299/1. maddesi uyarınca sanık müdafiinin duruşmalı inceleme talebinin takdiren reddi ile incelemenin dosya üzerinden yapılması uygun görülmekle;
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Sanık hakkında ilk derece mahkemesince hükmolunan ceza miktarının, 5 yıl hapis cezasının üzerinde olması nedeniyle hükmün, 5271 sayılı CMK’nin 286/2-a maddesi uyarınca temyize tabi olduğunun tespiti ile yapılan incelemede;
+Sanık hakkında kasti suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanmasına karar verilen hak yoksunlukları yönünden, Anayasa Mahkemesinin, 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren, 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi ve hükümden sonra, 15/04/2020 tarihinde yürürlüğe giren, 7242 sayılı Kanun’un 10. maddesi ile 5237 sayılı TCK’nin 53. maddesinin 3. fıkrasının 1. cümlesine “ertelenen veya” ibaresinden sonra gelmek üzere eklenen “denetimli serbestlik tedbiri uygulanarak cezası infaz edilen” ibarelerinin infaz aşamasında dikkate alınabileceği anlaşıldığından bu husus bozma nedeni yapılmamıştır.
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 20/11/2019 gün ve 2019/129 Esas, 2019/111 Karar sayılı kararında bozma nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafinin, eksik inceleme ile mahkumiyet kararı verilmesinin usul ve yasaya aykırı olduğuna, sanık hakkında beraat kararı verilmesi gerektiğine, hakimin reddi talebinde kanuni usule uyulmadığına; katılan Kurum vekilinin, sanık lehine takdiri indirim sebebi uygulanmasının hakkaniyete aykırı olduğuna yönelen ve yerinde görülmeyen temyiz sebeplerinin reddine,
+Ancak;
+Karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi'nin 14/(1) maddesinde; “Kamu davasına katılma üzerine, mahkumiyete ya da hükmün açıklanmasının geri bırakılmasına karar verilmiş ise vekili bulunan katılan lehine Tarifenin ikinci kısım ikinci bölümünde belirlenen avukatlık ücreti sanığa yükletilir.” şeklindeki düzenleme karşısında, kendisini vekille temsil ettiren katılan Kurum lehine vekalet ücreti ödenmesine karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılan Kurum vekilinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle, 5271 sayılı CMK'nin 302/2. maddesi gereği BOZULMASINA, ancak 5271 sayılı CMK'nin 303. maddesi gereği bu husus yeniden yargılamayı gerektirmediğinden, Midyat Ağır Ceza Mahkemesinin, 26/09/2019 tarihli, 2019/47 Esas ve 2019/202 Karar sayılı kararnını hüküm fıkrasında (11) numaralı bentte yer alan “Katılan Aile, Çalışma ve Sosyal Hizmetler Bakanlığının dosyaya katılmasının doğrudan Anayasa ve Kanundan kaynaklanan koruma yükümlülüğüne ilişkin bir kamu görevi olması nedeniyle kurum lehine vekalet ücreti hükmolunmasına YER OLMADIĞINA,” ibaresinin hükümden çıkarılması ve yerine “Katılan Aile ve Sosyal Hizmetler Bakanlığı kendisini vekille temsil ettirdiğinden, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 14/1. maddesi uyarınca 5.450,00 TL maktu vekalet ücretinin sanıktan tahsili ile katılan Kuruma verilmesine,” ibaresinin eklenmesi suretiyle, hükmün isteme aykırı olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Midyat Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03/06/2021 gününde oy birliğiyle karar verildi.
