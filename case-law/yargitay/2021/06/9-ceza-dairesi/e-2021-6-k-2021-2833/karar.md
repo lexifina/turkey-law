@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2021/6 E. , 2021/2833 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Görevi kötüye kullanma
+Hüküm : Hükmün açıklanması suretiyle mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+İbradı İlçesi Ürünlü Köyü muhtarı olarak görev yapan sanığa isnad edilen eylemler yönünden, Ürünlü köyü tüzel kişiliğinin suçun zarar göreni olduğu, bu sıfatının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip oldukları davaya katılma ve öteki haklarını kullanabilmeleri için duruşmadan haberdar edilmesi gerektiği, diğer yandan aynı Kanunun 260/1. maddesi uyarınca kamu davasından haberdar edilmemiş olup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, 6360 sayılı Yasa'nın Geçici 1. maddesinin 13. fıkrasındaki "1. maddeye göre tüzel kişiliği kaldırılan belediye ve köylerin mahkemelerde süren davalarında katıldıkları ilçe belediyesi taraf olur" hükmü uyarınca, dosyada İbradı Belediye Başkanlığının duruşmadan haberdar edildiğine ilişkin bilgi ve belgeye rastlanmadığı anlaşıldığından, davanın ilgiliye haber verildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosyasına eklenmesi, aksi halde hükmün yöntemine uygun olarak İbradı Belediye Başkanlığına tebliğinin sağlanarak alınacak tebligat parçası ile bunlara dair belgelerin eklenmesinden ve temyiz vaki olursa bu hususta ek tebliğname düzenlendikten sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/06/2021 tarihinde oy birliğiyle karar verildi.
