@@ -1,0 +1,7 @@
+9. Hukuk Dairesi 2021/5330 E. , 2021/9847 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 1. İş Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davacı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosya kapsamının birlikte değerlendirilmesiyle yapılan inceleme sonucunda, uyuşmazlığa uygulanması gereken hukuk kurallarına ve özellikle somut uyuşmazlıkta yetki tespitine esas alınan işyerinin 4734 sayılı Kanun’un 62/1-e maddesi kapsamında “Personel çalıştırılmasına dayalı hizmet alım sözleşmesi” olmadığı anlaşıldığından Bölge Adliye Mahkemesi’nin bu yöne dair gerekçesi yerinde değil ise de, ayrıntıları Dairemizin 2020/7861 – 2020/17017 E.K. sayılı ilâmında açıklandığı üzere başvuru tarihi itibariyle yetki tespitine konu işyerinden farklı işkolunda yer alan bir işyerinin dikkate alınması gerektiğine dair itirazın, itiraz konusu işyeri bakımından işkolu itirazı niteliğinde olduğunun ve bu itirazın mevcut yetki uyuşmazlığında ileri sürülemeyeceğinin, somut olayda da itiraz konusu işyerlerinin tespit konusu işyerinin dahil olduğu işkolundan farklı bir işkolunda yer aldığının anlaşılmasına göre, yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının değiştirilmiş ve düzeltilmiş bu gerekçe ile ONANMASINA, 03/06/2021 tarihinde oybirliği ile karar verildi.
