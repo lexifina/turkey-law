@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/2911 E. , 2021/2420 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkındaki Sigorta Tahkim Komisyonu Hakem Heyetinin 2020/İHK-10979 Karar sayılı ve 25.05.2020 tarihli kararının davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili Sigorta Tahkim Komisyonuna başvurusunda; 14.05.2018 tarihinde meydana gelen çift taraflı kazada yolcu konumunda bulunan başvuran ...’nin yaralandığını, Karadeniz Teknik Ün. Adli Tıp Anabilim Dalı Başkanlığı’nın 09.08.2019 tarihli raporu ile %8 maluliyet oranı tespit edildiğini, bu nedenle fazlaya ilişkin hakları saklı kalmak kaydı ile 4.000,00 TL sürekli iş göremezlik zararı, 1.000,00 TL bakıcı giderinin, toplam 5.000,00 TL maddi tazminatın kaza tarihiden itibaren yasal faizi ile tahsilini talep etmiş, ıslahla talep miktarını 80.104,00 TL olarak belirlemiştir.
+Davalı vekili; davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince iddia, savunma, toplanan deliller ve tüm dosya kapsamına göre talebin kısmen kabulü ile 47.215,00 TL sürekli iş göremezlik zararı ile 1.603,00 TL bakıcı giderinin 09.04.2019 tarihinden itibaren yasal faizi ile tahsiline, 7.146,34 TL vekalet ücretinin davalıdan alınarak başvurana verilmesine karar verilmiş, İtiraz Hakem Heyeti’nce Uyuşmazlık Hakem Heyeti kararına karşı davalı vekilinin itirazının kısmen kabulü ile vekalet ücretinin 1.429,26 TL olarak düzeltilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 3.280,35 TL kalan onama harcının temyiz eden davalıdan alınmasına 03/06/2021 gününde oybirliğiyle karar verildi.
