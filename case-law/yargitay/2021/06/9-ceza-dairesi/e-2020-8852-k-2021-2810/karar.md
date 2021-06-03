@@ -1,0 +1,7 @@
+9. Ceza Dairesi 2020/8852 E. , 2021/2810 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Mahalle mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü;
+6360 sayılı Yasa uyarınca köy tüzel kişiliğinin ortadan kaldırılması nedeni ile Havran Belediye Başkanlığı'nın suçtan zarar gören konumunda olduğu anlaşılmış, bu nedenle katılan sıfatı dolayısıyla yasa yoluna başvurma hak ve yetkisi bulunmadığından temyiz isteminin reddini isteyen tebliğnamedeki gerekçeye iştirak edilmemiştir.
+Müşteki kuruma mahkemece duruşma gün ve saatini bildirir tebligat çıkarıldığı, müşteki kurum adına duruşmaya katılan vekilin vekaletname sunmak ve beyanda bulunmak için süre istediği ve daha sonra vekalet görevinden istifa ettiği, istifa dilekçesinin müşteki kuruma tebliğ edildiği ancak daha sonra yapılan duruşmalara müşteki kurum adına herhangi bir vekilin katılmadığı, istifa dilekçesinin tebliği ile karar tarihi arasında 15 günlük sürenin geçtiği, gerekçeli kararın tebliğ edilmesi ile müşteki kurum vekilinin temyiz isteminde bulunduğu anlaşılmakla; müşteki kurumun duruşmadan haberdar edilmesine rağmen hüküm verilinceye kadar usulüne uygun katılma talebinde bulunmadığından müşteki Havran Belediye Başkanlığı vekilinin temyiz inceleme isteğinin 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan CMUK'nın 317. maddesi uyarınca REDDİNE, 03/06/2021 tarihinde oy birliğiyle karar verildi.
