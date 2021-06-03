@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2020/3007 E. , 2021/4799 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Bozmaya uyularak yapılan yargılamada, sanık hakkında 2011 takvim yılında “sahte fatura kullanma” suçu yönünden, 213 sayılı Vergi Usul Kanununun 367. maddesi uyarınca dava şartı olan mütalaa verilmediğinden kamu davasının 5271 sayılı CMK'nın 223. maddesi gereğince düşürülmesi gerektiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış ; 2011 takvim yılında “sahte fatura düzenleme” suçu yönünden ise yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümlerde bir isabetsizlik bulunmadığı anlaşılmış, katılan vekili ve sanığın temyiz nedenleri yerinde görülmemiş olduğundan, hükümlerin ONANMASINA, 03.06.2021 tarihinde oy birliğiyle karar verildi.
