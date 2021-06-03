@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2019/3611 E. , 2021/4720 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Çekişmeli taşınmazın bulunduğu ... Mahallesi çalışma alanında kadastro çalışmalarının yapılıp yapılmadığının ve yapılmışsa hangi tarihte kesinleştiğinin Tapu Müdürlüğünden sorulması, alınacak yazı cevabının ve ... Asliye Hukuk Mahkemesi'nin 1982/31 Esas ve 1982/195 Karar sayılı tescil ilamıyla davacı ... adına 07.03.1983 tarih ve 742 yevmiye numaralı işlem ile tescil edilen tapu kaydı ile davacı ... mirasçılarının dayandığı 27.02.2013 tarih ve 13 cilt, 214 sahife ve 1871 yevmiye numaralı tapu kaydının tesisinden itibaren tüm tedavüllerinin ve ayrıca anılan tapu kaydının revizyon görüp görmediği sorularak, revizyon görmüş ise revizyon gördüğü taşınmazlara ait kadastro tespit tutanaklarının onaylı örneklerinin, kadastro tespitleri kesinleşmiş ise tapu kayıtlarının getirilerek dosya arasına konulması ve bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 03.06.2021 gününde oybirliğiyle karar verildi.
