@@ -1,0 +1,17 @@
+4. Ceza Dairesi 2018/3473 E. , 2021/17716 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+K A R A R
+Yerel Mahkemece bozma üzerine verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, sanığın yokluğunda verilen kararın usulüne uygun şekilde tebliğ edilmemesi nedeniyle temyiz isteminin süresinde olduğu kabul edilerek dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1) Sanığın aşamalarda suçlamaları kabul etmemesi ve olay hakkında bilgisi bulunan bir tanığın da bulunmaması karşısında; katılan beyanlarının sanık savunmasına ne suretle üstün tutulduğu tartışılmadan yetersiz gerekçeyle mahkumiyet hükmü kurulması,
+2) Kabule göre de;
+a) 7201 sayılı Tebligat Kanununun 10/2. madde ve fıkrasının, “bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, Tebligat Kanununun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanunun 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından, tebligata, Tebligat Kanununun 23/1-8 ve Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, Tebligat Kanununun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği gözetilmeksizin; uzlaşma teklifinin sanığın doğrudan MERNİS adresine, katılana ise beyan ettiği son adresinden farklı olan ve MERNİS adresiyle de numara itibariyle uyuşmaya bir adrese Tebligat Kanununun 21/2. maddesine göre tebliğinin usulsüz olduğu, bu suretle uzlaşma teklifinin taraflara yasaya uygun şekilde ve yöntemince yapılmadığı gözetilmeden, yargılamaya devamla yazılı şekilde hüküm kurulması,
+
+b) 6545 sayılı Kanun'un 72. maddesiyle, CMK’nın 231/8. maddesinde yapılan değişikliğin suç tarihi itibariyle yürürlükte olmaması nedeniyle, CMK'nın 231. maddesinin uygulanmasına engel mahkumiyeti bulunmayan sanığın, kişilik özellikleri ile duruşmadaki tavır ve davranışları göz önünde bulundurularak, yeniden suç işleyip işlemeyeceği konusunda bir değerlendirme yapılıp, sonucuna göre bir karar verilmesi gerektiği gözetilmeden, "sanığın adli sicil kaydında hakkında daha önceden verilmiş hükmün açıklanmasının geri bırakılması hükümleri bulunuyor olması nedeniyle " şeklindeki kanuni olmayan gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı ve sanık ...'ın temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 03/06/2021 tarihinde oy birliğiyle karar verildi.
