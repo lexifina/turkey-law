@@ -1,0 +1,20 @@
+4. Ceza Dairesi 2018/4081 E. , 2021/17713 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+K A R A R
+
+Yerel Mahkemece bozma üzerine verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, mahkemece, 07/05/2014 tarihli oturumda tanık ...'ın dinlenildiği anlaşılmakla tebliğnamedeki bozma düşüncesine iştirak edilmeyerek yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1) CMK'nın 253. maddesinin dördüncü fıkrasında, büro tarafından görevlendirilen uzlaştırmacının, şüpheli ile mağdur veya suçtan zarar görene uzlaşma teklifinde bulunacağı, uzlaştırmacının, uzlaşma teklifini açıklamalı tebligat veya istinabe yoluyla da yapabileceği düzenlenmiş, şüpheli, mağdur veya suçtan zarar görenin, kendisine uzlaşma teklifinde bulunulduktan itibaren üç gün içinde kararını bildirmediği takdirde teklifi reddetmiş sayılacağı belirtilmiştir. Eğer uzlaştırmacı taraflara ulaşamamış ise ancak açıklamalı tebligat veya istinabe yoluyla uzlaşma teklifinde bulunabilecektir. Uzlaştırmacının tarafların bulunduğu yerdeki uzlaştırma bürosuna talimat yazma hak ve yetkisi bulunmamaktadır. Uzlaştırmanın yargı işlemi niteliğinde olduğu nazara alındığında anılan fıkrada sözü edilen açıklamalı tebligat, kazai mercilerce yapılacak tebligatı düzenleyen 7201 sayılı Tebligat Kanunu hükümlerine göre yapılacak olan tebligattır ve normal posta yoluyla bu işlem gerçekleştirilemeyecektir. Açıklamalı tebligat ya da istinabe işlemi ancak uzlaştırmacıya görev veren uzlaştırma bürosu aracılığıyla yerine getirilebilecektir.
+Bu açıklamalar karşısında, uzlaşma teklifinin katılan ...'a iadeli taahhütlü posta yoluyla gönderildiği, sanığa ise hiç teklif edilmediği anlaşılmakla, uzlaşma teklifinin taraflara yasaya uygun şekilde ve yöntemince yapılmadığı gözetilmeden, yargılamaya devamla yazılı şekilde hüküm kurulması,
+
+2) Bozma sonrası, katılan ...'ın beyan ettiği son adresine gönderilen duruşma gününü bildirir davetiyenin, muhatabın adreste tanınmadığı gerekçesiyle merciine iade edilmesi karşısında; davetiyenin, Tebligat Kanunu'nun 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından, tebligata, Tebligat Kanununun 23/1-8 ve Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, Tebligat Kanununun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemi tamamlanıp duruşmadan haberdar edilmeden hüküm kurulması suretiyle 1412 sayılı CMUK'nın 326/2. maddesine aykırı davranılması,
+
+3) Kabule göre de;
+Tehdit suçu nedeniyle dosyaya yansıyan ve talep edilen somut (maddi) bir zararın bulunmaması, manevi zararın ise hüküm açıklanmasının geri bırakılmasının uygulanmasına engel oluşturmaması karşısında; 07/05/2014 tarihli oturumda hükmün açıklanmasının geri bırakılmasına rızası bulunduğu beyan eden ve 6545 sayılı Kanun'un 72. maddesiyle, CMK’nın 231/8. maddesinde yapılan değişikliğin suç tarihi itibariyle yürürlükte olmaması nedeniyle, CMK'nın 231. maddesinin uygulanmasına engel mahkumiyeti bulunmayan sanığın, CMK'nın 231/6. maddesi uyarınca, kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurulup, yeniden suç işleyip işlemeyeceği konusunda, hükmün açıklanmasının geri bırakılması kararının uygulanıp uygulanmaması açısından herhangi bir değerlendirme yapılmaması,
+Kanuna aykırı ve sanık ...'in temyiz nedenleri yerinde görüldüğünden, tebliğnameye farklı gerekçeyle uygun olarak, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 03/06/2021 tarihinde oy birliğiyle karar verildi.
