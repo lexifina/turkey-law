@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2021/12993 E. , 2021/10557 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Oluş ve dosya kapsamına göre, sanıklar, yakınanların ikametgahının bahçesindeki kömürlüğün kilidini kırıp, çeşitli inşaat malzemelerini ve aletleri alarak bir kamyonetin kasasına yükledikleri sırada, yakınan ...'ın farkettiği, yanlarına gidip kamyonetin kasasına baktığı, kendine ait eşyaları görünce bir ayağını kaldırıma bir ayağını da kamyonetin kasasına koyarak eşyalarını geri almaya çalıştığı, bu sırada sanık ...'un şoför mahaline geçtiği, diğer sanıklar... ve ...’ın kamyonete binerek aracı hızla hareket ettirmeleri üzerine yakınan ...'ın kamyonetin kasasına düştüğü, olay yerine gelen ...'ın eşi yakınan...'in ise aracın kapısını tutup gitmelerine engel olmaya çalıştığı, ancak sanık ...'un çaldıkları eşyalarla birlikte olay yerinden kaçabilmek için kamyoneti yakınan...'in üzerine doğru sürüp, kamyonetin kasasında bulunan yakınan ...'ı ise kamyonetten düşürmek amacıyla aracı zigzaglar yaparak sağa sola hareket ettirdiği, bu şekilde yakınanı kamyonetten düşürmek suretiyle yaralayarak çaldıkları bir kısım eşyalarla birlikte olay yerinden kaçtıkları, aracın içerisinde bulunan sanıklar ... ve...'un da sanık ...'un aracı bu şekilde kullanmasına engel olmayarak onun eylemine iştirak ettiklerinin anlaşılması karşısında;
+Sanıklar ..., ... ve...'un eylemlerinin bir bütün halinde nitelikli yağma suçunu oluşturduğu gözetilmeden, delillerin takdirinde yanılgıya düşülerek yerinde ve yeterli olmayan gerekçeyle yargılamaya devamla yazılı şekilde hırsızlık suçundan hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... ve sanıklar ..., ... ve ... müdafilerinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 326/son maddesi uyarınca ceza miktarı yönünden sanıkların kazanılmış haklarının korunmasına, 03.06.2021 tarihinde oybirliği ile karar verildi.
