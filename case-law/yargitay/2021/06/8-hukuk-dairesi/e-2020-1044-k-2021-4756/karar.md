@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2020/1044 E. , 2021/4756 K.
+
+"İçtihat Metni"DAVA TÜRÜ : Muhdesatın Tespiti
+MAHKEMESİ : Osmaniye 1. Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Osmaniye 1. Asliye Hukuk Mahkemesinin 13.06.2019 tarihli ve 2018/262 Esas, 2019/352 Karar sayılı kararıyla davanın kabulüne karar verilmiş, Mahkeme hükmüne karşı davalılar vekili tarafından istinaf yoluna başvurulması üzerine Adana Bölge Adliye Mahkemesi 6. Hukuk Dairesince; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/(1)-b.1 maddesi uyarınca davalılar vekilinin istinaf başvurusunun reddine, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 355 ve 353/(1)-b.2 maddesi uyarınca Osmaniye 1. Asliye Hukuk Mahkemesi'nin 13.06.2019 tarihli ve 2018/262 Esas, 2019/352 Karar sayılı kararının kaldırılmasına ve yeniden yargılama yapılması gerekmediğinden düzeltmek suretiyle yeniden hüküm kurulmasına, karar verilmesi üzerine, bu kez davalılar vekilinin Bölge Adliye Mahkemesi kararını temyizi üzerine dairece dosya incelendi, gereği düşünüldü:
+K A R A R
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 1.138,40 TL peşin harcın onama harcına mahsubu ile kalan 3.414,70 TL'nin temyiz edenden alınmasına, 03.06.2021 tarihinde oy birliğiyle karar verildi.
