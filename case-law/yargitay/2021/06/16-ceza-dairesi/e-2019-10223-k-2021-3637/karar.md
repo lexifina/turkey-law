@@ -1,0 +1,32 @@
+16. Ceza Dairesi 2019/10223 E. , 2021/3637 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Sanık ... bakımından; 16.08.2016
+Hüküm : 5237 sayılı TCK'nın 314/2, 62/1, 53/1-2-3, 58/9, 63,
+54. maddeleri ve 3713 sayılı Kanunun 5. maddeleri
+uygulanarak verilen mahkumiyet kararlarına yönelik
+istinaf başvurularının esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle;
+Tebliğname başlığında sanıklar arasında ismine yer verilen ve hakkında beraat kararı verilen ...' ün temyiz talebinin bulunmadığı görülmekle inceleme dışı bırakılmıştır.
+Temyiz edenlerin sıfatları, başvuruların süresi, kararların niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Zaman Gazetesi ve Sızıntı Dergisi aboneliğinin delil yahut örgütsel faaliyet olarak kabul edilemeyeceği tespit edilerek yapılan incelemede;
+I-Sanık ... hakkında kurulan hüküm yönünden yapılan incelemede,
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği,
+
+aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık ... ve müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden 5271 sayılı CMK’ nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+Temel cezanın 3713 sayılı Kanunun 5/1. maddesi ile artırılması sırasında artırım oranının doğru uygulanmasına karşın uygulanan kanun maddesinin fıkra belirtilmeksizin aynı Kanunun 5. maddesi olarak gösterilmesi,
+Kanuna aykırı olduğundan hükmün bu nedenle BOZULMASINA, ancak bu hususun yeniden yargılamayı gerektirmeyip CMK'nın 303/1. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün ikinci bendinden “3713 sayılı TMK’ nın 5. maddesi” ibaresinin çıkartılarak yerine “3713 sayılı Kanunun 5/1. maddesi” ibaresinin eklenmesi suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II-Sanık ... hakkında kurulan hüküm yönünden yapılan incelemeye gelince,
+1-Yargıtay Ceza Genel Kurulu tarafından onanarak kesinleşen Dairemizin İlk Derece Mahkemesi sıfatıyla verdiği 24.04.2017 tarihli, 2015/3 Esas ve 2017/3 Karar sayılı kararı ile "ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bir suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren delil olacağı"nın kabul edildiği gözetilerek, sanığın ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde delilin suçun sübutunun tayini açısından belirleyici nitelikte olması karşısında, ilgili birimlerden ayrıntılı ByLock tespit ve değerlendirme raporunun bulunup bulunmadığı araştırılarak varsa getirtilerek duruşmada CMK 217. maddesi uyarınca sanık ve müdafiine okunup diyecekleri sorulduktan sonra bir karar verilmesi; değerlendirme ve tespit tutanağının temin edilememesi halinde, operatör kayıtları ile eşleştirmesi yapılmak üzere ByLock HIS (CGNAT) kayıtları ile IMEI ve baz bilgilerini içeren HTS kayıtlarının Bilgi Teknolojileri İletişim Kurumundan temin edilerek, CGNAT kayıtları ve HTS sonuçları karşılaştırılıp belirtilen hat üzerinden ByLock kullanan kişinin sanık olup olmadığı doğrultusunda uzman bilirkişiden teknik rapor alınması suretiyle tüm delillerin birlikte değerlendirilmesi neticesinde sanığın hukuki durumunun takdir ve tayini gerekirken eksik soruşturma ile yazılı şekilde hüküm kurulması,
+2- İstinaf aşamasından sonra dosya içerisine geldiği anlaşılan başka dosya şüphelileri ..., ... isimli kişiler ile gizli tanık Şefin ifadelerine ve teşhislerine ilişkin evrak ile sanık hakkında verilen red kararına ilişkin
+
+Ankara 2. Ağır Ceza Mahkemesinin 06.11.2018 tarihli, 2018/606 Esas ve 2018/1410 Karar sayılı dosyasının getirtilip incelenerek 5271 sayılı CMK’nın 217. maddesi uyarınca duruşmada sanık ve müdafiine okunup diyeceklerinin sorulması, gerek görüldüğü takdirde beyanda bulunan kişilerin mahkemede tanık olarak dinlenmeleri lüzumu,
+3-BDDK'nın 29.05.2015 tarihli kararı ile temettü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen ve 22 Temmuz 2016 tarihli kararı ile de 5411 sayılı Bankacılık Kanununun 107. maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, FETÖ/PDY silahlı terör örgütü ile iltisaklı ... Katılım Bankası AŞ'de hesabı bulunan sanığın söz konusu hesabında örgüt liderinin talimatı üzerine katılım hesabı açma veya mevduat artışı gibi mutad dışı bankacılık işlemlerinin bulunup bulunmadığının gerekirse alanında uzman bilirkişiden rapor alınıp araştırılarak sonucuna göre karar verilmesi gerekirken eksik araştırma sonucu yazılı şekilde karar verilmesi,
+Kabul ve uygulamaya göre de;
+4-Zaman gazetesi aboneliğinin müsnet suç yönünden delil ya da örgütsel faaliyet olarak kabul edilemeyeceğinin gözetilmemesi,
+5-Sanık hakkında belirlenen temel cezada artırım yapılması sırasında uygulama maddesinin 3713 sayılı Kanunun 5/1 maddesi yerine 5. maddesi olarak gösterilmesi suretiyle 5271 sayılı CMK' nın 232/6. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ... ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle 5271 sayılı CMK' nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın Kocaeli 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İstanbul Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.06.2021 tarihinde oy birliğiyle karar verildi.
