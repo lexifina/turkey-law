@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2017/6362 E. , 2021/2612 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Suç işlemek amacıyla örgüt kurma ve yönetme, suç işlemek amacıyla kurulan örgüte üye olma, suç işlemek amacıyla kurulan örgüte bilerek ve isteyerek yardım etme, resmi belgede sahtecilik,
+dolandırıcılık, rüşvet alma ve rüşvet verme,
+muhafaza görevini kötüye kullanma
+
+HÜKÜM : Mahkumiyet, beraat, düşürülme, davanın
+reddi, karar verilmesine yer olmadığı
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Bir kısım sanıklar hakkında rüşvet alma ve rüşvet verme suçlarından kamu davası açıldığı, 3628 sayılı Yasa'nın 17 ve 18. maddelerine göre Hazine ile ilgili kamu kurum veya kuruluşlarının bu suçun zarar göreni oldukları, bu itibarla CMK'nin 234/1-b maddesi gereğince kovuşturma evresinde sahip oldukları davaya katılma ve öteki haklarını kullanabilmeleri için Maliye Bakanlığı Baş Hukuk Müşavirliği ve Muhakemat Genel Müdürlüğü ile İçişleri Bakanlığının dava ve duruşmalardan haberdar edilmeleri gerektiği, diğer yandan aynı Kanun'un 260/1. maddesine göre kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği ancak dosyada Hazinenin ve ilgili bakanlığın duruşmadan haberdar edildiklerine ilişkin bilgi ve belgelere rastlanmadığının anlaşılması karşısında; evvela davanın ve hükmün Hazine ile ilgili bakanlığa bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlıklarının giderilmesi ile tebellüğ belgelerinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden, katılan ... tarafından herhangi bir kimlik tespiti yapılmadan posta yoluyla gönderilen 09/05/2016 havale tarihli dilekçenin adı geçen katılana gösterilerek kendisi tarafından verilip verilmediği tespit edilerek tutanağa bağlanmasından ve buna ilişkin belgeler ile ... Cumhuriyet Başsavcılığı Adli Emanet Memurluğunun 2011/72 Esas sırasında kayıtlı iletişimin tespiti tutanakları ile bu tespitlere dayanak mahkeme kararlarının temininden ve Yargıtay Cumhuriyet Başsavcılığının 14/11/2017 tarihli tebliğnamesinin sanık ... ile katılan ...'a tebliğinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/06/2021 tarihinde oy birliğiyle karar verildi.
