@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2021/2067 E. , 2021/4828 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... İlçesi ... Mahalle çalışma alanında bulunan 156 ada 1 parsel sayılı 355,00 metrekare yüzölçümündeki taşınmaz, ... hudutları dahilinde kaldığı belirtilerek tespit harici bırakıldıktan sonra, 2009 yılında yapılan imar uygulaması neticesinde 323 ada 1 parsel numarasını almıştır. Davacı ..., irsen intikal, taksim, satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak, taşınmazın bir bölümünün adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, 323 ada 1 parsel sayılı taşınmazın 18.03.2016 havale tarihli fen bilirkişi raporunda (A) harfi ile gösterilen kısmının davacı adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 03.06.2021 gününde oybirliği ile karar verildi.
