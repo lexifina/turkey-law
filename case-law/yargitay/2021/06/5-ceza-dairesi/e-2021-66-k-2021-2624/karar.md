@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/66 E. , 2021/2624 K.
+
+"İçtihat Metni"
+
+Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Afyonkarahisar 5. Asliye Ceza Mahkemesiyle İzmir 48. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Yargıtay C.Başsavcılığının 02/07/2020 tarihli 2020/54558 sayılı tebliğnamesi ile uyuşmazlığın çözümü için dosyanın gönderilmesi üzerine Dairemizin 19/10/2020 gün ve 2020/3670 Esas 2020/12799 sayılı Kararı ile yetki uyuşmazlığının daha önce çözüldüğü ve Afyonkarahisar 5. Asliye Ceza Mahkemesinin 21/02/2020 gün ve 2020/79 E. 2020/145 K. sayılı kararının yetkisizlik kararının kaldırılmasına karar verildiği, ancak dosyanın mahal mahkemesince 30/11/2020 tarihli dosya gönderme formu yeniden Yargıtay Cumhuriyet Başsavcılığına gönderildiği anlaşıldığından, Dairemizce yeniden karar verilmesine yer olmadığına, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/06/2021 tarihinde oybirliğiyle karar verildi.
