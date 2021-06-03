@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2021/2759 E. , 2021/4791 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 1
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sonucu, Halkapınar İlçesi İvriz Mahallesi çalışma alanında ve davacı ... adına tapuda kayıtlı bulunan eski 1000 parsel sayılı 1.770,00 metrekare yüzölçümündeki taşınmaz, 114 ada 55 parsel numarasıyla ve 2.437,32 metrekare yüzölçümlü olarak; davalı ... Genel Müdürlüğü adına kayıtlı 999 parsel sayılı 2.530,00 metrekare yüzölçümündeki taşınmaz, 114 ada 56 parsel numarasıyla ve 3.518,67 metrekare yüzölçümlü olarak tespit ve tescil edilmiştir. Davacı ..., uygulama kadastrosu sonucunda taşınmazın zemininin yüzölçümünün eksildiğini ve eksikliğin davalı kuruma ait 114 ada 56 parsel sayılı taşınmazdan kaynaklandığını ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, 114 ada 55 ve 56 parsel sayılı taşınmazların uygulama tespitlerinin iptali ile 28.09.2020 tarihli fen bilirkişi raporunda (A) harfi ile gösterilen 569,07 metrekarelik kısmın 114 ada 56 parselden çıkartılıp 114 ada 55 parsel sayılı taşınmaza eklenerek tesciline karar verilmiş; hüküm, davalı ... Genel Müdürlüğü vekili tarafından vekalet ücreti yönünden istinaf edilmiştir.
+... Bölge Adliye Mahkemesi 1. Hukuk Dairesinin 01.03.2021 tarih 2021/228-256 Esas, Karar sayılı kararı ile istinaf başvurusunun kabulüne, ilk derece mahkemesince nispi olarak hesaplanan red vekalet ücreti kararının kaldırılarak onun yerine maktu red vekalet ücretine hükmolunmuş ve ... bu karar, davalı ... Genel Müdürlüğü vekili tarafından temyiz edilmiştir.
+Hükmü temyiz eden dahili davalı ... Genel Müdürlüğü vekilinin 17.05.2021 tarihli dilekçesiyle temyizden feragat ettiği anlaşıldığından, temyiz inceleme isteminin feragat nedeniyle REDDİNE, 03.06.2021 gününde oybirliğiyle karar verildi.
