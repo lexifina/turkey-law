@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2021/6167 E. , 2021/8290 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-K A R A R-
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkin davanın kabulüne dair verilen hüküm, davacı idare ile bir kısım davalılar vekilleri ile dahili davalı ...'in temyizi üzerine Dairemizce bozulmuş; bu karara karşı, davacı idare vekilinin karar düzeltme talebi Dairemizce reddedilmiş, re'sen yapılan incelemede Dairemizin karar düzeltme talebinin reddine ilişkin başka bir dosyada ait kararın maddi hata sonucu eldeki dosyaya yazıldığı fark edilmekle Dairemizin 17/12/2020 tarih ve 2020/2618 Esas - 2020/11458 Karar sayılı ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dosyada bulunan kanıt ve belgelere, Yargıtay kararında yazılı gerekçelere göre; davalılardan [TCKN] T.C. Kimlik numaralı ... ile dava devam ederken kamulaştırma kapsamında uzlaşma sağlandığı, ... T.C. Kimlik numaralı ...’in ise uzlaşmadığı, acele kamulaştırma dosyasında ... T.C. Kimlik numaralı ... hissesine düşen bedelin ... T.C. Kimlik numaralı ... tarafından alındığının belirlendiği, bu nedenle ... T.C. Kimlik numaralı ...'e herhangi bir ödeme yapılmadığından iadesi etmesi gereken bir tutar olmadığı görüldüğünden davacı idare vekilinin bu husustaki ve sair hususlardaki karar düzeltme isteği HUMK'nun 440.maddesinde yazılı nedenlerden hiçbirine uymadığından REDDİNE, peşin alındığından harç alınmasına yer olmadığına, H.U.M.K’nun 442. maddesi göz önünde bulundurularak takdiren 450,00-TL. para cezasının karar düzeltme isteyenden alınarak Maliye Hazinesine gelir kaydedilmesine, 03/06/2021 gününde oybirliğiyle karar verildi.
