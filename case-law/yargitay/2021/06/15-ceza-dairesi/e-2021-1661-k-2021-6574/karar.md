@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2021/1661 E. , 2021/6574 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Mahkemenin 17/06/2008 tarih ve 2007/447 E. 2008/223 K. sayılı kararı ile açıklanması geri bırakılan hükmün CMK'nın 231/10. maddesi gereğince ortadan kaldırılmasına ve sanık hakkında açılan kamu davalarının düşürülmesine
+
+Sanık hakkında açıklanması geri bırakılan hükmün ortadan kaldırılarak açılan kamu davasının düşmesine ilişkin kararlar, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık hakkında nitelikli dolandırıcılık ve özel belgede suçlarından verilen hükmün açıklanmasının geri bırakılmasına dair kararların 02/07/2008 tarihinde kesinleştiği, sanığa ait dosyada mevcut adli sicil kaydının yapılan sorgulama sonucunda, CMK'nin 231/8. maddesinde belirtilen 5 yıllık denetim süresi içerisinde sanığın kasıtlı bir suç işlemediği gerekçe gösterilerek verilen mahkemenin kamu davasının düşme kararlarında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin sair temyiz itirazlarının reddine; ancak,
+a-)CMK’nin 231/10 ve 231/8. maddeleri gereğince düşme kararı verilmesi gerektiği gözetilmeksizin dayanak kanun maddesinin sadece CMK’nin 231/10. maddesi olarak belirtilmesi,
+b-)Sanık hakkında açılan kamu davalarının CMK'nın 223/8 maddesi uyarınca "düşmesine" hükmedilmesi gerekirken, "düşürülmesine" denilmek sureti ile hüküm kurulması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasında yer alan “CMK’nin 231/10” ibaresinden sonra gelen “maddesi gereğince ortadan kaldırılmasına ve sanık hakkında açılan kamu davasının düşürülmesine” ibarelerinin çıkarılarak yerine “ve CMK’nın 223/8. maddeleri gereğince sanık hakkında açılan kamu davalarının düşmesine” ibarelerin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03/06/2021 tarihinde oybirliğiyle karar verildi.
