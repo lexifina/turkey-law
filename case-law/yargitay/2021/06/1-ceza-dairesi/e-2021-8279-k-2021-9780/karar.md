@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2021/8279 E. , 2021/9780 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanık hakkında tekerrür hükümleri uygulanırken, 5275 sayılı Kanun'un 108/2. ve 5237 sayılı TCK'nin 58/7. maddeleri dikkate alınarak, tekerrüre esas mahkûmiyetlerden en ağır cezayı içeren Osmaniye 1. Ağır Ceza Mahkemesinin 2009/128 Esas, 2011/68 Karar sayılı, 07/09/2011 kesinleşme tarihli ilamı ile TCK'nin 204/1. maddesi gereğince hükmolunan 2 yıl 6 ay hapis cezasına ilişkin mahkûmiyet hükmünün tekerrüre esas alınması gerektiği gözetilmeden Köyceğiz Sulh Ceza Mahkemesinin 31.07.2014 tarihinde infaz edilen 12.11.2013 tarih ve 2012/117 Esas - 2013/356 sayılı kararı ile hükmolunan 5 ay hapis cezasının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkralarında yer alan sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bendinin karar metninden çıkarılarak yerine "Osmaniye 1. Ağır Ceza Ceza Mahkemesinin 2009/128 Esas, 2011/68 karar sayılı ilamı nedeniyle mükerrir olduğu anlaşıldığından sanık hakkında hükmolunan cezanın 5237 sayılı TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, mükerrir olan sanık hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına, tekerrüre esas alınan ceza açısından kazanılmış hak nedeniyle 5275 sayılı Kanun'un 108/2. maddesi yönünden, Köyceğiz Sulh Ceza Mahkemesinin 31.07.2014 tarihinde infaz edilen 12.11.2013 tarih ve 2012/117 Esas - 2013/356 sayılı kararı ile hükmolunan 5 ay hapis cezasının dikkate alınmasına" ibaresinin eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 03.06.2021 gününde oy birliği ile karar verildi.
