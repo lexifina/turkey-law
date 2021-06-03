@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/23 E. , 2021/2617 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık, suç işlemek amacıyla örgüt kurma ve suç işlemek amacıyla kurulan örgüte üye olma suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Sakarya 2. Ağır Ceza Mahkemesiyle Sakarya 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+5235 sayılı Adli Yargı İlk Derece Mahkemeleriyle Bölge Adliye Mahkemelerinin Kuruluş Görev ve Yetkileri Hakkında Kanunun 37/2. maddesi gereğince aynı yargı çevresi içerisinde bulunan adli yargı ilk derece ceza mahkemeleri arasındaki görev uyuşmazlıklarının çözüm yerinin bölge adliye mahkemeleri ceza daireleri olduğu, dosyanın Sakarya 2. Ağır Ceza Mahkemesince durma kararı verilerek Sakarya Bölge Adliye Mahkemesi ilgili ceza dairesine gönderilmek üzere Sakarya 4. Asliye Ceza Mahkemesine iadesine karar verildiği ancak sehven Dairemize gönderildiği anlaşılmakla; incelenmeyen dosyanın Sakarya 4. Asliye Ceza Mahkemesine gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/06/2021 tarihinde oy birliğiyle karar verildi.
