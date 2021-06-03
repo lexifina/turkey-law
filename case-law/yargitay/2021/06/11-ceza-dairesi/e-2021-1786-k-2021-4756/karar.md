@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/1786 E. , 2021/4756 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yapılan yargılamaya, gerekçeli kararda gösterilen delillere, mahkemenin kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen diğer temyiz nedenlerinin reddine, ancak;
+5271 sayılı CMK'nin 231/8. maddesine 28/06/2014 tarihli ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun’un 72. maddesi ile eklenen "Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez." şeklindeki hükmün ancak yürürlük tarihinden sonra işlenen suçlar bakımından uygulanabileceği gözetildiğinde, adli sicil sicil kaydına göre engel sabıkası bulunmayan, TCK'nin 62. maddesi uyarınca takdiri indirim nedeni uygulanan, zararı giderdiği kabul edilen ve hükmün açıklanmasının geri bırakılmasını kabul eden sanık hakkında, “önceden verilmiş hükmün açıklanmasının geri bırakılması kararının olması nedeniyle” şeklindeki yasal ve yeterli olmayan gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 03.06.2021 tarihinde oy birliği ile karar verildi.
