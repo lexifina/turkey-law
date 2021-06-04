@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2020/4472 E. , 2021/4843 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "dava konusu taşınmazın orman sayılmayan yerlerden olması nedeniyle Orman İdaresinin temyiz itirazlarının reddine karar verildikten sonra; dava konusu taşınmazın ... yatak değiştirmesi nedeniyle son şeklini 1983 yılında aldığı ve o tarihten bu yana 20 yılı aşkın süredir davacı tarafından imar-ihya edilmek suretiyle kullanıldığı belirlendiğine göre, davacının davasının kabulüne karar vermek gerekirken, yerel mahkemenin dava konusu taşınmazın öncesinin nehir yatağı olduğundan zilyetlik ve imar-ihya yolu ile kazanılamayacağı gerekçesiyle davanın reddine karar vermesinin isabetsizliğine" değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda, davacının davasının kabulüne, 24.10.2014 tarihli fen bilirkişisi raporunda (A) ile gösterdiği 30.283,50 metrekarelik kısmın davacı adına tapuya tesciline karar verilmiş; hüküm, davalılar Hazine, Orman İdaresi, ... ve ... vekillerince ayrı ayrı temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, harçtan muaf olduğundan Hazineden ve 7139 sayılı Kanun'un 33. maddesi uyarınca da Orman İdaresi'nden harç alınmasına yer olmadığına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 04.06.2021 gününde oybirliği ile karar verildi.
