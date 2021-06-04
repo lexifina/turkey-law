@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2021/288 E. , 2021/6022 K.
+
+"İçtihat Metni"Davacılar 1-..., 2-..., 3-... ile davalılar 1-..., 2-... Mirasçıları; diğer 5 kişi arasındaki tazminat davasına dair Kahramanmaraş 1. Asliye Hukuk Mahkemesi’nden verilen 06.02.2014 günlü ve 2012/92 Esas – 2014/73 Karar sayılı hükmün bozulması hakkında Yargıtay (kapatılan) 13. Hukuk Dairesince verilen 19/12/2019 günlü ve 2016/17811 Esas – 2019/12884 Karar sayılı ilama karşı bir kısım davalılar tarafından kararın düzeltilmesi istenilmiştir.
+Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyanın incelenmesinde; davalı ...’ya Yargıtay (Kapatılan) 13. Hukuk Dairesi’nin bozma ilamının ve davacılar vekilinin 27.10.2020 tarihli davalı ... aleyhine açılan davadan vazgeçtiklerine ilişkin dilekçesinin tebliğ edildiğine dair herhangi bir bilgi ve belgenin bulunmadığı görülmekle, Yargıtay (Kapatılan) 13. Hukuk Dairesi’nin bozma ilamının ve davacılar vekilinin 27.10.2020 tarihli davalı ... aleyhine açılan davadan vazgeçtiklerine ilişkin dilekçesinin adı geçen davalı ... tebliğ edilmiş ise, buna dair tebligat parçasının temin edilerek; tebliğ edilmemiş ise, Yargıtay (Kapatılan) 13. Hukuk Dairesi’nin bozma ilamının ve davacılar vekilinin 27.10.2020 tarihli davalı ... aleyhine açılan davadan vazgeçtiklerine ilişkin dilekçesinin davalı ...’ya Tebligat Kanunu hükümlerine uygun şekilde tebliği ile tebligat parçasının dosyaya alınması ve davalı ... yönünden cevap süresi beklenerek bundan sonra dosyanın karar düzeltme incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 04.06.2021 günü oybirliği ile karar verildi.
