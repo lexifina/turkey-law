@@ -1,0 +1,32 @@
+T.C. İstanbul Anadolu 11. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2020/286
+KARAR NO: 2021/473
+DAVA : İTİRAZIN İPTALİ (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 31/01/2020
+KARAR TARİHİ: 04/06/2021
+Mahkememizde görülmekte olan İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ;
+Davacı vekili dava dilekçesinde özetle; Müvekkili olan davacı şirket tarafından işletilen köprü ve otoyoldan, davalıya ait dava dilekçesi ekinde sunulan listede belirtilen araç ile gerçekleştirilen ihlalli geçişler nedeniyle doğan ve yasal süresi içerisinde ödenmeyen geçiş tutarı ve yasadan kaynaklı para cezasının tahsili amacıyla ----- dosyasında icra takibine başlandığını, itiraz edilmesi nedeni ile takibin durduğunu ileri sürmüş ve itirazın iptali ile takibin devamına karar verilmesini talep etmiştir.
+Davalı vekili cevap dilekçesinde özetle; davalı şirkete yapılmış herhangi bir tebligat bulunmadığını, ----- kayıtlarının ibraz edilmediğini, araçlarda ---- sistemlerinin bulunduğunu, sistemlerde yeterli bakiye bulunduğunu, 4 kat ceza bedelinin vicdanen mümkün olmayacağını belirterek davanın reddine karar verilmesini talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava; davacının işlettiği otoyol ve bağlantı yollarından ihlâlli geçişler sebebiyle işleten şirket tarafından geçiş ücretinin tahsili amacıyla başlatılan icra takibine yapılan itirazın iptaline ilişkindir.
+-------- sayılı dosyası dosyamız arasına alınmıştır.
+Elektrik Elektronik mühendisi tarafından sunulan bilirkişi raporunda özetle; 7144 sayılı Torba Kanun ile Torba Kanun'un yürürlük tarihi olan ----- tarihi itibariyle sadece tahsil edilmemiş ceza tutarları hakkında uygulanmak üzere geçiş ücretinin geçiş tarihinden itibaren 15 gün içinde ödenmemesi halinde tahakkuk eden geçiş ücretinin 10 katı tutarındaki ceza 4 katı olarak değiştirilmiş ve hazine payı uygulamasının ortadan kaldırıldığı, takibe konu 23 adet ihlalli geçiş için -------- borçlu olduğunun bildirildiği görülmüştür.
+6001 sayılı Karayolları Genel Müdürlüğünün Hizmetleri Hakkında Kanun madde 30/5 : “4046, 3465 ve 3996 sayılı kanunlar çerçevesinde işletme hakkı verilen veya devredilen otoyollar veya erişme kontrolünün uygulandığı karayollarından geçiş ücretlerini ödemeden geçiş yapan araç sahiplerinden, işletici şirket tarafından geçiş ücreti ödemeden giriş çıkış yaptığı mesafeye ait geçiş ücreti ile birlikte, bu ücretin dört katı tutarında ceza, genel hükümlere göre tahsil edilir. ------
+Davacı şirketin, 3996 sayılı “Bazı Yatırım ve Hizmetlerin Yap-İşlet-Devret Modeli Çerçevesinde Yaptırılması Hakkında Kanun” ve işbu Kanuna istinaden verilen-------- üstlendiği anlaşılmaktadır.
+6001 sayılı Kanun’un 30/5 maddesi kapsamında, davacı şirketin işletmesini üstlendiği köprü, bağlantı yolu ve otoyollardan geçiş sebebiyle tahakkuk eden geçiş ücretini tahsil yetkisi olduğu görülmektedir. Ayrıca davacı işletmeci şirketin; geçiş ücretini ödemeden geçen araç sahiplerinden geçiş ücreti ile birlikte geçiş ücretinin dört (4) katı kadar ceza bedelini tahsil edeceği, ---------- yapılan değişiklikler sonucunda hüküm altına alınmıştır.
+Hâlböyleyken, köprü, otoyol ve bağlantı yollarının işletmesini üstlenen şirketin geçiş ücretini tahsil etme yetkisi olduğu, geçiş ücretini ödemeden geçen araç sahiplerinden ise geçiş bedeli ile birlikte geçiş ücretinin dört (4) katı tutarında ceza bedelini de tahsil edebileceği 6001 sayılı Kanun’un 30/5 maddesi uyarınca açıktır.
+---- uygulamasında, araç sahiplerinin plaka numaralarıyla birlikte---- aldıkları (her araç plakasına ait ayrı bir abonelik), köprü, otoyol ve bağlantı yollarından geçiş sırasında araç sahibinin ----- hesabında yeteri kadar bakiye bulundurması gerektiği, yeterli bakiye bulundurmayan aracın plakasının geçişten sonra her gün belli aralıklarla sistem tarafından kontrol edildiği (bakiye sorgulamasının belirli saat aralıklarıyla otomatik olarak yapıldığı), yeterli bakiye olduğunda geçiş bedelinin tahsil edildiği, bu sorgulamanın geçişten sonraki on beş (15) gün boyunca devam ettiği, on beş günün sonunda hâlen hesabında -yeteri kadar- geçiş ücretini karşılar bakiye bulundurmayan aracın geçişinin ‘cezalı geçiş’ statüsüne dönüştüğü bilinmektedir.
+Davacı, otoyol, köprü ve bağlantı yollarını özel hukuk hükümlerine göre işlettiğine, davacı ile davalı birer tacir olduğuna ve uyuşmazlık tarafların ticari işletmesinden kaynaklandığına göre; huzurdaki davanın Asliye Ticaret Mahkemesinde görülmesi gerekir.
+Davalı şirketin aracının davacının işlettiği otoyoldan ------- geçiş yaptığı, ihlali geçiş bildirim formu araç sürücüsüne tebliğ edilmeden bariyer açılmayacağından ihlali geçiş bildiriminin yapıldığı, ihlali geç,işler anında yeter bakiyenin bulunmadığı anlaşılmıştır.
+Dava itirazın iptaline ilişkin olup davacı icra inkar tazminatı da talep etmektedir. Davacı şirketin talep ettiği alacak muayyen (likid) kabul edilmiş, %20 icra inkar tazminatının davalıdan tahsili ile davacıya ödenmesine, İcra İflas Kanunu madde 67/2 uyarınca davanın kabulüne dair aşağıdaki hüküm kurulmuştur.
+HÜKÜM: Yukarıda Açıklanan Nedenlerle;
+1-Davanın KABULÜNE,
+2------ ---- icra dosyasına yapılan İTİRAZIN İPTALİNE, duran takibin 13.562,00-TL üzerinden reeskont avans faizi ile birlikte DEVAMINA,
+3-Asıl alacak olan 13.562,00-TL üzerinden hesaplanacak %20 icra inkar tazminatının davalı şirketten tahsili ile davacıya ödenmesine,
+4-Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A-(13) maddesi ve Hukuk Uyuşmazlıklarında Arabuluculuk Yönetmeliğinin 26/2 maddeleri ile Arabuluculuk Asgari Ücret Tarifesi uyarınca------ bütçesinden ödenen 1.320,00 TL arabuluculuk ücretinin davalıdan tahsili ile Hazineye Gelir Kaydına,
+5-Davacı vekille temsil olunmakla karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi Genel Hükümler madde 13/1-2 ve A.A.Ü.T. Uyarınca 4.080,00 TL vekâlet ücretinin davalıdan tahsili ile davacıya ödenmesine,
+6-Karar ve ilâm harcı olan 926,42-TL harçtan peşin alınan 163,80-TL harcın mahsubu ile bakiye 762,62-TL harcın davalıdan tahsili ile Hazineye Gelir Kaydına,
+7-Davacı tarafından yatırılan 163,80-TL peşin harç ile 436,50-TL bilirkişi, posta, tebligat gideri olmak üzere toplam 600,30-TL'nin davalıdan tahsili ile davacıya ödenmesine,
+8-Kullanılmayan gider avansının HMK madde 333/1 uyarınca yatıran tarafa iadesine,
+Dair,davacı ve davalı vekilinin yüzüne karşı, gerekçeli kararın tebliğinden itibaren 2 hafta içerisinde ----- Adliye Mahkemesi’ne İstinaf Kanun yolu açık olmak üzere verilen karar açıkça okunup, usûlen anlatıldı. 04/06/2021
