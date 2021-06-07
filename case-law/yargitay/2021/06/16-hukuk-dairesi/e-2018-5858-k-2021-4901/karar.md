@@ -1,0 +1,5 @@
+(Kapatılan)16. Hukuk Dairesi 2018/5858 E. , 2021/4901 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacılar ... ve ..., dava dilekçesinde çekişmeli taşınmazlar hakkında tapu iptali ve tescil; talebi yerinde görülmediği takdirde ise sebepsiz zenginleşme hukuki nedenine dayalı olarak tazminat davası açmış, Mahkemece davanın reddine karar verilmiştir. Davacının tapu iptali ve tescil isteğine yönelik bir temyizi bulunmamakta olup; hükmü sebepsiz zenginleşme hukuki nedenine dayalı tazminat talebi yönünden temyiz etmiştir. Davanın belirtilen niteliğine göre; Yargıtay Birinci Başkanlık Kurulu'nun 23.01.2020 tarih ve 2020/1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin ... bölümü uyarınca temyiz inceleme görevi Yargıtay 3. Hukuk Dairesi'ne ait olduğu halde bu husus maddi hata sonucu göz ardı edilerek dosyanın Dairemize gönderilmiş olduğu anlaşılmış olmakla, dosyanın temyiz incelemesi yapmakla görevli Yargıtay 3. Hukuk Dairesi Başkanlığı'na gönderilmek üzere Hukuk ... Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 07.06.2021 gününde oybirliğiyle karar verildi.
