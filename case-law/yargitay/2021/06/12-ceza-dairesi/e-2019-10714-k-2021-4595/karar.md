@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/10714 E. , 2021/4595 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62/1, 50/1-a, 52/2-4, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Olay günü saat 06:00 sıralarında sanık ...'un sevk ve idaresindeki kamyonet ile E-5 Kuzey Yolu takiben Topkapı istikametine sağ şeritte seyir halinde iken önünde orta şeritte aynı istikamete seyir halinde olan ...’ın sevk ve idaresindeki otomobilin sağ arka kısımlarına çarpmış olup devamında, aynı istikamete seyir halinde olan ...’ın sevk ve idaresindeki otomobilin sol arka kısmına çarparak aracının direksiyon hakimiyetini kaybetmesi ile meydana gelen kazada ...’ın vücudunda 2. derecede; ...’ın vücudunda ise 4. derecede kemik kırığı oluşacak şekilde yaralandıkları olayda; sanığın önünde seyir halinde olan araçların varlığını gözeterek yola gereken dikkati vermesi, mevzu bahis araçları güvenli mesafeden takip etmesi gerekirken bu hususlara riayet etmemiş olup tehlike ortamı oluşturacak şekilde seyrettiği, bu araçlardan birinin sağ arka kısımlarına, diğerinin ise sol arka kısmına çarparak kaza yapmalarına sebebiyet verdiği anlaşıldığından meydana gelen kazada dikkat ve özen yükümlülüklerine aykırı davranışlarıyla asli kusurlu olduğu anlaşılmakla, mahkemenin kabul ve takdirinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonucuna uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusur durumuna ilişkin temyiz itirazlarının reddiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak; ONANMASINA, 07.06.2021 tarihinde oy birliğiyle karar verildi.
