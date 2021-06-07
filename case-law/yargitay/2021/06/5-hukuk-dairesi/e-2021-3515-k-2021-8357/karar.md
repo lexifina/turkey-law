@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2021/3515 E. , 2021/8357 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+2-...Otel İşletmeciliği Turizm İnşaat Pazarlama A.Ş.
+
+Taraflar arasında düzenlenen devre mülk sözleşmesinin iptali ile ödenen bedelin iadesi istemine ilişkin olarak açılan davada Gebze Tüketici ve ...4. Asliye Hukuk Mahkemelerince (Tüketici Mahkemesi sıfatıyla ) ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar bölge adliye mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı bölge adliye mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+Dava, taraflar arasında düzenlenen devre mülk sözleşmesinin iptali ile ödenen bedelin iadesi istemine ilişkindir.
+Gebze Tüketici Mahkemesince, 6100 sayılı HMK’nun 12/1. maddesi gereğince; taşınmazın aynına ilişkin uyuşmazlıkların taşınmazın bulunduğu yer mahkemesinde çözülmesi hususunda kesin yetki söz konusu olduğundan, davada, taşınmazın bulunduğu yer yargı çevresinde müstakil bir tüketici mahkemesi bulunmadığı da gözetilerek, davada yetkili mahkeme ...Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla) olduğu gerekçesiyle 6100 sayılı HMK'nın 114/1-ç ve 115/2 maddeleri uyarınca davanın usulden reddine karar verilmiş, hüküm davalı davalı ...Otel İşletmeciliği Turizm İnşaat Pazarlama A.Ş.'nin vekili tarafından istinaf edilmiş,
+... Bölge Adliye Hukuk Mahkemesi 7. Hukuk Dairesi 25/12/2020 tarih, ... Karar sayılı ilamı ile HMK'nın 353-(1)-b)-1) maddesi uyarınca; davalı ...Otel İşletmeciliği Turizm İnşaat Pazarlama A.Ş.'nin istinaf başvurusunun esastan reddine karar verilmiş, hüküm 25/12/2020 tarihinde kesinleşmiştir.
+
+...4. Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) Mahkemesince, davanın taşınmaz aynına ilişkin olmadığı bu sebeple kesin yetkinin de söz konusu olmayacağı anlaşılmakla gerekçesiyle yetkisizlik kararı verilmiştir.
+Devre Mülk Hakkı Kat Mülkiyeti Kanununda düzenlenen taşınmazın müşterek mülkiyet payına bağlı bir haktır. Mevcut uyuşmazlığın tüketici mahkemelerinde görülmesi için davaya konu sözleşmenin resmi şekilde düzenlenmesi gerekli olmayıp, şekil şartına uyulup uyulmadığı hususunun Tüketici Mahkemesince tartışılarak bir karara varılması gerektiğinden, 6502 sayılı Kanun kapsamındaki uyuşmazlığın tüketici mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanunun 73/5. maddesinde tüketici davalarının tüketicinin yerleşim yerinin bağlı bulunduğu mahkemelerde de açılabileceği hükmü düzenlenmiştir.
+Somut olayda, dava, taraflar arasında düzenlenen devre mülk sözleşmesinin iptali ile ödenen bedelin iadesi istemine ilişkin olup, dava dilekçesi ve dosya kapsamından taşınmazın aynına ilişkin bir dava olmadığı anlaşılmaktadır. Bu durumda uyuşmazlığın, davanın ilk açıldığı yer mahkemesi olan Gebze Tüketici Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+Yukarıda açıklanan nedenlerle; HMK’nın 21 ve 22. maddeleri ile 5235 sayılı Kanunun 36/3. maddesi gereğince Gebze Tüketici Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 07/06/2021 gününde oybirliğiyle karar verildi.
