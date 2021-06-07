@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2020/4427 E. , 2021/7056 K.
+
+"İçtihat Metni"
+Mahkeme : SAMSUN Bölge Adliye Mahkemesi 7. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Sanık ... yönünden mahkûmiyet, sanık ... yönünden beraat: Samsun 1. Ağır Ceza Mahkemesinin 12/12/2019 tarih 2019/683 esas ve 2019/1249 sayılı kararı 2- İstinaf başvurusunun esastan reddi: Samsun Bölge Adliye Mahkemesi 7. Ceza Dairesinin 03/06/2020 tarihli, 2020/546 esas ve 2020/911 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık ... müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteminin, 696 sayılı KHK'nın 100. maddesi ve 7079 sayılı Kanunun 94. maddesi ile değişik 5271 sayılı CMK'nın 299. maddesi uyarınca takdiren reddine karar verilerek, duruşmasız olarak inceleme yapılmıştır.
+Sanık ... hakkında tekerrüre esas alınan TCK'nın 86/2. maddesinde düzenlenen yaralama suçundan verilmiş hükümden sonra 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümlerinin yeniden düzenlenmesi ve 6763 sayılı Kanunun 34. maddesiyle 5271 sayılı CMK'nın 253. maddesinin 24 ve 25. fıkralarındaki uzlaştırma bürosuna ilişkin düzenleme dikkate alınıp, 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri de gözetilerek, tekerrüre esas alınacak ilam ile ilgili 6763 sayılı Kanun ile getirilen yeni düzenleme nedeniyle uzlaştırma işlemi yapılıp yapılmadığı araştırıldıktan sonra sanık hakkında TCK'nın 58. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanıp uygulanmayacağı hususunun infaz aşamasında gözetilmesi mümkün görülmüştür.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınıp, sanık ... müdafii ve Cumhuriyet savcısının temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Sanıklar hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükümlere yönelik istinaf taleplerinin esastan reddine dair Samsun Bölge Adliye Mahkemesi 7. Ceza Dairesinin kararı hukuka uygun bulunduğundan, sanık ... müdafii ve Cumhuriyet savcısının temyiz istemleri yerinde görülmediğinden CMK'nın 302/1. maddesi uyarınca temyiz istemlerinin ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak salıverilme talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Samsun 1. Ağır Ceza Mahkemesine, kararın bir örneğinin Samsun Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmesine, 07/06/2021 tarihinde oy birliği ile karar verildi.
