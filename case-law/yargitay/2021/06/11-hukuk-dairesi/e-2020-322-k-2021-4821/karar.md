@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2020/322 E. , 2021/4821 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Antalya 1. Asliye Hukuk Mahkemesi'nce verilen 07.04.2017 gün ve 2014/469 - 2017/93 sayılı kararı reddeden - onayan Daire'nin 16.09.2019 gün ve 2019/2584 - 2019/5435 sayılı kararı aleyhinde bir kısım davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulması üzerine dosya Dairemize gönderilmiş olup, davacı vekilinin 27.12.2019 tarihli dilekçesiyle davadan feragat dilekçesi de dikkate alınarak, karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Uyuşmazlık, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olup davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacı vekilinin, davalılar Çeliksan Turz. Tic. ve San. A.Ş., ..., ... yönünden davadan feragat edildiği beyanına göre,
+1- HMK’nın 310/3 maddesi uyarınca karar verilmesini teminen yerel mahkeme kararının onanmasına yönelik Dairemiz ilamının kaldırılmasına,
+2- HMK’nın 310/3. maddesi uyarınca dosyanın karar düzeltme incelemesi yapılmaksızın feragate ilişkin ek karar verilmek üzere mahkemesine tetkiksiz iadesine,
+3- Davalılar Çeliksan Turizm Tic. ve San. A.Ş., ..., ... vekilinin karar düzeltme isteminin incelenmesine yer olmadığına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, Dairemizin 16.09.2019 tarihli ve 2019/2584 - 2019/5435 sayılı kararının kaldırılmasına, (2) numaralı bentte açıklanan nedenlerle dava dosyasının feragate ilişkin ek karar verilmek üzere HMK’nın 310/3. maddesi uyarınca Antalya 1. Asliye Hukuk Mahkemesi'ne TETKİKSİZ İADESİNE, (3) numaralı bentte açıklanan nedenlerle davalılar Çeliksan Turizm Tic. ve San. A.Ş., ..., ... vekilinin karar düzeltme isteminin incelenmesine yer olmadığına, 07.06.2021 tarihinde oybirliğiyle karar verildi.
