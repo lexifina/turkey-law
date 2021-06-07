@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2021/5828 E. , 2021/6614 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinde katılan ...'ın kullandığı telefonu arayan kişinin katılana "kartınızın sigorta iptali için 94 TL boş yere yatırmayın iptal edelim" diyerek katılandan kredi kartı numarası ve güvenlik numarasını istediği, katılanın arayan kişiye istenilen numaraları verdiği, katılana bir şifre geleceği söylendiği ve katılanın telefonuna gelen mesajdaki şifreyi de arayan kişiye verdiği, katılanın verdiği bilgilerle kredi kartından 429 USD tutarında harcama yapıldığı, bu şekilde sanığın atılı suçu işlediği iddia edilen olayda; sanık savunması, katılan beyanı, banka yazıları ile dosya kapsamına göre; katılana ait kart bilgileri ele geçirilip kullanılarak haksız menfaat temin edildiğinin anlaşılması karşısında, sanığın eyleminin 5237 sayılı TCK'nın 245/1 maddesinde düzenlenen “banka veya kredi kartlarının kötüye kullanılması" suçunu oluşturduğu gözetilmeden, suç vasfında yanılgıya düşülerek yazılı şekilde dolandırıcılık suçundan mahkumiyet hükmü tesisi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, aynı Kanun'un 326/son maddesi gereğince ceza miktarı bakımından sanığın kazanılmış hakkının saklı tutulmasına, 07/06/2021 tarihinde oybirliğiyle karar verildi.
