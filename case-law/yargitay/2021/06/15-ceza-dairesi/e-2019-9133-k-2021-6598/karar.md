@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2019/9133 E. , 2021/6598 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık, resmi belgede sahtecilik
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık hakkında verilen karar verilmesine yer olmadığına dair karar, katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+5271 sayılı CMK'nın 174/3. ve 175/1. maddelerinde, iddianamenin ve soruşturma evrakının verildiği tarihten itibaren aynı Kanunun 174/1. maddesinde belirtilen süre sonunda iade edilmeyen iddianamenin kabul edilmiş sayılacağı, iddianamenin kabulüyle birlikte kamu davasının açılmış olduğu ve kovuşturma evresinin başladığı, katılan vekilinin temyiz dilekçesinde de iddianamenin 7. sayfasında ifadesine başvurulan ...'ın sağlık karnesinin sanık ... tarafından kullanıldığını, ancak isminin unutulduğunu belirtmesi karşısında sanık hakkında "Kamu Kurum ve Kuruluşlarının Zararına Dolandırıcılık ve Resmi Belgede Sahtecilik" suçlarından TCK 37/1 delaletiyle 5237 sayılı TCK'nın 204/1, 158/1-e, 168, 43, 53 maddeleri gereğince cezalandırılmasının talep edildiği anlaşıldığından bu eylemden dolayı yargılamaya devam edilerek CMK'nın 223. maddesinde belirtilen nitelikte bir hüküm kurulması gerekirken karar verilmesine yer olmadığına karar verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 07/06/2021 tarihinde oybirliğiyle karar verildi.
