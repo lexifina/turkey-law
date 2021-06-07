@@ -1,0 +1,16 @@
+4. Ceza Dairesi 2020/14858 E. , 2021/18208 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme
+HÜKÜM : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-) Sanığın aşamalarda üzerlerine atılı suçu işlemediğini, polis memurları tarafından kendilerine orantısız güç kullanıldığını savunması karşısında, soruştuma aşamasında kolluk tarafından ifadesi alınan ve olaya ilişkin doğrudan bilgisi bulunduğu anlaşılan tarafsız tanık ..., duruşmaya çağrılıp yöntemince dinlenilmeden eksik kovuşturma ve yetersiz gerekçe ile yazılı şekilde hüküm kurulması,
+2- ) Görevi yaptırmamak için direnme suçuyla korunan hukuki yarar, kamu idaresinin güvenilirliği ve işleyişi olup; bu suçta, kamu faaliyetlerine kişilerin saygı göstermelerinin sağlanması ve kamu görevlerinin yerine getirilmesini dolayısıyla da kamu görevini yerine getirenleri engellemeye yönelik fiillerin önüne geçilmesi amaçlanmıştır. Bunun dışında, kendisine verilen görevi yerine getirmekte olan kamu görevlisine karşı cebir veya tehdit fiili gerçekleştirilmiş bulunulması durumunda görevli memurların, bireysel özgürlüğü ve beden bütünlüğünü de korunmaktadır. Maddede düzenlenen görevini yaptırmamak için direnme suçu, seçimlik hareketli bir suç olup kamu görevlisinin görevini yapmasını engellemek amacıyla, cebir veya tehdit kullanılması ile suç oluşmaktadır. Bu suçun oluşabilmesi için, öncelikle engellenmek istenen işin o kamu görevlisinin görevine giriyor olması zorunludur. Kamu görevlisinin kendisine verilen görevi yerine getirmesini engellenmesine karşı yasal düzenlemeyle görevli memura yönelik koruma sağlamaktadır. TCK'da cebir terimi maddi ve manevi zorlamayı içermektedir. Maddi cebir yaralama suçu oluşturacak şekilde bir şiddet içerdiği, şiddetin de bireye yönelik fiziksel güç kullanılması olarak tanımlandığı kabul edilmektedir. TCK'nın 265/1. maddesinde tanımlanan cebir öğesi, görevini yerine getirmeye çalışan kamu görevlisine karşı fiziki güç kullanılmasıdır. Cebrin sınırı, kasten yaralama suçunun temel şekli veya daha az cezayı gerektiren hâl kapsamında olmasıdır.
+Cebir ve tehdit, kamu görevlisinin görevini yerine getirmesini engellemeye elverişli, doğrudan kamu görevlisine yönelik ve ortadan kaldırılmadığı sürece göreve devam edilmesine engel olan güç kullanılmasını ifade eder. Bu açıklamalar çerçevesinde sanığın katılan polis memuruna yönelik olarak, hangi görevin yapılmasını engelleme amacıyla cebir kullandığı irdelenmeden ve sanığın eyleminin kasten yaralama suçunu oluşturup oluşturmadığı tartışılmadan, sanık hakkında yazılı şekilde hüküm kurulması,
+Kanuna aykırı ve sanık ...’ın temyiz nedenleri yerinde görüldüğünden tebliğnameye uygun olarak, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 07/06/2021 tarihinde oy birliğiyle karar verildi.
