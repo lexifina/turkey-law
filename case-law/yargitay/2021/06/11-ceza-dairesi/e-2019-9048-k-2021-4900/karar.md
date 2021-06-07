@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2019/9048 E. , 2021/4900 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, katılan vekilinin diğer temyiz talepleri yerinde görülmemiştir, ancak;
+a) Adli Emanetin 2013/146 sırasında kayıtlı suça konu çekin dosyada delil olarak saklanması yerine, 5237 sayılı TCK'nin 54. maddesi gereğince müsaderesine karar verilmesi,
+b) Sanığın mahkûmiyetine karar verildiği halde, kendisini vekil ile temsil ettiren katılan lehine, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca maktu avukatlık ücretine hükmolunmaması,
+Yasaya aykırı, katılan vekilinin temyiz talepleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından "Adli Emanetin 2013/146 sırasında kayıtlı bulunan suça konu çekin TCK'nin 54/1. maddesi uyarınca müsaderesine" ilişkin cümlenin çıkartılarak yerine "Adli Emanetin 2013/146 sırasında kayıtlı suça konu çekin dosyada delil olarak saklanmasına" cümlesinin eklenmesi ve hüküm fıkrasına "katılanın kendisini vekil ile temsil ettirdiği anlaşıldığından hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir edilen 1.500,00 TL avukatlık ücretinin sanıktan alınıp katılana verilmesine" ibaresinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 07/06/2021 tarihinde oy birliğiyle karar verildi.
