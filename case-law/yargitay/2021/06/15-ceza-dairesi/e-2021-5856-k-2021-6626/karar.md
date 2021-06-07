@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2021/5856 E. , 2021/6626 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılanın işlettiği ... Market isimli iş yerine gelerek kendisini sivil polis olarak tanıttığı, kaçak sigara sattığını iddia ederek yasal işlem yapılmaması için katılandan 500 TL para talep ettiği, katılanın sanığa 200 TL verdiği, sanığın yaklaşık yarım saat sonra katılanı emniyet müdürlüğü önüne çağırarak 200 TL daha aldığı ve buradan ayrılırken katılanın haber vermesi üzerine önlem alan emniyet görevlilerince yakalandığı, bu şekilde sanığın dolandırıcılık suçunu işlediği iddia edilen olayda; sanığa isnat edilen eylemin hüküm tarihinden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 14. maddesi ile 5237 sayılı TCK'nın 158/1. maddesine eklenen (L) bendinde öngörülen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delilleri takdir ve değerlendirmenin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, aynı Kanun'un 326/son maddesi gereğince ceza miktarı bakımından sanığın kazanılmış hakkının saklı tutulmasına, 07/06/2021 tarihinde oybirliğiyle karar verildi.
