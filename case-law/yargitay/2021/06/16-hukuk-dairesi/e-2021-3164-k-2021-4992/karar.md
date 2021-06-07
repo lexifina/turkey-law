@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2021/3164 E. , 2021/4992 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ: TESCİL
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Önceki tarihli geri çevirme kararımız uyarınca dosya arasına gönderilen ... Tapu Müdürlüğü'nün 13.04.2021 tarih ve 1134514 sayılı yazısına ve ... Kadastro Müdürlüğü'nün 18.03.2021 tarih ve 841463 sayılı yazısı ekinde bulunan krokiye göre, tescili istenen taşınmaz bölümlerinin içinde kaldığı anlaşılan (eski 991 KOM parseli) yeni 106 ada 291 parsel sayılı taşınmaza ait kadastro tutanağının onaylı örneğinin, tesisinden itibaren tüm tedavüllerini içerir tapu kayıtlarının ve taşınmazın oluşumundan itibaren tabi tutulduğu tüm ifraz işlemlerine ait bilgi ve belgenin, hükmen oluşmuş ise, tescil ilamının tapuda infazına dayanak olan tescil krokisinin, hem ilgili mahkeme hem de Tapu Müdürlüğünden araştırılmak suretiyle onaylı bir örneğinin ve tescili istenilen taşınmaz bölümlerini dıştan çevreleyen komşu parselleri (ada ve parsel numaralarını da gösterir şekilde) bir arada gösterir geniş çaplı kadastro paftası ile bu paftaya göre belirlenecek tüm yönlerden komşu taşınmazların tutanak örneklerinin, kadastro tespitleri kesinleşmişse kadastro sonucunda oluşmuş sicil kayıt örneklerinin, hükmen tescil edilmiş iseler kesinleşme şerhini içerir mahkeme kararları ile Yargıtay denetiminden geçmiş iseler Yargıtay ilamlarının onaylı örneklerinin getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 07.06.2021 gününde oybirliğiyle karar verildi.
