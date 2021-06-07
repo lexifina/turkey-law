@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/6287 E. , 2021/11560 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+T.C. ... 1. Asliye Ceza Mahkemesinin 2016/969 Esas ve 2019/161 Karar sayılı ilamı ile hırsızlık, iş yeri dokunulmazlığının ihlali suçlarından verilen mahkumiyet hükümlerine karşı, sanıklar ..., ... müdafiilerinin CMK'nin 272. ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurmaları üzerine; duruşma açmadan yapılan yargılama sonucu T.C. ... Bölge Adliye Mahkemesi 4. Ceza Dairesinin 03/07/2019 tarihli, 2019/1349 Esas ve 2019/1300 Karar sayılı ilamı ile hırsızlık suçundan verilen mahkumiyet hükümlerine karşı sanıklar ..., ... müdafiileri tarafından usulüne uygun olarak açılan temyiz davası incelenip görüşüldü:
+5271 sayılı CMK'nin 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanıklar ..., ... müdafiilerinin temyiz istemlerinin hükümlerin hukuki yönüne ilişkin olduğu belirlenerek yapılan incelemede;
+5237 sayılı TCK’nın 53. maddesinde öngörülen hak yoksunlukları uygulanırken, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüştür
+Dosya içeriğine göre, kurulan hükümlerde sanıklar ..., ...'in eylemlerinin kanunun öngördüğü suç tipine uyduğu ve kanun maddelerinin doğru olarak uygulandığı, sanıklar hakkında hırsızlık suçlarından kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, T.C. ... Bölge Adliye Mahkemesi 4. Ceza Dairesinin mahkumiyet kararları hukuka uygun bulunduğundan, sanıklar ..., ... müdafiilerinin yerinde görülmeyen temyiz nedenlerinin reddiyle, CMK'nin 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararlarına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİNE, 07/06/2021 günü oy birliğiyle karar verildi.
