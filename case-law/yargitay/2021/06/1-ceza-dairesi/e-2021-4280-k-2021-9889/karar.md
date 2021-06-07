@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2021/4280 E. , 2021/9889 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten yaralama
+HÜKÜMLER : 1) Sanığın kasten yaralama suçundan mahkumiyetine dair; Ünye Ağır Ceza Mahkemesinin 08/10/2019 gün ve 2019/143 Esas, 2019/297 Karar sayılı kararı
+2) İstinaf başvurusunun esastan reddine dair; Samsun Bölge Adliye Mahkemesi 1. Ceza Dairesinin 31/12/2019 gün ve 2019/4267 Esas, 2019/3894 Karar sayılı kararı
+
+Samsun Bölge Adliye Mahkemesi 1. Ceza Dairesinin 31.12.2019 gün ve 2019/4267 Esas, 2019/3894 Karar sayılı kararının sanık müdafii tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Sanık hakkında ilk derece mahkemesince hükmolunan cezanın 5 yıl hapis cezasının üzerinde olması nedeniyle hükmün temyize tabi olduğu belirlenerek yapılan incelemede;
+Sanık hakkında hükme yönelik ... vekilinin istinaf başvurusunun 5271 sayılı CMK’nin 279/1-b maddesi uyarınca sıfat nedeniyle reddine dair Samsun Bölge Adliye Mahkemesi 1. Ceza Dairesinin 31.12.2019 tarihli kararının temyizi kabil olmayıp, bu kararın 5271 sayılı CMK’nin 279/1. maddesinin son cümlesi uyarınca itiraza tabi olduğu, bu karar yönünden dosyanın itiraz merciine gönderilmesi suretiyle itiraz mercii olan Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesince 09.03.2020 gün ve 2020/33 değişik iş sayılı kararı ile vaki itirazın kesin olmak üzere reddine karar verildiği, bu karara yönelik başvuruda bulunulmadığı anlaşıldığından tebliğnamedeki red kararına yönelik esastan red görüşüne iştirak edilmemiştir.
+Sanık hakkında kasti suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanmasına karar verilen hak yoksunlukları yönünden, Anayasa Mahkemesinin, 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren, 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nin 53. maddesinde yer alan bazı ibarelerin iptal edilmiş olması ve hükümden sonra, 15.04.2020 tarihinde yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile 5237 sayılı TCK’nin 53. maddesinin 3. fıkrasının 1. cümlesine “ertelenen veya” ibaresinden sonra gelmek üzere eklenen “denetimli serbestlik tedbiri uygulanarak cezası infaz edilen” ibarelerinin infaz aşamasında dikkate alınabileceği anlaşıldığından bu husus bozma nedeni yapılmamıştır.
+Samsun Bölge Adliye Mahkemesi 1. Ceza Dairesinin 31.12.2019 gün ve 2019/4267 Esas, 2019/3894 Karar sayılı “istinaf başvurusunun esastan reddine dair” hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanık müdafiinin yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Ünye Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Samsun Bölge Adliye Mahkemesi 1. Ceza Dairesi'ne gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.06.2021 gününde oy birliğiyle karar verildi.
