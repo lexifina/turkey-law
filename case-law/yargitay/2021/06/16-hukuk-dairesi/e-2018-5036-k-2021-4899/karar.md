@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2018/5036 E. , 2021/4899 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Eldeki dosyayla birleştirildiği anlaşılan ... Kadastro Mahkemesi'nin 2006/344 Esas dava dosyası ile eldeki dava dosyasının birleşen dava dosyası olup dosya içerisinde mevcut olan 2013/69 Esas, 2014/4 Karar sayılı (bozma öncesi 2006/288-2012/40) dava dosyasının birleşen dava dosyaları olan aynı mahkemenin 2006/289 ve 2007/5 Esas sayılı dava dosyalarının ve davacıların dava konusu taşınmazlara ilişkin tespitlerin olduğunu belirttikleri ... Sulh Hukuk Mahkemesi’nin 2006/136 Esas sayılı dava dosyası ile eldeki dosyanın tefrik edildiği aynı mahkemenin 2006/306 Esas sayılı dava dosyasının bu dosya içerisinde bulunmadığı anlaşıldığından, anılan dava dosyalarının getirtilerek dosya içerisine konulması,
+2- Davacı tarafın delil olarak dayandığı, 3091 sayılı Yasa'ya göre yapılan soruşturmaya ilişkin ... Kaymakamlığı'nın 03.05.2005 tarih ve 2005/2 sıra numaralı soruşturma evrakının dosya arasında bulunmadığı anlaşıldığından, anılan soruşturma evrakının getirtilerek dosya içine konulması ve bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 07.06.2021 gününde oybirliğiyle karar verildi.
