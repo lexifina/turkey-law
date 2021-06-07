@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/3667 E. , 2021/4793 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı İstanbul 16. Asliye Ticaret Mahkemesince verilen 22.10.2020 gün ve 2019/559-2020/531 sayılı hükmün Yargıtayca incelenmesi davalı Kellogg's Marketing And Sales Company Uk Ltd. vekili ve davalı ... vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın incelenmesinde; asıl ve birleştirilen İstanbul 13. Asliye Ticaret Mahkemesi’nin 2010/264 E. sayılı dosyadan açılan menfi tespit ve ipoteğin fekki davası ile yine birleştirilen İstanbul 4. Asliye Ticaret Mahkemesi’nin 2015/20 E. sayılı dosyasından açılan istirdat davasına konu Şişli 1. İcra Müdürlüğü'nün 2006/10775 Esas, 2008/5720 Esas ve 2004/15438 Esas, Şişli 6. İcra Müdürlüğü'nün 2005/8753 Esas 2004/8754 Esas, 2004/8755 Esas, 2005/24590 Esas, 2007/17335 Esas ve 2005/24590 Esas sayılı dosyalarının ve yine asli müdahil Riyat Aziz vekili Av. ...’ın da vekaletnamesinin dava dosyası içerisinde bulunmadığı anlaşılmış olmakla, temyiz incelemesinin yapılması için gerekli olan icra dosyasına ilişkin eksiklik ile vekaletname eksikliğinin giderilerek davalı vekilinin temyiz itirazları incelenmek üzere tekrar Dairemize gönderilmesi için dosyanın mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksik hususların tamamlanması için dava dosyasının mahkemesine GERİ ÇEVRİLMESİNE, 07.06.2021 tarihinde oybirliğiyle karar verildi.
