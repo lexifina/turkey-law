@@ -1,0 +1,13 @@
+10. Ceza Dairesi 2017/6247 E. , 2021/7059 K.
+
+"İçtihat Metni"Mahkeme : SİVAS 1. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içerisindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile aşağıda belirtilenler dışındaki yaptırımların doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Sanığın adli sicil kaydında bulunan ve tekerrüre esas alınan tehdit suçundan verilmiş hükümden sonra 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümlerinin yeniden düzenlenmesi, konut dokunulmazlığını ihlal suçunun uzlaşma kapsamına alınması, 6763 sayılı Kanun'un 34. maddesiyle, 5271 sayılı CMK'nın 253. maddesinin 24 ve 25. fıkralarındaki uzlaştırma bürosuna ilişkin düzenleme dikkate alınıp, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması, tekerrüre esas alınan ilam ile ilgili 6763 sayılı Kanun ile getirilen yeni düzenleme nedeniyle uzlaştırma işlemi yapılıp yapılmadığı araştırıldıktan sonra sanık hakkında TCK'nın 58. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanıp uygulanmayacağının tartışılması gerektiğinin gözetilmemesi,
+2- Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı hükmü ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanunun 10. maddesinde yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+3- Sanığın sorgu aşamasındaki beyanları ile ele geçirilen uyuşturucu maddenin bir kısmını içip bir kısmını arkadaşları Kerem, Deniz ve Yaşar’a vereceğini belirterek ikrarı ile kendi suçunun ortaya çıkmasını sağladığı anlaşıldığı halde, hakkında TCK'nın 192/3. maddesinde öngörülen etkin pişmanlık hükmünün uygulanması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA, 07/06/2021 tarihinde oy birliği ile karar verildi.
