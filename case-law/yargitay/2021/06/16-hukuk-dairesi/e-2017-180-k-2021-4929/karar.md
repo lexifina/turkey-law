@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2017/180 E. , 2021/4929 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... İlçesi ... Mahallesi çalışma alanında bulunan 115 parsel sayılı 50.200,00 metrekare yüzölçümündeki taşınmaz, tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle, davalıların murisi ... adına tespit edilmiştir. İtirazları Kadastro Komisyonunda reddedilen davacı ... ve arkadaşları, tapu kaydına ve kazandırıcı zamanaşımı zilyetliğine dayanarak, tespitin iptali ile taşınmazın adlarına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 115 parsel sayılı taşınmazın 07.03.1994 tarihli kadastro komisyon kararı gibi tespit ve tesciline karar verilmiş; hüküm, davacı ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 07.06.2021 gününde oybirliği ile karar verildi.
