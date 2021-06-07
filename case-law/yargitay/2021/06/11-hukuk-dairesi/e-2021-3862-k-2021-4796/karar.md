@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/3862 E. , 2021/4796 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 17. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada İzmir Bölge Adliye Mahkemesi 17. Hukuk Dairesi'nce verilen 03.10.2018 gün ve 2017/1474 - 2018/1273 sayılı kararı onayan Daire'nin 12.10.2020 gün ve 2020/2614 - 2020/4023 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davalı vekili tarafından Dairemizin 12.10.2020 tarih 2020/2614 E. - 2020/4023 K. sayılı onama ilamına karşı karar düzeltme isteminde bulunulmuş olup, 6100 sayılı Hukuk Muhakemeleri Kanununda, 1086 sayılı HUMK'dan farklı olarak kanun yolları arasında karar düzeltme müessesesine yer verilmediği gibi, somut dava bakımından 6100 sayılı HMK'nın Geçici 3/2. maddesi uyarınca 1086 sayılı Kanun'un 5236 sayılı Kanun ile değiştirilen 440. maddesinin değişiklikten önceki hükmünün uygulanmasını gerektirir bir hâl de söz konusu değildir. Bu itibarla, davalı vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Açıklanan nedenlerle, davalı vekilinin karar düzeltme dilekçesinin REDDİNE, işlem yapılmak üzere dosyanın İlk Derece Mahkemesi'ne gönderilmesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalıya iadesine, 07.06.2021 tarihinde oybirliğiyle karar verildi.
