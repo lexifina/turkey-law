@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2019/12016 E. , 2021/4566 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Olay günü saat 18.40 sıralarında, temyiz dışı katılan sanık sürücü ...’ın sevk ve idaresindeki otomobil ile meskun mahalde, bölünmüş tek yönlü caddede seyir halindeyken, olay mahalli kavşağa geldiğinde aracının sağ ön kısmı ile, seyir istikametine göre sol tarafından ... sokağını takiben gelip olay mahalli ... ... istikametine dönmek isteyen katılan sanık sürücü ...’ın sevk ve idaresindeki otomobilin sol ön kısımlarının kavşak içerisinde çarpışmasını takiben katılan sanık sürücü ...’ın sevk ve idaresindeki otomobilin savrularak önce refüj başı ek levhası sonrasında trafik lambası direğine çarptığı, kaza tespit tutanağı, bilirkişi raporu ve ... Trafik İhtisas Dairesi raporlarına göre sanık ...’ın kavşakta geçiş önceliğine uymayarak asli kusurlu olduğu ve iki kişinin yaralanmasına neden olduğu olayda,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusuru olmadığına, lehe hükümlerin uygulanmadığına, eksik inceleme yapıldığına ilişkin sair temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 07.06.2021 tarihinde oybirliğiyle karar verildi.
