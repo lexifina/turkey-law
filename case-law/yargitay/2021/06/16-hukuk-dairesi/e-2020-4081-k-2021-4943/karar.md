@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2020/4081 E. , 2021/4943 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Hükmüne uyulan Yargıtay ilamında özetle “hükümden sonra davalıların davayı kabul ettiklerine dair beyanları dikkate alınarak bu doğrultuda işlem yapılması” gereğinde değinilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda davacı ... ...’ın davasının kabulüne, davacı ...’un davasının feragat nedeniyle reddine, ... İli ... İlçesi ... Mahallesi 217 ada 1 parsel sayılı taşınmazın beyanlar hanesine "Taşınmaz 2/B maddesi uyarınca orman sınırları dışına çıkartılmıştır, ...'ın kullanımındadır." şerhi verilerek Hazine adına tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 07.06.2021 gününde oybirliği ile karar verildi.
