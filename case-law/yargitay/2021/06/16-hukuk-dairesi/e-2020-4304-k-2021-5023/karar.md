@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2020/4304 E. , 2021/5023 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “Mahkemece, davacı şirketin, tapu iptali ve tescil davasına konu taşınmazlar yönünden, taşınmazların taraflarına bedelsiz iadesi için 6292 sayılı Kanun'un 7/1-a bendi gereğince idareye yaptığı başvurunun sonucunun beklenilmesi ve buna göre işlem yapılması” gereğine değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda, konusuz kalan dava hakkında karar verilmesine yer olmadığına karar verilmiş; hüküm, davalı Hazine ve davacı şirket vekilleri tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 08.06.2021 gününde oybirliği ile karar verildi.
