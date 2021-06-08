@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2021/4276 E. , 2021/10077 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten yaralama
+HÜKÜMLER : 1) Sanık hakkında kasten yaralama suçundan mahkumiyete ilişkin; ... 3. Ağır Ceza Mahkemesinin 06/12/2018 gün ve 2015/558 Esas - 2018/558 Karar sayılı kararı
+2) İstinaf başvurusunun esastan reddine dair; ... Bölge Adliye Mahkemesi 1. Ceza Dairesi’nin 05/02/2020 gün ve 2019/419 Esas - 2020/336 Karar sayılı kararı
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesi’nin 05/02/2020 gün ve 2019/419 Esas - 2020/336 Karar sayılı kararının sanık müdafii tarafından CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Sanık hakkında hükmedilen hapis cezasının beş yılın üzerinde olması nedeniyle temyize tabi olduğu belirlenerek yapılan incelemede;
+Sincan Adlî Tıp Şube Müdürlüğünün 24/10/2016 tarihli raporunda mağdurun “sol gözde sekel mahiyetinde kalıcı bir arızasının bulunup bulunmadığı, mevcut ise bu arızasının olay tarihi olduğu bildirilen 01.12.2013 tarihinde maruz kaldığı travma ile arasında illiyet bağının bulunup bulunmadığı, kalıcı sekel mahiyette arızasının mevcudiyeti halinde bunun görme fonksiyonlarındaki kaybının oransal olarak tespit edilerek bu hususta da rapor düzenlenmesi düzenlenecek raporlar ile birlikte” gönderilmesinin istendiği, ancak hükme esas alınan 12/12/2016 tarihli raporun anılan eksiklik ikmal edilmeksizin ve mağdurda suç tarihinden önce sekel mahiyetinde kalıcı bir arızasının bulunup bulunmadığı hususu aydınlatılmaksızın düzenlendiği anlaşılmakla, mağdura ait tüm tedavi evraklarının, varsa film ve grafileri ile geçici ve kesin raporlarının temini ile birlikte mağdurun Adli Tıp Kurumu ilgili İhtisas Kuruluna sevki ile yapılacak muayenesi sonucunda sanığın eylemi neticesinde meydana gelen yaralanmanın niteliğinin 5237 sayılı TCK’nin 86. ve 87. maddelerini kapsayacak ve duraksamaya yer vermeyecek şekilde tespiti ile Sincan Adlî Tıp Şube Müdürlüğünün 24/10/2016 tarihli raporunda belirtilen hususlar ile sanığın eylemi arasında nedensellik bağının bulunup bulunmadığının belirlenmesi ve sanığın hukuki durumunun buna göre tespit ve tayini gerekirken, eksik kovuşturma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirdiğinden, sanık müdafiinin yerinde görülen temyiz sebeplerinin kabulü ile ... Bölge Adliye Mahkemesi 1. Ceza Dairesi’nin 05/02/2020 gün ve 2019/419 Esas - 2020/336 Karar sayılı sayılı hükmünün CMK'nin 302/2. maddesi gereğince BOZULMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/2. maddesi gereğince “... 3. Ağır Ceza Mahkemesine, kararın bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesi'ne gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.06.2021 tarihinde oy birliğiyle karar verildi.
