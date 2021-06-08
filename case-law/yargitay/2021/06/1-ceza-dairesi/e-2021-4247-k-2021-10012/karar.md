@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2021/4247 E. , 2021/10012 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Neticesi sebebiyle ağırlaşmış yaralama
+HÜKÜMLER : 1) Sanığın neticesi sebebiyle ağırlaşmış yaralama suçundan hükmün açıklanması sureti ile mahkumiyetine dair; Kulp Asliye Ceza Mahkemesinin 26.12.2017 tarih, 2017/109 Esas, 2017/151 Karar sayılı kararı
+2) İstinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanığın mahkumiyetine dair; Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesinin 16.01.2020 tarih, 2018/889 Esas, 2020/48 Karar sayılı kararı
+Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesinin 16.01.2020 tarih, 2018/889 Esas, 2020/48 Karar sayılı kararının sanık müdafii tarafından CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+İlk derece mahkemesinin 5237 sayılı TCK’nin 86/1, 86/3-e, 87/1-d, son, 29, 62/1. maddeleri uyarınca hükmettiği "1 yıl 8 ay" hapis cezasına dair kararın, bölge adliye mahkemesince kaldırılarak sanığın TCK’nin 86/1, 86/3-e, 87/1-d, son, 29, 62/1. maddeleri uyarınca "3 yıl 1 ay 15 gün" hapis cezasına mahkum edilmiş olması nedeniyle 5271 sayılı CMK’nin 286/2-b maddesi gereğince hükmün temyiz kanun yoluna tabi olduğu belirlenerek yapılan incelemede;
+Sanığın eylemi nedeniyle, mağdurun yaşamsal tehlike ve kemik kırığı oluşacak şekilde yaralandığı olayda, birden fazla nitelikli halin ihlali ile atılı suçu işleyen sanık hakkında, meydana gelen zararın ağırlığı ve 5237 sayılı TCK'nin 3. maddesinde belirtilen cezada orantılılık ilkesi dikkate alınarak TCK'nin 86/1. maddesi gereğince temel cezaya hükmedilirken hakkaniyete uygun ve sonuca etkili şekilde alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesinin 16.01.2020 tarih, 2018/889 Esas, 2020/48 Karar sayılı “istinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanığın neticesi sebebiyle ağırlaşmış yaralama suçundan mahkumiyetine ilişkin” hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanık müdafiinin yerinde görülmeyen temyiz sebeplerinin reddiyle, CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Kulp Asliye Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.06.2021 gününde oy birliğiyle karar verildi.
