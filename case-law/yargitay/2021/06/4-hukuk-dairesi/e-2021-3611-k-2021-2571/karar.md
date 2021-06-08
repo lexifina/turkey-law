@@ -1,0 +1,16 @@
+4. Hukuk Dairesi 2021/3611 E. , 2021/2571 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından başvurunun kabulü kararına davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetinin itirazın reddine dair verilen kararının süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+-K A R A R-
+Davacı vekili, 27/10/2011 tarihinde meydana gelen tek taraflı trafik kazasında davacının eşinin vefat ettiğini belirterek, fazlaya ilişkin hakkı saklı kalmak kaydıyla 20.000,00 TL destekten yoksun kalma tazminatının davalıdan tahsilini talep etmiş, yargılama sırasında talebini 67.959,20 TL’ye yükseltmiştir.
+Davalı vekili davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; başvurunun kabulü ile 67.959,20 TL tazminatın 10/04/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş, davalı vekilinin itirazı üzerine İtiraz Hakem Heyetince; itirazın reddine karar verilmiş; karar davalı vekili tarafından temyiz edilmiştir.
+1-Dava, trafik kazası nedeni ile destekten yoksun kalma tazminatı istemine ilişkindir.
+Hükme esas alınan bilirkişi raporunda; müteveffanın bakiye ömrü konusunda PMF Tablosu'na göre hesaplama yapıldığı belirtilerek kaza tarihi olan 2011 yılından hesap tarihi olan 2018 yılına kadar olan 7 yıllık süre için dönem bilinen dönem hesabı yapılmış, bilinmeyen dönem için de desteğin 86 yaşında olduğunu, muhtemel yaşam süresinin 3 yıl olduğu belirtilerek bilinmeyen dönem hesabı yapılmak suretiyle fazla hesaplama yapıldığı anlaşılmaktadır.Bakiye ömrünün belirlenmesi için kullanılan PMF tablosuna itiraz olmamıştır.
+Somut olayda, davacıların murisinin 79 yaşında vefat ettiği ve Population Masculine Et – Feminine (PMF 1931) Tablosuna göre bakiye ömrü beş yıldır.
+Bu durumda mahkemece, Dairemizin yerleşik kriterlerine uygun olarak Population Masculine Et – Feminine (PMF 1931) Tablosuna göre bakiye ömür süresinin doğru biçimde belirlenmesi suretiyle hesaplama yapılması konusunda, bilirkişiden rapor alınarak oluşacak sonuca göre karar verilmesi gerekirken; eksik incelemeyle yazılı olduğu biçimde hüküm tesisi doğru görülmemiştir.
+2-Kabule göre de; Sigortacılık Yasası 30/17 maddesi ile 19.01.2016 tarihli ve 29598 Resmi Gazetede yayımlanarak Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16 ncı maddesinin 13 üncü fıkrasına "(13)(Ek:RG-19/1/2016-29598)tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan
+vekâlet ücretinin beşte biridir." hükmü eklenmiştir. Heyetçe verilen kararda davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16.13 maddesinin uygulanması gerektiği gözönüne alınarak AAÜT'nin 13. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmemesi doğru görülmemiştir.
+SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle davalı vekilinin temyiz isteminin kabulü ile İtiraz Hakem Heyeti Kararının BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 08/06/2021 gününde oybirliğiyle karar verildi.
