@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2021/1812 E. , 2021/4665 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında açılan kamu davasının reddine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında, I. derece doğal sit alanı içerisindeki alanda izinsiz olarak zemine ahşap baraka yaptığından bahisle açılan kamu davası kapsamında; sanık hakkında aynı eylem nedeniyle ... 2. Asliye Ceza Mahkemesinin 2018/660 Esas sayılı dosyasında karar verilmiş olması nedeniyle eldeki davanın reddine karar verildiği, UYAP sistemi üzerinden yapılan incelemede, ... 2. Asliye Ceza Mahkemesinin 21/02/2019 tarih 2018/660 Esas, 2019/183 Karar sayılı kararı ile sanık hakkında 2863 sayılı Kanuna aykırılık suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği, hükmün 29/04/2019 tarihinde kesinleştiği anlaşılmakla;
+Yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; ... 2. Asliye Ceza Mahkemesinin 21/02/2019 tarih 2018/660 Esas, 2019/183 Karar sayılı kararı ile sanık hakkında aynı eylem nedeniyle 2863 sayılı Kanuna aykırılık suçundan hükmün açıklanmasının geri bırakılması kararı verildiği, gerekçeleri gösterilerek, mükerrer açılan davanın reddine karar verilmesinde usul ve kanuna aykırı yön bulunmadığından, katılan vekilinin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 08/06/2021 tarihinde oybirliğiyle karar verildi.
