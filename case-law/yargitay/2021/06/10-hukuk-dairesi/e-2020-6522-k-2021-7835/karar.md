@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2020/6522 E. , 2021/7835 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, (kapatılan) 21.Hukuk Dairesi bozma ilamına uyularak ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün davalı ve fer'i müdahil Kurum avukatları tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanunî gerektirici sebeplere ve özellikle; davanın yasal dayanağı 506 sayılı Yasanın 79/10. ve 108. maddesi olup, mahkemece, davanın kısmen kabulüne karar verilmiş ise de, anılan Yasanın 60/G maddesinde, “bu maddenin uygulanmasında; 18 yaşından önce malullük, yaşlılık ve ölüm sigortalarına tâbi olanların sigortalılık süresi, 18 yaşını doldurdukları tarihte başlamış kabul edilir. Ancak bu tarihten önceki süreler için ödenen malullük, yaşlılık ve ölüm sigortaları primleri, prim ödeme gün sayılarının hesabına dahil edilir” hükmü karşısında, davacının, aynı Yasanın geçici 54. maddesi kapsamında 01.04.1981 tarihinden önce malullük, yaşlılık ve ölüm sigortalarına tabi tescilinin bulunmadığı da nazara alınarak, 01.05.1984 doğumlu olan davacı yönünden, sigortalılık başlangıç tarihinin 18 yaşını doldurduğu 01.05.2003 tarihi olarak nazara alınmasının hükmün infazında gözetilmesinin mümkün bulunmasına göre, yerinde görülmeyen tüm temyiz itirazlarının reddiyle, usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 08.06.2021 gününde oybirliğiyle karar verildi.
