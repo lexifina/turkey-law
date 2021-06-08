@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2021/1999 E. , 2021/4658 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suçlar :2863 sayılı Kanuna aykırılık, kullanmak için uyuşturucu madde bulundurmak
+Hüküm :1- Sanık ... (Şadi oğlu) hakkında; TCK’nın 191/1, 62/1, 50/1-a, 52/2-4, CMK’nın 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılması
+2- Sanık ... hakkında; 2863 sayılı Kanunun 74/1, 74/4, TCK’nın 62/1, 53/1, 54. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanık ...’in mahkumiyetine ilişkin hüküm sanık ... müşteki vekili tarafından, kullanmak için uyuşturucu madde bulundurmak suçundan sanık ... hakkında verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Sanık ... hakkında verilen hükmün açıklanmasının geri bırakılması kararına yönelik temyiz talebinin incelenmesinde;
+Hükmün açıklanmasının geri bırakılması kararının 5271 sayılı CMK'nın 231/12. maddesi uyarınca itiraz kanun yoluna tabi bulunduğu, aynı Kanunun 264. maddesi uyarınca kabul edilebilir bir başvuruda mercide yanılmanın başvuranın hakkını ortadan kaldırmayacağı nazara alınarak, Cumhuriyet savcısının temyiz isteminin itiraz mahiyetinde değerlendirilmesi suretiyle, CMK'nın 264/2. maddesi uyarınca gereği merciince yapılmak üzere dosyanın incelenmeksizin mahkemesine iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2- Sanık ...’in mahkumiyetine ilişkin hükme yönelik temyiz talebinin incelenmesinde ise ;
+Yargıtay Ceza Genel Kurulunun 04/06/2020 gün ve 2018/6-472-2020/262 sayılı ilamında, “sanık hakkında açılan kamu davasına katılma hakkı bulunan suçtan zarar görene CMK’nın 233. maddesi uyarınca duruşma gününü bildirir çağrı kağıdı tebliğ edilmesi ve CMK’nın 234/1-b maddesinde sayılan hakları kullanma imkanının tanınması gerekirken, bunun yapılmamasının, duruşmadan haberdar edilmeden yargılamaya devam edilerek delil sunma hakkı elinden alınan suçtan zarar gören yönünden hak kısıtlaması niteliğinde olduğunun” belirtilmesi karşısında, suçtan zarar gören Kültür ve Turizm Bakanlığı adına İl Kültür ve Turizm Müdürlüğü’ne duruşma günü usulüne uygun olarak bildirilip, davaya katılma imkanı sağlanmadan hüküm tesis edilmesi suretiyle CMK’nın 234. maddesinin 1. fıkrasının (b) bendine aykırı davranılması,
+Kanuna aykırı olup, sanığın ve müşteki vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, hükmün sair yönleri incelenmeksizin isteme uygun olarak BOZULMASINA, 08/06/2021 tarihinde oybirliğiyle karar verildi.
