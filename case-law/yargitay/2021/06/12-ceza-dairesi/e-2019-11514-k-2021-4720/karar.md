@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/11514 E. , 2021/4720 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK’nın 89/4, 62/1, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Olay günü saat 14.20 sıralarında sanığın sevk ve idaresinde kamyonla meskun mahalde, bölünmüş, iki şeritli yolda sağ şeritte seyir halindeyken kavşağa geldiğinde sola dönüş için manevra yaptığı esnada aynı istikamette sol şeritte seyreden katılan ...’ın sevk ve idaresinde araçla çarpıştıkları, kaza nedeniyle katılanın basit tıbbi müdahale ile giderilebilir şekilde, yanında yolcu olarak bulunan katılan ...’ın basit tıbbi müdahale ile giderilemez şekilde yaralandığı, kazanın meydana gelmesinde sanığın asli kusurlu, katılanın tali kusurlu olduğunun tespit edildiği olayda,
+Sanık hakkında hükmedilen 7 ay 15 gün hapis cezasının adli para cezasına çevrilmesi esnasında esas tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddelerine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince istemine aykırı olarak BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 3 numaralı paragrafının hükümden çıkarılarak yerine, “Sanığın sosyal ve ekonomik durumu nazara alınarak 7 ay 15 gün hapis cezasının TCK'nın 50/1-a maddesi gereğince adli para cezasına çevrilmesine, TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 225 tam gün olarak belirlenmesine; TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve diğer şahsi halleri göz önünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL olarak hesabıyla 4500 TL adli para cezası ile cezalandırılmasına” ibarelerinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08.06.2021 tarihinde oybirliğiyle karar verildi.
