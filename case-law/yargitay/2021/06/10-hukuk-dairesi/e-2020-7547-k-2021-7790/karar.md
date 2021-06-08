@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2020/7547 E. , 2021/7790 K.
+
+"İçtihat Metni"Mahkemesi : İzmir 10. İş Mahkemesi
+
+Dava, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminat tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı taraf vekilleri tarafından istinaf yoluna başvurulması üzerine, İzmir Bölge Adliye Mahkemesi 7. Hukuk Dairesince davacı ve davalılar vekillerinin istinaf taleplerinin kabulüyle İlk Derece Mahkemesi kararının kaldırılmasına, davanın kısmen kabulüne karar verilmiştir.
+İzmir Bölge Adliye Mahkemesi 7. Hukuk Dairesince (kapatılan) 21. Hukuk Dairesi'nin bozma kararına uyularak verilen kararın temyizen incelenmesi taraf avukatları tarafından istenmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okundu. Temyiz konusu hükme ilişkin dava, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesinde sayılı ve sınırlı olarak gösterilen hâllerden hiçbirine uymadığından, temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteğin reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davacı ve davalılardan alınmasına, 08/06/2021 gününde oybirliğiyle karar verildi
