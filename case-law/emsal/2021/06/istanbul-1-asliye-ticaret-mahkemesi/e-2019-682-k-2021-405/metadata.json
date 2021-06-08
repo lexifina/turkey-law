@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2019/682",
+  "karar_no": "2021/405",
+  "decision_date": "2021-06-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=661507400",
+  "source_id": "661507400",
+  "source_sha256": "777346e6ccb8544505d22005ba079ed9a2e0e60560495154113832d0ca8b9573",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:661507400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
