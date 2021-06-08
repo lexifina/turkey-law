@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2021/2238 E. , 2021/11698 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanık hükmün açıklanmasının geri bırakılması yargılamasının karar celsesinde hazır bulunmadığı halde kanun yolu bildiriminde kararın sanığın yüzüne karşı verildiğinin belirtildiği ve yokluğunda verilen Düzce 2. Asliye Ceza Mahkemesinin 05/02/2013 tarih ve 2010/649 Esas 2013/124 Karar sayılı kararının sanığa hiç tebliğ edilmediğinin anlaşılması karşısında, 05/02/2013 tarihli hükmün açıklanmasının geri bırakılmasına dair kararın sanığa tebliğ edilmemesi nedeniyle mahkemece yapılan hükmün kesinleştirilmesinin usulüne uygun olmadığı, hükmün açıklanmasının geri bırakılması kararının kesinleşmediği ve denetim süresinin işlemeye başlamadığı gözetilmeden, hukuken geçerliliği bulunmayan 09/06/2016 tarihli karar ile açıklanması koşulları oluşmayan 05/02/2013 tarihli hükmün açıklanmasına dair yazılı şekilde karar verilmesi,
+2- Kabule göre de; Anayasanın 141, 5271 sayılı CMK’nın 34, 230, 232 ve 289. maddeleri uyarınca, mahkeme kararlarının Yargıtay denetimine olanak sağlayacak şekilde açık olması ve Yargıtay’ın bu işlevini yerine getirebilmesi için kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmelerin, sanığın eyleminin ne olduğunun açık olarak gerekçeye yansıtılması gerekirken, sanık hakkında 05/02/2013 tarihli hükmün açıklanmasının geri bırakılmasına dair kararda yer alan ve yukarıda anlatılan ilkelere uyulmadan oluşturulan gerekçenin tekrarlanılmasıyla ve sanık hakkında açıklanması geri bırakılan hükmün neden açıklandığına ilişkin gerekçeyle yetinilerek gerekçeden yoksun olarak hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, 08.06.2021 gününde oybirliğiyle karar verildi.
