@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2017/4983 E. , 2021/5078 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dosyada mevcut 11.02.1993 tarihli 199 ve 208 sayılı Ağrı Kadastro Müdürlüğü Komisyon Başkanlığı kararları içeriklerinde ... İlçesi ... Köyü çalışma alanında bulunan dava konusu 167 ve 176 parsel sayılı taşınmazlara ait tutanaklardaki bilirkişi eksikliğinin ek tutanakla giderilerek 29.04.1983 - 30.05.1983 tarihleri arasında ilan edildiği belirtilmiş ise de dosya arasında belirtilen parsellere ilişkin ek tutanaklar bulunamamıştır. Kadastro davalarında tutanak aslının dosyada bulunması zorunlu olduğundan, dava konusu ... Köyü çalışma alanında bulunan 167 ve 176 parsel sayılı taşınmazlara ait kadastro tutanak asıllarının; taşınmazların başka davanın konusu olduklarının anlaşılması halinde ise, ilgili dava dosyalarının getirtilerek dosyaya konulması,
+2- Tespit maliklerinden ... oğlu ... ile davada taraf olmadığı halde kararı temyiz eden ... arasındaki ırsiyet bağını kesintisiz biçimde gösterecek nüfus kayıtlarının veya mirasçılık belgesinin getirtilerek dosya arasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.06.2021 gününde oybirliğiyle karar verildi.
