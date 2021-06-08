@@ -1,0 +1,7 @@
+(Kapatılan)15. Ceza Dairesi 2020/852 E. , 2021/6715 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma, nitelikli dolandırıcılık
+
+Sanıklar ..., ..., ..., ..., ..., ..., ..., ... hakkında nitelikli dolandırıcılık suçundan verilen beraat hükümleri katılan vekili, sanık ... hakkında hüzmet nedeni ile güveni kötüye kullanma suçundan verilen mahkumiyet hükmü ise sanığın müdafisi ve katılan vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+UYAP kayıtlarından yapılan inceleme neticesinde; dosyanın 19.04.2016 tarihinde Yargıtay Cumhuriyet Başsavcılığı’ndan 10 klasör (1 çuval) şeklinde dairemize gönderildiği ve Dairemiz tarafından 09.06.2016 tarihinde yapılan temyiz incelemesinin de bu 10 klasör (1 çuval) üzerinden gerçekleştirilip karar bağlandığı, akabinde dosyanın bozma sonrası yeniden temyiz edilmesi üzerine Yargıtay Cumhuriyet Başsavcılığı 2019/77696 sayılı 24.01.2020 tarihli tebliğnamesi ile 30.01.2020 tarihinde 2 klasörden ibaret şekilde dairemize gönderildiği, fiziki olarak dairemize gönderilen 2 klasörden ibaret dosyanın incelenmesinde ise Yargıtay denetimine olanak vermeyecek şekilde eksik olduğu anlaşılmakla, dosya ile ilgili diğer evrak ve klasörlerin akibetinin araştırılması, denetime elverişli şekilde dosya arasında temini ve bu husus tamamlandıktan sonra gerekli ise yeniden tebliğname düzenlenerek dairemize gönderilmesi amacı ile dosyanın Yargıtay Cumhuriyet Başsavcılığı’na TEVDİİ’ne, 08/06/2021 oybirliği ile karar verilmiştir.
