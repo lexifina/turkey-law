@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2020/228 E. , 2021/10780 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜMLER : İstinaf başvurusunun düzeltilerek esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıklar ... ve ... müdafii ile sanık ... müdafii duruşmalı inceleme isteminde bulunmuş ise de; hükmolunan cezanın miktarına göre 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK’un 318. maddesi gereğince duruşmasız olarak yapılan incelemede;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek, sanıklar ... ve ... müdafii ile sanık ... müdafiinin temyiz istemlerinin; olayın mağduru olan kolluk görevlilerinin tek taraflı tutmuş oldukları tutanaklara dayanılarak hüküm tesisisin usul ve yasaya aykırı olduğuna, sanıklar haklarında atılı yağma suçlarından hüküm verilmesine yer olmadığı kararı yerine beraat kararı verilmesi gerektiğine yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Oluş ve dosya içeriğine göre, sanıklar haklarında nitelikli yağma suçundan kurulan hüküm verilmesine yer olmadığına ilişkin hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.
+Ayrıca dosyada CMK'nın 289. maddesinde sayılan hukuka kesin aykırılık hâllerinin herhangi birinin varlığı da tespit edilememiştir.
+Yapılan yargılamaya, dosya içeriğine göre, sanıklar haklarında ilk derece mahkemesinin kararı kaldırılarak nitelikli yağma suçundan hüküm verilmesine yer olmadığına ilişkin kurulan hükümlerde ileri sürülen temyiz sebepleri yönünden bir isabetsizlik bulunmadığı anlaşılmakla, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, sanıklar ... ve ... müdafii ile sanık ... müdafiinin yerinde görülmeyen TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKÜMLERİN ONANMASINA, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 08.06.2021 tarihinde oy birliği ile karar verildi.
