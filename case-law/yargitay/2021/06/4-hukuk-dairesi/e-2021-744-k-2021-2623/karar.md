@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/744 E. , 2021/2623 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+MAHKEMESİ : Gebze 2. Sulh Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 01/03/2018 gününde verilen dilekçe ile yargılamanın yenilenmesi istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 30/05/2018 günlü karara karşı davacı tarafından istinaf başvurusu üzerine yapılan incelemede; davacının istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılarak yeniden inceleme ve değerlendirme yapılmak üzere mahkemesine gönderilmesine dair verilen 10/12/2020 günlü İstanbul Bölge Adliye Mahkemesi 4. Hukuk Dairesi kararının Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü:
+-K A R A R-
+Dosyanın incelenmesinde; ilk derece mahkemesince davanın reddine dair karar verildiği, davacı vekilinin istinaf başvurusunda bulunması üzerine bölge adliye mahkemesi hukuk dairesince davacının istinaf talebinin kabulü ile ilk derece mahkemesi kararının HMK 353/1-a-4 uyarınca kaldırılarak davanın görülmesi için dosyanın ilk derece mahkemesine gönderilmesine karar verildiği; hükmün davalı vekilince temyiz edildiği görülmektedir. Bölge Adliye Mahkemesi’nin ilk derece mahkemesi kararını kaldırarak yeniden inceleme yapılmak üzere dosyanıın ilk derece mahkemesine gönderilmesine dair kararı HMK 353 maddesi kapsamında kesin olarak verilen kararlardan olup temyizi mümkün değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalı vekilinin temyiz dilekçesinin REDDİNE, dosyanın ilk derece mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesi’ne gönderilmesine, 08/06/2021 gününde oy birliğiyle karar verildi.
