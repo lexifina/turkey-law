@@ -1,0 +1,6 @@
+9. Ceza Dairesi 2020/6833 E. , 2021/2925 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Suça konu satın alma komisyonu üyeleri tarafından Orman İşletme Müdürlüğü'ne yangın köpüğü alımı ihalesindeki usulsüzlükler yönünden, Orman Genel Müdürlüğü'nün suçun zarar göreni olduğu, bu sıfatının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip oldukları davaya katılma ve öteki haklarını kullanabilmeleri için duruşmadan haberdar edilmesi gerektiği, diğer yandan aynı Kanunun 260/1. maddesi uyarınca kamu davasından haberdar edilmemiş olup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, davanın ilgiliye haber verildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosyasına eklenmesi, aksi halde hükmün yöntemine uygun olarak Orman Genel Müdürlüğüne tebliğinin sağlanarak alınacak tebligat parçası ile bunlara dair belgelerin eklenmesinden ve temyiz vaki olursa bu hususta ek tebliğname düzenlendikten sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 08/06/2021 tarihinde oy birliğiyle karar verildi.
