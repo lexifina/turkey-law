@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/10714 E. , 2021/4683 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 231/11. maddesi uyarınca hükmün açıklanması ile, 2863 sayılı Kanunun 74/1-2. cümle, TCK’nın 62, 53. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+2863 sayılı Kanuna aykırılık suçundan yapılan yargılama sonunda, anılan Kanunun 74/1-2. cümle, TCK’nın 62, 53. maddeleri gereğince 1 yıl 1 ay 10 gün hapis cezası ile cezalandırılmasına, 5271 sayılı CMK'nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası gereğince 5 yıllık denetim süresine tabi tutulmasına dair Çatalca Asliye Ceza Mahkemesinin 05/11/2013 tarihli ve 2010/60 Esas, 2013/939 Karar sayılı kararının 21/04/2014 tarihinde kesinleşmesine müteakip, sanığın denetim süresi içinde 30/09/2014 tarihinde mühür bozma suçunu işlediği sabit kabul edilerek Küçükçekmece 4. Asliye Ceza Mahkemesinin 24/11/2015 tarihli ilamı ile kesin nitelikte mahkumiyetine hükmedildiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Çatalca Asliye Ceza Mahkemesinin 17/03/2016 tarihli ve 2015/833 Esas, 2016/248 Karar sayılı kararını kapsayan dosya incelendi:
+Olay tarihinde sanık ...’ın, haklarında aynı suçtan hükmün açıklanmasının geri bırakılması kararı verilen diğer sanıklarla birlikte, 2863 sayılı Kanun kapsamında kalmadığı tespit edilen Örencik Köyü, Tepeören mevkiinde kültür varlığı bulmak amacıyla izinsiz kazı yaptıkları sırada suçüstü yakalandığı, sanığın aşamalardaki savunmalarında atılı suçu işlediğini ikrar ettiği anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, kararın haksız olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 08/06/2021 tarihinde oybirliğiyle karar verildi.
