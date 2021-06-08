@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/3239 E. , 2021/2580 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi
+MAHKEMESİ : İstanbul Anadolu 1. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki hakem kararına itiraz davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı itirazın kabulüne dair verilen kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+1-Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 19.06.2020 tarih, 2019/4-2019/1 sayılı kararı ile 5684 Sayılı Sigortacılık Kanunu’nun 30. maddesi ile kurulan Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin Bölge Adliye Mahkemelerinin faaliyete başladığı 20.07.2016 tarihinden sonra itiraz üzerine verilen kararlarının temyiz kanun yoluna
+tabi olduğu kararlaştırıldığından, İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi'nin 2019/223-2019/658 sayılı kararının kaldırılarak davacı vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik temyiz isteminin incelenmesi gerekmiştir.
+2-5684 sayılı Sigortacılık Yasasının 30/12. maddesi gereği sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir. Davacı vekilince 48.394,14 TL hasar bedeli talep edilmiş, Uyuşmazlık Hakem Heyetince başvurunun kısmen kabulü ile 36.394,14 TL'nin davalıdan tahsiline karar verilmiş, itiraz hakem heyetince davalı vekilinin itirazının kabulü ile uyuşmazlık hakem heyeti kararı kaldırılarak başvurunun reddine karar verilmiştir. Bu sebeple karar kesin niteliktedir. Davacı vekilinin temyiz isteminin miktar yönünden reddine karar vermek gerekmiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi'nin 09/12/2019 tarih, 2019/223-2019/658 sayılı kararının KALDIRILMASINA, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz dilekçesinin hakem kararının kesin olması nedeniyle REDDİNE ve peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 08/06/2021 gününde oybirliğiyle karar verildi.
