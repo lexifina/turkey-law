@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/4881 E. , 2021/7614 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya aykırılık
+HÜKÜM : 13/05/2014 tarihli asıl kararla hükümlülük, 14/03/2016 tarihli ek karar ile temyiz talebinin reddine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizin 27/04/2021 tarihli ve 2021/2108 Esas, 2021/5619 Karar sayılı ilamı ile "Sanığın 20/05/2015 havale tarihli dilekçe ile 13/05/2014 tarihli asıl kararı temyiz ettiği, mahkemenin 14/03/2016 tarihli ek karar ile sanığın temyiz talebinin reddine karar verdiği, bunun üzerine sanığın 17/03/2016 havale tarihli dilekçe ile 14/03/2016 tarihli ek kararı temyiz ettiği, ancak tebliğnamede sanık tarafından temyiz edilen 14/03/2016 tarihli ek karar yerine temyiz edilmeyen 12/04/2016 tarihli ek karara yönelik görüş bulunduğu anlaşılmakla, sanığın 14/03/2016 tarihli ek karara yönelik temyiz istemine ilişkin olarak ek tebliğname düzenlendikten sonra Dairemize iadesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na tevdiine" karar verildiği halde, 27/05/2021 tarihli ek tebliğname ile de 01/02/2021 tarihli tebliğnamedeki gibi 14/03/2016 tarihli ek karar yerine temyiz edilmeyen 12/04/2016 tarihli ek karara yönelik görüş bulunduğu anlaşılmakla, yeniden yazışmaya neden olunmaksızın sanığın 14/03/2016 tarihli ek karara yönelik 17/03/2016 havale tarihli temyiz istemine ilişkin olarak ek tebliğname düzenlendikten sonra Dairemize iadesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 08/06/2021 tarihinde oy birliğiyle karar verildi.
