@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2021/1657 E. , 2021/4693 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Trafik güvenliğini tehlikeye sokma suçundan sanıkların beraatlerine ilişkin hükme yönelik, sanıklar müdafinin vekalet ücretine hasren yaptığı temyiz isteminin incelenmesinde;
+Beraat eden ve kendilerini ayrı vekaletname ile aynı vekille temsil ettiren sanıklar yararına, hazine aleyhine, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince ayrı ayrı vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, sanıklar müdafiinin temyiz itirazı bu itibarla yerinde görüldüğünden, hükümlerin bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasına, “Beraat eden sanıklar yargılamada kendilerini ayrı vekaletname ile aynı vekille temsil ettirdiklerinden, sanıklar lehine ayrı ayrı olmak üzere karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca Asliye Mahkemelerinde takip edilen davalar için öngörülen 3.4000,00 TL maktu vekalet ücretinin hazineden alınarak sanıklara ayrı ayrı verilmesine,” ibarelerinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükümlerin isteme uygun olarak DÜZELTİLEREK ONANMASINA, 08.06.2021 tarihinde oybirliğiyle karar verildi.
