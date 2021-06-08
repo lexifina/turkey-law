@@ -1,0 +1,21 @@
+10. Ceza Dairesi 2021/4994 E. , 2021/7119 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : a) Mahkumiyet; Iğdır 1. Ağır Ceza Mahkemesi'nin 08/09/2020 tarihli 2020/112 esas ve 2020/239 sayılı kararıb) İstinaf Başvurusunun Düzeltilerek Esastan Reddi; Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesi'nin 24/12/2020 tarih, 2020/1624 esas ve 2020/2490 sayılı kararı (sanıklar .... yönünden)
+c) İstinaf Başvurusunun Düzeltilerek Esastan Reddi (sanığın 18/10/2019 tarihli eylemi yönünden beraat kararı verilip, 29/10/2019 tarihli eylemi sabit görülerek); Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesi'nin 24/12/2020 tarih, 2020/1624 esas ve 2020/2490 sayılı kararı (sanık ... yönünden)
+
+Bölge Adliye Mahkemesince verilen hükümler, sanıklar müdafileri ve Cumhuriyet savcısı tarafından temyiz edilmekle temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1) Sanıklar ,... ,..., ve ... hakkındaki hükümlere yönelik temyiz istemlerinin incelenmesinde;
+Sanık ... müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteğinin, hükmolunan hapis cezasının süresine göre, 5320 sayılı Kanun'un 8/1, 1412 sayılı CMUK'nun 318. ve 5271 sayılı CMK'nın 299. maddeleri uyarınca reddine karar verilerek temyiz incelemesi duruşmasız olarak yapılmıştır.
+CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanıklar müdafilerinin temyiz isteminin CMK'nın 294/2. maddesi kapsamında ve hükümlerin hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere yönelik olarak yapılan incelemede;
+Sanıklar hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükümlere ilişkin istinaf isteğinin düzeltilerek esastan reddine dair Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesi'nin kararı hukuka uygun bulunduğundan, sanıklar müdafilerinin yerinde görülmeyen temyiz isteminin CMK'nın 302/1 maddesi uyarınca ESASTAN REDDİNE,
+2) Sanık ... hakkındaki hükme yönelik temyiz istemlerinin incelenmesinde;
+Sanık müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteğinin, hükmolunan hapis cezasının süresine göre, 5320 sayılı Kanun'un 8/1, 1412 sayılı CMUK'nun 318. ve 5271 sayılı CMK'nın 299. maddeleri uyarınca reddine karar verilerek temyiz incelemesi duruşmasız olarak yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak Cumhuriyet savcısı ve sanık müdafinin temyiz istemlerinin CMK'nın 294/2. maddesi kapsamında ve hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere yönelik olarak yapılan incelemede;
+CMK'nın 280/1-a maddesinde; Bölge Adliye Mahkemesince "İlk derece mahkemesinin kararında usule veya esasa ilişkin herhangi bir hukuka aykırılığın bulunmadığını, delillerde veya işlemlerde herhangi bir eksiklik olmadığını, ispat bakımından değerlendirmenin yerinde olduğunu saptadığında istinaf başvurusunun esastan reddine, 303 üncü maddenin birinci fıkrasının (a), (c), (d), (e), (f), (g) ve (h) bentlerinde yer alan ihlallerin varlığı hâlinde hukuka aykırılığın düzeltilerek istinaf başvurusunun esastan reddine" karar verilebileceği düzenlenmiş olup, bu kapsama girmeyen şekilde Bölge Adliye Mahkemesince 18/10/2019 tarihli olay ile ilgili olarak sanık hakkında beraat kararı verilip, 29/10/2019 tarihli olayla ilgili olarak sanık hakında ilk derece mahkemesi hükmünden TCK'nın 43. maddesinin uygulanmasına ilişkin kısmın çıkartılabilmesi için, 280/1-g. maddesi uyarınca duruşma açılarak, delil değerlendirilmesi yapıldıktan sonra eylemlerin kabulüne göre hüküm kurulması gerektiğinin gözetilmemesi,
+Kanuna aykırı, Cumhuriyet savcısı ile sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görüldüğünden, diğer yönler incelenmeksizin hükmün BOZULMASINA, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki tahliye talebinin reddine, 28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Iğdır 1. Ağır Ceza Mahkemesine; kararın bir örneğinin Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine,
+08/06/2021 tarihinde oy birliğiyle karar verildi.
