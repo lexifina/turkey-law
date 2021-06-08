@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2020/7075 E. , 2021/4933 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+5237 sayılı TCK'nin 204. maddesinin 2. fıkrasında düzenlenen “görevi gereği düzenlemeye yetkili olduğu resmî belgeyi sahte olarak düzenleme" suçunun “özgü suç" olması ve kamu görevlisinin görevi gereği düzenlemeye yetkili olduğu belgeyi sahte olarak düzenlemesi halinde bu madde hükmü kapsamında cezalandırabileceği; somut olayda sanığın, İl Jandarma Komutanı tarafından düzenlenmesi gereken suça konu 'Mayıs 2013 tarihli ASYŞ 0460-278-13/Krm. Ks. Sayılı ve ...'un özel güvenlik kimlik kartı konulu Valilik Olur' belgesini İl Jandarma Komutanı yerine sahte imza atmak suretiyle düzenlediğinin anlaşılması karşısında, suça konu belgenin sanığın görevi gereği düzenlemeye yetkili olduğu belgelerden olmadığı anlaşıldığından; sanığın eyleminin 5237 sayılı TCK'nin 204/1 maddesinde düzenlenen resmi belgede sahtecilik suçunu oluşturacağı gözetilmeden, yazılı şekilde kamu görevlisinin resmi belgede sahteciliği suçundan hüküm kurulması yasaya aykırı,
+2-Kabule göre de; 5237 sayılı TCK'nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321.maddesi uyarınca BOZULMASINA, 08.06.2021 tarihinde oy birliğiyle karar verildi.
