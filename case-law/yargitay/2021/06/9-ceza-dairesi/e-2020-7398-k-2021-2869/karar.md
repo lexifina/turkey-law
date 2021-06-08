@@ -1,0 +1,6 @@
+9. Ceza Dairesi 2020/7398 E. , 2021/2869 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+2797 sayılı Yargıtay Yasası'nın 6545 sayılı Yasa ile değişik 14. maddesindeki “Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” şeklindeki düzenleme ile iddianame yerine geçen görevsizlik kararına (Fatih 1. Asliye Ceza Mahkemesi 2004/872 E., 2006/1144 K. sayılı kararı) konu suçun resmi belgede sahtecilik ve nitelikli dolandırıcılık suçu olmasına, ve temyiz kapsamına, 2797 sayılı Yargıtay Kanunu'nun 14. maddesi ve Resmi Gazete'de yayımlanarak 01/02/2017 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulunun 20/01/2017 tarih ve 2017/1 sayılı iş bölümünün "Yargıtay Ceza Daireleri İş Bölümüne İlişkin Ortak Hükümler" kısmına göre; temyiz incelemesi yapma görevinin Yüksek Yargıtay 15. Ceza Dairesine ait bulunduğu anlaşılmakla Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın ilgili Daireye gönderilmesine, 08/06/2021 tarihinde oy birliğiyle karar verildi.
