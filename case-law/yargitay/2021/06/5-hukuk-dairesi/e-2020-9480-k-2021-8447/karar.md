@@ -1,0 +1,20 @@
+5. Hukuk Dairesi 2020/9480 E. , 2021/8447 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasının kısmen kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davacı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 21/02/2019 günü temyiz eden davacı vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davalı idare vekilinin yokluğunda duruşmaya başlanarak davacı vekilinin sözlü açıklamaları dinlenip verilen geri çevirme kararı üzerine gelen dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Mahallinde yapılan keşif sonucu... İlçesi, Ortabağ Köyü 235 ada 6 parsel sayılı taşınmazın yol olarak el atılan ve fen bilirkişisi raporunda A harfi ile gösterilen kısmın dava tarihindeki değerinin biçilmesinde yöntem itibariyle bir isabetsizlik görülmemiştir. Ancak;
+1) Davalı idarenin 16.03.2020 tarih 72182 sayılı yazısında dava konusu taşınmaz ile ilgili olarak... Asliye Hukuk Mahkemesinin 2018/379 Esas-2018/286 Karar sayılı dosyasında 2942 sayılı Kamulaştırma Kanunun 27. maddesi uyarınca acele kamulaştıma davası açıldığı belirtilmiştir.
+Bu itibarla; davalı idare tarafından 2942 sayılı Yasanın 10. maddesi uyarınca kamulaştırma bedelinin tespiti ve taşınmazın idare adına tescili talebi ile dava açılıp açılmadığı araştırılarak, dava açılmış olduğu anlaşılması halinde, bekletici mesele yapılarak, kesinleşmesi beklenip, sonucuna göre karar verilmesi gerektiği gibi;
+
+2)Davacı vekili tarafından son celse sunulan tespit formunun incelenmesinde, taşınmazda muhtelif cins ve yaşta meyve ağaçları ve bağ bulunduğu belirtilmiş ancak; tespit formu üzerinde ada ve parsel numarası yazmadığından, bu formun dava konusu taşınmaza ait olup olmadığı anlaşılamamıştır.
+Bu itibarla, öncelikle tespit formunun dava konusu taşınmaza ait olup olmadığı, dava konusu taşınmazın arta kalan kısmında yetiştirilen ürünler de dikkate alınarak, dava konusu taşınmazın niteliğinin her türlü şüpheden uzak bir biçimde taraflardan delilleri sorulmak suretiyle tespit edilerek, tespit edilecek niteliğine göre değer biçilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması,
+3) Hükme esas alınan bilirkişi kurulu raporunun ilk sayfasında dava konusu taşınmazın kuru tarım arazisi niteliğinde olduğu belirtildikten sonra, ikinci sayfasında sulu tarım arazisi niteliğinde olduğu belirtilerek, sulu şartlarda yetişen ürün münavebesine göre değer bildiği anlaşılmıştır.
+Bu itibarla taşınmazın kuru tarım arazisi mi sulu tarım arazisi niteliğinde mi olduğu hususundaki çelişkinin giderilerek sonucuna göre değer biçilmesi gerekirken, yazılı şekilde hüküm kurulması,
+4)Tarım arazisi niteliğinde kabul edilen dava konusu taşınmazda münavebeye esas alınan bağın ecrimisil talep edilen dönem olan dava tarihinden geriye doğru beş yıllık sürede, her yılın dekar başına verim miktarları, üretim masrafları ile hasat dönemindeki ortalama toptan kg. satış fiyatları Gıda Tarım ve Hayvancılık Bakanlığı... İlçe Tarım Müdürlüğünden getirtilerek, bu veriler üzerinden her yıl için hesaplanacak yıllık net gelirleri esas alınarak ecrimisil bedelinin hesaplanması gerekirken, bu yönteme uygun olmayan hesaplama yapan rapora göre hüküm kurulması,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle HUMK'nun 428. maddesi gereğince BOZULMASINA, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, temyiz eden davacı yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 2.037,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 08/06/2021 gününde oybirliğiyle karar verildi.
