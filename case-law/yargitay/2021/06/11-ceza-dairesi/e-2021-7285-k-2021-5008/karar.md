@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/7285 E. , 2021/5008 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Sanığın yokluğunda verilen 07/12/2015 tarihli hükmün, dosyada bilinen en son adresi olan sorguda beyan ettiği adresine çıkartılan ve iade edilen tebligattan sonra MERNİS adresine Tebligat Kanunu'nun 21/2. maddesi uyarınca tebliğ yapılması, bunun mümkün olmaması halinde ilanen tebligat yapılması yerine daha önce adli mercilerce bu adrese usulüne uygun tebligat yapılmamış olmasına rağmen 7201 sayılı Tebligat Kanunu'nun 35. maddesine göre yapılan tebliğin usulsüz olduğu gözetilerek sanığın 14/04/2016 tarihli temyiz talebinin süresinde olduğunun kabulü ile yapılan incelemede;
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, fiile uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümde bir aykırılık bulunmadığı anlaşılmış; sanığın temyiz nedenleri yerinde görülmediğinden, hükmün ONANMASINA, 09/06/2021 tarihinde oy birliğiyle karar verildi.
