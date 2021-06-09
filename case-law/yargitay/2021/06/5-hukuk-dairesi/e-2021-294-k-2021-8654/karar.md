@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2021/294 E. , 2021/8654 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın reddine ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 4. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 9. Asliye Hukuk Mahkemesinin 2018/313 E. - 2020/32 K. sayılı kararın Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın verilen kesin süreye rağmen, bedelin davacı idarece bloke edilmediğinden bahisle reddine ilişkin olarak verilen karara karşı, davacı idare vekilince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine ilişkin hüküm, davacı vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 4. Hukuk Dairesinin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra, ... 9. Asliye Hukuk Mahkemesinin 2018/313 E. - 2020/32 K. sayılı kararının incelenmesinde;
+Kamulaştırma Kanununun 10.maddesinin 8.fıkrasında mahkemece tespit edilen kamulaştırma bedeli için "...10 uncu maddeye göre mahkemece yapılacak davetiye ve ilanda belirtilen bankaya yatırılması ve yatırıldığına dair makbuzun ibraz edilmesi için idareye onbeş gün süre verilir. Gereken hallerde bu süre bir defaya mahsus olmak üzere mahkemece uzatılabilir." ifadesi yer almaktadır.
+
+Yapılan incelemede; mahkemece, 08/11/2019 ve 25/12/2019 tarihli celselerde iki kez dava konusu taşınmazın tamamının kamulaştırma bedeli olan 546.989,00TL’nin blokesi için süre verildiği, tapu kaydına göre davalılar payına düşen kamulaştırma bedelinin 441.089,00TL olduğu, acele kamulaştırma dosyasında depo edilen 354.432,00TL bedelin davalılar payına düşen kamulaştırma bedelinden mahsubuyla fark 86.657,00TL’nin depo ettirilmesi gerekirken depo edilmesi gereken bedelin 546.989,00TL olarak hatalı biçimde gösterildiği anlaşıldığından, usulüne uygun verilmiş sürelerden bahsedilemeyeceği gözetilmeden yazılı gerekçelerle davanın reddine karar verilmesi,
+Doğru görülmemiştir.
+Hükmün yukarıda açıklanan gerekçelerle davacı idare vekilinin temyiz isteminin kabulü ile HMK'nun 371. maddesi uyarınca BOZULMASINA, HMK’nun 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi'ne GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 09/06/2021 gününde oybirliğiyle karar verildi.
