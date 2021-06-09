@@ -1,0 +1,14 @@
+3. Hukuk Dairesi 2021/3264 E. , 2021/6258 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki vasiyetnamenin açılması davasının mahkemece yapılan yargılaması sonucunda, vasiyetnamenin açılıp okunduğunun tespitine yönelik olarak verilen hükmün, süresi içinde mirasçılardan ..., ... tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davada; miras bırakan ...’a ait 14/09/2012 tarihli noterde düzenlenen vasiyetnamenin açılıp okunması istenmiştir.
+Mahkemece, vasiyetnamenin açılıp okunduğunun tespitine karar verilmiş; hüküm, mirasçılardan ..., ... tarafından temyiz edilmiştir.
+Türk Medeni Kanunu'nun 596. maddesi uyarınca, vasiyetnamenin geçerli olup olmadığına bakılmaksızın, tesliminden başlayarak bir ay içinde mirasbırakanın yerleşim yeri Sulh Hakimi tarafından açılır. Vasiyetname açılırken bilinen mirasçılar ve diğer ilgililer, açılması sırasında diledikleri takdirde hazır bulunmak üzere çağrılır ve okunur. Aynı Kanunu'nun 597. maddesine göre ise, mirasta hak sahibi olanlara, vasiyetnamenin kendilerine ilişkin kısımlarının onaylı bir örneği tebliğ olunur.
+Vasiyetnamenin açılıp okunduğunun tespit edilmesinin amacı, mirasçıları ve lehine kazandırma yapılan kişileri bilgilendirme ve yasal haklarını kullanmayı temine yönelik bir işlemdir. Bu nedenle, Sulh Hakiminin görevi, TMK'nın 596 ve Tüzüğün 36/2. maddesine uygun olarak vasiyetnameyi açıp, lehine kazandırma yapılan kişi ile yasal mirasçılarına vasiyetnamenin onaylı bir örneğini tebliğ ederek, vasiyetnamenin açılması sırasında hazır bulunmak üzere çağrılmasını sağlamaktır.
+Somut olayda; mahkemece, vasiyetnamenin açılmasına karar verilmiş ise de; bir kısım mirasçı adına çıkarılan tebligatlarda vasiyetnamenin ekli olmadığı anlaşılmıştır.Buna göre; ilgililerin ancak vasiyetnamenin açılıp okunması suretiyle haklarını öğrenebilecekleri dikkate alınarak; TMK'nın 595, 596 ve 597. madde hükümleri gereğince vasiyetnamenin açılması sırasında diledikleri takdirde hazır bulunmak üzere vasiyetname ekli tebligat yapılması, dava konusu vasiyetnamenin açılıp okunduğunun tutanağa geçirilmesi, tutanağın hazır bulunanlar tarafından imzalanmasının sağlanması ve okunma işleminin tespitine karar verilmesi gerekirken; yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan esaslar göz önünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK'nın 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nın geçici madde 3 atfıyla 1086 sayılı HUMK'nın 440. maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 09/06/2021 tarihinde oy birliği ile karar verildi.
