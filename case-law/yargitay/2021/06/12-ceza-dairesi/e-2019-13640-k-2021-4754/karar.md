@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/13640 E. , 2021/4754 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/2, 22/3, 62, 53/6, 63. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık, saat 6:00 sıralarında içinde yolcu bulunmayan belediye otobüsü ile bölünmüş, hafif çıkış eğimli yolda seyri sırasında tuvalet ihtiyacı nedeniyle yolun sağındaki otobüs duraklarına ait cebe park ettiği, otobüsten inip petrol ofisine doğru 15-20 adım attıktan sonra petrol ofisi çalışanlarının otobüs gidiyor diye bağırması üzerine otobüse doğru koştuğu, otobüse binmeye çalıştığı, ancak otobüsün kapılarının kapalı olması nedeniyle otobüse binemediği, otobüsün park edildiği yerin aşağı doğru iniş meyilli olması nedeniyle geriye doğru hız alarak anayola doğru geri geri hareket ettiği, 300-400 metre gittikten sonra bölünmüş yolda şeridinde seyreden ... yönetimindeki araca çarptığı, çarpma sonrası araçta yolcu olarak bulunan 1 kişinin öldüğü, 3 kişinin nitelikli şekilde, bir kişinin ise basit tıbbi müdahale ile giderilecek şekilde yaralandığı, araç üzerinde yapılan bilirkişi incelemesinde "otobüsün fren sisteminin arızalı olmadığı, el fren levyesinin açık konumda olduğunun" tespit edildiği anlaşılmakla, kaza tespit tutanağı ve trafik bilirkişi raporu ile sanığın tam kusurlu olduğunun tespit ve kabul edildiği olayda;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin bilinçli taksirin gerçekleşmediğine, katılanlar vekilinin ceza miktarına yönelik temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 09.06.2021 tarihinde oybirliğiyle karar verildi.
