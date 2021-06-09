@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2021/3488 E. , 2021/6205 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin şikayet olunan vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Tekirdağ İcra Hukuk Mahkemesi'nin 26/02/2020 tarih ve 2019/323 E. 2020/116 K. sayılı kararına karşı şikayetçiler vekili tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nin 13/01/2021 tarih ve 2020/1068 E. 2021/74 K. sayılı istinaf başvurusunun kabulüne, ilk derece mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı şikayet olunan tarafından temyiz yoluna başvurulduktan sonra, şikayetçiler vekili 23/02/2021, 11/03/2021 ve 22/04/2021 tarihli dilekçeleri ile Tekirdağ 2. İcra Müdürlüğünün 2019/7662 Esas, 2019/7659 Esas ve 2019/7661 Esas sayılı icra dosyalarına münhasır olmak üzere davadan feragat ettiği anlaşıldığından, davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Şikayetçiler vekilinin davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 09/06/2021 gününde oybirliğiyle karar verildi.
