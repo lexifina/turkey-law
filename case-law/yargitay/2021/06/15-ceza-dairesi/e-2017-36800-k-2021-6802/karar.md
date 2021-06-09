@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2017/36800 E. , 2021/6802 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Dolandırıcılık suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, 2012 yılı Kasım ayı içerisinde hayvan yetiştiriciliği yapan katılandan 10 adet büyükbaş hayvanı 52.500 TL bedelle satın aldığı, karşılığında aynı tarihte katılana 11.500 TL peşin para verdiği, geri kalan borcu için de kendisinin borçlu, katılanın alacaklı olduğu 41.000 TL bedelli senet tanzim ederek verdiği, sanığın daha sonra 2012 yılı Aralık ayı içerisinde katılanın yanına giderek borcuna karşılık 21.000 TL vereceğini, ekonomik olarak zor durumda olması nedeni ile geri kalan 20.000 TL için ise yeni senet vereceğini söylediği, katılanın kabul etmesi üzerine sanığın yanında getirdiği imzalı senedin üzerini ödeme günü 07/01/2013, alacaklısı katılan ..., borçlusu sanık ... ve 20.000 TL bedelli olarak bizzat kendisinin düzenlediği ve tanıkların huzurunda katılana teslim ettiği, daha önce düzenlenen senedi yırttığı, ancak daha sonra imza inkârında bulunduğu, bu şekilde üzerine atılı suçu işlediği iddia olunan olayda; sanık savunmaları, katılan ve tanık beyanları ve dosya kapsamı itibariyle sanık hakkında verilen beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin, sanığa atılı suçun sübut bulduğuna, beraatine ilişkin kararın usul ve yasaya aykırı olduğuna yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 09/06/2021 tarihinde oybirliğiyle karar verildi.
