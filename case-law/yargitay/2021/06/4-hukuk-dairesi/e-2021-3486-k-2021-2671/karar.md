@@ -1,0 +1,17 @@
+4. Hukuk Dairesi 2021/3486 E. , 2021/2671 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi
+MAHKEMESİ : İstanbul Anadolu 13. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen 24.10.2019 gün ve 2019/İHK-15031 sayılı kararın, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, 09.07.2017 tarihinde davalının trafik sigortacısı olduğu araçta yolcu olarak bulunan müvekkilinin karıştığı trafik kazası neticesinde yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 50,00 TL sürekli iş göremezlik ile 50,00 TL geçici iş göremezlik tazminatının davalıdan tahsiline karar verilmesini talep etmiş, talebini 97.102,54 TL’ye yükseltmiştir.
+Davalı vekili, başvurunun reddini savunmuştur.
+Sigorta Hakem Heyeti tarafından, iddia, savunma, yapılan yargılama ve toplanan delillere göre; başvurunun kısmen kabulüne toplam 32.163,33 TL maddi tazminatın 13/03/2019 tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmiş; karara davalı vekili tarafından itiraz edilmiştir.
+Sigorta İtiraz Hakem Heyeti tarafından Uyuşmazlık Hakem Heyeti kararının kaldırılmasına, bakiye sürekli iş göremezlik tazminatı talebinin reddine, davacının geçici iş göremezlik tazminatı talebinin kısmen kabulü ile 5.189,62 TL maddi tazminatın 13/03/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, bakiye geçici iş göremezlik tazminatı talebinin reddine dair karar, davalı vekili tarafından temyiz edilmiştir.
+1-Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 19.06.2020 tarih, 2019/4-2019/1 sayılı kararı ile 5684 Sayılı Sigortacılık Kanunu’nun 30. maddesi ile kurulan sigorta tahkim komisyonu itiraz hakem heyetinin Bölge Adliye Mahkemelerinin faaliyete başladığı 20.07.2016 tarihinden sonra itiraz üzerine verilen kararlarının temyiz kanun yoluna tabi olduğu kararlaştırıldığından, İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi'nin 28/02/2020 tarih, 2019/5156 -2020/420 sayılı kararının kaldırılarak davalı vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik temyiz isteminin incelenmesi gerekmiştir.
+2-5684 sayılı Sigortacılık Yasasının 30/12. maddesi gereği sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir.
+İtiraz Hakem Heyetince talebin kısmen kabulü ile 5.189,62 TL’ye hükmedilmiş olup davacı lehine hükmedilen tazminat miktarı 40.000,00 TL'lik kesinlik sınırının altında olduğundan karar kesin niteliktedir. Bu sebeple davalı yönünden temyiz isteminin miktar itibariyle reddine karar vermek gerekmiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi'nin 28/02/2020 tarih, 2019/5156 -2020/420 sayılı kararının KALDIRILMASINA, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz dilekçesinin İtiraz Hakem Heyeti kararının kesin olması nedeniyle REDDİNE, dosyanın İlk Derece Mahkemesine, karardan bir örneğin Bölge Adliye Mahkemesine gönderilmesine, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine, 09/06/2021 gününde oybirliğiyle karar verildi.
