@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2021/3022 E. , 2021/2668 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı itirazın reddine dair verilen kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, 12.02.2011 tarihinde davalının trafik sigortacısı olduğu, müvekkillerinin desteği ...’ın sevk ve idaresindeki aracın tek taraflı trafik kazası neticesinde vefat ettiğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla desteğin annesi ... için 7.500,00 TL, desteğin babası ... için 7.501,00 TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek faizini davalıdan tahsilini talep etmiştir.
+Davalı vekili, başvurunun reddini savunmuştur.
+Sigorta Hakem Heyeti tarafından, iddia, savunma, yapılan yargılama ve toplanan delillere göre; sigorta kuruluşu desteğin kusuru oranında tazminattan sorumlu olmayacağından ve somut olayımızda destek %100 kusurlu olduğundan başvurunun reddine karar verilmiş; karara davacı vekili tarafından itiraz edilmiştir.
+Sigorta İtiraz Hakem Heyeti tarafından itirazın reddine dair karar, davacı vekili tarafından temyiz edilmiştir.
+Davacı taraf, davaya konu kazada ölen yakının desteğinden yoksun kaldığını iddia ederek tazminat isteminde bulunmaktadır. Davacının talebi ve iddia ettiği zarar, ölenin mirasçısı sıfatına değil, destekten yoksun kalan üçüncü kişi sıfatlarına dayanmaktadır. Dolayısıyla, davacının ölenin mirasçısı sıfatına dayanmayan, doğrudan davacı üzerinde doğan destekten yoksunluk zararının oluşumundaki desteğin kusuru davacıya yansıtılamayacak, sürücü desteğin tam kusurlu olması, onun desteğinden yoksun kalan davacıyı etkilemeyecektir. (HGK'nun 15.6.2011 gün ve 2011/17-142 Esas-411 Karar, HGK'nun 22.2.2012 gün 2011/17-787 Esas- 2012/92 Karar, HGK'nun 16.1.2013 gün ve 2012/17-1491 Esas- 2013/74 Karar sayılı ilamları uyarınca)
+Bu durum karşısında; davacıların, zarar gören 3. kişi sıfatına dayanan zarar giderim talebi nedeniyle, davacıların desteğinin kazadaki kusurunun davacılara yansıtılamayacağı, davacıların, zarar gören 3. kişi konumunda olması sebebiyle rücu sebebinin bulunmasının davacıların tazminat talep etme hakkını etkilemeyeceği, işin esasının incelenmesi ve davacıların tazminat talebinin değerlendirilmesi gerekirken; yanılgılı değerlendirmeyle yazılı olduğu biçimde karar verilmesi doğru görülmemiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 09/06/2021 gününde oy birliğiyle karar verildi.
