@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2020/10552 E. , 2021/5154 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., ... İlçesi ... Mahallesi çalışma alanında bulunan ve kadastro çalışmaları sırasında tespit harici bırakılıp, 23.02.2012 tarihinde idari yoldan 858 parsel numarası ve 8.504,07 metrekare yüzölçümü ile arsa vasfıyla davalı Hazine adına tapuya tescil edildikten sonra, 14.03.2012 tarihinde imar uygulaması sonucunda 347 ada 7 parsel numarası ve 1.106,73 metrekare yüzölçümü ile Hazine adına tapuya tescil edilen taşınmaz hakkında, hibe ve kazandırıcı zamanaşımı zilyetliğine dayanarak, tapu iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın davalı Hazine adına olan tapu kaydının iptali ile davacı adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 09.06.2021 gününde oybirliği ile karar verildi.
