@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2021/5431 E. , 2021/6878 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yargıtay Ceza Genel Kurulu'nun 03/04/2018 tarih, 2014/851 Esas ve 2018/144 Karar sayılı kararı uyarınca aynı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan ve Yargıtay Ceza Genel Kurulu'nun 15/11/2018 tarih, 2018/339 Esas ve 2018/536 Karar sayılı kararı uyarınca farklı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan, asıl mahkemesince yapılan sorgusu sırasında duruşmadan bağışık tutulma isteğinde bulunmayan sanığın Cumhuriyet savcısının esas hakkındaki görüşünü bildirdiği ve hükmün açıklandığı son oturumda hazır bulundurulmayıp yokluğunda yargılama yapılarak mâhkumiyetine karar verilmesi savunma hakkının sınırlandırılması niteliğinde olduğu” şeklindeki kararları uyarınca; UYAP sisteminden yapılan sorgulamaya göre hüküm tarihinde .../... 1 Nolu T Tipi Kapalı Ceza İnfaz Kurumunda tutuklu olarak bulunan ve duruşmalardan vareste tutulmaya dair bir talebi de bulunmayan sanığın, kısa kararın okunduğu oturumda bizzat veya SEGBİS aracılığıyla hazır bulundurulmayarak savunma hakkının kısıtlanması suretiyle 5271 sayılı CMK'nın 196. maddesine aykırı davranılması,
+Kanuna aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca sair yönleri incelenmeyen hükmün BOZULMASINA, 09/06/2021 tarihinde oybirliğiyle karar verildi.
