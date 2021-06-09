@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2019/11411 E. , 2021/5075 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+... Cumhuriyet Başsavcılığı’nın 27.12.2013 tarih 2013/667 sayılı iddianamesi ile sanık hakkında “otobüs bilet zimmet defterlerini tutmakla görevli Mali Hizmetler Müdür Vekili olduğu anlaşılan şüpheli ...'in, tam otobüs bilet zimmet defterinin 1. yaprağının arka yüzündeki daha önceden doldurulmuş kısımları, üzerine daksil çekmek suretiyle kapatarak, üzerine atılı suçu işlediği” iddiasıyla açılan kamu davasında; öncelikle suça konu edilen “otobüs bilet zimmet defteri” nin mevzuat gereğince tutulması zorunlu defterlerden olup olmadığının ve bu defterleri tutma görevinin kime ait olduğu hususlarının ilgili belediyeden sorularak araştırılması, sonucuna göre sanığın eyleminin “resmi veya özel belgeyi bozma, değiştirme, yok etme” eylemlerini oluşturup oluşturmayacağının tartışılarak sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik inceleme ve araştırma ile hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 09.06.2021 tarihinde oy birliği ile karar verildi.
