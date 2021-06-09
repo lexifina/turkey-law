@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/963 E. , 2021/2727 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 17/04/2013 gününde verilen dilekçe ile trafik kazasına bağlı yaralama nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 12/03/2020 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+- KARAR -
+Hükmüne uyulan Dairemizin 23/09/2019 gün 2016/17288 E- 2019/8327 K sayılı ilamında; "... olay tarihi, tarafların kusur durumu gibi hususlar da dikkate alındığında, davacı için takdir edilen manevi tazminatın bir miktar az olduğu ve hakkaniyete uygun bir manevi tazminata hükmedilmesi gerektiği..." gerekçesi ile hükmün davacı yararına bozulmasına karar verilmiştir.
+Mahkemece, Dairemiz bozma ilamına uyularak yapılan yargılama sonucunda; davanın kısmen kabulü ile, 4.897,71 TL maddi tazminatın 13/06/2012 tarihinden itibaren işleyecek yasal faizi ile birlikte tüm davalılardan; 5.000,00 TL manevi tazminatın 13/06/2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan ... ve İsmail Kağan Güder'den müştereken ve müteselsilen tahsiline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya bozmaya uygun karar verilmiş olmasına kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozma ile kesinleşin yönlere ilişkin inceleme yapılmasının mümkün olmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 4,90 TL kalan onama harcının temyiz eden davacıdan alınmasına 09/06/2021 gününde oy birliğiyle karar verildi.
