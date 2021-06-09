@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2021/12603 E. , 2021/11796 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhafaza görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK’nın 231. maddesinin 8. fıkrasında, hükmün açıklanmasının geri bırakılması halinde, denetim süresi içinde dava zamanaşımının duracağı ve maddenin 11. fıkrasında, denetim süresi içinde kasten yeni bir suç işlenmesi halinde mahkemece hükmün açıklanacağı düzenlenmiş olup, duran zamanaşımının, denetim süresi içinde işlenen suçtan dolayı verilen hükümlülük kararının kesinleşmesi koşuluyla suçun işlendiği tarihte yeniden işlemeye başlayacağı, dosya kapsamına göre hükmün açıklanmasının geri bırakılması kararının kesinleştiği 04/09/2013 tarihi itibariyle duran zamanaşımının kesinleşen sonraki mahkûmiyete konu suçun işlendiği 14/12/2013 günü yeniden işlemeye başladığı ve dosya kapsamına göre suç tarihinin hacizli mallara ilişkin satışın düşürüldüğü 13/02/2009 olduğu belirlenerek yapılan incelemede;
+Sanığın, kendisine yediemin olarak teslim edilen malları satış mahalline götürmemesi sebebiyle satışın düşürülmesi ve suça konu malların yapılan araştırma sonucunda da sanıkta olmadığının tespit edilmesi şeklinde gerçekleşen somut olayda; sanığın eylemine uyan TCK'nın 289/1. maddesinde tanımlanan muhafaza görevini kötüye kullanma suçunun gerektirdiği cezanın türü ve üst sınırına göre, aynı Kanun'un 66/1-e, 66/4 ve 67/4. maddelerinde öngörülen 12 yıllık zamanaşımının, suç tarihi olan 13/02/2009 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 09/06/2021 tarihinde oybirliğiyle karar verildi.
