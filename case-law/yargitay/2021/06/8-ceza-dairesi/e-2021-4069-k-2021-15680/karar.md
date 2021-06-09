@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2021/4069 E. , 2021/15680 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Genel güvenliği tehlikeye sokacak şekilde kasten silahla ateş etme
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Sanık hakkında, Yunak Asliye Ceza Mahkemesi'nce 29.07.2010 tarih ve 2010/67- 348 Esas-Karar sayılı ilamı ile sadece 6136 sayılı yasaya muhalefet ve genel güvenliğin kasten tehlikeye sokulması suçlarından kurulan hükümlerden genel güvenliğin kasten tehlikeye sokulması suçundan tayin edilen sonuç cezanın 5 ay olarak belirlenip TCK'nın 50/1-a maddesi uyarınca adli para cezasına çevrilmesi gerekirken hataen 10 ay hapis cezası üzerinden adli para cezasına çevrildiği ve sanığa tefhim edilerek temyiz edilmeden kesinleştiği, 14.01.2016 tarihinde Konya Cumhuriyet Başsavcılığının, maddi hatanın düzeltilmesine ilişkin ek karar düzenlenmesi talebi üzerine 15.01.2016 tarihinde dosya üzerinden, 5 ay hapis cezası üzerinden adli para cezasına çevrilmek suretiyle hüküm tesis edilerek sanığa tebliği üzerine sanığın temyiz talebinde bulunduğu anlaşılmakla, 29.07.2010 tarihli ilk hüküm ile genel güvenliğin kasten tehlikeye sokulması suçundan verilen mahkumiyet hükmünün aleyhine yasa yoluna başvurulmaması nedeniyle bu hükmün kesinleştiği, bu hatanın ancak olağanüstü kanun yolu olan kanun yararına bozma yoluna başvurmak suretiyle giderilebileceği cihetle sanık hakkında 15.01.2016 tarihli ek karar ile verilen mahkumiyet kararı yok hükmünde olmakla temyize konu bir karar bulunmadığından dosyanın incelenmeksizin mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.06.2021 gününde oybirliğiyle karar verildi.
