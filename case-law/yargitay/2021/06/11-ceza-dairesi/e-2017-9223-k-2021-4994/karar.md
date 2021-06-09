@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2017/9223 E. , 2021/4994 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+I- Sanık hakkında 2009-2010 takvim yıllarında sahte fatura düzenleme suçundan verilen hükümlerin temyiz incelemesinde:
+TCK’nin 53. maddesinin uygulanmasında Anayasa Mahkemesi’nin 08.10.2015 tarih, 2014/140 esas ve 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, fiillere uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümlerde bir aykırılık bulunmadığı anlaşılmış; sanık müdafinin temyiz talepleri yerinde görülmediğinden, hükümlerin ONANMASINA,
+II- Sanık hakkında defter ve belge gizleme suçundan verilen hükmün temyiz incelemesinde:
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkeme’nin oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafinin diğer talepleri yerinde görülmemiştir, ancak;
+213 sayılı Vergi Usul Kanunu’nun 359/a-2. maddesi uyarınca cezalandırılması istemiyle kamu davası açılan sanık hakkında; düzenlenen vergi inceleme raporunda somut bir zarara yer verilmediği, vergi ve cezaların eylemden doğan zarar niteliğinde olmadığı; sanık hakkında "defter, kayıt ve belgeleri gizlemek" eylemi nedeniyle CMK'nin 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesinin uygulanmasına engel oluşturabilecek somut bir zararın meydana geldiğinin kanıtlanamadığı gözetilmeden; engel sabıkası bulunmayan, hakkında takdiri indirim nedeni uygulanıp hükmolunan hapis cezası suç işlemeyeceği kanaatiyle ertelenen ve lehe hükümlerin uygulanmasını talep eden sanık hakkında, hükmün açıklanmasının geri bırakılması müessesesinin uygulanıp uygulanmayacağının tartışılmaması yasaya aykırı,
+Bozmayı gerektirmiş, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 09.06.2021 tarihinde oy birliğiyle karar verildi.
