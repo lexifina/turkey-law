@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/346 E. , 2021/5073 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1- Yargıtay Ceza Genel Kurulu ile Dairemizin yerleşmiş kararlarında açıklandığı üzere, yasa metninin tekrarı gerekçe olmadığı gibi yasalarda yer alan hükümler uygulanırken çelişkiye düşülmemesi ve gösterilen gerekçelerin dosya kapsamı ile uyumlu olması gerekir. Suç tarihi itibarıyla adli sicil kaydı bulunmayan, “sanığın geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, pişmanlığı” lehine takdiri indirim nedeni kabul edilen, dosyaya yansıyan olumsuz kişiliği bulunmayan sanık hakkında, “sanığın geçmişteki hali, suç işleme hususundaki eğilimi, dosyaya yansıyan kişiliği gözetilerek bir daha suç işlemeyeceğine dair mahkememizce olumlu kanaat oluşmadığından” şeklindeki, dosya kapsamına uygun olmayan, çelişkili ve yetersiz gerekçe ile hükmün açıklanmasının geri bırakılmasına ve hapis cezasının ertelenmesine yer olmadığına karar verilmesi,
+2- Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 09.06.2021 tarihinde oy birliğiyle karar verildi.
