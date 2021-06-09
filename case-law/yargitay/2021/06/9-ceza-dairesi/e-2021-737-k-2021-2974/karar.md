@@ -1,0 +1,12 @@
+9. Ceza Dairesi 2021/737 E. , 2021/2974 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN;
+Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik yapmak
+Hüküm : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Türk Ceza Kanunu'nun 241. maddesinde düzenlenen tefecilik suçu kanunun "Topluma Karşı Suçlar" başlıklı üçüncü kısmının dokuzuncu bölümünde düzenlenmiş olup suçun mağduru tüm toplumdur. Tefecilik ilişkisinde faiz karşılığı ödünç para alan kişi, iradi olarak faiz ilişkisinin tarafı olmakta olup gerçek anlamda suçun pasif failidir. Ancak kanun koyucu izlediği suç siyaseti gereği tefecilik fiilinin aktif failinin kolayca tespitini sağlamak amacıyla ödünç para alan kişiyi cezalandırmamıştır. Bu halde tefecilik fiilinin pasif faili konumunda bulunan faiz karşılığı ödünç para alan kişinin suçun mağduru olarak kabulüne olanak yoktur. Bu kişilerin fail hakkında şikayetçi olmaları halinde açılan bir kamu davasındaki konumları ihbar eden niteliğindedir ve suçun doğrudan mağduru olmadıklarından davaya katılma hak ve yetkileri bulunmamaktadır. Bu nedenle sanıklar hakkında tefecilik suçundan açılan kamu davalarına Ceza Muhakemesi Kanunu'nun 237. maddesine göre suçtan doğrudan zarar görmeyen müşteki ...'nin katılma hakkı olmadığı, yine mahkemece usulsüz olarak verilen katılma kararının da hükümleri temyiz hakkı vermeyeceği gözetilerek ek tebliğnamedeki tevdii isteyen düşünceye iştirak edilmemiştir.
+23/05/2014 tarihli celse de davaya katılmasına karar verilen Hazinenin gerekçeli karar başlığında müşteki olarak gösterilmesi mahallinde düzeltilebilir yazım hatası kabul edilmiştir.
+Sanıkların işlediği iddia olunan tefecilik suçunun 5237 sayılı TCK'nın 241/1. maddesinde öngörülen cezasının üst sınırına göre aynı Kanun'un 66/1-e ve 67/4. maddelerinde belirtilen 12 yıllık ilaveli dava zamanaşımına tabi olduğu, müşteki ...'in 2008 yılında borç para aldığını beyan ettiği, bu durumun lehe kabulle eylem tarihinin 01/01/2008 olarak kabulü gerektiği, bu tarih ile temyiz inceleme günü arasında ilaveli dava zamanaşımı süresinin gerçekleştiği anlaşıldığından hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilmek suretiyle CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasa'nın 322/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE, 09/06/2021 tarihinde oy birliğiyle karar verildi.
