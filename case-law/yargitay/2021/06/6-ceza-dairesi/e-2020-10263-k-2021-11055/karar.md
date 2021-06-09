@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2020/10263 E. , 2021/11055 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Mağdurun olay tarihinde yanında bulunan ve kız arkadaşı olan tanık ... ile birlikte sokakta bulunduğu sırada sanığın açık kimlikleri tespit edilemeyen iki kişi ile birlikte mağdurun yanına geldiği, mağdurdan kullanmak amacıyla cep telefonunu istediği, bu sırada sanığın yanında bulunan iki kişinin mağdurun kollarına girerek mağdurun direncini kırdıkları, mağdurun telefonunu vermek istememesi üzerine sanığın söz konusu kişilerin mağduru engellemesini de kullanarak mağdurun elindeki cep telefonunu zorla alarak kaçtığı, mağdurun olay sonrası sanıktan şikayetçi olduğu, mağdurun soruşturma aşamasındaki kolluk beyanında sanığın yanındaki iki kişinin zorla kollarından tuttuğunu ve hareket edemez hale geldiğini, bu arada ...’un da elinde bulunan cep telefonunu alıp kaçtığını söylediği, mağdur yargılama aşamasında soruşturma aşamasındaki bu beyanından dönmüş ise de, kovuşturma aşamasında dinlenen tanığın mağdurun önceki beyanını doğruladığı, yine düzenleme tarihi olarak 03/02/2013 tarih ve saat: 18:45 yazılı olan tutanağın da tanığın ve mağdurun soruşturma aşamasındaki beyanlarını doğrulaması karşısında; sanığın mağdura yönelik birden fazla kişiyle birlikte nitelikli yağma suçunu işlediği, sanığın TCK'nın 149/1-c maddesi uyarınca cezalandırılmasına karar verilmesi gerekirken suç vasfında yanılgıya düşülerek sanığın TCK'nın 142/2-b maddesi uyarınca cezalandırılmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık ... müdafii ile o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin açıklanan nedenle 1412 sayılı CMUK’un 321. maddesi uyarınca, tebliğnameye uygun olarak BOZULMASINA, 09.06.2021 tarihinde oybirliği ile karar verildi.
