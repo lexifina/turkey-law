@@ -1,0 +1,29 @@
+10. Hukuk Dairesi 2021/2101 E. , 2021/7944 K.
+
+"İçtihat Metni"Mahkemesi : Bakırköy 2. İş Mahkemesi
+
+Dava, Bağ-Kur sigortalılık tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın reddine dair verilen karara karşı davacı vekilince istinaf yoluna başvurulması üzerine, İstanbul Bölge Adliye Mahkemesi 33. Hukuk Dairesince istinaf isteminin kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına, davanın kabulüne karar verilmiştir.
+İstanbul Bölge Adliye Mahkemesi 33. Hukuk Dairesince verilen kararın temyizen incelenmesi davalı Kurum avukatı tarafından istenmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+I-İSTEM:
+Davacı, 01.03.1986-03.10.2000 tarihleri arasında vergi kayıtları ile limited şirket ortaklığına göre Bağ-Kur sigortalısı olduğunun tespitine karar verilmesini istemiştir.
+II-CEVAP:
+Davalı Kurum, davanın reddine karar verilmesi gerektiğini savunmuştur.
+III-MAHKEME KARARI:
+A-İLK DERECE MAHKEME KARARI
+Davanın reddine karar verilmiştir.
+B-BÖLGE ADLİYE MAHKEMESİ KARARI
+“1-Davacı vekilinin istinaf başvurusunun kabulüne,
+2-Bakırköy 2. İş Mahkemesinin 2019/5 Esas, 2019/134 Karar sayılı, 09.04.2019 tarihli kararının kaldırılmasına,
+3-Davanın kabulüne,
+4-Davacı ... TC Kimlik numaralı ...'ün vergi kaydının bulunduğu, 01.03.1986-10.08.1986 tarihleri arasında, 14.03.1988-30.11.1988 tarihleri arasında, 27.01.1992-30.09.1995 tarihleri arasında ve 09.02.1996-03.10.2000 tarihleri arasında zorunlu Bağ-Kur sigortalısı sayılması gerektiğinin tespitine,” dair karar verilmiştir.
+IV-TEMYİZ KANUN YOLUNA BAŞVURU VE NEDENLERİ:
+Davalı vekili, davanın reddine karar verilmesi gerektiğinden bahisle kararın bozulmasını talep etmiştir.
+V-İLGİLİ HUKUK KURALLARI VE İNCELEME:
+11.09.2014 tarihli Mükerrer Resmi Gazetede yayımlanarak yürürlüğe giren 6552 sayılı Kanunun 64'üncü maddesi ile 5521 sayılı Kanunun 7'inci maddesinin üçüncü fıkra olarak “31/5/2006 tarihli ve 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ile diğer sosyal güvenlik mevzuatından kaynaklanan uyuşmazlıklarda, hizmet akdine tabi çalışmaları nedeniyle zorunlu sigortalılık sürelerinin tespiti talepleri hariç olmak üzere, dava açılmadan önce Sosyal Güvenlik Kurumuna müracaat edilmesi zorunludur. Diğer kanunlarda öngörülen süreler saklı kalmak kaydıyla yapılan müracaata altmış gün içinde Kurumca cevap verilmezse talep reddedilmiş sayılır. Kuruma karşı dava açılabilmesi için taleplerin reddedilmesi veya reddedilmiş sayılması şarttır. Kuruma başvuruda geçirilecek süre zamanaşımı ve hak düşürücü sürelerin hesaplanmasında dikkate alınmaz.” hükmü eklenmiştir.
+Dava şartları, mahkemenin davanın esası hakkında yargılamanın devamı için gerekli olan şartlardır. Diğer bir anlatımla; dava şartları, dava açılabilmesi için değil mahkemenin davanın esasına girebilmesi için aranan kamu düzeni ile ilgili zorunlu koşullardır.
+HMK.’nun 115/2. maddesindeki kurala göre, “Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için kesin süre verir. Bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddeder”. Düzenleme gereğince, eksik olan bir dava şartı, belirli bir süre verilerek giderilebilecek ise hâkim tarafından eksikliğin giderilmesi için kesin süre verilmesi gerekir. Bu süre içinde dava şartı eksikliği tamamlanmaz ise dava, dava şartı yokluğu sebebiyle usulden reddedilmelidir.
+Eldeki davanın 07.03.2017 tarihinde açıldığı anlaşılmakla, yukarıda belirtilen açıklamalar ışığında, 11.09.2014 tarihinde yürürlüğe giren 6552 sayılı Kanunun 64. maddesi ile 5521 sayılı Kanunun 7. maddesine 3. fıkra olarak eklenen düzenleme gereği, dava açılmadan önce Sosyal Güvenlik Kurumuna müracaatın olması ve Kurumca müracaata konu istemin zımnen ya da açıkça reddedilmesi gerektiği dava şartı olarak düzenlenmiş olup, davacı tarafından 5521 sayılı Kanunun 7/3 maddesine uygun bir şekilde, davaya konu istem hakkında, Sosyal Güvenlik Kurumuna müracaat ve Kurum tarafından bu müracaata konu istemin reddine ilişkin bir işlem veya eylem bulunmadığı görülmekle (25.11.2013 tarihinde başvuru yapılmış ise de; belirtilen yasa’nın yürürlüğü sonrası işbu dava açıldığından yeni bir başvuru gerekmektedir) mahkemece, 6552 sayılı Kanunun 29'üncü maddesi ile 3201 sayılı Kanunun 5. maddesinin son fıkrasına eklenen değişiklik dikkate alınarak, davacı tarafa 6100 sayılı HMK.'nun 115/2. maddesi uyarınca, 6552 sayılı Kanunun 64. maddesi ile 5521 sayılı Kanunun 7. maddesine üçüncü fıkra olarak eklenen düzenleme doğrultusunda, davaya konu istemi hakkında Sosyal Güvenlik Kurumuna müracaat etmesi ve bu müracaat hakkında anılan yasal düzenleme uyarınca Kurumun red iradesini gösterir işlem veya eyleminin olduğunun belgelenmesi için kesin süre ihtaratlı önel verilmeli, bu süre içerisinde dava şartı eksikliğinin tamamlanmaması halinde, dava, dava şartı yokluğu sebebiyle usulden reddedilmeli, Kuruma müracaat ve müracaatın reddine dair Kurum işlem veya eylemine ilişkin dava şartının tamamlanması halinde ise davanın esasına girilerek, varılacak sonuca göre karar verilmelidir.
+Mahkemenin, yukarıda belirtilen eksik incelemeye dayalı olarak, davanın esasına girerek, yazılı şekilde hüküm kurması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve İstanbul Bölge Adliye Mahkemesi 33. Hukuk Dairesinin istinaf başvurusunun esastan kabulü ile davanın kabulüne dair kararı bozulmalıdır.
+SONUÇ: İstanbul Bölge Adliye Mahkemesi 33. Hukuk Dairesi kararının yukarıda açıklanan nedenlerle HMK’nın 373/2 maddesi gereği BOZULMASINA, dosyanın kararı veren Bölge Adliye Mahkemesine gönderilmesine, 09.06.2021 gününde oybirliğiyle karar verildi.
