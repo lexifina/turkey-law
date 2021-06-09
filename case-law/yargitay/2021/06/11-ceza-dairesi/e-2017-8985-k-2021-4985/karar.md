@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/8985 E. , 2021/4985 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Sanık ... hakkında 2009-2010 takvim yıllarında sahte fatura düzenlemek ve kullanmak suçlarından kurulan mahkumiyet hükümlerine yönelik sanığın temyiz talebinin incelenmesinde;
+Vergi Denetim Kurulu Başkanlığı Komisyonu‘nun 12.12.2011 tarih ve 2011/1547 sayılı mütalaasına uygun olarak düzenlenen ... Cumhuriyet Başsavcılığı‘nın 16.04.2012 tarih ve 2012/13071 esas sayılı iddianamesi ile sanık hakkında 2009-2010 takvim yıllarında sahte fatura düzenlemek ve kullanmak suçlarından açılan kamu davalarında; sahte fatura düzenlemek ve sahte fatura kullanmak suçlarının birbirinden bağımsız ve ayrı suçlar olup birbirine dönüşmeyeceği, her biri hakkında ayrı ayrı hüküm kurulması gerektiği gözetilmeden her yıl için birer kez sahte fatura kullanmak ve düzenlemek suçlarından tek hüküm kurulması yasaya aykırı ise de aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, fiile uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümde bir aykırılık bulunmadığı anlaşılmış; sanığın temyiz talepleri yerinde görülmediğinden, hükümlerin ONANMASINA, 09.06.2021 tarihinde oy birliğiyle karar verildi.
