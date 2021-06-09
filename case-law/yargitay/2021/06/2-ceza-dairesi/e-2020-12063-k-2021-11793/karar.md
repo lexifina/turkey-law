@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2020/12063 E. , 2021/11793 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+7201 sayılı Tebligat Kanunu'nun 10/2. maddesinin, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres esas alınarak, Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun’un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, bu adrese tebliğ yapılması gerekirken, yokluğunda verilen karar ile sanığın temyiz dilekçesinin katılan ...’ın son bildirdiği adresten farklı olan ... adresine doğrudan “... adresi” ibaresi ile çıkarılan ve Tebligat Kanunu’nun 21/2. maddesi gereğince yapılan tebligat işlemlerinin usule aykırı olmasından dolayı, gerekçeli karar ile sanığın temyiz dilekçesinin usulüne uygun olarak (öncelikle bilinen en son adresine tebliğ yapılması, bu adreste tebligat yapılamaması halinde güncel ... adresine tebliğ yapılmak suretiyle) tebliği ile buna ilişkin belge ve sunulması halinde temyiz dilekçesi de eklendikten ve bu konuda ek tebliğname düzenlendikten sonra incelenmek üzere İADESİNİN mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 09/06/2021 tarihinde oybirliğiyle karar verildi.
