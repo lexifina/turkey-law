@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2019/12960 E. , 2021/6516 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre katılan vekilinin temyizini suçta kullanılan nakil aracının iadesi hükmüne hasrettiği dikkate alınarak yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak,
+1-Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanunun 62.maddesi ile değiştirilen 5607 sayılı Kanunun 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nin 7. maddesi ve 7242 sayılı Kanunun 63. maddesi ile 5607 sayılı Kanuna eklenen geçici 12. maddenin 2. fıkrası mucibince ilgili hükümlerin uygulanma koşullarının bulunup bulunmadığı araştırılarak sonucuna göre sanıkların hukuki durumunun yerel mahkemece yeniden değerlendirilmesi zorunluluğu,
+2-UYAP ortamında yapılan araştırmada, sanık ... hakkında temyiz davasına konu olan (aynı) suçtan açılan başka bir kamu davasında Siirt 1. Asliye Ceza Mahkemesince 2018/279 E. 2019/711 K. sayılı “mahkumiyet” hükmü verildiğinin tespit edilmesi karşısında;
+Yerel mahkemece; UYAP kayıtları taranarak, sanık hakkında aynı suçtan açılmış başkaca ceza davası dosyalarının bulunup bulunmadığı da tespit edilip hukuki kesintinin iddianamenin düzenlenmesiyle gerçekleşeceği gözetilmek suretiyle bu dosyalar arasında TCK'nin 43/1. maddesinin uygulanması gerekip gerekmediğinin tartışılması ve ulaşılacak sonuca göre yargılama süreçlerinin akıbeti ile sanığın hukuki durumunun tayin ve takdir edilmesi zorunluluğu,
+3-Sanık ...'in sevk ve idaresi altında, sanık ...'ın yolcusu olarak bulunduğu kapalı kasa kamyonet cinsideki araçta, arama emrine istinaden yapılan aramada, 2000 karton gümrük kaçağı sigara ele geçirilmesi şeklinde gerçekleşen olayda;
+Taşıma kapasitesine göre kaçak eşyanın, miktar ve hacim bakımından aracın ağırlıklı bölümünü oluşturduğu gibi aracın bilinen değeri ile suça konu sigaraların değeri mukayese edildiğinde aracın müsadere edilmesinin hakkaniyete aykırı sonuçlar doğurmayacağının anlaşılması, sanık ... suça konu aracı emaneten aldığını beyan etmiş ise de Uyap ortamında yapılan araştırmada, sanık ...'ın mahkumiyetine karar verilen Pervari Asliye Ceza Mahkemesinin 2020/118 E. ve 2021/203 K. ve 06.12.2014 tarihli sigara kaçakçılığı suçunda aynı aracın kullanıldığı ve sanığın bozma sonrasında bu aracı satın aldığını ancak devrini üzerine almadığını beyan etmesi karşısında iyi niyetli üçüncü kişi konumunda bulunmayan malen sorumlu adına kayıtlı aracın müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanıkların ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 10/06/2021 tarihinde oy birliğiyle karar verildi.
