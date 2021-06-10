@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2020/6784 E. , 2021/3030 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Görevi kötüye kullanma
+Hüküm : Sanıkların ayrı ayrı beraatine
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü;
+1-Sanıklar hakkında görevi kötüye kullanma suçundan kamu davaları açıldığı, CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davalara katılma ve öteki haklarını kullanabilmesi için suçun zarar göreni olan T.C Ticaret Bakanlığı'nın dava ve duruşmalardan haberdar edilmesi gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak T.C Ticaret Bakanlığı'nın duruşmadan haberdar edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; evvela davaların ve hükümlerin adı geçen bakanlığa bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde anılan tebligat noksanlığının giderilmesi ile tebellüğ belgesinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesi, hükümlerin temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden,
+2-Dosya kapsamında sanıklara aleyhe temyiz dilekçesinin tebliğ edildiğine dair bilgi ve belgeye rastlanmadığının anlaşılması karşısında evvela aleyhe temyiz dilekçesinin sanıklara tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde aleyhe temyiz dilekçesinin sanıklara veya varsa müdafilerine 7201 sayılı Tebligat Kanunu hükümlerine uygun olarak tebliğ edilmesi ile tebellüğ belgesinin ve verildiği takdirde cevap dilekçesinin dosyaya eklenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10/06/2021 tarihinde oy birliği ile karar verildi.
