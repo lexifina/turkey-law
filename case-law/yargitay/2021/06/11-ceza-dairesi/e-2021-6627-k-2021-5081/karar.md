@@ -1,0 +1,19 @@
+11. Ceza Dairesi 2021/6627 E. , 2021/5081 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma, Sahte fatura düzenleme
+HÜKÜM : Beraat, mahkumiyet
+
+1-Sanık ... hakkında 2009 takvim yılında sahte fatura düzenleme ve kullanma suçlarından verilen beraat kararlarına yönelik katılan vekilinin temyiz taleplerinin incelenmesi;
+Yüklenen suçların sanık tarafından işlendiğinin sabit olmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek, Mahkemece kabul ve takdir kılınmış; katılan vekilinin temyiz nedenleri yerinde görülmemiş olduğundan hükümlerin ONANMASINA,
+2-Sanık ... hakkında 2009 takvim yılında sahte fatura kullanma suçundan verilen mahkûmiyet hükmüne yönelik sanığın temyiz talebinin incelenmesi;
+5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesi'nin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi ve faturalar KDV indiriminde kullanıldığından suç tarihinin son fatura tarihinden sonraki ayın 25’i olduğu gözetilerek gerekçeli karar başlığında eksik yazılan suç tarihinin “25.01.2010” olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen delillere, Mahkemenin kovuşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen diğer temyiz nedenlerinin reddine; ancak:
+5237 sayılı TCK'nin 43. maddesi uyarınca, "bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla ya da aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi" durumunda zincirleme suç hükümlerinin uygulanmasının mümkün olduğu, vergi suçu raporun suça konu 14 faturanın 2009 yılı Aralık ayı KDV beyannamesinde kullanılması nedeniyle “değişik zamanlar” unsurunun gerçekleşmediği ve bu nedenle sanık hakkında TCK’nin 43. maddesinin uygulanmasının mümkün olmadığının gözetilmemesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 6723 sayılı yasa ile değişik 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Kanun’un 81/. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, TCK'nin 43. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+3- Sanık ... hakkında 2009 takvim yılında sahte fatura düzenleme suçundan verilen beraat kararına yönelik katılan vekilinin temyiz talebinin incelenmesi;
+Sanığın savunmasında, suça konu faturaların gerçek bir ticari ilişki nedeniyle düzenlediğini beyan etmesine rağmen, vergi tekniği raporuna göre sahte faturaları kullanan ...’in müfettişe verdiği ifadelerinde suça konu faturaların gerçek bir ticari ilişki için alınmadığını, ödeme yapılmadığını beyan etmesi karşısında, maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+a-Vergi dairesinden fatura asılları temin edildikten sonra faturalar sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması ve faturalardaki yazı ve imzaların sanığa aidiyeti hususunda bilirkişi incelemesi yaptırılması,
+b-Faturayı kullanan ... hakkında dava açılıp açılmadığının araştırılması, dava açılmış ise dosyalarının getirtilip incelenerek ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 10.06.2021 tarihinde oy birliğiyle karar verildi.
