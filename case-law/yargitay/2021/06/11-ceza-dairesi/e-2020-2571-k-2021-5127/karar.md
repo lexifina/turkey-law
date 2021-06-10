@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2020/2571 E. , 2021/5127 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Sanığın, suç tarihinde ... Gümrük sahası içerisinde ithal edilen eşyalara ilişkin sunmuş olduğu suça konu beyanname ve eklerini, kurumca 5607 sayılı yasa kapsamında kaçak olarak değerlendirilmesi ve bu hususa ilişkin tespitlerini beyanname arkasına şerh düşülmesi üzerine hakkında kaçakçılık suçundan başlatılacak takibe engel olmak kastıyla, memurun elinden alıp yırtmak suretiyle yok ederek atılı resmi belgeyi bozma, yok etme veya gizleme suçunu işlediği iddiasıyla açılan kamu davasında, sanığın eylemi sonrasında sistemden belge örnekleri çıkarılmak suretiyle işlemlere devam edilmiş olmasına karşın sistemden alınan beyannamede, muayene memurlarınca beyanname arkasına düşülen şerhin yer almadığı, ayrı bir tutanakla durum tespiti yapılmış olmasının ve buna göre yeniden şerh düşülmüş olmasının suçun yasal unsurlarının oluşmasına engel olmadığı gözetilerek sanığın mahkumiyeti yerine beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 10.06.2021 tarihinde oy birliğiyle karar verildi.
