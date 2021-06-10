@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2020/2694 E. , 2021/3851 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK’nın 314/2, 62/1, 53/1, 58/9, 63 ve 3713 sayılı Kanunun 5/1 maddeleri gereğince mahkumiyet
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Bozma kararına uyulmasına rağmen; ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, ByLock kullanıcısı olduğuna dair delilin atılı suçun vasfının tayini açısından belirleyici nitelikte olması karşısında, ByLock tespit ve değerlendirme tutanağının da temin edilememesi nazara alınarak; sanığın teknik olarak bu programı kullandığının tespiti açısından operatör kayıtları ile eşleştirmesi yapılmak üzere ByLock HIS (CGNAT) kayıtları ile IMEI ve baz bilgilerini içeren HTS kayıtlarının Bilgi Teknolojileri İletişim Kurumundan temin edilerek, CGNAT kayıtları, HTS, IMEI ve baz bilgileri sonuçları karşılaştırılıp belirtilen hat üzerinden ByLock kullanan kişinin sanık olup olmadığı doğrultusunda bilirkişiden teknik rapor alınması ve UYAP veri havuzundan araştırma yapılarak sanık hakkında herhangi bir beyan yahut ifade olup olmadığının tespiti ile bulunması halinde ifadelerinin onaylı örneklerinin dosya içerisine alınması ve gerekirse bu şahısların tanık olarak dinlenilmelerinin sağlanması ile tüm bu delillerin duruşmada sanık ve müdafiine
+
+okunup diyecekleri sorulduktan sonra bir karar verilmesi gerekirken, sanığın ByLock kullanıcısı olduğuna dair yetersiz belgelere dayanılarak eksik araştırmayla yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebeplerle CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca, dosyanın her ne kadar 5271 sayılı CMK'nın 304/2-a maddesi gereğince dava dosyasının kararı veren İlk Derece Mahkemesine gönderilmesi gerekmekte ise de, hukuka aykırılığın Erzurum Bölge Adliye Mahkemesi 2. Ceza Dairesi heyetinin verdiği hükümden kaynaklanması ve bu hukuka aykırılığın giderilmesinin ancak anılan Daire tarafından yeniden verilecek bir kararla mümkün bulunmasına nazaran, bozma kararının içeriği gözetilerek anılan Kanunun 304/2-b maddesi gereğince dosyanın Erzurum Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.06.2021 tarihinde oybirliğiyle karar verildi.
