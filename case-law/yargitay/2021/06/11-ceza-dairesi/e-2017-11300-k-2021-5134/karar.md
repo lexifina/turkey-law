@@ -1,0 +1,18 @@
+11. Ceza Dairesi 2017/11300 E. , 2021/5134 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+A-2008 Takvim yılında sahte fatura düzenleme suçundan verilen mahkumiyet hükmüne yönelik sanığın temyiz nedenlerinin incelenmesinde;
+Sanığa yüklenen "2008 takvim yılında sahte fatura düzenleme" suçunun yasada gerektirdiği cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabulle 31.12.2008 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun‘un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun‘un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi gereğince DÜŞMESİNE,
+B-2009 ve 2010 takvim yıllarında sahte fatura düzenleme suçundan verilen mahkumiyet hükümlerine yönelik sanığın temyiz nedenlerinin incelenmesinde;
+Mükellef ....Şti. yetkilisi olan sanığın 2009 ve 2010 takvim yıllarında sahte fatura düzenlediği iddiasıyla açılan kamu davasında, sanığın suçlamaları kabul etmediği, şirketle ilgili tüm işlemleri muhasebeci ... ... nün yaptığını, hakkında beraat hükmü verilen diğer sanık ... ve kendisi adına şirketi kurup bu tür işlemler yaptığını savunduğu dosya kapsamından anlaşılmakla gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından,
+
+1)2009 ve 2010 takvim yılında düzenlenen suça konu faturalardan kanaat oluşturacak sayıda temin edilip, sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını, ... ...'ye ait olduğunu söylemesi halinde;
+2)Muhasebeci ... ... CMK'nin 48. maddesi uyarınca çekinme hakkı hatırlatılarak tanık sıfatıyla dinlenmesi ve faturalar kendisine gösterilerek faturalardaki yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını söylediği takdirde suç tarihindeki samimi yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanığa veya ... ...'ye ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+3) Faturalardaki yazı ve imzaların sanığa ve ... ...'ye ait olmadığının anlaşılması halinde ise;
+4) Faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hükümler kurulması,
+5)Kabule göre de;
+a)Aynı takvim yılı içinde birden fazla sahte fatura düzenleme eyleminin zincirleme suç oluşturduğu ve sanık hakkında TCK'nin 43. maddesi hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+b)5237 sayılı TCK'nın 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, sanığın kazanılmış hakkının saklı tutulmasına, 10.06.2021 tarihinde oy birliği ile karar verildi.
