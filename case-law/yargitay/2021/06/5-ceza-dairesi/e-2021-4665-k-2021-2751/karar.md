@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/4665 E. , 2021/2751 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; ... 2. Ağır Ceza Mahkemesiyle ... 35. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C. Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Dosya içeriğine göre ... 5. Ağır Ceza Mahkemesinin 25/01/2021 gün ve 2021/28 Esas 2021/26 Karar numaralı ilamı ile ... Nöbetçi Ağır Ceza Mahkemesine yetkisizlik kararı verildiği, ... 20. Ağır Ceza Mahkemesinin 31/03/2021 gün ve 2021/158 Esas 2021/186 Karar numaralı ilamı ile ... 5. Ağır Ceza Mahkemesine karşı yetkisizlik kararının verildiği ve olumsuz yetki uyuşmazlığının çözümü için dosyanın Dairemize gönderilmesine karar verildiği; buna karşın tebliğname ile sehven ... 2. Ağır Ceza Mahkemesinin 2021/158 Esas numaralı dosyası ile ... 35. Ağır Ceza Mahkemesinin 2020/250 Esas numaralı dosyası arasında oluşan olumsuz birleştirme uyuşmazlığının çözümü için dosyanın Dairemize gönderilmesinin talep olunduğu, tebliğnamenin olumsuz yetki uyuşmazlığı çıkan asıl dosyaya uygun olarak düzenlenmediği anlaşılmakla; incelenmeyen dosyanın gereği için Yargıtay C.Başsavcılığına TEVDİNE 10/06/2021 tarihinde oy birliğiyle karar verildi.
