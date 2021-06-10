@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2021/360 E. , 2021/8099 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, davacının 20.4.1982 tarihinin 1479 sayılı yasa kapsamında sigorta başlangıcı olarak kabulü ile 1.4.2008 tarihinden itibaren emekliliğe hak kazandığının tespiti istemine ilişkindir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı Kurum tarafından temyiz edilmesi üzerine Yargıtay (Kapatılan) 21. Hukuk Dairesince kararının bozulmasına karar verildikten sonra; 01/02/2016 tarih ve 2015/568 Esas 2016/40 Karar sayılı kararda verilen ilk kararda direnilmesine karar verildiği, dosyanın Hukuk Genel Kurulu‘na gönderildiği ve Hukuk Genel Kurulu 2016/(21)10-1602 Esas 2020/711 Karar sayılı ilamı ile direnme kararının yerinde görüldüğü anlaşılmakla; davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu ve aşağıdaki karar tespit edildi.
+1-Hukuk Genel Kurulu: 2016/(21)10-1602 Esas 2020/711 Kararı doğrutusunda yerel Mahkeme 01/02/2016 tarih ve 2015/568 Esas 2016/40 Karar sayılı direnme kararının kabulüne, Yargıtay (Kapatılan) 21. Hukuk Dairesi’nin 01/02/2016 tarih ve 2015/568 Esas 2016/40 Karar sayılı bozma kararının ortadan kaldırılmasına,
+2-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davacının yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, 10/06/2021 gününde oybirliğiyle karar verildi.
