@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2021/14936 E. , 2021/2803 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı vekilince istenmiş olmakla duruşma için tayin edilen 09.06.2021 Çarşamba günü davacı vekili Av.... ve davalı vekili Av.... geldiler. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraf vekilleri dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili Sigorta Tahkim Komisyonu başvurusunda, 01.05.2017 tarihinde davalıya trafik sigortalı aracın davacı bisiklet sürücüsüne çarpması neticesinde meydana gelen kazada davacının malul kaldığını beyanla, belirsiz alacak olarak 50 TL sürekli işgöremezlik, 50 TL geçici işgöremezlik nedeniyle maddi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmişt, bedel artırım dilekçesiyle sürekli işgöremezlik talebini 102.375,00 TL'ye , geçici işgöremezlik talebini 5.234,00 TL'ye artırmıştır.
+Davalı vekili, davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince tüm dosya kapsamına göre; başvuranın talebinin kısmen kabulü ile 102.375,00 TL sürekli işgöremezlik tazminatının 04.10.2018 tarihinden itibaren işlemiş yasal faizi ile birlikte sigorta şirketinden alınıp başvuru sahibine verilmesine, bakiye geçici işgöremezlik tazminatının reddine karar verilmiş; karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetince; davalı vekilinin itirazının reddine karar verilmiş; İtiraz Hakem Heyeti kararı, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, itiraz hakem heyeti kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle, uzman bilirkişi raporundaki kusur dağılımının oluşa uygun olması sebebiyle benimsenmesinde ve uzman bilirkişi raporunda belirtilen maluliyet oranının hükme esas alınmasında bir usulsüzlük bulunmamasına göre; davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan itiraz hakem heyeti kararının ONANMASINA, dosyanın İHH kararının saklanması kararını veren İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'ne gönderilmesine, 3.050,00 TL vekalet ücretinin davalıdan alınarak duruşmada vekille temsil olunan davacıya verilmesine, aşağıda dökümü yazılı 3.581,82 TL kalan onama harcının temyiz eden davalıdan alınmasına 10/06/2021 gününde oybirliğiyle karar verildi.
