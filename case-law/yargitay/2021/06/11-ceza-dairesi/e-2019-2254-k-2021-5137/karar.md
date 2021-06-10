@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2019/2254 E. , 2021/5137 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+5237 sayılı Yasanın 207/1. maddesi uyarınca alt sınırdan uygulama yapılarak temel ceza "1 yıl hapis" olarak belirlenmesine karşın, hüküm fıkrasında "takdiren teşdiden" denilmek suretiyle çelişki oluşturulması aleyhe temyiz olmadığından bozma nedeni yapılmamış, kasten işlenmiş suçlardan dolayı hapis cezasına mahkumiyetin kanuni sonucu olan ve kazanılmış hakka konu edilemeyen 5237 sayılı TCK’nin 53. maddesinde düzenlenen hak yoksunluklarına hükmedilmemesi isabetsizliğinin, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte infaz aşamasında gözetilmesi mümkün görülmüştür
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde bir isabetsizlik bulunmadığı anlaşılmış, sanığın temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA, 10.06.2021 tarihinde oy birliğiyle karar verildi.
