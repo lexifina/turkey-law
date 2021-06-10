@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2020/12751 E. , 2021/11991 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+TEMYİZ EDENLER : Sanıklar müdafiileri
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanıklar ... ve ... hakkında hırsızlık suçundan kurulan mahkumiyet hükümlerinin temyiz incelemesinde;
+Suç tarihi itibariyle camii içerisinden yapılan hırsızlık suçunun 5237 sayılı TCK’nın 142/2-h. maddesine uyan suçu oluşturduğu halde aynı Kanunun 142/1-a maddesi uyarınca hüküm kurulması ve sanıkların, camiden çaldıkları suça konu amfileri, suç eşyasının satın alınması veya kabul edilmesi suçundan yargılanan sanık ...’a sattıklarını söyleyerek, müştekiye iadesini sağladıklarının anlaşılması karşısında, ... Ceza Genel Kurulu'nun 26.03.2013 gün ve 2012/6-1232 Esas - 2013/106 Karar sayılı kararında da açıklandığı üzere; “4721 sayılı Türk Medeni Kanunu'nun 763. maddesi uyarınca suça konu eşyayı bir üçüncü kişiye satmak suretiyle zilyetliği devreden sanığın, satıştan elde ettiği menfaati iade etmeden, üzerinde tasarruf yetkisi bulunmayan eşyayı sattığı yeri göstermesi, etkin pişmanlık olarak değerlendirilemeyeceği gibi, eşyanın satın alınan kişiden alınarak mağdura iade edilmiş olması da 5237 sayılı TCK'nın 168. maddesi kapsamında sanık tarafından gerçekleştirilmiş bir iade veya tazmin olarak kabul edilemeyeceğinden, suça konu amfilerin satıldığı ...'ın zararı giderilmeden sanıklar ... ve ... hakkında koşulları oluşmadığı halde, 5237 sayılı TCK'nın 168. maddede düzenlenen etkin pişmanlık hükümleri uyarınca cezasında indirim yapılması suretiyle eksik ceza tayini karşı temyiz olmadığından bozma sebebi yapılmamış, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+2-Sanık ... hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan kurulan mahkumiyet hükmünün temyiz incelemesinde;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+24.10.2019 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun'un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanık ...'ın eylemine uyan TCK'nın 165/1. maddesinde düzenlenen suçun uzlaşma kapsamına alındığı nazara alınarak, uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, 10/06/2021 gününde oybirliğiyle karar verildi.
