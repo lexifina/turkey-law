@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "10. Ceza Dairesi",
+  "chamber_as_listed": "10. Ceza Dairesi",
+  "esas_no": "2018/2110",
+  "karar_no": "2021/7391",
+  "decision_date": "2021-06-10",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=669683700",
+  "source_id": "669683700",
+  "source_sha256": "bff79029a98da27f56fcb650bf0643b323b0ec6fc797367f6478deb3bce3d9bc",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:669683700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
