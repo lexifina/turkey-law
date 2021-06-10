@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2021/2615 E. , 2021/5237 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KADASTRO TESPİTİNE İTİRAZ
+
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarıda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... tarafından istenilmekle; inceleme raporu ve dosyadaki belgeler okundu GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 27.11.2020 günlü ve 2016/16213 Esas, 2020/5801 Karar sayılı onama kararı, karar düzeltme isteminde bulunan davacı vekili Av. ... ...’a 25.12.2020 tarihinde e-tebligat yoluyla tebliğ edilmiş olup, 7201 sayılı Tebligat Kanun'un 7/a maddesinde elektronik yolla tebligatın, muhatabın elektronik adresine ulaştığı tarihi izleyen beşinci günün sonunda yapılmış sayılacağı hüküm altına alınmıştır. Diğer yandan; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi hükmüne göre 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun temyiz ve karar düzeltmeye ilişkin hükümleri yürürlükte olup, Hukuk Usulü Muhakemeleri Kanunu'nun 440/1. maddesi uyarınca karar düzeltme süresi 15 gündür. Bu durum karşısında, Dairemizin onama kararının tebliğ edilmiş sayıldığı 30.12.2020 tarihi ile davacı vekilinin karar düzeltme isteminde bulunduğu 15.01.2021 (vekilin dilekçeyi UYAP ortamında mahkemesine gönderme ve harç tarihi) tarihi arasında 15 günlük karar düzeltme süresinin geçtiği anlaşılmakla; davacı vekilinin karar düzeltme isteminin süre yönünden REDDİNE, karar düzeltme harcının talep halinde iadesine, 10.06.2021 gününde oybirliği ile karar verildi.
