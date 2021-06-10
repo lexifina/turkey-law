@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2021/2451 E. , 2021/8700 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ...Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı idareler vekillerinin istinaf başvurusu üzerine ...Bölge Adliye Mahkemesi 5. Hukuk Dairesince istinaf isteminin davalı ... yönünden esastan reddine, davalı ... yönünden ise kısmen kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca İlk Derece Mahkemesi kararı düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı ... vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idareler vekilleri tarafından yapılan istinaf başvurusunun davalı ... yönünden esastan reddine, davalı ... yönünden kısmen kabulü ile yeniden esas hakkında karar verilmesine ilişkin ...Bölge Adliye Mahkemesi 5. Hukuk Dairesince verilen hüküm, davalılardan ... vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ...İli, ... İlçesi, Kocasinan Mahallesi 9697 ve 9698 parsel sayılı taşınmazlara 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesinde ve alınan rapor uyarınca bedelinin davalı idarelerden tahsiline ilişkin ilk derece mahkemesinden verilen karara karşı davalı ... vekili tarafından yapılan istinaf başvurusunun esastan reddine, davalı ... vekili tarafından yapılan istinaf başvurusunun kısmen kabulü ile davacıların dava konusu taşınmazlarda paydaş olduğu gözetilerek payları oranında bedele hükmedilmesi ve tescil kararı verilmesi yönlerinden hükmün düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı ... vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK’nın 370. maddesi gereğince ONANMASINA, aşağıda yazılı kalan harcın alınmasına ve peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 10.06.2021 gününde oybirliğiyle karar verildi.
