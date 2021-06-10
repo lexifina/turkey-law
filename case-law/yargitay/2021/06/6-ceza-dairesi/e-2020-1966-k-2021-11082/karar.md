@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2020/1966 E. , 2021/11082 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, kasten yaralama
+HÜKÜMLER : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Bayramiç Cumhuriyet Başsavcılığının 28/01/2015 tarih ve 2015/29 esas sayılı iddianamesine göre; sanığın olay tarihinden önce katılanı telefonla arayarak kendisine "Tebligatın elime ulaştı, sana senetleri vermeyeceğim, o bedeli ödeyeceksin, sen benim kim olduğumu bilmiyorsun, senin ağzını burnunu kırarım, seni vurdururum, sen daha beni tanımamışsın, senin ananı avradını sinkaf ederim, erkeksen nerde olduğunu söyle" demek suretiyle tehditte bulunduğu, aynı gün saat 17:30 te yaptıkları telefon görüşmesinin ardından ilçe çıkışında bulunan ... Petrolde buluştukları, sanığın burada da katılana "Senet imzaladığımız belgedeki 13.000,00 TL'mi bana hemen ver, senin ağzını burnunu kırarım" dediği ve elleri ile iki yakasından kavrayarak kendisini tartakladığı, eliyle göğsüne vurmaya ve sürekli olarak "bana paramı ver" dediği, sağ eliyle yüzünü avuçlayarak ve tırnaklayarak kavradığını ve sıktığını ve devamında annesi ... üzerine kayıtlı kendisinin kullanımında olan 17 ZA 283 plakalı aracın ruhsatını alıp aracıyla olay yerinden uzaklaştığının iddia edilmesi karşısında; sanığın eyleminin yağma veya yağmada "Daha az cezayı gerektiren hal" başlıklı 5237 sayılı TCK'nin 150/1. maddesindeki suçu oluşturup oluşturmayacağına ilişkin kanıtları takdir ve tartışma görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken duruşmaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan,diğer yönleri incelenmeyen hükümlerin açıklanan nedenle tebliğname gerekçesine aykırı olarak BOZULMASINA, 10.06.2021 tarihinde oy birliğiyle karar verildi.
