@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2020/1541 E. , 2021/4957 K.
+
+"İçtihat Metni"MAHKEMESİ :TÜKETİCİ MAHKEMESİ
+
+Taraflar arasında görülen davada İzmir 7. Tüketici Mahkemesi'nce verilen 22.03.2018 gün ve 2017/1 - 2018/226 sayılı kararı düzeltilerek onayan Daire'nin 09.01.2020 gün ve 2018/2899 - 2020/217 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin İzmir İli, Karşıyaka İlçesinde bulunan bir adet gayrimenkulü, davalı banka ve vekillerinin verdiği bilgiler ve telkinleri ile kanuni takip dosyası meblağından 20.260,61 TL fazla olarak ödenmek ve geriye kalan satış meblağının satıcıya ödenmesi suretiyle ipotekli şekilde satın aldığını, yaklaşık 1 yıl geçtikten sonra davalı bankanın hiç bir bildirim yapmaksızın satıcının bankaya olan Tüketici Kredisi borcunu davaya konu ipotek ile ilişkilendirerek takip başlattığını, başlatılan takibin İzmir 3. İcra Hukuk Mahkemesi'nin 2015/72 Esas ve 2015/240 Karar sayılı kararı ile iptal edildiğini, müvekkilinin ipotek nedeni ile tüketici kredisinden sorumlu tutulamayacağını ileri sürerek, taşınmaz üzerinde bulunan davalı banka lehine kayıtlı ipoteğin terkin edilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davanın reddine dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizce vekalet ücreti yönünden davalı banka yararına düzeltilerek onanmıştır.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, 6502 sayılı Yasa gereği davacıdan harç ve ceza alınmasına yer olmadığına, 10.06.2021 tarihinde oybirliğiyle karar verildi.
