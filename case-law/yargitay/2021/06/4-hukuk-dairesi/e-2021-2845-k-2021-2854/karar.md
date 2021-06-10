@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/2845 E. , 2021/2854 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının Uyuşmazlık Hakem Heyetince yapılan yargılaması sonunda başvurunun kabulüne dair verilen kararın davalı vekilinin başvurusu üzerine yapılan itiraz incelemesinde İtiraz Hakem Heyetince itirazının kabulü ile başvurunun reddine dair verilen kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, 20.02.2016 günü davacın eşi destek sürücü idaresindeki trafik sigortasız araç ile bir başka aracı karıştığı çift taraflı trafik kazasında davacının eşinin vefat ettiğini, davacının ölenin desteğinden yoksun kaldığını belirterek fazlaya ilişkin hakları saklı kalmak üzere 5.000,00 TL maddi tazminatın davalı sigorta şirketinden tahsilini istemiş; yargılama sırasında talebini 310.000,00 TL’ye yükseltmiştir.
+Davalı vekili, destek sürücünün asli ve tam kusurlu olduğunu, desteğin kusuruna denk gelen destek tazminatı taleplerinin sigorta teminatı dışında kaldığını belirterek başvurunun reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince, iddia, savunma ve toplanan kanıtlara göre; başvurunun kabulü ile müteveffanın eşi ... için 226.640,00 TL destekten yoksun kalma tazminatı, müteveffanın kızı ... için 39.747,00 TL, oğlu ... için 43.613,00 TL olmak üzere toplam 310.000 TL destekten yoksun kalma tazminatının 25.01.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte, davalıdan tahsiline karar verilmiş; karara, davalı vekili tarafından itiraz edilmiştir. İtiraz Hakem Heyetince; itirazın kabulü ile hakem kararının kaldırılmasına başvurunun reddine karar verilmiş; itirazın kabulüne dair karar, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA ve aşağıda dökümü yazılı 14,90 TL kalan onama harcının temyiz eden davacıdan alınmasına 10/06/2021 gününde oybirliğiyle karar verildi.
