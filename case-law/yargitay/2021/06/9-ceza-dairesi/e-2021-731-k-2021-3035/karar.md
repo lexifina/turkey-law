@@ -1,0 +1,14 @@
+9. Ceza Dairesi 2021/731 E. , 2021/3035 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik yapmak, 5464 sayılı Yasa'ya Muhalefet
+Hüküm : Her iki suçtan beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü;
+A)5464 sayılı Yasa'ya muhalefet suçundan kurulan beraat hükmüne yönelik katılan vekilinin temyiz itirazlarının incelenmesi:
+Sanığa yüklenen 5464 sayılı Kanun'a muhalefet suçundan CMK'nın 237. maddesine göre doğrudan zarar görmeyen Hazinenin bu suçtan açılan kamu davasına katılmasının mümkün olmadığı, mahkemece usulsüz olarak verilen katılma kararının hükmü temyiz hakkı vermeyeceği, bu itibarla söz konusu suçtan kurulan hükmü temyiz yetkisi bulunmadığından 5320 sayılı Yasa'nın 8/1. maddesi de gözetilerek 1412 sayılı CMUK'nın 317. maddesi uyarınca katılan vekilinin temyiz isteminin REDDİNE,
+B)Tefecilik suçundan kurulan beraat hükmüne yönelik katılan vekilinin temyiz itirazlarının incelenmesi:
+1-Sanık hakkında hazırlanan vergi tekniği raporu kapsamında ifadesine başvurulan 3 tanığın nakit ihtiyaçlarını karşılamak için komisyon karşılığı kredi kartı çekimi yaptırdıkları yönünde beyanda bulundukları, bu tanıkların kovuşturma aşamasında verdikleri çelişkili beyanları ve vergi tekniği raporu göz önüne alındığında suçun tüm yasal unsurları ile sübut bulduğunun anlaşılması karşısında; tefecilik suçundan mahkumiyetine karar verilmesi gerektiği gözetilmeden, yetersiz gerekçeyle yazılı şekilde beraatine karar verilmesi,
+Kabule göre de:
+Aralık 2009 olan suç tarihinin gerekçeli karar başlığında "11/12/2014-2009" olarak gösterilmesi,
+Kanuna aykırı, katılan kurum vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, 10/06/2021 tarihinde oy birliğiyle karar verildi.
