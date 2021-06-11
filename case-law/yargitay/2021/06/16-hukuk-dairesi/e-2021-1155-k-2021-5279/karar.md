@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2021/1155 E. , 2021/5279 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Davacı tarafın tutunduğu tapu kaydının tüm tesis ve tedavülleri getirildikten sonra mahallinde, yöntemince uygulanarak kapsamının belirlenmesi, davacı ve davalılar ile tapu kayıt maliki ... arasında mirasçılık ilişkisi bulunup bulunmadığının araştırılması, mirasçılık ilişkisi bulunması halinde, tapu kayıt maliki ...'ın terekesinin usulüne uygun taksim edilip edilmediğinin araştırılması; böyle bir ilişki bulunmaması halinde davalı taraf yararına 3402 sayılı Yasa'nın 13/B-c maddesinde belirtilen koşulların gerçekleşip gerçekleşmediği belirlenerek sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli 134 ada 7, 135 ada 1, 2, 3, 4, 8, 9, 136 ada 2 ve 4 parsel sayılı taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 11.06.2021 gününde oybirliği ile karar verildi.
