@@ -1,0 +1,6 @@
+(Kapatılan)15. Ceza Dairesi 2021/4464 E. , 2021/7027 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Sanık hakkında nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından ... 3. Ağır Ceza Mahkemesi’nin 26/11/2010 tarih ve 2009/398 E. 2010/511 K. sayılı ilamı ile verilen hükmün açıklanmasının geri bırakılması kararının kesinleşmesinden sonra beş yıllık denetim süresi içerisinde işlediği TCK’nın 204 maddesinde düzenlenen “ resmi belgede sahtecilik” suçundan dolayı ...1. Asliye Ceza Mahkemesi’nin 25/10/2013 tarih ve 2013/77 E. 2013/445 K. sayılı dosyasından verilen hükümün kesinleşmesi nedeniyle yeniden duruşma açılarak ... 3. Ağır Ceza Mahkemesi’nin 10/03/2016 tarih ve 2016/45 E. 2016/76 K. sayılı kararı ile açıklanan atılı suçlardan sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın yüzüne karşı tefhim olunan 10/03/2016 tarihli hükme yönelik olarak sanık yasal süresi geçtikten sonra yapmış olduğu 12/05/2016 tarihli temyiz inceleme isteğinin 5320 sayılı Kanun’un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK’nın 317. maddesi uyarınca REDDİNE, 14/06/2021 tarihinde oy birliğiyle karar verildi.
