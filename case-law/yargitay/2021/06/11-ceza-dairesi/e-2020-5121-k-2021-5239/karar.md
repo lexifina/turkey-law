@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2020/5121 E. , 2021/5239 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Açığa imzanın kötüye kullanılması
+HÜKÜM : Mahkumiyet
+
+Sanık müdafinin duruşmalı inceleme isteminin, hükmolunan cezanın türü ve süresine göre koşulları bulunmadığından, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK‘nin 318. maddesi uyarınca reddine oy birliğiyle karar verildikten sonra gereği görüşüldü:
+1- Sanığın herhangi bir mal hareketi veya hizmet sunumu söz konusu olmadığı halde tamamen sahte olarak üretip düzenlediği 1.200.000 TL tutarlı senedin icra dairesi kanalı ile tahsile koyulduğu iddiasıyla açılan kamu davasında, katılanın aşamalardaki beyanlarında suça konu senet üzerindeki imzayı reddetmediği anlaşılmakla; İçtihadı Birleştirme Genel Kurulunun 24/03/1989 tarih ve 1988/1-1989/2 sayılı ilamı ile Dairemizin istikrarlı kararlarında öngörüldüğü üzere, boş kağıdın anlaşmaya aykırı doldurulduğu iddiasının yazılı delille ispatı zorunlu olup, bu hususta sunulmuş bir yazılı delil mevcut bulunmadığı gibi yazılı delil başlangıcı kabul edilebilecek bir delil de sunulmadığı; katılanın soyut iddiası dışında, suç konusu belgenin aralarındaki anlaşmaya aykırı olarak doldurulduğuna ilişkin yazılı delil bulunmadığı gözetilmeden, sanığın beraati yerine mahkûmiyetine hükmolunması yasaya aykırı,
+2- Kabule göre de;
+Sanık hakkında “açığa imzanın kötüye kullanılması” suçundan kurulan hükümden sonra, 16/03/2021 tarih ve 31425 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 14/01/2021 tarihli 2020/81 Esas ve 2021/4 Karar sayılı kararı ile 5271 sayılı Ceza Muhakemesi Kanunu’na 17/10/2019 tarih ve 7188 sayılı Kanunun 31. maddesiyle eklenen geçici 5. maddesinin (d) bendinde yer alan “hükme bağlanmış” ibaresinin, basit yargılama usulü yönünden Anayasa’ya aykırı bulunarak iptal edilmiş olması karşısında; sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz talepleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 14/06/2021 tarihinde oy birliği ile karar verildi.
