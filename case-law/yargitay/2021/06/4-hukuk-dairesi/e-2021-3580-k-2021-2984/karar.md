@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2021/3580 E. , 2021/2984 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen karara karşı davacı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetinin 08.01.2020 tarih ve 2020//İHK-527 sayılı itirazın reddine dair verilen kararının süresi içinde davacı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+-K A R A R-
+Davacı vekili 23.07.2018 tarihinde meydana gelen tek taraflı trafik kazasında davalı sigorta şirketi nezdinde sigortalı araçta yolcu olarak bulunan davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak üzere 5.000,00TL maddi tazminatın temerrüt tarihinden itibaren işleyecek yasal faizi ile tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili başvurunun reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık hakem Heyetince Başvurunun usulden reddine karar verilmiş hükme karşı davacı vekilince itiraz yoluna başvurulmuştur.İtiraz Hakem heyetince itirazın reddine karar verilmiş hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklı cismani zarar nedeniyle maddi tazminat istemine ilişkindir.
+Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamının tespiti açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir. Söz konusu belirlemenin ise Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşlarının çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman doktor heyetinden, haksız fiilin gerçekleştiği tarihte yürürlükte olan yönetmelik hükümlerine göre düzenlenmesi gerekmektedir.
+Somut uyuşmazlıkta kaza tarihinin 23.07.2018 tarihi olmasına göre düzenlenecek raporun Özürlülük Ölçütü Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkındaki yönetmeliğe uygun olması gerekir. Erişkinler için Engellilik Değerlendirilmesi Hakkındaki yönetmeliğin yürürlük tarihi ise 20.02.2019 tarihidir.
+Bu durumda davacı vekilince tahkim yoluna başvuru dilekçesi ekinde sunulan 12.03.2019 tarihli İzmir Katip Çelebi Üniversitesi Atatürk Eğitim ve Araştırma Hastanesi Adli Tıp Anabilim Dalı Başkanlığı tarafından düzenlenen raporun Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkındaki Yönetmelik hükümlerine göre düzenlenmiş olduğu görüldüğünden, İtiraz Hakem Heyetince, maluliyet raporunda belirlenen oranlara göre aktüer bilirkişiden rapor alınıp sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine15.06.2021 gününde oybirliğiyle karar verildi.
