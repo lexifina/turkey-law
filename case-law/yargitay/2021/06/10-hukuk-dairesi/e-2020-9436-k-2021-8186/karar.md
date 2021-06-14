@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2020/9436 E. , 2021/8186 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, yaşlılık aylığına hak kazandığının tespiti ile bağlanması gereken aylıkların hak kazanıldığı tarihten itibaren yasal faizleriyle birlikte tahsili istemine ilişkindir.
+Davanın açıldığı İstanbul 21. İş Mahkemesince yapılan inceleme neticesinde, 03/02/2016 gün ve 2016/71-2016/20 Karar sayılı karar ile yetkisizlik kararı verilmiş olup, dava dosyasının gönderildiği Bakırköy 1. Mahkemesince de 27/06/2016 gün 2016/103-2016/207 sayılı kararla karşı yetkisizlik kararı verilmesi üzerine dosyanın gönderildiği Yargıtay 20. Hukuk Diresi'nce 12.12.2016 gün ve 2016/12134- 2016/11944 sayılı kararıyla 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince İstanbul 21. İş Mahkemesinin yargı yeri olarak belirlenmesine karar verilmiştir.
+Dosyanın İstanbul 21. İş Mahkemesine gönderilmesi üzerine, davanın esas yönünden yargılaması yapılarak davanın reddine karar verilmiştir.
+Hükmün davacı vekili tarafından temyiz edilmesi üzerine düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6100 sayılı HMK'nun 373/4 maddesi; ''Yargıtay'ın bozma kararı üzerine ilk derece mahkemesince bozmaya uygun olarak karar verildiği takdirde, bu karara karşı temyiz yoluna başvurulabilir.'' hükmünü,
+Geçici 3/2 maddesi; "Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26.09.2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ila 454 üncü madde hükümlerinin uygulanmasına devam olunur. Bu kararlara ilişkin dosyalar Bölge Adliye Mahkemelerine gönderilemez.'' hükmünü içermektedir.
+Yukarıda açıklanan yasa maddelerinin düzenleniş amacı, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlara karşı Yargıtay'a yapılmakta olan temyiz Kanun yoluna başvurulmasını ve karar kesinleşinceye kadar iki dereceli Kanun yolu denetiminin Yargıtay tarafından yapılmasını sağlamaktadır.
+Diğer bir anlatımla, Yargıtay'ın verdiği bozma kararları üzerine verilen kararların tekrar Yargıtay denetiminden geçmesi, başka bir deyişle Yargıtay kararının istinaf yolu ile denetlenmesinin önüne geçilmesi amaçlanmıştır.
+Somut uyuşmazlıkta, Bakırköy 1. Mahkemesinin yetkisizlik kararı Yargıtay 20. Hukuk Dairesi'nce merci tayini yapılarak kaldırılmış ve Yargıtay dosyadan elini çekmiştir. Bu aşamadan sonra, yetkili mahkeme tarafından esasa ilişkin yargılama yapılıp karar verilmiştir.
+Aleyhine kanun yoluna gidilen karar, İstanbul 21. İş Mahkemesi’nin kararı olup, bu karar ile ilgili olarak Yargıtay'ın esas yönüyle herhangi bir denetimi söz konusu değildir.
+Bu itibarla, İstanbul 21. İş Mahkemesi tarafından 21.11.2019 tarihinde verilen ve daha önce Yargıtay denetiminden geçmeyen kararın kanun yolu denetimi ''İstinaf'' olup, görevli merciinin İstanbul Bölge Adliye Mahkemesi olduğu anlaşıldığından, dosyanın İstanbul Bölge Adliye Mahkemesi'ne gönderilmek üzere ilk derece mahkemesine İADESİNE, 14/06/2021 gününde oybirliğiyle karar verildi.
