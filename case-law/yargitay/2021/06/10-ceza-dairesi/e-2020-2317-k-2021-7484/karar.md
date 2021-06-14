@@ -1,0 +1,27 @@
+10. Ceza Dairesi 2020/2317 E. , 2021/7484 K.
+
+"İçtihat Metni"Mahkeme : ADANA Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : 1- Sanık ... hakkında mahkûmiyet, sanık ... hakkında beraat; Mersin 6. Ağır Ceza Mahkemesinin 07/11/2019 tarih,2019/53 esas ve 2019/458 sayılı kararı
+2- İstinaf başvurularının esastan reddi; Adana Bölge Adliye Mahkemesi 5. Ceza Dairesinin 10/01/2020 tarih, 2019/4324 esas ve 2020/48 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edenlerin sıfatı, başvurularının süresi, kararların niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A) Sanık ... hakkında ''uyuşturucu madde ticareti yapma'' suçundan ilk derece mahkemesince verilen mahkûmiyet hükmüne yönelik istinaf başvurularının esastan reddine ilişkin hükmün incelenmesinde:
+Sanık müdafilerinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteklerinin, 08/03/2018 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7079 sayılı Kanunun 94. maddesi ile 5271 sayılı Kanunun 299/1-1. cümlesine getirilen değişiklik uyarınca takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ve müdafilerinin temyiz dilekçelerinde belirttikleri temyiz sebeplerinin, hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Sanık hakkında uyuşturucu madde ticareti yapma suçundan kurulan mahkûmiyet hükmüne yönelik istinaf taleplerinin esastan reddine dair Adana Bölge Adliye Mahkemesi 5. Ceza Dairesinin kararı hukuka uygun bulunduğundan, sanık ve müdafilerinin yerinde görülmeyen temyiz istemlerinin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki tahliye talebinin reddine, Başkan vekili ... ile Üye ...'in sanık hakkındaki tekerrür uygulaması ile ilgili olarak hükmün bozulması gerektiğine ilişkin karşı oyu ve oyçokluğuyla,
+B) Sanık ... hakkında “uyuşturucu madde ticareti yapma” suçundan verilen beraat kararına yönelik istinaf başvurusunun esastan reddine ilişkin hükmün incelenmesinde:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, Cumhuriyet savcısının temyiz talebinde belirttği temyiz sebeplerinin, hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Dosya kapsamına göre; ihbar üzerine fiziki takibe alınan sanık ...’in sanık ...’den aldığı uyuşturucu maddeleri, inceleme dışı sanık ...’a vermek suretiyle uyuşturucu madde ticareti suçuna aracılık ettiği anlaşıldığından, sanığın uyuşturucu madde ticareti yapma suçunu işlediği sabit olduğu halde, mahkûmiyeti yerine beraatine karar verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu nedenlerle yerinde olduğundan, hükmün BOZULMASINA, oy birliği ile,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Mersin 6. Ağır Ceza Mahkemesine, kararın bir örneğinin Adana Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 14.06.2021 tarihinde karar verildi.
+
+KARŞI OY GEREKÇESİ
+
+5271 sayılı CMK’nın 226. maddesine göre; suçun hukukî niteliği değiştiğinde ya da cezanın artırılması veya cezaya ek olarak güvenlik tedbiri uygulanması gerektiğinde, durum sanığa veya varsa müdafiine bildirilerek ek savunma hakkı tanınmadan, sanık hakkında iddianamede gösterilen dışında bir kanun hükmü uygulanamaz.
+Sanık hakkında tekerrür hükümlerinin uygulanmasını gerektirecek durumunun, ilk defa duruşma sırasında ortaya çıkmadığı, dava açıldığında da mevcut olduğu ileri sürülerek, bu konuda ek savunma hakkına gerek bulunmadığına ilişkin görüş kabul edilemez. CMK'nın 226. maddesinin 2. fıkrasında yer alan "cezanın artırılmasını veya cezaya ek olarak güvenlik tedbirlerinin uygulanmasını gerektirecek hâller, ilk defa duruşma sırasında ortaya çıktığında aynı hüküm uygulanır" ifadesi, "iddianamede gösterilmeyen bir kanun hükmü gereğince, sanığın cezasının artırılması veya sanık hakkında güvenlik tedbiri uygulanması gerektiğinde de birinci fıkrada olduğu gibi durum sanığa veya varsa müdafiine bildirilerek ek savunma hakkı tanınması gerekir" anlamındadır.
+Adli sicil kayıtlarında birden fazla hüküm bulunduğunda, bu hükümlerden hangisinin tekerrüre esas olduğu konusunda mahkemelerin bile zaman zaman yanıldığı, tekerrüre esas olmayan hükmün tekerrüre esas alındığı dikkate alındığında, hakim ve Cumhuriyet savcılarının bile uygulamada yanıldıkları bir konuda sanıklardan adli sicil kayıtlarındaki hükümlerden hangisinin tekerrüre esas olduğunu bilmesini beklemenin doğru olmayacağı kanaatindeyiz.
+Adlî sicil kaydı, CMK’nın 209. maddesi gereğince duruşmada okunması zorunlu belgelerdendir. Tekerrür oluşturan mahkûmiyet hükmünün yer aldığı adlî sicil kaydının duruşmada okunması üzerine sanığın okunan kaydın kendisine ait olduğunu veya bu belgeye karşı bir diyeceğinin bulunmadığını söylemesinin ek savunma yerine geçmesi mümkün değildir.
+Emredici nitelikte olan CMK’nın 226. maddesi gözardı edilerek, sanığa ek savunma hakkı verilmeden, TCK’nın 58. maddesinin uygulanması yasaya aykırıdır.
+Açıklanan nedenlerle, sanık hakkındaki hükmün bozulması gerektiği kanısını taşıdığımızdan çoğunluğun onama görüşüne katılmıyoruz. 14/06/2021
