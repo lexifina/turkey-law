@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2021/14954 E. , 2021/11382 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli yağma, mala zarar verme
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Sanık hakkında mala zarar verme suçu yönünden istinaf talebinin esastan reddi kararına yönelik temyiz istemlerinin incelenmesinde,
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının temyizi mümkün olmadığından, katılanlar vekili, sanık ve müdafisinin temyiz istemlerinin 5271 sayılı CMK'nın 298. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+2-Sanık hakkında nitelikli yağmaya teşebbüs suçu yönünden istinaf talebinin esastan reddi kararına yönelik temyiz isteminin incelenmesinde,
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık ve müdafii ile katılanlar vekilinin temyiz dilekçelerinde ileri sürdükleri sebeplere yönelik yapılan incelemede,
+Oluş ve dosya içeriğine göre, sanık ... hakkında nitelikli yağmaya teşebbüs suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla sanık ve müdafii ile katılanlar vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nin 302/1. maddesi uyarınca, usul ve yasaya uygun olan Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesinin 16.02.2021 günlü, 2021/416 Esas, 2021/355 Karar sayılı “İstinaf Başvurusunun Esastan Reddi” kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKMÜN ONANMASINA, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 14.06.2021 tarihinde oy birliği ile karar verildi.
