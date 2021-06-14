@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2021/241 E. , 2021/2688 K.
+
+"İçtihat Metni"MAHKEMESİ:... 5. Asliye Hukuk Mahkemesi
+
+- K A R A R -
+Davacı vekilince açılan, tazminat davası sonucunda mahkemece davanın kısmen kabulüne karar verilmiş olup, verilen kararın davalı vekilince temyiz edilmesi üzerine Dairemizce 2020/63 Esas, 2020/2976 Karar sayılı ilamı ile yerel mahkeme kararının onanmasına karar verilmiştir.Bu kez Dairemiz kararına karşı davalı vekilince karar düzeltme talebinde bulunulmuştur.Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre ve özellikle bağımsız bölümlerin paylaşımına dair 14.05.2008 tarihli sıra listesinin davalı tarafça 6100 sayılı HMK m. 141'te düzenlenen iddia ve savunmanın genişletilmesi veya değiştirilmesi yasağı öncesinde sunulmadığından ve davacı tarafın savunmanın genişletilmesi veya değiştirilmesine açık muvafakatı bulunmadığından delil olarak değerlendirilemeyeceğinin anlaşılmasına göre HUMK’nın 440. maddesinde sayılan nedenlerden hiçbirisine uymayan karar düzeltme isteğinin REDDİNE, 10,30 TL harç ve takdiren 490,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 14.06.2021 gününde oy birliğiyle karar verildi.
