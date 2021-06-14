@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2021/4711 E. , 2021/2677 K.
+
+"İçtihat Metni"MAHKEMESİ:Ticaret Mahkemesi
+
+- K A R A R -
+Asıl ve birleşen davalarda davacı vekilince açılan ihraç kararının iptali ile tapu iptali ve tescil davası sonucunda mahkemece ihraç kararının iptaline, tapu iptali davası yönünden kooperatifin ve birleşen dosya davalıları Birol ve Nurdane'nin tapu maliki olmadıklarından pasif husumet yokluğu gerekçesiyle reddine, birleşen dosya davalısı üst birlik aleyhine açılan davanın reddine, birleşen dosya davalısı Oğuzhan aleyhine açılan davanın kabulüne karar verilmiş olup, verilen kararın asıl davada davalı ... vekili temyiz edilmesi üzerine Dairemizin (kapatılan 23. Hukuk Dairesinin) 27/01/2021 tarihli, 2018/2448 E., 2021/247 K. sayılı ilamıyla yerel mahkeme kararının bozulmasına karar verilmiştir.
+Bu kez, Dairemizin (kapatılan 23. Hukuk Dairesi) kararına karşı asıl ve birleşen davalarda davacı vekilince karar düzeltme talebinde bulunulmuştur.Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiçbirisine uymayan karar düzeltme isteğinin REDDİNE, yatırılması gereken karar düzeltme harcı peşin olarak yatırıldığından yeniden harç alınmasına yer olmadığına, takdiren 490,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 14.06.2021 gününde oy birliğiyle karar verildi.
