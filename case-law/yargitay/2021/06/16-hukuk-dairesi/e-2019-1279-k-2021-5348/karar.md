@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2019/1279 E. , 2021/5348 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... İlçesi ... Köyü çalışma alanında bulunan 108 ada 63 parsel sayılı 12.377.84 metrekare yüzölçümündeki taşınmaz, tutanağın beyanlar hanesinde ... oğlu ...’in işgalinde olduğu gösterilerek Toprak Tevzi Komisyonu çalışmaları sonucunda oluşmuş tapu kaydı nedeniyle Hazine adına tespit edilmiştir. Davacı ..., irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak, tespitin iptali ile taşınmazın adına tescili istemiyle dava açmıştır. Mahkemece usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 108 ada 63 parsel sayılı taşınmazın tespitinin iptaline taşınmazın aynı vasıf ve yüzölçümü ile davacı ... mirasçıları adlarına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 14.06.2021 gününde oybirliği ile karar verildi.
