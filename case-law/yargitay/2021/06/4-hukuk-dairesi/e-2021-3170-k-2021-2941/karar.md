@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2021/3170 E. , 2021/2941 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun kabulüne dair verilen kararın davalı vekilinin başvurusu üzerine yapılan itiraz incelemesinde; İtiraz Hakem Heyeti tarafından verilen 17/04/2020 tarih, 2020/İHK-7381 sayılı davalı tarafın itirazının reddine dair kararın, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Davacı vekili; davalı ... nezdinde ZMMS poliçesi ile sigortalı bulunan, ...’in sevk ve idaresindeki aracın, davacının içerisinde yolcu olarak bulunduğu dava dışı Ali İhsan Pöge’nin sevk ve idaresindeki araçla çarpışması sonucu 06/12/2016 tarihinde meydana gelen trafik kazası sonucunda, müvekkilinin yaralandığını ve malul kaldığını, maluliyeti nedeniyle tazminat ödenmesi talebiyle sigorta şirketine yapmış oldukları başvurunun sonuçsuz kaldığını beyanla, fazlaya ilişkin haklarını saklı tutarak şimdilik 2.500,00 TL sürekli, 2.000,00 TL geçici işgöremezlik tazminatı ve 501,00 TL bakıcı gideri tazminatı olmak üzere toplam 5.001,00 TL tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu’nun 20/02/2020 tarihli ve 2019.E.86177-2020/16583 Karar sayılı Uyuşmazlık Hakem Heyeti kararı ile; başvuru sahibinin talebinin kabulü ile 5.001,00 TL maluliyet tazminatının 08/05/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte sigorta şirketi tarafından başvuru sahibine ödenmesine, karar verilmiş; karara karşı davalı vekili tarafından yapılan itiraz üzerine İtiraz Hakem Heyetinin 17/04/2020 tarih, 2020/İHK-7381 sayılı kararı ile sigorta şirketi vekilinin itirazının reddine karar verilmiş, İtiraz Hakem Heyeti kararı davalı vekili tarafından süresi içerisinde temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, itiraz aşamasında ileri sürülmeyen sebeplerin temyiz aşamasında ileri sürülmesinin mümkün olmamasına, özellikle kaza tarihinde yürürlükte bulunan yönetmelik hükümlerine göre düzenlenen maluliyet raporunun hükme esas alınmasında ve davacı yararına karar tarihindeki AAÜT‘ye göre belirlenen maktu vekalet ücretine hükmedilmesinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen
+tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan İtiraz Hakem Heyeti kararının ONANMASINA ve aşağıda dökümü yazılı 309,61 TL kalan onama harcının temyiz eden davalıdan alınmasına 14/06/2021 gününde oybirliğiyle karar verildi.
