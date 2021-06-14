@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2020/1443 E. , 2021/5214 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Sanığa yüklenen mühür bozma suçuna ilişkin dava zamanaşımının, 5271 sayılı CMK’nin 231/8-son cümlesi hükmü uyarınca, 17.04.2008 olan suç tarihinden, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 04.02.2011 tarihine kadar bazı kesintilerle, her seferinde yeniden başlayan dava zamanaşımı süresinin işlediği, bu tarihten sonra denetim süresi içinde işlenen kasıtlı suçtan dolayı verilen ve kesinleşen mahkûmiyet hükmü nedeniyle ihbar üzerine dosyanın yeniden ele alındığı, böylelikle hükmün açıklanmasının geri bırakılması kararının kesinleştiği 04.02.2011 tarihinden itibaren, deneme süresi içinde işlenen ikinci suç tarihi olan 20.09.2012 tarihine kadar dava zamanaşımının durduğu, bu nedenle 17.04.2008 olan suç tarihinden hüküm tarihine kadar zamanaşımının dolmadığı gözetilmeden, kamu davasının zamanaşımı nedeniyle düşmesine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA,14.06.2021 tarihinde oy birliği ile karar verildi.
