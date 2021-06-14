@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/2940 E. , 2021/4998 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 21. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Konya 1. Asliye Ticaret Mahkemesince verilen 28.03.2018 tarih ve 2015/650 E. - 2018/195 K. sayılı kararın davalı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin kabulüne dair Ankara Bölge Adliye Mahkemesi 21. Hukuk Dairesi’nce verilen 22.02.2021 tarih ve 2021/38 E. - 2021/245 K. sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olduğundan davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacının vekili marifetiyle davadan feragatine ilişkin beyanı davaya son veren taraf işlemi niteliğinde olup, davacı vekilinin dosyada bulunan vekaletnamesinde feragate ilişkin yetkisinin bulunduğu anlaşılmakla HMK’nın 310/3. maddesi uyarınca dosyanın temyiz incelemesi yapılmaksızın feragate ilişkin ek karar verilmek üzere Bölge Adliye Mahkemesine, tetkiksiz iade edilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının davadan feragate ilişkin ek karar verilmek üzere HMK’nun 310/3. maddesi uyarınca Ankara Bölge Adliye Mahkemesi 21. Hukuk Dairesi'ne TETKİKSİZ İADESİNE, 14.06.2021 tarihinde oybirliğiyle karar verildi.
