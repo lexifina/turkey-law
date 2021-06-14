@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2021/8825 E. , 2021/11300 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kamu malına zarar verme, görevi yaptırmamak için direnme, kasten yaralama
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Karar tarihinde Kastamonu E Tipi Kapalı Ceza İnfaz Kurumu'nda başka suçtan hükümlü olarak bulunan sanığın SEGBİS’le yüzüne karşı tefhim edilen hükmü, 1412 sayılı CMUK'nun 310/1. maddesinde öngörülen 1 haftalık yasal süre geçtikten sonra temyiz ettiği anlaşılmakta ise de, 5271 sayılı CMK'nın 263/1. maddesinde sanığın, bulunduğu ceza infaz kurumu ve tutukevi müdürüne beyanda bulunmak suretiyle veya bu hususta bir dilekçe vererek kanun yollarına başvurabileceğinin düzenlendiği de gözetilip hüküm açıklanırken temyiz yasa yolu ihtarının anılan usule uyulmadan yapıldığının anlaşılması karşısında, sanığın 09/03/2015 tarihli temyiz isteminin süresinde olduğu ve 5271 sayılı CMK'nın 260. maddesinin birinci fıkrasına göre “katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan” konumunda olan İçişleri Bakanlığı’nın, gerekçeli kararın temyizi üzerine şikayetçi olduğu ve suçtan zarar gören kurum vekilinin temyiz dilekçesinin sanık hakkında kurulan kamu malına zarar verme suçundan kurulan hükme yönelik olarak katılma talebi niteliğinde olduğu anlaşılmakla, CMK'nın 237/1. maddesi uyarınca suçtan zarar görenin katılma talebinin kabulüne karar verilmekle yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; sanık ... ve katılan vekilinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye aykırı olarak ONANMASINA, 14.06.2021 tarihinde oy birliği ile karar verildi.
