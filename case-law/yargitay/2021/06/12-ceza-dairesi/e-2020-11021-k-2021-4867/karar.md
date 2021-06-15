@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2020/11021 E. , 2021/4867 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 65/b, TCK’nın 62, 52/2, 53. maddeleri
+gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, katılan vekili ve sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Nevşehir 2. Asliye Ceza Mahkemesinin 26/09/2012 tarihli, 2012/29 Esas, 2012/461 Karar sayılı ve sanık hakkındaki hükmün açıklanmasının geri bırakılmasına ilişkin kararın 24/12/2012 tarihinde kesinleşmesine müteakip, sanığın denetim süresi içinde 18/02/2014 tarihinde trafik güvenliğini tehlikeye sokma suçunu işlediği sabit görülerek Avanos Asliye Ceza Mahkemesinin 08/12/2014 tarihli, 2014/191 Esas, 2014/274 Karar sayılı ilamı ile mahkumiyetine hükmedildiği ve hükmün 03/12/2015 tarihinde kesinleştiği, ihbar üzerine Nevşehir 2. Asliye Ceza Mahkemesince duruşma açılarak, sanığın CMK’nın 231. maddesi uyarınca duruşmaya mazeretsiz olarak gelmediği takdirde açıklanması geri bırakılan hükmün yokluğunda hükme bağlanacağına ilişkin ihtaratı içeren tebligat gönderildiği, sanığa gönderilen “4001700791782” barkod numaralı tebligatın dosya kapsamında bulunmadığı, PTT gönderi takip sorgulama ekranında yapılan araştırmada da, tebligata ilişkin sonuç bulunamadığının belirtilmesi karşısında, sanığa gönderilen tebligat evrakının akıbeti araştırılarak temini halinde dosya arasına alınması, temin edilememesi halinde ise ilgili PTT şubesinden sorulmak suretiyle tebligatın usulüne uygun yapılıp yapılmadığı araştırılarak buna ilişkin tutanağın dosya arasına alınmasından sonra Dairemize gönderilmesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 15/06/2021 tarihinde oybirliğiyle karar verildi.
