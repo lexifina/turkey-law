@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2018/16272 E. , 2021/7964 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık, Suç İşlemek Amacıyla Örgüt Kurma, Ve Kurulan Örgüte Üye Olmak
+HÜKÜM : Suç İşlemek amacıyla Örgüt Kurma ve kurulan örgüte üye olma suçundan tüm sanıklar hakkında beraat; 5607 sayılı Kanuna Muhalefetten sanıklar ..., ..., ... haklarında hükümlülük, diğer sanıklar hakkında beraat; sanık ... hakkında dava tefrik edildiğinden sanık hakkında her iki suç için ayrı ayrı karar verilmesine yer olmadığına; müsadere, iade, aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Katılan ... İdaresi vekilinin ... dışıdaki tüm sanıklar hakkında örgüt kurmak ve/veya üye olmak suçundan verilen beraat kararlarını temyizi üzerine yapılan incelemede;
+Suçtan doğrudan zarar görmeyen Gümrük İdaresi'nin kamu davasına katılmasına karar verilmesi de hükmü temyize yetki vermeyeceğinden, Gümrük İdaresi vekilinin temyiz isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 317.maddesi uyarınca REDDİNE,
+
+II- Katılan ... İdaresi vekilinin sanık ... hakkında celse arasında verilen tefrik kararı verilmesi nedeniyle hüküm kurulmasına yer olmadığına ilişkin kararı temyizi üzerine yapılan incelemede,
+Sanık ... hakkında celse arasında tefrik kararı verilmesi nedeniyle hüküm kurulmasına yer olmadığına ilişkin karar temyizi kabil kararlardan olmadığından dosyanın incelenmeksizin TEVDİİNE,
+III- Katılan ... İdaresi vekilinin sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ...,..., ..., ..., ..., ..., ... ve ... hakkında verilen beraat kararları ile sanıklar ... ,... ve ... hakkında 5607 sayılı yasaya muhalefet suçundan verilen mahkumiyet hükümlerini, sanık ... müdafii, sanıklar ... ve ...'in 5607 sayılı yasaya muhalefet suçundan verilen mahkumiyet hükümlerini temyizleri üzerine yapılan incelemede ise;
+Suç tarihleri olan 25.05.2009 ve 11.06.2009 tarihleri itibariyle temyiz inceleme gününde 5237 sayılı TCK.nun 66. ve 67. maddeleri uyarınca öngörülen 12 yıllık uzatılmış zamanaşımı gerçekleşmiş bulunduğundan 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca hükümlerin BOZULMASINA, anılan maddeler uyarınca sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK.nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, kaçak olduğu anlaşılan dava konusu eşyaların 5607 sayılı Yasanın 13/1. maddesi delaletiyle 5237 sayılı TCK.nun 54/4. maddesi uyarınca MÜSADERESİNE, 27 F 4710 plakalı nakil aracının sahibine iadesine, üzerindeki tedbir şerhinin kaldırılmasına, 15.06.2021 tarihinde oy birliği ile karar verildi.
