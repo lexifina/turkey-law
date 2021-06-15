@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2021/9632 E. , 2021/3083 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili; 09/09/2011 tarihinde, müvekkili şirket tarafından kasko poliçesiyle sigortalanan ... plakalı araca, davalı şirketin zorunlu mali mesuliyet sigortacısı olduğu...plakalı aracın arkadan çarptığını, meydana gelen trafik kazasında...plakalı araç sürücüsünün tam kusurlu olup müvekkili şirketin kasko sigortacısı olduğu aracın hasar gördüğünü, müvekkili şirket tarafından meydana gelen 6.598,00 TL zararın 27/10/2011 tarihinde karşılandığını, davalı ... şirketine 20/11/2011 tarihinde yazı ile başvurulmasına rağmen geri ödeme yapılmadığını belirterek müvekkili şirket tarafından tazmin edilen 6.598,00 TL sigorta zararının ödeme tarihi olan 27/10/2011 tarihinden itibaren işleyecek ticari avans faizi ile davalıdan tahsiline karar verilmesi talep edilmiştir.
+Davalı vekili; davaya konu...plakalı aracın, müvekkili şirkete zorunlu mali mesuliyet sigorta poliçesi ile sigortalı olduğunu, davacı tarafça müvekkili şirkete müracaatta bulunulması üzerine müvekkili şirket tarafından hasar dosyası oluşturulduğunu, ancak müvekkili şirket tarafından sigortalanan...plakalı aracın sürücüsünün kazada kusurunun bulunmaması sebebiyle davacının taleplerinin reddedildiğini, davacı şirketin kusur durumuna ilişkin haklılığını ispat etmesi gerektiğini, davacı ... şirketinin sadece yasal faiz talep etme hakkı olup ticari avans faizi talebinin hukuki dayanaktan yoksun olduğunu, faizin dava dilekçesinin tebliğini takip eden sekizinci günden itibaren başlatılması gerektiğini, tazmin tarihinden itibaren faiz işletilmesi talebinin haksız olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece iddia, savunma ve benimsenen bilirkişi raporu uyarınca davanın kabulü ile 6.598,00 TL'nin ödeme tarihi olan 27/10/2011 tarihinden itibaren işleyecek avans faizi ile davalıdan tahsili ile davacıya ödenmesine karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir isabetsizlik görülmemesine göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan
+hükmün ONANMASINA ve aşağıda dökümü yazılı 225,33 TL kalan onama harcının temyiz eden davalıdan alınmasına 15/06/2021 gününde oybirliğiyle karar verildi.
