@@ -1,0 +1,22 @@
+7. Ceza Dairesi 2019/1288 E. , 2021/7952 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı CMK'nun 260/1. maddesi gereğince katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan Gümrük İdaresi'nin hükmü temyize hakkı bulunduğu gözetilerek kurum vekili ile sanığın temyiz istemlerinin incelenmesinde;
+A. Suçtan zarar gören ve davaya katılma hakkı bulunan Gümrük İdaresi'nin yargılamadan haberdar edilmeksizin yokluğunda hüküm kurulmak suretiyle 5271 sayılı CMK.nun 233 ve 234. maddelerine aykırı davranılması,
+B. Sanık hakkında suç tarihinde yürürlükte bulunan ve 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 89. maddesiyle değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan Yasanın 3/5. ve 3/10. madde ve fıkraları gereğince uygulama yapılması ve yine aynı Yasanın 3/22. maddesinin de uygulama şartlarının oluşup oluşmadığının değerlendirilmesi gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+Kabule göre;
+1. Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen " Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+
+2. Dairemizce de kabul gören Yargıtay Ceza Genel Kurulu'nun 08.04.2014 tarihli ve 2013/7-591 Esas, 2014/171 Karar ve 16.05.2017 tarih ve 2015/398 Esas, 2017/272 Karar sayılı ilamlarında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip, sanığın eylemlerini bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve hakkında TCK'nun 43. maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+İncelemeye konu bu dosyaya ilişkin suç tarihinin 20.11.2014, iddianame tarihinin 19.01.2015 olduğu,
+UYAP kayıtlarında yapılan incelemeye göre; sanık hakkında,
+- Dairemizin 2018/18653 Esası ile Bozulmasına karar verilen ... 18. Asliye Ceza Mahkemesi’nin 2014/1439 esas, 2015/326 karar sayılı dosyasında suç tarihinin 21.12.2014 iddianame tarihinin 26.12.2014 olduğu
+-Yargıtay Cumhuriyet Başsavcılığı’nın 2016/270122 Esas sayısı ile iade edilen Kahramankazan Asliye Ceza Mahkemesi’nin 2016/138 Esas ve 2016/436 Karar sayılı dosyasında suç tarihinin 09.12.2014 iddianame tarihiniin 28.01.2016 olduğu gözetilerek ,
+Sanığın bu dosyalardaki eylemlerin benzer suç vasfına yönelik olduğu gözetilerek suç tarihine ve işlenen suçun niteliğine göre adı geçen sanığın eylemlerinin TCK'nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından dosyaların incelenmesi, gerektiğinde birleştirilmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+3. Suçtan zarar görmeyen TAPDK'nun davaya katılmasına karar verilerek lehine maktu vekalet ücretine hükmedilmesi,
+4. 24.11.2015 tarihli 29542 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 15.06.2021 tarihinde oy birliğiyle karar verildi.
