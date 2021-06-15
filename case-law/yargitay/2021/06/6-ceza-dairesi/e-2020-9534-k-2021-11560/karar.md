@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2020/9534 E. , 2021/11560 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 260. maddesinin birinci fıkrasına göre “katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan” konumunda olduğu kabul edilen müştekinin CMK'nın 237/2. maddesi uyarınca temyiz dilekçesinin katılma talebi niteliğinde olduğu kabul edilerek yapılan incelemede;
+31.08.2015-07.09.2015 tarihleri arasında tatile giden katılanın 07.09.2015 tarihinde saat 10:00’da kaldıkları otelden ayrılmasından 2-3 gün sonra cep telefonunun olmadığını fark ettiği, TİB’den alınan kayda göre suça konu cep telefonunun katılan tarafından en son 07.09.2015 günü saat 09:12’de kullanıldığı, ardından ilk kez 9 gün sonra 16.09.2015 günü saat 17:07’den itibaren sanık adına ve sanık tarafından kullanıldığı kabul edilen hatta takılı olarak kullanılmaya başlandığı, sanığın savunmasında suça konu cep telefonunu Kurban Bayramı öncesinde Varsak bit pazarında tanımadığı bir şahıstan 1.000 TL’ye satın aldığını, şahsın kendisine Doğu Garajı civarında dükkanı olduğunu söylediğini, ancak araştırdığında böyle bir dükkan bulamadığını, telefonu bir aydan fazla kullandığını, çalıntı olduğu yönünde mesaj gelmesi üzerinde korkup çöpe attığını söylediği; oluşa ve dosya içeriğinde yer alan TİB’den alınan kayıtlar, katılanın beyanı ile sanığın kendisini suçtan kurtarmaya yönelik olduğu anlaşılan, inandırıcı olmayan, hayatın olağan akışına uygun düşmeyen ve dosya kapsamı ile örtüşmeyen savunması karşısında, suça konu telefonu kanıtlayamadığı şekilde ele geçirip kullandığı sabit olan sanığın yüklenen suçtan mahkumiyetine karar verilmesi gerekirken, yerinde olmayan ve yetersiz gerekçe ile beraatine karar verilmesi,
+Bozmayı gerektirmiş, üst Cumhuriyet Savcısı ile katılan ...’in temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 15.06.2021 gününde oy birliğiyle karar verildi.
