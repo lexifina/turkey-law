@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2019/26 E. , 2021/5275 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Sanık hakkında verilen hükmün açıklanmasının geri bırakılması kararının kesinleştiği 26.03.2010 tarihinden deneme süresi içinde işlenen ikinci suç tarihi olan 21.06.2012 tarihine kadar dava zamanaşımının durduğu saptanarak yapılan incelemede;
+Hükmün açıklanmasına neden olan suçun 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 34. maddesi ile değişik CMK’nin 253/1. maddesi uyarınca uzlaşma kapsamına alınan TCK’ nin 157/1. maddesinde düzenlenen dolandırıcılık suçu olduğu, Gündoğmuş Asliye Ceza Mahkemesinin 17.08.2018 tarih ve 2013/13 Esas, 2013/71 Karar sayılı ek kararında dosyanın uzlaştırma bürosuna gönderildiği ancak uzlaşmanın sağlanamadığının belirtilmesi karşısında tebliğnamede bozma isteyen görüşe iştirak edilmemiştir.
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, fiile uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümde bir aykırılık bulunmadığı anlaşılmış; sanığın temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA, 15.06.2021 tarihinde oy birliği ile karar verildi.
