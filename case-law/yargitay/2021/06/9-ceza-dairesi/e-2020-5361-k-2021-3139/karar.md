@@ -1,0 +1,6 @@
+9. Ceza Dairesi 2020/5361 E. , 2021/3139 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+Sanıklar hakkında görevi kötüye kullanma suçundan kamu davaları açıldığı, CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için iddianame ve hükmün içeriğine nazaran suçtan zarar görme ihtimali olan Bodrum Belediyesi Başkanlığı'na, Devlet Su İşleri Genel Müdürlüğü'ne ve Çevre Şehircilik Bakanlığı'na dava ve duruşmalardan haberdar edilmesi gerektiği, ancak dosyada Bodrum Belediyesi Başkanlığı'na, Devlet Su İşleri Genel Müdürlüğü'ne ve Çevre Şehircilik Bakanlığı'nın duruşmadan haberdar edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; evvela davaların ve hükümlerin Bodrum Belediyesi Başkanlığı'na, Devlet Su İşleri Genel Müdürlüğü'ne ve Çevre Şehircilik Bakanlığı'na bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlığının giderilerek tebellüğ belgesinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükümlerin temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/06/2021 tarihinde oy birliğiyle karar verildi.
