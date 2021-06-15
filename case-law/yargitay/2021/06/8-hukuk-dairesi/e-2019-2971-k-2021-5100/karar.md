@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2019/2971 E. , 2021/5100 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 2. Hukuk Dairesi
+DAVA TÜRÜ : Haksız işgal tazminatı (ecrimisil)
+MAHKEMESİ : İstanbul Anadolu 1. Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda İstanbul Anadolu 1. Asliye Hukuk Mahkemesinin 30.11.2017 tarihli ve 2016/125 Esas, 2017/381 Karar sayılı kararıyla davanın kabulüne karar verilmiş, Mahkeme hükmüne karşı davalı vekili tarafından istinaf yoluna başvurulmuş, İstanbul Bölge Adliye Mahkemesi 2. Hukuk Dairesince istinaf talebinin kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına davanın reddine karar verilmiş olup, bu kez de hükmün duruşma yapılması suretiyle Yargıtay'ca incelenmesi davacı vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 15.06.2021 Salı tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı vekili Avukat Büşra Ünal Şimşek geldi. Karşı taraftan gelen olmadı. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek; dosya incelendi, gereği düşünüldü:
+K A R A R
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 44,40 TL peşin harcın onama harcına mahsubu ile kalan 14,90 TL'nin temyiz edenden alınmasına, 15.06.2021 tarihinde oy birliğiyle karar verildi.
