@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2020/7181 E. , 2021/8336 K.
+
+"İçtihat Metni"Mahkemesi : Mersin 1. İş Mahkemesi
+
+Dava, davalı Kurumca yapılan aylık kesme ve borç tahakkuku işleminin iptali istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın reddine dair verilen karara karşı davacı vekili tarafından istinaf yoluna başvurulması üzerine, Adana Bölge Adliye Mahkemesi 8. Hukuk Dairesince istinaf başvurusunun kabulüne dair karar verilmiştir.
+Adana Bölge Adliye Mahkemesi 8. Hukuk Dairesince verilen karara karşı davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Eldeki davada; davalı kurumca, davacının çalışmalarının geçtiği, dava dışı ...’a ait ... sicil numaralı olan ve Ham petrol boru hattı işletmeciliği işyerine ait işyeri dosyası ile bu işyeri hakkında davalı Kurumca denetim yapılıp yapılmadığı, ... Sosyal Güvenlik Merkezinin 04.11.2011 tarihli yazısında davacının çalışmalarının geçtiği işyerinin niteliğinin kamu olarak değiştirilmesi gerektiği belirtilmiş ise de, bu gerekçeye esas olabilecek nitelikte davalı kurumca ... hakkında ve davacının çalışmalarının geçtiği işyerinin niteliğinin kamu veya özel olması gerektiği hususunda herhangi bir denetim yapılıp yapılmadığı hususunun davalı Kurumdan sorulması ile bu tür değişikliğine esas olan denetim raporunun temini ve cevabi evrak ve belgelerin dosya arasına alınmasından sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, tarafların temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 15.06.2021 gününde oybirliğiyle karar verildi.
