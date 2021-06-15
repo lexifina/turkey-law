@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2021/827 E. , 2021/3090 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik yapmak, 5464 sayılı Kanun'a aykırılık
+Hüküm : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanığa yüklenen 5464 sayılı Kanun'a muhalefet suçundan 5271 sayılı Ceza Muhakemesi Kanunu'nun 237. maddesine göre doğrudan zarar görmeyen Hazinenin bu suçtan açılan kamu davasına katılmasının mümkün olmadığı, bu itibarla söz konusu suçtan kurulan hükmü temyiz yetkisi bulunmadığından 5320 sayılı Yasa'nın 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 317. maddesi uyarınca vekilinin temyiz isteminin REDDİNE,
+İncelemenin katılan Hazine vekilinin sanık hakkında tefecilik suçundan kurulan beraat hükmüne yönelik temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanığın herhangi bir alışveriş yapılmadığı halde, alışveriş yapılmış gibi muhtelif kişilere ait kredi kartları ile POS cihazı aracılığıyla işlem yapıp, gerçek olmayan bu alışveriş tutarlarından belli bir komisyon kesintisi yaparak kazanç sağlamak suretiyle tefecilik yaptığı iddiasıyla açılan kamu davasında, aralarında yakın akrabalık bağı veya iş ilişkisi bulunmayan kişiler arasında günün ekonomik koşullarında yüksek sayılabilecek miktarda paranın karşılıksız verilmesinin hayatın olağan akışına uygun olmaması, tanıklar ..., ... ... ve...'ın aşamalardaki beyanları, tanık ...'ın vergi müfettişine karşı kart çekimlerinde %2-2,5 oranında komisyon kesildiğine ilişkin beyanları, sanığın 01/01/2009-31/12/2009 tarihleri arasında 31.187,10 TL faiz geliri elde ettiğine dair 23/07/2014 tarihli vergi tekniği raporu ve tüm dosya kapsamından sanığın kazanç sağlamak amacıyla zincirleme tefecilik fiilini işlediği, yüklenen suçun tüm unsurlarıyla oluştuğu gözetilmeden, mahkumiyeti yerine dosya kapsamı ve oluşa uygun düşmeyen gerekçelerle yanılgılı değerlendirme sonucu yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı, katılan Hazine vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321. maddesi uyarınca BOZULMASINA, 15/06/2021 tarihinde oy birliğiyle karar verildi.
