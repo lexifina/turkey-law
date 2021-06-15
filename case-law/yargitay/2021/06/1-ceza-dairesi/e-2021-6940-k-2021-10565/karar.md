@@ -1,0 +1,18 @@
+1. Ceza Dairesi 2021/6940 E. , 2021/10565 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, genel güvenliğin kasten tehlikeye sokulması
+HÜKÜMLER : Mahkumiyet
+TEMYİZ EDENLER : Sanık ..., sanıklar ..., ... ve ... müdafii
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanıklar ... ve ... hakkında genel güvenliğin kasten tehlikeye sokulması ile sanık ... hakkında mağdur ...'ye karşı kasten yaralama eylemleri nedeniyle kurulan mahkumiyet hükümlerine yönelik temyiz sebeplerinin incelenmesinde:
+Sanıklara yüklenen suçların gerektirdiği cezaların türlerine ve üst hadlerine göre, suç tarihi olan 01/02/2007 tarihi ile temyiz inceleme tarihi arasında, 5237 sayılı TCK'nin 66/1-e, 67/4. maddelerinde öngörülen 12 yıllık olağanüstü zamanaşımı süresinin gerçekleşmiş bulunduğunun anlaşılması,
+Bozmayı gerektirmiş, sanık ..., sanıklar ... ve ... müdafiinin temyiz sebepleri bu itibarla yerinde görüldüğünden hükümlerin bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA ve gerçekleşen zamanaşımı nedeniyle sanıklar hakkında açılan kamu davalarının 5271 sayılı CMK'nin 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+2) Sanık ... hakkında mağdur ...'ye karşı kasten yaralama eylemi nedeniyle kurulan mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde:
+Sanığın, mağdura yönelik kemik kırığı oluşacak şekilde silahla kasten yaralama suçunu 5237 sayılı TCK'nin 87/3. maddesinin 19.12.2006 tarih ve 5560 sayılı Kanunun 4. maddesi ile yapılan değişiklikten sonra 01/02/2007 tarihinde işlediğinin anlaşılması karşısında tebliğnamenin kemik kırığı nedeniyle yapılacak artırım yönünden lehe olan kanunun belirlenmesi gerektiğine ilişkin bozma düşüncesine iştirak edilmemiştir.
+Sanık hakkında kasti suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanmasına karar verilen hak yoksunlukları yönünden, Anayasa Mahkemesinin, 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nin 53. maddesinde yer alan bazı ibarelerin iptal edilmiş olması ve hükümden sonra, 15.04.2020 tarihinde yürürlüğe giren 7242 sayılı Kanun'un 10. maddesi ile 5237 sayılı TCK'nin 53. maddesinin 3. fıkrasının 1. cümlesine "ertelenen veya" ibaresinden sonra gelmek üzere eklenen "denetimli serbestlik tedbiri uygulanarak cezası infaz edilen" ibarelerinin infaz aşamasında dikkate alınabileceği anlaşıldığından bu husus bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+Sanık hakkında hüküm kurulurken, 5237 sayılı TCK’nin 86/1 ve 86/3-e maddeleri gereği belirlenen "3 yıl" hapis cezası üzerinden, mağdurun vücudunda kemik kırığı bulunduğundan bahisle aynı Kanun’un 87/3. maddesi gereği artırım yapıldığı sırada uygulanan artırım oranının gösterilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK'un 322. maddesi gereğince, hüküm fıkrasında yer alan 5237 sayılı TCK’nin 87/3. maddesinin uygulandığı paragrafta yer alan “9 ay artırılarak” ibaresinin hükümden çıkartılarak yerine “(3/12) oranında artırılarak” ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 15.06.2021 tarihinde oy birliğiyle karar verildi.
