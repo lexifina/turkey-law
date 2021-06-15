@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2021/581 E. , 2021/7919 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-TAPDK vekilinin temyiz isteminin incelenmesinde;
+Suç tarihi ve ele geçen eşyanın niteliğine göre, suçtan doğrudan zarar görmeyen TAPDK'nun davaya katılma ve hükmü temyize yetkisi bulunmadığından, TAPDK vekilinin vaki temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II-Katılan ... İdaresi vekilinin temyiz isteminin incelenmesinde;
+Müsaderesi talep edilen suça konu kaçak sigaralar hakkında mahallinde her zaman karar verilmesi mümkün görülmüştür.
+Suç tarihinde ihbar üzerine sanığa ait iş yerinde savcılık tarafından verilen yazılı arama emrine istinaden yapılan arama sonucunda buzdolabının arka kısmında bulunan poşette 12 paket kaçak sigara ele geçirilmesi şeklinde gerçekleşen olayda;
+5271 sayılı Ceza Muhakemesi Yasasının 206/2-a, 271/2, 230/1. maddeleri fıkraları da hukuka uygun surette elde edilen delillerin kullanılabileceğini, yani kanuna aykırı elde edilenlerin ise hükme esas alınamayacağı şeklinde açık düzenlemeleri içermektedir.
+Adli aramaların nasıl yapılacağını düzenleyen 5271 sayılı CMK'nun 116. maddesi arama kararı verebilmesi için makul şüphenin bulunması ve aynı Yasanın 119. maddesi aramanın, hakim kararı üzerine veya gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısının, Cumhuriyet savcısına ulaşılamadığı takdirde, kolluk amirinin yazılı emri ile kolluk görevlilerince yapılabileceği biçimindedir. Bu koşullara uyulmadan yapılan arama kanuna aykırıdır.
+Dosya kapsamına göre; aramaya esas teşkil eden ihbarın 29/09/2015 tarihinde yapıldığı, 01/10/2015 tarihinde kolluk güçlerinin talebi üzerine Cumhuriyet Savcısı tarafından makul şüphe ve gecikmesinde sakınca bulunduğundan bahisle verilmiş yazılı bir arama izni bulunmasına rağmen arama kararında gecikmesinde sakınca bulunan halin gerekçesinin belirtilmediği, dosya içerisinde bulunan 01/10/2015 tarihli arama tutanağının tarih ve saati incelendiğinde aramanın hafta içi mesai saatleri içerisinde yapılmış olması nedeniyle arama kararının savcılık tarafından verilemeyeceği, buna göre yapılan aramanın usul ve yasaya aykırı olduğu, hukuka aykırı arama sonucu ele geçen eşyanın yasak delil niteliğinde olduğu, eşyanın kaçak olmasının durumu değiştirmeyeceği, sanığın suça konu kaçak sigaraları ticari amaçla bulundurduğuna dair bir ikrarının da olmadığı, Anayasa'nın 38/2, 5271 sayılı CMK’nun 206/2-a, 217/2, 230/1. madde ve fıkralarına göre, hukuka aykırı surette elde edilen delillere dayanılarak mahkumiyet hükmü kurulamayacağı ve bu gerekçeyle sanığın beraatine karar verilmesi gerekirken, dosya kapsamına uygun olmayan gerekçeyle beraat kararı verilmesi sonuca etkili görülmediğinden, katılan ... İdaresi vekilinin temyiz itirazlarının reddiyle sonucu itibariyle doğru olan hükmün ONANMASINA, 15/06/2021 tarihinde oy birliğiyle karar verildi.
