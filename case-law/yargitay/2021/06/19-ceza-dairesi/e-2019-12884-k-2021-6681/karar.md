@@ -1,0 +1,17 @@
+19. Ceza Dairesi 2019/12884 E. , 2021/6681 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak,
+1-Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanunun 62.maddesi ile değiştirilen 5607 sayılı Kanunun 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nin 7. maddesi ve 7242 sayılı Kanunun 63. maddesi ile 5607 sayılı Kanuna eklenen geçici 12. maddenin 2. fıkrası mucibince ilgili hükümlerin uygulanma koşullarının bulunup bulunmadığı araştırılarak sonucuna göre sanığın hukuki durumunun yerel mahkemece yeniden değerlendirilmesi zorunluluğu,
+2-UYAP ortamında yapılan araştırmada, sanık hakkında temyiz davasına konu olan (aynı) suçtan açılan başka kamu davalarında, Van 1. Asliye Ceza Mahkemesince 2014/32 E. 2014/685 K. sayılı ve Batman 1. Asliye Ceza Mahkemesince 2013/921 E. 2014/958 K. sayılı “mahkumiyet” hükümleri verildiğinin tespit edilmesi karşısında;
+Yerel mahkemece; UYAP kayıtları taranarak, sanık hakkında aynı suçtan açılmış başkaca ceza davası dosyalarının bulunup bulunmadığı da tespit edilip hukuki kesintinin iddianamenin düzenlenmesiyle gerçekleşeceği gözetilmek suretiyle bu dosyalar arasında TCK'nin 43/1. maddesinin uygulanması gerekip gerekmediğinin tartışılması ve ulaşılacak sonuca göre yargılama süreçlerinin akıbeti ile sanığın hukuki durumunun tayin ve takdir edilmesi zorunluluğu,
+3-Sanığın sevk ve idaresi altında bulunan otomobil cinsideki araçta, arama emrine istinaden yapılan aramada, 800 karton gümrük kaçağı sigara ele geçirilmesi şeklinde gerçekleşen olayda;
+Taşıma kapasitesine göre kaçak eşyanın, miktar ve hacim bakımından aracın ağırlıklı bölümünü oluşturduğu gibi aracın bilinen değeri ile suça konu sigaraların değeri mukayese edildiğinde aracın müsadere edilmesinin hakkaniyete aykırı sonuçlar doğurmayacağının anlaşılması, sanık suça konu aracı emaneten aldığını beyan etmiş ise de Uyap ortamında yapılan araştırmada, sanığın mahkumiyetine karar verilen Van 1. Asliye Ceza Mahkemesinin 2014/32 E. ve 2014/685 K. ve 12.11.2014 tarihli sigara kaçakçılığı suçunda aynı aracın kullanılmış olması, bahsi geçen dava dosyasında, malen sorumlunun aracın gerçek sahibinin sanık ... olduğunu beyan etmesi karşısında fiilen sanığa ait aracın müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+4-Suç tarihi itibarıyla suçtan doğrudan doğruya zarar görmeyen ve katılma hakkı bulunmayan Tütün ve Alkol Piyasası Düzenleme Kurumu'nun davaya katılan olarak kabul edilip lehine vekalet ücretine hükmedilmesi,
+Bozmayı gerektirmiş, sanığın ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 15/06/2021 tarihinde oy birliğiyle karar verildi.
