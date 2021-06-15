@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/195 E. , 2021/2810 K.
+
+"İçtihat Metni"KARAR
+
+5607 sayılı Yasaya muhalefet suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Kocaeli 1. Asliye Ceza Mahkemesiyle İstanbul Anadolu 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ... ve suç yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Kocaeli 1. Asliye Ceza Mahkemesinin 2020/357 Esas sayılı davası ile İstanbul Anadolu 1. Asliye Ceza Mahkemesinin 2015/194 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Kocaeli 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, Kocaeli 1. Asliye Ceza Mahkemesinin 31/03/2021 gün ve 2020/357 E. 2021/345 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 15/06/2021 tarihinde oy birliğiyle karar verildi.
