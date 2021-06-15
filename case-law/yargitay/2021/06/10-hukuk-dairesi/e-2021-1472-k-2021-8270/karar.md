@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2021/1472 E. , 2021/8270 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+İş kazası nedeniyle sürekli iş göremezliğe uğrayan sigortalının maddi ve manevi zararının tazmini davasının yapılan yargılaması sonunda; (kapatılan) 21. Hukuk Dairesinin bozma kararına uyularak ilâmda yazılı nedenlerle davanın kısmen kabul ve kısmen reddine ilişkin hükmün süresi içinde temyizen incelenmesi davalılardan ... Sanayi ve Ticaret A.Ş avukatınca istenilmesi ve duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 01/06/2021 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü duruşmalı temyiz eden davalı adına Av. ... geldi. Davacı ve diğer davalı adına gelen olmadı. Duruşmaya başlanarak, hazır bulunan avukatın sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına temyiz kapsam ve nedenlerine göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalılardan ... San. ve Tic. A.Ş'den alınmasına, 15/06/2021gününde oybirliğiyle karar verildi. Başkan
