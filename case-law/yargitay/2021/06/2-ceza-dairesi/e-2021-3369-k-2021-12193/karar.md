@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2021/3369 E. , 2021/12193 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında 15/07/2010 tarih, 2010/71 Esas - 2010/554 Karar sayılı ilamı ile konut dokunulmazlığının ihlali suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın kesinleştiği 02/12/2010 tarihinden itibaren 5 yıllık denetim süresi içerisinde 12/08/2014 tarihinde işlediği kasıtlı suç nedeniyle ihbarda bulunulan İnegöl 2. Asliye Ceza Mahkemesi'nin 23/11/2015 tarihinde kesinleşen 2015/161 Esas - 2015/437 Karar sayılı mahkumiyetine konu suçun 5237 sayılı TCK'nın 165/1. maddesinde tanımlanan suç eşyasının satın alınması veya kabul edilmesi suçuna ait olduğu ve 24.10.2019 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun'un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile uzlaşma kapsamına alındığının anlaşıldığı, ancak sanığın UYAP'tan alınan adli sicil kaydına göre, 5 yıllık denetim süresi içinde 10/01/2013 tarihinde TCK’nın 86/2,3-e. maddesi kapsamında olan suçtan Bursa 1. Ağır Ceza Mahkemesi tarafından verilen 2013/282 Esas, 2014/565 Karar sayılı mahkumiyet kararının 11/12/2017 tarihinde kesinleştiği ve bu şekilde hükmün açıklanması koşullarının oluştuğu belirlenerek yapılan incelemede;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının 15/04/2020 gün ve 31100 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 15/06/2021 gününde oy birliğiyle karar verildi.
