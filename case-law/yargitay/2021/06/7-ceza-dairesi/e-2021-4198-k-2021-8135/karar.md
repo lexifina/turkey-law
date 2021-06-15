@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2021/4198 E. , 2021/8135 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Tüm dosya kapsamının incelenmesinde ihbar üzerine mahkemeden alınan arama kararı ile kargo fişinde alıcısı sanık ... olarak gözüken 7 ile adlandırılan koli içerisinde toplam 131 karton gümrük kaçağı sigaraların ele geçirildiği olayda sigaraların alıcıya henüz teslim edilmeden kargo aracında yakalandığı da gözetildiğinde sanık ... savunmalarında özetle, ele geçirilen sigaraların alıcısı olmadığını göndericiyi tanımadığını beyan etmesi karşısında, suça konu kargo gönderisine ait kargo kabul belgelerini düzenleyen kargo görevlisi tespit edilip dinlenilerek söz konusu kargo paketini kimin yolladığı sorulup teşhis yaptırılması ve kargo paketine ait kargo kabul belgeleri dosyaya celp edilip, imza bulunması halinde, sanıkla imza mukayesesi yaptırılması ve sonucuna göre sanığın hukuki durumunun tayin, takdir ve tespiti gerektiği gözetilmeden eksik inceleme ve araştırmayla yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 15/06/2021 tarihinde oy birliğiyle karar verildi.
