@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2020/11927 E. , 2021/8293 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, iş kazasından kaynaklanan maddi ve manevi tazminat istemlerine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı davalı Türkiye Kömür İşletmleri Kurumu Genel Müdürlüğü vekili tarafından istinaf yoluna başvurulması üzerine, İzmir Bölge Adliye Mahkemesi 7. Hukuk Dairesince başvurunun esastan reddine dair verilen kararın temyizen incelenmesi neticesinde ilk derece mahkemesi kararının Yargıtay (Kapatılan) 21. Hukuk Dairesince bozulması üzerine bozmaya uyularak yeniden yapılan yargılama neticesinde ilk derece mahkemesince davanın kısmen kabulüne karar verilmiştir.
+İlk derece mahkemesince verilen kararın, davalı Türkiye Kömür İşletmleri Kurumu Genel Müdürlüğü vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davalı ... vekilinin mahkeme kararını 27/10/2020 tarihinde temyiz ettiği, aynı davalının vekilinin 07/12/2020 e-imza tarihli dilekçe ile bu kez temyizden feragat ettiklerini bildirdiği, vekaletnamede buna ilişkin özel yetki bulunmuyor ise de dilekçe ekinde ... Yönetim Kurulu’nun temyiz incelemesine konu eldeki dosya bakımından temyiz imcelemesinden vazgeçilmesine dair 20/11/2020 tarihli kararını ibraz ettiği gözetilerek, davalı ... vekilinin temyiz dilekçesinin vaki feragati nedeniyle REDDİNE, temyiz harcının istek halinde davalı Türkiye Kömür İşletmeleri Kurumu Genel Müdürlüğüne iadesine, 15.06.2021 gününde oybirliğiyle karar verildi
