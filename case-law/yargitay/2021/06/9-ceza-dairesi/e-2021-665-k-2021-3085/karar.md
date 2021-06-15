@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2021/665 E. , 2021/3085 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar müdafiin temyiz isteminin vekalet ücretine hasren olduğu gözetilerek yapılan incelemede;
+Gerekçeli karar başlığında suç tarihinin 2013 yerine 2008 olarak gösterilmesi mahallinde düzeltilebilir yazım hatası kabul edilmiş, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazları da yerinde görülmemiştir. ancak;
+Avukatlık Asgari Ücret Tarifesinin 13/5. maddesinde yer alan "Beraat eden ve kendisini vekil ile temsil ettiren sanık yararına Hazine aleyhine maktu avukatlık ücretine hükmedilir." biçimindeki düzenleme nazara alınarak, kendisini vekille temsil ettiren ve beraatlerine karar verilen sanıklar yararına vekalet ücretine hükmedilmesi gerekirken, bu hususun hüküm fıkrasında açık şekilde gösterilmemesi,
+Kanuna aykırı, sanıklar müdafii ile katılan Bakanlık vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Yasa'nın 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan vekalet ücretine ilişkin hüküm fıkrasının "Kendilerini tek vekil ile temsil ettiren ve beraatlerine karar verilen sanıklar için karar tarihindeki Avukatlık Asgari Ücret Tarifesinin 13/5. maddesi uyarınca takdir edilen 3.400,00 TL maktu vekalet ücretinin Hazineden alınarak sanıklara verilmesine," şeklinde değiştirilmesi suretiyle hükümlerin DÜZELTİLEREK ONANMASINA, 15/06/2021 tarihinde oy birliğiyle karar verildi.
