@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/11646 E. , 2021/4912 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 223/2-e maddesi gereğince beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:,
+1.Türkiye Cumhuriyeti Anayasasının 141 ve 5271 sayılı CMK’nın 34. maddeleri uyarınca bütün mahkeme kararlarının, karşı oy da dahil olmak üzere gerekçeli olarak yazılması zorunludur. Gerekçe, hükmün dayanaklarının, akla, hukuka ve dosya içeriğine uygun açıklamasıdır. Ceza Muhakemesi Kanununun 230/2. maddesinde aynı kanunun 223. maddenin ikinci fıkrasında belirtilen hallerden hangisine dayanıldığının delilleri ile birlikte gösterilmesi gerektiği, 232/6. maddesinde ise mahkeme tarafından verilen kararın ne olduğunun, uygulanan kanun maddelerinin, kanun yollarına başvurma ve tazminat isteme olanağının bulunup bulunmadığının, başvuru olanağı varsa süresi ve merciinin tereddüde yer vermeyecek şekilde açıkça gösterilmesinin zorunlu olduğu belirtilmiştir. Yasal, yeterli ve geçerli bir gerekçeye dayanılmadan karar verilmesi, yasa koyucunun amacına uygun düşmeyeceği gibi, uygulamada da keyfiliğe yol açacaktır. Bu itibarla keyfiliği önlemek, tarafları tatmin etmek, sağlıklı bir denetime olanak sağlamak bakımından, hükmün gerekçeli olmasında zorunluluk bulunmaktadır. Hükmün gerekçeyi ihtiva etmemesi ise 1412 sayılı CMUK'un 308/7 ve 5271 sayılı CMK’nın 289/1-g bendi uyarınca hukuka kesin aykırılık halini oluşturacaktır. İncelenen dosya kapsamına göre; sanık hakkında kurulan beraat hükmünün dayanakları ve dosya kapsamındaki deliller irdelenmeksizin, delil tartışılması içermeyen yanlızca dosyadaki taraf beyanları yazılmak suretiyle gerekçesiz olarak yazılı şekilde hükmün kurulması,
+Kabule göre de;
+2.Gaziosmanpaşa 2. Asliye Ceza Mahkemesinin 13.10.2015 tarihli, 2014/180 esas, 2015/525 karar sayılı gerekçeli kararında iddia başlıklı bölümünde yargılama konusu ile ilgisi bulunmayan iddianamenin yer alması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak sair yönler incelenmeksizin BOZULMASINA, 15.06.2021 tarihinde oybirliğiyle karar verildi.
