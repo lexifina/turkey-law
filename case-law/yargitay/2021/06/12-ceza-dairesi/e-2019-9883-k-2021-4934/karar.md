@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/9883 E. , 2021/4934 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 74/1, TCK’nın 43, 62/1, 53/1. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Mahkemece, Dairemizin 11/05/2017 tarih, 2015/12870 Esas, 2017/3820 Karar sayılı bozma ilamına uyularak yapılan yargılama kapsamında, sanığın, temyiz dışı sanıklar ...ve ... ile fikir ve eylem birliği içerisinde hareket ederek, kültür varlıkları bulmak amacıyla, ...Köşkü bahçe duvarı önündeki boş arsada yaklaşık 1.5 metre derinliğinde çukur açmak suretiyle izinsiz kazı yaptığı, savunmasına göre, 2011 yılbaşı gecesi bir müddet kazı yaptıktan sonra vazgeçip çukuru kapattıkları, birkaç gün sonra tekrar fikrini değiştirerek arkadaşlarına “bir daha kazalım” deyip kazı fiilini sürdürdükleri, böylece atılı suçun değişik zamanlarda birden fazla kez zincirleme şekilde işlendiği sabit olup, Dairemizin 15/01/2015 tarih, 2014/4130 Esas, 2015/454 Karar sayılı bozma ilamında, sanık hakkında tayin edilen temel cezada anılan gerekçe ile TCK’nın 43/1. maddesi gereğince artırım yapılması gerektiği hususuna değinildiği, mahkemece de bu yönde uygulama yapıldığı anlaşılmakla;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, kararın usul ve yasaya aykırı olduğuna, sanığın bir kez kazı yaptığına, zincirleme suç hükümlerine ilişkin yeniden gerekçe yazılması gerektiğine gerektiğine ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 15/06/2021 tarihinde oybirliği ile karar verildi.
