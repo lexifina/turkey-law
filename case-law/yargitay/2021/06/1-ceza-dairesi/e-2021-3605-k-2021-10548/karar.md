@@ -1,0 +1,17 @@
+1. Ceza Dairesi 2021/3605 E. , 2021/10548 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+KATILANLAR : Aile ve Sosyal Hizmetler Bakanlığı, ...
+SUÇLAR : Kasten yaralama
+HÜKÜM :a) Sanığın 11/04/2015 tarihli kasten yaralama suçundan beraatine, 09/04/2015 tarihli kasten yaralama suçundan mahkumiyete ilişkin; Gaziosmanpaşa 13. Asliye Ceza Mahkemesinin 11/09/2017 tarih 2015/979 Esas ve 2017/110 Karar sayılı kararı
+b) İstinaf başvurusunun kabulü ile yeniden hüküm kurulması suretiyle sanığın 11/04/2015 ve 09/04/2015 tarihli kasten yaralama suçlarından mahkumiyetine dair; İstanbul Bölge Adliye Mahkemesi 12. Ceza Dairesinin 19/06/2019 tarih ve 2018/422 Esas - 2019/2626 Karar sayılı kararı
+
+İstanbul Bölge Adliye Mahkemesi 12. Ceza Dairesinin 19/06/2019 tarih ve 2018/422 Esas - 2019/2626 Karar sayılı kararının sanık, katılan ... vekili ve katılan kurum vekili tarafından CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında 09/04/2015 tarihli kasten yaralama suçundan verilen karara ilişkin yapılan temyiz incelemesinde;
+Sanık hakkında basit yaralama suçundan, verilen kararın türü gözetildiğinde, 28.02.2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun ile yeniden düzenlenen 5271 sayılı CMK'nin 286/2-d maddesi uyarınca, ilk defa bölge adliye mahkemesince verilen ve 272. maddenin üçüncü fıkrası kapsamı dışında kalan mahkumiyet kararları hariç olmak üzere, ilk derece mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dahil) hapis cezasını gerektiren suçlar ve bunlara bağlı adli para cezalarına ilişkin her türlü bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanığın, katılan ... vekilinin ve katılan kurum vekilinin temyiz isteminin 5271 sayılı CMK'nin 298.maddesi uyarınca REDDİNE,
+2) Sanık hakkında 11/04/2015 tarihli kasten yaralama suçundan verilen karara ilişkin yapılan temyiz incelemesinde;
+İlk derece mahkemesince sanığın basit kasten yaralama suçundan beraatine, İstanbul Bölge Adliye Mahkemesi 12. Ceza tarafından ise sanığın mahkumiyetine karar verildiği, sanık hakkında basit kasten yaralama suçundan verilen kararın türü ve karar tarihi gözetildiğinde, 28.02.2019 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 7165 sayılı Kanun ile yeniden düzenlenen 5271 sayılı CMK'nin 286/2-d maddesi uyarınca, ilk defa bölge adliye mahkemesince mahkumiyet kararı verildiğinden, kararın temyiz kanun yoluna tabi olduğu belirlenerek yapılan incelemede;
+İstanbul Bölge Adliye Mahkemesi 12. Ceza Dairesinin 19/06/2019 tarih ve 2018/422 Esas - 2019/2626 Karar sayılı kararı “istinaf başvurusunun kabul edilerek yeniden hüküm kurulmak suretiyle sanığın mahkumiyetine” dair hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanığın, katılan ... vekilinin ve katılan kurum vekilinin yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Gaziosmanpaşa 13. Asliye Ceza Mahkemesine, kararın bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 12. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.06.2021 gününde oy birliğiyle karar verildi.
