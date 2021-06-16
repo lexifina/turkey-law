@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2021/4515 E. , 2021/6565 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçiler tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Temyiz incelemesinin duruşmalı yapılmasına işin ivediliği ve niteliği nedeniyle 5311 Sayılı Kanunla değişik İİK'nin 366. maddesi hükmü uygun bulunmadığından bu yöndeki isteğin oybirliği ile reddine karar verildikten sonra işin esası incelendi:
+Sair temyiz itirazları yerinde değil ise de;
+Şikayetçi borçlular tarafından, 6183 sayılı Yasa’ya göre yapılan ihalenin feshi istemi ile icra mahkemesine başvurulduğu, yapılan yargılama sonunda mahkemece şikayetin reddine ve % 10 para cezasına hükmedildiği anlaşılmaktadır.
+Mahkemece, ihalenin feshi isteminin, 6183 sayılı Yasa hükümleri kapsamında incelenerek reddedilmesi yerinde ise de, bu yasada düzenlenmeyen ve İİK'nun 134/2. maddesine yapılmış bir atıf da olmadığından bu davada uygulama yeri bulunmayan İİK'nun 134/2.maddesine dayanılarak, şikayetçilerin ihale bedelinin % 10'u oranında para cezası ile cezalandırılmasına karar verilmesi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekir ise de; anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ :Şikayetçilerin temyiz itirazlarının kısmen kabulü ile ... 13. İcra Hukuk Mahkemesi'nin 24.11.2020 tarih ve 2019/453 E. - 2020/631 K. sayılı kararının hüküm bölümünün para cezası ile ilgili “1” nolu bendinin karar metninden tamamen çıkartılmasına, kararın düzeltilmiş bu şekliyle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370/2. maddesi uyarınca ONANMASINA, karar düzelterek onandığından harç alınmasına yer olmadığına, dosyanın İlk Derece Mahkemesine gönderilmesine, 16/06/2021 gününde oy birliğiyle karar verildi.
