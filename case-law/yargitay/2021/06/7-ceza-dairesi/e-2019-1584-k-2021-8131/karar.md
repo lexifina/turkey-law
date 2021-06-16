@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2019/1584 E. , 2021/8131 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Gümrük İdaresi vekilinin temyiz talebinin incelenmesinde;
+Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen ve katılan sıfatı alması mümkün olmayan Gümrük İdaresi'nin, hükmü temyiz etme hakkı da bulunmadığından, Gümrük İdaresi vekilinin temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK'nun 317. maddesi uyarınca REDDİNE,
+II) Sanık ... müdafiinin temyiz talebinin incelenmesinde;
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Yasaya muhalefet suçunu oluşturup, bu suçtan doğrudan zarar gören kurumun ise TAPDK olduğu, bu anlamda hükmün açıklanmasının geri bırakılmasına ilişkin 20.01.2012 tarih, 2010/670 Esas ve 2012/14 Karar sayılı hükme yönelik anılan kurumun itiraz hakkının bulunduğu gözetilerek, yargılamaya katılma hakkı bulunan kurum olan TAPDK'na hükmün açıklanmasının geri bırakılmasına ilişkin mahkemenin bahse konu kararının tebliğ edilmemesi nedeniyle henüz kesinleşmediği cihetle, sanık hakkındaki dava zamanaşımının durmadığı gözetilerek;
+Suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nun 66. maddesinin 1. fıkrasının (e) bendine göre suç için asli dava zamanaşımı süresinin 8 yıl olduğu, zamanaşımını kesen en son işlem olan sanığın savunmasının alındığı 23.09.2011 tarihinden itibaren 8 yıllık asli dava zamanaşımının temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanık hakkındaki davanın zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, ele geçen kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4.
+maddesi gereğince MÜSADERESİNE, suçta kullanılan 27 PU 486 plaka sayılı nakil aracının üzerindeki şerh kaldırılarak sahibine İADESİNE, 16/06 /2021 tarihinde oy birliğiyle karar verildi.
