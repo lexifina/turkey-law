@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/6173 E. , 2021/5121 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 16. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada İstanbul 8. Asliye Ticaret Mahkemesi’nce verilen 08.05.2017 tarih ve 2014/1277 E. - 2017/351 K. sayılı kararın davalı Bilgi İşlem Büro Makinaları İnş. Tur. Tic. Ltd. Şti. vekili tarafından istinaf edilmesi üzerine, istinaf isteminin kısmen kabulüne dair İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi’nce verilen 11.06.2020 tarih ve 2017/4564 E. - 2020/1062 K. sayılı kararın Yargıtayca incelenmesi davalı Bilgi İşlem Büro Makinaları İnş. Tur. Tic. Ltd. Şti. vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemece verilen karar aleyhinde hüküm kurulan davalılar Bilgi İşlem Büro Makinaları İnş.Tur.Tic. Ltd. Şti. ile ... vekili olarak Av. ... tarafından temyiz edilmiş ise de, adı geçen davalılardan ... tarafından Av. ...’ya verilmiş bir vekaletnamenin dosyada bulunmadığı anlaşılmaktadır. Mahkemece, davalı ... tarafından Av. ...’ya vekaletname verilmiş ise eklenmesi, vekaletin bulunmaması halinde adı geçen davalının Av. ...’ya vekaletname verip vermeyeceği ve 27.06.2020 tarihli adına verilen temyiz dilekçesine karşı diyeceklerinin davalı ...’ye sorulduktan sonra her halükarda temyiz incelemesi için Dairemiz'e gönderilmek üzere dosyanın mahalli mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, anılan eksikliğin ikmali için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 16/06/2021 tarihinde oybirliğiyle karar verildi.
