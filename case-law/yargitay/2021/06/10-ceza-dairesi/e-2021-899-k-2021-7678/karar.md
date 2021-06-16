@@ -1,0 +1,13 @@
+10. Ceza Dairesi 2021/899 E. , 2021/7678 K.
+
+"İçtihat Metni"Mahkeme : ESPİYE 1. Asliye Ceza Mahkemesi
+Suç : Sağlık için tehlikeli madde temin etme
+Hüküm : Beraat
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Çocuğun ve sanığın soruşturma ve kovuşturma aşamasındaki beyanlarından, sanığın çocuğa alkollü içki temin etme eyleminin sabit olduğu ve çocuğun alkollü olduğu raporla tespit edildiğinden, hüküm tarihinden önce 11/06/2013 tarihinde yürürlüğe giren 4250 sayılı İspirto ve İspirtolu İçkiler İnhisarı Kanununun 6487 sayılı Kanunla değiştirilen 6. maddesinin 3. fıkrası yollamasıyla 7. maddesinin 2. fıkrasına göre, 18 yaşını doldurmamış kişilere alkollü içki satılması veya sunulması sonucunda;
+a) Çocuğun sağlığının tehlikeye sokulması halinde, 4250 sayılı Kanunun 7. maddesinin 1. fıkrasının (b) bendindeki idari para cezası ile birlikte, ayrıca 5237 sayılı TCK'nın 194. maddesinde öngörülen cezaya hükmolunması,
+b) Çocuğun sağlığının tehlikeye sokulmaması halinde ise 4250 sayılı Kanunun 7. maddesinin 1. fıkrasının (b) bendi gereğince münhasıran idari para cezası verilmesi,
+Gerektiğinden, sanığın hukuki durumunun buna göre tayin ve takdirinin yerine eksik araştırma ile hüküm kurulması,
+Yasaya aykırı, Cumhuriyet savcılarının temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, 16.06.2021 tarihinde oy birliği ile karar verildi.
