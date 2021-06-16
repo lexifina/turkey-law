@@ -1,0 +1,20 @@
+4. Hukuk Dairesi 2021/2937 E. , 2021/3132 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının yapılan yargılaması sonunda; İtiraz Hakem Heyetince verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili; davalı ... şirketine sigortalı araç ile davacının yolcu olarak bulunduğu aracın karıştığı kazada davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 6.000,00 TL tazminatın davalıdan tahsilini talep etmiştir. Yargılama sırasında 26.02.2020 tarihli dilekçe ile talebini 58.773,90 TL'ye yükseltmiştir.
+Davalı vekili, başvurunun reddini savunmuştur.
+Sigorta Uyuşmalık Hakem Heyeti tarafından, iddia, savunma, yapılan yargılama ve toplanan delillere göre; başvuru sahibinin talebinin kabulüne 55.166,88 TL sürekli iş göremezlik, 3.607,02 TL geçici iş göremezlik toplamı 58.773,90 TL tazminatın 24.10.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline
+karar verilmiş; karara davalı vekili tarafından itiraz edilmiştir.
+Sigorta İtiraz Hakem Heyeti tarafından uyuşmazlık hakem heyetince verilen karara davalı vekilinin yapmış olduğu itirazın reddine
+dair karar, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle tazminat istemine ilişkindir.
+Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir. Söz konusu belirlemenin ise Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşların çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikayetler dikkate alınarak oluşturulacak uzman doktor heyetinden, haksız fiilin gerçekleştiği tarihte yürürlükte olan mevzuat hükümleri dikkate alınarak yapılması gerekmektedir.
+Maluliyete ilişkin alınacak raporların 11.10.2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğüne, 11.10.2008 tarihi ile 01.09.2013 tarihleri arasında Çalışma Gücü Ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliğine, 01.09.2013 tarihinden sonra Maluliyet Tespiti İşlemleri Yönetmelik, 01.06.2015 tarihinden sonra da Özürlülük Ölçütü Sınıflandırması Ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmeliğine uygun olarak düzenlenmesi gerekir.
+06.06.2018 kaza tarihi itibari ile Özürlülük Ölçütü Sınıflandırması Ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik yürürlükte olup hükme esas alınan Sütçü İmam Üniversitesi adli tıp ana bilim dalından alınan raporun Özürlülük Ölçütü Sınıflandırması Ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik ve Erişkinler İçin Engellilik Değerlendirilmesi Hakkındaki Yönetmelik Hükümlerine göre hazırlandığı belirtilmiş olup hangi yönetmeliğin esas alındığı anlaşılamadığından rapor denetime elverişli değildir. O halde Tahkim Komisyonu tarafından yukarıda açıklanan ilkelere göre kaza tarihinde yürürlükte olan Özürlülük Ölçütü Sınıflandırması Ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmeliğe göre davacının maluliyet oranının belirlenmesi yönünde rapor alınması sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 16/06/2021 gününde oybirliğiyle karar verildi.
