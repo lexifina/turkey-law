@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2021/682 E. , 2021/7149 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık, resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılan şirketten aldığı mal karşılığında kendi adına açılmış bulunan çek hesabı nedeniyle temin etmiş olduğu 15/12/2009 tarihli ve 27.000 TL bedelli çeki başkasına imzalatarak kullandığı, hakkında karşılıksız çek keşide etme suçundan dolayı açılan davada, suça konu çek üzerindeki yazı ve imzaların kendisine ait olmadığına ilişkin rapora istinaden hakkında beraat kararı verildiği, ancak sanığın sözkonusu çeke ilişkin olarak aleyhine yürütülen icra takibinde imzaya itirazda bulunmadığı gibi borcu kabul ederek mal beyanında bulunduğu, bu şekilde üzerine atılı suçları işlediği iddia olunan olayda; suça konu çekte ilk cirosu bulunan ...’a ait imzanın gerçek olmadığı anlaşılarak hakkında takipsizlik kararı verilmiş ise de çekteki diğer cirantalar ..., ... ve ... Tur. Petrol Ürünleri Elektrik Plastik San Tic. İhr. Ltd. Şti. yetkililerinin de dinlenerek şikayete konu çeki kimden hangi ilişkiye dayanarak aldıkları varsa buna dair fatura, makbuz ve yazılı diğer delillerin de temin edilerek hangi ilişkiye dayanarak sorulmadan yazılı şekilde eksik inceleme ile hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenle 5320 sayılı Kanun’un 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 16/06/2021 tarihinde oybirliğiyle karar verildi.
