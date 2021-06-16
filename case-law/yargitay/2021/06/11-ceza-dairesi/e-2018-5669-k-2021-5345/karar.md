@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2018/5669 E. , 2021/5345 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Düşme
+
+5271 sayılı CMK'nin 231/8-son cümlesi uyarınca, 30.10.2005 olan suç tarihinden hükmün açıklanmasının geri bırakılması kararının kesinleştiği 26.07.2013 tarihine kadar bazı kesintilerle dava zamanaşımı süresinin işlediği, bu tarihten sonra denetim süresi içinde işlenen kasıtlı suçtan dolayı verilen ve 06.03.2018 tarihinde kesinleşen mahkûmiyet hükmü nedeniyle ihbar üzerine dosyanın yeniden ele alındığı, böylelikle hükmün açıklanmasının geri bırakılması kararının kesinleştiği 26.07.2013 tarihinden itibaren, deneme süresi içinde işlenen ikinci suçun suç tarihi olan 31.07.2016 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede ;
+Bozmaya uyularak yapılan yargılamada; sanığa yüklenen “2005 takvim yılında sahte fatura düzenleme ” suçuna ilişkin dava zamanaşımının, 30.10.2005 olan suç tarihinden hüküm tarihine kadar dolmadığı gözetilmeden, kamu davasının zamanaşımı nedeniyle düşmesine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun„un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak, sanığa yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırına göre, 5237 sayılı Kanun'un 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından ve bu husus yeniden yargılama yapılmasını gerektirmediğinden, 1412 sayılı CMUK'nin 322. maddesinde öngörülen yetkiye dayanılarak, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi uyarınca DÜŞMESİNE, 16.06.2021 tarihinde oy birliğiyle karar verildi.
