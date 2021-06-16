@@ -1,0 +1,20 @@
+1. Ceza Dairesi 2020/3918 E. , 2021/10711 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+ÖLDÜRÜLEN : ...
+KATILANLAR : ..., ..., ..., ..., ...
+SUÇ : Eşe karşı kasten öldürme
+HÜKÜM :1) Sanığın, maktul eşini kasten öldürme suçundan; TCK'nin 82/1-d, 53, 58 maddeleri gereğince ağırlaştırılmış müebbet hapis cezasına mahkumiyetine dair; Fethiye Ağır Ceza Mahkemesinin 26/12/2019 tarih ve 2019/333 Esas - 2019/532 Karar sayılı kararı
+2) Adli emanette kayıtlı eşyalar yönünden istinaf başvurusunun düzeltilerek esastan reddine dair; ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 01/06/2020 tarih ve 2020/625 Esas - 2020/480 Karar sayılı kararı
+
+TÜRK MİLLETİ ADINA
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 01/06/2020 tarih ve 2020/625 Esas - 2020/480 Karar sayılı kararının, sanık müdafii tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Sanık hakkında hükmedilen hapis cezasının 5 yılın üzerinde olması nedeniyle bölge adliye mahkemesince verilen kararın temyize tabi olduğu belirlenerek yapılan incelemede;
+Sanık müdafiin duruşmalı inceleme isteminin 696 sayılı Kanun Hükmünde Kararnamenin 100. maddesi ve 7079 sayılı Kanunun 94. maddesi ile değişik 5271 sayılı CMK'nin 299. maddesi uyarınca reddiyle incelemenin dosya üzerinden yapılması uygun görülmekle;
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Toplanan deliller karar yerinde incelenip, sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin edilmiş, sanığın savunması inandırıcı gerekçelerle değerlendirilip reddedilmiş, kurulan hükümde düzeltilen husus dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiin; eksik inceleme ile karar verildiğine, sanık hakkında haksız tahrik ve takdiri indirim hükümlerinin uygulanması gerektiğine yönelen ve yerinde görülmeyen diğer temyiz sebeplerinin reddine ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas olduğu kabul edilen Fethiye 6. Asliye Ceza Mahkemesinin 23.11.2016 tarih ve 2016/351 Esas - 2016/846 Karar sayılı ilamıyla sanığın 5237 sayılı TCK'nin 184/1. maddesi gereğince "imar kirliliğine neden olma" suçundan cezalandırılmasına karar verildiği ancak; 18.05.2018 tarih ve 30425 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7143 sayılı Kanunun 16. maddesi ile 3194 sayılı İmar Kanununa ilave edilen geçici 16. maddeye göre sanığın ''31.10.2018 tarihine kadar başvurması ve madde kapsamında belirtilen şartları yerine getirmesi halinde 5237 sayılı TCK'nin 184/5. maddesinde belirtilen, 184/1. maddesinden mahkûm olunan ceza bütün sonuçlarıyla ortadan kalkar'' düzenlemesi gereğince, dosyanın yeniden ele alınarak söz konusu yasa değişikliği gereğince 05.02.2019 tarihli ek karar ile söz konusu davanın düşürülmesine karar verilmesi nedeniyle bu hükmün tekerrüre esas alınamayacağı ve sanığın tekerrüre esas olabilecek başka ilamının da bulunmadığı gözetilmeksizin, mükerrir kabul edilerek sanık hakkında hükmedilen hapis cezasının TCK'nin 58/6. maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Bozmayı gerektirdiğinden, sanık müdafiin bu yönüyle yerinde görülen temyiz sebebinin kabulü ile ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 01/06/2020 tarih ve 2020/625 Esas - 2020/480 Karar sayılı "istinaf başvurusunun düzeltilerek esastan reddine" dair hükmünün CMK'nin 302/2. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 5271 sayılı CMK'nin 303. maddesi gereğince, sanık hakkında TCK'nin 58/6. maddesi gereğince mükerrirlere özgü infaz rejiminin uygulanmasına ilişkin fıkranın hükümden çıkartılması suretiyle TEMYİZ İSTEMİNİN DÜZELTİLEREK ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Fethiye Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.06.2021 gününde oy birliğiyle karar verildi.
