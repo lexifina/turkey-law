@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/8987 E. , 2021/5369 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+Sanığın "2007, 2008 ve 2009 takvim yıllarında sahte fatura kullanma" suçunu işlediği iddiasıyla açılan kamu davasında; 2007 takvim yılı yönünden suç tarihinin "21/01/2008"; 2008 takvim yılı yönünden suç tarihinin "25/01/2009"; 2009 takvim yılı yönünden ise suça konu faturaların KDV indiriminde kullanılmış olmaları ve son faturanın “14.01.2009” tarihli olması nedeniyle, suç tarihinin “25.02.2009” tarihi olduğu belirlenerek yapılan incelemede;
+Her takvim yılı içinde düzenlenen faturaların ayrı suçları oluşturduğu ve sanık hakkında 2007, 2008 ve 2009 takvim yıllarında sahte fatura kullanmak suçlarından dava açıldığı halde eylemin temadi eden tek suç oluşturduğunun kabulü ile tek bir mahkumiyet hükmü kurulması yasaya aykırı ise de; sanığa yüklenen "2007, 2008 ve 2009 takvim yıllarında sahte fatura kullanma" suçunun Kanun’daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi gereğince DÜŞMESİNE, 16.06.2021 tarihinde oy birliğiyle karar verildi.
