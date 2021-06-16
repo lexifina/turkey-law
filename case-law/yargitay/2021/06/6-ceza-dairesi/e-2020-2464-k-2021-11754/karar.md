@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2020/2464 E. , 2021/11754 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Nitelikli yağma, kişiyi hürriyetinden yoksun bırakma, konut dokunulmazlığını ihlal
+HÜKÜMLER : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ... hakkında katılan ...’ye yönelik nitelikli yağma, kişiyi hürriyetinden yoksun bırakma ve konut dokunulmazlığını ihlal suçlarından verilen beraat kararlarının temyiz incelemesinde;
+1- Katılan ...’nin aşamalarda alınan beyanlarında, olay günü 14.00 sıralarında çocuğuna bez almak için evden dışarı çıktığını, bu sırada sokak üzerinde kirli sakallı, yüz siması zayıf, 1.50-1.60 boylarında 20-22 yaşlarında kıvırcık saçlı bir erkek şahsın kendisini takip ettiğini ve tedirgin olduğunu, alışverişini yaptıktan sonra evine girdiği sırada daire giriş kapısı önüne bıraktığı poşetleri almak için yöneldiğinde, kendisini takip eden şahıs ve yanındaki kişinin birlikte içeri girdiklerini, boğazını kablolarla sıkıp bayılttıktan sonra evi dağıtarak yüzüğünü de alıp gittiklerini beyan ettiği olayda;
+Katılanın, soruşturma ve kovuşturma aşamasında alınan istikrarlı beyanları, 28.12.2012 tarihli 267 fotoğraf içerisinden sanığı teşhis ettiğine ilişkin fotoğraf teşhis tutanağı, 20.02.2013 tarihli müdafii huzurunda 6 kişi arasında yapılan canlı teşhis tutanağı ve yine 28.01.2014 tarihli duruşmada da kendisine bizzat gösterilen sanığı tereddütsüz ve kesin olarak teşhis ettiğine ilişkin beyanı, katılanın anlatımını destekleyen adli tıp raporu, 27.12.2012 tarihli olay yeri inceleme raporu, katılanla aynı binada ikamet eden tanık ...’ın beyanları, facebook üzerinden yapılan görüşme içerikleri bir bütün halinde değerlendirildiğinde, sanığın kişiyi hürriyetinden yoksun bırakma ve silahla, birden fazla kişi ile birlikte ve konutta yağma suçlarından mahkumiyet kararı verilmesi gerekirken yazılı şekilde beraat kararı verilmesi,
+2- Sanığın yağma eylemini konutta gerçekleştirdiğinin anlaşılması karşısında, konut dokunulmazlığını ihlal etme suçunun yağma suçunun unsuru olduğu, bu suçun içinde eridiği anlaşıldığından bu hususta hüküm kurulmasına yer olmadığı kararı verilmesi gerekirken yazılı şekilde beraat hükmü kurulması,
+Bozmayı gerektirmiş, katılan ... vekilinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye kısmen uygun olarak BOZULMASINA, 16/06/2021 tarihinde oy birliğiyle karar verildi.
