@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/7828 E. , 2021/5373 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığında sıfatı "müşteki" olarak yanlış yazılan ... Muhakemat Müdürlüğü‘nün sıfatının ''Katılan'' olarak mahallinde düzeltilmesi mümkün görülmüştür.
+A-Sanık ... hakkında “defter ve belgeleri gizleme” suçundan verilen mahkûmiyet hükmüne yönelik sanık müdafinin temyiz taleplerinin incelenmesinde;
+Defter ve belgeleri gizleme suçunda, suç tarihinin ibraz için verilen yasal sürenin bitimini izleyen tarih olduğu istem yazısının 12.01.2010 tarihinde tebliğ edildiği, dikkate alındığında, gerekçeli karar başlığına "2005,2006" şeklinde hatalı yazılan suç tarihinin "28.01.2010" olarak mahallinde düzeltilmesi ile 5237 sayılı TCK‟nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde bir isabetsizlik bulunmadığı anlaşılmış, sanık müdafinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+B-Sanıklar ... ve ... hakkında “2005 ve 2006 takvim yıllarında sahte fatura düzenleme” suçlarından verilen mahkûmiyet hükümlerine yönelik sanık ... ve sanık ... müdafinin temyiz taleplerinin incelenmesinde:
+Sanıklara yüklenen “2005 ve 2006 takvim yıllarında sahte fatura düzenleme” suçlarının yasada gerektirdiği cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabulle 31.12.2005 ve 31.12.2006 olan suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış; sanık ... müdafinin ve sanık ...‘nın temyiz talepleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükümlerin BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak, sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 16.06.2021 tarihinde oy birliğiyle karar verildi.
