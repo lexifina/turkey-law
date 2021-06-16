@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2020/12827 E. , 2021/12468 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kaybolmuş veya hata sonucu ele geçmiş eşya üzerinde tasarruf
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Oluşa ve dosya içeriğine göre mahkemenin kabul ve değerlendirmesinde bir isabetsizlik bulunmadığından tebliğnamedeki atılı suçun oluşmadığına yönelik bozma düşüncesine iştirak edilmemiş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Suç tarihi itibari ile de uzlaşmaya tabi olan sanığın üzerine atılı kaybolmuş veya hata sonucu ele geçmiş eşya üzerinde tasarruf suçu ile ilgili olarak müştekiye uzlaşma teklif edilemediği anlaşılmakla; 5271 sayılı CMK'nın 253 ve 254. maddeleri uyarınca taraflara uzlaşma teklif edilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerektiğinin gözetilmemesi,
+2- 24.10.2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 17.10.2019 tarih ve 7188 sayılı Kanun’un 24. maddesi ile düzenlenen 5271 sayılı CMK'nın 251. maddesindeki "Basit Yargılama Usulü"nün uygulanmasıyla ilgili olarak, 7188 sayılı Kanun’un 31. maddesiyle 5271 sayılı CMK'na eklenen geçici 5/1-d maddesi ile "01.01.2020 tarihi itibariyle kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarda seri muhakeme usulü ile basit yargılama usulü uygulanmaz" şeklinde sınırlama getirilmiş ise de;
+Hükümden sonra, 19.08.2020 tarihli ve 31218 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 25.06.2020 tarihli ve 2020/16 Esas, 2020/33 Karar sayılı iptal kararı ile yukarıda anılan geçici madde 5/1-d'de yer alan "kovuşturma evresine geçilmiş" ibaresinin, bilahare 16.03.2021 tarihli ve 31425 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 14.01.2021 tarihli ve 2020/81 Esas, 2021/4 Karar sayılı iptal kararı ile de yukarıda anılan geçici madde 5/1-d’de yer alan “Hükme bağlanmış” ibaresinin aynı bentte yer alan, “Basit yargılama usulü” yönünden Anayasa’nın 38. maddesine aykırı olduğuna ve iptaline karar verilmiştir.
+CMK’nın 251/3. maddesinde “Basit yargılama usulü uygulanan dosyalarda sonuç ceza dörtte bir oranında indirilir” şeklindeki düzenleme gereği maddi ceza hukuku anlamında sanık lehine sonuç doğurmaya elverişli olması nedeniyle, temyize konu ve CMK’nın 251/1. maddesi kapsamına giren, TCK’nın 160. maddesinde düzenlenen kaybolmuş veya hata sonucu ele geçmiş eşya üzerinde tasarruf suçu yönünden, aynı Kanun’un 7. ve CMK’nın 251. maddeleri uyarınca yeniden değerlendirme yapılmasında zorunluluk bulunması,
+3- Kısa süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 53/4. maddesi uyarınca birinci fıkrada belirtilen hak yoksunluklarının uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 16/06/2021 gününde oybirliğiyle karar verildi.
