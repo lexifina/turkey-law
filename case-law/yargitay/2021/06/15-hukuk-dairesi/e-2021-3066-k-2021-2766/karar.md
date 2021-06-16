@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2021/3066 E. , 2021/2766 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki asıl davada tazminat, birleşen davada sözleşmenin teshis şerhinin terkini davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın asıl davada davalı ... yönünden reddine, davalı ... yönünden kabulüne, birleşen davanın kabulüne yönelik verilen hüküm asıl davada davacı ....vekili ile asıl ve birleşen davada davalı ... vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. 17.11.2020 gününde davacı vekili Av. ... ile davalı ... vekili Av. ... gelmiş diğer davalı taraftan gelen olmadı onların yokluğunda duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşmasında vekille temsil olunan taraflardan karşılıklı alınarak asıl davada davacı ...İnş San ve Tic. Ltd. Şti. ve asıl ve birleşen davalı ...'dan karşılıklı alınarak, bir diğerinden alınarak yek diğerine verilmesine, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine,16.06.2021 gününde oy birliğiyle karar verildi.
