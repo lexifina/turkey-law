@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2020/5026 E. , 2021/4978 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5271 sayılı CMK'nın 231/11. maddesi uyarınca hükmün açıklanması ile,
+TCK'nın 85/1, 62/1. maddelerine göre mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirle öldürme suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 85/1, 62. maddeleri gereğince 1 yıl 8 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair Burhaniye 1.Asliye Ceza Mahkemesinin 28.12.2010 tarih ve 2009/517 Esas, 2010/529 karar sayılı sayılı kararının 13.05.2011 tarihinde kesinleşmesine müteakip, sanığın denetim süresi içinde 14.11.2014 tarihinde TCK'nın 86/2 ve 86/3-a. maddesinde tanımlanan "Kasten Yaralama" suçunu işlediği ve Akyazı Asliye Ceza Mahkemesinin 21.04.2015 tarih ve 2014/956 Esas, 2015/195 Karar sayılı kararı ile bu suçtan sanığın mahkumiyetine karar verildiği, hükmün 21.04.2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün açıklanmasına dair kararı kapsayan dosya incelendi.
+Olay günü saat 17:00 sıralarında, sanığın sevk ve idaresindeki araç ile meskun mahalde, gündüz vakti, bölünmemiş iki yönlü asfalt kaplama yolda seyir halindeyken, olay mahalli kontrolsüz kavşağa geldiğinde, seyir yönüne göre yolun sağından karşıdan karşıya geçmek isteyen yaya ...na orta şerit üzerinde çarpması sonucu vefatına neden olduğu, sanığın kazanın meydana gelmesinde tali kusurlu olduğunun kabul ve tespit edildiği olayda; mahkemenin kabul ve takdirinde bir isabetsizlik görülmediğinden, tebliğnamedeki bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın kusur tespitine, tayin edilen cezanın paraya çevrilmemesine, kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 16/06/2021 tarihinde oybirliğiyle karar verildi.
