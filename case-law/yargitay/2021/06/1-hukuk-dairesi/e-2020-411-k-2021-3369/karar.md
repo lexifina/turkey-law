@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2020/411 E. , 2021/3369 K.
+
+"İçtihat Metni"MAHKEMESİ : ANTALYA BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+DAVA TÜRÜ :TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacılar, mirasbırakan ...’in maliki olduğu 202 parsel sayılı taşınmazı ikinci eşi davalıya mirasçılardan mal kaçırmak amaçlı ve muvazaalı olarak devrettiğini ileri sürerek tapu kaydının iptali ile miras payları oranında adlarına tesciline karar verilmesini istemişlerdir.
+Davalı, mirasbırakana baktığını, minnet duygusu ile taşınmazın devredildiğini, semenin mutlaka para olması gerekmediğini, mirasbırakanın bankada parası ve başka taşınmazları da olduğunu, mal kaçırma amacı bulunmadığını belirterek davanın reddini savunmuştur.
+İlk Derece Mahkemesince, iddianın ispatlanamadığı gerekçesiyle davanın reddine karar verilmiş, Antalya Bölge Adliye Mahkemesi 1. Hukuk Dairesince de davacıların istinaf başvurusunun esastan reddine karar verilmiştir.
+Karar, davacılar vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 17.06.2021 Perşembe günü saat 10.30 da daireye gelmeleri için taraf vekillerine tebligat yapıldığı halde gelmedikleri anlaşıldı, incelemenin dosya üzerinde yapılmasına, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra Tetkik Hakimi ...'nün raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü:
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle, kamu düzenini ilgilendirmeyen ve taraflarca yerine getirilmesi ilkesine tabi olan bir hususun mahalli bilirkişi beyanı ile kanıtlanması mümkün olmadığından, tarafların tanık listelerinde yer almayan kişilerin HMK'nın 25. maddesine aykırı şekilde mahalli bilirkişi olarak alınan beyanlarının hükme esas alınması da doğru değil ise de, davacı tarafın süresinde tanık ismi bildirmediği, davalı tanıklarının ise mirasbırakanın davacılarla arasında mal kaçırmayı gerektirecek bir husumetin bulunmadığını ifade ettikleri, muris muvazası iddiasının HMK 190. Maddesi ve TMK 6. maddesi gereğince kanıtlanamadığı gözetilerek yazılı şekilde karar verilmesi doğru olduğuna göre; davacıların yerinde bulunmayan temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 14.90 TL. bakiye onama harcının temyiz eden davacılardan alınmasına, 17/06/2021 tarihinde oybirliğiyle karar verildi.
