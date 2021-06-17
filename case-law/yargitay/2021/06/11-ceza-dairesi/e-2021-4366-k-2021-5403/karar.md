@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/4366 E. , 2021/5403 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+1-2009, 2010 takvim yıllarında sahte fatura düzenleme suçlarından açılan kamu davasında, sanığın suçlamaları kabul etmeyerek sahte fatura düzenlemediğini, 2008 yılı Ağostos ayında askere gidip 2009 yılı Kasım ayında döndüğünü, evraklarının iş yerinde olduğunu, izne geldiğinde eve koyduğunu, sahte fatura düzenlemediğini, faturalardaki yazı ve imzaların kendisine ait olmadığını beyan etmesi karşısında; sahte fatura düzenleme suçunda suçun failinin herkes olabileceği, suçta ve cezada şahsilik prensibi gereği esas amacın suçun şeklî sorumlusu olan kanuni temsilcilerin değil, suçun ayrıntılarını bilen ve oluşumunda rolü olan failleri cezalandırmak olması nedeniyle bu suça iştirak edilmesinin mümkün olması da dikkate alınarak, sanığın 2009 ve 2010 takvim yıllarında sahte fatura düzenleme suçlarına iştirakinin değerlendirilebilmesi ile maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından;
+a) Sahte olarak düzenlendiği iddia olunan 2009 ve 2010 takvim yıllarına ait faturaların asıllarının, bu faturaları kullanan mükelleflerden veya bu mükelleflerin ve suça konu mükellefiyetin bağlı bulunduğu vergi dairesinden sorulmak suretiyle, getirtilip sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını söylemesi hâlinde; faturalardaki yazı ve imzalar ile yoklama fişleri, işe başlama ve matbaa teslim formu gibi belge ve bildirimlerindeki yazı ve imzaların sanığa ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+b) Suça konu faturaları kullanan şirket yetkilileri veya kişilerin CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak, tanık sıfatıyla dinlenmeleri; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak ve mükellefiyetin sanığa ait olduğu dikkate alınarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile hükümler kurulması,
+2-Kabule göre de; yargılama giderinin tahsili hususunda bir karar verilmemesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 17.06.2021 tarihinde oy birliğiyle karar verildi.
