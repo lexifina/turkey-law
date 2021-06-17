@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2020/5416 E. , 2021/9070 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 6830 sayılı Kanununun 17. maddesi uyarınca tescil davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi davacı idare ve davalı ... vd., ... vd., ... vekillerince verilen dilekçelerle istenilmiş; davalı ... vd. vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 17/06/2021 günü temyiz eden davacı idare ve davalı ... vd. vekillerinin yüzlerine karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden diğer davalıların yokluklarında duruşmaya başlanarak, sözlü açıklamalar da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, 6830 sayılı Kanununun 17. maddesi uyarınca tescil istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak davanın kabulüne karar verilmiş; hüküm, davacı idare vekili ile bir kısım davalılar vekillerince temyiz edilmiştir.
+Davacı idare vekilinin tüm, bir kısım davalılar vekillerinin aşağıdaki bent kapsamı dışında kalan sair temyiz itirazları yerinde değildir. Şöyle ki; Kamulaştırılan taşınmazın 17. maddeye göre kamulaştırmayı yapan idare adına tesciline karar verilebilmesi için kamulaştırma işleminin usulüne uygun olarak tebliğ edilmesi ile birlikte, takdir edilen kamulaştırma bedelinin ve varsa arttırılan bedelin tamamının bankaya yatırılmış olması ve malikin bankaya müracaatında hiç bir kısıtlamaya tabi olmadan çekilebilmesi gerekir.
+Dosyada bulunan bilgi ve belgelere göre ... İli, Merkezefendi İlçesi, ... Mahallesi 321 ada 15 parsel sayılı taşınmazın ... İl İdare Kurulunun 23.08.1973 tarih ve 1973/1448 sayılı kamu yararı kararı uyarınca kamulaştırılmasına karar verildiği, kamulaştırma tarihinde malik olan davalı-muris ... adına çıkarılan noter tebliğinin "muhatabın kızı ...'e" 31.01.1974 tarihinde tebliğ edildiği anlaşılmıştır.
+Tebligatın yapıldığı tarihte yürürlükte bulunan Tebligat Kanunun 16. maddesi “Kendisine tebliğ yapılacak şahıs adresinde bulunmazsa tebliğ kendisi ile aynı konutta oturan aile efradından veya hizmetçilerinden birine yapılır.” şeklinde düzenlenmiş olup, bu maddeye göre tebligatın üzerinde kendisine tebliğ yapılacak kişinin evde bulunmama sebesi ile tebligatı alan kişinin muhatap ile aynı çatı altında oturduğunun belirtilmesi gerekli olup, yapılan tebligatta muhatabın adreste bulunmama sebebi ile muhatabın kızı ile birlikte oturduğunun yazılmadığı anlaşıldığından, adı geçen murise yapılan tebligat geçersizdir.
+Ayrıca, dosyada mevcut 58. Er Eğitim Tümen Saymanlığının 15.02.1974 tarih ve 187 sayılı yazısında dava konusu taşınmaza ilişkin davalı-muris ... adına kamulaştırma bedelinin şartlı olarak ikinci bir işâra kadar ödeme yapılmamak kaydı ile bankaya yatırılmış olduğu anlaşılmıştır.
+Bu itibarla kesinleşmiş bir kamulaştırma işleminin varlığından söz edilemeyeceğinden davanın reddine karar verilmesi gerekirken, eksik inceleme ile davanın kabulüne karar verilmesi,
+Doğru görülmemiştir.
+Bir kısım davalılar vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, davacı idare harçtan muaf olduğundan harç alınmasına yer olmadığına, bir kısım davalılardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, temyiz eden davalı ... vd. yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 3.050,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 17/06/2021 gününde oybirliğiyle karar verildi.
