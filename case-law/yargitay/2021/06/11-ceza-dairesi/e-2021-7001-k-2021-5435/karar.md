@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/7001 E. , 2021/5435 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Sanığın adli sicil kaydında yer alan hükmün açıklanmasının geri bırakılmasına dair kararın kesinleşme tarihinin, temyiz konusu suç tarihinden sonra olduğu gözetilmeksizin, hükmün açıklanması hususunda ihbarda bulunulmasına karar verilmesi,
+Yasaya aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından “Sanığın adli sicil kaydında görünen ... 3. Ağır Ceza Mahkemesi'nin 29/12/2011 tarih, 2010/290 esas, 2011/435 karar sayılı HAGB kararından sonra, deneme süresi içerisinde sanığın yeniden suç işlediği anlaşıldığından karar kesinleştikten sonra anılan mahkemeye ihbarda bulunulmasına,” ibaresinin çıkarılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17.06.2021 tarihinde oybirliğiyle karar verildi.
