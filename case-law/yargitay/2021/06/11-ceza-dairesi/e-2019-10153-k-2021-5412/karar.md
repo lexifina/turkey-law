@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2019/10153 E. , 2021/5412 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Suç tarihinde Penpecik Köyü muhtarlığında aza olan sanık ...’in, suça konu “feragat sözleşmesidir” başlıklı 19.06.2009 tarihli iki adet belgeyi, şikayetçi ... huzurlarında imzalamamasına rağmen belgelerdeki beyanların içeriğinin doğruluğunu temyiz kapsamında olmayan sanıklar muhtar ...ve aza ... ile birlikte onaylamak suretiyle resmi belgede sahtecilik suçunu işlediği iddia ve kabul edilen kamu davasında, sanık ...’in ve temyiz kapsamında olmayan diğer sanıkların aşamalardaki istikrarlı savunmalarında belgelerin huzurlarına şikayetçinin amcası olan ... tarafından getirildiğini, kendisinde şikayetçinin vekaletnamesi olduğunu söylediğini bu nedenle şahsa güvenerek belgeleri imzaladıklarını beyan ettikleri, dosya kapsamında sanıkların ... ile anlaştıklarına veya bu eylem nedeniyle menfaat temin ettiklerine dair delil bulunmadığı anlaşılmakla sanığın sahtecilik kastı ile hareket etmediği, eyleminin görevin gereklerine aykırı hareket etmek suretiyle TCK’nin 257. maddesinde belirtilen görevi kötüye kullanma suçunu oluşturduğu gözetilmeden, suç vasfında yanılgıya düşülerek resmi belgede sahtecilik suçundan cezalandırılmasına karar verilmesi yasaya aykırı,
+Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz talepleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 17.06.2021 tarihinde oy birliği ile karar verildi.
