@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2020/10176 E. , 2021/11779 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin, verien kararın usul ve yasaya aykırı olduğu, eksik inceleme ile şüpheden ceza verildiğini ve kararın bozulması gerektiğine yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdiri ile Bölge Adliye Mahkemesi'nin kararına göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Oluş ve dosya içeriğine göre, olay tarihinde gündüz vakti sanık ...’nin babası olan katılan ...’den para istediği ve olumsuz yanıt alması üzerine babasını bıçakla konutunda tehdit ettiği olayda; sanığın hazırlık aşamasında babasından 30 TL istediği ve babasının vermemesi üzerine tepki gösterdiğine dair beyanı değerlendirildiğinde, katılan ... ve tanık Merve’nin de istenen paranın miktarını belitmemiş olmaları karşısında bu husus açıklattırıldıktan sonra sonucuna göre sanık hakkında 5237 sayılı TCK’nın 150/2 maddesinin uygulama koşullarının oluşup oluşmadığının değerlendirilmesi gerektiği gözetilmeden yargılamaya devamla eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle CMK'nın 302/2. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, CMK’nın 304/2-a maddesi gereğince dosyanın gereğinin ifası için Isparta 2. Ağır Ceza Mahkemesi’ne gönderilmesine, 17.06.2021 tarihinde oybirliği ile karar verildi.
