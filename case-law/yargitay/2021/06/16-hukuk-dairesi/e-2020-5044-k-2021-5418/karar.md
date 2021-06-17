@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2020/5044 E. , 2021/5418 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Davacı ... İdaresinin dayandığı ... Kadastro Mahkemesinin 1994/1085 Esas, 2002/16 Karar sayılı kararında 397 parselin orman niteliğiyle tesciline karar verilmişse de, parselin tamamının dava konu olmayıp bir bölümünün dava konusu olduğu belirtilerek, dava konusu taşınmazların söz konusu bölümde kalıp kalmadığı, şayet kalmıyorlarsa 2/B madde uygulamasına konu alanlarda kalıp kalmadıkları ile 2/B madde uygulamasına konu edilen alanda iseler eylemli orman olup olmadıkları ve eylemli orman olmaları halinde Orman İdaresince orman olarak tahsisinin idareden talep edilebileceği gibi, dava yoluyla da istenebileceğinin gözetilmesi, 2/B madde uygulamasına konu edilmeyen alanda olup aynı zamanda 397 parsel kapsamında kalıyorlarsa tapularının iptali ile yetinilerek tescil hükmü kurulmaması" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... İdaresi vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 7139 sayılı Kanun'un 33. maddesi uyarınca Orman İdaresi'nden harç alınmasına yer olmadığına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 17.06.2021 gününde oybirliği ile karar verildi.
