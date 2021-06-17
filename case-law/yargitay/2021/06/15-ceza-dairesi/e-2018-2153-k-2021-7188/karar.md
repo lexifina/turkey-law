@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2018/2153 E. , 2021/7188 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın 30/07/2008 - 01/02/2010 tarihleri arasında katılanın yetkilisi bulunduğu ... Gazete Yayıncılık Ltd. Şti. şirketi tarafından yayımlanan Karadeniz Postası isimli gazetenin genel yayın yönetmeni ve noterlikte düzenlenen vekalete istinaden şirketi teslime yetkili olduğu, şirkete ait defter ve belgeleri işten ayrılırken şirkete teslim etmeyerek üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda;
+Sanık savunması, katılan ve tanık beyanları ile tüm dosya kapsamından, şirketin olan ve tanık olarak dinlenen ...'ün 2010 yılı Ocak - Şubat döneminde SGK denetimi için defter ve belgeleri şirketten aldıktan sonra denetim sonucu bu defter ve belgeleri şirkette birine teslim ettiği ve bundan sonra muhasebeye tekrar verilmediği yönündeki beyanı, şirket hakkında 12/10/2012 tarihinde başlatılan vergi incelemesi üzerine 01/11/2012 tarihinde sanık hakkında şikayette bulunulduğu, sanığın işten ayrıldığı 01/02/2012 tarihinden 12/10/2012 tarihine kadar 8 aylık süre zarfında resmi defterlere her hangi bir işlem yapılmaması ve bu defterlerin aranmamasının hayatın olağan akışına uymadığı gibi SGK denetiminin 17/03/2010 tarihinde yapıldığı ve şirkete ait defter ve belgelerin şirket ortağı ...'ye teslim edildiğine dair dosya içerisinde tutanak bulunduğu anlaşıldığından sanığın cezalandırılmasına yeter nitelikte her türlü şüpheden uzak somut delillerin elde edilememesi gerekçesine dayanan mahkemenin beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 17/06/2021 tarihinde oybirliğiyle karar verildi.
