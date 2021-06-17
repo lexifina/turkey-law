@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2021/6163 E. , 2021/5452 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Sanıklara yüklenen 2009 takvim yılında sahte fatura düzenleme ve kullanma suçlarının Kanun’da gerektirdiği cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde düzenlenen dava zamanaşımının, sahte fatura düzenleme suçu yönünden 31.03.2009 olan suç tarihinden, sahte fatura kullanma suçu yönünden ise 25.04.2009 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin ve sanık ... müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 322. maddesinde öngörülen yetkiye dayanılarak, sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi uyarınca DÜŞMESİNE, 17.06.2021 tarihinde oy birliği ile karar verildi.
