@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2020/4095 E. , 2021/5397 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : ORMAN TAHDİTİNE İTİRAZ, TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle, “Mahkemece yapılan araştırma ve incelemenin hüküm kurmak için yeterli olmadığı, belirtilerek; taşınmazın başında bilirkişi refakatinde keşif yapılarak, taşınmazın kesinleşmiş orman kadastrosuna göre konumu belirlendikten sonra, orman sınırları içinde kalan yerde ise, böyle taşınmazların, 2/B uygulamasıyla Hazine adına orman sınırları dışına çıkarılması yönündeki davaların dinlenemeyeceği, 2/B uygulamasıyla orman sınırları dışına çıkarma işlemi sadece Hazine adına olabileceğinden, gerçek kişilerin 2/B uygulaması yapılmasını istemekte hukuki yararının bulunmadığı; 2/B sahasında kalan bir yer sözkonusu ise şerhe yönelik taleplerin ancak kullanım kadastrosunda ileri sürülebileceğinin gözetilmesi, kesinleşmemiş bir kullanım kadastro çalışması olduğu takdirde görev konusunun tartışılması, oluşacak sonuca göre bir karar verilmesi” gereğine değinilmiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 17.06.2021 gününde oybirliği ile karar verildi.
