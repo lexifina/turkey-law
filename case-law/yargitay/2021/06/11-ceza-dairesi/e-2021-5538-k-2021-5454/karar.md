@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/5538 E. , 2021/5454 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma, defter ve belge gizleme
+HÜKÜM : Beraat, mahkumiyet
+
+Sanık ... hakkında “2006 takvim yılında sahte fatura kullanma” suçundan verilen hükmün açıklanmasının geri bırakılması kararının itiraz üzerine İstanbul Anadolu 12. Ağır Ceza Mahkemesinin 16.03.2016 tarih ve 2016/302 D.İş sayılı kararı ile kaldırıldıktan sonra Mahkemece bu hususta yeni bir karar verilmediği belirlenerek inceleme yapılmıştır.
+Sanık ... hakkında “2007 ve 2008 takvim yıllarında sahte fatura kullanma” suçlarından kurulan mahkûmiyet hükümlerine yönelik sanık ... müdafinin temyiz talepleri ile sanık ... hakkında “defter ve belgeleri gizleme” suçundan kurulan beraat hükmüne yönelik katılan vekilinin temyiz taleplerinin incelenmesinde;
+Sanık ...’a yüklenen suçların Kanun’da gerektirdiği cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde düzenlenen dava zamanaşımının, 25.01.2008 ve 25.04.2008 olan suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği; sanık ...’a yüklenen suçun ise Kanun’daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen 8 yıllık asli dava zamanaşımının, kesici son işlem olan sanığın sorgusunun yapıldığı 30.05.2013 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin ve sanık ... müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 322. maddesinde öngörülen yetkiye dayanılarak, sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi uyarınca DÜŞMESİNE, 17/06/2021 tarihinde oy birliği ile karar verildi.
