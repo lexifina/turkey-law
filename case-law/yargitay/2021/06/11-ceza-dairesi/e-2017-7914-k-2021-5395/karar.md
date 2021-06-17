@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2017/7914 E. , 2021/5395 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+... Cumhuriyet Başsavcılığı'nın 23.12.2009 tarih, 2009/29783 esas nolu iddianamesi ile sanık ... hakkında sahte fatura kullanma suçundan da kamu davası açıldığı halde, Mahkemece bu suçtan hüküm kurulmadığı anlaşılmakla, mahallinde her zaman hüküm kurulması mümkün görülmüştür.
+1-Sanık ... hakkında defter ve belge gizleme suçundan verilen hükmün açıklanmasının geri bırakılması kararına yönelik sanık müdafinin temyiz talebinin incelenmesinde;
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların 5560 sayılı Kanun ile değişik 5271 sayılı CMK’nin 231/12. maddesi uyarınca temyizi mümkün olmayıp, itiraz yasa yoluna tabi olduğu ve bu hususta itiraz mercii olan ... 5.Ağır Ceza Mahkemesince 15/02/2012 tarihinde karar verildiği anlaşıldığından, dava dosyasının bu yönden incelenmeksizin mahalline İADESİNE,
+2-Sanık ... hakkında sahte fatura düzenleme suçundan kurulan beraat hükmüne yönelik sanık ... müdafinin temyiz talebinin incelenmesinde;
+
+Sanık ... tarafından, temsilcisi bulunduğu şirketin suça konu faturalarının sanık ... tarafından düzenlendiği iddiasında bulunulmuş ise de, yargılamaya katıldığı halde katılma talebinde bulunmadığı, katılan sıfatını kazanmadığı ve hükmü temyize yetkisi bulunmadığı anlaşıldığından, sanık ... müdafinin temyiz isteminin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 317. maddesi uyarınca REDDİNE,
+3-Sanık ... hakkında sahte fatura düzenleme suçundan kurulan beraat hükmüne yönelik katılan vekilinin temyiz talebinin incelenmesinde;
+Sanığa yüklenen sahte fatura düzenleme suçunun Kanun’daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen 8 yıllık asli dava zamanaşımının, kesici son işlem olan sanığın sorgusunun yapıldığı 21/05/2010 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun'un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen asli dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi gereğince DÜŞMESİNE, 17.06.2021 tarihinde oy birliği ile karar verildi.
