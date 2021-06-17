@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2021/6084 E. , 2021/8491 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-)... adına Av. ... ile 2-)... arasındaki dava hakkında Bakırköy 18. İş Mahkemesinden verilen 18/11/2020 tarih 2020/147-2020/214 sayılı hükmün, Dairemizin 25/03/21 tarih 2021/2278-2021/3989 sayılı ilamı ile onanmasına karar verilmiştir. Davacı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinin son fıkrası hükmüne göre İş Mahkemelerinden verilen kararlara karşı karar düzeltme yoluna başvurulamaz.
+25.10.2017 tarihinde yürürlüğe giren 7036 sayılı yeni İş Mahkemeleri Kanunu'nun 7. maddenin 3. fıkrasına göre “12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun kanun yollarına ilişkin hükümleri, iş mahkemelerince verilen kararlar hakkında da uygulanır.” Geçici 1. maddenin 4. fıkrasına göre de “İlk derece mahkemeleri tarafından bu Kanunun yürürlüğe girdiği tarihten önce verilen kararlar, karar tarihindeki kanun yoluna ilişkin hükümlere tabidir.”
+Dairemiz kararında maddi hata bulunmadığı gibi 6100 sayılı Hukuk Muhakemeleri Kanunu'nda, Yargıtay kararlarına karşı karar düzeltme yoluna başvurulabileceğine ilişkin bir hüküm bulunmadığı da dikkate alınarak, davacı vekilinin dilekçesinin reddi gerekir.
+SONUÇ: Yukarıda yazılı sebepten ötürü karar düzeltme talebinin REDDİNE, yatırılan temyiz harcının davacıya iadesine, 17/06/2021 gününde oybirliği ile karar verildi.
