@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2020/5415 E. , 2021/9071 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 6830 sayılı Kanununun 17. maddesi uyarınca tescil davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davalı ... vd. ve ... vd. vekilleri de temyiz dilekçelerinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 17/06/2021 günü temyiz eden davacı idare ve davalı ... vd. ile ... vd. vekillerinin yüzlerine karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden diğer davalılar vekillerinin yokluklarında duruşmaya başlanarak, sözlü açıklamalar da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+Dava, 6830 sayılı Kanununun 17. maddesi uyarınca tescil istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Davacı idare vekilinin tüm, davalılar vekillerinin aşağıdaki bent kapsamı dışında kalan sair temyiz itirazları yerinde değildir. Şöyle ki;
+Kamulaştırılan taşınmazın 17. maddeye göre kamulaştırmayı yapan idare adına tesciline karar verilebilmesi için kamulaştırma işleminin usulüne uygun olarak tebliğ edilmesi ile birlikte, takdir edilen kamulaştırma bedelinin ve varsa arttırılan bedelin tamamının bankaya yatırılmış olması ve malikin bankaya müracaatında hiç bir kısıtlamaya tabi olmadan çekilebilmesi gerekir.
+Dosyada bulunan bilgi ve belgelere göre ... İli, Merkezefendi İlçesi, Değirmenönü Mahallesi 337 ada 9 parsel sayılı taşınmazın ... İl İdare Kurulunun 23.08.1973 tarih ve 1973/1448 sayılı kamu yararı kararı uyarınca kamulaştırılmasına karar verildiği, kamulaştırma tarihinde dava konusu taşınmazda payı olan davalı-muris ... adına çıkartılan noter tebliğinde "muhatabı ... vefat ettiğinden, istimlak yeğeni Mehmet ...'a" 20.10.1975 tarihinde tebliğ edildiği, ölü adına yapılan tebligatın usulsüz olduğu ve mirasçılara da kamulaştırma evraklarının tebliğe çıkartılmadığı gibi dosyada mevcut ...Eğitim Tümen Saymanlığının 24.02.1976 tarih ve 238 sayılı yazısında da dava konusu taşınmaza ilişkin davalı-muris ... adına kamulaştırma bedelinin şartlı olarak ikinci bir işâra kadar ödeme yapılmamak kaydı ile bankaya yatırılmış olduğu anlaşılmıştır.
+Bu itibarla kesinleşmiş bir kamulaştırma işleminin varlığından söz edilemeyeceğinden davanın reddine karar verilmesi gerekirken, eksik inceleme ile davanın kabulüne karar verilmesi,
+Doğru görülmemiştir.
+Davalılar vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, davacı idare harçtan muaf olduğundan harç alınmasına yer olmadığına, davalılardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, temyiz eden davalı ... vd. ve ... vd. yararına ayrı ayrı yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 3.050,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 17/06/2021 gününde oybirliğiyle karar verildi.
