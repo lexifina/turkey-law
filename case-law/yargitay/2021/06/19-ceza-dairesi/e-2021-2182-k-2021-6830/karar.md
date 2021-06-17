@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2021/2182 E. , 2021/6830 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : Marka Hakkına Tecavüz
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi,
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+02/12/2016 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle Ceza Muhakemesi Kanunu’nun 253. maddesinde değişiklik yapılarak madde içeriğinden “etkin pişmanlık hükümlerine yer verilen suçlar ile” ibaresinin çıkarılması nedeniyle özel bir etkin pişmanlık hükmü olan (suç ve karar tarihinde yürürlükte bulunan) 556 sayılı Kanun Hükmünde Kararnamenin 61/7. maddesinin aynı Kanun Hükmünde Kararnamenin 61/A maddesinde düzenlenen satışa arz etme veya satma suçu yönünden de uzlaştırma kurumunun uygulanmasına engel teşkil etmemesi, uzlaştırmanın soruşturma ve kovuşturmalarda mutlaka öncelikle uygulanması zorunlu bir maddi ceza hukuku ve ceza muhakemesi hukuku kurumu olması karşısında, sanık hakkında 6763 sayılı Kanun'un 34. maddesiyle değişik CMK’nin 253. ve 254. maddelerinin uygulanması zorunluluğu,
+Kabule göre de;
+1- Hakkında hükmün açıklanmasının geri bırakılması kararı verilen ve CMK'nin 231/8. maddesinde sayılan denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getiremeyen sanığın durumunun değerlendirilip, aynı maddenin 11. fıkrasına göre cezanın bir kısmının infaz edilmemesine, hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine ilişkin yeni bir hüküm kurulması mümkün ise de, denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında, açıklanması geri bırakılan hükümde kanuni zorunluluklar dışında (örneğin zamanaşımı, yaş küçüklüğü vs.) herhangi bir değişiklik yapma imkânının bulunmaması nedeniyle hükmün aynen açıklanması ile yetinilmesi gerekirken, hükmedilen hapis cezasının TCK'nin 51/1. maddesi uyarınca ertelenmesine karar verilmesi,
+2- 24/03/2016 tarihinde açıklanan hükümde, kendisini vekil ile temsil ettiren katılanlar lehine, karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi'ne göre; 03/05/2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin kararla verilen maktu vekalet ücreti mahsup edilerek (2.600 TL – 1.800 TL= 800’er TL) ek vekalet ücretine hükmedilmesi gerekirken, kurulan hükümde 2.600’er TL’ye hükmedilmek suretiyle fazla vekalet ücreti tayini,
+Bozmayı gerektirmiş ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, aleyhe temyiz bulunmaması nedeniyle (1) numaralı bozma yönünden CMUK'nin 326/son maddesi uyarınca sanığın kazanılmış hakkının saklı tutulmasına, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 17/06/2021 tarihinde oy birliğiyle karar verildi.
