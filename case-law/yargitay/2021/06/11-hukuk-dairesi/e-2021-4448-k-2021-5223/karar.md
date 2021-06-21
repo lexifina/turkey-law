@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/4448 E. , 2021/5223 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 14. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada İstanbul 7. Asliye Ticaret Mahkemesi’nce verilen 04.12.2017 tarih ve 2015/1259 E. - 2017/862 K. sayılı kararın davalı ...Ş. vekili tarafından istinaf edilmesi üzerine, istinaf isteminin kabulüne dair İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi’nce verilen 04.03.2021 tarih ve 2021/134 E. - 2021/295 K. sayılı kararın Yargıtayca incelenmesi davacı vekili ve davalı ...Ş. vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın yapılan ilk incelemesinde; dosyadan diğer davalı Era Depolama ve Nakliye İnşaat San. Dış Tic. Ltd. Şti.’ne Teb. K. 35. mad. göre gönderilen tebligattan anılan davalıya karar ilamının mı yoksa davacı vekilinin temyiz dilekçesinin mi gönderildiğinin belirlenemediği, bu hali ile Bölge Adliye Mahkemesi kararının veya davacı vekilinin temyiz dilekçesinin diğer davalı Era Depolama ve Nakliye İnşaat San. Dış Tic. Ltd. Şti.’ne tebliğ edildiğinin kabul edilemeyeceği anlaşılmakla, mahkeme kararı ve temyiz dilekçesi ile ilgili tebligat eksikliğinin giderilerek temyiz ve temyize cevap süresi beklenilmesi, her halükarda davacı vekili ve davalı ...Ş. vekilinin temyiz isteminin incelenmesi için iade edilmek üzere dosyanın Bölge Adliye Mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle dava dosyasının Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE, 21.06.2021 tarihinde oybirliğiyle karar verildi.
