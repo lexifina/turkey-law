@@ -1,0 +1,15 @@
+16. Ceza Dairesi 2019/6389 E. , 2021/4191 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Sanıklar; ..., ..., Münevver Özmen, ... haklarında ayrı ayrı; 5237 sayılı TCK'nın 314/2, 3713 sayılı Kanunun 5, TCK'nın 62/1, 53, 58/9, 63 maddeleri uyarınca cezalandırılması,belli haklardan yoksun bırakılması, mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbiri uygulanması, yönündeki Antalya 8. Ağır Ceza Mahkemesinin 29.11.2017 gün ve 2017/176 Esas – 2017/106 Karar sayılı kararına karşı yapılan istinaf başvurusunun esastan reddine ilişkin karar
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanaatin oluştuğu, duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+
+Sanıklar ... ve ...’un ByLock kullanıcısı olduklarını gösterir ayrıntılı ByLock tespit ve değerlendirme tutanaklarının dosyaya getirilmeden hüküm kurulması, diğer delillerin suçun sübutu açısından yeterli olduğu görülmekle sonuca etkili bulunmamıştır.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanıklar müdafilerinin temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+Sanıklar hakkında belirlenen temel cezanın, suçun niteliği gereği artırılırken artırım oranı doğru yapıldığı halde uygulama maddesinin 3713 sayılı Kanunun 5/1. maddesi yerine 3713 sayılı Kanunun 5. maddesi olarak gösterilmesi suretiyle CMK'nın 232/6. maddesine muhalefet edilmesi,
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun CMK’nın 303/1-c. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hükümlerin ikinci maddesindeki “3713 sayılı Yasanın 5. maddesi” ibaresinin çıkarılarak yerine “3713 sayılı Kanunun 5/1. maddesi” ibaresinin yazılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Antalya 8. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Antalta Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.06.2021 tarihinde oy birliğiyle karar verildi.
