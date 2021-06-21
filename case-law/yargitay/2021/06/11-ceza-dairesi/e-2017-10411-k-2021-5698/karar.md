@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2017/10411 E. , 2021/5698 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet, beraat
+
+Derince Vergi Dairesi Müdürlüğü’nün 2260020687 vergi kimlik numaralı mükellefi olan sanık hakkında “2010 ve 2011 takvim yıllarında sahte fatura düzenlediği” iddiasıyla açılan kamu davasında; sanığın savunmasında, sahte fatura düzenlemediğini beyan ederek suçlamayı kabul etmemesi ve sanık tarafından anlaşmalı matbaada basılmadığı belirlenen 1 cilt boş fatura ile ... İnşaat ’a düzenlenen bir adet dolu faturanın, ... isimli kişinin ikametinde yapılan aramada ele geçirilmesi karşısında, maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından;
+1-İlgili vergi dairesinden ve faturaları kullanan mükelleflerden de araştırılmak suretiyle fatura asıllarının temin edilmesi, faturaların sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını söylemesi halinde; ...’in açık kimlik ve adres bilgilerinin tespiti ile tanık olarak çağrılması, duruşmada çekinme hakkı hatırlatıldıktan sonra faturalar gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, imzaların kendisine ait olmadığını söylemesi halinde; sanık ve ...’in yazı ve imza örnekleri ile faturalardaki yazı ve imzaların kime ait olduğu konusunda bilirkişi incelemesi yaptırılması, ... hakkında sahte fatura düzenlenme suçundan dava açılıp açılmadığı araştırılarak, tespiti halinde dosyaların getirtilip incelenmesi, ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+2-Fatura ve diğer belgelerdeki yazı ve imzaların sanığa ya da ...’e ait olmadığının anlaşılması halinde ise;
+a)Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorulması, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+b)Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması; dava açılmış ise dosyalarının getirtilip incelenerek ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+c)Faturaları kullanan şirket yetkilileri veya kişiler, tanık sıfatıyla duruşmaya çağrılarak, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatıldıktan sonra sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıkları, sanığı tanıyıp tanımadıkları ve faturaların düzenlenmesi konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile beraat ve mahkûmiyet hükmü kurulması,
+3-Mahkûmiyet hükmü yönünden kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesi'nin 08/10/2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 21/06/2021 tarihinde oy birliğiyle karar verildi.
