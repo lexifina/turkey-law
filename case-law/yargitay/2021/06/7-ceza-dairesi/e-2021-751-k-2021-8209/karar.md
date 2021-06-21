@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2021/751 E. , 2021/8209 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, müsadere
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Mahkemeye gelmeyen sanık hakkında duruşma yapılmayacağına ilişkin temel kuralın istisnalarından biri olan, CMK'nun 193/2. maddesindeki, toplanan delillere göre mahkumiyet dışında bir karar verilmesi gerektiği kanısına varılırsa, sorgusu yapılmamış olsa da dava yokluğunda bitirilebilir hükmünün, ancak derhal beraat kararı verilebilecek hallerle sınırlı olduğu, olayda bu hükmün uygulanmasının mümkün bulunmadığı da nazara alınmaksızın, sanığın savunması alınmadan beraat kararı verilmesi,
+2-... plakalı araçtan şüphelenilmesi üzerine yapılan aramada 37 adet 1 litrelik ve 16 adet 0,75 litrelik içkiler ile 89 paket 450 gramlık çayın ele geçirildiği; araç sürücüsünün dava dışı Mehmet Kahiye olduğu, sanık ...'nın ise araçta yolcu olarak bulunduğu ve ele geçen kaçak eşyanın kendisine ait olduğunu belirttiği olayda; Mehmet yönünden dosyanın tefrik edilerek mahkemenin 2012/172 Esas sayısına kaydedildiği, incelemeye konu dosya içerisinde olay tutanağının bulunmadığının anlaşılması karşısında; tefrik edilen anılan dosyanın akıbetinin araştırılarak delillerin birlikte değerlendirilmesi bakımından, mümkün olması halinde davaların birleştirilmesi, mümkün olmaması halinde soruşturma evrakı veya dava dosyasının aslı yada onaylı örneği dosya içerisine celp edilip, denetime imkan verecek şekilde incelenerek bir karar verilmesi gerekirken, eksik inceleme ve araştırma sonucu yazılı şekilde sanığın beraatine karar verilmesi,
+Yasaya aykırı, müşteki Gümrük İdaresi vekilinin ve o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 21/06/2021 tarihinde oy birliğiyle karar verildi.
