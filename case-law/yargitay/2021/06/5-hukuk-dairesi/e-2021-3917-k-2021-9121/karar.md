@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2021/3917 E. , 2021/9121 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Borçlu olmadığının tespitini, üyelik kaydının iptali istemine ilişkin olarak açılan davada...12. Asliye Ticaret ve ... 2. Asliye Hukuk (Asliye Ticaret Mahkemesi sıfatıyla) Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar bölge adliye mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı bölge adliye mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+Dava, borçlu olmadığının tespitini, üyelik kaydının iptali istemine ilişkindir.
+... 12. Asliye Ticaret Mahkemesi, HMK 14/2 maddesindeki kesin yetki kuralı gereği davalı ... Sitesi Konut Yapı Koop adresinin ... olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+... 2. Asliye Hukuk(Asliye Ticaret Mahkemesi sıfatıyla) Mahkemesince, davalı kooperatifin adresinin ..... olduğu, ... Valiliği Çevre ve Şehircilik İl Müdürlüğü'nün 07/11/2018 tarihli yazı cevabında davalı kooperatifin merkezinin ... iline taşındığının bildirildiği, HMK'nın 14/2. maddesi uyarınca davalı kooperatif merkezinin bulunduğu yer mahkemesinin kesin yetkili olduğu ve mahkemece kesin yetki hususunun resen dikkate alınmasının gerektiği, ayrıca diğer davalıların yetki itirazının bulunmadığı ve yerleşim yeri adreslerinin ... ilinde olmadığı, davalılar hakkında yasada belirlenen ortak yetkili mahkemenin de bulunmadığı gerekçesiyle yetkisizlik kararı verilmiştir.
+
+Somut olayda ,dava, borçlu olmadığının tespitini, üyelik kaydının iptali istemine ilişkin olup HMK'nın 14/2. maddesinde; "Özel hukuk tüzel kişilerinin, ortaklık veya üyelik ilişkileri ile sınırlı olmak kaydıyla, bir ortağına veya üyesine karşı veya bir ortağın yahut üyenin bu sıfatla diğerlerine karşı açacakları davalar için, ilgili tüzel kişinin merkezinin bulunduğu yer mahkemesi kesin yetkilidir.” şeklinde düzenleme mevcut olup dosya kapsamından dava açıldığı tarihte davalı kooperatifin merkez adresinin neresi olduğu anlaşılamamaktadır. Hal böyle olunca davalı kooperatifin dava açıldığı tarihte merkez adresinin neresi olduğuna ilişkin ilgili Ticaret Sicil Müdürlüğünden araştırma yapılarak alınan cevapların dosya arasına konulduktan,
+Sonra, birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 21/06/2021 gününde oybirliğiyle karar verildi.
