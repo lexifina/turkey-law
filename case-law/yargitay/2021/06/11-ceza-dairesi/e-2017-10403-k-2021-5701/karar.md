@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2017/10403 E. , 2021/5701 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet, Beraat
+
+Katılan vekilinin temyiz talebinin sanık ... hakkında verilen beraat kararına yönelik olduğu belirlenerek yapılan incelemede;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 08/11/2018 tarihli 2018/427 Esas ve 2018/517 Karar sayılı ilamında belirtildiği üzere, sahte fatura düzenleme ve kullanma suçlarında, suça konu faturaların 213 sayılı VUK'nin 230. maddesine göre yalnızca unsurlarının tespiti amacıyla incelenmesi gerekmeyeceğinden ve 5271 sayılı CMK'nin 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendirip sanık ... hakkında suçun sübutu yönünden vicdani kanıya ulaşan; sanık ... hakkında ise atılı suçu işlediğine dair mahkûmiyetine yeterli delil bulunmadığından bahisle beraat kararı veren Mahkemenin takdir ve kabulünde bir isabetsizlik görülmemiş olduğundan, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+“2010 ve 2011 takvim yıllarında sahte fatura düzenleme” suçlarının işlendiği iddiasıyla kamu davası açılmasına rağmen, her takvim yılında işlenen suçların birbirinden ayrı ve bağımsız suçları oluşturduğu, aynı takvim yılına ait birden fazla fatura düzenlenmesi hâlinde ise her yıl için zincirleme suç hükümlerinin uygulanması gerektiği gözetilmeden, sanık ... hakkında tek bir mahkûmiyet hükmü kurulması aleyhe temyiz olmadığından bozma nedeni yapılmamış; 5237 sayılı TCK'nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesi’nin 08/10/2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Sanık ... yönünden; yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek Mahkemece kabul ve takdir kılınmış olup, katılan vekilinin temyiz nedenleri yerinde görülmediğinden; sanık ... yönünden ise, yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde eleştiri dışında bir isabetsizlik bulunmadığı anlaşılmış, sanık ...’nun temyiz nedenleri yerinde görülmediğinden, hükümlerin ONANMASINA, 21.06.2021 tarihinde oy birliği ile karar verildi.
+
+ST
