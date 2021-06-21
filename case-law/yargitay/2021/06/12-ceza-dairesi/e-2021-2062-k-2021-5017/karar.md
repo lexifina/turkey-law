@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2021/2062 E. , 2021/5017 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : İstinaf başvurusunun esastan reddi
+
+Davacının tazminat talebinin reddine ilişkin hükme yönelik, Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 03.07.2019 tarihli, 2019/1416 Esas, 2019/963 Karar sayılı "istinaf başvurusunun esastan reddine" ilişkin karar davacı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+5320 sayılı Kanunun 6/1. maddesine göre, davacının tazminat talebinin 5271 sayılı CMK'nın 141. - 144. maddeleri hükümlerine göre incelenip karara bağlanacağı gözetilerek, 5271 sayılı CMK'nın 142/5. maddesi gereğince dava dilekçesi ve ekindeki belgeler davalı kuruma tebliğ edilip, aynı Kanunun 142/7. maddesi gereğince davacı vekili ile davalı vekili duruşmadan haberdar edilerek, Cumhuriyet savcısının da katılımıyla duruşma yapılarak karar verilmesi gerektiğinin düşünülmemesi suretiyle CMK’nın 188/1. maddesine muhalefet edilmesi,
+Bozmayı gerektirmiş olup, davacı vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, açıklanan nedenlerle sair yönleri incelenmeksizin isteme uygun olarak, Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 03.07.2019 tarihli, 2019/1416 Esas, 2019/963 Karar sayılı "istinaf başvurusunun esastan reddine" dair hükmünün 5271 sayılı CMK'nın 302/2. madde ve fıkrası uyarınca BOZULMASINA; bozma kararı doğrultusunda işlem yapılmak üzere 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/2. maddesi uyarınca, dosyanın gereği için Tunceli 2. Ağır Ceza Mahkemesine; kararın bir örneğinin de Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesi'ne iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 21.06.2021 tarihinde oybirliğiyle karar verildi.
