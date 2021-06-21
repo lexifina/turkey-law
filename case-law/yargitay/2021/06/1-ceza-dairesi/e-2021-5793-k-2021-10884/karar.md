@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2021/5793 E. , 2021/10884 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Kasten yaralama, sair tehdit
+HÜKÜMLER : 1) Sanığın silahla tehdit suçundan beraatine, kasten basit yaralama ve sair tehdit suçlarından mahkumiyetine dair; Kadirli 1. Asliye Ceza Mahkemesinin 16/11/2017 gün ve 2014/17 Esas ve 2017/622 Karar sayılı kararları
+2) Silahla tehdit suçundan istinaf başvurusunun esastan reddine, kasten basit yaralama ve sair tehdit suçlarından istinaf başvurusunun düzeltilerek esastan reddine dair; ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 14/03/2019 gün ve 2018/1640 Esas, 2019/657 Karar sayılı kararları
+TEMYİZ EDENLER : BAM Cumhuriyet savcısı, katılan ... vekili
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 14.03.2019 gün ve 2018/1640 Esas, 2019/657 Karar sayılı kararlarının katılan ... vekili ve BAM Cumhuriyet savcısı tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+BAM Cumhuriyet savcısının ve katılan vekilinin temyiz dilekçelerinin içeriğine göre, sanık hakkında silahla tehdit suçundan verilen beraat kararına yönelik istinaf başvurusunun esastan reddine dair kararın temyiz edilmediği, BAM Cumhuriyet savcısının temyizinin, sanık hakkında TCK'nin 106/1-2.cümle maddesine göre sair tehdit suçundan, katılan ... vekilinin ise sanık hakkında TCK'nin 106/1-2.cümle ve TCK 'nin 86/2, 3-e maddeleri uyarınca sair tehdit ve kasten basit yaralama suçundan kurulan mahkumiyet hükümlerine yönelik istinaf başvurularının düzeltilerek esastan reddine dair kararlarını temyiz ettikleri belirlenerek yapılan incelemede;
+Yüksek Yargıtay 4. Ceza Dairesinin 19.10.2020 tarih ve 2020/3467 Esas - 2020/12506 Karar sayılı kararı ile Dairemizin görevli olduğundan bahisle görevsizlik kararı verilmiş ise de; temyizin kapsamına, tebliğname tarihine, dava konusu eylemler için mahkeme kararındaki kanuni nitelendirmeye, görevsizlik kararında uygulanması öngörülen ve uygulanan kanun maddelerine göre; temyizin kapsamının sanık hakkında sair tehdit suçundan kurulan mahkumiyet hükmüne yönelik BAM Cumhuriyet savcısının suç vasfına yönelik temyiz isteminin incelenmesi 28.06.2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31. maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14. maddesi ve Yargıtay Büyük Genel Kurulunun 28.01.2020 tarih ve 31022 sayılı Resmi Gazete'de yayımlanarak 01.02.2020 tarihinde yürürlüğe giren 23.01.2020 tarih ve 2020/1 sayılı kararı uyarınca Yüksek Yargıtay 4. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE ve görev uyuşmazlığının çözümlenmesi için dosyanın Yüksek Yargıtay Ceza Daireleri Başkanlar Kuruluna GÖNDERİLMESİNE, 21.06.2021 gününde oy birliğiyle karar verildi.
