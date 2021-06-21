@@ -1,0 +1,18 @@
+1. Ceza Dairesi 2021/4679 E. , 2021/10892 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten yaralama
+HÜKÜMLER :1) Sanık ...’ın öldürmeye teşebbüsten, sanık ...’in öldürmeye teşebbüse yardımdan mahkumiyetine dair; ... 2. Ağır Ceza Mahkemesinin 26/10/2017 gün ve 2017/201 Esas ve 2017/345 Karar sayılı kararları
+2) İlk derece mahkemesinin kararlarının kaldırılması ve yeniden hüküm kurulması suretiyle sanıkların kasten yaralama suçundan mahkumiyetine dair; ... Bölge Adliye Mahkemesi 2. Ceza Dairesinin 15/02/2019 gün ve 2018/390 Esas, 2019/499 Karar sayılı kararları
+3) Sanık ... müdafiinin temyiz isteminin reddine dair ek karar; ... Bölge Adliye Mahkemesi 2. Ceza Dairesinin 02/05/2019 günlü ek kararı
+
+... Bölge Adliye Mahkemesi 2. Ceza Dairesinin 15.02.2019 gün ve 2018/390 Esas, 2019/499 Karar sayılı kararının ve 02.05.2019 tarihli ek kararının sanıklar müdafiileri tarafından 5271 sayılı CMK'nin 291 ve 296/2. maddelerinde belirtilen süreler içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+1) Sanık ... müdafiinin temyiz isteminin reddine dair ek karara yönelik temyiz isteminin incelenmesinde;
+Hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nin 286/2-b maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, ... Bölge Adliye Mahkemesi 2. Ceza Dairesinin 02.05.2019 tarihli temyiz isteminin reddine dair ek kararının hukuka uygun olduğu anlaşıldığından; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, CMK’nin 302/1. maddesi gereğince, isteme aykırı olarak ek karara yönelik TEMYİZ İSTEMİNİN REDDİ ile HÜKMÜN ONANMASINA,
+2) Sanık ... hakkında kasten yaralamadan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Sanık hakkında ilk derece mahkemesince hükmolunan cezanın 5 yıl hapis cezasının üzerinde olması nedeniyle, hükmün temyize tabi olduğu belirlenerek yapılan incelemede;
+Sanık hakkında kasti suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanmasına karar verilen hak yoksunlukları yönünden, Anayasa Mahkemesinin, 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren, 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nin 53. maddesinde yer alan bazı ibarelerin iptal edilmiş olması ve hükümden sonra, 15.04.2020 tarihinde yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile 5237 sayılı TCK’nin 53. maddesinin 3. fıkrasının 1. cümlesine “ertelenen veya” ibaresinden sonra gelmek üzere eklenen “denetimli serbestlik tedbiri uygulanarak cezası infaz edilen” ibarelerinin infaz aşamasında dikkate alınabileceği anlaşıldığından bu husus bozma nedeni yapılmamıştır.
+... Bölge Adliye Mahkemesi 2. Ceza Dairesinin 15.02.2019 gün ve 2018/390 Esas, 2019/499 Karar sayılı “istinaf başvurusunun kabul edilerek yeniden hüküm kurulması suretiyle sanığın kasten yaralama suçundan mahkumiyetine dair” hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanık müdafiinin yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “... 2. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ... Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.06.2021 gününde oy birliğiyle karar verildi.
