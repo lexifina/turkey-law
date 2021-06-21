@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2021/4719 E. , 2021/20001 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret, kasten yaralama
+HÜKÜMLER : Mahkumiyet, ceza verilmesine yer olmadığı
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+A-) Sanıklar ... ve ... hakkında kasten yaralama suçlarından verilen kararlarda öngörülen cezaların nitelik ve niceliğine göre, verildikleri tarih itibariyle hükümlerin temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca tebliğnameye uygun olarak katılan sanık ...'ın TEMYİZ İSTEĞİNİN REDDİNE,
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+B-) Sanık ... hakkında katılan ...'a karşı hakaret suçundan ceza verilmesine yer olmadığına dair karar bakımından; sanığın, katılana "sen beni nasıl şikayet edersin, senin ağzına silah sokacam, sana hayatı zindan edeceğim, karına tecavüz edeceğim" şeklinde sözlerin TCK'nın 125. maddesinde tanımlı hakaret suçuna sübut vermediği anlaşıldığından sanığın beraati yerine yasal ve yeterli olmayan gerekçeyle ceza verilmesine yer olmadığına karar verilmesi,
+C-) Sanık ... hakkında katılan ...'a karşı silahla tehdit suçu bakımından kurulan mahkumiyet hükmü bakımından; sanığın, suçtan sonra ele geçen su borusu ile katılana vurduğu esnada "sen beni nasıl şikayet edersin, senin ağzına silah sokacam, sana hayatı zindan edeceğim, karına tecavüz edeceğim" şeklinde sözler söylediği kabul edilen olayda; sanığın eyleminin 5237 sayılı TCK'nın 106/1-1. cümlesinde düzenlenen tehdit suçunu oluşturup oluşturmayacağının tartışılması gerektiği gözetilmeden, silahla tehdit suçundan hüküm kurulması,
+
+D-) Sanık ... hakkında katılan ...'a yönelik karşılıklı hakaret suçundan verilen ceza verilmesine yer olmadığı ve tehdit suçundan kurulan mahkumiyet hükmü bakımından; 02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma hükümlerinin yeniden düzenlenmesi, sanığa isnat edilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunması, hakaret suçunun ise, suç tarihi itibariyle 5271 sayılı CMK’nın 253/3-son cümlesi uyarınca tehditle birlikte işlenmesi nedeniyle uzlaşma kapsamında bulunmadığının anlaşılması ve yeni düzenleme karşısında, hakaret suçu yönünden de uzlaştırma önerisinde bulunulmasının gerektiği anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu’nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan sanık ...'ın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, tebliğnameye aykırı olarak HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 21/06/2021 tarihinde oy birliğiyle karar verildi.
