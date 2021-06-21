@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2021/1968 E. , 2021/5016 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Verileri hukuka aykırı olarak verme veya ele geçirme
+Hüküm : TCK'nın 136/1, 29/1, 62, 51/1-3-6-7-8. maddeleri gereğince mahkumiyet
+
+Verileri hukuka aykırı olarak verme veya ele geçirme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+İkrar içeren savunmaya ve dosya kapsamına göre; sanık ile katılanın Cumhurbaşkanlığı seçim sürecinde facebook ortamında tartışmaları nedeniyle husumetli oldukları ve katılanın, sanığın resimlerini facebooktan paylaşması ve sanığa hakaret etmesine tepki olarak sanığın, katılana ait facebook hesabında bulunan resimleri ve katılanın cep telefonu numarasını facebook hesabından yayınlaması şeklinde sübutu kabul edilen eylemlerinin, verileri hukuka aykırı olarak verme veya ele geçirme ve özel hayatın gizliliğini ihlal suçunu oluşturduğu gerekçesi ile mahkumiyetine hükmedilmesi üzerine dairemizce yapılan incelemede sanığın sübut bulan eyleminin bir bütün halinde TCK’nın 136/1, 29/1. madde ve fıkralarında düzenlenen haksız tahrik altında verileri hukuka aykırı olarak verme veya ele geçirme suçunu oluşturduğu gerekçesi ile hükmün bozulması üzerine yerel mahkemece duruşma açılıp sanığın savunması alındıktan sonra sanık hakkında TCK’nın 136/1, 29/1. madde ve fıkralarında düzenlenen haksız tahrik altında verileri hukuka aykırı olarak verme veya ele geçirme suçundan mahkumiyete hükmedilmesinde bir isabetsizlik görülmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın hakkındaki mahkumiyet hükmünün kaldırılarak beraatine karar verilmesine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 21.06.2021 tarihinde oybirliğiyle karar verildi.
