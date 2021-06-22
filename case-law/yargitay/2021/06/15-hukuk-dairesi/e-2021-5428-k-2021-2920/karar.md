@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2021/5428 E. , 2021/2920 K.
+
+"İçtihat Metni"
+MAHKEMESİ :... Bölge Adliye Mahkemesi 27. Hukuk Dairesi
+
+- K A R A R -
+
+Dava, eser sözleşmesi kapsamında alacak istemlerine ilişkin olup, mahkemece davanın kabülüne dair verilen karar, davalı vekillerince istinaf edilmiştir.
+... Bölge Adliyesi Mahkemesi 27. Hukuk Dairesi tarafından davanın başlangıçta açıldığı ... 11. Asliye Ticaret Mahkemesi'nce 05.11.2015 tarihinde verilen görevsizlik kararının temyiz edilmeksizin kesinleştiği, görevsizlik kararının kesinleştiği tarih itibariyle Mülga HUMK'un kanun yollarına ilişkin hükümlerin uygulanması gerektiğinden bahisle uyuşmazlıkla ilgili istinaf değil temyiz kanun yolu incelemesinin yapılması için dosyanın mahal mahkemesine iadesine karar verilmiş ve dosya Dairemize gönderilmiştir.
+20.07.2016 tarihinden sonra verilen kararlara karşı istinaf kanun yoluna, bu tarihten önce verilen kararların kesinleşmesine kadar ise HUMK'nın 427 ile 454. madde hükümlerinin uygulanmasına devam olunacağı HMK'nın geçici 3. maddesinin 2. bendi hükmüdür.
+Kanun koyucu, yargılamanın herhangi bir aşamasında Yargıtay tarafından bir görüş bildirilmiş olması halinde dosyanın nihai olarak kesinleşmesine kadar HUMK hükümlerinin uygulanmasını amaçlamaktadır. Yargılama sırasında dosyayı nihai olarak sonuçlandırmayan görev ve yetkiye ilişkin kararların Yargıtay yoluna başvurulmadan kesinleşmiş olması durumunda, Yargıtay'ın dosyanın usul ve esasıyla ilgili bir görüş bildirmediği izahtan varestedir. Böyle bir halde Kanun'un geçici 3. maddesinin 2. bendi uygulama yeri bulamayacak, dava dosyası, istinaf kanun yolu incelemesine tabii olacaktır. İstinaf kanun yolu, taraflara ikinci bir yargılama hakkı tanımakta olup, bu husus tarafların lehine kabul edilen hukuki bir düzenlemedir. Kanunlarda yorum yapılırken lehe olan yorumun yapılması evrensel hukukun gereklerindendir.
+Bu gerekçeler doğrultusunda ... Bölge Adliye Mahkemesi 27. Hukuk Dairesi'nin istinaf incelemesi yapılması gereken dosyayı aksi düşünceyle Dairemize göndermesinde isabet bulunmamış, kararın kaldırılarak istinaf incelemesi yapılmak üzere dosyanın ... Bölge Adliye Mahkemesi 27. Hukuk Dairesine gönderilmek üzere ilk derece mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, ... Bölge Adliye Mahkemesi 27. Hukuk Dairesi’nin 04.03.2021 tarih ve 2021/211 Esas, 2021/218 Karar sayılı kararının kaldırılmasına ve istinaf kanun yolu incelemesi yapılmak üzere dosyanın ... Bölge Adliye Mahkemesi 27. Hukuk Dairesi’ne gönderilmek üzere ilk derece mahkemesine İADESİNE, 22.06.2021 gününde oy birliğiyle karar verildi.
