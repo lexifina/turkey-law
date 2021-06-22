@@ -1,0 +1,20 @@
+15. Hukuk Dairesi 2021/1451 E. , 2021/2915 K.
+
+"İçtihat Metni"
+MAHKEMESİ :...Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+i
+
+Taraflar arasındaki itirazın iptali ve iflas davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik verilen hüküm süresi içinde davalı vekilince duruşmalı olarak temyiz edilmiştir. Temyize konu karar niteliği gereği duruşmaya tâbi olmadığından duruşma isteminin reddiyle incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz isteğinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, müvekkili ile davalı şirket arasında imzalanan komisyon sözleşmesi uyarınca tüm yükümlülüklerini yerine getiren müvekkiline sözleşme ile belirlenen ücretin ödenmemesi nedeniyle başlatılan iflas yolu ile takibin davalının haksız itirazı neticesinde durduğunu ileri sürerek, itirazın kaldırılması ile davalının iflasını talep ve dava etmiştir.
+Davalı vekili, takip yolunun değiştirilmesinin usul ve yasaya aykırı olduğunu, davacıya yapılan kısmi ödemeler olduğunu, sözleşmede gabin hali bulunduğunu ve aynı borca ilişkin açılmış derdest itirazın iptali davası olduğunu savunarak, davanın reddini istemiştir.
+İlk derece mahkemesince, sözleşme ile belirlenen şartlar yerine getirilmiş olduğundan davacının komisyon bedeline hak kazandığı gerekçesiyle, itirazın kaldırılması ile davacı şirketin iflasının açılmasına karar verilmiştir.
+İlk derece mahkemesi kararına karşı, davalı vekilince istinaf kanun yoluna başvurulması üzerine, ...Bölge Adliye Mahkemesi 5. Hukuk Dairesi tarafından istinaf başvurusunun, sözleşmeye göre davacının komisyon alacağının doğduğu, davacının alacağını ispat ettiği, davalının depo emrine uymaması nedeniyle iflas kararı verilmesi için gerekli şartların oluştuğu belirtilerek, esastan reddine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava, itirazın kaldırılması ve iflas istemine ilişkindir.
+İflas yolu ile takipte borçlunun ödeme emrine itirazı yerinde görülmemişse, borçluya takip konusu borcu ödemesi için İİK'nın 158. maddesine uygun olarak bir depo kararı çıkarılır. Depo kararında takip konusu borç ve fer'ilerinin, depo kararının verildiği gün itibariyle, ne olduğu açıkça gösterilmeli ve 7 gün içinde depo edilmemesi halinde iflasa karar verileceği meşruhatı yer almalıdır. Ayrıca, İİK'nın 58/3. maddesinde öngörülen şekle uygun olarak yabancı para alacağının takip konusu yapılması mümkün ise de, depo emri yabancı para üzerinden çıkarılamaz. Zira, İİK'nın 158. maddesi uyarınca borçlu depo emri ile kendisinden istenen meblağın Türk Lirası tutarını bilmeli ve buna göre ödeme yapılmalıdır.
+Somut olayda, davalı şirkete gönderilen depo emrinde takip konusu borç ve fer'ilerinin ne olduğunun açıkça gösterilmemesi, bu bilgileri içeren İcra Müdürlüğü'nün kapak hesabının ise; takipte kesinleşen tutarın hangi tarihli kur üzerinden hesap edildiğini ve işlemiş faiz miktarının hangi oranlar baz alınarak ayrıca hangi tarih aralığı için tespit edildiğini belirtmemesi, tüm bunların yanında hesaplamanın depo kararının verildiği tarih (mahkemece tayin edilmiş sonraki ilk celse günü) dikkate alınmaksızın yapılmış olması İİK’nın 158. madde hükmüne uygun bulunmamıştır.
+Bu durumda mahkemece, dosyanın hesap uzmanı bilirkişiye tevdii ile yukarıda yapılan açıklamalara uygun şekilde tespit edilecek borç ve fer’ilerini içeren depo kararının, davalı şirkete Tebligat Kanunu ve ilgili yönetmelik hükümlerine uygun tebliği neticesinde oluşacak sonuca göre hüküm kurulması gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması doğru olmamıştır.
+SONUÇ:Yukarıda açıklanan nedenlerle ...Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 18.07.2019 tarih, 2019/891 Esas, 2019/635 Karar sayılı kararı kaldırılarak ilk derece mahkemesi kararının davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, HMK 373/1 maddesi gereğince dosyanın ilk derece mahkemesine, karardan bir örneğin ilgili Bölge Adliye Mahkemesine gönderilmesine, 22.06.2021 gününde oy birliğiyle karar verildi.
