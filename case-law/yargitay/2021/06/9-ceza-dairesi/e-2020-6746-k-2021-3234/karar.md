@@ -1,0 +1,12 @@
+9. Ceza Dairesi 2020/6746 E. , 2021/3234 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik yapma
+Hüküm : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+TCK'nın 241. maddesinde düzenlenen tefecilik suçu kanunun "Topluma Karşı Suçlar" başlıklı üçüncü kısmının dokuzuncu bölümünde düzenlenmiş olup suçun mağduru tüm toplumdur. Tefecilik ilişkisinde faiz karşılığı ödünç para alan kişi, iradi olarak faiz ilişkisinin tarafı olmakta olup gerçek anlamda suçun pasif failidir. Ancak kanun koyucu izlediği suç siyaseti gereği tefecilik fiilinin aktif failinin kolayca tespitini sağlamak amacıyla ödünç para alan kişiyi cezalandırmamıştır. Bu halde tefecilik fiilinin pasif faili konumunda bulunan faiz karşılığı ödünç para alan kişinin suçun mağduru olarak kabulüne olanak yoktur. Bu kişilerin fail hakkında şikayetçi olmaları halinde açılan bir kamu davasındaki konumları ihbar eden niteliğindedir ve suçun doğrudan mağduru olmadıklarından davaya katılma hak ve yetkileri bulunmamaktadır.
+Bu nedenle sanık hakkında tefecilik suçundan açılan kamu davasına CMK'nın 237. maddesine göre suçtan doğrudan zarar görmeyen ihbar edenlerin katılma hakkı olmadığı ve bu itibarla hükmü temyiz yetkisi bulunmadığından katılanlar ... ve ...’in temyiz talebinin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'nın 317. maddesi gereğince REDDİNE,
+İncelemenin katılan Hazine vekilinin temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanık hakkında tefecilik suçundan beraat kararı verilmiş ise de; dosyadaki mevcut delillerin hüküm kurmaya yeterli olmadığı nazara alınarak, maddi gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması bakımından sanığın tefecilik yapıp yapmadığı hususunda kolluk araştırması yaptırılmasından, ilgili icra dairelerinden sanığın alacaklı olduğu icra dosyalarının araştırılması ve borçlu gözüken kişilerin faiz karşılığı sanıktan ödünç para alıp almadıkları konusunda tanıklıklarına başvurulmasından ve sanığın vergi mükellefi olduğunun tespiti halinde gerektiğinde hakkında Vergi Tekniği Raporu düzenlettirilmesinden sonra hasıl olacak sonuca göre hukuki durumunun tayin ve takdir edilmesi gerektiği gözetilmeden eksik inceleme ve yetersiz gerekçeyle yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan Hazine vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 22/06/2021 tarihinde oy birliği ile karar verildi.
