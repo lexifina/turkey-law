@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2020/11255 E. , 2021/12742 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal, mala zarar verme, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet, beraat
+
+Dosya incelenerek gereği düşünüldü:
+I – Sanık ... hakkında kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesinde,
+Müştekinin zararı soruşturma aşamasında karşılanmış ise de; Yargıtay Ceza Genel Kurulu'nun 26.03.2013 gün ve 2012/6-1232 Esas - 2013/106 Karar sayılı kararında da açıklandığı üzere; 4721 sayılı Türk Medeni Kanunu'nun 763. maddesi uyarınca suça konu eşyayı bir üçüncü kişiye satmak suretiyle zilyetliği devreden sanığın, satıştan elde ettiği menfaati iade etmeden üzerinde tasarruf yetkisi bulunmayan eşyayı sattığı yeri göstermesi, etkin pişmanlık olarak değerlendirilemeyeceği gibi, eşyanın satın alınan kişiden alınarak mağdura iade edilmiş olması da 5237 sayılı TCK'nın 168. maddesi kapsamında sanık tarafından gerçekleştirilmiş bir iade veya tazmin olarak kabulünün mümkün olmaması nedeniyle, sanık hakkında koşulları bulunmayan 5237 sayılı TCK'nın 168/1. maddesindeki etkin pişmanlık hükümlerinin uygulanamayacağının gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış; 5237 sayılı TCK’nın 53. maddesinde öngörülen hak yoksunlukları uygulanırken, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+II – Sanık ... hakkında kurulan mahkumiyet hükümlerine, sanık ... hakkında kurulan beraat hükmüne yönelik temyiz istemlerinin incelenmesine gelince,
+1. Sanık ...’in değer tespit tutanağına göre 1.000,00 TL değerinde olan televizyonu, 300,00 TL karşılığında, değeriyle orantılı olmayacak şekilde ve olay günü gece saat 22:00 sıralarında evine getiren sanıklardan satın alması karşısında, sanığın üzerine atılı ve uzlaşmaya tabi olan suç eşyasının satın alınması veya kabul edilmesi suçunun sabit olduğu nazara alınarak sanığın atılı suçtan mahkumiyeti yerine delillerin değerlendirilmesinde yanılgıya düşülerek yazılı şekilde beraatine karar verilmesi,
+2. Elektronik ortamda UYAP - MERNİS’ten alınan 21.06.2021 tarihli nüfus kayıt örneğinde, sanık ...’ın hükümden sonra 16.09.2016 tarihinde öldüğünün anlaşılması karşısında, 5237 sayılı TCK'nın 64/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca sanığın hukuki durumunun yerel mahkemece değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’ın ve o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı istem gibi BOZULMASINA, 22.06.2021 gününde oybirliğiyle karar verildi.
