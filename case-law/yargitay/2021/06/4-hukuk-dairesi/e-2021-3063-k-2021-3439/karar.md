@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/3063 E. , 2021/3439 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetinin 28.04.2020 tarih ve 2020/İHK-9431 sayılı itirazın kabulüne dair verilen kararının süresi içinde davacı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+-K A R A R-
+Davacı vekili, 06.12.2018 tarihinde müvekkiline yaya halde iken davalı ... şirketi nezdinde sigortalı olan aracın çarpması sonucunda,davacının yaralandığını belirtmiş, bu nedenle fazlaya ilişkin hakları saklı kalmak üzere 1.740,00 TL bakıcı gideri 1.000,00 TL geçici iş göremezlik 1.000,00 TL ulaşım gideri ve 1260,00 TL Adli Tıp Rapor Ücretinin temerrüt tarihinden itibaren işleyecek avans faizi ile davalıdan tahsilini talep ve dava etmiştir. Yargılama sırasında 10.01.2020 tarihinde dava değerini 7.956,24 TL'ye yükseltmiş Uyuşmazlık Hakem heyeti Kararından sonra da 19.02.2020 tarihinde davasını ıslah ederek dava değerini 40.001 TL'ye yükseltmiştir.
+Davalı vekili, başvurunun reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince başvurunun kabulü ile 1.813,00 TL geçici bakıcı gideri ve 3.883,22 TL geçici iş göremezlik tazminatının 28.10.2019 tarihinden itibaren işletilecek yasal faizi ile davalıdan tahsili ile davacıya verilmesine karar verilmiş, hükme karşı davalı vekilince itiraz edilmiştir. İtiraz Hakem Heyetince itirazın kabulü ile başvuru sahibinin talebinin reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir
+Uyuşmazlık Hakem Heyeti kararına davacının itiraz etmesine ve dava değeri üst sınırının davacı yönünden 5.695,22 TL olarak belirlenmiş olmasına göre kabul edilen tazminat miktarı itibariyle karar kesin niteliktedir. Davacı yönünden temyiz isteminin miktar yönünden reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz dilekçesinin itiraz hakem heyeti kararının kesin olması nedeniyle REDDİNE, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 22.06.2021 gününde oybirliğiyle karar verildi.
