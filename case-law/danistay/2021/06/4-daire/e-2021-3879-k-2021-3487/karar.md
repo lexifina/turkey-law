@@ -1,0 +1,48 @@
+Danıştay 4. Daire Başkanlığı 2021/3879 E. , 2021/3487 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+DÖRDÜNCÜ DAİRE
+Esas No : 2021/3879
+Karar No : 2021/3487
+
+TEMYİZ EDEN (DAVACI) : ... Medikal Danışmanlık ve Yazılım Hizmetleri
+Sanayi ve Ticaret Limited Şirketi
+VEKİLİ : Av. ...
+KARŞI TARAF (DAVALI) : ... Vergi Dairesi Başkanlığı
+(... Vergi Dairesi Müdürlüğü)
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E: ..., K: ... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı şirket hakkında düzenlenen vergi tekniği raporu ve vergi inceleme raporuna istinaden vergi ziyaı cezalı olarak tarh edilen 2016 yılı kurumlar vergisi ve 2016/1-3, 4-6, 7-9 ve 10-12 dönemi geçici vergilerin kaldırılması istenilmektedir.
+İlk Derece Mahkemesi kararının özeti: ... Vergi Mahkemesince verilen ... tarih ve E: ..., K: ... sayılı kararda; davacı şirketin herhangi bir ticari faaliyetinin bulunmadığı ve komisyon geliri elde ettiği kabul edilerek tarh edilen vergi ziyaı cezalı kurumlar vergisi ile geçici vergilerde hukuka uyarlık bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: Bölge İdare Mahkemesince; tarhiyatın komisyon gelirinden kaynaklanan kısmı nedeniyle üç kat, gerçek satışlardan kaynaklanan kısmı nedeniyle de bir kat vergi ziyaı cezası kesilmesi gerektiğine dair tespitler üzerine, davacı adına hem komisyon geliri, hem de gerçek satışlarından tespit edilen matrahlar nedeniyle her vergilendirme dönemi için ayrı ayrı vergi ceza ihbarnamelerinin düzenlendiği, mahkemece, davacı adına yalnızca komisyon gelirinden kaynaklı yapılan cezalı tarhiyatların değerlendirilerek istemin özeti kısmında yer alan gerekçeyle davanın kabulüne karar verildiği, ancak gerçek satışlardan kaynaklanan cezalı tarhiyatlara ilişkin olarak hüküm kurulmadığı anlaşıldığından, istinaf başvurusuna konu Mahkeme kararında hukuka uyarlık görülmeyerek istinaf isteminin kabulüne, Mahkeme kararının kaldırılmasına ve yeniden karar verilmek üzere dosyanın Vergi Mahkemesine gönderilmesine karar vermiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı vekili tarafından, davacı şirketin malları gerçekten sattığı ve bunun aksini kanıtlayacak yönde bir donenin olmadığı, düzenlenen bütün faturaların sahte fatura olduğu tespitinin hukuk devletine ilkesiyle bağdaşmayacağı, şirketin mal ve para sirkülasyonunun olduğu, sigortalı işçi çalıştırdığı, tahakkuk eden vergilerin vadesinde ödendiği, emsal yargı kararları olduğu belirtilerek temyiz isteminin kabulü ile Vergi Dava Dairesi kararının bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Cevap verilmemiştir.
+
+TETKİK HÂKİMİ : ...
+DÜŞÜNCESİ : Temyiz isteminin reddi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dördüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 1. fıkrasında, idare ve vergi mahkemelerinin kararlarına karşı, başka kanunlarda farklı bir kanun yolu öngörülmüş olsa dahi, mahkemenin bulunduğu yargı çevresindeki bölge idare mahkemesine, kararın tebliğinden itibaren otuz gün içinde istinaf yoluna başvurulabileceği, 3. fıkrasında, bölge idare mahkemesinin, yaptığı inceleme sonunda ilk derece mahkemesi kararını hukuka uygun bulursa istinaf başvurusunun reddine karar vereceği, karardaki maddi yanlışlıkların düzeltilmesi mümkün ise gerekli düzeltmeyi yaparak aynı kararı vereceği, 4. fıkrasında, bölge idare mahkemesinin ilk derece mahkemesi kararını hukuka uygun bulmadığı takdirde istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına karar vereceği ve bu halde bölge idare mahkemesinin işin esası hakkında yeniden bir karar vereceği, 5. fıkrasında ise, bölge idare mahkemesinin, ilk inceleme üzerine verilen kararlara karşı yapılan istinaf başvurusunu haklı bulduğu, davaya görevsiz veya yetkisiz mahkeme yahut reddedilmiş veya yasaklanmış hâkim tarafından bakılmış olması hallerinde, istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına karar vererek dosyayı ilgili mahkemeye göndereceği ve bölge idare mahkemesinin bu fıkra uyarınca verilen kararlarının kesin olduğu düzenlemelerine yer verilmiştir.
+2577 sayılı Kanunun 45. maddesini değiştiren, 28/06/2014 tarih ve 29044 sayılı Resmî Gazete'de yayımlanan 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 19. maddesinin gerekçesinde, "...Bölge idare mahkemesi, yaptığı inceleme sonunda ilk derece mahkemesi kararını hukuka uygun bulursa istinaf başvurusunun reddine karar verecektir. Karardaki maddi yanlışlıkların düzeltilmesi mümkün ise gerekli düzeltmeyi yapacak ve yine istinaf başvurusunun reddine karar verecektir. Bölge idare mahkemesi, ilk derece mahkemesi kararını hukuka uygun bulmadığı takdirde istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına karar verecektir. Bu hâlde bölge idare mahkemesi işin esasına girecek ve esas hakkında yeniden bir karar verecektir. İşin esasına girilerek yapılacak inceleme sırasında ihtiyaç duyulması hâlinde kararı veren mahkeme veya başka bir yer idare ya da vergi mahkemesi istinabe olunabilecektir. Bu durumda, istinabe olunan mahkeme gerekli işlemleri öncelikle ve ivedilikle yerine getirir. Yukarıda belirtildiği gibi istinaf incelemesinde kural, ilk derece mahkemesince verilen kararda tespit edilen maddi veya hukuki eksikliklerin istinaf mercii tarafından tamamlanarak nihai kararın da istinaf mercii tarafından verilmesidir. Ancak bu kuralın bir istisnası söz konusudur. Şayet ilk derece mahkemesinin 2577 sayılı Kanun'un 14. ve 15. maddeleri uyarınca ilk inceleme üzerine vermiş olduğu bir karara karşı istinaf başvurusu yapılmış ve istinaf mercii bu başvuruyu haklı görmüş ise, istinaf mercii bu kararı bozacak ve dosyayı kararı veren mahkemeye geri gönderecektir. Bunun gibi, ilk derece mahkemesindeki davaya görevsiz ya da yetkisiz mahkeme tarafından yahut reddedilmiş ya da yasaklanmış hakim tarafından bakılmış olması hâlinde de, istinaf mercii kararı bozmak suretiyle dosyayı geri gönderecektir. Bölge idare mahkemesinin bu kararları kesindir..." açıklamalarına yer verilmiştir.
+Söz konusu düzenlemeler dikkate alındığında, istinaf merciinin, ilk derece mahkemesi kararını hukuka uygun bulursa istinaf başvurusunun reddine, aksi hâlde ise kararın kaldırılmasına karar vermesi, ilk derece mahkemesi kararının kaldırılmasına karar verdiği durumlarda da kural olarak, mahkeme kararında tespit edilen maddî veya hukukî eksiklikleri tamamlayarak nihaî karar vermesi gerekmektedir. İstisnaî olarak da, istinaf merciinin, ilk inceleme üzerine verilen kararlara karşı yapılan istinaf başvurusunu haklı bulduğu, davaya görevsiz veya yetkisiz mahkeme yahut reddedilmiş veya yasaklanmış hâkim tarafından bakıldığı hallerde ise dosyayı ilgili mahkemeye göndereceği açıktır.
+Dosyanın incelenmesinden, tarhiyatın komisyon gelirinden kaynaklanan kısmı nedeniyle üç kat, gerçek satışlardan kaynaklanan kısmı nedeniyle de bir kat vergi ziyaı cezası kesilmesi gerektiğine dair tespitler üzerine, davacı adına hem komisyon geliri, hem de gerçek satışlarından tespit edilen matrahlar nedeniyle her vergilendirme dönemi için ayrı ayrı vergi ceza ihbarnamelerinin düzenlendiği, mahkemece, davacı adına yalnızca komisyon gelirinden kaynaklı yapılan cezalı tarhiyatların değerlendirilerek istemin özeti kısmında yer alan gerekçeyle davanın kabulüne karar verildiği, ancak gerçek satışlardan kaynaklanan cezalı tarhiyatlara ilişkin olarak hüküm kurulmadığı anlaşıldığından istinaf isteminin kabulü ile istinafa konu kararın kaldırılmasına ve yeniden karar verilmek üzere dosyanın Vergi Mahkemesine gönderilmesine karar verildiği görülmektedir.
+Yukarıda yer verilen açıklamalar bir arada değerlendirildiğinde, bölge idare mahkemelerinin, yalnızca ilk derece mahkemelerinin ilk inceleme üzerine verdikleri kararlara karşı yapılan istinaf başvurusunu haklı bulması veya davaya görevsiz veya yetkisiz mahkeme yahut reddedilmiş veya yasaklanmış hâkim tarafından bakılmış olması hallerinde istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına karar vererek dosyayı ilgili mahkemeye gönderebileceği, bunun dışındaki hallerde ilk derece mahkemesi kararını hukuka uygun bulmadığı takdirde istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına karar vererek ve karardaki maddi veya hukuki eksiklikleri de gidererek işin esası hakkında yeniden bir karar vermesi gerektiği anlaşılmaktadır.
+Uyuşmazlık konusu olayda da, ilk derece mahkemesi tarafından verilen karar ilk inceleme üzerine verilmiş bir karar olmadığından veya görevsiz veya yetkisiz mahkeme yahut reddedilmiş veya yasaklanmış hâkim tarafından bakılmış bir dava bulunmadığından, Bölge İdare Mahkemesince, gerçek satışlardan kaynaklanan cezalı tarhiyatlara ilişkin olarak da inceleme yapılarak karar verilmesi gerekirken, aksi yönde verilen kararda hukuka uygunluk bulunmamaktadır.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Temyiz isteminin kabulüne,
+2. Temyize konu ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E: ..., K: ... sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın anılan Vergi Dava Dairesine gönderilmesine, 22/06/2021 tarihinde oyçokluğuyla karar verildi.
+
+(X) KARŞI OY :
+Temyiz dilekçesinde öne sürülen hususlar, temyize konu Vergi Dava Dairesi kararının bozulmasını sağlayacak nitelikte bulunmadığından temyiz isteminin reddi gerektiği görüşüyle Dairemiz kararına katılmıyorum.
