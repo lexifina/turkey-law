@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/2120 E. , 2021/3499 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı ... vekili Av.... tarafından, davalı ... aleyhine 15/01/2013 gününde verilen dilekçe ile konut sigorta poliçesinden kaynaklanan tazminat istenmesi üzerine yapılan yargılama sonunda; davanın kabulüne dair verilen 14/07/2020 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+-K A R A R-
+Hükmüne uyulan Dairemizin 25.09.2019 gün, 2017/596 E.-2019/8531 sayılı ilamında “geçerli bir sigorta ilişkisi kurulduktan sonra oluşan rizikolardan sorumlu olan davalı tarafça, poliçe tanziminden önce rizikonun gerçekleştiğinin ilgilisince bilindiğinin somut delillerle ispat edilememiş olmasına göre davanın reddine karar verilmesinin doğru olmadığı" gerekçesiyle hükmün bozulmasına karar verilmiştir.
+Bozmaya uyularak yapılan yargılama sonrasında, davanın kabulü ile 64.000,00-TL alacağın 27/02/2012 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, bozmaya uygun karar verilmiş olmasına, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozma ile kesinleşen yönlere ilişkin inceleme yapılmasının mümkün olmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 3.276,84 TL kalan onama harcının temyiz eden davalıdan alınmasına 23/06/2021 gününde oybirliğiyle karar verildi.
