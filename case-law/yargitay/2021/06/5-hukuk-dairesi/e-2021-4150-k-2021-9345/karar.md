@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2021/4150 E. , 2021/9345 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaza vaki müdahalenin önlenmesi, eski hale getirme ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince istinaf isteminin davalı idare yönünden esastan reddine, davacı yönünden ise kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı kaldırılmak suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+Dava, kamulaştırmasız el atılan taşınmaza vaki müdahalenin önlenmesi, eski hale getirme ve ecrimisil istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı taraf vekilleri tarafından yapılan istinaf başvurusunun davalı idare vekili yönünden esastan reddine, davacı yönünden kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca yeniden esas hakkında karar verilmesine ilişkin olarak ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince verilen hüküm, davalı idare vekilince temyiz edilmiştir.
+Yapılan incelemede; dava konusu taşınmazın 1965 yılında yapılan kadastro ile 13.750,00m2 olarak davacının murisi ... adına tespit edildiği, yapılan kadastro tespitine itiraz sonucu ...Kadastro Mahkemesinde davalı olduğu, 22/06/1989 tarih ve 1989/131 sayılı Kamu Yararı kararı davalı idarece kamulaştırıldığı, kamulaştırmanın ... 2. Noterliğinin 28.04.1992 tarih ve 11094 yevmiye numaralı tebligat ile tespit maliki ...’nın aynı çatı altında oturan eşi ...’ya tebliğ edildiği, malik ...’nın tezyidi bedel davası açtığı, 18.04.2016 tarihinde kesinleşen ...Kadastro Mahkemesinin 30/04/2014 Tarih 2005/12 Esas, 2014/76 Karar sayılı kararı ile taşınmazın 11.623,26m2 olarak ... mirasçıları adına tescil edildiği, kalan kısmının orman vasfıyla ifraz edildiği anlaşıldığından, dava konusu taşınmaza ilişkin kesinleşmiş geçerli bir kamulaştırma işlemi bulunması nedeniyle açılan davanın reddi gerekirken yazılı gerekçe ile kabulüne karar verilmesi,
+Doğru görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle HMK'nun 371. maddesi uyarınca BOZULMASINA, 23/06/2021 gününde oybirliğiyle karar verildi.
