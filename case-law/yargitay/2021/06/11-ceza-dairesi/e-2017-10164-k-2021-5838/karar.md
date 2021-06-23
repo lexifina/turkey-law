@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2017/10164 E. , 2021/5838 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+1-Sanık ... hakkında 2009, 2010 ve 2011 takvim yıllarında sahte fatura düzenleme suçundan verilen hükme yönelik temyiz incelemesi:
+Sahte fatura düzenleme suçunda her takvim yılındaki eylemlerin ayrı ayrı zincirleme biçimde işlenmiş suçları oluşturacağı gözetilmeden, hangi takvim yılından hüküm kurulduğu da belirtilmeksizin tek hüküm kurulması aleyhe temyiz olmadığından bozma nedeni yapılmamış, 5237 sayılı TCK’nin 53. maddesinin uygulanmasında Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiillerin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde eleştiri dışında bir isabetsizlik bulunmadığı anlaşılmış, sanık müdafinin temyiz nedenleri yerinde görülmediğinden, hükmün ONANMASINA,
+2-Sanık ... hakkında 2008, 2009, 2010 ve 2011 takvim yıllarında sahte fatura düzenleme suçundan verilen hükümlere yönelik temyiz incelemesi:
+Sanığın UYAP aracılığı ile MERNİS üzerinden temin edilen nüfus kaydında, hükümden sonra 26.08.2013 tarihinde öldüğü belirtildiğinden, bu durumun kesin olarak tespiti halinde 5237 sayılı TCK'nin 64. maddesi uyarınca kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA,
+3-Sanık ... hakkında 2008 takvim yılında sahte fatura düzenleme suçundan verilen hükme yönelik temyiz incelemesi:
+Sanığa yüklenen 2008 takvim yılında sahte fatura düzenleme suçunun yasada gerektirdiği cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun'un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi gereğince DÜŞMESİNE, 23.06.2021 tarihinde oy birliğiyle karar verildi.
