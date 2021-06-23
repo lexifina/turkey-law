@@ -1,0 +1,33 @@
+Danıştay 6. Daire Başkanlığı 2018/9284 E. , 2021/8746 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2018/9284
+Karar No : 2021/8746
+
+TEMYİZ EDEN (DAVALI) : … Belediye Başkanlığı
+VEKİLİ : Av. …
+KARŞI TARAF (DAVACILAR) : 1- … 2- …
+VEKİLİ : Av. …
+
+İSTEMİN ÖZETİ : … İdare Mahkemesinin … tarihli, E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
+SAVUNMANIN ÖZETİ : Savunma verilmemiştir.
+DANIŞTAY TETKİK HAKİMİ …'IN DÜŞÜNCESİ: Temyiz isteminin kabulü ile kararın bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Karar veren Danıştay Altıncı Dairesince Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği görüşüldü:
+Dava, Burdur ili, Bucak ilçesi, … Mahalle, … Mevkii, … ada, … parsel sayılı taşınmazın emsal değerini 1.60’dan 1.20’ye, kat alanı kat sayısını 0.40'dan 0.30' a düşüren 1/1000 ölçekli revizyon uygulama imar planının değiştirilmesi istemiyle 25.03.2016 tarihinde yapılan başvurunun reddine ilişkin Bucak Belediye Meclisinin … tarih ve … sayılı kararının iptali istemiyle açılmış, İdare Mahkemesince, dava dosyasındaki bilgi ve belgeler ile yerinde yaptırılan bilirkişi incelemesi neticesinde hazırlanan raporun birlikte değerlendirilmesinden, dava konu planın üst ölçekli plan kararlarıyla uyumlu olduğu, bilirkişi incelemesi yapıldığı esnada adanın genelinin yapılaşmasını tamamladığı, sadece dava konusu olan parselde yapılaşmanın olmadığı, mevcut yapı stoğunun dikkate alınmadığı, plan revizyonu ile getirilen yoğunluk kararının davacının bulunduğu parsele ilişkin yapılaşma düzenini ve imar haklarını olumsuz etkileyeceği, şehircilik ilkelerine, planlama esasları ve tekniklerine, kamu yararına ve hukuka uygun olmadığı sonucuna varıldığı gerekçesiyle dava konusu işlemin iptaline karar verilmiş, Bölge İdare Mahkemesi İdari Dava Dairesince, davalı idare tarafından yapılan istinaf başvurusunun reddine karar verilmiş, bu karar davalı idare vekili tarafından temyiz edilmiştir.
+3194 sayılı İmar Kanununun “Tanımlar” başlıklı 5. maddesinde, "uygulama imar planı; "tasdikli halihazır haritalar üzerine varsa kadastral durumu işlenmiş olarak nazım imar planı esaslarına göre çizilen ve çeşitli bölgelerin yapı adalarını, bunların yoğunluk ve düzenini, yolları ve uygulama için gerekli imar uygulama programlarına esas olacak uygulama etaplarını ve diğer bilgileri ayrıntıları ile gösteren plan" olarak tanımlanmıştır.
+Mekansal Planlar Yapım Yönetmeliğinin "İmar Planı Revizyonu ve İlaveleri" başlıklı 25. maddesinin, 1. fıkrasında " İmar planlarının ihtiyaca cevap vermediği veya uygulamasının mümkün olmadığı durumlar ile üst kademe plan kararlarına uygunluğunun sağlanması amacıyla planın tamamının veya plan ana kararlarını etkileyecek bir kısmının yenilenmesi için bu Yönetmelikte belirtilen ilke, esas ve standartlara uygun olarak imar planlarında revizyon yapılır." düzenlemesine yer verilmiştir.
+Dosyanın incelenmesinden, dava konusu taşınmazın … tarihli, … sayılı belediye meclis kararı ile onaylanan uygulama imar planında yapılaşma koşullarının E:1,60 ve maxh:14.50 olarak belirlendiği, Bucak Belediye Meclisinin … tarihli, … sayılı kararıyla dava konusu taşınmazın bulunduğu ada ve çevresinde yeterli sosyal donatı alanı olmadığı, yoğunluğun bölgede güneşlenme, hava sirkülasyonu, araç ve otopark ihtiyaçlarını olumsuz etkilediği gerekçesiyle 1/1000 ölçekli revizyon uygulama imar planının onaylandığı dava konusu taşınmazın ile çevresinde bulunan adaların yapılaşma koşullarının E:1,20 olarak belirlendiği görülmektedir.
+İmar planları, planlanan yörenin bugünkü durumunun, olanaklarının ve ilerdeki gelişmesinin gerçeğe en yakın şekilde saptanabilmesi için coğrafi veriler, beldenin kullanılışı, donatımı ve mali bilgiler gibi konularda yapılacak araştırma ve anket çalışmaları sonucu elde edilecek bilgiler ışığında çeşitli kentsel işlevler arasında var olan, ya da sağlanabilecek olanaklar ölçüsünde en iyi çözüm yollarını bulmak, belde halkına iyi yaşama düzeni ve koşulları sağlamak amacıyla yörenin kendine özgü yaşayış biçimi ve karakteri, nüfus, alan ve yapı ilişkileri, yörenin gerek çevresiyle ve gerekse çeşitli alanları arasında olan bağlantıları, halkın sosyal ve kültürel gereksinimleri, güvenlik ve sağlığı ile ilgili konular göz önüne alınarak hazırlanır ve bir bütünlük arz eder. İmar planlarında yapılacak değişikliklerin de bu esaslar gözetilerek gerçekleştirilmesi ve plan bütününü bozucu, donatı alanlarını azaltıcı ve yoğunluk arttırıcı nitelik taşımaması gerektiği açıktır. İmar planları ile önerilen fonksiyonların ise kesin kullanım türlerinin belirlenmesi, önerildikleri konumlara uygun olup olmadıklarının denetlenebilmesi, bu konuda eksiksiz ve yeterli bir anlatım içermesi gerekmektedir.
+Uyuşmazlığa konu planın revizyon niteliğinde olduğu, ada özelinde ya da parsel özelinde yapılan imar planı değişikliği olmadığı, plan revizyonu gerekçesinde dava konusu alanda yoğunluğun azaltılmasının hedeflendiği bu doğrultuda yapılaşma koşullarında değişikliğe gidildiğinin belirtildiği, dava konusu taşınmaza uyuşmazlık konusu alandaki diğer parsellerden farklı yapılaşma koşullarının öngörülmesi durumunda ise plan ana kararlarının bozulacağı, bu durumda söz konusu taşınmazın uzun vadede çevresindeki taşınmazlara nazaran daha değerli hale geleceği, kamu yararından ziyade kişisel yararın ön plana çıkaracağı ve çevresiyle uyumsuz yapılaşmalar olacağı sonucuna varılmıştır.
+Ayrıca kararın gerekçesinde dava konusu taşınmazın çevresinde yapılaşmanın tamamlandığı ve bu durumun davacının imar haklarını olumsuz etkileyeceğine yer verilmiş ise de mevcut yapıların ekonomik ömrü bittiğinde davacı parseli ile aynı yapılaşma şartlarına sahip olacağı açıktır.
+
+Bu durumda şehircilik ilkelerine, planlama esaslarına ve kamu yararına uygun olan imar planı revizyonunun değiştirilmesi isteminin reddine ilişkin işlemin iptali yolundaki temyize konu Bölge İdare Mahkemesi İdari Dava Dairesi kararında isabet bulunmamaktadır.
+
+Açıklanan nedenlerle, … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarihli, E:… K:… sayılı kararın BOZULMASINA, dosyanın adı geçen … Bölge İdare Mahkemesi ... İdari Dava Dairesi gönderilmesine, 23/06/2021 tarihinde oyçokluğuyla kesin olarak karar verildi.
+
+(X) KARŞI OY : Temyize konu İdare Mahkemesi kararında, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde sayılan bozma nedenlerinin hiçbirisi bulunmadığından, kararın onanması gerektiği oyuyla, aksi yöndeki karara katılmıyorum.
