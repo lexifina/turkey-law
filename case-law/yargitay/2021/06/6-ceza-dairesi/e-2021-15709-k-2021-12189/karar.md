@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2021/15709 E. , 2021/12189 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli hırsızlık, konut dokunulmazlığını ihlal
+HÜKÜMLER : Mahkumiyet
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Sanık hakkında konut dokunulmazlığını ihlal suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık müdafiinin temyiz isteminin tebliğnameye uygun olarak 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE,
+2-Sanık hakkında nitelikli hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanunun 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin lehe hükümlerin uygulanması gerektiği ve suça konu eşyaların maddi değerlerinin düşük olması sebebiyle sanık hakkında 5237 sayılı TCK'nın 145. maddesinin uygulanmamasına yönelik olduğu belirlenerek anılan sebebe yönelik yapılan incelemede;
+Sanığın suç tarihinde müştekinin pantolon cebinden içerisinde 25-30 TL para, kimlik, ehliyet ve banka kartının olduğu cüzdanı çaldığının anlaşılması karşısında; suça konu kimlik, ehliyet ve banka kartının maddi değerlerinin az kabul edilemeyecekleri ve sanık hakkında kurulan hükümlerde 5237 sayılı TCK'nın 145. madde uyarınca indirim yapılamayacağı, sanık hakkında lehe hükümlerin uygulandığı anlaşılmakla istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, tebliğnameye uygun olarak 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan bölge adliye mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dosyanın mahkemesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına gönderilmesine 23.06.2021 gününde oybirliğiyle karar verildi.
