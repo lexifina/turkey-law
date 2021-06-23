@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2020/19089 E. , 2021/16566 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Emniyet görevlileri tarafından yerine getirilen kontroller sırasında durdurulan sanığın, kimliğinin üzerinde bulunmadığını belirtip eniştesinin sürücü belgesini ibraz ettiği, karakola götürüleceğinin söylenmesi üzerine polise gerçek kimliğini beyan etmesi ve gerçeğe aykırı olarak beyan ettiği isme göre düzenlenmiş herhangi bir belgenin bulunmaması hususları birlikte gözetildiğinde, sanığın eyleminin Kabahatler Kanunu'nun 40. maddesinde “Görevle bağlantılı olarak sorulması halinde kamu görevlisine kimliği veya adresiyle ilgili bilgi vermekten kaçınılması veya gerçeğe aykırı beyanda bulunulması” şeklinde tanımlanan “kimliği bildirmeme” kabahatini oluşturacağı, bunun da aynı maddeye göre idari yaptırımı gerektirdiği, ancak anılan Yasanın 20/2-c maddesi uyarınca soruşturma zamanaşımı süresinin 3 yıl olduğu, kabahat tarihinden karar tarihine kadar bu sürenin gerçekleştiği anlaşılmakla, sanığın temyiz itirazı bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan, 5326 sayılı Kanunun 20/2-c maddesi uyarınca sanığın kabahat oluşturan eylemiyle ilgili soruşturma zamanaşımı dolduğundan hakkında aynı Kanunun 20/1. maddesi gereğince İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA, 23.06.2021 gününde oybirliğiyle karar verildi.
