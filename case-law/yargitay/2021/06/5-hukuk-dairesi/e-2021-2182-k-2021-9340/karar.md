@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2021/2182 E. , 2021/9340 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın ilk derece mahkemesince bedelin bloke edilmemesi nedeniyle davanın usulden reddine ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 4. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 2. Asliye Hukuk Mahkemesinin 2018/1156 E. - 2019/793 K. sayılı kararın Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince bedelin bloke edilmemesi nedeniyle davanın usulden reddine ilişkin olarak verilen karara karşı davacı idare vekilince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince esastan reddine karar verilmiş, hüküm, davacı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 4. Hukuk Dairesinin istinaf başvurusunun ret kararı kaldırıldıktan sonra ... 2. Asliye Hukuk Mahkemesinin 2018/1156 Esas, 2019/793 Karar sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere göre; ilk derece mahkemesince tespit edilen kamulaştırma bedelinden acele kamulaştırma bedelinin mahsup edilmesi sonrası oluşan fark bedelin bloke edilmesi için davacı idare vekiline verilen usulüne uygun yasal süreler içerisinde bedel depo edilmediğinden davanın reddine karar verilmiş ise de, dosyaya sunulan 22.02.2021 tarihli banka dekontuna göre davacı idarenin istinaf karar tarihinden sonra depo kararını yerine getirdiği anlaşıldığından, davalı vekilinin beyanı da dikkate alındığında usul ekonomisi gözetilerek işin esasına girilip karar verilmesi gerektiğinden;
+
+Davacı idare vekilinin temyiz itirazları doğrultusunda ... 2. Asliye Hukuk Mahkemesinin 2018/1156 Esas, 2019/793 Karar sayılı hükmünün HMK’nın 371. maddesi uyarınca BOZULMASINA, HMK’nun 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi'ne GÖNDERİLMESİNE, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 23/06/2021 gününde oybirliğiyle karar verildi.
