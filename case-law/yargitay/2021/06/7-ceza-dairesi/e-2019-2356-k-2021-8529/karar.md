@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2019/2356 E. , 2021/8529 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Sanık ... ve katılan ... İdaresi vekilinin bu sanık hakkında kurulan hükme yönelik temyiz talebinin incelenmesinde;
+1-Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2-Sanığın yargılamaya konu 07/06/2014 ve 19/07/2014 tarihli eylemleri yönünden suç tarihleri ve iddianame düzenlenme tarihleri dikkate alındığında, 16/07/2014 tarihli iddianame ile hukuki kesinti gerçekleştiğinden, sanık hakkında 5237 sayılı TCK'nun 43. maddesinde düzenlenen zincirleme suç hükümlerinin uygulanmayacağı gözetilmeksizin 5237 sayılı TCK'nun 43. maddesinin uygulanması suretiyle eksik ceza tayini,
+3-24.11.2015 tarihli ve 29542 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+4-Katılan ... İdaresi lehine vekalet ücretinin sanıklardan eşit olarak tahsili yerine sanıktan alınmasına karar verilmesi.
+Bozmayı gerektirmiş, sanığın ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA,
+II- Sanık ... temyiz talebinin incelenmesinde;
+Sanığın suça konu sigaraların bulunduğu işyerini olay gününden bir iki gün önce devraldığı, bu hususun diğer sanığın beyanları ile de doğrulandığı, sigaraların açıkta bulunmayıp çanta içerisinde ele geçirildiği, sigaraların sanık ...'a ait olduğunun her iki sanık tarafından beyan edildiği ve aynı işyerinde 07/06/2014 tarihinde yapılan aramada da sanık ...'a ait sigara ele geçirildiği hususları nazara alındığında sanığın mahkumiyetine yeter, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gözetilerek beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 23/06/2021 tarihinde oy birliğiyle karar verildi.
