@@ -1,0 +1,7 @@
+9. Ceza Dairesi 2020/8821 E. , 2021/3282 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü:
+Olay tarihinde Melekli Belediye Başkanı ve imar ve şehircilik işlerinden sorumlu memur olan sanıklar hakkında, katılanlara ait belediye hudutlarında bulunan 3216 parseli kapsayacak şekilde 3194 sayılı İmar Kanunu'nun 18. maddesi gereğince imar uygulaması yapıldığı, imar uygulamasının iptaline ilişkin müşteki ...'ın ... 1. İdare mahkemesinin 2007/1307 Esas ve 2008/1225 Karar sayılı dosyasıyla açmış olduğu dava sonucunda 3216 sayılı parselde yapılan imar uygulamasının dayanağı olan imar planının iptal edilmesine rağmen kararın gereğini derhal yerine getirmedikleri ve sanıkların ihmali davranışla görevi kötüye kullanma suçunu işlediklerinin iddia edilmesi karşısında, sanıkların idare mahkemesi kararını uygulamakla ilgili görevlerinin idari nitelikte olduğu ve bu görevleri nedeniyle işledikleri ileri sürülen suçtan dolayı haklarındaki soruşturmanın 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkındaki Kanun hükümleri uyarınca yetkili merciden soruşturma izni alınması ve bu hususun yargılama şartı olduğu gözetilmeden genel hükümlere göre açılan davaya devamla yazılı şekilde beraat hükümleri verilmesi,
+Kanuna aykırı, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 23/06/2021 tarihinde oy birliğiyle karar verildi.
