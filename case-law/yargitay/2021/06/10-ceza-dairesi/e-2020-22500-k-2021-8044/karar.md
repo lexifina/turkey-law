@@ -1,0 +1,22 @@
+10. Ceza Dairesi 2020/22500 E. , 2021/8044 K.
+
+"İçtihat Metni"
+Mahkeme : GAZİANTEP Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : 1- Mahkûmiyet; Şanlıurfa 1. Ağır Ceza Mahkemesinin 28/02/2019 tarih, 2017/204 esas ve 2019/112 sayılı kararı 2- İstinaf başvurusunun esastan reddi; Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesinin 22/10/2020 tarih, 2019/1228 Esas ve 2020/1072 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edenlerin sıfatı, başvuruların süresi, kararların niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteminin, 08/03/2018 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7079 sayılı Kanunun 94. maddesi ile 5271 sayılı Kanunun 299/1-1. cümlesine getirilen değişiklik uyarınca; takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin temyiz dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-Uyuşturucu madde ticareti yapma suçunu düzenleyen ve “beş günden yirmi bin güne kadar” adli para cezası öngören 6545 sayılı Kanunla değişik TCK’nın 188/3. maddesinde, 25/08/2017 tarihinde yürürlüğe giren 694 sayılı Kanun Hükmünde Kararnamenin 137. maddesi ile yapılan değişiklikle (08/03/2018 tarihinde yürürlüğe giren 7078 sayılı Kanunun 132. maddesi ile kanunlaşan), adli para cezasının alt sınırının “bin gün” olarak belirlendiği dikkate alındığında, somut olayda suç tarihinin, 694 sayılı KHK’nın yürürlük tarihinden önce 13/10/2016 - 14/12/2016 olması nedeniyle temel adli para cezasının alt sınırının “5 gün” olması karşısında 1000 gün adli para cezası verilmek suretiyle fazla ceza
+tayin edilmesi,
+2- Gerekçeli karar başlığında suç tarihinin "13/10/2016 - 14/12/2016" olarak yazılması yerine hatalı olarak “26/01/2017” olarak yazılması,
+3- TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanıkların durumlarının yeniden belirlenmesinde zorunluluk bulunması,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde olduğundan, Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesinin 22/10/2020 tarihli, 2019/1228 esas ve 2020/1072 karar sayılı hükmünün CMK'nın 302/2-4. maddesi gereğince BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanunun 303. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan,
+1- İlk Derece Mahkemesi hükmünün 1, 2, 3, 4, 5 ve neticeten cezasının belirlendiği fıkralarında yer alan sırasıyla 1000, 1500, 1875, 1562, 31.240 ve 31240 ibarelerinin çıkarılarak yerlerine sırasıyla 5, 7, 8, 6, 120 ve 120 ibarelerinin yazılması,
+2- Gerekçeli karar başlığında suç tarihinin "13/10/2016 - 14/12/2016" olarak düzeltilmesi,
+3- TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesinin 08.10.2015 tarihli iptal kararından ve 7242 sayılı Kanunla yapılan değişiklikten sonra oluşan durumuna göre, sanıklar hakkında, TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin eklenmesi,
+Suretiyle, diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükmüne yönelik TEMYİZ İSTEMİNİN DÜZELTİLEREK ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki salıverilme talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Şanlıurfa 1. Ağır Ceza Mahkemesine, kararın bir örneğinin Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 23/06/2021 tarihinde oy birliği ile karar verildi.
