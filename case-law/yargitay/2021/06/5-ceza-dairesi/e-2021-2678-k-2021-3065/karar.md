@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2021/2678 E. , 2021/3065 K.
+
+"İçtihat Metni"KARAR
+
+5809 sayılı Elektronik Haberleşme Kanunu'na muhalefet suçundan şüpheli ... İletişim San. ve Tic. Ltd. Şti. hakkında yapılan soruşturma esnasında, suç yeri itibarıyla dosyanın Küçükçekmece Cumhuriyet Başsavcılığına gönderilmesine dair ... Cumhuriyet Başsavcılığınca verilen 12/12/2019 tarihli ve 2019/79438 soruşturma, 2019/15442 sayılı yetkisizlik kararını müteakip, bu kez meçhul şüpheli hakkındaki evrakın suç yeri bakımından ... Cumhuriyet Başsavcılığına gönderilmesine ilişkin Küçükçekmece Cumhuriyet Başsavcılığınca verilen 14/01/2020 tarihli ve 2019/66176 soruşturma, 2020/295 sayılı yetkisizlik kararı üzerine, ... Cumhuriyet Başsavcılığının yetkisizlik kararının kaldırılmasına dair merci İstanbul Anadolu 14. Ağır Ceza Mahkemesinin 28/01/2019 tarihli ve 2020/347 Değişik iş sayılı Kararının;
+Dosya kapsamına göre, müştekinin bilgi ve rızası dışında adına kayıtlı ...,... numaralı cep telefonu hat aboneliği satış sözleşmelerinin İstanbul ili ... ilçesinde bulunan ... İletişim Sanayi ve Ticaret Limited Şirketi isimli iş yerinde düzenlenmesi karşısında, suç yerinin Küçükçekmece Cumhuriyet Başsavcılığının yargı çevresinde kaldığı gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu'nun 309. maddesi uyarınca bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü ifadeli 14/01/2021 gün ve 94660652-105-34-17007-2020-Kyb sayılı Kanun yararına bozmaya atfen Yargıtay C.Başsavcılığından tebliğname ile Daireye ihbar ve dava evrakı ile birlikte gönderilmekle gereği düşünüldü:
+Kanun yararına bozma istemine dayanan ihbarname münderecatı yerinde görüldüğünden talebin kabulü ile İstanbul Anadolu 14. Ağır Ceza Mahkemesince verilen 28/01/2019 tarihli ve 2020/347 Değişik iş sayılı Kararın CMK'nin 309. maddesi uyarınca BOZULMASINA, bozma sebebine nazaran müteakip işlemlerin mercince yapılmasına, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 24/06/2021 tarihinde oy birliğiyle karar verildi.
+
+Yzl. İşl. Md.
+...
