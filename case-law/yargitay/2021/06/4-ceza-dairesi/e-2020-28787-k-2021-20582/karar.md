@@ -1,0 +1,30 @@
+4. Ceza Dairesi 2020/28787 E. , 2021/20582 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Suç işlemek için örgüt kurma, suç işlemek için kurulan örgüte üye olma, 5015 sayılı Yasaya muhalefet
+HÜKÜMLER : Mahkumiyet, düşme
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi, kararın niteliği ile suç tarihine göre dosya görüşüldü;
+A- Katılan ...'nun suç işlemek amacıyla örgüt kurma ve suç işlemek için kurulan örgüte üye olma suçlarından doğrudan zarar görmemesi nedeniyle bu suçdan açılan davaya katılmasına imkan bulunmadığından, hukuki değerden yoksun katılma kararı da hükmü temyize hak vermeyeceğinden, katılan ... vekilinin anılan suça ilişkin temyiz talebinin CMUK'nın 317. maddesi uyarınca REDDİNE,
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+B-Suç işlemek amacıyla örgüt kurma ve suç işlemek amacıyla kurulan örgüte üye olma suçlarından sanıkların temyizinde;
+1- TCK'nın 220. maddesinde tanımlanan "örgütün" varlığının kabul edilebilmesi için de hiyerarşik ilişki içinde olan en az üç kişiden teşekkül etmesi, örgütün yapısının sahip bulunduğu üye sayısı ile araç ve gereç bakımından amaçlanan belirsiz sayıda suçları işlemeye elverişli bulunması, suç işlemek amacı etrafında fiili bir birleşme ile işbirliği, eylemli paylaşım anlayışı içinde hareket
+
+edilmesi ve bu amaçlar doğrultusunda gevşekte olsa hiyerarşik bir şekilde faaliyette bulunulması ve buna yönelik eylemlerin "devamlılık" gösterilmesi gerekir. Amaçlanan suçları işlemede kolaylık sağladığı için işlenmesi amaçlanan suçlar açısından hazırlık hareketi niteliğinde olan örgütün içinde yer alan faillerle örgüt arasında, örgütün idaresini kolaylaştıran ve örgütü ayakta tutup iş bölümü, süreklilik, disiplin gibi olguların sağlayıcısı olan hiyerarşik ilişkinin varlığının zorunlu olduğu, faillerin örgütteki konumlarına göre, yönetici veya üye olarak nitelendirilerek, örgütü sevk ve idare eden failin yönetici, örgütün amaçları doğrultusunda gevşekte olsa hiyerarşik yapısına dahil olan failin ise doğrudan örgüt üyesi olarak kabul edilmesi gerekecektir.
+Somut olayda ise;
+a- Örgüt lideri olarak kabul edilen sanıklar ... ve ...’un kardeş oldukları, sanık ... Kuşçu’nun ise işvereni konumunda olmaları, sanıklar aralarındaki akrabalık ve iş ilişkileriyle tüm dosya kapsamı birlikte değerlendirildiğinde, somut olayda aralarında gevşek de olsa hiyerarşik bir ilişki ile işbölümü ve suç işleme iradesinde devamlılık saptanamadığından,
+b- Sanıklar ... ve ...’in savunmaları, iletişim tespit tutanakları ve tüm dosya kapsamına göre, sanıkların bazı olaylar açısından aralarında iştirak iradesinin bulunduğu anlaşılmış ise de, üye ve yönetici kabul edilen sanıkların aralarında gevşek de olsa hiyerarşik bir ilişki ile işbölümü ve suç işleme iradesinde devamlılığın saptanamadığı ve örgüt mensubu olarak kabul edilen kişiler arasında örgütsel bir birliktelikten söz edilemeyeceği anlaşılmakla,
+c- Sanık ... ile sanıklar ... ve Abdullah Kararkurt arasında örgütsel bir hiyerarşik ilişki bulunmadığı anlaşıldığından
+Suç işlemek amacıyla örgüt kurma ve kurulan örgüte üye olma” suçlarının unsurları itibariyle oluşmadığı gözetilmeyerek yüklenen suçtan sanıkların beraati yerine mahkumiyetine karar verilmesi
+2- Kabule göre de;
+Örgüt mensubu olduğu kabul edilen sanıklar hakkında verilen cezanın, TCK’nın 58/9. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi gerektiğinin gözetilmemesi,
+C- 5015 saylı Yasaya muhalefet suçundan kurulan hükümlerin temyizinde ise;
+Suç tarihi ve ele geçen eşyanın niteliğine göre sanığın eyleminin 5015 sayılı Yasanın Ek 5/1. maddesi kapsamında kaldığı, ancak suç tarihinden sonra 11/04/2013 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 6455 sayılı Yasa ile 5015 sayılı Yasanın Ek 5/1. maddesinin yürürlükten kaldırılarak atılı suça ilişkin düzenlemenin 5607 sayılı Yasanın 3/11 ve 3/12. maddeleri kapsamı içine alındığı ve halen yürürlükte bulunan 6545 sayılı Yasa ile değişik 3/11 ve 3/12. maddeleri ile de aynı düzenlemenin korunduğu cihetle,
+Hükümden sonra 15/04/2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine 7242 sayılı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla,
+Suç tarihinde yürürlükte olan 5015 sayılı Yasa ile 6545 ve 7242 sayılı Yasalar ile değiştirilen 5607 sayılı Yasanın 3/11. maddesinin yollamasıyla 3/5, 3/10, 3/22, 5/2. maddeleri somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanığın hukuki durumunun tayin ve takdiri ile 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+D- UYAP sisteminden alınan güncel nüfus kaydına göre, sanık ... ‘un 02/12/2011 tarihinde öldüğünün anlaşılması karşısında, ölümün doğruluğu kesin biçimde saptanarak, sanık hakkında açılan kamu davasının TCK’nın 64 ve CMK’nın 223/8. maddeleri gereğince düşmesine karar verilip verilmeyeceğinin değerlendirilmesi gerekirken yalnızca nüfus kaydına dayanarak düşme kararı verilmesi,
+Kanuna aykırı, sanıklar ..., ..., Volkan Kuşçu ve Mehmet Salih Demir müdafisi, sanıklar ..., ... ile katılan ... Pisyasası Düzenleme Kurumu vekilinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye aykırı olarak, 5015 SAYILI Yasaya muhalefet suçundan sair yönleri incelenmeksizin HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 24/06/2021 tarihinde oy birliğiyle karar verildi.
