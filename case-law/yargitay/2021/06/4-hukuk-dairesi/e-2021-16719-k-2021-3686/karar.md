@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2021/16719 E. , 2021/3686 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : İstanbul Anadolu 2. Asliye Hukuk Mahkemesi
+
+-K A R A R-
+
+Dosyanın incelenmesinde; davalılardan ...’ye gerekçeli kararın ve davacı vekilinin temyiz dilekçesinin Tebligat Kanunu’nun 35. maddesine göre tebliğ edildiği, ancak anılan tebliğ işleminin usulsüz olduğu anlaşılmaktadır.
+7201 sayılı Tebligat Kanununun 21/2. maddesinde "gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır." şeklinde düzenleme mevcuttur.
+Tebligat Kanunu 35. maddesinde ise " ...kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır. Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır. Bundan sonra eski adrese çıkarılan tebliğler muhataba yapılmış sayılır." şeklinde düzenleme yapılmıştır.
+Anılan kanun maddeleri birlikte değerlendirildiğinde, Tebligat Kanunu’nun 35. maddesi gereğince tebligat yapılabilmesi için öncelikle ilgiliye usulüne uygun şekilde bir tebligat yapılması, ilgilinin adresini değiştirmiş ve yeni adresini bildirmemiş olması ve ilgilinin adres kayıt sisteminde kayıtlı adresinin bulunmaması gerekir. Ancak davalılardan ...’ın adres kayıt sisteminde kayıtlı adresinin mevcut olduğu anlaşılmaktadır.
+Şu durumda; davalılardan ...’ye adres kayıt sisteminde kayıtlı olan adresine usulüne uygun şekilde gerekçeli kararın ve davacı vekilinin temyiz dilekçesinin tebliğinin sağlanması ve yasal temyiz süresi beklenildikten sonra temyiz incelemesi yapılmak üzere yeniden Yargıtaya gönderilmesi için dosyasının mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan şekilde işlem yapılıp eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, dosyanın bölge adliye mahkemesine gönderilmesine, 24/06/2021 gününde oybirliğiyle karar verildi.
