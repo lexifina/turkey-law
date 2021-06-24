@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2019/211",
+  "karar_no": "2021/384",
+  "decision_date": "2021-06-24",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=665046400",
+  "source_id": "665046400",
+  "source_sha256": "9c7d4f55d88b89a48929ebb8c0b014c3d9ee5b6accdb6dea9001c9d854f73c33",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:665046400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
