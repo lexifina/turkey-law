@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2019/5697 E. , 2021/8995 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Rücuan tazminat davasının yapılan yargılaması sonunda; bozmaya uyularak (10 HD) ilâmda yazılı nedenlerle davanın kısmen kabulüne ilişkin hükmün süresi içinde davacı Kurum ve davalı ... İnş. A.Ş. avukatları tarafından temyiz edilmesi ve davalı ... avukatınca da duruşmalı temyiz istenilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 24.06.2021 Perşembe günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü duruşmalı temyiz eden davalı ... adına Av. ... ile davacı Kurum adına Av.... ve davalı ... İnş. A.Ş. adına Av. ... geldiler. Duruşmaya başlanarak, hazır bulunan avukatın sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalılardan alınmasına, 24.06.2021 gününde oybirliğiyle karar verildi.
