@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2021/6554 E. , 2021/5882 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1- Denizli 5. Asliye Ceza Mahkemesinin 2012/42 Esas sırasına kayıtlı olup birleştirme kararı verilen davanın dayanağı olan 16.01.2012 tarihli iddianameye konu 542 429 47 67, 507 788 53 02 ve 258 265 70 27 numaralı abonelikler nedeniyle sanığa yüklenen suça ilişkin herhangi bir değerlendirme yapılmaması,
+2- 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan, aynı Kanun’un 56. maddesinin 2. fıkrasındaki "İşletmeci veya adına iş yapan temsilcisine abonelik kaydı sırasında abonelik bilgileri konusunda gerçek dışı belge ve bilgi verilemez" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükümleri ile TCK'nin 7. maddesi karşısında; özel hüküm niteliğinde bulunan ve lehe olan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenleme uyarınca sanığa ön ödeme önerisinde bulunulup sonucuna göre hukuki durumunun takdir ve tayini gerekirken özel belgede sahtecilik suçundan mahkumiyet hükmü kurulması,
+3- Kabule göre de;
+a) Sanığa isnat edilen ve adli para cezasını gerektiren 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesinde düzenlenen suç yönünden hükümden sonra, 19.08.2020 tarihinde 31218 sayılı Resmi Gazete’de yayımlanan Anayasa Mahkemesinin 25.06.2020 tarihli, 2020/16 Esas ve 2020/33 Karar sayılı kararı ile 5271 sayılı Ceza Muhakemesi Kanunu’na 17.10.2019 tarihli 7188 sayılı Kanunun 31. maddesiyle eklenen geçici 5. maddesinin (d) bendinde yer alan “kovuşturma evresine geçilmiş” ibaresinin, aynı bentte yer alan “basit yargılama usulü” ibaresi bakımından Anayasa’ya aykırı bulunarak iptal edilmiş olması nedeniyle, sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+b)5237 sayılı TCK'nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 24.06.2021 tarihinde oy birliğiyle karar verildi.
