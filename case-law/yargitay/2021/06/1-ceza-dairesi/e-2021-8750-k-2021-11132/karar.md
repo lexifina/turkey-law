@@ -1,0 +1,16 @@
+1. Ceza Dairesi 2021/8750 E. , 2021/11132 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, 6136 sayılı Kanun’a aykırılık
+HÜKÜMLER : Mahkumiyet
+TEMYİZ EDENLER : Sanık ... ve sanıklar müdafiileri
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1)Sanık ... hakkında 6136 sayılı Kanun’a aykırılık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Sanık hakkında 6136 sayılı Kanun'un 13/2. madde ve fıkrasına göre, hapis cezası yanında adli para cezasına da hükmedilmesi gerektiği gözetilmeden sonuç cezanın eksik tayini ve yine aynı yasanın aynı maddesine göre belirlenen 5 yıl hapis cezasından, 5237 sayılı TCK'nin 62. maddesi uyarınca (1/6) indirim yapılırken ''4 yıl 2 ay'' hapis yerine hesap hatası yapılarak 4 yıl 1 ay hapis cezasına hükmedilmek suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin temyiz sebeplerinin reddiyle hükmün isteme uygun olarak ONANMASINA,
+2) Sanıklar hakkında kasten yaralama suçundan kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+a)Sanıklar hakkında hükümler kurulurken, Avrupa İnsan Hakları Mahkemesinin (Hadjianastassiou/Yunanistan, 16.12.1992; Van de Hurk/Hollanda, 19.04.1994; Hiro Balani/İspanya 09.12.1994; Ruiz Torija/İspanya, 09.12.1994) kararlarında, Türkiye Cumhuriyeti Anayasası'nın 141/3. maddesinde, 5271 sayılı CMK'nin 34, 230 ve 289. maddeleri ile Yargıtay Ceza Genel Kurulunun 05/05/2015 tarih ve 2014/145 Esas sayılı kararında belirtildiği üzere, mahkeme kararlarının Yargıtay denetimine olanak sağlayacak şekilde açık olması ve Yargıtayın bu işlevini yerine getirebilmesi için, sonuca etkili tüm argümanların, kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin belirlemelerin açık olarak gerekçeye yansıtılması gerekirken, tarafların gerek soruşturma ve gerekse kovuşturma aşamalarındaki beyanları ile mağdurun eşi olan ...'ın kolluktaki "Bahattin'in attığı taş eşimin kafasına geldi." şeklindeki beyanının da değerlendirilmesi suretiyle mağdurdaki yaralanmanın hangi sanıktan/sanıklardan sadır olduğu, ayrıca sanıklar arasında iştirak ilişkisi kurulup kurulmadığının, denetime imkan verecek şekilde tartışılıp, ulaşılan vicdani kanaat tutanaklara yansıtıldıktan sonra sanıklar hakkında hüküm kurulması gerekliliği gözetilmeden, gerekçeden yoksun olarak yazılı şekilde hükümler kurulması,
+b)Sanık ... hakkında tekerrüre esas alınan Şırnak Ağır Ceza Mahkemesinin 08.09.2009 tarihli ve 2007/657 Esas, 2009/242 Karar sayılı ilamının kesinleşme tarihinin suç tarihinden sonra olması sebebiyle tekerrüre esas alınamayacağı, gözetilmeksizin, mükerrir kabul edilerek 5237 sayılı TCK'nin 58. madde hükmünün uygulanması,
+Bozmayı gerektirmiş, sanık ve sanıklar müdafiilerinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 24.06.2021 gününde oy birliğiyle karar verildi.
