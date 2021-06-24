@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/64 E. , 2021/3683 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davacı vekili ile davalı vekili tarafından talep edilmiş, davalı vekilince de duruşma istenmiş olmakla duruşma için tayin edilen 15.06.2021 Salı günü davalı vekili Av.... geldi. Davacı adına gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davalı vekili dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Hükmüne uyulan Dairemizin 29/05/2018 gün, 2017/5053 esas, 2018/4572 karar sayılı ilamında; "... Türkiye Cumhuriyeti Anayasası'nın 141/3. maddesi uyarınca bütün mahkemelerin her türlü kararları gerekçeli olmak zorundadır. 6100 sayılı HMK'nın 297. maddesi uyarınca hükmün “Tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri” göstermesi gerekir. Mahkemece, hüküm kısmında alacak kalemleri mükerrer yazılmak suretiyle 6100 sayılı HMK'nın 297. maddesine aykırı olarak infazda tereddüt oluşturacak şekilde hüküm tesis edilmiş, kararda herhangi bir gerekçeye yer verilmemiştir..." gerekçesi ile hükmün bozulmasına karar verilmiştir.
+Mahkemece, bozma hükmüne uyularak yapılan yargılama neticesinde davanın kısmen kabulüne karar verilmiş; hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kalarak kesinleşmiş olan yönlere ilişkin temyiz itirazlarının incelenmesi olanağı bulunmamasına göre tarafların yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA ve 3.050,00 TL vekalet ücretinin davacıdan alınarak duruşmada vekille temsil olunan davalıya verilmesine, duruşmada vekille temsil olunmayan davacı yararına vekalet ücreti takdirine yer olmadığına, aşağıda dökümü yazılı 4,90 TL kalan onama harcının temyiz eden davacıdan alınmasına, aşağıda dökümü yazılı 15.415,62 TL kalan onama harcının temyiz eden davalıdan alınmasına 24/06/2021 gününde oybirliğiyle karar verildi.
