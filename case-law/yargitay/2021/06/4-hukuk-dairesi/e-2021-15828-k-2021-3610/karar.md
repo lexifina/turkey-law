@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2021/15828 E. , 2021/3610 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : İstanbul 11. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasından dolayı İstanbul 11. Asliye Ticaret Mahkemesince verilen 25/03/2019 gün ve 2018/414-2019/216 E-K sayılı karara karşı davalı ... vekili tarafından Bölge Adliye Mahkemesine istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesince verilen 14/01/2021 tarih ve 2020/2448-2021/31 E-K sayılı kararının Yargıtayca incelenmesi süresi içinde davalı ... vekili tarafından istenmiş olmakla dosya incelendi, gereği düşünüldü:
+
+KARAR
+Davacı vekili, 17.07.2017 günü davalı ... şirketine trafik sigorta poliçesi (ZMSS) ile sigortalı aracın sebebiyet verdiği trafik kazası nedeni ile davacının malul kaldığını belirterek belirsiz alacak olarak açtığı davada tazminat miktarı belirlendikten sonra artırılmak üzere 100,00 TL maddi tazminatın davalıdan tahsilini talep etmiştir.
+Davalı ... vekili, 04.05.2018 tarihinde 17.180,00 TL ödendiğini belirterek, dekont ve ibraname sunmuştur.
+Mahkemece, dosya kapsamı, tarafların iddia ve savunmaları değerlendirilerek; 19/12/2018 tarihli oturumda takip edilmeyen dosyanın işlemden kaldırılmasına karar verildiği ve bu tarihten itibaren 3 ay içinde de davanın yenilenmediği gerekçesiyle HMK 150. maddesi uyarınca davanın açılmamış sayılmasına karar verilmiş; karara karşı, davalı ... vekili tarafından istinaf yoluna başvurulmuştur.
+İstanbul Bölge Adliye Mahkemesince, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 353/1-b/1. maddesi uyarınca kararın gerekçesi düzeltilmek suretiyle davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiş; Bölge Adliye Mahkemesi kararı, davalı ... vekili tarafından temyiz edilmiştir.
+İlk Derece Mahkemesince verilen karara yönelik olarak davalı ... vekili tarafından yapılan istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesince esastan verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nın 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı ... vekilinin temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının İstanbul 11. Asliye Ticaret Mahkemesine, Dairemiz karar örneğinin ise Bölge Adliye Mahkemesine gönderilmesine, aşağıda dökümü yazılı 4,90 TL kalan onama harcının temyiz eden davalıdan alınmasına 24/06/2021 gününde oybirliğiyle karar verildi.
