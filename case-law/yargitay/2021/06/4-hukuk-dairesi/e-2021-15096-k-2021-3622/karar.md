@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2021/15096 E. , 2021/3622 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : İstanbul Anadolu 6. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davacı vekilince istenmiş olmakla duruşma için tayin edilen 23.06.2021 Çarşamba günü davacı vekili Av. ... geldi. Davalı tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı vekili dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+Davacı vekili, meydana gelen kazada müvekkilinin yaralandığını, köprücük kemiğinde ve göğüs kafesinde kırık meydana geldiğini açıklayıp iş gücü kaybı nedeni ile fazlaya dair hakları saklı kalmak kaydı ile 1.000,00 TL’nin tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+İlk Derece Mahkemesince, dosya kapsamı, tarafların iddia ve savunmaları değerlendirilerek; meydana gelen kazada davacının yumuşak doku yaralanması nedeni ile maluliyeti bulunmadığı gerekçesiyle davanın reddine karar verilmiş; karara karşı davacı vekili tarafından istinaf yoluna başvurulmuş, Bölge Adliye Mahkemesince, kaza sonrası tedavilerinde davacıda kırık saptanmadığı, davacıda maluliyete neden olacak yaralanma bulunmadığının adli tıp raporu ile tespit edildiği gerekçesi ile davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiş; Bölge Adliye Mahkemesi kararı, davacı vekili tarafından temyiz edilmiştir.
+İlk Derece Mahkemesince verilen karara yönelik olarak davacı vekili tarafından yapılan istinaf başvurusu üzerine HMK'nin 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesince verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nin 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nin 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, Dairemiz karar örneğinin ise Bölge Adliye Mahkemesine gönderilmesine, duruşmada vekille temsil olunmayan davalı yararına vekalet ücreti takdirine yer olmadığına ve aşağıda dökümü yazılı 4,90 TL kalan onama harcının temyiz eden davacıdan alınmasına 24/06/2021 gününde oybirliğiyle karar verildi.
