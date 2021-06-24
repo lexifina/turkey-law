@@ -1,0 +1,42 @@
+T.C.
+İZMİR
+7. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2020/482
+KARAR NO : 2021/483
+
+DAVA : Zayi Belgesi Verilmesi
+DAVA TARİHİ : 21/09/2020
+KARAR TARİHİ : 24/06/2021
+
+Mahkememizde görülmekte olan Zayi Belgesi Verilmesi davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA :
+Davacı vekili dava dilekçesinde özetle; müvekkiline ait ... Mah. ... Sok. No:... .../ İZMİR adresindeki ... Otomotiv Tamir Bakım Servisi unvanlı ticari işletmenin 08/09/2020 tarihinde yandığını, ticari işletmede bulunan 2011, 2012, 2013, 2014 ve 2015 yılı işletme defterleri, 2016 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2017 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2018 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2019 yılı yevmiye defteri, defter-i kebiri ve envanter defterlerinin ve 2011-2019 yıllarına ait tüm alış ve satış faturaların yangın nedeniyle zayi olduklarınını belirterek müvekkilinin sahibi olduğu ... Otomotiv Tamir Bakım Servisi ünvanlı işyerine ait 2011, 2012, 2013, 2014 ve 2015 yılı işletme defterleri, 2016 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2017 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2018 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2019 yılı yevmiye defteri, defter-i kebiri ve envanter defterlerinin ve 2011-2019 yıllarına ait tüm alış ve satış faturalarının 08/09/2020 tarihinde iş yerinde çıkan yangın sebebiyle zayi olduklarına dair zayi belgesi verilmesine karar verilmesini talep etmiştir.
+DELİLLER :
+1-İzmir Büyükşehir Belediye Başkanlığı İtfaiye Dairesi Başkanlığınca düzenlenen 18/09/2020 tarihli "... Mah. ... Sok. No:.. .../İZMİR" adresinde bulunan ... Otomotiv Tamir Bakım Servisi'nde çıkan yangına ilişkin hazırlanan yangın raporu,
+2-Bornova ... Noterliğinin 27/04/2011 tarihli ... yevmiye numaralı Defter Onayı Kağıtı,
+3-Bornova Vergi Dairesi Müdürlüğünce düzenlenen davacıya ait 2011, 2012, 2013, 2014, 2015, 2016 ve 2016 yılları defter bilgileri,
+4-Hasan Tahsin Vergi Dairesi Müdürlüğünce düzenlenen davacıya ait 2017, 2018, 2019 ve 2020 yılları defter bilgileri,
+5-Sair deliller.
+DAVA KONUSU :
+Açılan dava, davacı ...'in sahibi olduğu ... Otomotiv Tamir Bakım Servisi ünvanlı işyerine ait 2011, 2012, 2013, 2014 ve 2015 yılı işletme defterleri, 2016 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2017 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2018 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2019 yılı yevmiye defteri, defter-i kebiri ve envanter defterlerinin 08/09/2020 tarihinde iş yerinde çıkan yangın sebebiyle zayi olduklarının tespiti ile davacı ...'in sahibi olduğu ... Otomotiv Tamir Bakım Servisi ünvanlı işyerine ait 2011, 2012, 2013, 2014 ve 2015 yılı işletme defterleri, 2016 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2017 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2018 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2019 yılı yevmiye defteri, defter-i kebiri ve envanter defterlerine ait zayi belgesi verilmesi talebine ilişkindir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+6102 sayılı Türk Ticaret Kanunu'nun 82/7. maddesinde; ''Bir tacirin saklamakla yükümlü olduğu defterler ve belgeler; yangın, su baskını veya yer sarsıntısı gibi bir afet veya hırsızlık sebebiyle ve kanuni saklama süresi içinde ziyaa uğrarsa tacir ziyaı öğrendiği tarihten itibaren 15 gün içinde ticari işletmesinin bulunduğu yer yetkili mahkemesinde kendisine bir belge verilmesini isteyebilir. Bu dava hasımsız açılır. Mahkeme gerekli gördüğü delillerin toplanmasını da emredebilir." düzenlemesi bulunmaktadır.
+İlgili kurumlara müzekkere yazılarak davacı şirkete ait ticaret sicil kayıtları, dava konusu edilen ticari defter ve belgelere ait bilgi ve kayıtlar toplanılmıştır.
+Tüm dosya kapsamı, tarafların iddia ve savunmaları, İzmir Büyükşehir Belediye Başkanlığı İtfaiye Dairesi Başkanlığınca düzenlenen 18/09/2020 tarihli "... Mah. .. Sok. No:.. .../İZMİR" adresinde bulunan ... Otomotiv Tamir Bakım Servisi'nde çıkan yangına ilişkin hazırlanan yangın raporu, Bornova ... Noterliğinin 27/04/2011 tarihli ... yevmiye numaralı Defter Onayı Kağıtı, Bornova Vergi Dairesi Müdürlüğünce düzenlenen davacıya ait 2011, 2012, 2013, 2014, 2015, 2016 ve 2016 yılları defter bilgileri, Hasan Tahsin Vergi Dairesi Müdürlüğünce düzenlenen davacıya ait 2017, 2018, 2019 ve 2020 yılları defter bilgileri, ve sair deliller birlikte değerlendirildiğinde, açılan davanın davacı ...'in sahibi olduğu ... Otomotiv Tamir Bakım Servisi ünvanlı işyerine ait 2011, 2012, 2013, 2014 ve 2015 yılı işletme defterleri, 2016 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2017 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2018 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2019 yılı yevmiye defteri, defter-i kebiri ve envanter defterlerinin 08/09/2020 tarihinde iş yerinde çıkan yangın sebebiyle zayi olduklarının tespiti ile davacı ...'in sahibi olduğu ... Otomotiv Tamir Bakım Servisi ünvanlı işyerine ait 2011, 2012, 2013, 2014 ve 2015 yılı işletme defterleri, 2016 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2017 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2018 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2019 yılı yevmiye defteri, defter-i kebiri ve envanter defterlerine ait zayi belgesi verilmesi talebine ilişkin olduğu, itfaiye kayıtlarına göre davacıya ait ticari işletmede 08/09/2020 tarihinde yangın çıktığı, çıkan yansın sonucunda davacıya ait işletme demirbaşları ile ticari defter ve belgelerin yanmak suretiyle zayi oldukları, zayi belgesi verilmesi talebine konu edilen ticari defter ve belgelerin basıldıkları matbaada, onaylarının yaptırıldığı noterliklerde, davacının bağlı bulunduğu vergi dairesinde bulunduğu, bu çerçevede davacının zayi belgesi verilmesini talep ettiği ticari defter ve belgelerinin var olduklarının ve 08/09/2020 tarihinde vuku bulan yangın afeti sonucunda zayi olduklarının davacı tarafından usulüne uygun deliller vasıtasıyla ispatlandığı kanaatiyle, açılan davanın kabulüne karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+Açılan davanın KABULÜ İLE,
+1-Davacı ...'in sahibi olduğu ... Otomotiv Tamir Bakım Servisi ünvanlı işyerine ait 2011, 2012, 2013, 2014 ve 2015 yılı işletme defterleri, 2016 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2017 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2018 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2019 yılı yevmiye defteri, defter-i kebiri ve envanter defterlerinin ve 2011-2019 yıllarına ait tüm alış ve satış faturalarının 08/09/2020 tarihinde iş yerinde çıkan yangın sebebiyle ZAYİ OLDUKLARININ TESPİTİNE, davacı ...'in sahibi olduğu ... Otomotiv Tamir Bakım Servisi ünvanlı işyerine ait 2011, 2012, 2013, 2014 ve 2015 yılı işletme defterleri, 2016 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2017 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2018 yılı yevmiye defteri, defter-i kebiri ve envanter defteri, 2019 yılı yevmiye defteri, defter-i kebiri ve envanter defterlerinin ve 2011-2019 yıllarına ait tüm alış ve satış faturalarına ilişkin olarak ZAYİ BELGESİ VERİLMESİNE,
+2-492 sayılı Harçlar Kanunu'nun 22. maddesi gereğince alınması gereken 59,30-TL karar ve ilam harcından, davanın açılışı sırasında peşin olarak yatırılan 54,40-TL harcın mahsubu neticesinde bakiye 4,90-TL karar ve ilam harcının davacıdan alınarak hazineye irat kaydına,
+3-Yargılama giderlerinin davacı taraf üzerinde bırakılmasına,
+4-6100 sayılı Hukuk Muhakemeleri Kanunu'nun 333. maddesi gereğince kullanılmayan gider avansının talep halinde ve karar kesinleştiğinde davacı tarafa iadesine,
+Dair, davacı vekilinin yüzüne karşı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 345. maddesi gereğince gerekçeli kararın tebliğinden itibaren iki haftalık kesin süre içerisinde Mahkememize veya Mahkememize gönderilmek üzere bulunulan yer ya da başka bir yer Asliye Ticaret Mahkemesine verilecek bir dilekçe ile başvurmak ve istinaf harç ve masraflarını karşılamak koşulu ile İzmir Bölge Adliye Mahkemesine istinaf yasa yolu açık olmak üzere verilen karar açıkça okunup, usulen anlatıldı.24/06/2021
+
+Katip ...
+e -imzalıdır
+
+Hakim ...
+e -imzalıdır
+
+Bu belge 5070 sayılı kanun kapsamında DYS üzerinde hazırlanmış ve e-imza ile imzalanmıştır.
