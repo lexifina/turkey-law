@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2020/2402 E. , 2021/5571 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+MAHKEMESİ : Lüleburgaz 1. Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Lüleburgaz 1. Asliye Hukuk Mahkemesinin 13.06.2019 tarihli ve 2019/259 Esas, 2019/416 Karar sayılı hükmüne karşı davalı vekili tarafından istinaf yoluna başvurulması üzerine İstanbul Bölge Adliye Mahkemesi 1. Hukuk Dairesince davalının istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/(l)-b.2 maddesi gereğince kabulüne, yerel mahkeme kararının kaldırılmasına, davanın kısmen kabulüne, kısmen reddine; davacının elatmanın önlenmesi talebinin kabulü ile, 568 ada 7 parsel sayılı taşınmazda zemin kat 1 (bir) nolu bağımsız bölüme davalının elatmasının önlenmesine, davacının ecrimisil talebinin kısmen kabulü ile, 31.05.2015- 31.05.2016 tarihleri arası dönem için 6.000,00 TL, 01.06.2016 - 08.11.2016 tarihleri arası dönen için 2.896,66 TL olmak üzere toplam 8.896,66 TL ecrimisil bedelinin dönem sonlarından itibaren işleyen yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ve fazlaya ilişkin istemin reddine, karar verilmiş, bu kez davalı vekili tarafından Bölge Adliye Mahkemesi kararını temyizi üzerine Dairece dosya incelendi, gereği düşünüldü.
+K A R A R
+
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 2,090,40 TL peşin harcın onama harcına mahsubu ile kalan 6.272,90 TL'nin temyiz edenden alınmasına, 28.06.2021 tarihinde oy birliğiyle karar verildi.
