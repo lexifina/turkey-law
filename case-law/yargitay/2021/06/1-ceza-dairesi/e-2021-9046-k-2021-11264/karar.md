@@ -1,0 +1,17 @@
+1. Ceza Dairesi 2021/9046 E. , 2021/11264 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Basit kasten yaralama
+HÜKÜMLER :1)Sanık ... hakkında ..., ... ve ...'e yönelik basit kasten yaralama suçundan mahkumiyete, sanık ... hakkında ...'e yönelik basit kasten yaralama suçundan beraate dair; ... 4. Asliye Ceza Mahkemesinin 12/11/2019 gün ve 2018/797 Esas, 2019/1879 Karar sayılı kararı
+2)Sanık ... hakkında ..., ... ve ...'e yönelik basit kasten yaralama suçundan istinaf başvurularının düzeltilerek esastan reddine, sanık ... hakkında ...'e yönelik basit kasten yaralama suçundan beraat hükmünün kaldırılarak sanığın basit kasten yaralama suçundan mahkumiyetine dair; ... Bölge Adliye Mahkemesi 1.Ceza Dairesinin11/12/2020 gün ve 2019/3253 Esas, 2020/2821 Karar sayılı kararı
+TEMYİZ EDENLER : Sanık ..., sanık ...
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 11.12.2020 gün ve 2019/3253 Esas, 2020/2821 Karar sayılı kararının sanıklar tarafından CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+1)Sanık ... hakkında ..., ... ve ...'e yönelik basit kasten yaralama suçundan kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesinde;
+Sanık hakkında basit kasten yaralama suçundan verilen kararların türü gözetildiğinde, 28.02.2019 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 7165 sayılı Kanun ile yeniden düzenlenen 5271 sayılı CMK'nin 286/2-d maddesi uyarınca, ilk defa bölge adliye mahkemesince verilen ve 272. maddenin üçüncü fıkrası kapsamı dışında kalan mahkûmiyet kararları hariç olmak üzere, ilk derece mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dâhil) hapis cezasını gerektiren suçlar ve bunlara bağlı adlî para cezalarına ilişkin her türlü bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanığın temyiz isteminin 5271 sayılı CMK'nin 298/1. maddesi uyarınca isteme uygun olarak REDDİNE,
+2)Sanık ... hakkında ...'e yönelik basit kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+İlk derece mahkemesince sanığın basit kasten yaralama suçundan beraatine, ... Bölge Adliye Mahkemesi 1. Ceza Dairesi tarafından ise sanığın basit kasten yaralama suçundan mahkumiyetine karar verildiği, sanık hakkında basit kasten yaralama suçundan verilen kararın türü ve karar tarihi gözetildiğinde, 28.02.2019 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 7165 sayılı Kanun ile yeniden düzenlenen 5271 sayılı CMK'nin 286/2-d maddesi uyarınca, ilk defa bölge adliye mahkemesince mahkumiyet kararı verildiğinden, kararın temyiz kanun yoluna tabi olduğu belirlenerek yapılan incelemede;
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 11.12.2020 gün ve 2019/3253 Esas, 2020/2821 Karar sayılı "istinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanık hakkında basit kasten yaralama suçundan mahkumiyete" dair kararına yönelik sanığın temyiz dilekçesinde 5271 sayılı CMK'nin 294/2. maddesine göre hükmün hukuki yönüne ilişkin temyiz nedeni bildirilmediği anlaşıldığından; temyiz talebinin 5271 sayılı CMK’nin 298/1. maddesi gereğince isteme uygun olarak REDDİNE,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “... 4.Asliye Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.06.2021 gününde oy birliğiyle karar verildi.
