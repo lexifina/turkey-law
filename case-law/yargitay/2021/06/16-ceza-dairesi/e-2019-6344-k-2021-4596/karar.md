@@ -1,0 +1,21 @@
+16. Ceza Dairesi 2019/6344 E. , 2021/4596 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Daires
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Sanıklar için ayrı ayrı olmak üzere; TCK’nın 314/2, 3713 sayılı Kanunun 5/1, TCK’nın 62, 53, 58/9-6, 63. maddesi uyarınca hükmedilen mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddine
+Temyiz edenler : Sanıklar müdafileri ve Bölge Adliye Mahkemesi Cumhuriyet savcısı
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Sanık ... müdafinin duruşmalı inceleme talebinin CMK'nın 299/1. maddesi uyarınca takdiren REDDİNE,
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+I-)Sanıklar ..., ... ve ... yönünden verilen kararlarının yapılan temyiz incelemesinde;
+Sanık ... hakkındaki ByLock tespit ve değerlendirme tutanağı istinaf aşamasında dosyaya gönderilmiş ise de; dosyada mevcut diğer delillerin atılı suçun sübutu için yeterli olduğu görülmekle, ByLock tespit ve değerlendirme tutanağı beklenilmeden karar verilmesi sonuca etkili görülmemiştir.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanıklar müdafileri ve Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz dilekçelerinde ileri sürdükleri sair nedenler yerinde görülmediğinden CMK'nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+Örgüt mensubu olduğuna karar verilen sanıklar hakkında yalnızca TCK'nın 58/9 maddesi uyarınca tekerrür hükümleri uygulanması gerektiği gözetilmeyerek uygulama maddesi olarak TCK'nın 58/6. maddesinin de yazılması,
+Kanuna aykırı, sanıklar müdafileri ve Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmeden CMK'nın 303/1-c maddesi uyarınca düzeltilmesi mümkün bulunduğundan,
+hükmün tekerrür uygulamasına dair kısımlarından “delaletiyle TCK’nun 58/6. maddesi” ibaresinin çıkarılması suretiyle diğer yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+II-)Sanık ... yönünden verilen kararlarının yapılan temyiz incelemesinde;
+1-) Sanık müdafiinin temyiz aşamasında verdiği 28.05.2021 tarihli dilekçesinin ekinde yer alan sanık tarafından imzalanan etkin pişmanlık dilekçesinde, etkin pişmanlık hükümlerinden faydalanmak isteyip örgütle bağlantılı olduğunu iddia ettiği kişilerin ismini veren, bildiklerini anlatmaya ve üst düzey kişileri teşhis etmeye hazır olduğunu beyan eden sanığın, duruşmaya çağrılıp etkin pişmanlık kapsamında etraflıca ifadesi alınarak verdiği bilgilerin örgütte kaldığı süre, konum ve faaliyetlerine uygun faydalı bilgiler olup olmadığı, eldeki bilgilerle örtüşüp örtüşmediği değerlendirilerek sonucuna göre hakkında etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının tartışılması gerektiğinin gözetilmesi lüzumu;
+2-) Örgüt mensubu olduğuna karar verilen sanık hakkında yalnızca TCK'nın 58/9 maddesi uyarınca tekerrür hükümleri uygulanması gerektiği gözetilmeyerek uygulama maddesi olarak TCK'nın 58/6. maddesinin de yazılması,
+Kanuna aykırı sanıklar ... ve ... müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Erzurum 2. Ağır Ceza Mahkemesine, kararın bir örneğinin Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.06.2021 tarihinde oy birliğiyle karar verildi.
