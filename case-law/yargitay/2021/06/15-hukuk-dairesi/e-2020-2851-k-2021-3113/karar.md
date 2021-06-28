@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2020/2851 E. , 2021/3113 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :...Bölge Adliye Mahkemesi 15. Hukuk Dairesi
+
+-KARAR-
+Dava, eser sözleşmesi kapsamında alacak istemlerine ilişkin olup, mahkemece asıl davanın ksımen kabülüne karşı davanın reddine dair verilen karar, davalılar vekillerince istinaf edilmiştir.
+...Bölge Adliyesi Mahkemesi 15. Hukuk Dairesi tarafından davanın başlangıçta açıldığı ...16. Asliye Hukuk Mahkemesi'nce 13.04.2014 tarihinde verilen görevsizlik kararının temyiz edilmeksizin kesinleştiği, görevsizlik kararının kesinleştiği tarih itibariyle Mülga HUMK'un kanun yollarına ilişkin hükümlerin uygulanması gerektiğinden bahisle uyuşmazlıkla ilgili istinaf değil temyiz kanun yolu incelemesinin yapılması için dosyanın mahal mahkemesine iadesine karar verilmiş ve dosya Dairemize gönderilmiştir.
+20.07.2016 tarihinden sonra verilen kararlara karşı istinaf kanun yoluna, bu tarihten önce verilen kararların kesinleşmesine kadar ise HUMK'nın 427 ile 454. madde hükümlerinin uygulanmasına devam olunacağı HMK'nın geçici 3. maddesinin 2. bendi hükmüdür.
+Kanun koyucu, yargılamanın herhangi bir aşamasında Yargıtay tarafından bir görüş bildirilmiş olması halinde dosyanın nihai olarak kesinleşmesine kadar HUMK hükümlerinin uygulanmasını amaçlamaktadır. Yargılama sırasında dosyayı nihai olarak sonuçlandırmayan görev ve yetkiye ilişkin kararların Yargıtay yoluna başvurulmadan kesinleşmiş olması durumunda, Yargıtay'ın dosyanın usul ve esasıyla ilgili bir görüş bildirmediği izahtan varestedir. Böyle bir halde Kanun'un geçici 3. maddesinin 2. bendi uygulama yeri bulamayacak, dava dosyası, istinaf kanun yolu incelemesine tabii olacaktır. İstinaf kanun yolu, taraflara ikinci bir yargılama hakkı tanımakta olup, bu husus tarafların lehine kabul edilen hukuki bir düzenlemedir. Kanunlarda yorum yapılırken lehe olan yorumun yapılması evrensel hukukun gereklerindendir.
+Bu gerekçeler doğrultusunda ...Bölge Adliye Mahkemesi 15. Hukuk Dairesi'nin istinaf incelemesi yapılması gereken dosyayı aksi düşünceyle Dairemize göndermesinde isabet bulunmamış, kararın kaldırılarak istinaf incelemesi yapılmak üzere dosyanın ...Bölge Adliye Mahkemesi 15. Hukuk Dairesine gönderilmek üzere ilk derece mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, ...Bölge Adliye Mahkemesi 15. Hukuk Dairesi’nin 29.09.2020 tarih ve 2020/1309 E.-2020/965 K sayılı kararının KALDIRILMASINA ve istinaf kanun yolu incelemesi yapılmak üzere dosyanın ...Bölge Adliye Mahkemesi 15. Hukuk Dairesi’ne gönderilmek üzere ilk derece mahkemesine iadesine, 29.06.2021 tarihinde oy birliğiyle karar verildi.
