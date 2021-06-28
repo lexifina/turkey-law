@@ -1,0 +1,17 @@
+4. Hukuk Dairesi 2021/15013 E. , 2021/3744 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi
+MAHKEMESİ : İstanbul Anadolu 4. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı vekilince istenmiş olmakla duruşma için tayin edilen 16.06.2021 Çarşamba günü davacı vekili Av. ... geldi. Davalı tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı vekili dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+rihinde meydana gelen trafik kazası nedeniyle müvekkilinin yaralandığını ve malul kaldığını,sigorta şirketine yapılan başvurunun sonuçsuz kaldığını beyanla fazlaya ilişkin hakları saklı kalmak kaydıyla 100 TL iş göremezlik tazminatının davalıdan tahsiline karar verilmesini talep etmiş,bilirkişi raporu doğrultusunda talebini 73.400 TL’ye yükseltmiştir.
+Davalı vekili;başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; başvurunun kabulü ile 73.499,00-TL tazminatın 07/11/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... AŞ tarafından başvuru sahibi ...’a ödenmesine karar verilmiş, karara karşı davalı vekili tarafından yapılan itiraz üzerine İtiraz Hakem Heyetince;davalı ... vekilinin itirazının reddine,dair verilen karara karşı davalı vekili tarafından istinaf kanun yoluna başvurulmuştur.
+İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi tarafından; davalı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1-b/1 bendi uyarınca esastan reddine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 19.06.2020 tarih, 2019/4-2019/1 sayılı kararı ile 5684 Sayılı Sigortacılık Kanunu’nun 30. maddesi ile kurulan sigorta tahkim komisyonu itiraz hakem heyetinin bölge adliye mahkemelerinin faaliyete başladığı 20.07.2016 tarihinden sonra itiraz üzerine verilen kararlarının temyiz kanun yoluna tabi olduğu kararlaştırıldığından, İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi'nin
+04/02/2020 tarih, 2019/267 E.-2020/203 K. sayılı kararının kaldırılarak davalı vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik temyiz isteminin incelenmesi gerekmiştir.
+2-Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına,itiraz aşamasında ileri sürülmeyen hususların temyiz aşamasında ileri sürülmesinin mümkün olmamasına göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi'nin 04/02/2020 tarih, 2019/267 E.-2020/203 K. sayılı kararının kaldırılarak davalı vekilinin istinaf başvuru dilekçesinin temyiz dilekçesi olarak kabul edilip temyiz incelemesinin yapılmasına, (2) no’lu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının reddi ile İtiraz Hakem Heyeti kararının ONANMASINA, dosyanın ilk derece mahkemesine gönderilmesine, 3.050,00 TL vekalet ücretinin davalıdan alınarak duruşmada vekille temsil olunan davacıya verilmesine ve aşağıda dökümü yazılı 4.966,31 TL kalan onama harcının temyiz eden davalıdan alınmasına 28/06/2021 gününde oybirliğiyle karar verildi.
