@@ -1,0 +1,18 @@
+19. Ceza Dairesi 2019/19760 E. , 2021/13977 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet, Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+I-Sanık ... hakkında kurulan beraat hükmüne yönelik müdafisinin vekalet ücreti yönünden temyiz talebinin incelenmesinde;
+Beraat eden ve kendisini vekil ile temsil ettiren sanık ... yararına, CMK'nin 324/1, 327/2. maddeleri ve karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı ve sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün BOZULMASINA, 5320 sayılı Kanun'un 8/1. maddesi aracılığıyla 1412 sayılı CMUK’nin 322. maddesi uyarınca bu aykırılık, yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte bulunduğundan, beraat hükmüne “Beraat eden sanık Mehmet DİLER kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'ne göre 1.500 TL maktu vekalet ücretinin hazineden alınarak sanık Mehmet DİLER'e verilmesine” biçiminde yeni bir fıkra eklenmesi suretiyle başkaca yönleri kanuna uygun bulunan hükmün tebliğnameye uygun olarak DÜZELTİLEREK ONANMASINA,
+II-Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik sanık müdafinin temyiz talebinin incelenmesinde; başkaca nedenler yerinde görülmemiştir.
+Ancak,
+1-Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 61. maddesi ile 5607 sayılı Kanun'un 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklinde düzenlemenin sanık lehine hükümler içerdiği, yine aynı Kanun'un 62. maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, suça konu eşyanın suç tarihindeki gümrüklenmiş değeri ilgili Gümrük İdaresin'den celp edilere tespit edilmek suretiyle; 5237 sayılı TCK'nin 7. maddesi ve 7242 sayılı Kanun'un 63. maddesi ile 5607 sayılı Kanun'a eklenen geçici 12. maddenin 2. fıkrası mucibince ilgili hükümlerin uygulanma koşullarının bulunup bulunmadığı araştırılarak sonucuna göre sanığın hukuki durumunun yerel mahkemece yeniden değerlendirilmesi zorunluluğu,
+2- TCK'nin 52/4. maddesi gereğince taksitlerden birisinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edilebileceğinin ve ödenmeyen adli para cezasının hapis cezasına çevrilebileceğinin ihtarı ile yetinilmesi gerekirken taksitlerden birisinin süresinde ödenmediği takdirde kalan kısmının tamamının tahsiline ve adli para cezasının ödenmemesi halinde hapis cezasına çevrilmesine karar verilerek infaz yetkisinin de kısıtlanması,
+3-Dava konusu kaçak eşyanın müsaderesine karar verilmesi ile yetinilmesi gerekirken söz konusu eşyanın tasfiyesine de hükmolunması,
+Bozmayı gerektirmiş ve sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 28/06/2021 tarihinde oy birliğiyle karar verildi.
