@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/4935 E. , 2021/8637 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+SUÇ : Resmi Belgede Sahtecilik, Nitelikli Dolandırıcılık
+HÜKÜM : Beraat
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıklar hakkında "nitelikli dolandırıcılık ve resmi belgede sahtecilik" suçlarından açılan kamu davasında; iddianamedeki eylemlerin sübutu halinde sanıkların eylemlerinin 5607 sayılı Kanun kapsamında kaçakçılık suçunu oluşturacağı anlaşılmakla, karar ve inceleme tarihlerinde yürürlükte bulunan 5607 sayılı Kaçakçılıkla Mücadele Kanununun 17. maddesinin 2. fıkrasında "Bu kanun kapsamına giren suçlar dolayısıyla açılan davalar, Adalet Bakanlığının teklifi üzerine Hakimler ve Savcılar Yüksek Kurulunca belirlenen Asliye Ceza Mahkemelerinde görülür. Ancak bu suçlarla bağlantılı olarak resmi belgede sahtecilik suçunun işlenmesi halinde, görevli mahkeme ağır ceza mahkemesidir." hükmü, yine 5607 sayılı Kaçakçılıkla Mücadele Kanununun 17/2. maddesi uyarınca, Hakimler ve Savcılar Yüksek Kurulunun 24/07/2007 gün ve 346 sayılı kararı ile; kaçakçılık suçlarına, "yargılama yapacak yerde birden fazla asliye ceza veya ağır ceza mahkemeleri varsa 1 numaralı asliye ceza veya ağır ceza mahkemelerinin bakmasını..." şeklindeki düzenleme birlikte değerlendirildiğinde; 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 17/2. maddesi uyarınca davaya bakma görevinin 1 nolu Ağır Ceza Mahkemesine ait olduğu gerekçesiyle görevsizlik kararı verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 28.06.2021 tarihinde oy birliği ile karar verildi.
