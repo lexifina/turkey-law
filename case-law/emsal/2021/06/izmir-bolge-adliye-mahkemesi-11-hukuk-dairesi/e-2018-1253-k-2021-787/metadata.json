@@ -1,0 +1,14 @@
+{
+  "court": "İzmir Bölge Adliye Mahkemesi 11. Hukuk Dairesi",
+  "chamber_as_listed": "İzmir Bölge Adliye Mahkemesi 11. Hukuk Dairesi",
+  "esas_no": "2018/1253",
+  "karar_no": "2021/787",
+  "decision_date": "2021-06-28",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=665689600",
+  "source_id": "665689600",
+  "source_sha256": "96d45f473e2d168504758c47f849324f15aeee66d64cf75d23fd1ed08109afb1",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:665689600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
