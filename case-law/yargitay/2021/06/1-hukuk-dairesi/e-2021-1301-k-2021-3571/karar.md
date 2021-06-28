@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2021/1301 E. , 2021/3571 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : MÜDAHALENİN MENİ - ECRİMİSİL - TAPU İPTALİ VE TESCİL
+Taraflar arasında görülen müdahalenin meni, ecrimisil ve tapu iptali-tescil davası sonunda, yerel mahkemece asıl davanın kabulüne, birleştirilen davanın reddine ilişkin olarak verilen karar taraf vekilleri tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ...'nun raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayanağı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına göre asıl davanın kabulüne, birleştirilen davanın reddine karar verilmiş olmasında bir isabetsizlik yoktur. Asıl dava davalısı/birleştirilen dava davacısı ...'ın asıl ve birleştirilen davalarda işin esasına yönelik temyiz itirazlarının reddine,
+Asıl dava davacısı/birleştirilen dava davalısı ...'in vekâlet ücretine ve yargılama masraflarına ilişkin temyiz itirazlarına gelince;
+Birleştirilen davalar birlikte görülmekle beraber ayrı dava olma özelliklerini koruduklarından her bir dava hakkında ayrı ayrı hüküm kurulması gerekmektedir. Nitekim 6100 sayılı HMK'nın 297/2. maddesinde hüküm kısmında isteklerden her biri hakkında verilen hükümle taraflara yüklenen borç ve tanınan hakların açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi ve infaza imkan sağlayacak içerikte bulunmasının zorunlu olduğu düzenlenmiştir. Bu ilke uyarınca, hüküm ile birlikte her bir dava yönünden hükmün fer’ilerinin de ayrı ayrı belirtilmesi gerekmektedir.
+Ne var ki, mahkemece, her bir dava açısından tarafların yargılama giderlerinden ne suretle ve ne miktarda sorumlu olduklarının maddeler hâlinde açıkça belirtilmesi gerekirken, yazılı olduğu üzere, asıl dava yönünden infazı mümkün olmayacak şekilde yargılama giderlerine hükmedilmesi ve vekâlet ücreti yönünden hüküm kurulmaması, birleştirilen dava yönünden ise yargılama masraflarına, vekâlet ücretine ve harca ilişkin hüküm kurulmaması isabetsizdir.
+Davalı ...'in temyiz itirazının kabulüyle, hükmün yukarıda açıklanan nedenlerle (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 28/06/2021 tarihinde oybirliğiyle karar verildi.
