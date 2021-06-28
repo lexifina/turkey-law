@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2021/2805 E. , 2021/5576 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın İptali
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup, hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Davacı vekili tarafından Yalova 1. Asliye Hukuk Mahkemesi’ne açılan itirazın iptali davasının yargılamasında 11.11.2015 tarihinde verilen davanın yargı yolu yönünden reddine dair kararın, Yargıtay 17. Hukuk Dairesinin 02.03.2016 tarihli ilamıyla onandığı, Uyuşmazlık Mahkemesi'nin 25.03.2019 tarihli ilamı ile İlk Derece Mahkemesi kararının kaldırılmasından sonra görevli Yalova 1. Asliye Hukuk Mahkemesi’nce 29.04.2021 tarihinde verilen esasa ilişkin kararın temyiz edildiği görülmektedir.
+6100 sayılı HMK'nin 373/4. maddesi; "Yargıtayın bozma kararı üzerine iİk derece mahkemesince bozmaya uygun olarak karar verildiği takdirde, bu karara karşı temyiz yoluna başvurulabilir." hükmünü, Geçici 3/2. maddesi ise; "Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanun'un 26.09.2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur. Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." hükmünü içermektedir.
+Yukarıda açıklanan yasa maddelerinin düzenleniş amacı, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlara karşı Yargıtay yoluna başvurulmasını ve karar kesinleşinceye kadar kanun yolu denetiminin Yargıtay tarafından yapılmasını sağlamaktır. Diğer bir anlatımla, Yargıtay’ın verdiği bozma kararları üzerine verilen kararların tekrar Yargıtay denetiminden geçmesi amaçlanmıştır.
+Yalova 1. Asliye Hukuk Mahkemesi’ne açılan davanın yargı yolu yönünden reddine dair karar Yargıtay 17. Hukuk Dairesinin 02.03.2016 tarihli ilamıyla onanmış, Uyuşmazlık Mahkemesi'nin 25.03.2019 tarihli ilamı ile İlk Derece Mahkemesi kararının kaldırılması aşamasından sonra görevli Yalova 1. Asliye Hukuk Mahkemesi tarafından esasa ilişkin yeni bir karar verilmiş olup aleyhine kanun yoluna başvurulan karar Yalova 1. Asliye Hukuk Mahkemesi’nin 29.04.2021 tarihli kararı olduğundan ve Yargıtay'ın bozma kararı bulunmadığından, son karar tarihi ve 6100 sayılı HMK'nin 373/4. maddesi karşısında başvurulması gereken kanun yolu istinaftır. Buna göre incelemenin Bölge Adliye Mahkemesi tarafından yapılması gerektiğinden dosyanın kanun yolu incelemesi yapılabilmesi için ilgili Bölge Adliye Mahkemesine gönderilmek üzere Yerel Mahkeme'ye iadesine karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın ilgili Bölge Adliye Mahkemesi Hukuk Dairesine gönderilmek üzere Yerel Mahkeme'ye İADESİNE, 28.06.2021 tarihinde oy birliğiyle karar verilmiştir.
