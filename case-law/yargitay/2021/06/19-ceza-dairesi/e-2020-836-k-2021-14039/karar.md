@@ -1,0 +1,9 @@
+(Kapatılan)19. Ceza Dairesi 2020/836 E. , 2021/14039 K.
+
+"İçtihat Metni"
+
+5996 sayılı Veteriner Hizmetleri, Bitki Sağlığı, Gıda ve Yem Kanunu’nun 41/1-c maddesine aykırılıktan kabahatli ... hakkında, Demirci Kaymakamlığı İlçe Gıda Tarım ve Hayvancılık Müdürlüğünün 08/08/2017 tarihli ve 45-2017-05/02 sayılı idari yaptırım kararı ile uygulanan 1.603,00 Türk lirası idari para cezasına yönelik başvurunun kabulü ile anılan cezanın kaldırılmasına ilişkin Demirci Sulh Ceza Hâkimliğinin 24/11/2017 tarihli ve 2017/447 değişik iş sayılı kararı aleyhine Adalet Bakanlığının 24/12/2019 gün ve 94660652-105-45-9271-2018-Kyb sayılı kanun yararına bozma istemini içeren yazısı ekinde bulunan dava dosyası Yargıtay Cumhuriyet Başsavcılığının 03/01/2020 gün ve KYB-2020/136087 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre;
+Muteriz hakkında Demirci Kaymakamlığı İlçe Gıda Tarım ve Hayvancılık Müdürlüğü' nün 08.08.2017 tarih, 45-2017-05/02 sayılı kararı ile idari yaptırım uygulanması ve muteriz tarafından anılan idari yaptırım kararının iptali talep edilmesine karşın, Demirci Kaymakamlığı İlçe Gıda, Tarım ve Hayvancılık Müdürlüğü'nün 08.08.2017 tarih ve 300 numaralı idari para cezası tutanağının iptaline karar verilmesinde, isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla, gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Demirci Sulh Ceza Hâkimliğinin 24/11/2017 tarihli ve 2017/447 değişik iş sayılı kararının CMK’nin 309/4-a maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine, 28/06/2021 tarihinde oy birliğiyle karar verildi.
