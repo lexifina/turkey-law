@@ -1,0 +1,22 @@
+9. Hukuk Dairesi 2021/5457 E. , 2021/11014 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, süresi içinde taraf vekillerince temyiz edilmiş ve davalı vekilince duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 29/06/2021 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı adına vekili Avukat Ferdal Alan ile karşı taraf adına vekili Avukat Necat Ayrancı geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin davalı işverenin Irak'ta bulunan şantiyesinde 23.11.2004 - 24.01.2010 tarihleri arasında iş makinesi operatörü olarak çalıştığını, son ücretinin 950 ABD Doları olduğunu, iş sözleşmesinin haksız nedenle feshedildiğini iddia ederek; kıdem ve ihbar tazminatı, fazla mesai, hafta tatili ile ulusal bayram ve genel tatil alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, davacının en son ücretinin 600 ABD Doları olduğunu, davalı şirketten hiçbir alacağının kalmadığını savunarak davanın reddini talep etmiştir.
+Mahkemesi Kararının Özeti:
+Dairemizin 03.11.2020 tarihli bozma ilamına Mahkemece uyularak yapılan yargılama sonucunda toplanan delillere ve bilirkişi raporuna göre, yazılı gerekçe ile davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Karar, süresi içerisinde taraf vekillerince temyiz edilmiştir.
+Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle, kararın dayandığı kanuni gerektirici sebeplere göre, davalının tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi (A.A.Ü.T)’nin 13. maddesi gereğince “(1) Bu Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için bu Tarifenin ikinci kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (7 nci maddenin ikinci fıkrası, 10 uncu maddenin üçüncü fıkrası ile 12 nci maddenin birinci fıkrası, 16 ncı maddenin ikinci fıkrası hükümleri saklı kalmak kaydıyla) bu Tarifenin üçüncükısmına göre belirlenir. (2) Ancak, hükmedilen ücret kabul veya reddedilen miktarı geçemez. (3) Maddi tazminat istemli davanın kısmen reddi durumunda, karşı taraf vekili yararına bu Tarifenin üçüncü kısmına göre hükmedilecek ücret, davacı vekili lehine belirlenen ücreti geçemez. (4) Maddi tazminat istemli davaların tamamının reddi durumunda avukatlık ücreti, bu Tarifenin ikinci kısmının ikinci bölümüne göre hükmolunur.”
+Somut olayda; Mahkemece davacı işçinin 37.298,57 ABD Doları alacağının kabul edildiği, karar tarihi olan 26.01.2021 itibari ile gösterge niteliğindeki Türkiye Cumhuriyet Merkez Bankası ABD Doları efektif satış kuruna ( 1 ABD Doları= 7,4079TL)göre kabul edilen toplam alacak miktarı 276.304,08 TL olup karar tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesine göre davacı lehine talebi ile bağlı kalınarak 27.744,55 TL vekalet ücreti takdir edilmesi gerekirken 5.594,79TL vekalet ücretine hükmedilmesi hatalı olup bozma sebebi ise de, bu yanlışlıkların düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432/6, 438/7. maddeleri uyarınca kararın düzeltilerek onanmasına karar verilmiştir.
+SONUÇ: Hükmün birinci fıkrasının 7’nci bendinde geçen “Davacı kendisini vekaletnameli vekil ile temsil ettirdiğinden kabul edilen miktar üzerinden Avukatlık Asgari Ücret Tarifesi 13/1 maddesine göre hesap edilen 5.594,79 TL avukatlık ücretinin davalıdan alınarak davacıya verilmesine,” rakam ve sözcüklerinin çıkartılarak yerine “Davacı kendisini vekaletnameli vekil ile temsil ettirdiğinden kabul edilen miktar üzerinden Avukatlık Asgari Ücret Tarifesi 13/1 maddesine göre hesap edilen 27.744,55 TL avukatlık ücretinin davalıdan alınarak davacıya verilmesine,” rakam ve sözcüklerinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, davacı yararına takdir edilen 3.050,00 TL duruşma vekalet ücretinin karşı tarafa yükletilmesine, peşin alınan temyiz karar harcının istek halinde ilgililere iadesine, 29.06.2021 gününde oybirliğiyle karar verildi.
