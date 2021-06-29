@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/14724 E. , 2021/3873 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın kısmen kabulüne dair verilen kararın birleşen davada davalı vekili tarafından süresi içinde temyizi istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Mahkemece, hükmüne uyulan bozma ilamında özetle; manevi tazminat taleplerinin her bir davacı için ayrı ayrı ne miktarda istendiğinin açıklattırılarak sonucuna göre karar verilmesi, kabule göre de; belirtilen hususlar ve murisin kusursuz yolcu oluşu dikkate alındığında,takdir olunan manevi tazminat miktarının az olduğu ve hakkaniyete uygun bir manevi tazminata hükmedilmesi, zarara neden olan aracın ticari araç olan otobüs olduğundan temerrüt faizi olarak ticari faiz niteliğindeki avans faizine hükmedilmesi gereğine değinilmiştir.
+Mahkemece, bozmaya uyulduktan sonra yapılan yargılama sonucunda davanın kısmen kabulü ile Anadolu Sigorta yönünden açılan manevi tazminat talebinin kısmen kabulü ile takdiren 30.000,00 TL eş ..., 15.000,00'er TL ... ve ... olmak üzere toplam 60.000,00TL'nin dava tarihinden itibaren işleyecek ticari faiz niteliğinde avans faiziyle birlikte davalıdan tahsiline, fazlaya ilişkin talebin reddine karar verilmiş, hüküm; birleşen davada davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, bozmaya uygun karar verilmiş olmasına, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre birleşen davada davalı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 3.074,35 TL kalan onama harcının temyiz eden davalı ... A.Ş'den alınmasına 29/06/2021 gününde oybirliğiyle karar verildi.
