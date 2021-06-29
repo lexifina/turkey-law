@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2021/5917 E. , 2021/9139 K.
+
+"İçtihat Metni"Mahkemesi : Kdz. ... 2. İş Mahkemesi
+
+Dava, iş kazasından kaynaklanan maddi ve manevi tazminat istemlerine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı taraflarca istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 9. Hukuk Dairesince istinaf başvurularının esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 9. Hukuk Dairesince verilen kararın, taraflarca temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davalı ... Kömürü Kurumu Genel Müdürlüğü adına hükmü temyiz eden Av. ... ile aynı davalı adına kendisine bölge adliye mahkemesi karar ilamı ve davacı yanın temyiz dilekçesi tebliğ edilen Av....’nun vekaletnamelerinin dosya kapsamında bulunmadığı anlaşılmaktadır.
+Vekil ile takip edilen davalarda vekaletnamenin ibrazını düzenleyen 6100 sayılı HMK’nun 76. vekaletnamesiz dava açılması ve işlem yapılması halini düzenleyen HMK’nun 77. ve dava şartlarını düzenleyen HMK’nun 114/f maddeleri uyarınca usûlüne uygun düzenlenmiş vekaletnamenin dosya içerisinde bulunması zorunludur.
+Hal böyle olunca Hukuk Muhakemeleri Kanunu’nun 77. maddesi gereğince; Av.... ile Av....’na davalı ... Kömürü Kurumu Genel Müdürlüğü tarafından kendilerine verilmiş vekaletname ibraz etmeleri için kesin süre içerir muhtıra tebliğ edilmesi, varsa vekaletnamenin ibrazının sağlanması, vekaletnamenin ibraz edilememesi halinde karar ilamı ile davacıların gerekçeli temyiz dilekçesinin adı geçen davalının dosya kapsamında vekaletnamesi bulunan diğer bir vekiline tebliğ edilmesi, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı HMK’nın 366 ve 346. maddelerindeki prosedür işletildikten sonra gönderilmesi için dosyanın bölge adliye mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 29.06.2021 gününde oybirliğiyle karar verildi.
