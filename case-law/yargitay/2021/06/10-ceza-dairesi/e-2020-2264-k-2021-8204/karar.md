@@ -1,0 +1,15 @@
+10. Ceza Dairesi 2020/2264 E. , 2021/8204 K.
+
+"İçtihat Metni"Mahkeme : ... Bölge Adliye Mahkemesi 17. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edenlerin sıfatı, başvuruların süresi, kararların niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A) Sanık ... hakkında “uyuşturucu madde ticareti yapma” suçundan verilen mahkûmiyet kararına yönelik istinaf isteminin düzeltilerek esastan reddine ilişkin hükmün incelenmesinde:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanık müdafiinin temyiz dilekçesindeki temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede,
+Sanık hakkında uyuşturucu madde ticareti yapma suçundan kurulan mahkûmiyet hükmünün düzeltilerek istinaf talebinin esastan reddine dair ... Bölge Adliye Mahkemesi 17. Ceza Dairesinin kararı hukuka uygun bulunduğundan sanık müdafiinin yerinde görülmeyen temyiz isteğinin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE,
+B) Sanık ... hakkında “uyuşturucu madde ticareti yapma” suçundan verilen mahkûmiyet kararına yönelik istinaf isteminin düzeltilerek esastan reddine ilişkin hükmün incelenmesinde:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafilerinin temyiz dilekçelerinde belirttiği, sanığın üzerine atılı suçu işlemediğine, delillerin mahkûmiyete yeterli olmadığına dair temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede,
+Olay tutanağı içeriği ile dosyadaki diğer bilgi ve belgelere göre; kendisinde ve ikametinde herhangi bir uyuşturucu ya da uyarıcı madde ele geçirilemeyen sanığın savunmasının aksine, diğer sanık ...’e kiraladığı çatı katında ve temyiz dışı kullanıcı sanık ...’da ele geçirilen uyuşturucu madde ile ilgisi olduğuna veya sanık ...’ın eylemine iştirak ettiğine ilişkin, mahkumiyetine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı gözetilmeden, sanığın atılı suçtan beraati yerine yazılı şekilde mahkûmiyetine karar verilmesi,
+Kanuna aykırı, sanık müdafilerinin temyiz itirazları bu nedenle yerinde olduğundan, ... Bölge Adliye Mahkemesi 17. Ceza Dairesinin istinaf başvurusunun düzeltilerek esastan reddine dair kararı hukuka aykırı bulunduğundan, 5271 sayılı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, bozma nedenine göre sanığın TAHLİYESİNE, başka suçtan tutuklu ve hükümlü olmadığı takdirde serbest bırakılması için ilgili Cumhuriyet Başsavcılığına müzekkere yazılmasına,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın ... 4. Ağır Ceza Mahkemesine, kararın bir örneğinin ... Bölge Adliye Mahkemesi 17. Ceza Dairesine gönderilmesine, 29/06/2021 tarihinde oy birliği ile karar verildi.
