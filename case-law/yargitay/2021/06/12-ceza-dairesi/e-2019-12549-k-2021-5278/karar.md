@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/12549 E. , 2021/5278 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanıkların mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, asli kusurlu olarak meydana getirdiği kaza sonucu 2 kişinin basit tıbbi müdahale ile giderilebilir şekilde, bir kişinin kemik kırığı oluşacak şekilde yaralanmasına neden olan sanık hakkında, adalet ve hakkaniyet kuralları uyarınca cezada orantılılık ilkesi gözetilerek alt sınırdan bir miktar uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde alt sınırdan hüküm kurularak sanık hakkında eksik cezaya hükmolunması aleyhe temyiz olunmadığından bozma nedeni yapılmamıştır.
+Olay günü saat 22.30 sıralarında sanığın sevk ve idaresindeki araçla meskun mahalde, iki yönlü, iki şeritli yolda seyir halindeyken karşı yönden gelen katılan ...’ın sevk ve idaresindeki elektirikli bisiklet ile geçişini beklemeden sola dönüş yaptığı esnada çarpıştıkları, kaza nedeniyle katılan ile yanında yolcu olarak bulunan katılan sanık ...’ın basit tıbbi müdahale ile giderilebilir şekilde yaralandıkları, mahkemece sanığın sola dönüş kuralına riayet etmediğinden asli kusurlu olduğunun tespit ve kabul edildiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın usule, yasaya ve sair nedenlere ilişkin temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 29.06.2021 tarihinde oy birliği ile karar verildi.
