@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2019/779 E. , 2021/6024 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte belge kullanma
+HÜKÜM : Mahkumiyet
+
+1- '2008 takvim yılında sahte fatura kullanma' suçundan kurulan mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Sanığa yüklenen '2008 takvim yılında sahte fatura kullanma' suçunun Kanun'daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK‟nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK‟nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanunun 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK‟nin 223/8. maddesi gereğince DÜŞMESİNE,
+2- '2009-2010 takvim yılında sahte fatura kullanma' suçundan kurulan mahkumiyet hükümlerine yönelik temyiz talebinin incelenmesinde;
+CMK’nin 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendirip, sanık hakkında mahkumiyet kararı veren mahkemenin kabulünde isabetsizlik bulunmadığından tebliğnamede bozma isteyen düşünceye iştirak edilmemiş, 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, maddenin 3. fıkrası uyarınca c bendindeki hak yoksunluğunun kendi altsoyu dışında kalan kişiler yönünden hapis cezasının infazı tamamlanıncaya kadar uygulanması gerektiğinin gözetilmemesi isabetsizliğinin, Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140-2015/85 sayılı iptal kararı ile birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiillerin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümlerde bir isabetsizlik bulunmadığı anlaşılmış, sanık müdafinin temyiz nedenleri yerinde görülmemiş olduğundan, hükümlerin ONANMASINA, 29.06.2021 tarihinde oy birliğiyle karar verildi.
