@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 8. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 8. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/874",
+  "karar_no": "2021/439",
+  "decision_date": "2021-06-29",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=669762100",
+  "source_id": "669762100",
+  "source_sha256": "85a4a24289619d47963d73a74dc8f8683076cf95f498d19257d8b15c81cad298",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:669762100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
