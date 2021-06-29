@@ -1,0 +1,14 @@
+Danıştay 8. Daire Başkanlığı 2021/4287 E. , 2021/3468 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2021/4287
+Karar No : 2021/3468
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ
+
+… vekili Av. … tarafından, Yalova İli, … İlçe Jandarma Komutanlığı Merkez Jandarma Karakol Komutanlığı emrinde astsubay olarak görev yapan ve astsubaylıktan subaylığa geçiş için başvuruda bulunan davacının 04-07 Ağustos 2020 tarihleri arasında yapılan yeterlilik sınavından başarısız sayılarak subay naspedilmemesi ve astsubay olarak kıt'asına gönderilmesi işleminin iptali istemiyle … Bakanlığı ve … Genel Komutanlığına karşı açılan davada, 2577 sayılı Kanun'un 33. maddesinin 3. fıkrasında düzenlenen özel yetki kuralı uyarınca ilgilinin görev yaptığı yer idare mahkemesi olan Yalova ilinin yargı çevresi bakımından bağlı bulunduğu yer idare mahkemesi olan Bursa İdare Mahkemesi yetkili olduğuna ilişkin Ankara 9. İdare Mahkemesi'nin … gün ve E:…, K:… sayılı yetki ret kararı ile dava konusu işlemin, astsubay olarak görev yapan ve astsubaylıktan subaylığa geçiş için başvuruda bulunan davacının 04-07 Ağustos 2020 tarihleri arasında yapılan yeterlilik sınavında başarısız olduğundan bahisle öğrencilikten çıkarılarak ilişiğinin kesilmesi ve astsubay olarak kıt'asına gönderilmesi işleminin İçişleri Bakanlığı, Jandarma Genel Komutanlığı'nın işlemi olduğu görüldüğünden, uyuşmazlığın çözümünde yetkili mahkemenin, İçişleri Bakanlığı, Jandarma Genel Komutanlığı'nın bulunduğu Ankara ilinin idari yargı yetkisi yönünden bağlı bulunduğu Ankara İdare Mahkemesi'nin yetkili olduğuna ilişkin Bursa 3. İdare Mahkemesi'nin … günlü, E:… K:… sayılı yetki ret kararıyla ortaya çıkan yetki uyuşmazlığı üzerine 2577 sayılı Kanunun 43. maddesi uyarınca oluşturulan dosya incelenerek gereği düşünüldü.
+2577 sayılı İdari Yargılama Usulü Kanununun 32. maddesinde, "Göreve ilişkin hükümler saklı kalmak şartıyla bu Kanunda veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesinin, dava konusu olan idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesidir." hükmü yer almaktadır.
+Olayda, dava konusu edilen işlemin İçişleri Bakanlığı Jandarma ve Sahil Güvenlik Akademisi Başkanı tarafından tesis edilen … tarih ve … sayılı işlem olduğu görüldüğünden, uyuşmazlığın çözümünde yetkili mahkemenin, İçişleri Bakanlığı Jandarma ve Sahil Güvenlik Akademisi Başkanlığı'nın bulunduğu Ankara ilinin idari yargı yetkisi yönünden bağlı bulunduğu Ankara İdare Mahkemesi olduğu sonucuna varılmıştır.
+Açıklanan nedenlerle; dava konusu uyuşmazlığın görüm ve çözümünde Ankara İdare Mahkemesinin yetkili olduğunun belirlenmesine, dava dosyasının Ankara 9. İdare Mahkemesine gönderilmesine, kararın birer örneğinin Bursa 3. İdare Mahkemesi'ne ve taraflara bildirilmesine, 29/06/2021 tarihinde oybirliğiyle karar verildi.
