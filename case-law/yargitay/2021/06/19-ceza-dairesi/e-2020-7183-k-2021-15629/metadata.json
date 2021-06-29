@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "19. Ceza Dairesi",
+  "chamber_as_listed": "19. Ceza Dairesi",
+  "esas_no": "2020/7183",
+  "karar_no": "2021/15629",
+  "decision_date": "2021-06-29",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=680355200",
+  "source_id": "680355200",
+  "source_sha256": "55cd7de9b99d8d405b99004e5b6559a1b8c5d3f8ed57c0e72d6e8a9c41fc6e3c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:680355200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
