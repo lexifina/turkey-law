@@ -1,0 +1,20 @@
+10. Hukuk Dairesi 2020/6934 E. , 2021/9136 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+...
+
+Dava, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminat istemine ilişkindir.
+Mahkemece, (kapatılan) 21. Hukuk Dairesinin bozma kararına uyarak ilamında belirtildiği şekilde, davanın kısmen kabulüne karar vermiştir.
+Hükmün, davacı ve davalılar ... ve... Otomobil San. Tic. A.Ş. vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, toplanan delillere, delillerin takdirinde bir isabetsizlik bulunmamasına, hükmün dayandığı gerektirici nedenlere, hükmün uyulan önceki Yargıtay bozma ilamına uygun biçimde verilmiş olmasına, bozma ile kesinleşen ve karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin yeniden incelenmesine hukukça ve yasaca cevaz bulunmamasına, temyiz kapsam ve nedenlerine göre; davalılar ... ve... Otomobil San. Tic. A.Ş.'nin tüm, davacının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar verilmiştir.
+Dava, iş kazası sonucu sürekli iş göremezliğe uğrayan sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, (kapatılan) 21. Hukuk Dairesinin bozma ilamına uyulmasına karar verilerek yapılan yargılama sonucunda, kazalı sigortalı için 10.000,00-TL maddi, 15.000,00-TL manevi tazminatın 13/03/2006 tarihinden itibaren işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen alınarak, karar verilmiştir.
+Mahkemenin, Yargıtay Dairesince verilen bozma kararına uyması sonunda, kendisi için o kararda gösterilen şekilde inceleme ve araştırma yaparak, yine, o kararda belirtilen hukuki esaslar gereğince hüküm verme yükümlülüğü doğar. “Usuli kazanılmış hak” olarak tanımlayacağımız bu olgu; Mahkemeye, hükmüne uyduğu Yargıtay bozma kararında belirtilen çerçevede işlem yapma ve hüküm kurma zorunluluğu getirdiği gibi, mahkemenin kararını bozmuş olan Yargıtay Hukuk Dairesince; sonradan, ilk bozma kararı ile benimsemiş olduğu esaslara usuli kazanılmış hakka aykırı bir şekilde, ikinci bir bozma kararı verilememektedir (09.05.1960 gün ve 21/9 sayılı Yargıtay İçtihadı Birleştirme Kararı, Hukuk Genel Kurulu’nun 12.07.2006 gün, 2006/9-508 E., 2006/521 sayılı Kararı).
+Mahkemenin, Yargıtay’ın bozma kararına uyması ile bozma kararı lehine olan taraf yararına bir usuli kazanılmış hak doğabileceği gibi, bazı konuların bozma kararı kapsamı dışında kalması yolu ile de usuli kazanılmış hak gerçekleşebilir. (Prof. Dr. Baki Kuru, Usuli Müktesep Hak (Usule İlişkin Kazanılmış Hak) Dr. A. Recai Seçkin’e Armağan, ... Üniversitesi Hukuk Fakültesi Yayınları No. 351 ..., 1974, sayfa 395 vd.)
+Yargıtay tarafından bozulan bir hükmün bozma kararının kapsamı dışında kalmış olan kısımları kesinleşir. Bozma kararına uymuş olan mahkeme kesinleşen bu kısımlar hakkında yeniden inceleme yaparak karar veremez. Bir başka anlatımla, kesinleşmiş bu kısımlar, lehine olan taraf yararına usuli kazanılmış hak oluşturur. (04.02.1959 gün ve 13/5 sayılı YİBK).
+Yukarıda açıklanan ilkeler ışığında somut olayda; davalılar ... ve ... tarafından Mahkemenin 20/10/2015 tarihli önceki kararı temyiz edilmediğinden, bozma öncesi Mahkemece hükmedilen maddi tazminat tutarı anılan davalılar yönünden kesinleşmiştir. Başka bir deyişle; bozma ilamına uyan Mahkemenin son kararında, kararı temyiz etmeyen davalılar ... ve ... için, davacı yararına oluşan kazanılmış hakkı ihlal eder biçimde tazminata hükmetmesi hatalı olmuştur.
+Mahkemece, açıklanan bu maddi ve hukuki esaslar gözetilmeden yanılgılı değerlendirme sonucu yazılı biçimde hüküm kurulmuş olması, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, aşağıda yazılı temyiz harcının davalılar ... ve... Otomobil San. Tic. A.Ş.'den alınmasına, 29/06/2021 gününde oybirliğiyle karar verildi.
+
+...
