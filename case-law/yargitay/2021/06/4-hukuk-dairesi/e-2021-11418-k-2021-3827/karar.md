@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/11418 E. , 2021/3827 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+- K A R A R -
+
+Davacı ... vekili Av. ... tarafından, davalı ...ş aleyhine 23/11/2018 tarihli başvuru ile trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istenmesi üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun kabulüne dair verilen kararın davalı vekilinin başvurusu üzerine yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davalı tarafın itirazının reddine dair verilen 26.06.2019 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+6100 sayılı HMK m. 314/2 “(Ek:22/7/2020-7251/30 md.) Sulh, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesi veya bölge adliye mahkemesince sulh doğrultusunda ek karar verilir. (3) (Ek:22/7/2020-7251/30 md.) Sulh, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı sulh hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir.” düzenlemesini içermektedir.
+Karar, davalı vekili tarafından temyiz edildikten sonra davacı vekilinin 26/05/2021 tarihli dilekçe ile davalı aleyhine ikame ettikleri davada sulh olunduğunu ve bu nedenle de temyiz haklarından feragat ettiklerini beyan ettiği anlaşıldığından, sulhe ilişkin belgeler getirtilerek, taraf vekillerinin vekaletnamelerinde sulh yetkisi bulunup bulunmadığı da denetlenmek suretiyle İtiraz Hakem Heyetince taraflar arasında yapılan sulh sözleşmesi hususunda ek karar verilmesi için dosyanın yerel mahkemesine gönderilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının gösterilen şekilde işlem yapılmak üzere yerel mahkemesine GÖNDERİLMESİNE 29/06/2021 gününde oy birliğiyle karar verildi.
