@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2021/13793 E. , 2021/13234 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın yokluğunda verilen kararın sanığın son bildirdiği adrese ... şerhi olmadan tebliğ edilmesi gerektiği halde, ... şerhi verilerek Tebligat Kanunu’nun 21. maddesine göre 15/06/2012 tarihinde yapılan tebligatın usulsüz olarak tebliğ edildiği gözetilerek, sanığın öğrenme üzerine yaptığı temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+Suç tarihinde sanığın gündüz vakti sayılan saat 17.10 sıralarında hakkındaki mahkumiyet hükmü Dairemizce onanan sanık ... ile birlikte suça konu okula hırsızlık amaçlı giderek balta ile paratoner, telefon ve internet kablosunu keserek çalmak istemesi ve bu sırada sıvalara da zarar vermesi şeklindeki eylemine uyan ve sanığın üzerine atılı hırsızlık ve kamu malına zarar verme suçlarından eylemine uyan 5237 sayılı TCK'nın 142/1-a ve 152/1-a maddelerinde tanımlanan suçlar için öngörülen cezanın üst sınırına göre, aynı Yasa'nın 66/1-e maddesine göre hesaplanan 8 yıllık zamanaşımının, 11/07/2012 olan karar tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında hırsızlık ve kamu malına zarar verme suçlarından açılan kamu davasının 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, sanık hakkındaki kamu davasının düşürülmesine karar verilmiş olması nedeniyle infaza başlanılmış ise infazın durdurulmasına, sanığın TAHLİYESİNE, başka suçtan tutuklu veya hükümlü olmadığı takdirde salıverilmesi için ilgili yer Cumhuriyet Başsavcılığına yazı yazılmasına bilgi edinilmesi amacıyla tahliye kararının bir örneğinin de ... Cumhuriyet Başsavcılığına gönderilmesine, 29/06/2021 gününde oy birliğiyle karar verildi.
