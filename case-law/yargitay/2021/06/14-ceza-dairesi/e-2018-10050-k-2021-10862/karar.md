@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2018/10050 E. , 2021/10862 K.
+
+"İçtihat Metni" T.C.
+YARGITAY
+14.EZAAİRESİ
+
+2797ayılıargıtayanunu'nuneğişik4.addesiereğince,3.06.2021arihlie1520ayılıesmîazete'deayımlanarak1.07.2021arihindeürürlüğeirenargıtayirinciaşkanlıkurulu'nun2.06.2021arihe96ayılıararıle4.ezaairesinin1.07.2021arihindeneçerlilmakzereAPATILMASINA,4.ezaairesineerileneuaireninrşivindeulunanşlerin1.07.2021arihitibariyle.ezaairesineYAPilişimistemizerindenevredilmesineararerilmişlup,şbuosyanın1.07.2021arihitibariyle.ezaairesineEVRİNEesasınınuekildeapatılmasınaararerildi.
