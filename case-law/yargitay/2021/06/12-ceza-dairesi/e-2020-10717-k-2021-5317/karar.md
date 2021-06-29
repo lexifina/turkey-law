@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2020/10717 E. , 2021/5317 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 231/11. maddesi uyarınca hükmün açıklanması ile, 2863 sayılı Kanunun 74/1-2. cümle, TCK'nın 62, 53, 63. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dava konusu yerin 1. derece arkeolojik sit alanında kaldığının anlaşılması karşısında, sanık hakkında tayin edilen temel cezadan 2863 sayılı Kanunun 74/1-2. cümle uyarınca indirim yapılamayacağının gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2863 sayılı Kanuna aykırılık suçundan yapılan yargılama sonunda, anılan Kanunun 74/1-2. cümle, TCK’nın 62. maddeleri gereğince 1 yıl 1 ay 10 gün hapis cezası ile cezalandırılmasına, 5271 sayılı CMK'nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası gereğince 5 yıllık denetim süresine tabi tutulmasına dair Niksar Asliye Ceza Mahkemesinin 22/07/2009 tarih ve 2009/64 Esas, 2009/278 Karar sayılı kararının 01/09/2009 tarihinde kesinleşmesine müteakip, sanığın denetim süresi içinde 03/06/2014 tarihinde kasten yaralama suçunu işlediği sabit kabul edilerek Niksar Asliye Ceza Mahkemesinin 01/06/2015 tarihli ilamı ile kesin nitelikte mahkumiyetine hükmedildiği, ihbar üzerine dosya yeniden ele alınarak 5271 sayılı CMK’nın 231/11. maddesi gereğince hükmün açıklanmasına dair Niksar Asliye Ceza Mahkemesinin 08/01/2016 tarih ve 2015/831 Esas, 2016/25 Karar sayılı kararını kapsayan dosya incelendi:
+Sivas Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun 07/05/2008 tarih ve 867 sayılı kararı ile tescilli 1. derece arkeolojik sit alanında kalan Harmancık-Leylekler mevkiinde kültür varlığı bulmak amacıyla 3 metre derinliğinde kaçak kazı yapan sanığın, müdafii huzurunda alınan kolluk beyanında atılı suçu işlediğini ikrar ettiği anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA; 29/06/2021 tarihinde oybirliğiyle karar verildi.
