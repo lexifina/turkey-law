@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2021/2184 E. , 2021/4452 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1., TCK'nın 62, 53, 58/9, 63 maddeleri uyarınca hükmedilen mahkumiyet kararına ilişkin istinaf başvurusunun duruşma açılarak esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Bölge Adliye Mahkemesince duruşmalı incelenerek verilen karara yönelik sanık müdafii tarafından 13.06.2018 tarihinde temyiz sebeplerini içermeyen süre tutum dilekçesi verildiği, Bölge Adliye Mahkemesinin gerekçeli kararının sanık müdafiine 05.07.2018 tarihinde tebliğ edildiği, sanık müdafiince 20.07.2018 tarihinde ayrıntılı temyiz dilekçesinin, CMK'nın 295. maddesinde belirtilen 7 günlük süreden sonra sunulduğu görülmüş ise de, Bölge Adliye Mahkemesi gerekçeli kararının hüküm fıkrasında ve sanık müdafiine gerekçeli kararı tebliğ eden tebligat zarfında CMK'nın 295. maddesinde düzenlenen 7 günlük süreye ilişkin bir ihtaratın bulunmadığı anlaşıldığından, sanık müdafiinin temyiz başvurusunun süresinde yapıldığı kabul edilerek,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+
+Her ne kadar sanık tarafından, yargılamada temyiz aşamasına gelene kadar, örgütsel tavır sergilenerek suçu inkara yönelik savunma geliştirilmiş ise de; temyiz sürecinde, sanık müdafiinin, sanığın etkin pişmanlıktan faydalanmak istediğine dair sanığın imzasıyla beyanlarını içerir dilekçe sunmuş olduğu, içeriğinde örgütteki konumu, örgütsel faaliyetler, örgütün içinde bulunduğunu beyan ettiği süre zarfında yer alan diğer örgüt üyeleri, konumları ve faaliyetleri hakkında bir takım bilgiler vermesi karşısında, sanığa TCK’nın 221. maddesinde düzenlenen etkin pişmanlıktan faydalanma şartları açıkça anlatılmak suretiyle beyanının teferruatlı olarak alınarak, verdiği bilgilerin sanığın örgütte geçirdiği süre ve konumu itibariyle yeterli olup olmadığı da değerlendirilerek, sanık hakkında TCK'nın 221. maddesinin 4. fıkrasının 2. cümlesinde yazılı etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının karar yerinde tartışılıp sonucuna göre hukuki durumunun tayin ve takdiri lüzumu,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın İzmir 13. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.06.2021 tarihinde oybirliğiyle karar verildi.
