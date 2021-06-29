@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2020/9226 E. , 2021/5316 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kandıra Cumhuriyet Başsavcılığınca kültür varlıkları bulmak amacıyla izinsiz kazı yapmak suçundan yürütülen soruşturma kapsamında, sanıkların çeşitli illerde izinsiz kazı yaptıkları iddialarıyla ilgili olarak ayırma kararı verilip dosyanın Araç Cumhuriyet Başsavcılığına gönderildiği, Kandıra Sulh Ceza Mahkemesinin iletişimin dinlenmesi ve kayda alınmasına ilişkin kararına istinaden yapılan iletişimin tespiti, dinlenmesi ve kayda alınması işlemleri sırasında sanıklar arasında suça konu olay ile ilgili olarak görüşmelerin yapıldığının tespit edilmesi üzerine Kastamonu İl Jandarma Komutanlığıyla irtibata geçildiği, ancak bölgenin ormanlık alan olması sebebiyle kazı yapılan yerlerin tespit edilemediği anlaşılmakla, sanıkların aşamalarda alınan savunmalarında suça konu yerde kazı yapmadıklarını beyan etmesi, kazı yapıldığına dair dosya kapsamında tutanak bulunmaması hususları birlikte değerlendirildiğinde, sanıkların beraatlerine dair hüküm tesis edilmesinde isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, toplanan deliller ışığında soyut iddialar haricinde delil bulunmaması ve aksi ispatlanamayan sanıkların aşamalarda değişmeyen inkâra yönelik kararlı savunması karşısında; sanıklar hakkında ceza hükmü kurabilmeye elverişli, her türlü kuşkudan arınmış, kesin, inandırıcı delil elde edilemediği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, sanıkların mahkumiyetlerine karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 29/06/2021 tarihinde oybirliğiyle karar verildi.
