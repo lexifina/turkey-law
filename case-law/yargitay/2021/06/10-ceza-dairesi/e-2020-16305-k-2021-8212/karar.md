@@ -1,0 +1,18 @@
+10. Ceza Dairesi 2020/16305 E. , 2021/8212 K.
+
+"İçtihat Metni"Mahkeme : ... Bölge Adliye Mahkemesi 4. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+
+Bölge Adliye Mahkemesince verilen hükümler sanıklar müdafileri tarafından temyiz edilmekle; temyiz edenlerin sıfatı, başvurularının süresi, kararların niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1- Sanık ... hakkındaki hükme yönelik temyiz incelemesinde;
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin temyiz dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede;
+Sanık hakkında tekerrüre esas alınan ... Anadolu 33. Asliye Ceza Mahkemesinin 2016/641 esas, 2010/26 karar sayılı ilamındaki mahkûmiyetin, TCK'nın 165/1. maddesinde düzenlenen suç eşyasının satın alınması suçuna ilişkin olması ve hükümden önce 24/10/2019 tarihli resmi gazetede yayınlanan 7188 sayılı Yasanın 26. maddesi ile 5271 sayılı CMK'nın 253. maddesinde yapılan değişiklikle bu suçun uzlaşma kapsamına alındığı anlaşılmış olup; tekerrüre esas alınan bu ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanıp uygulanmayacağının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanık hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükme ilişkin istinaf isteğinin esastan reddine dair ... Bölge Adliye Mahkemesi 4. Ceza Dairesinin
+kararı hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz isteminin CMK'nın 302/1 maddesi uyarınca ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki tahliye talebinin reddine,
+2- Sanık ... hakkındaki hükme yönelik temyiz incelemesinde;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilen dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanığın evde bulunan uyuşturucu maddelerin diğer sanık ...'e ait olduğunu ve ...'in,...ile birlikte uyuşturucu madde ticareti yaptığını beyan etmesi üzerine ... hakkındaki ... Anadolu Cumhuriyet Başsavcılığınca sürdürülen 2019/5463 numaralı soruşturmanın sonucunun araştırılması, dava açılmış ise dosya getirtilip incelenerek gerektiğinde davaların birleştirilmesi, hüküm verilmiş ve kesinleşmiş ise dava dosyasının bu dosya içine konulması, sonucuna göre sanık hakkında TCK'nın 192/3. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanmasının gerekip gerekmeyeceğinin değerlendirilmesi gerektiği gözetilmeden, eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, tutuklama koşullarında değişiklik olmaması ve bozma nedenine göre sanık hakkındaki tahliye talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın ... Anadolu 6. Ağır Ceza Mahkemesine, kararın bir örneğinin ... Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmesine,
+29/06/2021 tarihinde oy birliği ile karar verildi.
