@@ -1,0 +1,14 @@
+6. Ceza Dairesi 2021/16233 E. , 2021/12611 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli hırsızlık, mala zarar verme, konut dokunulmazlığını bozma
+HÜKÜMLER : Esastan red
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanıklar hakkında mala zarar verme ve konut dokunulmazlığını ihlal suçlarından kurulan hükümlerin incelenmesi neticesinde;
+Hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık ..., sanık ... ve müdafiinin temyiz itirazlarının 5271 sayılı CMK'nın 298. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+II-Sanıklar hakkında nitelikli hırsızlık suçundan kurulan hükümlerin incelenmesi neticesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık ... ve müdafiinin temyiz isteminin mahkumiyete yeter kesin delil bulunmadığına, sanığın zararı giderme hususunda beyanının alınmadığına ve cezanın ertelenmesi gerektiğine yönelik olduğu; sanık. ...’ın müştekinin zararının karşılanması için süre verilmediğine ve hakkında lehe hükümlerin uygulanmadığına yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Oluş ve dosya içeriğine göre, olay tarihinde gece vakti sanıkların mağdura ait ikametin penceresini zorlayarak içeri girdikleri ve mağdura ait bir takım eşyaları çaldıkları anlaşılmakla bu itibarla sanıklar hakkında hırsızlık suçundan kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.
+Ayrıca dosyada CMK'nın 289. maddesinde sayılan hukuka kesin aykırılık hâllerinin herhangi birinin varlığı da tespit edilememiştir.
+Yapılan yargılamaya, dosya içeriğine göre, sanık ... ve sanık ... hakkında hırsızlık suçundan kurulan hükümlerde ileri sürülen temyiz sebepleri yönünden bir isabetsizlik bulunmadığı anlaşılmakla, anık ..., sanık ... ve müdafinin yerinde görülmeyen TEMYİZ İSTEMİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKÜMLERİN ONANMASINA, dosyanın mahkemesine gönderilmek üzerer Yargıtay Cumhuriyet Başsavcılığına iadesine, 29/06/2021 tarihinde oy birliğiyle karar verildi.
