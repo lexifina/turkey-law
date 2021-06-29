@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/12650 E. , 2021/13111 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Sanığın katılanın evinin önüne direksiyon kilidi ile kilitli olarak bıraktığını beyan ettiği motosikletle seyir halindeyken yakalandığı olayda, evin önü olarak belirtilen yerin evin eklentisi olup olmadığının belli olmadığı, bu hususun gerekirse keşif de yapılarak araştırılıp şüpheye yer bırakmayacak şekilde belirlendikten sonra sonucuna göre motosiklet bina veya eklentileri içinde muhafaza altına alınmış ise sanık hakkında 5237 sayılı TCK’ nun 142/2-h, bina veya eklenti niteliğinde olmayan yere yalnız direksiyon kilidi ile kilitli olarak park edilmiş ise aynı Kanunun 142/1-e maddesi uyarınca cezalandırılmalarına karar verilmesi gerektiği gözetilmeden, eksik kovuşturma ile sanığın aynı Yasa'nın 142/2-h maddesi uyarınca cezalandırılmasına karar verilmesi,
+2-Sanığın katılanın motosikletini kontağından çıkan kabloyu kesip düz kontak yapmak suretiyle çalması şeklindeki eyleminde, hırsızlık suçunun konusu olan araç ile mala zarar verme suçunun konusunun aynı olması ve korunan hukuki yararın tek olması karşısında; ayrıca mala zarar verme suçunun oluşmayacağı gözetilmeden, sanığın 5237 sayılı TCK’nın 151. maddesi uyarınca mala zarar verme suçundan da cezalandırılmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan sebepten dolayı istem gibi BOZULMASINA, bozma sonrası kurulacak hükümde 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, 29/06/2021 gününde oy birliğiyle karar verildi.
