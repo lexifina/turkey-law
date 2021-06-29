@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/15144 E. , 2021/3804 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı vekilince istenmiş olmakla duruşma için tayin edilen 23.06.2021 Çarşamba günü davalı vekili Av... geldi. Davacı tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davalı vekili dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, 05.08.2013 tarihinde müvekkiline, yaya halde iken plakası ve sürücüsü tespit edilemeyen motorsikletin çarpması sonucunda,davacının yaralandığını bu nedenle fazlaya ilişkin hakları saklı kalmak üzere 4.000,00TL sürekli iş göremezlik, 500TL geçici İş göremezlik 500TL, bakıcı giderinin temerrüd tarihinden itibaren işleyecek faizi ile tahsilini talep ve dava etmiştir.Bilirkişi raporu doğrultusunda dava değerini 166.266,87TL'ye yükseltmiştir.
+Davalı vekili davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince Başvurunun Usulden reddine karar verilmiş,davacı vekilinin itirazı üzerine İtiraz Hakem Heyetince itirazın kabulü ile Uyuşmazlık hakem Kararının kaldırılarak hükmün yeniden kurulmasına buna göre başvurunun kabulü ile sürekli ve geçici iş göremezlik ve geçici bakıcı gideri zarar toplamı olan 166.266,87TL nin 10.01.2020 tarihinden itibaren işletilecek yasal faizi ile birlikte davalı sigorta şirketinden alınarak başvuru sahibine verilmesine karar verilmiş hüküm davalı vekilince temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazlarının reddiyle hükmün ONANMASINA ve duruşmada vekille temsil olunmayan davacı yararına vekalet ücreti takdirine yer olmadığına, aşağıda dökümü yazılı 8.572,65 TL kalan onama harcının temyiz eden davalıdan alınmasına 29/06/2021 gününde oybirliğiyle karar verildi.
