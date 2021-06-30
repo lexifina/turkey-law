@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/6229 E. , 2021/6084 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet, Beraat
+
+1-213 sayılı VUK'nin 367. maddesi uyarınca kovuşturma şartı olan Rapor Değerlendirme Komisyonu mütalaası ve dayanağı olan vergi suçu raporu ile eklerinin "2009 ve 2010 takvim yıllarında sahte fatura düzenleme" suçuna ilişkin olduğu, Diyarbakır Cumhuriyet Başsavcılığının 02/02/2015 tarihli, 2015/994 esas sayılı iddianamesi ile mütalaaya aykırı olarak sanıklar hakkında “sahte fatura kullanma" suçundan kamu davası açıldığı, ancak bu suçla ilgili verilen mütalaa bulunmadığı, sahte belge düzenleme ve sahte belge kullanma eylemlerinin birbirinden bağımsız ayrı suçları oluşturduğu ve birbirine dönüşmeyeceği dikkate alınarak; iddianameye konu olan sahte fatura kullanma suçu yönünden 213 sayılı VUK'nin 367. maddesi gereğince dava şartı olan mütalaanın verilip verilmeyeceğinin Vergi Dairesi Başkanlığından sorulması, sonucuna göre sahte fatura kullanma suçundan hüküm kurulması gerekirken, mütalaa alınmadan yargılamaya devamla hükümler kurulması,
+2-Her ne kadar Diyarbakır Cumhuriyet Başsavcılığı'nın 02/02/2015 tarih ve 2015/994 esas sayılı iddianamesi ile sanıklar hakkında ayrıca resmi belgede sahtecilik suçundan da dava açılmış ise de; sanıkların eylemlerinin sübutu halinde 213 sayılı Vergi Usul Kanununa muhalefet suçunu oluşturacağı ve resmi belgede sahtecilik suçundan hüküm kurulmasına yer olmadığı kararı verilmesi gerektiği gözetilmeden davanın reddine karar verilmesi,
+Yasaya aykırı, sanık ... müdafii ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi gereğince BOZULMASINA, 30/06/2021 tarihinde oy birliği ile karar verildi.
