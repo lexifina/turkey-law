@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2021/18751 E. , 2021/12689 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli yağma, kişiyi hürriyetinden yoksun kılma
+HÜKÜMLER : İstinaf başvurusunun esastan reddi, temyiz isteminin reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ... için yerel mahkemece atanan zorunlu müdafii Avukat Nazlı Açıcı tarafından dosya istinaf aşamasında iken, 14/09/2018 tarihinde, sanığın vekilliğinden çekildiğine dair verilen dilekçe üzerine, sanığa zorunlu müdafii olarak Avukat ...'in atandığı, ancak dosya kapsamında sanığa zorunlu müdafiinin çekildiğine ve kendisine başka bir avukat atandığına dair bildirimde bulunulduğuna dair belgeye rastlanılmadığı, sanıklar hakkındaki İstinaf Başvurusunun Esastan Reddi kararının, sanık ... vekili olarak hem Avukat ...'ya hem de yeni atanan Avukat ...'e tebliğ edildiği, ancak dosyadan çekilmiş olmasına rağmen Avukat Nazlı Açıcı tarafından temyiz dilekçesi sunulduğu, ancak Avukat ... tarafından herhangi bir temyiz başvurusunda bulunulmadığı anlaşılmakla; sanık ...'e vekillikten çekilme dilekçesi ve yeni bir avukatın atandığına dair tebligat yapılmış ise buna dair belgenin dosyaya eklenmesi, tebliğ edilmemiş ise vekillikten çekilme dilekçesi ve gerekçeli kararın sanığa tebliğ edilerek, kararı temyiz ettiğine dair dilekçe sunulması durumunda bu konuda ek tebliğname düzenlendikten sonra dosyanın incelenmek üzere Dairemize iadesinin sağlanması için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, dosyanın ... Bölge Adliye Mahkemesi 7. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Savcılığı'na iadesine, 30/06/2021 gününde oy birliğiyle karar verildi.
