@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2019/2499 E. , 2021/8906 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, nakil aracının müsadere talebininin reddine
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I)Katılan ... İdaresi vekilinin nakil aracı hakkında kurulan hükme yönelik temyiz talebinin incelenmesinde;
+Suçta kullanılan nakil vasıtasının iadesine ilişkin yerel mahkeme gerekçesi yerinde olmakla katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle İADE KARARININ ONANMASINA,
+II)Sanık hakkında kurulan hükme yönelik katılan ... İdaresi vekilinin ve sanığın temyiz talebinin incelenmesinde ise;
+1-18.03.2015 tarihinde ... D-100 E-80 karayolu üzerinde önleme arama kararına istinaden sanığın sürücüsü bulunduğu araçta yapılan aramada suça kou eşyaların ele geçirildiği olayda; sanığın kollukta, suça konu eşyaları İran ülkesinden aldığını, 18.03.2015 tarihinde 01:00 sıralarında Türkiye’ye giriş yaptığını belirtmesi karşısında, Gümrük İdaresi’nden sanığın suç tarihinde İran ülkesinden yurda giriş kayıtlarının getirtilip, sonucuna göre sanığın eyleminin 5607 sayılı Yasanın 3/1 maddesi kapsamında kalıp kalmadığının değerlendirilmesi yerine eksik araştırma sonucu yazılı şekilde hüküm kurulması,
+2-Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+3-24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+4- Dava konusu kaçak eşyaların 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm tesisi
+Bozmayı gerektirmiş, katılan ... İdaresi vekili ile sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 30.06.2021 tarihinde oy birliğiyle karar verildi.
