@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2021/4934 E. , 2021/8863 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+SUÇ : 5607 ve 5015 sayılı Yasalara aykırılık
+HÜKÜM : Kamu davalarının zamanaşımı nedeniyle Düşmesine, müsadere, araçların ruhsat sahiplerine iadesine
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Hazine vekilinin temyiz isteminin incelenmesinde;
+Temyiz dilekçesinin Muhakemat Müdürlüğü adına sunulduğu gözetilerek yapılan incelemede;
+Eylemin suç tarihi ve ele geçen eşyanın niteliği itibariyle 5607 sayılı Yasa ve 5015 sayılı Yasa kapsamında kaldığı cihetle, suçtan doğrudan zarar görmeyen Muhakemat Müdürlüğü'nün davaya katılma ve hükmü temyize yetkisi bulunmadığından, Hazine vekilinin vaki temyiz taleplerinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+2-Katılan ... İdaresi vekilinin ve O yer Cumhuriyet Savcısının temyiz istemlerinin incelenmesinde;
+Mahkemece sanıklar hakkında açılan kamu davasının yargılaması sonucunda dava zamanaşımı süresi dolduğu gerekçesi ile kamu davasının düşürülmesine karar verilmiş ise de;
+Sanıkların eyleminin 5607 sayılı Yasanın 3/1. cümlesi kapsamında kaldığı anılan maddenin 1.cümlesinde "1 yıldan 5 yıla hapis ve onbin güne kadar adli para cezası " öngörüldüğü, sanıklar hakkında Örgüt Faaliyeti Çerçevesinde Kaçakçılıkla Mücadele Kanunu'na muhalefet etmek suçundan da dava açıldığı ve tefrik kararından önce kurulan 08/07/2010 tarihli ve E.2008/108-K.2010/141 sayılı kararda sanıklar hakkında 5607 sayılı Yasanın 4/1. maddesinde yer alan "Bu Kanunda tanımlanan suçların bir örgütün faaliyeti çerçevesinde işlenmesi halinde, verilecek ceza iki kat artırılır." hükmü kapsamındaki artırımın uygulanmasına karar verildiği anlaşıldığından; 5607 sayılı Yasanın 4/1. maddesi artırımı ile cezanın üst sınırının "15 yıl ve otuz bin gün adli para cezası " olacağı, suçun daha ağır cezayı gerektiren nitelikli halleri de göz önünde bulundurularak cezanın yukarı sınırı bu şekilde tespit edildikten sonra, 5237 sayılı TCK’nun 66. maddesinin 1. fıkrasının (d) bendi uyarınca, 5 yıldan fazla ve 20 yıldan az hapis cezasını gerektiren suçlarda dava zamanaşımı süresinin 15 yıl olup, kesen nedenlerin varlığı halinde bu sürenin 66/4. maddesi uyarınca en fazla 22 yıl 6 ay olabileceği, gözetilmeden esasa ilişkin hüküm kurulması gerekirken yazılı şekilde kamu davasının düşürülmesine dair hüküm tesisi,
+Yasaya aykırı, katılan ... İdaresi vekilinin ve O yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 30/06/2021 tarihinde oy birliğiyle karar verildi.
