@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2019/3013 E. , 2021/8938 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan ... İdaresi vekilinin temyizinin vekalet ücretine hasren olduğu gözetilerek sanık, malen sorumlu ve katılan ... İdaresi vekilinin temyiz istemlerinin incelenmesinde;
+1. 12/01/2015 tarihli olay tutanağına göre, dava konusu olayda icra edilen aramanın Uludere Sulh Ceza Mahkemesinin 21/11/2014 tarihli ve 2014/278 Değişik iş sayılı kararı uyarınca gerçekleştirildiğinin belirtilmesi karşısında, anılan arama kararının aslı veya onaylı sureti dosya arasına alınmadan eksik araştırma ile yazılı şekilde hüküm tesisi,
+2. 5271 sayılı CMK'nun 216/3.maddesine aykırı olarak son celsede hazır bulunan sanığa son söz verilmeden hüküm kurulması suretiyle savunma hakkının kısıtlanması,
+3. Suç tarihinde yürürlükte bulunan ve 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 89. maddesiyle değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan Yasanın 3/5. madde ve fıkrası uyarınca temel cezanın belirlenmesinden sonra 3/10. madde ve fıkrası gereğince uygulama yapılması gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+4. Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen Geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+5. Dava konusu eşyanın, taşıma aracı yüküne göre miktar veya hacim bakımından tamamını veya ağırlıklı bölümünü oluşturmaması ve kaçak eşyanın değeri ile müsaderesine karar verilen nakil vasıtasının değeri göz önüne alındığında, müsaderesinin 5237 sayılı TCK'nun 54/3. maddesi kapsamında hakkaniyete aykırı olacağı da gözetilerek nakil aracının iadesi yerine müsaderesine karar verilmesi,
+6. Kendisini vekille temsil ettiren katılan ... İdaresi lehine Avukatlık Asgari Ücret Tarifesi uyarınca maktu vekalet ücreti verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık, malen sorumlu ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 30.06.2021 tarihinde oy birliğiyle karar verildi.
