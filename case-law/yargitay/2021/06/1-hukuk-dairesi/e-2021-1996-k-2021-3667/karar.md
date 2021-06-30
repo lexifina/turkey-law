@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2021/1996 E. , 2021/3667 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacı, davalı ile ortak mirasbırakanı ...'un 386 ada 2 parsel sayılı taşınmazdaki payın tamamının 16.01.2007 tarihli vekaletname ile mirasbırakan öldükten sonra 21/01/2013 tarihinde davalıya devredildiğini, bu nedenle satış işleminin geçersiz olduğunu ayrıca temlikin mirasçılardan mal kaçırmak amacıyla muvazaalı olarak yapıldığını ileri sürerek dava konusu taşınmazın davalı adına olan tapu kaydının miras payı oranında iptali ile adına tesciline karar verilmesini istemiştir.
+Davalı, vekaletnamedeki iradenin sözleşme yapma yönünde olduğunu, iradeye uygun olarak işlem yapıldığını belirterek davanın reddini savunmuştur.
+Mahkemece, mirasbırakanın ölümünden sonra davalıya yapılan satış işleminin yolsuz tescil niteliğinde olduğu gerekçesi ile davanın kabulüne ilişkin olarak verilen karar Dairece, "...Hemen belirtilmelidir ki, mirasbırakanın 16.01.2007 tarihli vekaletname ile Edirne ilinde maliki olduğu taşınmazların satışı için ölümünden sonra da geçerli olmak üzere dava dışı mirasçısı ...’i vekil tayin ettiği gözetildiğinde temlikin mirasbırakanın ölümünden sonra gerçekleştirildiği gerekçesiyle davanın kabulüne karar verilmesi isabetsiz olmuştur.Ne var ki, davada muris muvazaası hukusal nedenine de dayanıldığı halde mahkemece bu yöne ilişkin olarak araştırma ve inceleme yapıldığını söyleyebilme olanağı yoktur.Hal böyle olunca, muris muvazaası hukuksal nedenine dayalı istek bakımından yukarıda açıklanan ilke ve olgular uyarınca araştırma ve inceleme yapılması ve hasıl olacak sonuca göre bir karar verilmesi gerekirken yanılgılı değerlendirme ve eksik inceleme ile yazılı şekilde karar verilmesi doğru değildir. ..." gerekçesiyle bozulmuş, bozma ilamına uyularak yapılan yargılama sonucunda mahkemece yolsuz tescil isteği yönünden davanın reddine muvaza isteği yönünden davanın kabulüne karar verilmiştir.
+Karar, davalı vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'in raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü:
+-KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davalının yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 538,49. TL bakiye onama harcının temyiz eden davalıdan alınmasına, 30/06/2021 tarihinde oybirliğiyle karar verildi.
