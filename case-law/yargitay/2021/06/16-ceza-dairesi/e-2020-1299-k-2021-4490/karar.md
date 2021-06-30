@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2020/1299 E. , 2021/4490 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma, silahlı terör örgütü kurma veya yönetme
+Hüküm : Sanık ... hakkında TCK'nın 314/2, 3713 sayılı Kanunun 5/1 maddesi, TCK’nın 53, 58/9, 63. maddeleri uyarınca, sanık ... hakkında TCK'nın 314/1, 3713 sayılı Kanunun 5/1 maddesi, TCK’nın 53, 58/9, 63. maddeleri uyarınca mahkûmiyet kararına yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Sanık ... için duruşmalı inceleme isteminin, silahların eşitliği ve çelişmeli yargılama ilkesi doğrultusunda, İlk Derece Mahkemesinde savunmaya yeterli süre ve kolaylık sağlanarak bu hakkın etkin şekilde kullandırılmış olması, istinaf ile temyiz denetiminde de yazılı savunmanın sınırsız şekilde kullanılabilme olanağının bulunması karşısında takdiren; yine sanık ... için duruşmalı inceleme talebinin hükmolunan cezanın süresine göre şartları bulunmadığından 01.02.2018 tarihli ve 7079 sayılı Kanunun 94. maddesi ile değişik CMK’nın 299/1. maddesi uyarınca REDDİNE,
+
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan inceleme sonunda;
+Dairemizce de benimsenen Ceza Genel Kurulunun 15.05.2012 tarih ve 2011/1-872 esas 2012/198 karar sayılı kararında da ayrıntıları belirtildiği üzere; sanıklardan birisinin savunulmasının diğer sanık yönünden savunmada zafiyet yarattığı durumlarda menfaat uyuşmazlığı bulunduğunun kabulü gerektiği, sanık ... Bashaeer Hussain’in soruşturma aşamasında sanık ... aleyhine beyanda bulunduğu anlaşılmakla aynı müdafii tarafından temsil edilen sanıklar arasında savunmalarına zafiyet yaratacak düzeyde zarar verebilecek menfaat çatışması oluştuğundan ayrı müdafilerce temsil edilmelerine imkan sağlanması gerekirken CMK'nın 152/1. maddesine aykırı şekilde yargılamaya devam edilerek hüküm kurulmak suretiyle sanıkların savunma haklarının kısıtlanması,
+Kanuna aykırı, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, sair hususlar incelenmeksizin hükümlerin bu nedenle BOZULMASINA, sanıkların tutuklulukta geçirdiği süre, bozma nedenleri, atılı suç için kanun maddelerinde öngörülen ceza miktarı ve mevcut delil durumu gözetilerek tahliye taleplerinin reddi ile tutukluluk hallerinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın Şanlıurfa 6. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Gaziantep Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.06.2021 tarihinde oy birliğiyle karar verildi.
