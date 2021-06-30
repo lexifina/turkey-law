@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2019/4821 E. , 2021/6071 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, trafik güvenliğini tehlikeye sokma
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK’nin 231. maddesinin 8. fıkrasının son cümlesi hükmü uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 25/06/2012 tarihinden itibaren deneme süresi içinde işlenen ikinci suç tarihi olan 22/03/2014 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+1- Hükmün açıklanmasının geri bırakılması kararının kesinleşmesinden sonra hükmün açıklanmasını gerektiren koşulların oluşup oluşmadığının tespiti bakımından, duruşma açılarak sanığa meşruhatlı davetiye çıkarılarak duruşmadan haberdar edilmesi gerektiği gözetilmeden ve duruşma açılmadan ek karar ile dosya üzerinden yargılama yapılmak suretiyle sanığın savunma hakkının kısıtlanması,
+2- Sanık hakkında CMK'nin 231. maddesi gereğince verilen hükmün açıklanmasının geri bırakılması kararının kesinleşmesinden sonra, deneme süresi içinde kasıtlı suç işlemesi nedeniyle duruşma açılarak "açıklanması geri bırakılan hükmün açıklanması" durumunda, Yargıtay incelemesine tabi olan ve kesinleşmesi halinde infaza verilecek hükmün, açıklanan hüküm olması karşısında; CMK'nin 230 ve 223. maddeleri gereğince kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken; açıklanan ilkelere uyulmadan, önceki karara yollama yapılmak suretiyle Anayasa'nın 141. ve 5271 sayılı CMK'nin 34 ve 230. maddelerine aykırı davranılarak hükmün gerekçesiz bırakılması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükümlerin bu sebeplerden dolayı 5320 sayılı Kanun‘nun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 30/06/2021 tarihinde oy birliğiyle karar verildi.
