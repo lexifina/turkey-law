@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2019/3007 E. , 2021/8931 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suçtan zarar gören Gümrük İdaresi vekilinin katılma talebi hakkında olumlu veya olumsuz bir karar verilmemiş ise de, 5271 sayılı CMK'nun 260. maddesi gereğince, katılan sıfatını alabilecek surette suçtan zarar gören Gümrük İdaresinin yokluğunda verilen kararı temyiz hakkı olduğu kabul edilmekle, anılan kurum vekilinin vekalet ücretine hasren temyiz ettiği gözetilerek sanık ... katılan ... İdaresi vekilinin temyiz taleplerinin incelenmesinde;
+1. Suçtan zarar gören Gümrük İdaresi vekilinin 05/01/2015 havale tarihli katılma talebine yönelik olumlu veya olumsuz bir karar verilmemesi,
+2. Suç tarihinde yürürlükte bulunan ve 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 89. maddesiyle değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan Yasanın 3/5. madde ve fıkrası uyarınca temel cezanın belirlenmesinden sonra 3/10. madde ve fıkrası gereğince uygulama yapılması gerektiği gözetilmeden suç tarihinde yürürlükte bulunmayan 6455 sayılı Yasa ile değiştirilen 5607 sayılı Yasa uyarınca ek savunma hakkı da verilmeden yazılı şekilde hüküm tesisi,
+3. Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen Geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+4. Atılı suçun niteliğine göre suçtan zarar görmeyen TAPDK'nun davaya katılmasına karar verilerek lehine dilekçe yazım ücreti tayin edilmesi,
+Yasaya aykırı, sanık ... suçtan zarar gören Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 30.06.2021 tarihinde oy birliğiyle karar verildi.
