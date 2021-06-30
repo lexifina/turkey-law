@@ -1,0 +1,8 @@
+14. Hukuk Dairesi 2021/2232 E. , 2021/4392 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 14. Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 21/06/2013 tarihinde verilen dilekçeyle satış vaadi sözleşmesine dayalı tapu iptali ve tescil; birleştirilen davada 29/09/2015 tarihinde verilen dilekçeyle satış vaadi sözleşmesinin iptali talep edilmesi üzerine yapılan duruşma sonunda; asıl davanın reddine, birleştirilen davanın kabulüne dair verilen 21/03/2019 tarihli hükmün İstanbul Bölge Adliye Mahkemesince istinaf yoluyla incelenmesi davacılar- birleştirilen davada davalılar vekili talep edilmiştir. İstanbul Bölge Adliye Mahkemesi 7. Hukuk Dairesince istinaf talebinin feragat nedeniyle reddine dair verilen kararın davacılar- birleştirilen davada davalılar vekili tarafından temyiz edilmesi üzerine İstanbul Bölge Adliye Mahkemesi 7. Hukuk Dairesi tarafından 01/02/2021 tarihli ek kararı ile davacılar- birleştirilen davada davalılar vekilinin istinaf talebinin feragat nedeniyle reddine karar verilmiştir. 01/02/2021 tarihli ek kararın davalılar- birleştirilen davada davacılar vekili tarafından temyiz edilmesi üzerine dosya ve içeriğindeki tüm kağıtlar incelenerek gereği görüşülüp düşünüldü.
+KARAR
+Yapılan yargılamaya, toplanan delillere, dosya içeriğine, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi ek kararının ONANMASINA, onama harcı peşin alındığından yeniden alınmasına yer olmadığına, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesi Dairesine GÖNDERİLMESİNE, 30/06/2021 tarihinde oy birliği ile karar verildi.
