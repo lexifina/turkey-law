@@ -1,0 +1,17 @@
+10. Ceza Dairesi 2020/14104 E. , 2021/8280 K.
+
+"İçtihat Metni"Mahkeme : ... Bölge Adliye Mahkemesi .... Ceza Dairesi
+Hükümler : 1- Mahkûmiyet; ... 1. Ağır Ceza Mahkemesinin ... tarih, 2019/... esas ve 2019/... sayılı kararı
+2- İlk derece mahkemesinin mahkûmiyet hükmü kaldırılarak yeniden mahkûmiyet; ... Bölge Adliye Mahkemesi ... Ceza Dairesinin ... tarih 2019/... esas ve 2019/... karar sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edenlerin sıfatı, başvuruların süresi, kararların niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri de dikkate alınarak sanık müdafilerinin dilekçelerindeki temyiz sebeplerinin hükmün hukuki yönlerine ilişkin olduğu belirlenerek anılan sebeplere göre yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+1-Sanığa verilen adli para cezasının TCK’nın 52/4. maddesi uyarınca taksitlendirilmesine karar verildikten sonra kararda “ödenmeyen para cezasının hapse çevrileceği” ihtarı yerine, “ ödenmeyen adli para cezasının 6545 sayılı Kanunun 81. maddesi ile değişik 5275 sayılı Kanunun 106/3. maddesi belirtilen yönteme uygun biçimde infazına” ibaresi yazılmak suretiyle TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Kanuna aykırı, sanık müdafilerinin temyiz itirazları bu itibarla yerinde görüldüğünden ... Bölge Adliye Mahkemesi 12. Ceza Dairesinin 20/11/2019 tarihli 2019/724 esas ve 2019/395 karar sayılı hükmünün 5271 sayılı CMK'nın 302/2-4. maddesi gereğince BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanunun 303. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan, istinaf mahkemesi hükmünün,
+1- Hüküm fıkrasının adli para cezasının taksitlendirilmesine ilişkin bölümündeki “ödenmeyen adli para cezasının 6545 sayılı Kanunun 81. maddesi ile değişik 5275 sayılı Kanunun 106/3. maddesi belirtilen yönteme uygun biçimde infazına,” ibaresinin çıkartılmasına ve yerine “ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına” ibaresinin eklenmesi,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili bölümde “ ... sonra oluşan durumuna” ibaresinden sonra gelmek üzere “ve 7242 sayılı Kanunla yapılan değişikliklere” ibaresinin yazılması,
+Suretiyle, diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükmünün DÜZELTİLEREK TEMYİZ İSTEMİNİN ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki salıverilme talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın ... 1. Ağır Ceza Mahkemesine, kararın bir örneğinin ... Bölge Adliye Mahkemesi ... Ceza Dairesine gönderilmesine 30/06/2021 tarihinde oy birliği ile karar verildi.
