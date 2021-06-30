@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/4885 E. , 2021/6069 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Mahkumiyet
+
+1- Hakkında 2009 takvim yılında sahte fatura kullanma suçundan kamu davası açılan sanığın savunmasında, suçlamaları kabul etmediğini, sahte fatura kullanmadığını beyan etmesi karşısında, maddi gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından; suça konu faturaları düzenleyen mükellefler hakkında dava açılıp açılmadığının araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması; faturaları düzenleyen şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kime verdiklerinin, sanığı tanıyıp tanımadıklarının sorulması; faturaların gerçek alım satım karşılığı olup olmadığının belirlenmesi için; mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile faturaları düzenleyen mükelleflerin yeterli üretimi, mal girişi ya da stoku olup olmadığı araştırılıp faturaları düzenleyen şirket ve kişiler ile sanığın ticari defterleri ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması ve sonucuna göre toplanan tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile hüküm kurulması,
+2- Suça konu faturaların KDV beyannamesinde kullanılması nedeniyle suç tarihinin 25/10/2009 olduğu gözetilmeden gerekçeli karar başlığına “2009” olarak eksik yazılması,
+3- Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08/10/2015 tarihli 2014/140 Esas ve 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+
+Bozmayı gerektirmiş, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 30/06/2021 tarihinde oy birliği ile karar verildi.
