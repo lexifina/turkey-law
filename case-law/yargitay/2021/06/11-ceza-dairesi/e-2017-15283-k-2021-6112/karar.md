@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/15283 E. , 2021/6112 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+
+1- Sanık hakkında 2004 takvim yılında sahte fatura kullanma suçundan verilen hükme yönelik katılan vekilinin temyiz talebinin incelenmesi:
+Bozma üzerine yapılan yargılamada, 5237 sayılı TCK’nin 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2004 takvim yılında sahte fatura kullanma” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibarıyla tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nin 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının suç tarihinden hüküm tarihine kadar gerçekleşmesi nedeniyle sanık hakkındaki kamu davasının düşmesine karar verilmesi gerektiği gerekçeleri gösterilerek kabul ve takdir kılınmış, katılan vekilinin temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA,
+2- Sanık hakkında "2006 takvim yılında sahte fatura kullanma" suçundan verilen beraat kararının temyiz incelemesinde
+Sanığa yüklenen "2006 takvim yılında sahte fatura kullanma" suçunun Kanun’daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e maddesinde öngörülen 8 yıllık asli dava zamanaşımının, kesici son işlem olan sanığın sorgusunun yapıldığı 09.06.2009 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK‟nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun'un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen asli dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi gereğince DÜŞMESİNE, 30.06.2021 tarihinde oy birliğiyle karar verildi.
