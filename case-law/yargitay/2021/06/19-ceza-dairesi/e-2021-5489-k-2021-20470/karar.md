@@ -1,0 +1,16 @@
+(Kapatılan)19. Ceza Dairesi 2021/5489 E. , 2021/20470 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5809 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi, kararın niteliği ve suç tarihine göre, dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+TİBS Telefon isimli işyeri yetkilisi olan sanığın, kopya IMEI haiz Nokıa 1208 marka telefonu, sıfır ve garanti kapsamında yeni telefon olduğunu söyleyerek 80 TL karşılığında mağdur ...'ya satışını yapmak suretiyle nitelikli dolandırıcılık suçunu işlediğinin iddia olunan olayda; sanık hakkında düzenlenen 2012/3068 Esas sayılı iddianame ile 5809 sayılı Kanunun 63/9. maddesine aykırılıktan açılmış bir dava da bulunmadığı dikkate alındığında sanığın eyleminin TCK'nın 157/1. maddesinde düzenlenen ve hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmî Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaşma kapsamına alınan basit dolandırıcılık suçunu oluşturduğu gözetilmeden, suç vasfının tayininde yanılgıya düşülmek sureti ile yazılı şekilde hüküm kurulması,
+Kabule göre;
+1)7188 sayılı Kanunla değişik 5271 sayılı CMK'nin 251/1. maddesi ile; sadece adli para cezasını ve/veya üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren suçlarda "basit yargılama usulü"nün uygulanması mümkün hale getirilmiş, aynı Kanunla CMK'ye eklenen Geçici 5/(1)-d maddesinde ise; 01/01/2020 tarihi itibarıyla "...kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş..." dosyalarda seri muhakeme usulü ile basit yargılama usulünün uygulanmayacağı açıkça düzenlenmiş ise de;
+Anayasa Mahkemesi'nin 14.01.2021 tarihli ve 2020/81 Esas 2021/4 Karar sayılı ve 25.06.2020 tarihli ve 2020/16 Esas 2020/33 Karar sayılı kararları ile yukarıda anılan geçici 5/1-d'de yer alan "...kovuşturma evresine geçilmiş, hükme bağlanmış..." ibarelerinin, aynı bentte yer alan, "Basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı olduğuna ve iptaline karar verilmesi karşısında, Mahkemece sanık lehine sonuç doğurabilecek nitelikteki “Basit Yargılama Usulünün” uygulanma şartları yönünden sanığın hukuki durumunun yeniden değerlendirilmesi mecburiyeti,
+2) TCK'nın 62. maddesinde düzenlenen takdiri indirim hükmünün uygulanmama nedenlerinin gerekçede tartışılmaması,
+3)TCK'nin 52/4. maddesi gereğince ödenmeyen adli para cezasının infaz aşamasında hapis cezasına çevrilebileceğinin ihtarı ile yetinilmesi gerekirken adli para cezasının ödenmemesi halinde hapis cezasına çevrilmesine karar verilmesi suretiyle infazda yetkinin kısıtlanması,
+Kanuna aykırı ve sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, HÜKMÜN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. Maddesi uyarınca, tebliğnameye uygun olarak BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 30/06/2021 tarihinde oy birliğiyle karar verildi.
