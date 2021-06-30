@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/14765 E. , 2021/12688 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Dikili ağaç, fidan veya bağ çubuğuna zarar verme
+HÜKÜM : Mahkumiyet kararı kaldırılarak beraat
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ... ... müdafii Av. ... tarafından 03.02.2021 tarihinde temyiz süre tutum dilekçesi sunulduğu, sonrasında ise 30.03.2021 tarihinde temyizden feragat dilekçesi sunulmuş ise de, dosyada bulunan 07.11.2018 tarihli vekaletname içeriğine göre, sanık müdafiinin temyizden feragat yetkisi bulunmadığı anlaşılmakla, tebliğnamedeki görüşe iştirak edilmeyerek yapılan incelemede:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız bozulmasını istediği temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir." ve aynı Kanunun 301. maddesinin "Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek, temyiz talebini içeren süre tutum dilekçesinde gösterilen hususlar ile re’sen incelenmesi gereken konular yönünden CMK'nın 288 ve 289. maddeleri kapsamında olduğu belirlenerek anılan sebebe yönelik yapılan incelemede;
+5271 sayılı CMK'nın 294. maddesinde düzenlenen, ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır.'' şeklindeki düzenlemede gözetilerek sanık müdafiinin temyiz dilekçesinde herhangi bir sebep göstermediğinin anlaşılması karşısında; sanık müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca tebliğnameye aykırı olarak REDDİNE, 30.06.2021 tarihinde oybirliğiyle karar verildi.
