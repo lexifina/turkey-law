@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2020/10159 E. , 2021/12816 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağmaya teşebbüs
+HÜKÜMLER : Mahkumiyet
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanıklar müdafiinin temyiz isteminin tanık Kemal’ın çelişkili beyanları, doktor raporunda darp edildiğine dair tespit yapılmamış olması ve eksik incelemeye yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Oluş ve dosya içeriğine göre, olay tarihinde Katılan ...'ın iş yerinde olduğu sırada akşam saatlerinde sanık ... yanında oğlu ... ile birlikte katılanın yanına gelerek sonradan verilen 10.000 TL bedelli senedi kendilerine vermeleri halinde parasını ödeyeceklerine dair beyanda bulundukları ve bunun üzerine katılan tarafından senet verildikten sonra para ödenmeden kaçmaya çalışıldığı sırada taraflar arasında arbede yaşandığı ve katılandan zorla senedin alınmaya çalışıldığı olayda sanıklar hakkında nitelikli yağmaya teşebbüs suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.
+Ayrıca dosyada CMK'nın 289. maddesinde sayılan hukuka kesin aykırılık hâllerinin herhangi birinin varlığı da tespit edilememiştir.
+Yapılan yargılamaya, dosya içeriğine göre, sanıklar hakkında nitelikli yağmaya teşebbüs suçundan kurulan hükümde ileri sürülen temyiz sebepleri yönünden bir isabetsizlik bulunmadığı anlaşılmakla, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, sanıklar ... ve MuharremYılmaz müdafiilerinin yerinde görülmeyen TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, 30.06.2021 tarihinde oy birliği İle karar verildi.
