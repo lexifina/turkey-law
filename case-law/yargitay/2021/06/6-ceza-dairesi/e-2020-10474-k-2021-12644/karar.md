@@ -1,0 +1,16 @@
+6. Ceza Dairesi 2020/10474 E. , 2021/12644 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Mala zarar verme, konut dokunulmazlığını ihlal etme, kasten yaralama, hakaret, hakkı olmayan yere tecaviz
+HÜKÜMLER : Beraat, Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1- Sanık ... hakkında hakkı olmayan yere tecavüz ve konut dokunulmazlığının ihlali suçları yönünden kurulan hükümlerin incelenmesinde:
+Sanık hakkında hakkında hakkı olmayan yere tecavüz ve konut dokunulmazlığını ihlal suçlarından 5271 sayılı CMK.'nın 231/5. maddesi uyarınca verilen ''hükmün açıklanmasının geri bırakılmasına'' ilişkin karara karşı, 5271 sayılı CMK'nın 231/12. maddesine 06.12.2006 tarih ve 5560 sayılı Yasa ile ek fıkrası uyarınca itiraz yolu açık olup, temyiz olanağı bulunmadığından, 5271 sayılı CMK'nın 264/1. maddesi uyarınca katılan vekilinin yasa yolu ile merciinde yanılması, haklarını ortadan kaldırmayacağından, aynı maddenin 2. fıkrasına göre itirazı incelemeye yetkili ve görevli mahkemeye iletilmek üzere, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+2- Sanık ... hakkında kasten yaralama ve hakaret suçlarından kurulan hükümlerin incelenmesinde;
+14/04/2011 tarihinde yayınlanarak yürürlüğe giren 6217 sayılı Kanunun 26. maddesi ile 5320 sayılı Kanuna eklenen ek 2. madde uyarınca doğrudan verilen 3.000. TL'ye kadar olan adli para cezalarından ibaret mahkumiyet hükümleri kesin olup, sanık hakkında kasten yaralama suçundan dolayı tayin edilen 2.400 TL adli para cezasına, hakaret suçundan dolayı tayin edilen 2.100 TL adli para cezasına ilişkin hükümlerin, cezaların türü ve miktarları itibariyle temyizleri mümkün bulunmadığından, 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK'un 317. maddesi gereğince sanığın ve katılan vekilinin temyiz itirazlarının tebliğnameye uygun olarak REDDİNE,
+3- Sanık ... hakkında hakaret, mala zarar verme ve kasten yaralama suçlarından, sanık ... hakkında mala zarar verme suçundan kurulan beraat hükümlerinin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye ve takdire göre, katılan vekilinin temyiz itirazı yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun ve takdire dayalı bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+4- Sanık ... hakkında hakkı olmayan yere tecavüz ve konut dokunulmazlığını ihlal suçları yönünden kurulan hükümlerin incelenmesinde ise:
+28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 6545 sayılı Yasanın 81. maddesiyle 5275 sayılı Yasanın 106. maddesinde yapılan değişiklik uyarınca, sanık hakkında hükmedilen adli para cezasını ödememesi halinde bu cezasının hapse çevrilemeyeceği gözetilmeden “…ödenmeyen adli para cezasının hapse çevrilmesine” dair karar verilmesi hususunun infaz aşamasında gözetilmesi mümkün görüldüğünden;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; sanık ve katılan vekilinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 30.06.2021 gününde oy birliğiyle karar verildi.
