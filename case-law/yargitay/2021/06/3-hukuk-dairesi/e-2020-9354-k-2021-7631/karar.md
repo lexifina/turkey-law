@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2020/9354 E. , 2021/7631 K.
+
+"İçtihat Metni"Davacılar ... ve diğer 14 arkadaşı ile davalılar ... ve diğer 15 arkadaşı ve birleşen dosya davalıları 1-..., 2-..., 3-... aralarındaki alacak davasına dair Manavgat 2. Asliye Hukuk Mahkemesinden verilen 17/05/2016 tarihli ve 2016/16 E. -2016/304 K. sayılı hükmün onanması hakkında Yargıtay (kapatılan) 13. Hukuk Dairesince verilen 11/06/2020 tarihli ve 2017/3148 E. -2020/4569 K. sayılı ilama karşı bir kısım davalılar vekili tarafından kararın düzeltilmesi istenilmiştir.
+Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+
+Dosyanın incelenmesinde, mahkemece verilen ek kararın bir kısım davalılar vekili tarafından temyizi üzerine 13. Hukuk Dairesinin (Kapatılan) 11/06/2020 tarih 2017/3148 Esas 2017/3148 Karar sayılı ilamıyla onanmasına karar verildiği, onama ilamının davacılara ve davalı ...'e tebliğ edilmediği; ayrıca bir kısım davalılar vekili tarafından karar düzeltme yoluna başvurulduğu, ancak karar düzeltme dilekçesinin de davacılara tebliğ edilmediği ve tebliğ mazbatasının dosyada yer almadığı dosya kapsamından anlaşılmıştır. Yargıtay kararı ve karar düzeltme dilekçesinin tebliğine ilişkin olarak, tebligat yapılmış ise; tebliğ belgesinin eklenmesi, yok ise kayıtlara dayanılarak tebliğ gününün saptanması, tebliğ tarihi saptanamıyorsa gerekli tebligat yapıldıktan ve karar düzeltme süresi beklendikten sonra Dairemize gönderilmesi için dosyanın mahkemesine geri çevrilmesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 30/06/2021 gününde oybirliğiyle karar verildi.
