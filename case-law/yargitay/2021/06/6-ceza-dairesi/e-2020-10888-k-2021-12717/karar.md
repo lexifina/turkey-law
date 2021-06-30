@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2020/10888 E. , 2021/12717 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Kararın verildiği tarihte sanığın cezaevinde olduğu ve karar eteğinde “tutuklu bulunduğu ceza infaz kurumu ve tutukevi müdürüne beyanda bulunmak suretiyle veya bu hususta bir dilekçe vererek kanun yollarına başvurabileceği” açıklanıp kendisine bildirilmeyerek 5271 sayılı CMK'nın 291/1. maddesi yollamasıyla 263/1. maddesine aykırı davranılarak sanığın yanıltıldığı, bu itibarla; sanığın öğrenme üzerine 14.04.2016 tarihinde verdiği temyiz dilekçesinin süresinde olduğunun kabulü ile yapılan temyiz incelemesinde;
+Sanık hakkında kurulan hükümde TCK'nın 62. maddesi uyarınca takdiren 1/6 oranında indirim yapılırken hesap hatası sonucu cezanın “1 yıl 4 ay 20 gün ” yerine “1 yıl 4 ay 15 gün ” hapis cezasına hükmedilmesi suretiyle eksik ceza tayin edilmesi ve tekerrüre esas alınan Kestel Asliye Ceza Mahkemesi’nin 2009/242 E. 2010/ 162 K. sayılı ilamında, TCK'nın 58. maddesinin uygulandığı anlaşılmakla, sanığın ikinci kez mükerrir olduğunun tespiti ile cezasının 2. kez mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi gerektiğinin düşünülmemesi hususları karşı temyiz bulunmadığından bozma nedeni yapılmamış, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...’ın temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 30.06.2021 tarihinde oybirliği ile karar verildi.
