@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2021/17897 E. , 2021/4070 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : ... 3. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki ilk derece mahkemesinde görülen tapu iptali ve tescil davasında verilen davanın reddine ilişkin hüküm hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelenmesi sonucunda; esas yönünden istinaf isteminin davanın kabulüne ilişkin kararın, süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine; temyiz dilekçelerinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü.
+KARAR
+Dava, muvazaa iddiasına dayalı tapu iptal ve tescil istemine ilişkindir. Mahkemece, davanın reddine dair verilen kararın davacı vekili tarafından istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi’nin 02/01/2019 tarih, ... karar sayılı kararı ile istinaf başvurusunun kabulü ile kararın kaldırılmasına, davanın kabulüne karar verilmiş, hüküm davalı ... vekilinin temyiz ettiğinden bahisle kararın onanmasına karar verilmiştir. Davalı ... vekili kararın kendileri tarafından da temyiz edildiğini belirterek maddi hata düzeltim isteminde bulunmuştur.
+Dosyanın incelenmesinde; bölge adliye mahkemesi tarafından verilen kararın davalılar ... ve ... vekilleri tarafından temyiz edildiği ancak davalı ...’in temyiz dilekçesinin dosyasında fiziken bulunmaması sebebiyle temyiz isteminin sadece davalı ... yönünden yapıldığı kabul edilerek temyiz incelemesi sonucunda Dairemizin 25/02/2021 gün, ... karar sayılı ilamı ile bölge adliye mahkemesi kararının onanmasına karar verildiği, davalı ... yönünden yukarıda açıklanan sebeplerle temyiz incelemesi yapılmadığı anlaşılmıştır.
+Şu halde; davalı ... vekilinin 20/03/2019 tarihli temyiz dilekçesinin değerlendirilmemesinin ve bu doğrultuda maddi hata düzeltim talebinin kabulüne karar verilerek, temyiz itirazlarının incelenmesine geçildi.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş olmasına, dava şartları, delillerin toplanması ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre davalı ...’in yerinde olmayan bütün temyiz itirazlarının reddiyle .
+
+usul ve kanuna uygun olan hükmün HMK’nun 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesi hukuk dairesine gönderilmesine, peşin alınan harcın istek halinde temyiz eden davalı ...'e geri verilmesine 01/07/2021 gününde oybirliğiyle karar verildi.
