@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/9980 E. , 2021/6143 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri gizlemek
+
+213 sayılı VUK'nin 139. maddesine göre; “vergi incelemeleri, esas itibarıyla incelemeye tabi olanın iş yerinde yapılır. İş yerinin müsait olmaması, ölüm, işin terk edilmesi gibi zaruri sebeplerle incelemenin iş yerinde yapılması imkansız olur veya mükellef ve vergi sorumluları isterlerse inceleme dairede yapılabilir.” düzenlemesi karşısında, iş yeri faal olan mükelleflere, defter ve belgelerin vergi dairesine getirilmesi için yapılan tebligatlar hukuki sonuç doğurmayacağından gizleme suçunun unsurlarının oluşmayacağı, ancak ayrıntıları Yargıtay Ceza Genel Kurulu'nun 23.11.1999 tarihli 1999/11-273 Esas ve 1999/288 Karar sayılı kararında da açıklandığı üzere, defter ve belgelerin çalındığı, kaybolduğu, bulunamadığı ileri sürülerek ibrazından kaçınılması halinde, VUK'nin 139. maddesinde yazılı hususlarla usulüne uygun tebligatın aranmayacağı anlaşılmakla, sanığın savunmasında ibrazı istenen defter ve belgelerin kaybolması nedeniyle ibraz edemediğini ifade etmesi karşısında, sanığa yüklenen suçun unsurları itibariyle oluştuğu gözetilmeden yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 01.07.2021 tarihinde oy birliğiyle karar verildi.
