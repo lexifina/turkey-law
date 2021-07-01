@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/7053 E. , 2021/6215 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+
+5271 sayılı CMK’nin 231/8-son cümlesi uyarınca, 18.02.2009 olan suç tarihinden hükmün açıklanmasının geri bırakılması kararının kesinleştiği 11.10.2010 tarihine kadar bazı kesintilerle dava zamanaşımı süresinin işlediği, bu tarihten sonra denetim süresi içinde işlenen kasıtlı suçtan dolayı verilen ve 28.01.2016 tarihinde kesinleşen mahkûmiyet hükmü nedeniyle ihbar üzerine dosyanın yeniden ele alındığı, böylelikle hükmün açıklanmasının geri bırakılması kararının kesinleştiği 11.10.2010 tarihinden itibaren, deneme süresi içinde işlenen ikinci suçun suç tarihi olan 14.05.2015 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+Sanığın suç tarihinde ilçe seçim kuruluna teslim etmesi gereken aday listesini süresi içerisinde ilçe seçim kuruluna ulaştıramadığı ve bu hususta ilçe seçim kurulunca tutanak düzenlendiği, mazeretini belgelendirebilmek için temyiz dışı sanık polis memuru ... ile birlikte 17.02.2009 tarihli salıverme tutanağı başlıklı sahte belgeyi tanzim edip kullandığı iddia ve kabul edilen kamu davasında, atılı eylemlerin sübuta ermesi halinde 5237 sayılı TCK'nin 204/2. maddesinde düzenlenen "kamu görevlisinin resmi belgede sahteciliği" suçunu oluşturup oluşturamayacağına ilişkin delilleri takdir ve değerlendirme görevinin üst dereceli ağır ceza mahkemesine ait olduğu gözetilerek, görevsizlik kararı verilmesi gerekirken duruşmaya devamla mahkumiyet hükmü kurulması,
+
+Yasaya aykırı, sanık ... müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 01.07.2021 tarihinde oy birliği ile karar verildi.
