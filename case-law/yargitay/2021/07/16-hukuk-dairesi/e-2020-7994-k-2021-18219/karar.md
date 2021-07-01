@@ -1,0 +1,4 @@
+(Kapatılan)16. Hukuk Dairesi 2020/7994 E. , 2021/18219 K.
+
+"İçtihat Metni"Yargıtayirinciaşkanlıkurulunun2.06.2021arihlie96ayılıararıereğince6.ukukairesinin1.07.2021arihindeneçerlilmakzereAPATILMASINA,8.01.2020arihe1022ayılıesmiazetedeayınlananargıtayüyükenelurulunun3.01.2020arihe020/1ayılışbölümüararıle6.ukukairesineerileneuaireninrşivindeulunanuosyayıncelemeörevinin1.07.2021arihitibariyle.ukukairesineYAPilişimistemizerindenevrineararerilmiştir.
+Buedenleşbuosyanın.ukukairesineEVRİNEesasınuekildeapatılmasınaararerildi.
