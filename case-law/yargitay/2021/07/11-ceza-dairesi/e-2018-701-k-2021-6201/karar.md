@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2018/701 E. , 2021/6201 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+
+5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüş, sanık hakkında 213 sayılı VUK'nin 359/b-1 ve 5237 sayılı TCK'nin 43. maddeleri uyarınca hükmedilen 3 yıl 9 ay hapis cezasından TCK'nin 62. maddesi gereğince 1/6 oranında indirim yapılırken hapis cezasının "3 yıl 1 ay 15 gün" yerine "2 yıl 13 ay 15 gün" olarak yanlış hesaplanması suretiyle eksik ceza tayin edilmesi aleyhe temyiz bulunmadığından bozma sebebi yapılmamış, suça konu faturalarda irsaliye numarası, irsaliye tarihleri ve düzenleme saatinin olmamasının, suçun oluşumuna etkisi bulunmadığından ve suç unsurları arasında yer almadığından tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde eleştiri dışında bir isabetsizlik bulunmadığı anlaşılmış, sanığın temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 01.07.2021 tarihinde oy birliği ile karar verildi.
