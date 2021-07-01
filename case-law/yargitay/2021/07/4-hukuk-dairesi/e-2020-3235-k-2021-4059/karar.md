@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2020/3235 E. , 2021/4059 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki hatalı tedavi nedeniyle maddi ve manevi tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davacı vekilince istenmiş olmakla duruşma için tayin edilen 01.06.2021 Salı günü davacı vekili Avukat ... ile davalılar vekili Avukat ... geldiler. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar vekilleri dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Hükmüne uyulan Dairemizin 06/12/2016 gün, 2016/6722 esas, 2016/11936 karar sayılı ilamında; "... mahkemece üniversite hastanesinden Kadın Hastalıkları ve Doğum Uzmanı, Nefroloji Uzmanı ve Üroloji Uzmanından oluşacak bilirkişi heyetinden rapor alınarak bilirkişi raporları arasındaki çelişkinin giderilmesi ve davacıda meydana gelen böbrek yetmezliği tablosunda doktorların kusur ve sorumluluklarının bulunup bulunmadığının belirlenmesi ..." gerekçesi ile hükmün bozulmasına karar verilmiştir.
+Mahkemece, bozma hükmüne uyularak yapılan yargılama neticesinde davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kalarak kesinleşmiş olan yönlere ilişkin temyiz itirazlarının incelenmesi olanağı bulunmamasına göre yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 3.050,00 TL vekalet ücretinin davacıdan alınarak duruşmada vekille temsil olunan davalıya verilmesine, aşağıda dökümü yazılı 4,90 TL kalan onama harcının temyiz eden davacıdan alınmasına, 01/07/2021 gününde oybirliğiyle karar verildi.
