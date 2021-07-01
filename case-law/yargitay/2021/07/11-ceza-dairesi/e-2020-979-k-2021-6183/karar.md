@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2020/979 E. , 2021/6183 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği, Nitelikli dolandırıcılık
+: Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+A) Sanıklar hakkında “nitelikli dolandırıcılık” suçundan kurulan hükümlere yönelik temyiz taleplerinin incelenmesi:
+5271 sayılı CMK'nin 231. maddesine göre verilen "hükmün açıklanmasının geri bırakılması" kararlarının, aynı maddenin 12. fıkrası uyarınca “itiraz“ kanun yoluna tabi olduğundan, dosyanın bu yönlerden incelenmeksizin mahalline İADESİNE,
+B) Sanıklar hakkında “kamu görevlisinin resmi belgede sahteciliği” suçundan kurulan mahkûmiyet hükümlerine yönelik temyiz taleplerinin incelenmesi:
+... Büyükşehir Belediyesi Sağlık İşleri Daire Başkanlığında doktor olarak görev yapan sanık ...’ın hastaları görmeden ve muayene etmeden düzenlediği 24 adet reçetenin, ... Eczanesi sahibi diğer sanık ... tarafından fatura edildiği, bu suretle sanıkların kamu görevlisinin resmi belgede sahteciliği suçunu işlediklerinin iddia ve kabul edildiği olayda; reçetelerin düzenlenmesinde sahtecilik kastıyla hareket ettiğine ilişkin kesin delil bulunmayan sanık ...’ın eylemlerinin görevi kötüye kullanma suçu, bu sanıkla fikir ve irade birliği içerisinde hareket ettiğine dair kesin delil bulunmayan diğer sanık ...’ün eylemlerinin ise, TCK’nin 204/1 maddesindeki resmi belgede sahtecilik suçu kapsamında kaldığı değerlendirilerek yapılan incelemede;
+Sanıklara yüklenen suçların yasada gerektirdiği cezalarının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 31.12.2008 olan suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ... ve müdafi ile sanık ... müdafinin temyiz talepleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun'un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi gereğince DÜŞMESİNE, 01/07/2021 tarihinde oy birliği ile karar verildi.
