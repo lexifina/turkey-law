@@ -1,0 +1,20 @@
+1. Ceza Dairesi 2021/9157 E. , 2021/11623 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Kasten yaralama, görevi yaptırmamak için direnme, hakaret
+HÜKÜMLER :a)Sanık hakkında kasten yaralama, görevi yaptırmamak için direnme ve suçlarından mahkumiyetine dair; Çekerek Asliye Ceza Mahkemesinin 13/03/2019 gün ve 2019/17 Esas, 2019/46 Karar sayılı kararı
+b) Hakaret ve görevi yaptırmamak için direnme suçlarından istinaf başvurusunun esastan reddine, kasten yaralama suçundan istinaf başvurusunun kabulü ile yeniden hüküm kurulması suretiyle mahkumiyetine dair; ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 25/09/2020 gün ve 2019/1499 Esas, 2020/1994 Karar sayılı kararı
+c) Görevi yaptırmamak için direnme suçu hakkında temyiz isteminin reddine dair; ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 25/11/2020 günlü ek kararı
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 25/09/2020 gün ve 2019/1499 Esas, 2020/1994 Karar sayılı kararının sanık tarafından CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+1)Sanık hakkında görevi yaptırmamak için direnme suçlarından verilen mahkumiyet hükümlerine yönelik temyiz sebeplerinin incelenmesinde;
+Hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nin 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları, miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 25.11.2020 tarihli temyiz isteminin reddine dair ek kararının hukuka uygun olduğu anlaşıldığından; sanığın yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak ek karara yönelik TEMYİZ İSTEMİNİN REDDİ ile HÜKMÜN ONANMASINA,
+2) Sanık hakkında hakaret suçundan verilen mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde;
+Kamu görevlisine hakaret suçu yönünden; karardan önce 24/10/2019 tarihinde yürürlüğe giren 7188 sayılı Kanun'un 29. maddesi ile değişik CMK'nin 286. maddesi gereğince, kamu görevlisine hakaret suçundan verilen hükmün temyiz edilebilir hale geldiği anlaşılmakla yapılan incelemede;
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 25/09/2020 gün ve 2019/1499 Esas, 2020/1994 Karar sayılı “istinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanığın mahkumiyetine” dair hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanığın yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+3) Sanık hakkında kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde;
+İlk derece mahkemesinin sanık hakkında TCK’nin 86/1, 87/3, 62. ve 53. maddeleri gereği verdiği 11 ay 20 hapis cezasına dair kararın bölge adliye mahkemesince kaldırılarak, sanığın TCK’nin 86/1, 86/3-c, 87/3,62. ve 53. maddeleri gereği 1 yıl 4 ay 7 gün hapis cezasına mahkum edilmiş olması nedeniyle 5271 sayılı CMK’nin 286/2-b maddesi gereğince hükmün temyizi kabil kararlardan olduğu belirlenerek yapılan incelemede;
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 25/09/2020 gün ve 2019/1499 Esas, 2020/1994 Karar sayılı “istinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanığın mahkumiyetine” dair hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanığın yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Çekerek Asliye Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.07.2021 gününde oy birliğiyle karar verildi.
