@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2021/1784 E. , 2021/6059 K.
+
+"İçtihat Metni"
+
+Yargıtayirinciaşkanlıkurulu'nun2.06.2021arihlie96ayılıararının/2addesininentlerindeelirtilen,argıtay.ukukairesineitlanosyaların1.07.2021arihitibarıylaYAPilişimistemizerindenargıtay.ukukairesineevrineararerilmiştir.
+Buedenleşuosyanınargıtay.ukukairesineEVRİNEesasınuekildeapatılmasınaararerildi.
