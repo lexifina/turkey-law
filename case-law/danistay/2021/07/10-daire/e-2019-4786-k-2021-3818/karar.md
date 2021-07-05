@@ -1,0 +1,51 @@
+Danıştay 10. Daire Başkanlığı 2019/4786 E. , 2021/3818 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2019/4786
+Karar No : 2021/3818
+
+TEMYİZ EDEN (DAVACI) : ...
+VEKİLİ : Av. ....
+KARŞI TARAF (DAVALI) : .... Başkanlığı
+VEKİLİ : Av. ....
+İSTEMİN_KONUSU : .... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı tarafından, işyerinde yanında çalışan işçinin ... dönemlerine ait aylık prim ve hizmet belgelerinin yasal süresi içinde kuruma bildirilmediğinden bahisle 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 102. maddesi uyarınca ... TL idari para cezası ile cezalandırılmasına ilişkin .... Sosyal Güvenlik İl Müdürlüğü Beşiktaş Sosyal Güvenlik Merkezinin ... tarih ve ... sayılı işleminin iptali istenilmektedir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; olayda; davacı tarafından ... İş Mahkemesi'nin, E:..., K:.. sayılı ilamı ile tespit edilen çalışan ...'a ilişkin hizmet süresinin başlangıç tarihinin 20/08/1994 olduğu, buna göre mevzuata aykırı eylemin, mevzuatta ön görülen 10 yıllık zaman aşımı süresi içerisinde kaldığı öne sürülmüş ise de, lehe olan zaman aşımı süreleri nazara alınarak Beşiktaş Sosyal Güvenlik Merkezi tarafından 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 102. maddesi uyarınca 28/04/2015 tarih, 06.458 204 sayılı ve 33.450,00 TL tutarlı idari para cezası verilmesine yönelik işlemin tesis edildiği, davaya konu mezkur işlemde hukuka ve mevzuata aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı tarafından, iddia edilen hizmet başlangıcının 20/08/1994 olduğu, on yıllık zamanaşımının dolduğu, alacağın zamanaşımına uğradığı belirtilerek mahkeme kararının bozulması gerektiği ileri sürülmektedir.
+
+KARŞI_TARAFIN_SAVUNMASI :Davalı idare tarafından savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ : ...
+DÜŞÜNCESİ : Mahkeme kararının kısmen onanması, kısmen bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onuncu Dairesince, Danıştay Başkanlık Kurulu'nun 07/03/2019 tarih ve 2019/24 sayılı kararıyla Danıştay Onbeşinci Dairesinin kapatılması üzerine Danıştay Onuncu Dairesine gönderilen dava dosyasında, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+İNCELEME VE GEREKÇE :
+MADDİ OLAY :
+Davacı tarafından, ... isimli işçinin 1994-2010 yılları arasında davacının yanında çalıştığının tespit edilmesi üzerine 2008/09-2010/08 dönemlerine ait aylık prim ve hizmet belgelerinin yasal süresi içinde kuruma bildirilmediğinden bahisle 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 102. maddesi uyarınca 33.450,00 TL idari para cezası ile cezalandırılmasına ilişkin işlemin iptali istemiyle bakılan dava açılmıştır.
+
+İLGİLİ MEVZUAT:
+01/10/2008 tarihine kadar yürürlükte bulunan 506 sayılı Sosyal Sigortalar Kanunu'nun 79. maddesinin 1. fıkrasında; "İşveren, bir ay içinde çalıştırdığı sigortalının sigorta primleri ve destek primi hesabına esas tutulan kazançlar toplamı ve prim ödeme gün sayıları ile bu primleri gösteren ve örneği yönetmelikle belirlenen asıl veya ek belgeleri ait olduğu ayı veya dönemi takip eden ayın sonuna kadar Kuruma vermekle ve Kurumca istenilmesi halinde iş yeri kayıtlarını ibraz etmekle veya sigortalı çalıştırmadığı takdirde, bu hususu sigortalı çalıştırmaya son verdiği tarihten itibaren bir ay içinde yazılı olarak Kuruma bildirmekle yükümlüdür." hükmü,
+140. maddesinin 1. fıkrasının "c" bendinde; "Bu Kanunun 79 uncu maddesinin birinci fıkrası uyarınca verilmesi gereken belgeleri anılan fıkrada belirtilen süre içinde Kuruma vermeyenlere her bir fiil için belgenin .... 3) Mahkeme kararı ile veya denetim elemanlarınca yapılan tespitler sonucunda ya da kamu kurum ve kuruluşları tarafından düzenlenen belgelerden hizmetleri veya kazançları Kuruma bildirilmediği veya eksik bildirildiği saptanan sigortalılarla ilgili olması halinde, belgenin asıl veya ek nitelikte olup olmadığı, işverence düzenlenip düzenlenmediği üzerinde durulmaksızın aylık asgarî ücretin üç katı tutarında," idari para cezası verilir." hükümleri yer almıştır.
+
+Mülga 506 sayılı Sosyal Sigortalar Kanunu'nun 29/07/2003 tarih ve 4958 sayılı Kanun hükmü ile değiştirilen 140. maddesinin 5. fıkrasında, fiilin işlendiği günden itibaren beş yıl içinde tebliğ edilemeyen idari para cezalarının zamanaşımına uğrayacağı kurala bağlanmıştır.
+506 sayılı Sosyal Sigortalar Kanunu'nu yürürlükten kaldıran 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun, idari para cezasına ilişkin hükümleri 01/10/2008 tarihinde yürürlüğe girmiş olup; anılan Kanun'un işlem tarihinde yürürlükte olan haliyle 86. maddesinde; "İşveren bir ay içinde 4 üncü ve 5 inci maddeye tabi çalıştırdığı sigortalıların ve sosyal güvenlik destek primine tabi sigortalıların; a) Ad ve soyadlarını, T.C. kimlik numaralarını, b) 80 inci maddeye göre hesaplanacak prime esas kazançlarını, c) Prim ödeme gün sayıları ile prim tutarlarını gösteren ve örneği Kurum tarafından çıkarılacak yönetmelikle belirlenen asıl veya ek aylık prim ve hizmet belgesini, 4 üncü maddenin birinci fıkrasının (c) bendi kapsamındakiler için en geç Kurumca belirlenecek günün sonuna kadar, diğer sigortalılar için ise ait olduğu ayı takip eden ayda Kurumca belirlenecek günün sonuna kadar Kuruma vermekle veya sigortalı çalıştırmadığı takdirde, bu hususu sigortalı çalıştırmaya son verdiği tarihten itibaren, onbeş gün içinde Kuruma bildirmekle yükümlüdür." hükmü bulunmaktadır.
+Anılan Kanun'un 102. maddesinin 1. fıkrasının “c” bendinde; “86 ncı maddesinin birinci fıkrası uyarınca verilmesi gereken belgeleri, Kurumca belirlenen şekilde ve usûlde vermeyenler ya da Kurumca internet, elektronik veya benzeri ortamda göndermekle zorunlu tutulduğu halde anılan ortamda göndermeyenler veya belirlenen süre içinde vermeyenlere her bir fiil için;.... 4) Belgenin mahkeme kararı, Kurumun denetim ve kontrol ile görevlendirilmiş memurlarınca yapılan tespitler veya diğer kamu idarelerinin denetim elemanlarınca kendi mevzuatları gereğince yapacakları soruşturma, denetim ve incelemeler neticesinde ya da bankalar, döner sermayeli kuruluşlar, kamu idareleri ile kanunla kurulan kurum ve kuruluşlardan alınan bilgi ve belgelerden, hizmetleri veya kazançları Kuruma bildirilmediği veya eksik bildirildiği anlaşılan sigortalılarla ilgili olması halinde, belgenin asıl veya ek nitelikte olup olmadığı, işverence düzenlenip düzenlenmediği dikkate alınmaksızın, aylık asgari ücretin iki katı tutarında idari para cezası uygulanır.” hükmü bulunmaktadır.
+HUKUKİ DEĞERLENDİRME:
+Mahkeme kararının, dava konusu 28/04/2015 tarih ve 06.458.204 sayılı işlemin 2008/10- 2010/08 dönemlerine ait aylık prim ve hizmet belgelerinin yasal süresinde verilmediği gerekçesiyle uygulanan idari para cezasına ilişkin kısmı yönünden incelenmesi:
+İdare ve vergi mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen kararın 2008/10- 2010/08 dönemlerine ait aylık prim ve hizmet belgeleri yönünden davanın reddine ilişkin kısım usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bu kısmının bozulmasını gerektirecek nitelikte görülmemiştir.
+Mahkeme kararının, dava konusu 28/04/2015 tarih ve 06.458.204 sayılı işlemin 2008/9. ayına ait aylık prim ve hizmet belgesinin yasal süresinde verilmediği gerekçesiyle uygulanan idari para cezasına ilişkin kısmı yönünden incelenmesi:
+Dosyanın incelenmesinden; davacının yanında çalışan ... isimli işçinin, hizmet tespiti için açmış olduğu davada, İstanbul 3. İş Mahkemesi'nin E:2010/1193 K:2012/226 sayılı kararı ile davacıya ait ev işlerinde 20/08/1994- 05/08/2010 tarihleri arasında hizmet akdi ile çalıştığının tespit edildiği, kararın temyiz incelemesi neticesinde, Yargıtay 21. Hukuk Dairesi'nin E:2012/11258, K:2013/18231 sayılı onama kararı ile kesinleşmesi üzerine, lehe olan zaman aşımı süreleri nazara alınarak 2008/09- 2010/08 dönemleri itibariyle ...'ın aylık hizmet ve prime esas kazanç belgelerinin süresi içerisinde verilmediğinden bahisle Beşiktaş Sosyal Güvenlik Merkezi tarafından 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 102. maddesi uyarınca tanzim edilen 28/04/2015 tarih ve 06.458 204 sayılı, 33.450,00-TL idari para cezası verilmesine yönelik işlemin davacıya 15/06/2015 tarihinde tebliğ edildiği anlaşılmaktadır.
+Davacının yanında sigortasız işçi çalıştırdığı mahkeme kararı ile sabit olmakla birlikte idari para cezasının davacıya 15/06/2015 tarihinde tebliğ edildiği dikkate alındığında, 01/10/2008 tarihinde yürürlükten kaldırılan 506 sayılı Sosyal Sigortalar Kanunu'nun 140. maddesinin 5. fıkrası uyarınca fiilin işlendiği günden itibaren beş yıl içinde tebliğ edilemeyen idari para cezaları zamanaşımına uğrayacağından 2008/09 dönemine ait aylık prim ve hizmet belgesinin süresinde verilmediğinden bahisle uygulanan idari para cezasının bu kısmı zamanaşımına uğradığından, dava konusu işlemin bu kısmının iptali gerekirken, davanın reddi yönündeki İdare Mahkemesi kararının bu kısmında hukuka uygunluk bulunmamaktadır.
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davacının temyiz isteminin kısmen kabulüne, kısmen reddine,
+2. Davanın reddine ilişkin temyize konu .... İdare Mahkemesinin ... tarih ve E:..., K:.. sayılı kararının dava konusu işlemin; 2008/9. ayına ait aylık prim ve hizmet belgesinin yasal süresi içinde Kuruma verilmediğinden bahisle uygulanan idari para cezasına ilişkin kısmı yönünden BOZULMASINA, 2008/10- 2010/08 dönemlerine ait aylık prim ve hizmet belgelerinin yasal süresi içinde Kuruma verilmediğinden bahisle uygulanan idari para cezasına ilişkin kısmı yönünden ONANMASINA
+3. Bozulan kısım hakkında yeniden bir karar verilmek üzere dosyanın anılan Mahkemeye gönderilmesine,
+4. 2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin birinci fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren on beş gün içinde karar düzeltme yolu açık olmak üzere, 05/07/2021 tarihinde oy birliğiyle karar verildi.
