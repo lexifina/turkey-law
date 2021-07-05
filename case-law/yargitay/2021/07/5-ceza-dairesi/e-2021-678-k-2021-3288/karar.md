@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/678 E. , 2021/3288 K.
+
+"İçtihat Metni"KARAR
+
+Suç eşyasının satın alınması ya da kabul edilmesi suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Diyarbakır 9. Asliye Ceza Mahkemesiyle Gebze 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olayları, suç tarihleri ve müştekileri yönünden hukuki ve fiili irtibat bulunmadığı anlaşılmakla; davaların birlikte yürütülmesinde yarar görülmediğinden Diyarbakır 9. Asliye Ceza Mahkemesinin 2019/336 Esas sayılı dava dosyası ile Gebze 4. Asliye Ceza Mahkemesinin 2017/507 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, Diyarbakır 9. Asliye Ceza Mahkemesinin 2019/336 Esas ve 2019/386 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davaların ayrı ayrı yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2021 tarihinde oy birliğiyle karar verildi.
