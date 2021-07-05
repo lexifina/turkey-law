@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2021/1987 E. , 2021/5408 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddi
+
+Davacıların tazminat taleplerinin reddine ilişkin hüküm, davacılar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Davanın niteliğine göre, davacı vekilinin duruşmalı inceleme isteminin, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 318. maddesi gereğince reddine karar verilerek yapılan incelemede;
+Davacıların, Cumhuriyet savcıları olan ..., ... ve ...'ın görevlerini yaparken kişisel kusurlarıyla murisleri olan ...'nin intihar ederek ölümüne yol açtıklarını belirterek çekilen dayanılmaz acıyı biraz olsun dindirebilmek amacıyla, davacı ... için 300.000 TL, davacı ... için 100.000 TL, davacı ... için 100.000 TL olmak üzere toplam 500.000,00 TL manevi tazminat ödenmesine ilişkin söz konusu davada; yerel mahkemece; koruma tedbirleri nedeniyle tazminat davası açma hakkının kural olarak zarar görene ait olduğu, bu hakkın mirasçılara intikalinin ancak zarar görenin ölmeden önce dava açması veya dava açma iradesini açıkça izhar etmesi durumunda mirasçılara intikal edeceği, mirasçıların ancak bu şartlarda açılmış davaya devam edebilecekleri veya dava açabilecekleri anlaşılmakla, koruma tedbirleri nedeniyle tazminat davası açmadan ve bu yönde iradesini açıkça izhar etmeden ölen ... mirasçılarının açmış oldukları davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; mahkemece davacıların tazminat açma haklarının bulunmadığı gerekçe gösterilerek davanın reddine karar verilmesinde usule ve kanuna aykırı yön bulunmadığından, davacılar vekilinin davanın kabul edilmesi gerektiğine ilişkin tüm temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 05.07.2021 tarihinde oybirliğiyle karar verildi.
