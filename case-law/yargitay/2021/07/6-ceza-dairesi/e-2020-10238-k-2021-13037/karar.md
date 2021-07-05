@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2020/10238 E. , 2021/13037 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜMLER : Mahkumiyet
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanıkların müdafilerinin taleplerinin; etkin pişmanlık hükümlerinin uygulanması gerektiği, yağma suçundan hüküm kurulamayacağı, suçun unsurlarının gerçekleşmediğine dair olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+15.04.2020 gün ve 31100 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile 5237 sayılı TCK’nın 53. maddesinde yapılan değişikliğin de infaz aşamasında değerlendirilmesi olanaklı görülmüştür.
+Oluş ve dosya içeriğine göre, katılanlara yönelik yağma suçundan sanık ...’in beraatine, sanık ...’in ise mahkumiyetine ilişkin mahalli mahkeme hükmünün bölge adliye mahkemesince duruşmalı inceleme sonucu kaldırılarak sanıkların nitelikli yağma suçundan mahkumiyetlerine dair kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nin 302/1. maddesi uyarınca, usul ve yasaya uygun olan Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesinin 30.6.2020 gün, 2018/3183 E – 2020/992 sayılı mahkumiyet kararına yönelik TEMYİZ İTİRAZLARININ ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKÜMLERİN ONANMASINA, dosyanın mahkemesine gönderilmek üzerer Yargıtay Cumhuriyet Başsavcılığına iadesine 05.07.2021 tarihinde oy birliğiyle karar verildi.
