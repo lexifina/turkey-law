@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2020/944 E. , 2021/9603 K.
+
+"İçtihat Metni"Mahkemesi : Niğde 1. Asliye Hukuk (İş) Mahkemesi
+
+Dava, prime esas kazanç tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalılar vekilleri tarafından istinaf yoluna başvurulması üzerine, Adana Bölge Adliye Mahkemesi 7. Hukuk Dairesince istinaf başvurusunun kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına, davanın reddine karar verilmiştir.
+Adana Bölge Adliye Mahkemesi 7. Hukuk Dairesince verilen kararın, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Somut davada; davacı, 2003/11-2008/11 tarihleri arasındaki prime esas kazançlarının tespitini talep etmektedir. ... Belediye Başkanlığının hangi idari birime devredildiği,buna ilişkin devir protokolü ile ilgili kayıt ve belgelerin celp edilmesi, ... Belediye Başkanlığının devredildiği bir ilçe belediyesi varsa o belediyeden, devir yoksa davalı ... idaresinden, daha önce ... tarafından ücretlerin elden ödendiği yönündeki cevabi yazı da gözetilerek söz konusu ödemelerin davaya konu dönemde geçerli olan toplu iş sözleşmesinde belirtilen ücret ve ödemeleri kapsayıp kapsamadığı, kapsıyor ise bu kapsamda davaya konu dönemde ay be ay elden ödenen miktarların bildirilmesi, bu ödemelerin kayda bağlanmış olması halinde ilgili ödeme kayıtlarının celp edilerek gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 05.07.2021 gününde oybirliğiyle karar verildi.
