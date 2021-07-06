@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/3730 E. , 2021/5525 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 1-Sanık ... hakkında; TCK'nın 22/6. maddesine gereğince ceza verilmesine yer olmadığına
+2-Sanık ... hakkında; TCK'nın 85/2, 62/1, 53/6. maddeleri gereğince mahkumiyet
+3-Sanık ... hakkında; TCK'nın 85/2, 62/1, 51/1-3, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanık ...'ın mahkumiyetine ilişkin hüküm sanık ... müdafii ile katılan ... vekili, katılan Metin Kaldan vekili, katılan ... vekili, katılanlar ... ve ... vekili tarafından, sanık ...'nın mahkumiyetine ilişkin hüküm sanık ... müdafii ile katılan ... vekili, Katılan Metin Kaldan vekili, katılan ... vekili, katılanlar ... ve ... vekili tarafından, sanık ... hakkında ceza verilmesine yer olmadığına ilişkin hüküm ise katılan ... vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dava konusu olayda ... ile ...'ın istinabe yolu ile alınan beyanlarında sanıklar ... ile ... hakkında şikayetçi oldukları ve davaya katılma taleplerinin bulunduğu, mahkeme tarafından katılan olarak ve Avukat ...'nin katılanlar vekili olarak kabulüne karar verildiği ayrıca soruşturma ve kovuşturma aşamasında dinlenilmeyen ...'ın adına şikayetçi olan ve davaya katılma talebinde bulunan, mahkeme tarafından katılan vekili olarak kabulüne karar verilen Avukat ...'nin, dosya içerisinde ..., ... ve ... tarafından verilmiş bir vekaletname bulunmadığı, katılanlar ... ile ... adına temyiz dilekçesi veren Av.... adına da verilmiş bir vekaletnamenin bulunmadığı anlaşıldığından, Avukat ... ile Av.... adına dava tarihini kapsayan vekaletname veya yetki belgesinin olup olmadığı araştırılarak, tespiti halinde dosya içerisine konulması, tespit edilememesi halinde ise yokluklarında verilen kararın ... , ... ve ...'a usulüne uygun tebligat yapılıp tebliğ belgesinin, verilmesi halinde temyiz dilekçelerinin ve temyiz istemlerine ilişkin düzenlenecek ek tebliğnamenin gönderilmesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.07.2021 tarihinde oybirliğiyle karar verildi.
