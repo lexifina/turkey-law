@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2021/16131 E. , 2021/4259 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Yargıtay (Kapatılan) 17. Hukuk Dairesi’nin 23/03/2021 tarih, ... sayılı ilamı ile özetle Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince fazlaya ilişkin haklarını saklı tutarak talepte bulunan ve talebi reddedilen davacı vekilinin itirazı hakkında bir karar verilmesi, kararın temyiz edilmesi halinde dosyanın temyiz incelemesi yapılmak üzere gönderilmesi için geri çevrilmesine karar verilmiş ise de; komisyon müdürü tarafından müddeabih 385 TL olmakla hakem kararı kesin olup itiraz yolunun kapalı olduğu gerekçesiyle itiraz hakem heyeti atanamadığı belirtilerek geri çevirme ilamının gereği yerine getirilmeksizin dosya Dairemize gönderilmiştir.
+23/03/2021 tarihli geri çevirme kararında da belirtildiği üzere; davacı fazlaya dair haklarını saklı tutarak talepte bulunmuş olup talebin reddine dair verilen hakem heyeti kararı kesin sayılamayacağından, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince davacı vekilinin itirazı hakkında bir karar verilmesi, kararın temyiz edilmesi halinde dosyanın temyiz incelemesi yapılmak üzere gönderilmesi için mahkemesine GERİ ÇEVRİLMESİNE, usul ekonomisi ilkesi gereği tekrar yazışmaya yer bırakmayacak şekilde geri çevirme kararlarının gereklerinin tam olarak yerine getirilmesi gerektiğinin, aksi halde sorumlular hakkında TCK m.257 hükmüne göre suç duyurusunda bulunulabileceğinin İHTARINA, 6.7.2021 gününde oybirliğiyle karar verildi.
