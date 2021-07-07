@@ -1,0 +1,14 @@
+{
+  "court": "Ankara Batı Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara Batı Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/397",
+  "karar_no": "2021/548",
+  "decision_date": "2021-07-07",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=669356900",
+  "source_id": "669356900",
+  "source_sha256": "ff38436e2a4bd0323372cb9a4a47bc8b6c3b5362bfadb338ca8732f6037fda5f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:669356900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
