@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 10. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 10. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/479",
+  "karar_no": "2021/571",
+  "decision_date": "2021-07-07",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=667695000",
+  "source_id": "667695000",
+  "source_sha256": "b87fe06fa0ee6dee61e2a3ebf48e5ea328064f3d85bf7019bf9db3654eef6783",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:667695000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
