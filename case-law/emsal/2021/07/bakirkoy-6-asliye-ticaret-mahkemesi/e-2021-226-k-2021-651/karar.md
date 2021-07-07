@@ -1,0 +1,39 @@
+T.C. BAKIRKÖY 6. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2021/226 Esas
+KARAR NO : 2021/651
+
+DAVA : İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 10/03/2021
+KARAR TARİHİ : 07/07/2021
+KARARIN YAZILMA TARİHİ : 14/07/2021
+Mahkememizde görülmekte olan İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili tarafından sunulan 10/03/2021 tarihli dava dilekçesinde ÖZETLE; Davacı Şirket tarafından işletilen köprü ve otoyoldan, davalıya ait, dava dilekçemiz ve delil listemiz ekinde sunulan listede belirtilen ....... plakalı araç ile gerçekleştirilen ihlalli geçişler nedeniyle doğan ve yasal süresi içerisinde ödenmeyen geçiş tutarı ve yasadan kaynaklı para cezasının tahsili amacıyla Bakırköy ...... İcra Müdürlüğü ..... Esas Sayılı dosyasından başlatılan icra takibinden gönderilen ödeme emri, davalıya tebliğ edildiğini, borçlu, borca ilişkin herhangi bir bilgi ve belge sunulmadığı gerekçesi ile müvekkil şirkete borcu olmadığını öne sürmek suretiyle borcun tamamına itiraz ettiğini, itiraz konusu alacak hakkında takibin devamı amacıyla işbu dava ikame edildiğini, yapılan itiraz haksız ve yersiz olup itirazın iptalinin gerektiğini, Bakırköy ...... İcra Müdürlüğü ...... Esas sayılı dosyasına yaptığı itirazının iptali ile takibin devamını, borçlu aleyhine yüzde yirmiden az olmamak üzere icra inkâr tazminatına hükmedilmesini, yargılama giderlerinin davalı üzerinde bırakılmasına ve lehimize vekâlet ücretine hükmedilmesine karar verilmesini karar verilmesini talep ve dava etmiştir.
+Davalı taraf süresinde cevap dilekçesi sunmamıştır.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE
+Dava, 6001 sayılı Karayolları Genel Müdürlüğünün Hizmetleri Hakkında Kanun'un 30 maddesi uyarınca otoyoldan geçiş nedeniyle başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.(İİK madde 67 )
+Uyuşmazlık, Bakırköy ...... İcra Müdürlüğü'nün ....... esas sayılı dosyasına ilişkin itirazın iptali ile icra inkar tazminatına yönelik olduğu noktasındadır.
+Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir.
+Bakırköy ....... İcra Müdürlüğü'nün ...... esas sayılı dosyasının tetkikinde alacaklı ... tarafından borçlu....... İnşaat Turizm Sanayi ve Ticaret Limited Şirketi'ne yönelik takip yapıldığı, borçlunun süresi içinde borca itiraz ettiği, takibin durduğu davanın İİK nun 67.Maddesinde belirtilen bir yıllık hak düşürücü süre içinde açıldığı tespit edilmiştir.
+Dava konusu uyuşmazlığa ilişkin yasal hükümlerin 6001 sayılı Karayolları Genel Müdürlüğünün Hizmetleri Hakkında Kanun'un 30 maddesinde düzenlendiği, bu maddeye göre 4046, 3465 ve 3996 sayılı kanunlar çerçevesinde işletme hakkı verilen veya devredilen otoyollar veya erişme kontrolünün uygulandığı karayollarından geçiş ücretlerini ödemeden geçiş yapan araç sahiplerinden, işletici şirket tarafından geçiş ücreti ödemeden giriş çıkış yaptığı mesafeye ait geçiş ücreti ile birlikte, bu ücretin dört katı tutarında ceza, genel hükümlere göre tahsil edileceği, geçiş ücretlerini ödemeden geçiş yapanlardan, ödemesiz geçiş tarihini izleyen on beş gün içinde yükümlü olduğu geçiş ücretini usulüne uygun olarak ödeyenlere, bu maddenin birinci fıkrası ile beşinci fıkrasında belirtilen cezalar uygulanmayacağı, otoyollar ile erişme kontrolünün uygulandığı karayolları için belirlenen geçiş ücretlerini ödemeden geçiş yaptığı tespit edilen yabancı plakalı araçlara uygulanan idari para cezaları için bu fıkrada belirlenen on beş günlük süre beklenmeyeceği, ancak, ödemesiz geçiş tarihini izleyen on beş gün içinde geçiş ücretinin ödenmesi halinde idari para cezası tahsil edilmeyeceğinin kabul edilmiştir.
+Somut olayın yapılan incelemesinde; davalının araç maliki olduğu, davacının yapımını ve işletmesini üstlendiği otoyolda davalının geçiş ücreti ödemeden geçiş ihlali yaptığının sabit olduğu, buna ilişkin davalının araç plakasını gösterir fotoğrafın dosyaya sunulduğu, davalının aracının İhlalli Geçiş Bildirim bilgilerinden giriş ve çıkış yaptığı tarihlerin tespit edildiği, bu tarihlerdeki HGS bakiyesine ilişkin PTT yazı cevaplarının geldiği, PTT yazı cevaplarından davacının ücretsiz geçiş tarihini izleyen 15 günlük süre içerisinde HGS bakiyesinin yeterli olmadığının tespit edildiği, otoyol ihlali geçiş bildirim bilgilerinin davalıya tebligatının yapılmasına ilişkin kanuni bir zorunluluğun bulunmadığı, yukarıda anılan 6001 sayılı yasanın 30/5. Fıkrasına göre araç maliklerinin geçiş ücretleri ve cezalardan sorumlu olduğu, davacının alacağının sübut bulduğu, davalının itirazında haksız olduğu, davacı vekilinin icra ve inkar tazminatı talebi yönünden, 2004 sayılı İİK’nun 67. maddesinin 2. fıkrasında; “Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötüniyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın (Değişik ibare:02/07/2012-6352 S.K./11.md.) yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edilir” hükmüne yer verildiği, Yargıtay Daire’leri ve Hukuk Genel Kurulu'nun kararlılık kazanmış uygulamasına göre; itirazın iptali davalarında İİK’nun 67/2. maddesi çerçevesinde alacaklı yararına icra inkar tazminatına hükmedilebilmesi için, usulüne uygun şekilde yapılmış bir icra takibinin bulunması, borçlunun süresi içerisinde ödeme emrine itiraz etmesi, alacaklının bir yıl içinde itirazın iptali davasını açması ve davasında haklı çıkarak inkar tazminatı talep etmiş olmasının gerektiği, davalının araçlarının otoyol ihlali sebebiyle 2.563,00TL borçlu olduğu, asıl alacak olan bu miktar üzerinden icra ve inkar tazminatı ödenmesine karar verilerek aşağıdaki şekilde hüküm oluşturulmuştur.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+Açılan davanın KABULÜ ile;
+1-Davalının Bakırköy ....... İcra Müdürlüğünün ....... Esas sayılı takip dosyasına yaptığı itirazın iptali ile takibin, takipte talep edilen 2.563,00 TL alacak üzerinden devamına, devamına karar verilen alacağa takip tarihinden itibaren yıllık %19,50 TL oranında reeskont avans faizi uygulanmasına,
+2- Davalı itirazında haksız çıktığından ve alacak likit olduğundan davacının icra inkar tazminatı talebinin KABULÜ ile 2.563,00 TL alacağın %20 si üzerinden hesaplanacak icra inkar tazminatının davalıdan alınarak davacıya verilmesine,
+3-492 Sayılı Harçlar Kanunu uyarınca alınması gereken 175,07.-TL karar harcından mahkememiz veznesine yatırılan 59,30.-TL peşin harcın mahsubu ile eksik kalan 115,78.-TL karar harcının davalıdan tahsili ile hazineye gelir kaydına,
+4-Davacı tarafından yatırılan 59,30.-TL başvurma harcı, 59,30.-TL peşin harcın davalıdan tahsili ile davacı tarafa verilmesine,
+5-Davacı tarafından dosyada yapılan toplam 45,60.-TL yargılama giderinin davalıdan tahsili ile davacı tarafa verilmesine,
+6-Davalı tarafından yapılan yargılamanın kendi üzerinde bırakılmasına,
+7-Davacı taraf kendisini vekil ile temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesine göre hesaplanan 2.563,00.-TL vekalet ücretinin davalıdan tahsili ile davacı tarafa verilmesine,
+8-Davacı tarafından dosyaya yatırılan gider avansının kullanılmayan kısmının karar kesinleşince ve HMK 333. maddesi uyarınca ilgili tarafa iadesine,
+9-6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu 18/A-11-13.maddesi uyarınca ve Arabuluculuk Kanunu Yönetmeliği Tarife hükümleri uyarınca Adalet Bakanlığı bütçesinden ödenen toplam 1.320,00 TL arabuluculuk ücretinin davalıdan alınarak Hazine’ye gelir kaydına
+Dair, davacı vekilinin yüzüne karşı davalı tarafın yokluğunda verilen kararın 2021 yılı istinaf yasa yolu kesinlik sınırı olan 5.880 TL nin altında kalması nedeniyle kesin olmak üzere verilen karar açıkça okunup, usulen anlatıldı
+. 07/07/2021
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
