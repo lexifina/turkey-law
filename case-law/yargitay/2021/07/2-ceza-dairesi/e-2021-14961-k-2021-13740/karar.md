@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2021/14961 E. , 2021/13740 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin, sanığın atılı suçu uyuşturucu madde etkisi altında iken işlediği, Volkan Gül isimli kişinin uyuşturucu madde vermesi ve yönlendirmesi ile işlediği, suç kastı ile hareket etmediği, kusurluluk durumunu etkilediği, sanığın cezai sorumluluğu tam olsa dahi cezanın şahsileştirilmesi sırasında kanuni indirim sebebi olarak gözetilmesinin gerektiğine ilişkin olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanık hakkında katılana yönelik eylemi sebebiyle hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, 07/07/2021 gününde oy birliğiyle karar verildi.
