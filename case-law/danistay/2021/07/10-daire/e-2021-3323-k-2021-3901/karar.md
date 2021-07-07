@@ -1,0 +1,37 @@
+Danıştay 10. Daire Başkanlığı 2021/3323 E. , 2021/3901 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2021/3323
+Karar No : 2021/3901
+
+TEMYİZ EDEN (DAVALI) : … Genel Müdürlğü
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVACI) : …
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+SAVUNMANIN_ÖZETİ : Temyiz isteminin reddi gerektiği savunulmaktadır.
+
+DANIŞTAY TETKİK HAKİMİ : …
+DÜŞÜNCESİ :Temyiz isteminin reddi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onuncu Dairesince, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 14. maddesi uyarınca Tetkik Hakiminin raporu ve sözlü açıklamaları dinlendikten sonra, gereği görüşüldü:
+Dava; Adana ili, Karataş ilçesi, …köyü eski … parsel yeni … ada … parsel sayılı taşınmazın maliki olan davacı tarafından, toplulaştırma çalışmaları sırasında taşınmazında bulunan drenaj kanalının kapatılması ve yeni drenaj bağlantısı yapılmaması nedeni ile narenciye ağaçlarının zarar gördüğünden bahisle 2016 yılı üretim sezonuna ilişkin 156.000,00 TL maddi tazminatın davalı idareye başvuru dilekçesinin tebliğ tarihi olan 29/11/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte ödenmesine karar verilmesi istemiyle açılmıştır.
+Dava dosyasının incelenmesinden; … İdare Mahkemesinin davanın kabulüne ilişkin … tarih ve E:…, K:… sayılı kararına karşı davalı idare tarafından yapılan istinaf başvurusunun … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararıyla Danıştayda temyiz yolu açık olmak üzere reddedildiği; davalı idare tarafından Danıştaya hitaben verilen dilekçe ile … Bölge İdare Mahkemesi … İdare Dava Dairesince verilen kararın temyizen incelenerek bozulmasının istenildiği anlaşılmaktadır.
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 6545 sayılı Kanunla eklenen geçici 8. maddesinde, 6545 sayılı Kanunla idari yargıda kanun yollarına ilişkin getirilen hükümlerin 2576 sayılı Kanun'un anılan Kanunla değişik 3. maddesine göre kurulan bölge idare mahkemelerinin tüm yurtta göreve başlayacakları 20/07/2016 tarihinden sonra verilen kararlar hakkında uygulanacağı, aynı Kanun'un "İstinaf" başlıklı 45. maddesi, 6. fıkrasında, bölge idare mahkemelerinin 46. maddeye göre temyize açık olmayan kararlarının kesin olduğu, "Temyiz" başlıklı 46. maddesinde Danıştay dava dairelerinin nihai kararları ile bölge idare mahkemelerinin anılan maddede sayılan davalar hakkında verdikleri kararlara karşı Danıştay'da temyiz isteminde bulunulabileceği; "Temyiz dilekçesi" başlıklı 48. maddesi, 6. fıkrasında, temyizin kesin bir karar hakkında olması halinde kararı veren merciin temyiz isteminin reddine karar vereceği; aynı maddenin 7. fıkrasında ise, temyizin kesin bir karar hakkında olduğunun anlaşıldığı hallerde altıncı fıkrada sözü edilen kararın Danıştayın ilgili dairesince kesin olarak verileceği, kurala bağlanmıştır.
+Öte yandan; 2577 sayılı Kanun'un 46. maddesi, (b) bendinde, konusu yüzbin Türk Lirasını aşan vergi davaları, tam yargı davaları ve idari işlemler hakkında açılan davalarda verilen kararların temyiz edilebileceği hükme bağlanmış olup aynı Kanun'un ek 1. maddesinde yer alan düzenleme uyarınca, bu Kanunda öngörülen parasal sınırlar, her takvim yılı başından geçerli olmak üzere, önceki yılda uygulanan parasal sınırların, o yıl için 213 sayılı Vergi Usul Kanunu'nun mükerrer 298. maddesi hükümleri uyarınca Maliye Bakanlığınca her yıl tespit ve ilan edilen yeniden değerleme oranında artırılması suretiyle uygulandığından, temyizen incelenerek bozulması istenilen bölge idare mahkemesi kararının verildiği 2020 yılı için temyiz sınırı 176.000,00 TL olarak belirlenmiş bulunmaktadır.
+Bu durumda; 156.000,00 TL maddi tazminatın davalı idareye başvuru dilekçesinin tebliğ tarihi olan 29/11/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte ödenmesi istemiyle açılan davada, uyuşmazlığın 2577 sayılı Kanun'un 46. maddesinde sayılan davalar arasında yer almadığı, ayrıca davaya konu edilen parasal miktarın, Bölge İdare Mahkemesi kararı tarihindeki güncel temyiz parasal sınırın altında kaldığı görüldüğünden, … Bölge İdare Mahkemesince verilen karar kesin olup, temyizen incelenmesine hukuki olanak bulunmamaktadır.
+Açıklanan nedenlerle, temyiz isteminin reddine, temyiz aşamasında yatırılan posta ücretinden artan kısmın isteği halinde davalı idareye iadesine, 2577 sayılı Kanun'un 48. maddesinin 7. fıkrası uyarınca, 07/07/2021 tarihinde kesin olarak, oy çokluğuyla karar verildi.
+
+(X) KARŞI OY :
+2577 sayılı İdari Yargılama Usulü Kanunu'nun Temyiz başlıklı 46. maddesinin birinci fıkrasında, "Danıştay dava dairelerinin nihai kararları ile bölge idare mahkemelerinin aşağıda sayılan davalar hakkında verdikleri kararlar, başka kanunlarda aksine hüküm bulunsa dahi Danıştayda, kararın tebliğinden itibaren otuz gün içinde temyiz edilebilir" kuralı yer almış, maddenin devamında, temyiz edilebilecek kararlar; açılan davanın konusu esas alınarak belirlenmiş, aynı fıkranın (b) bendinde, "Konusu yüz bin Türk lirasını aşan vergi davaları, tam yargı davaları ve idari işlemler hakkında açılan davalar" da verilen kararların temyiz edilebileceği kurala bağlanmış; aynı Kanun'un Ek 1. maddesinde yer alan düzenleme uyarınca, bu Kanunda öngörülen parasal sınırlar; her takvim yılı başından geçerli olmak üzere, önceki yılda uygulanan parasal sınırların, o yıl için 213 sayılı Vergi Usul Kanunu'nun mükerrer 298. maddesi hükümleri uyarınca Maliye Bakanlığınca her yıl tespit ve ilan edilen yeniden değerleme oranında artırılması suretiyle uygulandığından, davanın açıldığı 08/03/2017 tarihinde temyiz parasal sınırının 103.000,00 TL olduğu görülmüştür.
+2577 sayılı Kanun'un yukarıda aktarılan maddelerinde, konusu belli bir para olan tam yargı davalarında verilen kararlardan hangisinin, 2577 sayılı Kanun'un 46/1-(b) maddesi uyarınca temyize tabi olup olmadığının; "verilen kararlara göre" değil, açılan davalardaki parasal miktara göre belirleneceği hükme bağlandığından; bu husustaki değerlendirmenin dava açma tarihinde yürürlükte bulunan temyiz parasal sınırının esas alınarak yapılması gerekmektedir.
+Aksi uygulamanın, 2577 sayılı Kanun'da belirtilen parasal sınırlar yıl itibariyle yeniden değerleme oranında arttırıldığından, davanın açılmasından sonraki yargılama sürecine göre kararın temyiz edilebilme durumunun değişmesi nedeniyle, kanun yollarına başvurma açısından, kanuni açıklığın bulunmadığı sonucunu doğuracağı açıktır.
+Dosyanın incelenmesinden; davanın 156.000,00 TL tazminat ödenmesi istemiyle 08/03/2017 tarihinde açıldığı, davanın kabulü yolunda verilen karara karşı davalı idare tarafından yapılan istinaf başvurusunun … Bölge İdare Mahkemesi … İdare Dava Dairesince reddi üzerine anılan Bölge İdare Mahkemesi kararının davalı idare tarafından temyizen incelenerek bozulması istemiyle temyiz başvurusu yapıldığı anlaşılmaktadır.
+Davanın açıldığı 08/03/2017 tarihinde temyiz parasal sınırının 103.000,00 TL; davada tazminata konu miktarın 156.000,00 TL olduğu ve bu miktarın davanın açıldığı 2017 tarihindeki temyiz parasal sınırının üzerinde olduğu görüldüğünden; bakılan dava 2577 sayılı Kanun'un 46. maddesinde sayılan davalar arasında yer aldığından, temyizen incelenerek bozulması istenen Bölge İdare Mahkemesi kararına karşı temyiz yolunun açık olduğu sonucuna varılmaktadır.
+Yukarıda açıklanan nedenle davalı idarenin temyiz isteminin incelenmesi gerektiği oyu ile Daire kararına katılmıyorum.
