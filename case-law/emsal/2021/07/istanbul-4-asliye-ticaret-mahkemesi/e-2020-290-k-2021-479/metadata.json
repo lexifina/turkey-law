@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 4. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 4. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/290",
+  "karar_no": "2021/479",
+  "decision_date": "2021-07-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=674565200",
+  "source_id": "674565200",
+  "source_sha256": "c8f3cf1181ea62e8143ad2a2410326fc1068f39d5d6a910c5ab45519e5012230",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:674565200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
