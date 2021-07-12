@@ -1,0 +1,33 @@
+T.C.
+İSTANBUL
+15. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2021/466 Esas
+KARAR NO : 2021/581
+DAVA : İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle)
+DAVA TARİHİ : 09/07/2021
+KARAR TARİHİ : 12/07/2021
+
+Mahkememizde görülmekte olan İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle) davasının yapılan açık yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ :
+Davacı vekilinin dava dilekçesi özetle; Dava dışı sigortalıya ait ... plakalı aracın müvekkili sigorta şirketi tarafından 26.04.2018-26.04.2019 tarihleri arasında ... numaralı Genişletilmiş Kasko Sigorta Poliçesinde belirlenen risklere karşı, poliçede yazılı teminat limitleri çerçevesinde sigortalandığını, müvekkili sigorta şirketi nezdinde sigortalı ... ...’ye ait ve sevk ve idaresindeki ... plakalı araç ile ...’in sevk ve idaresindeki, ... plakalı araç arasında 20.03.2019 tarihinde maddi hasarlı trafik kazası meydan geldiğini, davalı ...'in davaya konu kaza da %100 kusurlu olduğunu, kaza sonrasında sigortalı ... ... hasar bedeli ve araç çekici bedeli için müvekkil şirkete başvurduğunu, müvekkil şirket sigortalının aracındaki hasarın belirlenmesi için eksperden ekspertiz raporu aldığını, ekspertiz raporu sonrasında 29.195,41-TL hasar meydana geldiği tespit edildiğini, araç yetkili servisi olan ... Tic. A.Ş.’de onarılmış ve aracın onarımı için 29.195,41-TL 17.05.2019 tarihinde ... Tic. A.Ş.’ye ödendiğini, araç çekme bedeli ise ... ...'ye KDV dahil 236,00-TL olarak 12.04.2019 tarihinde ödendiğini, müvekkili sigorta şirketi, yapmış olduğu tazminat ödemeleri ile Karayolları Motorlu Araçlar Zorunlu Mali Mesuliyet Sigortası Genel Şartları B.4 maddesinin c fıkrası gereğince zarar veren sigortalıya karşı rücu etmek hakkına sahip olduğunu ve söz konusu zarar için davalılar tarafından 10.000,00-TL ödeme yapıldığını, alacağın tahsili amacıyla davalılar aleyhine 17/12/2020 tarihinde ... İcra Müdürlüğü'nün 2020/... Esas sayılı dosyasından icra takibi başlattıklarını, davalıların haksız ve dayanaksız olarak itiraz ederek icra takibini durduğunu ve tüm bu nedenlerle ... plakalı araç ile davacı adına kayıtlı diğer menkul ve gayrimenkullerin kayıtlarına, dava sonuna kadar kötü niyetli devirlerin önlenmesi amacıyla trafik kaydına ihtiyati tedbir konulmasına, davalı borçlular tarafından yapılan itirazın iptaline, takibin devamına, davalıların alacağın %20’sinden aşağı olmamak üzere icra inkâr tazminatı ödemeye mahkûm edilmesine, yargılama giderlerinin ve vekalet ücretinin davalılara yükletilmesine karar verilmesini talep ve dava etmiştir.
+Kazaya karışan araçların kullanım amacının hususi olduğuna ilişkin Uyap sisteminden kayıtları celp edilmiştir.
+GEREKÇE :
+6502 Sayılı Tüketicinin Korunması Hakkında Kanun'un 3/k bendinde ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişi "tüketici", 3/ı bendinde ise mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlem "tüketici işlemi" olarak tanımlanmıştır. Aynı Yasa'nın 73/1. maddesinde tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda tüketici mahkemelerinin görevli olduğu belirtilmiş, 83/2. maddesinde ise taraflardan birini tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenleme olması, bu işlemin tüketici işlemi sayılmasını ve bu Kanunun görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemeyeceğine değinilmiştir.
+HMK'nın 1. maddesinde de görev hususunun kamu düzenine ilişkin olduğu, mahkemece yargılamanın her aşamasında resen gözetileceği düzenlenmiştir.
+Davacı sigortacı, sigorta bedelini sigortalısına ödedikten sonra TTK'nin 1301. ve 1472. maddesindeki yasal halefiyet hükümleri uyarınca, sigorta ettirenin yerine geçmek suretiyle eldeki davayı açmıştır.
+Sigortacının halefiyete dayalı olarak açacağı rücuen tazminat davalarında, görevli mahkemenin belirlenmesi konusunda; 22.03.1944 tarih, 37 Esas, 9 Karar sayılı (03.07.1944 tarihli Resmi Gazetede yayınlanan) Yargıtay İçtihadı Birleştirme kararında "sigortacının halefiyete dayalı açtığı davanın aynen sigortalı kimsenin sorumlu kişiye karşı açmış olduğu bir dava gibidir. Sigortalının muhtelif mahkemelerde dava açma hakkı varsa, aynı hak sigortacının halefiyet hakkına dayanan rücu davası için de söz konusudur" ilkesi benimsenmiştir.
+Davacı ve davalı ... tacir olmakla birlikte davacının sigortalısı gerçek kişi olup sigorta sözleşmesine konu araçta ticari vasıfta olmadığından açılan dava TTK'nın 4/1. maddesinde açıklandığı şekilde ticari dava niteliğinde değildir. Davalı ... sigortalı gerçek kişi, 6502 sayılı Tüketicinin Korunması Hakkında Kanun’un 3.maddesinin k bendi kapsamında tüketici olduğundan ihtilafın çözümünde Tüketici Mahkemesi görevli olmakla, Tüketici Mahkemesi görevli olduğundan görevsizlik kararı verilmiş ve aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M : Yukarıda açıklanan nedenlerle;
+1-Davacının açtığı davada, mahkememizin görevli olmadığı anlaşılmakla; açılan davanın HMK'nun 115/2. maddesi uyarınca aynı kanunun 114/l-(c) maddesinde belirtilen dava şartı noksanlığı nedeniyle usulden REDDİNE, mahkememizin GÖREVSİZLİĞİNE,
+2-6100 Sayılı HMK'nun 20. maddesi gereğince, taraflardan birince süresi içinde kanun yoluna başvurulmayarak kesinleşmesi halinde kararın kesinleştiği tarihten; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içerisinde mahkememize veya mahkememize gönderilmek üzere başka yer mahkemesine dilekçe verilmek suretiyle dava dosyasının görevli TÜKETİCİ MAHKEMESİ'ne gönderilmesini talep etmelerinin gerektiğinin, aksi taktirde mahkememizce davanın açılmamış sayılmasına karar verileceğinin İHTARATINA,
+3-HMK'nun 20 maddesi uyarınca tebliği müteakip yasal iki haftalık sürede talepte bulunulduğunda dosyanın görevli mahkemesi'ne tevzi edilmek üzere İstanbul Hukuk Mahkemeleri Tevzi Bürosu'na GÖNDERİLMESİNE,
+4-Davaya yetkili görevli mahkemede devam edilmemesi ve talep halinde yargılama giderlerinin değerlendirilerek HMK'nun 331/2. maddesi gereğince bir karar verileceğinin İHTARATINA,
+5-Harç ve masraflar ile ihtiyati tedbir talebinin görevli mahkemede nazara ALINMASINA,
+Dair, dosya üzerinde yapılan inceleme neticesinde gerekçeli kararın taraflara tebliği tarihinden itibaren iki haftalık süre içerisinde İstanbul Bölge Adliye Mahkemesi'ne hitaben yazılacak dilekçeyle istinaf yolu açık olmak üzere tensiben karar verildi. 12/07/2021
+
+Katip ...
+☪e~imzalıdır.☪
+
+Hakim ...
+☪e~imzalıdır.☪
