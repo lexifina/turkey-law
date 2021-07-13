@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/471",
+  "karar_no": "2021/568",
+  "decision_date": "2021-07-13",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=673779600",
+  "source_id": "673779600",
+  "source_sha256": "086a6e87b57c5163aa92d1be287f45d5a605b1a162f116bebdf75425c67d22be",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:673779600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
