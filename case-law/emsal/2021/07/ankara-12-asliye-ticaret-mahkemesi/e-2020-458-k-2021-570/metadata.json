@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 12. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 12. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/458",
+  "karar_no": "2021/570",
+  "decision_date": "2021-07-13",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=673258700",
+  "source_id": "673258700",
+  "source_sha256": "b74b065c663f19318df5198ddad6c9d9f465b3b11f16f3be7d1db27758c39bc3",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:673258700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
