@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2021/18774 E. , 2021/4415 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasındaki tazminat davasından dolayı mahkemece verilen, gün ve sayısı yukarıda yazılı kararın; Yargıtay (Kapatılan) 17. Hukuk Dairesi’nin 16/12/2019 gün, 2018/1158-2019/12050 sayılı ilamıyla bozulmasına karar verilmiş olup bu defa bozma ilamının maddi hata nedeniyle düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Yargıtay (Kapatılan) 17. Hukuk Dairesi’nin 16/12/2019 gün, 2018/1158-2019/12050 sayılı ilamı ile istinaf başvurusunun esastan kısmen kabulüne dair verilen bölge adliye mahkemesi hükmünün kaldırılarak bozulmasına karar verildiği, dolayısıyla dosyanın HMK’nın 373/2. maddesi uyarınca bölge adliye mahkemesine gönderilmesi gerektiği halde, hükmün sonuç kısmında sehven HMK’nın 373/1. maddesi uyarınca dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesi’ne gönderilmesine karar verildiği anlaşılmakla yapılan maddi hatanın düzeltilmesi gerekmiştir. Buna göre, Yargıtay (Kapatılan) 17. Hukuk Dairesi’nin 16/12/2019 gün, 2018/1158-2019/12050 sayılı ilamının sonuç kısmındaki “HMK’nın 373/1. maddesi uyarınca dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin” ibareleri hükümden çıkartılarak yerlerine “373/2. maddesi uyarınca dava dosyasının” ibarelerinin yazılması suretiyle MADDİ HATANIN DÜZELTİLMESİNE, 14/07/2021 gününde oy birliğiyle karar verildi.
