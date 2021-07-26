@@ -1,0 +1,30 @@
+T.C. BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2021/377 Esas
+KARAR NO : 2021/730
+
+DAVA : Zayi Belgesi Verilmesi
+DAVA TARİHİ : 23/04/2021
+KARAR TARİHİ : 26/07/2021
+KARARIN YAZILDIĞI TARİH : 28/07/2021
+
+Mahkememizde görülmekte olan Zayi Belgesi Verilmesi davasının yapılan dosya incelemesi neticesinde;
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA:Davacı vekili vermiş olduğu dava dilekçesinde özetle; müvekkili şirketin muhasebe yazılımlarının ve kanunen tutulması zorunlu ticari defterlerinin elektronik ortamda tutulduğu bilgisayar sistemine (server'a) dışarıdan bilinmeyen kişi veya kişiler tarafından virüs saldırısı gerçekleştirildiğini, bu saldırı nedeni ile sistemlerin zarar gördüğünü ve bazı kayıtlar silindiğini, müvekkili şirketin 2020 yılı Haziran Ayına ait bir aylık e-defter ve berat dosyalarının zarar gördüğünü ve geri döndürülemeyecek şekilde silindiğinin yeni tespit edildiğini, e-defterlerin ve berat dosyalarının silinmiş olması sebebiyle müvekkili şirketin mağdur olmaması adına süresi içerisinde iş bu başvuruyu yapma zorunluluğu doğduğunu, dışarıdan 3. kişiler tarafından gerçekleştirilen virüs saldırısı nedeniyle müvekkili şirketin 2020 yılı Haziran Ayına ait bir aylık e-defter ve berat dosyalarının zarar görmesi ve geri döndürülemeyecek şekilde silinmesi nedeni ile zayi belgi verilmesini dava ve talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE;
+Dava, TTK 82/7. maddesi gereğince zayi belgesi verilmesi talebine ilişkindir.
+Mahkememizin 28/04/2021 tarihli tensip tutanağıyla davacı vekiline zarar gördüğü iddia olunan e-defter ve berat dosyalarının ikincil örneklerinin Gelir İdaresi Başkanlığı'ndan veya e-defter saklama hizmeti veren özel entegratör kuruluşlarından temin edilemediğini tevsik edici bilgi ve belgeleri sunmak üzere süre verilmiş, davacı vekili tarafından süresi içerisinde beyanda bulunulmuş ve e-mail ekran görüntüleri dosyaya ibraz edilmiştir.
+Elektronik Defter Genel Tebliğinin (Sıra No: 1) Diğer Hususlar başlıklı (Değişik:RG-19/10/2019-30923) 7.1 maddesinin "e-Defter tutanlar, Vergi Usul Kanununda belirtilen “Mücbir Sebep” halleri nedeniyle e-Defter veya beratlarına ait kayıtlarının bozulması, silinmesi, zarar görmesi veya işlem görememesi ve e-Defter ve berat dosyalarının muhafaza edildiği e-Defter saklama hizmeti veren özel entegratör kuruluşlardan veya Başkanlıktan ikincil örneklerinin temin edilemediği hallerde, söz konusu durumların öğrenilmesinden itibaren tevsik edici bilgi ve belgeleri ile birlikte 15 gün içinde ticari işletmesinin bulunduğu yetkili mahkemesine başvurarak kendisine bir zayi belgesi verilmesini istemelidir. Mahkemeden zayi belgesinin temin edilmesini müteakip, zayi belgesi ile birlikte durumun Başkanlığa yazılı olarak bildirilmesi ve Başkanlık tarafından istenilen bilgi ve belgelerin (talep edilecek bilgi ve belgeler e-Defter Uygulama Kılavuzunda açıklanır) ibraz edilmesi halinde, mükelleflerin zayi olan e-Defter kayıtlarının yeniden oluşturulması ve bunlara ait yeni oluşturulan e-Defter ve berat dosyalarının e-Defter uygulaması aracılığı ile Başkanlık sistemine yeniden yüklenmesi için Başkanlık tarafından yazılı izin verilir." hükmünü ihtiva ettiği, Vergi Usul Kanununun 13. maddesinde mücbir sebeplerin "1. Vergi ödevlerinden her hangi birinin yerine getirilmesine engel olacak derecede ağır kaza, ağır hastalık ve tutukluluk, 2. Vergi ödevlerinin yerine getirilmesine engel olacak yangın, yer sarsıntısı ve su basması gibi afetler, 3. Kişinin iradesi dışında vukua gelen mecburi gaybubetler; 4. Sahibinin iradesi dışındaki sebepler dolayısiyle defter ve vesikalarının elinden çıkmış bulunması; gibi hallerdir." olarak belirtildiği, elektronik defter genel tebliğinde değişiklik yapılmasına dair tebliğde TTK 82/7 maddede öngörülen süreden farklı bir düzenleme yapılmadığı, sadece vergi usul kanunda öngörülen mücbir sebepler nedeniyle e- defterlere ait kayıtların silinmesi, kaybı, bozulması, işlem görememesi, zarar görmesi hallerinde zayi belgesi talep edilebileceğinin belirtildiği anlaşılmıştır (İstanbul Bölge Adliye Mahkemesi 13. Hukuk Dairesi 01/10/2020 tarih ve 2020/920 Esas 2020/1018 Karar sayılı ilamı).
+Tüm dosya kapsamından; davacılar vekili müvekkili şirketlerin bilgisayarlarına siber saldırı olması sonucunda ticari defterlerin tutulduğu muhasebe programına virüs bulaştığını, ticari işletmelerde bulunan davacı şirketin 2020 yılı Haziran ayına ait bir aylık e-defter ve berat dosyalarının elektronik ortamda zayi olduğundan dolayı tarafına zayi belgesi verilmesini talep etmiştir. Elektronik Defter Genel Tebliğinin 7.1 maddesi ve TTK'nun 82/7. maddesi gereğince bu davanın söz konusu durumların öğrenilmesinden itibaren 15 gün içerisinde açılması gerekmektedir. Yasada belirtilen süre resen dikkate alınması gereken hak düşürücü süre niteliğindedir. Davacı vekili tarafından sunulan e-mail ekran görüntülerinin incelenmesinde; dava konusu olaya ilişkin olarak 25/02/2021 tarihinde e-mail atıldığı, Gelir İdaresi Başkanlığı tarafından 26/02/2021 cevabi mahiyette e-mail atıldığı, davacı şirketin 2020 yılı Haziran ayına ait bir aylık e-defter ve berat dosyalarının silinmesi veyahut zarar görmesinin öğrenildiği tarihin 26/02/2021 tarihi olarak nazara alındığında davanın açıldığı 23/04/2021 tarihi dikkate alındığında davanın süresinde açılmadığı anlaşılmakla; yasada belirtilen 15 günlük süre içerisinde dava açılmadığından açılan davanın reddine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM:Gerekçesi Yukarıda Açıklandığı Üzere;
+1-Davacı vekili tarafından açılan davanın REDDİNE,
+2-Harç peşin alındığından başkaca harç alınmasına yer OLMADIĞINA,
+3-Davacı tarafından sarf edilen yargılama giderlerinin üzerinde BIRAKILMASINA,
+4-Davacı tarafça yatırılan ve kullanılmayan bakiye gider avansının karar kesinleştiğinde ve talep halinde davacıya İADESİNE,
+Dair, dosya üzerinden yapılan inceleme sonucunda kararın tebliğ tarihinden itibaren 2 hafta içinde Mahkememize müracaatla İstanbul Bölge Adliye Mahkemesine istinaf yolu açık olmak üzere karar verildi. 26/07/2021
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
