@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2021/9924 E. , 2021/3534 K.
+
+"İçtihat Metni"KARAR
+
+Silahlı terör örgütüne üye olma ve silahlı terör örgütü propagandası yapma suçlarından sanık ... hakkında yapılan yargılama sırasında; Ankara 2. Ağır Ceza Mahkemesi ve İstanbul 29. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 29. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 2. Ağır Ceza Mahkemesinin 23/03/2021 gün ve 2020/448 Esas 2021/158 Karar sayılı YETKİSİZLİK kararının KALDIRILMASINA, sanığın üzerine atılı suçu işlediği yönünde kuvvetli suç şüphesinin varlığını gösteren somut delillerin bulunması ve yüklenen eylemin CMK'nın 100/3. maddesinde belirtilen suçlardan olması, suçun vasıf ve mahiyeti ile kanunda gösterilen ceza miktarları dikkate alındığında verilen tutuklama tedbirinin CMK hükümleri ve AİHS 5. madde uyarınca ölçülü ve orantılı olduğu, bu aşamada hükmedilecek adli kontrol tedbirlerinin yetersiz kalacağı kanaatine varılması nedeniyle tahliyeye ilişkin taleplerinin reddi ile sanığın tutukluluk halinin devamına, CMK'nın 107. maddesi gereğince tutukluluk halinin devamına ilişkin karara karşı tebliğinden itibaren yedi gün içerisinde Yargıtay 6. Ceza Dairesine itiraz edebileceğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/08/2021 tarihinde oy birliğiyle karar verildi.
+
+..
