@@ -1,0 +1,30 @@
+Danıştay 10. Daire Başkanlığı 2021/4299 E. , 2021/3906 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2021/4299
+Karar No : 2021/3906
+
+DAVACI : ...
+... Kapalı Ceza İnfaz Kurumu / ...
+
+DAVALI : ... Bakanlığı / ANKARA
+
+DAVANIN ÖZETİ : Davacı tarafından, kapalı görüşlerin kayıt altına alınması işleminin iptali istenilmektedir.
+
+DANIŞTAY TETKİK HAKİMİ : ...
+
+DÜŞÜNCESİ : 2577 sayılı İdari Yargılama Usulü Kanunu'nun 3. maddesine uygun olmayan dava dilekçesinin reddedilmesi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+2575 sayılı Danıştay Kanunu'nun 87. maddesi uyarınca karar veren Danıştay Nöbetçi Dairesi'nce işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 2. maddesinde, idari işlemler hakkında yetki, şekil, sebep, konu ve maksat yönlerinden biri ile hukuka aykırı olduklarından dolayı iptalleri için menfaatleri ihlal edilenler tarafından açılan iptal davaları ile idari eylem ve işlemlerden dolayı kişisel hakları doğrudan muhtel olanlar tarafından açılan tam yargı davaları ve kamu hizmetlerinden birinin yürütülmesi için yapılan her türlü idari sözleşmelerden dolayı taraflar arasında çıkan uyuşmazlıklara ilişkin davalar idari dava olarak belirlenmiş; 3. maddesinde, idari davaların, Danıştay, idare mahkemesi ve vergi mahkemesi başkanlıklarına hitaben yazılmış imzalı dilekçelerle açılacağı; dilekçelerde; tarafların ve varsa vekillerinin veya temsilcilerinin ad ve soyadları veya unvanları ve adresleri ile gerçek kişilere ait Türkiye Cumhuriyeti kimlik numarasının, davanın konusu ve sebepleri ile dayandığı delillerin, davaya konu olan idari işlemin yazılı bildirim tarihinin gösterileceği; ayrıca dava konusu kararın ve belgelerin asılları veya örneklerinin dava dilekçesine ekleneceği, dilekçeler ile bunlara ekli evrakın örneklerinin karşı taraf sayısından bir fazla olacağı hususları düzenlenmiştir.
+Anılan Kanun'un 14/3. maddesinde ise, dilekçelerin görev ve yetki, idari merci tecavüzü, ehliyet, idari davaya konu olabilecek kesin ve yürütülmesi gereken bir işlem olup olmadığı, süre aşımı, husumet ve aynı Kanun'un 3 ve 5. maddelerine uygun olup olmadıkları yönlerinden sırasıyla inceleneceği belirtilmiş; 15/1-d maddesinde de, dilekçelerin, 3 ve 5. maddelere uygun olmadıklarının tespiti halinde, otuz gün içinde 3 ve 5. maddelere uygun şekilde yeniden düzenlenerek dava açılmak üzere reddedileceği hüküm altına alınmıştır.
+Diğer taraftan, 4721 sayılı Türk Medeni Kanunu'nun 14. maddesinde, kısıtlıların fiil ehliyetinin bulunmadığı; 16. maddesinde, kısıtlıların, yasal temsilcilerinin rızası olmadıkça, kendi işlemleriyle borç altına giremeyecekleri; 407. maddesinde, bir yıl veya daha uzun süreli özgürlüğü bağlayıcı bir cezaya mahkum olan her erginin kısıtlanacağı, cezayı yerine getirmekle görevli makamın, böyle bir hükümlünün cezasını çekmeye başladığını, kendisine vasi atanmak üzere hemen yetkili vesayet makamına bildirmekle yükümlü olduğu; 413. maddesinde, vesayet makamının, bu görevi yapabilecek yetenekte olan bir ergini vasi olarak atayacağı; 462/8. maddesinde de, vasinin dava açabilmesi için vesayet makamının izni gerektiği belirtilmiştir.
+Yukarıda yer verilen kanuni düzenlemelere göre, bir yıl veya daha fazla süreli hapis cezasına mahkum olanların, cezalarını çekmeye başlamaları üzerine, hükmü icra ile görevli idarenin durumu sulh hukuk mahkemesine ihbar ederek vasi atanmasını sağlamakla yükümlü olduğu, şahsa sıkı sıkıya bağlı haklarla ilgili olan davalar hariç hükümlülerin açmak istedikleri davaları vesayet makamı olan sulh hukuk mahkemesinin izni ile vasileri aracılığıyla açabileceği anlaşılmaktadır.
+Dosyanın incelenmesinden; kapalı görüşlerin kayıt altına alınması işleminin istemiyle bakılmakta olan davanın açıldığı, hükümlü olan davacıya bir yıldan uzun süreli mahkumiyeti nedeniyle vasi atanması ve bakılan davanın da sulh hukuk mahkemesinden izin alınarak vasi tarafından veya davacının vasisinin tayin edeceği vekil tarafından açılması gerektiği halde, bizzat kısıtlı davacı tarafından açıldığı, dilekçesinde davanın konusunun kapalı görüşlerin kayıt altına alınması işlemi olarak belirtildiği ancak iptali istenen işlemin (yönetmelik, genelge, karar v.s. olarak tarihi ve sayısıyla beraber belirtilmediğinden) net bir şekilde anlaşılır olarak ortaya konulmadığı, ayrıca, dava konusu işlemin öğrenme tarihine yönelik bir bilgi ve belgeye yer verilmediği, bu nedenle, süresi içerisinde dava açılıp açılmadığının tespit edilemediği, bu haliyle dava dilekçesinin, 2577 sayılı Kanun'un 3. maddesine uygun bulunmadığı sonucuna ulaşılmaktadır.
+Bu durumda, davaya devam edilebilmesi için öncelikle, davacının vasisi tarafından sulh hukuk mahkemesinden izin alınması gerekmektedir.
+Bu itibarla, davanın, yukarıda belirtilen eksikliklerin giderilmesi ve 4721 sayılı Kanun'da vasi tayinine ilişkin olarak öngörülen prosedürün yerine getirilmesi suretiyle 2577 sayılı Kanun'un 3. maddesine uygun olarak yenilenen, Danıştay Başkanlığı'na hitaben yazılmış açık ve anlaşılabilir, karşı taraf sayısından bir fazla olacak şekilde düzenlenen ıslak veya elektronik imzalı dilekçeyle açılması gerekmektedir.
+Açıklanan nedenlerle, 2577 sayılı Kanun'un 15/1-d maddesi uyarınca bu kararın tebliğ tarihinden itibaren 30 gün içerisinde 3. maddeye uygun şekilde yeniden düzenlenecek imzalı iki örnek dilekçe ile belirtilen eksiklikler giderilmek suretiyle adli yardım istemi kabul edildiğinden dolayı harç yatırılmaksızın dava açmakta serbest olmak üzere dava DİLEKÇESİNİN REDDİNE, aynı Kanun'un 15. maddesinin 5. fıkrası hükmüne göre yeniden verilen dilekçede de aynı yanlışlıklar yapıldığı takdirde davanın reddedileceğinin davacıya duyurulmasına, yenilenen dava dilekçesiyle dava açılmaması halinde, davacının adli yardım talebinin kabul edilmesi nedeniyle dava açıldığı esnada tahsil edilmeyen yargılama giderinin 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin 1. fıkrası uyarınca davacıdan tahsili için ilgili vergi dairesine müzekkere yazılmasına, dilekçenin ve eklerinin bir örneğinin davacıya iadesine, 06/08/2021 tarihinde oy birliğiyle kesin olarak karar verildi.
