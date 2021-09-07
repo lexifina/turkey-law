@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/17207 E. , 2021/10908 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 1632 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında Bismil Cumhuriyet Başsavcılığının 15/10/2015 tarih ve 2015/738 Esas, 2015/733 Karar sayılı iddianamesiyle "...şüpheli ...'ın Kasım 2011 er celp dönemine tabi olduğu halde, celp döneminin son gününe kadar sevk işlemini yaptırmamış ya da mazeretine ait belgeyi yurt dışı temsilcilikleri ile askerlik şubelerine süresi içerisinde ibraz etmeyerek bakaya kalma fiilini işlediği, şüphelinin üzerine atılı bulunan eylemle ilgili olarak hakkında kamu davası açmak için yeterli delil görüldüğü..." şeklindeki anlatımla 18/06/2015 tarihinde bakaya suçunu işlediği iddiasıyla kamu davası açıldığı, sanığa isnat edilen bakaya suçunun mütemadi bir suç olduğu, mütemadi suçlarda suçun başlama ve bitim tarihlerinin doğru bir biçimde belirlenerek maddi vakanın kesin olarak tespit edilmesinin önem arz ettiği, ancak sanık hakkında düzenlenen iddianamede atılı suçun hangi tarihler arasında işlendiği, temadinin ne şekilde sona erdiği hususlarının gösterilmediği anlaşılmakla, dosyanın Bismil Cumhuriyet Başsavcılığına gönderilerek davanın dayanağı olan 15/10/2015 tarihli iddianamenin içeriği itibarıyla sanığın hangi tarihler arasında bakaya kaldığı hususunun kesin ve net olarak açıklattırılması suretiyle davaya devam edilerek bir hüküm kurulması gerekirken yazılı şekilde hüküm kurulması,
+Kanuna aykırı ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 07/09/2021 tarihinde oy birliğiyle karar verildi.
