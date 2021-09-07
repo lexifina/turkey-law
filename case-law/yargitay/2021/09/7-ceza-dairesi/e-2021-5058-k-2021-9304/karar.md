@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2021/5058 E. , 2021/9304 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5015 sayılı Kanuna muhalefet
+HÜKÜM : CMK'nun 231/10. maddesi uyarınca açıklanması geri bırakılan hükmün ortadan kaldırılarak davanın düşmesine
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Katılan EPDK vekilinin temyiz isteminin incelenmesinde;
+Suç tarihi ve ele geçen eşyanın niteliğine göre, suçtan doğrudan zarar görmeyen EPDK'nun davaya katılma ve hükmü temyize yetkisi bulunmadığı gibi katılmasına karar verilmesi de hükmü temyiz yetkisi vermeyeceğinden, EPDK vekilinin vaki temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II-5271 sayılı CMK'nun 260. maddesi gereğince, katılan sıfatını alabilecek surette suçtan zarar gören Gümrük İdaresinin yokluğunda verilen kararı temyiz hakkı olduğu kabul edilerek anılan kurum vekilinin temyiz isteminin incelenmesinde;
+Sanık hakkında 5015 sayılı Yasaya muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 16/12/2008 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği, dava konusu kaçak akaryakıt sanık ... Sınır Kapısından geçtikten hemen sonra yapılan yol uygulamasında ele geçirildiğinden sanığın eyleminin 5607 sayılı Yasaya muhalefet suçunu oluşturduğu, bu suçtan doğrudan zarar görenin ise Gümrük İdaresi olduğu, bu nedenle hükmün açıklanmasının geri bırakılmasına ilişkin 16/12/2008 tarihli hükme yönelik Gümrük İdaresinin itiraz hakkının bulunduğu, ancak söz konusu karar anılan kuruma tebliğ edilmediği için henüz kesinleşmediği ve sanık hakkındaki denetim süresi başlamadığı halde, sanığın denetim süresi içinde yeni bir suç işlemediğinden bahisle açıklanması geri bırakılan hükmün ortadan kaldırılmasına karar verilerek yazılı şekilde hüküm tesisi mümkün değil ise de;
+Sanık hakkında 5237 sayılı TCK'nun 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının 12 yıl olduğu, suçun 18/11/2008 tarihinde işlendiği, suç tarihinden itibaren olağanüstü dava zamanaşımının temyiz inceleme tarihi itibarıyla tamamlanmış bulunduğu anlaşılmakla, katılan ... İdaresi vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi
+gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 5271 sayılı CMK'nun 223/8. maddeleri uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, ele geçirilen kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince MÜSADERESİNE, 07/09/2021 tarihinde oy birliğiyle karar verildi.
