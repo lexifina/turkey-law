@@ -1,0 +1,15 @@
+1. Hukuk Dairesi 2020/844 E. , 2021/3813 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+...
+
+Taraflar arasında görülen davada;
+Davacılar, 138 ada 9 parsel (eski 1888 parsel) sayılı taşınmazın mirasbırakanları ... tarafından turizm tesis alanı yapılmak ve satılmamak üzere davalı ... Belediyesine bedelsiz devredildiğini, ancak taşınmaza 2006 yılında Tosmur Belediye Başkanlığı hizmet binası yapılarak uzun süredir bağış amacına aykırı olarak kullanıldığını, bağışlama koşulunun yerine getirilmediğini, bu durumun kendileri tarafından kısa bir süre önce öğrenildiğini ileri sürerek davalı adına olan tapu kaydının iptali ile miras payları oranında adlarına tescilini istemişlerdir.
+Davalı ..., taşınmazın davacıların mirasbırakanı tarafından sadece turizm tesis alanı olarak kullanılmak üzere bağışlanmadığını, taşınmaza ait imar planında taşınmazın bulunduğu alanın turizm tesis alanı olarak gösterildiğini, taşınmazın halen Tosmur Belediye Başkanlığı hizmet binası olarak kullanıldığını, bağışlayanın mirasçılarının bağıştan rücu yetkilerinin olmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, turizm tesis alanı yapılmak üzere bağışlanan taşınmaz üzerine Tosmur Belediye hizmet binası yapılarak amacına aykırı kullanıldığı, davalının koşullu bağışın şartlarını yerine getirmediği ve hak düşürücü sürenin geçtiği savunmasını ispat edemediği gerekçesiyle davanın kabulüne dair verilen karar Dairece, “... bağıştan rücu, bağışlayandan, bağışlanana varması gerekli tek taraflı bir beyanı ile bağışlamanın geriye etkili olarak ortadan kaldırılmasıdır. Rücu hakkı, bir hukuki ilişkiye son veren yenilik doğurucu ve şahsa sıkı suretle bağlı haklardandır. 818 sayılı Borçlar Kanununun 246. maddesinin 2. fıkrasında gösterilen istisna dışında kural olarak mirasçılara geçmediği gibi, temlik de edilemez. Somut olayda mirasçı olan davacılar tarafından açılan bu davanın dinlenebilme olanağı yoktur. Hâl böyle olunca, davanın tümden reddine karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde karar verilmiş olması doğru değildir.” gerekçesiyle bozulmuş; Mahkemece, hükmüne uyulan bozma ilamı doğrultusunda davanın reddine karar verilmiştir.
+
+Karar, davacılar vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 07.09.2021 Salı günü saat 09.50 de daireye gelmeleri için taraf vekillerine tebligat yapıldığı halde gelmedikleri anlaşıldı, incelemenin dosya üzerinde yapılmasına, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra Tetkik Hakimi ... raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü:
+
+KARAR
+
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacıların yerinde bulunmayan temyiz itirazının reddi ile usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 4.90 TL bakiye onama harcının temyiz eden davacılardan alınmasına, 07/09/2021 tarihinde oybirliğiyle karar verildi.
