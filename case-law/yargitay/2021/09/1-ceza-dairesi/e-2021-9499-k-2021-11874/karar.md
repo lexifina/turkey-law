@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2021/9499 E. , 2021/11874 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Kasten yaralama, mala zarar verme
+HÜKÜMLER :1)Sanığın kasten yaralama suçundan, TCK'nin 86/2, 86/3-e, 62/1, 50/1, 52/2. maddeleri gereği 3.000 TL adli para cezası, mala zarar verme suçundan, TCK'nin 151/1, 62/1, 50/1, 52/2. maddeleri gereği 2.000 TL adli para cezası ile mahkumiyetlerine dair, Kars 1. Asliye Ceza Mahkemesinin 15/12/2016 tarih ve 2016/231 Esas, 2016/524 Karar sayılı kararı
+2)İstinaf başvurusunun esastan kabulü ile hükümlerin kaldırılmasına ve yeniden hükümler kurulmak suretiyle sanığın kasten yaralama suçundan, TCK'nin 86/2, 86/3-e, 62/1, 58. maddeleri gereği 5 ay hapis cezası, mala zarar verme suçundan TCK'nin 151/1, 62/1, 58. maddeleri gereği 3 ay 10 gün hapis cezası ile mahkumiyetlerine dair; Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesinin 16/06/2017 gün ve 2017/327 Esas ve 2017/940 Karar sayılı kararı
+Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesinin 16/06/2017 gün ve 2017/327 Esas ve 2017/940 Karar sayılı kararına yönelik sanığın temyiz dilekçesinde 5271 sayılı CMK'nin 294/2. maddesine göre hükümlerin hukuki yönüne ilişkin temyiz nedeni bildirilmediği anlaşıldığından; sanığın temyiz isteminin 5271 sayılı CMK’nin 298/1. maddesi gereğince REDDİNE,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik CMK’nin 304/1. maddesi uyarınca, ''Kars 1. Asliye Ceza Mahkemesine, kararın bir örneğinin ise Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesine'' gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.09.2021 gününde oy birliğiyle karar verildi.
