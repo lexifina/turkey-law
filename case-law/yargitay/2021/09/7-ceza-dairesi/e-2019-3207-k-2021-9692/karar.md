@@ -1,0 +1,20 @@
+7. Ceza Dairesi 2019/3207 E. , 2021/9692 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere, nakil aracının iadesi
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Nakil aracının iadesi kararına yönelik temyiz incelemesinde;
+Nakil aracının iadesine karar verilirken sonradan oluşturulan ek deponun da söktürülmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca, hükmün nakil aracının iadesine yönelik bendine ‘’masrafı malen sorumludan alınmak suretiyle araçta bulunan ek depo söktürülmek suretiyle’’ ifadesinin eklenmesi ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+II-Sanık hakkındaki mahkumiyet kararının incelenmesinde ise;
+1)Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2)Dairemizce de kabul gören Yargıtay Ceza Genel Kurulu'nun 08.04.2014 tarih ve 2013/7-591 Esas, 2014/171 Karar sayılı kararında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip, sanığın eylemlerini bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve hakkında TCK'nun 43. maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+İncelemeye konu bu dosyaya ilişkin suç tarihinin 06.07.2014, iddianame düzenleme tarihinin ise 03.12.2014 olduğu,
+UYAP'ta yapılan kontrolde;
+Dairemizin 2018/1198 Esas -2020/13311 Karar sayılı ilamıyla bozulmasına karar verilen Hatay 1. Asliye Ceza Mahkemesi’nin 2014/1708 E. sayılı dosyasında sanığa atılı eylem ile ilgili olarak suç tarihinin 04.07.2014, iddianame düzenleme tarihinin ise 05.08.2014 olduğu,
+Anılan dosyalarda sanığın eylemlerinin benzer mahiyette olduğu dikkate alınarak, anılan dosyaların incelenip, gerektiğinde birleştirilerek, sanığın bu eylemleri bir suç işleme kararı icrası kapsamında işleyip işlemediği ve hakkında TCK'nun 43. maddesi uyarınca zincirleme suç hükümlerinin uygulanıp uygulanamayacağı hususu tartışıldıktan sonra bir karar verilmesi gerektiğinin düşünülmemesi,
+3)Sanık hakkında takdiri indirim uygulama maddesinin 5237 sayılı TCK'nun 62/1 . maddesi yerine TCK'nun 62. maddesinin yazılması suretiyle CMK'nun 232/6. maddesine aykırı davranılması,
+4)24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 08/09/2021 tarihinde oy birliğiyle karar verildi.
