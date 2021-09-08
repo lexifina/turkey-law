@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/11218 E. , 2021/9427 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+07.06.2013 tarihinde Trabzon Cumhuriyet Başsavcılığının gecikmesinde sakınca bulunan hal kapsamındaki arama ve el koyma yazılı emrine istinaden ... plakalı araçta yapılan kontrol esnasında dışarıdan bakıldığında görünür vaziyette beyaz şeffaf çuvallar ile siyah poşetler içerisinde ağzı açık şekilde 364 karton kaçak sigara ve 7 lt votka ele geçirilmesi şeklinde gerçekleşen olayda; sanıklar ... ve ... aşamalardaki savunmalarında kaçak eşya ile ilgilerinin olmadığını belirterek suçlamaları kabul etmemiş ise de, olay- araç arama yakalama ve muhafaza altına alma tutanağına göre aracın sanık ...'in sevk ve idaresinde olduğu, hakkında hükmün açıklanmasının geri bırakılması kararı verilen sanık ...'nun da kolluk beyanında aracın ...'e ait olduğunu ve kendisinden ödünç aldığını söylediği ancak sanıklar ... ve ...'in savunmalarında sanık ...'nun araç ile gelerek kendilerini aldığı yönünde beyanları, sigaraların miktarı ve bulunduğu yer dikkate alındığında sanıkların aynı araç içerisinde görünür vaziyette bulunan sigaralardan haberdar olmamasınında mümkün olmaması birlikte değerlendirildiğinde, sanıkların mahkumiyetleri yerine suçtan kurtulmaya yönelik çelişkili beyanlarına itibar edilmek suretiyle beraatlerine karar verilmesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 08/09/2021 tarihinde oy birliğiyle karar verildi.
