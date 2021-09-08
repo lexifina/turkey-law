@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+13. HUKUK DAİRESİ
+DOSYA NO: 2021/1181
+KARAR NO: 2021/1124
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+İNCELENEN DOSYANIN
+MAHKEMESİ: İSTANBUL ANADOLU 7. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 03/02/2021
+NUMARASI: 2019/463 Esas - 2021/71 Karar
+DAVA: İtirazın İptali
+KARAR TARİHİ: 08/09/2021
+İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 03/02/2021 tarih ve 2019/463 Esas - 2021/71 Karar sayılı kararına karşı, davalı vekili tarafından ve katılma yolu ile de davacı vekili tarafından istinaf kanun yoluna başvurulduğu ve dosyanın Dairemize gönderilmiş olduğu anlaşılmakla dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ: İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 03/02/2021 tarih ve 2019/463 Esas 2021/71 Karar sayılı kararına karşı, davalı vekili tarafından ve katılma yolu ile de davacı vekili tarafından istinaf kanun yoluna başvurulduğu ve dosyanın istinaf incelemesi için Dairemize gönderildiği anlaşılmıştır. Davalı vekili tarafından, istinaf incelemesi aşamasında ilk derece mahkemesine sunulan ve dairemizce UYAP sistemi üzerinden alınan 27/07/2021 tarihli dilekçe ile, müvekkili tarafından dosya borcu ödendiğinden istinaf taleplerinden feragat ettikleri beyan edilmiştir. Davacı vekili tarafından, istinaf incelemesi aşamasında ilk derece mahkemesine sunulan ve ilk derece mahkemesi tarafından 05/08/2021 tarihli üst yazı ekinde dairemize iletilen 05/08/2021 tarihli dilekçe ile de, davalının istinaftan feragat ettiğini belirttiği dilekçesine istinaden işbu dilekçeleri ile istinaf taleplerinden feragat ettikleri beyan edilmiştir.Dosyanın incelenmesinde istinaf talebinden feragat eden davalı vekili Av. ...'ın dosyada bulunan; Kartal ... Noterliği'nce düzenlenen 18/08/2016 tarih ve ... yevmiye nolu vekaletnamesinde "davadan veya kanun yollarından feragat etmeye" yetkili olduğu görülmüştür. Dosyanın incelenmesinde istinaf talebinden feragat eden davacı vekili Av. ...'in dosyada bulunan; Kartal ... Noterliği'nce düzenlenen 04/03/2019 tarih ve ... yevmiye nolu vekaletnamesinde " davadan, istinaftan ve temyizden feragate " yetkili olduğu görülmüştür. 6100 sayılı HMK'nın 349/2. maddesine göre; istinaf başvurusu yapıldıktan sonra feragat edilirse, dosya Bölge Adliye Mahkemesi'ne gönderilmez ve kararı veren mahkemece başvurunun reddine karar verilir. Dosya, Bölge Adliye Mahkemesi'ne gönderilmiş ve henüz karara bağlanmamış ise başvuru feragat nedeniyle reddolunur. Bu durumda; davacı ve davalı vekilinin istinaf taleplerinden feragat beyanları göz önüne alınarak; tarafların istinaf başvurularının HMK'nın 349/2. maddesi uyarınca feragat nedeniyle ayrı ayrı reddine karar verilmiştir.
+HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının ve katılma yolu ile istinaf kanun yoluna başvuran davacının istinaf başvurusunun 349/2. maddesi gereğince FERAGAT NEDENİYLE REDDİNE, 2-Harçlar Kanunu gereğince davacı ve davalı tarafından yatırılan istinaf kanun yoluna başvurma harçlarının hazineye gelir kaydına, 3-Davacı ve davalı tarafından peşin olarak yatırılan istinaf karar harçlarının talep halinde kendilerine iadesine, 4-İstinaf yargılama giderlerinin istinaf talep edenler üzerinde bırakılmasına, 5-Artan gider avansı var ise talep halinde avansı yatıran tarafa iadesine, 6-Kararın ilk derece mahkemesi tarafından taraflara tebliğe gönderilmesine, Dosya üzerinde yapılan inceleme sonucunda HMK'nın 362/1-a. maddesi uyarınca kesin olmak üzere 08/09/2021 tarihinde oy birliği ile karar verildi.
