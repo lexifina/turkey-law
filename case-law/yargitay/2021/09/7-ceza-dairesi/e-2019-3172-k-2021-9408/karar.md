@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2019/3172 E. , 2021/9408 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık ...'in ve sanık ...'in aynı zamanda MERNİS adresi de olan bilinen en son adreslerine 7201 sayılı Tebligat Kanunu’nun 21/1. maddesine uygun tebligat çıkartılmadan doğrudan 7201 sayılı Tebligat Kanunu’nun 21/2. maddesine göre çıkartılan tebligatlar usulsüz olup, sanık ... müdafiinin ve sanık ...'in öğrenme üzerine temyizi süresinde kabul edilmiştir.
+5271 sayılı CMK’nun 260/1. maddesi gereğince katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan Gümrük İdaresi'nin hükmü temyize hakkı bulunduğu gözetilerek Gümrük İdaresi vekilinin, sanık ..., sanık ... müdafii, sanık ... müdafii ve sanık ...'ın temyizlerine göre yapılan incelemede;
+1. Sanıkların üzerine atılı 5607 sayılı Yasaya muhalefet suçundan doğrudan zarar gören Gümrük İdaresi'ne duruşma günü bildirilip davaya katılma olanağı tanınmadan yokluğunda yargılamaya devamla 5271 sayılı CMK'nun 234/1-b-l bendine muhalefet edilmesi,
+Kabule göre;
+Sanıklar hakkında suç tarihinde yürürlükte bulunan ve 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 89. maddesiyle değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan Yasanın 3/5. ve 3/10. madde ve fıkraları gereğince uygulama yapılması gerektiği gözetilmeden suç tarihinde yürürlükte bulunmayan 6455 sayılı Yasanın 3/18. maddesi gereğince yazılı şekilde hüküm tesisi,
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanıklar lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen Geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2. 24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+3. Suça konu eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince müsaderesi gerekirken yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin, sanık ..., sanık ... müdafii, sanık ... müdafii ve sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 09.09.2021 tarihinde oy birliğiyle karar verildi.
