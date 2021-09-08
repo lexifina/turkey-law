@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/21459 E. , 2021/9364 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, müsadere
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tutanağı ve dosya kapsamına göre, sanık ...'ın işlettiği "Kılıç Market" isimli iş yerinde kaçak akaryakıt bulunduğu ihbarı üzerine mahkemeden alınan arama kararına istinaden yapılan aramada iş yerinin bahçesinde bulunan 8 adet plastik bidon ve 2 adet metal varil içerisinde toplam 650 litre kaçak motorin ele geçirilmesi şeklinde gerçekleşen olayda; sanık ...'un aşamalarda suça konu akaryakıtı hakkında hükmün açıklanmasının geri bırakılmasına karar verilen sanık ...'nın kendisine olan borcuna karşılık teminat olarak aldığını, kaçak olduğunu bilmediğini ve üzerine atılı suçlamayı kabul etmediğini beyan etmesi, sanık ...'nın mahkemede alınan savunmasında ise borcuna karşılık 8 adet 60 litrelik bidon halinde akaryakıtı verdiğini, sanık ...'un da kabul ettiğini, 2 adet metal varildeki motorini ise kendisinin vermediğini belirtmesi karşısında, Dairemiz uygulamalarına göre ele geçen akaryakıtın miktar itibarıyla ticari mahiyette olduğu gözetilerek, sanık ...'un ticari amaçla kaçak akaryakıt bulundurduğunun kabulü ile mahkumiyetine karar verilmesi gerekirken, oluşa ve dosya kapsamına uymayan gerekçe ile yazılı şekilde beraatine hükmedilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısı ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 08/09/2021 tarihinde oy birliğiyle karar verildi.
