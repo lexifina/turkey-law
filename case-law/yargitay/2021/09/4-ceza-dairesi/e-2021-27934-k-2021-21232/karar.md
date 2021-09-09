@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2021/27934 E. , 2021/21232 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+KARAR
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1- Suç tarihi itibarıyla, TCK’nın 106/1. maddesinin ilk cümlesinde düzenlenen tehdit suçuyla birlikte işlenen hakaret suçu uzlaşma kapsamında olmadığından, uzlaşma işlemleri yapılmamış ise de, tehdit suçundan beraat kararı verilmesi ve CMK’nın 253/1. ve 254. maddeleri uyarınca, soruşturulması ve kovuşturulması şikayete bağlı hakaret suçunun uzlaşmaya tabi olması karşısında, anılan maddelerde öngörüldüğü biçimde yöntemine uygun olarak uzlaşma önerisinde bulunulması ve sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi,
+2- Hükmün açıklanmasının geri bırakılması kararının kesinleşmesinden sonra, denetim süresi içerisinde kasıtlı bir suç işlenmesi nedeniyle açıklanmasına karar verilecek yeni hükmün, Yargıtay incelemesine tabi olacak ve kesinleşmesi halinde infaza verilecek hüküm olacağı, bu nedenle kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eylemlerinin ve yüklenen suçların unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan, önceki karara yollama yapılmak suretiyle, Anayasa'nın 141. ve 5271 sayılı CMK'nın 34, 223 ve 230. maddelerine aykırı davranılması,
+3- CMK’nın 231/11. maddesinde yer alan düzenlemeye göre, mahkemece kendisine herhangi bir yükümlülük yüklenmeyen ve denetim süresi içerisinde kasıtlı suç işleyen sanık hakkında, önceki hükmün aynen açıklanması ile yetinilmesi gerekirken, yeniden değerlendirme sonucu, açıklanması geri bırakılan hükümdeki hapis cezasının adli para cezasına çevrilmesi,
+4- Seçimlik ceza öngören suçlarda hapis cezasının tercih edilmesi halinde bu cezanın ancak adli para cezası dışındaki diğer seçenek yaptırımlara çevrilebileceği gözetilmeyerek, TCK'nın 50/2. maddesine aykırı davranılması,
+Kanuna aykırı ve sanık ... müdafisinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak HÜKMÜN BOZULMASINA, yeniden hüküm kurulurken 1412 sayılı CMUK’nın 326/son maddesinin gözetilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 09/09/2021 tarihinde oy birliğiyle karar verildi.
