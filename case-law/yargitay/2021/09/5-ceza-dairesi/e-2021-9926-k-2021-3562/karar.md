@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/9926 E. , 2021/3562 K.
+
+"İçtihat Metni"KARAR
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... ve diğerleri hakkında yapılan yargılama sırasında; Ankara Batı 1. Ağır Ceza Mahkemesiyle Bodrum Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Ankara Batı 1. Ağır Ceza Mahkemesinin 2021/160 Esas sayılı davası ile Bodrum Ağır Ceza Mahkemesinin 2021/76 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Bodrum Ağır Ceza Mahkemesinin 04/06/2021 gün ve 2021/76 E. 2021/214 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Bodrum Ağır Ceza Mahkemesinin 2021/76 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 09/09/2021 tarihinde oy birliğiyle karar verildi.
