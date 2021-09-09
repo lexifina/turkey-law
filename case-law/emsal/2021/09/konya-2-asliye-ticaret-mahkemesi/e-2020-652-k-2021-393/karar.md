@@ -1,0 +1,33 @@
+T.C.
+KONYA TÜRK MİLLETİ ADINA
+. ASLİYE TİCARET MAHKEMESİ GEREKÇELİ KARAR
+ESAS NO : ...
+KARAR NO : ....
+HAKİM : ... ...
+KATİP : ... ...
+DAVACI : ... - ...
+VEKİLİ : Av. ...
+DAVALI : Hasımsız
+DAVA : Kıymetli Evrak İptali (Hisse Senedi İptali )
+DAVA TARİHİ : ...
+KARAR TARİHİ : ...
+KARAR YAZIM TARİHİ : ...
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Hisse Senedi İptali ) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı mahkememize vermiş olduğu dava dilekçesinde özetle; ...A.Ş.'nin nama yazılı, ...A.Ş.'nin ise hamiline yazılı hisse sahibi ortağı olduğunu, ...A.Ş. ne ait;
+4 tertip, 2-TL nominal değerli, ...hisse numaralı, nama yazılı, 80 hisse ile,
+4 tertip, 2-TL nominal değerli, ...hisse numaralı, nama yazılı, 80 hisse ile,
+4 tertip, 2-TL nominal değerli, ...hisse numaralı, nama yazılı, 200 hisse ile,
+...A.Ş.'ne ait;
+3 tertip, 6-TL nominal değerli, ...hisse numaralı, hamiline yazılı 20 hisseli senetlerin kaybolduğunu bu nedenle T.T.K 573 vd. maddeleri uyarınca kayıp hisse senetlerinin iptalini talep etmiştir.
+Dava; zayii nedeniyle hisse senedi iptali istemine ilişkindir.
+Mahkememizce yapılan yargılama ve değerlendirmede; 6102 Sayılı TTK 663. maddesi gereğince, Türkiye Ticaret Sicil gazetesinde hisse senetlerini fiilen elinde bulunduranların ilk ilan tarihinden itibaren 6 ay içinde mahkememize ibraz etmeleri, aksi halde hisse senetlerinin iptaline karar verileceği hususu üç kez ilan ettirilmiş ve ilk ilandan itibaren karar vermek için gerekli olan 6 aylık sürenin geçmesi mahkememizce beklenilmiş olup, senetlerle ilgili herhangi bir kimsenin müracaatı ve ibrazının olmadığı anlaşılmıştır.
+Tüm dosya kapsamına göre, samimi ve inandırıcı görülen davacının iddiası ile dava konusu hisse senetlerinin davacı hamilin elinde iken kaybolduğu yönünde mahkememizce tam bir vicdani kanaate varıldığından davanın kabulüne dair aşağıdaki hüküm kurulmuştur.
+HÜKÜM:Yukarıda açıklanan nedenlerle;
+1-Davacının davasının KABULÜ İLE,
+.... ne ait 4 tertip, 2-TL nominal değerli, ...hisse numaralı, nama yazılı, 80 hisse ile, 4 tertip, 2-TL nominal değerli, ...hisse numaralı, nama yazılı, 80 hisse ile, 4 tertip, 2-TL nominal değerli, ...hisse numaralı, nama yazılı, 200 hisse ile, ...A.Ş.'ne ait 3 tertip, 6-TL nominal değerli, ...hisse numaralı, hamiline yazılı 20 hisseli senetlerin ZAYİ OLDUĞUNUN TESPİTİ İLE BU HİSSE SENETLERİNİN İPTALİNE,
+2-)Alınması gereken 59,30-TL harçtan peşin alınan 54,40-TL harcın mahsubu ile bakiye 4,90-TL'nin davacıdan alınarak hazineye gelir kaydına,
+3-Bakiye gider avansının karar kesinleştiğinde davacıya iadesine,
+4-Davacının yapmış olduğu mahkeme masraflarının üzerinde bırakılmasına,
+Dair; davacı vekilinin yüzüne karşı, kararın tebliğinden itibaren iki haftalık yasal süre içerisinde Konya Bölge Adliye Mahkemesinde İstinaf yasa yolu açık olmak üzere yapılan yargılama sonunda karar verildi. 09/09/2021
+Katip ... Hakim ...
