@@ -1,0 +1,14 @@
+{
+  "court": "İzmir Bölge Adliye Mahkemesi 6. Hukuk Dairesi",
+  "chamber_as_listed": "İzmir Bölge Adliye Mahkemesi 6. Hukuk Dairesi",
+  "esas_no": "2021/2559",
+  "karar_no": "2021/1842",
+  "decision_date": "2021-09-10",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=680133900",
+  "source_id": "680133900",
+  "source_sha256": "43f3eaa9e33079d5781e88f6f17846cfb3db08a925c9eca7f302e4bd46ba0c58",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:680133900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
