@@ -1,0 +1,17 @@
+9. Hukuk Dairesi 2021/7237 E. , 2021/11572 K.
+
+"İçtihat Metni"BÖLGE ADLİYE
+MAHKEMESİ : ... 8. Hukuk Dairesi
+DAVA TÜRÜ : ALACAK
+
+İLK DERECE
+MAHKEMESİ : ... 40. İş Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraf vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Davalı temyizi yönünden;
+6100 sayılı Hukuk Muhakemeleri Kanunu geçici 3. madde 1. fıkrasına göre; “Bölge Adliye Mahkemelerinin, 26/9/2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2 nci maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur.” 2. fıkrasına göre; Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26/09/2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur. Yine geçici 1. madde 2. fıkrasına göre; “Bu Kanunun, senetle ispat, istinaf ve temyiz ile temyizde duruşma yapılmasına ilişkin parasal sınırlarla ilgili hükümleri Kanunun yürürlüğe girmesinden önceki tarihte açılmış olan dava ve işlerde uygulanmaz.”
+7036 sayılı İş Mahkemeleri Kanunu'nun 7. maddesinin 3.bendindeki “12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun kanun yollarına ilişkin hükümleri, iş mahkemelerince verilen kararlar hakkında da uygulanır.” hükmü gereği ve aynı maddenin 4. bendinde ki “Kanun yoluna başvuru süresi, ilamın taraflara tebliğinden itibaren işlemeye başlar” hükmü gereği, iş mahkemesinden verilen kararlar tebliğ tarihinden itibaren iki hafta içinde temyiz olunabilir. Bu süre içinde temyiz dilekçesinin hakime havale edildikten sonra temyiz defterine kaydının yaptırılması ve harcının yatırılması gerekir. Temyiz süresi içinde temyiz dilekçesi temyiz defterine kaydedilmiş, ancak harç yatırılmamış ise, harç ve temyiz giderlerinin yatırılması için ilgili tarafa Hukuk Usulü Muhakemeleri Kanunu’nun 434/3. Maddesi gereği 7 günlük kesin süre verilmesi gerekir. İki hafta içinde temyiz edilmeyen (HUMK.432/4), temyiz defterine kaydı yapılmayan (HUMK. 434/2) veya verilen kesin süre içinde temyiz harç ve gideri yatırılmayan (HUMK. 434/3) kararlar kesinleşmiş olur.
+... Bölge Adliye Mahkemesi 8. Hukuk Dairesi’nin 2021/756 esas, 2021/901 karar ve 13.04.2021 tarihli gerekçeli kararının davalı vekiline 26.04.2021 tarihinde tebliğ edildiği, yasal iki haftalık temyiz süresinin 27.04.2021 tarihinden itibaren işlemeye başladığı ve bu nedenle iki haftalık temyiz süresinin son gününün 10.05.2021 tarihi olduğu, ancak kararın bu tarihten de sonra 31.05.2021 tarihinde temyiz edildiği uyap kayıt tarihinden anlaşıldığından, davalının temyiz talebinin 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432/4.maddesi gereğince süre aşımı nedeniyle REDDİNE, peşin alınan temyiz harcının istek halinde ilgiliye iadesine,
+2-Davacı temyizi yönünden;
+Dosyadaki yazılara, kararın bozmaya uygun olmasına delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacının yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 13.09.2021 tarihinde oybirliğiyle karar verildi.
