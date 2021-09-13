@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2020/1636 E. , 2021/5668 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabülü ile 5.375,23 TL maddi, 7.000,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Bingöl Ağır Ceza Mahkemesinin 2014/101 Esas – 2015/12 Karar sayılı ceza dosyası kapsamında, davacının silahlı terör örgütüne üye olmak suçundan 14.02.2012-27.09.2012 tarihleri arasında 226 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda ceza verilmesine yer olmadığına dair hüküm kurulduğu, hükmün 25.03.2015 tarihinde kesinleştiği, davanın tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı Ceza Muhakemeleri Kanununa tabi olduğu;
+Davacının 100.000,00 TL maddi, 100.000,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 5.375,23 TL maddi, 7.000,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+5271 sayılı CMK'nın 142/1. maddesinde koruma tedbirleri nedeniyle tazminat istemlerinin her halde karar veya hükümlerin kesinleşme tarihini izleyen bir yıl içinde dava konusu edilebileceğinin belirtildiği, bu kapsamda tazminat talebinin dayanağı olan Bingöl Ağır Ceza Mahkemesinin 2014/101 Esas – 2015/12 Karar sayılı hükmün 25.03.2015 tarihinde kesinleştiği, tazminat davasının ise hükmün kesinleşme tarihini izleyen bir yıllık hak düşürücü süre geçtikten sonra 18.05.2016 tarihinde açıldığı gözetilerek süresinde açılmayan davanın reddine karar verilmesi gerekirken, yazılı şekilde kısmen kabulüne karar verilmesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 13.09.2021 tarihinde oybirliğiyle karar verildi.
