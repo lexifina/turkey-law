@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/9966 E. , 2021/3664 K.
+
+"İçtihat Metni"KARAR
+
+Nitelikli dolandıcılık suçundan sanıklar ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Bursa 13. Ağır Ceza Mahkemesi, Silifke Ağır Ceza Mahkemesi ve İstanbul 31. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 13. Ağır Ceza Mahkemesi ile İstanbul 31. Ağır Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen Silifke Ağır Ceza Mahkemesinin 03/03/2021 gün ve 2021/147 E. 2021/137 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, 5271 sayılı CMK'nin 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı, esasa ilişkin inceleme sırasında tutuklama koşullarının mahkemesince değerlendirilme imkanı mevcut olduğunun anlaşılmasına göre bu aşamada sanık müdafinin tahliye isteminin REDDİNE, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/09/2021 tarihinde oy birliğiyle karar verildi.
