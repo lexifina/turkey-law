@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/18601 E. , 2021/4537 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının yapılan yargılaması sonunda; Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince verilen kararın taraf vekillerince temyiz edilmesi üzerine dosya incelenerek gereği görüşüldü.
+
+Yargıtay (Kapatılan) 17. Hukuk Dairesinin 17/02/2021 tarih,...karar sayılı ilamı ile; incelenmesine gerek duyulan ve dosya içerisinde bulunmayan ...Asliye Hukuk Mahkemesinin 2016/857 esas, 2017/290 karar sayılı dava dosyasının aslının mahkemesinden ile davalı ... şirketi tarafından dava konusu 24/08/2016 tarihli kazaya ilişkin olarak açılan (başvuru belgesi, hasar dosyasının açılış tarihi, ödemeye ilişkin maluliyet raporları ve hesap raporları ile ödemenin kime hangi miktarda yapıldığını gösterir ayrıntılı ödeme dekontları, davacı tarafın imzaladığı ibranameler, ibra tarihlerinin içerisinde yer aldığı) hasar dosyası aslının davalı ... şirketinden istenilerek eksiksiz olarak eklendikten sonra gönderilmesi için dosyanın mahkemesine geri çevrilmesine karar verildiği; mahkemece gönderilmesi istenilen dava dosyası ve hasar dosyasının aslı Dairemize gönderilmediği gibi, geri çevirme kararında açıkça belirtilen hasar dosyası içerisinde yer alması gereken belgelerin tümünün de yer almadığı ve öncesinde dosyada bulunan ve sigorta şirketince sunulan bir kısım belge fotokopisinin Dairemize gönderildiği, bu şekilde geri çevirmenin gereğinin yapılmadığı anlaşılmaktadır.
+Şu durumda mahkemece, 17/02/2021 tarihli geri çevirme kararında da belirtildiği şekilde ...Asliye Hukuk Mahkemesinin 2016/857 esas sayılı dava dosyası ve hasar dosyası asıllarının getirtilerek eksiksiz olarak eklenmesinden sonra dosyanın temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine yeniden GERİ ÇEVRİLMESİNE 13/09/2021 tarihinde oy birliğiyle karar verildi.
