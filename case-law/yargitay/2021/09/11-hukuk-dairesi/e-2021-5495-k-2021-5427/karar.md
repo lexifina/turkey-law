@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/5495 E. , 2021/5427 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 11. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Gaziantep Bölge Adliye Mahkemesi 11. Hukuk Dairesi'nce verilen 27.12.2018 gün ve 2018/935 - 2018/1738 sayılı kararı bozan Daire'nin 15.10.2020 gün ve 2019/1168 - 2020/4173 sayılı kararı aleyhinde davacı vekili ve davalı ... Nak. Gıda Tar. Pet. San. ve Tic. Ltd. Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+6100 sayılı Hukuk Muhakemeleri Kanunu'nda, 1086 sayılı HUMK'dan farklı olarak kanun yolları arasında karar düzeltme müessesesine yer verilmemiş olup somut dava bakımından 6100 sayılı HMK'nın Geçici 3/2. maddesi uyarınca 1086 sayılı Kanun'un 5236 sayılı Kanun ile değiştirilen 440. maddesinin değişiklikten önceki hükmünün uygulanmasını gerektirir bir hal de söz konusu değildir. Bu itibarla, davacı vekili ve davalı ... Nak. Gıda Tar. Pet. San. ve Tic. Ltd. Şti. vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Açıklanan nedenlerle, davacı vekili ve davalı ... Nak. Gıda Tar. Pet. San. ve Tic. Ltd. Şti. vekilinin karar düzeltme dilekçelerinin REDDİNE, işlem yapılmak üzere dosyanın İlk Derece Mahkemesi'ne gönderilmesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, ödedikleri karar düzeltme harcının istekleri halinde karar düzeltme isteyenlere iadesine, 13.09.2021 tarihinde oybirliğiyle karar verildi.
