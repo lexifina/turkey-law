@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2021/2444 E. , 2021/13881 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında ... 2. Asliye Ceza Mahkemesinin 11.04.2011 tarihli ve 2010/214 E., 2011/113 K. sayılı ilamı ile suç eşyasının satın alınması veya kabul edilmesi suçundan mahkûmiyet hükmünün açıklanmasının geri bırakılmasına karar verildiği, bu kararın 25.05.2011 tarihinde kesinleştiği, sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle hükmün ... 2. Asliye Ceza Mahkemesinin 15.09.2015 tarihli ve 2015/418 E., 2015/324 K. sayılı ilamı ile açıklandığı, bu kararın Yargıtay (Kapatılan) 17. Ceza Dairesinin 13.01.2020 tarihli ve 2019/13482 E., 2020/428 K. sayılı ilamı ile bozulmasına karar verildiği, dosya aslının Yargıtay incelemesinde bulunduğu sırada sanığın denetim süresi içerisinde işlediği bir başka suç nedeniyle yapılan ihbar üzerine bu kez ... 2. Asliye Ceza Mahkemesinin 11.04.2011 tarihli ve 2010/214 E., 2011/113 K. sayılı hükmün açıklanmasının geri bırakılması kararının ... 2. Asliye Ceza Mahkemesinin 2016/43 Esasına kaydedilerek, 12.04.2016 tarihli ve 2016/43 E., 2016/307 K. sayılı ilamı ile açıklanması geri bırakılan kararın ikinci kez açıklanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle istem gibi BOZULMASINA, 13.09.2021 gününde oy birliğiyle karar verildi.
