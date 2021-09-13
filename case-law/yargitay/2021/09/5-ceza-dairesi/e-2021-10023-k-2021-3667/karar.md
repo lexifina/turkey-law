@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/10023 E. , 2021/3667 K.
+
+"İçtihat Metni"KARAR
+
+Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 15. Ağır Ceza Mahkemesi, İstanbul 29. Ağır Ceza Mahkemesi ve Hatay 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hatay 3. Ağır Ceza Mahkemesiyle İzmir 15. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 29. Ağır Ceza Mahkemesinin 21/05/2021 tarihli ve 2021/212 E. 2021/213 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı, esasa ilişkin inceleme sırasında tutuklama koşullarının mahkemesince değerlendirilme imkanı mevcut olduğunun anlaşılmasına göre bu aşamada sanık müdafinin tahliye isteminin REDDİNE, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/09/2021 tarihinde oy birliğiyle karar verildi.
