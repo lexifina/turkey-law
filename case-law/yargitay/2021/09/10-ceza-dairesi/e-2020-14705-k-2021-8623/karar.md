@@ -1,0 +1,22 @@
+10. Ceza Dairesi 2020/14705 E. , 2021/8623 K.
+
+"İçtihat Metni"Mahkeme : ... Bölge Adliye Mahkemesi 12. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : a) Mahkûmiyet; ... 1. Ağır Ceza Mahkemesi’nin
+26.11.2019 -2019/... esas ve 2019/... sayılı kararı
+b) Eleştiri suretiyle düzeltilerek istinaf başvurusunun esastan
+reddi; ... Bölge Adliye Mahkemesi 12. Ceza Dairesi’nin
+20.02.2020 – 2020/... esas ve 2020/... sayılı kararı
+
+Bölge Adliye Mahkemesi’nce verilen hüküm sanık ... ve müdafii, sanık ... ve müdafii ile sanık ... müdafii tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Dosya kapsamına göre; temyiz incelemesinin duruşmalı olarak yapılmasını gerektiren bir sebep bulunmadığından, sanıklar müdafilerinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteklerinin, 696 sayılı KHK’nın 100. maddesi ve 7079 sayılı Kanunun 94. maddesiyle değişik 5271 sayılı CMK'nın 299. maddesi uyarınca takdiren reddine karar verilerek, duruşmasız inceleme yapılmıştır. CMK’nın 288 ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanık ... ve müdafii, sanık ... ve müdafii ile sanık ... müdafiinin dilekçelerinde belirttikleri temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+1)Sanıklara verilen adli para cezasının taksitlendirilmesi sırasında TCK’nın 52/4 maddesi gereğince 1 er aylık eşit aralıklarla 24 eşit takside bağlanmasına, taksitlerden birinin zamanında ödenmemesi halinde kalan miktarın bir defada sanıklardan tahsiline karar verildikten sonra “ödenmeyen adli para cezasının hapse çevrileceğinin” belirtilmesi gerektiği gözetilmeden kararda “ adli para cezasının ödenmemesi halinde 6545 sayılı kanunun 81. Maddesi ile değişik 5275 sayılı yasanın 106/3 maddesinin uygulanacağının TCK’nun 52/4 maddesi gereği sanığa ihtarına” karar verilerek TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+2)TCK'nın 53. maddesinin uygulanması ile ilgili olarak hükümden sonra 15/04/2020 tarihinde yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile yapılan değişiklikler nedeniyle sanıkların durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ve müdafii, sanık ... ve müdafii ile sanık ... müdafii temyiz istemleri bu nedenlerle yerinde olduğundan, CMK'nın 302. maddesi gereğince hükümlerin BOZULMASINA, ancak bu aykırılıkların yeniden duruşma yapılmaksızın aynı Kanunun 303. maddesi gereğince düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesi hükmünün;
+1)Sanıklara verilen adli para cezasının taksitlendirilmesine ilişkin paragrafın hüküm fıkrasından çıkarılarak yerine “TCK’nın 52/4.maddesi uyarınca sanıklara verilen adli para cezasının birer aylık eşit aralıklarla 24 eşit taksitte ödenmesine, taksitlerden birinin zamanında ödenmemesi halinde tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına ” ibaresinin yazılması,
+2) TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesi'nin 08/10/2015 tarihli iptal kararından ve 7242 sayılı Kanun'un 10. maddesinde yapılan değişiklikten sonra oluşan durumuna göre, sanıklar hakkında, TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması,
+Suretiyle CMK'nın 303. maddesi uyarınca DÜZELTİLEREK ESASTAN REDDİNE,
+Hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanıklar hakkındaki tahliye taleplerinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın ... 1. Ağır Ceza Mahkemesine, kararın bir örneğinin ... Bölge Adliye Mahkemesi 12. Ceza Dairesine gönderilmesine, 13/09/2021 tarihinde oy birliği ile karar verildi.
