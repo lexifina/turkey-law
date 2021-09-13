@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/9937 E. , 2021/3649 K.
+
+"İçtihat Metni"KARAR
+
+Silahlı terör örgütüne üye olma suçundan sanık ... ve ... hakkında yapılan yargılama sırasında; Aydın 3. Ağır Ceza Mahkemesiyle Mardin 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçu yönünden hukuki ve fiili irtibat bulunmadığı, suç tarihleri ve olaylar farklı olduğu gibi her iki dosyada mevcut delillerin onaylı örneklerinin getirilmesi olanağı nazara alındığında, davaların birlikte yürütülmesinde yarar görülmediğinden, Aydın 3. Ağır Ceza Mahkemesinin 2019/440 Esas sayılı davası ile Mardin 2. Ağır Ceza Mahkemesinin 2020/200 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Mardin 2. Ağır Ceza Mahkemesinin 2020/200 E. 2021/170 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/09/2021 tarihinde oy birliğiyle karar verildi.
