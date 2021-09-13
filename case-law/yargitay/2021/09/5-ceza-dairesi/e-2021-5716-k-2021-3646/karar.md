@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/5716 E. , 2021/3646 K.
+
+"İçtihat Metni"KARAR
+
+Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Kocaeli 5. Ağır Ceza Mahkemesiyle İstanbul 20. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 20. Ağır Ceza Mahkemesinin 31/03/2021 gün ve 2021/158 E. 2021/186 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, 5271 sayılı CMK'nin 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı, esasa ilişkin inceleme sırasında tutuklama koşullarının mahkemesince değerlendirilme imkanı mevcut olduğunun anlaşılmasına göre bu aşamada sanık ...'in tahliye isteminin REDDİNE, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/09/2021 tarihinde oy birliğiyle karar verildi.
