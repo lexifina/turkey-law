@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2021/9871 E. , 2021/8781 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesi
+DAVA TÜRÜ : Kadastro
+
+Kadastro sırasında Karaman İli Sarıveliller İlçesi Ulucami Mahallesi çalışma alanında bulunan 496 ada 1 ve 2 parsel sayılı 3.948.496,12 ve 24.624.352,37 m2 yüzölçümündeki taşınmazlar mera niteliği ile sınırlandırılmış ve 1 parsel sayılı taşınmazın beyanlar hanesine Gazipaşa / Küçüklü Köyü’nün intifa (yararlanma) hakkının bulunduğu yazılmıştır. Davacı ... ve arkadaşları ile diğer bir kısım davacılar miras yoluyla gelen hakka, kazandırıcı zamanaşımı zilyetliğine ve vergi kayıtlarına; davacı ... ...'ya ayrıca tapu kayıtlarına dayanarak taşınmazların belirli bölümlerinin adlarına tescili istemiyle ayrı ayrı dava açmışlardır. Ermenek Kadastro Mahkemesince dava dosyalarının birleştirilmesi suretiyle yapılan yargılama sonunda; açılan davaların ayrı ayrı reddine, çekişmeli taşınmazların tespit gibi mera vasfıyla sınırlandırılmasına ve özel siciline yazılmasına karar verilmiştir. Davacıların istinaf talebi üzerine Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesince istinaf başvurusunun HMK’nin 353/(1)-b.1 maddesi gereğince esastan reddine karar verilmiş, iş bu hüküm davacılardan ... vekili ile ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+K A R A R
+
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere ve hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 31,40 TL peşin harcın onama harcına mahsubu ile kalan 27,90 TL'nin temyiz edenlerden ayrı ayrı alınmasına, 13.09.2021 tarihinde oy birliğiyle karar verildi.
