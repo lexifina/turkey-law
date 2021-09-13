@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/873 E. , 2021/3592 K.
+
+"İçtihat Metni"KARAR
+
+İdari para cezasına itiraz üzerine yapılan yargılama sırasında; Kayseri 2. İdare Mahkemesiyle Yahyalı Sulh Ceza Hakimliği arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+2247 sayılı Uyuşmazlık Mahkemesinin Kuruluş ve İşleyişi Hakkında Kanunun 14/1. maddesi gereğince iki farklı yargı mercii arasında oluşan olumsuz görev uyuşmazlığının çözüm yerinin Uyuşmazlık Mahkemesi olduğu, Kayseri 2. İdare Mahkemesi tarafından uyuşmazlık hakkında 26/10/2017 gün ve 2017/633 E. 2017/1313 K. sayılı ilamı ile davanın görev yönünden reddine karar verildiği, Yahyalı Sulh Ceza Hakimliği tarafından ise 08/11/2017 gün ve 2018/8 D. İş sayılı ilamı ile talebin görev yönünden reddine karar verildiği, bunun üzerine yargı yolunun belirlenmesi için dosyanın Uyuşmazlık Mahkemesine gönderilmesi gerekirken Dairemize gönderildiği anlaşıldığından, incelenmeyen dosyanın Uyuşmazlık Mahkemesine gönderilmesinin temini bakımından Yargıtay C.Başsavcılığına TEVDİNE 13/09/2021 tarihinde oy birliğiyle karar verildi.
