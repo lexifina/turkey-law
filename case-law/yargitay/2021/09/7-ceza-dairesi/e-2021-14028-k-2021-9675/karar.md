@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2021/14028 E. , 2021/9675 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 2.Fikrî ve Sınaî Haklar Ceza Mahkemesi
+
+SUÇ : 5846 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, düşme
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Şikayetçiler ... ve ... meslek birlikleri tarafından verilen temyiz dilekçesinin içeriğinin, şikayetçi ... meslek birliği yönünden verilen düşme kararına yönelik olduğu gözetilerek yapılan incelemede;
+5846 sayılı Kanun'un, 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanun ile değişik soruşturma ve kovuşturma usulünü düzenleyen 75. maddesindeki; "...71 ve 72. maddelerde sayılan suçlardan dolayı soruşturma ve kovuşturma yapılması şikayete bağlıdır. Yapılan şikayetin geçerli kabul edilebilmesi için hak sahiplerinin veya üyesi oldukları meslek birliklerinin haklarını kanıtlayan belge ve sair delilleri Cumhuriyet Başsavcılığına vermeleri gerekir. Bu belge ve sair delillerin şikayet süresi içinde Cumhuriyet Başsavcılığına verilmemesi halinde kovuşturmaya yer olmadığı kararı verilir...” şeklindeki düzenlemeye göre, temyiz eden meslek birliklerinin şikayet ve katılma dilekçelerine ekledikleri belge ve delillerin incelenmesi sonucunda;
+Şikayetçi ... Meslek Birliğinin yabancı meslek birliği ... ile "karşılıklı temsil sözleşmesi" ve ... Taksim Edisyon A.Ş. ile "üyelik ve temsil sözleşmesi" imzaladığı ancak suça konu eserlerin hak sahibi olan gerçek veya tüzel kişilerin şikayet ve temsil haklarını, adı geçen birliğe ve anılan şirkete devrettiklerine dair hukuken geçerli ve yeterli belgelerin kanuni süresi içinde dosyaya sunulmadığı, şikayetçi ... meslek birliğinin ise şikayetçi ... meslek birliği yönünden verilen düşme kararını temyize hak ve yetkisi bulunmadığı anlaşıldığından, davaya katılma ve hükmü temyize yetkisi bulunmayan şikayetçiler ... ve ... vekilinin vaki temyiz inceleme isteğinin 5320 sayılı Kanun'un 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE, 13.09.2021 tarihinde oy birliğiyle karar verildi.
