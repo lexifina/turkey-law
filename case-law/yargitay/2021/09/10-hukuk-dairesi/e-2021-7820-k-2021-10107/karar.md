@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2021/7820 E. , 2021/10107 K.
+
+"İçtihat Metni"Bölge Adliye Mahkemesi : İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+İlk Derece Mahkemesi : Manisa 3. İş Mahkemesi
+
+Dava, emekli (yaşlılık) aylığının kesilmesi ve yersiz ödendiği ileri sürülen aylıklar yönünden borç tahakkuku yönündeki Kurum işleminin iptali ile aylığın yeniden bağlanması gerektiğinin tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, davanın kabulüne dair verilen karara karşı, davalı Kurum vekili tarafından istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince davalı vekilinin istinaf başvurusunun kabulüne, kararın ortadan kaldırılmasına, davanın kabulüne karar verilmiştir.
+Bölge Adliye Mahkemesi kararının davalı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Eldeki davada, davacının, varsa aile hekimi olarak Sağlık Bakanlığı ile aile hekimliğine dair yapılmış sözleşmenin onaylı örneği temin edilmek üzere dosyanın mahalline geri çevrilmesine karar verilmişse de, Sağlık Bakanlığına yazılan müzekkereye İzmir Valiliği İl Sağlık Müdürlüğü tarafından verilen cevapta, Bakanlık personeli olmadığından, ilgili kişi hakkında herhangi bir bilgi belge bulunmadığı, aile hekimi ile kişi arasında imzalanan sözleşme örneğinin ilgili Aile Hekimliğinden temin edileceği, bildirilmiştir.
+Davacının hizmet cetvelinde bildirimi bulunan 1004119.29.01, 1090222.34.08, 1265762.34.14 numaralı işyerleri tespit edilip, bu işyerlerine müzekkere yazılarak, davacının hangi statüde ve ne şekilde, nerede, hangi görevle istihdam edildiği sorularak, görev tanımı, çalıştığı yer ve çalışma şeklini gösterir tüm kayıt, sözleşme ve protokollerin ayrı ayrı celbiyle, anılan belgelerin mevcut dava dosyası içerisine eklendikten sonra gönderilmek üzere, dosyanın mahaline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 13/09/2021 gününde oybirliğiyle karar verildi.
