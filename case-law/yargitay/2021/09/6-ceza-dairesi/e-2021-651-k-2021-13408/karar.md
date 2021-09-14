@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2021/651 E. , 2021/13408 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Tutanaklar ve tüm dosya kapsamından, sanık ... ve değerlendirme dışı ...’in suça konu kabloları nereden aldıkları sorulduğunda samimi bir şekilde yer gösterdikleri ve soruşturma aşamasında mağdura iadeyi sağladıklarının anlaşılması karşısında; sanık hakkında koşulları oluştuğu halde TCK'nın 168/1. maddesinin uygulanmaması,
+2-Her ne kadar, sanık ... hakkında daha önce hükmün açıklanmasının geri bırakılmasına karar verildiği gerekçesine dayanılarak hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmiş ise de, yargılama konusu olayda suç tarihinin 12/06/2012 olması karşısında sanık hakkında lehe olan kanunun uygulanması gerektiği ve buna göre 5271 sayılı Ceza Muhakemesi Kanunu’nun 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile değişik 231/8. maddesinde yer alan "Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez." şeklindeki düzenlemenin uygulanamayacağı, yeniden suç işlemeyeceği konusunda olumlu kanaat edinilerek cezası ertelenen sanığın suç tarihi itibariyle daha önce kasıtlı bir suçtan mahkumiyetinin bulunmaması, hükmün açıklanmasının geri bırakılmasını kabul etmesi ve suç nedeni ile oluşmuş bir zarar da bulunmaması karşısında, erteleme müessesesinden daha lehe olduğunda kuşku bulunmayan hükmün açıklanmasının geri bırakılması müessesesinin koşulları oluştuğu halde yalnızca "sanığın daha önce hakkında verilen hükmün açıklanmasının geri bırakılması kararı bulunması" gerekçesine dayanılarak hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 5320 sayılı Kanun'un 8/1. maddesi aracılığı ile 1412 sayılı CMUK'un 325. maddesi uyarınca bozmanın, hükmün açıklanmasının geri bırakılması kararı verilen sanık ...’e SİRAYETİNE, 14.09.2021 tarihinde oy birliği ile karar verildi.
