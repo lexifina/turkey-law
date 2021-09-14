@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/8442 E. , 2021/6374 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, resmi belgenin düzenlenmesinde yalan beyan
+
+Sanık hakkında her ne kadar "resmi belgede sahtecilik" ve "resmi belgenin düzenlenmesinde yalan beyan" suçlarından kamu davası açılmış ise de; başka bir suçtan hakkında soruşturma yürütülen sanığın, soruşturma işlemleri sırasında suçtan zarar gören ... adına düzenlenmiş sahte sürücü belgesini kullanması şeklindeki eyleminin "resmi belgede sahtecilik" ve "başkalarına ait kimlik veya kimlik bilgilerinin kullanılması" suçlarını oluşturduğu, bu suçtan dolayı kovuşturmanın her aşamasında müdahale yoluyla kamu davasına katılma hakkı bulunan ve suçtan zarar gören ... ... ...'e iddianame ve duruşma tarihi tebliğ edilmeden yargılama yapılıp hüküm kurulduğu, gerekçeli kararın da tebliğ edilmediği anlaşıldığından; gerekçeli kararın mahkeme tarafından usulüne uygun biçimde suçtan zarar gören Mehmet Sıdık Gündüz'e tebliği ile buna dair belge verilmesi halinde temyiz dilekçesi eklenip, ek tebliğname düzenlenmesinden sonra iadesinin temini için dava dosyasının Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.09.2021 tarihinde oy birliği ile karar verildi.
