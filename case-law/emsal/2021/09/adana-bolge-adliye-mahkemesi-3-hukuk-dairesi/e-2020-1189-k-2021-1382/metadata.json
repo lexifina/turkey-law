@@ -1,0 +1,14 @@
+{
+  "court": "Adana Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "chamber_as_listed": "Adana Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "esas_no": "2020/1189",
+  "karar_no": "2021/1382",
+  "decision_date": "2021-09-14",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=677866800",
+  "source_id": "677866800",
+  "source_sha256": "6d143a24d06e28b2fbc121a64cca6e0ca9780a3321629e1bc214d4279ac4a3b9",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:677866800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
