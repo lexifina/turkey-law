@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2020/13518 E. , 2021/14093 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, İş Yeri Dokunulmazlığını İhlal, Mala Zarar Verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+7201 sayılı Tebligat Kanunu'nun 10/2. maddesinin, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun’un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, Tebligat Kanunu'nun 21/2. maddesine göre bu adrese yapılması gerekirken, sanık ...’nın yokluğunda verilen 23/03/2015 tarihli kararın doğrudan MERNİS adresi ile aynı olan bilinen en son adresine Tebligat Kanun'un 21/2. maddesine göre yapılan tebliğ işleminin geçersiz olduğunun anlaşılması karşısında, öğrenme üzerine sunulan sanık ...’ın 29/05/2015 tarihli temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede,
+İddianame içeriğine göre sanık ... hakkında da iş yeri dokunulmazlığını ihlal ve mala zarar verme suçlarından kamu davası açıldığı halde bu suçlardan dolayı karar verilmemiş ise de zamanaşımı süresi içerisinde karar verilmesi ve 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin
+
+iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA, 14.09.2021 gününde oybirliğiyle karar verildi.
