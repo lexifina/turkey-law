@@ -1,0 +1,41 @@
+T.C.
+İSTANBUL
+3. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2019/358
+KARAR NO : 2021/492
+
+DAVA : İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 12/06/2019
+KARAR TARİHİ : 14/09/2021
+
+Mahkememizde görülmekte olan İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ :
+Davacı vekili dava dilekçesinde özetle; müvekkil şirketin LPG sektörünün muteber bir üyesi olduğunu, davalı ... Ltd. Şti. ile aralarında LPG temin ve teslimine ilişkin sözleşme akdedildiğini, zamanla davalının ödemelerde geciktiğini, davacının birçok kere ihtar ettiğini, muaccel borcunu ödemekten imtina ettiğini, 2.218,25TL alacağın tahsili amacıyla aleyhine ... 4.İcra Müdürlüğü'nün ...E.sayılı dosyasında ilamsız icra takibine başlanıldığını, borçlunun ... 4.İcra Müdürlüğü'nün ...E.sayılı icra dosyasına vaki itirazlarının iptalini, takip tarihi itibariyle 2.218,25TL alacak için takibin devamını, borçlu aleyhine %20'den aşağı olmamak kaydı ile icra inkar tazminatına hükmedilmesini, yargılama harç ve masrafları ile vekalet ücretinin karşı tarafa yükletilmesini talep ve dava etmiştir.
+Davalı vekiline usulüne uygun tebligat yapılmasına rağmen, davaya cevap dilekçesi sunmamıştır.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava, cari hesaba dayalı icra takibine vaki itirazın iptali, takibin devamı ve icra inkar tazminatı taleplerine ilişkindir.
+Mahkememizce ... 4.İcra Dairesinin ...Takip sayılı dosyası getirtilmiş olup incelenmesinde; alacaklısı ... A.Ş tarafından, borçlu ... aleyhine 2.218,25TL asıl alacağın icra takip tarihinden itibaren asıl alacağa yıllık %19,50 oranında avans faizi işletilmek kaydı ile tahsili talebi ile ilamsız icra takibi başlatıldığı, yasal süresinde borçlu vekilinin borca ve fer'ilerine itiraz ettiği, itiraz sonucunda icra takibinin durduğu, iş bu itirazın iptali davasının mahkememize İİK 67. Maddesi uyarınca 1 yıllık yasal süresi içerisinde açılmış olduğu anlaşılmıştır.
+Tarafların ticari defterleri ile dosya kapsamı üzerinde inceleme yapılarak rapor tanzim edilmek üzere dosya mali müşavir bilirkişiye tevdi edilmiştir. Belirlenen inceleme günü davalı tarafa usulüne uygun olarak tebliğ edilmiş ve verilen kesin süre içerisinde ticari defterlerin sunulmaması halinde ibrazdan kaçınmış sayılacağı ve dosya kapsamına göre karar verileceği ihtar edilmiş, davalı taraf inceleme gününde ticari defterlerini ibraz etmemiştir. Bilirkişi davacı tarafın ticari defterleri ile dosya kapsamı üzerinde yaptığı inceleme neticesinde sunduğu raporunda özetle; Davacının incelemeye sunulan ticari defterlerinin usulüne uygun olarak tutulmuş olduğunu, davacı ...Ş.'nin ticari defter kayıtlarında davalı ...Tic. Ltd. Şti. 2.218,25TL'lik ödenmemiş faturalı cari hesap alacağı tespit edildiği ve 2.218,25TL alacaklı olduğunu tespit ve beyan etmiştir. Rapor taraflara tebliğ edilmiş, Mahkememizce denetime açık ve hüküm kurmaya elverişli görülmüştür.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 222. maddesi uyarınca Mahkeme, ticari davalarda tarafların ticari defterlerinin ibrazına kendiliğinden veya taraflardan birinin talebi üzerine karar verebilir. Ticari defterlerin, ticari davalarda delil olarak kabul edilebilmesi için, kanuna göre eksiksiz ve usulüne uygun olarak tutulmuş, açılış ve kapanış onayları yaptırılmış ve defter kayıtlarının birbirini doğrulamış olması şarttır. Bu şartlara uygun olarak tutulan ticari defter kayıtlarının sahibi ve halefleri lehine delil olarak kabul edilebilmesi için, diğer tarafın aynı şartlara uygun olarak tutulmuş ticari defterlerindeki kayıtların bunlara aykırı olmaması ve defter kayıtlarının aksinin senet veya diğer kesin delillerle ispatlanmamış olması gerekir. Kanunun 219. maddesi uyarınca taraflar, kendilerinin veya karşı tarafın delil olarak dayandıkları ve ellerinde bulunan tüm belgeleri mahkemeye ibraz etmek zorundadırlar.
+İbrazı istenen belgenin, ileri sürülen hususun ispatı için zorunlu ve bu isteğin kanuna uygun olduğuna mahkemece kanaat getirildiği ve karşı taraf da bu belgenin elinde olduğunu ikrar ettiği veya ileri sürülen talep üzerine sükut ettiği yahut belgenin var olduğu resmi bir kayıtla anlaşıldığı veya başka bir belgede ikrar olunduğu takdirde, mahkeme bu belgenin ibrazı için kesin bir süre verir (HMK 220/1). Belgeyi ibraz etmesine karar verilen taraf, kendisine verilen sürede belgeyi ibraz etmez ve aynı sürede, delilleriyle birlikte ibraz etmemesi hakkında kabul edilebilir bir mazeret göstermez ya da belgenin elinde bulunduğunu inkar eder ve teklif edilen yemini kabul veya icra etmezse, mahkeme duruma göre belgenin içeriği konusunda diğer tarafın beyanını kabul edebilir (HMK 220/3).
+Ticari davalarda, ticari defterler ile sözleşme ilişkisinin veya alacak miktarının ispatı mümkündür. Ticari defterler kesin delillerdendir ancak sahibi ve halefleri lehine delil olarak kabul edilebilmesi için, diğer tarafın aynı şartlara uygun olarak tutulmuş ticari defterlerindeki kayıtların bunlara aykırı olmaması gerekir. Bir taraf kendi defterlerine delil olarak dayanmış ise karşı tarafın ticari defterlerine dayanılmamış olsa da karşı taraf defterlerinin incelenmesi zorunludur. Çünkü tarafın ticari defterleri mezkur kanunda belirtildiği üzere karşı tarafın ticari defterleri ile uyumlu olduğu takdirde lehine delil olabilecektir. Karşı taraf defterleri incelenmediği takdirde dayanan tarafın kendi defterindeki kayıtların lehe delil olması mümkün değildir. Karşı taraf ticari defterlerini sunmadığı takdirde bu davranışı ile kendi ticari defterlerinin davacı defterleri ile uyumlu olup olmadığının incelenmesine engel olduğundan, engel olduğu sonucun varlığını kabul etmiş sayılmalıdır. Tacir olup ticari defter tutmak zorunda olan taraf, ticari defterleri bulunmadığını ileri süremeyeceğinden verilen kesin süreye rağmen ibraz etmediği takdirde, belgenin elinde olmadığına dair yemin etmesine gerek olmaksızın HMK'nın 220/3. maddesi gereğince sunmaktan kaçındığı belgelerdeki (ticari defterlerindeki) kayıtların, karşı taraf defterindeki kayıtlara uygunluğunun kabul edilmesi gerekir. Bu açıklamalar doğrultusunda, davalı taraf usulüne uygun ihtarata rağmen ticari defterlerini sunmadığından Mahkememizce davacının usulüne uygun olarak tutulmuş ticari defterlerindeki kayıtlara itibar edilerek, aralarındaki ticari alışveriş nedeniyle takip tarihi itibariyle davalıdan 2.218,25TL alacaklı olduğu anlaşıldığından davanın kabulüne, itirazın iptali ile takipte talep edilen faiz türü de tarafların tacir olmaları sebebiyle avans faizi olacağından takibin aynı şartlarla devamına, itiraz haksız ve alacak likit olduğundan davacı lehine hüküm altına alınan alacağın %20'si oranında icra inkar tazminatına hükmedilmiş ve aşağıdaki şekilde hüküm tesis edilmiştir
+Her ne kadar Mahkememizce verilen karara karşı sehven İstinaf yasa yoluna başvuru yolu açılmışsa da dava değeri itibariyle Mahkememiz kararı kesin karar niteliğindedir.
+HÜKÜM : Ayrıntısı ve gerekçesi yukarıda açıklandığı üzere;
+Davanın KABULÜNE,
+1-Davacının ... 4. İcra Müdürlüğü’nün ... E. Sayılı dosyasına itirazının iptali ile takibin 2.218,25 TL üzerinden takip tarihinden itibaren işleyecek avans faizi ile devamına,
+2-Hüküm altına alınan alacağın %20'ı üzerinden hesaplanan 443,65 TL icra inkar tazminatının davalıdan tahsili ile davacıya verilmesine
+3-Karar ve ilam harcı 151,52 TL'den peşin alınan 44,40 TL harcın mahsubu ile kalan 107,12 TL'nin davalıdan alınarak Hazineye gelir kaydedilmesine,
+4-Davacı tarafından yapılan 116,90 TL posta ve tebligat masrafı, 700,00 TL bilirkişi ücreti olmak üzere toplam 816,90 TL yargılama gideri ile 88,80 TL ilk harcın davalıdan alınarak davacıya verilmesine,
+5-Davacı kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT uyarınca hesaplanan 2.218,25 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+6-Davacı tarafından yatırılan gider avansından kalan kısmın karar kesinleştiğinde iadesine,
+7-Zorunlu arabuluculuk nedeniyle arabuluculuk ücreti olarak Hazine tarafından karşılanan 1.320,00 TL yargılama giderinin davalıdan alınarak Hazineye gelir kaydedilmesine,
+Kararın tebliğinden itibaren iki haftalık süre içinde mahkememize veya bulunulan yer asliye ticaret mahkemesine dilekçe ile başvurmak koşuluyla İstanbul BAM nezdinde istinaf kanun yolu açık olmak üzere vekillerin huzurunda karar verildi. 14/09/2021
+
+Katip
+...
+¸e-imza
+
+Hakim
+...
+¸e-imza
