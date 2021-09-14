@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/13526 E. , 2021/5729 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 62, 50/4, 52. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre, sanığın sevk ve idaresindeki kamyonet ile gündüz vakti, yağmurlu havada,meskun mahal dışında, bölünmüş, üç şeritli karayolunda orta şeritte seyir halindeyken , sola virajlı yol bölümüne geldiğinde, havanın yağışlı zeminin kaygan olması nedeniyle direksiyon hakimiyetini kaybederek aracın orta ayırıcıya takla atarak düşmesi şeklinde meydana gelen ve sanığın tam kusurlu olarak araç içinde yolcu olan ...’ın ölümüne neden olduğu olayda,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın ceza miktarına ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen uzun süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken uygulanan Kanun maddesinin eksik gösterilmesi ve adli para cezasının belirlenmesine esas alınan tam gün sayısının gösterilmemesi suretiyle CMK'nın 232/6. ve TCK'nın 52/3. maddelerine aykırı hareket edilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün üçüncü fıkrasında yer alan “TCK'nın 50/4 ve 52. maddeleri gereğince adli para cezasına çevrilmesine,” ibaresi çıkarılarak yerine “TCK'nın 50/4. maddesi delaletiyle 50/1-a maddesi gereğince adli para cezasına çevrilmesine, TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 1215 tam gün olarak belirlenmesine,” ibaresinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 14.09.2021 tarihinde oybirliğiyle karar verildi.
