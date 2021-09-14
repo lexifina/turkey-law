@@ -1,0 +1,6 @@
+2. Ceza Dairesi 2020/12878 E. , 2021/14003 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü:
+Katılan sıfatını alabilecek şekilde suçtan zarar gören, davaya katılma hakkı bulunan müşteki...’in CMK'nın 260/1. maddesi uyarınca yasa yollarına başvurma hakkının bulunduğu, müştekiye kovuşturma evresinde yöntemine uygun şekilde CMK'nın 234/1-b-1 maddesi uyarınca duruşma gününü bildiren tebligatın yapılmadığı, bu nedenle müştekinin sanık hakkında açılan davadan usulüne uygun olarak haberdar edilmediği ve davaya katılabilmesi için olanak tanınmadığı, ayrıca yokluğunda verilen kararın müştekiye usulüne uygun şekilde tebliğ edildiğine dair dosya içerisinde bilgi ya da belge bulunmadığının anlaşılması karşısında, gerekçeli kararın usulüne uygun olarak (öncelikle adı geçen müştekinin bilinen en son adresine tebliğ yapılması, bu adrese tebligat yapılamaması halinde güncel ... adresine tebliğ yapılmak suretiyle) müştekiye tebliğ edilmesi, tebligat işlemine dair belge ile sunulması halinde temyiz dilekçesi de eklendikten ve bu konuda ek tebliğname düzenlendikten sonra incelenmek üzere İADESİNİN mahallince sağlanması için dosyanın ... Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 14/09/2021 tarihinde oybirliğiyle karar verildi.
