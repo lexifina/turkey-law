@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2020/3244 E. , 2021/5758 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 223/2-c maddesi gereği beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık idaresindeki otomobille, meskun mahalde, gece vakti, aydınlatmanın bulunduğu, bölünmüş, asfalt kaplama üç şeritli karayolunda orta şeritte seyrederken, aracının ön sağ köşe ve yan kısımlarıyla, üst geçidin varlığına ve karayolunun ortasındaki refüjün tel örgüler çekilmek suretiyle kapatılmış olmasına karşın sağdan sola doğru yakın mesafedden kaplamaya giren 2003 doğumlu yayaya çarpmasıyla, yayanın ölümüyle sonuçlanan olayda; hükme esas alınan Ankara Adli Tıp Kurumu Trafik İhtisas Dairesi raporunda yayanın üst geçidin varlığına ve karayolunun ortasındaki refüjün tel örgüler çekilmek suretiyle kapatılmış olmasına karşın taşıt trafiğinin yoğun olduğu karayolu üzerindeki taşıtlarının hız ve yakınlığını dikkate almadan yakın mesafeden yola giren yayaya çarpmayı önleyemeyeceğinden dolayı kusurunun bulunmadığının belirtildiği, olayın oluş şekli, kazanın meydana geldiği yol şartları dikkate alındığında raporunun somut verilere dayalı, hükme esas alınmaya elverişli, denetime açık ve olaya uygun olduğu değerlendirilmekle mahkemece sanık hakkında beraat kararı verilmesinde bir isabetsizlik görülmediğinden tebliğnamede bu hususta bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre katılanlar vekilinin bir sebebe dayanmayan temyiz itirazlarının reddi ile hükmün isteme aykırı olarak ONANMASINA, 14/09/2021 tarihinde oybirliğiyle karar verildi.
