@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2020/8023 E. , 2021/10181 K.
+
+"İçtihat Metni"Mahkemesi : Alanya 1. İş Mahkemesi
+
+Dava, iş kazasında sürekli iş göremezliğe uğrayan sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabul ve kısmen reddine dair verilen karara karşı, davalı ... ... Satış Hiz. A.Ş. vekilinin istinafa başvurması üzerine, Antalya Bölge Adliye Mahkemesi 9. Hukuk Dairesince istinaf isteminin esastan reddine karar verilmiştir.
+Antalya Bölge Adliye Mahkemesi 9. Hukuk Dairesince verilen kararın ... Enerji Dağıtım ve Perakende Satış Hiz. A.Ş. vekili tarafından süresi içersinde temyiz edildiği, anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle dosya kapsamında olay anını gösteren cd içerisindeki video kayıtlarına göre, hükme esas alınan 08.05.2019 tarihli kusur raporundaki tespitlerin yerinde olduğu, delillerin takdirinde bir isabetsizlik olmadığı anlaşılarak temyiz edenin sıfatına temyiz kapsam ve nedenlerine göre, davalı ... Enerji Dağıtım ve Parakende Satış Hiz. A.Ş. vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, aşağıda yazılı temyiz harcının temyiz eden davalı ... Enerji Dağıtım ve Parakende Satış Hiz. A.Ş.'den alınmasına 14/09/2021 gününde oybirliğiyle karar verildi.
