@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2021/1766 E. , 2021/9689 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 3402 sayılı Kadastro anunun 41.maddesi gereğince yapılan düzeltme nedeniyle uğranılan zararın 4721 sayılı TMK.nun 1007.maddesi uyarınca tazmini istemli asıl ve birleştirilen davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı ... vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 3402 sayılı Kadastro Kanunun 41.maddesi gereğince yapılan düzeltme nedeniyle uğranılan zararın 4721 sayılı TMK.nun 1007.maddesi uyarınca tazmini istemine ilişkindir.
+Mahkemece uyulan bozma ilamı gereğince inceleme ve işlem yapılarak asıl ve birleştirilen 2019/3 Esas sayılı dosyasında açılan davanın kabulüne, davacı ... tarafından açılan ve birleştirilmesine karar verilen 2017/696 Esas sayılı davanın reddine karar verilmiş; hüküm, davalı ... vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçeye göre; somut olayda kadastro işlemleri sırasında yapılan hata sonucu tapu sicilinin hatalı tutulması ve Kadastro Müdürlüğünce Kadastro Kanunun 41.maddesi dayanılarak yapılan düzeltme nedeniyle davakonu taşınmazların yüz ölçümlerinin azalması nedeniyle, 4721 sayılı TMK'nun 1007. maddesi anlamında Devletin sorumluluğuna ilişkin koşulların oluştuğunun kabulu ile arazi niteliğindeki Sur İlçesi, Alibardak Köyü 120 ve 121 parsel sayılı taşınmazların net geliri esas alınarak değer biçilmesinde asıl ve birleştirilen 2019/31 E sayılı davanın kabulü ile tazminata hükmedilmesinde bir isabetsizlik görülmemiştir.
+Davalı ... vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün ONANMASINA, davalı idare harçtan muaf olduğundan harç alınmamasına, 14/09/2021 gününde oybirliğiyle karar verildi.
