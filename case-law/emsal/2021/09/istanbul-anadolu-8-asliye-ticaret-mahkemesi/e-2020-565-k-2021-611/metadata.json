@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 8. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 8. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/565",
+  "karar_no": "2021/611",
+  "decision_date": "2021-09-14",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=680247400",
+  "source_id": "680247400",
+  "source_sha256": "a9241eb597a40928cb0c1ad6efd2ad27518ce9bf14aab31064d67e3437c23186",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:680247400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
