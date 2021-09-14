@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/9887 E. , 2021/8839 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVA TÜRÜ : Kadastro
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup, hükmün duruşma yapılmak suretiyle Yargıtayca incelenmesi davacı ... ve arkadaşları vekili ve davacı ... vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 14.09.2021 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü aleyhine temyiz olunan davalı ... ve müşterekleri vekili Avukat ... Bilse Meydan vekilinin katılımıyla duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu dairesinde hüküm tesis edilmiş olmasına ve davacıların dayandıkları 01.04.1946 tarihli ve 12 sıra numaralı tapu kaydının çekişmeli taşınmaza uymadığının, davalının dayandığı ve çekişmeli taşınmazın tespitine esas alınan 30.04.1947 tarihli ve 242 sıra numaralı tapu kaydının sınırlarının sabit olduğunun ve dava konusu taşınmaza uyduğunun anlaşılmasına göre, yerinde olmayan temyiz itirazlarının reddi ile usul, kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA, Yargıtay duruşmasının yapıldığı tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümleri uyarınca 3.050,00 TL avukatlık ücretinin davacılardan alınarak Yargıtay duruşmasında avukat marifetiyle temsil olunan davalılara verilmesine, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 35,90 TL peşin harcın onama harcına mahsubu ile kalan 23,40 TL'nin temyiz edenlerden ayrı ayrı alınmasına, 14.09.2021 tarihinde oy birliğiyle karar verildi.
