@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/13445 E. , 2021/6415 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Nitelikli dolandırıcılık, özel belgede sahtecilik
+
+Gerekçeli karar başlığına yanlış yazılan suç tarihinin, suça konu senedin icra takibine konu edildiği tarih olan "25/11/2009" tarihi olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Katılan ile dokuz yıl beraberlik yaşayan sanık ...'in 2009 yılı yaz ayında ayrıldıkları, sonrasında sanığın katılana ait ... Mah. 324 Sk. No: 5/2'deki villaya gelerek para istediği, katılanın ise vermediği, Kasım ayı içinde tekrar eve giysilerini alma bahanesiyle geldiği, içeri girdiğinde katılanın yokluğunda herhangi bir işte lazım olur düşüncesiyle imzalayıp bıraktığı boş evrakı çekmeceden alıp üzerine "senettir" şeklinde başlayan 22/10/2009 vade ve 08/11/2008 düzenleme tarihli 450000 YTL bedelli şeklinde doldurularak ... 13. İcra Müdürlüğünün 2009/36613 takip sayılı dosyasında icra takibine konu ettiği ve katılana ait ... Villasına haciz konulup satılmasına sebep olmak suretiyle nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarını işlediği iddia olunan olayda; bozmaya uyularak yapılan yargılama ve tüm dosya kapsamı itibarıyla, yüklenen suçların yasal unsurları itibarıyla oluşmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek Mahkemece kabul ve takdir kılınmış olup; katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA, 14.09.2021 tarihinde oy birliğiyle karar verildi.
