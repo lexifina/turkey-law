@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/4898 E. , 2021/5466 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 9. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Adana 1. Asliye Ticaret Mahkemesi’nce verilen 03.04.2019 tarih ve 2014/559 E- 2019/292 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin kabulüne dair Adana Bölge Adliye Mahkemesi 9. Hukuk Dairesi’nce verilen 31.03.2021 tarih ve 2019/1424 E- 2021/389 K. sayılı kararın Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın incelenmesinde; davacı asılın Bölge Adliye Mahkemesi’nin karar tarihi olan 31.03.2021 tarihinden önce 14.01.2021 tarihinde vekili Av. ...’ı ve ...’ın da söz konusu vekaletnameye istinaden vekalet verdiği Av. ...’nu azlettiği, buna rağmen Bölge Adliye Mahkemesi kararının ve davalılar vekilinin temyiz dilekçesinin azledilen vekil ...’ın vekalet verdiği ...’na tebliğ edildiği anlaşılmış olup, Bölge Adliye Mahkemesi kararının ve davalılar vekilinin temyiz dilekçesinin davacı asıla tebliğ edilip, temyiz ve cevap süreleri beklendikten sonra, her halükarda davalılar vekilinin temyiz itirazlarının incelenmesi için dosyanın Dairemize gönderilmek üzere Bölge Adliye Mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE, 14.09.2021 tarihinde oybirliğiyle karar verildi.
