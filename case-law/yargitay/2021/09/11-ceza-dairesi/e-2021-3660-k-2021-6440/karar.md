@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/3660 E. , 2021/6440 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte belge kullanma
+
+Aynı takvim yılı içinde birden fazla beyanname döneminde sahte fatura kullanma eyleminin zincirleme suç oluşturduğu ve sanık hakkında TCK'nin 43. maddesi hükümlerinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış; gerekçeli karar başlığında “2010” olarak yazılan suç tarihinin, suça konu faturaların en son 2010 yılında Kasım ayı KDV beyannamesinde kullanılması nedeniyle, “25.12.2010” olarak düzeltilmesi ile 5237 sayılı TCK‟nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanık hakkında hükme esas alınan, gerçek bir mal ve hizmet hareketine dayanmayan sahte belgeleri kullanma suretiyle ”2010 takvim yılında sahte belge kullanma” suçunu işlediği iddia ve kabul olunan olayda; yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde bir isabetsizlik bulunmadığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 14.09.2021 tarihinde oy birliğiyle karar verildi.
