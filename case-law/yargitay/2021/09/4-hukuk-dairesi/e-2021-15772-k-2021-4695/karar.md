@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/15772 E. , 2021/4695 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+-K A R A R-
+1-6100 sayılı HMK'nun 314. maddesi "Sulh, hüküm kesinleşinceye kadar her zaman yapılabilir. (2)(Ek:22/7/2020-7251/30 md.) Sulh, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesi veya bölge adliye mahkemesince sulh doğrultusunda ek karar verilir. (3)(Ek:22/7/2020-7251/30 md.) Sulh, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı sulh hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir" düzenlemesini içermektedir.
+Hüküm davalılar Mapfre Sigorta A.Ş. Vekili ve Quick Sigorta A.Ş. vekilince temyiz edilmiş olup, dosya temyiz incelemesine gönderildikten sonra davacı ... vekili Av.... tarafından UYAP üzerinden gönderilen 08.06.2021 tarihli dilekçe ile davalılardan Mapfre Sigorta A.Ş. ile sulh oldukları beyan edilmiştir.
+Dilekçesine ekli 03.05.2021 tarihli sulh protokolü, ibraname, feragatname ve makbuz başlıklı belgeyi davacı vekilinin imzaladığı anlaşılmaktadır.
+Bu durumda davalı ...Ş. yönünden sulh ve ibra belgeleri de getirtilerek, davacı vekili tarafından verilen ibranamenin içeriğinin değerlendirilmesi ve bu konuda ek karar verilmesi,
+2-Nisbi harca tabi davalarda temyiz eden davalının ilam harcının 1/4'ünü peşin olarak yatırması gerekmekte olup (10.05.1965 gün ve 1/1 sayılı İBK), dosya içerisinde nispi harcın yatırıldığına dair makbuza rastlanılmadığından, temyiz eden davalı ...Ş. vekilinin (maktu harç alındığından) peşin temyiz harcını eksik yatırdığı anlaşılmakla, davalının eksik harcı ikmal etmesi için HUMK'un 434. maddesi uyarınca mehil verilerek, süresi içinde harç ikmal edildiği takdirde dosyanın temyiz incelemesi yapılmak üzere gönderilmesi, süresi içinde harç yatırılmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi,
+3-Davacı ile davalı ...Ş. yönünden sulh hususunda yapılacak değerlendirme ile verilecek ek karardan sonra 2 numaralı bentte belirtilen eksikliğin giderilmesi halinde, davalı ...Ş. vekilinin sunduğu temyiz itirazlarının incelenmesi için Dairemize gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 15 /09 /2021 tarihinde oybirliğiyle karar verildi.
