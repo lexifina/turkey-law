@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2020/13758 E. , 2021/14245 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK’nın 53. maddesinde öngörülen hak yoksunlukları uygulanırken, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüş,dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+Sanığa ait adli sicil kaydında yazılı olan ve tekerrüre esas alınan ... 22. Asliye Ceza Mahkemesince verilmiş 20.04.2015 karar tarihli, 2015/242 esas, 2015/454 karar sayılı mahkumiyetine konu suçun TCK'nın 141/1. maddesinde yazılı hırsızlık suçuna ait olduğu, CMK'nın 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alındığı ve ... 22. Asliye Ceza Mahkemesi’nin 13.01.2017 tarihli kararı ile tüm sonuçlarıyla birlikte düşürülmesine karar verildiğinin anlaşılması karşısında; bahsi geçen ilamın TCK'nın 58. maddesi uyarınca tekerrüre esas alınamayacağı;yine adli sicil kaydında başkaca tekerrüre esas nitelikte sabıkasının bulunmaması nedeniyle sanık hakkında tekerrür hükümlerinin uygulanmayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan,hükmün bu sebepten dolayı 1412 sayılı CMUK’nın 321. maddesi gereğince istem gibi BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bölümün hüküm fıkralarından çıkartılması suretiyle sair yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 15.09.2021 tarihinde oybirliğiyle karar verildi.
