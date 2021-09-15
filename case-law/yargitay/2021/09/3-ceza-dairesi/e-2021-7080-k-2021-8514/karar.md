@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2021/7080 E. , 2021/8514 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Kütahya 2. Ağır Ceza Mahkemesinin 21.12.2020 ve 2020/66 - 2020/316 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1. TCK'nın 62, 53, 58/9, 63. maddeleri uyarınca mahkumiyet kararına yönelik istinaf başvurusunun esastan reddi
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriklerine göre yapılan incelemede,
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanıklar müdafinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden sair temyiz itirazlarının ayrı ayrı esastan reddine ancak;
+a- Suç tarihinin ilk yakalama tarihi olan "09.10.2020" yerine ilk derece mahkemesinin karar başlığında “12.10.2020”, Bölge Adliye Mahkemesinin karar başlığında 17.12.2019 olarak yazılması,
+b- İlk Derece Mahkemesi tarafından yapılan duruşmalara ilişkin Segbis çözüm tutanağı düzenleyen bilirkişiye ödenen ücretin yargılama gideri olarak sanığa yükletilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmeden CMK'nın 303/1 maddesi uyarınca düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesinin hükmün başlığındaki suç tarihi kısmından "12/10/2020" ibaresinin çıkarılıp yerine "09/10/2020" ibaresi eklenmek, hükmün 12. paragrafından "561,68 TL" ve "580,68 TL" ibarelerinin çıkarılıp yerlerine "441,68 TL" ve "460,68 TL"ibareleri eklenmek, bölge adliye mahkemesi karar başlığındaki suç tarihi kısmından "17/12/2019" ibaresinin çıkarıp yerine "09/10/2020" ibaresi ilave edilmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Kütahya 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Bursa Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.09.2021 tarihinde oybirliğiyle karar verildi.
