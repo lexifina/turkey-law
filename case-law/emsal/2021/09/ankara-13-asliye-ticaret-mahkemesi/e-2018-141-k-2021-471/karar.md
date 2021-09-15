@@ -1,0 +1,49 @@
+T.C. ANKARA 13. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: 2018/141 Esas - 2021/471
+T.C.
+ANKARA
+13. ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+ESAS NO : 2018/141 Esas
+KARAR NO : 2021/471
+DAVA : Tazminat (Ölüm ve Cismani Zarar Sebebiyle Açılan Tazminat), Tazminat (Haksız Fiilden Kaynaklanan)
+DAVA TARİHİ : 18/01/2021
+KARAR TARİHİ : 08/02/2021
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 20/09/2021
+
+Mahkememizde görülmekte olan Tazminat (Ölüm ve Cismani Zarar Sebebiyle Açılan Tazminat), Tazminat (Haksız Fiilden Kaynaklanan) davasının yapılan açık yargılaması sonunda;
+
+DAVA:
+Davacı vekili dava dilekçesinde özetle; 09.07.2013 tarihinde ... sevk ve idaresindeki ... plaka sayılı aracın, davacıların oğlu ve kardeşi olan ... ...'e çarpması sonucu meydana gelen trafik kazasında, ... ...'in hayatını kaybettiğini, kazada araç sürücüsünün kusurlu olduğunu, müvekkillerinin müteveffanın desteğinden yoksun kaldıklarını, fazlaya ilişkin hakları saklı kalmak kaydıyla ... ve ... ... için ayrı ayrı 200.000 TL manevi tazminat ile 1.000 TL maddi tazminatın, Lütfi ... ... için 100.000 TL manevi tazminat ile 1.000 TL maddi tazminatın kaza tarihinden itibaren işleyecek yasal faiziyle birlikte tahsilini talep ve dava etmiştir.
+
+CEVAP:
+Davalı ... Sigorta A.Ş. vekili 13.08.2018 havale tarihli cevap dilekçesinde özetle; ... plaka sayılı aracın müvekkili sigorta şirketi nezdinde ZMMS ile sigortalı olduğunu, sorumluluklarının sigortalının kusuru ve poliçe limiti ile sınırlı olduğunu, bu nedenle kusur raporu alınmasını talep ettiklerini, hastanede masrafları talebinin teminat kapsamı dışında olduğunu, müteveffanın kardeşinin tazminat talep etme hakkı bulunmadığını, müvekkili sigorta şirketince 17.220 TL ödeme yapılması nedeniyle sorumluluklarının kalmadığını, olay tarihinden itibaren faiz talebinin haksız olduğunu belirterek davanın reddini istemiştir.
+Davalı ... vekili cevap dilekçesinde özetle; diğer davalı sigorta şirketi tarafından davacıya ödeme yapıldığını, kazada müvekkilinin kusurunun bulunmadığını, müteveffanın koruyucu kask, dizlik kullanmadığını, müteveffanın asli kusurlu olduğunu belirterek davanın reddini istemiştir.
+
+GEREKÇE:
+Asıl dava; trafik kazası nedeniyle destekten yoksun kalma tazminatı, hastane masrafları ve manevi tazminatın tahsili, birleşen dava bilirkişi raporu doğrultusunda hesaplanan fazla kısma ilişkin tazminatın tahsili taleplerine ilişkindir.
+Davacı vekili; 9.7.2013 tarihinde davalı ... sevk ve idaresindeki ... plakalı aracın ... ...'in kullandığı bisiklete çarpması sonucu müteveffanın hayatını kaybettiğini ileri sürerek anne , baba ve abisi için destekten yoksun kalma tazminatı, hastane giderleri ile manevi tazminatın tahsili, Birleşen davada bilirkişi tarafından tespit edilen miktardan talep edilmemiş olan kısmın tahsili talebine ilişkindir.Davalı ... Sigorta A.Ş. vekili; yasaya uygun başvurunun olmadığını,kusur raporu alınması gerektiğini, müteveffanın kardeşinin maddi tazminat talebinin yerinde olmadığını, 17.220,00 TL ödeme yapıldığını savunarak davanın reddini istemiştir. Davalı ... vekili ölen çocuğun bisiklet için gerekli ekipmanlarının bulunmadığını, ceza mahkemesinde kusur durumunun kesinleştiğini, kusurun ölen çocıkta olduğunu, anne babanın bakım ve gözetim görevini yerine getirmediğini savunarak davanın reddini dilemiştir. Ankara ... Ceza Mahkemesinin ... sayılı kesinleşmiş karar sureti ile kusur raporunun geldiği, davalı sürücünün kavşağa hızlı olarak girdiği, ters istikametten gelip karşıya geçmek isteyen müteveffaya çarptığı,asli kusurun müteveffada olduğunun kabul edilmiş olduğu görülmüştür. Araç trafik kaydı, hasar dosya ve poliçesi celp edilmiş; kaza tespit tutanakları ve ekleri , sigorta şirketine başvuru ve tebliğ belgesi ,sigorta ödeme dekontu, tarafların sosyal ekonomik durum tespitleri yapılmış, kusur ve Aktüerya bilirkişisinden rapor alınmış, kazada müteveffanın % 60, davalı sürücünün % 40 oranında kusurlu olduğu tespit edilmiş; mahkemece kusur oranının olayın oluş biçimine uygun olduğu kabul edilmiş, müteveffanın kaza sırasında 15 yaşında olduğu göz önüne alındığında anne babanın bakım ve gözetimi altında olduğundan söz edilemeyeceği, bisiklet kullanımı için kask zorunluluğunun olmadığı,abinin kaza sırasında 21 yaşında olması nedeniyle destekten yoksun kalma tazminatı talep edemeyeceği görülmüş, aktüerya bilirkişisinden ödeme mahsup edilerek rapor alınmış; davacılar vekilince dosyaya sunulan 21.11.2019 tarihli ıslah dilekçesi ile maddi tazminat taleplerinin bilirkişi raporuna göre ıslah edildiği ve anne baba için 200.000,00 TL er,abi için 100.000,00 TL olarak talep edilen manevi tazminatın her bir davacı için 50.000,00 TL olarak talep edildiği görülmüştür. Davacı vekili 1000,00 TL olan maddi tazminat taleplerinin 500 TL, destekten yoksun kalma , 500,00 TL hastane gideri olarak hasretmiş ise de bilahare hastane gideri için rapor taleplerinin olmadığını bildirmesi nedeniyle bu konuda bilirkişiden rapor alınamamış, Hasar dosyasında davacılara yapılan ödemeler bildirilmiş olduğundan bilirkişiden güncelleme yapılarak raor alınmış; anne , baba ve abisi için müteveffanın kaybı nedeniyle duyulan acı ve üzüntünün telafisi mümkün değil ise de bir nebze karşılanması amacıyla davacıları zenginleştirmeyecek, davalıları ödeme güçlüğüne düşürmeyecek oranda ıslah ile bildirilen rakam gözetilerek değerlendirilmiş, herne kadar davacı vekilince ıslah dilekçesinde manevi tazminatın sehven 50.000,00 TL şer olarak yazıldığı ileri sürülmüş ise de davalı tarafça bunun kabul edilmediği, ıslah dilekçesinde her bir davacı için açıkça 50.000,00 TL olarak yazıldığı, davalı tarafça bu rakam üzerinden ölenin asli kusurlu olduğu gözetilerek değerlendirme yapılması gerektiği ileri sürülmüş ise de; manevi tazminat miktarının tespitinde manevi olarak zarar görenlerin acılarının telafisinin gözetilmesi gerektiği,ve mmanevi tazminat miktarlarının buna göre değerlendirildiği, davacı talebinin ıslah ile bildirdiği miktarın kısmi feragat şeklinde değerlendirilmesinin söz konusu olduğu gözetilerek aşağıdaki şekilde hüküm kurulmuştur.
+
+HÜKÜM:
+1-Asıl davada; maddi tazminat talebinin kısmen kabulüne, davacı ... ... yönünden 14.500,63 TL destekten yoksun kalma tazminatının, ... ... yönünden 18.939,33 TL destekten yoksun kalma tazminatının, davadan sonra ödeme yapıldığı gözetilerek davalı ... Sigorta A.Ş. (... Sigorta)'dan 23.02.2018 dava tarihinden ... 09.07.2013 kaza tarihinden yasal faizi ile davalılardan tahsiline, 500'er TL'den 1.000 TL tedavi gideri talebinin reddine,
+Davacı ... ... ... tarafından açılan destekten yoksun kalma tazminat talebinin reddine,
+Manevi tazminata ilişkin talebin kısmen kabulüne, ... ... için 50.000 TL, ... ... için 50.000 TL, Lütfi ... ... yönünden 20.000 TL manevi tazminatının 09.07.2013 tarihinden yasal faizi ile ...'den tahsiline, fazlaya ilişkin talebin reddine,
+Maddi tazminat yönünden alınması gereken 2.284,28 TL harcın peşin alınan 2.435,44 TL harçtan düşümü ile fazla kalan 151,16 TL harcın davacıya iadesine,
+Manevi tazminat yönünden alınması gereken 8.197,20 TL harcın davalılar ... Sigorta A.Ş.'den ve ...'den alınarak hazineye gelir kaydına,
+Davacı tarafından yatırılan toplam 2.320,18 TL harcın davalılar ... Sigorta A.Ş.'den ve ...'den alınarak davacıya verilmesine,
+Davacı taraf kendisini vekille temsil ettirdiğinden maddi tazminat yönünden Avukatlık Asgari Ücret Tarifesince belirlenen 5.015,99 TL nispi vekalet ücretinin davalılar davalılar ... Sigorta A.Ş.'den ve ...'den alınarak davacıya verilmesine,
+Davacı taraf kendisini vekille temsil ettirdiğinden manevi tazminat yönünden Avukatlık Asgari Ücret Tarifesince belirlenen 15.350,00 TL nispi vekalet ücretinin davalılar davalı ...'den alınarak davacıya verilmesine,
+Davalılar kendisini vekille temsil ettirdiğinden maddi tazminat yönünden 1.000 TL vekalet ücretinin davacı ... ... ve ... ...'den alınarak davalılara verilmesine,
+Davalılar kendisini vekille temsil ettiğinden 500 TL vekalet ücretinin davacı ... ... ...'den alınarak davalılara verilmesine,
+Davalı ... kendisini vekille temsil ettiğinden manevi tazminat yönünden 4.500,00 TL vekalet ücretinin davacılardan alınarak bu davalıya verilmesine,
+Davacılar tarafından yapılan kabule göre hesaplanan taktiren 837,88 TL yargılama giderinin davalılar ... Sigorta A.Ş.'den ve ...'den alınarak davacıya verilmesine,
+Davalı ... tarafından yapılan redde göre hesaplanan 17,00 TL yargılama giderinin davacılardan alınarak bu davalıya verilmesine,
+
+2-Birleşen Ankara ... Ticaret Mahkemesinin ... Esas sayılı dosyasında ... ... için 7.460,54 TL, ... ... için 11.004,82 TL'nin ...'den 09.07.2013 kaza tarihi, ... Sigorta A.Ş.'den 02.04.2018 ödeme tarihinden yasal faizi ile tahsiline, fazlaya ilişkin talebin reddine,
+Alınması gereken 1.261,36 TL harçtan peşin alınan 151,91 TL harcın düşümü ile eksik kalan 1.109,45 TL harcın davalılardan alınarak hazineye gelir kaydına,
+Davacı tarafından yatırılan toplam 211,21 TL harcın davalılardan alınarak davacılara verilmesine,
+6325 sayılı yasanın 18/A maddesi gereği Adalet Bakanlığı tarafından karşılanan ve yargılama giderinden sayılan Arabuluculuk Ücret Tarifesinde belirtilen iki taraf için iki saatlik ücret tutarı karşılığı olan 1.320,00-TL arabulucu ücretinin davalılardan alınarak hazineye gelir kaydına,
+Davacı taraf kendisini vekille temsil ettiğinden Avukatlık Asgari Ücret Tarifesince belirlenen 4.080,00 TL maktu vekalet ücretinin davalılardan alınarak davacılara verilmesine,
+Davacı tarafından yapılan kabule göre hesaplanan 1.009,50 TL yargılama giderinin davalılardan alınarak davacılara verilmesine,
+Talep halinde artan avansın iadesine,
+Dair, davacı vekilinin yüzüne karşı, bir kısım davalılar vekillerinin yüzlerine karşı, gerekçeli kararın tebliğinden itibaren 2 hafta süre içerisinde Ankara Bölge Adliye Mahkemesinde istinaf yolu açık olmak üzere verilen karar açıkça okundu usulen tefhim kılındı. 15/09/2021
