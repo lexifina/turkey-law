@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2021/2187 E. , 2021/9730 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, taraf vekillerinin istinaf başvurusu üzerine Antalya Bölge Adliye Mahkemesinin 5. Hukuk Dairesince istinaf isteminin davalı idare yönünden reddine, davacı yönünden kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararının faize ilişkin bendinin düzeltilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekilinin istinaf isteminin kabulü ile emsal satış uygun bulunmadığından yeniden yargılama yapılmak üzere dosyanın mahkemesine iade edildiği, yeniden yapılan yargılamada davanın kısmen kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesince davalı idare yönünden reddine, davacı yönünden ise kabulü ile gerekçeli kararın hüküm fıkrasının yasal faize ilişkin bendinin HMK'nun 353/1-b-2 maddesi uyarınca düzeltilmesine ilişkin hüküm, davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; mahallinde yapılan keşif sonucu Antalya İli, İlçesi, Demircikara Mahallesi, 7275 ada 1 parsel sayılı taşınmazın dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun davalı yönünden reddi, davacı yönünden ise kabulü ile 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca yasal faize ilişkin bendinin düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Dava değerinin 205.070,00-TL olarak ıslah edildiği dikkate alınarak hüküm altına alınan bedele göre davanın kısmen kabulüne karar verildiği halde; tam kabulüne hükmedilmesi ve reddedilen kısım için davalı idare lehine vekalet ücreti takdir olunmaması ve yargılama giderlerinin kabul - red oranına göre taraflar arasında paylaştırılmaması,
+Doğru değil ise de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 2020/127 Esas– 2020/188 Karar sayılı ilamının hüküm fıkrasının;
+a-3 nolu bendinin başına (Davanın KISMEN KABULÜ ile) ibaresinin eklenmesine,
+b-7 nolu bendindeki (davalıdan alınıp davacıya verilmesine) ibaresinin çıkartılmasına, yerine (davanın kabul ve ret oranı gözetilerek 4.623,07-TL'sinin davalıdan alınarak davacıya verilmesine, bakiye yargılama giderinin davacı üzerinde bırakılmasına,) ibaresinin yazılmasına,
+c-10 nolu bendinin hükümden tümüyle çıkartılmasına, yerine (Reddedilen miktar üzerinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince 3.400,00-TL vekalet ücretinin davacıdan alınarak davalı idareye verilmesine,) cümlesinin eklenmesine,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesi'ne GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 15/09/2021 gününde oybirliğiyle karar verildi.
