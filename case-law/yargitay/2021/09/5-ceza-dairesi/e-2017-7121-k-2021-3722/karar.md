@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2017/7121 E. , 2021/3722 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, görevi kötüye kullanma
+...
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklardan ... hakkında iddianame yerine geçen görevsizlik kararı ile zimmet suçundan kamu davası açıldığı, 3628 sayılı Kanun'un 17 ve 18. maddelerine göre ilgili kamu kurum veya kuruluşlarının da bu suçun zarar göreni oldukları, CMK'nin 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için Kastamonu ... S.S. ... Köyü Tarımsal Kalkınma Kooperatifinin dava ve duruşmalardan haberdar edilmesi gerektiği, diğer yandan aynı Kanun'un 260/1. maddesine göre kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada Kastamonu Daday S.S. ... Köyü Tarımsal Kalkınma Kooperatifinin duruşmadan haberdar edildiğine ilişkin bilgi ve belgelere rastlanmadığının anlaşılması karşısında; evvela davanın ve hükmün adı geçen kooperatife bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlığının giderilmesi ile tebellüğ belgesinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 15/09/2021 tarihinde oy birliğiyle karar verildi.
