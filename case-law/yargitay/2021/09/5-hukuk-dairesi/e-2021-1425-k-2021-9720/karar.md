@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2021/1425 E. , 2021/9720 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın tapudan yol olarak terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesinin 5. Hukuk Dairesince istinaf isteminin kısmen kabulü ile ilk derece mahkemesi kararının faize ve vekalet ücretine ilişkin bendinin düzeltilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın tapudan yol olarak terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı taraf vekillerince yapılan istinaf başvurusunun kısmen kabulü ile üçer aylık vadeli hesapta nemalandırılan kısmın derhal ödenmesi, faiz bitiş tarihi ve vekalet ücreti yönlerinden hükmün düzeltilerek yeniden esas hakkında karar verilmesine ilişkin İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince verilen hüküm, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki İstanbul İli, Çatalca İlçesi, Kaleiçi Mahallesi 157 ada14 parsel sayılı taşınmazın zeminine 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak değer biçilmesine ve tespit edilen bedelin davalı tarafa ödenmesine ilişkin ilk derece mahkemesinden verilen karara karşı taraf vekillerince yapılan istinaf başvurusunun kısmen kabulü ile üçer aylık vadeli hesapta nemalandırılan kısmın derhal ödenmesi ve vekalet ücreti yönlerinden hükmün düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+
+Bu nedenle; davacı idare vekilinin tüm, davalı vekilinin aşağıdaki bent kapsamı dışında kalan sair temyiz itirazları yerinde değildir. Ancak;
+3'er aylık vadeli mevduatta nemalandırılmasına karar verilen fark bedel 980.671,94-TL davalıya karar tarihi itibariyle ödenemeyeceğinden bu bedele işletilecek yasal faizin bitiş tarihinin kararın kesinleşme tarihi olması gerektiği düşünülmeden, fark bedele istinaf karar tarihine kadar yasal faiz işletilmesine karar verilmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 2020/399Esas ve 2020/1729 Karar sayılı ilamının; hüküm fıkrasının (B) harfi ile gösterilen bendinin (3) numaralı maddesinde yer alan (istinaf karar tarihi olan 09/12/2020) ibaresinin hükümden çıkartılmasına, yerine (kararın kesinleşme) ibaresinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi'ne GÖNDERİLMESİNE, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 15/09/2021 gününde oybirliğiyle karar verildi.
