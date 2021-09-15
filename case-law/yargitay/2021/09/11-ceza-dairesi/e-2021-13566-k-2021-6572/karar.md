@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/13566 E. , 2021/6572 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+
+5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanığın gazeteye "%3 ten çeklerinize % 2 den gayrimenkul teminatlarınıza gün içinde nakit" şeklinde ilan verdiği, ilandaki telefon numarasını arayan katılanın, elindeki çeki paraya sıkıştığından kırdırmak istediğini söylediği, sanığın banka hesabına 1.030,00 TL göndermesi halinde çek bedelini ödeyeceklerini söylemesi üzerine katılanın parayı gönderdiği, ancak katılanın daha sonra sanığa ulaşamadığı, sanığın bu suretle TCK’nin 158/1-g maddesinde düzenlenen basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle dolandırıcılık suçunu işlediği iddia ve kabul olunan olayda; bozmaya uyularak yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde bir isabetsizlik bulunmadığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 15.09.2021 tarihinde oy birliğiyle karar verildi.
