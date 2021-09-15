@@ -1,0 +1,39 @@
+T.C. SAMSUN ASLİYE TİCARET MAHKEMESİ Esas-Karar No: .../... Esas - .../...
+T.C.
+SAMSUN
+ASLİYE TİCARET MAHKEMESİ TÜRK MİLLETİ ADINA GEREKÇELİ KARAR
+ESAS NO : ...
+KARAR NO : ...
+
+HAKİM : ...
+KATİP : ...
+
+DAVACI : ...
+VEKİLİ : ...
+DAVALI : HASIMSIZ
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : ...
+KARAR TARİHİ : ...
+KARARIN YAZ. TARİH : ...
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ :
+İddia ve savunmaların özeti;
+Davacı vekili dava dilekçesinde özetle; Yapı Kredi Bankası, ... Şubesine ait, keşidecisi ..., .... tarihli, ... çek seri no lu, ... TL bedelli çekin kayıp olduğundan bahisle iptaline karar verilmesini talep etmiştir.
+Davacı vekili ... tarihli dilekçesi ile dava dosyasına konu ettiği çeki bulduğunu bu nedenle hasımsız olarak açtığı davadan feragat ettiğini bildirmiştir.
+Dava zayi sebebiyle çek iptali davasıdır.
+Davacı vekili müvekkilinin yetkili hamili olduğu, Yapı Kredi Bankası, ... Şubesine ait, keşidecisi ..., ... tarihli, ... çek seri no lu, ... TL bedelli 1 adet çekin kaybolduğundan bahisle iptaline karar verilmesi için bu davayı açmıştır.
+Davacı vekili ... havale tarihli dilekçesi ile davadan feragat ettiğini bildirmiştir. Feragatin davanın tamamına yönelik olduğu ve kayıtsız şartsız olduğu anlaşılmış, feragatin davaya son veren bağlayıcı taraf işlemi olması, hüküm ifade etmesinin mahkeme veya karşı tarafın muvafakatine bağlı olmaması sebebiyle davanın feragat nedeniyle reddine karar verilmiştir.
+6100 sayılı HMK'nın 312/1. Maddesine göre feragat beyanında bulunan taraf aleyhine hüküm verilmiş gibi yargılama giderlerini ödemeye mahkum edileceğinden aynı Kanun'un 323. Maddesine göre yargılama giderleri feragat beyanında bulunan davacıya yükletilmiştir.
+492 Sayılı Harçlar Kanunu'nun 22. maddesine göre karar ilam harcının 1/3'üne hükmetmek gerekmiş, aşağıdaki gibi hüküm kurulmuştur.
+H Ü K Ü M :Gerekçesi yukarıda açıklandığı üzere:
+1-Davanın FERAGAT NEDENİYLE REDDİNE,
+2-Yargılamanın ilk oturumu geçmeden feragat edildiğinden 1/3 oranında olmak üzere karar ilam harcı olan 19,76 TL'nin peşin olarak alınan 59,30 TL karar ilam harcından mahsubu ile fazla yatan 39,54 TL harcın istek halinde davacıya iadesine,
+3-Yargılama giderlerinin davacı üzerinde bırakılmasına,
+4-Kullanılmayan gider avansının karar kesinleştiğinde davacıya iadesine,
+Dair, davacının yokluğunda kararın tebliğinden itibaren iki hafta içerisinde Samsun Bölge Adliye Mahkemesinde istinaf yasa yolu açık olmak üzere dosya üzerinden karar verildi.
+
+Katip ...
+¸e-imzalıdır¸
+
+Hakim ...
+¸e-imzalıdır¸
