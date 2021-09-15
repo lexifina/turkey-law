@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/13342 E. , 2021/14175 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Karar tarihinde Uşak E Tipi Kapalı Ceza İnfaz Kurumunda başka suçtan hükümlü olarak bulunan sanığa hükmün 17/09/2015 tarihinde SEGBİS sistemi ile yüze karşı tefhim edildiği, ancak cezaevinde bulunan sanığa yapılan yasa yolu bildiriminde, CMK'nın 263. maddesine göre yasa yolu başvurusunun gerçekleştirileceğinin belirtilmemesi nedeniyle, sanığın temyiz isteminin süresinde olduğu kabul edilerek ve sanığın temyiz isteminin hırsızlık suçundan kurulan mahkumiyet hükmüne yönelik olduğu belirlenerek yapılan temyiz incelemesinde;
+Suçtan zarar gören ...’ın kamu davasına katılmasına karar verilmediği halde gerekçeli karar başlığında taraf sıfatının müşteki yerine katılan olarak gösterilmesi, mahallinde düzeltilebilir maddi hata kabul edilmiş; güneşin doğuş ve batış zamanlarını gösteren çizelgeye göre, suç tarihinde güneşin batış saatinin 17.15 olduğu, 5237 sayılı TCK'nın 6/1-e. maddesine göre gecenin saat 18.15’te başlayacağı, olay yeri güvenlik kamera görüntülerinin incelenmesine dair CD İnceleme Tutanağına göre, eylemin suç tarihinde saat 21:18’de gece vakti işlendiğinin anlaşılması karşısında; sanık hakkında 5237 sayılı TCK'nın 143. maddesinin uygulanması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamış; 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15/04/2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 15/09/2021 gününde oy birliğiyle karar verildi.
