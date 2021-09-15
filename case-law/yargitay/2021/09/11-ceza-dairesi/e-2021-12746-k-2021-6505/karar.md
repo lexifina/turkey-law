@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/12746 E. , 2021/6505 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hizmet nedeniyle güveni kötüye kullanma, özel belgede sahtecilik
+
+Sanık hakkında hükme esas alınan, sanığın, yönetim kurulu başkanı olduğu ... isimli tatil sitesinde görevde olduğu süre içerisinde, siteye ait kayıtları usulüne ve muhasebe esaslarına uygun tutmayarak karışıklığa neden olduğu, gelir ve gider dengesini iyi ayarlayamadığı için siteyi borçlandıracak işlemlere giriştiği, gelir gider tablosunun incelenmesinde açık görünen 9.813 TL'yi izah edemediği, ayrıca üyelerden tahsil ettiği birtakım tahsilat makbuzlarının aslı ile nüshasının farklı olduğu yani mükerrer makbuzlar düzenlediği şeklindeki eylemleri gerçekleştirmek suretiyle hizmet nedeniyle güveni kötüye kullanma ve özel belgede sahtecilik suçlarını işlediği iddia olunan olayda; hukuka uygun olarak yapılan yargılama ve tüm dosya kapsamı itibarıyla, yüklenen suçların sanık tarafından işlendiğinin sabit olmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek Mahkemece kabul ve takdir kılınmış olup; katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA, 15.09.2021 tarihinde oy birliğiyle karar verildi.
