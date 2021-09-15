@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/5027 E. , 2021/3737 K.
+
+"İçtihat Metni"KARAR
+
+Nitelikli hırsızlık ve konut dokunulmazlığının ihlali suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Alaçam Asliye Ceza Mahkemesiyle Artvin Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine ve iddianamede olayların anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçları yönünden hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Alaçam Asliye Ceza Mahkemesinin 2020/350 Esas sayılı davası ile Artvin Asliye Ceza Mahkemesinin 2018/335 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Artvin Asliye Ceza Mahkemesinin 2018/335 Esas sayılı dosyası üzerinden yürütülmesine, Artvin Asliye Ceza Mahkemesinin 11/02/2021 gün ve 2018/335 Esas 2021/91 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 15/09/2021 tarihinde oy birliğiyle karar verildi.
