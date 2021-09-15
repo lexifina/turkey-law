@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2021/2078 E. , 2021/5850 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62/1, 51/3-6-7-8, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, katılanlar vekili ile sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, idaresindeki otomobili ile Sivrihisar istikametinden, Eskişehir istikametine gece vakti, aydınlatması bulunmayan, bölünmüş yolda seyri sırasında, önünde kendisi ile aynı istikamette sağ şeritte seyir halinde olan katılan ...'ın idaresindeki kamyonunun sol arka kısmına, aracının sağ ön kesimi ile çarpmasıyla, kamyonun sağ yan kısmı üzerine devrilip sürüklenmesi sonucu, bir kişinin basit tıbbi müdahale ile giderilebilir, iki kişinin de vücudunda 3. derecede kırık oluşacak şekilde yaralanmalarına neden olduğu olayda, gece vakti bölünmüş yolda seyir halinde iken yola gereken dikkatini vermeyen, far ışığı altındaki görüşüne uygun şekilde seyretmeyen, tehlikeli şekilde yaklaştığı ön ilerisinde seyir halindeki kamyona arkadan çarpmasıyla meydana gelen olayda, dikkatsizliği ve tedbirsizliği sonucu tam kusurlu olan sanık hakkında, mahkemece tayin edilen ceza miktarında bir isabetsizlik görülmemekle, teblignamede bu konu hakkında bozma öneren görüşüne iştirak edilmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, cezanın üst hadden tayin edildiğine, hükmün açıklanmasının geri bırakılması hükümlerinin uygulanması gerektiğine, katılanlar vekilinin, cezanın alt hadden tayin edildiğine ilişkin temyiz itirazlarının reddi ile hükmün isteme aykırı olarak ONANMASINA, 15.09.2021 tarihinde oybirliğiyle karar verildi.
