@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/17738 E. , 2021/9933 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 1632 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 03/02/2014-06/07/2014 tarihleri arasında yoklama kaçağı suçunu işlediği iddiasıyla eylemine uyan 1632 sayılı Askeri Ceza Kanunu'nun 63/1-a maddesi uyarınca cezalandırılması istemiyle açılan kamu davasında, sanığın atılı suçu işlediği belirtilerek cezalandırılmasına karar verilmiş ise de;
+Sanığa yüklenen yoklama kaçağı suçunun düzenlenmiş olduğu 1632 sayılı ASCK'nın 63/1. maddesinde; "Barışta, 1111 sayılı Askerlik Kanunu'nun 89 uncu maddesi uyarınca haklarında verilen idarî para cezası kesinleştikten sonra kabul edilecek bir özrü olmadan,
+a) Yoklama kaçaklarından birlikte yoklamaya tabi oldukları doğumluların yurt genelinde normal sevk yılı içindeki son kafilesi gönderilmiş bulunanlar için, son kafilenin gönderilmesi tarihinden, ...itibaren dört aydan sonra bir yıl içinde yakalananlar..." şeklinde hükmün yer aldığı, buna göre yoklama kaçağı suçunun oluşması için suç tarihinde yürürlükte bulunan 1111 sayılı Askerlik Kanunu'nun 89/4. maddesinin (a), (b), (c), (d) veya (e) bentlerinde yer alan kabahatlerin herhangi birinden dolayı kesinleşmiş bir idari para cezasının bulunması gerektiği, temyize konu olayda ise 1111 sayılı Askerlik Kanunu'nun 89. maddesi gereğince verilen Anamur Kaymakamlığı İlçe Hukuk İşleri Şefliğinin 2014/95 Karar sayılı idari para cezası kararının suç tarihinden sonra 21.10.2014 tarihinde verildiği ve sanığa 08/12/2014 tarihinde tebliğ edildiği anlaşılmakla; suç tarihinden önce sanık hakkında usule uygun şekilde kesinleşmiş bir idari yaptırım kararı bulunmadığından unsurları itibarıyla oluşmayan suçtan dolayı sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Kanuna aykırı ve o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 15/09/2021 tarihinde oy birliğiyle karar verildi.
