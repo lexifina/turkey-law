@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2021/4306 E. , 2021/9751 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, karar davacı idare vekilince temyiz edilmiştir.
+Davacı idare vekilinin aşağıdaki bent kapsamı dışında kalan sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Şöyle ki;
+Anayasa Mahkemesinin 27/11/2020 gün 31317 sayılı Resmi Gazete'de yayımlanan 16/07/2020 tarih 2018/104 Esas, 2020/39 Karar sayılı kararı ile 7139 sayılı Kanunla Değişik Kamulaştırma Kanun'un 10/8. fıkrasının dördüncü cümlesi; “idarenin kıymet takdir komisyonunca tespit edilen bedelden az olması durumunda hâkim tarafından tespit edilen bedel, fazla olması durumunda idarenin kıymet takdir komisyonunca tespit ettiği bedel, peşin ve nakit olarak hak sahibi adına, kalanı ise bedele ilişkin kararın kesinleşmesine kadar üçer aylık vadeli hesapta nemalandırılmak ve kesinleşen karara göre hak sahibine verilmek üzere” bölümü ile yedinci cümlesinde yer alan “idarenin kıymet takdir komisyonunca tespit ettiği bedelden fazla olması halinde fazla olan tutarın bloke edildiğine” ibaresinin Anayasa’ya aykırı olduğu ve iptal edildiği nazara alınarak kamulaştırma bedelinin bozma kararı sonrası oluşan ve üçer aylık vadeli hesaba bloke edilen fark bedelinin derhal ödenmesi gerektiğinden,
+Gerekçeli kararın hüküm fıkrasının; 4 numaralı bendindeki (2942 Sayılı Kamulaştırma Kanunu'nun 10/8 maddesi gereğince fark bedeli olan 8.256,88 TL'lik bedele ilişkin kararın kesinleşmesine kadar 3'er aylık vadeli hesapta nemalandırılmasına ve karar kesinleştiğinde faiz ve ferileriyle birlikte hak sahibi davalıya ödenmesine, karar kesinleştiğinde bu konuda Ziraat Bankası İznik Şubesi'ne müzekkere yazılmasına,) ibaresinin hüküm fıkrasından çıkartılmasına, yerine (bozma sonrası tespit edilen fark 8.256,88 TL kamulaştırma bedelinin üçer aylık vadeli hesapta işlemiş nemaları ile birlikte davalıya derhal ödenmesi için ilgili bankaya müzekkere yazılmasına,) kelimelerinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, 15/09/2021 gününde oybirliğiyle karar verildi.
