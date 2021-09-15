@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2020/12014 E. , 2021/14177 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+I- Sanık ... hakkında banka veya kredi kartlarının kötüye kullanılması suçundan kurulan hükme ilişkin temyiz isteminin incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15/04/2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+II- Sanık ... hakkında hırsızlık suçundan; sanık ... hakkında hırsızlık ve banka veya kredi kartlarının kötüye kullanılması suçlarından kurulan hükümlere ilişkin temyiz istemlerinin incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15/04/2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Hüküm tarihinde farklı yargı çevresinde bulunan Muğla E Tipi Kapalı Ceza İnfaz Kurumunda başka bir suçtan hükümlü olduğu anlaşılan sanık ...’ya duruşmadan bağışık tutulmak isteyip istemediği sorulmadan ve bu hususta bir karar alınmadan, hükmün açıklandığı 20/03/2014 tarihli duruşmada hazır edilmeyerek hükümlülüğüne karar verilmesi suretiyle, 5271 sayılı CMK'nın 196. maddesine aykırı olarak savunma hakkının kısıtlanması,
+2- Müştekinin suç tarihinde Denizbank ATM cihazından para çekmek için banka kartını ATM cihazına taktığı, müşteki işlem yapamayınca arkasında bekleyen sanıkların müştekiye yardım eder gibi davrandıkları, sanık ... müştekiyi oyalarken sanık ...’in ATM cihazındaki kartı farkettirmeden aldığı, yapılan işlemler sırasında kartın şifresini de öğrendiği, sanıkların daha sonra olay yerinden uzaklaştıklarının anlaşıldığı olayda; sanıkların banka kartını ATM cihazından çalmalarına ilişkin eylemlerinin uzlaştırma kapsamında bulunan TCK'nın 141/1. maddesinde tanımlanan hırsızlık suçunu oluşturduğu gözetilmeden, aynı Kanun'un 142/2-b. maddesi gereğince uygulama yapılması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, 15/09/2021 gününde oy birliğiyle karar verildi.
