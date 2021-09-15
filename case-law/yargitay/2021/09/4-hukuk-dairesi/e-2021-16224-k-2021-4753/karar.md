@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/16224 E. , 2021/4753 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazasından kaynaklanan yaralanma nedeniyle maddi ve manevi tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı maddi tazminat talebi ile davalı şirkete yöneltilen manevi tazminat talebi yönünden yeniden karar verilmesine yer olmadığına, diğer davalılar yönünden manevi tazminat davasının kısmen kabulüne dair verilen hükmün süresi içinde davalı asıllar ... ve ... tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+-K A R A R-
+
+Hükmüne uyulan Yargıtay (Kapatılan) 17.Hukuk Dairesi’nin 02/11/2020 gün 2019/1744 Esas- 2020/6342 Karar sayılı ilamında; “Mahkemece; meydana gelen trafik kazası sonucu, davacının cismani zarara uğraması nedeniyle duyduğu acı ve elemin kısmen de olsa giderilmesi amacıyla; tarafların sosyal ve ekonomik durumları; davacının uzun süre (12 ay) tedavi gerektirecek biçimde yaralandığı ve % 24 malul kaldığı dikkate alındığında oluşan zararın ağırlığı hususları gözönünde tutularak, olay tarihindeki paranın alım gücüne uygun düşen, davacı için hak ve nasafet kuralları çerçevesinde daha yüksek manevi tazminata hükmedilmesi gerekirken, somut olay ile bağdaşmayan, çok düşük miktardaki manevi tazminata hükmedilmesi uygun görülmemiştir.” gerekçesi ile hükmün bozulmasına karar verilmiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda; maddi tazminat talebi ile davalı şirkete yöneltilen manevi tazminat talebi yönünden yeniden karar verilmesine yer olmadığına, diğer davalılar yönünden manevi tazminat davasının kısmen kabulü ile 20.000,00 TL manevi tazminatın 04/10/2013 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ... ve ...'dan müştereken ve müteselsilen tahsiline karar verilmiş; hüküm, davalı asıllar ... ve ... tarafından temyiz edilmiştir.
+Dosya içerisinde, bozmaya uygun karar verilmiş olmasına kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı asıllar ... ve ...’ın yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 1.024,60 TL kalan onama harcının temyiz eden davalılar ... ve ...'dan alınmasına, 15/09/2021 gününde oybirliğiyle karar verildi.
