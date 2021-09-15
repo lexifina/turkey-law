@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2021/18439 E. , 2021/9941 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 1632 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığa yüklenen 1632 sayılı Askeri Ceza Kanunu'nun 63/1-a maddesinde düzenlenen yoklama kaçağı suçunun oluşması için, öncelikle suç tarihinde yürürlükte bulunan 1111 sayılı Askerlik Kanunu'nun 89/4. maddesinin (a), (b), (c), (d) veya (e) bentlerinde yer alan kabahatlerin herhangi birinden dolayı kesinleşmiş bir idari para cezasının bulunması gerektiği cihetle;
+Sanık hakkında ... Kaymakamlığı İlçe Hukuk İşleri Şefliğinin 23/01/2014 tarihli ve 35 Karar sayılı kararıyla verilen idari yaptırım kararında ve tebliğ evrakında karara karşı 5326 Sayılı Kabahatler Kanunu hükümleri doğrultusunda başvurulabilecek kanun yolu, mercii ve süresinin belirtilmediği, ayrıca idari yaptırım kararının doğrudan sanığın mernis adresine tebliğe çıkartıldığı ve bu adreste Tebligat Kanununun 21/2 maddesine göre 24/03/2014 tarihinde tebliğ edildiği, ancak UYAP sisteminden yapılan incelemede sanığın bu tarihte Sincan 2 Nolu L Tipi Kapalı Ceza İnfaz Kurumu’nda başka suçtan hükümlü olduğu, bu nedenle 7201 sayılı Tebligat Kanunu'nun 19.maddesine göre tebliğ tarihinde cezaevinde bulunan sanığa idari yaptırım kararının bizzat tebliğ edilmesi gerekirken mernis adresine yapılan tebligatın usulüne uygun olmadığı anlaşıldığından idari yaptırım kararının usulüne uygun olarak kesinleşmediği dolayısıyla suç tarihinden önce sanık hakkında kesinleşmiş bir idari yaptırım kararı bulunmadığı gözetilerek unsurları itibariyle oluşmayan atılı suçtan sanığın beraati yerine yazılı şekilde cezalandırılmasına karar verilmesi,
+Kanuna aykırı ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 15 /09/2021 tarihinde oy birliğiyle karar verildi.
