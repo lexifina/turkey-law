@@ -1,0 +1,19 @@
+7. Ceza Dairesi 2021/13128 E. , 2021/9884 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında ise hükümlülük, müsadere, aracın iadesi
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- ... vekilinin temyiz talebinin incelenmesinde;
+Suç tarihi ve ele geçen eşyanın niteliği itibarıyla suçtan doğrudan zarar görmeyen ...'nın davaya katılma ve hükmü temyize yetkisi bulunmadığı gözetilerek, ... vekilinin vaki temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II. Sanık ...'nin temyiz istemi yönünden yapılan incelemede;
+1-Suç tarihi ve ele geçen eşyanın niteliğine göre sanığın eyleminin 11/04/2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. maddesi kapsamında kaldığı, ancak suç tarihinden sonra ise 28/06/2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan Yasanın 3/5, 3/10. madde ve fıkraları kapsamında bulunduğu gözetildiğinde;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanıklar lehine hükümler içermesi, yine 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla,
+Suç tarihinde yürürlükte olan 6455 sayılı Yasa ile değişik 5607 sayılı Yasa ile 6545 ve 7242 sayılı Yasalar ile değiştirilen 5607 sayılı Yasanın 3/18. maddesinin yollamasıyla 3/5, 3/10, 3/22, 5/2. maddeleri somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanığın hukuki durumunun tayin ve takdiri ile 5237 sayılı
+TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2-Dava konusu kaçak sigaraların 5607 sayılı Yasanın 13/1. maddesi delaletiyle TCK’nun 54/4. maddesi gereğince müsaderesine karar verilmesi gerekirken doğrudan TCK’nun 54. maddesi gereğince müsaderesine karar verilmesi,
+3-TCK'nun 53. maddesinin uygulanması açısından 24.11.2015 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı göz önünde bulundurularak hüküm oluşturulmasının gerektiğinin gözetilmemesi,
+4-Suçtan zarar görmeyen ve davaya katılma hakkı olmayan TAPDK'nun katılan olarak kabulü ile lehine vekalet ücretine hükmolunması,
+5-Dava konusu kaçak eşyanın miktarı gözetilerek TCK'nun 54/3.maddesi uyarınca nakil aracın müsaderesinin hakkaniyete aykırı olmadığı anlaşılmakla; sanığın kaçak sigara naklinde kullandığı aracın resmi olarak ayrı olduğu eski eşi adına kayıtlı olduğunu beyan ettiği, suçta kullanılan nakil vasıtasının kayden maliki olan ... usulüne uygun tebligat ile duruşmadan haberdar edilip, dinlenilmesinin ardından davaya katılma hakkı tanınarak malen sorumlunun iyiniyetli 3. kişi durumunda oIup olmadığı tespit edilerek, sonucuna göre nakil aracın müsadere edilip edilmeyeceğine karar verilmesi gerekirken eksik inceleme ve araştırma sonucu yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, sanık ...'nin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 15.09.2021 tarihinde oy birliğiyle karar verildi.
