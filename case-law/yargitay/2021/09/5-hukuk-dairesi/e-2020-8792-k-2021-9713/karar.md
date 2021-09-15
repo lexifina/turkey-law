@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/8792 E. , 2021/9713 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4721 sayılı Türk Medenî Kanununun 1007. maddesine dayanan tazminat davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı ... vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4721 sayılı Türk Medenî Kanununun 1007. maddesine dayanan tazminat istemine ilişkindir.
+Mahkemece bozma ilamına uyularak davanın kabulü ile 124.029,52-TL tazminatın Hazineden tahsili ile davacı tarafa verilmesine karar verilmiş; hüküm, davalı ... vekilince temyiz edilmiştir.
+Dosyanın incelenmesinden; dava konusu Diyarbakır İli, Bismil İlçesi, Safyan Köyü 68 parselin bulunduğu yörede 1954 yılında yapılan tapulama sırasında 1.124.500 m2 olarak tespit gören taşınmazda, 3083 sayılı Kanuna göre yapılacak toplulaştırma işlemlerine altlık olmak üzere 3402 sayılı Kadastro Kanununun 41. maddesi gereğince düzeltme işlemi yapıldığı ve tersimat hatası bulunduğu tespit edilerek taşınmaz yüzölçümünün 124.500 m2'ye düşürüldüğü, zemindeki fiili sınırlarda değişiklik olmadığı, davacıya düzeltme işlemine karşı 30 gün içinde sulh hukuk mahkemesinde dava açabileceğinin Kadastro Müdürlüğünce 24.01.2011 tarihinde tebliğ edildiği, ancak herhangi bir davanın açılmadığı, böylece 41. maddeye göre yapılan düzeltme işleminin 24.02.2011 tarihinde kesinleştiği, eldeki davanın 10.12.2014 tarihinde 10 yıllık zamanaşımı süresi içinde açıldığı anlaşılmaktadır.
+Dosyada bulunan bilgi ve belgelere göre, arazi niteliğindeki Safyan Köyü 68 parsel sayılı taşınmaza gelir metodu esas alınarak değer biçilmesinde ve tespit edilen bedelin davacı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı ... vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davalı ... harçtan muaf olduğundan harç alınmamasına, 15.09.2021 gününde oybirliğiyle karar verildi.
