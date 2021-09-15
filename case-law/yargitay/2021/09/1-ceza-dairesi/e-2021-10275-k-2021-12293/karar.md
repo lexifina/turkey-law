@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2021/10275 E. , 2021/12293 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanığın 13.11.2015 havale tarihli dilekçesi ile yalnızca hakkında kasten yaralama eylemi nedeniyle kurulan adli para cezasına ilişkin mahkumiyet hükmünü temyiz ettiği, hakkında görevi yaptırmamak için direnme eylemi nedeniyle kurulan erteli hapis cezasına ilişkin hükmü temyiz etmediği belirlenerek yapılan incelemede;
+Sanığın, kasten yaralama eylemini 5237 sayılı TCK'nin 6/1-f maddesi uyarınca silahtan sayılan ustura ile babasına karşı gerçekleştirmesi karşısında; TCK'nin 86/2. maddesine göre temel hapis cezasının, aynı olayda iki nitelikli halin (TCK 86/3-a ve 86/3-e maddelerinin) birleşmesi nedeniyle alt sınırdan uzaklaşılarak tayin edilmesi gerekirken yazılı şekilde cezanın alt sınırdan belirlenmesi suretiyle eksik cezaya hükmedilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile 5275 sayılı Kanun’un 106/3. maddesinde; “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemeye aykırı olarak, hükümde infaz yetkisini kısıtlayacak şekilde verilen adli para cezasının ödenmemesi durumunda hapse çevrileceğine karar verilmiş ise de bu durum infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın yerinde görülmeyen temyiz sebeplerinin reddiyle hükmün ONANMASINA, 15/09/2021 tarihinde oy birliğiyle karar verildi.
