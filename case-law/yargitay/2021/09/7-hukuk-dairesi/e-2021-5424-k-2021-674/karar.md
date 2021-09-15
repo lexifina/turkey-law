@@ -1,0 +1,21 @@
+7. Hukuk Dairesi 2021/5424 E. , 2021/674 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+İLK DERECE
+MAHKEMESİ : ...Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 29.04.2016 tarihinde verilen dilekçeyle vasiyetnamenin tenfizi talep edilmesi üzerine yapılan duruşma sonunda; davanın kısmen kabulüne dair verilen 27.06.2019 tarihli hükmün istinaf yoluyla incelenmesi davacı vekili tarafından talep edilmiştir. ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince istinaf talebinin HMK 353/1-b/1 maddesince esastan reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içeriğindeki tüm kağıtlar incelenerek gereği düşünüldü:
+
+Dava, vasiyetnamenin tenfizi talebine ilişkindir.
+Davacı vekili, muris ... tarafından ...Noterliğince tanzim edilen 12/11/2003 tarih ve... yevmiye numaralı düzenleme şeklindeki vasiyetnamenin ...Sulh Hukuk Mahkemesinin 2015/436 Esas 2015/603 sayılı Kararı ile açılıp okunduğunu, vasiyetname ile 310 parselde kayıtlı tarla vasfındaki taşınmaz ve üzerine yaptırılan meskenlerin tamamının, davacı ... Vakfına vasiyet edildiğini, bu nedenle vasiyetnamenin aynen tenfizi ile tarla vasfındaki taşınmaz ve üzerine yaptırılan meskenlerin davacı adına tesciline karar verilmesini talep etmiştir.
+İlk derece mahkemesince, “Davacının davasının kısmen kabulü ile müteveffa ... tarafından düzenlenen 12/11/2003 tarih 7662 yevmiye numaralı vasiyetnamenin tenfizine, Kocaeli İli, ...İlçesi, Dereköy Mah. 162 ada 15 parsel (eski 10 pafta 310 parsel) sayılı taşınmaz üzerinde bulunan 2 katlı betonarme konut amaçlı binadan ibaret muhdesatın davacı vasiyet alacaklısı ... adına tesciline; davacı vasiyet alacaklısı TSK Güçlendirme Vakfı Dereköy mah. 162 ada 15 parsel (eski 10 pafta 310 parsel) sayılı tarla vasıflı taşınmazın tapu kaydının tescili talebinin Reddine” karar verilmiştir.
+Davacı vekilinin istinaf kanun yoluna başvurması üzerine, ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+TMK.'nun 600. maddesi uyarınca muayyen mal vasiyeti ile vasiyet alacaklısı kişisel bir istem hakkına sahip olur. Vasiyet alacaklısı yükümlülüğünü yerine getirmeyen vasiyet yükümlüsüne karşı vasiyet edilen malın teslimini veya hakkın devrini; vasiyet konusu bir davranış ise bunun yerine getirilmemesinden doğan zararın giderilmesini dava edebilir.
+Vasiyetnamenin tenfizi talebi halinde hâkim murisin iradesini ayakta tutacak bir yol izlemeli, âzami biçimde murisin iradesini yerine getirmeli, vasiyetin tenfizine imkân sağlamalıdır.
+Vasiyetnamenin yorumunda murisin iradesini ayakta tutacak bir yol izlenmelidir (YHGK. 7.6.1966 tarih 738 – 309 sayılı ve 2.HD 10.05.2001 tarih 5921 – 7312 sayılı kararları).
+Öte yandan, 6100 sayılı Hukuk Muhakemeleri Kanununun 297. maddesi gereğince, hükmün sonuç kısmında gerekçeye ait bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir. Aynı Kanunun 294. maddesi uyarınca hüküm yargılama sonunda uyuşmazlığın esası hakkında verilen nihai karar olduğundan, hüküm fıkrasında mahkemenin neye karar verdiği açıkça yazılmalı ve hükmün infazı mümkün olmalıdır.
+Somut olaya gelince; yerel mahkemece muris tarafından ...Noterliğine tanzim ettirilen 12/11/2003 tarih ve... yevmiye numaralı düzenleme şeklindeki vasiyetnamenin kısmen tenfizine karar verildikten sonra, dava konusu 310 parsel sayılı taşınmaz üzerinde bulunan muhtesatla ilgili tespit hükmü kurulması gerekirken infazı mümkün olmayacak şekilde tescili yönünde hüküm tesisi doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle davacı vekilinin temyiz itirazının kabulü ile Hukuk Muhakemeleri Kanununun 373/1. maddesi gereğince temyiz olunan Bölge Adliye Mahkemesi kararının KALDIRILMASINA, yerel mahkeme hükmünün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın yatırana iadesine, karardan bir örneğin ... Bölge Adliye Mahkemesi 6. Hukuk Dairesine, dosyanın İLK DERECE MAHKEMESİNE GÖNDERİLMESİNE, 15/09/2021 tarihinde oy birliği ile karar verildi.
