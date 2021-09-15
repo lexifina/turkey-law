@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2021/1026 E. , 2021/6533 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+
+A) 2008 takvim yılında sahte fatura düzenleme suçundan verilen mahkumiyet hükmüne yönelik sanık ve katılan vekilinin temyiz nedenlerinin incelenmesinde;
+Sanığa yüklenen “sahte fatura düzenleme” suçunun Kanun’daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabulle 31.12.2008 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla, sanık ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanunun 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi gereğince DÜŞMESİNE,
+B) 2009 takvim yılında sahte fatura düzenleme suçundan verilen mahkumiyet hükmüne yönelik sanık ve katılan vekilinin temyiz nedenlerinin incelenmesinde;
+Sanık hakkında “2009 takvim yılında sahte fatura düzenleme“ suçundan açılan kamu davasında; sanığın savunmasında, suçlamaları kabul etmemesi,iddianamede geçen şirketi tanımadığını, kendisinin okur yazar olmadığını, soyadını bilmediği Hamza isimli bir şahsın kendisi ile birlikte kahveden bir kaç kişiyi Kadıköye notere götürüp bazı evraklara imza attırdığını beyan etmesi karşısında maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+1)Dosyada bulunan faturalar sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını söylemesi halinde sanığın samimi imza örnekleri temin edilerek yazı ve imza örnekleri ile faturalardaki yazı ve imzaların sanığa ait olup olmadığı hususunda bilirkişi incelemesi yaptırılması,
+2)Faturalardaki yazı ve imzaların sanığa ait olmadığının anlaşılması halinde ise; faturaları kullandığı belirlenen şirket yetkilileri veya kişilerin tanık sıfatıyla duruşmaya çağrılarak CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatıldıktan sonra sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıkları, sanığı tanıyıp tanımadıkları ve faturaların düzenlenmesi konusunda sanığın bir iştiraki bulunup bulunmadığının sorulması,
+
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükmü kurulması,
+Yasaya aykırı, sanık ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 15.09.2021 tarihinde oy birliğiyle karar verildi.
