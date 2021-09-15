@@ -1,0 +1,41 @@
+T.C. BAKIRKÖY 3. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2018/204
+KARAR NO : 2021/730
+
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 23/02/2018
+KARAR TARİHİ : 15/09/2021
+KARAR YAZIM TARİHİ : 28/09/2021
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+TALEP: Davacı vekili dava dilekçesi ile müvekkili firma ile davalı arasında, davalı şirketin ...'ta bulunan işleri için anlaşmaya varıldığını, söz konusu işin müvekkili şirket tarafından eksiksiz tamamlanarak teslim edildiğini, yapılan tüm işlere ilişkin davalı şirketin yetkilisi tarafından imzalanmış, işin kabulüne dair teklif formları ve yine işin tamamlanmasına ilişkin davalının Irak’ta bulunan yetkilileri tarafından imzalanmış teslim formlarını ekte sunduklarını, işin tamamlanması ve teslime rağmen borçlu şirketin cari hesapta bulunan takip konusu bakiyeyi ödemediğini, işbu dava konusu 45.549,81 TL için tarafların 31.03.2017 tarihinde Mutabakat Mektubu imzalandığını, borçlu davalı şirketin tüm resmi evraklara, faturalara ve özellikle cari hesabın kesilmesiyle ile mutabık kalınan Mutabakat Mektubuna rağmen açılan Bakırköy ... İcra Müdürlüğünün ... Esas sayılı icra takibine haksız olarak itiraz ettiklerini, davanın kabulü ile davalı tarafından yapılan itirazın iptaline, Davalı aleyhine % 20‘den az olmamak üzere icra inkâr tazminatına karar verilmesini talep etmiştir.
+
+CEVAP: Davalı vekili cevap dilekçesi ile öncelikle inşaat proje işlerinin işvereni olan firma ile anlaşmalarına göre müvekkili şirketin hak edişinin 1 yıl boyunca garanti bedeli olarak işveren firmada kalacağını, bu garanti bedeli projenin her bakımdan tamam olacağı tarihten itibaren bir yıl teminat olarak işveren firmada kalacak şekilde anlaşıldığını, tarafların müvekkilinin ...’taki ... şeklinde isimlendirdikleri inşaat projesine ürün ve ürünlerin kurulum gibi hizmetlerini sağlamak üzere anlaştıklarını, davacı ile ... , ..., Yangın Alarm Sistemi, ... olmak üzere dört kalem iş üzerinde anlaşıldığını, bu 4 kalem işten ... ve yangın Alarm Sisteminde davacı ... kaynaklı problemlerin 1,5 yıl boyunca tekrar ettiğini, neticeten SMATV vermiş olduğu hatalardan dolayı değiştirilmek zorunda kalındığını, davacı şirket ile sözleşmeye varıldığı üzere davacı sözleşmesindeki bedellerin tamamına hak kazanması için işi noksansız ve çalışır vaziyette teslim edilmesinin gerektiğini,11.04.2014 tarihli sözleşmede bu husus belirtilirken yapılacak ödemelerin tamamının %10 ‘nu kadarı iş bitiminden sonra ödeneceği karşılıklı mutabakat altına alındığını, %10' luk kısma tekabül eden Amerikan Doları miktarı ise 11.825,13 USD olarak belirlendiğini, Davacı şirketin vermiş olduğu hizmeti hakkıyla yerine getirmeyişinden dolayı müvekkili şirketin Irak’ta zor durumlar yaşadığını ve işverene karşı yükümlülüklerini yerine getirmesinin uzadığını, bundan dolayı birçok açıdan mağduriyetler yaşandığını, davacı şirketin üzerine düşen edimleri yerine getirmemiş olması nedeniyle haksız ve hukuksuz taleplerin reddine, haksız ve hukuksuz başlatılan takip nedeni ile icra inkar tazminatının davacıdan alınarak müvekkili şirkete verilmesini talep etmiştir.
+DELİLLER VE GEREKÇE: Taraflara usulüne uygun tebligat yapılmıştır.
+Bakırköy .... İcra Müdürlüğü'nün ... Esas Sayılı takip dosyası dosyamız arasına alınmıştır.
+Dosyaya sunulan 19/09/2019 tarihli bilirkişiler ... ve ... tarafından düzenlenen raporda takip tarihi itibari ile davacının davalıdan 45.549,81 TL alacaklı olduğunun tespit edildiği anlaşılmıştır.
+Dava İtirazın iptali davası olup, müddeabihi takip konusu yapılmış ve borçlunun itiraz etmiş olduğu alacak olan normal bir eda davasıdır.
+Mahkemenin davanın reddi ya da kabulü yönünde verdiği karar, maddi anlamda kesin hüküm teşkil edeceğinden davanın reddi halinde alacaklı, borçluya karşı aynı alacaktan dolayı yeni bir alacak davası açamayacağı gibi davanın kabulü halinde borçlu da alacaklıya karşı bir menfi tespit veya istirdat davası açamayacaktır. Bu nedenle mahkeme itirazın iptali davasında tarafların iddia ve savunmalarını genel hükümlere göre inceleyerek borcun varlığını ve miktarını araştırmak zorundadır.
+Yasal dayanağını İcra ve İflas Kanunu’nun (İİK) 67.maddesinden alan itirazın iptali davası, alacaklının icra takibine karşı borçlunun yaptığı itirazın iptali ile İİK’nın 66. maddesine göre itiraz üzerine duran takibin devamını sağlamayı amaçlamaktadır. Takip hukukundan doğan bu davada tespit edilecek husus, borçlunun icra takibine yapmış olduğu itirazında haklı olup olmadığının belirlenmesidir.
+Dosya tüm deliller ile birlikte değerlendirildiğinde; Bakırköy ... İcra Müdürlüğü'nün ... Esas Sayılı dosyasının incelenmesinde, davacı alacaklının cari hesap alacağı nedeni ile takip başlatıldığı, ödeme emrinin tebliğ edildiği, borçlu tarafından üresi içerisinde borca, faize ve tüm ferilerine itiraz ettiği, İİK 66 madde gereği icra takibinin durdurulduğu, taraflar arasında "bina zayıf akık sistemlerinin kurulumu ve devreye alınmasına" ilişkin sözleşme yapıldığı, davacının hizmeti ifa ettiği ve herhangi bir kusur, ayıp olmadığı keşfen yapılan inceleme ve dosya kapsamındaki uzman bilirkişi raporu ile sabit olup davacının alacaklı olduğunu ispat ettiği, davacının faiz talebi bakımından ise davalının takip öncesinde temerrüde düşürülmediği, bu nedenle davacının davasının kısmen kabulü ile Bakırköy .... İcra Müdürlüğü'nün ... Esas Sayılı takip dosyasında davalının yapmış olduğu asıl alacak bakımından olmak üzere itirazın iptaline, takip tarihinden itibaren asıl alacağa davacının talebi aşılmamak üzere 3095 sayılı kanunun 2/2. maddesi uyarıca değişen oranlarda avans faizi uygulanmak suretiyle takibin devamına, faize ilişkin talebin reddine, alacağın likit olması nedeni ile alacağın %20 si oranında (9.109,96-TL) icra inkar tazminatının davalıdan tahsili ile davacıya ödenmesine karar verilerek aşağıdaki şekilde hüküm kurmak gerekmiştir.
+HÜKÜM : Yukarıda açıklanan nedenlerle;
+AÇILAN DAVANIN KISMEN KABULÜNE,
+1-Davalının Bakırköy .... İcra Müdürlüğü'nün ... Esas Sayılı takip dosyasında davalının yapmış olduğu asıl alacak bakımından olmak üzere itirazın İPTALİNE, takip tarihinden itibaren asıl alacağa davacının talebi aşılmamak üzere 3095 sayılı Kanunun 2/2. maddesi uyarıca değişen oranlarda avans faizi uygulanmak suretiyle TAKİBİN DEVAMINA,
+2-Faize ilişkin talebin REDDİNE,
+3-Alacağın likit olması nedeni ile alacağın %20 si oranında (9.109,96-TL) icra inkar tazminatının davalıdan tahsili ile davacıya ödenmesine,
+4-Alınması gerekli 3.111,50 TL harçtan peşin alınan 1.022,77 TL peşin harcın mahsubu ile 2.088,73 TL'nin davalıdan tahsili ile hazineye irat kaydına,
+5- Davacı tarafından yatırılan 35,90- TL başvuru harcı, 1.022,77-TL peşin nispi harç, 5,20-TL vekalet harcı olmak üzere toplam 1.063,87- TL harcın davalıdan tahsil edilerek davacıya ödenmesine,
+6-Davacı kendisini vekil ile temsil ettirdiğinden kabul edilen miktar üzerinden AAÜT gereğince 6.721,48 TL vekalet ücretinin davalıdan tahsili ile davacıya verilmesine,
+7- Davalı kendisini vekil ile temsil ettirdiğinden red edilen miktar üzerinden AAÜT gereğince 4.080,00- TL vekalet ücretinin davacıdan tahsili ile davalıya verilmesine,
+8-Davacı tarafından yatırılan 282,75 TL tebligat müzekkere gideri, 2.800 TL bilirkişi ücreti toplamı 3.082,75- TL'nin kabul ve red oranı göz önüne alındığında 2.342,89 TL'nin davalıdan tahsili ile davacıya verilmesine, bakiye 739,86-TL'nin davacı üzerinde bırakılmasına,
+9-6235 sayılı Hukuk uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A-11-13 maddesi uyarınca ve Arabuluculuk Kanunu Yönetmeliği Tarife hükümleri uyarınca Adalet Bakanlığı bütçesinden ödenen 1.320,00-TL arabuluculuk ücretinin (yargılama gideri olarak) kabul-red oranına göre 1.003,20-TL'nin davalıdan, 316,80-TL'sinin davacıdan alınarak hazineye gelir kaydına,
+10-Taraflarca yatırılıp harcanmayan masrafın karar kesinleştiğinde iadesine,
+Dair taraf vekillerinin yüzüne karşı HMK 394/5 ve 341/1 maddesi gereğince tebliğden itibaren 2 hafta içerisinde istinaf yolu açık olmak üzere verilen karar açıkça okunup, usulen anlatıldı. 15/09/2021
+
+Katip ...
+E-imza
+
+Hakim ...
+E-imza
+
+"iş Bu Evrak 5070 Sayılı Elektronik İmza Kanununun 5. Madde Uyarınca Güvenli Elektronik İmza İle İmzalanmış Olup, 22. Madde Uyarınca Da Islak İmza İle İmzalanmayacaktır."
