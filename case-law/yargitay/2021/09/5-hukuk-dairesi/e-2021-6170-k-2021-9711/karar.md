@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2021/6170 E. , 2021/9711 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 19. maddesine dayanan muhdesat bedelinin tespiti davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine Gaziantep Bölge Adliye Mahkemesi 6. Hukuk Dairesince istinaf isteminin davalı yönünden esastan reddine, davacı idare yönünden kısmen kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 19. maddesine dayanan muhdesat bedelinin tespiti istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun davalı yönünden esastan reddine, davacı idare yönünden kısmen kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden esas hakkında karar verilmesine ilişkin olarak Gaziantep Bölge Adliye Mahkemesi 6. Hukuk Dairesince verilen hüküm, davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; Gaziantep İli, Oğuzeli İlçesi, Gürsu Köyü 411 parsel sayılı taşınmaz üzerindeki davaya konu yapılara 2942 sayılı Kamulaştırma Kanununun 11/1-h maddesi uyarınca resmi birim fiyatları esas alınıp, yıpranma payı da düşülerek, ağaçlara ise yaş, cins ve verim durumuna göre değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kısmen kabulü ile muhdesatın aidiyetine ve faiz başlangıç tarihine ilişkin kısım yönünden hükmün HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmamasına, 15/09/2021 gününde oybirliğiyle karar verildi.
