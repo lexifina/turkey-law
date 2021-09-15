@@ -1,0 +1,16 @@
+5. Ceza Dairesi 2020/5640 E. , 2021/3704 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli zimmet
+...
+
+Mahalli mahkemece verilen müsadereye ilişkin hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak gereği yerine getirilmek, delilleri takdir ve gerekçesi gösterilmek suretiyle kurulan hüküm usul ve kanuna uygun olduğundan yerinde görülmeyen şahsi hak sahipleri vekillerinin temyiz itirazlarının reddiyle hükmün ONANMASINA 15/09/2021 tarihinde oy birliğiyle karar verildi.
+
+...
+
+...
+
+...
+
+...
