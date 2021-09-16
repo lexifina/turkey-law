@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/13365 E. , 2021/6714 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+
+1)Sanık hakkında "resmi belgede sahtecilik" suçundan kurulan mahkumiyet hükmüne ilişkin temyiz incelemesinde;
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde bir isabetsizlik bulunmadığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+2) Sanık hakkında "nitelikli dolandırıcılık" suçundan kurulan mahkumiyet hükmüne ilişkin temyiz incelemesinde;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f) (j), (k) ve (l) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı Kanun'un 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerektiği gözetilmeksizin, temel cezadan indirimler yapıldıktan sonra adli para cezasının elde edilen haksız menfaatin iki katına çıkartılması suretiyle fazla adli para cezası tayini,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin 5. bendin tamamen çıkartılmasına, yine "120 gün", "60
+gün", "50 gün", "1000 TL" ibarelerinin çıkartılarak yerlerine sırasıyla "3800 gün", "1900 gün", "1583 gün", "31.660 TL" ibarelerinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 16.09.2021 tarihinde oy birliğiyle karar verildi.
