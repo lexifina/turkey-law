@@ -1,0 +1,17 @@
+4. Ceza Dairesi 2021/29708 E. , 2021/21844 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Görevi yaptırmamak için direnme, hakaret
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece bozma üzerine verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanığa yükletilen görevi yaptırmamak için direnme ve hakaret eylemleriyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemlerin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tiplerine uyduğu,
+Anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükmü etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 09/02/2016 tarih ve 2014/8-71 esas, 2016/42 sayılı kararında da belirtildiği üzere, hapis cezasının ertelenmesine ilişkin ilk hükümlerin yalnız sanık tarafından temyiz edilip Özel Dairece lehe bozulmasından sonra, hakaret suçundan 14 ay 17 gün,direnme suçundan 5 ay hapis cezası şeklindeki açıklanması geri bırakılan ikinci hükmün, sanığın, denetim süresi içinde kasıtlı suç işlemesi nedeniyle CMK'nın 231/11. maddesi uyarınca hükmün açıklanması sırasında ''cezayı aleyhe değiştirme'' yasağı gözetilmeden, hapis cezasının ertelenmemesi suretiyle, 1412 sayılı CMUK'nın 326/son maddesine muhalefet edilmesi,
+Kanuna aykırı ve sanık ... müdafisinin temyiz nedenleri yerinde görüldüğünden, hükümlerin bu nedenle BOZULMASINA, 5320 sayılı Kanunun 8/1. madde ve fıkrası aracılığıyla 1412 sayılı CMUK’nın 322. maddesi uyarınca bu aykırılık, yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte bulunduğundan, temyiz edilen kararın açıklanan noktasının; tebliğnameye aykırı olarak, “sanığın hakaret suçundan hapis cezasının CMUK’nın 326/son maddesi gereği, sonuç cezanın “14 ay 17” gün olarak belirlenmesine, görevi yaptırmamak için direnme suçundan hapis cezasının CMUK’nın 326/son maddesi gereği sonuç cezanın “5 ay” olarak belirlenmesine, sanık hakkındaki sonuç hapis cezalarının TCK'nın 51/1 maddesi uyarınca ERTELENMESİNE, TCK'nın 51/3. maddesi uyarınca 1 YIL SÜREYLE DENETİM SÜRESİNE TABİ TUTULMASINA, 51/6. maddesine göre denetim süresi içerisinde yükümlülük belirlenmesine ve uzman görevlendirilmesine yer olmadığına, TCK’nın 51/7. maddesi gereğince denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen ya da tamamen infaz kurumunda çektirileceğinin sanığa İHTARINA” ibarelerinin eklenmesine görevi yaptırmamak için direnme suçunda “TCK'nın 53/1. maddesinin uygulanmasına ilişkin kısmın hükümden çıkarılması” hakaret suçunda ise mahkum olduğu uzun süreli hapis cezası ertelenen sanık hakkında, “TCK’nın 53/1-3. maddesindeki hak yoksunluklarına hükmedilmesi’’ ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan HÜKÜMLERİN DÜZELTİLEREK ONANMASINA, 16/09/2021 tarihinde oy birliğiyle karar verildi.
