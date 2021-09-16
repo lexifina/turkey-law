@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2020/11557 E. , 2021/13672 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Nitelikli hırsızlık, konut dokunulmazlığını ihlal, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında yapılan yargılama sonucunda atılı suçtan hükmün açıklanmasının geri bırakılması kararı verildiği, kararın kesinleşmesinden sonra sanığın denetim süresi içinde kasten yeni bir suç işlemesi nedeniyle hükmün açıklanmasının geri bırakılması kararı kaldırılarak, hükmün açıklanmasına karar verildiği, sanık hakkında denetim süresi içerisinde işlediği ihbara konu .... Asliye Ceza Mahkemesi'nin 16.12.2013 tarih 2013/478 Esas, 2013/826 Karar sayılı ilamındaki mahkumiyetin, 5237 sayılı TCK'nın 141/1 maddesinde düzenlenen hırsızlık suçunun 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçunun uzlaşma kapsamına alındığının anlaşılması karşısında; Uyaptan yapılan sorgulamada sanık ile müşteki arasında 6763 sayılı Yasa ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma işlemi yapılması için dosyanın yeniden değerlendirilmesi lüzumu karşısında, ihbara konu suça ilişkin belirtilen işlemlerin akıbetinin mahkemesinden sorulup sonucuna göre hükmün açıklanıp açıklanamayacağının tartışılması zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenle tebliğname gerekçesine aykırı olarak BOZULMASINA, 16.09.2021 tarihinde oybirliği ile karar verildi.
