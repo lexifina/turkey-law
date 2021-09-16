@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2021/6302 E. , 2021/9897 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Kısıtlı hakkında vesayet hukukuna ilişkin olarak açılan davada İstanbul Anadolu 13. Sulh Hukuk ve Araç Sulh Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar Bölge Adliye Mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı Bölge Adliye Mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verildiğinden ve 5235 sayılı Kanunun 36/3. maddesi gereğince Bölge Adliye Mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+- K A R A R -
+Dava, 4721 sayılı TMK'nın 405. maddesi uyarınca vasi atanmasına ilişkindir.
+İstanbul Anadolu 13. Sulh Hukuk Mahkemesince kısıtlı adayının mernis adresinin “Yeni Mevkıı Yeni Küme Evleri No:20 İç Kapı No:- Kayaören Araç/Kastamonu” olduğu gerekçesiyle yetkisizlik kararı verilmiş, hükmün vasi adayı tarafından istinaf edilmesi üzerine İstanbul BAM 36. Hukuk Dairesinin 02.07.2020 gün ve 2020/1258 esas, 2020/1143 karar sayılı ilamı vasi adayının istinaf başvurusunun esastan reddine karar verilmiştir.
+Yetkisizlik kararına karşı başvurulan istinaf talebinin esastan reddine karar verilmesi üzerine dosyanın gönderildiği Araç Sulh Hukuk Mahkemesince kısıtlı adayının yerleşim yeri adresinin “Çamçeşme Mah. Düzey Sok. No:20 İç Kapı No:9 Pendik/İstanbul” olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+6100 sayılı HMK'nın 22/2. maddesinde “İki mahkemenin aynı dava hakkında göreve veya yetkiye ilişkin olarak verdikleri kararlar kanun yoluna başvurulmaksızın kesinleştiği takdirde, görevli veya yetkili mahkeme, ilgisine göre bölge adliye mahkemesince veya Yargıtayca belirlenir.”, 23/2. maddesinde, “Bölge adliye mahkemesince veya Yargıtayca verilen yargı yeri belirlenmesi ile kanun yolu incelemesi sonucunda kesinleşen göreve veya yetkiye ilişkin kararlar, davaya ondan sonra bakacak mahkemeyi bağlar.” hükümlerine yer verilmiştir.
+Somut olayda, İstanbul Anadolu 13. Sulh Hukuk Mahkemesi'nce verilen yetkisizlik kararına karşı başvurulan istinaf talebinin İstanbul BAM 36. Hukuk Dairesince esastan reddine karar verildiğinden davaya bakma yetkisinin Araç Sulh Hukuk Mahkemesine ait olduğu BAM özel dairesinin kabulündedir. Özel Dairenin esastan red kararının mahkemeleri bağlayıcılığı özelliği vardır.
+O halde uyuşmazlığın Araç Sulh Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri ile 5235 sayılı Kanunun 36/3. maddesi gereğince Araç Sulh Hukuk Mahkemesi'nin YARGI YERİ OLARAK BELİRLENMESİNE, 16/09/2021 gününde oybirliğiyle karar verildi.
