@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/9501 E. , 2021/6724 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+
+Sanıkların yetkilisi ve ortağı oldukları ... Ofset Matbaacılık ... Ltd. Şti.’nin 2009 ve 2010 takvim yıllarında sahte fatura kullandığı iddiasıyla açılan kamu davasında, sanık ...'in suçlamayı kabul etmeyerek kullanmış olduğu faturaların gerçek mal veya hizmet alımına dayandığını, şirket işlerini ... ile birlikte idare ettiklerini savunması, sanık ...'ın ise suçlamayı kabul etmeyerek 2008 yılında şirket ortağı diğer sanık ile anlaşamayarak fiilen şirketten ayrıldığını ve çiftçilik yaptığını, sahte faturalar ile bir alakasının olmadığı beyan etmesi karşısında;
+1)Faturaları düzenleyen mükellef/mükellefler hakkında ilgili takvim yılında “sahte fatura düzenleme suçundan” dava açılıp açılmadığının araştırılması; dava açılmış ise dosyaların getirtilerek incelenmesi ve ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+2)Faturaları düzenleyen şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak düzenledikleri, şirket yetkilisi olarak kiminle muhatap oldukları, sanık ...'ı tanıyıp tanımadıklarının sorulması,
+3) Sanıklar arasında şirket işleyişine ilişkin iş bölümü yapılıp yapılmadığının araştırılması, yapılmadığının anlaşılması halinde şirket işleri ile fiilen kimin ilgilendiğinin tespit edilmeye çalışılması,
+4) Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için; faturaları düzenleyen mükelleflere ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgeler ile faturaları düzenleyen mükellefin yeterli mal girişi veya üretimi olup olmadığına ilişkin belgelerin getirtilmesi, faturaları düzenleyen mükellefler ile kullanan mükellefin ticari defter ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanıkların hukuki durumlarının belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükümleri kurulması,
+Kanuna aykırı, sanıklar müdafiilerinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 16.09.2021 tarihinde oy birliğiyle karar verildi.
