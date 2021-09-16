@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2020/1664 E. , 2021/6623 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+
+1-) Sanık ... hakkında kamu görevlisinin resmi belgede sahteciliği suçundan verilen mahkumiyet hükmüne yönelik sanık müdafisinin ve Cumhuriyet savcısının temyiz nedenlerinin incelenmesinde:
+Atılı suçu 5237 sayılı TCK'nin 53/1-a maddesindeki yetkinin kötüye kullanılması suretiyle işleyen sanık hakkında, 5237 sayılı TCK'nin 53/5. maddesinin uygulanmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının yanlış yorumlanarak 5237 sayılı TCK'nin 53. maddesinin 1. fıkrasının (b) bendinin uygulanmaması isabetsizliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanığın ”kamu görevlisinin resmi belgede sahteciliği” suçunu işlediği iddia ve kabul olunan olayda; bozmaya uyularak yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde eleştiri dışında bir isabetsizlik bulunmadığı tüm dosya kapsamından anlaşılmakla, sanık müdafisinin ve Cumhuriyet savcısının temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+2-) Sanık ... Hakkında kamu görevlisinin resmi belgede sahteciliği suçundan verilen mahkumiyet hükmüne yönelik sanık müdafisinin ve Cumhuriyet savcısının temyiz nedenlerinin incelenmesine gelince;
+Sanığın UYAP aracılığı ile MERNİS üzerinden ulaşılan nüfus kaydına göre hükümden sonra 08.05.2019 tarihinde öldüğü belirlendiğinden ve bu durumun kesin olarak tespiti halinde 5237 sayılı TCK'nin 64/1 ve 5271 sayılı CMK’nin 223/8 maddeleri uyarınca kamu davasının düşürülmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafisinin ve Cumhuriyet Savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 16.09.2021 tarihinde oy birliğiyle karar verildi.
