@@ -1,0 +1,6 @@
+5. Hukuk Dairesi 2021/5658 E. , 2021/9879 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava, kadastro öncesi nedene dayanılarak genel mahkemede açılan tapu iptal ve tescil davasıdır. Her ne kadar, Hukuk İşbölümü İnceleme Kurulunun 2021/206 esas, 2021/206 karar sayılı kararı ile uyuşmazlığın 6292 sayılı Kanun gereğince şerh sahibine yapılan satış işleminin ve bunun sonucu oluşan tapu kaydının yolsuz olduğu iddiasına dayalı tapu iptal ve tescil istemine ilişkin olduğu, önceki kararlarında maddi hata bulunduğu gerekçesi ile temyiz incelemesini yapmak üzere Dairemiz görevlendirilmiş ise de davaya konu satış işlemi 14.11.2000 tarihinde 6292 sayılı yasanın yürürlük tarihi olan 26.04.2012 tarihinden çok önce yapılmış olup temyize konu davada 6292 sayılı yasa uyarınca yapılan bir satış işlemi bulunmamaktadır. Bu nitelikteki davayı temyizen inceleme görevi Yargıtay Birinci Başkanlık Kurulu'nun 02.07.2021 tarih ve 211 sayılı kararı uyarınca Yargıtay 1. Hukuk Dairesi'ne ait bulunduğundan dosyanın, tekrar incelenerek temyiz incelemesini yapmakla görevli Yargıtay 1. Hukuk Dairesi Başkanlığı'na gönderilmek üzere Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 16/09/2021 gününde oybirliğiyle karar verildi.
