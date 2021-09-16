@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2021/2155 E. , 2021/4137 K.
+
+"İçtihat Metni"MAHKEMESİ : ADANA BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+...
+
+Taraflar arasında görülen davada;
+Davacı Hazine, dava konusu 19 parsel sayılı taşınmazdaki 6 nolu bağımsız bölümün 2510 sayılı Kanun uyarınca davalı adına tahsisen tescil edildiğini, ancak davalının yasanın aradığı koşulları taşımadığının anlaşıldığını ileri sürerek tapu kaydının iptali ile Hazine adına tesciline karar verilmesini istemiştir.
+Davalı, tahsisen tescil işleminin dayanağı olan hak sahipliği belgesinin halen geçerliliğini sürdürdüğünü belirterek davanın reddini savunmuştur.
+Davalının hak sahipliğinin iptal edilmesine ilişkin İskan Komisyon Kararının İdare Mahkemesince iptaline karar verildiği, tescilin dayanağının halen ayakta olduğu gerekçesiyle davanın reddine karar verilmiş, davacı Hazine vekilinin istinaf başvurusu üzerine Adana Bölge Adliye Mahkemesi 1. Hukuk Dairesi tarafından; hak sahipliği belgesinin iptaline ilişkin komisyon kararının Bölge İdare Mahkemesi 2. Dava Dairesinin kararı ile hukuken geçerliliğini koruduğunun saptandığı gerekçesiyle istinaf başvurusunun kabulü ile yerel mahkeme kararının ortadan kaldırılmasına ve davanın kabulüne karar verilmiş, kararın davalı tarafından temyizi üzerine Dairece “...12.07.2013 tarihinde kabul edilen 6495 Sayılı Kanun ile 5543 sayılı İskan Kanunu′na eklenen geçici 7/3. fıkrasında ″Mülga 2510 sayılı Kanuna göre hak sahibi olanların hak sahiplikleri herhangi bir koşul aranmaksızın bu Kanuna göre devam eder″ hükmüne yer verilmek suretiyle yürürlükten kalkan 2510 sayılı Kanun döneminde hak sahibi olanların hak sahipliklerinin herhangi bir koşul aranmadan devam edeceği vurgulanmıştır. Somut olayda da, davalının hak sahipliğinin mülga 2510 sayılı İskan Kanunu′ndan kaynaklandığı tartışmasızdır. Hal böyle olunca, davanın reddine karar verilmesi gerekirken, yanılgılı değerlendirme ile kabul edilmesi isabetsizdir.” gerekçesiyle bozulmuş, Adana Bölge Adliye Mahkemesi 1. Hukuk Dairesi tarafından hükmüne uyulan bozma ilamı uyarınca işlem yapılarak davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...’un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+KARAR
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacının yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, Harçlar Kanunu'nun değişik 13. maddesinin j. bendi gereğince davacı Hazineden harç alınmasına yer olmadığına,
+16/09/2021 tarihinde oybirliğiyle karar verildi.
