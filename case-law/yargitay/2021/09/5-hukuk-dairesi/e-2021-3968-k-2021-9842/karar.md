@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2021/3968 E. , 2021/9842 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davacı idare vekilince temyiz edilmiştir.
+Arazi niteliğindeki Torbalı ilçesi, Arslanlar mahallesi 412 parsel sayılı taşınmaza uyulan bozma kararı gereğince irtifak hakkı bedelinin tespitine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1- Dava konusu taşınmazın tespit edilen bedelinin, bir kısmı bozma öncesi verilen karar ile ödendiğinden, infazı zorlaştırıcı hüküm kurulması ve faiz başlangıç tarihinin yanlış gösterilmesi,
+Doğru olmadığı gibi,
+2- Anayasa Mahkemesi'nin 27/11/2020 gün 31317 sayılı Resmi Gazete'de yayımlanan 16/07/2020 tarih 2018/104 Esas, 2020/39 Karar sayılı kararı ile 7139 sayılı Kanunla Değişik Kamulaştırma Kanunun'un 10/8. fıkrasının dördüncü cümlesi; “idarenin kıymet takdir komisyonunca tespit edilen bedelden az olması durumunda hâkim tarafından tespit edilen bedel, fazla olması durumunda idarenin kıymet takdir komisyonunca tespit ettiği bedel, peşin ve nakit olarak hak sahibi adına, kalanı ise bedele ilişkin kararın kesinleşmesine kadar üçer aylık vadeli hesapta nemalandırılmak ve kesinleşen karara göre hak sahibine verilmek üzere” bölümü ile yedinci cümlesinde yer alan “idarenin kıymet takdir komisyonunca tespit ettiği bedelden fazla olması halinde fazla olan tutarın bloke edildiğine” ibaresinin Anayasa’ya aykırı olduğu ve iptal edildiği nazara alınarak kamulaştırma bedeline dava tarihinden 4 ay sonrasından başlayarak Dairemiz karar tarihine kadar yasal faiz işletilmesi ve derhal ödenmesi gerektiğinden;
+Gerekçeli kararın hüküm fıkrasının;
+a) 2. bendinin tamamen hüküm fıkrasından çıkartılmasına yerine; (Mahkememizce tespit edilen 42.866,56 TL kamulaştırma bedelinden, ilk karar ile ödenmesine karar verilen 34.291,84 TL'nin mahsubu ile bozma sonrası oluşan fark kamulaştırma bedeli olan 8.574,72 TL'nin üçer aylık vadeli hesapta işlemiş nemaları ile derhal ödenmesine, bu hususta ilgili bankaya müzekkere yazılmasına,
+b) (3) üncü bendinin hükümden tamamen çıkartılmasına yerine (Bozma öncesi tespit edilen ve davalıya ödenen 34.291,84 TL’ye 28.02.2016 tarihinden ilk karar tarihi olan 31.03.2016 tarihine kadar, bozma sonrası artan ve 3’er aylık vadeli hesaba yatırılan bedele ise 28.02.2016 tarihinden Yargıtay 5. Hukuk Dairesi'nin ilam tarihi olan 16.09.2021 tarihine kadar kadar faiz işletilmesine) yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 16/09/2021 gününde oybirliğiyle karar verildi.
