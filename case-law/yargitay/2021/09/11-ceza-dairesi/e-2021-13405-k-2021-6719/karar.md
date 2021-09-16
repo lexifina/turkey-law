@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/13405 E. , 2021/6719 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Özel belgede sahtecilik, Dolandırıcılık
+
+Sanıkların, katılanın kimlik bilgilerini kullanarak, katılanın bilgisi ve rızası dışında katılan adına GSM hatları çıkardıkları borcun ödenmeyip katılan hakkında icra takibi yapıldığı, bu şekilde özel belgede sahtecilik ve dolandırıcılık suçlarını işledikleri iddia edilen olayda; suça konu telefon hatlarına ilişkin abonelik sözleşmelerinin tanzimi sırasında, kamu kurumu niteliğindeki nüfus müdürlüğünün maddi varlıklarından olan katılana ait nüfus cüzdanı fotokopilerinin kullanıldığının ilgili abonelik sözleşmelerinden anlaşılması karşısında, eylemin, 5237 sayılı TCK'nın 158/1-d maddesinde öngörülen nitelikli dolandırıcılık ve hukuki ve fiili bağlantı nedeniyle özel hüküm niteliğinde bulunan 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56/4. fıkrasına muhalefet suçlarını oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla hükümler kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 16.09.2021 tarihinde oy birliğiyle karar verildi.
