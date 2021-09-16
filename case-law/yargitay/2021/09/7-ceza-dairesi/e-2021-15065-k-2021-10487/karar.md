@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/15065 E. , 2021/10487 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 7258 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tarihinde, sanıkların birlikte işlettiği iddia edilen isimsiz işyerinde yapılan denetleme amaçlı aramada, 2 adet bilgisayarın ele geçirildiği cihetle; dosya kapsamına göre sanıklar ve suça konu eşyalar hakkında mahkemece verilmiş bir arama kararı olmadığı gibi gecikmesinde sakınca olduğu gerekçesiyle Cumhuriyet Savcısı tarafından da verilmiş bir yazılı arama kararının da bulunmadığı, buna göre isimsiz işyerinde yapılan aramanın usul ve yasaya aykırı olduğu ve ele geçen delillerin de hukuka aykırı delil niteliğinde olup, Anayasamızın 38. maddesinin 6. fıkrası da "Kanuna aykırı olarak elde edilmiş bulgular delil olarak kabul edilemez." hükmü ve yine 5271 sayılı CMK'nun 206/2-a, 217/2, 230/1. madde ve fıkraları da hukuka uygun surette elde edilen delillerin kullanılabileceğini, kanuna aykırı elde edilenlerin ise hükme esas alınamayacağı şeklinde açık düzenlemeleri karşısında, hiçbir aşamada suçlamayı kabullenmemiş olan sanıklar hakkında sırf hukuka aykırı şekilde elde edilen ve suçun işlenmesinde kullanıldığı anlaşılan bilgisayarın hükme esas alınamayacağı, bu nedenle sanıklar hakkında beraat kararı verilmesi gerekirken yazılı şekilde mahkumiyetlerine karar verilmesi,
+Kanuna aykırı ve sanıklar müdafiilerinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükümlerin, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMK'nun 321. maddesi uyarınca, tebliğnameye uygun olarak BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 16.09.2021 tarihinde oy birliğiyle karar verildi.
