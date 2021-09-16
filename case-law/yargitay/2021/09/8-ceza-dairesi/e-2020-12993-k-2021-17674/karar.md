@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2020/12993 E. , 2021/17674 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+
+Gereği görüşülüp düşünüldü:
+Sanığın olay günü ehliyetsiz araç kullanırken yakalanması üzerine polis memurlarına mağdurun kimlik bilgilerini verdiği, mağdur adına 08.07.2009 tarihli tutanak düzenlendiği ve bu tutanağa istinaden Kocaeli Cumhuriyet Başsavcılığı Kabahatler Bürosu tarafından mağdur hakkında 600,00 TL idari para cezası tanzim edildiği, mağdur hakkında herhangi bir suç soruşturması yapılmadığının anlaşılması karşısında, sanığın eyleminin TCK.nın 206. maddesinde tanımlanan "resmi belgenin düzenlenmesinde yalan beyan" suçunu oluşturduğu belirlenerek yapılan incelemede,
+Sanığa yüklenen suçun yasa maddesinde öngörülen cezanın türü ve üst sınırı itibariyle 5237 sayılı TCK.nın 66/1-e, 67/4. maddelerinde öngörülen 12 yıllık olağanüstü dava zamanaşımının suç tarihi olan 08.07.2009 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış; sanığın temyiz itirazları bu nedenle yerinde görülmekle, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nın 66/1-e, 67/4. ve 5271 sayılı CMK'nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 16.09.2021 gününde oybirliğiyle karar verildi.
