@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/3839 E. , 2021/6624 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararlar, 5560 sayılı Kanun ile değişik 5271 sayılı CMK’nin 231/12. maddesi uyarınca temyizi mümkün olmayıp itiraz kanun yoluna tabi olduğundan; sanığın temyiz isteminin itiraz dilekçesi olarak kabulü ile mahallinde değerlendirilmesi mümkün görülmüştür.
+7201 sayılı Tebligat Kanunu‘nun 11. maddesi gereğince vekil vasıtasıyla takip edilen işlerde tebligatın vekile yapılması gerektiği gözetilmeden, yoklukta verilen kararın vekil yerine asile tebliğ edilmesi nedeniyle katılan vekilinin öğrenme üzerine 03.05.2016 tarihinde verdiği temyiz dilekçesinin süresinde olduğu kabul edilerek yapılan incelemede;
+Sanığa yüklenen “2006 takvim yılında sahte fatura düzenlemek” suçunun Kanun’daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddesinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi gereğince DÜŞMESİNE, 16.09.2021 tarihinde oy birliğiyle karar verildi.
