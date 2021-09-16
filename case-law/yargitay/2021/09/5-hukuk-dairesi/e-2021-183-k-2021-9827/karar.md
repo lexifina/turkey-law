@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2021/183 E. , 2021/9827 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davacı idare vekili ile bir kısım davalılar vekillerinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesinin 39. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte Sakarya 3. Asliye Hukuk Mahkemesince 2017/73 E. - 2017/443 K. sayılı kararın Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili ile bir kısım davalılar vekilince yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesince HMK 353-1-b-1 maddesi gereğince esastan reddine dair verilen karar, davacı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesinin esastan ret kararı kaldırıldıktan sonra Sakarya 3. Asliye Hukuk Mahkemesinin 2017/73 Esas ve 2017/443 Karar sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki Sakarya ili Söğütlü ilçesi Söğütlü mahallesi 2639 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve tespit edilen bedelin davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1- Kamulaştırmadan arta kalan bölümün yüzölçümü, konumu ve bilirkişi raporunda belirtilen özelliklerine göre değer azalışı olmayacağı gözetilmeden % 7 değer azalışı belirleyerek fazla bedel tespiti,
+2- Dava konusu taşınmazın tapu kaydında 300,48 metrekarelik kısımda Sakarya Elektrik birliği lehine daimi irtifak hakkı tesis edildiği anlaşıldığından, mahkemece bu irtifak hakkının taşınmazda meydana getireceği değer düşüklüğü yönünden bilirkişi kurulundan ek rapor alınıp, sonucuna göre hüküm kurulması gerektiği gözetilmeden, eksik inceleme ile karar verilmesi,
+Doğru görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle BOZULMASINA, HMK’nun 373/1. maddesi uyarınca kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi'ne GÖNDERİLMESİNE, 16/09/2021 gününde oybirliğiyle karar verildi.
