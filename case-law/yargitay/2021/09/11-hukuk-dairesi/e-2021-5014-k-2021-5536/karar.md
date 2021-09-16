@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2021/5014 E. , 2021/5536 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı İzmir 5. Asliye Ticaret Mahkemesi’nce verilen 11.02.2021 gün ve 2019/171-2021/98 sayılı hükmün HMK 363. maddesi uyarınca kanun yararına bozulması talebi davalı vekili tarafından istenilmesi üzerine, dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+6100 sayılı H.M.K.'nın “Kanun Yararına Temyiz” başlıklı 363. maddesinde
+1-İlk derece mahkemelerinin kesin olarak verdikleri kararlar ile istinaf incelemesinden geçmeden kesinleşmiş bulunan kararlarına ve bölge adliye mahkemesi hukuk dairelerinin ilk derece mahkemesi sıfatıyla kesin olarak verdikleri kararlar ile yine bu sıfatla verdikleri ve temyiz incelemesinden geçmeden kesinleşmiş bulunan kararlarına karşı, yürürlükteki hukuka aykırı bulunduğu ileri sürülerek Adalet Bakanlığı veya Yargıtay Cumhuriyet Başsavcılığı tarafından kanun yararına temyiz yoluna başvurulur.
+2-Temyiz talebi Yargıtayca yerinde görüldüğü takdirde, karar kanun yararına bozulur. Bu bozma, kararın hukuki sonuçlarını ortadan kaldırmaz.
+3-Bozma kararının bir örneği Adalet Bakanlığına gönderilir ve Bakanlıkça Resmî Gazetede yayımlanır” hükmüne yer verilmiştir.
+Somut olayda, davalı vekilinin İzmir 5. Asliye Ticaret Mahkemesi’nin 2019/171 Esas - 2021/98 Karar 11.02.2021 tarihli kesin olan kararına karşı Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğü'ne hitaben kanun yararına temyiz talebinde bulunmasına rağmen dosyanın doğrudan Dairemize gönderildiği görülmekle, 6100 sayılı H.M.K.’nın 363/1 maddesine göre işlem yapılarak ilgili karara karşı kanun yararına temyiz için yetkilendirilen makamların (Adalet Bakanlığı veya Yargıtay Cumhuriyet Başsavcılığı) kanun yararına temyiz yoluna başvuruda bulunması halinde Dairemizce inceleme yapılabileceğinden dosyanın Dairemize doğrudan gönderilmesi doğru olmayıp, usuli işlemler konusunda gereğinin yerine getirilmesi için dosyanın ilk derece mahkemesine iadesi gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle davalı vekilinin kanun yararına temyiz talebi hakkında gerekli işlemin yapılması için dosyanın Adalet Bakanlığı'na gönderilmek üzere İzmir 5. Asliye Ticaret Mahkemesi’ne TETKİKSİZ İADESİNE, 16.09.2021 tarihinde oybirliğiyle karar verildi.
