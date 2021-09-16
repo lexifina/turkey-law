@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2021/826 E. , 2021/8608 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Malatya 2. Ağır Ceza Mahkemesinin 17.01.2019 tarih ve 2018/195 – 2019/18 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma, Silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme
+01.10.2016 (sanık ... yönünden)
+Hüküm : 1) Sanık ... hakkında; TCK’nın 314/2, 3713 sayılı Kanunun 5/1, TCK’nın 62/1, 53, 58/9 maddesi yollamasıyla 58/6, 63/1. maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi,
+2) Sanık ... hakkında; TCK’nın 314/3 ve 220/7 maddeleri yollamasıyla TCK’nın 314/2, 220/7, 3713 sayılı Kanunun 5/1, TCK’nın 62/1, 53, 63/1. maddeleri uyarınca mahkumiyet kararına ilişkin
+istinaf başvurusunun esastan reddi
+Temyiz edenler : Sanıklar müdafileri
+
+Bölge Adliye Mahkemesince sanık ... hakkında silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme suçuna ilişkin kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmî Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK’nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen geçici 5. maddesinin 1/f bendinde belirtilen süre içerisinde temyiz edilmekle, tüm sanıklar hakkındaki hükümlere ilişkin olarak;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanık ... müdafiinin duruşmalı inceleme talebinin yasal şartları oluşmadığından CMK’nın 299. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilme suretiyle uygulandığı anlaşılmakla; sanıklar müdafilerinin temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+1) Örgüt mensubu olduğu kabul edilen sanık ... hakkında verilen cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak karar yerinde sadece TCK’nın 58/9 maddesinin gösterilmesi gerekirken, anılan madenin atıf maddesi olarak kabulü ile uygulama yeri bulunmayan TCK’nın 58/6 maddesi gereğince tekerrür uygulanmasına karar verilmesi,
+2) Silahlı terör örgütüne yardım etme suçundan hüküm kurulan sanık ... hakkında suç tarihi olarak sanığın en son yardım niteliğindeki eylem tarihi olan “25.09.2014” yerine gerekçeli karar başlığında suç tarihinin yakalanma tarihi olan “01.10.2016”olarak yazılması,
+Kanuna aykırı, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususların 5271 sayılı CMK’nın 303/1-c maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hükmün 2-) numaralı bendinin 5. fıkrasından “yollaması ile TCK'nın 58/6 maddesi” ibaresinin çıkartılması, gerekçeli karar başlığında suç tarihi bölümünden “01.10.2016” ibaresinin çıkartılarak yerine “25.09.2014” ibaresinin yazılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Malatya 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Gaziantep Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.09.2021 tarihinde oy birliğiyle karar verildi.
