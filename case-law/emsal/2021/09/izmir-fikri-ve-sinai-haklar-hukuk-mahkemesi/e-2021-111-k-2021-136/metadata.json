@@ -1,0 +1,14 @@
+{
+  "court": "İzmir Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İzmir Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2021/111",
+  "karar_no": "2021/136",
+  "decision_date": "2021-09-16",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=676869200",
+  "source_id": "676869200",
+  "source_sha256": "37be9a2b5e91dbb9f01c1ab4561bb3e063a7c17f2b46556fd97b97768a984748",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:676869200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
