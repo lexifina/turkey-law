@@ -1,0 +1,41 @@
+T.C.
+İSTANBUL
+3. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2019/233 Esas
+KARAR NO : 2021/513
+
+DAVA : İtirazın İptali (Bankacılık İşlemlerinden Kaynaklanan)
+DAVA TARİHİ : 30/07/2018
+KARAR TARİHİ : 17/09/2021
+
+Mahkememizde görülmekte olan İtirazın İptali (Bankacılık İşlemlerinden Kaynaklanan) davasının yapılan açık yargılamaları sonunda :
+GEREĞİ DÜŞÜNÜLDÜ :
+DAVA: Davacı vekilinin 30/07/2018 tarihli dava dilekçesinde özetle; müvekkili ile davalının sahibi ve maliki olduğu ... Hizmetleri ... arasında 24/12/2010 tarihli "Üye İşyeri Sözleşmesi" imzalandığını, davalının, sözleşmenin imzalandığı tarihten itibaren müvekkilinin üye iş yeri olarak faaliyette bulunduğunu ancak daha sonra sözleşmeye aykırı işlem ve eylemleri nedeniyle mezkur sözleşmenin ... 30. Noterliği'nin ... tarih ve ... yevmiye numaralı ihtarnamesi ile tek taraflı fesih edilerek sözleşme konusu akde aykırı olarak düzenlenip müvekkiline ibraz edilerek bedelleri tahsil edilmiş olan satış belgelerinden kaynaklanan 3.978,45 TL alacağın ödenmesi talep edilmiş olmasına karşın davalı tarafça ödeme yapılmadığını; müvekkilinin, alacağının ödenmesine ilişkin davalıya 06/09/2013 tarihinde tebliğ edilen ihtarnamenin sonuçsuz kalması üzerine alacağının tahsili amacıyla borçlu hakkında önce ... 24. İcra Müdürlüğü'nün ... Esas sayılı dosyası ile 05/08/2014 tarihinde ilamsız icra takibi başlattığını, dosyanın yetki itirazı üzerine ... 28. İcra Müdürlüğü'nün... Esas sayılı dosyasına kaydedildiğini, davalı borçluya tebliğ edilen ödeme emrine haksız ve yasal düzenlemelere aykırı olarak asıl alacak, faiz ve tüm ferilerine 31/05/2017 tarihinde itiraz ederek takibi durdurduğunu beyan ederek davanın kabulüne, davalının haksız, hukuka ve sözleşmeye aykırı itirazının iptaline, takip konusu alacağın %20'sinden az olmamak üzere tazminata mahkum edilmesine karar verilmesini, talep ve dava etmiştir.
+CEVAP: Davalıya, dava dilekçesi usulüne uygun olarak tebliğ edilmiş, davalı cevap dilekçesi sunmamış , duruşmalara da vekil veya temsilci aracılığıyla katılmamıştır.
+DELİLLER:
+... 28. İcra Müdürlüğü'nün ... Esas sayılı dosyası,Pos Üye işyeri sözleşmesi ,12/05/2020 tarihli bilirkişi kök raporu, 21/01/2021 tarihli bilirkişi ek raporu, 25/05/2021 tarihli bilirkişi 2. Ek raporu ve tüm dosya kapsamı.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava; Pos Üye iş yeri sözleşmesinden kaynaklı olarak davalı aleyhine başlatılan icra takibine yapılan itirazın İİK 67. Madde uyarınca iptali talebine ilişkindir.
+... 28. İcra Müdürlüğü'nün ... Esas sayılı dosyasının incelenmesinde; davacı tarafından , davalı aleyhine Üye işyeri sözleşmesinden kaynaklı olarak 3.978,45 TL asıl alacak ve 2.793,36 TL takip tarihine kadar işlemiş faiz olmak üzere toplam 6.771,36 TL nin ödenmesi talebiyle ilamsız icra takibi başlatılmış olduğu; ödeme emrinin davalıya 24/05/2017 tarihinde tebliğ edildiği ve davalının 31/05/2017 tarihinde takibe itirazı üzerine takibin durmuş olduğu anlaşılmıştır.
+Mahkememizce bilirkişiden Üye iş yeri sözleşmesi, icra dosyası , deliller ve dosya kapsamı değerlendirilmek suretiyle rapor tanzimi istenmiş, bilirkişi ... tarafından düzenlenen 12/05/2020 tarihli kök raporda özetle; davacı banka tarafından Pos Üye iş yeri üzerinden yapılan kartlı alışverişlere ilişkin itiraza konu iki ayrı kart hamilinin iki yarı işlemlere ait işlem belgelerinin ( Pos işlem dekontu,satışa ilişkin işlem faturası , fişi vb belgeler ) talebine ilişkin davalı tarafa yapılan yazılı başvurunun dosyaya ibrazı sonrasında kart hamillerine yapılan iki ayrı ödemeden ( 2.400,00 TL + 1.200,00 TL ) kaynaklanan asıl alacağının takip tarihi itibariyle 3.847,92 TL olduğu, iş bu asıl alacağa temerrüt tarihinden takip tarihine kadar 1.069,88 TL faiz, 53,49 TL BSMV olmak üzere davacının toplam 4.971,29 TL talep edebileceği, asıl alacak ve işlemiş faiz yönünden % 76,50 oranındaki faiz talebinin yerinde olmadığı, 3.847,92 TL'lik asıl alacak için TCMB tarafından kredi kartlarına ve KMH hesaplarına uygulanan % 30,24 oranında gecikme/ temerrüt faizinin talep edilebileceği yönünde görüş bildirilmiştir.
+Bilirkişi kök ve ek raporları taraflara tebliğ edilmiş, davalı tarafça raporlara her hangi bir beyan ve itirazda bulunulmamış, davacı tarafça kök ve ek raporlara karşı beyan ve itiraz dilekçeleri sunulmuştur.
+Davacı vekilinin rapora beyan ve itirazları doğrultusunda bilirkişiden alınan 21/01/2021 tarihli bilirkişi ek raporunda özetle; kök rapordaki tespit ve hesaplamalarda isabetsizlik bulunmadığı yönünde görüş bildirilmiştir.
+Davacı vekilinin ek rapora karşı beyan ve itirazları doğrultusunda bilirkişiden alınan 25/05/2021 tarihli bilirkişi 2.ek raporunda özetle; takip tarihi itibariyle davacının 3.847,92 TL asıl alacak , iş bu asıl alacağa temerrüt tarihinden takip tarihine kadar 1.069,88 TL faiz, 53,49 TL BSMV olmak üzere toplam 4.971,29 TL talep edebileceği, 3.847,92 TL'lik asıl alacak için TCMB tarafından kredi kartlarına ve KMH hesaplarına uygulanan % 30,24 oranında gecikme/ temerrüt faizinin talep edilebileceği, davacının % 76,50 oranındaki faiz uygulanması talebinin yerinde görülmesi halinde 3.847,92 TL asıl alacak ve 2.669,45 TL işlemiş faiz olmak üzere toplam 6.517,37 TL talepte bulunulabileceği yönünde görüş bildirilmiştir.
+Toplanan deliller ve tüm dosya kapsamına göre; davacı ile davalı arasında 24/12/2010 tarihli üye iş yeri sözleşmesi imzalandığı, bu sözleşme kapsamında davalı tarafa standart pos cihazı tahsis edildiği ve davalı tarafça pos cihazının kullanıldığı, davalının sözleşmeye aykırı iş ve işlemleri nedeniyle davacı tarafça ... 30. Noterliği'nin ... tarih ve ... yevmiye numaralı ihtarnamesi ile sözleşmenin feshedildiği, mahkememizce hükme esas alınan , denetlenebilir bilirkişi kök ve ek raporlarına göre; davalının üye iş yeri sözleşmesine aykırı iş ve işlemleri nedeniyle takip tarihi itibariyle 3.847,92 TL asıl alacak , iş bu asıl alacağa temerrüt tarihinden takip tarihine kadar 1.069,88 TL faiz, 53,49 TL BSMV olmak üzere toplam 4.971,29 TL ödeme yapmasının gerektiği, her kadar davacı tarafça asıl alacağa % 76,50 oranında faiz uygulanması talep edilmişse de, asıl alacağa Türkiye Cumhuriyeti Merkez Bankası tarafından kredi kartlarına ve KMH hesaplarına uygulanan % 30,24 oranında gecikme/ temerrüt faizinin uygulanmasının gerektiği , davalı tarafça takibe yapılan itirazın bu sebeple kısmen yerinde olmadığı anlaşılmakla davanın kısmen kabulüne dair aşağıdaki şekilde hüküm tesis edilmiştir.
+HÜKÜM : Ayrıntısı ve gerekçesi yukarıda açıklandığı üzere :
+1-Davanın KISMEN KABULÜ ile ; davalının, ... 28. İcra Müdürlüğü'nün... Esas sayılı dosyasına yapmış olduğu itirazın kısmen iptali ile takibin 3.847,92 TL asıl alacak, 1.069,88 TL işlemiş faiz ve 53,49 TL BSMV üzerinden devamına, asıl alacağa takip tarihinden itibaren % 30,24 oranında temerrüt faizi uygulanmasına,
+-Fazlaya ilişkin talebin REDDİNE
+2- 4.971,29 TL alacağın % 20 si oranında (994,25 TL) icra inkar tazminatının davalıdan alınarak davacıya verilmesine
+3-Karar tarihi itibariyle yürürlükte bulunan harçlar tarifesi gereği alınması gereken 339,60 TL harçtan peşin alınan 115,65 TL harcın mahsubu ile bakiye 223,95-TL karar ve ilam harcının davalıdan alınarak hazineye gelir kaydına,
+4-Davacı kendisini vekil ile temsil ettirdiğinden karar tarihi itibariyle yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereği takdir ve tayin olunan 4.080,00-TL nisbi vekalet ücretinin davalıdan alınıp davacıya verilmesine,
+5-Davacı tarafından yapılan 115,65 TL peşin harç , 900,00 TL bilirkişi ücreti ile 358,50 -TL tebligat/posta masrafı olmak -üzere toplam 1.374,15 TL'den kabul ve red durumuna göre davalı hissesine düşen 989,40 -TL yargılama giderinin davalıdan alınıp davacıya verilmesine, bakiye kısmın davacı üzerinde bırakılmasına,
+6-Davalı tarafından yapılan yargılama gideri bulunmadığından bu hususta karar verilmesine yer olmadığına
+7-Taraflarca yatırılan gider ve delil avansından arta kalan kısmın karar kesinleştiğinde ve talep halinde yatıran taraflara iadesine,
+Dair; davacı vekilinin yüzüne karşı davalının yokluğunda verilen kararın taraflara tebliğinden itibaren 2 haftalık süre içinde İstanbul Bölge Adliye Mahkemesine istinaf yolu açık olmak üzere oybirliği ile verilen karar açıkça okunup usulen anlatıldı.17/09/2021
+
+Katip ...
+☪e-imzalıdır.
+
+Hakim ...
+☪e-imzalıdır.
