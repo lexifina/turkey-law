@@ -1,0 +1,25 @@
+T.C. İstanbul Anadolu 12. ASLİYE TİCARET MAHKEMESİ
+
+GEREKÇELİ KARAR
+ESAS NO : 2021/239 Esas
+KARAR NO : 2021/702
+
+DAVA : Alacak (Acentelik Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 14/04/2021
+KARAR TARİHİ : 17/09/2021
+
+Mahkememizde görülmekte olan Alacak (Acentelik Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Davalı ....---- tarihinde müvekkil şirkete başvurarak öncelikle müvekkil ---arasında mutabakat sağlanarak --- Sözleşmesi akdedildiğini, müvekkil şirket sözleşme gereği ---- belirlenen ---- davalı tarafından kullanılmasına izin verdiğini, tüm sözleşmesel yükümlülüklerini eksiksiz olarak yerine getirdiğini, davalı tarafın ---------- yükümlülüğü bulunan faaliyetlerini tek taraflı olarak sözleşmeye aykırı şekilde sonlandırdığını, davalının sözleşmeyi ihlale yönelen davranışlarının çekilmez hal alması nedeniyle------numaralı ihtarnamesi ------ yükümlülükler ile ödemeleri davalının kendisine hatırlatılmış ve işbu sözleşmeye aykırılıkların giderilmesi amacıyla --- tanınan süre içerisinde ---- ilkesine aykırı olarak ihlalini sürdüren davalıya mesnetsiz dayanaklarla ihtarnameye cevap verilmesi nedeniyle tekrar -----ihtarnamesi ile davalının sözleşmesel yükümlülüklerini yerine getirmemesi nedeniyle sözleşme haklı nedenle fesih edildiğini, arabuluculuk görüşmelerinde sonuç alınamadığını, davalının yükümlülüklerine yerine getirmediğini, davalı tarafın hukuka aykırı eylemleri nedeniyle müvekkil davacı tarafından sözleşmenin haklı nedenle feshedilmek durumunda kalması ve sözleşmeyi sonlandırması sonucu uyuşmazlık konusu sözleşmenin "Sözleşmenin sona ermesi" başlıklı 12. maddesinin 6. fıkrası uyarınca işin mahiyet ve miktarına uygun olarak ve önceden karşılıklı olarak müzakere edilerek 85.000 -TL cezai koşula bağlandığını, Söz konusu borç nedeniyle davalı ... aleyhine------dosyasıyla icra takibine girişilmiş olup söz konusu takip davalının haksız ve kötü niyetli itirazı sonucunda durduğunu tüm bu nedenlerle ----tarihinden itibaren ticari temerrüt faizi ile birlikte müvekkil davacıya ödenmesi ile davanın kabulüne, davalı borçlunun------ sayılı icra takibine yaptığı kötüniyetli ve haksız itirazının şimdilik 5000 TL yönünden iptaline, icra takibinin şimdilik 5000 TL yönünden takibin devamına, Haksız ve kötüniyetli olarak borca itiraz ederek takibin durmasına sebebiyet veren davalı borçlu aleyhine dava konusu 5000 TL'nin %20’sinden az olmamak üzere icra inkar tazminatına hükmedilmesine, yargılama giderleri ve vekalet ücretinin karşı yana tahmiline, karar verilmesin dava ve talep etmiştir.
+SAVUNMA
+Davalı taraf, eldeki davaya herhangi bir cevap vermemiş, HMK 128. madde hükmü uyarınca davacının dava dilekçesinde ileri sürdüğü vakıaların tamamını inkar etmiş sayılmıştır.
+HUKUKİ NİTELENDİRME ve GEREKÇE:
+Tüm dosya kapsamına göre dava---- aykırılık iddiasına dayalı cezai şart tazminat alacağı ve mahrum kalınan kar talepli alacak davasıdır.
+5846 sayılı FSEK'nın 1 ve 1/A. maddelerinde amaç ve kapsamı düzenlenmiş olup,-------- meydana ---- sahiplerinin ürünleri üzerindeki manevi ve mali haklarını belirlemek, korumak, bu ürünlerden yararlanma şartlarını düzenlemek, öngörülen esas ve usullere aykırı yararlanma halinde yaptırımları tespit etmektir.
+Somut olayda; Davacı tarafça,------ uyarınca ---- davalının sözleşmede belirtilen yükümlülüklerine uymadıklarını ileri sürerek, sözleşmenin feshi sebebiyle cezai şart ve mahrum kalınan kar bedelini talep etmiştir---- incelenmesinde davacının tescilli markası----- davalının kullandırılması taahhüt edilmiştir. -----esas sayılı ilamıda dikkate alındığında davanın 5846 sayılı yasadan kaynaklanan uyuşmazlık olduğu dikkate alındığında mahkememizin görevsiz olduğu, görevli mahkemenin Fikri ve Sınai Haklar Mahkemesi olduğu anlaşılarak aşağıdaki şekilde kurum kurulmuştur. (Emsal nitelikte---- Karar sayılı kararı)
+H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere;
+1-Mahkememizin GÖREVSİZLİĞİNE, bu nedenle 6100 sayılı HMK'nın 115/2. Maddesi uyarınca dava şartı noksanlığından DAVANIN USULDEN REDDİNE,
+2-Taraflardan birinin, karar süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içinde Mahkememize başvurarak, dava dosyasının görevli mahkemeye gönderilmesini talep etmesi halinde dosyanın görevli ----- FİKRİ VE SINAİ HAKLAR HUKUK MAHKEMESİNE gönderilmesine,
+3-Yasal süre içinde Mahkememize başvurarak, dava dosyasının görevli mahkemeye gönderilmesi talep edilmediği takdirde, Mahkememize davanın açılmamış sayılmasına karar verileceğinin iş bu kararın tebliği ile İHTARINA,
+4-Dava dosyasının talep üzerine gönderilmesi halinde yargılama giderlerine görevli mahkemece hükmedilmesine,
+Dair; davacı vekilinin yüzüne karşı, davalı tarafın yokluğunda, gerekçeli kararın taraflara tebliğinden itibaren iki hafta içinde İstanbul Bölge Adliye Mahkemesinde istinaf yasa yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.
