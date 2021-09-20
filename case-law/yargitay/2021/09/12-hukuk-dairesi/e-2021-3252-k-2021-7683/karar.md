@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2021/3252 E. , 2021/7683 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+2.3.2005 tarihli ve 5311 sayılı Kanunun 25. maddesi ile değişik 2004 sayılı İcra ve İflas Kanunu'nun 364/1. maddesine göre Bölge Adliye Mahkemesi Hukuk Dairesince verilen ve miktar ve değeri Onbin Türk Lirası’nı geçen nihai kararlara karşı temyiz yoluna başvurulabilir. Bu hükümde öngörülen kesinlik sınırı, 24.11.2016 tarih ve 6763 sayılı Kanun'un 4. maddesi ile 02.12.2016 tarihinden itibaren kırk bin Türk Lirası’na, 20.02.2019 tarih ve 7165 sayılı Kanun’un 1. ve 2. maddesi ile 28/02/2019 tarihinden itibaren elli sekiz bin sekiz yüz Türk Lirası’na, 01/01/2020 tarihinden itibaren yetmiş iki bin yetmiş Türk Lirası'na, 01/01/2021 tarihinden itibaren de yetmiş sekiz bin altı yüz otuz Türk Lirası'na çıkarılmıştır.
+Alacaklı vekilinin temyizi, borçlu lehine hükmedilen 1.360,00 TL. vekalet ücretine,
+Borçlu vekilinin temyizi ise, ... 3. İcra Hukuk Mahkemesince verilen ve ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince de istinaf başvurusu kısmen kabul edilen 28/01/2021 tarihli kararının; ... 13. İcra Müdürlüğünün 2013/629 Esas sayılı takip dosyasında 21.08.2017 ödeme tarihi itibariyle bakiye borcun 16.342,97 TL. olduğunun tespitine dair kısmına ilişkindir.
+Somut olayda, Bölge Adliye Mahkemesinin karar tarihine göre her iki tarafın uyuşmazlık konusu değerlerinin, yukarıda belirtilen kesinlik sınırını geçmediği anlaşıldığından, anılan Bölge Adliye Mahkemesi kararının temyiz kabiliyeti yoktur.
+5311 sayılı Kanunla değişik İİK.nin 364/1-2. maddeleri ve 6100 sayılı HMK'nin 366. maddesinin göndermesi ile uygulanması gereken aynı Kanunun 352. maddesi uyarınca tarafların temyiz başvuru taleplerinin (REDDİNE), 20/09/2021 gününde oybirliğiyle karar verildi.
