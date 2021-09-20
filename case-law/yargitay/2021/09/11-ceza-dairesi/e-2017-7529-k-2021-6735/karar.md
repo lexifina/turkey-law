@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/7529 E. , 2021/6735 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+
+Kamu davası hakkında mükerrerlik nedeniyle ret kararı verilebilmesinin 5271 sayılı CMK'nin 223/7. maddesi uyarınca mümkün olduğu ve anılan maddeye göre sadece "aynı fiil nedeniyle aynı sanık için önceden verilmiş bir hüküm veya açılmış bir dava varsa davanın reddine" karar verilebileceği gözetildiğinde; dosyadaki mevcut bilgi ve belgeler ışığında, Mahkemenin 2005 takvim yılına ait defter ve belgeleri gizleme suçundan mükerrer dava nedeniyle ret kararına dayanak olan ... 9. Asliye Ceza Mahkemesinin 2011/245 Esas ve 2012/1205 Karar sayılı dosyasında davanın konusunun 2006 takvim yılına ait defter ve belgelerin süresinde ibraz edilememesi olması nedeniyle, mükerrer kabul edilen dosya ile iş bu dava dosyası arasında mükerrerlik bulunmadığı, ancak dava konusu 2005 ve 2006 takvim yıllarına ait defter ve belgelerin ibraz edilmemesi olan ... 9. Asliye Ceza Mahkemesinin 2010/277 Esas ve 2012/1243 Karar sayılı dosyası ile temyize konu dava dosyası arasında mükerrerlik bulunduğu anlaşılmakla;
+Sanık hakkında aynı fiil nedeniyle mükerrer açılan kamu davasının 5271 sayılı CMK’nin 223/7. maddesi uyarınca reddine karar verilmesi gerektiği Mahkemece gerekçeleri gösterilerek kabul ve takdir kılınmış olmakla; katılan vekilinin temyiz nedenleri yerinde görülmediğinden sonucu itibarıyla doğru olan hükmün ONANMASINA, 20.09.2021 tarihinde oy birliğiyle karar verildi.
