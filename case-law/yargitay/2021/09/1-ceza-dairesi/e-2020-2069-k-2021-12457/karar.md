@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2020/2069 E. , 2021/12457 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme.
+HÜKÜMLER : Sanık ... hakkında maktul ...'ya karşı kasten öldürme suçundan; TCK'nin 81/1, 62, 53. maddeleri uyarınca 25 yıl hapis cezası ile mahkumiyetine.
+T
+TÜRK MİLLETİ ADINA
+Mahalli mahkemece bozma üzerine verilen hüküm sanık ... müdafii, katılanlar vekili ve katılan Bakanlık vekili tarafından temyiz edilmekle dosya okunarak;
+Gereği görüşülüp düşünüldü;
+Toplanan deliller karar yerinde incelenip, sanık ... hakkında maktul ...'ya karşı kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı takdiri indirim hükümlerinin nitelik ve derecesi takdir kılınmış, sanık savunmaları inandırıcı gerekçelerle reddedilmiş, bozma üzerine verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmediğinden, sanık ... ve müdafiinin temyiz dilekçesi ve duruşmalı incelemedeki; eksik inceleme ve hatalı değerlendirmeye, sanığın mahkumiyetine yeterli şüpheden uzak kesin ve inandırıcı delil olmadığına, katılanlar vekilinin; takdiri indirim hükümlerinin uygulanmaması gerektiğine ve suç vasfına, katılan Bakanlık vekilinin; ceza miktarına, takdiri indirim hükümlerinin uygulanmaması gerektiğine ve suç vasfına yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle;
+24.11.2015 günlü Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nin 53. maddesinin iptal edilen bölümleri dikkate alındığında, mahkemenin bu madde ile yaptığı uygulama yasaya aykırı ise de, CMUK'un 322. maddesi gereğince bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasında yer alan 5237 sayılı TCK'nin 53. maddesinin uygulanmasına ilişkin bölümün “Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek, 5237 sayılı TCK'nin 53/1-2-3. maddelerinin tatbikine” şeklinde değiştirilmesine, karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünceye uygun olarak ONANMASINA, sanık ... hakkında tayin olunan ceza miktarı ile temyiz incelemesi dışında tutuklu kaldığı süre dikkate alınarak sanık müdafiinin tahliye talebinin reddine, 20/09/2021 gününde oy birliği ile karar verildi.
+20/09/2021 gününde verilen işbu karar Yargıtay Cumhuriyet savcısı ... ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...'in yokluğunda 23/09/2021 gününde usulen ve açık olarak anlatıldı.
