@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2021/2025 E. , 2021/6004 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın sahibi olduğu ... Mobilya isimli, üç katlı iş yerinin en üst katında, ölenin aşağıya indireceği malzemeleri yük asansörüne yükledikten sonra, kendisinin de asansöre binmek istediği esnada, asansörün halatının kopması nedeni ile zemine düşmesi şeklinde meydana gelen ve sanığın asli kusurlu olarak bir kişinin ölmesine sebebiyet verdiği olayda;
+Mahkemece bozmaya uyma kararı verilmeden yargılamaya devamla hüküm kurulması, yasaya aykırı olmakla birlikte ilamda gösterilen esaslara uygun karar verildiği anlaşılmakla, bu husus bozma nedeni yapılmamıştır.
+Bozma ilamına eylemli uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen hapis cezasının adli para cezasına çevrilmesine karar verilirken uygulanan Kanun maddesinin ve adli para cezasının belirlenmesine esas alınan tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi;
+Kanuna aykırı olup, sanık müdafii ve katılanlar vekillerinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının adli para cezasına çevirmeye ilişkin üçüncü paragrafı hükümden çıkarılarak yerine "Suçun işlenmesindeki özellikler, sanığın sosyal ve ekonomik durumu nazara alınarak TCK'nın 52/3. maddesi gereğince 1215 gün karşılığı adli para cezasına çevrilmesine, TCK'nın 50/4, 50/1-a ve 52/2. maddeleri gereğince cezanın bir günü takdiren 20,00 TL üzerinden paraya çevrilerek 24.300 TL adli para cezası olarak belirlenmesine" ibaresinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 20/09/2021 tarihinde oybirliğiyle karar verildi.
