@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2021/7322 E. , 2021/12480 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Tasarlayarak Öldürmeye Azmettirme, Tasarlayarak Öldürmeye Teşebbüse Azmettirme
+
+TÜRK MİLLETİ ADINA
+Mahalli mahkemece bozma üzerine verilen hüküm sanık müdafii ve katılanlar vekillerince yasal süresi içerisinde temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanık ... müdafiinin yasal süresinden sonra olan duruşmalı inceleme isteminin CMUK’un 318. maddesi uyarınca reddine karar verilmiştir.
+Toplanan deliller karar yerinde incelenip, sanık ...'ın maktul ...'a yönelik tasarlayarak öldürmeye azmettirme ve katılan ...'e yönelik kasten öldürmeye teşebbüse azmettirme suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç nitelikleri tayin, takdiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde düzelterek onama nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, sübuta, gerekçeye, delillerin hatalı değerlendirildiğine, mahkumiyet kararının usul ve yasaya aykırı olduğuna; katılanlar ... ve ... vekillerinin takdiri indirim nedenlerine yönelen ve yerinde görülmeyen temyiz istemlerinin reddi ile kendilerini ayrı vekille temsil ettiren katılanlar ... ve ... lehine ayrı ayrı vekalet ücretine hükmedilmesi yerine tek vekalet ücretine hükmedilmesi yasaya aykırı ise de; bu husus yeniden yargılamayı gerektirmediğinden, CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasının 8. bendinde yer alan "Katılanlar ... ve ...'in kendilerini avukatla temsil ettirmiş olmasına göre AAÜT gereğince 8.200 TL ücreti vekaletin sanık ...'den alınarak Katılanlar ... ve ...'e eşit olarak verilmesine" şeklindeki cümlenin çıkartılarak yerine ''Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre belirlenen 8.200'er TL vekalet ücretinin sanıktan alınarak kendisini vekille temsil ettiren ... ve ...'e verilmesine'' cümlesinin yazılması suretiyle DÜZELTİLEN ve re’sen de temyize tabi hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 20/09/2021 gününde oy birliği ile karar verildi.
