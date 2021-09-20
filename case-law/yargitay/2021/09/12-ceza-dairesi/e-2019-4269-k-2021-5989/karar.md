@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/4269 E. , 2021/5989 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62, 53/6, 51/1-3-7. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın adli sicil kaydının incelenmesi neticesinde TCK'nın 58. maddesi uyarınca tekerrüre esas kaydının bulunduğu anlaşılmışsa da, cezanın mükerrirlere özgü infaz rejimine göre infaz edilmesine karar verilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Olay günü, saat 15:35 sıralarında sanık ...’ın sevk ve yönetimindeki kamyon ile orta ayırıcı ile bölünmüş bulvar üzerinde orta şeridi takiben seyir halinde iken olay mahalline geldiğinde aynı istikamette sağ şeridi takiben seyir halinde olan ve kontrolsüz şekilde sola yönelen sanık ...'ın sevk ve yönetimindeki otomobilin sol arka kapı kısımlarına çarpmasıyla otomobil sürücüsünün direksiyon hakimiyetini kaybederek sol taraftan yol dışı kalıp, orta ayırıcı kısımda bulunan üç katılan yayaya çarparak, katılanların vücutlarında hayati fonksiyonlarını ağır derecede etkileyecek nitelikte kemik kırığı; katılan ...’ın ise hayati tehlike geçirecek şekilde de yaralandığı olayda; sanığın sevk ve yönetimindeki kamyon ile seyir halinde iken mahal şartların ve mevcut trafiğin seyir durumunu da dikkate alarak hızını tedbir alabilecek düzeye düşürüp zamanında etkili tedbir almadığı anlaşılmış olup, dikkatsiz ve özensiz davranışlarıyla olayın meydana gelmesinde tali kusurlu olduğu anlaşılmakla, mahkemenin kabul ve takdirinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusur durumuna ilişkin temyiz itirazlarının reddiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA, 20.09.2021 tarihinde oy birliğiyle ile karar verildi.
