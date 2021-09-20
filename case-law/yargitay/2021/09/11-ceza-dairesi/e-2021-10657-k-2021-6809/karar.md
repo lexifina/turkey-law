@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/10657 E. , 2021/6809 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi Belgede Sahtecilik
+
+Hükümlü hakkında “resmi belgede sahtecilik” suçundan kurulan mahkûmiyet hükmünün, Yargıtay 21. Ceza Dairesinin 01.12.2015 tarihli 2015/2788 Esas ve 2015/5716 Karar sayılı ilamıyla düzeltilerek onanarak kesinleşmesinden sonra, hükümlü müdafisinin 18.02.2016 tarihli dilekçesi ile uyarlama yapılması istemi üzerine, bu talebin kabulüne ilişkin 18.09.2017 tarihli ek kararın hükümlü müdafisi tarafından temyiz edildiği anlaşılmakla; Yargıtay Ceza Genel Kurulunun 17.05.2011 tarihli ve 2011/3-66-2011/96 sayılı kararında da belirtildiği üzere, 01.06.2005 tarihinden sonra kesinleşen hükümlerin, gerçekleştirilen kanun değişiklikleri nedeniyle uyarlama yargılamasına konu edilmeleri durumunda, uyarlama yargılaması sonucunda verilen kararlara karşı başvurulabilecek kanun yolu 5275 sayılı Kanun’un 101/3. maddesi uyarınca itiraz olup temyizi mümkün bulunmadığı anlaşılmakla, temyiz isteminin 5271 sayılı CMK'nin 264/2. maddesi uyarınca itiraz olarak değerlendirilip, gereğinin mercisince takdiri için dosyanın incelenmeksizin mahalline İADESİNE, 20.09.2021 tarihinde oy birliği ile karar verildi.
