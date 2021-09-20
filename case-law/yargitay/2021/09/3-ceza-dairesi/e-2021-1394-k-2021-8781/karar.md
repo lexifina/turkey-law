@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2021/1394 E. , 2021/8781 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Artvin Ağır Ceza Mahkemesinin 13.07.2018 tarih ve
+2017/220 - 2018/261 sayılı kararı
+Suç : Silahlı terör örgütü yönetme
+Hüküm : TCK'nın 314/1 ve 3713 sayılı Kanunun 3, 5/1 maddeleri ile TCK'nın 62, 53/1-2-3, 58/6-9 ve 63 maddeleri uyarınca verilen mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme isteminin, İlk Derece ve Bölge Adliye Mahkemesinde, silahların eşitliği ve çelişmeli yargılama ilkesi doğrultusunda, savunmaya yeterli imkanın sağlanması ve bu hakkın etkin şekilde kullandırılmış olması, temyiz denetiminde sınırsız şekilde yazılı savunma imkanının kullanılabilme olanağının bulunması karşısında savunma hakkının kısıtlanması söz konusu olmadığından, 01.02.2018 tarihli ve 7079 sayılı Kanunun 94. maddesi ile değişik CMK’nın 299/1. maddesi uyarınca takdiren REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler, tanık beyanları ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla, sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK'nın 302/1. maddesi gereğince temyiz davasının esastan reddine ancak;
+1-Örgüt mensubu olduğuna karar verilen sanık hakkında TCK'nın 58/9. maddesi uyarınca tekerrür hükümleri uygulanması gerektiği gözetilmeyerek ayrıca TCK'nın 58/6. maddesinin de uygulanması,
+2-Silahlı terör örgütünü yönetme suçu temadi eden suçlardan olup, yakalanma ile temadi kesileceğinden; suç tarihinin temadinin kesildiği sanığın ikinci yakalama tarihi olan “07.09.2016” olduğu gözetilmeksizin, ilk derece mahkemesi karar başlığına “19.08.2016”, bölge adliye mahkemesi karar başlığında ise “02.05.2016” olarak yazılması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmeden CMK'nın 303/1-c maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 6. fıkrasındaki “ TCK'nun 58/6 maddesindeki hüküm karşısında” ibaresinin çıkarılması, ilk derece ve bölge adliye mahkemesi karar başlıklarında suç tarihinin “07.09.2016” olarak değiştirilmesi suretiyle diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın Artvin Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.09.2021 tarihinde oy birliğiyle karar verildi.
