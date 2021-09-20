@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2019/10509 E. , 2021/6799 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+
+5237 sayılı Türk Ceza Kanunu'nun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri hükmü karşısında; sanıklara yüklenen değişen suç vasfına göre “resmi belgede sahtecilik” suçunun 01.06.2005 tarihinde yürürlüğe giren ve sanıklar lehine olan 5237 sayılı TCK’nin 204/1. maddesinde öngörülen cezasının türü ve üst sınırı itibariyle tabi olduğu aynı Kanun'un 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla, sanık ... müdafileri ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞMESİNE, 20.09.2021 tarihinde oy birliğiyle karar verildi.
