@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2021/6106 E. , 2021/5591 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Bakırköy 2. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 15.01.2020 gün ve 2019/892-2020/61 sayılı hükmün Yargıtayca incelenmesi davacı vekili ve davalı ... vekili, davalı ... ..., davalı ... tarafından adli yardım talepli olarak istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+1-01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nın 448. maddesi hükmü ve özellikle emredici nitelikteki 336/2. maddesi hükmünün hilafına, gerek istem dilekçesinde ve gerekse de dosya kapsamında, davalılar..., ... ve ...’nin adli yardım taleplerini haklı gösterecek hiçbir dayanak bilgi ve belge bulunmadığı anlaşıldığından davalıların kanun yoluna ilişkin harç ve giderler bakımından adli yardım taleplerinin HMK'nın 337/2. maddesi uyarınca reddine karar verilmiştir.
+2-Davalıların kanun yoluna ilişkin adli yardım taleplerinin reddi nedeniyle, davalılara işbu adli yardım talebinin reddi kararının tebliği, bu karara itiraz süresinin beklenmesi, itiraz edilmediği veya itirazı reddedildiği takdirde 6100 sayılı HMK’nın 366 maddesi atfı ile 344. maddesi uyarınca peşin temyiz harcının ve dosyanın Yargıtay’a sevk giderinin ikmali için gerekli işlemler yapılmak üzere dava dosyasının mahalline iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalıların kanun yoluna ilişkin adli yardım taleplerinin REDDİNE, Dairemizin bu kararına karşı tebliğden itibaren bir hafta içinde Yargıtay 12. Hukuk Dairesi nezdinde itiraz edilebileceğine, (2) nolu bentte açıklanan nedenlerle dava dosyasının mahkemesine GERİ ÇEVRİLMESİNE, 20.09.2021 tarihinde oybirliğiyle karar verildi.
