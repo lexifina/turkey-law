@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2021/5924 E. , 2021/5594 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 9. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Adana Bölge Adliye Mahkemesi 9. Hukuk Dairesi'nce verilen 17.07.2019 tarih ve 2018/1703 E- 2019/801 K. sayılı hükmün Yargıtayca incelenmesi davacı vekili, davalılar ..., ..., ... vekilleri ile ... vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Bölge Adliye Mahkemesince verilen karar ... vekilince de temyiz edilmiş olup, yapılan ilk incelemede, anılan davalı vekilince adli yardım talebinde bulunulduğu, Yargıtay (Kapatılan) 19. Hukuk Dairesi’nin 03.02.2020 tarih, 2020/110 E.-2020/204 K. sayılı ilamı ile davalı ... vekilinin adli yardım talebinin reddine karar verildiği, işbu ret kararına davalı ... vekili tarafından yapılan itiraz üzerine Yargıtay 12. Hukuk Dairesi’nin 11.01.2021 tarih, 2020/9420 E.-2021/67 K. sayılı ilamı ile itirazın reddine kesin olarak karar verildiği anlaşılmıştır.
+Bu durum karşısında temyiz incelemesi yapılabilmesi için, yukarıda belirtilen Yargıtay (Kapatılan) 19. Hukuk Dairesi'nin ilamında da açıklandığı üzere, temyiz harç ve giderlerinin yatırılması hususunda ve HUMK 434/son maddesi gereğinin yerine getirilmesi için davalı ... vekiline usulüne uygun süre verilmesi, davalı ... vekilince temyiz harç ve giderlerinin yatırılmaması halinde mahkemece anılan yasal düzenleme uyarınca gerekli kararın verilmesi ve her halükarda davacı ile diğer davalıların temyiz itirazlarının incelenmek üzere Dairemize gönderilmesi için dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, anılan eksikliğin ikmali için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 20.09.2021 tarihinde oybirliğiyle karar verildi.
