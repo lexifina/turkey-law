@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2021/7026 E. , 2021/9389 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 16. Hukuk Dairesi
+DAVA TÜRÜ : Kullanım Kadastrosu
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Manisa Kadastro Mahkemesinin 09.10.2019 tarihli ve 2019/81 Esas, 2019/80 Karar sayılı kararıyla davanın usulden reddine karar verilmiş, Mahkeme hükmüne karşı davacı Hazine vekili ve davalılar vekili tarafından istinaf yoluna başvurulması üzerine İzmir Bölge Adliye Mahkemesi 16. Hukuk Dairesince istinaf başvurusunun esastan reddine şeklinde hüküm kurulmuş olup, bu kez davacı Hazine vekilinin Bölge Adliye Mahkemesi kararını temyizi üzerine Dairece dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kullanım kadastrosu sırasında, Manisa İli Yunusemre İlçesi Bağyolu Mahallesi çalışma alanında bulunan 123 ada 16 parsel sayılı 5664,02 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ... ve müştereklerinin fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı Hazine, dava konusu taşınmazın 3. derece sit alanı olduğunu ve taşınmaz üzerinde herhangi bir kullanımın bulunmadığını ileri sürerek, taşınmazın tapu kaydında bulunan kullanım şerhinin terkini istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın usulden reddine, çekişmeli taşınmazın kullanım kadastrosundaki tespit gibi tapuya tesciline karar verilmiş; hükme karşı davacı Hazine vekili ve davalılar vekili tarafından istinaf yoluna başvurulması üzerine İzmir Bölge Adliye Mahkemesi 16. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş ve iş bu karar davacı Hazine vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına 21.09.2021 tarihinde oy birliğiyle karar verildi.
