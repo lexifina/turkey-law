@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/8762 E. , 2021/6930 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte belge düzenleme
+
+Sahte fatura düzenleme suçunda, her takvim yılında işlenen eylemlerin birbirlerinden ayrı ve bağımsız suçları oluşturduğu, farklı takvim yıllarında gerçekleştirilen sahte fatura düzenleme eylemleri nedeniyle her bir takvim yılı için ayrı ayrı hüküm kurulması gerekirken tek hüküm kurulması yasaya aykırı ise de zamanaşımının olumsuz muhakeme şartı olarak kovuşturmaya engel olduğunun anlaşılması karşısında;
+Sanığa yüklenen "2008, 2009 takvim yıllarında sahte belge düzenleme” suçlarının Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan mahkûmiyet hükmünün kurulduğu 06.06.2013 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi gereğince DÜŞMESİNE, 21.09.2021 tarihinde oy birliğiyle karar verildi.
