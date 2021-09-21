@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2020/1475 E. , 2021/10673 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+No : 2016/198-2018/91
+
+Dava, aksi kurum işlemlerinin iptali ile yaşlılık aylığı bağlanması gerektiğinin tespiti istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilâmında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemelerce verilen hükümlerin Hukuk Muhakemeleri Yasası'nın 294 ve 297. maddelerinde tanımlanan unsurları taşıması ve “…taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi…” yönündeki hükümlerinin kararın yazımında dikkate alınması gerekli olup; Mahkemece, davanın kabulüne karar verilmiş ise de, faiz başlangıcının hangi tarih olduğu açıkça belirtilmeden, infazda tereddüt oluşturacak şekilde, hüküm kurulması isabetsizdir.
+Diğer taraftan, 5510 sayılı Yasa’nın 42. maddesinin “Kurum, sigortalıya veya hak sahiplerine bağlanacak gelir, aylık veya toptan ödemeleri, gerekli belgelerin ve incelemelerin tamamlandığı tarihten itibaren en geç üç ay içinde hesap ve tespit ederek sonuçlarını yazı ile bildirir.” hükmü uyarınca, davacının fark prim faiz borcunu 06.07.2017 tarihi itibari ile ödemesi karşısında aylık başlangıç tarihinin, takip eden aybaşı olan 01.08.2017 tarihi olması gerektiğinin ve davalı Kurumun tahsis tarihini takip eden 3 aylık sürenin sonundan itibaren faiz alacağı ile sorumlu tutulacağı gereğinin gözetilmemesi usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hükmün 4. Bendinin tamamen silinmesi ile yerine “Davacının 01.08.2017 tarihi itibari ile 506 sayılı Yasa kapsamında yaşlılık aylığına hak kazandığının tespitine ve 01.011.2017 tarihi başlangıç kabul edilerek, her bir aylık için hak kazanılan tarihten itibaren yasal faizi ile davalıdan alınarak davacıya ödenmesine ” kelimelerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 21.09.2021 gününde oybirliği ile karar verildi.
