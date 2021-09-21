@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2021/1923 E. , 2021/6058 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 51/1-3-6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, katılan vekilinin bilinçli taksir koşullarının oluştuğuna ve sair nedenlere ilişkin temyiz itirazlarının reddine; ancak;
+Dosya içeriğine göre, olay günü gündüz vakti, meskun mahal içi, 10.5 metre genişliğindeki iki yönlü asfalt yolda sanığın sevk ve idaresindeki otomobil ile 3 yönlü kontrolsüz "T" kavşağa geldiği sırada, karşı istikametten gelerek düz seyreden motosikletin geçişini beklemeksizin sola dönüş yapması üzerine motosikletin şeridi içerisinde çarpışmaları şeklinde meydana gelen ve motosiklet sürücüsünün ölmesi ile sonuçlanan olayda, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, asli kusurlu olarak meydana getirdiği kaza sonucu bir kişinin ölmesine neden olan sanık hakkında, adalet ve hakkaniyet kuralları uyarınca cezada orantılılık ilkesi gözetilerek alt sınırdan daha fazla uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması;
+Kanuna aykırı olup, katılan vekilin temyiz itirazları bu itibarla yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi ve halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün isteme uygun olarak BOZULMASINA, 21/09/2021 tarihinde oybirliğiyle ile karar verildi.
