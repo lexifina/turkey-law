@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2021/1369 E. , 2021/5160 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-K A R A R-
+1- Dosyanın incelemesinde, gerekçeli kararın tebliğ tarihinde hükümlü olan davalı ...’a bulunduğu cezaevinde 06.02.2020 tarihinde tebliğ edildiği görülmüştür. Ancak dosya içerisinde, hükümlü olan davalı ... için vesayet kararı bulunmamakta olup vasisine de gerekçeli karar tebliğ edilmediğinden karar tarihinde hükümlü olan davalı ...’a yapılan tebligat usulsüzdür. Bu durumda davalı ...’a vasi atanıp atanmadığı araştırılmak suretiyle belirlenmiş olan veya belirlenecek vasisine yahut hükümlülük hali sona ermiş ise kendisine gerekçeli kararın usule uygun tebliğ edilmesi, temyiz süresi de beklenilmesi,
+2-Nisbi harca tabi davalarda, hükmü temyiz eden davalının temyiz ilam harcının 1/4'nü peşin olarak yatırması gerekir (10.5.1965 gün ve 1/1 sayılı İçtihadı Birleştirme Kararı). Dosya içerisinde nispi harcın yatırıldığına dair makbuza rastlanılmamış olup temyiz eden davalılar ... (...) ve ... ‘ün peşin temyiz harcını yatırmadığı anlaşılmaktadır. Bu durumda davalılar davalılar ... (...) ve ... vekiline eksik harcı ikmal etmesi için HUMK'nun 434. maddesi uyarınca mehil verilmesi, süresi içinde harç ikmal edildiği takdirde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi, süresi içinde harç yatırılmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 21/09/2021 tarihinde oybirliği ile karar verildi.
