@@ -1,0 +1,14 @@
+{
+  "court": "Ankara Bölge Adliye Mahkemesi 24. Hukuk Dairesi",
+  "chamber_as_listed": "Ankara Bölge Adliye Mahkemesi 24. Hukuk Dairesi",
+  "esas_no": "2020/1029",
+  "karar_no": "2021/996",
+  "decision_date": "2021-09-21",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=679122800",
+  "source_id": "679122800",
+  "source_sha256": "d21b7654ce1d6c4a736c9e5cf9023edb21590abcb9fdef769b87fa5454dc0431",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:679122800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
