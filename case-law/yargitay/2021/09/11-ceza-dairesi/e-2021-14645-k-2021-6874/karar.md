@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/14645 E. , 2021/6874 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Sanık hakkında bozma öncesi verilen hükümde tekerrüre esas alınan hırsızlık suçunun uzlaşma kapsamında olması sebebi ile uyarlama yargılaması yapılıp yapılmadığı araştırılarak sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun değerlendirilmesi gerektiği gözetilmeden, basit hırsızlık suçunun uzlaşma kapsamına alındığı gerekçesiyle sanık hakkında tekerrür hükümlerinin uygulanmasına yer olmadığına karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamış, adli para cezasının belirlenmesinde 5237 sayılı TCK’nın 52/2. maddesi yerine TCK’nın 52/3. maddesinin yazılması mahallinde düzeltilebilir maddi hata olarak kabul edilmiştir.
+Sanığın üzerine atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Bozmaya uyularak yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden eleştiri dışında usul ve yasaya uygun bulunan hükmün ONANMASINA, 21.09.2021 tarihinde oy birliğiyle karar verildi.
