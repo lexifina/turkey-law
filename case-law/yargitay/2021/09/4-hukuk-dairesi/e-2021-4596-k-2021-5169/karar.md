@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/4596 E. , 2021/5169 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda; Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen 26/05/2018 tarih 2018/İHK-4162 sayılı kararın, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili,davalının trafik sigortacısı olduğu aracın tek taraflı trafik kazası yapması neticesinde sürücü olan davacı murisinin vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 6.000,00 TL destekten yoksun kalma tazminatın temerrüt tarihinden itibaren avans faizi ile davalıdan tahsilini talep etmiş, ıslah dilekçesiyle talebini 212.298,87 TL’ye yükseltmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, iddia, savunma ve toplanan delillere göre talebin kabulü ile 212.298,87 TL destekten yoksun kalma tazminatının 27.10.2017 tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmiş, karara karşı davalı vekilince yapılan itiraz üzerine Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince Karayolları Trafik Kanunu ve zorunlu trafik sigortası genel şartlarında yapılan değişiklerle sürücünün kusuru ile tek taraflı kaza yapması halinde yakınlarının talebinin teminat kapsamında olmadığı gerekçesiyle kararın kaldırılmasına talebin reddine karar verilmiş; hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 23,40 TL kalan onama harcının temyiz eden davacıdan alınmasına, 21/09/2021 gününde oybirliğiyle karar verildi.
