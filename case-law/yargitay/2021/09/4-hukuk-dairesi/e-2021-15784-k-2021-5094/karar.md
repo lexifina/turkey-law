@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/15784 E. , 2021/5094 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki haksız fiilden kaynaklanan maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+-K A R A R-
+
+Davacı, davacı şirkete ait kabloların davalılar tarafından hırsızlık amacı ile kesilmek sureti ile hasara uğratıldığını, bu kabloların davalılara ait ... plakalı araçta ele geçirildiğini, daha sonra davalılar hakkında kamu davası açıldığını, yapılan ceza yargılaması sonucunda davalıların cezalandırılmasına karar verildiğini, anılan olay nedeni ile davacı şirketin zarara uğradığını belirterek, oluşan zararın tahsili isteminde bulunmuştur.
+Davalılar, davanın reddi gerektiğini savunmuştur.
+Mahkemece, davalıların olay tarihinde davacı şirkete ait kabloları keserek davacı şirketin zarara uğramasına sebebiyet verdikleri, anılan zararın davacı şirketçe taşeron şirket aracılığı ile giderildiği, hasara uğrayan kabloların da davacı tarafa bilahare teslim edildiği, bu kabloların ancak hurda niteliği taşıdığı ve hurda bedelinin de 597,52 TL olduğu ,bu durumda davacı şirket zararının kullanılan malzeme tutarı 3.148,54 TL + toplam işçilik 1.325,70 TL + işletme zararı 118 TL - iade edilen kabloların hurda bedeli 597,52 TL = 3.994,72 TL yi bulduğu, davalıların tacir olmadığı dikkate alındığında davacı tarafın bu miktarı olay tarihinden itibaren yasal faizi ile birlikte talep edilebileceği sonucuna varıldığı gerekçesiyle davanın kısmen kabulüne karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA, aşağıda dökümü yazılı 4,90 TL kalan onama harcının temyiz eden davacıdan alınmasına, 21/09/2021 gününde oybirliğiyle karar verildi.
