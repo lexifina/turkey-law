@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2021/4026 E. , 2021/7726 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜM : Düşme
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+Mahkemece her ne kadar alacağını temlik yoluyla başkasına devreden müşteki ... Bank A.Ş.'nin şikayet hakkına sahip hamillik sıfatını kaybetmiş olduğu, alacağı temellük eden İstanbul Varlık Yönetim A.Ş.'nin ise hukuki alacaklarını yetkili ve görevli hukuk mahkemelerinden talep etme hakkı olmasına karşı ceza yargılamasında şikayet hakkının bir başka kişiye devredilemeyeceği ilkesi gereğince dava konusu alacağa ilişkin şikayet hakkının ve şikayetçi sıfatının olmadığı gerekçesiyle CMK 223/8 Maddesi uyarınca davanın ayrı ayrı düşürülmesine karar verilmiş ise de; temlik eden şikayetçinin şikayet hakkını kullanmasından sonra, yapılan usulüne uygun temlik sözleşmesi ile temlik alan şikayetçinin de şikayetinin devam ettiğinin anlaşılması karşısında, mahkemece yazılı gerekçeyle karar verilmesi isabetsiz görülmüş ise de; somut uyuşmazlıkta, şikayete dayanak olan icra takip dosyasında ödeme emrinin borçlu şirkete 12/03/2014 tarihinde tebliğ edildiği, takibin ise 20/03/2014 tarihi itibariyle kesinleştiğinin anlaşıldığı, şikayet başvurusunun ise henüz takip kesinleşmeden 04/02/2014 tarihinde yapıldığı ve buna göre kovuşturma şartının gerçekleşmeyeceğinin anlaşılması karşısında, sanıklar hakkında açılan davanın CMK’nın 223/8. maddesi gereğince “düşmesine” karar verilmesi isabetli olup, mahkemenin karara ilişkin gerekçesinin isabetsiz olması sonuca etkili görülmemiş olup, eyleme ve yükletilen suça yönelik şikayetçi vekilinin temyiz nedenleri yerinde görülmediğinden, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA, 21/09/2021 tarihinde oy birliğiyle karar verildi.
