@@ -1,0 +1,13 @@
+9. Hukuk Dairesi 2021/5928 E. , 2021/12472 K.
+
+"İçtihat Metni"
+BÖLGE ADLİYE
+MAHKEMESİ : ... 28. Hukuk Dairesi
+DAVA TÜRÜ : ALACAK
+
+İLK DERECE
+MAHKEMESİ : ... 26. İş Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen kararın, süresi içinde taraf vekillerince temyiz edilmesi ve davacı vekilince duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 21/09/2021 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı adına vekili Avukat Ayşe Yaşar ile karşı taraf adına vekili Avukat ...geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+
+Dosya kapsamının birlikte değerlendirilmesiyle yapılan inceleme sonucunda, uyuşmazlığa uygulanması gereken hukuk kurallarına göre, Bölge Adliye Mahkemesi kararında bir isabetsizlik bulunmadığından, her iki tarafın yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA, davalı yararına takdir edilen 3.050,00 TL duruşma vekalet ücretinin davacı tarafa yükletilmesine, aşağıda yazılı temyiz harcının temyiz eden davalı tarafa yükletilmesine, 21/09/2021tarihinde oybirliği ile karar verildi.
