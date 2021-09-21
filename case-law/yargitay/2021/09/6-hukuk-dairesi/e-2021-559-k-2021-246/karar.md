@@ -1,0 +1,15 @@
+6. Hukuk Dairesi 2021/559 E. , 2021/246 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesi
+MAHKEMESİ : İstanbul 1. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki konkordato tasdiki davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın esastan reddine yönelik verilen hüküm süresi içinde davacı vekili ve müdahil ... Mimar İnş.Oto Tekstil ve Gıda San. Tic. Ltd.Şti. vekili tarafından duruşmalı olarak temyiz edilmiştir. Temyize konu karar niteliği gereği duruşmaya tâbi olmadığından duruşma isteminin reddiyle incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz isteğinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+Davacı vekili, müvekkilinin filo kiralama alanında faaliyet gösterdiğini, zamanlarda ekonomik sıkıntıya düştüklerini, konkordato projesinde görüleceği üzere vade konkordatosu ile borçlarının tamamını ödeyeceklerini ileri sürerek, konkordato geçici mühleti ile sonrasında kesin mühlet verilerek konkordatonun tasdikine karar verilmesini talep ve dava etmiştir.
+Mahkemece, iddia, komiser raporu, bilirkişi raporu ve tüm dosya kapsamına göre, konkordato projesinin başarıya ulaşma ihtimalinin olmadığı, şirketin mali durumunun düzelmesinin yahut konkordatonun tasdik edilme ihtimalinin olmadığının açıkça tespit edildiği gerekçesiyle, geçici mühlet kararının kaldırılarak şirketin İİK’nın 292. maddesi uyarınca iflasına karar verilmiş, bu karara karşı davacı vekilinin yaptığı istinaf başvurusunu inceleyen bölge adliye mahkemesi hukuk dairesince başvurunun esastan reddine karar verilmiştir.
+Karar, davacı vekili tarafından temyiz edilmiştir.
+1-İİK 287/5. maddesinin yollaması ile 292/ son fıkrası gereğince “Mahkeme, bu madde uyarınca karar vermeden önce borçlu ve varsa konkordato talep eden alacaklı ve alacaklılar kurulunu duruşmaya davet eder; diğer alacaklıları ise gerekli görürse davet eder” hükmünü içermektedir.
+Somut olayda, konkordato talep eden borçlu şirketin yetkili temsilcisinin yargılama sırasında mahkemeye çağrılarak dinlenmediği, mahkemece bu hükmün yerine getirilmediği dosya kapsamından anlaşılmıştır. Bu durumda, konkordato talep eden borçlu şirket yetkilisinin mahkemeye çağrılarak dinlenmeden yazılı şekilde karar verilmesi doğru görülmemiştir.
+b) Bozma nedenine göre, davacı vekilinin ve alacaklılardan .... İnş. Oto. Teks. Ve Gıda San. Tic. Ltd. Şti. vekilinin temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) no’lu bentte açıklanan nedenlerle İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesinin 09.05.2019 tarih ve 2019/221 esas, 2019/886 karar sayılı kararın kaldırılarak ilk derece mahkemesi kararının resen BOZULMASINA, peşin alınan harcın istek halinde iadesine, HMK 373/1 maddesi gereğince dosyanın ilk derece mahkemesine karardan bir örneğin ilgili Bölge Adliye Mahkemesine gönderilmesine, (2) no'lu bentte açıklanan nedenlerle davacı vekilinin ve alacaklılardan.... İnş. Oto. Teks. Ve Gıda San. Tic. Ltd. Şti. vekilinin temyiz itirazlarının şimdilik incelenmesine yer olmadığına, 21.09.2021 gününde oy birliğiyle karar verildi.
