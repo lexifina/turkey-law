@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2021/6617 E. , 2021/8928 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : İstanbul 25. Ağır Ceza Mahkemesinin 08.01.2020 tarih ve 2019/135 - 2020/7 sayılı kararı
+Suç : Silahlı terör örgütüne üye olmak
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 3, 5/1, TCK'nın 62/1, 53/1-2-3, 58/9, 63/1, 221/4-2 maddeleri uyarınca hükmedilen mahkumiyet kararına ilişkin istinaf başvurusunun düzeltilerek esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+İstanbul 25. Ağır Ceza Mahkemesinin 11.02.2021 tarih ve 2020/222 - 2021/198 sayılı kararı ile sanık hakkında silahlı terör örgütüne üye olmak suçundan mahkumiyet kararı verildiği, bu kararın istinaf mahkemesine götürülmesi üzerine İstanbul Bölge Adliye Mahkemesi 27. Ceza Dairesinin 08.01.2020 tarih ve 2019/135 - 2020/7 sayılı kararı ile istinaf başvurusunun düzeltilerek esastan reddine karar verildiği, sanık müdafiinin bu kararı yasal süresi içerisinde temyiz ettiği, ancak sanık müdafiinin 27.08.2021 tarihli dilekçesi ile temyiz talebinden feragat ettiğini bildirerek dosyanın yerel mahkemeye iadesini talep ettiği, sanık müdafinin vekaletnamesinin feragat yetkisini haiz olduğu anlaşılmakla; sanık müdafiinin dilekçesinin temyizden vazgeçme iradesini taşıdığı kabul edildiğinden, 5271 sayılı CMK’nın 266/1. maddesi uyarınca vazgeçme nedeniyle dosyanın inceleme yapılmaksızın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın İstanbul 25. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İstanbul Bölge Adliye Mahkemesi 27. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE 22.09.2021 tarihinde oybirliğiyle karar verildi.
