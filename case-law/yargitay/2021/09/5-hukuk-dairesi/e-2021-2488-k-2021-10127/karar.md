@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2021/2488 E. , 2021/10127 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atmanın önlenmesi ve eski hale getirme davasından dolayı yapılan yargılama sonunda: Davanın reddine ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 4. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... Asliye Hukuk Mahkemesinin 2019/60 E. - 2019/230 K. sayılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atmanın önlenmesi ve eski hale getirme istemine ilişkindir.
+İlk derece mahkemesince davanın kesin hüküm nedeniyle usulden reddine ilişkin olarak verilen karara karşı, davacı vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 4.Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davacı vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; davacı tarafından, ... Asliye Hukuk Mahkemesinin 2016/451-E, 2017/100 K. Sayılı dosyasında açılan el atmanın önlenmesi ve eski hale getirme davasının idari yargıda görülmesi gerektiği gerekçesiyle dava şartı yokluğundan usulden reddine karar verildiği, istinaf talebinin ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi tarafından esastan reddedildiği, istinaf incelemesi sonucu kesinleşmiş olan yargı yolu şartına dair kararın mevcudiyetini koruduğundan; davanın kesin hüküm dava şartının yokluğu nedeniyle usulden reddine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmamasına, 22/09/2021 gününde oybirliğiyle karar verildi.
