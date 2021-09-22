@@ -1,0 +1,16 @@
+5. Ceza Dairesi 2021/1139 E. , 2021/3932 K.
+
+"İçtihat Metni"KARAR
+
+Başkalarına ait banka hesaplarıyla ilişkilendirilerek sahte banka veya kredi kartı üretme ve sahte oluşturulan veya üzerinde sahtecilik yapılan bir banka veya kredi kartını kullanmak suretiyle kendisine veya başkasına yarar sağlama suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 13. Asliye Ceza Mahkemesiyle İzmir 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 13. Asliye Ceza Mahkemesinin 10/02/2020 gün ve 2020/87 E. 2020/233 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/09/2021 tarihinde oy birliğiyle karar verildi.
+
+...
+
+...
+
+...
+
+...
+
+...
