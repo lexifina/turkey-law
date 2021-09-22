@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2020/32048 E. , 2021/22407 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Tehdit
+HÜKÜM : Beraat
+
+KARAR
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya görüşüldü:
+İlk derece mahkemesince sanık hakkında tehdit suçundan TCK madde 106/1.1. cümle uyarınca mahkumiyet kararı verildiği, karara yönelik katılan ... vekili tarafından istinaf talebi üzerine Ankara Bölge Adliye Mahkemesi 16. Ceza Dairesince duruşma açılmaksızın sanığın CMK'nın 223/2-e maddesi uyarınca beraatine, hükmün bu şekilde düzeltilerek istinaf başvurusunun esastan reddine karar verildiği anlaşılmakla, “ilk derece mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dâhil) hapis cezasını gerektiren suçlar ve bunlara bağlı adli para cezalarına ilişkin her türlü Bölge Adliye Mahkemesi kararlarının temyizi mümkün olmadığı” şeklindeki 5271 sayılı CMK’nin 286/2-d maddesindeki ilk düzenlenmenin 15/02/2019 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 27/12/2018 gün ve 2018/71 Esas, 2018/118 sayılı kararı ile iptal edilmesi üzerine; mezkur maddenin, 28/02/2019 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 20/02/2019 tarihli ve 7165 sayılı Kanun’un 7. maddesi ile yeniden düzenlendiği, buna göre; “İlk defa Bölge Adliye Mahkemesince verilen ve 272 nci maddenin üçüncü fıkrası kapsamı dışında kalan mahkûmiyet kararları hariç olmak üzere, ilk derece mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dâhil) hapis cezasını gerektiren suçlar ve bunlara bağlı adlî para cezalarına ilişkin her türlü bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, bu karara yönelik katılan ... Politikalar Bakanlığı vekilinin temyiz itirazlarının tebliğnameye aykırı olarak REDDİNE,
+28/02/2019 tarihinde yürürlüğe giren 7165 sayılı Kanun’un 8. maddesi ile değişik 5271 sayılı CMK’nın 304/1. maddesi gereğince dosyanın Ereğli (Konya) 4. Asliye Ceza Mahkemesi'ne, kararın bir örneğinin ise Ankara Bölge Adliye Mahkemesi 16.Ceza Dairesi'ne gönderilmesine, 22/09/2021 tarihinde oy birliğiyle karar verildi.
