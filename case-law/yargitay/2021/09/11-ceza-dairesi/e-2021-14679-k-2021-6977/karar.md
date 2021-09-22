@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2021/14679 E. , 2021/6977 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Sanığın yokluğunda verilen hükmün, sorgusunda belirttiği adresine 22.10.2018 tarihinde Tebligat Kanunu'nun 21/1. maddesi uyarınca muhtara tebliğ edildiği, ancak 7201 sayılı Tebligat Kanunu'nun 21. maddesindeki ‘‘....Kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilir. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır...” ve muhatabın adresinde bulunmaması halinde tebliğ memurunun ne şekilde davranması gerektiğini düzenleyen Tebligat Yönetmeliğinin 30/1. maddesindeki “...muhatap veya adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste bulunmazsa, tebliğ memurunun adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar heyeti üyeleri, zabıta amir ve memurlarından tahkik ederek beyanlarını tebliğ tutanağına yazıp altını imzalatması, imzadan çekinmeleri halinde de bu durumu yazarak kendisinin
+
+imzalaması gerekir.” hükümlerine aykırı olarak, tebligatta muhatabın adreste bulunmama sebebine dair mevzuata uygun açıklama bulunmaması, komşu imzası veya imzadan imtina beyanının da yer almaması karşısında, tebliğ işleminin usulsüz olduğu anlaşılmakla; gerekçeli kararın sanığa usulüne uygun şekilde tebliğ edilmesi ile buna dair belge ve hükmün temyizi halinde temyiz dilekçesinin de eklenerek ek tebliğname düzenlenmesinden sonra iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.09.2021 tarihinde oy birliğiyle karar verildi.
+
+ST
