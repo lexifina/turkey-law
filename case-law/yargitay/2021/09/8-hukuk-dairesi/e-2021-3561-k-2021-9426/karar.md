@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2021/3561 E. , 2021/9426 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 16. Hukuk Dairesi
+DAVA TÜRÜ : Orman Sınırları Dışına Çıkarılan Taşınmazın Tapu Kaydındaki Mera Şerhinin Terkini
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Milas 3. Asliye Hukuk Mahkemesinin 24.01.2018 tarihli ve 2016/461 Esas, 2018/37 Karar sayılı kararıyla davanın kabulüne karar verilmiş, Mahkeme hükmüne karşı davalılar vekillerince ayrı ayrı istinaf yoluna başvurulması üzerine İzmir Bölge Adliye Mahkemesi 16. Hukuk Dairesince istinaf başvurusunun usulden kabulü ile yeniden kararla davanın kabulüne karar verilmiş, bu kez Maliye Hazinesi vekilinin Bölge Adliye Mahkemesi kararını temyizi üzerine Dairece dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili, vekil edeninin zilyetliğinde bulunan ve kadastro çalışmaları ile orman sınırı dışına çıkarılan taşınmaz üzerinde mevcut mera şerhinin terkinini talep ve dava etmiştir.
+İlk Derece Mahkemesince dava kabul edilmiş, karara karşı davalılar Maliye Hazinesi, ... ve ... vekilleri ayrı ayrı istinaf yoluna başvurmuş, Bölge Adliye Mahkemesince Maliye Hazinesi vekilinin istinaf isteminin reddine, diğer davalılar vekillerinin istinaf istemlerinin kabulüne, yeniden kararla davanın kabulüne karar verilmiş, bu son karar Maliye Hazinesi vekili tarafından temyiz edilmiştir.
+Ne var ki, vekaletnamesinde özel yetki bulunan davacı vekili sunduğu 01.07.2021 tarihli dilekçe ile davadan feragat ettiklerini bildirmiştir.
+Davadan feragat geniş kapsamlı bir beyan olup, HMK'nin 309. maddesi gereği kati bir hükmün neticelerini doğurur. Feragatin geçerliliği karşı tarafın muvafakatına da bağlı değildir. Feragat beyanı etkisini onu yapanın tek yönlü irade beyanı ile gösterir. 6100 sayılı HMK'nin 7251 sayılı Kanun ile değişik 310. maddesine göre davadan feragat, hüküm kesinleşinceye kadar her zaman yapılabilir. Feragat, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesince feragat doğrultusunda ek karar verilir. Feragat dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir. HMK'nin 311. maddesine göre ise, feragat kesin hüküm gibi hukuki sonuç doğurur.
+Bu durumda, karar kesinleşinceye kadar davadan feragat mümkün olduğuna, Bölge Adliye Mahkemesince İlk Derece Mahkemesi kararı kaldırılarak yeniden kararla davanın kabulüne karar verildiğine, temyiz aşamasında davacı vekili tarafından verilen dilekçe ile davadan feragat edildiğine ve davadan feragat hakkında karar verme yetkisi Bölge Adliye Mahkemesine ait bulunduğuna göre, temyiz incelemesi yapılmaksızın vaki feragat hususunda ek karar verilmesi için dosyanın Bölge Adliye Mahkemesine gönderilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosya hakkında feragate yönelik karar verilmesi için dosyanın kararı veren Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 22.09.2021 tarihinde oy birliğiyle karar verildi.
