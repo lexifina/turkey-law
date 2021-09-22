@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/4112 E. , 2021/7000 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+
+5271 sayılı CMK’nin 231. maddesinin 8. fıkrasının son cümlesi hükmü uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 14.01.2010 tarihinden itibaren deneme süresi içinde işlenen ikinci suç tarihi olan 10.07.2014 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+1-)Kambiyo senetlerinde yapılan sahteciliğin resmi belgede yapılmış sayılabilmesi için, ilgili kambiyo senedinin Türk Ticaret Kanunu’nda öngörülen bütün unsurlarını taşıması gerekir. Aksi takdirde yasal unsurları taşımayan bir kambiyo senedinde sahtecilik yapılması halinde fiil, özel belgede sahtecilik suçunu oluşturacaktır. Mülga 6762 sayılı Türk Ticaret Kanunu’nun 688/6 ve 689/4. (6102 sayılı TTK'nin 776, 777. md.) maddeleri uyarınca bonoda tanzim tarihinin yazılı bulunması zorunludur. Dosya içerisinde bulunan senet aslında heyetçe yapılan gözlemde, tanzim tarihinin bulunmadığı, bu nedenle belgenin bono vasfını taşımadığı ve özel belge niteliğinde olduğu anlaşılmakla; sanığın sübut bulan özel belgede sahtecilik suçundan mahkumiyetine karar verilmesi gerekirken resmi belgede sahtecilik suçundan mahkumiyetine karar verilmesi,
+2-)Kabule göre de;
+a)Hakkındaki hükmün açıklanması geri bırakılan sanığın, denetim süresi içerisinde kasıtlı suç işlemesi nedeniyle yeniden yapılan yargılamada hüküm açıklanırken 5271 sayılı CMK'nin 231/11. maddesi uyarınca erteleme kararı verilemeyeceğinin gözetilmemesi,
+b)5237 sayılı TCK'nin 51/7. maddesinde “hükümlünün deneme süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin” belirtilmesi karşısında, “denetim süresi içinde kasıtlı bir suç işlenilmesi halinde ertelenen cezasının tamamen infaz kurumunda çektirilmesine” karar verilerek infazın kısıtlanması,
+Yasaya aykırı, Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 15.09.2021 tarihinde oy birliğiyle karar verildi.
