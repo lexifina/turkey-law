@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 16. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 16. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/92",
+  "karar_no": "2021/614",
+  "decision_date": "2021-09-22",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=688354400",
+  "source_id": "688354400",
+  "source_sha256": "8e8882d09b564763e5b29dae3f6ee342b44711e9fa47db229ca7a7b097454982",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:688354400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
