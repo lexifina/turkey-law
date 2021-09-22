@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2021/8421 E. , 2021/17959 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+TCK.nın 268. maddedeki suçun oluşması için öncelikle, fail tarafından işlenen bir suçun bulunması gerekmektedir. Başka deyişle iftira suçunun aksine, bu madde bakımından gerçek bir suçun işlenmesi ve bu suçun faili ile 268. maddedeki eylemin failinin aynı kişi olması zorunludur.
+İşlenmiş olması gereken suçun kasıtla veya taksirli suç olması arasında bir fark bulunmamaktadır. Fakat, maddede yalnızca suçtan söz edilmekle, kabahatler veya disiplin eylemleri madde kapsamında değerlendirilmemektedir.
+Maddedeki ifade biçiminin hatalı olduğu söylenebilir ise de, mevcut düzenleme karşısında, failin gerçekte o suçu işlememiş bulunduğunun anlaşılması halinde, başkasının kimlik bilgilerini kullanma eyleminin 268. maddedeki suçu oluşturmadığını kabul etmek, kanunilik ilkesi bakımından zorunlu görülmektedir. Ayrıca kimliği kullanılan kişinin hakkında soruşturma yapılması mümkün olması yani, gerçek ve sağ bir kişi olması gerekir.
+Bu açıklamalar ışığında, olay tarihinde hakkında yakalama emri bulunan sanığın, kolluk kuvvetlerince yapılan kimlik kontrolü esnasında hakkındaki yakalama kararının yerine getirilmesini ve işlem yapılmasını engellemek amacıyla üzerinde kendi fotoğrafı bulunup, mağdur ...'ın kimlik bilgilerini içeren sahte nüfus cüzdanını ibraz etmesi nedeniyle yakalama, üst arama ve yakınların haber verme tutanakları ile doktor raporunun mağdurun kimlik bilgisiyle düzenlenmesine sebebiyet veren sanık hakkında, sahte nüfus cüzdanını kullanması ve/veya düzenlenmesi dolayısıyla resmi belgede sahtecilik suçundan açılan kamu davasında beraat ettiği ve bu kararın kesinleştiği anlaşılmakla; kesinleşen beraat kararı karşısında sanığın "işlediği bir suçtan" söz edilemeyeceği cihetle TCK.nın 268. maddesinde tanımlanan suçun unsurları oluşmayıp sanığın TCK.nın 206. maddesi uyarınca resmi belgenin düzenlenmesinde yalan beyan suçundan cezalandırılması gerektiği halde yazılı gerekçe ile başkasına ait kimlik veya kimlik bilgilerini kullanma suçundan cezalandırılmasına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 22.09.2021 gününde oybirliğiyle karar verildi.
