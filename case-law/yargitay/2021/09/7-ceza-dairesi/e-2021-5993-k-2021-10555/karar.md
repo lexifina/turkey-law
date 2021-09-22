@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/5993 E. , 2021/10555 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 6831 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 6831 sayılı Kanuna aykırılık eylemiyle ilgili olarak mahkemece verilen hükmün açıklanmasının geri bırakılmasına dair kararın 04.06.2010 tarihinde kesinleştiği, sanığın denetim süresi içinde 21.09.2014 tarihinde işlediği kasıtlı suçtan kurulan hükmün kesinleşmesi ve ihbar üzerine hükmün açıklandığı, CMK’nin 231/8-c maddesi uyarınca hükmün açıklanmasının geri bırakılması kararının kesinleştiği tarih ile sanığın denetim süresi içinde yeni suç işlediği tarih arasında zamanaşımının durduğu kabul edilerek yapılan incelemede,
+Suç tarihi itibariyle sanığa isnat edilen suçun gerektirdiği cezanın türü ve üst sınırlarına göre davanın lehe olan 765 sayılı TCK'nin 102/4 ve 104/2. maddelerinde öngörülen 5 yıllık olağan, 7 yıl 6 aylık olağanüstü zamanaşımı süresine tabi bulunması ve zamanaşımını kesen en son işlem olan sanık hakkındaki 28.06.2007 tarihli ilk mahkumiyet hükmünden sonra ikinci mahkumiyet hükmüne kadar zamanaşımını kesen başkaca bir işlem yapılmaması, 28.06.2007 tarihinden karar tarihi olan 16.03.2017 tarihine kadar 5 yıllık olağan zamanaşımı süresinin gerçekleşmiş bulunduğu anlaşılmakla, o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi maddesi uyarınca BOZULMASINA, anılan maddeler uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK’nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, davaya konu orman emvalinin MÜSADERESİNE, 22.09.2021 tarihinde oy birliğiyle karar verildi.
