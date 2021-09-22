@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/174",
+  "karar_no": "2021/1014",
+  "decision_date": "2021-09-22",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=683359200",
+  "source_id": "683359200",
+  "source_sha256": "25ebf46890b87a7324a37aa86adb27fe9907e2ac59a8f448a24ad8f208f93d60",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:683359200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
