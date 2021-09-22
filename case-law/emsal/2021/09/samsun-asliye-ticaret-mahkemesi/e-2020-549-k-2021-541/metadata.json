@@ -1,0 +1,14 @@
+{
+  "court": "Samsun Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Samsun Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/549",
+  "karar_no": "2021/541",
+  "decision_date": "2021-09-22",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=693172600",
+  "source_id": "693172600",
+  "source_sha256": "259d9a06f29ed2bdade0fe1234bbfc92f0d7782c1a80309ce87d2aa9a2cdaf2a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:693172600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
