@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2021/2804 E. , 2021/10173 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atma nedeniyle tazminat ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın hukuki yarar yokluğundan reddine ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine Gaziantep Bölge Adliye Mahkemesi 5. Hukuk DairesiInce istinaf isteminin davalı idare yönünden kabulü ile HMK'nın 353/1-b-3 maddesi uyarınca ilk derece mahkemesi kararı kaldırılmak suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atma nedeniyle tazminat ve ecrimisil istemine ilişkindir.
+İlk derece mahkemesince davanın hukuki yarar yokluğundan reddine ilişkin olarak verilen karara karşı, taraf vekillerince yapılan istinaf başvuru talebinin davalı idare yönünden Gaziantep Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nce kabulü ile HMK'nın 353/1-b-3 maddesi uyarınca kaldırılarak yeniden esas hakkında verilen karar davacı vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; davalı idare vekilinin istinaf başvurusunun kabulü ile 6100 sayılı HMK'nın 353/1-b-3 maddesi uyarınca Araban Asliye Hukuk Mahkemesi'nin 2016/354 Esas, 2017/118 Karar sayılı kararının ortadan kaldırılarak, davanın esastan reddine, yargılama giderlerinin davacı üzerinde bırakılmasına ve davalı idare lehine vekalet ücretine hükmedilmesine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 22/09/2021 gününde oybirliğiyle karar verildi.
