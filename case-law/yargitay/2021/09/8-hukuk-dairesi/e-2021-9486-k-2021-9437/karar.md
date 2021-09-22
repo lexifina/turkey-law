@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2021/9486 E. , 2021/9437 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVA TÜRÜ : Kadastro
+
+K A R A R
+
+Davacı tarafından Kaş kadastro Mahkemesine açılan davada, Kaş kadastro Mahkemesi ve Kaş Asliye Hukuk Mahkemesi tarafından verilen görevsizlik kararları üzerine Yargıtay 20. Hukuk Dairesinin 21.10.2015 tarihli ilamıyla yargı yeri belirlenmesi kararı verildiği, bundan sonra görevli Kaş Kadastro Mahkemesince 03.04.2018 tarihinde verilen esasa ilişkin kararın temyiz edildiği görülmektedir.
+6100 sayılı HMK'nin 373/4. maddesi; "Yargıtayın bozma kararı üzerine ilk derece mahkemesince bozmaya uygun olarak karar verildiği takdirde, bu karara karşı temyiz yoluna başvurulabilir." hükmünü, Geçici 3/2. maddesi ise; "Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanun’un 26.09.2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur. Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." hükmünü içermektedir.
+Yukarıda açıklanan yasa maddelerinin düzenleniş amacı, bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlara karşı Yargıtay yoluna başvurulmasını ve karar kesinleşinceye kadar kanun yolu denetiminin Yargıtay tarafından yapılmasını sağlamaktır. Diğer bir anlatımla, Yargıtayın verdiği bozma kararları üzerine verilen kararların tekrar Yargıtay denetiminden geçmesi amaçlanmıştır.
+Kaş Kadastro Mahkemesi ve Kaş Asliye Hukuk Mahkemesi tarafından verilen görevsizlik kararları üzerine Yargıtay 20. Hukuk Dairesinin ilamıyla yargı yeri belirlenmesi kararı verilmiş, Yargıtay dosyadan elini çekmiş, bu aşamadan sonra görevli Kaş kadastro Mahkemesi tarafından esasa ilişkin yeni bir karar verilmiş olup, aleyhine kanun yoluna başvurulan karar Kaş Kadstro Mahkemesinin kararı olduğundan ve Yargıtay'ın bozma kararı bulunmadığından, son karar tarihi ve 6100 sayılı HMK'nin 373/4. maddesi karşısında başvurulması gereken kanun yolu istinaftır. Buna göre incelemenin Bölge Adliye Mahkemesi tarafından yapılması gerektiğinden kanun yolu incelemesi yapılabilmesi için ilgili Bölge Adliye Mahkemesine gönderilmek üzere dosyanın Yerel Mahkemeye İADESİNE, 22.09.2021 tarihinde oy birliğiyle karar verildi.
