@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2020/5452 E. , 2021/5638 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Serik 3. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 17.12.2019 tarih ve 2016/957-2019/306 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili ile davalı arasında tohum ve fide alım satımından kaynaklanan bir ticari ilişki bulunduğunu, fatura ve irsaliye karşılığı malların davalıya teslim edildiğini, davalının mal bedelini ödememesi nedeniyle aleyhine Serik 2. İcra Müdürlüğü'nün 2012/7017 sayılı dosyasından icra takibi başlattıklarını, davalının haksız itirazı üzerine takibin durduğunu ileri sürerek itirazın iptaline, takibin devamına ve davalı aleyhine %40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı, takibe konu faturalardaki imzaların kendisine ait olmadığını, teslim aldığı malın bedelini çek ve nakit olarak ödediğini, takibe konu malı almadığını savunarak davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılamaya ve dosya kapsamına göre; davacının verilen kesin süre içerisinde imza incelemesine esas belge asıllarını sunmadığı, davacının ticari defterlerinin kapanış tasdiklerinin yapılmadığı bu nedenle ticari defterlerin 6100 sayılı HMK'nın 222/2. maddesi gereğince delil olarak kabul edilemeyeceği, ispat yükü kendisinde olan davacının iddiasını ispatlayamadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 4,90 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 22.09.2021 tarihinde oybirliğiyle karar verildi.
