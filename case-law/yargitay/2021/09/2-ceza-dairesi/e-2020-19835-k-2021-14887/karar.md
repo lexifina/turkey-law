@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2020/19835 E. , 2021/14887 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 22.09.2021 gününde oy birliğiyle karar verildi.
