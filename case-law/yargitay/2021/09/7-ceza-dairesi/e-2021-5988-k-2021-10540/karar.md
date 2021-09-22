@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/5988 E. , 2021/10540 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 6831 sayılı Yasaya aykırılık
+HÜKÜM : Sanığın 27/02/2017 tarihli dilekçe ile yapmış olduğu müsadere ve HAGB yönünden itirazların şartları oluşmadığından REDDİNE
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın kendisini vekille temsil ettirdiği anlaşılmakla vekille takip edilen işlerde gerekçeli karar tebliğinin vekile yapılması gerektiği gözetilmeden asile yapılması nedeniyle öğrenme üzerine sanık müdafiinin temyiz isteği süresinde kabul edilerek yapılan incelemede;
+Sanık hakkında 6831 sayılı Kanuna aykırılık eylemiyle ilgili olarak mahkemece verilen hükmün açıklanmasının geri bırakılmasına dair kararın 30.04.2010 tarihinde kesinleştiği, sanığın denetim süresi içinde 31.03.2014 tarihinde işlediği kasıtlı suçtan kurulan hükmün kesinleşmesi ve ihbar üzerine hükmün açıklandığı, CMK’nun 231/8-c maddesi uyarınca hükmün açıklanmasının geri bırakılması kararının kesinleştiği tarih ile sanığın denetim süresi içinde yeni suç işlediği tarih arasında zamanaşımının durduğu kabul edilerek yapılan incelemede,
+Suç tarihi itibariyle sanığa isnat edilen suçun gerektirdiği cezanın türü ve üst sınırlarına göre davanın lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen 5 yıllık olağan, 7 yıl 6 aylık olağanüstü zamanaşımı süresine tabi bulunması ve zamanaşımını kesen en son işlem olan sanık hakkındaki 21.07.2006 tarihli ilk mahkumiyet hükmünden sonra ikinci mahkumiyet hükmüne kadar zamanaşımını kesen başkaca bir işlem yapılmaması, 21.07.2006 tarihinden karar tarihi olan 10.11.2015 tarihine kadar 5 yıllık olağan zamanaşımı süresinin gerçekleşmiş bulunduğu anlaşılmakla, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi maddesi uyarınca BOZULMASINA, anılan maddeler uyarınca sanık hakkındaki kamu davasının
+zamanaşımı nedeniyle 5271 sayılı CMK’nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, davaya konu orman emvalinin MÜSADERESİNE, suçta kullanılan ... plakalı traktör ile römorkun sahibine iadesine, üzerindeki şerhin kaldırılmasına, 22.09.2021 tarihinde oy birliğiyle karar verildi.
