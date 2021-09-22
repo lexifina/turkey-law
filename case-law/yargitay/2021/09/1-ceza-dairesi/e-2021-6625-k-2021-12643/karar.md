@@ -1,0 +1,16 @@
+1. Ceza Dairesi 2021/6625 E. , 2021/12643 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık ... hakkında mağdur ...'e karşı kasten yaralama eylemi nedeniyle kurulan mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde :
+Hükmolunan adli para cezasının tür ve miktarı, 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesi ile 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a eklenen geçici 2. maddesi uyarınca kesin nitelikte bulunduğundan sanık müdafiinin temyiz isteminin 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE,
+2) Sanık ... hakkında mağdurlar ... ve ...'a karşı kasten yaralama eylemleri nedeniyle kurulan mahkumiyet hükümlerine yönelik temyiz sebeplerinin incelenmesinde :
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+a) Sanığın denetim süresinde kasten yeni bir suç işlemesi nedeniyle hükümlerin açıklanmasına karar verilirken açıklanan hükümlerde, Anayasa'nın 141/3, 5271 sayılı CMK'nin 34. ve 230. maddeleri ile Yargıtay Ceza Genel Kurulunun 05.05.2015 tarih ve 2014/145 Esas sayılı kararı gereğince mahkemenin gerekçeli kararında iddia, savunma, tanık beyanları ve diğer deliller somut olarak açıklanarak suçun öğeleri, kanıtlandığı kabul edilen olaylar denetime elverişli şekilde gösterilerek ve deliller tartışılarak mahkemenin ulaştığı sonuç sanık, katılan, Cumhuriyet savcısı ve diğer okuyan herkesi tatmin edici olması gerekirken, sanığın mağdurlara yönelik eyleminin açıkça ne olduğunun belirtilmemesi suretiyle yazılı şekilde eksik ve yetersiz gerekçe ile karar verilerek 5271 sayılı CMK'nin 231/11. ve 232/6. maddelerine aykırı davranılması,
+b) İlk haksız hareketin kimin tarafından yapıldığının belirlenememesi sebebiyle; 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin uygulanmasında CGK'nin 22.10.2002 tarih 2002/4-238 Esas ve 2002/367 Karar sayılı kararı ve TCK'nin 3. maddesi uyarınca cezada orantılılık ilkesi dikkate alınarak sanık hakkında (1/4) oranında indirim yapılması gerekirken, (5/8) oranında indirim yapılmak suretiyle eksik ceza tayini,
+c) Sanık hakkında 5237 sayılı TCK'nin 86/1, 86/3-e ve 87/3. maddeleri gereği hükmolunan "1 yıl 10 ay 15 gün" hapis cezasından TCK'nin 29. maddesine göre (5/8) oranında indirim yapılırken "8 ay 13 gün" yerine hesap hatası yapılarak "8 ay 7 gün" hapis cezasına hükmedilmesi ve devamında TCK'nin 62. maddesi uyarınca (1/6) oranında indirim yapılırken "7 ay" hapis cezası yerine hesap hatası yapılarak "6 ay 25 gün" hapis cezasına hükmedilmesi suretiyle eksik ceza tayin edilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 22/09/2021 tarihinde oy birliğiyle karar verildi.
