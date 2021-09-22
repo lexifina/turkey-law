@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2021/6261 E. , 2021/12620 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanığın, ...(Kapatılan) 16. Sulh Ceza Mahkemesinin 09.12.2013 karar tarihli, 09.01.2014 tarihinde kesinleşen, 2013/523 Esas - 2013/471 Karar sayılı ilamı ile TCK'nin 86/2, 86/3-e, 53, 58. maddeler uyarınca hükmoluna 6 ay hapis cezası ile mahkumiyetine dair ilamı nedeniyle ikinci kez mükerrir olduğu gözetilmeksizin TCK'nin 58. maddesinin uygulanmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+1)Yargıtay Ceza Genel Kurulunun 25.04.2017 gün, 2015/1167 Esas ve 2017/247 sayılı Kararında belirtildiği üzere, sanığa ek savunma hakkı tanınmadan, iddianamede gösterilmeyen 5237 sayılı TCK'nin 87/1-son maddesinin uygulanması suretiyle, Avrupa İnsan Hakları Mahkemesinin (Pelissier ve Sassi/Fransa, No: 25444/94, P. 67, Sadak ve diğerleri/Türkiye No: 29900/96, 29901/96, 29902/96, 29903/96, 17.07.2001) sayılı kararları ile, Avrupa İnsan Hakları Sözleşmesinin “Adil yargılanma hakkı” başlıklı 6. maddesine, Türkiye Cumhuriyeti Anayasası'nın “Hak arama hürriyeti” başlıklı 36. maddesine ve yine 5271 sayılı CMK’nin 226. maddesine muhalefet edilerek sanığın savunma hakkının kısıtlanması,
+2)Adli Tıp Kurumu uygulama ve kriterlerine göre müşteki ...'ın yüzünde sabit iz kalıp kalmayacağı yönündeki raporun olay tarihinden itibaren en az ''6 ay'' sonra alınması gerektiğinin gözetilmeden, ... Adli Tıp Şubesi'nce olaydan ''5 ay'' sonra, 26.06.2015 tarihinde düzenlenen raporun hükme esas alınması suretiyle eksik inceleme ile yazılı şekilde karar verilmesi,
+3)Yargıtay Ceza Genel Kurulunun 22.10.2002 tarih ve 2002/4-238 Esas - 367 Karar sayılı kararı ve bu kararla uyumlu Ceza Dairelerinin yerleşmiş ve süreklilik gösteren içtihatlarında benimsendiği üzere, sanık hakkında ilk haksız hareketin kimden kaynaklandığının tespit edilememesi gerekçesi ile 5237 sayılı TCK'nin 29. maddesine göre yapılan indirimin alt sınırdan (1/4) yapılması gerektiği gözetilmeden, yazılı şekilde (3/4) oranında uygulama yapılarak eksik ceza tayini,
+4)Kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi gereğince ceza miktarı açısından sanığın kazanılmış hakkının dikkate alınmasına, 22.09.2021 gününde oy birliğiyle karar verildi.
