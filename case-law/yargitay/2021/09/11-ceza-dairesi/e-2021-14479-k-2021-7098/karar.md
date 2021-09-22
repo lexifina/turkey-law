@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/14479 E. , 2021/7098 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık
+
+Bozmaya uyularak yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafisinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1)Sanığın, katılan şirketin e-mail hesabına hukuka aykırı erişim sağlayıp şirket müşterisine mail atmak suretiyle, müşterinin katılan şirkete yapacağı ödemeyi kendi açtırdığı banka hesabına yaptırması suretiyle haksız yarar sağlaması şeklinde iddia ve kabul edilen eyleminin, TCK'nin 158/1-f maddesinde tanımlanan "bilişim sistemlerinin araç olarak kullanılması suretiyle dolandırıclık" suçunu oluşturacağı gözetilmeden suç vasfında hataya düşülerek yazılı şekilde hüküm kurulması,
+2) Sanığın adli sicil kaydında yer alan ve tekerrür hükümlerinin uygulanmasına esas kabul edilen ilamının elektrik hırsızlığı suçundan TCK'nin 142/1-f maddesine göre hükmolunan hapis cezasına ilişkin olması ve 05.07.2012 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Kanun'un 82. maddesi uyarınca yürürlükten kaldırılarak TCK’nin 163/3. maddesinde yeniden düzenlenmesi ve anılan Kanunun geçici 2. maddesinin 2. fıkrasında; elektrik enerjisi hakkında hırsızlık suçundan mahkûmiyeti bulunan kişinin anılan Kanun'un yürürlüğe girdiği tarihten itibaren 6 ay içinde zararı tamamen tazmin etmesi halinde verilen cezanın tüm sonuçlarıyla ortadan kaldırılacağının hükme bağlanmış olması karşısında, adli sicil kaydındaki ilamla ilgili olarak uyarlama yargılaması yapılıp yapılmadığı araştırılarak sonuca göre sanık hakkında TCK'nin 58. maddesinde düzenlenen tekerrür hükümlerinin uygulanıp uygulanmayaağının değerlendirilmesinde zorunluluk bulunması,
+
+3) 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 22.09.2021 tarihinde oy birliğiyle karar verildi.
