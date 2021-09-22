@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2020/3409 E. , 2021/4468 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacı, 3099 parsel sayılı taşınmazını, ölünceye kadar bakması amacıyla oğlu olan davalıya temlik etmek isteğini ve bu amaçla tapuda işlem yaptığını, oğluna güvendiği için evrakları okumadan imzaladığını, ancak oğlunun “bana bu evi sattıracaksın, ben bu evi satacağım” demesi üzerine 2016 yılı Haziran ayında yaptığı araştırma neticesinde, gerçekte taşınmazın intifa hakkının kendi üzerinde bırakılıp çıplak mülkiyetinin satış suretiyle davalıya devredildiğini öğrendiğini, davalının yaşı ve maddi durumu itibariyle taşınmazı satın almasının mümkün olmadığını, ölünceye kadar bakma sözleşmesinin şartlarını da yerine getirmediğini, davalı tarafından hataya düşürüldüğünü ileri sürerek tapu iptali ve tescil istemiştir.
+Davalı, hak düşürücü süre ve zamanaşımı itirazında bulunmuş, nakit paraya ihtiyacı olan davacıya satış bedelinden fazlasını ödediğini, alım gücünün olduğunu, iddianın doğru olmadığını belirtip davanın reddini savunmuştur.
+İlk Derece Mahkemesince, davanın ölünceye kadar bakma akdine dayalı tapu iptali ve tescil davası olduğu, davacı, asıl amacının satış değil ölünceye kadar bakma sözleşmesi yapmak olduğunu ileri sürmüş ise de bu hukuki ilişkiyi, hukuki işlemlere özgü belge ile ispatlayamadığı gibi, asıl iradesinin bağış olması dikkate alındığında hiç kimsenin kendi muvazaasına dayanamayacağı, öte yandan bağıştan rücu şartlarının da oluşmadığı gerekçesiyle davanın reddine karar verilmiş, karara karşı taraf vekillerinin istinaf başvurusu üzerine, İstanbul Bölge Adliye Mahkemesi 1. Hukuk Dairesince, hata hukuksal nedenine dayalı olarak açılan davada, hata iddiasının kanıtlanamadığı, bu gerekçe ile davanın reddine karar verilmesi gerektiği gerekçesiyle 6100 sayılı HMK’nın 353/1-b-2. maddesi uyarınca taraf vekillerinin istinaf başvurularının kabulüne, yerel mahkeme kararının kaldırılmasına, davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...’nin raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; Davacının yerinde bulunmayan temyiz itirazının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 4,90. TL. bakiye onama harcının temyiz eden davacıdan alınmasına kesin olarak 22/09/2021 tarihinde oybirliğiyle karar verildi.
