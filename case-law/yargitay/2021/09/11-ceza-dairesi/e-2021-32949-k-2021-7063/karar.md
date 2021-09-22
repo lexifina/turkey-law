@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/32949 E. , 2021/7063 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+
+Sanık müdafisinin temyiz dilekçesinin içeriği itibarıyla temyiz isteminin, sanık hakkında resmi belgede sahtecilik suçundan verilen mahkumiyet hükmüne yönelik olduğu anlaşılmakla, mahkumiyet hükmü ile sınırlı olarak ve suç tarihinin suça konu çeklerin en son keşide tarihi olan 28.07.2004 olduğu belirlenerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanunu'nun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri hükmü karşısında; sanığa yüklenen 5237 sayılı TCK'nin 204/1 (765 sayılı TCK'nin 342/1) maddesinde düzenlenen “resmi belgede sahtecilik” suçunun cezasının türü ve üst sınırına göre, suç tarihinden sonra yürürlüğe giren ve lehe olan 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 28.07.2004 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükmün BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi uyarınca DÜŞMESİNE, 22.09.2021 tarihinde oy birliğiyle karar verildi.
