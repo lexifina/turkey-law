@@ -1,0 +1,21 @@
+7. Ceza Dairesi 2019/4933 E. , 2021/11027 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, taşıma aracının iadesi
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Suçta kullanılan nakil vasıtasının iadesine ilişkin hükme yönelik incelemede;
+Suçta kullanılan ... plakalı nakil aracının sahibine iadesine karar verilmiş ise de aracın üzerindeki şerhin kaldırılmasına karar verilmesi gerektiğinin düşünülmemesi,
+Yasaya aykırı olup, bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca,
+Hükmün nakil aracının sahibine iadesine ilişkin bendinin devamına gelmek üzere "trafik kaydına konulan şerhin kaldırılmasına," ifadesinin eklenmesi ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+II- Sanığa verilen mahkumiyet hükmüne yönelik incelemede,
+Temyiz incelemesine konu dosyada, barajda bir araç olduğuna dair ihbar üzerine olay yerine gidildiği ve ... plakalı araçta yapılan incelemede 800 karton kaçak sigara ele geçirildiği olayda Mustafa Akcan ve ... (TC:...) hakkında ayrı soruşturma evrakı düzenlendiği ve sanıklar hakkında Dairemizin 2021/1155 Esas sırasında kayıtlı iken aynı gün incelenerek bozulmasına karar verilen Bingöl 1. Asliye Ceza Mahkemesi'nin 2015/122 Esas, 2016/60 Karar sayılı dosyası ile bu dosya arasında hukuki fiili irtibat bulunduğundan, dosyaların birleştirilmesi, delillerin birlikte takdir edilmesi gerekirken eksik inceleme ve araştırma sonucu yazılı şekilde hüküm tesisi,
+Kabule göre de;
+1- Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen Geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2- Sanıktan 800 karton kaçak sigara ele geçirilmesi karşısında; 5237 sayılı TCK'nun 61. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurlarının dikkate alınması gerekmekte olup, dosya kapsamına göre sanığın benzer olaylarla karşılaştırıldığında vehamet arz eden fiili, eylem ile ceza arasındaki denge gözetildiğinde teşdidi gerektirdiği halde, sanık hakkında hükmolunan temel cezada alt sınırdan uzaklaşılmadan tayin edilmesi,
+3- Gün adli para cezasının paraya çevrilmesi sırasında; 5 gün yerine, 4 gün yazılması suretiyle yazım hatası yapılması,
+4- Suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan TAPDK'nun davaya katılan olarak kabul edilerek lehine vekalet ücretine hükmolunması,
+5- 24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+6- Suça konu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi delaletiyle 5237 sayılı Yasanın 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 23/09/2021 tarihinde oy birliğiyle karar verildi.
