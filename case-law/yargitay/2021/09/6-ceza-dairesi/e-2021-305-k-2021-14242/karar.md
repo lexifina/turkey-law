@@ -1,0 +1,7 @@
+6. Ceza Dairesi 2021/305 E. , 2021/14242 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Olay tarihinde Oltu T Tipi kapalı Ceza İnfaz Kurumu'nda hükümlü olarak bulunan sanığın kalmış olduğu A2 nolu tekli koğuşun ziline basarak infaz memurlarını çağırdığı, personelce koğuşta yapılan incelemede alaturka tuvaletin giderine sıkışmış ve kurumca mahkum ve tutuklulara dağıtılan battaniyenin kesilmiş parçalarının gidere atılmak suretiyle su akışının engellendiğinin ve bu haliyle koğuşu su bastığının tespit edildiği, sanığın aşamalardaki savunmasında kendisine cezaevinden battaniye verilmediğini, kendisinin dışardan getirdiğini savunduğu, cezaevi kayıtlarından da sanığa battaniye verilmediğinin ancak tuvaleti tıkayan battaniye parçalarının cezaevi idaresine ait olduğunun, tekli odalarda sürekli değişiklik yapıldığından battaniyenin daha önceden koğuşta kaldığının düşünüldüğünün belirtildiği ancak kalan battaniye parçasına ilişkin bir tespitin yapılmadığı anlaşılmakla, sanığın üzerine atılı suçu işlediğine ilişkin savunmanın aksine, her türlü şüpheden uzak, kesin ve inandırıcı, mahkumiyetine yeterli delil elde edilemediğinden kamu malına zarar verme suçundan beraati yerine, hatalı değerlendirme sonucu yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık ...’ın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 23.09.2021 tarihinde oy birliği ile karar verildi.
