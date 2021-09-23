@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2020/11466 E. , 2021/10218 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince kabulü ile HMK’nun 353/1-b-2 maddesi uyarınca yeniden esas hakkında karar verilmiş olup; hüküm, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; ilk derece mahkemesince verilen karara karşı yapılan istinaf başvurusunun kabulü ile Bakırköy 4. Asliye Hukuk Mahkemesinin 20/12/2016 tarih ve 2012/480 - 2016/507 sayılı kararının kaldırılarak, davacı tarafından bağışlanan taşınmazın halen kamuya tahsisli olduğu gözetildiğinde 2942 sayılı Kamulaştırma Kanununun 35.maddesi uyarınca imar düzenlemesi sırasında malikinin muvaffakati ile yol, yeşil alan ve bunun gibi kamu hizmet ve tesislerine ayrılan alan için eski malikleri tarafından mülkiyet iddiasında bulunulamaz ve karşılığı da istenemeyeceğinden bahisle davanın reddine ilişkin yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, taraflardan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 23/09/2021 gününde oybirliğiyle karar verildi.
