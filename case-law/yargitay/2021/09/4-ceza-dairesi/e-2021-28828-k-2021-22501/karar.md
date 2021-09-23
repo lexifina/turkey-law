@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2021/28828 E. , 2021/22501 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+KARAR
+
+Yerel Mahkemece bozma üzerine verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre hükümden önce 05/08/2017 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7035 sayılı Kanunun 21. maddesi ile 5271 sayılı CMK'nın 291. maddesinin birinci fıkrasında düzenlenen yedi gün olarak öngörülen temyiz süresinin on beş gün olarak değiştirildiği; ancak Bölge Adliye Mahkemelerinin faaliyete geçtiği 20/07/2016 tarihinden önce verilen ve Yargıtay'dan geçen dosyalar hakkında 5320 sayılı Yasanın 8. maddesi uyarınca hüküm kesinleşinceye kadar 1412 sayılı CMUK'nın 305 ila 326. maddelerinin uygulanması gerektiği 1412 sayılı CMUK'nın 310. maddesi uyarınca da temyiz süresinin bir hafta olduğu gözetilmeden, hükümde temyiz süresinin "15 gün" olarak yazılması suretiyle yanıltıcı ifade kullanıldığından, sanık müdafisinin temyiz isteminin süresinde olduğu ve sanık müdafisinin temyiz isteminin vekalet ücretine yönelik olduğu belirlenerek dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Beraat eden sanık kendisini vekille temsil ettirmesine karşın, CMK’nın 324/1 ve Avukatlık Asgari Ücret Tarifesi'nin 13/5. madde ve fıkraları uyarınca maktu vekalet ücretinin Hazineden alınarak sanığa verilmesine karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı ve sanık ... müdafisinin temyiz iddiaları yerinde görüldüğünden, bu nedenle HÜKMÜN BOZULMASINA, 5320 sayılı Kanunun 8/1. madde ve fıkrası aracılığıyla 1412 sayılı CMUK’nın 322. maddesi uyarınca bu aykırılık, yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte bulunduğundan, temyiz edilen kararın açıklanan noktasının; tebliğnameye uygun olarak, "Beraat eden sanık kendisini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'ne göre 3.400,00 TL maktu vekalet ücretinin Hazineden alınarak sanığa verilmesine" ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan HÜKMÜN DÜZELTİLEREK ONANMASINA, 23/09/2021 tarihinde oy birliğiyle karar verildi.
