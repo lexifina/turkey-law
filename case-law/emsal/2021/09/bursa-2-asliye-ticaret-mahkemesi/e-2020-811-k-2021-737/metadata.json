@@ -1,0 +1,14 @@
+{
+  "court": "Bursa 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bursa 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/811",
+  "karar_no": "2021/737",
+  "decision_date": "2021-09-23",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=699716700",
+  "source_id": "699716700",
+  "source_sha256": "38e5f4bf0ead971bf2ef83546b1afb81cbbe9327ee9240cf0a9695edb35d80a5",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:699716700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
