@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2021/832 E. , 2021/10929 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Dava, sigortalılık başlangıç tarihi ile bir günlük çalışmanın tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı Kurum avukatı tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi .... Hukuk Dairesince esastan reddine karar verilmiştir.
+Bölge Adliye Mahkemesi ... Hukuk Dairesince verilen kararın davalı Kurum avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+İşe giriş bildirgesinin 01.08.1986 tarihinde verilmesi, davacının 23.01.1956 doğumlu olmasına göre ve üstelik kararın hem gerekçe kısmında davacının sigortalılık başlangıç tarihinin 01.08.1986 tarihi olarak tespiti gerektiği hem de hüküm fıkrasında 01.08.1986 tarihinde hizmet akdine dayalı olarak asgari ücretle bir gün fiilen çalıştığı belirtildikten sonra, sigortalılık başlangıcının 01.10.1986 olduğuna dair yazımın maddi hataya dayalı olduğu anlaşılmıştır. Bu suretle, 01.10.1986 tarihinin hükümden çıkarılmasına yerine 01.8.1986 tarihinin yazılmasına karar vermek gerektiğinden bahse konu değişiklik yapılmadan yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi gereğince düzeltilerek onanmalıdır.
+
+SONUÇ: ... Bölge Adliye Mahkemesi ... Hukuk Dairesi kararının HMK’nın 373/1 maddesi gereği kaldırılması ile İlk Derece Mahkemesinin hüküm fıkrasının 1 nolu bendinin silinerek yerine, “1. Davacının davasının kabulüne, ... TC Kimlik numaralı, 16250759 sigorta sicil numaralı davacı ...’ın ... sicil sayılı ...’a ait işyerinde 01.08.1986 tarihinde hizmet akdine dayalı olarak asgari ücret ile bir (1) gün fiilen çalıştığı ve sigortalılık başlangıcının 01.08.1986 tarihi olduğunun tespitine;” ibaresinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, dosyanın kararı veren İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 23/09/2021 gününde oybirliği ile karar verildi.
