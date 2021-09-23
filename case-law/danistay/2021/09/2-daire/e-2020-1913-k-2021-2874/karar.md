@@ -1,0 +1,14 @@
+Danıştay 2. Daire Başkanlığı 2020/1913 E. , 2021/2874 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2020/1913
+Karar No : 2021/2874
+
+DAVANIN AÇILMAMIŞ SAYILMASI KARARI
+
+Öğretmen olan davacı … tarafından, 2011 yılı öğretmenlerin il içi isteğe bağlı yer değiştirme döneminde Ankara ili, Çankaya ilçesi, … İlköğretim Okuluna sıralı atanma talebinin reddine ilişkin işlem ile anılan okula …'nin atanmasına yönelik işlemin ve bu işlemlerin dayanağı olan 2011 Yılı Öğretmenlerin İl İçi İsteğe Bağlı Yer Değiştirme Kılavuzu'nun ekinde yer alan "12. Yer Değiştirme Takvimi" başlıklı Ek-1'in iptali istemiyle Milli Eğitim Bakanlığı ile Ankara Valiliğine karşı açılan davada, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 14. maddesi uyarınca ilk incelemeyle görevli Tetkik Hakimi ...'nın açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği düşünüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 6. maddesi, 5. fıkrasında, "Dava açıldıktan sonra posta ücretinde tebliğ işlemlerinin yapılmasını engelleyecek şekilde azalma olması halinde, otuz gün içinde posta ücretinin tamamlanması daire başkanı veya görevlendireceği tetkik hakimi, mahkeme başkanı veya hakim tarafından ilgiliye tebliğ olunur. Tebligata rağmen gereği yerine getirilmediği takdirde bildirim aynı şekilde bir daha tekrarlanır. Posta ücreti süresi içinde tamamlanmazsa dosyanın işlemden kaldırılmasına karar verilir. Bu kararın tebliği tarihinden başlayarak üç ay içinde, noksanı tamamlanmak suretiyle yeniden işleme konulması istenmediği takdirde davanın açılmamış sayılmasına karar verilir ve davacıya tebliğ olunur." hükmü yer almaktadır.
+İncelenen dosyada, posta ücretinde tebliğ işlemlerinin yapılmasını engelleyecek şekilde azalma olması nedeniyle …-TL posta ücretinin istenilmesine ilişkin Danıştay İkinci Dairesinin 08/09/2020 günlü yazısının 07/10/2020 tarihinde davacıya tebliğ edildiği halde noksanlığın süresinde tamamlanmadığı, 30/11/2020 tarihinde tebliğ edilen 10/11/2020 günlü yazı ile bildirimin tekrarlanmasına karşın süresi içerisinde belirtilen noksanlık tamamlanmadığından, Dairemizin 10/02/2021 günlü, E:2020/1913 sayılı kararıyla dava dosyasının işlemden kaldırılmasına karar verildiği; bu kararın 31/03/2021 tarihinde davacıya tebliğ edilmesine rağmen, davacı tarafından dosya masrafları tamamlanarak dosyanın işleme konulmasının istenilmediği anlaşılmıştır.
+Açıklanan nedenlerle; 2577 sayılı İdari Yargılama Usulü Kanunu'nun 6. maddesinin 5. fıkrası uyarınca davanın açılmamış sayılmasına, yargılama giderlerinin davacı üzerine bırakılmasına, Avukatlık Asgari Ücret Tarifesi uyarınca …-TL vekalet ücretinin davacıdan alınarak davalı idarelerden Milli Eğitim Bakanlığına verilmesine, tebliğ tarihini izleyen otuz (30) gün içinde Danıştay İdari Dava Daireleri Kuruluna temyiz yolu açık olmak üzere, 23/09/2021 tarihinde oybirliğiyle karar verildi.
