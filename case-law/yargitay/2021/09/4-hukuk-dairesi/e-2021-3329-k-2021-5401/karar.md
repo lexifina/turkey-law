@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/3329 E. , 2021/5401 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki trafik kazası sonucu yaralanma nedeniyle maddi ve manevi tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın maddi tazminat istemi yönünden kısmen kabulüne, manevi tazminat istemi yönünden ise yeniden hüküm kurulmasına yer olmadığına dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Hükmüne uyulan Yargıtay 17. Hukuk Dairesinin 14.09.2017 gün 2015/1516 E. 2017/7731 K. sayılı ilamında; “...Mahkemece davacının muayene edilerek, kaza tarihinde yürülükte bulunan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşleri Yönetmeliğine uygun şekilde maluliyet oranının tespiti ve maluliyetinin dava konusu kaza sonucu meydana gelip gelmeyeceğine ilişkin Üniversite hastanelerinin adli tıp kürsüsünden veya Adli Tıp Kurumu’ndan rapor alınarak sonucuna göre hüküm kurulması gerekirken kaza tarihinde yürürlükte bulunmayan Sosyal Sigortalar Sağlık İşlemleri Tüzüğüne göre hazırlanmış olan rapor hükme esas alınarak eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiş ve bozma nedeni yapılmıştır....” gerekçesi ile hükmün bozulmasına, davalı ... ve ...'ın sair temyiz itirazlarının ise reddi karar verilmiştir.
+Bozmaya uygun yapılan yargılama neticesinde, mahkemece alınan bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiş, söz konusu karar davacılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 4,90 TL kalan onama harcının temyiz eden davacılardan alınmasına 23/09/2021 gününde oybirliğiyle karar verildi.
