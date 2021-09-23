@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/4213 E. , 2021/6186 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK nın 85/1, 22/3, 62/1, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ile katılan vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Sanığın gözaltında geçirdiği sürenin TCK'nın 63. maddesi uyarınca hükmedilen cezasından mahsup edilmesine karar verilmemiş ise de, bu hususun infaz aşamasında değerlendirilebileceği dikkate alınarak bozma nedeni yapılmamıştır.
+Olay gecesi sanığın sevk ve idaresindeki otomobille, yeterli aydınlatmanın bulunduğu ve hız sınırının 50 km olduğu meskun mahalde, iki yönlü ve 13 metre genişliğindeki köy yolunda seyri sırasında, gidiş istikametine göre yolun en sağından köy içine doğru yürümekte olan yayaya aracının sağ ön farı ile yol kenarı banket dışında çarpması akabinde sanık idaresindeki aracın 39 metre ileride durduğu, olay mahalli yol bölümünde yola gereken dikkatini vermeyen, seyrine gereken özeni göstermeyen, sırt dönük şekilde yürümekte olan koyu renk giysili yayanın uzağından geçmeye özen göstermeden seyrine göre yolun en sağında yürümekte olan yayaya arkadan çarpan sanığın asli kusurlu eylemiyle bir kişinin ölümüne sebebiyet verdiği, olaydan yaklaşık bir saat sonra yapılan ölçümde 1.29 promil alkollü olduğu tespit edilen sanık hakkında bilinçli taksir hükümlerinin uygulandığı anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin; eksik incelemeye, bilinçli taksir koşullarının oluşmadığına ve lehe hükümlerin uygulanması gerektiğine; katılan vekilinin; ceza miktarına, bilinçli taksir sebebiyle uygulanan arttırım miktarına ve takdiri indirim hükümlerinin uygulanmaması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 23.09.2021 tarihinde oybirliğiyle karar verildi.
