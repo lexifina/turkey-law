@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/33607 E. , 2021/7152 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Temyiz dışı sanık ... hakkında ... Cumhuriyet Başsavcılığının 08/12/2016 tarihli ve 2016/6747 ilamat nolu yazısı ile ilgili olarak mahallinde işlem yapılması mümkün görülmüştür.
+Sanıkların aynı eylem ve fikir birliği içinde birlikte hareket ederek, olay tarihinde katılanı tespit edilemeyen bir şahıs tarafından telefonla arayıp kendisinin komiser olduğunu müştekinin kimliğiyle silahlı kuyumcu soygunu yapıldığını, bu nedenle banka hesabındaki parasının çekilerek teslim edilmesi gerektiğine ikna ederek müştekiden haksız menfaat elde ettikleri iddiası ile dolandırıcılık suçundan açılan kamu davasında; sanıkların kendilerini kamu görevlisi olarak tanıttıklarının, sanıklara yüklenen dolandırıcılık suçunun iddia olunması karşısında; eylemlerinin hükümlerden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 14. maddesi ile 5237 sayılı TCK'nin 158/1-L maddesine eklenen “nitelikli dolandırıcılık” suçunu oluşturup oluşturmadığına ilişkin delillerin takdiri ile lehe yasa değerlendirilmesinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ve sanık ... müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 23.09.2021 tarihinde oy birliğiyle karar verildi.
