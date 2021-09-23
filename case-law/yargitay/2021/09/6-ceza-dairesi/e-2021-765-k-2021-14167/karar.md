@@ -1,0 +1,7 @@
+6. Ceza Dairesi 2021/765 E. , 2021/14167 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında 08/04/2010 tarihinde hapis cezalarına hükmedildikten sonra hükümlerin açıklanmasının geri bırakılmasına karar verildiğine göre, 5 yıllık denetim süresi içinde sanığın yeniden suç işlemesi karşısında açıklanması geri bırakılan hükümlerin aynen açıklanmasına karar verilmesi gerektiği hâlde, mahkemece ancak CMK'nın 231/11. maddesi uyarınca kendisine yüklenen yükümlülükleri yerine getiremeyen sanık hakkında koşullarının varlığı hâlinde cezanın ertelenmesine veya seçenek yaptırımlara çevrilmesine karar verilerek yeni bir mahkûmiyet hükmü kurulabilecekken, sanığın tekrar suç işlemesi durumunda açıklanması geri bırakılan hükmün aynen açıklanması dışında bir imkân mahkemeye tanınmadığı gözetilmeden, sanık hakkında hükmedilen hapis cezalarının adlî para cezasına çevrilmesi suretiyle, 5271 sayılı CMK’nın 231/11. maddesine aykırı davranılması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre, sanık müdafiinin temyiz itirazı yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usûl ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 23/09/2021 tarihinde oy birliğiyle karar verildi.
