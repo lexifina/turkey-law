@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2021/14658 E. , 2021/14939 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Düzeltilerek istinaf başvurusunun esastan reddi, beraat
+
+Dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, katılan vekilinin temyiz isteminin dosya da bulunan delillere göre sanıkların mahkumiyetlerine karar verilmesi gerektiğine, sanık ... müdafiinin temyiz isteminin ise beraat eden sanık yararına vekalet ücretine hükmedilmesi gerektiğine yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+1- Sanıklar hakkında yerel mahkemece kurulan mahkumiyet hükümlerine karşı yapılan istinaf başvurusu üzerine Bölge Adliye Mahkemesince mahkumiyet hükümleri kaldırılarak duruşma açılmaksızın CMK'nın 280/1-a maddesi delaletiyle aynı Kanun'un 303/1-a maddesi uyarınca beraat kararı verilmiş ise de; anılan Kanun hükmünün delil değerlendirilmesi yapılmaksızın derhal beraat kararı verilebilecek hallerde uygulanabileceği; sanıklar hakkındaki mahkumiyet hükümleri bakımından ise CMK'nın 280/1-g maddesi uyarınca duruşma açılarak ve taraflar da çağrılarak delillerin değerlendirilmesi sonucunda anılan Kanun maddesinin 2. fıkrasına göre yeniden hüküm kurulması gerektiği gözetilmeden, duruşma açılmaksızın dosya üzerinden yapılan inceleme sonucunda sanıkların atılı suçtan beraatlerine karar verilmesi,
+2- Kabule göre de;
+Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 14. maddesinin 4. fıkrası uyarınca, beraat eden ve kendisini vekil ile temsil ettiren sanık ... Karadeniz yararına hazine aleyhine maktu vekalet ücreti tayin olunması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin ve katılan vekilinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan hükümlerin açıklanan nedenlerle istem gibi BOZULMASINA, 5271 sayılı CMK'nın 304/2. maddesi uyarınca bozma nedeni de dikkate alınarak yeniden incelenmek ve hüküm verilmek üzere dosyanın Gaziantep Bölge Adliye Mahkemesi 10. Ceza Dairesine gönderilmesine, 23/09/2021 gününde oybirliğiyle karar verildi.
