@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2020/14026 E. , 2021/18025 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+
+Gereği görüşülüp düşünüldü:
+İftira suçunun özel bir halini düzenleyen TCK.nın 268. maddesinde öngörülen başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçunun oluşabilmesi için, kişinin işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla başkasına ait kimliği veya kimlik bilgilerini kullanması gerektiği, somut olayda; terör örgütü adına eylem ve faaliyette bulunduğu gerekçesiyle hakkında işlem yapılan sanığın, kolluk görevlilerine mağdur ...'a ait kimlik bilgilerini beyan etmesi şeklinde gelişen olayda terör örgütü adına eylem ve faaliyette bulunmak eyleminden hakkında kovuşturmaya yer olmadığına dair karar verilmesi ,bu kararın itiraz edilmeksizin kesinleşmesi karşısında hukuken sanığın işlediği bir suç bulunmadığının kabulünde zorunluluk bulunması nedeniyle kolluk görevlisine (düzenlenecek belgeye esas olmak üzere) beyanda bulunurken başkasına ait kimlik bilgilerini kullanmak eylemi TCK.nın 206. maddesinde düzenlenen ''resmi belgelerin düzenlenmesinde yalan beyan'' suçunu oluşturacağı ve hukuki durumunun buna göre tayin ve takdir edilmesi gerektiği gözetilmeden suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. ve 326/son maddeleri gereğince BOZULMASINA, 23.09.2021 gününde oybirliğiyle karar verildi.
