@@ -1,0 +1,28 @@
+T.C. İstanbul Anadolu 12. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2021/180 Esas
+KARAR NO : 2021/733
+
+DAVA : İtirazın İptali (Komisyonculuk Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 21/03/2021
+KARAR TARİHİ : 24/09/2021
+
+Mahkememizde görülmekte olan İtirazın İptali (Komisyonculuk Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ :
+DAVA
+Davacı vekili dava dilekçesinde özetle;--------- davalı aleyhine açmış olduğu icra takibine davalının itiraz ettiğini takibin durduğunu, davalı ile müvekkil arasında---- yetki sözleşmesi düzenlenmiş olup sözleşme gereği ödenmesi gereken hizmet bedeli müvekkiline ödenmediğini, Davalı şirket,----- sözleşme gereği -------- için gereken işlemlerin yapılmadığı iddiasında bulunduğunu, Davalının bu haksız ---- ihtarname gönderildiğini, aralarında bir sözleşme olmasına rağmen borçlu borcu olmadığı yönünde itirazda bulunmuş ve ödemesi gereken sözleşme bedelini ödediğine dair herhangi bir delil de sunmadığını, davalının itirazında haksız olup kötü niyetli olduğunu, tüm bu nedenlerle haksız, kötü niyetli ve hukuki dayanaktan yoksun itirazın kaldırılmasına, takibin devamına, davalının % 20 den az olmamak üzere icra inkar tazminatı ödemesine, yargılama giderleri ile vekalet ücretinin davalıya yükletilmesine karar verilmesini dava ve talep etmiştir.
+SAVUNMA
+Davalı vekili cevap dilekçesinde özetle;
+Dava açılmadan önce davacı yanca yasanın aradığı usulü şart ------- başvurulmadığını, dava şartı yerine getirilmediğini, davacı --- ---- arasındaki sözleşme ------olduğunu, davacı, ------ - kapsamında sözleşme içeriğinde tanımlanan -------- ve bunun karşılığında ----- bedeli almayı kabul ettiğini, sözleşmenin kurulması---- tarihine kadar davacı tarafça --------------satımı için ------ sözleşme şartlarının davacı ------ ihlal edilmesi ------- davacı yan ise ilgili ihtarnameye tarihe ilişkin somut veriler içermeyen bir kısım ------- verdiğini, davacının sözleşme hükümlerine aykırı davrandığını ve müvekkilinin ticari kayba uğramasına neden olduğunu, taraflar arasında arabuluculuk görüşmesi yapılmadığından davanın usulden reddine, usulden red taleplerinin kabul edilmemesi halinde esastan reddine, takip konusu alacağın en az %20 si oranındaki Kötüniyet tazminatının davacıdan alınarak tarafına verilmesini, yargılama giderleri ile vekalet ücretinin davacıya yükletilmesine karar verilmesini beyan etmiştir.
+İNCELEME VE GEREKÇE: Dava hukuki niteliği itibariyle, İtirazın İptali (Komisyonculuk Sözleşmesinden Kaynaklanan) davasıdır.
+7155 Sayılı Kanunun 20. Maddesi ile 6102 Sayılı Türk Ticaret Kanunu'na eklenen 5/A maddesi ile "Bu Kanunun 4. Maddesince ve diger kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya basvurulmus olması dava sartıdır." düzenlemesi getirilmistir. 6325 Sayılı Hukuk Uyusmazlıkların Arabuluculuk Kanunu'nun 18/A maddesinin 2. Fıkrasında "Davacı ----- anlasmaya varılamadıgına iliskin ------- aslını veya ---- onaylanmıs bir örnegini dava dilekçesine eklemek zorundadır. Bu zorunluluga uyulmaması halinde mahkemece davacıya, son tutanagın bir haftalık kesin süre içinde mahkemeye sunulması gerektigi, aksi takdirde davanın usulden reddedilecegi ihtarını içeren davetiye gönderilir. Ihtarın geregi yerine getirilmez ise dava dilekçesi karsı tarafa teblige çıkarılmaksızın davanın usulden reddine karar verilir. ------ dava açıldıgının anlasılması halinde herhangi bir islem yapılmaksızın davanın, dava sartı yoklugu sebebiyle usulden reddine karar verilir." düzenlemesi yer almaktadır.
+Somut olayda davacı vekili iş bu davaya ilişkin arabulucuk son tutanak aslını mahkememize sunmadığı, davanın-------------dava şartı gerçekleştirilmeden açıldığı anlaşılmıştır.Her ne kadar davacı ------ başvurulmuş ise de sehven kayıt olarak ------------kaydın kapatıldığı anlaşılmıştır.
+Anılan düzenlemelere göre dava açılmadan arabuluculuğa başvurulması gerektiği, iş bu dava şartının sonradan tamamlanabilir nitelikte olmadığı, aksinin kabulü düzenlemenin amacına aykırı olacağı, bu hali ile arabulucuya başvuru şartının dava açılmadan önce yerine getirilmediği, anlaşılmakla açıklanan nedenlerle dava şartı yokluğu nedeniyle açılan davanın usulden reddine karar vermek gerekmiş ve aşağıdaki gibi hüküm kurulmustur.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+1-7155 Sayılı Kanunun 20'nci maddesi ile 6102 sayılı Türk Ticaret Kanunu'na eklenen 5/A maddesi ve 7155 Sayılı Kanunun 23'üncü maddesi ile 6325 Sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'na eklenen 18/A-2 maddesi uyarınca arabulucuya başvurulmadan dava açılmış olması karşısında, davanın Türk Ticaret Kanunu'nun 5/A, 6325 sayılı Kanunun 18/A-2, Hukuk Mahkemeleri Kanunu'nun 114/2 ve 115/2 maddeleri uyarınca dava şartı yokluğu nedeni ile davanın USULDEN REDDİNE,
+2- Karar harcı 59,30 TL den başlangıçta peşin olarak yatırılan 152,05 TL peşin harçtan mahsubu ile artan 92,75 TL harcın karar kesinleştiğinde ve talep halinde davacı tarafa iadesine,
+3-Davacı tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına,
+4-Davalı tarafından yapılan yargılama gideri bulunmadığından bu hususta karar verilmesine yer olmadığına,
+5-Davalı taraf kendisini vekille temsil ettirdiğinden karar tarihinde geçerli -------- esaslara göre----- maktu vekalet ücretinin davacıdan alınarak davalıya verilmesine,
+6-Taraflarca dosyaya yatırılan ve sarf edilmeyen gider avansının karar kesinleştiğinde ilgili tarafa iadesine,
+Dair davacı ve davalı vekilinin yüzüne karşı kararın tebliğinden itibaren 2 haftalık süre içinde İstanbul Bölge Adliye Mahkemesinde istinaf yolu açık olmak üzere verilen karar, açıkça okunup, usulen anlatıldı.
