@@ -1,0 +1,14 @@
+{
+  "court": "Trabzon Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "Trabzon Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2021/866",
+  "karar_no": "2021/1211",
+  "decision_date": "2021-09-24",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=715516400",
+  "source_id": "715516400",
+  "source_sha256": "b9294eda047ce949fd4ce2cdf3eafc107075eb8a64d7c3914bb367bc4021937e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:715516400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
