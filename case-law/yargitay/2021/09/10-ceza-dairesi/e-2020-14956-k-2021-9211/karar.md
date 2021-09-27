@@ -1,0 +1,23 @@
+10. Ceza Dairesi 2020/14956 E. , 2021/9211 K.
+
+"İçtihat Metni"Mahkeme :İSTANBUL Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç :Uyuşturucu madde ticareti yapma
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık ... müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin istemlerinin, 08/03/2018 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7079 sayılı Kanunun 94. maddesi ile 5271 sayılı Kanunun 299/1-1. cümlesine getirilen değişiklik uyarınca; takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+1-Sanık ... hakkındaki hükmün incelenmesinde;
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+TCK’nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanunla yapılan değişikliklerin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanık hakkında uyuşturucu madde ticareti yapma suçundan İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesi tarafından kurulan hüküm hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz istemlerinin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE,
+2-Sanık ... hakkındaki hükmün incelenmesinde;
+5271 sayılı CMK’nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ve müdafiinin dilekçelerinde belirttikleri temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmanın toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+1-Sanığa verilen adli para cezasının taksitlendirilmesi sırasında birer ay ara ile takdiren 24 eşit taksitle alınmasına karar verildikten sonra "ödenmeyen adli para cezasının hapse çevrileceğinin belirtilmesi gerektiği gözetilmeden kararda "ödenmeyen adli para cezasının öncelikle kamuya yararlı işte çalışmaya, yine yerine getirilemez ise hapse çevrileceğinin sanığa ihtarına" karar verilerek TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili olarak hükümden sonra 15/04/2020 tarihinde yürürlüğe giren 7242 sayılı Kanunun 10. maddesi ile yapılan değişiklikler nedeniyle sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu nedenlerle yerinde görüldüğünden İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesinin 22/01/2020 tarihli, 2018/3656 esas ve 2020/91 sayılı kararı hükmünün 5271 sayılı CMK'nın 302/2-4. maddesi gereğince BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanunun 303. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan; ilk derece mahkemesi hükmünün;
+1-Hüküm fıkrasının, sanıklara verilen adli para cezalarının taksitlendirilmesine ilişkin bölümlerinde yer alan “ ödenmeyen adli para cezasının öncelikle kamuya yararlı işte çalışmaya, yine yerine getirilemez ise hapse çevrileceğinin sanığa ihtarına” ibarelerinin hükümden çıkarılarak yerine “ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına” ibaresinin eklenmesi,
+2-TCK'nın 53. maddesinin uygulanması ile ilgili bölümlerin hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesinin 08/10/2015 tarihli iptal kararından ve 7242 sayılı Kanunun 10. maddesinde yapılan değişiklikten sonra oluşan durumuna göre, sanık hakkında, TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması,
+Suretiyle, diğer yönleri usul ve kanuna uygun olan İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesi hükmünün DÜZELTİLEREK TEMYİZ İSTEMLERİNİN ESASTAN REDDİNE,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın İstanbul Anadolu 1. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine,
+27/09/2021 tarihinde oy birliği ile karar verildi.
