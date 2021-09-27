@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/1297 E. , 2021/11041 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Tüm dosya kapsamı ve olay tutanağının incelenmesinde; sanıklar ... , ... ve ...'nın yolcu olarak bulundukları, Bulgaristan ülkesinden Türkiye'ye giriş yapmak üzere Kapıkule gümrük sahasına gelen TCDD 81031 sefer sayılı ... treninde yapılan aramada, ... vagonunun giriş kısmında bulunan fren tertibatı söküldüğünde çeşitli miktarlarda alkollü içki ve yasak niteliğine haiz olmayan bıçak ele geçirildiği, sanıkların tüm aşamalardaki savunmalarında, birbirlerini tanımadıklarını, Türkiye'ye gelmek üzere bu trene yolcu olarak bindiklerini, kaçak eşyalarla bir ilgilerinin bulunmadığını beyan etmeleri nedeniyle sanıkların kaçakçılık eylemini fikir ve eylem birliği içerisinde işlediklerine dair delil elde edilememesi karşısında; 5607 sayılı Yasanın 4/2. maddesinde düzenlenen suçun üç veya daha fazla kişi tarafından birlikte işlenmesi koşulunun gerçekleşmediği ve sanıkların eyleminin 5607 sayılı Kanunun 3/1. maddesinin 1. cümlesinde düzenlenen bireysel kaçakçılık suçunu oluşturduğu gözetilerek yapılan incelemede;
+İddianamede müsaderesi talep edilen suça konu eşyalar hakkında mahallinde her zaman karar verilmesi mümkün görülmüştür.
+Suç tarihinde sanıklar hakkında isnat edilen eylem için öngörülen cezanın türü ve miktarı açısından 5237 sayılı TCK'nun 66/1-e maddesi gereğince eylemin 8 yıllık asli dava zamanaşımı süresine tabi bulunduğu, sanıklardan ... savunmasının alındığı 06.01.2010 tarihine göre temyiz inceleme gününde 5237 sayılı TCK'nun 66/1-e, TCK 67/2-a maddelerinde öngörülen 8 yıllık olağan zamanaşımı süresinin tamamlanmış olduğu anlaşılmış ve katılan ... İdaresi adına Hazine vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan,
+Hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 5237 sayılı TCK'nun 66/1-e ve TCK 67/2-a ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca sanıklar ... , ... ve ... hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 27.09.2021 tarihinde oy birliğiyle karar verildi.
