@@ -1,0 +1,8 @@
+1. Hukuk Dairesi 2021/2713 E. , 2021/4701 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, Kenarbel Köyü çalışma alanında bulunan 120 ada 144 ve 120 ada 180 parsel sayılı 5.245,24 ve 9.797,38 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle 120 ada 144 sayılı parsel ... evlatları ..., ..., ..., ..., 120 ada 180 sayılı parsel ise ... adına tespit ve 07.06.2007 tarihinde tescil edilmiştir. Davacı Hazine, adına tespit ve tescil edilen 120 ada 179 sayılı parselin uygulanan tapu kaydına göre yüzlöçümünün 800 metrekare olması gerekirken 569.49 metrekare olarak eksik tespit edildiği, eksikliğin dava konusu 120 ada 144 ve 180 sayılı parsellerde kaldığı iddiasına dayanarak kısmen tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 27.09.2021 gününde oybirliği ile karar verildi.
