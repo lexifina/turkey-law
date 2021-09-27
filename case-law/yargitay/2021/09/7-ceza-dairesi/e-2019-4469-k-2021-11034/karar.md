@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2019/4469 E. , 2021/11034 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, nakil aracının müsaderesine yer olmadığına, tasfiye bedelinin irad kaydına
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1.Olayın ... hudut sınırında gerçekleşmesi, olay yerinin hududa 15 metre mesafede oluşu ve sanığın aşamalardaki savunmalarında suça konu şekerleri Suriye uyruklu bir şahıstan Asi nehri kenarından aldığını beyan etmesi karşısında, sanığın eyleminin 5607 sayılı Yasanın 3/1. ve 3/1-2. cümle kapsamında kaldığı gözetilmeden yazılı şekilde 5607 sayılı Yasanın 3/5. maddesinden hüküm kurulması,
+2.Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+3. 5237 sayılı TCK'nun 51/7. maddesi gereğince sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine ve hapis cezası ertelenen sanık hakkında TCK'nun 51/8. maddesi gereğince denetim süresinin iyi halli olarak geçirilmesi halinde cezanın infaz edilmiş sayılacağına karar verilmemesi,
+4. 5237 sayılı TCK'nın 52/4. maddesi gereğince adli para cezasının 4 eşit taksitle ödenmesine karar verilirken, infazda duraksamaya yol açacak şekilde taksit aralığının belirtilmemesi,
+5. Kısa süreli hapis cezası ertelenen sanık hakkında TCK’nun 53. maddesinin uygulanamayacağının gözetilmemesi,
+6. Suçta kullanılan nakil aracının sanık ...'e ait olması, dava konusu eşyanın, taşıma aracının yüküne göre miktar ve hacim bakımından ağırlıklı bölümünü oluşturması ve kaçak eşyanın değerine nazaran nakilde kullanılan aracın müsaderesinin hakkaniyete de aykırı olmayacağı gözetilerek, nakil aracının müsaderesi yerine yazılı şekilde iadesine karar verilmesi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 27.09.2021 tarihinde oy birliğiyle karar verildi.
