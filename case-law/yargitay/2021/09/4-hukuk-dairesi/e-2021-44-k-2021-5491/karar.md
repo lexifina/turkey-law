@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/44 E. , 2021/5491 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki İlk Derece Mahkemesinde görülen taksirle ölüme sebebiyet verme nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; maddi tazminat isteminin kabulüne, manevi tazminat isteminin kısmen kabulüne dair verilen 29/12/2017 günlü karara karşı taraf vekillerinin istinaf başvuruları üzerine yapılan incelemede; davalı vekilinin istinaf isteminin esastan reddine, davacı vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılarak HMK’nın 353/1-b.2 maddesi uyarınca manevi tazminat miktarı yönünden düzeltilerek yeniden esas hakkında hüküm kurulmak suretiyle maddi tazminat isteminin kabulüne, manevi tazminat isteminin kısmen kabulüne dair ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince verilen 24/11/2020 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle, dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+-K A R A R-
+Davalı ... vekili Av. ..., hükmü temyiz edilerek Yargıtaya gönderilmesinden sonra vermiş olduğu 26/04/2021 tarihli dilekçesiyle, taraflar arasında imzalanan sulh ve ibra protokolünü sunarak, kararı temyiz etmekten feragat ettiğini bildirmiştir. Kararı temyiz eden davalı vekilinin temyizden feragat etmiş olduğu, temyizden feragate yetkisi de bulunduğu anlaşıldığından, davalının temyiz dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda gösterilen nedenle davalı vekilinin temyiz dilekçesinin feragat nedeniyle REDDİNE, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 27/09/2021 gününde oybirliğiyle karar verildi.
