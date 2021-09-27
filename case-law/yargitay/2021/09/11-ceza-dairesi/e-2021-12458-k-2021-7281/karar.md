@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/12458 E. , 2021/7281 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması suretiyle iftira, resmi belgede sahtecilik
+
+5271 sayılı CMK’nin 231. maddesinin 8. fıkrasının son cümlesine göre, sanık hakkındaki hükmün açıklanmasının geri bırakılması kararının kesinleştiği 12/06/2013 tarihi ile denetim süresi içinde sanığın işlediği ikinci suçun suç tarihi olan 08/05/2017 tarihleri arasında dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+Sanığın, mağdur ... adına 04/10/2006 tarihinde düzenlettiği nüfus cüzdanı talep belgesiyle 09/10/2006 tarihinde nüfus müdürlüğünden sahte nüfus cüzdanı aldığı, hırsızlık suçundan ... ismiyle yargılanıp 23.05.2006 tarihinde mahkûmiyetine hükmedildiği ve mala zarar verme suçundan yapılan soruşturmada ise, 22/08/2006 tarihindeki ifadesinde yine ... ismini kullandığı kabul edilmesine rağmen, hakkında her iki suç yönünden de TCK’nin 43. maddesinin uygulanmaması suretiyle eksiz ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiillerin sanık tarafından işlendiğinin tespit edildiği, suç vasıflarının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden eleştiri dışında usul ve yasaya uygun bulunan hükümlerin ONANMASINA, 27.09.2021 tarihinde oy birliği ile karar verildi.
