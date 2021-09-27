@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/6261 E. , 2021/5761 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 16. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi'nce verilen 23/09/2019 gün ve 2018/2523-2019/1835 sayılı kararı onayan Daire'nin 26/05/2021 gün ve 2020/5131 – 4432 sayılı kararı aleyhinde davalı vekili tarafından maddi hataya dayalı karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Her ne kadar Dairemizin 2020/5131 E. – 2021/4432 K. sayılı ilamına karşı maddi hataya dayalı düzeltme isteminde bulunulmuş ise de davalı vekilinin maddi hata dilekçesi olarak sunduğu dilekçede dayandığı olguların maddi hata olarak değerlendirilemeyeceği, HMK'nın 304. maddesi uyarınca herhangi bir maddi hata bulunmadığı anlaşılmakla, davalı vekilinin maddi hataya dayalı düzeltme isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Açıklanan nedenlerle, davalı vekilinin maddi hataya dayalı düzeltme isteminin REDDİNE, işlem yapılmak üzere dosyanın İlk Derece Mahkemesi'ne gönderilmesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, alınması gereken 123,60 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca, takdiren 520,95 TL para cezasının maddi hataya dayalı düzeltme isteyen davalıdan alınarak Hazine’ye gelir kaydedilmesine, 27/09/2021 tarihinde oybirliğiyle karar verildi.
