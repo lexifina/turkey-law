@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2017/9147 E. , 2021/7332 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+
+A) Sanık hakkında “2009 takvim yılında sahte fatura düzenleme” suçundan verilen mahkumiyet hükmüne yönelik temyiz incelenmesinde;
+Gerekçeli karar başlığında 31.12.2009 olarak yanlış gösterilen suç tarihinin; en son 2009 yılının Ekim ayında matrahlı beyanname verilmesi nedeniyle 31.10.2009 olarak mahallinde düzeltilmesi ile 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+B) Sanık hakkında “2010 takvim yılı sahte fatura düzenleme” suçundan verilen mahkumiyet hükmüne yönelik temyiz incelenmesine gelince;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+a) TCK' nin 43/1. maddesinde suçun zincirleme şekilde işlenmesi halinde cezanın 1/4'ten 3/4'üne kadar artırılabileceği öngörülmüş olup, dosya kapsamına göre sanığın mahkemece kabul edilen ilgili takvim yılında 119.590 TL tutarında 3 tane sahte fatura düzenlediğine ilişkin fiili , benzer olaylarla karşılaştırıldığında eylem ile ceza arasındaki dengeyi bozacak şekilde alt sınırdan uzaklaşarak yazılı şekilde teşdit uygulanmasını gerektirmediği halde hakkaniyet ölçüleri ile bağdaşmayacak biçimde sanık hakkında 1/3 oranında artırım yapılması suretiyle fazla ceza tayin edilmesi,
+b) Hükümden sonra 24.11.2015 tarihli ve 29542 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı kararı ile 5237 sayılı TCK 'nin 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 27.09.2021 tarihinde oy birliğiyle karar verildi.
