@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/13347 E. , 2021/7316 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık, özel belgede sahtecilik (değişen suç vasfı ile 5809 sayılı Yasa'ya muhalefet)
+
+Sanığa yüklenen nitelikli dolandırıcılık suçundan doğrudan zarar görme ihtimali bulunan ve duruşmadan da haberdar edilmeyen ... A.Ş.’nin, CMK'nın 234/b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve diğer haklarını kullanabilmesi için iddianamenin gönderilerek duruşmadan haberdar edilmesi gerektiği, diğer yandan aynı Kanun’un 260/1 maddesine göre "kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanların katılan olmasalar dahi kanun yollarına başvurma haklarının bulunduğu" yönündeki düzenleme gereği dosyada ... A.Ş.'nin duruşmadan haberdar edildiğine veya temyiz hakkını kullanabilmesi için hükmün tebliğ edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; ... A.Ş.'ye gerekçeli kararın usulüne uygun olarak tebliği ile sunulması halinde temyiz dilekçesi eklendikten ve ek tebliğnamede düzenlendikten sonra iadesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 27.09.2021 tarihinde oy birliğiyle karar verildi.
