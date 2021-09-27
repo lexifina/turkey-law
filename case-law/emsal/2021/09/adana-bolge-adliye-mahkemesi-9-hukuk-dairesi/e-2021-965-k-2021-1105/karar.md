@@ -1,0 +1,67 @@
+T.C. ADANA BAM 9. HUKUK DAİRESİ
+T.C.
+ADANA
+BÖLGE ADLİYE MAHKEMESİ
+9. HUKUK DAİRESİ
+
+DOSYA NO : ...
+KARAR NO : ...
+KARAR TARİHİ : ...
+
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+
+BAŞKAN : ... (...)
+ÜYE : ... (...)
+ÜYE : ... (...)
+KATİP : ... (...)
+
+İNCELENEN KARARIN
+MAHKEMESİ : MERSİN 2. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : ...
+NUMARASI : ... ESAS- ... KARAR
+DAVACI : ...
+VEKİLİ : Av. ... - ...
+DAVALI : ... - ...
+VEKİLİ : Av. ... - ...
+DAVA : Tazminat (Rücuen Tazminat)
+
+İSTİNAF KARARININ
+KARAR TARİHİ : ...
+YAZIM TARİHİ : ...
+
+Mersin 2. Asliye Ticaret Mahkemesi'nin ... tarih ve ... Esas, ... Karar sayılı kararı aleyhine istinaf başvurusunda bulunulmuş olup, istinaf talebinin süresi içinde yapıldığı, yapılan ön inceleme sonucunda istinaf edilen miktarın istinaf kesinlik sınırı altında kaldığı anlaşılmıştır.
+GEREĞİ DÜŞÜNÜLDÜ :
+Davacı vekili dava dilekçesi ile; davacı ... Genel Müdürlüğü ile davalı şirket arasında Kamu İhale Kanunu'na uygun olarak hizmet alım ihalesi yapıldığını ve davalı şirket ile hizmet alım sözleşmesi imzalandığını, imzalanan sözleşmeler gereğince çalışan işçilerden ... tarafından iş akdinin haksız feshedilmesi nedeniyle tazminat ve ücret alacağının tahsili için Mersin .. İş Mahkemesi'nin ... Esas sayılı dosyası ile dava açıldığını, mahkemece davanın kabulüne karar verildiğini ve kararın Mersin ... İcra Müdürlüğü'nün ... Esas sayılı dosyası ile takibe konduğunu, davacı idare tarıfından icra dosyasına 37.461,48.TL yatırıldığını belirterek icra dosyasına yatırılan 37.461,48.TL ile mahkeme dosyasında yapılan 140,00.TL gider avansı, 102,50.TL Temyiz harcı, 1.227,80.TL. bakiye karar harcı olmak üzere toplam 39.231,78.TL, alacağın ödeme gününden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacı idareye verilmesine karar verilmesini talep ve dava etmiştir.
+Somut olayda, dava dilekçesinde dava değerinin 39.231,78.TL olarak gösterildiği, yapılan yargılama sonucunda İlk Derece Mahkemesince davanın kısmen kabulü 36.781,32.TL icra dosyasına yatan paranın son ödeme tarihi olan ... tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, davacı vekilince red edilen 2.450,46.TL yönünden istinaf kanun yoluna başvurulmuştur. İstinaf konusu miktar 2.450,46.TL'dir.
+02/12/2016 tarih ve 29906 Sayılı Resmi Gazetede yayımlanan ve aynı tarihte yürürlüğe giren 6763 Sayılı Yasanın 41. maddesi ile yapılan değişiklik sonucu 6100 Sayılı HMK'nın 341/2 maddesinde öngörülen kesinlik sınırı karar tarihi olan 2020 yılı için 5.390,00.TL'dir.
+HMK'nun 341/4 maddesi uyarınca alacağın tamamının dava edilmiş olması durumunda kararda asıl talebin kabul edilmeyen bölümü üç bin Türk Lirasını geçmeyen taraf istinaf yoluna başvuramaz.
+Somut dosyamızda, dava değerinin dava dilekçesinde 39.231,78.TL olarak gösterildiği ve davanın kısmen kabulüne karar verildiği, red edilen dava değerinin 2.450,46.TL olduğu, karar tarihi olan 2020 yılı için istinaf kesinlik sınırının 5.390,00.TL olduğu, red edilen dava değerinin kesinlik sınırının altında kaldığı, bu nedenle iş bu karara karşı istinaf kanun yoluna başvurulamayacağı anlaşılmıştır.
+İstinaf başvurusunun kesin nitelikte bir karara yönelik olup olmadığını denetleme görevi öncelikli olarak İlk Derece Mahkemesi'ne aittir. Ancak İlk Derece Mahkemeleri'nin bu hususu gözetmeden dosyayı Bölge Adliye Mahkemesi'ne göndermesi halinde, Bölge Adliye Mahkemesi tarafından ne şekilde bir karar verileceği 6100 Sayılı HMK'nın 352. maddesinde gösterilmemiş, sadece gerekli kararın verileceği ifade edilmiştir.
+Bu konuda kanunda bir açıklık bulunmamakla birlikte ... tarih ve 3/4 Sayılı İçtihadı Birleştirme Kararı'nın bu tür olaylarda kıyasen uygulanması mümkündür. Sözü edilen İçtihadı Birleştirme Kararı, İlk Derece Mahkemelerinden verilen bir kararın kesin nitelikte olmasına rağmen temyiz edilmesi ve İlk Derece Mahkemesi tarafından bu konuda bir karar verilmeksizin dosyanın Yargıtay'a gönderilmesi halinde Yargıtay'ın, İlk Derece Mahkemesine bu konuda geri çevirme kararı verilmeksizin, temyiz talebinin reddine karar vermesinin mümkün olduğu yönündedir.
+İlk Derece Mahkemesince Hukuk Muhakemeleri Kanunun Yönetmeliğinin 8/11 maddesi gereğince Kanun Yolu Formu hazırlanmak suretiyle istinaf dilekçesiyle birlikte dosyanın Bölge Adliye Mahkemesi'ne gönderilmesi halinde, İlk Derece Mahkemesi'nin istinaf kanun yoluna başvurulan kararın kesin nitelikte olmadığı kabulüne ulaşarak dosyayı Bölge Adliye Mahkemesi'ne göndermiş olduğunu kabul etmek gerekir. Zira İlk Derece Mahkemesi'nce kararın kesin nitelikte olmadığı kabulüne ulaşılması halinde ayrı bir karar yazılmamaktadır. Bu nedenle, İlk Derece Mahkemesi'nin kararın kesin nitelikte olmadığı kabulüne ulaştığı kabul edilerek, Bölge Adliye Mahkemesi tarafından 6100 Sayılı HMK'nın 352/1 maddesi gereğince gerekli kararın (usulden red kararının) verilmesi gerekecektir.
+İlk Derece Mahkemesi'nce verilen kararın red edilen kısmı 6100 Sayılı HMK'nun 341/2 maddesi uyarınca kesin niteliktedir. Davacı tarafın kesin nitelikte bir karara karşı istinaf kanun yoluna başvurduğu anlaşıldığından, esasa ilişkin herhangi bir inceleme ve değerlendirme yapılmadan 6100 Sayılı HMK'nın 341/2 maddesi ve 352/1-b maddesi gereğince istinaf başvurusunun usulden reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda gerekçesi açıklandığı üzere :
+1)-Davacı vekilinin ilk derece mahkemesi kararına karşı istinaf başvurusunun 6100 sayılı HMK'nun 341/4 maddesi delaletiyle 6100 Sayılı HMK'nun 352/1-b maddesi gereğince USULDEN REDDİNE,
+2)-492 Sayılı Harçlar Kanunu gereğince karar tarihi itibarıyla alınması gereken 59,30.TL istinaf karar harcı peşin olarak alındığından yeniden harç alınmasına YER OLMADIĞINA,
+3)-6100 Sayılı HMK' nun 326/1 maddesi gereğince davacı tarafından yapılan istinaf yargılama giderlerinin davacı üzerinde BIRAKILMASINA,
+4)-6100 Sayılı HMK' nun 333. maddesi gereğince peşin alınan ve harcanmayan gider avansının İlk Derece Mahkemesince İADESİNE,
+5)-6100 Sayılı HMK'nun 330. maddesi gereğince inceleme duruşmasız yapıldığından vekalet ücreti takdirine YER OLMADIĞINA,
+6)-6100 sayılı HMK'nın 7035 sayılı yasanın 30. maddesiyle değişik 359/3 maddesi gereğince kararın kesin olması nedeniyle ilk derece mahkemesince taraf vekillerine TEBLİĞİNE,
+Dair, 6100 Sayılı HMK'nun 352/1-b maddesi gereğince dosya üzerinde yapılan ön inceleme sonucunda oybirliğiyle; 6100 Sayılı HMK'nun 362/1-a maddesi gereğince karar tarihindeki dava değerinin 78.630,00.TL'nin altında olması nedeniyle kesin olmak üzere ... tarihinde karar verildi.
+
+...
+Başkan
+...
+
+...
+Üye
+...
+
+...
+Üye
+...
+
+...
+Katip
+...
