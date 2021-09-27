@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2021/10506 E. , 2021/15080 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanık ... hakkında özel belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik sanığın temyiz isteminin incelenmesinde;
+Sanığın 02/09/2009 tarihinde kendisini ... olarak tanıtarak ve bu şahıs adına düzenlenen ve aslı ele geçirilemeyen sürücü belgesi ile araç kiralaması ve bu doğrultuda sahte olarak düzenlettirdiği araç kiralama sözleşmesini imzalaması şeklindeki eylemine uyan ve 5237 sayılı TCK'nın 207/1 maddesinde tanımlanan özel belgede sahtecilik suçu için öngörülen cezanın üst sınırına göre aynı Kanun’un 66/1-e, 66/2 ve 67/4. maddeleri uyarınca hesaplanan 12 yıllık zamanaşımının, 02/09/2009 olan suç tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık ... hakkında özel belgede sahtecilik suçundan açılan kamu davasının, 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE,
+2-Sanıklar hakkında hırsızlık suçundan kurulan mahkumiyet hükümlerine yönelik sanıkların temyiz istemlerinin incelenmesinde;
+Sanıkların müştekiye ait aracın dış depo kapağını zorlayıp açtıktan sonra aracın depo kapağını da açarak yakıt deposundan hırsızlığa teşebbüs etmeleri şeklinde gerçekleşen olayda, sanıkların eylemlerinin 5237 sayılı TCK’nın 142/1-b maddesinde düzenlenen suçu oluşturduğu gözetilmeden suç vasfında yanılgıya düşülerek aynı Kanun’ın 142/1-e maddesi ile uygulama yapılması her iki bentteki hapis cezalarının alt ve üst sınırlarının aynı olduğu gözetildiğinde sonuca etkili görülmediğinden bozma nedeni yapılmamış; 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin ... Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA, 27/09/2021 tarihinde oy birliğiyle karar verildi.
