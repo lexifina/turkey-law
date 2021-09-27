@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2021/1973 E. , 2021/7330 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+
+... Anadolu Cumhuriyet Başsavcılığının 27.11.2013 tarihli ve 2013/52218 Esas sayılı iddianamesi ile sanık ... hakkında 2009 ve 2010 takvim yıllarında sahte fatura düzenleme suçlarından da dava açıldığı ancak Mahkemece bu suçlardan hüküm kurulmadığı anlaşılmakla, bu suçlar yönünden mahallinde her zaman hüküm kurulması mümkün görülmüştür.
+1)Sanık ... hakkında “2009 ve 2010 takvim yıllarında sahte fatura düzenleme suçlarından verilen beraat hükümlerine yönelik katılan vekilinin temyizinin incelenmesinde;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçların sanık tarafından işlenmediğinin sabit olduğu Mahkemece kabul ve takdir kılınmış olmakla, katılan vekilinin temyiz nedenleri yerinde görüldüğünden hükümlerin ONANMASINA,
+2)“2008 takvim yılında sahte fatura düzenleme” suçundan sanık ... hakkında verilen mahkumiyet hükmüne yönelik sanığın, sanık ... hakkında verilen beraat hükmüne yönelik ise katılan vekilinin temyizinin incelenmesine gelince;
+Sanıklara yüklenen “2008 takvim yılında sahte fatura düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabulle 31.12.2008 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanığın ve katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 27.09.2021 tarihinde oy birliğiyle karar verildi.
