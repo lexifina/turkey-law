@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2019/4121 E. , 2021/7274 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+
+A) Belgede sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdirinin mahkemeye ait olduğu ve suça konu belgelerin aldatma niteliği yönünden bir değerlendirme yapılmadığı da nazara alınarak, suça konu belge asılları duruşmaya getirtilip incelenmek suretiyle, özellikleri duruşma tutanağına yazıldıktan sonra aldatma kabiliyetlerinin bulunup bulunmadığının tespit edilmesi ve denetime olanak sağlayacak şekilde belge asıllarının dosya içinde bulundurulması gerektiği gözetilmeden ve aldatma kabiliyeti hususunda gözlem yapılmadan eksik incelemeyle hüküm kurulması,
+B) 3628 sayılı Mal Bildiriminde Bulunulması, ... ve Yolsuzluklarla Mücadele Kanunu'nun 17. Maddesinde sayılan suçlar arasında kamu görevlisinin resmi belgede sahteciliği suçunun bulunmadığı, kamu görevlisi olan sanık hakkında 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun hükümleri uyarınca yetkili merciden bu suç yönünden soruşturma izni alındığına dair dosya içerisinde bir belgenin bulunmadığı anlaşılmakla, yetkili merciiden soruşturma izni verilip verilmeyeceğinin sorularak sonucuna göre hüküm kurulması gerektiği gözetilmeden, genel hükümlere göre açılan davaya devamla yazılı şekilde hüküm kurulması,
+C) Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 27.09.2021 tarihinde oy birliğiyle karar verildi.
