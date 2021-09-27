@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2020/3521 E. , 2021/7262 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+
+Sanıklardan ...‘a yüklenen “2007 ve 2008 takvim yıllarında sahte fatura düzenleme“ ile sanıklar ... ve ...‘a yüklenen “2008 ve 2009 takvim yıllarında sahte fatura düzenleme“ suçlarının Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 2007-2008 takvim yılları için en aleyhe kabulle “31.12.2007“ ve “31.12.2008“, 2009 takvim yılı için 05/06/2012 tarihli ve 2012-A-904/21 sayılı Vergi Suçu Raporu ve eklerinde yer alan tespitler uyarınca “2009/Şubat“ olan suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği, bu itibarla sanıklar ve katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 27.09.2021 tarihinde oy birliğiyle karar verildi.
