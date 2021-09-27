@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/784 E. , 2021/5445 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki istirdat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Hükmüne uyulan bozma ilamında özetle; öncelikle davalı ...'ne ait nazım imar planı ve uygulama imar planlarının kesinleşme tarihi belirlenip davacıların ödemek zorunda kaldığı katılım payı aidatlarının imar planlarının kesinleşmesinden önceki dönem için mi, imar planlarının kesinleşmesinden sonraki dönem için mi talep edildiği tespit edilerek, şayet kesinleşmeden sonraki bir tarihe ait ise davacıların katılım payı aidatından sorumlu olacağı, önceki döneme ait ise sorumlu olmayacağı gözetilerek, dosya kapsamına uygun olarak karar verilmesi gerekirken eksik inceleme ve yanılgılı değerlendirme ile davanın katılım payı alacağı yönünden de reddine karar verilmesinin usul ve yasaya uygun düşmediğine değinilmiştir.
+Mahkemece, bozmaya uyulduktan sonra yapılan yargılama sonucunda, davalı ...'ne ait nazım imar planı ve uygulama imar planlarının kesinleşme tarihinin 01/04/2013 olduğu ve davacıların ödemek zorunda kaldığı katılım payı aidatlarının imar planlarının kesinleşmesinden önceki dönem için olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 5.101,44 TL kalan onama harcının temyiz eden davalıdan alınmasına 27/09/2021 gününde oybirliğiyle karar verildi.
