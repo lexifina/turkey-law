@@ -1,0 +1,42 @@
+T.C.
+İZMİR
+3. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2021/623
+KARAR NO : 2021/676
+
+DAVA : Şirketin İhyası
+DAVA TARİHİ : 18/03/2016
+KARAR TARİHİ : 27/09/2021
+
+Ödemiş ... Asliye Hukuk Mahkemesinde görülmekte olan Şirketin İhyası davasında dava dosyasının İzmir Nöbetçi Asliye Ticaret Mahkemesi'ne devrine karar verilmiş ve dava dosyası tevzi birimince mahkememizin 2021/623 esas sırasına kaydolunmasıyla mahkememize intikal etmekle dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili Ticaret Mahkemesi sıfatıyla Ödemiş ... ASHM'ne sunduğu dava dilekçesinde; Ödemiş ilçesi ... Köyü ... parsel sayılı taşınmazın müvekkiline ait olduğunu, taşınmaz üzerinde ... şirketi lehine 08/05/1970 tarihli ... yevmiye numaralı 10.000-ETL bedelli ipoteğin mevcut olduğunu, ipoteğin fekki için Ödemiş ... ASHM'nin ... esas sayılı davasının açıldığını, yargılama sırasında ipotek lehdarı şirketin faaliyetinin 31/12/1982 tarihinde sona erdiğinin ve sicilden terkin edildiğinin öğrenildiğini, kendilerine sicilden terkin edilen bu şirketin ihyası için dava açmak üzere süre verildiğini ileri sürerek, müvekkilinin taşınmazındaki ipotek alacaklısı olarak görünen ... şirketinin ihyasına tasfiye memuru atanmasına karar verilmesini talep ve dava etmiştir.
+Dava başlangıçta ... Ticaret Sicil Müdürlüğü aleyhine açılmış daha sonra karar başlığında dahili davalı olarak belirtilenler davaya dahil edilmiştir.
+Yargılamanın devamı sırasında Ödemiş ... ASHM'nin 13/09/2021 tarihli ... esas ... karar sayılı kararı ile Hakimler ve Savcılar Genel Kurulu'nun 07/07/2021 tarihli 608 sayılı kararı ile İzmir ATM'nin yargı çevresinin İzmir ili mülki sınırları olarak belirlendiğinden dava dosyasının görevli ve yetkili İzmir Nöbetçi ATM'ne devredilmesine/gönderilmesine karar verilmiştir.
+Dava dosyası İzmir Adliyesi Tevzi Bürosunca mahkememizin 2021/623 esas sırasına kaydolunarak mahkememize intikal ettirilmiştir.
+Davanın şirket ihyası davası olduğu, ticari nitelikte olduğu, Ödemiş ... ASHM'nin ticaret mahkemesi sıfatıyla davayı görmekte iken Hakimler ve Savcılar Kurulu Genel Kurulu'nun 07/07/2021 tarihli 608 sayılı kararına dayanarak dava dosyasını gönderme kararı ile mahkememize devrettiği belirlenmiştir.
+Hakimler ve Savcılar Kurulu Genel Kurulunun 08/07/2021 tarihli resmi gazetede yayınlanan 07/07/2021 tarihli 608 sayılı kararı ile yeni kurulan asliye ticaret mahkemelerinin yargı çevresinin belirlendiği, mevcut bulunan asliye ticaret mahkemelerinin yargı çevresini ise genişleterek yeniden belirlendiği, bu kapsamda İzmir Asliye Ticaret Mahkemesi yargı çevresinin İzmir ili mülki sınırları (Karşıyaka Ağır Ceza yargı çevresi hariç) olarak belirlediği ve bu kararın 01/09/2021 tarihinden itibaren uygulanmasına karar verildiği anlaşılmıştır.
+Bu aşamada davayı görmeye gönderme kararı veren mahkemenin mi yoksa mahkememizin mi görevli olduğu konusunda değerlendirme yapılması gerekmiştir.
+Yargıtay Hukuk Genel Kurulu'nun 2017/11-10 esas 2019/401 karar sayılı 04/04/2019 tarihli kararında ortaya konulduğu ve mahkememizce de benimsendiği üzere; usul hukukumuza göre mahkemelerin görevi ancak kanunla düzenlenir ve göreve ilişkin kurallar kamu düzenindendir. Mahkemenin görevli olması aynı zamanda dava şartıdır. Bu nedenle yargılamanın her aşamasında taraflar görev itirazında bulunabileceği gibi taraflar ileri sürmese dahi mahkemece yargılamanın her aşamasında görev konusu resen gözetilir. Türkiye Cumhuriyeti Anayasasının "kanuni hakim güvencesi" başlığını taşıyan 37.maddesinde "hiç kimse kanunen tabi olduğu mahkemeden başka bir merci önüne çıkarılamaz" hükmüne yer verilmiştir. Bilimsel çevrelerde ve uygulamada kanuni hakim güvencesi olarak uyuşmazlığı yargılayacak ve çözecek olan mahkemenin o uyuşmazlığın doğmasından önce kanunen belli olması olarak kabul edilmektedir. Dikkat edilecek olursa, anayasadaki bu düzenleme, hukuk ya da ceza davaları yönünden herhangi bir ayrım gözetmemiş ve uyuşmazlığın doğduğu tarihte bu uyuşmazlığı çözecek olan mahkemenin belli olması durumunda yargılama yapacak veya yargılamaya devam edecek mahkemeyi gösteren bir düzenleme yapılmadığı takdirde davanın mutlaka bu mahkeme tarafından çözüme kavuşturulması öngörülmüştür. Bu açıklamalardan da anlaşılacağı üzere uyuşmazlık konusunu teşkil eden her hukuki olay meydana geldiği tarihteki yasal düzenlemelere tabidir ve olayın meydana geldiği zamanda mevcut olan mahkemeler tarafından çözümlenmelidir. O halde yeni bir mahkeme kurulurken o mahkemenin kuruluş yasasında zaman bakımından faaliyete geçme yönünden önceki uyuşmazlıklara bakacak mahkemelerle ilgili özel bir düzenleme bulunmadığı takdirde her uyuşmazlık meydana geldiği tarihte bu işe bakacak olan mahkemece çözümlenecektir. Başka bir anlatımla her dava açıldığı koşullara göre görülüp sonuçlandırılacaktır. Dava konusu edilen hukuki uyuşmazlığın meydana geldiği tarihte yürürlükte olan yasalara göre kurulmuş bulunan mahkemelerin uyuşmazlığı çözmesi ana kural olmakla birlikte yasal düzenlemelerle böyle bir uyuşmazlığın çözümü yeni kurulan mahkemelere de verilebilmektedir.
+Gönderme kararının dayandığı Hakimler ve Savcılar Kurulu Genel Kurulu'nun kararında eldeki derdest davaların yargı yetkisi belirlemesine konu mahkemelere devredileceğine ilişkin bir karar yer almadığı gibi söz konusu kararın 01/09/2021 tarihinden itibaren uygulanmasına (kararın 08/07/2021 tarihli resmi gazetede yayınlanmasına rağmen) karar verildiği anlaşılmıştır.
+Yukarıda belirtildiği üzere; davanın açıldığı tarihteki yasal düzenlemelere göre görevli ve yetkili mahkemece sonuçlandırılmasının anayasayla güvence altına alınmış doğal hakim ilkesinin bir sonucu olduğu, yargı çevresinin belirlenmesine ilişkin Hakimler Savcılar Genel Kurulu kararının 01/09/2021 tarihinden itibaren uygulanmasına karar verildiği, bu tarihten evvel genişleyen yargı çevremizde açılan ve görülmekte olan davaların mahkememize devredileceğine ilişkin yasal bir düzenleme bulunmadığı, Yargıtay Hukuk Genel Kurulu'nun 04/04/2019 tarihli 2017/11-10 esas 2019/401 karar sayılı kararında ortaya konulan ilkeler dikkate alındığında söz konusu davaları görmeye açıldığı tarihte görevli ve yetkili olan mahkemenin görmesi gerektiği, bunun sonucu olarak da iş bu davayı görmeye gönderme kararını veren mahkemenin görevli olduğu, mahkememizin görevli olmadığı kanaatine varılmıştır.
+Gönderme kararının gerekçesinde bahsedilen Yargıtay 11 Hukuk Dairesi ve 23 Hukuk Dairesinin çeşitli kararlarında konu, yeni mahkeme kurulması nedeniyle dava dosyasının devri olarak nitelendirilmişse de, yukarıda bahsi geçen Hukuk Genel Kurul kararı karşısında söz konusu kararlara iştirak edilmemiş, davayı görmeye gönderme kararını veren mahkemenin görevli olduğu değerlendirilmiştir. İş bu dava dosyasının devir/gönderme kararıyla mahkememize gönderildiği dikkate alınmakla birlikte 01/09/2021 tarihinden sonra mahkememizin gönderme kararını veren mahkemenin yetki alanında yetkili hale geldiği, gönderme kararını veren mahkemenin ticaret mahkemesi sıfatıyla gönderme kararını verdiği, dolayısıyla 01/09/2021 tarihinden sonra mahkememizin yeni açılan davalarla ilgili ve gönderme kararını veren mahkemenin bu tarihe kadar açılmış davalarla ilgili aynı mahkemenin daireleri olarak değerlendirilmesi gerektiği, buna göre mahkememizce görevsizlik kararı değil gönderme kararı verilmesinin daha uygun olduğu kanaatine varılmıştır.
+Tüm bu açıklamalar karşısında mahkememizin yargı çevresinin genişletilerek belirlenmesi konusundaki Hakimler ve Savcılar Kurulu Genel Kurulu kararının 01/09/2021 tarihinden itibaren yürürlüğe girdiği, bu tarihten evvel açılıp ilgili ilçelerde görülmekte olan davaları görmeye gönderme kararını veren mahkemenin görevli olduğu ve mahkememizin görevsiz olduğu kanaatine varılmakla dava dosyasının gönderme kararını veren Ödemiş ... ASHM'ne gönderilmesine oluşan görev uyuşmazlığının giderilmesi için dava dosyasının İzmir BAM ... Hukuk Dairesine tevdiine karar vermek gerekmiştir.
+KARAR:Yukarıda açıklanan nedenlerle;
+1-Davayı görmeye mahkememizin görevsiz olup Ödemiş ... Asliye Hukuk Mahkemesi'nin görevli olması sebebiyle dava dosyasının Ödemiş ... Asliye Hukuk Mahkemesi'ne gönderilmesine,
+Ödemiş ... Asliye Hukuk Mahkemesi ile mahkememiz arasında oluşan görev uyuşmazlığının çözümü için dosyanın İzmir Bölge Adliye Mahkemesi ... Hukuk Dairesi'ne tevdiine,
+Yargılama giderinin nihai kararda dikkate alınmasına,
+Dair, dosya üzerinden yapılan inceleme sonunda kararın niteliği gereği kesin olarak oybirliğiyle karar verildi. 27/09/2021
+
+Başkan ...
+e-imzalıdır
+
+Üye ...
+e-imzalıdır
+
+Üye ...
+e-imzalıdır
+
+Katip ...
+e-imzalıdır
