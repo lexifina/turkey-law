@@ -1,0 +1,12 @@
+10. Ceza Dairesi 2020/15760 E. , 2021/9298 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu veya uyarıcı madde ticareti yapma
+
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin temyiz dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Oluş ve dosya içeriğine göre; suç tarihinde sokak içerisinde uyuşturucu madde satıldığı yönündeki istihbari bilgiler üzerine olay yerinde yapılan gözlemde sanığın içinde bulunduğu araçtan şüphelenilerek sanık üzerinde yapılan aramada sanığın iç çamaşırının içerisinde uyuşturucu madde ele geçirildiğinin anlaşılması karşısında,
+CMK'nın 2/e, 161 ve 2559 sayılı PVSK'nın Ek 6. maddeleri uyarınca bir suçun işlendiği izlenimini veren bir hâli öğrenen kolluğun derhal Cumhuriyet savcısına olayı haber verip emri doğrultusunda soruşturma işlemlerine başlaması gerekmekte olup, usulüne uygun adli arama emri veya kararı almadan delil elde etmek amacıyla yapılan arama açıkça hukuka aykırı olup, bu arama sonucunda elde edilen delillerin hükme esas alınması da mümkün değildir.
+CMK'nın 116-119. maddeleri uyarınca Cumhuriyet savcısı tarafından verilmiş yazılı adli arama emri veya yetkili ve görevli mahkemece verilmiş adli arama kararı bulunup bulunmadığının araştırılarak, varsa dosya içerisine konulması, adli arama kararı ya da adli arama emri bulunmaması halinde yapılan arama ve bunun sonucu elde edilen deliller hukuka aykırı olup, Anayasanın 38/6, CMK'nın 206/2-a, 217/2 ve 230/1-b maddelerine aykırılık
+oluşturduğundan hükme esas alınamayacağı hususları da dikkate alınarak sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik araştırmaya dayalı olarak hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde olduğundan, hükmün BOZULMASINA, bozma nedenine göre sanığın TAHLİYESİNE, başka suçtan tutuklu ve hükümlü olmadığı takdirde serbest bırakılması için ilgili Cumhuriyet Başsavcılığına müzekkere yazılmasına,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik CMK'nın 304/1. maddesi uyarınca dosyanın Bakırköy 15. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine 28.09.2021 tarihinde oy birliği ile karar verildi.
