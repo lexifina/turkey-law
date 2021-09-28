@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2021/1713 E. , 2021/4815 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL - TAZMİNAT
+
+Taraflar arasında birleştirilerek görülen davada;
+Asıl ve birleştirilen dava, vekalet görevinin kötüye kullanılması ve muris muvazaası hukuki nedenlerine dayalı pay oranında tapu iptali ve tescil, olmadığı takdirde tazminat isteğine ilişkindir.
+Asıl ve birleştirilen davada davacılar, mirasbırakan ...’nin maliki olduğu 543 ada 5 parsel sayılı taşınmazdaki 1/2 payını aslında dava dışı kızı ...ye hibe etiğini ancak bunu gizlemek amacıyla davalı damadı ...’ya verdiği vekaletname ile taşınmazın diğer davalı ...’e satış suretiyle temlik edildiğini, işlemin muvazaalı olduğunu, vekalet görevinin kötüye kullanıldığını ileri sürerek, tapu kaydının iptali ile miras payları oranında adlarına tesciline, ıslahla olmadığı takdirde tazminata karar verilmesini istemişlerdir.
+Mahkemece, davalıların el ve iş birliği içerisinde hareket ettiklerinin kanıtlanamadığı gerekçesi ile Ahalet bakımından davanın reddine, davalı ... yönünden ise satış bedelinin mirasbırakana ödendiği ispat edilemediğinden tazminat isteğinin kısmen kabulüne dair verilen kararın her iki tarafça temyizi üzerine Dairece, “...vekalet görevinin kötüye kullanılması iddiası bakımından davacılar tarafından miras payı oranında açılan davanın dinlenemeyeceğinin gözetilmesi, muris muvazaası hukuksal nedeniyle miras payı oranında istekte bulunulabileceğinden bu iddia bakımından belirtilen ilkeler uyarınca inceleme yapılması, toplanan ve toplanacak deliller doğrultusunda bir karar verilmesi gerektiği…” gerekçesiyle bozulmuş, bozma ilamına uyularak yapılan yargılama neticesinde asıl ve birleştirilen davalarda vekalet görevinin kötüye kullanılması hukuki nedenine dayanılarak pay oranında dava açılamayacağı, muris muvazaası hukuki nedeninin ise ispatlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacılar tarafından süresinde temyiz edilmiş olmakla; Tetkik Hâkimi ...in raporu okundu, açıklamaları dinlendi. Dosya incelendi, gereği görüşülüp düşünüldü.
+
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle davanın vekalet görevinin kötüye kullanılması ile muris muvazaası hukuksal nedenine dayalı olması, vekalet görevinin kötüye kullanılması yönünden talebin usulden reddedilip muris muvazaası şartlarının bulunmaması sebebi gözetilerek davanın reddinin doğru olmasına göre; davacıların yerinde bulunmayan temyiz itirazının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, harç peşin alındığından başkaca harç alınmasına yer olmadığına, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 28/09/2021 tarihinde oybirliğiyle karar verildi.
