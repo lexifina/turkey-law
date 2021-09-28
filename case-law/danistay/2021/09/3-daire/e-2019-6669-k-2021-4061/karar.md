@@ -1,0 +1,52 @@
+Danıştay 3. Daire Başkanlığı 2019/6669 E. , 2021/4061 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+ÜÇÜNCÜ DAİRE
+Esas No : 2019/6669
+Karar No : 2021/4061
+
+TEMYİZ EDEN (DAVALI) : … Vergi Dairesi Müdürlüğü/…
+
+KARŞI TARAF (DAVACI) : …
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararına yöneltilen istinaf başvurusuna ilişkin … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı adına, 2015 yılı Aralık dönemine ait katma değer vergisi, vergi ziyaı cezası ve gecikme faizinin tahsili amacıyla düzenlenen … tarih ve … takip numaralı ödeme emrinin iptali istemidir.
+İlk Derece Mahkemesi kararının özeti: Davacının aracında, 26/12/2015 tarihinde gerçekleştirilen arama neticesinde 33200 paket kaçak ve bandrolsüz sigara ele geçirilmesi nedeniyle sevk edildiği takdir komisyonu kararı uyarınca adına 2015 yılının Aralık dönemi için re'sen salınan bir kat vergi ziyaı cezalı katma değer vergisinin tahsili amacıyla ödeme emri düzenlendiğinin anlaşıldığı olayda, kaçak sigara ticareti yaptığına dair tespit bulunmadığından 3065 sayılı Katma Değer Vergisi Kanun'un 9. maddesinin 2. bendine istinaden vergi sorumlusu olmasını gerektirecek koşulları oluşmadığından bu durumun "borcum yoktur" kapsamında değerlendirilmesi gerektiği gerekçesiyle ödeme emri iptal edilmiştir.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusunun, usul ve hukuka uygun olduğu sonucuna varılan Vergi Mahkemesi kararının kaldırılmasını sağlayacak nitelikte görülmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacının aracında yapılan aramada bandrolsüz sigara ele geçirildiğinden takdir komisyonunca takdir edilen matrah farkı üzerinden yapılan tarhiyatta hukuka aykırılık bulunmadığı, tarhiyata karşı dava açılmadığından kesinleşen kamu alacağının tahsili için düzenlenen dava konusu ödeme emrinin hukuka uygun olduğu ileri sürülerek kararın bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ …'IN DÜŞÜNCESİ : Temyiz isteminin reddi ile kararın onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Üçüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+MADDİ OLAY:
+Davacı adına, 26/12/2015 tarihinde gerçekleştirilen arama neticesinde ele geçirilen 33200 paket yurt dışı menşeli, kaçak ve bandrolsüz sigaraya ilişkin olarak takdir komisyonunca takdir edilen matrah üzerinden tarh edilen katma değer vergisi ve kesilen vergi ziyaı cezası ve gecikme faizinin tahsili için davacı adına ödeme emri düzenlendiği anlaşılmıştır.
+İLGİLİ MEVZUAT:
+6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkındaki Kanun’un 55. maddesinde amme alacağını vadesinde ödemeyenlere, 15 gün içinde borçlarını ödemeleri veya mal bildiriminde bulunmaları lüzumunun “bir ödeme emri” ile tebliğ olunacağı belirtilmiş, 58. maddesinde de, kendisine ödeme emri tebliğ olunan şahsın, böyle bir borcu olmadığı, kısmen ödediği veya zamanaşımına uğradığını ileri sürerek 15 gün içerisinde vergi mahkemesinde dava açabileceği hüküm altına alınmıştır.
+3065 sayılı Katma Değer Vergisi Kanunu'nun 1. maddesinde katma değer vergisinin konusunu teşkil eden işlemler, ticari, sınai, zirai faaliyet ve serbest meslek faaliyeti çerçevesinde yapılan teslim ve hizmetler, her türlü mal ve hizmet ithalatı, diğer faaliyetlerden doğan teslim ve hizmetler olarak sayılmış, 2. maddesinde, teslimin, bir mal üzerindeki tasarruf hakkının malik veya onun adına hareket edenlerce, alıcıya veya adına hareket edenlere devredilmesi olduğu, bir malın alıcı veya onun adına hareket edenlerin gösterdiği yere veya kişilere tevdiinin teslim hükmünde olduğu, malın alıcıya veya onun adına hareket edenlere gönderilmesi halinde, malın nakliyesinin başlatılması veya nakliyeci veya sürücüye tevdi edilmesinin de mal teslimi olduğu, 3. maddesinde, vergiye tabi malların her ne suretle olursa olsun, vergiye tabi işlemler dışındaki amaçlarla işletmeden çekilmesi, vergiye tabi malların işletme personeline ücret, prim, ikramiye, hediye, teberru gibi namlarla verilmesi, vergiye tabi malların, üretilip teslimi vergiden istisna edilmiş olan mallar için her ne suretle olursa olsun kullanılması veya sarfı, mülkiyeti muhafaza kaydıyla yapılan satışlarda zilyedliğin devrinin teslim hükmünde olduğu, "Vergi Sorumlusu" başlıklı 9. maddesinin 1. bendinde, mükellefin Türkiye içinde ikametgahının, işyerinin, kanuni merkezi ve iş merkezinin bulunmaması hallerinde ve gerekli görülen diğer hallerde Maliye Bakanlığının, vergi alacağının emniyet altına alınması amacıyla, vergiye tabi işlemlere taraf olanları verginin ödenmesinden sorumlu tutabileceği, 2. bendinde, fiili ya da kaydi envanter sırasında belgesiz mal bulundurulduğu veya belgesiz hizmet satın alındığının tespiti halinde, bu alışlar nedeniyle ziyaa uğratılan katma değer vergisinin, belgesiz mal bulunduran veya hizmet satın alan mükelleften aranacağı, belgesiz mal bulundurdukları veya hizmet satın aldıkları tespit edilen mükelleflere, bu mal ve hizmetlere ait alış belgelerinin ibrazı için tespit tarihinden itibaren 10 günlük bir süre verileceği, bu süre içinde alış belgelerinin ibraz edilememesi halinde, belgesi ibraz edilemeyen mal ve hizmetlerin tespit tarihindeki emsal bedeli üzerinden hesaplanan katma değer vergisinin, alışlarını belgeleyemeyen mükellef adına re'sen tarh edileceği, bu tarhiyata vergi ziyaı cezası uygulanacağı, ancak belgesiz alınan mal ve hizmetleri satanlara, bu satışlarla ilgili olarak, vergi inceleme raporuna dayanılarak katma değer vergisi tarhiyatı yapıldığı takdirde, ziyaa uğratılan vergi ve buna ilişkin cezanın ayrıca alıcılardan aranmayacağı, 10. maddesinin (a) bendinde, vergiyi doğuran olayın, mal teslimi ve hizmet ifası hallerinde, malın teslimi veya hizmetin yapılması, (ı) bendinde, ithalatta, Gümrük Kanunu'na göre gümrük vergisi ödeme mükellefiyetinin başlaması, gümrük vergisine tabi olmayan işlemlerde ise gümrük beyannamesinin tescili anında meydana geldiği kurala bağlanmıştır.
+HUKUKİ DEĞERLENDİRME :
+3065 sayılı Katma Değer Vergisi Kanunu'nun 9. maddesi uyarınca fiili ya da kaydi envanter sırasında belgesiz mal bulundurulduğunun veya belgesiz hizmet satın alındığının tespiti halinde, söz konusu alışlar nedeniyle ziyaa uğratılan katma değer vergisinin belgesiz mal bulunduran veya hizmet satın alan mükelleften aranacağı kuralının uygulanması, 3065 sayılı Kanun'da, açıkça mükellef ifadesinin kullanılması karşısında belgesiz mal bulunduran veya hizmet satın alan kişinin gelir ya da katma değer vergisi açısından resmi bir mükellefiyetin olması durumunda mümkün olup, fiili ya da kaydi envanterin ancak daha önceden resmi bir gelir ya da katma değer vergisi mükellefi nezdinde yapılabileceği açıktır.
+Öte yandan 3065 sayılı Kanun'da, mükellef olmamakla birlikte yalnızca belirli bir miktarı aşan belgesiz mal bulundurduğu tespit edilenler adına 4760 sayılı Özel Tüketim Vergisi Kanunu'nun 13. maddesinin 5. fıkrasında yer alan hükme benzer bir düzenlemeye katma değer vergisi açısından yer verilmemiştir.
+Bu durumda, daha önceden katma değer vergisi mükellefi olmayan, bu nedenle hakkında fiili ya da kaydi envanter yapılması mümkün bulunmayan davacı adına belgesiz mal bulundurması nedeniyle tarhiyat yapılarak ödeme emri düzenlenmesinde hukuka uygunluk görülmediğinden yazılı gerekçeyle ödeme emrini iptal eden Vergi Mahkemesi kararına yöneltilen istinaf başvurusunu reddeden Vergi Dava Dairesi kararı sonucu itibarıyla hukuka aykırı bulunmamıştır.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. … Bölge İdare Mahkemesi … Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararına yöneltilen TEMYİZ İSTEMİNİN REDDİNE,
+2. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, kararın taraflara tebliğini ve bir örneğinin de belirtilen Vergi Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece mahkemesine gönderilmesine, 28/09/2021 tarihinde oyçokluğuyla kesin olarak karar verildi.
+
+(X) KARŞI OY:
+3065 sayılı Katma Değer Vergisi Kanunu'nun 1. maddesinde, ticari faaliyet çerçevesinde yapılan teslim ve hizmetlerin katma değer vergisine tabi olduğu, 8. maddesinde mükellef; mal teslimi ve hizmet ifası hallerinde bu işleri yapanlar olarak tanımlanmış, Kanunun 'vergi sorumlusu' başlığı altında düzenlenen 9. maddesinin (2) işaretli bendinde fiili veya kaydi envanter sırasında belgesiz mal bulundurulduğu veya belgesiz hizmet satın alındığının tespiti halinde bu alışlar nedeniyle ziyaa uğratılan katma değer vergisinin belgesiz mal bulunduran veya hizmet satın alan mükelleften aranacağı hükmüne yer verilmiştir.
+İdare tarafından düzenlenen 26/12/2015 tarihli tutanakta, davacının sürücüsü olduğu … plakalı araçta yapılan aramada 33200 paket bandrolsüz, kaçak sigara bulunduğu ve davacının da söz konusu tutanağı imzaladığı dikkate alındığında kaçak sigara ile davacı arasındaki bağlantı ortaya konmuştur.
+Yurt dışında üretilerek kaçak yollarla yurt içine getirilen veya yurt içinde kaçak yollarla üretilen ve kişisel kullanım amacına özgülenemeyecek kadar yüksek miktardaki bandrolsüz sigaranın, yukarıda belirtilen tutanakla ilişkisinin kurulduğu davacıda ele geçirilmesi ticari bir faaliyetin olduğunu göstermekle birlikte iktisadi, ticari ve teknik icaplara uymayan veya olayın özelliğine göre normal ve mutad olmayan bir durumun iddia olunması halinde ispat külfetinin bunu iddia edene ait olacağı açıktır.
+Cezai müeyyide gerektiren yasaklanmış bir faaliyetin icra edilmesi bu fiilleri icra edenler adına mükellefiyet tesis edilmesine engel olmayacağı da ortadadır.
+3065 sayılı Kanunu'nun 9. maddesinin (2) işaretli bendine göre de belgesiz mal bulundurduğu hususunda kuşku bulunmayan davacının zımni olarak mükellef olduğu ancak kayıt dışı faaliyetini vergi dairesinin bilgisi dışında icra ettiği ortadayken söz konusu madde hükmünün uygulanması suretiyle adına tarhiyat yapılmasında hukuka aykırılık bulunmamaktadır.
+Bununla birlikte 4760 sayılı Özel Tüketim Vergisi Kanunu'nun 13. maddesinin 5. fıkrası uyarınca adına özel tüketim vergisi salınması nedeniyle davacının mükellef yapıldığı hususu da gözönüne alındığında ödeme emrini iptal eden Vergi Mahkemesi kararına yöneltilen istinaf başvurusunun reddi yolundaki kararın bozulması gerektiği oyuyla Daire kararına katılmıyorum.
