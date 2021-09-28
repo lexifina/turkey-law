@@ -1,0 +1,25 @@
+3. Ceza Dairesi 2021/517 E. , 2021/9098 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Trabzon 3 Ağır Ceza Mahkemesinin 11.12.2017 tarih ve 2017/41 - 2017/61 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5 maddesi, TCK’nın 53, 58/9, 63 maddeleri uyarınca mahkumiyet kararına yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Ayrıntıları Yargıtay Ceza Genel Kurulunun 16.03.2021 tarih ve 2019/1-289 Esas ve 2021/109 sayılı kararında açıklandığı üzere;
+07.06.1976 tarihli ve 3-4 sayılı İçtihadı Birleştirme kararı ile bu doğrultudaki birçok Ceza Genel Kurulu kararında açıkça vurgulandığı üzere; kanun koyucu, hâkime takdiri indirim hükmünün uygulanması konusunda geniş bir takdir yetkisi tanıyarak, uygulamada çıkabilecek olan ve önceden öngörülme imkânı bulunmayan çeşitli hâlleri kapsayacak bir kalıp bulmanın zorluğu karşısında, hâkimin bu yetkisini sınırlamaktan özenle kaçınmış, bu tavrını 5237 sayılı TCK’da da devam ettirmiştir.
+Ancak, hâkimin bu konudaki takdir yetkisi sınırsız değildir. Bütün kararlarda olduğu gibi takdiri indirimin uygulanmasına veya uygulanmamasına ilişkin kararlar da gerekçeli olmalıdır. Bununla birlikte gösterilen gerekçelerin hak, adalet ve nasafet kuralları ile dosya içeriğine uygunluğunun Yargıtay denetimine tâbi olacağında da şüphe bulunmamaktadır.
+Anayasanın 141. ve 5271 sayılı CMK'nın 34. maddeleri uyarınca bütün mahkeme kararlarının gerekçeli yazılması zorunludur. Gerekçe, verilen hükmün dayanaklarının akla, hukuka ve dosya içeriğine uygun olarak izah edilmesidir. Yasal ve yeterli olmayan, dosya içeriğine uymayan bir gerekçeyle karar verilmesi hem kanun koyucunun amacına uygun düşmeyecek, hem de tarafları tatmin etmeyerek keyfiliğe yol açacaktır.
+Bu açıklamalar ışığında uyuşmazlık konusu değerlendirildiğinde;
+Takdiri indirim nedeni olarak; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri gibi hususların göz önünde bulundurulması gerektiği gözetilmeden, geçmişte suç kaydı ve sabıkası olmayan, kendisine isnat edilen suçlamalarla ilgili susma hakkı bulunan ve suçunu kabul etmeyen sanığın pişman olduğunu beyan etmesinin beklenemeyeceği, yargılama boyunca duruşmanın düzenini bozduğuna veya başkaca bir olumsuz tutum veya davranışının bulunduğuna ilişkin tutanaklara yansıyan bir durum bulunmayan sanık hakkında hükmolunan cezadan TCK'nın 62. maddesi uyarınca indirim yapılması gerekirken; savunma hakkı kapsamında değerlendirilmesi gereken suçu inkâra yönelik beyanların, sanığın pişman olmadığını gösteren bir beyan olarak kabul edilerek yetersiz ve dosya kapsamıyla uyumlu olmayan gerekçelerle takdiri indirim yapılmasına yer olmadığına karar verilmesi,
+2-Mahkeme kabulünde sanığın kullandığı belirtilerek hükme esas alınan ... ID numaralı ByLock tespit değerlendirme tutanağının kullanıcı adının "elif 3352" olduğu, bu ID'yi ekleyenlerin "elifhanim" "elifhoca" şeklinde isim verdikleri, yine mesaj içeriklerinde söz konusu kullanıcıya "..." ismiyle hitap edildiği, UYAP'tan temin edilen sanık aile nüfus kayıt örneğine göre sanığın eşinin adının ... olduğu hususları bir arada değerlendirildiğinde söz konusu ... ID numaralı ByLock tespit değerlendirme tutanağının gerçek kullanıcısının sanığın eşi olma ihtimaline binaen mahkemece bu konuda araştırma yapılmadan eksik araştırma ile hüküm kurulması,
+3-Kabul ve uygulamaya göre,
+a-Sanığın BankAsya hesabında örgütün talimat tarihlerine uygun para artışı olmayan rutin bankacılık işlemlerinin ve örgütle iltisaklı Zaman Gazetesi ve Sızıntı Dergisine abone olma eylemlerinin örgütsel faaliyet olarak kabul edilemeyeceğinin gözetilmemesi,
+b-İlk Derece Mahkemesince örgüt mensubu olduğuna karar verilen sanık hakkında hüküm kurulurken 3713 sayılı Kanunun 5/1 madde ve fıkrası uyarınca artırım yapılması gerekirken 5. maddesi gereğince artırım yapılarak hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, sanığın tutuklulukta geçirdiği süre, bozma nedenleri, atılı suç için kanun maddesinde öngörülen ceza miktarı ve mevcut delil durumu gözetilerek tahliye talebinin reddi ile tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Trabzon 3 Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE 28.09.2021 tarihinde oybirliğiyle karar verildi.
