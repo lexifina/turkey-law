@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2018/6389 E. , 2021/7434 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Alacağın tahsili amacıyla dolandırıcılık, özel belgede sahtecilik
+
+Alacağın tahsili amacıyla dolandırıcılık suçunda; 6217 sayılı Kanun'un 26. maddesi ile değişik 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un geçici 2. maddesi uyarınca, sanık hakkında doğrudan hükmedilen 2.000 TL adli para cezasına ilişkin hüküm kesin nitelikte olduğundan temyiz talebinin reddine dair mahkemenin 16.01.2014 tarihli ek kararında bir isabetsizlik görülmediği; özel belgede sahtecilik suçunda yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerler elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık müdafisinin yerinde görülmeyen temyiz nedenlerinin reddiyle, mahkemenin temyiz isteminin reddine ilişkin 16.01.2014 tarih, 2013/i44 Esas ve 2013/272 Karar sayılı ek karar ile özel belgede sahtecilik suçundan kurulan mahkumiyet hükmünün ONANMASINA, 28.09.2021 tarihinde oy birliğiyle karar verildi.
