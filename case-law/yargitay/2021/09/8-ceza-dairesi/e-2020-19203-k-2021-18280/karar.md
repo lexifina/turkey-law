@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2020/19203 E. , 2021/18280 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkalarına ait kimlik veya kimlik bilgilerinin kullanılması
+
+Gereği görüşülüp düşünüldü:
+1-5237 sayılı TCK.nın 268. maddesinde düzenlenen başkasına ait kimlik veya kimlik bilgilerini kullanma suçunun oluşabilmesi için işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimlik veya kimlik bilgilerinin kullanılarak soruşturma ve kovuşturma işlemlerinin kimlik bilgileri verilen mağdur hakkında yapılmasına neden olunması gerekir. Bir adli soruşturma ya da kovuşturma işlemi olmaksızın kimlik bilgilerinin gizlenmesi amacıyla başkalarına ait kimlik bilgilerinin kullanılması ve verilen kimlik bilgilerine göre resmi belge düzenlenmesi halinde TCK.nın 206. maddesinde düzenlenen resmi belgenin düzenlenmesinde yalan beyanda bulunma suçu, bir resmi belge düzenlenmemiş olması halinde 5326 sayılı Kabahatler Kanunu'nun 40/1. maddesinde düzenlenen kimliği bildirmeme kabahati oluşur.
+Sanığın olay günü durumundan şüphelenilerek durdurulması üzerine, kolluk kuvvetlerince yapılan kimlik kontrolü esnasında kendisini mağdur ...' a ait kimlik bilgilerini kullanarak tanıttığı, bu isimle kolluk görevlilerinin üst arama tutanağı düzenlediği, sanığın yanında bulunan motosikletin çalıntı kaydı olduğunu tespit eden kolluk görevlileri tarafından emniyete götürülerek bekleme odasına alındığında yoğunluktan faydalanarak kaçtığının anlaşılması karşısında kendisini mağdurun kimlik bilgileri ile tanıtan sanıkla ilgili motorsiklet hırsızlığı suçundan yürütülen soruşturma dosyasının akıbetinin araştırılıp, dosya getirtilerek tüm deliller birlikte değerlendirildikten sonra sanığın hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kabul ve uygulamaya göre de;
+2-Sanık hakkında ceza tayin edilirken uygulama maddesinin TCK'nın "268/1". maddesi yerine "168/1" yazılması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 28.09.2021 gününde oybirliğiyle karar verildi.
