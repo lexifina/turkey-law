@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2018/6450 E. , 2021/7424 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+
+Gerekçeli karar başlığında 25/12/2013 olarak yanlış yazılan suç tarihinin, suça konu çekin sanık tarafından son ciranta ...'a verildiği "09.09.2013" olduğu belirlenerek yapılan incelemede;
+5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın diğer temyiz nedenleri yerinde görülmemiştir. ancak;
+1). ... ... İnş.Emlak Tur.San.ve Tic. olan ve tamamen sahte olarak oluşturulan ... ve ... Banlası A.Ş. ... Şubesine ait çekin ... Bank .../... Şubesi'ne ibraz edilmesi nedeniyle açılan davada; sanığa yüklenen suçtan zarar görenin, adına sahte çek düzenlenen gerçek ya da tüzel kişi olduğu gözetilmeden, suçtan doğrudan zarar görmeyen ....'nin davaya katılma hakkı bulunmadığı halde usulsüz olarak verilen katılma kararına istinaden banka lehine ve çek hesabı sahibi olan katılan ... duruşmalarda kendisini vekil ile temsil etmediği halde ... lehine vekalet ücretine hükmolunması,
+2)Tekerrüre esas alınan, ... 2.Asliye Ceza Mahkemesinin 2011/358 Esas ve 2013/454 Karar sayılı ilamının 10.09.2013 tarihinde kesinleştiğinin anlaşılması karşısında; suç tarihinden sonra kesinleştiği anlaşılan ilamın tekerrüre esas alınamayacağı gözetilmeden sanık hakkında TCK'nin 58. maddesinin uygulanması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı, 5320 sayılı Kanun'un 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden duruşma yapılmasını gerektirmeyen bu hususların aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından tekerrür ile katılanlar lehine maktu vekalet ücreti takdirine ilişkin bölümlerin çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.09.2021 tarihinde oy birliğiyle karar verildi.
