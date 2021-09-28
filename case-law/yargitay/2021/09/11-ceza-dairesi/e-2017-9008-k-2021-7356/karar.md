@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2017/9008 E. , 2021/7356 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte Belge Kullanma
+
+A) Sanık hakkında ''2007, 2009 takvim yıllarında sahte belge kullanma'' suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz incelemesinde;
+Suça konu belgelerin KDV beyannamesinde kullanılmaları nedeniyle suç tarihlerinin sırayla "25.04.2007" ve "25.05.2009" olduğu belirlenerek yapılan incelemede;
+Sanığa yüklenen ''2007, 2009 takvim yıllarında sahte belge kullanma” suçunun'' Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık müdafisinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+B)Sanık hakkında ''2010 takvim yılında sahte belge kullanma'' suçundan kurulan mahkumiyet hükmüne yönelik temyiz incelemesinde;
+Sanık hakkında “2010 takvim yılında sahte fatura kullanma” suçundan açılan kamu davasında; sanığın savunmasında, suça konu faturaların gerçek bir ticari ilişkiye dayandığını beyan etmesi karşısında, maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+1)Suça konu faturaları düzenleyen ... Petrol Ürünleri Tic. Ltd. Şti. yetkilileri hakkındaki suç duyurusunun akıbetinin araştırılması, dava açılmış ise dosyaların getirtilerek incelenmesi ve ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+2)Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için; faturaları düzenleyen mükelleflere ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgeler ile faturaları düzenleyen mükellefin yeterli mal girişi veya üretimi olup olmadığına ilişkin belgelerin getirtilmesi, faturaları düzenleyen mükellef ile kullanan mükellefin ticari defter ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükmü kurulması yasaya aykırı,
+3)Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 28.09.2021 tarihinde oy birliğiyle karar verildi.
