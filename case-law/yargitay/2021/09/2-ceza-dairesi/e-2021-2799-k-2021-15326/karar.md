@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/2799 E. , 2021/15326 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın yokluğunda verilen 13/11/2014 tarihli hükmün sanığın adresine 30.01.2015 tarihinde annesine tebliğ edildiği, ancak bu tarihte sanığın cezaevinde olması nedeniyle yapılan tebliğin geçersiz olduğunun anlaşılması karşısında; sanığın 06/05/2016 tarihli temyiz isteminin öğrenme tarihi itibariyle süresinde olduğu kabul edilerek ve 21/10/2010 tarihinde sanık hakkında verilen hükmün açıklanmasının geri bırakılmasına dair kararın 23/11/2010 tarihinde kesinleştiği, denetim süresi içinde 13/04/2013 tarihinde kasten yeni bir suç işlemesi nedeniyle sanığın yargılanarak mahkumiyetine karar verildiği ve mahkumiyet kararının kesinleştiği belirlenerek yapılan incelemede;
+1-Türkiye Cumhuriyeti Anayasasının 141, 5271 sayılı CMK'nın 34/1. ve 230. maddeleri uyarınca mahkeme kararlarının Yargıtay denetimine olanak verecek biçimde açık ve gerekçeli olması ve Yargıtay'ın bu işlevini yerine getirmesi için gerekçe bölümünde iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi ve ulaşılan kanaat, sanığın suç oluşturduğu sabit görülen fiili ve bunun nitelendirilmesinin belirtilmesi, delillerle sonuç arasında bağ kurulması gerektiği gözetilmeden, sanık hakkında açıklanması geri bırakılan hükmün neden açıklandığına ilişkin gerekçeyle yetinilip yazılı şekilde gerekçesiz hüküm kurulması,
+2-UYAP sisteminde yapılan sorgulamaya göre sanığın hüküm tarihinde, Sincan T Tipi Kapalı Cezaevinde başka suçtan hükümlü olduğunun anlaşılması karşısında, sanığın duruşmalarda hazır bulunmaktan bağışık tutulmayı isteyip istemediği sorulmadan yokluğunda yargılamaya devam olunarak mahkumiyetine karar verilmek suretiyle 5271 sayılı CMK'nın 196. maddesine aykırı davranılarak savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan bu sebepden dolayı diğer yönleri incelenmeyen hükümlerin istem gibi BOZULMASINA, 28/09/2021 gününde oybirliğiyle karar verildi.
