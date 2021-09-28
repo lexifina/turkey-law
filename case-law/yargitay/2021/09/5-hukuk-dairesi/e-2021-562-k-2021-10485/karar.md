@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2021/562 E. , 2021/10485 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi
+
+Taraflar arasındaki kesinleşen kamulaştırma bedelinin tespiti ve tescili davasında hükme esas alınan bilirkişi raporunda hatalı toplama yapılarak kamulaştırma bedelinin eksik tespit edildiğinden bahisle sebepsiz zenginleşmeye dayalı bedelin tahsili davasından dolayı yapılan yargılama sonunda: Davanın reddine ilişkin ilk derece mahkemesinin kararına karşı, davacılar vekilinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte İstanbul 15. Asliye Hukuk Mahkemesinin 2017/252 E. - 2018/214 K. sayılı kararının Yargıtay'ca incelenmesi davacılar vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kesinleşen kamulaştırma bedelinin tespiti ve tescili davasında hükme esas alınan bilirkişi raporunda hatalı toplama yapılarak kamulaştırma bedelinin eksik tespit edildiğinden bahisle sebepsiz zenginleşmeye dayalı bedelin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın reddine ilişkin olarak verilen karara karşı, davacılar vekili tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesince HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş olup; hüküm, davacılar vekilince temyiz edilmiştir.
+Dosya içindeki bilgi ve belgelere, kararın dayadığı gerekçeye göre; ilk derece mahkemesinin davanın reddine ilişkin kararına davacılar vekili yapılan istinaf başvurusunun HMK'nın 353/1-b-1 maddesi gereğince esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacılar vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 28/09/2021 gününde oybirliğiyle karar verildi.
