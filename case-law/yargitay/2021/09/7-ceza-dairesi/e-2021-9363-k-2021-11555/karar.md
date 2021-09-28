@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2021/9363 E. , 2021/11555 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, müsadere, aracın müsadere talebinin reddine
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+13/07/2013 tarihinde kolluk görevlililerinin ... Köyü yol ayrımında yol uygulaması yaptıkları esnada, uygulama noktasına girmeden geri dönerek kaçan mavi renkli aracı takibe aldıkları, aracın bulunmaması üzerine ... köyüne girilerek aramaya devam edildiği, ana yoldan 300 metre içeride bulunan bir ahırın arkasında mavi renkli aracın görülmesi üzerine aracın hızla hareket ettiğinin fark edildiği ve önü kesilerek durdurulduğu ve sanığın kapıları açık olan aracın başında yakalandığı, yapılan araştırmada aracın bulunduğu yerdeki ahırın arkasındaki duvarın kenarında 1.200 karton, aracın içinde de 3 paket aynı marka gümrük kaçağı sigaranın ele geçirildiği, sanığın savunmalarında 1200 karton kaçak sigaranın kendisine ait olmadığını, sadece ... plakalı aracında ele geçen 3 paket gümrük kaçağı sigaranın kendisine ait olduğunu beyan ettiği olayda,
+Dosya kapsamı ve olayın oluşu hep birlikte değerlendirildiğinde, kolluk görevlilerinin sıcak takibi sonrası sanığın yakalanması, 1.200 karton gümrük kaçağı sigaranın ele geçiriliş şekli, tanık ... 13.07.2013 tarihli ifadesinde sanığın gümrük kaçağı sigaraları ahırın arkasına sakladığını gördüğünü beyan etmesi, kolluk görevlilerince takip edilen araç ile sanığın aracının aynı renkte olması, sanığın ... plakalı aracında bulunan 3 pakete sigara ile suça konu sigaraların aynı marka olduğunun anlaşılması karşısında; sanığın sübut bulunan eyleminden mahkumiyeti yerine yerinde görülmeyen gerekçe ile yazılı şekilde beraatine karar verilmesi,
+Kanuna, aykırı katılan ... İdaresi vekili ile o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 28.09.2021 tarihinde oy birliğiyle karar verildi.
