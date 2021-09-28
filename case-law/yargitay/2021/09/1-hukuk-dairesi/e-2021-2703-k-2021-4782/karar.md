@@ -1,0 +1,8 @@
+1. Hukuk Dairesi 2021/2703 E. , 2021/4782 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay’ca incelenmesi istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı, Tetkik Hakimi ...'ın raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+Yargıtay bozma ilamında özetle; “... dayanak tapu kaydı nedeniyle dava konusu taşınmaz bölümünün davacıya ait taşınmaz içerisinde kaldığı kabul edilse bile davanın, tespitten sonraki satışın iptaline yönelik olduğu ve bu kapsamda 4721 sayılı TMK'nın 1023. maddesinde açıklanan; “Tapu kütüğündeki tescile iyi niyetle dayanarak mülkiyet veya bir başka ayni hak kazanan üçüncü kişinin bu kazanımı korunur.” kuralı gereğince davacı tarafın, davalının taşınmazı devralırken bu durumu bildiğini ve dolayısıyla iyi niyetli olmadığını kanıtlaması gerektiği, dosya kapsamı itibariyle davacı taraf, davalının iyi niyetli olmadığı yönündeki iddiasını ispatlayamadığı,belirtilen nedenlerle davanın tümüyle reddine karar verilmesinin” gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 28/09/2021 gününde oybirliği ile karar verildi.
