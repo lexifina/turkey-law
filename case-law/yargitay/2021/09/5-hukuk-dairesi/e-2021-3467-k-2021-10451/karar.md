@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2021/3467 E. , 2021/10451 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın davalı ... yönünden pasif husumet yokluğu nedeniyle, Kayseri ... yönünden ise kısmen kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, davacılar ve davalı Kayseri ... vekillerinin istinaf başvurusu üzerine Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nin istinaf isteminin davacılar yönünden kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı vekalet ücretine ilişkin olarak düzeltilerek yeniden esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı Kayseri ... vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın ... yönünden pasif husumet yokluğu nedeniyle, Kayseri ... yönünden kısmen kabulüne ilişkin olarak verilen karara karşı, davacılar ve davalılardan Kayseri ... vekillerince yapılan istinaf başvurularının, davacılar yönünde kabulü ile Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince HMK’nın 353/1-b-2 maddesi gereğince vekalet ücretine ilişkin olarak düzeltilerek yeniden esas hakkında hüküm kurulmuş; bu karar, davalı Kayseri ... vekilince temyiz edilmiştir.
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 14/3. maddesi uyarınca kamulaştırma davalarında paydaşlar arasında zorunlu dava arkadaşlığı yoktur.
+Karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 362/1-a maddesi gereğince, miktar veya değeri her paydaş için 72.070,00-TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamaz.
+Bu nedenle ... ve ... haricindeki davalılar yönünden temyiz dilekçesinin reddine karar verilmiştir.
+Davalılar ... ve ... yönünden yapılan incelemede;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... İlçesi, Anbar Mahallesi, ..., ... ve ... parsel sayılı taşınmazlara emsal karşılaştırması yapılarak değer biçilmesine ve alınan rapor uyarınca bedelinin tahsiline ilişkin ilk derece mahkemesince verilen kararın, davacılar vekilinin istinaf başvurusunun kabulü ile vekalet ücreti yönünden kaldırılarak HMK'nın 353/1-b-2 uyarınca düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı Kayseri ... vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davalı Kayseri ...'ndan aşağıda yazılı kalan harcın alınmasına ve temyize başvurma harcının Hazineye irad kaydedilmesine, 28/09/2021 gününde oybirliğiyle karar verildi.
