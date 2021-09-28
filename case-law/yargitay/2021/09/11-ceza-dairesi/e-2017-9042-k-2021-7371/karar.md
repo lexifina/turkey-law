@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2017/9042 E. , 2021/7371 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Sahte belge kullanma, defter, kayıt ve belgeleri gizleme
+
+A- Sanık hakkında ''2010 takvim yılında sahte belge kullanma'' suçundan kurulan mahkumiyet hükmüne yönelik temyiz incelemesinde;
+TCK’nin 53. maddesinin uygulanmasında Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+B- Sanık hakkında ''defter, kayıt ve belgeleri gizleme'' suçundan kurulan mahkumiyet hükmüne yönelik temyiz incelemesinde;
+1)Defter, kayıt ve belgeleri gizleme suçunun oluşabilmesi için, bunların vergi incelemesi amacıyla ibrazının istenmesi gerektiği nazara alındığında; dosyadan varlığı anlaşılan ve sanığa 23.11.2012 tarihinde tebliğ edildiği belirtilen 21.11.2012 tarih ve AGB-A-2227/202-85 sayılı defter ve belge isteme yazısının temin edilerek defter ve belgelerin hangi amaçla istendiği belirlendikten sonra sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik inceleme ile karar verilmesi,
+2)Kabule göre de;
+a)213 sayılı Vergi Usul Kanunu’nun 359/a-2. maddesi uyarınca cezalandırılması istemiyle kamu davası açılan sanık hakkında; düzenlenen vergi inceleme raporunda somut bir zarara yer verilmediği, vergi ve cezaların eylemden doğan zarar niteliğinde olmadığı; sanık hakkında "defter, kayıt ve belgeleri gizleme" eylemi nedeniyle CMK'nin 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesinin uygulanmasına engel oluşturabilecek somut bir zararın meydana geldiğinin kanıtlanamadığı gözetilmeden; engel sabıkası bulunmayan, hakkında takdiri indirim nedeni uygulanan ve hükmolunan hapis cezası “tekrar suç işlemeyeceği” kanaatiyle ertelenen sanık hakkında, CMK‘nin 231. maddesinin uygulanmasını kabul ettiği halde, zarar giderilmediğinden bahisle yasal olmayan gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi yasaya aykırı,
+b)5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 28/09/2021 tarihinde oy birliğiyle karar verildi.
