@@ -1,0 +1,31 @@
+9. Hukuk Dairesi 2021/6108 E. , 2021/13136 K.
+
+"İçtihat Metni"
+BÖLGE ADLİYE
+MAHKEMESİ : ... 27. Hukuk Dairesi
+DAVA TÜRÜ : ALACAK
+İLK DERECE
+MAHKEMESİ : ......3. İş Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen kararın, süresi içinde temyizen incelenmesi davalı vekilince istenilmesi, davacı vekilinin cevap dilekçesinde duruşma talep etmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 28/09/2021 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı adına vekili Avukat Orkun Tekin ile karşı taraf adına vekili Avukat ...geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+
+Davacı isteminin özeti:
+Davacı vekili, müvekkilinin 16.02.2016-24.12.2014 tarihleri arasında davalı şirketin Rusya’daki şantiyelerinde kaynak ustası olarak çalıştığını, aylık net 1.800,00-ABD Doları ücret aldığını 3 öğün yemek ve konaklamasının işveren tarafından karşılandığını, iş sözleşmesinin davalı işveren tarafından haksız ve bildirimsiz feshedildiğini belirterek kıdem ve ihbar tazminatı ile fazla mesai ücreti, ulusal bayram ve genel tatil ücreti, hafta tatili ücreti alacaklarının davalıdan tahsiline karar verilmesini istemiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, davacının taleplerinin zamanaşımına uğradığını, davacının hizmet süresi ve ücretine ilişkin iddialarının doğru olmadığını, davacının iş sözleşmesinin devamsızlık yaptığı için haklı nedenle feshedildiğini, davalı şirkette fazla mesai uygulaması bulunmadığını, işin niteliği gereği çalışma yapılması halinde ise karşılığının ödendiğini, davalı işyerinde pazar günleri çalışma yapılmadığı için hafta tatili ücreti alacağı talebinin reddine karar verilmesi gerektiğini, davacının ödenmemiş ulusal bayram ve genel tatil ücreti alacağının bulunmadığını belirterek davanın reddine karar verilmesini istemiştir.
+İlk Derece Mahkemesi Kararının Özeti:
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, yazılı gerekçe ile davanın kısmen kabulüne karar verilmiştir.
+İstinaf Başvurusu:
+İlk Derece Mahkemesi kararına karşı, davalı taraf istinaf kanun yoluna başvurmuştur.
+Bölge Adliye Mahkemesi Kararının Özeti :
+Bölge Adliye Mahkemesince, İlk Derece Mahkemesinin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı gerekçesi ile davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi gereğince esastan reddine karar verilmiştir.
+Temyiz:
+Bölge Adliye Mahkemesi kararına karşı, davalı taraf temyiz başvurusunda bulunmuştur.
+Gerekçe:
+1-Dosya kapsamının birlikte değerlendirilmesiyle yapılan inceleme sonucunda, uyuşmazlığa uygulanması gereken hukuk kurallarına göre, davalının aşağıdaki bentlerin kapsamı haricindeki sair temyiz itirazlarının reddi ile İlk Derece Mahkemesi kararının ve bu karara karşı istinaf başvurusunu esastan reddeden Bölge Adliye Mahkemesi kararının davalı temyizi yönünden aşağıdaki bendin kapsamı dışında kalan yönleri usul ve kanuna uygun görülmüştür.
+2-Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları, delil niteliğindedir. Ancak, fazla çalışmanın bu tür yazılı belgelerle kanıtlanamaması durumunda tarafların dinletmiş oldukları tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+Fazla çalışmanın yazılı delil ya da tanıkla ispatı imkan dahilindedir. İşyerinde çalışma düzenini bilmeyen ve bilmesi mümkün olmayan tanıkların anlatımlarına değer verilemez.
+Yukarıda fazla çalışmanın ispatı konusunda anlatılan ilkeler, hafta tatili ile ulusal bayram ve genel tatil günlerinde yapılan çalışmaların ispatı açısından da geçerlidir.
+Somut olayda, İlk Derece Mahkemesince, dava konusu hafta tatili, fazla mesai ve ulusal bayram ve genel tatil ücreti alacakları; 21.05.2010-24.12.2014 tarihleri arası dönem yönünden davacı tanık beyanlarına göre davacının haftanın 4 günü 08.00-20.00, haftanın 2 günü 08.00-16.00 saatleri arası ara dinlenme sonrası haftada 11 saat fazla mesai yaptığı, ayda 2 hafta tatili günü ile dini bayramların 1’inci günü ve yılbaşı günleri dışındaki resmi tatil günlerinde çalıştığı kabul edilerek hüküm altına alınmıştır. Bu karara karşı davalının yaptığı istinaf başvurusunun bölge adliye mahkemesince esastan reddine karar verilmiş olup anılan alacaklarının ispatı konusunda, dosya içerisinde, işyerindeki çalışma düzenini gösterir kayıt bulunmadığından davacının hafta tatili, fazla mesai ile ulusal bayram ve genel tatil çalışmalarının davacı tanık beyanlarına göre kabulünde isabetsizlik yok ise de dinlenen tanıklarının çalıştıklarını beyan ettikleri sürelere göre hafta tatili, fazla mesai ile ulusal bayram ve genel tatil çalışması hesaplanan dönemin tamamında çalışma koşullarını bilemeyecekleri anlaşılmış olup davacı tanıklarının davacıyla birlikte ortak çalışma dönemi ile sınırlı olarak belirlenen dönem yönünden anılan alacaklar hesaplanmalıdır. Eksik inceleme ile yazılı şekilde karar verilmesi isabetli olmamıştır.
+SONUÇ: Temyiz olunan İlk Derece Mahkemesi kararının ve bu karara karşı istinaf başvurusunu esastan reddeden Bölge Adliye Mahkemesi kararının, yukarıda yazılı sebeplerden dolayı BOZULARAK ORTADAN KALDIRILMASINA, dosyanın kararı veren İlk Derece Mahkemesine, bozma kararının bir örneğinin ise kararı veren Bölge Adliye Mahkemesine gönderilmesine, davalı yararına takdir edilen 3.050,00 TL duruşma vekalet ücretinin karşı tarafa yükletilmesine, peşin alınan temyiz karar harcının istek halinde ilgiliye iadesine, 28.09.2021 tarihinde oybirliğiyle karar verildi.
