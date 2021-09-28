@@ -1,0 +1,18 @@
+4. Hukuk Dairesi 2021/4481 E. , 2021/5643 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından başvurunun ksımen kabulü kararına davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetinin itirazın reddine dair verilen kararının süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+-K A R A R-
+
+Davacı vekili; 11/09/2018 tarihinde davalının sigortacısı olduğu aracın karıştığı çift taraflı kaza sonucu davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak üzere şimdilik toplam 100 TL tazminatın davalıdan tahsiline karar verilmesini talep etmiş, talep miktarını 56.381,59 TL olarak artırmıştır.
+Davalı vekili, talebinin reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, davacının talebinin kısmen kabulü ile 56.381,59 TL'nin 31/12/2018 tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmiş; Uyuşmazlık Hakem Heyeti kararına karşı davalı vekilince itiraz edilmesi üzerine itirazın reddine karar verilmiş; İtiraz Hakem Heyeti kararı, davalı vekili tarafından temyiz edilmiştir.
+1-Dava, trafik kazası nedeni ile cismani zarara dayalı maddi tazminat istemine ilişkindir.
+Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamının tespiti açısından maluliyetin varlığı ve oranının doğru bir şekilde belirlenmesi gerekmektedir. Söz konusu belirlemenin ise Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşlarının çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman doktor heyetinden kaza tarihi olan 11/09/2018 tarihinde yürürlükte olan yönetmelik hükümleri dikkate alınarak yapılması gerekmektedir.
+Somut olayda, uyuşmazlık hakem heyetince ... Eğitim ve Araştırma Hastanesi Engelli Sağlık Kurulu raporunda %10 olarak belirlenen maluliyet oranı hükme esas alınmıştır. Ancak raporda maluliyetin tespitinde dayanak yönetmelik belirtilmemiştir.
+Maluliyet oranının tespiti açısından kaza tarihi itibari ile yürürlükteki Özürlülük Ölçütü Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine uygun şekilde usulüne uygun, denetime ve hüküm kurmaya
+elverişli olacak şekilde davacının maluliyet derecesi ve oranının belirlenmesi amacıyla, önceki raporun da irdelendiği yeni bir rapor alınıp maluliyet oranının değişimi halinde aktüerya raporu alınmak suretiyle kazanılmış hallerde gözetilerek sonucuna göre hüküm kurulması gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiştir.
+2-Kabule göre de; sigortacılık yasası 30/17 maddesi ile 19.01.2016 tarihli ve 29598 Resmi Gazetede yayımlanarak Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16 ncı maddesinin 13 üncü fıkrasına "(13) (Ek:RG-19/1/2016-29598)tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir." hükmü eklenmiştir. Heyetçe verilen kararda davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16.13 maddesinin uygulanması gerektiği gözönüne alınarak AAÜT'nin 13. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmemesi doğru görülmemiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile kararın BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine, 28/09/2021 gününde oybirliğiyle karar verildi.
