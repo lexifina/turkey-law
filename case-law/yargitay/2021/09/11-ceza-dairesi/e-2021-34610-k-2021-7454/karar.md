@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/34610 E. , 2021/7454 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+7201 sayılı Tebligat Kanunu'nun 10. maddesine göre muhatabın bilinen en son adresine tebligat çıkartılması ile tebliğ edilememesi durumunda, aynı maddenin 2. fıkrasında “muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi bilinen en son adresi kabul edilir ve tebligat buraya yapılır” hükmü karşısında mahkumiyet hükümlerinin sanıklar ... ve ...’nin yokluğunda verildiği, sanık ...’e yapılan tebligatın sorgusunda bildirdiği yurt içi adresine usulünce tebligat yapılmaksızın ve herhangi bir adres araştırmasına gidilmeksizin doğrudan MERNİS adresine Tebligat Kanunu'nun 21. maddesine göre yapıldığı bu nedenle tebliğ isteminin usulsüz olduğu sanık ...'ye yapılan tebligatın ise Kanun'un 21/1. maddesine aykırı olarak tebliğ evrakına haber verilen komşunun isminin yazılmaması nedeniyle geçersiz olduğu anlaşılmakla; gerekçeli kararın usulüne uygun biçimde sanıklar ... ve ...'ye tebliği ile buna dair belgeler ve verilmesi halinde temyiz dilekçeleri eklenip, ek tebliğname düzenlendikten sonra iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.09.2021 tarihinde oybirliğiyle karar verildi.
