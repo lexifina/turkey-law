@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2017/9197 E. , 2021/7393 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+
+Sanık hakkında verilen mahkumiyet hükümlerine yönelik sanık ve müdafiSinin, vekalet ücreti ile sınırlı olarak katılan vekilinin temyizlerinin incelenmesinde;
+Sanık hakkında “2009 ve 2010 takvim yıllarında sahte fatura düzenleme” suçlarından açılan kamu davalarında; sanığın savunmasında, şirkette işlerinin kötüye gitmesi nedeniyle İzmir’e gittiğini, burada muhasebecisine de sorarak şirketinin faaliyet alanında olmamasına rağmen temin ettiği çeşitli malları şirketinin faturalarını kullanarak sattığını ve bedelini de aldığını, faturanın üstüne de muhasebecisinin yardımıyla sattığı malları yazdığını suça konu faturaların gerçek bir ticari ilişkiye dayandığını beyan etmesi nedeniyle, maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+1) Sanığın savunmasında adı geçen muhasebecisinin kimlik ve adres bilgilerinin sanıktan sorularak tespit edilmesi ile tanık sıfatıyla duruşmaya çağrılarak CMK’nin 47. maddesindeki çekinme hakkı hatırlatıldıktan sonra beyanının alınması,
+2- Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairelerinden sorulması, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+a) Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması, dava açılmış ise dosyalarının getirtilip incelenerek ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+b) Faturaları kullanan şirket yetkilileri veya kişilerin tanık sıfatıyla duruşmaya çağrılarak CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatıldıktan sonra sözü edilen faturaları hangi hukuki ilişkiye dayanarak aldıklarının sorulması,
+c) Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için; faturaları düzenleyen mükellefe ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgeler ile faturaları düzenleyen mükellefin yeterli mal girişi veya üretimi olup olmadığına ilişkin belgelerin getirtilmesi, faturaları düzenleyen mükellef ile kullanan mükelleflerin ticari defter ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükümleri kurulması,
+3) Sanığın mahkumiyetine karar verildiği halde kendisini vekil ile temsil ettiren katılan lehine hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca maktu vekalet ücretine hükmolunmaması,
+4) Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafisi ile katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 28.09.2021 tarihinde oy birliğiyle karar verildi.
