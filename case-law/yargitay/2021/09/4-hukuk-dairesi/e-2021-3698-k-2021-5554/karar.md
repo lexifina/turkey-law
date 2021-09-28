@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/3698 E. , 2021/5554 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen karara karşı davacı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetince verilen 27/01/2019 tarih ve 2019/İHK-975 sayılı itirazın kısmen kabulüne dair karara karşı süresi içinde davacı vekili tarafından temyiz yoluna başvurulmakla, dosya incelendi, gereği düşünüldü;
+- K A R A R -
+Davacı vekili; 18/01/2014 tarihinde, müvekkilinin sevk ve idaresindeki motorsiklet ile davalı ... nezdinde ZMMS poliçesi ile sigortalı aracın karıştığı çift taraflı trafik kazasında davacının yaralandığını ve cismani zarara uğradığını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 5.000,00TL maddi tazminat ve 100.000,00TL manevi tazminatın temerrüd tarihinden itibaren işleyecek avans faizi ile davalıdan tahsiline karar verilmesini talep etmiştir. Bilirkişi raporu doğrultusunda dava değerini 57.347,13TL'ye yükseltmiştir.
+Davalı vekili; davanın reddini savunmuştur.
+Sigorta Tahkim Komiyonu Uyuşmazlık Hakem Heyetince başvurunun usulden reddine karar verilmiş ,davacı vekili itiraz yoluna başvurmuştur.İtiraz Hakem Heyetince itirazın kısmen kabulü ile UHH kararının kaldırılması ile yeniden hüküm tesisine buna göre,başvuranın talebinin kısmen kabulü ile 49.781,89TL sürekli İş göremezlik, 4.239,25TL geçici iş göremezlik,3.325,99TL bakıcı gideri toplamı olmak üzere 57.347,13TL maddi tazminat ile 10.000,00TL manevi tazminatın 08/11/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda dökümü yazılı 14,90 TL kalan onama harcının temyiz eden davacıdan alınmasına, 28/09/2021 tarihinde oybirliğiyle karar verildi.
