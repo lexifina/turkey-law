@@ -1,0 +1,16 @@
+1. Hukuk Dairesi 2020/1138 E. , 2021/4787 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacılar, mirasbırakanları ...’in maliki olduğu ... sayılı parseldeki ¼ payını davalı torunu ...’e satış göstermek suretiyle temlik ettiğini, yapılan temlikin mirastan mal kaçırma amaçlı, bedelsiz ve muvazaalı olduğunu ileri sürerek, tapu kaydının iptali ile miras payları oranında adlarına tescilini istemişlerdir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, iddiaların kanıtlanamadığı gerekçesiyle davanın reddine karar verilmiş, davacılar vekilinin istinaf başvurusu ... Bölge Adliye Mahkemesi 1. Hukuk Dairesince 6100 sayılı HMK’nın 353/1.b.1 maddesi gereğince esastan reddedilmiş ve aynı Kanunun 362/1.a maddesi gereğince kesin olarak karar verilmiş, davacılar vekilinin temyiz başvurusu da 30/01/2020 tarihli ek karar ile HMK’nin 366/1. maddesi yollamasıyla 346/1. maddesi uyarınca reddedilmiştir.
+Ek karar, davacılar vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 28/09/2021 Salı günü için yapılan tebligat üzerine temyiz eden davacılar vekili Avukat ... geldi. Davetiye tebliğine rağmen temyiz edilen davalılar ... v.d. vekili avukat gelmedi. Yokluğunda duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekilin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+-KARAR-
+Dava muris muvazaası hukuksal nedenine dayalı pay oranında tapu iptali ve tescil istemine ilişkindir.
+Bilindiği üzere; 6100 sayılı HMK.'nın 362. maddesinde bölge adliye mahkemelerinin temyiz olunamayan kararları düzenlenmiş, 1/a bendinde de miktar veya değeri kırkbin Türk lirasını (bu tutar dahil) geçmeyen davalara ilişkin kararlar" hükmüne yer verilmiş, 2019 yılı itibarıyla HMK.'nın 362/1-a bendinde belirtilen 40.000.00 TL’lik kesinlik sınırı 58.800,00 TL olarak uygulanmaya başlamıştır.
+Hemen belirtilmelidir ki, pay oranında açılan muris muvazaası hukuksal nedenine dayalı davalarda davacılar arasında zorunlu dava arkadaşlığı bulunmadığından, dava değeri davayı açan mirasçı veya mirasçıların her birinin payına isabet eden değerdir.
+Somut olayda, mirasbırakanın dava konusu ... sayılı parseldeki ¼ payını 06/08/2013 tarihinde davalıya satış yoluyla temlik ettiği, yenileme işlemiyle ... sayılı parselin 120 ada 1 sayılı parsele gittiği, çekişmeli payın dava tarihi itibariyle keşfen saptanan değeri 183.213,00 TL olup, her bir davacının 1/8 miras payı karşılığına isabet eden 22.901,62 TL’nin (muhtesatlar gözetildiğinde hesaplanan 38.138,25 TL’nin de), 2019 yılı itibarıyla temyiz kesinlik sınırı olan 58.800,00 TL’nin altında kaldığı anlaşılmaktadır.
+Hal böyle olunca, açıklanan nedenlerle temyiz kesinlik sınırı içinde kaldığı anlaşılan eldeki dava yönünden temyiz isteğinin reddine karar verilmesinde bir isabetsizlik bulunmadığından, davacılar vekilinin temyiz dilekçesinin reddiyle, usul ve yasaya uygun olan 30/01/2020 tarihli ek kararın ONANMASINA, harç peşin alındığından başkaca harç alınmasına yer olmadığına, 28/09/2021 tarihinde kesin olmak üzere oybirliğiyle karar verildi.
