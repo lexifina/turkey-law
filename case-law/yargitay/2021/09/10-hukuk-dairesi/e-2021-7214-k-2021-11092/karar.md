@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2021/7214 E. , 2021/11092 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No : 2017/420-2021/54
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilâmında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalı ... Marmara Nak. San. ve Tic. A.Ş. vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Eldeki dosyada, hükmü temyiz eden davalı vekilince, nispi temyiz karar harcı ve temyiz başvuru harcını ödemesi gerekirken bu hususa uyulmadığı ve eksik harç yatırıldığı anlaşılmaktadır. 6100 Sayılı Hukuk Muhakemesi Kanunu'nun geçici 3. maddesi gereğince halen uygulanmakta olan, 1086 Sayılı Hukuk Usûlü Muhakemeleri Kanunu'nun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.”
+Davada ise yukarıda sözü edilen yasa ve İçtihadı Birleştirme Kararı hükmüne aykırı olarak hükmü temyiz eden davalı vekili tarafından, yasal temyiz süresi içerisinde gerekli harç ve giderlerin tamamının ödenmediği anlaşılmaktadır. Böyle olunca da, Hukuk Usûlü Muhakemeleri Kanunu'nun anılan maddesinde öngörülen prosedür işletildikten, şayet temyiz dilekçesinin reddi yönüne gidilirse ilgili davalı vekiline tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan iade edilmek üzere ve bir daha geri çevirmeye mahal vermemek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 28/09/2021 gününde oybirliğiyle karar verildi.
