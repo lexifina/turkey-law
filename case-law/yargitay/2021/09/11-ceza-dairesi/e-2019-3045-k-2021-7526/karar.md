@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2019/3045 E. , 2021/7526 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Dairemizin 07.06.2018 tarih 2016/1764 Esas, 2018/5447 Karar sayılı kararında Katılan ...'in hükümden önce 11.12.2011 tarihinde ölmesi nedeniyle aralarındaki vekalet ilişkisi sona eren Av. ...'ün, adı geçen katılan adına hükmü temyiz etme hak ve yetkisine sahip bulunmadığı belirtilmek suretiyle katılan mirasçılarına gerekçeli kararın usulüne uygun tebliği için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na tevdi edilmiş olduğu ancak Mahkemesince, gerekçeli karar katılan ...'in kendisinden önce 03.12.2007 tarihinde vefat eden kızı ...'na Tebligat Kanunu'nun 35. maddesine göre usulsüz olarak tebliğ edilmek suretiyle belirtilen eksiklik giderildiğinden bahisle dosyanın Dairemize gönderilmiş olduğu anlaşılmakla, yargılamadan ve verilen hükümlerden haberdar olmayan katılan ... mirasçılarına gerekçeli kararın usulüne uygun olarak tebliği ile buna dair belge verilmesi halinde temyiz dilekçesi eklenip, ek tebliğname düzenlenmesinden sonra iadesinin temini için, dava dosyasının Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.09.2021 tarihinde oy birliğiyle karar verildi.
