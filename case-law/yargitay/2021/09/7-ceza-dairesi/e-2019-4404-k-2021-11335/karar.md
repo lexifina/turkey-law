@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2019/4404 E. , 2021/11335 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, aracın müsaderesine yer olmadığına
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I)Katılan Gümrük İdaresi vekilinin suçta kullanılan nakil aracının iadesine yönelik temyiz talebinin incelemesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre, katılan Gümrük İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II) Sanığın ve katılan kurum vekilinin mahkumiyet hükmünü temyizleri üzerine yapılan incelemede ise;
+1-Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2-6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18-son maddesi delaletiyle aynı yasanın 3/5, 3/10 maddeleri gereğince hüküm kurulması gerekirken delalet maddesinin gösterilmemesi,
+3-TCK'nun 53. maddesinin uygulanması açısından 24.11.2015 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı gözönünde bulundurularak hüküm oluşturulmasının gerektiğinin gözetilmemesi,
+4-Dava konusu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi delaletiyle TCK’nun 54/4. maddesi gereğince müsaderesine karar verilmesi gerekirken doğrudan TCK’nun 54. maddesi gereğince müsaderelerine karar verilmesi,
+5-Suç tarihine göre sanığa atılı suçtan doğrudan zarar görmeyen Tütün ve Alkol Piyasası Düzenleme Kurumu'nun yargılamaya katılmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık ... katılan Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 29.09.2021 tarihinde oy birliğiyle karar verildi.
