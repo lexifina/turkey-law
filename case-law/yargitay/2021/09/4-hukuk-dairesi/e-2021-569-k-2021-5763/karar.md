@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/569 E. , 2021/5763 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+-K A R A R-
+
+1) Hukuk Usulü Muhakemeleri Kanunu’nun değişik 434. maddesinin üçüncü fıkrası hükmüne göre temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması aksi halde temyizden vazgeçilmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde mahkeme kararının temyiz edilmemiş sayılmasına karar verilir. 25/01/1985 günlü, Esas: 1984/5 ve Karar: 1985/1 sayılı Yargıtay İçtihadı Birleştirme Kararına göre, harca tabi olmasına rağmen mahkeme kalemince harç hesap edilip ilgilisinden istenilmeden ve dolayısıyla harç alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da sözü edilen fıkrada öngörülen eksik harç ödenmesi halinde yapılacak işlemle ilgili kuralın kıyasen uygulanması ve bu durumda dilekçenin temyiz defterine kaydedildiği tarihte temyizin yapılmış sayılması gerekir.
+Dosya kapsamından; kararı temyiz eden davacı İSU Genel Müdürlüğü tarafından temyiz harç ve giderlerinin yatırılmadığı anlaşılmakla, yukarıda açıklanan şekilde eksikliğin tamamlanarak dosyanın gönderilmesi için mahalline geri çevrilmesine karar vermek gerekmiştir.
+2) Davalılardan ...’un karar tarihinden sonra vefat ettiği ve vekili ile vekalet ilişkisi sona ermesine rağmen gerekçeli karar ve temyiz başvuru dilekçesinin vefat eden adına Av. ...’a yapıldığı tebligatın usul ve yasaya aykırı olduğu anlaşılmıştır. Şu durumda anılan davalının mirasçıları tarafından Av. ...’a verilmiş bir vekaletname varsa dosyaya eklenmesi aksi halde gerekçeli karar ve temyiz başvuru dilekçesinin mirasçı asillere tebliği ile temyiz süresi beklendikten sonra dosyanın gönderilmesi için de dosyanın mahalline çevrilmesi gerekmiştir.
+SONUÇ: Dosyanın 1 ve 2 nolu bentlerde gösterilen nedenlerle ve yukarıda bildirilen şekilde işlem yapılmak üzere GERİ ÇEVRİLMESİNE, 29/09/2021 gününde oybirliğiyle karar verildi.
