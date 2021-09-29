@@ -1,0 +1,16 @@
+5. Ceza Dairesi 2021/8373 E. , 2021/4095 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+...
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 25 ve geçici 2. maddeleri uyarınca kurulan Bölge Adliye Mahkemelerinin 07/11/2015 tarihli ve 29525 sayılı Resmi Gazete'de yayımlanan karar uyarınca tüm yurtta 20/07/2016 tarihinde göreve başladığı, sanıklar hakkında görevi kötüye kullanma suçundan 16/07/2018 tarihinde verilen mahkumiyet hükümlerinin CMK'nin 272. maddesi uyarınca istinaf kanun yoluna tabi olduğu anlaşıldığından, mercide yanılma nedeniyle CMK'nin 264. maddesi de gözetilerek sanıklar ..., ... ve ... müdafileri ile sanıklar ... ve ...'un istemlerinin istinaf olarak kabulü ile Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın yetkili ve görevli Gaziantep Bölge Adliye Mahkemesi 10. Ceza Dairesine gönderilmek üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/09/2021 tarihinde oy birliğiyle karar verildi.
+
+...
+
+...
+
+...
+
+...
