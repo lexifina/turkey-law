@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2021/5407 E. , 2021/18380 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+
+Gereği görüşülüp düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi uyarınca açıklanması geri bırakılan hükmün, sanığın denetim süresinde yeni bir suç işlemesi sebebiyle yeniden ele alınıp açıklanmasına karar verildiğinde, aynı Kanunun 231/11. maddesi uyarınca hükümde değişiklik yapılmadan aynen açıklanması ile yetinilmesi gerekirken, 10 ay hapis cezasının, TCK.nın 50. maddesi gereği paraya çevrilmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair itirazlarının reddine, ancak;
+10.09.2008 tarihli hükmün açıklanmasının geri bırakılması kararında suç eşyası olan tabanca ve eklerinin müsaderesine karar verilmiş ise de; müsadere kararı güvenlik tedbiri olmakla birlikte hükmün bir parçası niteliğinde olup, hükmün açıklanmasının geri bırakılması kararı ile birlikte verilen müsadere kararı da bu hükme bağlı olduğundan askıda bir karardır ve hüküm açıklanıncaya kadar hukuki sonuç doğurma yeteneği bulunmamaktadır. Açıklanan nedenle bilirkişi raporuna göre 6136 sayılı Yasa kapsamında kalan tabanca ve eklerinin TCK.nın 54/4. maddesi uyarınca müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı olup, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükme " Adli emanetin 2007/621 sırasında kayıtlı, mühürlü şekilde üzerinde seri no su bulunmayan ... marka 1 adet tabanca ve 1 adet boş şarjör. 7 adet MKE yapımı 7,65 mm çapında dolu fişek, 9 adet MKE yapımı 7,65 mm çapında dolu fişeğin TCK'nın 54/4. maddesi uyarınca müsaderesine'' fıkrasının eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 29.09.2021 gününde oybirliğiyle karar verildi.
