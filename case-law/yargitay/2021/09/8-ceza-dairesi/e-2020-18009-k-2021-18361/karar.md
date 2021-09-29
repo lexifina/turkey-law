@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2020/18009 E. , 2021/18361 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerini kullanmak
+
+Gereği görüşülüp düşünüldü:
+1- 5237 sayılı TCK.nın 268/1. maddesinde düzenlenen başkalarına ait kimlik veya kimlik bilgilerini kullanma suçunun oluşabilmesi için işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimlik veya kimlik bilgilerinin kullanılarak soruşturma ve kovuşturma işlemlerinin kimlik bilgileri verilen mağdur hakkında yapılmasına neden olunması gerekir. Bir adli soruşturma ya da kovuşturma işlemi olmaksızın kimlik bilgilerinin gizlenmesi amacıyla başkalarına ait kimlik bilgilerinin kullanılması ve verilen kimlik bilgilerine göre resmi belge düzenlenmesi halinde TCK.nın 206. maddesinde düzenlenen resmi belgenin düzenlenmesinde yalan beyanda bulunma suçu oluşur. Bu kapsamda somut olay incelendiğinde; olay günü şüphe üzerine durdurulmak istenilen sanığın üzerinden kolluk tutanağında içerisinde uyuşturucu madde olduğu belirtilen şeffaf bir poşeti attığı, kimlik bilgileri sorulduğunda kolluk görevlilerine kendisini ... olarak tanıttığı anlaşılmakla; sanıkla ilgili uyuşturucu veya uyarıcı madde satın almak, kabul etmek veya bulundurmak suçundan yürütülen soruşturma dosyasının akıbetinin araştırılıp, dosya getirtilerek tüm deliller birlikte değerlendirildikten sonra sanığın hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+2- Kabule göre de;
+Şüphe üzerine durdurulup kimlik bilgileri sorulan sanığın kendisini mağdurun kimlik bilgileriyle tanıtmasından sonra uyuşturucu veya uyarıcı madde satın almak, kabul etmek veya bulundurmak suçundan soruşturmaya başlandığı, mağdurun kimlik bilgileriyle tutanak tutulduğu, karakola götürülen sanığın yaklaşık 15 dakika sonra gerçeğe döndüğü anlaşılmakla; hakkında 5237 sayılı TCK.nın 269/2. maddesi yerine aynı Kanunun 269/1. maddesi uygulanmak suretiyle eksik ceza tayini,
+
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. ve 326/son maddeleri uyarınca BOZULMASINA, 29.09.2021 gününde oy birliğiyle karar verildi.
