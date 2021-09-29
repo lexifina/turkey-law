@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/4363 E. , 2021/5800 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti'nce başvurunun kabulüne dair verilen karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 17/04/2020 tarih 2020/İHK-8578 sayılı itirazın kısmen kabulü ile başvurunun kısmen kabulüne dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+6100 sayılı HMK'nun 314. maddesi "Sulh, hüküm kesinleşinceye kadar her zaman yapılabilir. (2)(Ek:22/7/2020-7251/30 md.) Sulh, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesi veya bölge adliye mahkemesince sulh doğrultusunda ek karar verilir. (3)(Ek:22/7/2020-7251/30 md.) Sulh, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı sulh hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir" düzenlemesini içermektedir.
+Davalı vekili Avukat ..., 30.07.2021 tarihli dilekçesi ile tarafların sulh olduğunu, feragat nedeniyle davanın reddine karar verilmesi gerektiğini bildirdiğinden, sulh ve ibra belgeleri de getirtilerek ek karar verilmesi için dosyanın mahkemesine (İtiraz Hakem Heyeti'ne iletilmek üzere, İtiraz Hakem Heyeti kararının saklanması kararını veren ... 7. Asliye Ticaret Mahkemesi'ne) İŞLEMSİZ İADESİNE, 29/09/2021 gününde oybirliğiyle karar verildi.
