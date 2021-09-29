@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2020/1132 E. , 2021/6384 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Sanıklar hakkında; TCK'nın 85/1, 62/1, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde, ... İnşaat San. Tic. Ltd. Şti'nin yüklenici firma olarak üstlendiği "... Ana İsale Hattı" projesi kapsamında, meskun mahal içinde ilköğretim okulunun yanında yer alan dere içerisine boru döşemek için 19 metre uzunluğunda, 6 metre genişliğinde kepçe ile yapılan kazı sonrası oluşan çukura, 5 yaşındaki ...’in kayıp düşmesi ve suda boğulmaya bağlı mekanik asfiksi ve sonrasında gelişen komplikasyonlar sonucu ölmesi şeklinde gelişen olayda, 03.11.2013 tarihli "Olay Yeri İnceleme ve Tespit" tutanağında, kazı yapılan ve pis su birikintisinin oluştuğu alanda uyarıcı levha, şerit ve güvenlik önlemlerinin bulunmadığının tespit edildiği anlaşılmakla, anılan şirketin sahibi olup yetkili kişi konumunda bulunan sanık ...’ın olayın meydana geldiği inşaat alanında iş sağlığı ve güvenliği ile ilgili denetim ve tedbirlerin alınmasının sağlanması için alanında uzman iş sağlığı ve güvenliği uzmanı atamayarak, yine anılan şirkette şantiye şefi olan ve fiilen şantiyede görev yapan inşaat mühendisi sanık ...’in, inşaat alanında alması gerekli tedbir ve önlemleri almayarak bir kişinin ölümüne asli kusurlu hareketleri ile neden oldukları olayda,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafinin, kusura, cezanın üst hadden tayin edildiğine ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 29.09.2021 tarihinde oybirliğiyle karar verildi.
