@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/17533 E. , 2021/5783 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki haksız fiil nedeniyle maddi tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı asıl ve birleşen davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+
+Hükmüne uyulan Dairemizin 13/10/2020 tarih 2020/2115 Esas 2020/3362 Karar sayılı ilamında; dava dilekçesinde fazlaya ilişkin haklar saklı tutularak talebe konu tazminatın tahsili talep edildiği, dava değeri bilirkişi raporunda belirtilen miktarla ıslah edilmek suretiyle arttırıldığı, davalı vekilinin temyiz dilekçesindeki talebi de dikkate alınarak ıslah edilen miktara ıslah tarihinden itibaren faize hükmedilmesi gerekirken dava tarihinden itibaren hükmedilmesi doğru olmadığı, yine davanın reddedilen kısmı üzerinden kendisini vekil ile temsil ettiren davalı yararına avukatlık ücretine hükmedilmediği, davanın kısmen kabulüne karar verildiği gözetilerek karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13/1 maddesi gereğince hakkaniyet indirimi dışında kalan reddedilen miktarlar üzerinden davalı lehine vekalet ücreti verilmesi gerektiği gerekçeleri ile karar bozulmuş, davalı vekilinin diğer temyiz itirazlarının ise reddine karar verilmiştir. Bozmaya uygun yapılan yargılama neticesinde, mahkemece davanın kısmen kabulüne karar verilmiş, söz konusu karar davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, bozmaya uygun karar verilmiş olmasına, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 3.235,00 TL kalan onama harcının temyiz eden davalıdan alınmasına, 29/09/2021 gününde oybirliğiyle karar verildi.
