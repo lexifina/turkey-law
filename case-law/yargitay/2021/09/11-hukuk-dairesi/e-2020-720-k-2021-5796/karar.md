@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/720 E. , 2021/5796 K.
+
+"İçtihat Metni"MAHKEMESİ : ANTALYA BÖLGE ADLİYE MAHKEMESİ
+
+Taraflar arasında görülen davada Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesi'nce verilen 10.07.2018 gün ve 2017/2144 - 2018/1193 sayılı kararı bozan Daire'nin 23.10.2019 gün ve 2018/4881 - 2019/6631 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Dairemiz 2018/4881 Esas ve 2019/6631 Karar sayılı ve 23.10.2019 tarihli ilamı aleyhine davacı vekili tarafından maddi hata iddiasıyla birlikte karar düzeltme isteminde bulunulmuş ise de, 6100 sayılı Hukuk Muhakemeleri Kanunu'nda, 1086 sayılı HUMK'dan farklı olarak kanun yolları arasında karar düzeltme müessesesine yer verilmemiş olup, somut dava bakımından 6100 sayılı HMK'nın Geçici 3/2. maddesi uyarınca 1086 sayılı Kanun'un 5236 sayılı Kanun ile değiştirilen 440. maddesinin değişiklikten önceki hükmünün uygulanmasını gerektirir bir hal de söz konusu olmadığı gibi bozma ilamında maddi hata da bulunmamaktadır. Bu itibarla, davacı vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme dilekçesinin REDDİNE; işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, karardan bir örneğin Bölge Adliye Mahkemesi'ne gönderilmesine, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davacıya iadesine, 29.09.2021 tarihinde oybirliğiyle karar verildi.
