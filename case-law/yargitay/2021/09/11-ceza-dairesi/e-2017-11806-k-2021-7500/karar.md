@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/11806 E. , 2021/7500 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel Belgede Sahtecilik
+
+Özel belgede sahtecilik suçlarında suç tarihinin, suç konu belgelerin kullanma tarihi olacağı gözetildiğinde; somut olayda, suça konu belgelerin ... Tarım İl Müdürlüğüne hangi tarihte teslim edilerek kullanıldığı dosya kapsamından net olarak anlaşılmamakta ise de; sahte isimle yapılan ihbar üzerine Tarım ve Köyişleri Bakanlığı Teftiş Kurulu Başkanlığı tarafından 10.09.2009 tarihinde soruşturmaya başlanması karşısında, en aleyhe kabulle suç tarihinin 10.09.2009 olduğu belirlenerek yapılan incelemede;
+Sanığa yüklenen “Özel Belgede Sahtecilik” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık müdafisinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 22.09.2021 tarihinde oy birliğiyle karar verildi.
