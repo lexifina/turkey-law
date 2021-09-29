@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2021/33550 E. , 2021/7523 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Sanığın, ...'ın kasa görevlisi olarak çalıştığı ... Mahallesi ... Sokak no:170 sayılı adreste bulunan "..." isimli markete gelerek, şilayetçi İlkan'ı, mağaza müdürünün bilgisi ve rızası olmamasına rağmen, mağaza müdürünün haberi olduğundan bahisle kandırarak kartuş satıp 480 TL aldığı olayda; sanığa isnat edilen dolandırıcılık suçundan katılan sıfatını alabilecek surette doğrudan doğruya zarar gören ve 5271 sayılı CMK’nin 237. maddesi gereğince davaya katılma ve 260/1. maddesi uyarınca da yasa yollarına başvurma hakkı bulunan "..." isimli marketin sahip ya da yetkilisinin duruşmadan haberdar edilmediği gibi gerekçeli kararın da tebliğ edilmediği anlaşılmakla, gerekçeli kararın anılan marketin sahip ya da yetkilisine usulüne uygun tebliği ile buna dair belge ve kararı temyiz ettiği takdirde ek tebliğname düzenlendikten sonra iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.09.2021 tarihinde oybirliğiyle karar verildi.
