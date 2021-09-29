@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2021/1818 E. , 2021/10633 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın tapudan yol olarak terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, davacı idare vekilinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin istinaf isteminin esastan reddi ile HMK'nın 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın tapudan yol olarak terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı davacı idare vekilince yapılan istinaf başvurusunun esastan reddi ile üçer aylık vadeli hesapta nemalandırılan kısmın derhal ödenmesi yönünden hükmün HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesine ilişkin İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince verilen karar, davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki İstanbul İli, Çatalca İlçesi, Kaleiçi Mahallesi 5 ada 71 parsel sayılı taşınmazın zeminine 2942 sayılı Kamulaştırma Kanunu'nun 11/1-g maddesi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak değer biçilmesine ve tespit edilen bedelin davalı tarafa ödenmesine ilişkin ilk derece mahkemesinden verilen karara karşı davacı idare vekilince yapılan istinaf başvurusunun esastan reddi ile üçer aylık vadeli hesapta nemalandırılan kısmın derhal ödenmesi yönünden hükmün HMK'nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+İlk derece mahkemesince verilen karar aleyhine davalı tarafça istinaf kanun yoluna başvurulmadığı gözetilmeksizin, üçer aylık vadeli hesapta nemalandırılan ve derhal ödenmesine hükmedilen kısım için belirlenen faiz bitiş tarihinin istinaf karar tarihi olarak gösterilmesi,
+Doğru değilse de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin 2020/889 Esas ve 2020/1734 Karar sayılı ilamının; hüküm fıkrasının (B) harfi ile gösterilen bendinin (3) numaralı maddesinde yer alan (istinaf karar tarihi olan 09/12/2020) ibaresinin hükümden çıkartılmasına, yerine (16/07/2020) tarihinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi'ne GÖNDERİLMESİNE, 29/09/2021 gününde oybirliğiyle karar verildi.
