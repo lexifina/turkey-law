@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2018/6723 E. , 2021/7530 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilmek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafisinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Suçun konusunu oluşturan kira sözleşmesinin Vergi Dairesi Müdürlüğüne ibraz edilmesi, katılan mülk sahibine karşı kullanılmaması nedeniyle, yüklenen özel belgede sahtecilik suçundan doğrudan zarar görmeyen şikayetçinin kamu davasına katılma hakkı bulunmadığı gözetilmeden, vekilinin 01/07/2014 tarihli duruşmada beyan ettiği katılma talebi hakkında mahkemece kararda verilmeden duruşma tutanakları ile gerekçeli kararda katılan olarak gösterilip, buna bağlı olarak hazine lehine vekalet ücretine hükmedilmesi,
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından hazine lehine vekalet ücretine hükmedilmesine ilişikin bölümün çıkarılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 29.09.2021 tarihinde oy birliğiyle karar verildi.
