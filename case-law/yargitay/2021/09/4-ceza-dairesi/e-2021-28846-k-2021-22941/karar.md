@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2021/28846 E. , 2021/22941 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜMLER : Temyiz isteğinin reddi, istinaf başvurusunun düzeltilerek esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle; temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya görüşüldü:
+1-Sanık hakkında tehdit suçundan hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-b maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını arttırmayan Bölge Adliye Mahkemesi kararılarının temyizleri mümkün olmadığından, Adana Bölge Adliye Mahkemesi 1. Ceza Dairesi'nce verilen temyiz isteminin reddine ilişkin 07/07/2020 tarihli, 2019/1704 esas ve 2020/475 sayılı ek kararda bir isabetsizlik görülmediğinden, tebliğnameye uygun olarak bu karara yönelik sanık ...'in temyiz isteminin REDDİNE,
+2-Sanık hakkında hakaret suçundan kurulan hükmün incelenmesinde;
+24/10/2019 tarihinde yürürlüğe giren 7188 sayılı Kanun'un 29. maddesi ile değişik CMK'nın 286. maddesi gereğince, kamu görevlisine karşı görevinden dolayı hakaret suçundan kurulan hükmün temyiz edilebilir hale geldiği anlaşıldığından, 5271 sayılı CMK'nın geçici 5. maddesinin (f) bendi uyarınca sanığın bu suç yönünden temyiz isteminin kabulüne karar verilerek yapılan incelemede;
+Temyiz isteminin reddi nedenleri bulunmadığından CMK'nın 288 ve 294. maddeleri kapsamında sanığın belirttiği hukuka aykırılık nedenleri ile CMK’nın 289. maddesinde sayılan kesin hukuka aykırılık halleri de gözetilerek yapılan değerlendirmede:
+Sanık temyiz isteminin; suçu işlemediği ve beraat kararı verilmesine yönelik olduğu, vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+17/10/2019 gün ve 7188 sayılı Kanunun 24. maddesiyle değişik CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK'ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14/01/2021 tarihli ve 2020/81 Esas, 2021/4 Karar sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK'nın 251/1. maddesi kapsamına giren suçlar yönünden; Anayasa'nın 38. maddesi ile 5237 sayılı TCK'nın 7 ve CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirdiğinden, sanık ...'in temyiz nedenleri yerinde görülmekle, tebliğnameye aykırı olarak HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayıp sürdürülüp sonuçlandırılmak üzere dosyanın 28/02/2019 tarihinde yürürlüğe giren 7165 Sayılı Kanun’un 8. maddesi ile değişik 5271 sayılı CMK’nın 304/2. maddesi gereğince Adana Bölge Adliye Mahkemesi 1. Ceza Dairesi'ne gönderilmesine, 29/09/2021 tarihinde oy birliğiyle karar verildi.
