@@ -1,0 +1,18 @@
+6. Ceza Dairesi 2021/92 E. , 2021/14540 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık ... hakkında mala zarar verme suçundan kurulan hükmün incelenmesinde;
+14/04/2011 tarihinde yayınlanarak yürürlüğe giren 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Kanuna eklenen 2. madde uyarınca doğrudan verilen 3.000. TL'ye kadar olan adli para cezalarından ibaret mahkumiyet hükümleri kesin olup, sanık hakkında mala zarar verme suçundan dolayı tayin edilen 2.000 TL olan adli para cezasına ilişkin hükmün cezanın türü ve miktarı itibariyle temyizi mümkün bulunmadığından, sanık müdafiinin temyiz itirazının CMUK'un 317. maddesi uyarınca REDDİ,
+II-Sanık ... hakkında konut dokunulmazlığını ihlal suçundan kurulan hükmün incelenmesinde;
+5271 sayılı Yasanın 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına ilişkin kararın temyizi olanaklı bulunmayıp aynı maddenin 12. fıkrası uyarınca itirazı olanaklı kararlardan olduğu ve 5271 sayılı CMK'nun 264/1. maddesi uyarınca sanık müdafii yönünden yasa yoluna başvuruda ve mercide yanılmanın haklarını ortadan kaldırmayacağının anlaşılması karşısında; 5271 sayılı Yasanın 264/2. maddesi uyarınca itirazı incelemeye yetkili ve görevli mahkemeye, mahkemesince iletilmek üzere dosyanın incelenmeden İADESİNE,
+III-Sanık ... hakkında mala zarar verme ve konut dokunulmazlığını ihlal suçlarından kurulan hükümlerinin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... müdafiinin temyiz itirazı yerinde görülmemiş olduğundan reddiyle, usul ve yasaya uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA
+IV-Sanık ... ve ... hakkında nitelikli hırsızlık suçundan, sanık ... hakkında suç eşyasını satın alma suçundan kurulan hükümlerin incelenmesinde;
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Suç tarihi itibariyle sanıklar ... ve ... hakkında TCK'nın 143. maddesi uyarınca 1/2 oranında artırım yapılması gerektiği gözetilmeden 1/6 oranında artırım yapılarak eksik ceza tayini,
+2-Sanık ... hakkında hükümden sonra 24/10/2019 tarihinde 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 165. maddesinde tanımı yapılan’’ suç eşyasının satın alınması veya kabul edilmesi’’ suçunun uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklsı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 7188 sayılı Kanunun 26. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ... ve ... müdafiinin, sanık ... ve o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 29.09.2021 tarihinde oybirliğiyle karar verildi.
