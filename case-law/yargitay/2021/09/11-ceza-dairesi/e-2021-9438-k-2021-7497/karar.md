@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2021/9438 E. , 2021/7497 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür Bozma
+
+Sanık hakkında kurulan hükümde TCK’nin 43. maddesi uygulanarak ceza artırıldığından tebliğnamedeki eleştiriye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafisinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1-)Sanık hakkındaki 04.02.2016 tarihli hükmün açıklanmasının geri bırakılmasına dair kararın itiraz merciince, denetim süresi içinde suç işlediğinden sanık hakkında bir daha hükmün açıklanmasının geri bırakılması kararı verilemeyeceği gerekçesiyle kaldırılması üzerine, Mahkemece iş bu temyize konu hüküm kurulmuş ise de; 5271 sayılı CMK'nin 231/8. maddesine 28/06/2014 tarihli ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun’un 72. maddesi ile eklenen "Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez." şeklindeki hükmün ancak yürürlük tarihinden sonra işlenen suçlar bakımından uygulanabileceği, sanık hakkında evvelce verilen hükmün açıklanmasının geri bırakılmasına dair kararın 6545 sayılı Kanun'un yürürlüğe girdiği 28/06/2014 tarihinden önce 28.05.2009 tarihinde kesinleşmiş olması karşısında, söz konusu kararın kesinleşme tarihi itibarıyla yeniden hükmün açıklanmasının geri bırakılmasına karar verilmesine engel teşkil etmeyeceği gözetilmeden yazılı şekilde hüküm kurulması,
+2-)Kabule göre de; Zincirleme suça konu en son mühür bozma eyleminin 13.02.2010 tarihinde gerçekleştirilmesi karşısında, gerekçeli karar başlığında suç tarihinin "13.02.2010" yerine "20.10.2009" olarak yanlış gösterilmesi,
+Bozmayı gerektirmiş, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 29.09.2021 tarihinde oy birliğiyle karar verildi.
