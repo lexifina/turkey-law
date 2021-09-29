@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2020/1139 E. , 2021/7501 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme, Tefecilik
+
+Gerekçeli karar başlığında 2008, 2009 şeklinde eksik yazılan suç tarihlerinin, 2008 takvim yılında en son matrahlı KDV beyannamesinin Aralık ayında, 2009 takvim yılında en son matrahlı KDV beyannamesinin Ocak ayında verilmesi nedeniyle sahte fatura düzenleme suçlarına ilişkin 31.12.2008, 31.01.2009, POS cihazı ile 2008 takvim yılında en son Aralık ayında, 2009 takvim yılında ise en son mart ayında çekim işlemi yapılması nedeniyle tefecilik (5464 sayılı Kanuna aykırılık) suçuna ilişkin 31.12.2008, 31.03.2009 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Sanığa yüklenen “sahta Fatura Düzenleme ve Tefecilik (5464 sayılı Kanuna aykırılık)” suçlarının Kanundaki cezalarının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık müdafisinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 29.09.2021 tarihinde oy birliğiyle karar verildi.
