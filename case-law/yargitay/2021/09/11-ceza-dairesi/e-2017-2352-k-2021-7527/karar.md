@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2017/2352 E. , 2021/7527 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Sanık hakkında "2009 takvim yılında sahte fatura kullanma” suçundan açılan kamu davasında; sanığın savunmasında, mükellef şirkette "işçi olarak çalıştığını, okuma yazması olmadığını,sigorta yapıcaz diyerek bazı belgeleri imzalattıklarını ve petrol istasyonunu ... ... ve ... isimli şahısların çalıştırdığını" beyan ettiği anlaşılmakla; maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+1)Faturaları düzenleyen mükellefler hakkında tanzim edilen vergi inceleme raporlarının ilgili vergi dairesinden getirtilmesi,
+2)Aynı mükellefler hakkında ilgili takvim yılında sahte fatura düzenleme suçundan dava açılıp açılmadığının araştırılması; dava açılmış ise dosyaların getirtilerek incelenmesi ve ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+3)Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için; faturaları düzenleyen mükelleflere ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgeler ile faturaları düzenleyen mükelleflerin yeterli mal girişi veya üretimi olup olmadığına ilişkin belgelerin getirtilmesi, faturaları düzenleyen mükellefler ile kullanan mükellefin ticari defter ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+4)Sanığın savunmasında geçen ... ... ve ... isimli şahısların tanık sıfatıyla duruşmaya çağrılarak CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatıldıktan sonra sanığı tanıyıp tanımadıkları, tanıyorlarsa sanığın mükellef şirketteki konumu hakkındaki bilgilerinin sorulması,
+5) Şirket muhasebecisi Kevser ...'in adres bilgilerinin tespiti ile CMK'nin 46/1-c maddesi uyarınca çekinme hakkı hatırlatılıp tanık sıfatıyla dinlenerek, sanığı tanıyıp tanımadığının, muhasebe işlemlerinin yürütülmesinde kiminle muhatap olduğunun, kimin talebi üzerine şirketin muhasebesini tutmaya başladığının, şirket işlerini fiilen kimin yürüttüğünün sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükmü kurulması,
+5)Kabule göre de;
+a)Suça konu faturaların 2009 takvim yılında “farklı beyanname dönemlerinde” kullandıklarının anlaşılması karşısında, TCK’nin 43. maddesi uyarınca zincirleme suç hükümleri uygulanmayarak eksik ceza tayini yasaya aykırı,
+b) 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, ceza miktarı itibarıyla sanığın kazanılmış hakkının saklı tutulmasına, 29.09.2021 tarihinde oy birliğiyle karar verildi.
