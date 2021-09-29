@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2021/8759 E. , 2021/8217 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacı vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Bursa 6. İcra Hukuk Mahkemesi'nin 08/12/2020 tarih ve 2020/529 E. 2020/742 K. sayılı kararına karşı davacı tarafından istinaf yoluna başvurulduğu, Bursa Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin 30/06/2021 tarih ve 2021/879 E. 2021/1541 K. sayılı istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b-1.maddesi uyarınca esastan reddi kararına karşı davacı vekili tarafından temyiz yoluna başvurulduktan sonra, aynı vekilin 24/09/2021 havale tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkında İlk Derece Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Davacı vekilinin davadan feragatı hakkında İlk Derece Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın İlk Derece Mahkemesine gönderilmesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine 29/09/2021 gününde oybirliğiyle karar verildi.
