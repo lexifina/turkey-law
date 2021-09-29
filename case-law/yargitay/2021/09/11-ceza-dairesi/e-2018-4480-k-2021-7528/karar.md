@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2018/4480 E. , 2021/7528 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+1)Sanığın, ... İlçesi ... Mahallesi ... Caddesi no:10 adresinde kumar oynatıldığı gerekçesiyle belediye görevlilerince mühürlenen işyerinde, 05/12/2009 ve 17/12/2009 tarihlerinde yapılan tespitlerle mühürleri bozup işyerini açmak suretiyle mühür bozma suçunu işlediği iddia ve kabul edilen olayda, Mahkemece, Dairemizin 20/02/2014 tarihli 2012/14923 Esas ve 2014/2954 Karar sayılı bozma ilamına uyularak 05/12/2009 ve 17/12/2009 tarihli fek tutanaklarına dayanak teşkil edecek şekilde, dosyamızda dava konusu olmayan hükümlü Umut Denizözer'in 03/12/2009 tarihli fek eyleminden sonra tekrar mühürleme yapılıp yapılmadığının tespiti için ilgili belediyeden işyerine ait tüm mühürleme tutanaklarının istendiği ve dosya arasına gelen mühürleme tutanakları arasında suça konu eylemlere dayanak usulüne uygun mühürleme tutanağı bulunmadığı anlaşılmakla; unsurları itibarıyla oluşmayan suçtan sanığın beraati yerine mahkumiyetine hükmedilmesi,
+2) Kabule göre de;
+a)Yargıtay Ceza Genel Kurulunun 18.06.2013 tarih ve 2012/13-1332-2013/316 sayılı kararında da belirtildiği üzere TCK'nin 58. maddesinin uygulanmasına karar verildiği halde kazanılmış hakka konu olmayan cezanın infazından sonra denetimli serbestlik tedbirine hükmolunmaması yasaya aykırı,
+b)5237 sayılı TCK'nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08/10/2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 29/09/2021 tarihinde oy birliğiyle karar verildi.
