@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/4411 E. , 2021/5906 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+- K A R A R -
+
+Dosyanın ve davalı vekilinin temyiz dilekçesinin incelenmesinden; mahkeme tarafından saklanmasına karar verilen Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 19.08.2020 gün ve 2020 /İHK-12322 sayılı kararına esas aldığı davacının davalı ... şirketine başvuru evrakları ve sigorta şirketinin kısmı ödeme ve bakiye talebin reddi hakkındaki evrakların, Sigorta Tahkim Komisyonuna başvuru evraklarının, maluliyete dair 27.01.2020 tarihli Eskişehir Osmangazi Üniversitesi Tıp Fakültesi Adli Tıp Ana Bilim Dalı Başkanlığının raporunun, hesaplamaya esas alınan aktüer bilirkişi raporunun, davalı ... şirketine ait zorunlu mali sorumluluk sigorta poliçesi ve kaza tespit tutanaklarının dosya kapsamında eksik olarak bulunduğu görülmüştür.
+Bu nedenle; Sigorta Tahkim Komisyonu İtiraz Hakem Heyetini 19.08.2020 gün ve 2020 /İHK-12322 sayılı kararına esas aldığı davacının davalı ... şirketine başvuru evrakları ve sigorta şirketinin kısmı ödeme ve bakiye talebin reddi hakkındaki evrakların, Sigorta Tahkim Komisyonuna başvuru evraklarının, maluliyete dair 27.01.2020 tarihli Eskişehir Osmangazi Üniversitesi Tıp Fakültesi Adli Tıp Ana Bilim Dalı Başkanlığının raporunun, hesaplamaya esas alınan aktüer bilirkişi raporunun, davalı ... şirketine ait zorunlu mali sorumluluk sigorta poliçesi ve kaza tespit tutanaklarının eksiksiz olarak İtiraz Hakem Heyetinden getirtilip dosya arasına konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın İstanbul Anadolu 9. Asliye Ticaret Mahkemesine GERİ ÇEVRİLMESİNE, 30.09.2021 gününde oy birliğiyle karar verildi.
