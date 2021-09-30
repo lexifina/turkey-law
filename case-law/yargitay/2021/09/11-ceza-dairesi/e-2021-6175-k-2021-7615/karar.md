@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/6175 E. , 2021/7615 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında kamu görevlisinin resmi belgede sahteciliği suçundan yapılan yargılamada, 4483 sayılı Kanun uyarınca ön inceleme olurunun verildiği 24.08.2015 tarihi ile itiraz edilmeksizin kesinleştiği 26.08.2015 tarihi arasında zamanaşımının durduğu, hüküm tarihi itibarıyla zamanaşımının henüz gerçekleşmediği anlaşılmakla yapılan incelemede;
+Bozmaya uyularak yapılan yargılama sonunda, 5237 sayılı TCK’nin 7 ve 5252 sayılı TCK’nin Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9. maddeleri karşısında; sanığa yüklenen 5237 sayılı TCK'nin 204/2-3 (765 sayılı TCK’nin 339/1) maddesinde düzenlenen "kamu görevlisinin resmi belgede sahteciliği " suçunun Kanundaki cezasının miktarı ve üst sınırına göre, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nin 102/3 ve 104/2. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihi olan 06.05.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık müdafisinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 30.09.2021 tarihinde oy birliğiyle karar verildi.
