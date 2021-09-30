@@ -1,0 +1,8 @@
+1. Hukuk Dairesi 2021/2997 E. , 2021/4959 K.
+
+"İçtihat Metni"MAHKEMESİ : ERZURUM BÖLGE ADLİYE MAHKEMESİ 4. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, Solhan İlçesi Yenidal Köyü çalışma alanında bulunan 255 ada 10 parsel sayılı 408.716,85 metrekare yüzölçümündeki taşınmaz kamu orta malı niteliğinde mera vasfıyla sınırlandırılarak özel siciline kaydedilmiştir. Davacılar ... ve arkadaşları, üzerinde ev ve ahırların bulundukları taşınmazın bölümleri hakkında irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine dair verilen karar davacılar ... ve arkadaşları vekili tarafından istinaf edilmiş, Erzurum Bölge Adliye Mahkemesi 4. Hukuk Dairesince davacı tarafın istinaf başvurusunun, mahkeme kararının usul ve esas yönünden hukuka uygun olduğu anlaşıldığından esastan reddine karar verilmiş; karar, davacılar ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacılar ... ve arkadaşlarından alınmasına, 30/09/2021 tarihinde kesin olmak üzere oybirliği ile karar verildi.
