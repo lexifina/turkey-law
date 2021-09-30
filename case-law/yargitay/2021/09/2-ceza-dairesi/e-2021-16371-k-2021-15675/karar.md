@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2021/16371 E. , 2021/15675 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Bozmadan önce verilen kararın, Yüksek ... 13. Ceza Dairesinin 03.04.2018 tarihli ve 2016/15632 E., 2018/4879 K. sayılı ilamı ile incelenip sonuçlandırılmış olması ve ... Birinci Başkanlık Kurulunun 03.11.2020 tarihli ve 245 sayılı kararıyla 13. Ceza Dairesinin kapatılarak dosyalarının Yüksek 6. Ceza Dairesine devredilmesi nedeniyle bozma sonrası kurulan hükmü temyizen inceleme görevi 6. Ceza Dairesine ait olduğundan dairemizin GÖREVSİZLİĞİNE, dosyanın Yüksek ... 6. Ceza Dairesine gönderilmesine, 30.09.2021 gününde oybirliğiyle karar verildi.
