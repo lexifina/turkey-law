@@ -1,0 +1,8 @@
+1. Hukuk Dairesi 2021/2998 E. , 2021/4967 K.
+
+"İçtihat Metni"MAHKEMESİ : ERZURUM BÖLGE ADLİYE MAHKEMESİ 4. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, Tetkik Hakimi ...tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, Eleşkirt İlçesi Aydıntepe Köyü/Mahallesi çalışma alanında bulunan 102 ada 233 parsel sayılı 262.013,33 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altında bulunan ve tarım alanına dönüştürülmesi mümkün olan yerlerden olduğu belirtilerek ham toprak vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın bir bölümü hakkında tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine dair verilen karar davacı ... Kilıç tarafından istinaf edilmiş, Erzurum Bölge Adliye Mahkemesi 4.Hukuk Dairesince davacı tarafın istinaf başvurusunun, mahkeme kararının usul ve esas yönünden hukuka uygun olduğu anlaşıldığından HMK’nın 153-1-b maddesi uyarınca esastan reddine karar verilmiş; karar, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 27.90 TL. bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 30/09/2021 tarihinde kesin olmak üzere oybirliği ile karar verildi.
