@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/2124 E. , 2021/5901 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki ölümlü trafik kazası nedeniyle destekten yoksun kalma ve manevi tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... Alışveriş Hiz. ve Gıda San. Tic. A.Ş. vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Hükmüne uyulan bozma ilamında özetle; desteğin net geliri SGK kayıtlarına göre resmi belgelerle belirlenmiş olmakla daha fazla geliri olduğu geçerli kabul edilebilir belgelerle ispat edilemediğine göre mahkemece, desteğin gelirinin SGK kayıtları esas alınarak hesaplanması gerekirken, ekonomik ve sosyal durum araştırma tutanağında bildirilen ve dayanağı olmayan gelir esas alınarak hesaplama yapılması ve meydana gelen trafik kazası sonucu davacıların çocukları olan murislerinin ölümü nedeniyle duyulan acı ve elemin kısmen de olsa giderilmesi amacıyla; hak ve nasafet kuralları çerçevesinde daha düşük manevi tazminata hükmedilmesi gerektiği gereğine değinilmiştir.
+Mahkemece, bozma kararı gereği hesaplamaya dair yeniden bilirkişi raporu alınarak maddi tazminat hesabı yapılmış ve bu rapor hükme esas alınarak maddi tazminatın kısmen kabulüne ve bozma gereği manevi tazminatın kısmen kabulüne karar verilmiş; hüküm, davalı ... Alışveriş Hizmetleri ve Gıda San. Tic. A.Ş. vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davalı ... Alışveriş Hizmetleri ve Gıda San. Tic. A.Ş. vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 919,50 TL kalan onama harcının temyiz eden davalı ... Alışveriş Hizmetleri ve Gıda San. Tic. A.Ş.'den alınmasına 30/09/2021 gününde oybirliğiyle karar verildi.
