@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/20132 E. , 2021/5871 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazası sonucu yaralanma nedeniyle manevi tazminat davasının Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda başvurunun kısmen kabulüne dair verilen kararın taraf vekillerinin başvurusu üzerine yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davalı vekilinin itirazının reddine, davacı vekilinin itirazının kısmen kabulüne dair verilen kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+5684 sayılı Sigortacılık Kanunu'nun uyuşmazlık tarihinde yürürlükte bulunan 6456 sayılı Kanun'la değiştirilen 30. maddesinin 12. fıkrasında; 5.000,00 TL'nin altındaki uyuşmazlıklar hakkında verilen hakem kararlarının kesin olduğu; 5.000,00 TL ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı kararın Komisyonca ilgiliye bildiriminden itibaren on gün içinde bir defaya mahsus olmak üzere Komisyon nezdinde itiraz edilebileceği; 40.000,00 TL'nin üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebileceği belirtilmiştir.
+Somut olayda; davacı, 30.000,00 TL manevi tazminatın davalıdan tahsilini istemiş ve Uyuşmazlık Hakem Heyeti tarafından 10.000,00 TL hüküm altına alınmış; karara karşı taraf vekillerinin yaptığı itiraz da İtiraz Hakem Heyeti tarafından reddedilmiş; bu karara karşı davacı vekili temyiz yoluna başvurmuştur.
+Davacı lehine hükmedilen tazminata ilişkin karar, anılan yasanın yürürlüğünden sonra verildiğinden, miktar itibariyle davacı yönünden kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay'ca da temyiz isteminin reddine karar verilebileceğinden, davacı vekilinin temyiz dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına ilişkin temyiz dilekçesinin REDDİNE; dosyanın, hakem kararının saklanması kararını veren İstanbul 10. Asliye Ticaret Mahkemesi'ne gönderilmesine; peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 30/09/2021 gününde oybirliğiyle karar verildi.
