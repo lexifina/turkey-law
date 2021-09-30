@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2021/5276 E. , 2021/10722 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı, taraf vekillerinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nce istinaf isteminin davacılar yönünden harç yatırılmadığından dilekçenin reddine, davalı idareler yönünden kısmen kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı kaldırılmak suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi’nce uyulan bozma kararı gereğince inceleme ve işlem yapılarak esas hakkında karar verilmiş olup, hüküm; taraf vekillerince temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362/1-a maddesi gereğince, miktar veya değeri her paydaş için 78.630,00-TL'yi geçmeyen davaya ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararla üzerine temyiz yoluna başvuralamaz.
+İlk kararı temyiz etmeyen davalılar yönünden, bozma ilamından önce tespit edilen bedel davacı idare lehine kazanılmış hak oluşturacağı da gözetilerek, davacılar vekili ile davalı idare vekilinin temyiz dilekçesinin ... ve ... dışındaki davalılar yönünden reddine; temyiz talebinin adı geçen davalılar payı yönünden incelenmesinde;
+Taraf vekillerinin temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan usul ve yasaya uygun olan hükmün HMK’nın 370. maddesi gereğince ONANMASINA, davalı ...'ndan aşağıda yazılı kalan temyiz harcın alınmasına, davalı ... Başkanlığın'a aşağıda yazılı kalan temyiz harcının istenildiğinde iadesine, davacı ...'ndan peşin alınan temyiz harcı ile taraflardan peşin alınan temyize başvurma harçlarının Hazineye irad kaydelimesine, 30/09/2021 gününde oybirliğiyle karar verildi.
