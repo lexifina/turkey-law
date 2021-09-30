@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2018/3126 E. , 2021/7606 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın, katılan ...'dan aldığı kömür karşılığı verdiği 15.10.2009 tarihli çekin sahte olduğu iddia ve kabul olunan olayda; katılan ...'ın bu eylem nedeniyle Cumhuriyet savcılığında 27.10.2009 tarihli beyanında suça konu çeki altı ay kadar önce sanığa verdiği kömür karşılığında sanıktan aldığını, 05.06.2015 tarihli ifadesinde ise sanığa kömür sattıktan iki ay sonra sanığın suça konu çeki gönderdiğini, ödeme gününde bankaya gittiğini beyan etmesi karşısında, suça konu çekin katılan tarafından 15.10.2009 tarihinde ibraz edildiği ancak sanığın çeki bu tarihten yaklaşık dört ay önce katılana verdiği ve suç tarihinin en aleyhe kabulle "31.08.2009" olduğu belirlenerek yapılan incelemede;
+Bozmaya uyularak yapılan yargılamada, sanığa yüklenen resmi belgede sahtecilik suçununu Kanun'da gerektirdiği cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve67/4. maddelerinde düzenlenen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 322. maddesinde öngörülen yetkiye dayanılarak, sanık hakkında açılan kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi uyarınca DÜŞMESİNE, 30.09.2021 tarihinde oy birliğiyle karar verildi.
