@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2019/1860 E. , 2021/23094 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜMLER : Mahkumiyet, beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1- Hakaret suçundan verilen beraat hükmüne yönelik temyizde;
+Sanık temyizinin hakkındaki ‘beraat’ kararının gerekçesine yönelik olmadığı ve kararı temyiz etmesinde de hukuki yarar bulunmadığından, 5320 sayılı Yasan'ın 8/1. maddesi aracılığı ile 1412 sayılı CMUK'nın 317. maddesi uyarınca, tebliğnameye uygun olarak, sanık ...’ın TEMYİZ İSTEMİNİN REDDİNE,
+2- Tehdit suçundan verilen mahkûmiyet hükmüne yönelik temyizde ise;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak
+1) CMK’nın 253/3 maddesi uyarınca uzlaştırma kapsamına giren bir suçun, bu kapsama girmeyen bir başka suçla birlikte aynı mağdura karşı işlenmiş olması hâlinde de uzlaşma hükümleri uygulanmayacağı hükmü dikkate alınarak, sanığın mağdur ... ile katılanlar ... ve ...’e karşı zincirleme şekilde tehdit suçunu işlediğinin kabulüyle mahkûmiyetine karar verilmiş ise de, sanığın eşi olan mağdur ... ’a karşı eyleminde uzlaştırma hükümlerinin uygulanamayacağı, ancak katılanlar ... ve ...’e yönelik eylemi yönünden hükümden sonra 5271 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 6763 sayılı Kanun'un 34. maddesiyle değişik CMK'nın 253/1. madde hükmü uyarınca, sanığa atılı TCK'nın 106. maddesinin 1. fıkrasının 1. cümlesinde düzenlenen tehdit suçunun uzlaştırma kapsamına alınmış olması karşısında; anılan Kanunun 35. maddesiyle değişik CMK'nın 254. maddesi uyarınca aynı Kanun'un 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirilip sonucuna göre sanık hakkında TCK’nın 43. maddesinde düzenlenen zincirleme suç hükümlerinin uygulanıp uygulanmayacağının tartışılması zorunluluğu,
+2) 17/10/2019 gün ve 7188 sayılı Kanunun 24. maddesiyle değişik CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK'ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14/01/2021 tarihli ve 2020/81 esas, 2021/4 sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK'nın 251/1. maddesi kapsamına giren suçlar yönünden; Anayasa'nın 38. maddesi ile 5237 sayılı TCK'nın 7 ve CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanık ...’ın temyiz nedenleri yerinde görüldüğünden tebliğnameye aykırı olarak, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 30/09/2021 tarihinde oy birliğiyle karar verildi.
