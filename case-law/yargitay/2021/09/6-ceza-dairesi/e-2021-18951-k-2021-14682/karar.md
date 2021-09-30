@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/18951 E. , 2021/14682 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Her ne kadar tebliğnamede konut dokunulmazlığını ihlal etme suçu yönünden de görüş belirtilmiş ise de; sanık ... hakkında konut dokunulmazlığını ihlal etme suçundan kurulan mahkumiyet hükmüne yönelik olarak sanık müdafiinin temyiz isteminde bulunmadığının anlaşılması karşısında; sanık hakkında konut dokunulmazlığını ihlal etme suçundan kurulan mahkumiyet hükmü inceleme dışı bırakılarak yapılan temyiz incelemesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık ... müdafiinin temyiz isteminin, sanık hakkında takdiri indirim nedenlerinin uygulanmamasının hukuka aykırı olduğuna yönelik olduğu belirlenerek anılan sebebe yönelik yapılan incelemede;
+Oluş ve dosya içeriğine göre, sanık ... hakkında nitelikli hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nin 302/1. maddesi uyarınca, usul ve yasaya uygun olan Adana Bölge Adliye Mahkemesi 6. Ceza Dairesinin 16.02.2021 günlü, 2021/126 Esas, 2021/279 Karar sayılı “İstinaf başvurusunun esastan reddi” kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKMÜN ONANMASINA, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 30.09.2021 tarihinde oy birliği ile karar verildi.
