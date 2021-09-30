@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2021/3686 E. , 2021/10677 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kamulaştırmasız el atılan taşınmaz bedelinin tahsili yönünden kabulü ile ecrimisil işlemi yönünden reddine ilişkin verilen ilk derece mahkemesinin kararına karşı, taraf vekillerinin istinaf başvurusu üzerine Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte Emet Asliye Hukuk Mahkemesi'nin 2017/248 E. - 2018/335 K. sayılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.
+İlk derece mahkemesince davanın, kamulaştırmasız el atılan taşınmaz bedelinin tahsili yönünden kabulüne ecrimisil istemi yönünden ise reddine ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki Kütahya ili, Hisarcık ilçesi, ... mahallesi 212 ada 258 ve 261 parsel sayılı taşınmazlara 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve alınan rapor uyarınca bedelin tahsiline ve ecrimisil isteminin ise reddine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davalı idare harçtan muaf olduğundan harç alınmamasına, 30/09/2021 gününde oybirliğiyle karar verildi.
