@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "5. Daire",
+  "chamber_as_listed": "5. Daire",
+  "esas_no": "2016/56016",
+  "karar_no": "2021/2849",
+  "decision_date": "2021-09-30",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=984932400",
+  "source_id": "984932400",
+  "source_sha256": "4e195c25a8eb29ff3c5f62d66f78fcdcdcc786fcaacdc2f5d260e6b9ad3c8f11",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:984932400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\"); 1 further identifiers masked by the dataset compiler"
+}
