@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/4211 E. , 2021/5872 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazasından kaynaklanan maddi tazminat istenmesi üzerine Uyuşmazlık Hakem Heyetince yapılan yargılaması sonunda; başvurunun kısmen kabulüne dair verilen 31/07/2019 günlü kararın davalı vekilinin başvurusu üzerine yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davalı vekilinin itirazının kabulüne dair verilen 19/11/2019 günlü kararın süresi içinde davacı vekili ve davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+KARAR
+Davacı vekili, dava dışı sürücünün sevk ve idaresindeki ... plaka sayılı araç ile davacının kullandığı motorsikletin çarpışması sonucu davacının motorsikleti ile sürüklenerek park halinde duran ... plakalı araca çarpması sonucu meydana gelen kazada müvekkilinin yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL geçici iş göremezlik tazminatı, 4.000,00 TL sürekli iş göremezlik tazminatı olmak üzere toplam 5.000 TL maddi tazminatın başvuru tarihinden itibaren işleyecek yasal faizi birlikte tahsilini talep etmiş; yargılama sırasında talebini toplam 87.282,94 TL’ye yükseltmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kısmen kabulü ile 80.009,73 TL sürekli sakatlık tazminatının 21/09/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı kurumdan tahsili ile başvuru sahibine ödenmesine, 7.273,21 TL geçici sakatlık tazminatı talebinin ise reddine karar verilmiş; davalı vekilinin itirazı üzerine İtiraz Hakem Heyetince, davalı vekilinin itirazının hükmedilen vekalet ücreti yönünden kısmen kabulüne karar verilmiştir.
+Karar davacı ve davalı vekilince temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan KARARIN ONANMASINA, aşağıda dökümü yazılı 39,50 TL fazla alınan temyiz peşin harcının istek halinde davacıya geri verilmesine ve aşağıda dökümü yazılı 4.099,64 TL kalan onama harcının temyiz eden davalıdan alınmasına 30/09/2021 gününde oybirliğiyle karar verildi.
