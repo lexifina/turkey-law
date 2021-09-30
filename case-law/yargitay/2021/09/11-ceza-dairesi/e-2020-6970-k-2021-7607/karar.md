@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2020/6970 E. , 2021/7607 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+1) Sanık ...’in temyizinin incelenmesinde;
+Sanığın yokluğunda verilip usulüne uygun olarak 24/11/2015 tarihinde tebliğ olunan hükmün, sanık tarafından 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 310. maddesinde öngörülen bir haftalık yasal süreden sonra 10/12/2015 tarihli dilekçe ile temyiz edildiği anlaşılmakla; temyiz isteminin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 317. maddesi uyarınca REDDİNE,
+2) Sanıklar ... ve ...’in temyizlerinin incelenmesinde;
+Sanık ...’a yüklenen “suç eşyasının satın alınması veya kabul edilmesi” suçunun, sanık ...’e yüklenen “resmi belgede sahtecilik” ve “suç eşyasının satın alınması veya kabul edilmesi” suçlarının Kanundaki cezalarının türü ve üst sınırlarına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 27.03.2007 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanıkların temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 30.09.2021 tarihinde oy birliği ile karar verildi.
