@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2021/2610 E. , 2021/10755 K.
+
+"İçtihat Metni"MAHKEMESİ : Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, davacı idare ile davalı ... vd. vekillerinin istinaf başvurusu üzerine Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nin davacı idare yönünden isteminin reddine, bir kısım davalılar yönünden ise ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmasına ilişkin karara ve bu kararın temyizi isteminin reddine dair verilen yukarıda gün ve sayıları yazılı ek kararın Yargıtay'ca incelenmesi davalı ... vd. vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare ile davalı ... vd. vekillerinin istinaf başvurusu üzerine Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nin davacı idare yönünden isteminin reddine, bir kısım davalılar yönünden ise ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden karar verilmiş olup; hüküm, davalı ... vd. vekilince temyiz edilmiştir.
+Kararın temyizi üzerine Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nce 07/01/2021 tarihli ek karar ile bedelin temyiz sınırı altında kaldığı ve istinaf mahkemesince kesin olarak karar verildiği gerekçesiyle temyiz dilekçesinin reddine karar verilmiş; ek karar, süresi içerisinde davalı ... vd. vekilince temyiz edilmiştir.
+Dosyada bulunan bilgi ve belgelere göre, karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362/1-a maddesi gereğince, miktarı veya her paydaş için değeri 72.070,00 TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamayacağından, ek karar ile temyiz dilekçesinin reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı ... vd. vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan ek kararın HMK'nın 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 30/09/2021 gününde oybirliğiyle karar verildi.
