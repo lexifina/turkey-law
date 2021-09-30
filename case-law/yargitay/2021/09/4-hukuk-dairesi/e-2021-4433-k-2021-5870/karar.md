@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/4433 E. , 2021/5870 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazası sonucu yaralanma nedeniyle maddi tazminat istemesi üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun kabulüne dair verilen 22.02.2019 günlü kararın davalı vekilinin başvurusu üzerine yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davalı vekilinin itirazının kısmen kabulüne dair verilen 15.05.2019 günlü kararın Yargıtay'ca incelenmesi taraf vekilleri tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davacıların oğlu...nün davalıya zorunlu mali mesuliyet sigortası ile sigortalı olan ...plakalı ticari takside yolcu olarak bulunduğu sırada sürücünün direksiyon hakimiyetini kaybederek aracın takla atması sonucu meydana gelen kazada vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla davacıların her biri yönünden ayrı ayrı 20.500,00 TL olmak üzere toplam 41.000,00 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek faizi birlikte tahsilini talep etmiş; yargılama sırasında talebini toplam 330.000,00 TL’ye yükseltmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kabulüne, ... yönünden 135.609,83 TL, ... yönünden 194.390,17 TL destekten yoksun kalma tazminatının 04/01/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; davalı vekilinin itirazı üzerine İtiraz Hakem Heyetince, davalı vekilinin itirazının hükmedilen vekalet ücreti ve faiz başlangıcı yönünden kısmen kabulüne karar verilmiştir.
+Karar vekillerince temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 14,90 TL kalan onama harcının temyiz eden davacıdan alınmasına ve aşağıda dökümü yazılı 19.267,00 TL kalan onama harcının temyiz eden davalıdan alınmasına 30/09/2021 gününde oybirliğiyle karar verildi.
