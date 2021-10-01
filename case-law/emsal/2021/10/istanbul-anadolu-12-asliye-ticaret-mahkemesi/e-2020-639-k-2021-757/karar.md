@@ -1,0 +1,37 @@
+T.C. İstanbul Anadolu 12. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2020/639 Esas
+KARAR NO: 2021/757
+DAVA : İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle)
+DAVA TARİHİ: 14/08/2020
+KARAR TARİHİ: 01/10/2021
+Mahkememizde görülmekte olan İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ :
+DAVA
+Davacı vekili dava dilekçesinde özetle;
+Davalının --- seri numaralı sayacın --- tarihinde mühürlenerek kesildiğini, müvekkil şirketin çalışanları tarafından ---- tarihinde yapılan rutin kontroller esnasında borçlu şirketin perakende satış sözleşmesi olmadan--- tarih ve ------ seri numaralı --- tutanağı tanzim edilmiş ve sayaç tekrar mühürlendiğini,-------- kaçak elektrik tüketildiğini, böylelikle borçlu adına --- vade tarihli ---- tutarında kaçak elektrik faturası tanzim edildiğini, yine -- tarihinde kesilen elektrik hemen aynı gün açılmış ve iş bu durumun tespit edildiği --- tarihine kadar toplamda-------- tüketildiğini ve --- tutarında kaçak elektrik faturası tanzim edildiğini, kaçak faturaların ödenmediğini--- ---- dosyası ile icra takibi başlatıldığını davalının takibe itiraz ettiğini takibin durduğunu arabuluculuk görüşmelerinden sonuç alınamadığını tüm bu nedenlerle açılan davanın kabulüne, itirazın iptaline ve takibin devamına, dava konusu alacağın %20 sinden az olmamak üzere icra inkar tazminatına hükmedilmesine, yargılama giderleri ile vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep ve dava etmiştir.
+SAVUNMA
+Davalı yan kendisine usulüne uygun yapılan tebliğe rağmen davacının dava dilekçesine cevap vermemiştir.
+İNCELEME VE GEREKÇE: Dava hukuki niteliği itibariyle,--------- icra takibine davalının yapmış olduğu itirazın İİK 67 maddesi gereğince iptali ile icra inkar tazminatı isteminden ibarettir
+İİK. mad. 67/I -III, V‟de düzenlenmiş bulunan itirazın iptali davası, borçlunun itirazının hükümsüz kılınarak, itiraz ile duran ilâmsız takibe konu olan alacağın varlığının saptanarak, icra takibinin devam etmesini (ve bu suretle, takip konusu alacağın borçludan alınmasını) sağlamak amacı ile açılır.
+İtirazın iptali davası açılabilmesi için; a) Yetkili icra dairesinde yapılmış geçerli bir ilamsız icra takibi bulunmalıdır. İtirazın iptal davası, icra takibi ile bağlantılı olduğundan, davalı aleyhine yapılmış geçerli bir icra takibi bulunmadıkça, itirazın iptali davası dinlenmez. Yetkili icra dairesinde yapılmış usulüne uygun bir icra takibi bulunmadıkça, itirazın iptali davası açılamaz. Eğer, icra mahkemesince “ödeme emrinin iptaline” ya da “icra takibinin iptaline” karar verilmişse, iptal davası konusuz kalır.
+b) Borçlu tarafından süresi içinde yapılmış -ve hakkındaki takibi durdurmuş olan- geçerli bir itiraz bulunmalıdır.
+Borçlu tarafından süresinden sonra ödeme emrine itiraz edilmiş olduğu için ya da süresi içinde olmakla beraber yanlış (yetkisiz/görevsiz) yere itiraz edildiği için takip kesinleşmisse veya takip, borçlunun itirazı nedeniyle değil de icra mahkemesinin kararıyla durdurulmuşsa bu gibi durumlarda itirazın iptali davası açmakta hukuki yarar bulunmayacaktır.
+c) Alacaklı tarafından, borçlunun itirazının kendisine tebliğinden itibaren bir yıl içinde itirazın iptali davasının açılmış olması gerekir. Alacaklının, “itirazın kendisine tebliğinden itibaren” bir yıl içinde borçlunun itiraz ettiği alacağının tespiti ve itirazın iptali dileğiyle açtığı dava “itirazın iptali” davası niteliğini taşır. Bu davanın açılabildiği, “bir yıllık süre” hak düşürücü süredir. Bir yıllık dava açma süresinin başlangıcı, “itirazın alacaklıya tebliğ tarihi”dir. Bu halde; borçlunun itirazı, alacaklıya tebliğ edilmemişse, bir yıllık dava açma süresi işlemeye başlamayacaktır. Davacının, itirazı herhangi bir şekilde öğrenip öğrenmemesi de sürenin başlamasını gerektirmez.
+İtirazın iptali istemine konu, ---- incelenmesinde; ---tarihinde davacı alacaklının, davalı borçlu aleyhine genel haciz yolu ile icra takibinde bulunduğu, borçlu vekili tarafından takibe itiraz edildiği itiraz dilekçesinin davacı tarafa tebliğ edilmediği huzurdaki davanın ---tarihinde ve yasal süre içerisinde açıldığı anlaşılmıştır.
+Mahkemece yapılan yargılama sırasında taraflarca gösterilen deliller toplanmış ve konunun incelenmesi uzmanlık gerektiren yönleri bulunduğundan bilirkişi incelemesi yaptırılmıştır.
+Bilirkişi tarafından alınan kök ve ek raporda özetle; ---doğrultusunda davacı tarafın, gecikme zammı ödemesi gerektiğini, ,---- maddeleri gereği söz konusu elektrik sayacını sökerek geri dönüşüme gönderme yetkisine sahip olduğu, zabıt sureti ve eklerin dosyada bulunduğu, bahse konu zabıt üzerine kaçak kullanım şekli net olarak yazılmış olup, davalının usulüne uygun olarak sözleşme yapmadan kaçak enerji kullandığı için kaçak elektrik kullandığı tespiti ile düzenlendiğini, şüphelinin kurumun iznini almadan, idareye kaydı olmayan elektrik sayacından kaçak elektrik kullanıldığı, ve kaçak elektrik tüketim tahakkuk hesaplaması yapıldığı, Davacı tarafın, dilekçesinde belirttiği gibi ----tutanağında ifade edilen bilgiler doğrultusunda yapılan kaçak tahakkuk hesaplamasında, dava
+tarihine kadar Kaçak elektrik bedeli olarak --- asıl alacaklı olduğu, Gecikme zammı bedeli olarak ---- -----
+olduğu hususlarını beyan ve rapor etmiştir.
+Yargı yetkisini,------- toplanan/sunulan deliller, bilirkişi raporu, iddia ve savunmalar ile tüm dosya mündericatı incelenip hep birlikte değerlendirildiğinde; davalıya ait------- elektrik tespit tutanağı davacı tarafından düzenlendiği, işlem dosyası ve kaçak/usulsüz elektrik tespit tutanağı örneğinden, davalı yanın iş yerinde yapılan kontrollerde kaçak elektrik kullandığı tüm dosya kapsamı ve bilirkişi raporu ile sabit olduğu anlaşıldığından usul ve yasaya uygun bilirkişi raporu hükme esas alınarak davanın taleple bağlılık ilkesi gereğince davalının takip dosyasına yapmış olduğu itirazını iptali ile, takibin aynen devamına karar vermek gerekmiştir.
+Davanın kaçak elektrik kullanıma dair itirazın iptaline ilişkin olduğu yani davanın dayanağının haksız fiil olduğu anlaşıldığından, davaya konu alacak hesaplanacağından ve likit olmadığından icra inkar tazminatı talebinin reddine karar verilmiştir. -------
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+Davanın KABULÜ İLE,
+1-Davalının------dosyasına yapmış olduğu itirazını iptali ile, takibin aynen devamına
+2-Dava konusu alacağın yargılamayı gerektirmesi nedeniyle icra inkar tazminatı talebinin REDDİNE,
+3-Karar harcı----davacı tarafça peşin olarak yatırılan --- harcın mahsubu ile bakiye ----- harcın davalı taraftan tahsili ile hazine adına irad kaydına,
+4-Davacı tarafından yatırılan ----peşin harç olmak üzere toplam ------- harcın davalıdan alınarak davacıya verilmesine
+5-Davacı tarafından yapılan tebligat, müzekkere gideri ve bilirkişi ücreti olmak üzere toplam ----- yargılama giderinin davalı taraftan tahsili ile davacı tarafa ödenmesine,
+6-Davalı tarafından yapılan yargılama gideri bulunmadığından bu hususta karar verilmesine yer olmadığına,
+7-Davacı taraf kendisini vekille temsil ettirdiğinden karar tarihinde geçerli A.A.Ü.T. deki esaslara göre belirlenen ----- nispi vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+8-Suçüstü ödeneğinden karşılanan -------- Maddesi uyarınca davalıdan alınarak hazineye gelir kaydına,
+9-Taraflarca dosyaya yatırılan ve sarf edilmeyen gider avansının karar kesinleştiğinde ilgili tarafa iadesine,--------- Adliye Mahkemesinde istinaf yolu açık olmak üzere verilen karar, açıkça okunup, usulen anlatıldı. 01/10/2021
