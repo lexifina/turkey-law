@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2021/2451 E. , 2021/9216 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Kırıkkale 1. Ağır Ceza Mahkemesinin 01.10.2019 tarih
+ve 2018/389 - 2019/255 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1. TCK’nın
+62, 53, 58/9 ve 63 maddeleri uyarınca mahkumiyet
+hükmüne yönelik istinaf başvurusunun esastan reddi
+Temyiz edenler : Sanık ve müdafii
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin ceza miktarı itibariyle yasal şartları taşımayan duruşma talebinin CMK'nın 299. maddesi uyarınca reddine;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-)Kovuşturma aşamasında vermiş olduğu yazılı savunmalarında özetle "duruşmada mahkeme heyeti huzurunda yüz yüze savunma vermek istediğini" beyan etmesi karşısında; Sincan T Tipi Kapalı Ceza İnfaz Kurumunda tutuklu olarak bulunan sanığın, hükümden önce 25.08.2017 tarihinde yayımlanarak yürürlüğe giren 694 sayılı KHK’nın 147. maddesiyle değişik CMK’nın 196/4. maddesinde öngörülen zorunluluk halinin ne olduğu da belirtilmeden yargılamanın hiçbir aşamasında mahkeme salonunda hazır bulundurulmaksızın SEGBİS yöntemiyle savunması alınıp son sözü sorulmak suretiyle yargılamanın tamamlanıp CMK’nın 289/1-h maddesi kapsamında aynı Kanunun 196/4. maddesine muhalefet edilerek savunma hakkının kısıtlanması,
+2-)Temyiz aşamasında dosyaya gönderilen 11.02.2021 tarihli ByLock Tespit ve değerlendirme tutanağı araştırma tutanağına göre mesaj içeriklerinde sanık ...'in isminin geçtiği tespit edilmekle söz konusu yazışmaları yapan kişilerin sanık hakkındaki bilgi ve görgülerinin ayrıntılı şekilde tespit edilmesi lüzumu,
+3-) BDDK’nın 29.05.2015 tarihli kararı ile temettü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen ve 22 Temmuz 2016 tarihli kararı ile de 5411 sayılı Bankacılık Kanununun 107. maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, FETÖ/PDY silahlı terör örgütü ile iltisaklı ... Katılım Bankası AŞ'de gerçekleştirilen mutad hesap hareketlerinin örgütsel faaliyet ya da örgüte yardım etmek kapsamında değerlendirilemeyeceği gözetilip, örgüt liderinin talimatı üzerine örgütün amacına hizmet eden ve bankanın yararına yapılan ödeme ve sair işlemlerin, örgüte üye olmak suçu bakımından örgütsel faaliyet, tek başına ise örgüte yardım etmek olarak kabul edilebileceği nazara alınarak; dosyaya eklenen BankAsya hesap dökümlerine göre FETÖ/PDY terör örgütünün talimatları doğrultusunda örgütün finansmanı ve talimatlarını yerine getirmek için ... Katılım Bankası hesabına para yatırma eyleminin olduğu kabul edilen tarihlerden önce de hesap hareketliliği olan ve bu hususta açıklık bulunmayan sanığın hesap açtığı tarihten itibaren olmak üzere BankAsya hesap dökümlerinin tamamına ilişkin olarak uzman bilirkişi marifeti ile inceleme yaptırılıp örgüt liderinin talimatı doğrultusunda bankaya para yatırıp yatırmadığı, ayrı hesap açıp açmadığı hususları açıklattırılıp değerlendirildikten sonra tespiti halinde sonucuna göre sanığın hukuki durumunun buna göre takdir ve tayini gerekirken eksik inceleme ve yetersiz gerekçe ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık ve müdafilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün BOZULMASINA, suçun vasıf ve mahiyeti, mevcut delil durumu, bozma nedeni, verilen ceza miktarı ve tutuklulukta geçirilen süre dikkate alındığında tahliye talebinin reddine, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Kırıkkale 1. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.10.2021 tarihinde oybirliğiyle karar verildi.
