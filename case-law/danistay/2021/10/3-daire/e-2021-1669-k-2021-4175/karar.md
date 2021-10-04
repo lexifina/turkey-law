@@ -1,0 +1,38 @@
+Danıştay 3. Daire Başkanlığı 2021/1669 E. , 2021/4175 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ÜÇÜNCÜ DAİRE
+Esas No : 2021/1669
+Karar No : 2021/4175
+
+TEMYİZ EDEN (DAVALI) : … Vergi Dairesi Müdürlüğü/…
+VEKİLİ : Av. …
+KARŞI TARAF (DAVACI) : … Petrol Anonim Şirketi
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … Vergi Mahkemesinin … tarih ve E:… , K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı adına, vergi inceleme raporuna dayanılarak 2011 yılı için re'sen salınan kurumlar vergisi ile tekerrür hükümleri uyarınca % 50 oranında artırılarak kesilen bir kat vergi ziyaı cezasının kaldırılması istemine ilişkindir.
+İlk Derece Mahkemesi kararının özeti: Davacının faturalarını kayıtlarına aldığı … Akaryakıt Nakliyat Madeni Yağlar Gıda Turizm İthalat İhracat Sanayi ve Ticaret Limited Şirketi hakkındaki saptamalar düzenlendiği faturaların gerçeği yansıtmadığını göstermediğinden yapılan tarhiyatta hukuka uyarlık bulunmadığı gerekçesiyle vergi ve ceza kaldırılmıştır.
+
+TEMYİZ EDENİN İDDİALARI : Davacı hakkında düzenlenen vergi inceleme raporunda sahte faturaları defterlerine kaydederek ilgili dönem kurumlar vergisi matrahını aşındırdığının tespit edilmesi üzerine resen yapılan dava konusu cezalı tarhiyatta hukuka aykırılık bulunmadığı ileri sürülerek kararın bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ … 'NIN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Üçüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+İdare ve vergi mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Temyiz isteminin reddine,
+2. … Vergi Mahkemesinin … tarih ve E:… , K:… sayılı kararının ONANMASINA,
+3. Dosyanın Mahkemesine gönderilmesine,
+4. 2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen onbeş gün içinde kararın düzeltilmesi yolu açık olmak üzere, 04/10/2021 tarihinde oybirliğiyle karar verildi.
