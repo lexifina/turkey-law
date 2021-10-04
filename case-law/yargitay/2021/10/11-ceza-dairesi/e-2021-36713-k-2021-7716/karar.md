@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/36713 E. , 2021/7716 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+
+Mahkeme tarafından 5271 sayılı CMK'nin 232/6. maddesi uyarınca başvurulması olanaklı yasa yolunun, süresinin, başvuru yapılacak merci ile başvuru şeklinin hiçbir kuşkuya yer vermeyecek şekilde açıkça gösterilmesinin zorunlu olup; hükümde başka suçtan hükümlü olarak ceza infaz kurumunda bulunan sanığa cezaevi idaresi aracılığı ile hükmün temyiz edilebileceği hatırlatılmadığı ve temyiz süresinin de tefhim ile başlayacağı belirtildiğinden temyizin süresinde olduğu kabul edilerek yapılan incelemede;
+Sanığa yüklenen “Resmi belgede sahtecilik” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, sanık hakkındaki infazın durdurulmasına, başka suçtan tutuklu ya da hükümlü değilse derhal TAHLİYESİNE, 04.10.2021 tarihinde oy birliği ile karar verildi.
