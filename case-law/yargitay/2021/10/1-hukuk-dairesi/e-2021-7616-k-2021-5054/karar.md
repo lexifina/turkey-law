@@ -1,0 +1,10 @@
+1. Hukuk Dairesi 2021/7616 E. , 2021/5054 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+-KARAR-
+
+Talep; kullanım kadastrosuna konu olan taşınmazın davacılar adına tescili istemine ilişkin kararın temyizi üzerine, Yargıtay Kapatılan 16. Hukuk Dairesinin 21.04.2021 tarih ve 2020/4427 Esas, 2021/3869 Karar sayılı onama ilamına yönelik karar düzeltme istemine ilişkindir.
+Yargıtay Birinci Başkanlık Kurulunun 02.07.2021 tarih ve 211 sayılı kararı ile aynen kabul edilen ve 09.07.2021 günü Resmi Gazetede yayımlanarak yürürlüğe giren hukuk dairelerine ilişkin iş bölümü uyarınca bu davanın karar düzeltme incelemesi Yargıtay 8. Hukuk Dairesine ait bulunmaktadır.
+Hâl böyle olunca, yukarıda açıklanan nedenlerle, dosyanın ilgisi yönünden anılan Daire Başkanlığına GÖNDERİLMESİNE, 04/10/2021 tarihinde oybirliğiyle karar verildi.
