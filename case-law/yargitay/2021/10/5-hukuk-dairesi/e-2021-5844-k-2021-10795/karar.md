@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2021/5844 E. , 2021/10795 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında düzenlenen devre mülk sözleşmesinin iptali, ödenen bedelin iadesi ve borçlu olunmadığının tespiti istemine ilişkin olarak açılan davada Kocaeli 1. Tüketici Mahkemesi ve Yalova 4. Asliye Hukuk Mahkemesince (Tüketici Mahkemesi sıfatıyla ) ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar bölge adliye mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı bölge adliye mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+KARAR
+
+Dava, taraflar arasında düzenlenen devre mülk sözleşmesinin iptali, ödenen bedelin iadesi ve borçlu olunmadığının tespiti istemine ilişkindir.
+Kocaeli 1. Tüketici Mahkemesince, davacı adına tapu devrinin gerçekleşmiş olması ve taşınmazın Yalova ili ... ilçesinde yer alması nedeni ile, neticeten taşınmazın aynına ilişkin bir karar verileceği gerekçesi ile yetkisizlik kararı verilmiş, hükmün davacı vekili tarafından süresinde istinaf edilmesi üzerine Sakarya Bölge Adliye Mahkemesi 5 .Hukuk Dairesi Başkanlığı 11/02/2021 tarih, 2021/106 esas, 2021/125 karar sayılı ilamıyla Kocaeli 1.Tüketici Mahkemesi'nin 06/11/2020 tarih, 2019/156 E - 2020/359 K sayılı kararı usul ve esas yönünden hukuka uygun bulunduğundan davacının istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince esatan reddine karar verilmiş olup hüküm 11/02/2021 tarihinde kesinleşmiştir.
+Yalova 4. Asliye Hukuk (Tüketici Mahkemesi sıfatıyla ) Mahkemesince, taşınmaz aynına ilişkin olmadığı bu sebeple kesin yetkinin de söz konusu olmayacağı gerekçesiyle yetkisizlik kararı verilmiştir.
+Devre Mülk Hakkı Kat Mülkiyeti Kanununda düzenlenen taşınmazın müşterek mülkiyet payına bağlı bir haktır. Mevcut uyuşmazlığın tüketici mahkemelerinde görülmesi için davaya konu sözleşmenin resmi şekilde düzenlenmesi gerekli olmayıp, şekil şartına uyulup uyulmadığı hususunun Tüketici Mahkemesince tartışılarak bir karara varılması gerektiğinden, 6502 sayılı Kanun kapsamındaki uyuşmazlığın tüketici mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanunun 73/5. maddesinde tüketici davalarının tüketicinin yerleşim yerinin bağlı bulunduğu mahkemelerde de açılabileceği hükmü düzenlenmiştir.
+Somut olayda, dava, taraflar arasında düzenlenen devre mülk sözleşmelerinin iptali, ödenen bedelin iadesi ve borçlu olunmadığının tespiti istemine ilişkin olup, dava dilekçesi ve dosya kapsamından taşınmazın aynına ilişkin bir dava olmadığı anlaşılmaktadır.
+Bu durumda uyuşmazlığın, davanın ilk açıldığı yer mahkemesi olan Kocaeli 1. Tüketici Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+Yukarıda açıklanan nedenlerle; HMK’nın 21 ve 22. maddeleri ile 5235 sayılı Kanunun 36/3. maddesi gereğince Kocaeli 1. Tüketici Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 04/10/2021 gününde oybirliğiyle karar verildi.
