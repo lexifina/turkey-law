@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/2162 E. , 2021/6055 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Av. ... tarafından, davalı ... AŞ ve ... aleyhine 08/01/2014 gününde verilen dilekçe ile trafik kazası sonucu yaralanma nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonucunda; davanın kısmen kabulüne dair verilen 24/06/2020 günlü kararın Yargıtayca incelenmesi davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hâkimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Hükmüne uyulan Yargıtay 17. Hukuk Dairesinin 2016/13032 esas ve 2019/5665 karar sayılı ilamında “kusur tespiti bakımından alınan raporların kaza tespit tutanağıyla ve kendi aralarında çelişkili olduğunun açık olduğu, çelişki giderilmeden karar verilmesinin eksik inceleme mahiyetinde olduğu, raporlar arasındaki çelişkiyi gideren gerekçeli ve denetime elverişli bir rapor alınarak sonucuna göre karar verilmesi gerektiği” gerekçesiyle bozma kararı verilmiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonunda alınan bilirkişi raporuna itibar edilerek davanın kısmen kabulüne, 20.062,89 TL maddi tazminatın davalı ... açısından 23/08/2012 tarihinden, davalı ... AŞ açısından 06/02/2014 tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen tahsiline karar verilmiş; karar davalılardan ... vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 67,15 TL fazla alınan harcın istek halinde temyiz eden davalı ...'a geri verilmesine 04/10/2021 gününde oybirliğiyle karar verildi.
