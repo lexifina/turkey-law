@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2021/12225 E. , 2021/15815 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, görevi yaptırmamak için direnme, hakaret
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Duruşmadan usulüne uygun haberdar edilmeyen kamu malına zarar verme suçundan zarar gören İçişleri Bakanlığının gerekçeli kararın tebliği üzerine hükümleri temyiz ettiği anlaşıldığından, şikayetçi kurumun 5271 sayılı CMK'nın 260/1. madde ve fıkrası uyarınca yasa yollarına başvurma hakkı bulunduğu belirlenerek yapılan incelemede;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin ... Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak,
+1. Kamu malına zarar verme suçu yönünden şikayetçi kurumun duruşmadan haberdar edilip iddia ve delillerini sunma ve davaya katılma olanağı sağlanarak, sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, iddia hakkı kısıtlanmak suretiyle CMK'nın 233 ve 234. maddelerine aykırı davranılması,
+2. Sanığın görevi yaptırmamak için direnme suçunu birden fazla memura karşı işlediği gözetilmeden hükmolunan cezada TCK’nın 43/2. maddesi gereğince artırım yapılmaması,
+3. Görevi yaptırmamak için direnme suçunun birden fazla kişiyle birlikte işlenmesine karşın sanık hakkında TCK'nın 265/3. maddesi uygulanmaması,
+4. Sanığın hakaret suçunu alenen gerçekleştirmesine rağmen hakkında TCK'nın 125/4. madde ve fıkrasının uygulanmaması,
+5. Sanığın adli sicil kaydında suç tarihinde hükmün açıklanmasının geri bırakılmasına dair kaydı bulunsa da bu kaydın suç tarihine göre hükmün açıklanmasının geri bırakılmasına engel mahkumiyet sayılamayacağı ve suç tarihine göre sanığın sabıkasız olduğu gözetilmeden, sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işleyip işlemeyeceği hususundaki kanaat ile hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesi gerekirken “adli sicil kayıtları irdelendiğinde mevcut sicil kayıtlarının haklarındaki hükümlerin açıklanmasının geri bırakılması koşullarına engel teşkil ettiği anlaşılmakla lehlerine olarak C.M.K.'nun 231. maddesi hükümleri uygulanmamıştır” biçimindeki dosya içeriğine uygun olmayan, yetersiz gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık ve suçtan zarar gören kurum vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, kamu malına zarar verme suçu açısından diğer yönleri incelenmeyen hükümlerin bu sebeplerden dolayı istem gibi BOZULMASINA, bozma sonrası direnme ve hakaret suçlarından kurulacak hükümlerde ceza miktarı yönünden 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, 04.10.2021 gününde oybirliğiyle karar verildi.
