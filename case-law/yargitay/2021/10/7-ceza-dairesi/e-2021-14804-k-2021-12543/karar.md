@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2021/14804 E. , 2021/12543 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5846 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, müsadere
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5237 sayılı TCK'nin 44. maddesinde “işlediği bir fiil ile birden fazla farklı suçun oluşmasına sebebiyet veren kişi, bunlardan en ağır cezayı gerektiren suçtan cezalandırılır” hükmüne yer verilmesi, bir fiilden kastedilenin sanığın hareket veya hareketlerinin bir sonucu elde etmeye (bir suçu işlemeye) yönelik olması, bu nedenle de fiilde birden fazla hareketin bulunabilmesi karşısında; suç tarihinde yapılan aramada sanığa ait iş yerinde 1100 adet bandrolsüz, ikametinde ise 1197 adet bandrolsüz ve 68 adet sahte bandrollü kitap ele geçmiş olması nazara alındığında, sanığın eylemlerinin TCK'nin 44. maddesi aracılığıyla 5846 sayılı Kanun'un 81/9. maddesine uyduğu gözetilmeden, aynı Kanun’un 81/4. maddesi uyarınca hüküm kurulması,
+Kabule göre;
+1-5237 sayılı TCK'nin 3/1. maddesindeki ''Suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur." düzenlemesi ile aynı Kanun’un 61. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurlarının dikkate alınması gerekmekte olup, sanığa ait iş yerinde 110 adet bandrolsüz kitap, depo olarak kullandığı ikametinde ise 1197 bandrolsüz kitap ve 68 sahte bandrollü kitap ele geçirildiği anlaşılmakla, sanığın benzer olaylarla karşılaştırıldığında fiilin, eylem ile ceza arasındaki dengeye uyacak şekilde alt sınırdan uzaklaşılarak teşdiden hükmün kurulması gerektiğinin gözetilmemesi,
+2-Gerekçeli karar başlığında suç tarihinin 24/04/2013 yerine 2013 şeklinde eksik yazılması suretiyle CMK’nın 232/2. maddesine aykırı davranılması,
+Kanuna aykırı ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, isteme aykırı olarak BOZULMASINA, yeniden yapılacak yargılamada CMUK’nun 326/son maddesinin gözetilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 04/10/2021 tarihinde oy birliğiyle karar verildi.
