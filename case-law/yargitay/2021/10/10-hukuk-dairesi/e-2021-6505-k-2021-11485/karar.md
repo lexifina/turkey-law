@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2021/6505 E. , 2021/11485 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamda belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün davacı Kurum avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin/isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerekçelere göre, sair temyiz itirazlarının reddi gerekir.
+2-Davanın yasal dayanağını oluşturan ve işverenin iş kazası veya meslek hastalığından sorumluluğunu düzenleyen 5510 sayılı Kanunun 21/1’inci maddesinde; sigortalıya veya hak sahiplerine yapılan ya da ileride yapılması gereken harcama ve ödemeler yönünden herhangi bir sınır öngörülmemişken; bağlanan gelirler yönünden, gelirin başladığı tarihteki ilk peşin sermaye değeri toplamına, sigortalı veya hak sahibinin işverenden isteyebilecekleri tutarlarla sınırlı olmak üzere hükmedilebileceği öngörülmüştür. Bunun bir gerçek zarar hesabını gerektireceği açıktır. Gerçek zarar hesabı, tazminat hukukuna ilişkin genel ilkeler doğrultusunda yapılmalıdır. Sigortalı sürekli iş göremezlik durumuna girmişse bedensel zarar hesabı, ölüm halinde ise destekten yoksun kalma tazminatı (818 sayılı Borçlar Kanununun 45 ve 46, 6098 sayılı Türk Borçlar Kanununun 54 ve 55’inci maddeleri) hesabı dikkate alınmalıdır.
+Gerçek zarar hesabı özü itibariyle varsayımlara dayalı bir hesap olup, gerçeğe en yakın verilerin kullanılması esastır. Bu durumda, Ülkemize özgü ve güncel verileri içeren TRH 2010 tablosunun bakiye ömrün belirlenmesinde nazara alınmalıdır.
+Bununla birlikte, tazminatların peşin olarak hesaplanması, oysa gelirlerin taksit taksit elde edilmesi, bu nedenle peşin belirlenen tazminattan her taksitte ödenen kısmın bakiyesinden faiz geliri elde edileceğinden sermayeye ekleneceği nazara alınarak, tazminata esas gelire iskonto uygulanmaktadır. Peşin sermayeden elde edilecek yarar reel faiz kadardır. Buna göre; önceki uygulamalardaki gibi %10 iskonto oranı yerine, enflasyon dışlanarak, değişen ekonomik koşullar ve reel faiz oranları da nazara alınıp, Sosyal Güvenlik Kurumu ilk peşin sermaye değeri hesaplamalarına paralel olarak %5 oranının uygulanması hakkaniyete uygun olacaktır.
+Somut olayda; gerçek zarar hesabında PMF 1931 yaşam tablosu dikkate alınmış olup yukarıda yapılan açıklamalar doğrultusunda TRH 2010 tablosu esas alınarak gerçek zararı hesabı yapılması gerektiği gözetilmeden karar verilmiş olması bozma nedenidir.
+O hâlde, hükmü temyiz eden davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen ilk derece mahkemesi hükmünün yukarıda açıklanan nedenlerle BOZULMASINA, 04.10.2021 gününde oybirliğiyle karar verildi.
