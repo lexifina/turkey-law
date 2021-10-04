@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2021/6806 E. , 2021/9219 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Kayseri 4. Ağır Ceza Mahkemesinin 05.02.2021 tarih ve 2020/285 - 2021/61 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma, Terör örgütü propagandası yapma yönünden), 30.10.2016 (Terör örgütü propagandası yapma yönünden)
+Hüküm :1-) TCK'nın 314/2, 3713 sayılı Kanunun 5/1. TCK’nın 62, 53, 58/9 ve 63 maddeleri uyarınca mahkumiyet hükmüne yönelik istinaf başvurusunun esastan reddi,
+2-) 3713 sayılı Kanunun 7/2-1, 7/2-2, TCK'nın 43, 53 ve 62 maddeleri uyarınca mahkumiyet hükmüne yönelik istinaf başvurusunun esastan reddi
+Temyiz edenler : Sanık ve müdafii
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin, ceza miktarı itibariyle yasal şartları taşımayan duruşma talebinin CMK'nın 299. maddesi uyarınca reddine;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Silahlı terör örgütüne üye olma suçu temadi eden suçlardan olup yakalanma ile temadi kesileceğinden gerekçeli Bölge Adliye Mahkemesi karar başlığında suç tarihinin yakalanma tarihi olan 21.10.2020 yerine “21.10.2015” olarak yazılması mahallinde düzeltilmesi olanaklı maddi hata kabul edilmiştir.
+Mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirinin uygulanma şekli ile süresi ve mercii, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanunun 108. maddesinde düzenlenmiş olup aynı maddenin 5. fıkrası ile de tekerrür dolayısıyla belirlenen denetim süresinde koşullu salıverilmeye ilişkin hükümlerin uygulanacağı hükme bağlanmış olmasına göre, denetimli serbestlik süresinin infaz aşamasında 5275 sayılı Kanun hükümleri uyarınca tayin ve tespiti gerektiği gözetilmeden, hükmün gerekçesinde sanık hakkında infazı kısıtlar biçimde "1 yıl süre ile" denetimli serbestlik tedbiri uygulanmasına karar verilmesi isabetsiz ise de; karar aslının kısa karar olması nazara alınarak, kısa kararda bu yönde bir hüküm kurulmadığı anlaşıldığından bozma nedeni yapılmamıştır.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık ve müdafiinin temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Kayseri 4. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Kayseri Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.10.2021 tarihinde oybirliğiyle karar verildi.
