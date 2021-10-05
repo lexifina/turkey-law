@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/34236 E. , 2021/7819 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+
+Sanığın, vasisi olarak atandığı kardeşi ... adına vesayet görevi kapsamında Medeni Kanuna göre tutması gereken hiçbir defteri tutmadığı gibi miras nedeniyle kendilerine intikal eden 8214 ada 1 parselde inşa edilen 3 adet bağımsız bölüm ile 8215 ada 4 parselde inşa edilen 2 adet bağımsız bölüm olmak üzere toplam 5 adet bağımsız bölümü vesayet altında iken ölen ... adına tapuya tescil ettirmesi gerekirken, sanığın sadece 8215 ada 4 parselde bulunan 1 ve 2 numaralı iki adet bağımsız bölümü tescil ettirdiği, diğer üç adet bağımsız bölümü ise kendi adına tescil ettirmek suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddiaya konu edilen taşınmazların tapuya tescillerinin 06.11.1998 yılında kat irtifakı şeklinde yapılması ve sanığın kardeşi ... adına tapuda devir yapılmasından sonra 14.06.2000 tarihinde vasi olarak tayin edilmesi karşısında tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçun sanık tarafından işlenmediğinin sabit olduğu Mahkemece kabul ve takdir kılınmış olmakla, Cumhuriyet savcısının temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 05.10.2021 tarihinde oy birliğiyle karar verildi.
