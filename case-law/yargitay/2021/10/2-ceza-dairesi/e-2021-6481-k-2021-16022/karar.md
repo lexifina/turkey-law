@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/6481 E. , 2021/16022 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında suç adının iş yeri dokunulmazlığının ihlali yerine konut dokunulmazlığını ihlal olarak yazılması mahallinde düzeltilebilir yazım hatası olarak kabul edilmiştir.
+Gaziantep 6. Asliye Ceza Mahkemesinin 06.03.2009 tarih ve 2006/368 E 2009/287 K sayılı kararı ile sanık hakkında hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme suçlarından hükmün açıklanmasının geri bırakılması kararı verildiği, kararın 02.03.2010 tarihinde kesinleşmesinin ardından denetim süresi içinde 05.02.2011 tarihinde ‘‘kullanmak için uyuşturucu madde bulundurmak’’ suçunu işlediği ve bu suçtan yapılan kovuşturma sonucunda Gaziantep 3. Ağır Ceza Mahkemesinin 13.12.2013 tarihli 2011/191 E 2012/532 K sayılı 22.03.2013 tarihinde kesinleşen kararıyla 5237 sayılı TCK’nın 191/1 maddesi gereğince hakkında 1 yıl süreyle tedavi ve denetimli serbestlik tedbirinin uygulanmasına karar verilerek, hükmün açıklanmasının geri bırakılmasına dair kararın açıklanması için ihbarda bulunulması sonucu önceki hükmün açıklandığı anlaşılmakla, hükmün açıklanmasına esas alınan karar tarihinden sonra 18/06/2014 tarihli Resmi Gazete'de yayımlanarak 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen 5237 sayılı TCK'nın 191. maddesi uyarınca ve anılan madde hükümleri çerçevesinde Gaziantep 3. Ağır Ceza Mahkemesinin 16.07.2014 tarihli 2014/287 E 2014/325 K sayılı 16.07.2014 tarihinde kesinleşen kararıyla hükmün açıklanmasının geri bırakılmasına karar verildiği ve henüz açıklanan bir hüküm bulunmadığı gibi düşme kararı da verilmediği anlaşılmakla, sanığın güncel adli sicil kaydının incelenmesinde ihbara konu olabilecek ilamının bulunmaması nedeniyle hükmün açıklanamayacağı gözetilmeden yazılı şekilde açıklanması geri bırakılan hükmün açıklanmasına karar verilmesi,
+
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin bu sebepten istem gibi BOZULMASINA, 05.10.2021 tarihinde oy birliğiyle karar verildi.
