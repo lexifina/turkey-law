@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/13840 E. , 2021/7807 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+1) Sanığın, suç tarihlerinde ...'de aşçı olarak çalıştığı ve aynı köylü olmaları nedeniyle katılanla tanıştıkları, 2010 yılının Şubat ayında katılanın oğlu Levent'i ...'de aşçı olarak işe alabileceğini, bunun karşılığında para alacağını ve ayrıca işe alınma işlemini yapacak olan ... idari amirinin 5.000 TL, ... başkanı özel kalem müdürünün ise 15.000 TL istediğini söylediği, katılanın bu teklifi kabul ettiği, katılanın oğlunun işe alınması için gerekli olan sabıkasızlık kaydı, ikametgah belgesi, nüfus cüzdanı sureti, KPSS sınav sonuç belgesi ve nüfus cüzdanı suretleri ile takip eden tarihlerde parça parça olmak üzere toplam 42.500 TL parayı sanığa verdiği, aradan geçen zaman içerisinde sanığın işe alınma işlemini gerçekleştirmemesi üzerine katılanın ödediği parayı iade etmesini istediği ancak sanığın bahaneler ile parayı katılana iade etmediği, bu şekilde sanığın basit dolandırıcılık suçunu işlediğinin iddia ve kabul olunduğu kamu davasında; sanığın, "... İdari Amiri" ve "... Başkanı Özel Kalem Müdürü" gibi somut kamu görevlisi makamları belirtmek ve bu kişileri tanıdığını söylemek suretiyle eylemini gerçekleştirdiğinin anlaşılması karşısında, sübut bulan eyleminin, 5237 sayılı TCK’nin 158/2 maddesinde düzenlenen nitelikli dolandırıcılık suçunu oluşturduğu gözetilmeden suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması,
+
+2) Kabul ve uygulamaya göre de;
+a) Gerekçeli karar başlığında, suç tarihinin "Şubat 2010-Haziran 2011tarihleri arası" şeklinde yazılması gerekirken "01/02/2010" olarak yazılması,
+b) Sanığın, aynı suç işleme kararıyla Kanunun aynı hükmünü değişik zamanlarda birden fazla kez ihlal etmesi nedeniyle, eyleminin zincirleme suç oluşturduğu ve bu nedenle hakkında TCK'nin 43. maddesi hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, aynı Kanunun 326/son maddesi gereğince sanığın kazanılmış haklarının gözetilmesine, 05.10.2021 tarihinde oy birliğiyle karar verildi.
