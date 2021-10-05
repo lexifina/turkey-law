@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2021/16310 E. , 2021/15862 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Mala zarar verme, konut dokunulmazlığını bozma
+
+Dosya incelenerek gereği düşünüldü:
+İlk derece mahkemesince sanık hakkında atılı mala zarar verme ve konut dokunulmazlığını bozma suçlarından düşme kararı verildiği, katılanın istinaf talebi üzerine ... Bölge Adliye Mahkemesi 8. Ceza Dairesince davanın yeniden görülmesine karar verilerek, duruşma açılıp ilk derece mahkemesi kararı kaldırılarak sanığın mala zarar verme ve konut dokunulmazlığını bozma suçundan mahkumiyetine hükmedildiği anlaşılmakla, hükmün temyizi kabil olduğu belirlenerek yapılan temyiz incelemesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, hükmün hukuka aykırı olduğuna, sanığın atılı suçları işlediğine dair yeterli delil olmadığına, sanığın samimi ifadelerinin dikkate alınmadığına, iddianamede talep edilmediği halde sanığın atılı suçlardan cezalandırıldığına, beraat kararı verilmesi gerektiğine ilişkin olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanık hakkında mala zarar verme ve konut dokunulmazlığını bozma suçlarından kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan ... Bölge Adliye Mahkemesi 8. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, 28.09.2021 gününde oybirliğiyle karar verildi.
