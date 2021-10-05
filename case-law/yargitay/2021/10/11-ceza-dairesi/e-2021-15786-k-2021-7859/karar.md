@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/15786 E. , 2021/7859 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+7035 sayılı Kanun ile değişik 5271 sayılı CMK'nin 291/1. maddesinin Bölge Adliye Mahkemeleri tarafından verilen kararlara ilişkin temyiz süresini düzenlediği, daha önce Yargıtay incelemesinden geçen dosyalara ilişkin temyiz süresinin CMUK'nin 310. maddesine göre 1 hafta olduğu, ancak verilen hükümde temyiz süresi 15 gün olarak gösterilmek suretiyle tarafların yanıltıldığı anlaşılmakla, 26.12.2018 tarihinde tefhim edilen hükme yönelik, sanığın 09.01.2019 tarihli temyiz dilekçesinin süresinde olduğu kabul edilerek ve sanığın üzerine atılı dolandırıcılık suçunun 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Bozmaya uyularak yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde bir isabetsizlik bulunmadığı anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden, hükmün ONANMASINA, 05.10.2021 tarihinde oy birliğiyle karar verildi.
