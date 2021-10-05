@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/8916 E. , 2021/7845 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte belge kullanma
+
+Sanık ... hakkında VUK'nin 359/b-1, TCK'nin 43 ve 62. maddeleri uyarınca sonuç cezanın "3 yıl 1 ay 15 gün" hapis cezası yerine, "2 yıl 13 ay 15 gün" hapis cezası olarak belirlenmesi suretiyle eksik ceza tayini, aleyhe temyiz bulunmadığından bozma sebebi yapılmamış ve 5237 sayılı TCK'nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanık ...'in üzerine atılı "2009 takvim yılında sahte belge kullanma" suçundan, yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık ... tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı; sanık ...'ın üzerine atılı "2009 takvim yılında sahte belge kullanma" suçunun sanık Seyfettin Karahan tarafından işlendiğinin sabit olmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek Mahkemece kabul ve takdir kılınmış olmakla, sanık ... müdafisi ile katılan vekilinin temyiz nedenleri yerinde görülmediğinden eleştiri dışında usul ve yasaya uygun bulunan mahkumiyet hükmü ile beraat hükmünün ONANMASINA, 05.10.2021 tarihinde oy birliğiyle karar verildi.
