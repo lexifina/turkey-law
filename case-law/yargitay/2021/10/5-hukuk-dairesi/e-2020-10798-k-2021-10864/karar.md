@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2020/10798 E. , 2021/10864 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesince uyulan bozma kararı gereğince inceleme ve işlem yapılarak istinaf başvuru talebinin kabulü ile ilk derece mahkemesi kararı kaldırılarak esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davalılar vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 05/10/2021 günü temyiz eden davalılar vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davacı idare vekilinin yokluğunda duruşmaya başlanarak davalılar vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesince uyulan bozma kararı gereğince inceleme ve işlem yapılarak taraf vekilleri tarafından yapılan istinaf başvuru talebinin kabulü ile ilk derece mahkemesi kararı kaldırılarak yeniden esas hakkında hüküm kurulmasına dair verilen karar , taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; tarım arazisi niteliğindeki İzmir ili Menemen ilçesi Hatundere mahallesi 169 parsel sayılı taşınmazın zemininin 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tespit edilmesinde; üzerinde bulunan yapıya aynı kanunun 11/1-h maddesi uyarınca resmi birim fiyatları esas alınıp yıpranma payı düşülerek, ağaçlara ise yaş, cins ve verim durumlarına göre değer biçilmesinde bir isabetsizlik görülmemiştir.;
+Bu nedenle davacı idare vekilinin tüm, davalılar vekilinin sair temyiz itirazları yerinde değildir. Şöyle ki;
+Fark bedele uygulanan faizin başlangıç tarihinin hüküm fıkrasında hatalı gösterilmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 2019/2712 E-897 K sayılı kararının hüküm fıkrasının;
+4 numaralı bendinin (b) harfi ile gösterilen bölümünden (26/07/2017 ) tarihinin çıkartılmasına, yerine ( 26.03.2017 ) tarihinin yazılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 5 . Hukuk Dairesi'ne GÖNDERİLMESİNE, davalılardan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, temyiz eden davalılar yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 3.050,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 05/10/2021 gününde oybirliğiyle karar verildi.
