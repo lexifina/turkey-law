@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/1696 E. , 2021/11728 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Beraat, müsadere talebi hakkında karar verilmesine yer olmadığına
+Yerel mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+14/09/2014 günü saat 17:30 sıralarında ... plaka sayılı araç ile bu araca öncülük yaptığı değerlendirilen ... plaka sayılı araçlara dur ihtarında bulunuldu, araçlar durmayarak kaçtılar, yapılan takip sonucu her iki araç da durduruldu, önleme araması kararına istinaden yapılan aramasında, ...'ın kullandığı ... plaka sayılı araçta herhangi bir suç unsuruna rastlanılmadığı, ...'ın kullandığı ... plaka sayılı araç içerisinde 25 adet 60 litrelik bidonlar içerisinde toplam 1500 litre kaçak mazot ele geçirildiği, sanık ... savunmasında kimlik bilgilerinin başkaları tarafından kullanıldığını kendisinin olayla ilgisinin bulunmadığını söylemesi, sanık ...'ın olay günü sigaralarla yakalanan kişinin abisi ... olduğunu, kendisinin de olay günü ... plaka sayılı aracı kullandığını ancak abisine öncülük yapmadığını beyan etmesi, tanık olarak dinlenen ...'ın sanıkların ifadelerini doğrulaması üzerine ... hakkında suç duyurusunda bulunulduğu anlaşılmakla, bu kişi hakkında suç duyurusu akıbeti araştırıldıktan sonra kamu davası açılması halinde dosyaların birleştirilmesi, dava açılmaması halinde evrakın celbi ve delillerin birlikte değerlendirilmesi gerektiği gözetilmeden eksik inceleme ve araştırma sonucu yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 05/10/2021 tarihinde oy birliğiyle karar verildi.
