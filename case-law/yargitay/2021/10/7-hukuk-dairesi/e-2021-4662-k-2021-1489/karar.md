@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2021/4662 E. , 2021/1489 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : ... 2. Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 17.08.2016 tarihinde verilen dilekçe ile elatmanın önlenmesi ve ecrimisil talep edilmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 13.01.2020 tarihli hükmün ... Bölge Adliye Mahkemesince istinaf yoluyla incelenmesi davalı vekili tarafından talep edilmiştir. ... Bölge Adliye Mahkemesi 1. Hukuk Dairesince istinaf talebinin kısmen kabulüne, ilk derece mahkemesinin kararının kaldırılmasına, davanın kısmen kabulü ile davalının müdahalesinin men'ine, ecrimisil talebinin ise reddine dair verilen kararın Yargıtayca duruşmalı olarak incelenmesi davalı vekili, duruşmasız incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 05.10.2021 günü için yapılan tebligat üzerine temyiz edenler davalı vekili Av. Zahide Yükselir Kesilmiş ile davacı vekili Av. Melike Demirdaş geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği görüşülüp düşünüldü.
+Yapılan yargılamaya, toplanan delillere, dosya içeriğine, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, 3.050,00TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalıya verilmesine, 3.050,00TL Yargıtay duruşma vekalet ücretinin davalıdan alınarak davacıya verilmesine, aşağıda yazılı onama harcının temyiz eden davalıya yükletilmesine, onama harcı davacıdan peşin alındığından yeniden alınmasına yer olmadığına,
+dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 05.10.2021 tarihinde oy birliği ile karar verildi.
