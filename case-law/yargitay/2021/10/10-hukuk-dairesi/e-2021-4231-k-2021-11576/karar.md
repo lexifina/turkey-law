@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2021/4231 E. , 2021/11576 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+İş kazası sonucu sürekli iş göremezliğe uğrayan sigortalının maddi ve manevi tazminat istemi davasının yapılan yargılaması sonunda; mahkemece (kapatılan) 21. Hukuk Dairesi'nin bozma kararına uyularak ilâmda yazılı nedenlerle davanın kısmen kabulüne ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesinin davalı avukatınca istenilmesi üzerine dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 05/10/2021 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü duruşmalı temyiz eden davalı adına gelen olmadı. Davacı adına Av.... geldi. Duruşmaya başlanarak, hazır bulunan avukatın sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davacı avukatı yararına takdir edilen 3.050,00 TL duruşma avukatlık parasının davalıya yükletilmesine, aşağıda yazılı temyiz harcının davalıdan alınmasına, 05/10/2021 gününde oybirliğiyle karar verildi.
