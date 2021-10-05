@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2019/4417 E. , 2021/23440 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Sanığın yokluğunda verilen hükmün açıklanmasının geri bırakılmasına dair gerekçeli kararın sanığın o tarihteki MERNİS adresinden farklı olan mahkemede bildirdiği en son adresine, tebliğ imkansızlığı nedeniyle Tebligat Kanunu'nun 21/2. maddesine göre tebliğinin usulsüz olduğu, bu nedenle hükmün açıklanmasının geri bırakılmasına dair kararın 14/03/2012 tarihinde kesinleştiğinden bahsedilemeyeceği, Yargıtay Ceza Genel Kurulu'nun 04/10/2018 tarihli ve 2017/8-952 esas, 2018/403 sayılı kararında da açıklandığı üzere; hükmün açıklanmasının geri bırakılması kararının kesinleşmemesi nedeniyle zamanaşımının durmayacağı ve denetim süresinin başlamayacağı, denetim süresi başlamadığı için de denetim süresi içerisinde kasıtlı bir suç işlendiğinden bahsedilemeyeceği ve açıklanması geri bırakılan hükmün açıklanma koşullarının bulunmadığı cihetle, Yerel Mahkemece verilen 14/07/2015 tarihli ve 2015/52 Esas, 2015/286 karar sayılı hükmün açıklanmasına ilişkin kararın hukuki değerden yoksun olduğu, hukuki değerden yoksun olan mahkumiyet kararının da dava zamanaşımını kesmeyeceği ve bu nedenle dava zamanaşımını kesen son işlemin, sanığın sorgusu olduğu anlaşıldığından, sanığın 07/02/2012 tarihli sorgusuna göre, 5237 sayılı Kanunun 66/1-e maddesinde öngörülen 8 yıllık olağan dava zamanaşımının gerçekleştiği anlaşıldığından, sanık ... müdafisinin temyiz nedenleri yerinde görülmekle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, tebliğnameye uygun olarak, başkaca yönleri incelenmeksizin HÜKMÜN BOZULMASINA, ancak, yeniden yargılama yapılmasını gerektirmeyen bu hususta CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle, 5237 sayılı TCK'nın 66/1-e. ve CMK'nın 223/8. maddeleri gözetilerek DÜŞMESİNE, 05/10/2021 tarihinde oy birliğiyle karar verildi.
