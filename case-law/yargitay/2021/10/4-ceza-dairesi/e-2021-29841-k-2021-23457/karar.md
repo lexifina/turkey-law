@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2021/29841 E. , 2021/23457 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+KARAR
+
+Yerel Mahkemece bozma üzerine verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre,katılanlar ..., ..., ... ve ...’e hükmün açıklanmasının geri bırakılması kararının yöntemince tebliğ edilmediği, dolayısıyla hükmün açıklanmasının geri bırakılmasına ilişkin kararın usulsüz olarak kesinleştirildiği belirlenerek dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Yargıtay Ceza Genel Kurulu'nun 04/10/2018 tarihli ve 2017/8-952 esas, 2018/403 sayılı kararında da açıklandığı üzere; hükmün açıklanmasının geri bırakılması kararının kesinleşmemesi nedeniyle zamanaşımının durmayacağı, denetim süresi başlamadığı için de, bu süre içerisinde kasıtlı suç işlendiğinden bahsedilmeyeceği ve açıklanması geri bırakılan hükmün açıklanması koşullarının bulunmadığı cihetle, yerel Mahkemece verilen 06/09/2019 tarihli ve 2019/278 esas, 2019/681 karar sayılı hükmün açıklanmasına ilişkin kararın hukuki değerden yoksun olduğu, hukuki değerden yoksun olan mahkumiyet kararının da dava zamanaşımını kesmeyeceği ve bu nedenle dava zamanaşımını kesen son işlemin, sanık ... hakkında verilen 30/01/2007 tarihli mahkumiyet kararı olduğu anlaşıldığından, 5237 sayılı Kanunun 66/1-e maddesinde öngörülen 8 yıllık olağan dava zamanaşımınının gerçekleşmesi,
+Bozmayı gerektirmiş, sanık ...’un temyiz sebepleri bu nedenle yerinde görülmekle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca, tebliğnameye farklı gerekçeyle uygun olarak, başkaca yönleri incelenmeyen HÜKMÜN BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle, 5237 sayılı TCK’nın 66/1-e, 67/4 ve CMK’nın 223/8. maddeleri gözetilerek DÜŞMESİNE, 05/10/2021 tarihinde oy birliğiyle karar verildi.
