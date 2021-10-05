@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2021/8942 E. , 2021/7830 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+
+1) Sanık hakkında Ankara 18. Asliye Ceza Mahkemesinin 28.09.2011 tarihli 2011/128 Esas ve 2011/891 Karar sayılı ilamı ile “defter, kayıt ve belgeleri gizleme” suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği, sanığın yokluğunda verilen gerekçeli karara ilişkin tebligatın sanığın sorgusunda bildirdiği adresine Tebligat Kanunu’nun 21. maddesine göre tebliğ edildiği ancak haber verilen en yakın komşusunun imzasının alınmaması ve imzasının alınmama nedeninin de yazılmaması nedeniyle tebliğ işleminin usulsüz olduğu, dolayısıyla hükmün açıklanmasının geri bırakılması kararının kesinleşmediği ve denetim süresinin de başlamadığı anlaşılmakla; denetim süresi içerisinde kasıtlı suç işlendiği gerekçesiyle açıklanması geri bırakılan hükmün açıklanamayacağı gözetilmeksizin, sanığın mahkûmiyetine karar verilmesi,
+2) Defter, kayıt ve belgeleri gizleme suçundan açılan kamu davasında, 5604 sayılı Mali Tatil İhdas Edilmesi Hakkında Kanun’un 1/1-4 maddesinde, her yıl Temmuz ayının biri ile yirmisi arasında mali tatil uygulanacağının ve mali tatil süresi içinde inceleme amacıyla defter ve belgelerin ibrazının istenemeyeceğinin öngörülmesi karşısında, iş yeri adresinde bizzat sanığa 16.07.2010 tarihinde tebliğ edilen 13.07.2010 tarihli ve B.O7.1.GİB.4.06.80.25/15781 sayılı isteme yazısının mali tatile denk gelmesi nedeniyle, yüklenen suçun yasal unsurlarının oluşmadığı gözetilmeden, sanığın atılı suçtan beraati yerine mahkumiyetine hükmolunması,
+3) Kabule göre de;
+5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 05.10.2021 tarihinde oy birliğiyle karar verildi.
