@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2020/10419 E. , 2021/10877 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davalı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 05/10/2021 günü temyiz eden davacı idare vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davalı vekilinin yokluğunda duruşmaya başlanarak, davacı idare vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece uyulan bozma ilamı uyarınca inceleme ve işlem yapılarak hüküm kurulmuş, karar taraf vekiillerince temyiz edilmiştir.
+Mahkemece, bozma ilamına uyularak davanın kabulüne karar verilmiş ise de; bozma gerekleri tam olarak yerine getirilmemiştir. Şöyle ki;
+Arsa niteliğindeki Yalova ili ... ilçesi ... Köyü 2006 parsel sayılı taşınmazın zeminine emsal karşılaştırması yapılarak değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Arsa niteliğindeki taşınmaz kapama kivi bahçesi olduğundan, ağaçların yaşlarına göre tespit edilecek verim miktarları ile değerlendirme tarihi olan 2012 yılı kilogram satış fiyatı ve üretim masraflarına göre tespit edilecek net geliri esas alınarak, kapitalizasyon faiz oranı da uygulanmak suretiyle belirlenecek bahçe değerinden;
+taşınmazın zeminine, ekilebilecek münavebe ürün gelirine göre biçilecek değeri düşülmek suretiyle ağaç bedellerinin tespit edilmesi gerektiği halde, hükme esas alınan bilirkişi raporunda, gerekçesi açıklanmadan ağaç bedeline ilişkin hesaplama yapılmayarak eksik bedel tespiti,
+2-Mahkemece verilen ilk kararda, taşınmazda bulunan direk bedelinin ve sulama sisteminin bedeline hükmedildiği ve bu husus bozma ilamlarına konu edilmediği halde,gerekçesi açıklanmadan, direk bedeli ve sulama sistemine ilişkin hesaplama yapılmayarak eksik bedel tespiti,
+Doğru olmadığı gibi;
+3-Anayasa Mahkemesi'nin 27/11/2020 gün 31317 sayılı Resmi Gazete'de yayımlanan 16/07/2020 tarih 2018/104 Esas - 2020/39 Karar sayılı kararı ile 7139 sayılı Kanunla Değişik Kamulaştırma Kanunu'nun 10/8. fıkrasının dördüncü cümlesinin; “idarenin kıymet takdir komisyonunca tespit edilen bedelden az olması durumunda hâkim tarafından tespit edilen bedel, fazla olması durumunda idarenin kıymet takdir komisyonunca tespit ettiği bedel, peşin ve nakit olarak hak sahibi adına, kalanı ise bedele ilişkin kararın kesinleşmesine kadar üçer aylık vadeli hesapta nemalandırılmak ve kesinleşen karara göre hak sahibine verilmek üzere” bölümü ile yedinci cümlesinde yer alan “idarenin kıymet takdir komisyonunca tespit ettiği bedelden fazla olması halinde fazla olan tutarın bloke edildiğine” ibaresinin Anayasa’ya aykırı olduğu ve iptal edildiği nazara alınarak hüküm kurulması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle taraf vekillerinin temyiz istemlerinin kabulü ile BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, temyiz eden davacı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 3.050,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 05/10/2021 gününde oybirliğiyle karar verildi.
