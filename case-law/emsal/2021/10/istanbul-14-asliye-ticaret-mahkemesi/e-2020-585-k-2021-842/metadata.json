@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 14. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 14. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/585",
+  "karar_no": "2021/842",
+  "decision_date": "2021-10-05",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=686391400",
+  "source_id": "686391400",
+  "source_sha256": "3c88bf5c49d00abd9217e447cac659881325d696afebb3de9101f174a1632d65",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:686391400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
