@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2020/19116 E. , 2021/18556 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması, resmi belgenin düzenlenmesinde yalan beyan
+
+Gereği görüşülüp düşünüldü:
+Kişilerin huzur ve sükununu bozma suçundan başlatılan soruşturmada gerçek kimlik bilgilerini gizleyerek ismini ... olarak beyan eden sanık hakkında Eskişehir 5. Sulh Ceza Mahkemesi'nde açılan davada şikayetten vazgeçme nedeniyle düşme kararı verildiği, 05.04.2015 tarihinde durumundan şüphe üzerine görevlilerce yapılan kimlik kontrolünde gerçek kimlik bilgilerini vererek ismini ... olarak beyan eden sanık hakkında yakalama kararı olduğunun tespiti üzerine polis merkezinde yapılan parmak izi incelemesinde parmak izlerinin ... ile uyumlu olduğunun tespit edildiği ve hakkında dava açıldığı anlaşılmakla, sanığın işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engelleyip başkasının kimliğini ya da kimlik bilgilerini kullanarak kendisini suçsuz, diğer kişiyi ise işlemediği bir suçun faili olarak göstermesi şeklinde gerçekleşen eyleminin bütünüyle 5237 sayılı TCK.nın 268/1 maddesinde tanımlanan başkasına ait kimlik bilgilerinin kullanılması suçunu oluşturduğu gözetilmeden; eylem bölünerek yazılı şekilde iftira ve resmi belgenin düzenlenmesinde yalan beyan suçlarından ayrı ayrı hükümler kurulması suretiyle fazla ceza tayini,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 05.10.2021 gününde oybirliğiyle karar verildi.
