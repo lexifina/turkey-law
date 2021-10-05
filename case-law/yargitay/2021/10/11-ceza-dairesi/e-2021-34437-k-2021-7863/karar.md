@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/34437 E. , 2021/7863 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Sanığın yetkilisi olduğu firma tarafından, katılanın arandığı ve arayan kişinin gerçeğe aykırı şekilde ''... bankasından aradığını, ödemelerini düzenli yaptığı için hediye kazandığını, adresine, iki adet kol saati, temizlik malzemesi ve 970 TL nakit para gönderileceğini belirterek kart bilgilerini istediği'' katılanın da kredi kartı bilgilerini verdikten sonra kredi kartı hesabından 970 TL çekilmesi şeklinde gerçekleşen olayda; eylemini hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayınlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 14. maddesi ile 5237 sayılı 158/1 maddesine eklenen (L) bendi kapsamında öngörülen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdiri ile lehe yasa değerlendirilmesinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükmün BOZULMASINA, sanığın ceza miktarı itibariyle kazanılmış haklarının CMUK’nın 326/son maddesi uyarınca saklı tutulmasına, 05.10.2021 tarihinde oy birliğiyle karar verildi.
