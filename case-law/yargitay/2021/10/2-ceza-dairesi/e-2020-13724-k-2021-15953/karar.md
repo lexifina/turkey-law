@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2020/13724 E. , 2021/15953 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal etme, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanık ... Kaşıkçı hakkında hüküm kurulurken mahkemece hangi ilamın tekerrüre esas alındığı karar yerinde belirtilmemiş ise de; 5275 sayılı Kanun’un 108/2. maddesinde yer alan “tekerrür nedeniyle koşullu salıverme süresine eklenecek miktar, tekerrüre esas alınacak cezanın en ağırından fazla olamaz” hükmü uyarınca önceki hükümlülüklerinden en ağırının tekerrüre esas alınması gerektiği, yine Yargıtay Ceza Genel Kurulunun 22/01/2013 tarih ve 2012/6-1431 esas, 2013/18 karar sayılı kararında da kabul edildiği gibi, sanığın mükerrir olduğunun belirtilmesinin yeterli olduğu, hükümde tekerrüre esas alınan ilamın gösterilmesine gerek bulunmadığı, bu durumun infaz aşamasında gözetilebileceği hususu gözönüne alındığında tekerrüre esas alınan ilamın gösterilmemesi bozma nedeni yapılmamış, konut dokunulmazlığını ihlal suçunun birden fazla kişi tarafından birlikte işlenmesi nedeniyle, temyiz kapsamındaki sanık ... Kaşıkçı'ya verilen cezanın 5237 sayılı TCK'nın 119/1-c maddesi uyarınca artırılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış; TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA, 05/10/2021 tarihinde oy birliğiyle karar verildi.
