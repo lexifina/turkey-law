@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2020/32696 E. , 2021/15960 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür Bozma, karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanık hakkında mühür bozma suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Sanık hakkında mühür bozma suçundan 5237 sayılı TCK’nın 203/1 maddesi gereğince hüküm kurulurken, seçimlik cezalardan hapis cezası tercih edildiği halde TCK'nın 50/2. maddesine aykırı olarak tayin olunan hapis cezasının adli para cezasına çevrilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün ONANMASINA,
+2-Sanık hakkında karşılıksız yararlanma suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Dosya içeriğine göre sair temyiz itirazları yerinde görülmemiştir. Ancak;
+6352 sayılı Yasa’nın yürürlüğe girdiği 05/07/2012 tarihi sonrasında işlenen karşılıksız yararlanma suçlarında 5237 sayılı TCK’nın 163/3. ve 168/5. maddelerine göre soruşturma aşamasında Cumhuriyet Başsavcılığınca katılan kurumun cezasız ve vergili gerçek zararı bilirkişiye hesaplattırılıp, sanığa miktar da belirtilip usulüne uygun süre verilmek suretiyle “bilirkişinin hesapladığı kurumun cezasız ve vergili gerçek zararını soruşturma tamamlanmadan önce tamamen tazmin etmesi durumunda hakkında kamu davası açılmayacağına” dair bildirimde bulunulması gerektiği ve bildirim sonrası verilen sürede kurumun gerçek zararının soruşturma tamamlanmadan önce tamamen tazmin edilmesi halinde bu bir dava şartı olduğundan TCK’nın 168/5. maddesine göre kamu davasının açılamayacağı ve eğer soruşturma aşamasında bu ihtar işlemi yapılmamış olmasına rağmen sanık tarafından kovuşturma aşamasında katılan kurumun zararının tamamen karşılanması halinde bu ödemenin soruşturma aşamasında yapılmış gibi kabul edilerek sanık hakkında CMK’nın 223/8. maddesi uyarınca kovuşturma şartı gerçekleşmediğinden düşme kararı verilmesi gerekeceği; somut olayda ise, katılan kurumun zararının cezasız ve vergili olarak hesaplanmadığı, sanığın kovuşturma aşamasında ödeme yapmış olduğu nazara alınarak; katılan kurumun cezasız ve vergili gerçek zararının bilirkişiye hesaplattırılıp yukarıda izah edilen şekilde sanığa usulüne uygun bildirimde bulunulması ve sonucuna göre karar verilmesi gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı istem gibi BOZULMASINA, 05.10.2021 tarihinde oybirliğiyle karar verildi.
