@@ -1,0 +1,6 @@
+6. Ceza Dairesi 2021/1367 E. , 2021/14865 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında, ... 3. Asliye Ceza Mahkemesince 06/05/2014 tarih ve 2013/609-2014/189 sayılı kararı ile CMK'nun 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verildiği, ancak ... 5.Asliye Ceza Mahkemesinin 02/07/2015 tarih, 2014/1292-2015/818 karar sayılı ilamı ve 08/09/2015 tarihli müzekkeresi ile sanığın deneme süresi içerisinde yeniden suç işlediğinden bahisle sanık hakkında ihbarda bulunması üzerine eski hükmün aynen açıklanmasına karar verilmesi gerekirken bu sefer 01/05/2016 tarih ve 2015/620-2016/275 sayılı kararı ile yine hükmün açıklanmasının geri bırakılmasına karar verildiği, bu karara o yer Cumhuriyet Savcısının itirazı üzerine, dosyanın itiraz merciine gönderilerek merciin vereceği karar üzerine yeniden ele alınması yerine, 03/05/2016 tarihli hükmün açıklanmasına ilişkin ek kararla ile hükmün açıklanması cihetine gidilmiş olması ve 03/05/2016 tarihli ek kararının hukuki değerden yoksun olduğunun anlaşılması karşısında, o yer Cumhuriyet savcısının itirazı nedeniyle dosyanın itiraz mercince incelenmek üzere incelenmeksizin mahaline İADESİNE, 05.10.2021 tarihinde oy birliği ile karar verildi.
