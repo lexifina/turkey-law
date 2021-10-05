@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2021/4390 E. , 2021/11588 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Rücuan tazminat davasının yapılan yargılaması sonunda; bozmaya uyarak ilamda yazılı nedenlerle davanın kabulüne ilişkin hükmün süresi içinde davalı ... San. A.Ş. Avukatınca temyizen incelenmesi ve duruşmalı olarak talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 05.10.2021 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü duruşmalı temyiz eden davalı adına gelen olmadı. Davacı Kurum Başkanlığı Av. ...geldi. Duruşmaya başlanarak, hazır bulunan avukatın sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, davacı avukatı yararına takdir edilen 3.050 TL. Duruşma Avukatlık parasının davalıya yükletilmesine, 05/10/2021 gününde oybirliğiyle karar verildi.
