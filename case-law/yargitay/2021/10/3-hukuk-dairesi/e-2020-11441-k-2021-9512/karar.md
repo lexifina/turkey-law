@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2020/11441 E. , 2021/9512 K.
+
+"İçtihat Metni"MAHKEMESİ : SAMSUN BÖLGE ADLİYE MAHKEMESİ 5. HUKUK DAİRESİ
+İLK DERECE MAHKEMESİ : PAZAR (RİZE) 2. ASLİYE HUKUK (TÜKETİCİ) MAHKEMESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen ayıplı maldan kaynaklanan misliyle değişim talepli davanın kabulüne dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davalıların istinaf başvurusunun reddine yönelik olarak verilen karar, davalı Mercedes Benz Türk A.Ş. tarafından duruşmalı, davalı ... Otomotiv San. ve Tic. A.Ş. tarafından duruşmasız olarak temyiz edilmekle; duruşma günü olarak belirlenen 07/09/2021 tarihinde davalılardan Mercedes Benz Türk A.Ş. vekili Av. .... ile diğer davalı ... Otomotiv San. ve Tic. A.Ş. vekili Av. ... geldiler. Davacı adına gelen olmadı. Açık duruşmaya başlandı ve hazır bulunan vekillerin sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için başka bir güne bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle temyiz olunan bölge adliye mahkemesi kararında yazılı gerekçelere göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan bölge adliye mahkemesi kararının 6100 sayılı HMK’nın 370/1. maddesi uyarınca ONANMASINA, 5.892,85'er TL bakiye temyiz harcının temyiz edenlere yükletilmesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 05/10/2021 tarihinde oy birliği ile karar verildi.
