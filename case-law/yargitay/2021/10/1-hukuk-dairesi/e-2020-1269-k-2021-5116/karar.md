@@ -1,0 +1,15 @@
+1. Hukuk Dairesi 2020/1269 E. , 2021/5116 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı ... Bölge Adliye Mahkemesi 1.Hukuk Dairesince verilen 02.12.2019 gün ve 2018/1784- 2019/1726 sayılı karar davacı tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 05.10.2021 Salı günü için yapılan tebligat üzerine temyiz eden davacı vekili Avukat ... ile temyiz edilen asil davalı ... geldiler, duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekilin ve asilin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+-KARAR-
+Dava, muris muvazaası hukuksal nedenine dayalı pay oranında tapu iptali ve tescil isteğine ilişkindir.
+İlk Derece Mahkemesince, temlikin mal kaçırma amaçlı ve muvazaalı olduğu gerekçesiyle davanın kabulüne ilişkin verilen karara karşı davalının istinaf başvurusu ... Bölge Adliye Mahkemesi 1.Hukuk Dairesi tarafından kabul edilerek, temlikin gerçek bir satış işlemi olduğu ve mirastan mal kaçırma amacından bahsedilemeyeceği gerekçesiyle ilk derece mahkemesi kararı kaldırılarak davanın reddine karar verilmiştir.
+Bilindiği üzere; 6100 sayılı HMK’nin 362.maddesinde bölge adliye mahkemelerinin temyiz olunamayan kararları düzenlenmiş, 1/a bendinde de miktar veya değeri kırk bin Türk lirasını (bu tutar dahil) geçmeyen davalara ilişkin kararlar" hükmüne yer verilmiş, 2019 yılı itibarıyla HMK’nin 362/1-a bendinde belirtilen 40.000.00-TL’lik kesinlik sınırı 58.800,00-TL olarak uygulanmaya başlamıştır.
+Hemen belirtilmelidir ki; muris muvazaası hukuksal nedenine dayalı pay oranında açılan tapu iptali ve tescil davalarında davacılar arasında zorunlu dava arkadaşlığı bulunmayıp ihtiyari dava arkadaşlığı bulunduğundan, dava değerinin davayı açan mirasçı veya mirasçıların her birinin payına isabet eden değer olacağı kuşkusuzdur.
+Öte yandan, muris muvazaasına dayalı eldeki davada, davalılar arasında zorunlu dava arkadaşlığı bulunmadığı, her bir davalı yönünden ayrı değerlendirme yapılması gerektiği de ortadadır.
+Somut olayda, davalı ...′e temlik edilen arsa payına denk gelen 9 numaralı dairenin keşfen saptanan değeri olan 84.760,60 TL üzerinden davacının ¼ miras payına karşılık gelen değer 21.190,15 TL olup, anılan değerin 2019 yılı itibarıyla temyiz kesinlik sınırı olan 58.800,00 TL’nin altında kaldığı anlaşılmaktadır.
+Diğer taraftan, temyiz kesinlik sınırı içinde kalması nedeniyle temyiz kabiliyeti bulunmayan kararlar hakkında 01.06.1990 gün ve 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtayca da bir karar verilebileceği açıktır.
+Yukarıda açıklanan nedenden ötürü temyiz kesinlik sınırı içinde kaldığı anlaşılan eldeki dava yönünden davacının temyiz dilekçesinin değerden REDDİNE, alınan peşin harcın istek halinde yatırana iadesine, 05/10/2021 tarihinde oybirliğiyle karar verildi.
