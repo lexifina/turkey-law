@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/16026 E. , 2021/7777 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+
+Sanık ... ve temyiz dışı sanık ...’ın savunmaları, katılanların beyanları, banka kayıtları ile dosya kapsamından oluşa uygun kabul ve gerekçelerle sanıklar ... ve ...’ın atılı suçu işledikleri anlaşılmakla, bu hususta eksik araştırmaya yönelik bozma isteyen tebliğnamedeki düşünceye iştirak edilmemiş, sanıklar ... ve ...'un katılan ...'e yönelik eylemlerinde haksız menfaat miktarının 1800 TL olması karşısında, TCK 158/son. maddesi gereğince alt sınırdan takdir edilen adli para cezasının 180 gün olması gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmalarda ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanıklar tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlediği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla sanıkların temyiz nedenleri yerinde görülmediğinden, CMK'nin 302/1. maddesi uyarınca, temyiz istemlerinin ESASTAN REDDİNE, dosyanın ilk derece mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 05.10.2021 tarihinde oybirliğiyle karar verildi.
