@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/1072 E. , 2021/15010 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Mala zarar verme ve kişilerin huzur ve sükununu bozma
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Gerekçeli karar başlığında suç tarihinin 01/04/2015-02/04/2015 yerine 02/04/2015-02/04/2015 olarak yazılması mahallinde düzeltilmesi mümkün maddi hata kabul edilmiştir.
+Hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 3. fıkrasında yer alan ''etkin pişmanlık hükümlerine yer verilen suçlar ile'' ibaresinin madde metninden çıkarıldığı, 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek sanığın eylemine uyan 5237 sayılı TCK'nın 151. maddesinde tanımı yapılan mala zarar verme suçunun uzlaşma kapsamına alındığı, aynı Yasanın 123/1. maddesinde düzenlenen huzur ve sükunu bozma, suçu yönünden ise uzlaşma önerisinin yapıldığı tarihte 5271 sayılı CMK’nın 253/3. maddesinde engel bulunduğu gözetilerek yeni düzenleme karşısında sanığa kişilerin huzur ve sükununu bozma suçu yönünden de uzlaşma önerisinde bulunulması gerektiği anlaşılmış olmakla; 5237 sayılı Türk Ceza Kanunu’nun 2. ve 7. maddeleri de gözetilerek, atılı suçlar yönünden 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin açıklanan nedenle 1412 sayılı CMUK’nun 321. maddesi uyarınca, tebliğnameye uygun olarak BOZULMASINA, 06/10/2021 tarihinde oybirliği ile karar verildi.
