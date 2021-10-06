@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/1222 E. , 2021/15089 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Sanığın müştekiye ait motosikleti çaldığı iddiası ile yürütülen yargılamada, hırsızlık konusu motosikletin çalındıktan 5 ay sonra plakasız halde sanığın dayısı tanık ...’un işyerinde ele geçmesi, sanığın suça konu motosikleti 400 TL'ye tanımadığı bir şahıstan haricen satın aldığına dair beyanı ve bu savunmasının tanık ... tarafından doğrulanması karşısında sanığın hırsızlık suçunu işlediğine dair başkaca delil de bulunmadığı nazara alınarak eyleminin TCK'nın 5237 sayılı 165/1. maddesinde tanımlanan suç eşyasının satın alınması veya kabul edilmesi suçunu oluşturduğu gözetilmeden yazılı şekilde hüküm kurulması,
+2-Hükümden sonra 24/10/2019 tarihinde 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 165. maddesinde tanımı yapılan suç eşyasının satın alınması veya kabul edilmesi suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 06.10.2021 tarihinde oybirliğiyle karar verildi.
