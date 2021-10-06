@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/12766 E. , 2021/7969 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Sigorta bedelini almak amacıyla dolandırıcılık, Resmi belgede sahtecilik
+
+Sanığa yüklenen suçlardan doğrudan zarar gören ve 02.01.2014 tarihli talimat duruşmasında katılma talebinde bulunan şikayetçi ...'nın katılma talebi hakkında bir karar verilmediği, şikayetçinin 5271 sayılı CMK'nin 260. maddesi uyarınca verilen hükümleri temyiz etme hakkı bulunduğu anlaşılmakla, 5271 sayılı CMK'nin 237/2. maddesi uyarınca şikayetçi ...'nın katılan olarak kabulüne karar verilerek yapılan incelemede;
+Eylemin TCK'nin 158/1-k maddesindeki suçu oluşturduğu gözetilmeden TCK 158/1-j maddesinden de hüküm kurulması yasaya aykırı ise de, teşdit gerekçesi usul ve yasaya uygun bulunduğundan bu husus bozma nedeni yapılmamıştır.
+Sanıkların üzerine atılı sigorta bedelini almak amacıyla dolandırıcılık suçu yönünden yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmalarda ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanıklar tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı, sanıkların üzerine atılı resmi belgede sahtecilik suçu yönünden ise suçun yasal unsurları itibariyle oluşmadığı, dosya içeriğine uygun şekilde gerekçeleri gösterilerek Mahkemece kabul ve takdir kılınmış olmakla, sanık ... ve ... müdafisi, katılan ... vekili, sanık ... ve müdafisinin temyiz nedenleri yerinde görülmediğinden, eleştiri dışında usul ve yasaya uygun bulunan mahkumiyet hükümleri ile beraatine ilişkin hükümlerin ONANMASINA, 06.10.2021 tarihinde oy birliğiyle karar verildi.
