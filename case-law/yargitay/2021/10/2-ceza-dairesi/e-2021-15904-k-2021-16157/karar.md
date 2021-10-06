@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2021/15904 E. , 2021/16157 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre sair temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydına göre, Foça Sulh Ceza Mahkemesinin 17/05/2007 tarihli ve 2006/203 E., 2007/156 K. sayılı ilamına konu 5 ay hapis cezasının daha ağır olması sebebiyle tekerrüre esas alınması gerektiği gözetilmeden, Çorum 2. Asliye Ceza Mahkemesinin 26/02/2010 tarihli ve 2006/368 E., 2010/105 K. sayılı suçtan mahkumiyet kararı bulunan ilamın tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı Kanun'un 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, sanık hakkında Foça Sulh Ceza Mahkemesinin 17/05/2007 tarihli ve 2006/203 E., 2007/156 K. sayılı ilamında yer alan hükümlü veya tutuklunun kaçması suçundan verilip 01.02.2012 tarihinde kesinleşen, 5 ay hapis cezasının tekerrüre esas alınmasına, ancak aleyhe temyiz bulunmaması nedeniyle 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, Çorum 2. Asliye Ceza Mahkemesinin 26/02/2010 tarihli ve 2006/368 E., 2010/105 K. sayılı ilamındaki ceza süresine göre belirlenmesine karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06.10.2021 gününde oy birliğiyle karar verildi.
