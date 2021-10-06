@@ -1,0 +1,16 @@
+5. Ceza Dairesi 2020/6768 E. , 2021/4247 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Edimin ifasına fesat karıştırma, 3628 sayılı Yasa'ya muhalefet
+...
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar ..., ..., ..., ... ve ... haklarında 3628 sayılı Yasa'ya muhalefet suçundan verilen beraat hükümlerinin suçtan zarar gören ve katılan vekilleri tarafından temyiz edilmesine rağmen bu hususta tebliğnamede görüş bulunmadığı anlaşıldığından, açıklanan noksanlık giderilip ek tebliğname düzenlendikten sonra iadesinin temini için esası incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİNE 06/10/2021 tarihinde oy birliğiyle karar verildi.
+
+...
+
+...
+
+...
+
+...
