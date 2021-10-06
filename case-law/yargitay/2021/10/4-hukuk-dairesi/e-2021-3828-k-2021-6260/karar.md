@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/3828 E. , 2021/6260 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı ... vekili ... tarafından, ... Sigorta A.Ş. aleyhine 22.01.2018 gününde verilen dilekçe ile trafik kazasında maddi tazminat istenmesi üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun reddine dair verilen karara davacı vekili tarafından yapılan itiraz incelemesinde; İtiraz Hakem Heyetince itirazının kabulü ile başvurunun kısmen kabulüne dair verilen 08.07.2018 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+KARAR
+Davacı vekili 24.11.2016 tarihinde davalıya sigortalı ... plakalı araç ile davacının sürücüsü olduğu ... plakalı motosiklete çarpması sonucu gerçekleşen trafik kazasında motosiklet sürücüsü davacı müvekkilinin yaralandığını belirterek fazlaya ilişkin haklarını saklı tutarak şimdilik toplam 6.500,00 TL destekten yoksun kalma tazminatın davalıdan tahsiline karar verilmesini talep etmiş, davacı vekili bedel artırım dilekçesi ile talebini poliçe limitine göre 330.000,00 TL'ye yükseltmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Uyuşmazlık Hakem Heyetince; başvurunun reddine karar verilmiş; karara karşı davacı vekili tarafından yapılan itiraz üzerine İtiraz Hakem Heyetince; itirazın kabulü ile başvurunun kısmen kabulü ile 310.000,00 TL sürekli iş göremezlik tazminatının davalıdan alınarak davacıya verilmesine, karar verilmiş, itiraz hakem heyeti kararı davacı vekili tarafından süresi içerisinde temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda dökümü yazılı 146,30 TL fazla alınan harcın istek halinde temyiz eden davacıya geri verilmesine 06/10/2021 gününde oybirliğiyle karar verildi.
