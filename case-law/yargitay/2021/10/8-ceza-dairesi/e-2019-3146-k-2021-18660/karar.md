@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/3146 E. , 2021/18660 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+
+Gereği görüşülüp düşünüldü:
+Sanık müdafinin duruşma istemi, 5271 sayılı CMK.nın 299. maddesi kapsamında uygun görülmediğinden, incelemenin duruşmasız yapılmasına karar verilerek gereği görüşülüp düşünüldü:
+Sanığın, iki aydır aralarında gönül ilişkisi bulunan ve kayden 17.12.1999 doğumlu olan mağdure ile 16.05.2014 tarihinde buluşarak aynı evde geceyi geçirdikleri ve durumu öğrenen mağdurenin annesi ...'ın, 18.05.2014 tarihinde saat 00.10 sıralarında, sanık ile bir arada bulunan kızını teslim alarak şikayetçi olması şeklinde gerçekleşen olayda, suç tarihinde on beş yaşından küçük olması nedeniyle mağdurenin rızasına hukuken geçerlilik tanınamayacağı, ancak sanığın aşamalardaki istikrarlı savunmalarında, mağdurenin yaşının 14'ten büyük gösterdiğini ve yaşının küçük olmadığını bilmediğini ileri sürmesi ve bu hususun mağdurenin yaşına itiraz niteliğinde olduğu dikkate alındığında, mağdurenin doğum tutanağı dosyaya getirtilerek resmi kurumda doğup doğmadığı araştırılıp, resmi bir kurumda doğmadığının tespit edilmesi halinde yaş tespitine esas olacak şekilde kemik grafileri çektirilerek tam teşekküllü bir hastaneden içinde radyoloji uzmanının da bulunduğu sağlık kurulundan rapor alınması, duraksama halinde Adli Tıp Kurumundan görüş alınarak ve 5271 sayılı CMK.nın 218/2. maddesi gözetilerek gerçek yaşının saptanmasından sonra, sanığın hukuki durumunun değerlendirilmesi yerine, yazılı şekilde mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 06.10.2021 gününde oybirliğiyle karar verildi.
