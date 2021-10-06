@@ -1,0 +1,20 @@
+7. Ceza Dairesi 2021/10829 E. , 2021/12111 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+MALEN SORUMLU : ...
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanıklar lehine hükümler içermesi, yine aynı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Kabule göre de,
+1.Dairemizce de kabul gören Yargıtay Ceza Genel Kurulu'nun 08.04.2014 tarih ve 2013/7-591 Esas, 2014/171 Karar ile 16.05.2017 tarih ve 2015/398 Esas, 2017/272 Karar sayılı ilamlarında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip, sanığın eylemlerini bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve hakkında TCK.nun 43. maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+Temyiz incelenmesine konu bu dosyaya ilişkin suç tarihinin 13.06.2013, iddianame düzenleme tarihinin ise 19.06.2013 olduğu,
+Sanık ... (...) bakımından;
+Yapılan UYAP sorgulamasında sanığa ait derdest olan Erciş 1. Asliye Ceza Mahkemesi'nin 2020/386 Esas sayılı dosyasında suç tarihinin 30.05.2013, iddianame düzenleme tarihinin ise 18.07.2013 olduğu,
+Sanık ... bakımından;
+Dairemizin 2016/18613 Esas ve 2018/7642 Karar sayılı ilamı ile düzeltilerek onanmasına karar verilen Van 1. Asliye Ceza Mahkemesi'nin 2013/473 Esas ve 2014/116 Karar sayılı dosyasında suç tarihinin 19.03.2013, iddianame düzenleme tarihinin ise 07.10.2013 olduğu,
+Bu dosyalardaki eylemlerin benzer suç vasfına yönelik olduğu gözetilerek suç tarihine ve işlenen suçun niteliğine göre adı geçen sanıkların eylemlerinin TCK.nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından dosyaların incelenmesi ve gerektiğinde birleştirilmesi ve sonucuna göre sanıkların hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+2.24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+3.Mahkemelerin her türlü kararlarının gerekçeli olmasının Anayasa’nın 141/3. ve CMK'nun 34, 230 ve 289/9. maddelerinin amir hükmü olduğu dikkate alınarak; iddia, savunma, sanığın leh ve aleyhindeki kanıtların tartışılması, nakil aracının neden müsadere edildiğinin denetime imkan verecek şekilde açıklanması ve yasal öğelerinin gösterilmesi gerektiği gözetilmeden gerekçesiz olarak nakil aracının müsaderesine karar verilmesi,
+Bozmayı gerektirmiş, sanıkların ve malen sorumlunun temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 06.10.2021 tarihinde oy birliğiyle karar verildi.
