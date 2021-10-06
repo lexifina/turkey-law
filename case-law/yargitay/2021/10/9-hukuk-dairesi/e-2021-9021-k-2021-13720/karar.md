@@ -1,0 +1,12 @@
+9. Hukuk Dairesi 2021/9021 E. , 2021/13720 K.
+
+"İçtihat Metni"BÖLGE ADLİYE MAHKEMESİ : ... 3. Hukuk Dairesi
+DAVA TÜRÜ : ALACAK
+İLK DERECE MAHKEMESİ : Ödemiş 1. Asliye Hukuk (İş) Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Dava, alacak istemine istemine ilişkin olup, İlk Derece Mahkemesince davanın kısmen kabulüne ilişkin verilen hükmün istinafı üzerine Bölge Adliye Mahkemesince istinaf başvurusunun kabulü ile davanın esası hakkında verilen yeni hükmün, Dairemizin 20.01.2021 tarihli ve 2020/4444 esas, 2021/1729 karar sayılı kararı ile bozulduğu anlaşılmıştır.
+25.10.2017 tarihinde yürürlüğe giren 7036 sayılı İş Mahkemeleri Kanunu’nun 7/3. maddesi gereğince 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun kanun yollarına ilişkin hükümleri, iş mahkemelerince verilen kararlar hakkında da uygulanır. 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 373/5. maddesi gereğince ise, ilk derece mahkemesi veya bölge adliye mahkemesi kararında direnirse, bu kararın temyiz edilmesi durumunda inceleme, kararına direnilen dairece yapılır. Direnme kararı öncelikle incelenir. Daire, direnme kararını yerinde görürse kararını düzeltir; görmezse dosyayı Yargıtay Hukuk Genel Kuruluna gönderir.
+Dairemizin 20.01.2021 tarihli ve 2020/4444 esas, 2021/1729 karar sayılı bozma kararına Bölge Adliye Mahkemesince direnilmesi üzerine karar davalı vekili tarafından süresi içinde temyiz edilmekle 6100 sayılı Kanun’un 373/5. maddesi gereğince Dairemizce yapılan incelemede; Bölge Adliye Mahkemesinin direnme gerekçesinde belirttiği emsal dosyalarda (Dairemizin 27.04.2021 tarihli ve 2021/4679 esas, 2021/8544 karar sayılı kararı, 27.04.2021 tarihli ve 2021/4401 esas, 2021/8542 karar sayılı kararı ile 27.04.2021 tarihli, 2021/4678 esas, 2021/8543 karar sayılı kararı); davaların kısmi dava olarak açıldığı ve aynı şekilde sonuçlandırıldığı, kısmi olarak açılıp sonuçlandırılan davalarda esasa dair verilen onama kararları ile somut dosya yönünden bir kısım alacağın belirsiz alacak davasına konu edilemeyeceği gerekçesiyle usulden ret kararı verilmesi gerektiği yönündeki bozma kararı arasında herhangi bir çelişki bulunmadığı ve böylelikle Dairemizin anılan kararının usul ve kanuna uygun olduğu anlaşıldığından, dosyanın temyiz incelemesi için Yargıtay Hukuk Genel Kuruluna gönderilmesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan sebeple dosyanın YARGITAY HUKUK GENEL KURULUNA GÖNDERİLMESİNE, 06.10.2021 tarihinde oy birliğiyle karar verildi.
