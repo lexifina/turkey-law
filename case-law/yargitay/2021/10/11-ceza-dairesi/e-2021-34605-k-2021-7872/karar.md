@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/34605 E. , 2021/7872 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Katılanı arayan sanık ...'ın kendisini başkomiser olarak tanıttığı, katılan adına şirket kurulduğunu, bu şirketin de çeşitli suçlar işlediğini, bu kişilerin yakalanması için yardımı gerektiğini, söyleyip önce verdiği GSM hatlarına kontör yüklettiği, daha sonra da sanık ...’ın banka hesabına toplam 1700 TL para yatırmasını sağladığı iddia olunan olayda; sanık ...'ın kendisini katılana kamu görevlisi olarak tanıtması karşısında, sanıkların eylemlerinin hükümlerden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 14. maddesi ile değişik 5237 sayılı TCK'nın 158/1. maddesine eklenen (L) bendi kapsamında öngörülen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdiri ile lehe yasa değerlendirmesinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca kazanılmış haklarının saklı tutulmasına 06.10.2021 tarihinde oy birliğiyle karar verildi.
