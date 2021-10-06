@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/15850 E. , 2021/7870 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Banka veya kredi kurumlarınca tahsis edilmemesi gereken krediyi sağlamak amacıyla dolandırıcılık, resmi belgede sahtecilik
+
+Kredi başvurusu sırasında düzenlenen sözleşmelerdeki imza-yazıların sanık el ürünü olduğunun tespit edilmesi ve Mahkemenin oluşa uygun kabul ve gerekçesi karşısında tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiş, ... hakkında zamanaşımı süresince işlem yapılması mümkün görülmüştür.
+1) Sanık hakkında banka veya kredi kurumlarınca tahsis edilmemesi gereken krediyi sağlamak amacıyla dolandırıcılık suçundan kurulan makumiyet hükmünün incelenmesinde:
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde bir isabetsizlik bulunmadığı tüm dosya kapsamından anlaşılmakla, sanık müdafisinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+2) Sanık hakkında resmi belgede sahtecilik suçundan kurulan makumiyet hükmünün incelenmesinde:
+Suça konu kredinin tahsisi için kullanılan ve sahte olduğu anlaşılan nüfus cüzdanı aslının ele geçirilemediği ve imzalanan kredi sözleşmesine ilişkin evrakın asıllarının dosya içerisinde mevcut olduğu anlaşılmakla, öncelikle suça konu belgelerle ilgili emanet makbuzu düzenlenmesi, belgelerin asıllarının mahkeme heyeti tarafından incelenip özellikleri zapta geçirilerek, aldatma kabiliyeti bulunup bulunmadığının tespit edilmesi ve gerekirse bu konuda bilirkişi incelemesi yaptırılması, sahte nüfus cüzdanının ele geçirilememesi nedeniyle dosya içerisinde aslı mevcut bulunan kredi sözleşmesine ilişkin evrakta yapılan sahteciliğin özel belgede sahtecilik suçunu oluşturacağı gözetilmeden, eksik inceleme ve suç vasfında hataya düşülerek yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 06.10.2021 tarihinde oy birliğiyle karar verildi.
