@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2020/14045 E. , 2021/16113 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanık ... hakkında konut dokunulmazlığını ihlal suçundan verilen hükmün açıklanmasının geri bırakılması kararına yönelik temyiz itirazlarının incelenmesinde;
+5271 sayılı CMK'nın 231. maddesinin 5. fıkrasına göre verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararlar, aynı maddenin 12. fıkrası uyarınca itiraza tabi olduğu, bu kararların temyizi mümkün olmadığı ve 5271 sayılı CMK'nın 264. maddesine göre de kanun yolunun ve merciin belirlenmesinde yanılma başvuranın hakkını ortadan kaldırmayacağından sanık müdafiinin temyiz dilekçesi itiraz niteliğinde kabul edilerek itirazın merciince incelenmesi için dosyanın bu suç yönünden incelenmeksizin istem gibi mahalline İADESİNE,
+2-Sanık ... hakkında mala zarar verme suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+14/04/2011 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 31/03/2011 tarih ve 6217 sayılı Kanun'un 26.maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2.maddesi gereğince doğrudan hükmolunan 3.000,00 TL dahil adli para cezasına mahkumiyet hükümlerinin temyizi mümkün olmadığından sanık müdafiinin temyiz isteminin CMUK'nın 317. maddesi gereğince istem gibi REDDİNE,
+3-Sanık ... hakkında hırsızlık, konut dokunulmazlığını ihlal ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Yüzüne karşı 02/02/2016 tarihinde verilen hükmü, CMUK’nın 310/1. maddesinde öngörülen bir haftalık yasal süreden sonra 10/02/2016 tarihinde temyiz eden sanığın temyiz isteminin reddine dair mahkemenin 15/02/2016 gün ve 2016/50 E., 2016/102 K. sayılı ek kararında bir isabetsizlik görülmediğinden bu karara yönelik temyiz itirazlarının reddi ile temyiz isteminin reddine dair ek kararın istem gibi ONANMASINA,
+4-Sanık ... hakkında hırsızlık, sanıklar ... ve ... hakkında hırsızlık, konut dokunulmazlığını ihlal ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15/04/2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA, 06/10/2021 gününde oy birliğiyle karar verildi.
