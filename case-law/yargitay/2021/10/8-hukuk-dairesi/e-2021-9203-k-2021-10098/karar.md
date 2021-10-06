@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2021/9203 E. , 2021/10098 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Kadastro
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davalı Hazine tarafından temyiz edilmesi üzerine; dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+Davacı ... vekili, İstanbul İli Sultanbeyli İlçesi Battalgazi Mahallesi 250 ada 1 parsel sayılı taşınmazın davacı adına tescil edilmesi gerekirken, davalı Hazine adına tespit ve tescil edildiğini belirterek, taşınmazın tapu kaydının iptali ile davacı adına tescili istemiyle dava açmış ve yargılama sırasında davadan feragat etmiştir.
+Mahkemece yapılan yargılama sonunda; davanın feragat nedeni ile reddine ve davanın mahiyeti gereği davalı Hazine kanuni hasım olduğundan lehine vekalet ücreti takdirine yer olmadığına karar verilmiş, hüküm, davalı Hazine vekili tarafından vekalet ücretine yönelik olarak temyiz edilmiştir.
+Her ne kadar Mahkemece, davanın mahiyeti gereği davalı Hazinenin kanuni hasım olduğu gerekçesiyle lehine vekalet ücreti tayinine yer olmadığına karar verilmiş ise de, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 6. maddesi “Anlaşmazlık, davanın konusuz kalması, feragat, kabul, sulh veya herhangi bir nedenle; ön inceleme tutanağı imzalanıncaya kadar giderilirse, Tarife hükümleriyle belirlenen ücretlerin yarısına, ön inceleme tutanağı imzalandıktan sonra giderilirse tamamına hükmolunur.” hükmünü içermekte olup, Mahkemece davanın feragat nedeniyle reddine karar verildiği halde, davalı Hazine lehine vekalet ücreti takdir edilmemesi hatalıdır. Ne var ki açıklanan hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün düzeltilerek onanmasına karar vermek gerekmiştir
+SONUÇ: Yukarıda gösterilen sebeple davalı Hazine vekilinin temyiz itirazlarının kabulü ile hükmün 3 numaralı fıkrasının hükümden çıkartılmasına, bunun yerine, (3) numaralı fıkra olarak “ 3- davalı Hazine kendisini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1500 TL vekalet ücretinin davacıdan alınarak davalı Hazineye verilmesine” ibaresinin yazılmasına, 6100 sayılı HMK'nin Geçici 3. maddesi yollaması ile 1086 sayılı HUMK'un 438/7. fıkrası gereğince hükmün düzeltilmiş bu şekliyle ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 06.10.2021 tarihinde oy birliğiyle karar verildi.
