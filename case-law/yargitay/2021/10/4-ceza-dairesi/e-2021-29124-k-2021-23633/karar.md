@@ -1,0 +1,18 @@
+4. Ceza Dairesi 2021/29124 E. , 2021/23633 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1- CMK'nın 231/11. maddesi uyarınca, sanık tarafından denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getirmemesi halinde, duruşma açılmasını müteakip, sanığın duruşmaya gelmediği takdirde yokluğunda duruşmaya devam edilerek hükmün açıklanacağına ilişkin ihtarı içeren meşruhatlı davetiye ile duruşmadan haberdar edilerek savunması alındıktan sonra, hükmün açıklanmasına karar verilmesi gerektiği gözetilmeksizin, duruşmaya gelmediği takdirde yokluğunda duruşmaya devam edilerek hükmün açıklanacağına dair meşruhatlı davetiye tebliğ olunmadan savunma hakkını kısıtlayacak biçimde, duruşmaya devamla, sanığın savunması alınmadan karar verilmesi,
+2- Dairemizce de benimsenen CGK'nın 16/04/2013 tarih, 2012/6-1307 Esas, 2013/151 sayılı kararında da belirtildiği üzere;
+CMK’nın 170, 225. maddelerindeki düzenlemelere göre, iddianamede açıklanan ve suç oluşturduğu iddia olunan eylemin dışına çıkılması, dolayısıyla davaya konu edilmeyen fiil veya olaydan dolayı yargılama yapılması ve açılmayan davadan hüküm kurulması kanuna açıkça aykırılık oluşturacaktır. Öğretide “davasız yargılama olmaz” ve “yargılamanın sınırlılığı” olarak ifade edilen bu ilke uyarınca hâkim, ancak hakkında dava açılmış bir fiil ve kişi ile ilgili yargılama yapabilecek ve önüne getirilen somut uyuşmazlığı hukuki çözüme kavuşturacaktır.
+Soruşturma aşamasında elde ettiği delillerden ulaştığı sonuca göre iddianameyi hazırlamakla görevli iddia makamı, düzenlenen iddianame ile CMK’nın 225/1. maddesi uyarınca kovuşturma aşamasının sınırlarını belirlemektedir. Bu bakımdan iddianamede, yüklenen suçun unsurlarını oluşturan fiil/fiillerin nelerden ibaret olduğunun hiçbir tereddüte yer bırakmayacak biçimde açıklanması zorunludur. Böylelikle sanık; iddianameden üzerine atılı suçun ne olduğunu hiçbir şüpheye yer vermeyecek şekilde anlamalı, buna göre savunmasını yapabilmeli ve delillerini sunabilmelidir."
+Bu itibarla, sanık hakkında hakaret suçundan usulüne uygun olarak açılmış bir davanın bulunmadığı gözetilmeden, bu suçtan hüküm kurulmak suretiyle 5271 sayılı CMK’nın 225. maddesinin 1. fıkrasına aykırı davranılması,
+3- Kabule göre de, sanığın hakaret eylemini, müştekilere karşı bir suç işleme kararı kapsamında tek bir fiil ile gerçekleştirdiğinin kabul edilmesi karşısında, TCK'nın 43/2. maddesinin uygulanması gerektiğinin gözetilmemesi,
+4- Sanık hakkında yaralama suçundan kurulan hükümlerde, dosya kapsamından müştekilerin görevli polis memuru olduklarını bildirmelerine rağmen sanığın eylemini sürdürdüğünün anlaşılması karşısında, sanığın eyleminin TCK’nın 265/1. maddesinde düzenlenen görevi yaptırmamak için direnme suçunu oluşturduğu gözetilmeden, kasten yaralama suçundan hükümler kurulması,
+Kanuna aykırı, sanık ...'ın temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak HÜKÜMLERİN BOZULMASINA, yeniden hüküm kurulurken (3) ve (4) nolu bozma sebepleri yönünden 5320 sayılı Kanunun 8. maddesi gereği yürürlükte olan 1412 sayılı CMUK'un 326/son maddesi uyarınca "cezayı aleyhe değiştirme yasağı" ilkesinin gözetilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 06/10/2021 tarihinde oy birliğiyle karar verildi.
