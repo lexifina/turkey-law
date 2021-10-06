@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/3745 E. , 2021/6590 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Verileri hukuka aykırı olarak verme veya ele geçirmeye teşebbüs
+
+Hükümler : TCK’nın 136/1, 43/1, 35/2, 62, 53/1, 54. maddeleri gereğince sanık ... hakkında 4 kez, sanık ... hakkında 2 kez, sanık ... hakkında 1 kez ayrı ayrı mahkumiyet
+
+Verileri hukuka aykırı olarak verme veya ele geçirmeye teşebbüs suçundan sanıkların mahkumiyetlerine ilişkin hükümler, katılan vekili, sanık ... müdafii, sanıklar... ve ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...’in sorgu ve savunmasının alındığı duruşmanın 22.03.2013 tarihli 1. oturumunda sanık ... müdafii olarak hazır olan Avukat...’ün, duruşmanın 23.05.2013 tarihli 3. oturumunda müdafiilikten istifa etmesine ve aynı oturum hazır bulunan sanık ...’in de “Avukatımın istifasına bir diyeceğim yoktur” demesine rağmen sanık ... ve Avukat....’ün yokluğunda verilen 14.11.2018 tarihli gerekçeli kararın, hem 11.01.2019 tarihinde sanık ...’e hem de 28.11.2018 tarihinde sanık ... müdafii sıfatıyla Avukat...’e tebliğ edilmesi üzerine, adı geçen avukat tarafından sunulan 28.11.2018 tarihli dilekçede, sanık ...’in vekilliğinden istifa ettiği halde gerekçeli kararın kendisine tebliğ edilmesinden dolayı UYAP’ta mevcut vekillik kaydının silinerek gerekçeli kararın sanık ...’e tebliğinin sağlanması talep edilip, sanık ...’in her türlü yasal hakkının korunması amacıyla temyiz isteminde bulunulduğu anlaşılmakla; sanık ...’in temyiz iradesinin belirlenmesi yönünden Avukat... tarafından yapılan temyize muvafakat verip vermediği hususu açıklığa kavuşturularak, buna ilişkin belgelerle sanık ... tarafından sunulması halinde temyiz dilekçesinin dosyaya eklenmesi ve sanık ...’in temyiz istemi ile ilgili ek tebliğname düzenlenmesinden sonra gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.10.2021 tarihinde oybirliğiyle karar verildi.
