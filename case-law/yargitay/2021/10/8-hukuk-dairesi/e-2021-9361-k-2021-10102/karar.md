@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2021/9361 E. , 2021/10102 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kadastro
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın açılmamış sayılmasına karar verilmiş olup, hükmün davalı Hazine vekili tarafından temyiz edilmesi üzerine; dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+Davacı ... İlçesi ... Köyünde bulunan 102 ada 1 parsel sayılı taşınmazın bir bölümünde, lehlerine zilyetlikle mülk edinme koşullarının oluştuğunu belirterek, taşınmaz bölümünün adlarına tescili istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda; HMK’nin 150/5. maddesi gereğince davanın açılmamış sayılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından vekalet ücretine yönelik olarak temyiz edilmiştir.
+Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 7. maddesi, “Görevsizlik veya yetkisizlik nedeniyle dava dilekçesinin reddine, davanın nakline veya davanın açılmamış sayılmasına ön inceleme tutanağı imzalanıncaya kadar karar verilmesi durumunda Tarifede yazılı ücretin yarısına, ön inceleme tutanağı imzalandıktan sonra karar verilmesi durumunda tamamına hükmolunur. Şu kadar ki, davanın görüldüğü mahkemeye göre hükmolunacak avukatlık ücreti, ikinci kısmın ikinci bölümünde yazılı miktarları geçemez.” hükmünü içermekte olup, eldeki davada Mahkemece, davanın açılmamış sayılmasına karar verildiği halde mezkur tarife uyarınca davalı Hazine lehine vekalet ücreti takdir edilmemesi hatalıdır. Ne var ki açıklanan bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden, hükmün düzeltilerek onanmasına karar vermek gerekmiştir
+SONUÇ: Yukarıda gösterilen sebeple; davalı Hazine vekilinin temyiz itirazlarının kabulü ile hükmün 2 numaralı fıkrasında yer alan “2-Davacılar tarafından yapılan yargılama giderlerinin kendi üzerine bırakılmasına” ibaresinden sonra gelmek üzere “Davalı Hazine kendisini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 750 TL vekalet ücretinin davacılardan alınarak davalı Hazineye verilmesine” ibaresinin yazılmasına, 6100 sayılı HMK'nin Geçici 3. maddesi yollaması ile 1086 sayılı HUMK'un 438/7. fıkrası gereğince düzeltilmiş bu şekliyle ONANMASINA, HUMK'un 440/III-1, 2, 3 ve 4. bentleri gereğince ilama karşı karar düzeltme yolu kapalı bulunduğuna, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 06.10.2021 tarihinde oy birliğiyle karar verildi.
