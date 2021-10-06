@@ -1,0 +1,12 @@
+10. Ceza Dairesi 2021/10005 E. , 2021/9666 K.
+
+"İçtihat Metni"Mahkeme : ADANA Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+
+Bölge Adliye Mahkemesi'nce verilen hüküm temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteminin, 08/03/2018 tarihli Resmi Gazete'de yayınlanarak yürürlüğe giren 7079 sayılı Kanunun 94. maddesi ile 5271 sayılı Kanunun 299/1-1. cümlesine getirilen değişiklik uyarınca; takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+Sanık hakkında şartları oluşmadığı halde TCK’nın 192/3 maddesinin uygulanması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ve müdafiinin dilekçelerinde belirttikleri temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede;
+Sanık hakkında uyuşturucu madde ticareti yapma suçundan Adana Bölge Adliye Mahkemesi 5. Ceza Dairesinin verdiği mahkumiyet kararı hukuka uygun bulunduğundan, sanık ve müdafiinin yerinde görülmeyen temyiz isteklerinin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki tahliye talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Adana 3. Ağır Ceza Mahkemesine, kararın bir örneğinin Adana Bölge Adliye Mahkemesi 5. Ceza Dairesi'ne gönderilmesine, 06.10.2021 tarihinde oy birliğiyle karar verildi.
