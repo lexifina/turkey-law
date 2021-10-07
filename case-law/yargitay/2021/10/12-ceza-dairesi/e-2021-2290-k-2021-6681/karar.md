@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2021/2290 E. , 2021/6681 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 231/11. maddesi uyarınca hükmün
+açıklanması ile, 2863 sayılı Kanunun 70, TCK'nın 62, 52/2-4,
+53. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, katılan vekili ve sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+2863 sayılı Kanuna aykırılık suçundan yapılan yargılama sonunda, anılan Kanunun 70, TCK’nın 62, 52/2-4. maddeleri gereğince 10 ay hapis ve 80 TL adli para cezası ile cezalandırılmasına, 5271 sayılı CMK'nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası gereğince 5 yıllık denetim süresine tabi tutulmasına dair Muğla 2. Asliye Ceza Mahkemesinin 07/07/2015 tarih ve 2015/6214 Esas, 2015/456 Karar sayılı kararının 15/07/2015 tarihinde kesinleşmesine müteakip, sanığın denetim süresi içinde 12/08/2019 tarihinde kasten yaralama suçunu işlediği sabit kabul edilerek Muğla 4. Asliye Ceza Mahkemesinin 16/10/2020 tarihli ilamı ile mahkumiyetine hükmedildiği, hükmün 20/11/20210 tarihinde kesinleştiği, ihbar üzerine dosya yeniden ele alınarak 5271 sayılı CMK’nın 231/11. maddesi gereğince hükmün açıklanmasına dair Muğla 2. Asliye Ceza Mahkemesinin 11/02/2021 tarih ve 2020/415 Esas, 2021/100 Karar sayılı kararını kapsayan dosya incelendi:
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin sair temyiz itirazlarının, sanık müdafinin, sanığın suç işleme kastının bulunmadığına ilişkin temyiz itirazlarının reddine, ancak;
+Kendisini vekil ile temsil ettiren katılan kurum lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükme yargılama giderlerinden önce gelmek üzere, “Kendisini vekil ile temsil ettiren katılan kurum lehine karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınca maktu 4.080 TL vekalet ücretinin sanıktan alınarak katılana verilmesine” cümlesinin eklenmesi suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA; 07/10/2021 tarihinde oybirliğiyle karar verildi.
