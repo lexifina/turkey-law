@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/6986 E. , 2021/8065 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Sahte olarak basılmış faturayı satış işleminde kullanma,
+Defter, kayıt ve belgeleri gizleme
+HÜKÜMLER : Mahkumiyet, beraat
+
+Sanıklara yüklenen “2007 ve 2008 takvim yıllarında sahte olarak basılmış faturayı satış işleminde kullanma” ve sanık ...’e yüklenen “2007 ve 2008 takvim yıllarına ait defter, kayıt ve belgeleri gizleme” suçlarının Kanundaki cezalarının türü ve üst sınırlarına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 05.09.2007, 07.05.2008 ve 02.07.2008 olan suç tarihlerinden temyiz inceleme tarihine kadar; sanık ...’e yüklenen “2006 ve 2008 takvim yıllarına ait defter, kayıt ve belgeleri gizleme” ve “2006 takvim yılına ait defter, kayıt ve belgeleri gizleme” suçlarının Kanundaki cezalarının türü ve üst sınırlarına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanığın sorgusunun yapıldığı 28.12.2010 ve 04.10.2013 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekili, sanık ... müdafisi ve sanık ...’in temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen dava zamanaşımları nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 07.10.2021 tarihinde oy birliğiyle karar verildi.
