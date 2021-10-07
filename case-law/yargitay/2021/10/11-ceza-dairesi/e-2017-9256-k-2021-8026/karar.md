@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/9256 E. , 2021/8026 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+
+213 sayılı VUK'nin 139. maddesine göre; vergi incelemeleri, esas itibarıyla incelemeye tabi olanın iş yerinde yapılır. İş yerinin müsait olmaması, ölüm, işin terk edilmesi gibi zaruri sebeplerle incelemenin yerinde yapılması imkansız olur veya mükellef ve vergi sorumluları isterlerse inceleme dairede yapılabilir. İş yeri faal olan mükelleflere, defter ve belgelerin vergi dairesine getirilmesi için yapılan tebligatlar usulüne uygun olmadığında suçun unsurları oluşmayacaktır. Somut olaya gelince; vergi denetmeni tarafından defter ve belgelerini ibraz etmesi için çıkartılan tebligatın, 16.05.2012 tarihinde işyeri adresinde tebliğ edildiği; tebligatta defter ve belgelerin incelenmek üzere ibrazı için işyerinin müsait olması şartıyla incelemenin iş yerinde yapılacağı, ancak bu husustaki talebin süresi içinde Grup Başkanlığı’na yazılı olarak bildirilmesi gerektiğinin yazılarak sürecin mükellef aleyhine tersine çevrildiği, hesapların dairede incelenmesine imkan veren 213 sayılı VUK'nin 139/2. maddesindeki istisnalardan birinin varlığının önceden tespit edilmediği ve suç tarihinde iş yerinde faaliyetin devam ettiğinin anlaşılması karşısında; unsurları oluşmayan defter, kayıt ve belgeleri gizleme suçundan sanığın beraati yerine mahkûmiyetine hükmedilmesi,
+
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 07.10.2021 tarihinde oy birliğiyle karar verildi.
