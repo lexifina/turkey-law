@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2021/11516 E. , 2021/10206 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVA TÜRÜ : Kadastro
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kısmen kabulüne karar verilmiş olup, hükmün davacı Hazine vekili tarafından temyiz edilmesi üzerine; dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+Kadastro sırasında, ... İlçesi Kemerburgaz Mahallesi çalışma alanında bulunan 1306 parsel sayılı 820 metrekare yüzölçümündeki taşınmaz, tapu kaydı nedeniyle ... ... adına tespit edildikten sonra, 03.07.1959 tarihinde ek tutanakla tapu kayıt miktar fazlası olarak 537/820 hissesi Hazine adına, 283/820 hissesi ... ... adına tespit edilmiş ve bilahare 18.04.1961 tarihindeki hibe nedeniyle tutanağın malik hanesinden ... ... ismi silinerek 283/820 hisse yönünden ... ismi yazılmış, Hazine'nin taşınmazdaki payına yönelik olarak ... ... ve ... tarafından ayrı ayrı açılan davalar nedeniyle, tapu kaydında taşınmazın malik hanesi açık kalmıştır. Davacı Hazine, taşınmazın açık bırakılan malik hanesinin adına doldurulması istemiyle dava açmıştır. Mahkemece, "tespit maliki ... mirasçılarının davaya dahil ettirilerek taraf teşkilinin sağlanması" gereğine değinen Yargıtay bozma ilamına uyularak yapılan yargılama sonunda; davanın kısmen kabulüne, çekişmeli 1306 parsel sayılı taşınmazın 2148/3280 hissesinin ... ... mirasçıları ..., ... adına, 566/3280 hissesinin ... mirasçısı ... adına tesciline, tapu kaydının beyanlar hanesinde yazılı "Askeri Güvenlik Bölgesinde kalmaktadır." belirtmesinin geçerli olduğuna, diğer takyidatların kaldırılmasına karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre yerinde olmayan temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 07.10.2021 tarihinde oy birliğiyle karar verildi.
