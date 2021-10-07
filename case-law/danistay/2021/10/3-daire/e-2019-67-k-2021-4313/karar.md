@@ -1,0 +1,52 @@
+Danıştay 3. Daire Başkanlığı 2019/67 E. , 2021/4313 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ÜÇÜNCÜ DAİRE
+Esas No : 2019/67
+Karar No : 2021/4313
+
+TEMYİZ EDEN (DAVACI) : …
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVALI) : … Vergi Dairesi Müdürlüğü /…
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : ... Vergi Mahkemesi'nin … tarih ve E:…, K:… sayılı kararına yöneltilen istinaf başvurusuna ilişkin … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı hakkında, kanuni temsilcisi olduğu … Metal Gıda Sanayi ve Ticaret Limited Şirketinin 2013 ve 2014 yılı işlemlerinin incelenmesi sırasında yapılan ilk hesaplamalara göre belirlenen vergi ve cezaların güvence altına alınması amacıyla 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 13. maddesi uyarınca alınan … tarih ve … sayılı ihtiyati haciz kararı ile aynı Kanun'un 9.maddesi gereğince … tarih ve … sayılı teminat istenilmesine ilişkin işlemin iptali istemine ilişkindir.
+İlk Derece Mahkemesi kararının özeti: 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'da yer alan teminat isteme, ihtiyati haciz ve ihtiyati tahakkuk işlemlerinin kamu alacağının cebren tahsil ve takip usulleri olmayıp, icrai muamelelere başlamadan önce kamu alacağını korumaya yönelik işlemler olduğu, bu nedenle bu tür işlemlerin asıl kamu borçlusu, diğer bir anlatımla verginin mükellefi veya sorumlusu hakkında tesis edilebileceği, söz konusu işlemlerin kanuni temsilciler, yönetim, icra kurulu üyeleri ve ortakları hakkında uygulanmasına olanak bulunmadığı dolayısıyla esas amme borçlusu olmayan kanuni temsilciler, ortaklar, yönetim kurulu üyeleri adına teminat isteme, ihtiyati haciz ve ihtiyati gibi amme alacağının korunmasına ilişkin işlemlerin uygulanabileceğine dair bir açıklık olmadığından, alınan ihtiyati haciz kararında ve teminat istenilmesine ilişkin işlemde hukuka uygunluk görülmediği gerekçesiyle dava konusu işlemler iptal edilmiştir.
+Bölge Mahkemesi kararının özeti: Esas amme borçlusu tüzel kişilik yanında, tüzel kişi şirketi temsil ve ilzama yetkili olan yönetim kurulu üyeleri, icra komitesi üyeleri ve müdürleri adına teminat isteme, ihtiyati haciz ve ihtiyati tahakkuk gibi amme alacağının korunmasına ilişkin işlemlerin uygulanabileceği açık olduğundan, asıl borçlu şirketin kanuni temsilcisi davacı hakkında alınan ihtiyati haciz kararında ve teminat istenilmesine ilişkin işlemde hukuka aykırılık görülmediği gerekçesiyle istinaf başvurusu kabul edilerek Vergi Mahkemesi kararı kaldırıldıktan sonra dava reddedilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : 6183 sayılı Kanun'daki teminat isteme, ihtiyati haciz ve ihtiyati tahakkukun kamu alacağının cebren tahsil ve takip işlemleri olmayıp, icrai muamelelere başlamadan önce tahsile konu kamu alacağının güvence altına alınmasına yönelik işlemler olduğu, bu nedenle asıl muhatabı kamu borçlusu olan bu sözü edilen önlemlerin şirketin kanuni temsilcileri, yönetimi, icra kurulu üyeleri ve ortakları hakkında uygulanamayacağı, henüz tahakkuk etmemiş vergi borçlarından bu aşamada sorumlu tutulamayacağı ileri sürülerek kararın bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ …'ÜN DÜŞÜNCESİ : Temyiz isteminin kabulü ile Dava Dairesi kararının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Üçüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY :
+Davacı hakkında, kanuni temsilcisi olduğu … Metal Gıda Sanayi ve Ticaret Limited Şirketinin 2013 ve 2014 yılı işlemlerinin incelenmesi sırasında ilk hesaplamalara göre önerilen vergi ve cezaların güvence altına alınması amacıyla 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 13. maddesi gereğince alınan ihtiyati haciz kararının kaldırılması ile aynı Kanun'un 9. maddesi uyarınca teminat istenilmesine ilişkin işlemin iptali istemiyle bakılan davanın açıldığı anlaşılmaktadır.
+İLGİLİ MEVZUAT:
+6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 9. maddesinde, 213 sayılı Vergi Usul Kanunu'nun 344. maddesi uyarınca vergi ziyaı cezası kesilmesini gerektirir haller ile 359. maddesinde sayılan hallere temas eden bir amme alacağının salınması için gerekli muamelelere başlanmış olduğu takdirde vergi incelemesine yetkili memurlarca yapılan ilk hesaplamalara göre belirtilen miktar üzerinden tahsil dairesince teminat istenebileceği hükme bağlanmış, aynı Kanun'un 13. maddesinde, 9. madde gereğince teminat istenmesini mucip hallerin varlığı halinde, alacaklı amme idaresinin mahalli en büyük memurunun kararıyla ihtiyati haciz tatbik edilebileceği hükmüne yer verilmiştir.
+213 sayılı Vergi Usul Kanunu'nun 10. maddesinde de; tüzel kişilerle küçüklerin ve kısıtlıların, vakıflar ve cemaatler gibi tüzel kişiliği olmayan teşekküllerin mükellef veya vergi sorumlusu olmaları halinde bunlara düşen ödevlerin yerine getirilmemesi yüzünden mükelleflerin veya vergi sorumlularının varlığından tamamen veya kısmen alınamayan vergi ve buna bağlı alacakların kanuni ödevleri yerine getirmeyenlerin varlıklarından alınacağı kurala bağlanmıştır.
+
+HUKUKİ DEĞERLENDİRME:
+6183 sayılı Kanun'un "Amme Alacaklarının Korunması" başlıklı ikinci bölümünde yer alan teminat isteme, ihtiyati haciz ve ihtiyati tahakkuk işlemleri, icrai muamelelere başlamadan önce tahsile konu kamu alacağının tehlikeye girmesini engellemeye yönelik işlemlerdir. Kamu alacağının cebren tahsil ve takibiyle ilgili olmayıp korunmasına yönelik bu işlemlerin asıl muhatabı ise kamu alacağının gerçek borçlusu, diğer bir ifade ile verginin mükellefi veya sorumlularıdır.
+Bu nedenle, esas kamu borçlusu olmayan tüzel kişiliğin kanuni temsilcileri adına teminat isteme, ihtiyati tahakkuk ve ihtiyati haciz gibi kamu alacağının korunmasına yönelik tedbirlerin uygulanması söz konusu olmayacaktır.
+Tüzel kişilerin kanuni temsilcilerinin ancak kesinleşen ve tüzel kişiliğin mal varlığından kısmen veya tamamen tahsil edilemeyeceği anlaşılan kamu borçlarından dolayı sorumlu tutulabilecekleri ve haklarında şirket borçlarıyla ilgili olarak ancak bu aşamada ihtiyati haciz gibi kamu alacağının korunmasına ilişkin bir işlemin uygulanabileceği dikkate alındığında, davacı hakkında, kanuni temsilcisi olduğu şirket tüzel kişiliğinin vergi borçları nedeniyle alınan ihtiyati haciz kararında ve teminat istenilmesine ilişkin işlemde hukuka uygunluk görülmediğinden, istinaf başvurusunun kabulü ile davanın reddi yolundaki Vergi Dava Dairesi kararının bozulması gerekmiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Temyiz isteminin kabulüne,
+2. … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA,
+3.Yeniden bir karar verilmek üzere dosyanın ilgili Vergi Dava Dairesine gönderilmesine,
+4.Yargılama giderlerinin yeniden verilecek kararda karşılanması gerektiğine, 07/10/2021 tarihinde oyçokluğuyla kesin olarak karar verildi.
+
+(X)-KARŞI OY :
+
+Temyiz dilekçesinde ileri sürülen iddialar bozulması istenen Vergi Dava Dairesi kararının dayandığı hukuksal nedenler ve gerekçe karşısında istemin kabulünü gerektirecek durumda bulunmadığından, temyiz isteminin reddi ve kararın onanması gerektiği oyuyla Daire Kararı'na katılmıyoruz.
