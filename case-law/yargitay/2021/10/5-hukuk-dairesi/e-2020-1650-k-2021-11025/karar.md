@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2020/1650 E. , 2021/11025 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince istinaf isteminin kabulü ile HMK’nun 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı faiz yönünden düzeltilerek esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davalı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 07/10/2021 günü temyiz eden taraf vekillerinin yüzlerine karşı duruşmaya başlanarak sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava konusu taşınmazın bulunduğu ... Köyünde 14.03.2017 tarihli olur onayı ile kamulaştırma kararı verildiği dikkate alınarak, 2942 sayılı Kamulaştırma Kanunun 25/son maddesi uyarınca davacı idarece kamu yararı kararının taşınmazın bulunduğu ... Köyünde ilan edilip edilmediği, edildi ise ilanın askıya çıkarılma ve indirme tutanakları ilgili köy muhtarlığı ile davacı idareden sorulup, varsa dosya arasına alındıktan,
+Sonra, birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 07/10/2021 gününde oybirliğiyle karar verildi.
