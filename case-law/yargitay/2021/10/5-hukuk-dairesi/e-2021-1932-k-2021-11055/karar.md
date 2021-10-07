@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2021/1932 E. , 2021/11055 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, davalı ... vekilinin istinaf başvurusu üzerine Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nin istinaf isteminin kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı ... vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı ... vekili tarafından yapılan istinaf başvurusunun Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca düzeltilmesine ilişkin karar, davalı ... vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki Ankara ili, Çankaya ilçesi, ... mahallesi, 26149 ada 2 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanunu'nun 11/-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve alınan rapor uyarınca bedelinin tahsiline karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kabulü ile 6100 sayılı HMK'nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı ... vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, aşağıda yazılı kalan harcın davalı ...'ndan alınmasına ve peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 07/10/2021 gününde oybirliğiyle karar verildi.
