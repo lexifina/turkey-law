@@ -1,0 +1,14 @@
+1. Hukuk Dairesi 2021/8240 E. , 2021/5277 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonunda, yerel mahkemece davanın kabulüne karar verilmiş, davalı ... yönünden ise bir hüküm kurulmamış; Tapu Müdürlüğünün istinaf isteği üzerine Bölge Adliye Mahkemesince, Tapu Müdürlüğünün kayıtla bir ilgisi bulunmadığından kendisine husumet düşmeyeceği gerekçe gösterilerek Tapu Müdürlüğüne yönelik davanın husumet nedeniyle reddine ilişkin olarak verilen karar davacı tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ... 'in raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+-KARAR-
+Dava, yolsuz tescil nedenine dayalı tapu iptali-tescil isteğine ilişkindir.
+Davacı, kamulaştırma nedeniyle davalı ... tarafından aleyhine açılan 2016/8 Esas sayılı dava sonucunda taşınmazın kamulaştırılan kısmının iptal ve tesciline karar verilmesi gerekirken paydaşı bulunduğu taşınmazın tamamının iptal ve tesciline karar verildiğini ve kararın tapuya yansıtıldığını, oluşan yolsuz tescilden her iki davalının da sorumlu olduğunu ileri sürerek, kamulaştırma kapsamı dışında kalan kısmın tapusunun iptali ile adına tesciline karar verilmesini istemiştir.
+Mahkemece, dava konusu taşınmazın bir kısmının kamulaştırma kapsamında kaldığının saptandığı gerekçesiyle, TCDD yönünden davanın kabulüne karar verilmiş, davalı ... yönünden ise bir hüküm kurulmamış; Tapu Müdürlüğünün istinaf isteği üzerine Bölge Adliye Mahkemesince, Tapu Müdürlüğünün kayıtla bir ilgisi bulunmadığından kendisine husumet düşmeyeceği gerekçe gösterilerek Tapu Müdürlüğüne yönelik davanın husumet nedeniyle reddine hükmedilmiş ve lehine vekalet ücreti tayin edilmiş; karar, davacı tarafından temyiz edilmiştir.
+Gerçekten de, TCDD tarafından davacı aleyhine açılan 2016/8 Esas sayılı dava sonucunda verilen tescil kararında bilirkişi raporuna da atıf yapılarak rapor ve haritasının kararın eki sayılmasına işaret edildiği halde, bu husus dikkate alınmadan taşınmazın tamamı kamulaştırılmış gibi yolsuz tescil işlemi yapıldığı anlaşılmaktadır.
+O halde, haksız fiil niteliğindeki yolsuz tescil işleminin oluşmasında mahkeme kararının eki sayılan bilirkişi raporu ve haritasıni dikkate almayan Tapu Müdürlüğünün de yolsuz tescilden sorumlu bulunduğu kuşkusuzdur.
+Hal böyle olunca, davalı ... yönünden davanın husumet nedeniyle reddedilmesi ve lehine vekalet ücreti tayin edilmesi doğru değildir.
+Davacının açıklanan nedenden ötürü yerinde görülen temyiz itirazının kabulü ile 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371/1-a maddesi uyarınca ... Bölge Adliye Mahkemesi 1. Hukuk Dairesinin kararının BOZULMASINA, aynı Kanun′un 373/2. maddesi uyarınca dosyanın kararı veren ... Bölge Adliye Mahkemesi 1. Hukuk Dairesine gönderilmesine, alınan peşin harcın temyiz edene geri verilmesine, 07/10/2021 tarihinde kesin olmak üzere oybirliğiyle karar verildi.
