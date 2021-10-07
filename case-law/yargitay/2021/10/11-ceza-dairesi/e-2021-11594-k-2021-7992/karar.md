@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/11594 E. , 2021/7992 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Özel belgede sahtecilik
+
+... Bölge Adliye Mahkemesi 11. Ceza Dairesinin duruşma açılmasına karar vermiş olması ve ret kararının gerekçesine göre, bu kararın içeriğinin 5271 sayılı CMK’nin 279/1-b maddesinde sınırlı olarak belirtilen istinaf başvurusunun süresi içinde yapılmadığı, incelenmesi istenen kararın bölge adliye mahkemesinde incelenebilecek kararlardan olmadığı veya başvuranın buna hakkı bulunmadığı nedenlerine istinaden dosya üzerinden yapılan ön inceleme sonucunda verilebilecek ret kararlarından olmaması, kararın sanığın yapılan usulüne uygun tebligata rağmen duruşmaya gelmemiş olması nedeniyle 5271 sayılı CMK'nin 281. maddesi hükmüne göre verildiğinin anlaşılması karşısında, itiraz kanun yoluna tabi olmayan söz konusu kararın temyizen incelenmesi gerektiğinden, tebliğnamedeki düşünceye iştirak edilmemiştir.
+Hükümden sonra 05/08/2017 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7035 sayılı Kanunu'nun 16. maddesi ile 5271 sayılı CMK'nin 281/1. fıkrasında yer alan "meşruhatlı çağrıya rağmen kendi başvurusu üzerine açılan duruşmaya gelmeyen sanığın davasının reddine karar verilir" hükmünün yürürlükten kaldırıldığı anlaşılmakla, sanığın istinaf talebinin tekrar değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafisinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5271 sayılı CMK'nin 302/2. maddesi gereğince BOZULMASINA, dosyanın ... Bölge Adliye Mahkemesi 11. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 07.10.2021 tarihinde oy birliğiyle karar verildi.
