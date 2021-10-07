@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/4042 E. , 2021/6339 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen kararın, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkiline ait, davalıya trafik sigortalı araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada davacının yaralandığını ve malul kaldığını açıklayıp, 65.815,15 TL tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, iddia, savunma ve toplanan kanıtlara göre; davanın kabulü ile 65.815,15 TL tazminatın tahsiline karar verilmiş, anılan karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince davalı vekilinin itirazının reddine karar verilmiş, bu kararın davalı vekili tarafından temyiz edilmesi üzerine karar, Yargıtay 17. Hukuk Dairesinin 23.09.2019 gün, 2016/19781 esas, 2019/8361 karar sayılı ilamı ile davalının hatır taşımasına ilişkin savunmasının tartışılması ve davacı yararına takdir edilecek vekalet ücreti yönünden davalı yararına bozulmasına karar verilmiş, bozma ilamına uyularak yapılan yargılama sonunda davalının itirazlarının kısmen kabul kısmen reddi ile, hakem heyeti kararının vekalet ücreti yönünden düzletilmesine, diğer hususların aynen infazına karar verilmiş, karar, davacı vekili tarafından süresi içerisinde temyiz edilmiştir.
+Dosyadaki yazılara, bozma kararı doğrultusunda inceleme yapılıp karar verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davacı vekilinin yerinde olmayan tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan kararın ONANMASINA ve aşağıda dökümü yazılı 4,90 TL kalan onama harcının temyiz eden davacıdan alınmasına 07/10/2021 gününde oybirliğiyle karar verildi.
