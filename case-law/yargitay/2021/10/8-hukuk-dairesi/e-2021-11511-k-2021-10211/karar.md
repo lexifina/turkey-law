@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2021/11511 E. , 2021/10211 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVA TÜRÜ : Kadastro Tespitine İtiraz
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup, hükmün davacı ... vekili tarafından temyiz edilmesi üzerine; dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+Kadastro sırasında, Ağrı İli Merkez Yakınca Köyü çalışma alanında bulunan 105 ada 1 parsel sayılı 99.200,00 metrekare yüzölçümündeki taşınmaz, tapu kaydı, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle, tarla vasfıyla davalı ... adına tespit edilmiştir. Davacı ..., tapu kaydına dayanarak, taşınmazın tapu kaydının iptali ile adına tescili istemiyle; davacı ... ise, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak, taşınmazın adına tescili istemiyle ayrı ayrı dava açmışlardır. Yargılama sırasında, müdahil ..., çekişmeli taşınmazın kendisine ait olduğu iddiasıyla; müdahil ... da, tapu kaydı, mahkeme ilamı, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak, taşınmazın adına tescili istemiyle davaya katılmışlar ve davalar birleştirilmiştir. Mahkemece, müdahil ... ve vekilinin karar başlığında gösterilmemesinin ve davası hakkında olumlu olumsuz bir karar verilmemesinin” isabetsizliğine değinen bozma ilamına uyularak yapılan yargılama sonunda; davacı ... tarafından açılan davanın husumet yokluğu nedeniyle reddine, müdahil ... ...’ın davalı ... aleyhine açtığı davanın hukuki yarar yokluğundan reddine, davacı ... müdahil ...’ın açtıkları davaların sübut bulmadığından reddine, 105 ada 1 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre yerinde olmayan temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince ilamın tebliğinden itibaren 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 07.10.2021 tarihinde oy birliğiyle karar verildi.
