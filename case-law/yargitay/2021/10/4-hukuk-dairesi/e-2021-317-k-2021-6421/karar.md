@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/317 E. , 2021/6421 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kişilik haklarına saldırı nedeniyle manevi tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Hükmüne uyulan bozma ilamında özetle; dosya içeriğinden davalı hakkında ... C. Başsavcılığının 2014/10350 soruşturma nolu hazırlık dosyasında düzenlenen iddianame ile Kayseri 5. Asliye Ceza Mahkemesinin 2014/594 esas sayılı dava dosyasında ceza davası açıldığı ve yargılamanın halen devam ettiği, 6098 sayılı TBK'nın 74. maddesi (818 sayılı BK'nın 53. maddesi) uyarınca hukuk hakimi, ceza mahkemesinin beraat kararı ile bağlı değil ise de hem ilmi, hem de kökleşmiş yargı kararlarında ceza mahkemesince belirlenen maddi olgunun hukuk hakimini bağlayacağının kabul edildiği, dava konusu olayın özelliği nedeniyle ceza mahkemesindeki davanın sonuçlanıp kesinleşmesinin beklenmesi ve ondan sonra tüm kanıtlar birlikte değerlendirilerek varılacak sonuca uygun bir karar verilmesi gerekirken mahkemece açıklanan yönler gözetilmeyerek, yerinde olmayan gerekçeyle yazılı biçimde karar verilmiş olmasının usul ve yasaya uygun düşmediğine değinilerek karar bozulmuştur.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda, dava konusu açıklama ve paylaşımların siyasi eleştiri mahiyetinde olduğu gerekçesiyle davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 59,30 TL temyiz peşin harcının onama harcına mahsubuna 07/10/2021 gününde oybirliğiyle karar verildi.
