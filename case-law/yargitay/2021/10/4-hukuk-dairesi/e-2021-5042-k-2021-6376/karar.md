@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/5042 E. , 2021/6376 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkındaki Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen başvurunun kısmen kabulüne dair karara karşı davacı vekili ve davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince verilen 02.09.2020 tarih 2020/İHK-15433 sayılı davacının itirazının kabulüne dair verilen kararın davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili Sigorta Tahkim Komisyonu başvurusunda, 31.10.2019 tarihinde davalıya trafik sigortalı aracın davacının annesi Gülfidan ve babası ...'a çarparak ölümüne neden olduğunu, engelli olan davacının anne ve babasının desteğinden yoksun kaldığını beyanla, fazlaya ilişkin hakları saklı kalmak üzere 20.000,00 TL tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince tüm dosya kapsamına göre; başvuru sahibinin talebinin kısmen kabulü ile 38.840,08 TL tazminatın 30.12.2019 tarihinden yasal faizi ile tahsiline, 70.078,37 TL kısmın reddine karar verilmiş, karara karşı davacı vekili ve davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince; UHH kararına davalı vekilinin itirazının reddine, davacı vekilinin itirazının kabulü ile UHH kaldırılmasına, bu doğrultuda, davanın kabulü ile davacının annesi yönünden 70.078,37 TL, babası yönünden 38.840,08 TL destekten yoksun kalma tazminatının 30.12.2019 tarihinden yasal faizi ile tahsiline karar verilmiş; itiraz hakem heyeti kararı, davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan itiraz hakem heyeti kararının ONANMASINA, aşağıda dökümü yazılı 5.581,00 TL kalan onama harcının temyiz eden davalıdan alınmasına,07/10/2021 gününde oybirliğiyle karar verildi.
