@@ -1,0 +1,19 @@
+7. Ceza Dairesi 2021/11561 E. , 2021/12059 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 4733 sayılı Yasa muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı CMK'nun 260/1. maddesi gereğince katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan Gümrük İdaresi'nin hükmü temyize hakkı bulunduğu gözetilerek yapılan incelemede;
+1)Suç tarihi ve ele geçen eşyanın niteliğine göre, suçtan doğrudan zarar gören Gümrük İdaresine 5271 sayılı Ceza Muhakemesi Yasası'nın 234/1-b/1. maddesi uyarınca davadan haberdar edilip duruşma günü bildirilmeden, yokluğunda yargılamaya devamla hüküm kurulması,
+2)Suç tarihi ve ele geçen eşyanın niteliğine göre sanığın eyleminin 11/04/2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. maddesi kapsamında kaldığı, ancak suç tarihinden sonra ise 28/06/2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan Yasanın 3/5, 3/10 madde ve fıkraları kapsamında bulunduğu gözetildiğinde;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla,
+Suç tarihinde yürürlükte olan 6455 sayılı Yasa ile değişik 5607 sayılı Yasa ile 6545 ve 7242 sayılı Yasalar ile değiştirilen 5607 sayılı Yasanın 3/18. maddesinin yollamasıyla 3/5, 3/10, 3/22, 5/2. maddelerinin somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanığın hukuki durumunun tayin ve takdiri ile 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Kabule göre;
+1)Suç tarihi itibarıyla sanığın eyleminin 6455 sayılı Yasa ile değişik 5607 sayılı Yasaya muhalefet suçunu oluşturduğu gözetilmeden, yazılı şekilde suç tarihinde yürürlükte olmayan 4733 sayılı Yasaya muhalefet suçundan hüküm kurulması,
+2) Sanık hakkında tayin olunan gün para cezasının adli para cezasına çevrilmesi sırasında uygulama maddesi olarak TCK'nun 52/2. maddesinin gösterilmemesi suretiyle CMK'nun 232/6 maddesine muhalefet edilmesi ve sanık hakkında hapis cezası ile birlikte doğrudan tayin edilen gün
+adli para cezası üzerinden arttırım ve indirimler yapıldıktan sonra TCK'nun 52/2. maddesi uyarınca gün adli para cezasının adli para cezasına çevrilmesi yerine yazılı şekilde hüküm kurulması,
+3) 24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+4) Kaçak sigaraların 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, müşteki Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 07.10.2021 tarihinde oy birliğiyle karar verildi.
