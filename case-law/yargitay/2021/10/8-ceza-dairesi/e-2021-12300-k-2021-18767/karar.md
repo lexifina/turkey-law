@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2021/12300 E. , 2021/18767 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Genel güvenliği tehlikeye sokacak şekilde silahla ateş etme, kasten yaralama
+
+Gereği görüşülüp düşünüldü:
+27.12.2007 tarihi ile hükmün sanığın yokluğunda verilmesine rağmen temyiz süresinin tefhimden başlayacağının belirtilmesi nedeniyle 5271 sayılı CMK.nın 34/2. ve 232/6. madde ve fıkralarına göre hüküm fıkrasında, verilen karara karşı kanun yollarına başvurma olanağı süresi, mercii ve şekillerinin, tereddüde yer vermeyecek şekilde açıkça gösterilmesi gerekliliğine aykırı davranıldığından kararın usulüne uygun olarak kesinleşmediği, bu nedenle sonraki verilen kararların hukuki değerden yoksun olduğu kabul edilerek, sanık müdafi ve sanık tarafından verilen itiraz dilekçesi temyiz mahiyetinde görülmekle yapılan incelemede;
+Sanığın eylemine uyan suçun yasa maddesinde öngörülen cezanın türü ve üst sınırı itibariyle lehe olan 5237 sayılı TCK’nın 66/1-e maddesinde belirlenen 12 yıllık kesintili dava zamanaşımı süresinin, suç tarihi olan 04.07.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ve müdafinin temyiz itirazları bu nedenle yerinde görülmekle hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında yaralama suçundan açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nın 66/1-e, 67/4 ve CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 07.10.2021 tarihinde oybirliğiyle karar verildi.
