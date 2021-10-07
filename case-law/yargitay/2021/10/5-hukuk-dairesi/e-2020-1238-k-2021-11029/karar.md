@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/1238 E. , 2021/11029 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda; İlk Derece Mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı vekili tarafından yapılan istinaf başvurusunun Samsun Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 02/01/2020 tarihli ek kararı ile temyiz dilekçesinin reddine dair hükmün duruşmalı olarak Yargıtayca incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla, duruşma için belirlenen 07/10/2021 günü temyiz eden davacı vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden aleyhine temyiz olunan davalılar vekillerinin yokluklarında duruşmaya başlanarak davacı vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.
+İlk derece mahkemesince davanın kısmen kabulüne ilişkin olarak verilen karara karşı, davacı vekili tarafından yapılan istinaf başvurusunun usulden reddine kesin olarak karar verilmiş; bu kararın davacı vekilince temyiz edilmesi üzerine Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 02/01/2020 tarihli ek kararı ile temyiz dilekçesinin reddine hükmedilmiş; karar, davacı vekilince temyiz edilmiştir.
+Dosyada bulunan bilgi ve belgelere göre, karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanununun 362/1-a maddesi gereğince, miktarı veya her paydaş için değeri 58.800,00 TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamayacağından, ek karar ile temyiz dilekçesinin reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 07/10/2021 gününde oybirliğiyle karar verildi.
