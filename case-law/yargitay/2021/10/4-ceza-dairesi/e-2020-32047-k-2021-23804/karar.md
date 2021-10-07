@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2020/32047 E. , 2021/23804 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+K A R A R
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle; temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya görüşüldü:
+Kasten yaralama suçu yönünden hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının temyizi mümkün olmadığından, tehdit suçu yönünden ise; ilk derece mahkemesince sanık hakkında TCK'nın 106/1-1. cümlesi uyarınca mahkumiyet kararı verildiği, sanık müdafisinin ve katılan vekilinin istinaf talebi üzerine ... Bölge Adliye Mahkemesi 1. Ceza Dairesi'nce dosya üzerinden yapılan inceleme sonucu ilk derece mahkemesi kararı kaldırılarak, sanık hakkında TCK'nın 106/1-1. cümlesinde düzenlenen tehdit suçu için CMK'nın 223/2-e maddesi uyarınca beraat kararı verildiği anlaşılmakla, 5271 sayılı CMK'nın 286/2-d maddesine göre “İlk defa Bölge Adliye Mahkemesince verilen ve 272 nci maddenin üçüncü fıkrası kapsamı dışında kalan mahkûmiyet kararları hariç olmak üzere, ilk derece mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dâhil) hapis cezasını gerektiren suçlar ve bunlara bağlı adlî para cezalarına ilişkin her türlü bölge adliye mahkemesi kararları”nın temyizi mümkün olmadığından, bu kararlara yönelik katılan ... vekilinin temyiz isteminin tebliğnameye kısmen uygun olarak REDDİNE,
+28/02/2019 tarihinde yürürlüğe giren 7165 Sayılı Kanun’un 8. maddesi ile değişik 5271 sayılı CMK’nın 304/1. maddesi gereğince dosyanın ... ( ...) Asliye Ceza Mahkemesi'ne, kararın bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesi'ne gönderilmesine, 07/10/2021 tarihinde oy birliğiyle karar verildi.
