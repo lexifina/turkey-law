@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/3046 E. , 2021/8005 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 29.05.2007 tarih ve 7/114-113 sayılı kararında açıklandığı üzere; gerek yüze karşı, gerekse gıyapta verilen hüküm ve kararlarda başvurulacak yasa yolunun, süresinin, başvuru yapılacak merci ile başvuru şeklinin belirtilmesi gerektiği nazara alındığında; sanığın yüzüne karşı verilen 24.06.2013 tarihli hükümde, temyiz süresinin tefhimden başlayacağı belirtilmeyerek, temyiz süresinin başlangıç tarihi hususunda sanığın yanıltıldığı, hükmün de sanığa 16.03.2016 tarihinde tebliğ edildiği anlaşılmakla, sanığın 16.02.2016 tarihli temyizinin süresinde olduğunun kabulü ile yapılan incelemede; mühürlemenin 09.03.2015 tarihinde yapılmış olmasına göre,
+Başbakanlık Özelleştirme İdaresi Başkanlığınca, Dairemize gönderilen 12.11.2013 tarih ve 29415146-2525 sayılı cevabi yazıdan suça konu mühürleme tutanağını düzenleyen ... Elektrik Dağıtım A.Ş.'nin mühürleme tarihinden önce 15.08.2008 tarihinde özelleştirildiğinin anlaşılması karşısında, Yargıtay Ceza Genel Kurulunun 08.03.2016 tarihli, 2015/21-1121 Esas ve 2016/111 Karar sayılı kararında da açıklandığı üzere, sanığa yüklenen "mühür bozma" suçunun yasal unsurlarının oluşmadığı gözetilmeden, sanığın beraati yerine mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 07.10.2021 tarihinde oy birliğiyle karar verildi.
