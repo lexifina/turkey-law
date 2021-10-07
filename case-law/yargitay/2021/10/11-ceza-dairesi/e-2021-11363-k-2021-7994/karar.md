@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/11363 E. , 2021/7994 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Mühür bozma
+
+Sanığın iş yerinde kullanmakta olduğu elektrik sayacının borcundan dolayı elektriğinin kesilerek 05.09.2011 tarihinde sayacın mühürlendiği, 13.09.2011 tarihinde yapılan kontrolde mührün bozularak elektrik kullanımına devam edildiğinin tespit edildiği, bu şekilde sanığın mühür bozma suçunu işlediği iddiasıyla açılan kamu davasının yargılaması sonucunda, ilk derece mahkemesi tarafından verilen mahkumiyet kararının istinaf incelemesinde, her ne kadar mühürlemeyi gerçekleştiren ... Elektrik Dağıtım A.Ş.‘nin mühürleme ve mührün bozulduğu tespit edilen tarihten önce 01.01.2011 tarihinde özelleştirildiğinden bahisle ilk derece mahkemesinin mahkumiyet kararı kaldırılarak unsurları oluşmayan suçtan sanığın beraatine karar verilmiş ise de, ... Elektrik Dağıtım A.Ş.‘nin mühürleme ve mührün bozulduğu tespit edilen tarihten sonra 28.05.2013 tarihinde özelleştirildiği ve sanığın üzerine atılı mühür bozma suçunun unsurları itibarıyla oluştuğu gözetilerek ilk derece mahkemesinin mahkumiyet kararına yönelik istinaf başvurusunun esastan reddine karar verilmesi gerekirken, sanığın beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri yerinde görüldüğünden, hükmün 5271 sayılı CMK'nin 302/2. maddesi uyarınca BOZULMASINA, dosyanın ... Bölge Adliye Mahkemesi 15. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 07.10.2021 tarihinde oy birliğiyle karar verildi.
