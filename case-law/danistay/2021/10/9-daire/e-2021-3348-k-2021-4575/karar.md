@@ -1,0 +1,14 @@
+Danıştay 9. Daire Başkanlığı 2021/3348 E. , 2021/4575 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+DOKUZUNCU DAİRE
+Esas No : 2021/3348
+Karar No : 2021/4575
+
+BAĞLANTI KARARI
+Davacı … adına, POS cihazıyla gerçekleştirdiği tefecilik faaliyetini gizlemek amacıyla düzenlediği jant, lastik ve perde konulu faturaların sahte olduğu yolunda düzenlenen … tarih ve … sayılı vergi inceleme raporu uyarınca, 2015/Nisan-Haziran ve Temmuz-Eylül dönemleri için re'sen tarh edilen vergi ziyaı cezalı geçici verginin kaldırılması istemiyle, … Vergi Dairesi Müdürlüğüne karşı açılan davada; …Vergi Mahkemesinin … tarih ve E:… sayılı kararıyla, Mahkemelerinde açılan bu dava ile davacı adına düzenlenen … tarih ve … sayılı vergi inceleme raporu uyarınca, 2015 yılı için re'sen tarh edilen vergi ziyaı cezalı gelir vergisinin kaldırılması istemiyle, … Vergi Dairesi Müdürlüğüne karşı açılan, … Vergi Mahkemesinin E:… sayılı dosyasına kayıtlı dava arasında bağlantı bulunup bulunmadığının saptanması amacıyla, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 38. maddesinin 4. fıkrası uyarınca Danıştaya gönderilen dosya ile diğer dosya (UYAP üzerinden) birlikte incelendi:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 38. maddesinin 1. fıkrasında; aynı maddi veya hukuki sebepten doğan ya da biri hakkında verilecek hüküm, diğerini etkileyecek nitelikte olan davaların bağlantılı davalar olduğu, 2. fıkrasında, idare mahkemesi, vergi mahkemesi veya Danıştaya veya birden fazla idare veya vergi mahkemelerine açılmış bulunan davalarda bağlantının varlığına, taraflardan birinin isteği üzerine veya doğudan doğruya mahkemece karar verileceği, 4. fıkrasında, bağlantılı davaların değişik bölge idare mahkemesinin yargı çevrelerindeki mahkemelerde bulunduğu takdirde dosyaların Danıştaya gönderileceği düzenlenmiştir.
+Davacı adına; … Vergi Dairesi Müdürlüğü tarafından re'sen tarh edilen 2015/Nisan-Haziran ve Temmuz-Eylül dönemlerine ilişkin vergi ziyaı cezalı geçici verginin kaldırılması istemiyle …Vergi Mahkemesinin E:… sayılı dosyasında açılan dava ile …Vergi Dairesi Müdürlüğü tarafından re'sen tarh edilen 2015 yılına ilişkin vergi ziyaı cezalı gelir vergisinin kaldırılması istemiyle … Vergi Mahkemesinin E:… sayılı dosyasında açılan dava arasında bağlantı bulunmadığına karar verilmiştir.
+Öte yandan, Balıkesir Vergi Mahkemesince, davacı adına salınan vergi ziyaı cezalı gelir vergisine karşı açılan davanın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 31. maddesinin yollamada bulunduğu 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 165. maddesi uyarınca bekletici sorun olarak değerlendirilebileceği de tabiidir.
+Açıklanan nedenlerle, bağlantı isteminin reddine, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 39.maddesinin 2/c bendi uyarınca dosyanın …Vergi Mahkemesine geri gönderilmesine, 07/10/2021 tarihinde oybirliğiyle karar verildi.
