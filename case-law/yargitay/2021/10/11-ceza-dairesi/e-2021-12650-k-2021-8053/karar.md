@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/12650 E. , 2021/8053 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜMLER :Beraat
+
+Katılan vekilinin sanıklar hakkında verilen beraat hükümlerine yönelik, sanıklar ..., ... ve ... müdafisinin lehe verilen vekalet ücretinin miktarına yönelik temyizi ile sınırlı yapılan incelemede;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçun yasal unsurları itibarıyla oluşmadığı Mahkemece kabul ve takdir kılınmış olduğu; ayrıntıları Yargıtay Ceza Genel Kurulu'nun 14.03.2019 tarihli, 2019/4-6 Esas ve 2019/214 Karar sayılı ilamında açıklandığı üzere; Avukatlık Asgari Ücret Tarifesinin vekalet ücretinin tayininde davacı veya sanıkların adedini ya da bir sanığın birden çok suç işlemiş olmasını değil, usulünce açılan ve avukat tarafından takip olunan dava dosyalarının sayısını esas ve ilke olarak alması, taraflara yükletilecek avukatlık ücretinin her dava dosyası için ayrı ayrı tayinini öngörmesi, ayrı ayrı dava açılmadıkça vekalet ücretinin de ayrı ayrı belirlenmesinin ve sanıklara sunulan avukatlık hizmetinin bölünmesinin mümkün bulunmaması karşısında mahkemece beraat eden sanıklar lehine tek avukatlık ücretine hükmedilmek suretiyle kurulan hükümlerde bir isabetsizlik bulunmadığı anlaşılmakla katılan vekilinin sanıklar ..., ... ve ... müdafisinin temyiz nedenleri yerinde görülmediğinden reddiyle hükümlerin ONANMASINA, 07.10.2021 tarihinde oy birliğiyle karar verildi
