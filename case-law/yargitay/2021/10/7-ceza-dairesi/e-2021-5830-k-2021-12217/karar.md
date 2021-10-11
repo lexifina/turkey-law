@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2021/5830 E. , 2021/12217 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5846 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5237 sayılı TCK'nun 44. maddesinde “işlediği bir fiil ile birden fazla farklı suçun oluşmasına sebebiyet veren kişi, bunlardan en ağır cezayı gerektiren suçtan cezalandırılır” hükmüne yer verilmesi, bir fiilden kastedilenin sanığın hareket veya hareketlerinin bir sonucu elde etmeye (bir suçu işlemeye) yönelik olması, bu nedenle de fiilde birden fazla hareketin bulunabilmesi karşısında; sanığa ait iş yerinde suç tarihinde yapılan aramada 22 adet bandrolsüz kitap, 3 adet adet başka eser veya yayınevlerine ait bandrolleri olan kitaplar ile 360 adet sahte bandrollü kitap ele geçirildiği nazara alındığında, sanığın eylemlerinin TCK'nun 44. maddesi aracılığıyla 5846 sayılı Kanun'un 81/9. maddesine uyduğu gözetilmeden, aynı Kanun’un 71/1. maddesi uyarınca hüküm kurulması,
+Kabule göre;
+Yargıtay Ceza Genel Kurulunun Dairemizin de benimsediği 08/04/2014 tarih 2013/7-591 Esas 2014/171 karar sayılı kararında açıklandığı üzere, bandrol yükümlülüğüne aykırılık suçlarında suçun mağdurunun doğrudan eser sahipleri olmayıp toplumu oluşturan bireyler olduğu, 5237 sayılı TCK’nun hazırlanmasında esas alınan suç teorisine göre bu durumda yani suçun mağdurunun toplumu oluşturan bireyler olması halinde tüzel kişiler suçtan zarar gören olmalarına rağmen suçun mağduru sayılmayacağından meslek birliklerinin şikayetçi olması halinde de durumun değişmeyeceği cihetle; UYAP ortamında yapılan araştırmada benzer eylemler nedeniyle, sanık hakkında,
+-Söke 3. Asliye Ceza Mahkemesinin 28/04/2015 tarih ve 2015/146 esas, 2015/199 Karar sayılı dava dosyasının da mevcut bulunduğunun anlaşılması karşısında;
+Anılan dosya incelenerek, mümkün olması halinde birleştirilerek, suç ve iddianame tarihleri dikkate alınıp hukuki kesintinin iddianamenin düzenlenmesiyle gerçekleşeceği gözetilmek suretiyle, sanığın bir suç işleme kararının icrası kapsamında, değişik zamanlarda aynı mağdura karşı aynı suçu birden fazla işleyip işlemediğinin ve hakkında TCK'nun 43/1. maddesinin uygulanması gerekip gerekmediğinin tartışılması zorunluluğu,
+Bozmayı gerektirmiş ve katılan vekili ile sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca, isteme aykırı olarak, BOZULMASINA, 11/10/2021 tarihinde oy birliğiyle karar verildi.
