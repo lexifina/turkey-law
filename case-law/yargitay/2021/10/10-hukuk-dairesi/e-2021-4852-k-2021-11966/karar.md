@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2021/4852 E. , 2021/11966 K.
+
+"İçtihat Metni"Mahkemesi : Kastamonu İş Mahkemesi
+
+Dava, ödeme emrinin iptali istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın reddine dair verilen karara karşı davacı vekili tarafından istinaf yoluna başvurulması üzerine, Ankara Bölge Adliye Mahkemesi 10. Hukuk Dairesince davacının istinaf başvurusunun kabulüne, ilk derece mahkemesi kararının kaldırılmasına, davanın kabulüne karar verilmiştir.
+Dairemiz bozma kararı sonrası, Ankara Bölge Adliye Mahkemesi 10. Hukuk Dairesi'nce bozmaya uyularak verilen kararın taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Eldeki ödeme emrinin iptali istemine konu davayla ilgili, davalı kurumdan davacıya yollanan ödeme emirlerine ilişkin olarak, gerek davacının ortağı ve müdürü olduğu ... Tekstil Turizm İnşaat San. ve Tic. Ltd. Şti. adına, gerekse ödeme emirlerine konu prim borçlarının borçlusu dava dışı ... Giyim San. Taah. ve Tic. Ltd. Şti. tarafından, yapılan yapılandırma başvurusuna dair dayanak tüm belge ve kayıtların (bilhassa yapılandırma başvurusunun kim tarafından, hangi sıfatla ve ne şekilde yapıldığı, yapılandırmaya konu borç miktarı ve dönemleri, taksitlendirme yapılıp yapılmadığı ve buna dair ödeme olup olmadığına, akıbetine dair kayıtların) onaylı birer suretinin celbiyle, mevcut dava dosyası içerisine eklendikten sonra gönderilmek üzere, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 11/10/2021 gününde oybirliği ile karar verildi.
