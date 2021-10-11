@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2021/2757 E. , 2021/11929 K.
+
+"İçtihat Metni"Mahkemesi : Ankara 41. İş Mahkemesi
+
+Dava, işkazası sonucu vefat eden oğlu nedeniyle bağlanan ölüm aylığının kesilmesine ilişkin Kurum işleminin iptali, ödenmeyen aylıkların ödenmesi ve kesintilerin iadesi istemine ilişkindir
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle, davanın kabulüne dair verilen karara karşı, davalı Kurum vekili tarafından istinaf kanun yoluna başvurulmuştur. İlk Derece Mahkemesince 16/05/2019 tarihli ek karar ile davalı Kurum vekilinin istinaf başvurusu süresinde olmadığı gerekçesiyle istinaf talebinin reddine karar verilmesi üzerine, davalı Kurum vekili 16/05/2019 tarihli ek karara yönelik istinaf kanun yoluna başvurmuştur. Ankara Bölge Adliye Mahkemesi 11. Hukuk Dairesince, davalı Kurum vekilinin ek karara yönelik istinaf başvurusunun esastan reddine karar verilmiştir.
+Ankara Bölge Adliye Mahkemesi 11. Hukuk Dairesi kararının davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine, Bölge Adliye Mahkemesi kararında bir isabetsizlik bulunmadığından, davalı Kurum vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın İlk Derece Mahkemesine gönderilmesine, 11/10/2021 gününde oybirliğiyle karar verildi.
