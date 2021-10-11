@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/12443 E. , 2021/8087 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Resmi belgede sahtecilik, 5607 sayılı Kanun'a aykırılık
+
+2797 sayılı Yargıtay Kanunu'nun 6545 sayılı Kanun ile değişik 14. maddesindeki “Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” şeklindeki ve 28.01.2020 tarih ve 31022 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Yargıtay Büyük Genel Kurulunun iş bölümüne ilişkin 23.01.2020 tarih ve 2020/1 sayılı kararı Yargıtay Ceza Daireleri İş Bölümü ortak hükümlerdeki “Kaçakçılık ve buna bağlı olarak işlenen evrakta sahtecilik suçlarından birlikte dava açılmış olması hâlinde, temyiz incelemesi 7. Ceza Dairesi tarafından yapılır.” şeklindeki düzenlemeler karşısında; iddaname ve mahkeme hükmündeki nitelemeye, kaçakçılık ve belgede sahtecilik suçlarından birlikte dava açılmış olmasına göre temyiz inceleme görevi Yüksek 7. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmesine, 11.10.2021 tarihinde oy birliği ile karar verildi.
