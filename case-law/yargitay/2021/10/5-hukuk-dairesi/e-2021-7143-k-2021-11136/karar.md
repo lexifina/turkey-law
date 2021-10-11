@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2021/7143 E. , 2021/11136 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davada Kocaeli 5. Asliye Hukuk ile Turgutlu 1. Asliye Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar bölge adliye mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı bölge adliye mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+KARAR
+
+Dava, haksız fiilden doğan manevi tazminat istemine ilişkindir.
+Kocaeli 5. Asliye Hukuk Mahkemesince; davanın haksız fiilden doğan manevi tazminat istemi olduğu, davalının davaya ve yetkiye itiraz ettiği, HMK'nın genel yetki kuralları geçerli olduğu, haksız fiilin işlendiği yerin de Kocaeli olmadı, davalının yerleşim yerinin Turgutlu/Manisa olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+Turgutlu 1. Asliye Hukuk Mahkemesince ise, davacının Mernis adresinin "İhsaniye ... Mah. İhsaniye ... Cad. No:165/1 İç Kapı No:11 .../KOCAELİ" olduğu, olayın vuku bulduğu yerin İzmir ili olduğu, davacının davayı Mernis adresinde açarak seçimlik hakkını kullandığı gerekçesiyle yetkisizlik kararı verilmiştir.
+6100 sayılı HMK'nın genel yetkiyi düzenleyen 6. maddesininin birinci fıkrasına göre; "Genel yetkili mahkeme, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesidir." Yine aynı Kanunun 16. maddesinde ise, "Haksız fiilden doğan davalarda, haksız fiilin işlendiği veya zararın meydana geldiği yahut gelme ihtimalinin bulunduğu yer ya da zarar görenin yerleşim yeri mahkemesi de yetkilidir." hükmü yer almaktadır.
+6100 sayılı HMK'nın haksız fiillerde yetkiyi düzenleyen 16. maddesinde HMK'nın 7/1-2. cümlesindeki düzenleme anlamında kesin yetki sözkonusu değildir. Haksız fiil halinde HMK'nın 16. maddesi gereğince birden fazla mahkemenin yetkili kılınarak davacıya bir seçimlik hak tanınmış olduğu gözönüne alındığında, davacı, bu mahkemelerden birinde dava açmak hususunda seçimlik hakka sahiptir. Davacı, davasının bu genel ve özel yetkili mahkemelerden hiç birisinde açmaz ve yetkisiz bir mahkeme de açar ise, o zaman seçme hakkı davalılara geçer.
+Bir davada, birden fazla genel ve özel yetkili mahkeme varsa, davacı bu mahkemelerden birinde dava açmak hususunda bir seçimlik hakka sahiptir. Davacı, davasını bu genel ve özel yetkili mahkemelerden hiçbirinde açmaz ve yetkisiz bir mahkemede açarsa, o zaman şeçme hakkı davalılara geçer.
+Somut olayda, zarar görenin yerleşim yerinin Kocaeli olduğu, davacının birden çok mahkemenin yetkili olduğu ve kesin yetki kuralının bulunmadığı bu davada, davacının davayı zarar görenin yerleşim yerinin bulunduğu Kocaeli ilinde açarak yetkili mahkemeyi seçmiş olduğu anlaşıldığına göre, davanın Kocaeli 5. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince Kocaeli 5. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 11/10/2021 gününde oybirliğiyle karar verildi.
