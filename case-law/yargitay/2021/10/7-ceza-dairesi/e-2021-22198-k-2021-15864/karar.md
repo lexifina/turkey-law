@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2021/22198 E. , 2021/15864 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- EPDK vekilinin temyiz talebine yönelik yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen, davaya katılma ve hükmü temyize yetkisi bulunmayan EPDK vekilinin vaki temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II-Katılan ... İdaresi vekilinin sanık ... hakkında kurulan beraat hükmüne yönelik temyiz talebinin incelenmesinde;
+Sanık ...'nin şoförlüğünü yaptığı araçta 90 litre motorin ile 400 paket kaçak sigaranın ele geçirildiği olayda, sanıkların ele geçen eşyaları ...'dan aldıklarını savunmaları karşısında suça konu eşyaları yurt dışından getirip getirmediklerinin tespit edilebilmesi için Gümrük İdaresinden sanıkların olay tarihi ve kısa süre öncesinde ...'dan yurda giriş-çıkış yaptıklarının tespit edildiğinin anlaşılması karşısında, sanıkların muafiyet kapsamında getirdiklerini beyan ettikleri motorini başka bir ticari araçta kullanamayacakları ve 400 paket kaçak sigaranın ticari miktarda olduğu gözetilerek sanık ... hakkında tüm eylemleri için 5607 sayılı Yasanın 3/1. maddesi uyarınca mahkumiyetine karar verilmesi gerekirken sanığın beraatine hükmedilmesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/l. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA,
+III- Katılan ... İdaresi vekilinin sanık ... hakkında kurulan hükme yönelik temyiz talebinin incelenmesinde;
+Dairemizin 08.05.2019 tarih ve 2015/16540 Esas, 2019/31321 Karar sayılı bozma ilamı ile mahkemenin 05/11/2013 tarihli hükmünü temyiz etmeyen sanık ...'e teşmiline karar verildiği, mahkemece bozma ilamına uyularak anılan hükmü temyiz eden sanık ... hakkında hüküm kurulduğu, ancak sanık ... hakkında hüküm kurulmadığının anlaşılması karşısında sanık ... hakkında da anılan bozma ilamının sirayet ettirildiği gözönünde bulundurularak sanık ... hakkında 5607 sayılı Yasanın 3/1. maddesi uyarınca hüküm kurulması gerekirken yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarlarla yerinde görüldüğünden hükmün, 5320 sayılı Kanunun 8/1. maddesi gereğince BOZULMASINA, 11/10/2021 tarihinde oy birliğiyle karar verildi.
