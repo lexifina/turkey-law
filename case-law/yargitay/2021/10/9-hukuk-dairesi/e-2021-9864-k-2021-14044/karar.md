@@ -1,0 +1,15 @@
+9. Hukuk Dairesi 2021/9864 E. , 2021/14044 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Dosyadaki yazılara, delillerin takdirinde bir isabetsizlik bulunmamasına ve kararın bozmaya uygun olmasına göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasında davalı lehine hükmedilen vekalet ücretinin yerinde olup olmadığı konusunda uyuşmazlık bulunmaktadır.
+Davayı kazanan taraf davasını bir vekil vasıtası ile takip etmiş ise, haksız çıkan (davayı kaybeden) taraf yargılama gideri olarak vekalet ücretine de mahkum edilir. (HMK 323 1/ğ). Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesi uyarınca; tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin ikinci kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (7 nci maddenin ikinci fıkrası, 9 uncu maddenin birinci fıkrasının son cümlesi ile 10 uncu maddenin üçüncü fıkrası ile 12 nci maddenin birinci fıkrası, 16 ncı maddenin ikinci fıkrası hükümleri saklı kalmak kaydıyla) Tarifenin üçüncü kısmına göre belirlenir. Ancak, hükmedilen ücret kabul veya reddedilen miktarı geçemez.
+Davanın tamamen veya kısmen kazanılması ya da reddedilmesi halinde ise, nispi vekalet ücreti kabul ya da reddedilen müddeabihin değeri üzerinden hesaplanır.
+Somut olayda, davacı dava dilekçesi ile 200,00-TL kıdem tazminatı, 2.000,00-TL fazla çalışma, 200,00-TL yıllık izin ücreti, 100,00-TL ulusal bayram ve genel tatil alacağı ile, 200,00-TL gece vardiyası çalışma alacağı talep etmiş, ıslah dilekçesi ile kıdem tazminatı talebini 20.242,35-TL'ye yükseltmiş, İlk Derece Mahkemesince 20.242,35-TL kıdem tazminatı ile 1.386,75-TL fazla çalışma ücret alacağı talebi kabul edilmiş, kalan taleplerin ise reddine karar verilmiştir. Davalı, konusu para olan davada yargılama sırasında kendisini vekille temsil ettirdiğinden davalı lehine, 500,00 TL vekalet ücretine hükmedilmiştir. Davalı lehine reddedilen miktar üzerinden, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesi de gözetilerek, nisbi vekalet ücreti takdir edilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
+Ne var ki; bu husus yeniden yargılamayı gerektirmediğinden Hukuk Muhakemeleri Kanunu'nun 370. maddesi uyarınca hükmün düzeltilerek onanması gerekmiştir..
+Sonuç: Yukarıda açıklanan nedenlerle,
+Hüküm fıkrasının 12 nolu bendinde yer alan "500,00-TL" rakam ve sözcüklerin silinerek yerine "1.113,25-TL" rakam ve sözcüklerinin yazılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 11/10/2021 tarihinde oybirliğiyle karar verildi.
