@@ -1,0 +1,22 @@
+Danıştay 9. Daire Başkanlığı 2020/5093 E. , 2021/4611 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+DOKUZUNCU DAİRE
+Esas No : 2020/5093
+Karar No : 2021/4611
+
+TEMYİZ EDEN (DAVACI) : ... İnşaat San. Tic. ve Tur. Ltd. Şti.
+VEKİLİ : Av. ...
+KARŞI TARAF (DAVALI) : ... Vergi Dairesi Müdürlüğü
+
+İSTEMİN KONUSU : Davacı adına, sahte fatura kullandığı yolunda düzenlenen vergi inceleme raporuna dayanılarak 2010/Nisan, Mayıs, Temmuz, Ekim-Aralık dönemleri için re'sen tarh edilen bir kat vergi ziyaı cezalı katma değer vergisi ve 213 sayılı Vergi Usul Kanunu'nun 353/1. maddesi uyarınca kesilen özel usulsüzlük cezasının kaldırılması istemiyle açılan davayı kısmen kabul edilen, kısmen reddeden Vergi Mahkemesi kararına karşı davacı tarafından yapılan istinaf başvurusunu; Danıştay Dokuzuncu Dairesince, cezalı tarhiyat yönünden verilen bozma kararına uymak suretiyle reddeden ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E: ..., K: ... sayılı kararının, temyizen incelenerek bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI: Yasal dayanaktan yoksun olan temyiz isteminin reddi gerektiği yolundadır.
+
+DANIŞTAY TETKİK HÂKİMİ ...'NIN DÜŞÜNCESİ: Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dokuzuncu Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+Davacının duruşma istemi, 2577 sayılı İdari Yargılama Usul Kanunu'nun 17/2. maddesi uyarınca uygun görülmeyerek işin esasına geçildi;
+Bölge idare mahkemesi kararlarının Danıştay tarafından bozulması halinde yeniden verilecek kararlara karşı yapılacak temyiz başvuruları, bölge idare mahkemesince bozma esaslarına uyulmuş olup olmadığı yönünden incelenebileceğinden ve olayda, Bölge İdare Mahkemesince bozma kararına uyularak karar verildiği anlaşıldığından, temyiz isteminin reddine ve kararın onanmasına, temyiz isteminde bulunandan 492 sayılı Harçlar Kanunu'na bağlı (3) sayılı Tarife uyarınca nispi harç alınmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, kararın taraflara tebliğini ve bir örneğinin de ... Bölge İdare Mahkemesi ... Vergi Dava Dairesine gönderilmesini teminen, dosyanın ... Vergi Mahkemesine gönderilmesine, 11/10/2021 tarihinde kesin olarak oybirliğiyle karar verildi.
