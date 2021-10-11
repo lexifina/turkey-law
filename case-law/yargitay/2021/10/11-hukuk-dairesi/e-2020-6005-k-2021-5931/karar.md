@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/6005 E. , 2021/5931 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nce verilen 29.05.2018 gün ve 2014/900 - 2018/495 sayılı kararı onayan Daire'nin 02.06.2020 gün ve 2018/3546 - 2020/733 sayılı kararı aleyhinde taraf vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ise de taraf vekilleri tarafından verilen karar düzeltme taleplerinden vazgeçme dilekçesi de dikkate alınarak, dosyanın incelemesinin evrak üzerinde yapılmasına karar verildikten sonra tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Dairemizce verilen onama kararına karşı taraf vekillerince karar düzeltme başvurusunda bulunulmuş ise de, taraf vekillerince dilekçe ile karar düzeltme isteminden feragat edilmiştir. Karar düzeltme isteyen taraf vekilleri tarafından ibraz edilen dosyada mevcut vekaletname örnekleri incelendiğinde vekillere kanun yollarından feragat etme yetkisinin tanınmış olduğu görülmüştür. HMK’nın 307. maddesine göre feragat, iki taraftan birinin netice-i talebinden vazgeçmesidir. Bu itibarla, davalı vekilinin karar düzeltme isteminin usulüne uygun bulunan feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, taraf vekillerinin karar düzeltme isteminin feragat nedeniyle REDDİNE, dava dosyasının mahal mahkemesine gönderilmesine, ödedikleri karar düzeltme harcının istekleri halinde karar düzeltme isteyen taraflara iadesine, 11.10.2021 tarihinde oybirliğiyle karar verildi.
