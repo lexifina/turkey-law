@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2021/10112 E. , 2021/8724 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı ... 10.İcra Hukuk Mahkemesince verilen karar Dairemize gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Yargıtay Hukuk ve Ceza Dairelerinin görevleri Yargıtay Birinci Başkanlık Kurulunun 02/07/2021 tarihli ve 211 sayılı kararıyla kabul edilen Yargıtay İş Bölümünde gösterilmiştir.
+Bahsi geçen iş bölümünün "(B) Ortak Hükümler" bölümünün 1. bendinde, "Yargıtay Birinci Başkanlık Kurulunun 07.07.2020 tarihli ve 173 sayılı, 03.11.2020 tarihli ve 245 sayılı, 22.06.2021 tarihli ve 196 sayılı kararların yürürlüğe girdiği tarih itibariyle, 23.01.2020 tarihli ve 2020/1 sayılı Yargıtay Büyük Genel Kurulu kararı uyarınca dairelerin görevinde olup henüz temyiz incelemesi sonuçlanmayan dosyalar mevcut halleri ile Yargıtay Birinci Başkanlık Kurulu kararlarına göre görevli hale gelen daireye gönderilir ve temyiz incelemesi bu daire tarafından tamamlanır." düzenlemesine, 3. bendinde de "Temyiz incelemesi tamamlanarak mahalline gönderilen dosyalara ilişkin karar düzeltme istemlerinin incelemesi kararı veren daire tarafından tamamlanır." düzenlemesine yer verilmiştir.
+Somut olayda; aynı işbölümü kararı nedeniyle Dairemize gönderilen, istihkak davasına dair ... 10. İcra Hukuk Mahkemesinin 2019/268 Esas, 2020/106 Karar nolu ve 04/02/2020 tarihli hükmünün; Yargıtay 8. Hukuk Dairesinin 2021/1001 Esas, 2021/3318 Karar nolu ve 08/04/2021 tarihli kararı ile onanmasına karar verildiği görülmüştür.
+Buna göre yukarıda sözü edilen Yargıtay Birinci Başkanlık Kurulu İş Bölümü kararının ortak hükümler bölümünün 3. bendi nedeniyle anılan kararın karar düzeltme incelemesi belirgin biçimde Dairemizin inceleme alanı dışında kalmakta ve Yargıtay 8. Hukuk Dairesinin görevi içine girmektedir.
+SONUÇ : Yukarıda açıklanan nedenlerden ötürü dosyanın görevli Yargıtay 8. Hukuk Dairesine gönderilmesine, 11/10/2021 gününde oybirliğiyle karar verildi.
