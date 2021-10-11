@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2020/13857 E. , 2021/16393 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının sanık ... hakkında uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+1- Dosya kapsamına göre sanık ...’nın müştekinin iş yerinden sanık ... ile birlikte hırsızlık yaptıklarını ikrar etmesine karşın sanık ...’in tüm aşamalarda müştekinin iş yerinden hırsızlık yapmadığını savunduğunun anlaşılması karşısında, sanık ...’in yüklenen suçu işlediğine ilişkin hukuka uygun, şüpheden uzak, kesin, yeterli ve inandırıcı delil bulunmadığı halde sübut bulmayan hırsızlık suçundan beraati yerine yasal ve yeterli olmayan gerekçe ile yazılı biçimde mahkûmiyetine karar verilmesi,
+2- Sanık ...’nın 08.20.2014 tarihli Cumhuriyet savcısı huzurundaki sorgusunda müştekinin iş yerine olay tarihinde saat 18.00 sıralarında girdiğini beyan etmesi ve UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre suç tarihinde yaz saati nedeniyle gece vaktinin saat 19.33’te başlayıp 05.51'de sona erdiğinin anlaşılması karşısında, şüpheden sanık yararlanır ilkesi gereği hırsızlık suçunun sanık lehine gündüz sayılan zaman dilimi içerisinde işlendiğinin kabul edilmesi gerektiği gözetilmeden ve suçun gece vakti işlendiğine dair delillerin nelerden ibaret olduğu karar yerinde denetime olanak verecek şekilde açıklanıp tartışılmadan sanık hakkında TCK'nın 143. maddesinin uygulanması suretiyle fazla ceza tayin edilmesi,
+
+3- Sanık hakkında suçun gece vakti işlenmiş olması nedeniyle artırım yapılırken, suç tarihinden önce yürürlüğe giren 6545 sayılı Kanun'un 63. maddesi ile değişik TCK'nın 143. maddesi uyarınca, yarı oranında artırım yapılması gerektiği gözetilmeden, 1/3 oranında artırım yapılmak suretiyle eksik ceza tayini,
+4- Suça konu bir adet 35’lik Jack Daniels marka içkinin değer tespitinin yapılmadığının anlaşılması karşısında, suça konu içki için değer tespiti yaptırılarak sanık ... hakkında TCK'nın 145. maddesinin uygulanıp uygulanmayacağının tartışılması gerektiği gözetilmeden eksik inceleme ile yazılı şekilde hüküm kurulması,
+5- Müştekinin 17.11.2015 tarihli oturumda zararının olmadığını beyan etmesi karşısında, mahkemece müştekinin zararının sanık ... tarafından giderilip giderilmediğinin tespit edilerek sanık hakkında TCK’nın 168. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanıp uygulanamayacağının değerlendirilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı kısmen istem gibi BOZULMASINA, 11.10.2021 gününde oy birliğiyle karar verildi.
