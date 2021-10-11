@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2021/8224 E. , 2021/18821 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+
+Gereği görüşülüp düşünüldü:
+Başkasına ait kimlik bilgileri kullanılarak sahte banka veya kredi kartı üretilmesi, satılması, devredilmesi, satın alınması veya kabul edilmesi eylemleri 5237 sayılı TCK.nın 245/2. maddesinde, sahte banka veya kredi kartını kullanarak kendisine veya bir başkasına yarar sağlanması ise anılan maddenin 3. fıkrasında birbirinden bağımsız ve ayrı ayrı suçlar olarak düzenlendiği, başkaları adına sahte banka veya kredi kartı üretme, satma, devretme, satın alma veya kabul etme eylemlerinde suçun mağduru kartı üreten banka ya da finans kuruluşu olması nedeniyle, kartı çıkaran banka sayısınca ve aynı bankaya ait birden fazla kartın kopyalandığında ise aynı suç işleme kararı ile işlendiğinin kabulüyle kendi içerisinde zincirleme şekilde TCK.nın 245/2 ve 43., bu sahte kartları değişik yer ve zamanda kullanarak menfaat temin etmesinin ise banka sayısınca TCK.nın 245/3, 43. maddelerine uygun bulunacağı cihetle;
+Oluşa ve dosya kapsamına göre; sanığın şikayetçi ...’e ait nüfus cüzdanına kendi fotoğrafını yapıştırarak bu nüfus cüzdanı ile katılanlar ... A.Ş ve ... A.Ş ile kredi kartı sözleşmesi imzalayarak kredi kartı düzenlettirdiği ve bu sahte düzenlenen kredi kartlarıyla farklı tarihlerde nakit çekme ve alışveriş yapma şeklinde menfaat temin ettiği anlaşılan somut olayda; sanığın sahte kredi kartı çıkartması eyleminden TCK'nın 245/2 maddesi, kredi kartının farklı tarihlerde birden fazla kullanılması eylemleri nedeniyle TCK.nın 245/3,43. maddeleri ve fıkrası uyarınca cezalandırılması gerektiği gözetilmeden, eylemin tek suç olarak kabulü ile yazılı şekilde hüküm kurulması,
+Kabul ve uygulamaya göre de;
+Temel hapis cezası alt sınırdan tayin edildiği halde, aynı gerekçelerle adli para cezasına esas birim gün sayısının alt sınırın üstünde belirlenmesi suretiyle hükümde çelişkiye neden olunması,
+Yasaya aykırı, Cumhuriyet Savcısının ve katılan ... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 11.10.2021 gününde oybirliğiyle karar verildi.
