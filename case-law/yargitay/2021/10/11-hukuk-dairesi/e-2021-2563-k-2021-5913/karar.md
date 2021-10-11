@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2021/2563 E. , 2021/5913 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 21. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Ankara Bölge Adliye Mahkemesi 21. Hukuk Dairesi'nce bozmaya uyularak davanın kabulüne dair verilen 21.12.2020 tarih ve 2020/601 E- 2020/1354 K. sayılı kararın Yargıtay'ca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı şirketin yurt dışında birçok ülkede yatırılan paraların istenildiği her an geri çekilebileceği ve karşılığında yüksek oranda faiz verileceği garantisi ile müvekkilinin davalı şirkete para verdiğini, ancak ödenen paranın bir türlü geri alınamadığını, başlatılan icra takibine davalının haksız olarak itiraz ettiğini ileri sürerek ileri sürerek itirazın iptalini talep etmiştir.
+Davalı davanın reddine karar verilmesini istemiştir.
+İlk derece mahkmesince, davanın kısmen kabulüne, davalı borçlunun Konya 12. İcra Müdürlüğünün 2012/994 esas sayılı dosyasına yapılan itirazın iptaline, 128.831,00 TL asıl alacak 2.254,54 TL işlemiş faiz ve asıl alacağa icra takip tarihinden itibaren değişen oranlarda avans faizi iletilmesine, fazlaya ilişkin istemin reddine karar verilmiştir.
+Kararı, taraf vekilleri istinaf etmiştir.
+Bölge adliye mahkemesince, uyulan bozma ilamı sonrasında, taraflar arasında görülmekte olan davanın 05.12.2019 tarihinde 7194 sayılı Yasa'nın 41. maddesiyle 3332 sayılı Yasa'ya eklenen geçici 4. maddesi kapsamında olduğu gerekçesiyle taraf vekillerinin istinaf talebinin kabulüne, ilk derece mahkemesi kararının kaldırılmasına, HMK 353/1.b.2 maddesi gereğince davacı talebi ile ilgili yeniden hüküm kurulmasına, açılan dava ile ilgili karar verilmesine yer olmadığına karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, Bölge Adliye Mahkemesince uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, davacıdan temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 11.10.2021 tarihinde oybirliğiyle karar verildi.
