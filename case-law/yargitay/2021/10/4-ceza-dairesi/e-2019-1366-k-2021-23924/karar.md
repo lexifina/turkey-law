@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2019/1366 E. , 2021/23924 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Ceza Genel Kurulunun 12/03/2013 gün ve 1515–202 ile 21/12/2010 gün ve 230–264 sayılı kararları başta olmak üzere birçok kararında açıkça vurgulandığı gibi, kesin nitelikteki hükümler ancak kesinlik sınırını aşar nitelikte yaptırım içermek şartıyla, suç vasfına yönelik ya da suç niteliği doğru belirlenmesine rağmen yanılgılı bir uygulama ile kesinlik sınırı içinde kalan cezaların verildiği hükümlere karşı yapılan aleyhe başvuru üzerine temyiz denetimine konu olabilecektir.
+Bu açıklamalar ışığında somut olaya bakıldığında, Yerel mahkemece sanık hakkında yaralama suçundan 5237 sayılı Kanunun TCK 86/2,3-c, 62/1 ve 52/2 maddeleri gereğince doğrudan verilen 3.000 Türk lirası adli para cezası, karar tarihi de göz önünde bulundurulduğunda, 1412 sayılı CMUK'nın, 5320 sayılı Kanunun 8/1. maddesi uyarınca yürürlükte bulunan 305. maddesi gereğince kesin nitelikte bulunmaktadır. Ancak Yerel Mahkemece yaralama eyleminin, yağma suçunun unsuru olduğu gözetilmeyerek suç vasfında yanılgıya düşülmüştür. Bu nedenle kesin nitelikteki yaralama suçuna ilişkin hükmün temyiz incelemesine tabi olduğu kabul edilerek , temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1- Temyiz kanun yoluna tabi olup kesinleşmesi halinde infaza verilecek olan ilamın, açıklanacak yeni hüküm olduğu, bu nedenle yargılama sonucunda ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan, önceki karara yollama yapılmak suretiyle Anayasanın 141, CMK'nın 34, 223 ve 230. maddelerine aykırı davranılması,
+2- Sanığın müştekinin abisi Fesih Tenik’ten olan alacağını, müştekiden isteyerek para vermemesi durumunda kendisini öldüreceğini söyleyerek tehditte bulunup, sandalye ile kafasına vurmak suretiyle yaralaması biçiminde gerçekleşen eylemlerinin, bir bütün halinde TCK'nın 149/1. maddesinde düzenlenen yağma suçunu oluşturduğu gözetilmeden tehdit ve yaralama suçlarından ayrı hükümler kurulması,
+Kanuna aykırı, sanık ... ve O Yer Cumhuriyet Savcısının temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak, HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 11/10/2021 tarihinde oy birliğiyle karar verildi.
