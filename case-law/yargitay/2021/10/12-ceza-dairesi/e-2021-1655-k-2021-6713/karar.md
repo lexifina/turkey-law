@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2021/1655 E. , 2021/6713 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/2, 22/3, 53/6, 63. maddeleri gereğince mahkumiyet
+Temyiz edenler : Sanık müdafii, katılanlar vekilleri
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık müdafinin duruşmalı inceleme isteminin, hükmedilen cezanın on yıl hapis cezasından aşağı olması nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 318 maddesi gereğince reddine karar verilerek yapılan incelemede;
+Dosya içeriğine göre; olay günü saat 05:08'de sanığın idaresindeki otomobille 2,79 promil alkollü vaziyette, meskun mahal içindeki, bölünmüş, tek yönlü, asfalt kaplama, düz, eğimsiz, kuru ve aydınlatmalı yolda seyir halindeyken kendisine hitaben yanan fasılalı kırmızı ışıkta durmayarak kontrollü 4 yönlü kavşağa giriş yaptığı, aynı kavşağa solunda kalan bölünmüş yoldan ve kendisine hitaben fasılalı sarı ışık yanması nedeniyle giriş yapan katılan ...'ın idaresindeki araca, kavşağın orta noktasında ve sağ kısmından denk gelecek şekilde çarptığı, çarpmanın etkisiyle katılan ...'ın idaresindeki aracın soluna doğru savrulduğu, karşı şeride geçerek kaldırım üzerindeki araç ve bahçe çitine çarparak durabildiği, ayrıca sanığın idaresindeki otomobilin de orta refüj üzerindeki trafik ışığına çarparak durabildiği ve sanığın asli kusurlu olarak bir kişinin ölmesine, iki kişinin hayati tehlike geçirecek ve kemik kırığı oluşacak şekilde, bir kişinin ise basit tıbbi müdahale ile giderilemeyecek şekilde yaralanmasına sebebiyet verdiği olayda;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin ceza miktarına, kararın usul ve yasaya aykırı olduğuna, sanığın suç işleme kastı bulunmadığına ve sair nedenlere, katılanlar vekillerinin ise ceza miktarına ve sair nedenlere ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 11/10/2021 tarihinde oybirliğiyle karar verildi.
