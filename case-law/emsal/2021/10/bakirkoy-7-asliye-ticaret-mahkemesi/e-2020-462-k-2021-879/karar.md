@@ -1,0 +1,27 @@
+T.C. BAKIRKÖY 7. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2020/462 Esas
+KARAR NO : 2021/879
+
+DAVA : Alacak (Cari Hesap Veya Ticari Kredi Sözleşmesi Kaynaklı)
+DAVA TARİHİ : 22/07/2020
+KARAR TARİHİ : 11/10/2021
+KARARIN YAZILDIĞI TARİH : 30/11/2021
+Mahkememizde görülmekte olan davanın yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Bakırköy ...... Asliye Ticaret Mahkemesi ...... E. esas no.lu dosyada görülen konkordato davasında davalıklar ....... Metal San. ve Tic. A.Ş. ve ....... hakkında konkordato projesinin İİK m.305 şartlarının taşıdığı gerekçesi ile tasdikine karar verilmiş olup, istinaf kanun yoluna başvurduklarını, davalılardan ....... Metal San. Ve Tic. A.Ş.'nin Bankalarının ...... Şubesi arasında imzalanan Genel Nakdi ve Gayrınakdi Kredi Sözleşmelerini diğer davalı ....... de müşterek borçlu/ müteselsil kefil sıfatı ile sözleşmeleri imzaladığını, davalı asıl borçludan 20.03.2019 kesin mühlet tarihi itibarı ile 1.181.957,78 TL; 28.12.2019 geçici mühlet tarihi itibarı ile 1.838.880,14 TL olup, kesin mühlet sonrasında yapılan tahsilatların mahsubu sonrasında karar tarihi itibarı ile güncel alacaklarının 152.484,04 TL anapara, 7.767,40 TL masraf, 24.050,83 TL tahakkuk etmemiş faiz, 1.033,80 TL BSMV, 105.340,78 TL temerrüt faizi ve 5.267,04 TL temerrüt faizi BSMV'i olmak üzere toplam 295.943,89 TL olduğunu, ancak borçlu firmanın itirazı üzerine konkordato komiserliği tarafından 23.09.2019 tarihli kararı ile alacak miktarının 29.382,12 TL üzerinden alacak nisabına dahil edilmesine karar verildiğini, ilgili itiraza yönelik olarak İİK m. 302/VI gereğince mahkemeye başvurulmuş ise de borçluların hukuki dayanaktan yoksun itirazlarını karşılayacak bir inceleme yapılmayarak, konkordato komiserliği kararı yönünde hüküm tesis edildiğini, İcra ve İflas Kanunu'nun; "Alacakları itiraza uğramış olan alacaklılar, tasdik kararının ilânı tarihinden itibaren bir ay içinde dava açabilirler" hükmünü içeren 308/b maddesine istinaden, müvekkili bankanın itiraza uğrayan ve konkordato talebini inceleyen mahkemece de ayrıca kabulüne karar verilmeyen, 123.101,92-TL alacağının yıllık %38,40 temerrüt faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevap dilekçesinde özetle: İcra ve İflas Kanunu madde 294/3 uyarınca “Tasdik edilen konkordato projesi aksine hüküm içermediği takdirde kesin mühlet tarihinden itibaren rehinle temin edilmemiş her türlü alacağa faiz işlemesi durur.” hükmü düzenlendiğini, davalı tarafın 01/07/2020 tarihi itibari ile 152.484,04 TL ana para alacağı olduğu beyanının doğru olmadığını, davacı tarafın faiz işleterek bulduğu rakamı müvekkillerinden ana para adı altında talep ettiğini, davacı taraf dava dilekçesinde 123.101,92 TL nin %38,40 temerrüt faizi ile birlikte müvekillerden alınması yönünde talepte bulunduğunu, hukuki yönden kabul edilemez bir talep olduğunu, huzurdaki davanın İ.İ.K 308/b neticesi ile çekişmeli kısmın nisaba dahil edilme ya da edilmeme sonucunu doğuran bir dava olduğunu, hukuki dayanaktan yoksun açılan davanın bu nedenlerle reddi gerektiğini, İ.İ.K. ve ilgili mevzuat hükümlerinin açık olduğunu, tasdik olunan konkordato kararının açık olduğunu, konkordato projesinin açık olduğunu, davacı tarafın tasdik olun konkordato dosyasında tasdik edilen alacağı dışında nisaba dahil edilmesi gereken herhangi bir alacağı olmadığını beyan ederek davanın reddini talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE :
+15/03/2018 tarihinde yürürlüğe giren 7101 sayılı kanunun 46. maddesiyle 2004 sayılı İcra İflas Kanununa eklenen geçici 14. maddesi hükmüne dayalı olarak HSK 1. Dairesinin /03/04/018 tarihli kararı ile iflasa ve konkordato taleplerine ilişkin davalara bakmak üzere üç ve daha az asliye ticaret mahkemesi bulunan yerlerde 1 numaralı asliye ticaret mahkemesi; üçten fazla asliye ticaret mahkemesi bulunan yerlerde 1, 2 ve 3 numaralı asliye ticaret mahkemeleri ihtisas mahkemesi olarak belirlenmiş ve buna ilişkin karar, 05/04/2018 tarihli Resmi Gazetede yayımlanarak yürürlüğe girmiştir. Bakırköy'de bu belirlemeye göre ihtisas mahkemesi 1, 2 ve 3. Asliye Ticaret Mahkemeleridir.
+Toplanan deliller ve tüm dosya kapsamına göre; davacı tarafından davalı aleyhine açılan konkordato davasında çekişmeli hale gelen alacağın tahsili talebiyle açılan işbu davanın HSK 1.Dairesinin 03/04/2018 tarih 538 nolu kararı gereğince yargı çevremizde bulunan Bakırköy 1 - 2 ve 3 nolu Ticaret Mahkemeleri tarafından bakılıp sonuçlandırılması gerektiğinden dosyanın belirtilen mahkemelere tevzii edilmek suretiyle Tevzii Bürosuna gönderilmesine karar vermek gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
+HÜKÜM : Yukarıda açıklanan nedenlerle;
+1-Davacı tarafından davalı aleyhine açılan kayıt kabul davasında HSK 1.Dairesinin 03/04/2018 tarih 538 nolu kararı gereğince görevli mahkemenin yargı çevremizde bulunan Bakırköy 1-2 ve 3 nolu Ticaret Mahkemeleri olması nedeniyle dosyanın iş bu mahkemelerden birine tevzii edilmek üzere BAKIRKÖY TEVZİİ BÜROSUNA GÖNDERİLMESİNE,
+2-Mahkememizin esasının bu şekilde kapatılmasına,
+3-Harç ve yargılama giderlerinin mahkemesince değerlendirilmesine,
+Dair, davacı vekilinin yüzüne karşı esas hükümle birlikte gerekçeli kararın tebliğ tarihinden itibaren 2 hafta içinde İstanbul Bölge Adliye Mahkemesi nezdinde istinaf yolu açık olmak üzere verilen karar davacı ve davalı vekillerinin yüzünde açıkça okunup usulen anlatıldı. 11/10/2021
+
+Katip......
+e-imzalıdır
+
+Hakim .....
+e-imzalıdır
