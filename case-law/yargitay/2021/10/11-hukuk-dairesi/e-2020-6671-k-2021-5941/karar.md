@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/6671 E. , 2021/5941 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı İstanbul Anadolu 4. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 18.02.2020 gün ve 2017/182-2020/136 sayılı hükmün Yargıtayca incelenmesi taraf vekilleri tarafından istenmiş ise de Uyap sistemi üzerinden 21.06.2021 tarihinde davacı vekili tarafından verilen davadan vazgeçme dilekçesi de dikkate alınarak, dosyanın incelemesinin evrak üzerinde yapılmasına karar verildikten sonra dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava,tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olduğundan davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacı vekilinin davadan feragatine ilişkin beyanı davaya son veren taraf işlemi niteliğinde olup,davacı vekilinin dosyada bulunan vekaletnamesinde feragata ilişkin yetkisinin bulunduğu anlaşılmakla HMK’nın 310/3. maddesi uyarınca dosyanın temyiz incelemesi yapılmaksızın feragata ilişkin ek karar verilmek üzere mahkemesine tetkiksiz iade edilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının davadan feragate ilişkin ek karar verilmek üzere HMK’nun 310/3. maddesi uyarınca İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'ne TETKİKSİZ İADESİNE, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 11.10.2021 tarihinde oybirliğiyle karar verildi.
