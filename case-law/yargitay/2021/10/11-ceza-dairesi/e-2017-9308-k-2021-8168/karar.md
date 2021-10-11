@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/9308 E. , 2021/8168 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+
+... Cumhuriyet Başsavcılığının 19.01.2012 tarih ve 2012/5917 Esas sayılı iddianamesi ile sanık hakkında “2007, 2008 ve 2009 takvim yıllarında sahte fatura düzenleme” suçlarından kamu davaları açıldığı, her takvim yılında işlenen “sahte fatura düzenleme” eylemlerinin ayrı ve bağımsız suçları oluşturduğu gözetilerek her takvim yılı için ayrı ayrı hüküm kurulması gerekirken tek hüküm kurulması yasaya aykırı ise de; zamanaşımının olumsuz bir muhakeme şartı olarak kovuşturmaya engel olduğunun anlaşılması karşısında;
+Sanığa yüklenen “2007, 2008 ve 2009 takvim yıllarında sahte fatura düzenleme” suçlarının Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabulle 31.12.2007, 31.12.2008 ve 30.06.2009 suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık müdafisinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 11.10.2021 tarihinde oy birliği ile karar verildi.
