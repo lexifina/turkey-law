@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2021/5932 E. , 2021/18931 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+
+Gereği görüşülüp düşünüldü:
+1- Dosya kapsamına göre; sanığın müşteki ...’e ait kredi kartından kopyalanan kredi kartını kullanarak menfaat elde ettiği iddia ve kabul edilen somut olayda; sanığın aşamalarda bir adet kredi kartını kaybettiğini beyan ederek suçlamayı kabul etmemesi, suça konu sahte olarak oluşturulan kredi kartı ile ...’ya ait işyerinde alışveriş yapılması sırasında düzenlenen slip’te müştekiye ait kredi kartı numarası yazılmasına rağmen kart sahibinin ismi olarak ... yazması, sanığın isminin ise ... olması, sanık hakkında sahte banka veya kredi kartı üretme ve kullanmak suretiyle yarar sağlama suçundan Kemer Cumhuriyet Başsavcılığının 2006/3159 soruşturma no, 2006/818 esas no ve 2006/465 iddia no ile düzenlenen iddianamenin akıbetinin araştırılmaması, alışveriş yapılan işyerinde çalışan ...’ya alışveriş yapan kişiler arasında sanığın olup olmadığına ilişkin teşhis işleminin yaptırılmaması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi amacıyla dosya arasında bulunan sanığa ait fotoğraflar tanık ...’ya gösterilerek alışveriş yapan şahıslar arasında sanığın olup olmadığı hususunda beyanının alınıp Kemer Cumhuriyet Başsavcılığı tarafından sanık hakkında düzenlenen iddianameye ilişkin kovuşturmanın akıbeti araştırıldıktan sonra tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun tayin ve takdirinin gerektiği gözetilmeden, eksik araştırma ile yazılı şekilde hüküm kurulması,
+2- Kabul ve uygulamaya göre de; sanık hakkında temel ceza belirlenirken alt sınırdan uzaklaşılarak hüküm kurulduğu belirtildiği halde, hapis cezasının asgari hadden uygulanması suretiyle çelişkiye neden olunması,
+
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321 ve 326/son maddeleri uyarınca ceza miktarı açısından kazanılmış hakkı saklı kalmak kaydıyla BOZULMASINA, 12.10.2021 gününde oybirliğiyle karar verildi.
