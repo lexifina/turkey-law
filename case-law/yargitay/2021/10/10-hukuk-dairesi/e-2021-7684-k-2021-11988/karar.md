@@ -1,0 +1,30 @@
+10. Hukuk Dairesi 2021/7684 E. , 2021/11988 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı fer'i müdahil Kurum vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi .... Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi ...Hukuk Dairesince verilen kararın, fer'i müdahil Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+I-İSTEM:
+Davacı vekili, müvekkilinin 02/11/2015-18/12/2015 tarihleri arasında davalı işyerinde çalıştığını ancak çalışmalarının Kuruma bildirilmediğini belirterek 02/11/2015 tarihinden 18/12/2015 tarihine kadar geçen 46 günlük çalışmasının tespitine ve bu süreler içerisinde yatırılmayan primlerin davalı tarafından gerçek maaşı gözetilerek yatırılmasına karar verilmesini talep etmiştir.
+II-CEVAP:
+Fer'i Müdahil Kurum vekili, fiili çalışmanın kanıtlanması gerektiğini belirterek davanın reddine karar verilmesini talep etmiştir.
+III-MAHKEME KARARI
+A-İLK DERECE MAHKEME KARARI
+Mahkemece, davanın kabulüne karar verilmiştir.
+B-BÖLGE ADLİYE MAHKEMESİ KARARI
+Fer'i müdahil Kurum vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanununun 353-(1)-b.1 maddesi gereğince esastan reddine, karar verilmiştir.
+
+IV-TEMYİZ KANUN YOLUNA BAŞVURU VE NEDENLERİ:
+Fer'i müdahil Kurum vekili, eksik inceleme ile karar verildiğini belirterek temyiz talebinde bulunmuştur.
+V-İLGİLİ HUKUK KURALLARI VE İNCELEME:
+Ülkemizde 20/7/2016 tarihli ve 2016/9064 sayılı Bakanlar Kurulu Kararıyla ülke genelinde ilan edilen olağanüstü hal kararı doğrultusunda, terörle mücadele çerçevesinde alınması zaruri olan tedbirler kapsamında çıkarılan 03.10.2016 tarihli 675 Sayılı Kanun Hükmünde Kararnamenin Dava ve Takip Usulü başlıklı 16. Maddesinde aynen;
+“Madde 16- (1) 20/07/2016 tarihli ve 2016/9064 sayılı Bakanlar Kurulu Kararıyla ülke genelinde ilan edilen olağanüstü hal kapsamında yürürlüğe konulan kanun hükmünde kararnameler gereğince kapatılan Kurum, kuruluş, özel radyo ve televizyonlar, gazete, dergi, yayınevi ve dağıtım kanalları ile bunların sahibi gerçek veya tüzel kişiler aleyhine 17/8/2016 tarihinden önce açılan davalar ile bu kapsamda Hazine ile Vakıflar Genel Müdürlüğüne husumet yöneltilen davalarda mahkemelerce, 15/8/2016 tarihli ve 670 sayılı Olağanüstü Hal Kapsamında Alınması Gereken Tedbirler Hakkında Kanun Hükmünde Kararnamenin 5 inci maddesi uyarınca dava şartı yokluğu nedeniyle red kararı verilir. Bu kararlar duruşma günü beklenmeksizin dosya üzerinden kesin olarak verilir ve davacılara re'sen tebliğ edilir. Tarafların yaptığı yargılama giderleri kendi üzerlerinde bırakılır.
+(2) 20/07/2016 tarihli ve 2016/9064 sayılı Bakanlar Kurulu Kararıyla ülke genelinde ilan edilen olağanüstü hal kapsamında yürürlüğe konulan kanun hükmünde kararnameler gereğince kapatılan kurum, kuruluş, özel radyo ve televizyonlar, gazete, dergi, yayınevi ve dağıtım kanalları ile bunların sahibi gerçek veya tüzel kişiler aleyhine 17/08/2016 tarihinden önce başlatılan icra ve iflas takipleri ile bu kapsamda Hazine ile Vakıflar Genel Müdürlüğüne husumet yöneltilen takipler hakkında icra müdürlüklerince, 670 sayılı Kanun Hükmünde Kararnamenin 5 inci maddesi uyarınca düşme kararı verilir. Bu kararlar dosya üzerinden kesin olarak verilir ve takip alacaklısına resen tebliğ edilir. Tarafların yaptığı takip giderleri kendi üzerlerinde bırakılır.
+(3) 20/7/2016 tarihli ve 2016/9064 sayılı Bakanlar Kurulu Kararıyla ülke genelinde ilan edilen olağanüstü hal kapsamında yürürlüğe konulan k.anun hükmünde kararnameler gereğince kapatılan kurum, kuruluş, özel radyo ve televizyonlar, gazete, dergi, yayınevi ve dağıtım kanalları ile bunların sahibi gerçek veya tüzel kişiler veya kapatılma ya da resen terkin üzerine Maliye Bakanlığı ile Vakıflar Genel Müdürlüğü aleyhine 17/8/2016 tarihi dahil bu tarihten sonra açılan davalar ile icra ve iflas takipleri hakkında 670 sayılı Kanun Hükmünde Kararnamenin 5 inci maddesi gereğince dava veya takip şartının bulunmaması nedeniyle davanın reddine veya takibin düşmesine karar verilir.
+(4) Birinci ve ikinci fıkralar uyarınca verilen kararlarda davacı veya alacaklının 670 sayılı Kanun Hükmünde Kararnamenin 5 inci maddesinde belirtilen usule uygun olarak ilgili idari makama, tebliğ tarihinden itibaren otuz günlük hak düşürücü süre içinde başvurabileceği belirtilir. İdari başvuru üzerine idari merci tarafından verilecek karar aleyhine idari yargıda dava açılabilir. İdari yargının verdiği karar kesin olup, uyuşmazlık adli yargıda hiçbir şekilde dava konusu yapılamaz.” hükmü getirilmiştir.
+
+Dosya kapsamında, davalı şirketin, 670 sayılı KHK kapsamında ticaret sicil kaydının terkin edildiği bildirilmekle, Mahkemece, eldeki dava hakkında 675 Sayılı KHK. nin 16. maddesi kapsamında değerlendirme yapılmalı, KHK ile kapatılan ya da devredilen Kurum veya şirketlerden olduğunun anlaşılması halinde bu şirketlere karşı dava açılamayacağından davanın dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerekeceği gözetilmeli ve sonucuna göre hüküm kurulmalıdır.
+O hâlde, fer'i müdahil Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve ... Bölge Adliye Mahkemesi ...Hukuk Dairesinin istinaf başvurusunun esastan reddine ilişkin kararının kaldırılarak İlk Derece Mahkemesince verilen hüküm bozulmalıdır.
+SONUÇ: ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi kararının HMK’nın 373/1 maddesi gereği kaldırılarak temyiz edilen ilk derece mahkemesi hükmünün 675 sayılı KHK. nin 16. maddesi kapsamında değerlendirme yapılabilmesi için BOZULMASINA, bozma sebebine göre esasa ilişkin temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, kararın bir örneğinin Bölge Adliye Mahkemesi’ne, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, 12/10/2021 gününde oy birliği ile karar verildi.
