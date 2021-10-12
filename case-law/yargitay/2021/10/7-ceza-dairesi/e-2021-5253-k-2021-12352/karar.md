@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/5253 E. , 2021/12352 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : İlk derece mahkemesi hükmünün kaldırılarak davanın
+
+Bölge Adliye mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Bölge Adliye Mahkemesince dava konusu eylemin Bakırköy 34. Asliye Ceza Mahkemesi'nin 2017/323 Esas sayılı dosyasında yer alan 01/06/2017 tarihli iddianamesindeki 21 no'lu eylem ile aynı olduğundan bahisle ilk derece mahkemesinin mahkumiyet hükmünün kaldırılarak açılan kamu davasının reddine karar verilmiş ise de; 5271 sayılı CMK'nun 223/7. maddesinde yer alan "Aynı fiil nedeniyle, aynı sanık için önceden verilmiş bir hüküm veya açılmış bir dava varsa, davanın reddine karar verilir." hükmü uyarınca, aynı fiil nedeniyle sonradan açılan mükerrer davanın reddine karar verilmesi gerektiği, incelemeye konu dosyadaki iddianame tarihinin 20/12/2016 olup, ''sonradan açılan dava olmadığı'' gözetilerek, dava dosyasının Bakırköy 34. Asliye Ceza Mahkemesi'nin 2017/323 Esas sayılı dosyasının getirtilerek incelenmesi, gerekirse birleştirilerek sonucuna göre karar verilmesi gerekirken, yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, Bölge Adliye mahkemesi Cumhuriyet Savcısı ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5271 sayılı CMK'nun 302/2. maddesi gereğince BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın İstanbul Bölge Adliye Mahkemesi 15. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 12/10/2021 tarihinde oy birliğiyle karar verildi.
