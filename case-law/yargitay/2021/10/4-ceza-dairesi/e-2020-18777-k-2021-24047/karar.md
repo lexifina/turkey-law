@@ -1,0 +1,8 @@
+4. Ceza Dairesi 2020/18777 E. , 2021/24047 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+İddianamede açıklanıp, hükümlerde kabul edilen eylemler, 2797 sayılı ... Kanunu'nun 14. maddesi uyarınca hazırlanan ... Büyük Genel Kurulu'nun 23/01/2020 tarih ve 1 sayılı ... Ceza Daireleri İşbölümünün "Ortak Hükümler" kısmının 7. maddesindeki; "Temyiz incelemesine konu olan suçların ceza miktarlarında sonradan değişiklik olması halinde tebliğname tarihindeki suçun temel şekline göre ceza miktarları göz önünde bulundurularak görevli ceza dairesi belirlenir.", 8. maddesindeki; "Birden fazla suçun yer aldığı hükümlerin temyiz incelemesi, incelemeye konu suçlardan yaptırımı en ağır olanına bakmakla görevli dairece yapılır." biçimindeki düzenlemeler karşısında,
+Temyiz incelemesine konu olan suçların tebliğnamenin düzenlendiği 25/02/2020 tarihindeki yaptırım miktarları nazara alınarak yapılan değerlendirmede, mahkeme kararındaki nitelendirmeye göre suç işlemek amacıyla örgüt kurma suçunun TCK'nın 220/1. maddesi gereğince 2 yıldan 6 yıla kadar hapis cezası gerektirmesi; nitelikli hırsızlık suçunun cezasının ise aynı Kanun'un 142/2-h maddesi uyarınca 5 yıldan 10 yıla kadar hapis cezası olması, nitelikli hırsızlık suçunun yaptırımının daha ağır olduğunun anlaşılması karşısında; tebliğname tarihine, mahkeme kararındaki uygulamaya, temyizin kapsamına, 2020/1 sayılı işbölümüne ve ... Kanunu'nun 14. maddesine göre temyiz inceleme görevi ... (6.) Ceza Dairesi'ne ait olduğundan Dairemizin GÖREVSİZLİĞİNE ve dosyanın ilgili daireye gönderilmesine, 12/10/2021 tarihinde oy birliğiyle karar verildi.
