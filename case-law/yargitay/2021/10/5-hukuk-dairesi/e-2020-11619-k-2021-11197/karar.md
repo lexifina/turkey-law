@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/11619 E. , 2021/11197 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine Gaziantep Bölge Adliye Mahkemesi 5. Hukuk Dairesince uyulan bozma kararı gereğince inceleme ve işlem yapılarak karar verilmesine ilişkin yukarıda gün ve sayıları yazılı kararının duruşmalı olarak Yargıtayca incelenmesi davacı idare vekili tarafından verilen dilekçe ile istenilmiş olmakla, duruşma için belirlenen 12/10/2021 günü aleyhine temyiz olunan davalı vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davacı idare vekilinin yokluğunda duruşmaya başlanarak davalı vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini istemine ilişkindir.
+Gaziantep Bölge Adliye Mahkemesi 5. Hukuk Dairesince uyulan bozma kararı gereğince inceleme ve işlem yapılarak karar verilmiş olup; hüküm, davacı idare vekilince temyiz edilmiştir.
+Dosyadaki bilgi ve belgelere göre; bozma ilamına uyularak yapılan inceleme sonucunda davanın kabulüne karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmamasına, aleyhine temyiz olunan davalı yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 3.050,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 12/10/2021 gününde oybirliğiyle karar verildi.
