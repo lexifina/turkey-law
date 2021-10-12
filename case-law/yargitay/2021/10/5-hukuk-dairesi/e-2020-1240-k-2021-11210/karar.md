@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/1240 E. , 2021/11210 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan dalyan bedelinin tahsili davasından dolayı yapılan yargılama sonunda; İlk Derece Mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı Hazine vekili tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesinin 39. Hukuk Dairesince HMK’nun 353/1-b-1 maddesi uyarınca esastan reddine dair hükmün duruşmalı olarak Yargıtay’ca incelenmesi davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla, duruşma için belirlenen 12/10/2021 günü taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, sözlü açıklamaları da dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılan dalyan bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesince HMK’nun 353/1-b/1 maddesi gereğince esastan reddine karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; İstanbul ili, Sariyer ilçesi, ... mahallesi 1008 ada 1 parsel sayılı dalyan hakkı bulunan taşınmaza balık avcılığı geliri üzerinden değer biçilmesinde ve alınan rapor uyarınca dalyan hakkı karşılığının tahsiline ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b/1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmamasına, aleyhine temyiz olunan davacılar yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 3.050,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 12/10/2021 gününde oybirliğiyle karar verildi.
