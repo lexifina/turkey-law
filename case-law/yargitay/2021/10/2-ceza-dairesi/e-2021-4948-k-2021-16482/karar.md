@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/4948 E. , 2021/16482 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-Uyarlama yargılaması yapılırken infaz yasası hükümleri nazara alınmaksızın, 5237 sayılı Türk Ceza Kanunu’nun 7/2. maddesi ile 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9/3. maddesindeki “Lehe olan hüküm, önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak, ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle belirlenir.” şeklindeki düzenleme karşısında, önceki ve sonraki temel ceza kanunlarının ilgili bütün hükümleri olaya uygulanarak, ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe yasanın belirlenmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+2- 5252 sayılı Kanun'un 9/1. maddesi, 01.06.2005 tarihinden önce kesinleşmiş hükümlerle ilgili olarak 5237 sayılı TCK’nın lehe olan hükümlerinin derhal uygulanabileceği hallerde duruşma yapılmaksızın da karar verilebileceğini öngörmüşse de; Yargıtay Ceza Genel Kurulunun 27.12.2005 gün ve 162/173 sayılı kararında açıklandığı gibi lehe olan yasanın belirlenmesi herhangi bir inceleme ve araştırma yapılmasını, takdir hakkının kullanılmasını gerektiriyorsa veya sonraki yasa ile cezanın kişiselleştirilmesine ilişkin hükümlerin uygulanması olanağı doğmuşsa yargılamasının duruşmalı yapılması zorunludur. Evrak üzerinde inceleme yapılabilmesi ise ancak belirtilen bu haller dışında söz konusu olabilecektir. Hükümlü hakkında lehe olan yasanın saptanabilmesi için takdir hakkının kullanılması gerekeceğinden duruşma açılıp uyarlama yargılaması yapılarak karar verilmesi gerekirken evrak üzerinde yazılı şekilde hüküm kurulması,
+3-Hükümlü hakkında uyarlama talep edilen İzmir 3. Asliye Ceza Mahkemesinin 05.12.1991 tarih, 1911/1461 esas, 1991/1371 sayılı dosyasına ilişkin soruşturma aşaması da olmak üzere tüm evrakların dosya içinde bulunmadığı anlaşıldığından, anılan dosyanın tümünün aslının veya okunaklı onaylı suretleri denetime olanak verecek şekilde dosya içerisine konulması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, hükümlünün temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 12.10.2021 gününde oybirliğiyle karar verildi.
