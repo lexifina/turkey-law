@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2021/5167 E. , 2021/8754 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜM :İİK'nun 347. maddesi uyarınca müştekinin şikayet hakkının düşürülmesi
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+Mahkemece her ne kadar süresi içinde şikayette bulunulmadığından bahisle İİK'nun 347. maddesi gereğince şikayet hakkının düşürülmesine dair karar verilmiş ise de, suç tarihi olan takibin kesinleştiği 12/03/2013 tarihine göre şikayet tarihi olan 21/05/2013 tarihi itibariyle şikayetin 3 ay 1 yıllık yasal süresinde yapılmış olduğu anlaşılmış olup,
+Sanığa isnat edilen İİK’nın 333/a maddesinde düzenlenen “ticari işletme yöneticisinin alacaklıları zarara sokmak kastı ile borcu ödememesi” suçunun oluşması için, takibin kesinleştiği tarih itibariyle şirketin borcu ödeme gücüne sahip olması ve şirketin hukuken veya fiilen yönetim yetkisine sahip olan şirket yetkilisinin alacaklıyı zarara uğratmak kastıyla şirket borcunu ödememesi ve ayrıca bu işlem ve eylemlerin başka bir suç oluşturmaması gerekmekte olup, atılı suçun oluşabilmesi için, sanığın eyleminin başka bir suç oluşturmaması gerektiğinden ve aynı kanunun 351.maddesinde de şikayetçinin dilekçe ve beyanında göstermiş olduğu delillerle bağlı olduğunun belirtilmiş olması, şikayet dilekçesinde borçlu şirketin borcu ödeyebilecek güçte olduğuna dair bir iddiada bulunulmadığı gibi, sanığın alacaklılarını zarara sokmak kastıyla borçlarını ödemediği iddia olunsa da açık ve net olarak sanığın fiillerini hangi kastla ve ne şekilde gerçekleştirdiğine ilişkin somut bir iddiada bulunulmadığı ve hakimin re'sen araştırma zorunluluğu da bulunmadığından, şikayet dilekçesinde gösterilen İİK'nın 333/a. maddesindeki suçun unsurlarının dosya kapsamına göre oluşmayacağı hususu gözetilmeksizin sanıklar hakkında beraat kararı verilmesi gerekirken yazılı şekilde düşme kararı verilmesi,
+Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye uygun olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 12/10/2021 tarihinde oy birliğiyle karar verildi.
