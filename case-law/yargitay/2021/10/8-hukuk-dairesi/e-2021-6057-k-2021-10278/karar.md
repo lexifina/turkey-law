@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2021/6057 E. , 2021/10278 K.
+
+"İçtihat Metni"MAHKEMESİ : Erzurum Bölge Adliye Mahkemesi 2. Hukuk Dairesi
+DAVA TÜRÜ : Kullanım Kadastrosu
+
+Taraflar arasında Bingöl Kadastro Mahkemesinde görülen dava sonucunda verilen hükme karşı davacı Hazine vekili tarafından istinaf yoluna başvurulması üzerine Erzurum Bölge Adliye Mahkemesi 2. Hukuk Dairesince istinaf başvurusunun kısmen kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına; davanın, dava şartı yokluğundan usulden reddine, çekişmeli taşınmazın tespit gibi tapuya kayıt ve tesciline karar verilmiş olup, bu kez davacı Hazine vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kullanım kadastrosu sırasında Bingöl İli Merkez İlçesi, Kurudere Köyü çalışma alanında bulunan 126 ada 18 parsel sayılı 531,49 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmaz ve üzerindeki evin ... oğlu ... tarafından kullanıldığı şerhi yazılarak arsa vasfıyla Hazine adına tespit edilmiştir. Davacı Hazine, çekişmeli taşınmaz üzerindeki muhdesat bedeline karşılık davalıya tazminat ödendiğini ileri sürerek, taşınmazın beyanlar hanesindeki muhdesat şerhinin Hazine adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın tespit gibi tapuya kayıt ve tesciline karar verilmiş; hükmün, davacı Hazine vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince davacı Hazine vekilinin istinaf talebinin kısmen kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına; davanın, dava şartı yokluğundan usulden reddine, çekişmeli taşınmazın tespit gibi tapuya kayıt ve tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 12.10.2021 tarihinde oy birliğiyle karar verildi.
