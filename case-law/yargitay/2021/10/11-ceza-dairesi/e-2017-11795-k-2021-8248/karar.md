@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2017/11795 E. , 2021/8248 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+A) Sanıklar hakkında 2008 takvim yılında sahte fatura düzenleme suçundan kurulan mahkumiyet hükümlerine yönelik sanıklar müdafilerinin temyizlerinin incelenmesinde;
+Sanıklara yüklenen “2008 takvim yılında sahte fatura düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanıklar müdafilerinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+B) Sanıklar hakkında 2009 takvim yılında sahte fatura düzenleme suçundan kurulan mahkumiyet hükümlerine yönelik sanıklar müdafilerinin temyizlerinin incelenmesine gelince;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanıklar müdafilerinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1) İddianamede, 213 sayılı VUK’nin 359/b-1. maddesinin bir kez uygulanması talep edildiği hâlde, 5271 sayılı CMK’nin 226. maddesi uyarınca sanıklara VUK’nin 359/b maddesinin her takvim yılı yönünden ayrı ayrı iki kez uygulanması için ek savunma hakkı tanınmadan iki ayrı mahkûmiyet hükmü kurulması suretiyle savunma hakkının kısıtlanması yasaya aykırı,
+2) 2009 takvim yılında düzenlenen sahte faturaların tarihleri tespit edilerek zamanaşımı hükümleri yönünden suç tarihlerinin duraksamaya yer vermeyecek biçimde tespiti ,
+3) 5237 sayılı TCK'nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 12/10/2021 tarihinde oy birliğiyle karar verildi.
