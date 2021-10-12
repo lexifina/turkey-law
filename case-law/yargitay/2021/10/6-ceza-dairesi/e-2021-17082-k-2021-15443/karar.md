@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2021/17082 E. , 2021/15443 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kamu görevlisine karşı görevinden dolayı hakaret, mala zarar verme
+HÜKÜMLER : Karar verilmesine yer olmadığına
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 223. maddesi hükmü ve Yargıtay Ceza Genel Kurulu'nun 15.07.2008 tarihli kararı karşısında, davayı sonuçlandırıcı nitelikte olmayan karar verilmesine yer olmadığına dair kararların temyizen incelenmesi mümkün bulunmadığından ve ayrıca içerik itibarıyla sanık müdafinin hükmün açıklanmasının geri bırakılması kararının kaldırılma talebinin reddine de karar verilmiş ise de, bu karara karşı 19.12.2006 tarihinde yürürlüğe giren 5560 sayılı Kanun’un 23. maddesi ile eklenen CMK'nın 231/12. fıkrası uyarınca itiraz yasa yolu açık olup temyiz olanağı bulunmadığından, CMK’nın 264/1. maddesi uyarınca sanık müdafiinin yasa yolu ile merciinde yanılması itiraz hakkını ortadan kaldırmayacağından, aynı maddenin 2. fıkrası uyarınca itirazı incelemeye görevli ve yetkili mahkemeye iletilmek üzere, dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı’na İADESİNE, 12.10.2021 gününde oy birliğiyle karar verildi.
