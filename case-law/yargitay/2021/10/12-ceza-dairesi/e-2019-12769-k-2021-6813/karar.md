@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/12769 E. , 2021/6813 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62, 50/4 delaletiyle 50/1-a, 52/2-4, 53/6. maddeleri gereği mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre sanığın idaresindeki kamyonetle, gündüz vakti, meskun mahal dışı, bölünmüş asfalt kaplama karayolunda seyrederken, kaza mahalline geldiğinde, sanığın direksiyon hakimiyetini kaybederek, gidiş yönüne göre sağda bulunan 5 metre derinliğindeki şarampole düşmesi şeklinde meydana gelen ve iki kişinin ölmesi ile sonuçlanan olayda, taksirli suçlar açısından temel cezanın belirlenmesinde; TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle, aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, tamamen kusurlu olarak meydana getirdiği kaza sonucu iki kişinin ölmesine neden olan sanık hakkında, adalet ve hakkaniyet kuralları uyarınca cezada orantılılık ilkesi gözetilerek alt sınırdan daha fazla uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması, aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanığın kusur durumuna, hükmün açıklanmasının geri bırakılması hükümlerin uygulanması gerektiğine ve TCK'nın 53/6. maddesinin uygulanmamasına ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 12/10/2021 tarihinde oybirliğiyle karar verildi.
