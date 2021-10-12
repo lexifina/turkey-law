@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/13840 E. , 2021/8290 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme ve kullanma
+
+Sahte fatura düzenleme ve kullanma' suçları birbirinden ayrı ve bağımsız suçlar olup biri diğerinin unsuru olmadığı gibi her iki suçun birbirine dönüşmeyeceği nazara alındığında; sanık hakkında ''2009 takvim yılında sahte fatura düzenleme ve kullanma'' suçlarından kamu davası açıldığı halde, her suç için ayrı ayrı hüküm kurulması ve aynı takvim yılına ait birden fazla fatura düzenlenmesi ve kullanılması hâlinde zincirleme suç hükümlerinin uygulanması gerektiği gözetilmeden ve hangi suçtan hüküm kurulduğu da belirtilmeksizin, sanığın eylemi tek suç kabul edilerek eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamış; 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık müdafisinin temyiz nedenleri yerinde görülmediğinden eleştiri dışında usul ve yasaya uygun bulunan hükmün ONANMASINA, 12.10.2021 tarihinde oy birliğiyle karar verildi.
