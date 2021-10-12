@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2021/8073 E. , 2021/18921 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kişiyi hürriyetinden yoksun kılma
+
+Gereği görüşülüp düşünüldü:
+Sanıkların üzerine atılı kişiyi hürriyetinden yoksun kılma suçunu silahla ve birden fazla kişi ile birlikte işlemesi karşısında, hüküm fıkrasında uygulama maddesi olarak sadece 5237 sayılı TCK.nın 109/3-b maddesinin gösterilmesi ile TCK.nın 3. ve 61. maddeleri gereğince temel ceza belirlenirken, aynı Kanunun 109/3-a-b maddesindeki birden fazla nitelikli halin gerçekleştiği gözetilerek, temel hapis cezasının alt sınırdan uzaklaşmak suretiyle tayin edilmesi gerektiğinin gözetilmemesi ve sanıkların her bir mağdura karşı farklı eylemlerinin bulunması karşısında, mağdur sayısınca kişiyi hürriyetinden yoksun kılma suçunun oluştuğu gözetilmeden TCK.nın 43/2. maddesinin uygulanması suretiyle sanıklar hakkında eksik ceza tayini aleyhe temyiz olmadığından; sanıklar hakkında hüküm kurulurken önce 5237 sayılı TCK.nın 109/1. ve devamında aynı Kanunun 109/2. maddelerinin tatbiki suretiyle kademeli uygulama yapılması sonuç cezaya etki etmediğinden bozma nedenleri yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanıkların delil yetersizliğine, kararın usul ve yasaya aykırı olduğuna, iftira edildiğine yönelik temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 12.10.2021 gününde oybirliğiyle karar verildi.
