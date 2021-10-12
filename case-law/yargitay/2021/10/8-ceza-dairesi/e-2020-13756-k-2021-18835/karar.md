@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2020/13756 E. , 2021/18835 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İftira
+
+Gereği görüşülüp düşünüldü:
+İftira suçunun oluşabilmesi için, yetkili makamlara ihbar veya şikayette bulunarak işlemediğini bildiği halde, hakkında soruşturma ve kovuşturma başlatılmasını ya da idari bir yaptırım uygulanmasını sağlamak için bir kimseye hukuka aykırı bir fiil isnat edilmesinin gerektiği, somut olayda, sanığın, Espiye Cumhuriyet Başsavcılığına posta yolu ile ... adını kullanarak ihbar dilekçesi gönderdiği, bu dilekçede katılanlara ait işletmede ürünlerin fahiş fiyattan satıldığı, vergi kayıtlarının bulunmadığı ve yetkililer tarafından denetlenmediğini belirten ve işletme hakkında idari yaptırım ve soruşturma başlatılmasını gerektiren isnatlarda bulunduğu, ihbar dilekçesinin Cumhuriyet Başsavcılığı'na ulaşması ile soruşturma işlemi başladığı, mağdurların 24.11.2014 tarihinde şüpheli sıfatı ile kollukta ifadelerinin alındığı, dilekçenin sanık tarafından gönderildiğinin kamera kayıtları ve dilekçe üzerinde yapılan yazı incelemesi neticesinde tespit edildiğinin anlaşılması karşısında sanığın yetkili makamlara şikayette bulunarak işlemediğini bildiği halde, soruşturma ve kovuşturma başlatılmasını ya da idari bir yaptırım uygulanmasını sağlamak amacıyla hukuka aykırı bir fiil isnat etmesi suretiyle ihbarda bulunduğu, bu nedenle yüklenen suçtan mahkumiyeti yerine beraatine karar verilmesi,
+Yasaya aykırı, Cumhuriyet Savcısının temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 12.10.2021 gününde oybirliğiyle karar verildi.
