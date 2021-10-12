@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2021/4760 E. , 2021/10264 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 2. Hukuk Dairesi
+DAVA TÜRÜ : Tespite İtiraz
+
+Taraflar arasında Samsun Kadastro Mahkemesinde görülen dava sonucunda verilen hükme karşı davalı vekili tarafından istinaf yoluna başvurulması üzerine Samsun Bölge Adliye Mahkemesi 2. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davalı vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında, Samsun İli Tekkeköy İlçesi Andyeri Mahallesi çalışma alanında bulunan 106 ada 7 parsel sayılı 4701,45 metrekare yüzölçümündeki taşınmaz, Geçici 8. madde uyarınca kazandırıcı zamanaşımı zilyetliğine dayalı olarak tarla vasfıyla davalı ... adına tespit edilmiştir. Davacı Hazine vekili dava konusu 106 ada 7 parsel sayılı taşınmazın 3402 sayılı Kadastro Kanunu’nun Geçici 8.maddesi uyarınca yapılan kadastro çalışması sonucunda davalı adına tespit edildiğini, taşınmazın fiilen ilgili şahıs tarafından kullanılmadığını, mülkiyet hakkının herhangi bir yazılı belgeye dayanmadığını, ayrıca çekişmesiz ve aralıksız 20 yıldır kullanılmadığı iddiası ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 106 ada 7 parsel sayılı taşınmazın tespitinin iptaline ve Hazine adına tapuya kayıt ve tesciline karar verilmiş; hükme karşı, davalı vekili tarafından istinaf yoluna başvurulması üzerine Samsun Bölge Adliye Mahkemesi 2. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş, bu kez davalı vekilince Samsun Bölge Adliye Mahkemesi kararı temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 3402 Sayılı Kanunun 36/A maddesi gereğince harç alınmasına mahal olmadığına 12.10.2021 tarihinde oy birliğiyle karar verildi.
