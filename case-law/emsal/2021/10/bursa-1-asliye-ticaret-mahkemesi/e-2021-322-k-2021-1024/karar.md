@@ -1,0 +1,48 @@
+T.C.
+BURSA
+1. ASLİYE TİCARET MAHKEMESİ TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+
+ESAS NO : 2021/322 Esas
+KARAR NO : 2021/1024
+
+HAKİM :..
+KATİP :...
+
+DAVACI : ...
+VEKİLİ : Av. ..
+
+DAVALI :...
+DAVA : İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 01/04/2021
+KARAR TARİHİ : 12/10/2021
+KARARIN
+YAZILDIĞI TARİH:08/11/2021
+Mahkememizde görülen davanın açık yargılamasında,
+DAVACININ TALEBİ : Davacı vekili dava dilekçesinde davalıya ait ..., ... ve ... plakalı araçların ihlalli geçişleri nedeniyle doğan ve yasal süresi içerisinde ödenmeyen geçiş tutarları ve yasadan kaynaklı para cezası bedellerinin tahsili amacıyla Bursa 15. İcra Müdürlüğünün 2020/... E. Sayılı dosyasından icra takibi başlattıklarını, davalının haksız ve hukuki dayanaktan yoksun olarak takibe itiraz ettiğini belirterek itirazın iptaline ve aleyhine %20'den az olmamak üzere icra inkâr tazminatına hükmedilmesine, yargılama giderlerinin davalı üzerinde bırakılmasına karar verilmesini talep ve dava etmiştir.
+DAVALININ CEVABI : Davalı taraf ise, usulüne uygun olarak tebligat yapılmasına rağmen davaya cevap vermediği gibi delil de bildirmemiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE;
+İncelenen dosya kapsamına göre;
+Dava Bursa 15. İcra Müdürlüğünün 2020/... E. sayılı takip dosyasında davalının ödeme emrine itirazının iptali davasıdır. Kural olarak ispat külfeti davacı taraf üzerindedir.
+Davalıya ait ..., ... ve ... plakalı araçların ilk geçiş ihlal bildiriminde düzenlenen tarihlerde kaçak geçiş yapmak suretiyle davacının işletmesinde bulunan otoyol gişelerinden geçtiği görülmüştür.
+Davalı tarafa dava dilekçesi tebliğ edilmiş, dilekçeler teatisi tamamlanarak ön inceleme duruşma günü verilmiştir.
+6001 sayılı Karayolları Genel Müdürlüğünün Teşkikat ve Görevleri Hakkında Kanunun 30. Maddesinin 5. Fıkrası ile "4046, 3465 ve 3996 sayılı kanunlar çerçevesinde işletme hakkı verilen veya devredilen otoyollar veya erişme kontrolünün uygulandığı karayollarından geçiş ücretlerini ödemeden geçiş yapan araç sahiplerinden işletici şirket tarafından geçiş ücreti ödemeden giriş çıkış yaptığı mesafeye ait geçiş ücreti ile birlikte bu ücretin dört katı tutarında ceza genel hükümlere göre tahsil edilir..." geçiş ücretinin dört katı fazlası olarak tahsil edilen ceza tutarının % 60'ı ise Hazine payı olarak tahsili izleyen ayın 7. Günü mesai bitimine kadar ...." davacı şirketin bağlı bulunduğu vergi dairesine yatıracağı düzenlenmiştir. Anılan yasal düzenleme ve davacı tarafça sunulan davalıya ait aracın kaçak geçişine ilişkin görüntüler ve belgeler doğrultusunda takip konusu alacak kadar alacağın bulunduğu anlaşılmaktadır.
+Davalı tarafın ihlalli geçişleri ve ücretleri bilmesi gerekir. Alacağın miktarı yargılamayı gerektirmeyecek biçimde açık ve hesap edilebilir olduğu nazara alınarak davalı aleyhine icra inkar tazminatına hükmedilmiştir.
+Dosyaya sunulan delillerden davalıya ait..., ...ve . . .. plakalı araçların anılan tarihte geçiş yaptığı ve ihlalli geçiş bildirimi gösteren İGB'lerin de düzenlendiği anlaşılmakta olup davanın kabulüne karar verilerek aşağıdaki şekilde hüküm fıkrası tesis edilmiştir
+H Ü K Ü M : Gerekçesi yukarıda açıklandığı üzere ;
+1-Davanın KABULÜ ile, Bursa 15. İcra Müdürlüğünün 2020/... Esas sayılı dosyasında davalı borçlunun ödeme emrine itirazlarının İPTALİNE,
+Takibin KALDIĞI YERDEN DEVAMINA,
+Asıl alacağın %20'si tutarında icra inkar tazminatının davalıdan tahsili ile davacıya ÖDENMESİNE,
+2-Harçlar Yasası gereğince alınması gerekli 59,30-TL harç peşin alındığından bu hususta karar verilmesine yer olmadığına,
+3-Davacı tarafça yapılan 59,30-TL peşin harç, 59,30-TL başvurma harcı, 8,50-TL vekalet harcı ve 49,00-TL yargılama gideri toplam olmak üzere toplam 176,10-TL'nin davalıdan tahsili ile davacıya ödenmesine,
+4-Davacı kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre belirlenen 281,00-TL vekalet ücretinin davalıdan tahsili ile davacıya ödenmesine,
+5-Dava şartı arabuluculuk kapsamında hazine tarafından ödenen 1.320,00 TL'nin davalıdan tahsili ile hazineye irat kaydına,
+6-Kesinleşme süreci tamamlana kadar masraf avanslarının kullanılabileceği nazara alınarak kararın kesinleşmesinden sonra yazı işlerince yapılacak hesaba göre artan avansların yatıran tarafa iadesine,
+Dair davacı vekilinin yüzüne karşı davalı tarafın yokluğunda kesin olarak verilen karar açıkça okunup usulen anlatıldı.
+12/10/2021
+
+Katip ..
+¸(e-imzalıdır)
+
+Hakim ...
+¸(e-imzalıdır)
