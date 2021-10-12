@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2019/4872 E. , 2021/12296 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere, nakil aracının müsaderesine yer olmadığına
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Kabule göre de,
+1-Dosya kapsamına göre malen sorumlunun sanık tarafından da doğrulanan beyanında nakil aracının kendi adına kayıtlı olduğunu, ancak eşi olan sanık tarafından kullanıldığını belirtmesi karşısında; suçta kullanılan nakil aracının fiilen sanık tarafından kullanıldığı , suça konu kaçak eşyaların, taşıma aracının yüküne göre miktar veya hacim bakımından tamamını veya ağırlıklı bölümünü oluşturması ve kaçak eşyaların değeri ile iadesine karar verilen nakil vasıtasının değeri göz önüne alındığında, TCK'nun 54/3. maddesine göre hakkaniyete aykırı olmayacağı gözetilerek nakil aracının müsaderesi yerine iadesine karar verilmesi,
+2-Sanık hakkında takdiri indirim uygulanırken uygulama maddesi olarak TCK'nun 62/1. maddesi yerine 62. ve yine adli para cezasının bir gün karşılığının hesaplanması sırasında uygulama maddesinin TCK'nun 52/2-3 maddesi yerine TCK'nun 52.maddesi olarak gösterilmesi suretiyle CMK'nun 232/6.maddesine muhalefet edilmesi,
+3-Suça konu kaçak sigaraların 5607 sayılı Yasanın 13/1. maddesi delaleti ile TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde TCK'nun 54. maddesi uyarınca müsaderesine karar verilmesi,
+4- TCK'nun 53. maddesi tatbik edilirken, Anayasa Mahkemesinin 24.11.2015 tarihli Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ile katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 21.10.2021 tarihinde oy birliğiyle karar verildi.
