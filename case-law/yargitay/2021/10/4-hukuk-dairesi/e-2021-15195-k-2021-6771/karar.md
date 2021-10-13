@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2021/15195 E. , 2021/6771 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davacı vekili ile davalı vekilince istenmiş olmakla duruşma için tayin edilen 06.10.2021 Çarşamba günü davacı vekili Av. Dilara Çanga Kargalı ile davalı vekili Av. Umut Necati Dönmezer geldiler. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan tarafların vekilleri dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+Davacı vekili; 09.04.2015 tarihinde davalıya ... poliçesi ile sigortalı ... plakalı davacının yolcu olarak bulunduğu aracın yapmış olduğu tek taraflı trafik kazasında müvekkilinin yaralandığını ve malul kaldığını, fazlaya ilişkin haklarını saklı tutarak şimdilik toplam 50.000,00 TL sürekli işgöremezlik, tazminatının davalıdan tahsiline karar verilmesini talep etmiş, davacı vekili bedel artırım dilekçesi ile edel arttırım dilekçesi ile talebini 53.292,38 TL yükseltmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Uyuşmazlık Hakem Heyetince; iddia, savunma ve toplanan delillere göre,başvurunun kabulü ile 53.292,38 TL'nin 11.03.2020 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; karara karşı davalı vekili tarafından yapılan itiraz üzerine İtiraz Hakem Heyetince; davalının itirazının kısmen kabulüne, vekalet ücretinin 3.400,00 TL olarak düzeltilmesine karar verilmiş; İtiraz Hakem Heyeti kararı davacı vekili ve davalı vekili tarafından süresi içerisinde temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacı vekili ve davalı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 3.050,00 TL vekalet ücretinin davalıdan alınarak duruşmada vekille temsil olunan davacıya verilmesine, 3.050,00 TL vekalet ücretinin davacıdan alınarak duruşmada vekille temsil olunan davalıya verilmesine, aşağıda dökümü yazılı 4,90 TL kalan
+onama harcının temyiz eden davacıdan ve aşağıda dökümü yazılı 2.730,00 TL kalan onama harcının temyiz eden davalıdan alınmasına 13/10/2021 gününde oybirliğiyle karar verildi.
