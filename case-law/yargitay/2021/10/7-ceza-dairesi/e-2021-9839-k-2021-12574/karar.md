@@ -1,0 +1,21 @@
+7. Ceza Dairesi 2021/9839 E. , 2021/12574 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında hükümlülük, müsadere, nakil aracının iadesi
+Yerel mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Müşteki Tütün ve Alkol Piyasası Düzenleme Kurumu vekilinin temyizi üzerine yapılan incelemede;
+Suçtan doğrudan zarar görmeyen Tütün ve Alkol Piyasası Düzenleme Kurumu'nun kamu davasına katılmasına karar verilmesi de hükmü temyize yetki vermeyeceğinden, Tütün ve Alkol Piyasası Düzenleme Kurumu vekilinin temyiz isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+II-Suçta kullanılan 27 HS 424 plaka sayılı çekicinin iadesi kararının incelenmesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan Kurum vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+III- Katılan ... İdaresi vekilinin sanık ... hakkında verilen beraat hükmünü temyizi üzerine yapılan incelemede;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan Kurum vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+IV- Katılan ... idaresi vekilinin sanık ... hakkında verilen mahkumiyet hükmünü temyizi üzerine yapılan incemede ise;
+1)Suç tarihi ve ele geçen eşyanın niteliğine göre sanığın eylemlerinin 11/04/2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. maddesi kapsamında kaldığı, ancak suç tarihinden sonra ise 28/06/2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan Yasanın 3/5, 3/10. madde ve fıkraları kapsamında bulunduğu;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla,
+Suç tarihinde yürürlükte olan 6455 sayılı Yasa ile değişik 5607 sayılı Yasa ile 6545 ve 7242 sayılı Yasalar ile değiştirilen 5607 sayılı Yasanın ilgili hükümleri (5607 sayılı Yasanın 3/18. maddesinin yollamasıyla 3/5, 3/10, 3/22, 5/2) somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanığın hukuki durumunun tayin ve takdiri ile 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2)Hükmedilen adli para cezasının TCK'nun 52/4 . maddesi gereğince en fazla 2 yıl süre ile taksitlendirilebileceği gözetilmeden 100 eşit taksitte tahsiline karar verilmesi,
+3)Suçta kullanılan ... plaka sayılı yarı römorkun malen sorumlu ... tarafından sanık ...’e haricen satıldığının anlaşılması karşısında suça konu kaçak eşyaların, taşıma aracının yüküne göre miktar veya hacim bakımından tamamını veya ağırlıklı bölümünü oluşturması ve kaçak eşyaların değeri ile iadesine karar verilen nakil vasıtasının değeri göz önüne alındığında, TCK'nun 54/3. maddesine göre hakkaniyete aykırı olmayacağı gözetilerek nakil aracının müsaderesi yerine iadesine karar verilmesi,
+4)Suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan Tütün ve Alkol Piyasası Kurulunun katılan olarak kabul edilip lehine vekalet ücretine hükmolunması,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 13.10.2021 tarihinde oy birliğiyle karar verildi.
