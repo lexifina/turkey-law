@@ -1,0 +1,72 @@
+T.C.
+BURSA
+1. ASLİYE TİCARET MAHKEMESİ GEREKÇELİ KARAR
+ESAS NO : 2021/615 Esas
+KARAR NO : 2021/946
+
+BAŞKAN : ... ...
+ÜYE : ... ...
+ÜYE : ... ...
+KATİP : ... ...
+
+DAVACI : ... -
+VEKİLİ : Av. ....
+DAVALI : ... - ... ...
+
+DAVA : Tespit
+DAVA TARİHİ : 05/07/2021
+KARAR TARİHİ : 13/10/2021
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 13/11/2021
+
+Mahkememizde görülen davanın açık yargılamasında,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı taraf dava dilekçesinde özetle ; Davalı şirketin ortağının şirketteki payını üçüncü kişiye devrettiğini, ayrılan ortakla ilgili bu payın ayrılan ortak adına ticaret sicilden silinmesi için davalı şirkete bildirimde bulunulduğu, ancak süresi içerisinde bir cevap verilmediği ileri sürerek hisse devir sonucu payın ticaret siciline tescilinin yapılmasını talep etmişlerdir.
+Usulüne uygun yapılan tebligata rağmen davalı taraf cevap dilekçesi sunmamıştır.
+Delillerin değerlendirilmesi ve gerekçe:
+Dava davalı şirketin güncel ortaklık durumunun tescil ve ilanı istemine ilişkindir.
+Dosyaya sunulan belgelerden ve hisse devir sözleşmesi içeriğinden dava dışı Tamer Aydın ' ın davalı şirketteki 4.000 adet hissesini 100.000,00 TL bedel ile Bursa 16. Noterliğinin 11/10/2016 tarih ve 41340 sayılı Limited Şirket Pay Devri Sözleşmesiyle ... ' a devrettiğini, buna rağmen davalı şirketin herhangi bir tescil işlemi yapılmadığı, davacının devrettiği payların durumu ile ilgili bir karar bulunmadığı anlaşılmaktadır.
+Davacı ... sicil müdürlüğünce davalı şirkete tebligat çıkartılarak yeni pay durumunun bildirilmesi istenmiş ancak davalı şirket bu bildirime herhangi bir cevap vermemiştir.
+Davacı bunun üzerine eldeki davayı açmıştır.
+Davalıya tebligat yapılmışsa da davalı taraf bir cevap vermemiş pay devri sonucu devralan ortağın paydaşlığının şirket tarafından kabul edilip edilmediği de açıklanmamıştır.
+
+TTK'nın 33.maddesine göre; Tescili zorunlu olup da kanuni şekilde ve süresi içinde tescili istenmemiş olan veya 32 nci maddenin üçüncü fıkrasındaki şartlara uymayan bir hususu haber alan sicil müdürü, ilgilileri, belirleyeceği uygun bir süre içinde kanuni zorunluluklarını yerine getirmeye veya o hususun tescilini gerektiren sebeplerin bulunmadığını ispat etmeye çağırır.
+Sicil müdürünce verilen süre içinde tescil isteminde bulunmayan ve kaçınma sebeplerini de bildirmeyen kişi, sicil müdürünün teklifi üzerine mahallin en büyük mülki amiri tarafından bin Türk Lirası idari para cezasıyla cezalandırılır.
+Süresi içinde kaçınma sebepleri bildirildiği takdirde, sicilin bulunduğu yerde ticari davalara bakmakla görevli asliye ticaret mahkemesi, dosya üzerinde inceleme yaparak tescili gerekli olan bir hususun bulunduğu sonucuna varırsa, bunun tescilini sicil müdürüne emreder, aksi takdirde tescil istemini reddeder. Süresi içinde tescil isteminde bulunmayan veya kaçınma sebeplerini bildirmeyen kişinin ikinci fıkradaki cezayla cezalandırılması bu fıkra hükmünün uygulanmasına engel oluşturmaz.
+Esas sermaye paylarının geçişini düzenleyen TTK madde 598'e göre; Esas sermaye paylarının geçişlerinin tescil edilmesi için, şirket müdürleri tarafından ticaret siciline başvurulur.
+Başvurunun otuz gün içinde yapılmaması hâlinde, ayrılan ortak, adının bu paylarla ilgili olarak silinmesi için ticaret siciline başvurabilir. Bunun üzerine sicil müdürü, şirkete, iktisap edenin adının bildirilmesi için süre verir.
+Dava dışı Tamer Aydın payını ...'a devrettiği gerekçesiyle TTK m.598 uyarınca ticaret sicil müdürlüğüne başvurmuştur.
+Limited şirketlerde payların devri ve ortaklık sıfatının kazanılması TTK m.595 de düzenlenmiştir. Buna göre ; esas sermaye payının devri ve devir borcunu doğuran işlemler yazılı şekilde yapılır ve tarafların imzaları noterce onanır.
+Şirket sözleşmesinde aksi öngörülmemişse, esas sermaye payının devri için, ortaklar genel kurulunun onayı şarttır. Devir bu onayla geçerli olur.
+Şirket sözleşmesinde başka türlü düzenlenmemişse, ortaklar genel kurulu sebep göstermeksizin onayı reddedebilir.
+Şirket sözleşmesiyle sermaye payının devri yasaklanabilir.
+Şirket sözleşmesi devri yasaklamış veya genel kurul onay vermeyi reddetmişse, ortağın haklı sebeple şirketten çıkma hakkı saklı kalır.
+Başvurudan itibaren üç ay içinde genel kurul reddetmediği takdirde onayı vermiş sayılır.
+Limited şirketlere ilişkin bu düzenlemeden de anlaşılacağı üzere pay devri sözleşmesi yazılı şekilde yapılır ve tarafların imzası noter tarafından onaylanır.
+Pay bu şekilde devredilebilirse de oraklık sıfatı ortaklar genel kurulunun onayı şartına bağlı olarak kazanılabilir. Devir ortaklar genel kurulunun bu onayla geçerli olur.
+TTK madde 616 da ortaklar genel kurulun devredilemez yetkileri sayılmıştır. Bunlardan bir tanesi de esas sermaye paylarının devirlerinin onaylanmasıdır.
+Yargıtay uygulamasına konu olmuş bir olayda da, şirketten bir ortağın ayrılması ile ilgili şirketteki pay durumunun tespiti ve tescil istemli bir davada da Yargıtay tarafından kabul edildiği üzere ; şirketin ayrılan ortağın paylarını devretme veya esas sermayenin azaltılması yoluna gitmesinin mümkün olduğu, çıkan ortağın paylarının şirketçe iktisap edilip edilmeyeceği veya şirket tarafından üçüncü şahıslara veya diğer şirket ortaklarınca devralınıp alınmayacağı hususlarının şirket ortaklar kurulunun yetkisinde olduğu, davacı ortağın ortaklıktan ayrılma davası sırasında talep etmediği ayrılma payı için sonradan dava açarak talepte bulunması mümkün olup nitekim ortak tarafından çıkma payı alacağı için açılan davanın Gebze Asliye Ticaret Mahkemesi’nin 2016/338 Esas sayılı dava dosyasında devam ettiği, kesinleşen hükümde payların kime devredileceği hususunun belli olmadığı ve davalı şirketin kaçınma sebepleri bildirdiği ileri sürülerek mahkemeden re'sen tescil talebinde bulunmanın yasal dayanağının bulunmadığı, somut olayda talep mahkeme ilamının tesciline ilişkin olmayıp, şirketten çıkan ortağın hisselerinin kime devredileceği veya intikal ettirileceğine ilişkin karar istenildiği, mahkemenin hükme dayanak aldığı TTK 612. maddenin ise şirketin kendi paylarını iktisap etmesi hali için geçerli olduğu, Ticaret Sicil Müdürlüğü’nün istemi üzerine şirketin kendi payını iktisap talebi varmışçasına %20 payın şirket adına tesciline karar verilmesinin yerinde olmadığı (Yargıtay 11. Hukuk Dairesi, 08/06/2020 tarih, 2019/4301 E, 2020/2660 K.)
+Ayrıca TTK'nun 33. Maddesine göre ; süresi içinde kaçınma sebepleri bildirildiği takdirde, sicilin bulunduğu yerde ticari davalara bakmakla görevli asliye ticaret mahkemesi, dosya üzerinde inceleme yaparak tescili gerekli olan bir hususun bulunduğu sonucuna varırsa, bunun tescilini sicil müdürüne emreder, aksi takdirde tescil istemini reddeder. Kanun burada şirketin kaçınma sebebini bildirmesini öngörürken, mevcut durumun şirket için neyi ifade ettiğinin tespit edilebilmesi ve mahkemeye talep ve kaçınma sebebi arasında değerlendirme yaparak bir karar verme olanağının sağlanmasını gözetmiştir. Yasanın açık hükmü uyarınca davacının dava konusu ettiği hususa ilişkin kaçınma sebebinin bildirilmiş olması mahkemenin karar vermesi için bir zorunluluktur. Davadan önce davalı tarafça sicil müdürlüğüne cevap verilmediği gibi eldeki davada da mahkememizce hüküm kurulmasını sağlayacak bir biçimde cevap veya kaçınma sebebi de davalı tarafça dosyaya bildirilmemiştir.
+Yasa 33.maddede ticaret sicilin bildirimine rağmen bunun cevapsız bırakılmasını açık bir biçimde idari para cezası yaptırımına tabi tutmuştur. Kaçınma sebebini bildirilmesi halinde ise mahkemece talebin kabülü yada reddi yönünde karar verilmesini öngörmüştür.
+Şirketler hukukunun temel prensibi olarak yetkili organlar aracılığıyla karar alınması esası geçerlidir. Karar alma ise bir iradenin dış dünyaya yansıma şeklidir. Karar alma süreci sonrası bu irade tescili gereken hususlardansa ticaret siciline tescil bildirimi şirket yetkili organı tarafından yapılır.
+Yasa koyucu mahkemenin karar verebilmesi için kaçınma sebebinin bildirilmesini zorunlu kılarken şirketin iradesinin ne olduğunun belirlenmesini amaçlamıştır. Bu aşamadan sonra kaçınma sebebinin haklı olup olmamasına göre ilgili hususun tesciline yahut istemin reddine karar verilmesini düzenlemiştir.
+Ortaya konulmuş bir irade yoksa bir irade beyanı varmışçasına varsayıma dayalı karar verilebilmesi mümkün değildir. Şirket yargılama konusu bu hususla ilgili olarak yasanın imkan tanıdığı ölçüde farklı şekillerde karar almış olabilir. Bu durum belirlenmeden ve kaçınma sebebi ileri sürülmeden mahkemenin şirket işleyişini etkileyecek ve hatta belki şirket için gerçek duruma uygun olmayan bir karar vermesi doğru olmayacaktır (örneğin somut olayda mahkeme gerekçesinde devralan olarak belirtilen ... hali hazırda hissedar olmayadabilir, ... hali hazırda hissedarsa hissedarlığının tespiti ve tescilini mahkemeden isteme konusunda hukuki yarar da bu şirkete aittir). Yasa bu durumun önüne geçmek için kaçınma sebebinin bildirilmesini zorunluluk olarak öngörmüştür.
+Yasa 33.maddede cevap verilmemesi yahut kaçınma sebebinin ileri sürülmemesini idari para cezası yaptırımına tabi tutarken. Ayrıca kaçınma sebebinin bildirilmesi halinde mahkemece bir karar verilse dahi bu durumun idari para cezasının uygulanmasına engel olmadığını kabul etmiştir.
+Buradan çıkan sonuç; cevap verilmemesi yahut kaçınma sebebinin ileri sürülmemesinin karşılığı yalnızca idari para cezası yaptırımı (şartlar varsa geçici 7.maddenin de uygulanması), kaçınma sebebi ileri sürülmüşse kaçınma sebebinin haklı olup olmamasına göre ihtilaflı hususta mahkemenin karar vermesi ve idari para cezası yaptırımıdır.
+Zaten yukarıda açıklandığı üzere şirket ortaklar genel kurulunun münhasır yetkisini ihlal edecek bir biçimde mahkemece karar verilmesi de mümkün değildir.
+TTK'nın 33.maddesi uyarınca davacının davalı şirkete yapmış olduğu bildirime cevap vermemesi nedeniyle sicil müdürünün teklifi üzerine mahallin en büyük mülki amiri tarafından idari para cezası uygulanabileceği gibi yasal şartlar oluştuğu takdirde geçici 7.madde uyarınca öngörülen yaptırımların uygulanması davacının değerlendirme ve yetkisi kapsamındadır. Bu sebeple davanın reddine karar verilmiştir.
+HÜKÜM: Yukarıda açıklanan gerekçe ve nedenlerle;
+DAVANIN REDDİNE,
+Harçlar Yasası gereğince alınması gerekli peşin alındığından bu hususta karar verilmesine yer olmadığına,
+Davacı tarafça yapılan yargılama giderinin davacı üzerinde bırakılmasına,
+Kesinleşme süreci tamamlana kadar masraf avanslarının kullanılabileceği nazara alınarak kararın kesinleşmesinden sonra yazı işlerince yapılacak hesaba göre artan avansların yatıran tarafa iadesine,
+Dair davacı vekilinin yüzüne karşı, davalının yokluğunda kararın tebliğinden itibaren 2 haftalık kesin süre içerisinde Bursa Bölge Adliye Mahkemesinde istinaf yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 13/10/2021
+
+Başkan ...
+e-imzalıdır
+Üye ...
+e-imzalıdır
+Üye ...
+e-imzalıdır
+Katip ...
+e-imzalıdır
