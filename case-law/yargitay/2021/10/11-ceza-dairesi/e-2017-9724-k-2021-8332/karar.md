@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2017/9724 E. , 2021/8332 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gerekçeli karar başlığındaki suç tarihinin "15.07.2012" olarak mahallinde düzeltilmesi, TCK’nin 53. maddesinin uygulanmasında Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanığın üzerine atılı defter, kayıt ve belgeleri gizleme suçu yönünden, yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı; sanığın üzerine atılı 2007 , 2008, 2009 , 2010 ve 2011 vergi dönemlerinde defter, kayıt ve belgeleri gizleme suçları yönünden ise, yüklenen fiilin kanunda suç olarak tanımlanmamış olması dosya içeriğine uygun şekilde gerekçeleri gösterilerek Mahkemece kabul ve takdir kılınmış olmakla, sanık ve katılan vekilinin temyiz nedenleri yerinde görülmediğinden mahkumiyet ve beraate ilişkin hükümlerin ONANMASINA, 13.10.2021 tarihinde oy birliğiyle karar verildi.
