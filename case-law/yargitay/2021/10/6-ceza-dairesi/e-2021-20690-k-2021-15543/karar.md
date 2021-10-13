@@ -1,0 +1,24 @@
+6. Ceza Dairesi 2021/20690 E. , 2021/15543 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN;
+MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, işyeri dokunulmazlığını ihlal
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Bölge Adliye Mahkemesi tarafından sanık hakkında işyeri dokunulmazlığını ihlal suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Hükmolunan cezaların miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının temyizi mümkün olmadığından, sanık müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE,
+2-Bölge Adliye Mahkemesi tarafından sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz talebinin çalınanların değer itibariyle az olduğu ve sanık hakkında TCK’nın 145. maddesinin uygulanması gerektiğine yönelik olduğu belirlenerek anılan sebebe yönelik yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimler kurulunun takdiri ile Bölge Adliye Mahkemesi'nin kararına göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Y.C.G.K.'nın 15.12.2009 günlü, 6/242-291 esas ve karar sayılı içtihadında belirtildiği üzere, 5237 sayılı TCK'nın 145. (veya 150/2) maddelerinde veya gerekçelerinde “Daha çoğunu alabilme olanağı varken yalnızca gereksinimi kadar ve değer olarak az olan şeyi alma” koşulu yoktur. Elbette değerin az olmasına ilaveten, daha çoğunu alma olanağı varken daha azı alınmış ise; bu maddeler sanık lehine uygulanmalıdır. Ancak; her iki maddenin, yalnızca bu tanımlamayla sınırlandırılması da olanaklı değildir.
+TCK'nın 145 veya 150/2. maddeleri uyarınca faile verilen cezada indirim yapılabilmesi için malın değerinin az olması kural olarak yeterli olup, suç ve cezada kanunilik ilkesi ile aleyhe kıyas ve yorum yasağı gereği, kanunda bulunmayan başka bir koşul ihdas edilemez.
+Hâkim indirim oranını TCK'nın 3. maddesinde öngörüldüğü üzere “İşlenilen fiilin ağırlığıyla orantılı” olacak şekilde saptamalıdır.
+TCK'nın 145 ve 150/2. maddelerinin uygulanmasında hâkime geniş bir takdir yetkisi tanınmış olup, TC Anayasası’nın 141/3, 5271 sayılı CMK'nın 34, 223, 230 ve 289. maddeleri uyarınca sözü edilen yetki kullanılırken, keyfiliğe kaçmadan, her somut olaya uygun, yasal ve yeterli gerekçe göstermek suretiyle açıklanmalı ve uygulama yapılmalıdır.
+Öte yandan hâkim, TCK'nın 145 veya 150/2. maddeleriyle kendisine tanınan takdir yetkisini kullanırken, evrensel ceza hukuku prensiplerinden olan ve ceza kanunlarımızın hazırlanmasında esas alınan, kanunilik, belirlilik, orantılılık ve ölçülülük ilkeleri, kıyas ve aleyhe yorum yasağı ile mükerrer değerlendirme yasağına uygun bir değerlendirme yapmak zorundadır.
+Nitekim Yargıtay Ceza Genel Kurulu’nun Dairemizce benimsenen içtihatları uyarınca; rögar kapağı, plaka, sürücü belgesi, kimlik belgesi ve bankamatik kartı gibi eşyaların hırsızlık suçuna konu olması halinde, ortaya çıkan tehlike veya bunların yeniden çıkartılması için sarf edilecek emek ve mesai vb.’de gözetilerek değer azlığı indirimi yapılmamalıdır.
+Açıklanan nedenlerle;
+Suç tarihinde müştekiye ait işyerine girerek müşteki beyanına göre toplam değeri 250 TL kadar olan içecekleri çalan sanık hakkında suçun işleniş şekli ve özellikleri itibariyle ceza vermekten vazgeçilemeyecek ise de çalınanların değeri gözetilerek TCK'nın 145. maddesi gereğince cezadan uygun oranda indirim yapılması gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, kararın ... 8. Asliye Ceza Mahkemesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na gönderilmesine 13.10.2021 gününde oybirliğiyle karar verildi.
