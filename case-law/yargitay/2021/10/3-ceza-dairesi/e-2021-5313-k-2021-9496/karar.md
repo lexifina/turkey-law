@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2021/5313 E. , 2021/9496 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Ankara 2. Ağır Ceza Mahkemesinin 27.12.2019 tarih ve 2018/949-2019/799 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma, Kamu kurum ve kuruluşları zararına dolandırıcılık, Resmi Belgede sahtecilik
+2- Resmi Belgede sahtecilik ve Kamu kurum ve kuruluşlarının zararına dolandırıcılık suçu yönünden; 5271 sayılı Kanunun 232/2-c maddesi gereğince verilen kararın niteliği dikkate alınarak yazılmamıştır.
+Hüküm : I)Silahlı terör örgütüne üye olma suçundan; TCK’nın 314/2, 3713 sayılı Kanunun 3-4-5/1, TCK’nın 62, 53, 58/9, 63. maddeleri uyarınca verilen mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi,
+II)Resmi Belgede sahtecilik ve Kamu kurum ve kuruluşlarının zararına dolandırıcılık suçundan; CMK'nın 223/2-e. maddesi uyarınca beraatine ilişkin istinaf başvurusunun esastan reddine dair karar ile bu kararın katılan kurum vekilinin temyizi üzerine, temyizi kabil olmadığı gerekçesi ile temyiz talebinin 5271 sayılı CMK'nın 286/2-a maddesi gereğince reddine ilişkin ek karar
+Temyiz edenler : Sanık müdafii ve katılan kurum vekili
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+1- Silahlı terör örgütüne üye olma suçuna ilişkin katılan ... Hazinesi vekilinin temyiz talebinin incelenmesinde;
+Silahlı terör örgütüne üye olma suçunun niteliği itibariyle suçtan doğrudan doğruya zarar görmeyen ve bu nedenle de davaya katılma hakkı bulunmayan Maliye Hazinesine hükmü temyiz yetkisi vermeyeceğinden CMK'nın 296/1. maddesi gereğince temyiz talebinin REDDİNE,
+2- Resmi Belgede sahtecilik ve Kamu kurum ve kuruluşlarının zararına dolandırıcılık suçuna ilişkin katılan ... Hazinesi vekilinin temyiz talebinin CMK'nın 296/1 maddesi gereğince reddine dair ek karara yönelik temyiz istemi üzerine yapılan incelemede;
+Resmi Belgede sahtecilik ve Kamu kurum ve kuruluşlarının zararına dolandırıcılık suçuna yönelik Maliye Hazinesi vekilinin istinaf başvurusunun reddine ilişkin Bölge Adliye Mahkemesi kararı CMK'nın 286/2-g maddesi gereğince kesin olup, temyizi kabil kararlardan olmaması nedeniyle Bölge Adliye Mahkemesi tarafından verilen 16.12.2020 tarihli temyiz talebinin reddine dair karar usul ve kanuna uygun bulunduğundan, katılan ... Hazinesi vekilinin anılan 16.12.2020 tarihli ek karara karşı yaptığı başvurunun reddi ile redde ilişkin ek kararın ONANMASINA,
+2- Silahlı terör örgütüne üye olma suçuna ilişkin sanık müdafiinin temyiz talebinin incelenmesinde;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçelerinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Ankara 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 21. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.10.2021 tarihinde oybirliğiyle karar verildi.
