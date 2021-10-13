@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/7319 E. , 2021/16642 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Konut dokunulmazlığını bozma suçunun birden fazla kişi tarafından birlikte işlendiğinin anlaşılması karşısında, sanık hakkında konut dokunulmazlığının ihlali suçundan kurulan hükümde 5237 sayılı TCK’nın 119/1-c maddesinin uygulanması gerektiği gözetilmeden yazılı şekilde eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 13100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan İzmir 22. Asliye Ceza Mahkemesinin 24.04.2015 tarihli ve 2014/744 E., 2015/295 K. sayılı ilamının kesinleşme tarihinin 25.06.2018 olup, suçun işlendiği tarihten sonra olduğu, suç tarihinden sonra kesinleşen hükümlülüklerin tekerrüre esas alınamayacağı ve sanığa ait adli sicil kaydında tekerrüre esas alınabilecek başka bir sabıkasının olmaması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK'nın 321. maddesi gereğince istem gibi BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bölümün çıkarılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13.10.2021 gününde oybirliğiyle karar verildi.
