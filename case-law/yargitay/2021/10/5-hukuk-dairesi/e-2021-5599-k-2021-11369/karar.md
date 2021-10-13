@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2021/5599 E. , 2021/11369 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın reddine ilişkin ilk derece mahkemesinin kararına karşı, davalı kayyım vekilinin istinaf başvurusu üzerine İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte Uşak 1. Asliye Hukuk Mahkemesi'nin 2017/690 E. - 2019/290 K. sayılı kararın Yargıtay'ca incelenmesi davalı kayyım vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın reddine ilişkin olarak verilen karara karşı, davalı kayyım vekili tarafından yapılan istinaf başvurusunun İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davalı kayyım vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesinin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra Uşak 1. Asliye Hukuk Mahkemesinin 2017/690 Esas 2019/290 Karar sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; ilk derece mahkemesince tespit edilen kamulaştırma bedelinin bloke edilmesi için davacı idare vekiline usulüne uygun olarak verilen süreler içerisinde depo edilmediğinden davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Dava konusu taşınmazda davalı ...'e kayyım tayin edilerek taraf teşkili sağlandığı ve davalı kayyımı kendisini vekille temsil ettirdiği halde lehine vekalet ücretine hükmedilmemesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasına ayrı bir bent olarak (Davalı ... kayyımı kendisini vekil ile temsil ettirdiğinden hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücreti Tarifesi uyarınca 2.725,00 TL vekalet ücretinin davacı idareden alınarak davalı kayyımına ödenmesine,) cümlesinin yazılmasına,
+Hükmün böylece HMK'nın 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi'ne GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 13/10/2021 gününde oybirliğiyle karar verildi.
