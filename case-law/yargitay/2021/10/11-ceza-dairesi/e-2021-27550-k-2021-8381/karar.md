@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/27550 E. , 2021/8381 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Kamu kurum ve kuruluşları, vb.tüzel kişiliklerin araç olarak kullanılması suretiyle dolandırıcılık, Resmi belgede sahtecilik
+
+Katılan vekilinin 29.04.2020 tarihinde tebliğ edilen kararı 7 günlük yasal temyiz süresi geçtikten sonra 24.06.2020 tarihinde temyiz ettiği, ancak COVİD-19 salgını nedeniyle 7226 sayılı yasanın Geçici 1. maddesinin 1. fıkrası ve Yargı alanındaki hak kayıplarının önlenmesi amacıyla getirilen durma süresinin 15.06.2020 tarihine kadar uzatılmasına ilişkin 29.04.2020 tarih ve 2480 sayılı Cumhurbaşkanlığı Kararı gereğince; 13.03.2020 - 15.06.2020 tarihleri arasında temyiz süresinin durduğu, durma süresinin sona erdiği günü takip eden günden başlamak üzere sürelerin on beş gün uzamış sayılmasına karar verildiği ve temyizin süresinde yapıldığı anlaşılmakla yapılan incelemede;
+1) Hükümlüler hakkında atılı suçlardan açılan kamu davasının yapılan yargılaması sonucunda kurulan mahkumiyet hükümlerine yönelik temyiz istemleri üzerine Yargıtay (Kapatılan) 15. Ceza Dairesince yapılan incelemede, tebliğnamedeki Adli Tıp Kurumundan rapor alınmasından sonra delillerin takdiri gerektiğine ilişkin görüşe iştirak etmemek suretiyle hükmün onanmasına karar verildiği ve CMK’nin 311. maddesinde düzenlenen yargılamanın yenilenmesi nedenlerinin bulunmadığı gözetilmeksizin, yazılı şekilde Bakırköy 14. Ağır Ceza Mahkemesinin 2010/302 Esas ve 2012/144 Karar sayılı hükmünün iptali ile sanıkların CMK’nin 223/2-e maddesi gereğince beraatlerine karar verilmesi,
+2) Kabule göre; Yargılamanın yenilenmesi talebinin kabulü üzerine katılana duruşma gününü bildiren davetiye tebliğ edilmemesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 13.10.2021 tarihinde oy birliğiyle karar verildi.
