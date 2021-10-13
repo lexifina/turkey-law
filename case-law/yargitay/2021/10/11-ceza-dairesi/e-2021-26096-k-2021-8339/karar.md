@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2021/26096 E. , 2021/8339 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçun yasal unsurları itibarıyla oluşmadığı Mahkemece kabul ve takdir kılınmış olmakla, katılan ...’ın temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 13.10.2021 tarihinde oy birliğiyle karar verildi.
