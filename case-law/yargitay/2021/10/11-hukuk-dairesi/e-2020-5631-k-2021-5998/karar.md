@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2020/5631 E. , 2021/5998 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Marmaris 3. Asliye Hukuk Mahkemesi'nce verilen 20/02/2019 gün ve 2018/652 - 2019/101 sayılı kararı bozan Daire'nin 08/01/2020 gün ve 2019/2291 - 2020/171 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, İstanbul 22.Asliye Ticaret Mahkemesi'nin kesinleşen kararıyla Royal Marmaris Turizm İşletmeciliği A.Ş'nin 30/12/2002 tarihli olağanüstü genel kurul toplantısında aldığı birleşme kararının yoklukla malul olduğunun tespit edildiğini, birleşme kararı çerçevesinde Royal Marmaris Turizm İşletmeciliği A.Ş'ye ait dava konusu taşınmazın Turcotel A.Ş. tarafından Turktur A.Ş'ye satışının yapıldığını, temelinde geçerli bir birleşme kararı olmayan bu satış işleminin geçersiz olduğunu belirterek, hukuken yok hükmündeki bir karara dayanan tapunun iptali ile dava konusu taşınmazın Royal Marmaris Turizm İşletmeciliği A.Ş. adına tescilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, tüm dosya kapsamına ve uyulan bozma ilamına göre davanın davacının aktif husumeti bulunmadığı gerekçesi ile reddine dair verilen kararın, davacı vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Davalı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 10,30 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 520,95 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 13/10/2021 tarihinde oybirliğiyle karar verildi.
