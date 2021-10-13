@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "2. Daire",
+  "chamber_as_listed": "2. Daire",
+  "esas_no": "2021/12020",
+  "karar_no": "2021/3415",
+  "decision_date": "2021-10-13",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=717486800",
+  "source_id": "717486800",
+  "source_sha256": "4310e757edd4659bd910f0b3546138c37fb44121327a20bdc0ca2b709b4a8e42",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:717486800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
