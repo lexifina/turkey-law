@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2021/1619 E. , 2021/5488 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 16. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+Taraflar arasında görülen davada;
+Davacı, mirasbırakan ...'den intikal eden taşınmazlarla ilgili olarak 12.01.2016 tarihinde yapılan paylaşımın adaletsiz olduğunu, maddi ve manevi zarara uğradığını, paylaşımın yeniden yapılması gerektiğini 24.01.2017 tarihli ihtarname ile davalılara bildirdiğini ileri sürerek mirasbırakandan intikal edip davalılar adına kayıtlı olan taşınmazların tapu kayıtlarının iptali ile mirasbırakan adına tescilini istemiş; aşamalarda, davalıların, saflığından ve tansiyon hastası olmasından yararlanarak sulu ve değerleri yerleri aldıklarını, yüzölçüm olarak da fazla aldıklarını, hataya düşürüp hile ile tapuda işlem yapılmasına neden olduklarını, hisseler arasındaki nispetsizliğin giderilmesi gerektiğini ileri sürerek kendisine düşecek hissenin davalıların hissesinden mahsubu ile adına tescilini istemiştir.
+Davalılar, mirasbırakandan intikal eden taşınmazları aralarında rızaya dayalı olarak, kura çekmek sureti ile paylaştıklarını, tapuya da bu şekilde yansıdığını, davacının sağlıklı ve bilinçli olup, paylaşımın iradelerine uygun şekilde yapıldığını belirterek davanın reddini savunmuşlardır.
+İlk Derece Mahkemesince, hile hukuksal nedenine dayalı eldeki davanın 1 yıllık hak düşürücü süre içerisinde açılmadığı gibi hile iddiasının ispatlanamadığı gerekçesiyle davanın reddine dair verilen kararın davacı tarafından istinafı üzerine Ankara Bölge Adliye Mahkemesi 16. Hukuk Dairesince, istinaf başvurusunun esastan reddine karar verilmiştir.
+Karar, davacı vekili tarafından yasal süre içerisinde temyiz edilmiş olmakla, Tetkik Hakimi ...’un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; davacının yerinde bulunmayan temyiz itirazının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin alındığından başkaca harç alınmasına yer olmadığına, 13/10/2021 tarihinde kesin olmak üzere oybirliğiyle karar verildi.
