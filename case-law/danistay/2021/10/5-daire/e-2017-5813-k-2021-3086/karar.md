@@ -1,0 +1,49 @@
+Danıştay 5. Daire Başkanlığı 2017/5813 E. , 2021/3086 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2017/5813
+Karar No : 2021/3086
+
+DAVACI : … (vasisi …)
+VEKİLİ : Av. …
+
+DAVALI : … Kurulu / …
+VEKİLİ : Av. …
+
+DAVANIN KONUSU :Davacının, 667 sayılı Olağanüstü Hal Kapsamında Alınan Tedbirlere İlişkin Kanun Hükmünde Kararname'nin 3/1. maddesi uyarınca FETÖ ile iltisakı ve irtibatı olduğu gerekçesiyle meslekte kalmasının uygun olmadığına ve meslekten çıkarılmasına ilişkin Hâkimler ve Savcılar Kurulu Genel Kurulunun … tarih ve … sayılı kararının iptaline ve görevden uzaklaştırma tarihinden itibaren yoksun kaldığı mali haklarının yasal faiziyle birlikte ödenmesine, özlük haklarının iadesine karar verilmesi istenilmektedir.
+
+DAVACININ İDDİALARI :Davalı idarenin 667 sayılı Kanun Hükmünde Kararnameye dayanarak tesis ettiği tüm işlemlerin Anayasa, Avrupa İnsan Hakları Sözleşmesi ve 2802 sayılı Kanun'a aykırı olduğu, Ceza Muhakemesi Kanununa göre gerçekleştirilen soruşturma işlemlerinin hukuka uygun olmadığı, dava konusu meslekten çıkarma kararı tesis edilirken savunmasının alınmadığı, hakkındaki iddialarla ilgili bilgi ya da belge sunulmadığı, dava konusu kararın, idari işlemde bulunması gereken şekil ve sebep unsurları yönünden sakat olduğu, hiçbir terör örgütüne iltisakı, irtibatı ya da üyeliğinin bulunmadığı, iddia edilen suçun kendisi tarafından işlendiğine dair somut delilin bulunmadığı, kişiselleştirme yapılmadığı, suçun şahsiliği ilkesinin ihlal edildiği, tamamen soyut gerekçelere yer verildiği ve belirtilen gerekçelerin hiçbirisinin kendisinde bulunmadığı ileri sürülerek dava konusu kararın hukuka aykırı olduğu iddia edilmiştir.
+
+DAVALININ SAVUNMASI : Dava dilekçesinin usule aykırılıklar yönünden incelenerek tespit edilmesi halinde davanın öncelikle usul yönünden reddi gerektiği, öte yandan dava konusu kararın amacının Türk yargı sistemini tamamen ele geçirmeyi hedefleyen ve bu amaç doğrultusunda hareket eden illegal bir yapının bu amaca ulaşmasının önlenmesi ile Türk yargısının bağımsızlığının ve tarafsızlığının korunması olduğu ve yargı mensuplarına olağan dönemde uygulanan 2802 sayılı Hâkimler ve Savcılar Kanunu ve 6087 sayılı Hâkimler ve Savcılar Yüksek Kurulu Kanunu'nun ilgili hükümlerine değil Anayasa'nın 120. ve 121. maddeleri ile 2935 sayılı Olağanüstü Hal Kanunu çerçevesinde yürürlüğe konulan 667 sayılı Olağanüstü Hal Kanun Hükmünde Kararnamesine dayanılarak tesis edildiği, disiplin cezası niteliğinde olmayıp "göreve son" müessesesinin bir örneği olduğu, bu şekilde göreve son verme halinde zorunlu olmamasına rağmen ilgililere savunma haklarını kullanabilmeleri için 6087 sayılı Kanun'un 33. maddesi uyarınca yeniden inceleme başvurusunda bulunma imkanı tanındığı, davacı hakkında tesis edilen karar ile ilgili olarak kişiselleştirmenin yapıldığı, dava konusu kararın hukuka ve mevzuata uygun olduğu ileri sürülerek davanın reddi gerektiği savunulmuştur.
+
+DANIŞTAY TETKİK HAKİMİ …'IN DÜŞÜNCESİ: Dosyanın işleme konulmasına ve davanın derdestlik nedeniyle incelenmeksizin reddine karar verilmesi gerektiği düşünülmektedir.
+
+DANIŞTAY SAVCISI …'İN DÜŞÜNCESİ: Dava, davacının 667 sayılı Kanun Hükmünde Kararname'nin 3/1. maddesi uyarınca, meslekte kalmasının uygun olmadığına ve meslekten çıkarılmasına ilişkin Hakimler ve Savcılar Yüksek Kurulu Genel Kurulu'nun … günlü, … sayılı kararının davacıya ilişkin kısmının iptali ile yoksun kalınan mali ve özlük haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılmıştır.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 114. maddesinin 1. fıkrasının (ı) bendinde, "Aynı davanın, daha önceden açılmış ve hâlen görülmekte olmaması" dava şartları arasında sayılmış, 115. maddesinde ise, mahkemenin dava şartı noksanlığını tespit etmesi halinde davayı usulden reddedeceği kurala bağlanmıştır.
+2577 sayılı İdari Yargılama Usulü Kanunu'nda "derdestlik" müessesesi düzenlenmemiş ve Kanunun 31. maddesinde, Hukuk Muhakemeleri Kanunu'nun derdestlik ile ilgili maddelerine atıfta bulunulmamış olmakla birlikte; tarafları, konusu ve sebebi aynı olan bir davanın daha önce aynı veya başka bir mahkemede açıldığının ve görülmekte olduğunun saptanması halinde, ikinci davanın esasının derdestlik nedeniyle incelenemeyeceği usul hukukunun genel ilkelerindendir.
+Dosyanın incelenmesinden; davacı tarafından, 667 sayılı Kanun Hükmünde Kararname'nin 3/1. maddesi uyarınca, meslekte kalmasının uygun olmadığına ve meslekten çıkarılmasına ilişkin Hakimler ve Savcılar Yüksek Kurulu Genel Kurulu'nun … günlü, … sayılı kararının, bu karara karşı yapılan yeniden inceleme talebinin reddi yolundaki aynı Kurulun … günlü, … sayılı kararının davacıya ilişkin kısmının iptali ile yoksun kalınan mali ve özlük haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle Danıştay Beşinci Dairesinin E:2017/960 sayılı dosyasında açılan dava derdest iken, aynı istemleri de içeren bakılmakta olan bu davanın açıldığı anlaşıldığından, yukarıdaki hükümler birlikte değerlendirildiğinde bu davanın derdestlik nedeniyle incelenmesi olanağı bulunmamaktadır.
+Açıklanan nedenlerle, davanın derdestlik nedeniyle incelenmeksizin reddi gerektiği, düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki bilgi ve belgeler incelendikten sonra, posta ücretindeki eksiklik davacı tarafından süresi içerisinde tamamlanmak suretiyle dosyanın yeniden işleme konulması istenildiğinden, 2577 sayılı Kanun'un 6. maddesinin 5. fıkrası uyarınca, dava dosyasının yeniden işleme konulmasına karar verilerek ve davalı idarenin derdestlik dışındaki usule ilişkin itirazları yerinde görülmeyerek gereği görüşüldü:
+Davacı tarafından bakılmakta olan bu dava dosyası ile Dairemizin E:2017/960 sayılı esasında kayıtlı bulunan dava dosyasının taraflarının ve konusunun aynı olduğundan bahisle birleştirilmesi talebinde bulunulmuş ise de, 2577 sayılı İdari Yargılama Usulü Kanunu'nda davaların birleştirilmesine ilişkin bir düzenleme bulunmadığı gibi anılan Kanun'da hüküm bulunmayan hallerde uygulanmak üzere sayma yoluyla 6100 sayılı Hukuk Muhakemeleri Kanunu'na atıfta bulunulan 31. maddesinde de davaların birleştirilmesi usulüne yer verilmediği görüldüğünden bu istem de yerinde görülmemiştir.
+
+MADDİ OLAY VE HUKUKİ SÜREÇ :
+… tarih ve … sayılı Hâkimler ve Savcılar Kurulu Genel Kurulu kararıyla, yargı mensubu olarak görev yapmakta olan davacının meslekte kalmasının uygun olmadığına ve meslekten çıkarılmasına karar verilmiştir. Bu karara karşı yapılan yeniden inceleme talebi anılan Kurul tarafından … tarih ve … sayılı kararla reddedilmiştir.
+Davacı tarafından, meslekte kalmasının uygun olmadığına ve meslekten çıkarılmasına ilişkin kararın iptaline ve görevden uzaklaştırma tarihinden itibaren yoksun kaldığı mali haklarının yasal faiziyle birlikte ödenmesine, özlük haklarının iadesine karar verilmesi talebiyle bakılmakta olan dava açılmıştır.
+
+İNCELEME VE GEREKÇE:
+Tarafları ve konusu aynı olan bir davanın, daha önce aynı veya başka bir mahkemede açıldığının ve görülmekte olduğunun saptanması halinde, usul hukukunun temel kavramlarından biri olan derdestlik müessesesinin ifade ettiği ''ilk davanın aynısı olan diğer davaların açılmasında davacının hukuki yararı bulunmadığı'' olgusundan hareketle, sonraki davaların derdestlik nedeniyle incelenmeksizin reddine karar verilmesi gerekmektedir.
+Derdestlik durumunun ortaya çıkması için; aynı davanın birden fazla açılmış olması ve birinci davanın görülmekte olması şartları birlikte gerçekleşmelidir. Davaların aynı dava olarak kabul edilebilmesi de; davaların taraflarının, konularının, dava konusu işlemlerin aynı olmasına bağlıdır.
+Dosyanın incelenmesinden, davacı tarafından, 667 sayılı Olağanüstü Hal Kapsamında Alınan Tedbirlere İlişkin Kanun Hükmünde Kararname'nin 3/1. maddesi uyarınca meslekte kalmasının uygun olmadığına ve meslekten çıkarılmasına ilişkin Hâkimler ve Savcılar Kurulu Genel Kurulunun … tarih ve … sayılı kararının iptaline ve görevden uzaklaştırma tarihinden itibaren yoksun kaldığı mali haklarının yasal faiziyle birlikte ödenmesine, özlük haklarının iadesine karar verilmesi istemiyle bakılan davanın açıldığı, bununla birlikte davacı tarafından Hâkimler ve Savcılar Kurulu Genel Kurulunun … tarih ve … sayılı kararı ile bu karara karşı yapılan yeniden inceleme talebinin reddine ilişkin aynı Kurulun … tarih ve … sayılı kararının iptaline ve görevden uzaklaştırma tarihinden itibaren yoksun kaldığı mali haklarının yasal faiziyle birlikte ödenmesine, özlük haklarının iadesine karar verilmesi istemiyle Dairemizin E:2017/960 sayısına kayıtlı ayrı bir davanın daha açıldığı, anılan davanın Dairemizin 13/10/2021 tarih ve K:2021/3085 sayılı kararı ile reddine karar verildiği ve bu kararın henüz kesinleşmediği anlaşılmaktadır.
+Buna göre, davacının bakılmakta olan bu davaya konu istemine, yukarıda belirtilen ve Dairemizin E:2017/960 sayısına kayıtlı dava dosyasında da yer verildiği, dolayısıyla bakılmakta olan bu davanın, anılan dava yönünden tarafları, konusu ve sebepleri aynı olan dava niteliğinde olduğu anlaşıldığından, derdestlik nedeniyle bu davanın esasının incelenmesine hukuken imkan bulunmamaktadır.
+
+C) KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Davanın derdestlik nedeniyle İNCELENMEKSİZİN REDDİNE,
+2. Ayrıntısı aşağıda gösterilen toplam … TL yargılama giderinin davacı üzerinde bırakılmasına,
+3.Fazla yatırılan … TL harcın istemi halinde davacıya iadesine, posta gideri avansından artan tutarın kararın kesinleşmesinden sonra davacıya iadesine,
+4. Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca belirlenen … TL vekâlet ücretinin davacıdan alınarak davalı idareye verilmesine,
+5. Bu kararın tebliğ tarihini izleyen 30 (otuz) gün içerisinde Danıştay İdari Dava Daireleri Kuruluna temyiz yolu açık olmak üzere, 13/10/2021 tarihinde oybirliğiyle karar verildi.
