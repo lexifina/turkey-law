@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2021/1794 E. , 2021/12782 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Beraat, müsadere
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tutanağı ve dosya kapsamına göre, kolluk görevlilerinin devriyesi sırasında elinde siyah poşetle yürüyen sanığın durumundan şüphelenilerek durdurulması üzerine elindeki poşette toplam 156 paket sigara ele geçirilmesi şeklinde gerçekleşen olayda, her ne kadar mahkemece aramanın hukuka uygun olmadığı gerekçesiyle sanığın beraatine karar verilmiş ise de;
+Bir suçla karşılaştığında suça el koymak, önlemek, sanık ve suç delillerini tespit etmekle görevli ve yetkili olan polislerin, mesleki tecrübelerine ve içinde bulundukları durumdan çıkardıkları izlenime göre; elinde poşet ile görülen sanığın durumundan şüphelendikleri, oluşan bu makul sebep nedeniyle yanına gittikleri ve sanığı durdurdukları, poşeti arama için bir arama emri ya da karar alınmasına gerek bulunmadığı, basit bir inceleme neticesinde sigaraların ele geçirilip muhafaza altına alınmasının hukuka uygun olduğu ve hukuka aykırı bir delilden söz edilemeyeceği, somut olaydaki aramanın hukuka uygun olduğu, ancak sanıkta ele geçen sigaraların miktar itibarıyla ticari miktar ve mahiyette olmadığı ve kişisel kullanım miktarında bulunduğu, sanığın aşamalarda sigaraları içmek amacıyla aldığını söylediği cihetle, bu gerekçeyle sanığın beraatine karar verilmesi gerekirken, dosya kapsamına uygun olmayan gerekçeyle beraat kararı verilmesi sonuca etkili görülmediğinden;
+Suça konu eşyanın 5607 sayılı Yasanın 13/1. maddesi delaletiyle TCK'nun 54/4. maddesi gereğince müsaderesi gerekirken yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan Gümrük İdaresi vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün bozulmasına, bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca,
+Hüküm fıkrasından dava konusu eşyanın müsaderesine ilişkin bölüm çıkartılarak yerine “Suça konu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine” ifadesinin eklenmesi ile diğer hususların aynen bırakılması suretiyle sonucu itibarıyla doğru olan hükmün DÜZELTİLEREK ONANMASINA, 13 /10/2021 tarihinde oy birliğiyle karar verildi.
