@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2021/1755 E. , 2021/12478 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Gümrük İdaresi vekilinin temyizine göre yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen Gümrük İdaresi’nin davaya katılma ve hükmü temyize yetkisi bulunmadığı gibi katılmasına karar verilmesi de hükmü temyiz yetkisi vermeyeceğinden, Gümrük İdaresi vekilinin vaki temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II- Katılan Tütün ve Alkol Piyasası Düzenleme Kurumu vekilinin temyizi üzerine yapılan incelenmede ise;
+20/11/2012 tarihli olay tutanağı ve dosya kapsamına göre; kolluk görevlilerinin elinde poşetle yürüyen sanığın durumundan şüphelenmeleri üzerine sanığı durdurarak poşetinde yaptıkları aramada 300 paket kaçak sigara ele geçirmeleri şeklinde gerçekleşen olayda; her ne kadar mahkemece aramanın hukuka uygun olmadığı gerekçesiyle sanığın beraatine karar verilmiş ise de;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 24.01.2017 tarihli, 2016/7-65 Esas ve 2017/21 Karar sayılı ilamında; bir suçla karşılaştığında suça el koymak, önlemek, sanık ... suç delillerini tespit etmekle görevli ve yetkili olan polislerin, mesleki tecrübelerine ve içinde bulundukları durumdan çıkardıkları izlenime göre; elinde poşet ile görülen sanığın durumundan şüphelendikleri, oluşan bu makul sebep nedeniyle yanına gittikleri ve sanığı durdurdukları, suçüstü halinde ayrıca bir arama emri ya da karar alınmasına gerek bulunmadığı, poşette bulunan sigaraların basit bir inceleme ile tespit edilebileceği, dolayısıyla suçun delili ve konusunu oluşturan sigaraların ele geçirilip muhafaza altına alınmasının hukuka uygun olduğu ve hukuka aykırı bir delilden söz edilemeyeceği belirtildiğinden somut olaydaki aramanın hukuka uygun olduğunun kabul edildiği gözetilerek, Dairemizin yerleşik içtihatlarına göre kaçak sigaraların miktar itibarıyla ticari miktar ve mahiyette olduğu ve kişisel kullanım miktarının üzerinde bulunduğu, bu nedenle sanığın mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Kabule göre ise;
+Dava konusu kaçak eşyanın tamamının 5607 sayılı Yasanın 13/1. maddesi delaletiyle TCK'nun 54/4. maddesi uyarınca müsaderesi yerine, sadece emanette bulunan kaçak eşyanın TCK'nun 54. maddesi uyarınca müsaderesine karar verilmesi,Yasaya aykırı, katılan Tütün ve Alkol Piyasası Düzenleme Kurumu vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 13/10/2021 tarihinde oy birliğiyle karar verildi.
