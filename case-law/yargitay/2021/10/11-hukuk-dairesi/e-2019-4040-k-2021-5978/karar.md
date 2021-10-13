@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/4040 E. , 2021/5978 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Antalya 2. Asliye Ticaret Mahkemesi'nce verilen 07.07.2017 gün ve 2014/907 - 2017/483 sayılı kararı onayan Daire'nin 17.04.2019 gün ve 2018/365 - 2019/3074 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, 01.09.2010 tarihli ve 2010/6 sayılı mevcut olmayan hisse devirlerinin kabulüne ve keyfiyetin pay defterine işlenmesine, davalı gerçek kişinin müdür atanmasına dair ve 13.09.2010 tarihli müdürlük yetkisinin devamına ilişkin ortaklar kurulu kararının yok hükmünde ve geçersiz olduğunun tespitine, olmadığı takdirde müdürlükten azli ile kayyum atanmasına karar verilmesini talep ve dava etmiştir.
+Davalı şirket vekili ve diğer davalı vekili, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılamaya göre; davalı şirketin 01.09.2010 tarihli 2010/6-7-8 nolu ortaklar kurulu kararlarının iptali davası yönünden davanın reddine, davalı ...'ın şirket müdürlüğünden azli davası yönünden davalı şirket yönünden davanın pasif husumet yokluğu nedeniyle reddine, davalı ... yönünden davanın kabulü ile davalının ... Özel Sağlık Hizmetleri Turz. İnş. ve Tic. Ltd. Şirketi müdürlüğünden azline dair verilen karar taraf vekillerinin temyiz istemi üzerine Dairemizce onanmıştır.
+Bu kez davacı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 31,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 520,95 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 13.10.2021 tarihinde oybirliğiyle karar verildi.
