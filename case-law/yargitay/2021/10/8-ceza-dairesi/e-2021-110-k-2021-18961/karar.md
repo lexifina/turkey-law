@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2021/110 E. , 2021/18961 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerini kullanma
+HÜKÜM: Beraat
+
+Gereği görüşülüp düşünüldü:
+5237 sayılı TCK.nın 268/1. maddesinde düzenlenen başkalarına ait kimlik veya kimlik bilgilerini kullanma suçunun oluşabilmesi için işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimlik veya kimlik bilgilerinin kullanılarak soruşturma ve kovuşturma işlemlerinin kimlik bilgileri verilen mağdur hakkında yapılmasına neden olunması gerekir. Bir adli soruşturma ya da kovuşturma işlemi olmaksızın kimlik bilgilerinin gizlenmesi amacıyla başkalarına ait kimlik bilgilerinin kullanılması ve verilen kimlik bilgilerine göre resmi belge düzenlenmesi halinde TCK.nın 206. maddesinde düzenlenen resmi belgenin düzenlenmesinde yalan beyanda bulunma suçu, bir resmi belge düzenlenmemiş olması halinde 5326 sayılı Kabahatler Kanunu'nun 40/1. maddesinde düzenlenen kimliği bildirmeme kabahati oluşur.
+Somut olayda sanığın, ehliyetsiz olarak araç kullanması nedeniyle trafikte hakkında cezai işlem yapılırken amcasının oğlu olan aynı isimdeki ...'ya ait kimlik bilgilerini verdiği ve bu şekilde mağdur adına idari para cezası düzenlenmesine neden olduğunun anlaşılması karşısında, eylemin TCK.nın 206. maddesinde düzenlenen resmi belgenin düzenlenmesinde yalan beyanda bulunma suçunu oluşturacağı ve basit yargılama usulünün uygulanabileceği gözetilmeksizin, eksik araştırmayla yazılı şekilde hüküm kurulması,
+Kabule göre de;
+1) CMK.nın 193/2. maddesi uyarınca fiilin suç oluşturmaması veya suçun yasal unsurlarının gerçekleşmemesi nedeniyle derhal beraat kararı verilmesi dışında, sanığın ifadesinin sonuca etkili olduğu, delillerin takdir ve tayini gereken durumlarda sanığın sorgusu yapılıp savunması saptanmadan beraat kararı verilemeyeceği gözetilmeksizin, usulüne uygun biçimde savunması alınarak ve deliller toplanıp değerlendirmesi de yapılarak sonucuna göre hukuki durumun tayin ve takdiri gerekirken yazılı şekilde beraat kararı verilmesi,
+2) Suçtan zarar gören mağdurun duruşmadan haberdar edilip iddia ve delillerini sunma ve davaya katılma olanağı sağlanarak sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, iddia hakkı kısıtlanmak suretiyle CMK.nın 233 ve 234. maddelerine aykırı davranılması,
+Yasaya aykırı, Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 13.10.2021 gününde oybirliğiyle karar verildi.
