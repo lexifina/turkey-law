@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/1594 E. , 2021/8435 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : Mahkumiyet
+
+Suç tarihinde ... PTT Merkez Müdürlüğünde posta dağıtıcısı olarak görev yapan sanığın, gerçekte katılana teslim etmediği haber alma kartını, katılana teslim etmiş gibi taahhütlü gönderi teslim listesine katılan adına imza atmak/attırmak suretiyle kamu görevlisinin resmi belgede sahteciliği suçunu işlediği iddia ve kabul edilen kamu davasında, sanığın suçlamaları kabul etmediği, katılanın ikamet adresine gidip, ismini söyleyerek çağırdığını, birisinin geldiğini ve haber alma kartını bu kişiye verip imzalattığını, tek hatasının kimlik sormamak olduğunu beyan ettiği, katılanın iadeli taahütlü gönderisinin adresine ulaştığını ve gereğinin yerine getirildiğini, herhangi maddi bir zararının olmadığını beyan ettiği ve suça konu taahütlü gönderi listesine katılan adına sahte imza atılmasında sanığın somut bir menfaatinin bulunmadığı dosya kapsamından anlaşılmakla, sanığın sahtecilik kastı ile hareket ettiğini gösterir mahkumiyetine yeterli delil bulunmaması nedeniyle eylemin, görevinin gereklerine aykırı hareket ederek, kişilerin mağduriyetine veya kamunun zararına neden olmak ya da kişilere haksız bir menfaat sağlamak suretiyle görevi kötüye kullanma suçunu oluşturup oluşturmayacağının tartışılması gerektiği gözetilmeden, suç vasfında yanılgıya düşülerek kamu görevlisinin resmi belgede sahteciliği suçundan hüküm kurulması,
+Yasaya aykırı, sanık müdafilerinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 13.10.2021 tarihinde oy birliğiyle karar verildi.
