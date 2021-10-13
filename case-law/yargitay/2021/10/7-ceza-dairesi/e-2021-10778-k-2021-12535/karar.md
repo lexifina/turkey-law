@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2021/10778 E. , 2021/12535 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Sanık ... hakkında beraat, sanıklar ... ve ... hakkında hükümlülük, müsadere, tasfiye
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I.Sanık ... hakkında kurulan beraat hükmüne yönelik temyiz isteminin incelenmesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan ... İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II.Sanıklar ... ve ... hakkında kurulan mahkumiyet hükümlerine yönelik temyiz istemlerinin incelenmesinde;
+Olay tutanağı ve dosya kapsamına göre, il genelinde bulunan bazı iş yerlerinde kaçak sigara satıldığına dair bilgiler alınması üzerine "... Erkek Kuaförü" isimli iş yerine giden kolluk kuvvetlerine sanık ... tarafından iş yerinin çeşitli yerlerinden çıkartılarak 139 paket sigara ve sigaraların bulunduğu çekmecelerin birinden de 36 adet cinsel uyarıcı hapın rızaen teslim edilmesi şeklinde gerçekleşen olayda, sanıklar ... ve ...'ın mahkemede alınan savunmalarında suçlamayı kabul etmediklerini beyan ettiği gözetilerek, sanık ...'ya ait işyerinde arama yapılmasına dayanak teşkil eden mahkemece verilmiş usulüne uygun bir arama kararı olmadığı gibi, gecikmesinde sakınca olduğu gerekçesiyle Cumhuriyet Savcısı tarafından da verilmiş bir yazılı arama izni ya da Cumhuriyet Savcısına ulaşılamaması nedeniyle kolluk amirince verilmiş yazılı arama emri de bulunmaması karşısında, hukuka aykırı arama sonucu ele geçen eşyanın yasak delil niteliğinde olduğu ve bu eşyanın kaçak olmasının durumu değiştirmeyeceği nazara alındığında, suça konu eşyaları sattığı yönünde ikrarı da bulunmayan sanıklar ... ve ...'ın beraatlerine karar verilmesi gerekirken, Anayasanın 38/2, 5271 sayılı CMK'nun 206/2-a, 217/2, 230/1. madde ve fıkralarına göre hukuka aykırı surette elde edilen delillere dayanılarak yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanıklar ... ve ... müdafii ile katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 13/10/2021 tarihinde oy birliğiyle karar verildi.
