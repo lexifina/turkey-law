@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2020/1078 E. , 2021/6877 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 50/1-a, 52/4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik incelemeye ilişkin, katılan vekilinin ise eksik incelemeye, kusur durumuna ve sair nedenlere ilişkin temyiz itirazlarının reddine, ancak;
+Dosya içeriğine göre; 28/10/2015 günü saat 18.40 sıralarında sanığın sevk ve idaresindeki traktörle meskun mahal içi, orta refüjle bölünmüş, 90 km/saat hız sınırının bulunduğu, aydınlatmanın mevcut olmadığı, iki şeritli, düz ve eğimsiz yolda seyir halindeyken, kaza mahali olan üç yönlü (T) kontrolsüz kavşakta orta refüj aralığından sola dönüş yaptığı esnada karşı istikametten gelen katılan ...'ın idaresindeki otomobile çarpması şeklinde meydana gelen ve sanığın asli kusurlu olarak katılanlar ... ile ...'ın basit tıbbi müdahale ile iyileşebilecek şekilde, katılan ... ise basit tıbbi müdahale ile iyileşemeyecek ve vücudunda 6. derecede kemik kırığı oluşacak şekilde yaralanmalarına sebebiyet verdiği olayda,
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, asli kusurlu olarak meydana getirdiği kaza sonucu üç kişinin yaralanmasına neden olan sanık hakkında, adalet ve hakkaniyet kuralları uyarınca cezada orantılılık ilkesi gözetilerek alt sınırdan uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması,
+Kabule göre de;
+Sanık hakkında tayin edilen temel cezada takdiri indirim yapılırken uygulanan kanun maddesi ile hükmedilen adli para cezasının belirlenmesine esas tam gün sayısının belirlenmesi sırasında TCK’nın 52/3. maddesi gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün isteme aykırı olarak BOZULMASINA; 13.10.2021 tarihinde oybirliğiyle karar verildi.
