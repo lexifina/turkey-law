@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2021/4112 E. , 2021/11486 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idareler vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davalı idareler vekillerince temyiz edilmiştir.
+Mahkemece bozma ilamına uyulmuşsa da, bozma gerekleri tam olarak yerine getirilmemiştir. Şöyle ki;
+1)Dosyadaki bilgi ve belgelere göre; dava konusu taşınmazın kadastro parseli, emsal taşınmazın imar parseli olduğu anlaşıldığından, dava konusu taşınmazın tespit edilen metrekare birim fiyatından düzenleme ortaklık payı kesintisi yapılması gerekirken; bu yönteme uyulmaksızın değer tespit edildiği gibi tek bilirkişi tarafından hazırlanan rapor da inandırıcı bulunmamıştır.
+Bu durumda taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, dava konusu taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazların ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, Kamulaştırma Kanunu'nun 15. maddesine uygun oluşturulacak yeni bilirkişi kurulu ile mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2)Ecrimisile hükmedilmesi için taşınmazın bulunduğu mevkideki diğer arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyor ise nasıl ve ne şekilde kiraladıklarının taraflardan delilleri sorulmak suretiyle tespit edilmesi, varsa emsal kira sözleşmesi temin ettirilerek mahallinde keşif yapılıp alınacak rapor doğrultusunda hüküm kurulması gerektiği düşünülmeden soyut bir şekilde ecrimisil hesabı yapan rapor esas alınarak eksik inceleme ile hüküm kurulması,
+3)Dava konusu taşınmaza fiilen hangi tarihte (ay, gün ve yıl olarak) el atıldığı taraflardan sorularak, el atma tarihine ilişkin tüm belgeler (yer teslim tutanağı, geçici ve kesin kabul tutanakları vs) getirtilip, el atma tarihinin 04.11.1983 tarihinden önce olduğunun tespiti halinde kamulaştırmasız el atma nedeniyle tazminat davası yönünden maktu harç ve maktu vekalet ücretine, sonra olduğunun belirlenmesi halinde ise nisbi harç ve nisbi vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Doğru görülmemiştir.
+Davalı idare vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle HUMK'un 428. maddesi gereğince BOZULMASINA, davalı ...'ndan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 14/10/2021 gününde oybirliğiyle karar verildi.
