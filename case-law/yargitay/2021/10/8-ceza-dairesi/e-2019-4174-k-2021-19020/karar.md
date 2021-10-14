@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/4174 E. , 2021/19020 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+
+Gereği görüşülüp düşünüldü:
+Sanık 19.02.2014 tarihinde yüzüne okunan karara, bulunduğu ceza infaz kurumu aracılığıyla 21.02.2014 tarihli İstanbul Anadolu 4. Asliye Ceza Mahkemesi yerine sehven İstanbul 4. Asliye Ceza Mahkemesine hitaben yazdığı dilekçe ile temyiz isteminde bulunduğu, dilekçenin İstanbul 4.Asliye Ceza Mahkemesine gönderildiği, İstanbul 4. Asliye Ceza Mahkemesinin dilekçeyi incelemesi sonucu uyap sorgusunda sanığa ait mahkememiz dosyası bulunmadığı gerekçesi ve 26.02.2014 tarih ve 2012/353 dosya numaralı yazısı ile dilekçeyi iade ettiği, İstanbul 4.Asliye Ceza Mahkemesinin yazısı 27.02.2014 tarihinde sanığa tebliğ edildiği, bunun üzerine sanık 28.02.2014 tarihli dilekçesi ile yeniden temyiz talebinde bulunması üzerine mahkemece yapılan değerlendirmede 7 günlük yasal süresini aştığından dolayı temyiz talebinin reddine karar verilmiş ise de, sanığın temyiz isteminin süresinde olduğu anlaşılmakla, talebin reddine ilişkin 12.03.2014 tarihli ek karar kaldırılarak yapılan incelemede;
+Tüm dosya içeriğine göre, sanığın olay günü hürriyetinden yoksun bıraktığı mağduru, katılanın kayıp başvurusunda bulunmasından sonra bıraktığı anlaşıldığından, sanık hakkında şartları oluşmadığı halde TCK.nın 110. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanması suretiyle eksik ceza tayini karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 14.10.2021 gününde oybirliğiyle karar verildi.
