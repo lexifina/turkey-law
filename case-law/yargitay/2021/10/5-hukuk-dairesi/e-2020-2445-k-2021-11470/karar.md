@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2020/2445 E. , 2021/11470 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince davalı vekili yönünden esastan reddine, davacı idare vekili yönünden ise kabulüne karar verilerek HMK’nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davacı idare vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 14/10/2021 günü usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden taraf vekillerinin yokluklarında incelemenin evrak üzerinden yapılmasına karar verilerek, dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı taraf vekillerince yapılan istinaf başvurusunun Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince davalı vekili yönünden esastan reddine, davacı idare vekili yönünden ise kabulüne karar verilerek HMK'nun 353/1-b-2 maddesi uyarınca yeniden esas hakkında hüküm kurulmuş; hüküm, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki Sivas İli, Merkez İlçesi, ... Mahallesi 5505 ada 74 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun davacı idare vekili yönünden kabulü ile 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca fazla bloke edilen bedele ve faize ilişkin bentlerin düzeltilerek karar verilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle davacı idare vekilinin temyiz itirazları yerinde değildir.
+Davalı vekilinin temyizine gelince;
+Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün ve 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alınarak davacı idare lehine vekalet ücretine hükmedilmemesi gerektiğinin düşünülmemesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;
+Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesinin 2018/4405 E.-2019/2744 K. sayılı ilamının hüküm fıkrasının 10 nolu bendinin hükümden çıkartılmasına,
+Bent sıralarının buna göre teselsül ettirilmesine,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, davalıdan peşin alınan temyiz harcının istenildiğinden iadesine, davacı idareden peşin alınan temyiz harcının ve taraflardan peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, 14/10/2021 gününde oybirliğiyle karar verildi.
