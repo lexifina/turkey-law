@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/13578 E. , 2021/8557 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Sanığın, bit pazarında bul karayı al parayı şeklinde kumar oynattığı, kumar oynayan müştekiler ... ve ...'nın durumu bildirdiği kolluk görevlilerinin olay yerine gelerek adli emanetin 2014/13710 sırasında kayıtlı iskambil kağıtları ile beraber sanığı yakaladığı, bu suretle kumar oynanması için yer ve imkan sağlama suçunu işlediğinin iddia edildiği olayda; ayrıntıları Yargıtay Ceza Genel Kurulunun 30/05/2006 tarih ve 173/145 sayılı kararında ve benzer nitelikteki içtihatlarında açıklandığı üzere; 5271 sayılı CMK’nın 225. (1412 sayılı CMUK’nin 257 ve 150) maddesi uyarınca hükmün konusunun iddianamede gösterilen fiilden ibaret olması ve ek savunma verilerek başka bir suçtan yargılama yapılarak mahkumiyet kararı verilmesinin mümkün olmaması karşısında, somut olayda sanık hakkında "kumar oynanması için yer ve imkan sağlama" suçundan dava açıldığı, dolandırıcılık suçundan açılmış bir davanın bulunmadığı, "kumar oynanması için yer ve imkan sağlama" suçu ile "dolandırıcılık" suçlarının ayrı ve bağımsız suçlar olduğu birbirine dönüşmeyeceği gözetilmeden iddianamede dava konusu yapılmayan "dolandırıcılık" suçundan sanığın mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 14.10.2021 tarihinde oy birliğiyle karar verildi.
