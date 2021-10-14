@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/36212 E. , 2021/8479 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+
+Yargıtay 15. Ceza Dairesinin 02.06.2020 tarih, 2017/27621 Esas ve 2020/4185 Karar sayılı bozma ilamından sonra, dosyanın, 5271 sayılı CMK'nin 304/2. maddesi uyarınca hükmü bozulan Bölge Adliye Mahkemesine gönderilmesi gerektiği halde, Samsun 7. Asliye Ceza Mahkemesi'ne gönderildiği, mahkemece yapılan yargılama sonucunda 17.09.2020 tarih, 2020/273 Esas ve 2020/333 Karar sayılı mahkumiyet hükmünün kurulduğu, sanık müdafisinin temyizi üzerine Yargıtay'a gönderildiği, bozma kararı sonrasında yeniden incelenme ve hüküm verme yetkisinin hükmü bozulan Bölge Adliye Mahkemesine ait olduğu, bu nedenle, 17.09.2020 tarihli hükmün hukuki değerden yoksun olup, temyizen incelenecek hüküm bulunmadığı anlaşılmakla, Yargıtay 15. Ceza Dairesinin 02.06.2020 tarih, 2017/27621 Esas ve 2020/4185 Karar sayılı bozma ilamı doğrultusunda 5271 sayılı CMK'nin 304/2. maddesi uyarınca bozma nedeni de dikkate alınarak yeniden incelenmek ve hüküm verilmek üzere dosyanın Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmesi üzerine temyiz isteminin incelenmeksizin İADESİNE, 14.10.2021 tarihinde oy birliğiyle karar verildi.
