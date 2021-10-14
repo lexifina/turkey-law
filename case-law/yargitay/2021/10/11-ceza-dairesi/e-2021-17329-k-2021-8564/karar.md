@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/17329 E. , 2021/8564 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+1)Sanık hakkında "güveni kötüye kullanma" suçundan kurulan mahkumiyet hükmüne yönelik katılan vekili ve sanık müdafisinin temyizinin incelenmesinde;
+Katılan vekilinin miktar itibarıyla kesin olan hükme karşı suç vasfından temyiz isteminde bulunmadığı anlaşılmakla, sanığa sonuç ceza olarak tayin ve takdir olunan 3.000,00 TL adli para cezası miktarı itibarıyla hüküm tarihinde yürürlükte bulunan 1412 sayılı CMUK'nin 305/1. maddesi gereğince kesin olup temyizi mümkün bulunmadığından, katılan vekili ve sanık müdafisinin temyiz istemlerinin 1412 sayılı CMUK'nin 317. maddesi uyarınca REDDİNE,
+2)Sanık hakkında "özel belgede sahtecilik" suçundan kurulan beraat hükmüne yönelik katılan vekilinin temyizinin incelenmesinde;
+Sanığa yüklenen “özel belgede sahtecilik" suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanığın sorgusunun yapıldığı 09.05.2013 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 14.10.2021 tarihinde oy birliğiyle karar verildi.
