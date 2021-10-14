@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2021/14877 E. , 2021/15691 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜM : Mahkumiyet
+
+Bölge Adiye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin sanığın eyleminin yağma suçunu oluşturmadığına ve verilen kararın usul ve yasaya aykırı olduğuna yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdiri ile Bölge Adliye Mahkemesi'nin kararına göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Oluş ve dosya içeriğine göre, olay tarihinde gündüz vakti sanığın yanında kimliği tespit edilemeyen şahıslarla katılanları tehdit ederek kabloları aldıkları olayda, katılan ...’ın hazırlıkta alınan beyanında suça konu kabloları 50 TL hurda fiyatına fırıncıdan aldığı, yine katılan ...’un kabloların değerinin 800 TL olduğuna dair mahkeme beyanı karşısında, kabloların değeri tespit edilerek çelişki giderildikten sonra sonucuna göre sanık hakkında 5237 sayılı TCK’nın 150/2 maddesinin uygulama koşullarının oluşup oluşmadığının değerlendirilmesi gerektiği gözetilmeden yargılamaya devamla eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle CMK'nın 302/2. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, CMK’nın 304/2-a maddesi gereğince dosyanın gereğinin ifası için .... Ağır Ceza Mahkemesi’ne gönderilmesine, 14.10.2021 tarihinde oybirliği ile karar verildi.
