@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/3054 E. , 2021/8519 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+7201 sayılı Tebligat Kanunu'nun 11. maddesi uyarınca, vekil ile takip edilen işlerde tebligatın vekile yapılmasının zorunlu olduğu, duruşma gününü bildiren davetiyenin özel vekaletname ibraz edip şikayette bulunan vekil yerine şikayetçi kurum adresine çıkartılıp, kurumun hukuk müşavirliğindeki vekiline tebliğ edildiğinin anlaşılması karşısında, katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan müşteki kurum adına özel vekaletname ibraz edip şikayette bulunan ve katılma iradesi gösteren vekilinin usulüne uygun olarak duruşmadan haberdar edilmediği için davaya katılma talebinde bulunamadığı ve şikayetçi kurum adına vekilinin 5271 sayılı CMK'nin 260/1. maddesi uyarınca yasa yoluna başvurma hakkı bulunduğundan, tebliğnamedeki ret düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçların sanık tarafından işlendiğinin sabit olmadığı Mahkemece kabul ve takdir kılınmış olmakla, katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA, 14.10.2021 tarihinde oy birliğiyle karar verildi.
