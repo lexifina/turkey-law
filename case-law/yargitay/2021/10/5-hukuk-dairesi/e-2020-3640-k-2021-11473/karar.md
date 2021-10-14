@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2020/3640 E. , 2021/11473 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemi davasından dolayı yapılan yargılama sonunda; İlk Derece Mahkemesince davanın kısmen kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun Ankara Bölge Adliye Mahkemesinin 14. Hukuk Dairesince HMK’nun 353/1-b-1 maddesi uyarınca esastan reddine dair verilen hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davalı idare vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 14/10/2021 günü temyiz eden taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, sözlü açıklamaları da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne dair verilen karara karşı taraf vekillerince yapılan istinaf başvurusunun Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince HMK’nın 353-1-b-1 maddesi gereğince esastan reddine karar verilmiş olup, karar taraf vekillerince temyiz edilmiştir.
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 14/3. maddesi uyarınca kamulaştırma davalarında paydaşlar arasında zorunlu dava arkadaşlığı yoktur.
+Karar tarihinde yürürlükte bulunan 6100 sayılı HMK'nın 362/1-a maddesi uyarınca, miktar veya değeri 72.070 -TL'yi geçmeyen davalara ilişkin olarak verilen Bölge Adliye Mahkemesi kararları kesindir.
+Bu nedenle taraf vekillerinin temyiz dilekçelerinin ... dışındaki davacılar yönünden reddine karar verildikten sonra, taraf vekillerinin temyiz dilekçelerinin davalı ... payı yönünden incelenmesine gelince;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; el atma tarihinde arazi niteliğindeki Sivas ili, Merkez ilçesi, ... Mahallesi 3447 ada 14 ve 5472 ada 2 parsel sayılı taşınmazlara gelir metodu esas alınarak değer biçilmesine ve tespit edilen bedelin davalı idareden tahsiline ilişkin olarak ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK’nın 370. maddesi gereğince ONANMASINA, davalı idare harçtan muaf olduğundan harç alınmamasına, davacılardan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 14/10/2021 gününde oybirliğiyle karar verildi.
