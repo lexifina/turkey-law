@@ -1,0 +1,8 @@
+9. Hukuk Dairesi 2021/9408 E. , 2021/14314 K.
+
+"İçtihat Metni"
+DAVA TÜRÜ : ALACAK
+
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 20. madde "Görevsizlik veya yetkisizlik kararı verilmesi hâlinde, taraflardan birinin, bu karar verildiği anda kesin ise tebliğ tarihinden, (…) (1) süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içinde kararı veren mahkemeye başvurarak, dava dosyasının görevli ya da yetkili mahkemeye gönderilmesini talep etmesi gerekir. Aksi takdirde dava açılmamış sayılır ve görevsizlik veya yetkisizlik kararı veren mahkemece bu konuda resen karar verilir.(1)(2) (2) Dosya kendisine gönderilen mahkeme, kendiliğinden taraflara davetiye gönderir. "
+Görevsizlik kararı davacı vekiline 26.01.2021 tarihinde, davalı vekiline ise 10.02.2021 tarihinde tebliğ edilmiş ve karar süresi içinde kanun yoluna başvurulmayarak 25.02.2021 tarihinde kesinleşmiştir. Davacı vekilince 18.06.2021 tarihli dilekçe ile dosyanın görevli mahkemeye gönderilmesi talep edilmiştir. Mahkemece, 21.06.2021 tarihli ek karar ile dava dosyasının görevli mahkemeye gönderilmesi talebinin süresinde yapılmadığı gerekçesi ile davanın açılmamış sayılmasına karar verilmiştir.
+Dava dosyasının görevli mahkemeye gönderilmesi talebinin süresinde yapılmadığı anlaşılmakla; mahkemenin, davanın açılmamış sayılmasına ilişkin 21.06.2021 tarihli ek kararı, usul ve kanuna uygun olduğundan, davacının yerinde bulunmayan bütün temyiz itirazlarının reddi ile ek kararın ONANMASINA, 14.10.2021 gününde oybirliği ile karar verildi.
