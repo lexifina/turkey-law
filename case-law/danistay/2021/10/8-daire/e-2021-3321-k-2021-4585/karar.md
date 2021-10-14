@@ -1,0 +1,14 @@
+Danıştay 8. Daire Başkanlığı 2021/3321 E. , 2021/4585 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2021/3321
+Karar No : 2021/4585
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ
+
+… tarafından, 27. Dönem POMEM sınavı ön sağlık aşamasında başarısız sayılmasına ilişkin işlemin iptali istemiyle … Genel Müdürlüğüne karşı açılan davada, POMEM ön sağlık testinden başarısız sayılan davacının kamu görevlisi olmadığı, dolayısıyla kamu görevlisi alımı öncesinde başarısız sayılmasına ilişkin işlemin iptali istemiyle açılan davanın görüm ve çözümünün, 2577 sayılı Kanunda yer alan özel yetki kuralları kapsamında olmadığı açık olduğundan, açıktan atama sürecine dair uyuşmazlıkta aynı Kanun'un 32.maddesi hükmü uyarınca işlemi tesis eden Emniyet Genel Müdürlüğü'nün bulunduğu yer idare mahkemesi olan Ankara İdare Mahkemesinin yetkili olduğuna ilişkin İstanbul 2. İdare Mahkemesi'nin 02/04/2021 gün ve E:2021/539, K:2021/486 sayılı yetki ret kararı ile ön sağlık muayenesine ilişkin dava konusu işlemin Arnavutköy Polis Meslek Eğitim Merkezi tarafından tesis edildiği gerekçesiyle 2577 sayılı Kanun'un 32/1. maddesi uyarınca iş bu uyuşmazlığın görüm ve çözümünde dava konusu işlemi tesis eden Arnavutköy Polis Meslek Eğitim Merkezinin bulunduğu İstanbul İdare Mahkemesi'nin yetkili olduğuna ilişkin Ankara 11. İdare Mahkemesinin 07/05/2021 gün ve E:2021/901, K:2021/959 sayılı kararı üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya incelenerek işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanununun 32. maddesinde, "Göreve ilişkin hükümler saklı kalmak şartıyla bu Kanunda veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesinin, dava konusu olan idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesidir." hükmü yer almaktadır.
+Dosyanın incelenmesinden; 27. Dönem Polis Meslek Eğitim Merkezi (POMEM) Giriş Sınavı alımları kapsamında İstanbul Arnavutköy Polis Meslek Eğitim Merkezi Müdürlüğü'nde sağlık kontrolünden geçen davacının, ön sağlık kontrolü aşamasında "düz tabanlık" tespit edildiği gerekçesiyle gerekli şartları taşımadığından bahisle polis meslek eğitim merkezi öğrenci adayı olamayacağına yönelik olarak tesis edilen İstanbul Arnavutköy Polis Meslek Eğitim Merkezi Müdürlüğü'nün 17/03/2021 tarihli kararının iptali istemiyle açıldığı anlaşılan davanın görüm ve çözümünde, yukarıda yer verilen genel yetki kuralı uyarınca işlemi tesis eden idari merciin bulunduğu yer idare mahkemesi olan İstanbul İdare Mahkemesi'nin yetkili olduğu sonucuna ulaşılmıştır.
+Açıklanan nedenlerle; dava konusu uyuşmazlığın görüm ve çözümünde İstanbul İdare Mahkemesinin yetkili olduğunun belirlenmesine, dava dosyasının İstanbul 2. İdare Mahkemesine gönderilmesine, kararın birer örneğinin Ankara 11. İdare Mahkemesi'ne ve taraflara bildirilmesine, 14/10/2021 tarihinde oy birliğiyle karar verildi.
