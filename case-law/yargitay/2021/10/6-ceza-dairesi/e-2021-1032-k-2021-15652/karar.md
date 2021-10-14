@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2021/1032 E. , 2021/15652 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜMLER : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1- Sanık ... hakkında kamu malına zarar verme suçundan verilen beraat kararının incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre, o yer Cumhuriyet Savcısının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+2- Sanık ... hakkında kamu malına zarar verme suçundan verilen beraat kararının incelenmesinde;
+Oluş ve dosya kapsamına göre; sanıkların ...şahıslarla karıştıkları kavgada, sanık ... tarafından kovalanan .... şahsın sığındığı Kör İsmailağa cami tuvaletinden çıkarılması için tuvalet kabin kapısının tekme ve yumruk darbeleriyle kırılması şeklinde gelişen olayda; kolluğun düzenlediği 14/08/2015 tarihli görgü tespit tutanağında, “....Camisinin pvc kapılarının alt ve üst bölmelerinin yumruk, tekme v.b şekilde vurulmak suretiyle iç kısma doğru kırıldığının..” tespit edildiğinin, yine müşteki Kör ... Cami imamı ...'ın 18.08.2015 tarihli kolluk ifadesinde, “... bir şahıs caminin tuvaletine sığınmış bu esnada sanıklar Alperen ve Aladdin isimli şahıslar wc kapıların tekmeleyerek kırdıklarını sonradan öğrendim kapıyı 100 TL vererek yaptırdım” şeklinde beyanlarının yanında sanık ...’in de 13.08.2015 tarihli kolluk ifadesinde, “.. arkadaşlarıyla bira içerken 2 kişinin motosikletlerini çalmak istediklerini görüp şahıslardan birini kendisinin diğerini arkadaşının kovaladığını üstün parkın önünde bulunan şahıslara hırsız var yakalayın diye bağırıp yardım istediğini .. onlar yakalamaya çalıştı ben dönüp motosikletimi aldım.. caminin kapısına bir tekme attım ancak zarar olmadı” duruşmadaki ifadesinde ise “şahsı kovalarken yorulduğu için yavaşladığını şahsın caminin tuvaletine saklandığını gittiğinde 4-5 kişinin kapıyı zorladığını kapının bu zorlama nedeniyle yerinden çıktığını” belirterek tevil yollu ikrarda bulunduğunun anlaşılması karşısında, caminin eklentisi olarak kabul edilen tuvaletinin kapısını kıran sanığın eylemine uyan 5237 sayılı TCK’nın 153/1. maddesi ile mahkumiyetine karar verilmesi gerektiği gözetilmeden yerinde ve yeterli olmayan gerekçe ile yazılı şekilde karar verilmesi,
+
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 14.10.2021 tarihinde oy birliğiyle karar verildi.
