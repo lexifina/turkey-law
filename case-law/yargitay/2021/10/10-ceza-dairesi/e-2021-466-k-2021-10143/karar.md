@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2021/466 E. , 2021/10143 K.
+
+"İçtihat Metni"Mahkeme : ... 8. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Müsadere (Yük eşyası)
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Suç tarihinde sanığın sevk ve idaresinde bulunan ... plaka sayılı çekici ve ... plakalı dorse ile yurt dışına eroin nakledileceğinin değerlendirilmesi üzerine yapılan aramada, çekici ile dorsenin bağlantısını sağlayan makasın bazı bölümlerine gizlenmiş vaziyette, 66 paket halinde 17140.44 gr saf eroin içeren maddenin ele geçirildiği, yapılan yargılama neticesinde incelemeye konu karar ile sanık hakkındaki mahkûmiyet ile birlikte, suçta kullanılan çekici ve dorse ile dorsede taşınan yük eşyasının da müsaderesine karar verildiği, kararın temyiz edilmesi üzerine Dairemizin, 14/04/2014 tarihli ilamı ile mahkumiyet kararının onandığı, onama ilamında dorsede ele geçen nişastanın, müsaderesine ilişkin hükmün nişastaların sahibine tebliğ edilmemesi nedeniyle inceleme dışı tutulduğunun belirtildiği, malen sorumlu şirket vekilinin 06/08/2014 tarihli, müsadere kararının kaldırılmasına yönelik talebi üzerine Mahkemenin, dilekçenin temyiz dilekçesi olarak kabulüyle temyiz incelenmesi yapılmak üzere dosyanın Dairemize gönderilmesine karar vermesi üzerine, suç tarihinde dorsede bulunan malen sorumlu şirkete ait 22.000 kg glikoz şurubunun müsaderesine ilişkin hükmün incelenmesinde:
+Oluşa ve tüm dosya kapsamına göre, suça konu uyuşturucu maddenin ele geçirildiği yer ile glikoz şurubunun bulunduğu yer dikkate alındığında, malen sorumlu şirkete ait eşyanın, suça konu maddenin sınırdan geçişini kolaylaştırmak amacıyla özgülendiğinin kabul edilemeyeceği, ayrıca malen sorumlu şirketin ele geçen uyuşturucu madde ile ilgisi olduğuna ya da ihraç edilmek üzere faturalandırılarak sözleşme ile yüklenen eşyasının, suçun işlenmesinde kullanılacağına ilişkin bilgisi veya bu yönde bir iradesi olduğuna ilişkin kesin delil bulunmadığı gözetilmeden 22.000 kg glikoz şurubunun sahibine iadesi yerine müsaderesine karar verilmesi,
+Kanuna aykırı, malen sorumlu şirket vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden “yasal yük adı altındaki yük eşyasının” müsaderesine ilişkin hükmün BOZULMASINA, 14/10/2021 tarihinde oy birliği ile karar verildi.
