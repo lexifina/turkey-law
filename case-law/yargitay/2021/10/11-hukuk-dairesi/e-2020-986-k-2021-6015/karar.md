@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2020/986 E. , 2021/6015 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İzmir 1. Asliye Ticaret Mahkemesi'nce verilen 15.03.2018 gün ve 2015/21 - 2018/241 sayılı kararı bozan Daire'nin 17.12.2019 gün ve 2018/2707 - 2019/8258 sayılı kararı aleyhinde taraf vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, ... Bankası T.A.Ş. tarafından yeterli teminat alınmadan, kredibilitesi bulunmayan şirketlere verilen kredilerin ödenmediğini, genel müdür olarak görev yapan davalının bu şekilde bankayı zarara uğrattığını ileri sürerek 52.788,87 TL asıl alacak, 358.173,57 TL işlemiş faiz olmak üzere toplam 410.962,44 TL'nin asıl alacağa işleyecek %253 faizi ile birlikte tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, uyulan bozma ilamı, bilirkişi raporu ve tüm dosya kapsamına göre, davanın kısmen kabulüne, 36.194,59 TL asıl alacak ile 125.557,01 TL işlemiş faiz olmak üzere toplam 161.751,60 TL'nin asıl alacağa dava tarihinden itibaren işletilecek % 140 temerrüt faizi ile birlikte davalıdan tahsiline, 17.03.2016 tarihinde yapılan 6.307,40 TL'lik ödemenin infaz sırasında nazara alınmasına, fazlaya ilişkin istemin reddine dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizce bozulmuştur.
+Taraf vekilleri, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, taraf vekillerinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin karar düzeltme isteklerinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 10,30 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 520,95 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, davacıdan harç ve ceza alınmasına yer olmadığına, 14.10.2021 tarihinde oybirliğiyle karar verildi.
