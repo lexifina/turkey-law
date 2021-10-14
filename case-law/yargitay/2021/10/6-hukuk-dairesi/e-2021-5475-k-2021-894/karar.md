@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2021/5475 E. , 2021/894 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+- K A R A R -
+
+Davacılar vekili, Dairemizin 20.04.2021 gün 2020/773 Esas 2021/1813 Karar sayılı ilamı ile taraf vekillerince, Dairemiz onama ilamına karşı başvurulan karar düzeltme isteminin reddine karar verildiğini, ancak davada verilen kararın kesinleşmesi üzerine Vergi Dairesi’ne “harç tahsil müzekkeresi” yazıldığı ve tüm davacıların adına ayrı ayrı harç tahsil müzekkeresi çıkartıldığı, bu durumun hukuka aykırı olduğunu, tüm davacılar yönünden, Yargıtay ilâmının “...31,10’ar TL harç ve takdiren 490,00’ar TL para cezasının karar düzeltme isteyenlerden alınarak Hazineye gelir kaydedilmesine....” kısmının düzeltilmesi talebinde bulunmuştur.
+Davacılar vekilinin talebi incelendiğinde; davacılar vekilinin tüm davacı arsa sahipleri vekilleri olarak, Dairemizin 05.11.2019 tarihli onama ilâmına karşı, karar düzeltme isteminde bulunduğu, davacılar vekilleri ile birlikte davalı yüklenici şirket vekilinin de karar düzeltme isteminin reddine karar verildiği, ancak ilâmın son üç satırında maddi hata sonucu “... 31,10’ar TL harç ve takdiren 490,00’ar TL para cezasının karar düzeltme isteyenlerden alınarak Hazineye gelir kaydedilmesine,...” yazıldığı esasen karar düzeltme talebinde bulunan davacı ve davalı taraflardan birer adet harç ve para cezası tahsilinin gerektiği anlaşıldığından, maddi hatanın düzeltilmesi talebinin kabulü gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin talebinin kabulüyle Dairemizin 20.04.2021 gün, 2020/773 E.-2021/1813 K. sayılı ilâmının üçüncü paragrafının,üçüncü satırında “REDDİNE”, kelimesinden sonra gelmek üzere “31,10 TL harç ve takdiren 490,00 TL para cezasının karar düzeltme isteyen davacılardan müştereken ve müteselsilen tahsiline, davalı yüklenici şirketten ise 31,10 TL harç ve 490,00 TL para cezasının ayrıca tahsiliyle Hazine’ye gelir kaydedilmesine,” cümlesinin yazılmasına, Dairemiz ilâmındaki maddi hatanın bu şekilde DÜZELTİLMESİNE, 14.10.2021 gününde oy birliği ile karar verildi.
