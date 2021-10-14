@@ -1,0 +1,25 @@
+3. Ceza Dairesi 2021/2153 E. , 2021/9687 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Zonguldak 2. Ağır Ceza Mahkemesinin 04.04.2018 tarih ve 2017/49 – 2018/151 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Sanık ... hakkında TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK’nın 53, 58/9, 63, diğer sanıklar hakkında TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK’nın 62, 53, 58/9, 63 maddeleri uyarınca mahkûmiyet kararlarına yönelik istinaf başvurularının esastan reddi
+Temyiz edenler : Sanıklar ..., ..., ..., ..., ... ve sanıklar müdafileri
+
+Bölge Adliye Mahkemesince verilen hüküm süresinde temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan inceleme sonunda;
+
+I) Sanık ... yönünden:
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçelerinde ileri sürdüğü nedenler yerinde görülmediğinden reddine, ancak;
+Örgüt mensubu olduğuna karar verilen sanık hakkında sadece TCK’nın 58/9 maddesi uyarınca tekerrür hükümleri uygulanması gerektiğinin ve Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı ile TCK'nın 53/1-b. maddesindeki düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulması gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle BOZULMASINA, ancak bu hususların yeniden yargılamayı gerektirmeden CMK'nın 303/1 maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümdeki sekizinci maddenin tekerrür uygulamasına dair beşinci fıkrasının çıkarılmasına, TCK'nın 53. maddesinin uygulanmasına ilişkin kısımların bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ibaresi eklenmek suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II) Sanıklar ..., ..., ..., ..., ..., ... yönünden:
+Sanıklar ve müdafilerinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+a-) Anayasanın 138/1. maddesi hükmü, TCK'nın 61. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle 3/1. maddesinde düzenlenen orantılılık ilkesi çerçevesinde, suçun işleniş biçimi bağlamında sanıkların örgütteki konumu, kaldığı süre, faaliyetlerinin mahiyet ve yoğunluğu meydana gelen zarar ve tehlike ile sanıkların kasta dayalı kusurunun ağırlığı da göz önünde bulundurularak işlenen fiilin ağırlığıyla orantılı olacak şekilde dosya kapsamına ve hakkaniyete uygun adil bir cezaya hükmedilmesi gerekirken, sanıklar ... ve ...’nin örgüte müzahir Bank Asya nezdindeki mutad hesap hareketlerinin müsnet suç yönünden delil ya da örgütsel faaliyet olarak değerlendirilemeyeceği de gözetilmeden teşdidin derecesinde hataya düşülerek dosyaya özgülenmeyen yetersiz gerekçe ile yazılı şekilde fazla ceza tayin edilmesi,
+b-) Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işlediğine karar verilen sanıklar hakkında yalnızca TCK'nın 58/9 maddesi uyarınca tekerrür hükümleri uygulanması gerektiği gözetilmeyerek uygulama maddesi olarak ayrıca TCK'nın 58/6. maddesinin de yazılması,
+c-) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 esas, 2015/85 karar sayılı iptal kararı ile TCK'nın 53/1. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ve müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, sanıklar ..., ..., ..., ... ve ...’nin atılı suçun niteliği, mevcut delil durumu ve bozma nedenleri gözetilerek tutukluluk hallerinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Zonguldak 2. Ağır Ceza Mahkemesine, kararın bir örneğinin Ankara Bölge Adliye Mahkemesi 20. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.10.2021 tarihinde oy birliği ile karar verildi.
