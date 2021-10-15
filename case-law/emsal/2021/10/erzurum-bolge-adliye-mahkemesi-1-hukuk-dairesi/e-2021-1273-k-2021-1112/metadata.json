@@ -1,0 +1,14 @@
+{
+  "court": "Erzurum Bölge Adliye Mahkemesi 1. Hukuk Dairesi",
+  "chamber_as_listed": "Erzurum Bölge Adliye Mahkemesi 1. Hukuk Dairesi",
+  "esas_no": "2021/1273",
+  "karar_no": "2021/1112",
+  "decision_date": "2021-10-15",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=693635100",
+  "source_id": "693635100",
+  "source_sha256": "b2dd87c8cb7606f2338e47dbe5f44fe6fbd81726bbcd12aee2147404ad55685f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:693635100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
