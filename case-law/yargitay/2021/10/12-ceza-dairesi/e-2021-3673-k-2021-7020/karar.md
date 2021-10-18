@@ -1,0 +1,20 @@
+12. Ceza Dairesi 2021/3673 E. , 2021/7020 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Değişen suç vasfına göre taksirle yaralama suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanununun 89/1, 89/2-b-e, 62/1 ve 52/2. maddeleri gereğince 7.000,00 Türk Lirası adli para cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına dair Sarıveliler Asliye Ceza Mahkemesinin 18/06/2020 tarihli ve 2017/82 esas, 2020/66 sayılı kararını kapsayan dosya incelendi.
+1-Dosya kapsamına göre;
+5237 sayılı Kanunun 89. maddesinin 5. fıkrasında “Taksirle yaralama suçunun soruşturulması ve kovuşturulması şikâyete bağlıdır. Ancak, birinci fıkra kapsamına giren yaralama hariç, suçun bilinçli taksirle işlenmesi halinde şikâyet aranmaz” şeklinde yer alan düzenlemede karşısında, somut olayda, her ne kadar bilinçli taksirle bir kişinin yaralanmasına sebebiyet verme suçundan sanık hakkında iddianame düzenlenerek kamu davası açılmış ise de, eylemin bilinçli taksir kapsamında olmadığına ilişkin mahkemenin kabulüne nazaran, sanığın üzerine atılı taksirle yaralama suçunun soruşturma ile kovuşturmasının şikayete tabi olduğu, mağdurun soruşturma aşamasında 31/05/2017 tarihli beyanında sanıktan şikayetçi olmadığını ifade ettiği anlaşıldığından, sanık hakkında şikayet yokluğu nedeniyle kamu davasının düşürülmesine karar verilmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesinde,
+2-Kabule göre de;
+5237 sayılı Kanunun 89. maddesinde "(1) Taksirle başkasının vücuduna acı veren veya sağlığının ya da algılama yeteneğinin bozulmasına neden olan kişi, üç aydan bir yıla kadar hapis veya adlî para cezası ile cezalandırılır. (2) Taksirle yaralama fiili, mağdurun;
+a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
+b) Vücudunda kemik kırılmasına,
+c) Konuşmasında sürekli zorluğa,
+d) Yüzünde sabit ize,
+e) Yaşamını tehlikeye sokan bir duruma,
+f) Gebe bir kadının çocuğunun vaktinden önce doğmasına,
+Neden olmuşsa, birinci fıkraya göre belirlenen ceza, yarısı oranında artırılır." şeklinde yer alan düzenleme karşısında, mağdurun vücudunda kemik kırılmasına ve yaşamını tehlikeye sokan taksirle yaralama eylemi nedeniyle temel cezanın anılan düzenleme uyarınca yarı oranında arttırılması yerine temel cezada bir kat arttırım yapılmak suretiyle yazılı şekilde fazla ceza tayininde, isabet görülmediğinden bahisle;
+5271 Sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü ifadeli 01/04/2021 gün ve 94660652-105-70-3661-2021-Kyb sayılı yazılı istemlerine müsteniden ihbar ve mevcut evrak tebliğ kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Katılanın çalıştığı iş yerinde meydana gelen iş kazası nedeniyle katılanın yaralandığı olayda, iş yerinde şantiye şefi olan sanık ...'ın 5237 sayılı TCK'nın 89/1, 89/2-b-e, 62/1, 52/2-4 maddeleri uyarınca 7.000,00 TL adli para cezası ile cezalandırılmasına, 5271 sayılı CMK'nın 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına dair Sarıveliler Asliye Ceza Mahkemesinin 18/06/2020 tarihli ve 2017/82 esas, 2020/66 sayılı karar, hükmün açıklanmasının geri bırakılmasına ilişkin olup; kararın mahkumiyet hükmü niteliğinde olmaması nedeniyle ,hükmün açıklanmasının geri bırakılmasına ilişkin karardaki hukuka aykırılıkların ancak davanın düşmesi veya hükmün açıklanması halinde kanun yolu denetimi ile incelenmesinin mümkün olması karşısında;
+Kanun yararına bozma talebine atfen düzenlenen ihbarnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görülmediğinden, 5237 sayılı TCK'nın 89/1, 89/2-b-e, 62/1, 52/2-4 maddeleri uyarınca 7.000,00 TL adli para cezası ile cezalandırılmasına, 5271 sayılı CMK'nın 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına dair Sarıveliler Asliye Ceza Mahkemesinin 18/06/2020 tarihli ve 2017/82 esas, 2020/66 sayılı kararına yönelik kanun yararına bozma talebinin CMK'nın 309. maddesi gereğince REDDİNE, müteakip işlemlerin mahallinde yapılmasına, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18/10/2021 oybirliğiyle karar verildi.
