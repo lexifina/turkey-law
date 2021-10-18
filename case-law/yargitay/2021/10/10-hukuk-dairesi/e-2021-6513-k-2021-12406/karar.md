@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2021/6513 E. , 2021/12406 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, davacı murisinin sağlığında aldığı meslek hastalığı sürekli iş göremezlik gelirinin davacıya hak ediş tarihinden, iş kazası meslek hastalığı ölüm sigortasından gelir olarak bağlanması istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki kayıt ve belgelerin incelenmesinde, davacıya , 12.06.2013 tarihinde vefat eden eşinden dolayı, 01.07.2013 tarihi itibariyle, 5510 sayılı Kanun’un 4/1-(b) bendi kapsamında ölüm aylığı bağlandığı, yine davacıya, 04.12.2007 tarihinde vefat eden babasından dolayı 5510 sayılı Kanun’un 4/1-(a) bendi kapsamında, 15.06.2013 tarihinden itibaren ölüm aylığı bağlandığı anlaşılmakla, sözkonusu tahsis dosyalarının Kurumdan celbi sağlanmalı, davacıya babadan ve kocadan bağlanan ölüm aylıklarının bağlanma tarihi itibariyle tam olarak devam edip etmediği Kurumdan ayrıntılı olarak sorulmalı, ayrıca 5510 sayılı Yasa'nın 54. maddesi ile geçici 7. maddeleri kapsamında herhangi bir işlem yapılıp yapılmadığı da sorulmak kaydıyla, ilgili bilgi ve belgelerin celbi ile iş bu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 18/10/2021 gününde oybirliğiyle karar verildi.
