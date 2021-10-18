@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2021/16549 E. , 2021/16950 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında hırsızlık suçundan Antalya 12. Asliye Ceza Mahkemesince verilen 09/02/2012 tarihli ve 2011/600 Esas - 2012/47 Karar sayılı hükmün temyiz için Yargıtaya gönderildiği, Yargıtay 13. Ceza Dairesince inceleme yapılarak 05/05/2014 tarihli ve 2013/7751 Esas - 2014/15989 Karar sayılı ilamla konut dokunulmazlığının ihlali suçundan zamanaşımı içerisinde işlem yapılmasının olanaklı olduğu belirtilerek hırsızlık suçundan kurulan mahkumiyet hükmünün onandığı, sonrasında sanık hakkında konut dokunulmazlığının ihlali suçundan açılan dava neticesinde sanığa Antalya 7. Asliye Ceza Mahkemesince verilen 24/02/2015 tarihli ve 2014/467 Esas - 2015/142 Karar sayılı mahkumiyet hükmünün temyizi üzerine Yargıtay 18. Ceza Dairesince inceleme yapılarak 16/01/2020 tarihli ve 2019/7338 Esas - 2020/1217 Karar sayılı ilamla sanık hakkında konut dokunulmazlığının ihlali suçundan kurulan mahkumiyet hükmünün onandığı, ancak Yargıtay Birinci Başkanlık Kurulunun 07.07.2020 tarihli kararı ile 18. Ceza Dairesi’nin 01/10/2020 tarihinde kapatılmasına karar verildiği ve yine Yargıtay Birinci Başkanlık Kurulunun 03/11/2020 tarihli ve 245 sayılı kararıyla Yüksek Yargıtay 13. Ceza Dairesinin kapatılarak dosyalarının Yüksek Yargıtay 6. Ceza Dairesine devredildiği anlaşılmakla; sanık hakkında konut dokunulmazlığının ihlali suçundan kurulan hükme yönelik Yargıtay Cumhuriyet Başsavcılığının itiraz talebinin de aynı daire tarafından incelenmesi uygun görüldüğünden dosyanın Yüksek Yargıtay 6. Ceza Dairesine GÖNDERİLMESİNE, 18/10/2021 gününde oybirliğiyle karar verildi.
