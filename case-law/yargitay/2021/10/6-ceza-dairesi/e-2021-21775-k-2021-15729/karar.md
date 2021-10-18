@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2021/21775 E. , 2021/15729 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli yağma, kasten yaralama
+HÜKÜMLER : İstinaf başvurusunun reddine
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I- Sanık hakkında kasten yaralama suçundan kurulan istinaf hükmüne yönelik temyiz itirazının incelenmesinde;
+Hükmolunan cezaların miktarları ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizleri mümkün olmadığından, sanık müdafiinin temyiz itirazının 5271 sayılı CMK'nın 298. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+II- Sanık hakkında nitelikli yağma suçundan kurulan hükme yönelik temyiz itirazının incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin müvekkilin yağma suçuna iştirak etmediği beraat etmesi gerektiğine yönelik olduğu belirlenerek anılan sebebe yönelik yapılan incelemede;
+Yargıtay Cumhuriyet Başsavcılığınca, 5237 sayılı TCK’nın 149/1-h maddesinin uygulanma koşullarının değerlendirilmediğinden bahisle bozma istenilmiş ise de temyiz başvurusunda anılan sebebe dayanılmadığı gibi katılan ve sanıkların alınan beyanlarında birbirini doğrular şekilde fiilin gece vakti işlendiğini kabul ettiklerinin anlaşılması karşısında tebliğnamedeki bozma isteyen görüşe iştirak edilmemiştir.
+Oluş ve dosya içeriğine göre, sanık hakkında nitelikli yağma suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile tebliğnameye aykırı olarak HÜKMÜN ONANMASINA, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 18/10/2021 tarihinde oy birliği ile karar verildi.
