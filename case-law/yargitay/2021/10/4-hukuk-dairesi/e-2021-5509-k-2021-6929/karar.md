@@ -1,0 +1,16 @@
+4. Hukuk Dairesi 2021/5509 E. , 2021/6929 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen 05/12/2017-2017/İHK-5052 sayılı kararın, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili Sigorta Tahkim Komisyonu başvurusunda, 03.04.2010 günü müvekkilinin davalı ... şirketince sigortalanan ... aracın çarpması sonucu ağır yaralandığını ve davacıda maluliyet oluştuğunu, sigorta şirketince yapılan kısmi ödemenin zararı karşılamadığını belirterek, 5.000,00 TL maluliyete ilişkin tazminatın kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tazmini isteminde bulunmuş, ıslah dilekçesiyle talebini 98.140,66 TL'ye yükseltmiştir.
+Davalı vekili; talebe konu olay nedeniyle davacıya ödeme yapıldığını ve ibraname alındığını, başvurunun 2 yıllık hak düşürücü süre dolduktan sonra yapıldığını belirterek, talebin reddi gerektiğini savunmuştur.
+Uyuşmazlık Hakem Heyetince tüm dosya kapsamına göre; KTK 111. maddesinde, taraflar arasında yapılan anlaşmaların ve anlaşmaya dayalı ödemelerin 2 yıl içerisinde yetersiz olduğu iddiasıyla iptali ve ek tazminat isteminde bulunabileceğinin düzenlendiği, sigorta şirketinin davacıya 27.09.2013 günü 15.810,58 TL ödediği ve ibraname alındığı, ek tazminat istemli başvurunun ödeme ve ibra tarihinden 2 yıl geçmesinden çok sonra 11.05.2017 günü yapıldığı gerekçesiyle başvurunun reddine karar verilmiş, davacı vekilinin itirazı üzerine de İtiraz hakem heyeti, uyuşmazlık hakem heyeti kararını kaldırarak uzamış ceza zamanaşımı süresi dolmadan başvuru yapıldığı gerekçesiyle ıslahla artırmış olduğu miktar da dikkate alınarak başvurunun kabulü ile 98.140,66 TL tazminatın 24.05.2017 tarihinden itibaren işleyecek yasal faizi ile birlikte sigorta şirketinden tahsil edilerek, başvuru sahibine ödenmesine karar verilmiş; karar, davalı vekilince temyiz dilmiştir.
+2918 sayılı Karayolları Trafik Kanunu’nun 111/2. maddesinde tazminat miktarlarına ilişkin olup da, yetersiz veya fahiş olduğu açıkça belli olan anlaşmalar veya uzlaşmaların yapıldıkları tarihten başlayarak iki yıl içinde iptal edilebileceği düzenlenmiştir.
+Davaya konu olay, 03.04.2010 günü meydana gelmiş, davacının başvurusu üzerine davalı ... şirketince hesaplanan tazminat miktarı davacı tarafa 27.09.2013 günü ödenmiş ve davacıdan ibraname de alınmıştır. Davacının sigorta şirketine tekrar başvuru tarihi
+
+11.05.2017, sigorta tahkim komisyonuna başvuru tarihi ise 10/07/2017 günü olup KTK madde 111/2 gereği ibradan sonraki 2 yıllık hak düşürücü süre içinde davanın açılmamış olmasına göre ibraname geçerli hale gelmiş olup davanın hak düşürücü süre nedeniyle reddi gerekirken eksik inceleme ve yanılgılı değerlendirme ile yazılı şekilde karar verilmesi usul ve yasaya uygun düşmemiş, bu durum itiraz hakem heyeti kararının bozulmasını gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile itiraz hakem heyeti kararının BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 18/10/2021 gününde oybirliğiyle karar verildi.
