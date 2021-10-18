@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/20773 E. , 2021/15760 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : İstinaf başvurusunun kabulü ile hükmün bozulmasına
+
+Bölge Adliye Mahkemesi’nce verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız bozulmasını istediği temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir." ve aynı Kanunun 301. maddesinin "Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek, katılan vekilinin, temyiz dilekçesinde özetle; düşme kararın hukuka aykırı olduğunu, sanık hakkında mahkumiyet hükümlerinin uygulanması gerektiğini belirtmiş, anılan temyiz dilekçesinde belirtilen sebeplere yönelik yapılan incelemede;
+Sanık hakkında 14.06.2015 tarihinde düzenlenen tutanakta borcundan dolayı kesik olan sayacın mührünü açarak sayaçlı şekilde kullanım yapıldığının belirlendiği, katılan kurumun 09.02.2016 tarihli müzekkeresinde ise kullanılan suyun sayaçtan geçtiğinin belirtilmesi karşısında, katılan vekilinin temyiz isteminin kabulü ile sanık hakkında .... Asliye Ceza Mahkemesi tarafından 13.10.2017 tarih 2016/740E sayılı beraat kararının onanmasına karar verilmesi gerekirken, yazılı şekilde düşme kararı verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 5271 sayılı CMK'nın 304/2. maddesi uyarınca yeniden incelenmek ve hüküm verilmek üzere dosyanın ...Asliye Ceza Mahkemesi’ne gönderilmesine, 18.10.2021 tarihinde oy birliği ile karar verildi.
