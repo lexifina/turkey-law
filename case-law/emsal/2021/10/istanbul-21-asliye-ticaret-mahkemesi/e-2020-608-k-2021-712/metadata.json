@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 21. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 21. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/608",
+  "karar_no": "2021/712",
+  "decision_date": "2021-10-18",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=696361100",
+  "source_id": "696361100",
+  "source_sha256": "f84ff992ed3a0a1231304c36c64f87c63608e57280e815d2b4331c85234141ce",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:696361100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
