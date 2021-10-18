@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2020/11109 E. , 2021/16977 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK’nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 tarihli ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Türkiye Cumhuriyeti Anayasası’nın 141, CMK’nın 34/1, 230. maddeleri uyarınca mahkeme kararlarının Yargıtay denetimine olanak verecek biçimde açık ve gerekçeli olması ve Yargıtayın bu işlevini yerine getirmesi için gerekçe bölümünde iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi ve ulaşılan kanaat, sanığın suç oluşturduğu sabit görülen fiili ve bunun nitelendirilmesinin belirtilmesi, delillerle sonuç arasında bağ kurulması gerektiği gözetilmeden, sanık hakkında açıklanması geri bırakılan hükmün neden açıklandığına ilişkin gerekçeyle yetinilip yazılı şekilde gerekçesiz hüküm kurulması,
+2- Oluşa ve dosya içeriğine göre, sanık ...’in şüphe üzerine kolluk görevlilerince yakalanmasından sonra suça konu motosikletin temyiz dışı sanık Mervan İşler’de olduğunu söylemesi üzerine kendisine ulaşılan temyiz dışı sanık Mervan İşler’in, soruşturma aşamasında kolluk görevlilerine suça konu motosikletin yerini gösterdiğinin ve bu suretle motosikletin hasarsız bir şekilde müştekiye iadesinin sağlandığının anlaşılması karşısında, sanık ... hakkında etkin pişmanlık koşulları oluştuğu halde, cezasından 5237 sayılı TCK’nın 168/1. maddesi uyarınca indirim yapılmaması suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 18/10/2021 gününde oy birliğiyle karar verildi.
