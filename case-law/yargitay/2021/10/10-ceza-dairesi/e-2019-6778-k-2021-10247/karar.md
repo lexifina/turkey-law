@@ -1,0 +1,15 @@
+10. Ceza Dairesi 2019/6778 E. , 2021/10247 K.
+
+"İçtihat Metni"Mahkeme : ... 6. Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1-Karar tarihinde ... E Tipi Kapalı Ceza İnfaz Kurumunda başka suçtan hükümlü bulunan ve duruşmalardan bağışık tutulma talebi de olmayan sanığın, hükmün verildiği duruşmada bizzat veya SEGBİS ile hazır edilmesi gerektiği gözetilmeden, yargılamaya devam edilerek CMK’nın 193. ve 196. maddelerine aykırı davranılarak savunma hakkının kısıtlanması,
+2-Kabule göre;
+a-Sanıkla ilgili kullanmak için uyuşturucu madde bulundurmak suçuna dair olay tutanağının fiziki olarak aslı ya da onaylı örneğinin denetime olanak verecek şekilde dosya içerisinde bulundurulması gerektiğinin gözetilmemesi,
+b-Sanık hakkında, 6545 sayılı Kanunun 68. maddesi ile değişik TCK'nın 191. maddesinin 2 ve 3. fıkraları uyarınca, kamu davasının açılmasının ertelenmesi kararı ile birlikte verilen tedavi ve denetimli serbestlik tedbiri kararının içeriğinde, sanığın itiraz hakkı bulunduğuna ilişkin, itiraz süresi ve merciinin gösterilmemesi suretiyle usulüne uygun bir yasa yolu bildirimi yapılmadığından, 02.10.2014 tarihli kamu davasının açılmasının ertelenmesi kararının kesinleşmediği ve kovuşturma şartlarının oluşmadığı dikkate alınarak, sanığa kamu davasının açılmasının ertelenmesi kararına karşı 15 gün içinde Sulh Ceza Hakimliğine itiraz hakkı bulunduğu ihtarı ile birlikte kararın yeniden tebliğ edilmesi gerektiğinden, kamu davasının durmasına karar verilmesi yerine, yargılamaya devamla sanık hakkında mahkûmiyet hükmü kurulması,
+c-28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanunla TCK'nın 191. maddesinde yapılan değişiklik nedeniyle, TCK'nın 191. maddesinin 4. fıkrasının (a) bendinde yer alan, "kişinin, erteleme süresi zarfında; kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi hâlinde, hakkında kamu davası açılır." hükmü gözetildiğinde dosya kapsamına göre; sanığa ... Denetimli Serbestlik Şube Müdürlüğünün 06.01.2015 tarihli çağrı davetnamesi ile 10 gün içerisinde adı geçen müdürlüğe gelmesi konusunda ihtarda bulunulduğu ve 21.01.2015 tarihinde tebliğ edildiği ; ancak sanığın yasal sürede herhangi bir başvuru yapmaması üzerine, sanığa yeni bir süre verilerek başvuru yapması konusunda ihtaratta bulunulmadığının anlaşılması karşısında; sanığın ilk çağrıya uymamasının, kendisine yüklenen yükümlülüklere uygun davranmamakta ısrar etmesi olarak kabul edilemeyeceği gözetilmeden mahkûmiyetine karar verilmesi,
+d-Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA, 18.10.2021 tarihinde oy birliği ile karar verildi.
