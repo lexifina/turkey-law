@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/1566 E. , 2021/4659 K.
+
+"İçtihat Metni"KARAR
+
+5607 sayılı Yasaya muhalefet suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İzmir 1. Asliye Ceza Mahkemesiyle Gazipaşa Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında hukuki ve fiili irtibat bulunmadığı, suç nitelikleri ve olaylar farklı olduğu gibi her iki dosyada mevcut delillerin onaylı örneklerinin getirilmesi olanağı nazara alındığında, davaların birlikte yürütülmesinde yarar görülmediğinden, İzmir 1. Asliye Ceza Mahkemesinin 2019/484 Esas sayılı davası ile Gazipaşa Asliye Ceza Mahkemesinin 2018/568 Esas sayılı BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, İzmir 1. Asliye Ceza Mahkemesinin 21/10/2020 gün ve 2019/484 Esas. 2020/399 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/10/2021 tarihinde oy birliğiyle karar verildi.
