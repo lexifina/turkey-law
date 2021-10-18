@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2021/2861 E. , 2021/6981 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK’nın 223/8. maddesi gereğince zamanaşımı sebebiyle kamu davalarının ayrı ayrı düşürülmesi
+
+Taksirle öldürme suçundan sanıklar hakkında açılan kamu davasının zamanaşımı nedeniyle düşürülmesine ilişkin hükümler, katılanlar vekilleri ve sanık Abdullak Koç müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklara yüklenen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem 765 sayılı TCK'nın 455/2. maddesinde yaptırıma bağlanmış olup, anılan suç için öngörülen cezanın türü ve üst sınırına göre; dava, aynı Kanunun 102/3 ve 104/2. maddelerinde yazılı 10 yıllık asli, 15 yıllık kesintili zamanaşımı süresine tabidir. Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre 104/2. maddesi uyarınca en fazla yarı oranında uzayacağından, 25.01.2005 olan suç tarihinden hükmün verildiği 18/02/2020 tarihine kadar 15 yıllık kesintili zamanaşımı süresinin dolduğu, dosya içeriği itibariyle de, 5271 sayılı CMK’nın 223/9. maddesindeki derhal beraat kararı verilmesini gerektirir şartlar bulunmadığı anlaşılmakla;
+Bozma ilamına uyularak yapılan yargılama sonunda sanıklar hakkında, taksirle öldürme eylemine ilişkin açılan kamu davalarının zamanaşımının dolduğu gerekçe gösterilerek mahkemece düşmesine karar verilmesinde isabetsizlik bulunmadığından, katılanlar vekillerinin sanıkların cezalandırılması gerektiğine, zamanaşımı süresinin dolmadığına, düşme kararlarının usul ve yasaya aykırı olduğuna; sanık ... müdafinin sanık hakkında düşme kararı yerine beraat kararı verilmesi gerektiğine, düşme kararının usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükümlerin isteme uygun olarak ONANMASINA; 18.10.2021 tarihinde oybirliğiyle karar verildi.
