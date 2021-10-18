@@ -1,0 +1,20 @@
+11. Ceza Dairesi 2017/2323 E. , 2021/8641 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Sahte fatura düzenleme
+
+A) Sanık hakkında “Defter, kayıt ve belgeleri gizleme” suçundan kurulan mahkûmiyet hükmüne yönelik sanığın temyizinin incelenmesinde;
+CMK'nin 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendiren Mahkemenin takdir ve uygulamasında bir isabetsizlik görülmediğinden, bu suç yönünden tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+B) Sanık hakkında “2009 ve 2010 takvim yıllarında sahte fatura düzenleme” suçlarından kurulan mahkûmiyet hükümlerine yönelik sanığın temyizinin incelenmesinde;
+1)Sanığın, suçlamayı kabul etmeyerek, hurdacılık yaparken tanıştığı... (...) isimli şahsın yönlendirmesiyle adına mükellefiyet tesis ettiklerini, iş yerindeki malzemeleri sattıktan sonra bu kişinin kaçtığını, ilkokul mezunu cahil biri olup işin farkında olmadığını savunması karşısında, maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti için;
+a) Suçlara konu fatura asıllarının, bu faturaları kullanan mükelleflerden veya bu mükelleflerin ve sanığın bağlı bulunduğu vergi dairesinden sorulmak suretiyle, getirtilip dosya içine konulması, faturalar sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını söylemesi halinde; savunmasında bahsi geçen kişinin açık kimlik ve adres bilgilerinin tespiti ile tanık olarak çağrılması, duruşmada çekinme hakkı hatırlatıldıktan sonra faturalar gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması,
+b) Tanığın da faturalardaki yazı ve imzaların kendisine ait olmadığını söylemesi halinde sanık ve bu kişinin temin edilecek yazı ve imza örnekleri ile faturalardaki yazı ve imzaların kime ait olduğu hususunda bilirkişi incelemesi yaptırılması,
+c) Faturalardaki yazı ve imzaların, tanığa ait olduğunun belirlenmesi halinde, bu kişi hakkında suç duyurusunda bulunulması ve dava açıldığı taktirde bu dava ile birleştirilmesi,
+d) Faturalardaki yazı ve imzaların sanığa ve tanığa ait olmadığının anlaşılması halinde ise;
+aa)Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorularak, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+bb)Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+cc)Faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile mahkûmiyetine hükmedilmesi yasaya aykırı,
+2)Kabule göre de; hükümlerden sonra 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 18.10.2021 tarihinde oy birliği ile karar verildi.
