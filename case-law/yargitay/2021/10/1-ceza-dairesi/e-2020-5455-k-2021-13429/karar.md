@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2020/5455 E. , 2021/13429 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürme
+HÜKÜMLER :1) Bilecik Ağır Ceza Mahkemesi'nin 09/05/2019 tarih ve 2018/325 (E) - 2019/ 179 (K) sayılı kararı ile; sanık ... hakkında maktüle yönelik nitelikli kasten öldürme suçuna yardım etmeden beraatine; sanıklar ... ve ... hakkında maktüle karşı nitelikli kasten öldürme suçundan TCK'nin 37/1 yollamasıyla TCK'nin 82/1-a maddesi uyarınca "ağırlaştırılmış müebbet hapis cezası ile cezalandırılmalarına",
+2) ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 21/09/2020 tarih ve 2019/3439 (E) 2020/1333 (K) sayılı kararıyla, sanık ... hakkında verilen beraat hükmü hakkında istinaf başvurularının esastan reddine ve sanıklar ... ile ... hakkında ilk derece mahkemesince kurulan hükümler kaldırılarak, yeniden kurulan hükümler ile; sanık ... hakkında maktüle yönelik kasten öldürme suçundan TCK'nin 81/1, 29 ve 62. maddeleri uyarınca "15 yıl hapis cezası ile cezalandırılmasına"; sanık ... hakkında maktüle yönelik kasten öldürmeye yardım etme suçundan TCK'nin 81/1, 39/2-c ve 62. maddeleri uyarınca "10 yıl 10 ay hapis cezası ile cezalandırılmasına" dair kararı.
+TÜRK MİLLETİ ADINA
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesi'nin 21/09/2020 tarih ve 2019/3439 Esas 2020/1333 Karar sayılı kararının, sanıklar müdafiileri ve katılanlar vekili tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Sanıklar hakkında hükmolunan hapis cezalarının miktarı 5 yılın üzerinde olması nedeniyle Bölge Adliye Mahkemesi kararının temyize tabi olduğunun tesbiti ile yapılan incelemede;
+7079 sayılı Kanunun 94. maddesi ile değişik 5271 sayılı CMK’nin 299. maddesi uyarınca sanık ... müdafiinin ve katılanlar vekilinin duruşmalı inceleme talebinin takdiren REDDİNE karar verilmiştir.
+... Bölge Adliye Mahkemesi 1. Ceza Dairesi'nin 21/09/2020 tarih ve 2019/3439 Esas 2020/1333 Karar sayılı sayılı kararının tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanık ... müdafiinin suçun sabit olmadığına, sanık ... müdafiinin takdiri ve kanuni indirimlerin uygulanmadığına, katılanlar vekilinin sanık ...'un suçunun sabit olduğuna, tüm sanıkların nitelikli kasten öldürme suçunu işlediklerine, haksız tahrik hükümlerinin uygulanmaması gerektiğine, TCK'nin 62. maddesinin uygulanmaması gerektiğine yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Bilecik Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/10/2021 gününde oy birliğiyle karar verildi.
