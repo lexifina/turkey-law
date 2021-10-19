@@ -1,0 +1,21 @@
+4. Hukuk Dairesi 2021/5374 E. , 2021/7128 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı itirazın reddine dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, 22.10.2018 tarihinde trafik sigortası olmayan traktörün sevk ve idaresindeki müvekkilerinin desteği ...’un karıştığı tek taraflı trafik kazası neticesind vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 40.001,00 TL destekten yoksun kalma tazminatının davalıdan tahsiline karar verilmesini talep etmiş,talebini ...... için 86.203,00 TL’ye, ...... için ise 12.563,00 TL’ye yükseltmiştir.
+Davalı vekili, başvurunun reddini savunmuştur.
+Sigorta Hakem Heyeti tarafından, iddia, savunma, yapılan yargılama ve toplanan delillere göre; talebin kabulü ile ... için 86.203,00 TL,... için 12.563,00 TL olmak üzere toplam 98.766,00 TL tazminatın 25.10.2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; karara davalı vekili tarafından itiraz edilmiştir.
+Sigorta İtiraz Hakem Heyeti tarafından itirazın reddine dair karar, davalı vekili tarafından temyiz edilmiştir.
+1-5684 sayılı Sigortacılık Yasasının 30/12. maddesi gereği sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir.
+Uyuşmazlık Hakem Heyeti; davacı ... için 12.563,00 TL’ye karar verilmiş olup davacı ... lehine hükmedilen tazminat miktarı 40.000,00 TL'lik kesinlik sınırının altında olduğundan karar kesin niteliktedir. Bu sebeple davalı vekilinin davacı ... yönündeki temyiz isteminin miktar itibariyle reddine karar vermek gerekmiştir.
+2-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+3-Davalının davacı ...’a yönelik diğer temyiz itirazlarının incelenmesine gelince;
+Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
+5684 Sayılı Sigortacılık Kanunu 30/17 md. ve 19.01.2016 tarihli ve 29598 sayılı Resmi Gazetede yayımlanan Sigortacılıkta Tahkime İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin 6. maddesi ile Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16/13 maddesine "(13) Tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir." hükmü eklenmiştir.
+Uyuşmazlık Hakem Heyetince verilen kararda davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16/13 maddesinin uygulanması gerektiği gözönüne alınarak AAÜT'nin 17. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi,ancak hesaplanan miktarın maktu ücretin altında kalması halinde maktu ücrete hükmedilmesi gerekirken yazılı şekilde vekalet ücretine hükmedilmesi doğru değil bozma sebebi ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden, kararın 6100 Sayılı HMK’nın 370/2. Maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin davacı ...’a yönelik temyiz dilekçesinin İtiraz Hakem Heyeti kararının kesin olması nedeniyle REDDİNE,(2) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE;(3) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile 13.03.2018 tarihli Uyuşmazlık Hakem Heyeti kararının 3.bendindeki "9.646,00 TL" rakamının hükümden çıkartılarak, yerine "2.180,00 TL" rakamının yazılmasına, yine aynı bentteki “11.826,00” rakamının hükümden çıkarılarak,yerine “4.360,00” rakamının yazılarak hükmün bu şekilde DÜZELTİLEREK ONANMASINA peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 19/10/2021 gününde oybirliğiyle karar verildi.
