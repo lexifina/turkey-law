@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/2175 E. , 2021/13116 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Beraat, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+02.06.2015 günü Kazan ilçesinde ağaçların içinde tırlara kaçak akaryakıt satıldığı ihbarı üzerine, olay yerine giden polis ekibinin çok keskin mazot kokusu alması üzerine, sanık ...'nın işlettiği geri dönüşüm yağı tesisi önünde beklemeye başladığı, saat 20:45 sıralarında sözü edilen iş yerinin önüne sanık ...'in kullandığı ...- plaka sayılı çekici ve dorse ile geldiği, sanık ...'nın 15 metre uzunluğundaki hortumu tırın yakıt deposuna taktığı, santifrüjlü motor düzeneğini çalıştırıp aktarma işlemine başladıkları, polis ve EPDK kimliği gösterilip, Cumhuriyet Savcısından alınan arama kararı ile fiber tank ve metal variller içerisinde 2.000 litre geri dönüşüm işlenmiş ürün ve atık tordu ürün olarak beyan edilen ürünün ele geçirildiği, MAM raporuna göre ele geçen ürününün mineral yağ ve hidrokarbon karışımı ile kotamine olan, Teknik düzenlemelere uygun olmadığı, kaçak akaryakıt olabileceği ve yasa dışı yollardan piyasaya sürülerek kullanılabileceği bildirildiği, sanıklardan ele geçen eşyaların ticari miktar ve mahiyette olduğu gözetildiğinde, suçtan kurtulmaya yönelik savunmalarına itibar edilmek ve delillerin takdirinde yanılgıya düşülmek suretiyle mahkumiyetleri yerine yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 19/10/2021 tarihinde oy birliğiyle karar verildi.
