@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2020/13800 E. , 2021/19278 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkalarına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Sanık hakkında başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Nizip Sulh Ceza Hakimliği’nin 2015/733 sayılı önleme araması kararına istinaden Nizip ilçesi otoban bağlantısı yolunda, sanığın ticari aracının durdurulduğu ve araçta bir adet tabanca, 2 adet şarjör ve 13 adet merminin ele geçirildiği ve sanığın kimliğini soran polis memurlarına arkadaşı olan ...’in adını verdiği; ancak GBT sorgusu üzerinden yapılan araştırmada sanığın gerçek kimliğinin ... olduğunun anlaşıldığı ve Nizip İlçe Emniyet Müdürlüğü’nün 23.06.2015 tarihli tahkikat evrakında ve 13.06.2015 tarihli kolluk tutanağına göre sanık hakkında 6136 sayılı Kanun’a muhalefet suçundan 2015/1524 esas numaralı dosya üzerinden işlem yapıldığına dair yazının bulunduğu anlaşılmakla: sanık hakkında 6136 sayılı Kanun’a muhalefet suçuna ilişkin soruşturma yürütülüp yürütülmediğinin araştırılması, yapılmışsa neticesi araştırılıp denetime olanak sağlayacak şekilde evraklarının temin edilmesi, sanık hakkında 6136 sayılı Kanun’a aykırılık eylemine ilişkin soruşturma yapıldığının ve açılan kamu davası neticesinde suçun işlendiğine dair kesinleşmiş mahkumiyet kararının olduğunun tespiti halinde TCK.nın 268/1. maddesinde yazılı suçun oluşacağı, anılan suçtan soruşturma yapılmadığının ya da beraat ettiğinin tespiti halinde işlenmiş bir suçtan söz edilemeyeceğinden mahkemece belirtilen araştırma yapıldıktan sonra sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 19.10.2021 gününde oybirliği ile karar verildi.
