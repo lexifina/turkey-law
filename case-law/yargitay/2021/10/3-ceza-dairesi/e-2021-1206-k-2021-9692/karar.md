@@ -1,0 +1,27 @@
+3. Ceza Dairesi 2021/1206 E. , 2021/9692 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi :... 2. Ağır Ceza Mahkemesinin 13.08.2018 tarih ve
+2017/375 - 2018/284 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK’nın 314/2, 3713 sayılı Kanunun 5/1, TCK’nın 62/1, 53/1, 58/9, 63/1. maddeleri uyarınca hükmedilen mahkumiyet kararlarına ilişkin istinaf başvurularının esastan reddi
+Temyiz edenler : Sanıklar ..., ... ve ... ile sanık müdafileri
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Hükmedilen cezanın süresine göre koşulları bulunmadığından duruşmalı inceleme istemlerinin CMK'nın 299. maddesi uyarınca REDDİNE,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan;
+I-Sanık ... yönünden yapılan incelemede,
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükümlere esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği
+ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK'nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükümlerin ONANMASINA,
+II- Sanıklar ..., ..., ..., ..., ... yönünden yapılan incelemede,
+1-Sanıklar ... ve ... açısından,
+Yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık ... hakkında deliller değerlendirilirken sanık hakkında düzenlenen tespit değerlendirme tutanağı içeriğinin sanık ...'a ait tutanak içeriğiyle karıştırılarak gerekçede karışıklığa sebep olunması,
+Kabul ve uygulamaya göre de,
+Anayasanın 138/1. maddesi hükmü, TCK'nın 61/1. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle aynı Kanunun 3/1. maddesi uyarınca; suçun işleniş biçimi, işlendiği yer ve zaman, meydana gelen tehlikenin ağırlığı göz önünde bulundurularak, hakkaniyete uygun makul bir ceza tayini gerekirken, temel cezanın belirlenmesinde suçun unsurlarının teşdit sebebi olarak kabul edilmesi suretiyle TCK'nın 61/3 maddesine aykırı davranılması,
+2-Sanıklar ... ve ... açısından,
+ByLock kullanıcısı olduklarını kabul etmeyen sanıkların, ByLock uygulamasını kullandıklarının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti için ilgili birimlerden talep edilen ayrıntılı ByLock tespit ve değerlendirme tutanaklarının getirtilmesi, ayrıca UYAP’ta oluşturulan örgütlü suçlar bilgi bankası üzerinden sanıklarla ilgili beyan yahut ifade bulunup bulunmadığı araştırılarak varsa onaylı suretleri dosyaya getirtilerek, tespiti halinde gerekirse tanık sıfatıyla duruşmaya çağrılıp dinlenildikten sonra tüm deliller bir bütün olarak değerlendirilerek sanıkların hukuki durumlarının takdir ve tayini gerekirken sanıkların ByLock kullanıcısı olduklarına dair yetersiz ByLock sorgu tutanaklarına ve dijital inceleme raporlarına dayanılarak, eksik araştırma ve yetersiz belge ile yazılı şekilde karar verilmesi,
+3-Sanık ... açısından,
+Sanık hakkında tanık ...'nın sanığın 2010 yılında sohbet gruplarına katıldığına ve 2012-2013 yıllarına kadar sohbetlerinin devam ettiğine dair beyanları karşısında, örgütün kamuoyunca da bilinen operasyonel eylemlerinden sonra örgütsel faaliyetlerinin olup olmadığı hususunda temin edilen banka hesap kayıtlarının konusunda uzman bilirkişiye tevdii ile mutad hesap hareketleri dışında örgüt liderinin talimatları doğrultusunda, talimat tarihleri ve sonrasında para yatırma ya da sair bankacılık hizmetlerinin yapılıp yapılmadığının tespit edilmesi ayrıca, sanığın ihraç edilmeden önce emniyet teşkilatında görev yaptıkları nazara alınarak ilgili yerlere yazı yazılmak suretiyle ... Cumhuriyet Başsavcılığı Anayasal Düzene Karşı İşlenen Suçlar Soruşturma Bürosunun 18.04.2017 tarih ve 2017/68532 sayılı soruşturması kapsamında ele geçirilen FETÖ/PDY emniyet mahrem yapılanmasına ilişkin dijital verilerin incelenmesi sonucunda düzenlenen veri inceleme raporu, bu rapora dayanak teşkil eden gizli tanık Garson’un ifadesi ve delilin el konulmasına ilişkin mahkeme kararı getirtilerek sanık hakkında düzenlenen bir kayıt olup olmadığının tespit edilmesi; UYAP’ta oluşturulan örgütlü suçlar bilgi bankası üzerinden sanıklarla ilgili beyan yahut ifade bulunup bulunmadığı araştırılarak varsa onaylı suretleri dosyaya getirtilerek, tespiti halinde gerekirse tanık sıfatıyla duruşmaya çağrılıp dinlenildikten sonra bir karar verilmesi gerekirken yetersiz bilirkişi raporuna dayanılarak eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması.
+Kanuna aykırı sanıklar ..., ... ve... ile sanık müdafileri temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı BOZULMASINA, sanıklar ... ve ...'ın mevcut delil durumu ve bozma nedeni gözetilerek tutukluluk hallerinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın ... 2. Ağır Ceza Mahkemesine, kararın bir örneğinin ... Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.10.2021 tarihinde oybirliğiyle karar verildi.
