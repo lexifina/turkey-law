@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/4324 E. , 2021/10613 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+K A R A R
+Kadirli İlçesinde 1990 yılında yapılıp 1992 yılında ilan edilen arazi kadastrosu sırasında, 7 Mart Mahallesi çalışma alanında bulunan 756 ada 5 parsel sayılı 279,96 m² yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle, arsa niteliğiyle dava dışı kişi adına tespit ve tescil edildikten sonra, 07.12.1999 tarihinde satış yolu ile davalıların murisi adına tapuya tescil edilmiştir.
+Davacı ... İdaresi, taşınmazın evveliyatı itibariyle orman sayılan yerlerden olduğunu ileri sürerek, taşınmazın tapu kaydının iptali ile orman niteliğiyle Hazine adına tapuya tescili istemiyle dava açmış ve Mahkemece, 3402 sayılı Yasa'nın 12/3. maddesinde öngörülen hak düşürücü sürenin dolduğu gerekçesiyle esasa girilmeden verilen davanın reddine ilişkin hüküm, davacı ... İdaresinin temyizi üzerine, Yargıtay (Kapatılan) 20. Hukuk Dairesinin 07.05.2015 tarihli ve 2014/10370 Esas, 2015/3829 Karar sayılı ilamıyla, orman iddiasına dayalı olarak açılan tapu iptali ve tescil davalarında 10 yıllık hak düşürücü süre ile bağlı kalınmaksızın her zaman dava açılabileceğinden bahisle bozulmuştur.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda, davanın reddine karar verilmiş; hüküm, davacı ... İdaresi vekili tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve ilâmda belirlenip dayanılan gerektirici sebeplere göre, yerinde olmayan temyiz itirazlarının reddi ile Usul ve Kanuna uygun bulunan hükmün ONANMASINA, taraflarca HUMK'nin 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 7139 sayılı Kanun'un 33. maddesi uyarınca Orman İdaresi'nden harç alınmasına yer olmadığına, 19.10.2021 tarihinde oy birliğiyle karar verildi.
