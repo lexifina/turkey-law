@@ -1,0 +1,14 @@
+6. Ceza Dairesi 2021/3570 E. , 2021/15880 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli hırsızlık, iftira
+HÜKÜMLER : Red istinaf başvurusunun düzeltilerek esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ... müdafi duruşmalı inceleme isteminde bulunmuş ise de; hükmolunan ceza miktarına göre 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK’nun 318. maddesi gereğince duruşmasız olarak yapılan incelemede;
+I- İftira suçundan kurulan hükmün incelenmesinde;
+Hükmolunan cezanın miktar ve türüne göre 5271 sayılı CMK'nın 286/2-b maddesi uyarınca temyizi mümkün olmadığından, sanık ...’in temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+II- Nitelikli hırsızlık suçundan kurulan hükmün incelenmesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız bozulmasını istediği temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir." ve aynı Kanunun 301. maddesinin "Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek, temyiz dilekçelerinde gösterilen hususlar ile re’sen incelenmesi gereken konular yönünden CMK'nın 288 ve 289. maddeleri kapsamında olduğu belirlenerek anılan sebebe yönelik yapılan incelemede;
+Sanıklar hakkında TCK'nın 142/2-h, 143 maddeleri uyarınca hükmolunan 7 yıl 6 ay hapis cezasından aynı Yasanın 62. maddesi uyarınca 1/6 oranında indirim yapılması sırasında, hapis cezanın 6 yıl 3 ay yerine 5 yıl 15 ay olarak hesaplanması suretiyle eksik ceza tayini, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine göre, sanıklar hakkında nitelikli hırsızlık suçundan ilk derece mahkemesince kurulan hükmün düzeltilerek onanmasına dair hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, sanık ... ve sanık ... müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun olan ... Bölge Adliye Mahkemesi 14. Ceza Dairesinin 14/10/2020 gün ve 2019/2366 E. 2020/1720 K. sayılı kararının 5271 sayılı CMK'nın 302/1. maddesi uyarınca tebliğnameye uygun olarak ONANMASINA, CMK‘nın 7165 Sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın ... 12. Asliye Ceza Mahkemesine, kararın bir örneğinin ... Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmesine, 19/10/2021 tarihinde oy birliği ile karar verildi.
