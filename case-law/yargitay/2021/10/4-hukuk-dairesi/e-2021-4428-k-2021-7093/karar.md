@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/4428 E. , 2021/7093 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince başvurunun kabulüne dair karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 14/12/2017 tarih 2017/45105 sayılı itirazın reddine dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Davacılar vekili; 23/12/2014 tarihinde davalının trafik sigortacısı olduğu aracı sevk ve idare eden müvekkillerinin oğlunun çift taraflı kazaya karışması sonucu, araç sürücüsü konumunda olan desteğin vefat ettiğini belirterek fazlaya ilişkin haklar saklı kalmak üzere davacı ... için 7.500,00 TL, davacı ... için 7.501,00 TL destekten yoksun kalma tazminatının 24/05/2017 tarihinden itibaren işleyecek yasal faizi ile davalı taraftan tahsiline karar verilmesini talep etmiş; 08/09/2017 tarihli ıslah dilekçesiyle destekten yoksun kalma tazminatı taleplerini toplam 138.389,78 TL'ye yükseltmiştir.
+Davalı vekili; davacıların desteğinin meydana gelen trafik kazasında tam kusurlu olması nedeniyle oluşan zarardan müvekkili şirketin sorumlu tutulamayacağını, bunun yanında desteğin ehliyetsiz olup kask takmaması ve koruyucu kıyafet giymemesi nedeniyle de müterafik kusur indirimi yapılması gerektiğini belirterek başvurunun reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince; başvuranın talebinin kabulüne, davacı ... için 69.389,14 TL, davacı ... için 69.389,64 TL destekten yoksun kalma tazminatının 25/05/2017 tarihinden itibaren yasal faiz işletilerek başvurana ödenmesine karar verilmiş; karara karşı davalı vekili tarafından yapılan itiraz üzerine İtiraz Hakem Heyetince; itirazın reddine karar verilmiş, İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerekçeye, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın
+ONANMASINA, aşağıda dökümü yazılı 7.117,15 TL kalan onama harcının temyiz eden davalıdan alınmasına, 19/10/2021 gününde oybirliğiyle karar verildi.
