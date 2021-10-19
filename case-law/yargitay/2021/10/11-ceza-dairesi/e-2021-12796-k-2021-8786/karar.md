@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/12796 E. , 2021/8786 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+
+Sanıklar ... ve ...’nın üzerlerine atılı resmi belgede sahtecilik suçu yönünden, yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmalarda ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanıklar ... ve ... tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı; sanıklar ... ve ...’nın üzerlerine atılı nitelikli dolandırıcılık suçu yönünden yüklenen fiilin kanunda suç olarak tanımlanmamış olması; sanık ...’ın üzerine atılı resmi belgede sahtecilik ve nitelikli dolandırıcılık suçları yönünden ise yüklenen suçların sanık ... tarafından işlendiğinin sabit olmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek Mahkemece kabul ve takdir kılınmış olmakla, katılan vekili, sanık ... ve sanık ... müdafisinin temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA, 19.10.2021 tarihinde oy birliğiyle karar verildi.
