@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/9658 E. , 2021/8738 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+HÜKÜM : Mahkumiyet
+
+1)... Nakliyat Tur.San.Tic.Ltd.Şti yetkilisi olan sanığın, 2008 takvim yılına ait defter, kayıt ve belgelerin vergi incelemesi için ibrazı istemine ilişkin yazının, 30.09.2009 tarihinde usulüne uygun tebliğ edilmesine karşın, istenen belgeleri ilgili vergi dairesine süresinde ibraz etmeyerek atılı suçu işlediği iddia ve kabul edilen kamu davasında, sanığın suçlamaları kabul etmediği, sanık müdafisi tarafından dosyaya ibraz edilen Vergi Denetim Kurulunun 20.03.2012 tarih ve 2012-A-1396/31 sayılı vergi inceleme raporunda, mükellef şirketin 2008 yılı defter, kayıt ve belgelerinin incelenmesi neticesinde vergi inceleme raporunun düzenlendiğinin anlaşılması karşısında, gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından; vergi incelemesi için suç tarihinden önce alınıp incelenen belgelerin 13/02/2013 tarihinde tebliğ edilen istem yazısında istenen belgelerle aynı olup olmadığı, aynı ise bu belgelerin sanığa iade edilip edilmediği, edilmiş ise ne zaman iade edildiği ve aynı belgelerin tekrar istenmesindeki amacın ne olduğu hususları araştırılıp sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ve inceleme ile hüküm kurulması yasaya aykırı,
+2)Kabule göre de; 5237 sayılı TCK'nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 19.10.2021 tarihinde oy birliğiyle karar verildi.
