@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/12259 E. , 2021/7068 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62, 53/1-3, 53/6, 63. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık ve müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre, olay günü gündüz vakti, yağışlı havada, meskun mahal dışı, iki şeritli iki yönlü asfalt yolda sanığın sevk ve idaresindeki dorse bağlı çekici ile kaza mahalli viraja hızlı girmesi nedeniyle dorsenin savrularak karşı yöne ait şeride tecavüz etmesi sonucu bu şeritte seyreden minibüsün dorsenin sol arka kısmına çarpması neticesinde, minibüste bulunan iki kişinin hayatını kaybettiği ve yedi katılanın yaralandığı olayda, sanığın taksire dayalı kusurunun yoğunluğu ve meydana gelen zararın ağırlığı dikkate alındığında ehliyetin geri alınmasına yönelik uygulamanın yerinde olduğu anlaşılmakla, sanığın asli kusurlu olduğunun kabulü ile mahkumiyet kararı verilmesi bakımından mahkemenin takdirinde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, açıklanan gerekçeye göre, sanığın kusura, eksik incelemeye, hükmün açıklanmasının geri bırakılması ve erteleme hükümlerinin uygulanması gerektiğine ve sair nedenlere ilişkin, sanık müdafinin sair nedenlere ilişkin temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 53/1. maddesindeki hak yoksunluklarının taksirli suçlarda uygulama olanağı bulunmadığı gözetilmeden anılan madde ile sanık hakkında hak yoksunluğuna hükmedilmesi;
+Kanuna aykırı olup, sanık ve müdafinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün 1 numaralı fıkrasının hak yoksunluğuna ilişkin dördüncü paragrafının hükümden çıkarılması ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19/10/2021 tarihinde oybirliğiyle karar verildi.
