@@ -1,0 +1,14 @@
+1. Hukuk Dairesi 2020/1823 E. , 2021/5763 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL BÖLGE ADLİYE MAHKEMESİ 2. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı İstanbul Bölge Adliye Mahkemesi 2. Hukuk Dairesinden verilen 25/02/2020 gün ve 2019/1743 Esas - 2020/305 Karar sayılı karar davacılar vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 19/10/2021 Salı günü için yapılan tebligat üzerine temyiz eden davacılar vekili Avukat..., ...ile temyiz edilen davalı vekili Avukat ... geldiler duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+-KARAR-
+Dava, muris muvazaası hukuki nedenine dayalı pay oranında tapu iptali ve tescil isteğine ilişkindir.
+Mahkemece, davanın reddine karar verilmiş; karara karşı yapılan istinaf başvurusu İstanbul Bölge Adliye Mahkemesi 2. Hukuk Dairesince esastan reddedilmiştir. Karar davacılar vekili tarafından temyiz edilmiştir.
+Bilindiği üzere; 6100 sayılı HMK.'nın 362. maddesinde bölge adliye mahkemelerinin temyiz olunamayan kararları düzenlenmiş, 1/a bendinde de miktar veya değeri kırkbin Türk Lirasını (bu tutar dahil) geçmeyen davalara ilişkin kararlar" hükmüne yer verilmiş, 2020 yılı itibarıyla HMK.'nın 362/1-a bendinde belirtilen 40.000.00 TL’lik kesinlik sınırı 72.070.00 TL olarak uygulanmaya başlamıştır.
+Hemen belirtilmelidir ki, pay oranında açılan muris muvazaası hukuki nedenine dayalı davalarda davacılar ve davalılar arasında zorunlu dava arkadaşlığı bulunmayıp ihtiyari dava arkadaşlığı bulunduğundan, dava değerinin davayı açan mirasçı veya mirasçıların her birinin payına isabet eden değer olacağı kuşkusuzdur.
+Somut olayda, davacılar Gülüfer,Nilüfer ve Şükran’ın miras payları 1/4’tür. Davaya konu taşınmazın dava tarihi itibariyle keşfen saptanan toplam değeri 223.000.00 TL olup, davacılar ...,..., ve...,’ın 1/4’er miras payına karşılık gelen 55.750’şer TL’nin 2020 yılı itibarıyla temyiz kesinlik sınırı olan 72.070,00 TL’nin altında kaldığı anlaşılmaktadır.
+Diğer taraftan, temyiz kesinlik sınırı içinde kalması nedeniyle temyiz kabiliyeti bulunmayan kararlar hakkında 01.06.1990 gün ve 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtayca da bir karar verilebileceği açıktır.
+Yukarıda açıklanan nedenlerle temyiz kesinlik sınırı içinde kaldığı anlaşılan eldeki dava yönünden davacılar vekilinin temyiz dilekçesinin değerden REDDİNE, 24.11.2020 tarihinde yürürlüğe giren Avukatlık Asgari Ücret Tarifesi gereğince gelen temyiz edilen vekili için 3.050.00.-TL. duruşma vekâlet ücretinin temyiz edenden alınmasına, alınan peşin harcın istek halinde yatırana iadesine, 19.10.2021 tarihinde oybirliğiyle karar verildi.
