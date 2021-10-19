@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2021/8094 E. , 2021/19176 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Kişiyi hürriyetinden yoksun kılma
+
+Gereği görüşülüp düşünüldü:
+Olay tarihinde sanıklar ile mağdurelerin şehir merkezinde bir yerde buluştukları, alkol aldıktan sonra sanıkların mağdureleri başka bir mekana götüreceklerini söyleyerek araca bindirdikleri, şehir dışına çıktıklarını fark eden mağdurelerin karşı çıkmasına rağmen boş bir araziye getirdikleri, burada mağdurelere cinsel ilişki teklifinde bulundukları, sanıkların ısrarlı ve kararlı olduğunu gören mağdure ...'ün, sanık ...'e oğlunu arayacağını söyleyerek araçtan indiği ve tanıklar ... ve ...'nın içinde bulunduğu aracın yanına gidip, camına vurarak zor durumda olduğunu, kendisini araçlarına alıp oradan kurtarmalarını istediği, bu sırada sanıkların araçla mağdurun yanına geldikleri ve tanıklara korna çalarak ve elleriyle gitmelerini işaret ederek onların aracının oradan uzaklaşmasını sağladıkları, ardından mağdure ...'ü kolundan tutup zorla kendi araçlarına bindirdikleri, bu esnada tanık ...'ın polisi aradığı, olay yerine gelen polisler tarafından sanıkların yakalanmaları şeklinde gerçekleşen olayda, mağdurelerin soruşturma evresindeki beyanlarının tanık beyanları ile doğrulanması karşısında; sanıkların üzerine atılı cinsel amaçla cebir, tehdit veya hile kullanılarak kişiyi hürriyetinden yoksun kılma suçunun unsurları oluştuğundan mahkumiyetleri yerine, yazılı biçimde beraatlerine karar verilmesi,
+Yasaya aykırı, Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 19.10.2021 gününde oybirliğiyle karar verildi.
