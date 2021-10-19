@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesi",
+  "esas_no": "2021/1314",
+  "karar_no": "2021/1957",
+  "decision_date": "2021-10-19",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=696586400",
+  "source_id": "696586400",
+  "source_sha256": "805d9386c140c77b2e65227501ff6b1239a74cd0f07a2970840bd4f6c7840d76",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:696586400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
