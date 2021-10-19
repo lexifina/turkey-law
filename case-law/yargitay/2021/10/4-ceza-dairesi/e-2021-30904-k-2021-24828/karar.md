@@ -1,0 +1,17 @@
+4. Ceza Dairesi 2021/30904 E. , 2021/24828 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+KARAR
+
+Yerel Mahkemece bozma üzerine verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede; 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8/1. maddesinde yer alan "Resmi Gazetede ilan edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 322 maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326 maddeleri uygulanır. Bu kararlara ilişkin dosyalar Bölge Adliye Mahkemelerine gönderilemez." şeklindeki düzenleme nazara alınarak; 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 25 ve geçici 2. maddeleri uyarınca kurulan Bölge Adliye Mahkemelerinin, 07/11/2015 tarih ve 29525 sayılı Resmi Gazete'de yayımlanan karar uyarınca tüm yurtta 20/07/2016 tarihinde göreve başladığı ve dosyamızın 21/01/2019 tarihinde temyiz incelemesinden geçtiği anlaşılmakla, temyiz kanun yolu incelemesine tabi olan hükme ilişkin ... Bölge Adliye Mahkemesi 3. Ceza Dairesinin 25/06/2020 tarih 2019/2288 e. 2020/962 karar sayılı istinaf başvurusunun reddine dair kararın hukuki değerden yoksun olduğu kabul edilerek yapılan incelemede;
+1- Sanığa yükletilen hakaret ve görevi yaptırmamak için direnme eylemleriyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemlerin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tiplerine uyduğu,
+Sanığın birden fazla görevliye direnmesine karşın, TCK'nın 43/2. maddesi uygulanmamış ise de, aleyhe temyiz olmadığından bozma yapılamayacağı,
+Anlaşıldığından, sanık ... müdafisinin ileri sürdüğü nedenler yerinde görülmediğinden, tebliğnameye kısmen uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA,
+2- Sanık hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesinde ise, başkaca nedenler yerinde görülmemiştir.
+Ancak,
+02/12/2016 tarihinde yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile, CMK’nın 253/3. maddesinde yer alan “etkin pişmanlık hükümlerine yer verilen suçlar ile” ibaresinin madde metninden çıkarılması dolayısıyla TCK’nın 151. maddesinde düzenlenen mala zarar verme suçunun da uzlaştırma kapsamına alındığı nazara alınarak, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş ve sanık ... müdafisinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye aykırı olarak, başkaca yönleri incelenmeksizin HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 19/10/2021 tarihinde oy birliğiyle karar verildi.
