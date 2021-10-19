@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2018/2141 E. , 2021/8734 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Mahkumiyet
+
+Suça konu faturaların kurumlar vergisinde kullanılması nedeniyle, "26.04.2010" olan suç tarihinin gerekçeli karar başlığında "2009" olarak yanlış gösterilmesinin mahallinde düzeltilmesi, 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesi'nin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun inanç ve takdiri ile incelenen dosya içeriğine göre, sanık müdafisi ve katılan vekilinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+5237 sayılı TCK'nin 43/1. maddesinin uygulanabilmesi için "bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi" gerektiği nazara alındığında; dosya kapsamında bulunan Vergi Suçu Raporu ve eklerine göre, sanığın sahte fatura düzenleyicisi mükelleflerden aldığı faturaları sadece 2009 yılı kurumlar vergisi beyannamesinde kullandığı anlaşılmakla, aynı beyanname döneminde kullanılan faturalar yönünden TCK'nin 43. maddesi uyarınca zincirleme suç hükümlerinin uygulanamayacağı gözetilmeden, sanık hakkında TCK'nin 43/1. maddesi uygulanmak suretiyle fazla ceza tayini,
+Yasaya aykırı, sanık müdafisi ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanmakta olan 1412 sayılı CMUK’nin 321. maddesi uyarınca hükmün BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından 5237 sayılı Kanun’un 43. maddesinin uygulanmasına ilişkin bölüm çıkartılarak, takdiri indirim de uygulandıktan sonra sonuç cezanın "2 yıl 6 ay" hapis cezası olarak belirlenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19.10.2021 tarihinde oy birliği ile karar verildi.
