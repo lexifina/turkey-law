@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/34374 E. , 2021/8778 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Sanığın kendisini vali yardımcısı olarak tanıtıp haksız menfaat temin ettiğinin iddia edildiği somut olayda; sanığın kendisini kamu görevlisi olarak tanıtması karşısında eylemin, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 14.maddesi ile 5237 sayılı TCK'nin 158/1.maddesine eklenen (L) bendi kapsamında kaldığı anlaşılmış ise de, suç tarihinde 5237 sayılı TCK’nin 158/1-L maddesinin yürürlükte bulunmaması nedeniyle eylemin sanık lehine olan aynı Kanun'un 157/1. maddesi kapsamında kaldığı dikkate alınarak, sanığa yüklenen dolandırıcılık suçu nedeniyle, hüküm tarihinden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK’nin 253. ve 254. maddeleri gereğince uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun tayin ve takdiri zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca sanığın kazanılmış haklarının saklı tutulmasına, 19.10.2021 tarihinde oy birliğiyle karar verildi.
