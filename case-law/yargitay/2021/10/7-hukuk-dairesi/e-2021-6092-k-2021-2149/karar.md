@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2021/6092 E. , 2021/2149 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Davacı vekili tarafından, davalılar aleyhine 31/12/2013 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne, intifa hakkının satış bedeli üzerinden devamına dair verilen 29/03/2016 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Mahkeme kararı ve dayandığı gerekçeler, yapılan yargılamaya, toplanan delillere ve dosya içeriğine uygun olduğu gibi, özellikle hüküm sonucunda 1833 ada 6 parselin satış suretiyle ortaklığının giderilmesine karar verilmesi gerekirken; 1803 ada 6 parseldeki ortaklığın satış suretiyle giderilmesine karar verilmesinin; mahallinde düzeltilebilecek maddi hata olduğunun anlaşılmasına göre yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, taşınmaz malın satış bedelinden payına düşecek paranın % 011,38 oranında hesaplanacak onama harcından peşin alınan 29,20TL’nin mahsubu ile bakiyesinin temyiz edene yükletilmesine, 20.10.2021 tarihinde oy birliğiyle karar verildi.
