@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/14880 E. , 2021/7219 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün temyizen tetkiki davacı vekili ile davalı vekili tarafından talep edilmiş, davalı vekilince de duruşma istenmiş olmakla duruşma için tayin edilen 10.10.2021 Çarşamba günü davalı vekili Av....ile davacı vekili Av. ... geldiler. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraf vekilleri dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, 07/07/2018 tarihinde meydana gelen trafik kazasında davacının yaralandığını belirterek şimdilik 20.000 TL maddi tazminatın tahsilini talep etmiş, yargılama sırasında talebini 46.694,42 TL'ye arttırmıştır.
+Davalı vekili, talebin reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kabulü ile 46.694,42 TL tazminatın 06/02/2020 tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmiş; Uyuşmazlık Hakem Heyeti kararına davacı vekili ve davalı vekilince itiraz edilmiştir. İtiraz Hakem Heyetince davacı vekilinin itirazının reddine, davalı vekilinin itirazının vekalet ücreti yönünden kabulüne karar verilmiştir.Karar davacı vekili ve davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, sigorta hakem heyeti kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekili ve davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, 3.050,00 TL vekalet ücretinin davalıdan alınarak duruşmada vekille temsil olunan davacıya verilmesine, aşağıda dökümü yazılı 4,90 TL kalan onama harcının temyiz eden davacı alınmasına, aşağıda dökümü yazılı 2.330,47 TL kalan onama harcının temyiz eden davalıdan alınmasına 20/10/2021 gününde oybirliğiyle karar verildi.
