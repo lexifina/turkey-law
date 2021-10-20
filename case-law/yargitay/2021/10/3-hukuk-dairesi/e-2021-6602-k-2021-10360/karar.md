@@ -1,0 +1,21 @@
+3. Hukuk Dairesi 2021/6602 E. , 2021/10360 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL BÖLGE ADLİYE MAHKEMESİ 5. HUKUK DAİRESİ
+İLK DERECE MAHKEMESİ : İSTANBUL 25. ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen el atmanın önlenmesi, ecrimisil ve tahliye davasının reddine dair verilen hüküm hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davacılar vekilinin istinaf başvurusunun esastan reddine dair verilen hükmün, süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacılar; maliki oldukları taşınmazda davalıya ait trafo ve müştemilatının bulunduğunu, davalının söz konusu alanları haksız olarak işgal ettiğini, bundan ayrı trafonun çevrenin sağlığını da olumsuz etkilediğini ileri sürerek; davalının haksız işgalinin önlenmesi, trafonun taşınmazdan tahliyesini ve haksız işgal nedeniyle bilirkişi tarafından belirlenecek kira bedelinin geriye doğru beş yıl boyunca hesaplanarak şimdilik 5.000TL’nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemişler; ecrimisil talebi yönünden dava değerini 37.013,66TL’ye artırmışlardır.
+Davalı; dava konusu trafoya ilişkin olarak davacılar ile arasında kira sözleşmesi bulunduğunu savunarak, davanın reddini dilemiştir.
+İlk derece mahkemesince; davaya konu edilen alanın kira sözleşmesine dayanılarak kullanıldığı gerekçesiyle, davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından istinaf edilmiştir.
+Bölge adliye mahkemesince, davacılar vekilinin istinaf başvurusunun esastan reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+1)01/10/2011tarihinde yürürlüğe giren 6100 Sayılı HMK'nın 4/1-a maddesine göre; kiralanan taşınmazların, 09/06/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalarda sulh hukuk mahkemesi görevlidir.
+Aynı Kanun'un 1. maddesine göre; görevle ilgili düzenlemeler kamu düzenine ilişkin olup, taraflar ileri sürmese dahi yargılamanın her aşamasında mahkeme tarafından kendiliğinden gözetilir.
+6098 sayılı Türk Borçlar Kanunu'nun 299. maddesinde; " Kira sözleşmesi, kiraya verenin bir şeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir." şeklinde tanımlanmıştır.
+Somut olayda; davacılar, davalının işgalci olduğunu belirterek el atmanın önlenmesi ve ecrimisil alacağının tahsili isteminde bulunmuşlar; davalı ise söz konusu taşınmazı kira ilişkisine dayanarak kullandığını savunmuştur. Uyuşmazlık, davalının kiracı olduğunu bildirerek sunduğu kira sözleşmesi incelenerek karara bağlanacağından, davaya bakmakla görevli mahkeme sulh hukuk mahkemesidir.
+Hal böyle olunca, ilk derece mahkemesince; uyuşmazlıkta sulh hukuk mahkemesinin görevli olduğu gözetilerek, HMK'nın 114/1-c ve 115/2. maddeleri uyarınca davanın usulden reddine karar vermesi gerekirken; görevli olmamasına rağmen davanın esastan incelenerek yazılı şekilde karar verilmesi, usul ve kanuna aykırı olup bozmayı gerektirmiştir.
+İlk derece mahkemesi kararının, yukarıda açıklanan nedenlerle bozulmasına karar verilmiş olduğundan, işbu karara karşı yapılan istinaf başvurusunun esastan reddine ilişkin bölge adliye mahkemesi kararının da kaldırılmasına karar verilmiştir.
+2)Bozma nedenine göre, davacılar vekilinin diğer temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle; 6100 sayılı HMK'nın 373/1 maddesi uyarınca temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA, aynı Kanun'un 371. maddesi uyarınca ilk derece mahkemesi kararının BOZULMASINA, ikinci bentte açıklanan nedenle davacılar vekilinin diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, 54,40 TL peşin alınan temyiz harcının istek halinde temyiz eden davacılara iadesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 20/10/2021 tarihinde oy birliği ile karar verildi.
