@@ -1,0 +1,20 @@
+1. Ceza Dairesi 2021/8077 E. , 2021/13479 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+TÜRK MİLLETİ ADINA
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 19/01/2021tarih ve 2020/1186 Esas - 2021/43 Karar sayılı kararının katılan sanık ... müdafii, sanık ... müdafii ve katılanlar vekili tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü;
+Katılan sanık ... müdafii duruşmalı inceleme isteminde bulunmuş ise de; 7079 sayılı Kanun'un 94. maddesi ile değişik 5271 sayılı Ceza Muhakemeleri Kanunu’nun 299. maddesi uyarınca reddiyle incelemenin dosya üzerinden yapılması uygun görülmekle;
+1) Katılan sanık ... hakkında 6136 sayılı Yasa'ya muhalefet suçundan verilen mahkumiyet kararının incelenmesinde;
+Hükmolunan cezanın türü ve miktarı gözetildiğinde, 5271 sayılı CMK'nin 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları, miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının temyizi mümkün olmadığından, sanık müdafiinin vekalet ücretine hasren yaptığı temyiz isteminin 5271 sayılı CMK'nin 298/1. maddesi uyarınca istem gibi REDDİNE,
+2) Sanık ... hakkında hükmedilen kasten öldürme suçuna ilişkin hapis cezasının beş yılın üzerinde, sanık ... Şekerci hakkında nitelikli tehdit suçundan verilen beraat hükmü yönünden ise; katılan sanık ... müdafiinin suç vasfına yönelik temyiz itirazının olması nedeniyle verilen kararların temyize tabi olduğu belirlenerek yapılan incelemede;
+Sanık ... hakkında silahla tehdit suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine,
+Ancak; İlk derece mahkemesince sanık ... hakkında katılan sanık ...’a yönelik nitelikli tehdit suçundan TCK’nin 106/2.a ve 62. maddeleri uyarınca 1 yıl 8 ay hapis cezasıyla cezalandırılmasına ilişkin mahkumiyet hükmüyle ilgili istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 1. Ceza Dairesince sanığın beraatine dair 19/01/2021 tarih ve 2020/1186 Esas - 2021/43 Karar sayılı kararın, katılan sanık ... müdafileri ve sanık ... müdafiince temyiz edilmesi üzerine yapılan incelemede;
+A) CMK'nin 280/1-a maddesinde, bölge adliye mahkemesinin "İlk derece mahkemesinin kararında usule veya esasa ilişkin herhangi bir hukuka aykırılığın bulunmadığını, delillerde veya işlemlerde herhangi bir eksiklik olmadığını, ispat bakımından değerlendirmenin yerinde olduğunu saptadığında istinaf başvurusunun esastan reddine, 303 üncü maddenin birinci fıkrasının (a), (c), (d), (e), (f), (g) ve (h) bentlerinde yer alan ihlallerin varlığı hâlinde hukuka aykırılığın düzeltilerek istinaf başvurusunun esastan reddine" karar verebileceği düzenlenmiş olup, bölge adliye mahkemesince, sanık ... hakkında silahla tehdit suçundan beraatine karar verilebilmesi için, CMK'nin 280/1-c maddesi uyarınca duruşma açılarak delil değerlendirilmesi yapıldıktan sonra, yerel mahkemenin aksine uygulama yapılmasına karar verilmesi halinde, CMK'nin 280/2. maddesi uyarınca ilk hükmün kaldırılarak yeniden hüküm kurulması yerine, yazılı biçimde duruşma açılmadan istinaf başvurusunun düzeltilerek esastan reddine karar verilmesi,
+B) Kabule göre de; beraat eden sanık ... lehine vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirdiğinden, katılan sanık ... müdafileri ve sanık ... müdafiinin yerinde görülen temyiz sebeplerinin kabulü ile ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 19/01/2021 tarih ve 2020/1186 Esas - 2021/43 sayılı hükmünün ve bağlantı nedeniyle sanık ... hakkında kasten öldürme suçundan kurulan mahkumiyet hükmünün CMK'nin 302/2. maddesi gereğince kısmen isteme uygun olarak BOZULMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/2. maddesi gereğince ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.10.2021 gününde oy birliği ile karar verildi.
