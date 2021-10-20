@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2021/1583 E. , 2021/11690 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın reddine ilişkin ilk derece mahkemesinin kararına karşı, davacı vekilinin istinaf başvurusu üzerine Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte Serik 3. Asliye Hukuk Mahkemesi'nin 2016/71 E. - 2019/39 K. sayılı kararının Yargıtay'ca incelenmesi davacı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davalılardan ... ve ... hakkında açılan davanın husumetten reddine, davalı Antalya Büyükşehir Belediye Başkanlığı aleyhine açılan davanın ise usulden reddine ilişkin olarak verilen karara karşı, davacı vekilince yapılan istinaf başvurusunun Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesince HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş olup; hüküm, davacı vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere kararın dayandığı gerekçelere göre; dava konusu taşınmaza 1966 yılında fiilen el atıldığının tarafların kabulünde olduğu gözetilerek, 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa'nın 21. maddesiyle değişik 2942 sayılı Kamulaştırma Kanunu'nun geçici 6. maddesinin 1. fıkrası ile "09/10/1956 tarihi ile 04/11/1983 tarihi arasında” fiilen kamulaştırmasız el atılan taşınmazlara ilişkin açılacak davalarda dava açılmadan önce uzlaşma usulünün uygulanmasının dava şartı olarak düzenlendiği, somut olayda el atma tarihi ve dava tarihi dikkate alındığında uzlaşma şartı yerinde getirilmeden tazminat davası açıldığı anlaşılmakla davanın reddine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 20/10/2021 gününde oybirliğiyle karar verildi.
