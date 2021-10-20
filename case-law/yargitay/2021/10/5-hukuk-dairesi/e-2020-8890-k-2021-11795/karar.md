@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2020/8890 E. , 2021/11795 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+İlk derece mahkemesince bozma kararına uyularak davanın kabulüne karar verilmiş; hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Dosyanın incelenmesinden, Manisa ili, Akhisar ilçesi, Kennes köyünde bulunan 110 ada 4 parsel 24.710,38 m2 yüzölçümlü taşınmaz, 1956 yılındaki tapulama sırasında birden fazla parsel olarak kişiler adına tespit ve tescil edilmiş iken 29.11.1993 tarihinde davacı şirket tarafından satın alınmış ve sonrasında yapılan ifraz-tevhit-taksim işlemleri sonucunda da 09.06.1997 tarihinde 24.710,38 m2 yüzölçümü ve tarla niteliği ile davacı şirket adına tapu siciline kaydedilmiştir. Orman Yönetimi tarafından açılan dava sonucu Akhisar 2. Asliye Hukuk Mahkemesi'nin 2012/165-454 E.K. sayılı kararı uyarınca taşınmazın tamamının eğimi yüksek çalılık alan ve evveliyatının da orman sayılan yerlerden olması nedeniyle tapusunun iptali ile orman olarak tesciline karar verildiği, verilen kararın Yargıtay denetiminden geçerek 24.02.2014 tarihinde kesinleştiği ve eldeki davanın süresi içerisinde 08.12.2015 tarihinde açıldığı anlaşılmıştır.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, tapu kaydı mahkeme kararı ile iptal edilen arazi niteliğindeki Manisa ili, Akhisar ilçesi, Kennes köyünde bulunan 110 ada 4 parsel sayılı taşınmaza net gelir esas alınarak tazminata hükmolunmasında bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, 20/10/2021 gününde oybirliğiyle karar verildi.
