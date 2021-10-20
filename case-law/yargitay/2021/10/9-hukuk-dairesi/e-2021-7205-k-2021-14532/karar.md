@@ -1,0 +1,11 @@
+9. Hukuk Dairesi 2021/7205 E. , 2021/14532 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Y A R G I T A Y K A R A R I
+
+Dava, alacak istemine ilişkin olup, Mahkemece davanın kısmen kabulüne ilişkin verilen hükmün Dairemizin 12.01.2021 tarihli ve 2020/8945 esas, 2021/427 karar sayılı kararı ile bozulduğu anlaşılmıştır.
+25.10.2017 tarihinde yürürlüğe giren 7036 sayılı İş Mahkemeleri Kanunu’nun 7/3. maddesi gereğince 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun kanun yollarına ilişkin hükümleri, iş mahkemelerince verilen kararlar hakkında da uygulanır. 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 373/5. maddesi gereğince ise, İlk Derece Mahkemesi veya Bölge Adliye Mahkemesi kararında direnirse, bu kararın temyiz edilmesi durumunda inceleme, kararına direnilen dairece yapılır. Direnme kararı öncelikle incelenir. Daire, direnme kararını yerinde görürse kararını düzeltir; görmezse dosyayı Yargıtay Hukuk Genel Kuruluna gönderir.
+Dairemizin 12.01.2021 tarihli ve 2020/8945 esas, 2021/427 karar sayılı bozma kararına Mahkemece direnilmesi üzerine karar davalı vekili tarafından süresi içinde ve davacı vekilince katılma yoluyla temyiz edilmekle 6100 sayılı Kanun’un 373/5. maddesi gereğince Dairemizce yapılan incelemede; 19.11.2019 tarih ve 30953 sayılı Resmî Gazete’de yayımlanan Anayasa Mahkemesi’nin iptal kararı ile dava konusu fazla çalışma ve ulusal bayram ve genel tatil alacaklarının %5 fazlalığının dayanağı olan normun iptal edildiği anlaşılmaktadır. Bu iptal kararının kesinleşmemiş davalara da tatbiki gerektiğinden, fazla çalışma ve ulusal bayram ve genel tatil ücreti alacaklarının %5 fazlalığı talebi yönünden davanın reddine karar verilmesi gerektiği, ayrıca Dairemiz bozma kararında bu ret nedeniyle oluşan miktar bakımından davalı yararına vekalet ücretine hükmedilmesinin hakkaniyetli olmayacağı ve adaletsizliğe yol açacağı sonucuna varıldığının da belirtildiği ve böylelikle Dairemizin anılan kararının usul ve kanuna uygun olduğu anlaşıldığından, dosyanın temyiz incelemesi için Yargıtay Hukuk Genel Kuruluna gönderilmesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan sebeple dosyanın YARGITAY HUKUK GENEL KURULUNA GÖNDERİLMESİNE, 20.10.2021 tarihinde oy birliğiyle karar verildi.
