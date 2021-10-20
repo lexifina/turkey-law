@@ -1,0 +1,38 @@
+Danıştay 3. Daire Başkanlığı 2021/3252 E. , 2021/4571 K.
+
+"İçtihat Metni"
+T.C.
+D A N I Ş T A Y
+ÜÇÜNCÜ DAİRE
+Esas No : 2021/3252
+Karar No : 2021/4571
+
+TEMYİZ EDEN (DAVALI) : …. Vergi Dairesi Müdürlüğü
+VEKİLİ : Av. ….
+KARŞI TARAF (DAVACI) : ….
+
+İSTEMİN KONUSU : … Mahkemesinin …. tarih ve …. başvuru numaralı yeniden yargılama kararına istinaden davayı yeniden inceleyen …. Vergi Mahkemesinin …. tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacının ikrazatçılık faaliyetinden elde ettiği geliri kayıt ve beyan dışı bıraktığından bahisle adına Nisan-Haziran 2007 dönemi için re'sen salınan geçici vergi ile tekerrür nedeniyle artırılarak kesilen bir kat vergi ziyaı cezasının kaldırılması istemine ilişkindir.
+
+İlk Derece Mahkemesi kararının özeti: Dava konusu tarhiyatın matrahı yönünden bağlı bulunduğu gelir vergisi tarhiyatı, Mahkemelerinin …. tarih ve E:…., K:… sayılı kararıyla kaldırıldığından dayanağının kalmadığı gerekçesiyle cezalı vergi kaldırılmıştır.
+
+TEMYİZ EDENİN İDDİALARI : Usul ve hukuka aykırı olduğu, soyut verilere dayalı, yasal dayanaktan yoksun hüküm kurulduğu ileri sürülerek kararın bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Adı geçen kişi ile ilişkisinin bir gayrimenkul alım satımına dayandığı, faizle para alıp vermediği, söz konusu işlem resmi bir şekilde gerçekleştiğinden aksini ortaya koyacak kuvvette somut belgeler olmadıkça doğru olduğunun kabulü gerektiği, sadece ihbarcı ifadesi ile bu kayıtların yok sayılamayacağı, tapu idarelerinde yapılan işlemlere konu ödeme ve tahsilatların banka kanalıyla yapılmasının zorunlu olmadığı, tarhiyata dayanak alınan vergi tekniği raporunda eleştiri konusu yapılan gayrimenkulün faiz ilişkisi içerisinde el değiştirdiği yönünde idarece somut tespit ya da tapudaki tescilin iptali yönünde mahkeme kararı sunulmadığı, söz konusu gayrimenkulün satışı dolayısıyla elde edilen kazancın beyan edilip ödendiği, aynı maddi olay nedeniyle tefecilik ve dolandırıcılık suçu nedeniyle açılan davalardan beraat ettiği, bu davalarda kendisinden ifadesi karşılığı para isteyen bir kişi dışındaki tüm mağdurların şikayetçi olmadığını bildirdiği, aleyhine ve kendisinden sonraki tapu malikine açılan tapu iptali davasının reddedildiği, ikametinin ve işyerinin bulunduğu çevreden yapılan araştırma sonucu faizle borç verip tefecilik yaptığı konusunda herhangi bir belgeye ulaşılamadığı konusunda 15/11/2007 tarihli polis memurları tarafından tutanak tutulduğu, hakkında aynı dava konusu ile verilen kovuşturmaya yer olmadığına dair kararlar verildiği belirtilerek istemin reddi gerektiği savunulmaktadır.
+
+DANIŞTAY TETKİK HÂKİMİ ….'IN DÜŞÜNCESİ: Temyiz isteminin reddi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Üçüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+HUKUKİ DEĞERLENDİRME:
+İdare ve vergi mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Temyiz isteminin reddine,
+2. … Vergi Mahkemesinin … tarih ve E:…., K:… sayılı kararının ONANMASINA,
+3. Dosyanın Mahkemesine gönderilmesine,
+4. 2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen onbeş gün içinde kararın düzeltilmesi yolu açık olmak üzere, 20/10/2021 tarihinde oybirliğiyle karar verildi.
