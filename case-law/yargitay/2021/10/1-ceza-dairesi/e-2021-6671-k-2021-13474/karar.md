@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2021/6671 E. , 2021/13474 K.
+
+"İçtihat Metni"
+TÜRK MİLLETİ ADINA
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 09/09/2020 ve 03/11/2020 tarih, 2020/1488 (E), 2020/1133 (K) sayılı kararlarının sanık müdafii ve katılan Bakanlık vekili tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü;
+Katılan Bakanlık vekilinin yokluğunda verilen 03.11.2020 tarihli ek kararın, 05.11.2020 tarihinde elektronik tebligat yoluyla katılan Bakanlık vekilinin e-posta adresine gönderildiği, 7201 sayılı Tebligat Kanunu’nun 7/a ve Elektronik Tebligat Yönetmeliğinin 9. maddelerine göre elektronik yolla yapılan tebligatın muhatabın elektronik adresine ulaştığı tarihi izleyen beşinci günün sonunda yapılmış sayıldığı gözetildiğinde; tebligatın katılan Bakanlık vekiline 10.11.2020 tarihinde yapılmış sayıldığı, katılan Bakanlık vekili tarafından temyiz isteminin ise 25.11.2020 tarihinde ve 5271 sayılı CMK’nin 291/1. maddesinde belirtilen on beş günlük yasal temyiz süresi içerisinde yapıldığı anlaşılmakla, katılan Bakanlık vekilinin temyiz isteminin reddine dair tebliğnamedeki düşünceye iştirak edilmemiştir.
+Sanık müdafiinin duruşmalı inceleme talebinin 7079 sayılı Kanun'un 94. maddesi ile değişik 5271 sayılı CMK'nin 299. maddesi uyarınca reddiyle incelemenin dosya üzerinden yapılması uygun görülmekle ve sanık hakkında hükmedilen hapis cezasının beş yılın üzerinde olması nedeniyle bölge adliye mahkemesi kararının temyize tabi olduğu belirlenerek yapılan incelemede;
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 09/09/2020 ve 03/11/2020 tarih, 2020/1488 (E), 2020/1133 (K) sayılı "istinaf başvurularının esastan reddine dair" hükümlerinin tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanık müdafiinin; eksik incelemeye, haksız tahrike, sanığın cezai ehliyetinin bulunmadığına, takdiri indirim uygulanmamasına, katılan Bakanlık vekilinin; suç vasfına yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince kısmen isteme uygun olarak TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Fethiye Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.10.2021 gününde oy birliğiyle karar verildi.
