@@ -1,0 +1,26 @@
+10. Ceza Dairesi 2017/6811 E. , 2021/10365 K.
+
+"İçtihat Metni"Mahkeme : ... 2. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A) Sanıklar ..., ..., ..., ..., ... ve ... hakkında “Uyuşturucu madde ticareti yapma” suçundan kurulan mahkûmiyet hükümlerinin incelenmesinde:
+Sanık ...’un annesi olan sanık ... hakkındaki hükmü temyiz etme yetkisi bulunmadığının anlaşılması karşısında sanık ...’un temyizinin REDDİNE karar verilerek, temyiz incelemesi sanık ... müdafiinin temyiz dilekçesine hasren yapılmıştır.
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının ve 7242 sayılı Yasa ile yapılan değişikliğin, infaz aşamasında gözetilebileceği değerlendirilmiştir.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlerin sanıklar tarafından gerçekleştirildiğinin saptandığı, eylemlere uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanık ... müdafii ile sanıklar ..., ..., ..., ... ve ...'ın yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA,
+B) Sanık ... hakkında “Uyuşturucu madde ticareti yapma” suçundan kurulan mahkûmiyet hükmünün incelenmesinde:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-) Tekerrüre esas alınan ... 11. Ağır Ceza Mahkemesinin 2008/285 esas ve 2009/115 karar sayılı ilamının suç tarihi olan 13.09.2010 tarihinden sonra 11.10.2010 tarihinde kesinleşmesi nedeniyle tekerrüre esas alınamayacağı, ancak; adli sicil kaydında yer alan ilamlardan tekerrüre esas oluşturan ... Ağır Ceza Mahkemesinin 2006/184 esas ve 2007/4 karar sayılı ilamının tekerrüre esas alınması gerektiğinin gözetilmemesi,
+2-) Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, CMUK’nın 321. maddesi gereğince hükmün BOZULMASINA; ancak bu aykırılıkların yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesi uyarınca giderilmesi mümkün bulunduğundan;
+1- Hüküm fıkrasından tekerrüre ilişkin bölümünün çıkarılarak yerine "... Ağır Ceza Mahkemesinin 2006/184 esas ve 2007/4 karar sayılı ilamı ile uyuşturucu madde ticareti yapma suçundan verilen 5 yıl hapis cezasının TCK’nın 58. maddesinin 6 ve 7. fıkraları uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezasının infazından sonra sanık hakkında denetimli serbestlik tedbirinin uygulanmasına; ancak sanığın kazanılmış hakkı nedeniyle infaz sırasında tekerrüre esas alınan hapis cezası miktarının 4 yıl 2 ay olarak dikkate alınmasına”,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesinin 08.10.2015 tarihli iptal kararı ile 7242 sayılı Kanunla yapılan değişiklikler sonrası oluşan durumuna göre, sanık hakkında TCK'nın 53. maddesinin 1. ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması suretiyle, hükmün DÜZELTİLEREK ONANMASINA,
+C) Sanık ... hakkında “Uyuşturucu madde ticareti yapma”suçundan kurulan mahkûmiyet hükmünün incelenmesinde:
+Kendisinde herhangi bir madde ele geçmeyen sanığın savunmasının aksine, 30.11.2010 tarihinde diğer sanık ...'da ele geçen uyuşturucu maddeyle ilgisi olduğuna ilişkin mahkûmiyetine yeterli, her türlü şüpheden uzak kesin ve inandırıcı delil bulunmadığı gözetilmeden, sanığın atılı suçtan beraati yerine yazılı şekilde mahkûmiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA,
+D) Sanık ... hakkında “Uyuşturucu madde ticareti yapma” suçundan kurulan mahkûmiyet hükmünün incelenmesinde:
+Hükümden sonra UYAP sistemi üzerinden MERNİS'ten alınarak dosyasına konulan nüfus kayıt örneğinde; sanığın 09.01.2015 tarihinde öldüğünün belirtilmesi karşısında, bu hususun mahkemece araştırılarak, ölmüş olduğunun tespiti halinde hakkındaki kamu davasının 5237 sayılı TCK’nın 64. maddesinin 1. fıkrası uyarınca düşmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin, CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA,
+20/10/2021 tarihinde oy birliği ile karar verildi.
