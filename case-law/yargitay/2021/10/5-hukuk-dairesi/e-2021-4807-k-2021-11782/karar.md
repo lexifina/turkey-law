@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2021/4807 E. , 2021/11782 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Konya Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, taraf vekillerinin istinaf başvurusu üzerine Konya Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nce istinaf isteminin kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekillerince yapılan istinaf başvurusunun davacı idare yönünden esastan reddi ile davalı vekili yönünden kabulü ile Konya Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nce HMK'nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden karar verilmiş olup; hüküm, taraf vekillerence temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; yoncalık niteliğindeki Afyonkarahisar ili, İhsaniye ilçesi, Ablak Köyü, 781 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanunu'nun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesine ve dava konusu taşınmazın davalı adına olan tapu kaydının iptali ile yol olarak terkinine karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun davacı idare vekili yönünden esastan reddine, davalı vekilinin istinaf isteminin ise kabulü ile taşınmaz üzerinde fiilen yonca ekili olduğundan yonca üzerinden bedel belirlenmesi yönünden kabulü ile 6100 sayılı HMK'nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Yoncalık niteliğindeki taşınmazın değeri tespit edilirken bilirkişilerce dava tarihinden geriye doğru yıllar dahil dekara verimin esas alınması gerekir.
+Bu durumda bilirkişi raporlarında değer biçmeye esas alınan yoncanın geriye doğru son 5 yılı kapsar şekilde dekar başına verim miktarlarının İlçe Tarım Müdürlüğünden, değerlendirme tarihi olan 2018 yılı dekar başına üretim masrafları ile hasat dönemindeki ortalama toptan kilogram satış fiyatlarının da ilgili resmi kuruluşlardan sorulup, bilirkişiden ek rapor alınması gerektiği düşünülmeden, değerlendirme tarihinden sonraki 2019-2020-2021 yılları ortalamasının esas alınmak suretiyle değer biçen rapora göre karar verilmesi,
+Doğru görülmemiştir;
+Taraf vekillerinin temyiz itirazları doğrultusunda hükmün açıklanan nedenlerle HMK'nın 371. maddesi uyarınca BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 20/10/2021 gününde oybirliğiyle karar verildi.
