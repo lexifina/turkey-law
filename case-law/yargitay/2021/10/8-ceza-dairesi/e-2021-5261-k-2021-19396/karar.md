@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2021/5261 E. , 2021/19396 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Genel güvenliği tehlikeye sokacak şekilde kasten silahla ateş etme
+
+Gereği görüşülüp düşünüldü:
+... ve ...’in sanığın sorumlusu olduğu taş ocağında yapılan usulsüz patlamalar nedeniyle evlerinin zarar gördüklerini bildirerek 2007 yılında müdahalenin men’i davası açtıkları, bu davada sunulan 27.01.2012 tarihli bilirkişi raporunda 2006 ve 2007 yıllarında yapılan patlamaların hasara yol açabileceğinin bildirildiği, müştekilerin 18.04.2013 tarihinde sanık hakkında suç duyurusunda bulundukları ve alınan beyanlarında 2006 da başlayan ve 2007 Ağustos ayına kadarki patlamaların evlerine hasar verdiğini belirtmiş olmalarına göre,
+Sanığa atfı kabil kasıtla veya taksirle genel güvenliğin tehlikeye sokulması suçları için yasa maddesinde öngörülen cezasının türü ve üst sınırı itibariyle 5237 sayılı TCK.nın 66/1-e ve 67/4. maddelerinde belirlenen 12 yıllık olağanüstü dava zamanaşımı süresinin, Ağustos 2007 olarak belirlenen suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılanların temyiz itirazları bu nedenle yerinde görülmekle hükmün 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nın 66/1-e, 67/4. ve CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 20.10.2021 gününde oybirliğiyle karar verildi.
