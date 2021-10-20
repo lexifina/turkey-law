@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2021/15751 E. , 2021/10629 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+K A R A R
+
+Taraflar arasındaki uyuşmazlık miras taksim sözleşmesinden kaynaklanan tapu iptali ve tescil isteğine ilişkin olup, Yargıtay Hukuk Genel Kurulu’nun 06.04.2021 tarihli ve 2020/8-626 Esas, 2021/435 Karar sayılı kararında belirtildiği üzere Dairemizin 30.10.2012 tarihli ve 2012/2372 E., 2012/9607 K. sayılı onama kararının, 23.05.2013 tarihli ve 2013/2717 E., 2013/7770 K. sayılı bozma kararının, yerel mahkemenin 01.10.2013 tarihli ve 2013/434 E., 2013/669 K. tarihli birinci direnme kararının, Hukuk Genel Kurulunun 26.11.2014 tarihli ve 2014/8-1027 E., 2014/977 K. sayılı usul bozmasının, yerel mahkemenin 11.06.2015 tarihli ve 2015/192 E., 2015/470 K. sayılı ikinci direnme kararının kaldırılarak, yerel mahkemenin 06.07.2011 tarihli ve 2009/185 E., 2011/419 K. sayılı kararına ilişkin olarak davalılar ... ve ...'a usulünce yapılmış karar tebliği bulunmadığından, davalı ... mirasçıları vekili ile davalı ... mirasçıları vekilinin temyiz istekleri hususunda inceleme yapılması gerekmektedir. Yargıtay Birinci Başkanlık Kurulunun 02.07.2021 tarihli ve 211 sayılı kararı ile hazırlanan, 09.07.2021 tarihli ve 31536 sayılı Resmi Gazete'de yayımlanan Hukuk Dairelerine ilişkin ... bölümü uyarınca hükme yöneltilen temyiz itirazlarının incelenmesi Yargıtay (7.) Hukuk Dairesinin görevi cümlesinden bulunmakla, dosyanın anılan Daire Başkanlığına GÖNDERİLMESİNE, 20.10.2021 tarihinde oy birliğiyle karar verildi.
