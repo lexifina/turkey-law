@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2021/21932 E. , 2021/15964 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ... müdafii duruşmalı inceleme talebinde bulunmuş ise de; hükmolunan ceza miktarı yönünden 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla 1412 sayılı CMUK’un 318. maddesi gereğince duruşma talebi yerinde görülmeyerek yapılan incelemede;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık ... müdafiinin temyiz isteminin sanığın eyleminin teşebbüs aşamasında kaldığına, hırsızlık eyleminden dolayı üst sınırdan hüküm kurulmasına, hırsızlık konusu araçtaki zararın düşüklüğünün cezanın takdirinde dikkate alınmadığına, etkin pişmanlık hükümlerinin uygulanmadığına yönelik olduğu; sanık ... müdafiinin temyiz isteminin sanığın suça iştirak ettiğine dair delil bulunmadığına, yönelik olduğu belirlenerek anılan sebeplerle yapılan incelemede;
+Oluş ve dosya içeriğine göre, sanıklar hakkında nitelikli hırsızlık suçundan kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.
+Ayrıca dosyada CMK'nın 289. maddesinde sayılan hukuka kesin aykırılık hâllerinin herhangi birinin varlığı da tespit edilememiştir.
+Yapılan yargılamaya, dosya içeriğine göre, sanıklar hakkında nitelikli hırsızlık suçundan kurulan hükümlerde ileri sürülen temyiz itirazları yönünden bir isabetsizlik bulunmadığı anlaşılmakla, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, sanıklar müdafiilerinin yerinde görülmeyen TEMYİZ İSTEMİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKMÜN ONANMASINA, hükmolunan ceza miktarı ve tutukluluk süresine göre sanık ... hakkındaki salıverilme talebinin reddine, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na iadesine, 20/10/2021 gününde oy birliğiyle karar verildi.
