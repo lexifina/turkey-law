@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/4772 E. , 2021/10696 K.
+
+"İçtihat Metni"MAHKEMESİ : Niğde Kadastro Mahkemesi
+
+Taraflar arasında Niğde Kadastro Mahkemesinde görülen dava sonucunda verilen hükmün Hazine vekili tarafından istinaf edilmesi üzerine, Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davacı Hazine vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+... İlinde 3402 sayılı Yasa'nın 22/a maddesi uyarınca yapılan uygulama kadastrosu sırasında, .../... Kasabası ... çalışma alanında ve tapuda davalılar adına kayıtlı bulunan eski 2251 parsel sayılı 23.800,00 m2 yüzölçümündeki taşınmaz, 184 ada 16 parsel numarasıyla ve 35.610,67 m2 yüzölçümlü olarak tespit edilmiştir.
+Davacı Hazine, tapuda adına kayıtlı bulunan ... İli .../... Kasabası ... Mahallede kain eski 2250 parsel sayılı 18.264,12 m2 yüzölçümündeki taşınmazın, 184 ada 13 parsel numarasıyla ve 16.414,48 m2 yüzölçümlü olarak tespit edildiğini, taşınmazın yüzölçümündeki eksikliğin davalılara ait taşınmazda meydana gelen artıştan kaynaklandığını ileri sürerek, eski hale getirilmesi istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın reddine, çekişmeli taşınmazların uygulama tespiti gibi tapuya tesciline karar verilmiş, hükmün davacı Hazine vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince davacı Hazine vekilinin istinaf talebinin esastan reddine karar verilmiş ve iş bu karar, davacı Hazine vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 21.10.2021 tarihinde oy birliğiyle karar verildi.
