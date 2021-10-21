@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2021/22823 E. , 2021/7312 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonucunda Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen başvurunun kabulüne dair karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince verilen 26.07.2021 tarih 2021/İHK-23157 sayılı itirazın kabulüne dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili Sigorta Tahkim Komisyonu başvurusunda; davalıya trafik sigortalı aracın karıştığı kazada yaralanan davacının malul kaldığını beyanla, fazlaya ilişkin hakları saklı kalmak üzere 40.000,00 TL sürekli işgöremezlik tazminatı, 472,00 TL rapor ücretinin davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince tüm dosya kapsamına göre; başvurunun kabulü ile 48.496,91 TL tazminatın 20.10.2020 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmiş; karara karşı davalı vekilince itiraz edilmesi üzerine itiraz hakem heyetince; davalı vekilinin itirazının kısmen kabulü ile UHH kararının kaldırılarak hüküm tesisi ile başvurunun kısmen kabulü ile 38.419,90 TL sürekli sakatlık tazminatının 20.10.2020 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline, fazlaya ilişkin itirazın reddine karar verilmiş; itiraz hakem heyeti kararı, davacı vekili tarafından temyiz edilmiştir.
+5684 sayılı Sigortacılık Yasasının 30/12. maddesi gereği sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir.
+Bu durumda, davacı tarafça Uyuşmazlık hakem heyeti kararına itiraz edilmediği de dikkate alındığında; davacı aleyhine reddedilen tazminat miktarı 40.000,00 TL'lik kesinlik sınırının altında olduğundan karar kesin niteliktedir. Bu sebeble davacı yönünden temyiz isteminin miktar itibariyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz dilekçesinin itiraz hakem heyeti kararının kesin olması nedeniyle REDDİNE, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 21/10/2021 gününde oybirliğiyle karar verildi.
