@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2021/5702 E. , 2021/11901 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu’nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu’nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili istemine ilişkindir.
+Mahkemece uyulan bozma kararı uyarınca inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.
+Arsa niteliğindeki Onikişubat ilçesi, Barbaros mahallesi, 1435 ada 2 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesi yöntem itibariyle doğru ise de, alınan rapor hüküm kurmaya elverişli değildir. Şöyle ki;
+1)Davacı idare tarafından düzenlenen 25.09.2014 tarihli kıymet takdir komisyon raporundan dava konusu taşınmazın m²sine 200 TL değer biçtiği halde, 02.12.2014 değerlendirme tarihi itibariyle bilirkişi kurulunca taşınmazın m²'sine 275 TL değer takdir edildiği gözetildiğinde rapor inandırıcı olmadığı gibi, aynı kamulaştırma kapsamında dava konusu taşınmaza yakın konumda Barbaros mahallesi 6608 ada 7 parsel sayılı taşınmaz için Kahramanmaraş 3. Asliye Hukuk Mahkemesi’nin 2017/658 E.-2019/43 K. sayılı dosyasında 23.02.2015 değerlendirme tarihi itibariyle 454,14 TL/m²; yine Barbaros mahallesi 6608 ada 8 parsel sayılı taşınmaz için Kahramanmaraş 3.Asliye Hukuk Mahkemesi’nin 2017/660 E. - 2019/44 K. sayılı dosyasında 23.02.2015 değerlendirme tarihi itibariyle 461,27 TL/m² birim fiyatı takdir olunmuş bu rakamlar üzerinden verilen kararlar Dairemiz denetiminden geçmiştir. Bu nedenle belirtilen dosyalar getirtilerek, bu m² fiyatlarından ayrılma nedenleri konusunda bilirkişi heyetinden ek rapor alınmadan eksik inceleme ile hüküm kurulması,
+2)Dava konusu taşınmazın Hazine adına tescil edilmesi gerekirken yazılı şekilde hüküm kurulması,
+Doğru görülmediği gibi;
+3)Anayasa Mahkemesi'nin 27/11/2020 gün 31317 sayılı Resmi Gazete'de yayımlanan 16/07/2020 tarih 2018/104 Esas - 2020/39 Karar sayılı kararı ile 7139 sayılı Kanunla Değişik Kamulaştırma Kanunu'nun 10/8. fıkrasının dördüncü cümlesinin; “idarenin kıymet takdir komisyonunca tespit edilen bedelden az olması durumunda hâkim tarafından tespit edilen bedel, fazla olması durumunda idarenin kıymet takdir komisyonunca tespit ettiği bedel, peşin ve nakit olarak hak sahibi adına, kalanı ise bedele ilişkin kararın kesinleşmesine kadar üçer aylık vadeli hesapta nemalandırılmak ve kesinleşen karara göre hak sahibine verilmek üzere” bölümü ile yedinci cümlesinde yer alan “idarenin kıymet takdir komisyonunca tespit ettiği bedelden fazla olması halinde fazla olan tutarın bloke edildiğine” ibaresinin Anayasa’ya aykırı olduğu ve iptal edildiği nazara alınarak hüküm kurulması gerektiğinden,
+Taraf vekillerinin temyiz itirazları doğrultusunda hükmün açıklanan nedenlerle HUMK’un 428. maddesi gereğince BOZULMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 21/10/2021 gününde oybirliğiyle karar verildi.
