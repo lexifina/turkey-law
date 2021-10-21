@@ -1,0 +1,19 @@
+3. Hukuk Dairesi 2020/11962 E. , 2021/10467 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 3. HUKUK DAİRESİ
+İLK DERECE MAHKEMESİ : ANKARA 15. ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen alacak davasının kısmen kabulüne dair verilen karar hakkında bölge adliye mahkemesince yapılan istinaf incelemesi sonucunda; tarafların istinaf başvurusunun reddine yönelik olarak verilen kararın süresi içinde taraf vekillerince temyiz edilmesi üzerine; temyiz dilekçelerinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı; Kurum mensubu hastalara, hastanelerinin yoğun bakım ünitesinde verdikleri tedavi hizmetlerini faturalandırırken, uygun yoğun bakım basamağından faturalandırmadıkları gerekçe gösterilerek Kurumca hak edişlerinden 328.839,11 TL'lik kesinti yapıldığını, yapılan kesintinin usulsüz olduğunu belirterek bu tutarın kesinti tarihinden itibaren avans faizi ile tahsilini istemiştir.
+Davalı; davanın reddine karar verilmesini dilemiştir.
+İlk derece mahkemesince; alınan bilirkişi raporuna göre davacıdan yapılan kesintilerin 144.221,43 TL'lik kısmının taraflar arasındaki sözleşme ve SUT hükümlerine aykırı olduğu anlaşıldığından davanın kısmen kabulüne; 144.221,43 TL’nin dava tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan alınarak davacı tarafa verilmesine karar verilmiştir.
+İlk derece mahkemesinin kararına karşı, taraflarca istinaf kanun yoluna başvurulmuştur.
+Bölge Adliye Mahkemesince; taraf vekillerinin istinaf başvurusunun esastan reddine karar verilmiş ve hüküm, taraflarca temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle temyiz olunan bölge adliye mahkemesi kararında yazılı gerekçelere göre davacının tüm, davalının ise aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddi gerekir.
+2-Davalı aleyhine yargılama gideri olarak harca hükmedilmesine yönelik yapılan temyiz incelemesinde;
+Davalı SGK Başkanlığı'nın, 492 sayılı Harçlar Kanunu ve 5502 sayılı Sosyal Güvenlik Kurumu Kanunu'nun 36. maddesi hükmüne göre harçtan muaf olması nedeniyle ilk derece mahkemesince davacı tarafından karşılanan 29,20 TL başvuru harcının davanın kabul edilen kısmına göre oranlanarak davalıdan tahsili ile davacıya verilmesine karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, temyiz olunan bölge adliye mahkemesi kararının kaldırılması ve ilk derece mahkemesi kararının düzeltilerek onanması, HMK'nın 370 inci maddesinin ikinci fıkrası hükmü gereğidir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının tüm, davalının sair temyiz itirazlarının REDDİNE, ikinci bentte açıklanan nedenlerle temyiz olunan bölge adliye mahkemesi kararının kaldırılmasına ve ilk derece mahkemesi kararının hüküm fıkrasının 3 ve 4 nolu bentleri çıkartılarak 3 nolu bent yerine “Davalı, 492 sayılı Harçlar Kanunu ve 5502 sayılı Sosyal Güvenlik Kurumu Kanunu'nun 36. maddesi hükmüne göre harçtan muaf olduğundan davalıya harç yükletilmesine yer olmadığına, davacının yatırdığı tüm harçların karar kesinleştiğinde ve isteği halinde davacıya iadesine,” cümlesinin eklenmesine, 4 nolu bent yerine; "4-Davacı tarafından karşılanan tebligat, bilirkişi ve posta masrafı olmak üzere toplam 1.375,60 TL yargılama giderinden davanın kabul red oranına göre hesaplanan 603,20 TL'nin davalıdan alınarak davacıya verilmesine, bakiye kısmının davacı üzerinde bırakılmasına, yatırılan gider avansından kullanılmayan kısmın karar kesinleştikten sonra davacıya iadesine," ifadesinin yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 21/10/2021 tarihinde oy birliği ile karar verildi.
