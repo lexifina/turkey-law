@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/5044 E. , 2021/7307 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim yargılaması sonucunda Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen başvurunun kabulüne dair karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince verilen 27.09.2020 tarih 2020/İHK-18606 sayılı itirazın kısmen kabulü ile başvurunun kısmen kabulüne dair verilen kararın davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili Sigorta Tahkim Komisyonu başvurusunda; 11.03.2019 tarihinde davacının yolcu olduğu davalıya trafik sigortalı araç sürücüsünün karıştığı tek taraflı trafik kazasında davacının yaralanarak malul kaldığını beyanla, belirsiz alacak olarak 1000 TL geçici ve kalıcı işgöremezlik tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Uyuşmazlık hakem heyetince tüm dosya kapsamına göre; başvurunun kabulü ile 195.214,00 TL sürekli işgöremezlik tazminatı, 7.701,00 TL geçici işgöremezlik tazminatının 22.10.2019 tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; karara karşı davalı vekilince itiraz edilmesi üzerine itiraz hakem heyetince; sigorta şirketinin itirazının kısmen kabulü ile UHH kararının kaldırılmasına, başvurunun kısmen kabulü ile 194.133,60 TL sürekli işgöremezlik tazminatı ile 7.701,00 TL geçici işgöremezlik tazminatının 22.10.2019 tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline, fazlaya ilişkin hesapların reddine karar verilmiş; itiraz hakem heyeti kararı, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, hakem heyeti kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan itiraz hakem heyeti kararının ONANMASINA ve aşağıda dökümü yazılı 10.322,92 TL kalan onama harcının temyiz eden davalıdan alınmasına 21/10/2021 gününde oybirliğiyle karar verildi.
