@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/5065 E. , 2021/13485 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Resmi Belgede Sahtecilik, 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık ... hakkında 5237 sayılı TCK'nun 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının 12 yıl olduğu, suçun en son 20/11/2008 tarihinde işlendiği, suç tarihinden itibaren olağanüstü dava zamanaşımının temyiz inceleme tarihi itibarıyla tamamlanmış bulunduğu anlaşılmakla, katılan Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 5271 sayılı CMK'nun 302/2. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta 5271 sayılı CMK'nun 303/1-a maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık ... hakkında resmi belgede sahtecilik ve kaçakçılık suçlarından açılan kamu davalarının olağanüstü dava zamanaşımı nedeniyle 5237 sayılı TCK'nun 66/1-e ve 67/4. maddeleri ile CMK'nun 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın Bakırköy 1. Ağır Ceza Mahkemesi'ne, kararın bir örneğinin bilgi için İstanbul Bölge Adliye Mahkemesi 16. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 21/10/2021 tarihinde oy birliğiyle karar verildi.
