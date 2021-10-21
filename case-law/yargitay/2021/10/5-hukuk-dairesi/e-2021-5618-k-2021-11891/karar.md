@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2021/5618 E. , 2021/11891 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün ...'ca incelenmesi, davacı idare ve davalılardan ... vd. vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak fark bedelin bloke edilmesi için davacı idareye süre verilmiş, yasal süreler içerisinde fark bedel bloke edilmediğinden davanın reddine karar verilmiş; hüküm, davacı idare ve davalılardan ... vekillerince temyiz edilmiştir.
+1)Mahkemenin ilk kararı davacı idare ve davalılardan ... vekilleri tarafından temyiz edildiğinden ve kararı temyiz etmeyen diğer davalı ... yönünden mahkemece tespit edilen ilk bedel kesinleştiğinden, bozma sonrası alınan rapor doğrultusunda yalnızca ilk kararı temyiz eden davalının payına göre bulunan fark bedelin bloke edilmesi için davacı idareye süre verilmesi gerekirken, tüm paydaşların payı yönünden belirlenen fazla fark bedelin bloke ettirilmesinin istenmesi sonucunda, bedel bloke edilmediğinden bahisle davanın reddine karar verilmesi,
+2)Mahkemenin ilk kararı davacı idare ve davalılardan ... vekilleri tarafından temyiz edildiğinden ilk kararı temyiz etmeyen davalı yönünden mahkemece tespit edilen ilk bedel kesinleştiğinden, davacı idarenin usuli kazanılmış hakkı gözetilerek bozma ilamı öncesi verilen ilk kararı temyiz etmeyen davalı adlarına bloke edilen bedelin mükerrer ödemeye sebebiyet vermeyecek şekilde adı geçen davalıya ödenmesine ve bu kişinin payına isabet eden hissenin tapu kaydının iptali ile davacı idare adına tesciline karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+Doğru görülmemiştir.
+Davacı idare ve davalılardan ... vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle HUMK'un 428. maddesi gereğince BOZULMASINA, 21/10/2021 gününde oybirliğiyle karar verildi.
