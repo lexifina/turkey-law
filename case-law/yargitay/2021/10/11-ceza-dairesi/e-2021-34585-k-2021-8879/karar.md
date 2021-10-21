@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/34585 E. , 2021/8879 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Suç tarihinde katılanı arayıp kendisini polis olarak tanıtan şahsın, bankadaki hesabından dolandırıcıların para çekeceklerini, bunun için işi takibe aldıklarını, banka hesabındaki 4.000 TL'yi çekerek postaneye gitmesini, bu sırada telefonunu sürekli açık tutmasını, parayı bildireceği hesaba yatırmasını ve oradan eve gitmesini, bir süre sonra polislerin gelip onu evden alıp karakola götüreceğini söylediği katılanın, hesabından çektiği 4.000 TL'yi sanığa ait hesaba yatırdığı, bu suretle sanığın dolandırıcılık suçunu işlediğinin iddia edildiği olayda; arayan kişinin kendisini kamu görevlisi olarak tanıtması karşısında, eylemin hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 14. maddesi ile 5237 sayılı TCK'nin 158/1.maddesine eklenen (L) bendi kapsamında öngörülen nitelikli dolandırıcılık suçunu oluşturup oluşturmadığına ilişkin delillerin takdiri ile lehe yasa değerlendirmesinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış hakkının saklı tutulmasına, 21/10/2021 tarihinde oy birliğiyle karar verildi.
