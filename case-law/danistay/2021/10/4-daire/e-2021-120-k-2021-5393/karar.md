@@ -1,0 +1,42 @@
+Danıştay 4. Daire Başkanlığı 2021/120 E. , 2021/5393 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+DÖRDÜNCÜ DAİRE
+Esas No : 2021/120
+Karar No : 2021/5393
+
+TEMYİZ EDEN (DAVACI) : ... Turizm Seyahat Limited Şirketi
+VEKİLİ : Av. ...
+Elektronik Tebligat Adresi :...
+
+KARŞI TARAF (DAVALI) : ... Vergi Dairesi Başkanlığı
+(... Vergi Dairesi Müdürlüğü)
+İSTEMİN KONUSU : ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı adına, sahte fatura kullandığından bahisle re'sen tarh edilen 2010/1,2,4 ve 5 dönemleri vergi ziyaı cezalı katma değer vergileri ile kesilen özel usulsüzlük cezasının kaldırılması istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: Danıştay bozma kararı üzerine Vergi Mahkemesince verilen kararda; kararın özel usulsüzlük cezası ile ...'tan alınan faturalar nedeniyle yapılan cezalı tarhiyat kısmının onanması, diğer kısmının bozulması nedeniyle davanın bozulan vergi ziyaı cezalı katma değer vergisi kısmına hasredilerek incelenmesinden; Halkalı Vergi Dairesi mükellefi ...'dan alınan faturalar isabet eden cezalı tarhiyatta hukuka uyarlık bulunmadığı, aynı Vergi Dairesi mükellefi ... ile Sultanbeyli Vergi Dairesi mükellefi ...'den alınan faturalara isabet eden cezalı tarhiyatta ise hukuka aykırılık bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle davanın kısmen kabulüne, kısmen reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı tarafından eksik inceleme ve hatalı tespitler içeren vergi tekniği raporlarına dayanılarak yapılan cezalı tarhiyatlarda hukua uygunluk bulunmadığı belirtilerek redde ilişkin karar kısmının bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Cevap verilmemiştir.
+
+TETKİK HÂKİMİ : ...
+
+DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Vergi Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dördüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+Mahkeme kararlarının Danıştay tarafından bozulması halinde, Mahkemelerce bozmaya ilişkin kararlar üzerine yeniden verilen kararlara karşı yapılan temyiz başvuruları, bozma kararındaki esaslara uyulup uyulmadığı yönünden incelenebilecektir.
+Temyiz istemine konu kararın Danıştay Dördüncü Dairesinin 10/12/2018 tarih ve E:2016/2825, K:2018/13138 sayılı kararındaki esaslar doğrultusunda verildiği anlaşıldığından, temyiz konusu karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Temyiz isteminin reddine,
+2. Temyize konu ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına,
+4. Dosyanın anılan Vergi Mahkemesine gönderilmesine,
+5. 492 sayılı Harçlar Kanunu'na bağlı (3) sayılı Tarife uyarınca, davacı aleyhine onanan tutar üzerinden binde 9,10 oranında ve ... TL den az olmamak üzere hesaplanacak nispi karar harcından, varsa evvelce ödenen harcın mahsubundan sonra kalan harç tutarının temyiz eden davacıdan alınmasına,
+6. 2577 sayılı İdari Yargılama Usulü Kanunu'nun (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren onbeş (15) gün içinde karar düzeltme yolu açık olmak üzere, 21/10/2021 tarihinde oybirliğiyle karar verildi.
