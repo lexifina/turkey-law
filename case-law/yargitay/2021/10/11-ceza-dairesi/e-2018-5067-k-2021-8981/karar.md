@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2018/5067 E. , 2021/8981 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+
+1) Sanık ...’in, temyiz dışı sanık ...’ın yerine ona ait nüfus cüzdanı ve sınav giriş belgesi ile motorlu taşıt sürücü adayları sınavına girmek suretiyle resmi belgede sahtecilik suçunu işlediği iddiasıyla açılan kamu davasında; sanık ...’in sınav cevap kağıdını doldurmaya başladıktan sonra salon görevlisi tarafından yapılan kimlik kontrolü sırasında bu durumun tespit edildiğinin anlaşılması karşısında, sınav cevap kağıdının baştan itibaren görevlilerce içeriği itibarıyla sahte olduğunun bilinmesi nedeniyle hukuki sonuç doğurmaya elverişli bulunmadığı, yüklenen suçun yasal unsurları itibarıyla oluşmadığı gözetilmeden, sanığın beraati yerine mahkumiyetine karar verilmesi,
+2) Kabule göre de;
+a) 5271 sayılı CMK'nin 231/11. maddesine göre hükmün açıklanmasına dair kararda, Türkiye Cumhuriyeti Anayasası'nın 141/3, CMK'nin 34 ve 230. maddeleri uyarınca gerekçe bölümünde iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi, bu delillere göre ulaşılan sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın fiilinin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması, delillerle sonuç arasında bağ kurulması gerektiğinden; somut olayda sanığın sabit kabul edilen fiilinin ne olduğu belirtilip buna dayanak olan deliller gösterilip tartışılmadan gerekçesiz hüküm kurulması,
+b) Suça konu belgenin niteliği gereği, yüklenen fiilin sübutu hâlinde TCK'nin 204/1. maddesinde düzenlenen resmi belgede sahtecilik suçunu oluşturacağının gözetilmemesi,
+
+c) Yargılama gideri olarak hesaplanan miktarın CMK'nin 324/4. maddesine 6352 sayılı Kanun’un 100. maddesiyle eklenen değişiklik doğrultusunda terkin edilecek miktar olan 20,00 TL'nin altında kalması nedeniyle hazineye yükletilmesi gerektiğinin gözetilmemesi,
+d) 5237 sayılı TCK'nin 53. maddesinin uygulanmasında, Anayasa Mahkemesi’nin 08.10.2015 tarihli, 2014/140 esas ve 2015/85 karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, (1) numaralı gerekçeye göre bozmanın, mahkumiyet hükmünü süresinde temyiz etmeyen ...’e SİRAYET ETTİRİLMESİNE, 21.10.2021 tarihinde oy birliğiyle karar verildi.
