@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/4773 E. , 2021/10697 K.
+
+"İçtihat Metni"MAHKEMESİ : Niğde Kadastro Mahkemesi
+
+Taraflar arasında Niğde Kadastro Mahkemesinde görülen dava sonucunda verilen hükme karşı davacı Hazine vekili tarafından istinaf yoluna başvurulması üzerine, Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davacı Hazine vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Niğde İli Merkez İlçesinde 3402 sayılı Yasa'nın 22/a maddesi uyarınca yapılan uygulama kadastrosu sonucunda, ... - ... Mahallesi çalışma alanında ve davalı ... ile bir kısım davalıların murisi ... adına kayıtlı bulunan eski 1964 parsel sayılı 5.440,00 m2 yüzölçümündeki taşınmaz, 651 ada 13 parsel numarasıyla ve 5.658,78 m2 yüzölçümlü olarak tespit edilmiştir.
+Davacı ..., paydaşı bulunduğu eski 1962 parsel sayılı 2.180,00 m2 yüzölçümündeki taşınmazın, 651 ada 11 parsel numarasıyla ve 2.045,29 metrekare olarak tespit edildiğini ileri öne sürerek, eski hale getirilmesi istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın reddine, çekişmeli taşınmazların uygulama tespiti gibi tapuya tesciline karar verilmiş, hükmün, davacı Hazine vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, davacı Hazine vekilinin istinaf talebinin esastan reddine karar verilmiş ve iş bu karar davacı Hazine vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine, hatanın temyiz kapsamında kaldığına göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 21.10.2021 tarihinde oy birliğiyle karar verildi.
