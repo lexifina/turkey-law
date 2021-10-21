@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2019/3919 E. , 2021/19552 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kişiyi hürriyetinden yoksun kılma
+HÜKÜMLER : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1) Sanıkların üzerine atılı kişiyi hürriyetinden yoksun kılma suçunu silahla ve birden fazla kişi ile birlikte işlemesi karşısında, hüküm fıkrasında uygulama maddesi olarak sadece 5237 sayılı TCK.nın 109/3-b maddesinin gösterilmesi ile TCK.nın 3 ve 61. maddeleri gereğince temel ceza belirlenirken, aynı Kanunun 109/3-a-b maddesindeki birden fazla nitelikli halin gerçekleştiği gözetilerek, temel hapis cezasının alt sınırdan uzaklaşmak suretiyle tayin edilmesi gerektiğinin gözetilmemesi,
+2) Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 24.11.2015 gün ve 2014/14-799 Esas, 2015/419 Karar sayılı ilamında da belirtildiği üzere, suçun işlendiği süreyle sınırlı bir zaman dilimi içerisinde kişiyi hürriyetinden yoksun kılma suçunun unsurunu oluşturacak ve kasten yaralama suçunun neticesi sebebiyle ağırlaşmış hallerine ulaşmayacak şekilde mağdurun sanık tarafından yaralanmasının etkin pişmanlık hükümlerinin uygulanmasına mani olmayacağı ve yine; Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 07.11.2019 gün ve 2019/14-481 Esas, 2019/652 Karar sayılı Kararında, soruşturma evresinin Cumhuriyet Savcısının emir ve talimatları ile hareket eden kolluğu ihbar ve şikayet ile başlayacağının belirtilmesi ve somut olayda da fikir ve eylem birliği içerisinde hareket eden sanıkların, henüz soruşturma başlamadan önce mağduru serbest bıraktıkları, daha sonra mağdurun kolluk kuvvetine şikayetçi olduğnunun tüm dosya içeriğinden anlaşılması karşısında, sanıklar hakkında 5237 sayılı TCK.nın 110. maddesi uyarınca hükmolunan cezada indirim yapılması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanıklar müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. ve 326/son maddeleri gereğince ceza miktarı yönünden sanıkların kazanılmış hakları saklı kalmak kaydıyla BOZULMASINA, 21.10.2021 gününde oybirliğiyle karar verildi.
