@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2021/3886 E. , 2021/12723 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, ödeme emri iptali istemine ilişkindir.
+Mahkemece, yapılan yargılama neticesinde ilamında belirtildiği şekilde, dava konusuz kaldığından davanın esası hakkında karar verilmesine yer olmadığına karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum vekilinin tüm, davacı vekilinin sair temyiz itirazlarının reddi gerekir.
+2- Davacı, ödeme emrinin iptalini istediği, Mahkemece, dava devam ederken kurum tarafından ödeme emrinin işlemden kaldırılması sebebiyle dava konusuz kaldığından davanın esası hakkında karar verilmesine yer olmadığına dair hüküm kurulduğu ve ödeme emrinin işlemden kaldırıldığına dair yazı gönderildiği gerekçesiyle davacı aleyhine vekalet ücretine hükmedildiği anlaşılmıştır.
+Hukuk Muhakemeleri Kanununun 326'ncı maddesinde belirtildiği üzere, vekâlet ücreti de dâhil yargılama giderlerinin davada haksız çıkan, yani aleyhe hüküm verilen tarafa yükletileceği, ödeme emrinin tebliğ üzerine eldeki davanın 21.11.2014 tarihinde açıldığı, yargılama devam ederken ödeme emrinin iptal edildiğine ilişkin yazının 8.12.2014 tarihinde gönderildiği dikkate alındığında, davacı lehine vekalet ücreti ve yargılama giderine hükmedilmesinin yasal bir zorunluluk olduğu gözetilmeksizin, yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; Hükmün 3. fıkrasının silinerek yerine “Davacı kendini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan A.A.Ü.T. 6. maddesi gereği 750,00 TL vekalet ücretinin davalı Kurumdan alınarak, davacıya verilmesine,” cümlesinin, yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, temyiz harcının istek halinde davacıya iadesine, 21.10.2021 gününde oybirliğiyle karar verildi.
