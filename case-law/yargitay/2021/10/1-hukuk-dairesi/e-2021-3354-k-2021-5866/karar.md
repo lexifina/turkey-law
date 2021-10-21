@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2021/3354 E. , 2021/5866 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 15. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava tapu iptali ve tescil istemine ilişkindir.
+Kadastro sonucu ... İlçesi ... mahallesi çalışma alanında bulunan ... ada ... parsel sayılı 4.575,00 metrekare yüzölçümündeki taşınmaz satınalma ve kazandırıcı zamanaşımı zilyetliği nedeniyle 29.06.1964 tarihinde davalı ... oğlu ... adına tespit ve tescil edilmiş, yapılan imar uygulaması neticesinde ... ada ... ve ... ada ... parsel numaralarını almıştır.
+Davacı ... ve arkadaşları, çekişmeli taşınmazların evvelinde tarafların kök murisi ... Oğlu ...’ya ait iken, davalı ... oğlu ... kötü niyetli olarak kendi adına tescil ettirdiği iddiasına dayanarak tapu kaydının iptali ile miras payları oranında adlarına tescili istemiyle 10.03.2015 tarihinde dava açmışlardır.
+İlk Derece Mahkemesince; davanın 3402 sayılı Yasanın 12/3 maddesi gereğince hak düşürücü süre nedeniyle reddine karar verilmiş; hüküm, davacı vekili tarafından istinaf edilmesi üzerine, ... Bölge Adliye Mahkemesi 15. Hukuk Dairesince, istinaf başvurusunun HMK’nın 353/1-b/1 maddesi gereğince esastan reddine karar verilmiştir.
+Karar, davacılar vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 21.10.2021 Perşembe günü için yapılan tebligat üzerine temyiz eden davacılar ... vd. vekili Avukat ... ile temyiz edilen davalı ... vekili Avukat ... geldiler, duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, dosya incelenerek gereği görüşüldü.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 24.11.2020 tarihinde yürürlüğe giren Avukatlık Asgari Ücret Tarifesi gereğince gelen temyiz edilen vekili için 3.050.00.-TL. duruşma vekâlet ücretinin ve aşağıda yazılı 23,40 TL. bakiye onama harcının temyiz edenlerden alınmasına, 21/10/2021 tarihinde kesin olmak üzere oybirliğiyle karar verildi.
