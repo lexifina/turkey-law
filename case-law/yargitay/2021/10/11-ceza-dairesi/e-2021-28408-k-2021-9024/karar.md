@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/28408 E. , 2021/9024 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜMLER : Mahkumiyet
+
+5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile sanık hakkında tekerrüre esas alınan Şanlıurfa 3.Asliye Ceza Mahkemesinin 12.06.2008 tarih, 2008/146 Esas ile 2008/579 Karar sayılı ilamındaki mahkûmiyetin, TCK'nin 165/1. maddesinde düzenlenen suç eşyasının satın alınması suçuna ilişkin olması ve hükümden sonra 24/10/2019 tarihli Resmi Gazete'de yayınlanan 7188 sayılı Kanun'un 26. maddesi ile 5271 sayılı CMK'nin 253. maddesinde yapılan değişiklikle bu suçun uzlaşma kapsamına alındığının anlaşılması karşısında; tekerrüre esas alınan bu ilam sebebi ile uyarlama yargılaması yapılıp yapılmadığı araştırılmak ve ayrıca tekerrüre esas alınacak başka ilam olup olmadığı da değerlendirilmek suretiyle, tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiillerin sanık tarafından işlendiğinin tespit edildiği, suçların vasıflarının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA, 21.10.2021 tarihinde oy birliğiyle karar verildi.
