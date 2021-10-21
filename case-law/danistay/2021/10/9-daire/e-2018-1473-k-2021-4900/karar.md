@@ -1,0 +1,25 @@
+Danıştay 9. Daire Başkanlığı 2018/1473 E. , 2021/4900 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+DOKUZUNCU DAİRE
+Esas No : 2018/1473
+Karar No : 2021/4900
+
+TTEMYİZ EDEN (DAVALI) : … Vergi Dairesi Başkanlığı-…
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVACI) : …
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … Dağıtım Hijyen San. Tic. A.Ş'nin vergi borçları nedeniyle, kanuni temsilci sıfatıyla davacı hakkında tesis edilen … tarih ve … sayılı ihtiyati haciz işleminin iptali istemiyle açılan davayı kabul eden …. Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı davalı tarafından yapılan istinaf başvurusunu gerekçeli reddeden … Bölge İdare Mahkemesi … Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+TEMYİZ EDENİN İDDİALARI: Amme alacağının güvence altına alınması amacıyla kanuni temsilci olan davacı adına tesis edilen ihtiyati haciz işleminin hukuka uygun olduğu iddiasıyla kararın bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI: Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ …'İN DÜŞÜNCESİ: Temyiz isteminin reddi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dokuzuncu Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+İleri sürülen iddialar temyize konu Bölge İdare Mahkemesi kararının bozulmasını sağlayacak durumda bulunmadığından, temyiz isteminin reddine ve kararın onanmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, kararın taraflara tebliğini ve bir örneğinin de … Bölge İdare Mahkemesi … Vergi Dava Dairesine gönderilmesini teminen dosyanın … Vergi Mahkemesine gönderilmesine, 21/10/2021 tarihinde kesin olarak oybirliğiyle karar verildi.
