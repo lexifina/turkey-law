@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/10282 E. , 2021/17363 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz itirazları yerine görülmemiştir. Ancak;
+1-Sanığın sayaçsız elektrik kullandığına dair düzenlenen 02/04/2013 tarihli kaçak elektrik tespit tutanağı ile suç tarihinden önceki ve sonraki tüketimlerin orantısız ve düzensiz olduğu, elektrik sarfiyatının tarımsal sulama tesisindeki elektrikli aletlerin kurulu gücüne göre düşük kaldığı ve tutanağın düzenlenmiş olduğu tarihten sonraki elektrik tüketiminin, tutanaktan önceki tüketime göre azaldığının saptandığına ilişkin düzenlenen bilirkişi raporu karşısında,atılı suçu işlediği sabit olmasına rağmen mahkumiyeti yerine yasal ve yeterli olmayan gerekçe ile yazılı şekilde beraatine karar verilmesi,
+2-6352 sayılı Yasa'nın yürürlüğe girdiği 05.07.2012 tarihi sonrasında işlenen karşılıksız yararlanma suçlarında 5237 sayılı TCK'nın 163/3. ve 168/5. maddelerine göre soruşturma aşamasında Cumhuriyet savcılığınca katılan kurumun vergili ve cezasız zararı bilirkişiye hesaplattırılıp, sanığa miktar da belirtilip usulüne uygun süre verilmek suretiyle “bilirkişinin hesapladığı kurumun vergili ve cezasız zararını soruşturma tamamlanmadan önce tamamen tazmin etmesi durumunda hakkında kamu davası açılmayacağına” dair bildirimde bulunulması gerektiği ve bildirim sonrası verilen sürede kurumun gerçek zararının soruşturma tamamlanmadan önce tamamen tazmin edilmesi halinde bu bir dava şartı olduğundan TCK'nın 168/5. maddesine göre kamu davasının açılamayacağı ve eğer soruşturma aşamasında bu ihtar işlemi yapılmamış olmasına rağmen sanık tarafından kovuşturma aşamasında katılan kurumun zararının tamamen karşılanması halinde bu ödemenin soruşturma aşamasında yapılmış gibi kabul edilerek sanık hakkında CMK'nın 223/8. maddesi uyarınca kovuşturma şartı gerçekleşmediğinden düşme kararı verilmesi gerekeceği nazara alınarak açıklanan şekilde işlem yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş,katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 21/10/2021 gününde oybirliğiyle karar verildi.
