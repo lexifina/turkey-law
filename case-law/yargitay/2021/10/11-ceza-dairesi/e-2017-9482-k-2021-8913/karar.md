@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2017/9482 E. , 2021/8913 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+1)213 sayılı VUK'nin 139. maddesine göre; “vergi incelemeleri, esas itibarıyla incelemeye tabi olanın ... yerinde yapılır. ... yerinin müsait olmaması, ölüm, işin terk edilmesi gibi zaruri sebeplerle incelemenin ... yerinde yapılması imkansız olur veya mükellef ve vergi sorumluları isterlerse inceleme dairede yapılabilir.” şeklindeki düzenleme karşısında, ... yeri faal olan mükelleflere, defter ve belgelerin vergi dairesine getirilmesi için yapılan tebligatlar hukuki sonuç doğurmayacağından gizleme suçunun unsurlarının oluşmayacağı nazara alındığında; defter ve belgelerini ibraz etmesi için çıkartılan tebligatın, sanığa 12.10.2010 tarihinde işyeri adresinde tebliğ edildiği anlaşılmakla, incelemenin dairede yapılmasına imkan veren VUK’nin 139/2. maddesindeki istisnalardan birinin varlığının önceden belirlenip belirlenmediğinin incelemeyi yapan vergi denetmeninden sorulması, ... yeri dışında inceleme yapılması gerektiğine ilişkin bir tespiti varsa buna ilişkin belgenin dosyaya ibrazının istenmesi ve sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ve inceleme neticesinde mahkumiyet hükmü kurulması,
+2)Kabule göre de;
+a) 5237 sayılı TCK'nin 51/3. maddesinde düzenlenmiş bulunan “Cezası ertelenen hükümlü hakkında bir yıldan az üç yıldan fazla olmamak üzere bir denetim süresi belirlenir. Bu sürenin alt sınırı, mahkum olunan ceza süresinden
+az olamaz.” hükmü uyarınca sanık hakkında belirlenen denetim süresinin 15 aydan az olamayacağının gözetilmemesi,
+b) Kasıtlı suçtan hapis cezası ile mahkumiyetin kanuni sonucu olarak uzun süreli hapis cezası ertelenen sanık hakkında TCK'nin 53/1. maddesindeki hak yoksunluklarına hükmedilmesi gerektiğinin gözetilmemesi,
+c) Yargılama gideri olarak hesaplanan miktarın CMK'nin 324/4. maddesine 6352 sayılı Kanun’un 100. maddesiyle eklenen değişiklik doğrultusunda terkin edilecek miktar olan 20,00 TL'nin altında olması nedeniyle hazineye yükletilmesi yerine sanıktan tahsiline karar verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 21.10.2021 tarihinde oy birliğiyle karar verildi.
