@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2021/6192 E. , 2021/9349 K.
+
+"İçtihat Metni"MAHKEMESİ : Konya Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın dosyası Dairemize gönderilmiş olup, dava dosyası için düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü
+Dairemizin 17.9.2021 tarihli eksiklik talep yazısı ile; şikayete konu ihalenin yapıldığı Şuhut İcra Müdürlüğü'nün 2018/14 Tal. numaralı dosyasından icra mahkemesine gönderilen 25.11.2020 tarihli satış masraflarının bildirilmesine ilişkin yazıda, ihale konusu taşınmazın kıymet takdirine yönelik bilirkişi masraflarının yazılmadığı ve ekli talimat dosyasından da kıymet takdiri giderlerinin tespit edilemediği görüldüğünden, söz konusu masrafın icra müdürlüğünden tespiti ile ivedi olarak gönderilmesi istenmiş ise de, ilgili icra müdürlüğünün 07.10.2021 tarihli cevabi yazısı ile talimat dosyasının fiziki olarak müdürlüğe gönderilmesi halinde kıymet takdiri masraflarına ilişkin bilgi verileceği bildirildiğinden, şikayete konu ihaleye ilişkin kıymet takdiri giderlerinin icra müdürlüğünden tespiti ile alınacak cevabın birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 21/10/2021 gününde oy birliğiyle karar verildi.
