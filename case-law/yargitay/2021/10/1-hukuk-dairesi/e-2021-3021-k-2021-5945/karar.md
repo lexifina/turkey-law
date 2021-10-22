@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2021/3021 E. , 2021/5945 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 13. HUKUK DAİRESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen tescil davası sonunda, yerel mahkemece davanın reddi hakkındaki mahkeme kararına karşı yapılan istinaf başvurusu üzerine; Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine ilişkin olarak verilen karar davacılar vekili tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Gereği görüşüldü:
+Karar, davacılar vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 22.10.2021 Cuma günü için yapılan tebligat üzerine temyiz eden taraftan gelen olmadı. Temyiz edilen davalı Hazine vekili Avukat Melahat Çelik geldi. Yokluğunda duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare dosya incelenerek gereği görüşüldü:
+Dava, tapusuz taşınmazın tescili istemine ilişkin olup, davanın reddi hakkındaki mahkeme kararına karşı yapılan istinaf başvurusu üzerine; Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verilmiş; hüküm davacılar vekili tarafından temyiz edilmiştir.
+Bilindiği üzere; 6100 sayılı HMK.'nın 362. maddesinde bölge adliye mahkemelerinin temyiz olunamayan kararları düzenlenmiş, 1/a bendinde de miktar veya değeri kırkbin Türk lirasını (bu tutar dahil) geçmeyen davalara ilişkin kararlar" hükmüne yer verilmiş, 2017 yılı itibarıyla HMK.'nın 362/1-a bendinde belirtilen 40.000.00TL’lik kesinlik sınırı 41.530,00 TL olarak uygulanmaya başlamıştır.
+Somut olayda, dava 5.000,00 TL değer gösterilerek açılmış ve dava konusu taşınmazın keşfen saptanan değerine göre hesaplanan 30,00 TL üzerinden nihai karara bağlanmıştır. Buna göre, dava değerinin 2017 yılı itibarıyla temyiz kesinlik sınırı olan 41.530,00 TL’nin altında kaldığı anlaşılmaktadır.
+Diğer taraftan, temyiz kesinlik sınırı içinde kalması nedeniyle temyiz kabiliyeti bulunmayan kararlar hakkında 01.06.1990 gün ve 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtayca da bir karar verilebileceği açıktır.
+Yukarıda açıklanan nedenden ötürü temyiz kesinlik sınırı içinde kaldığı anlaşılan eldeki dava yönünden davacılar vekilinin temyiz dilekçesinin değerden REDDİNE, Yargıtay duruşması için belirlenen 3.050,00 TL vekalet ücretinin davacılardan alınarak, duruşmada kendisini vekil ile temsil ettiren davalı Hazine'ye verilmesine,
+peşin alınan harcını istek halinde yatırana iadesine, 22/10/2021 tarihinde kesin olmak üzere oybirliğiyle karar verildi.
