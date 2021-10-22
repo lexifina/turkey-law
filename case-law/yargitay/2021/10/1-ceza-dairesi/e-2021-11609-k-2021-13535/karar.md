@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2021/11609 E. , 2021/13535 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+...'ın şüpheli ölümü nedeniyle yapılan soruşturma evresi sonunda Gebze Cumhuriyet Başsavcılığınca verilen 03/03/2021 tarihli ve 2020/26895 soruşturma, 2021/4507 sayılı kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın süre yönünden reddine dair Gebze 2. Sulh Ceza Hâkimliğinin 07/05/2021 tarihli ve 2021/2288 değişik iş sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre, 5271 sayılı Ceza Muhakemesi Kanunu’nun 39/4. maddesine göre, son günün tatile rastlaması halinde, sürenin tatilin ertesi günü biteceğinin belirtilmesi karşısında, söz konusu ölüm olayı nedeniyle Gebze Cumhuriyet Başsavcılığınca verilen 03/03/2021 tarihli kovuşturmaya yer olmadığına dair kararın, 08/04/2021 tarihinde müştekinin adresine tebliğ edildiği, 15 günlük itiraz süresinin son günü olan 23 Nisan 2021 Cuma gününün ... tatiline, cumartesi ve pazar günlerinin de tatil günlerine rastlaması sebebiyle, müşteki vekili tarafından tatilin ertesi günü 26/04/2021 tarihli dilekçe ile yapılan itirazın süresinde olduğu gözetilmeden, itirazın esastan incelenmesi yerine, yazılı şekilde reddine karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 12/07/2021 gün ve 94660652-105-41-12664-2021-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Gebze 2. Sulh Ceza Hâkimliğinin 07/05/2021 tarihli ve 2021/2288 değişik iş sayılı kararının 5271 sayılı CMK'nin 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22/10/2021 gününde oy birliğiyle karar verildi.
