@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2021/11554 E. , 2021/13538 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Anayasal düzeni ortadan kaldırmaya teşebbüs (FETÖ/PDY) suçundan Sincan 1 Nolu F Tipi Yüksek Güvenlikli Kapalı Ceza İnfaz Kurumunda tutuklu olarak bulunan ...'ün, tehlikeli tutukluluk halinin ve buna bağlı olan kısıtlamaların kaldırılması yönündeki talebi hakkında yeni bir karar verilmesine yer olmadığına dair anılan Ceza İnfaz Kurumu İdare ve Gözlem Kurulu Başkanlığının 21/12/2020 tarihli ve 2020/749 sayılı kararına karşı yapılan şikâyetin kabulü ile anılan kararın iptaline ilişkin ... 2. İnfaz Hâkimliğinin 12/01/2021 tarihli ve 2021/20 Esas, 2021/145 Karar sayılı kararına Cumhuriyet Başsavcılığı tarafından yapılan itirazın kabulü ile anılan İnfaz Hakimliği kararının kaldırılmasına dair ... 1. Ağır Ceza Mahkemesinin 25/01/2021 tarihli ve 2021/524 değişik iş sayılı kararı ile ilgili olarak;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 271. maddesinin 2. fıkrasında yer alan "İtiraz yerinde görülürse merci, aynı zamanda itiraz konusu hakkında da karar verir." şeklindeki düzenleme karşısında, mercii Mahkemesince itirazın kabulüne karar verildikten sonra, itirazın konusu hakkında da bir karar verilmesi gerekirken, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 14/06/2021 gün ve 94660652-105-06-5916-2021-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden,... 1. Ağır Ceza Mahkemesinin 25/01/2021 tarihli ve 2021/524 değişik iş sayılı kararının 5271 sayılı CMK'nin 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22/10/2021 gününde oy birliğiyle karar verildi.
