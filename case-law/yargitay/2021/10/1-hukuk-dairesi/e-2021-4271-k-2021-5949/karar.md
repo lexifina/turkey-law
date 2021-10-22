@@ -1,0 +1,8 @@
+1. Hukuk Dairesi 2021/4271 E. , 2021/5949 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 10. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı ... Bölge Adliye Mahkemesi 10. Hukuk Dairesinden verilen 19/04/2019 tarihli ve 2018/768 Esas - 2019/378 Karar sayılı karar davacı vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 22/10/2021 Cuma günü için yapılan tebligat üzerine temyiz eden davacı ... vekili Avukat ... ile temyiz edilen davalı Hazine vekili Avukat ... geldiler, duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+-KARAR-
+Dava konusu ... ada ..., ... ve ... parsel sayılı taşınmazlar ile bu taşınmazları dıştan çevreleyen komşu parselleri (ada ve parsel numaralarını da gösterir şekilde) bir arada gösterir geniş çaplı kadastro paftası ile bu paftaya göre belirlenecek tüm yönlerden komşu taşınmazların tutanak örnekleri ile kadastro tespitleri kesinleşmişse kadastro sonucunda oluşmuş sicil kayıt örneklerinin, hükmen tescil edilmiş iseler kesinleşme şerhini içerir mahkeme ilamı ve Yargıtay denetiminden geçmiş iseler Yargıtay ilamlarının onaylı örneklerinin, getirtilerek dosya içine konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 22/10/2021 tarihinde oybirliğiyle karar verildi.
