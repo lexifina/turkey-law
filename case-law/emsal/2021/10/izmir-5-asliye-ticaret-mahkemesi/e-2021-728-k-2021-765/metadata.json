@@ -1,0 +1,14 @@
+{
+  "court": "İzmir 5. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İzmir 5. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/728",
+  "karar_no": "2021/765",
+  "decision_date": "2021-10-22",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=708405500",
+  "source_id": "708405500",
+  "source_sha256": "75175f1bc79add564991455f6c939f9e8f517a1fccbea756aab1301b456e1714",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:708405500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
