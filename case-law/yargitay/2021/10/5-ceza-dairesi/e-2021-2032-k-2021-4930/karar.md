@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/2032 E. , 2021/4930 K.
+
+"İçtihat Metni"KARAR
+
+Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Kütahya 3. Asliye Ceza Mahkemesiyle Gaziantep 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki ve görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre Kütahya 3. Asliye Ceza Mahkemesince Gaziantep Nöbetçi Asliye Ceza Mahkemesinde gönderilmek üzere yetkisizlik kararı verildiği, dosyanın Gaziantep Asliye Ceza Mahkemesi yerine Gaziantep 9. Ağır Ceza Mahkemesine tevzi edildiği, Gaziantep 9. Ağır Ceza Mahkemesince görevsizlik kararı anlatımıyla dosyanın Kütahya 3. Asliye Ceza Mahkemesine gönderilmek üzere yetkisizlik kararı verildiği ancak ağır ceza mahkemelerince dosyanın asliye ceza mahkemesine gönderilmek üzere yetkisizlik kararı verilemeyeceği bu haliyle henüz olumsuz görev ve yetki ihtilafı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 25/10/2021 tarihinde oybirliğiyle karar verildi.
