@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/2204 E. , 2021/13429 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, müsadere, imha
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı CMK'nun 116/119. maddelerinde arama kararının hangi hallerde ve ne şekilde alınacağı kanun koyucu tarafından açıkça düzenlenmiş olup, sanığın içerisinde bulunduğu araç durdurularak, kolluk görevlilerinin araçta suç unsuru bulunup bulunmadığının sorulması üzerine, aracın bagaj kısmındaki suça konu kaçak sigaralar ele geçirilmiştir. Sanık ve kaçak eşya konusunda mahkemece verilmiş usulüne uygun bir arama kararı olmadığı gibi gecikmesinde sakınca olduğu gerekçesiyle Cumhuriyet Savcısı tarafından da verilmiş bir yazılı arama izni ya da Cumhuriyet Savcısına ulaşılamaması nedeniyle kolluk amirince verilmiş yazılı arama emri de bulunmaması karşısında hukuka aykırı arama sonucu ele geçen eşyanın yasak delil niteliğinde olduğu, bu eşyanın kaçak olmasının durumu değiştirmeyeceği, sanığın sigaraları ticari amaçla aldığına dair herhangi bir ikrarı da bulunmadığı nazara alındığında, Anayasa'nın 38/2, 5271 sayılı CMK'nun 206/2-a, 217/2, 230/1. madde ve fıkralarına göre hukuka aykırı surette elde edilen delillere dayanılarak mahkumiyet hükmü kurulamayacağı ve bu gerekçeyle sanığın beraatine karar verilmesi gerekirken, dosya kapsamına uygun olmayan gerekçeyle beraat kararı verilmesi sonuca etkili görülmediğinden, katılan Gümrük İdaresi vekilinin temyiz itirazlarının reddiyle sonucu itibarıyla doğru olan hükmün ONANMASINA, 25.10.2021 tarihinde oy birliği ile karar verildi.
