@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2020/16361 E. , 2021/17559 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet, temyiz isteminin reddi (Ek karar)
+
+Dosya incelenerek gereği düşünüldü:
+Sanık Salih Güler hakkında verilen 09.02.2016 tarihli ve 2014/628 E., 2015/882 K. sayılı ek kararın sanığa tebliğ edildiğine dair dosya içerisinde bir belgeye rastlanmaması karşısında, ek karar sanığa tebliğ edilmiş ise buna ilişkin belgenin dosya içerisine eklenmesi; tebliğ edilmemiş ise ek karar sanığa usulüne uygun şekilde önce bilinen en son adres (Bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun'un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından, tebligata, Tebligat Kanunu'nun 23/1-8 ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, Tebligat Kanunu'nun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ edilerek, tebliğ belgesi ile birlikte verilmesi halinde temyiz dilekçesi de eklendikten ve ek tebliğname de düzenlendikten sonra incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 25.10.2021 gününde oy birliğiyle karar verildi.
