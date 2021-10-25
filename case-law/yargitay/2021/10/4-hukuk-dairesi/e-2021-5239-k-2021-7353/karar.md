@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2021/5239 E. , 2021/7353 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davası üzerine, Uyuşmazlık Hakem Heyeti tarafından davanın kısmen kabulüne ve İtiraz Hakem Heyeti tarafından davalı ...Ş. vekilinin itirazının reddine dair verilen kararın davalı ...Ş. vekili tarafından süresi içinde temyizi istenilmekle, temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+-K A R A R-
+
+Davacı vekili; davalıların trafik sigortacısı olduğu araçların davacının yolcu olarak bulunduğu ticari taksiye çarpmasıyla oluşan kazada yaralanan davacının % 47 oranında malul kaldığını, davalı ... Sigorta tarafından 85.527,34 TL. ödenmişse de bu bedelin zararı karşılamadığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 20.000,00 TL. tazminatın kazadaki kusur oranlarına göre davalılardan tahsilini talep etmiş; 06.12.2019 tarihli ıslah dilekçesiyle, davalı ... yönünden taleplerini 308.661,46 TL'ye yükseltmiştir.
+Davalı ...Ş. vekili; kazadaki kusur oranlarının belirlenmesi gerektiğini, maluliyet oranını kabul etmediklerini belirterek davanın reddini savunmuştur.
+Davalı ... Sigorta A.Ş. vekili; ödemeyle sorumluluğun son bulduğunu da belirterek davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyeti tarafından; davanın kısmen kabulü ile 308.661,46 TL. sürekli işgücü kaybı tazminatının davalı ...'dan tahsiline; davalı ... Sigorta'nın davadan önce yaptığı ödemeyle sorumluluğunu yerine getirdiği anlaşıldığından, bu davalı bakımından davanın reddine dair verilen karara, davalı ...Ş. vekili tarafından yapılan itiraz üzerine, İtiraz Hakem Heyeti tarafından, davalı vekilinin itirazının reddine karar verilmiş; karar, davalı ...Ş. vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine; özellikle, davacının yolcu olduğu araca önce davalı ... tarafından sigortalı aracın ve daha sonra da davalı ... Sigorta tarafından sigortalı aracın çarptığı hususunun, aksi ispatlanana kadar geçerli kaza tespit tutanağı ile net biçimde saptandığı da dikkate alındığında, davalılara sigortalı araç sürücülerinin kusur oranlarına ilişkin kabulde bir isabetsizlik görülmemesine; tazminatın usulünce hesaplandığı 05.12.2019 tarihli raporun karara esas alınmış
+kararının ONANMASINA; dosyanın, hakem dosyasının saklanması kararını veren ... Anadolu 10. Asliye Ticaret Mahkemesi'ne GÖNDERİLMESİNE; aşağıda dökümü yazılı 15.813,84 TL kalan onama harcının temyiz eden davalı ...den alınmasına, 25/10/2021 gününde oybirliğiyle karar verildi.
