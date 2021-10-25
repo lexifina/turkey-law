@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/7424 E. , 2021/6114 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 16.01.2020 gün ve 2019-319/9 sayılı kararı onayan Daire'nin 17.02.2021 gün ve 2020-1326/1381 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Dosyanın incelenmesinde; Dairemizce verilen kararın ve davacı vekilinin karar düzeltme dilekçesinin davalı Türk Patent ve Marka Kurumu’nun resmi elektronik posta hesabına tebliğ edildiği, 7201 sayılı Tebligat Yasası'nın 11 maddesi gereğince vekil vasıtasıyla takip edilen işlerde tebligatın vekile yapılması esas olmakla davalı Kurumun vekil ile temsil ediliyor olması sebebiyle yapılan tebligatın mevcut hali ile usulsüz olduğu anlaşıldığından, karar düzeltme incelemesi yapılabilmesi için Dairemiz kararın ve davacı vekilinin karar düzeltme dilekçesinin usulüne uygun olarak davalı Kurum vekilinin adresine tebliğin sağlanması, yasal karar düzeltme ve karar düzeltme dilekçesine cevap süresinin beklenilmesinden sonra her halükarda davacı vekilinin karar düzeltme itirazlarının incelenmesi için iade edilmek üzere dosyanın yerel mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının yerel mahkemeye GERİ ÇEVRİLMESİNE, 25/10/2021 tarihinde oybirliğiyle karar verildi.
