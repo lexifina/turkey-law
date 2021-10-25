@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2021/31025 E. , 2021/25338 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Terörizmin finansmanı
+HÜKÜM : Mahkumiyet
+
+K A R A R
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle, dosya görüşüldü:
+İddianamede açıklanıp hükümde kabul edilen eyleme, 2797 sayılı Yargıtay Kanunu’nun 14. maddesi uyarınca Yargıtay Başkanlar Kurulu tarafından kabul edilerek, Yargıtay Büyük Genel Kurulu’nca onaylandıktan sonra 09/07/2021 tarih ve 31536 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Yargıtay iş bölümü kararı gereğince, temyizin incelenmesi Yargıtay 3. Ceza Dairesi'nin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 25/10/2021 tarihinde oy birliğiyle karar verildi.
