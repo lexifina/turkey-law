@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2021/5241 E. , 2021/7349 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+- K A R A R -
+Dosyanın ve davalı vekilinin temyiz dilekçesinin incelenmesinde; davacının saha teknikeri olarak trafik sinyalizasyon sistemindeki arızayı giderme işini yaparken daya konu kazaya maruz kaldığı ve yaralanıp malul kaldığının dosya kapsamından anlaşıldığı; davacının maluliyete uğraması nedeniyle, dava dışı SGK Başkanlığı tarafından davacıya iş kazası nedeniyle rücuya tabi ödeme yapılıp yapılmadığı hususunun araştırılmadığı görülmüştür.
+Dairemizce, temyiz talebinin değerlendirilebilmesi bakımından; SGK'ya yazı yazılarak, dava konusu kazada ( 06/05/2018 tarihli) davacının malul kalması nedeniyle, iş kazası yönünden herhangi bir inceleme yapılıp yapılmadığı, olayın iş kazası olarak kabul edilmiş olması halinde davacıya ödeme yapılıp yapılmadığı, yapılan ödemenin miktarı ve niteliği ile ilk peşin sermaye değeri tutarının ne olduğu, rücuya tabi olup olmadığı hususlarının sorulması, dayanak ödeme belgelerinin temin edilmesinden sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için, dosyanın ... 1. Asliye Ticaret Mahkemesi'ne GERİ ÇEVRİLMESİNE, 25/10/2021 gününde oybirliğiyle karar verildi.
