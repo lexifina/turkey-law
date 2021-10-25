@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/10892 E. , 2021/9127 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Davanın reddi
+
+İstanbul 37. Asliye Ceza Mahkemesinin 18.10.2012 tarihli ve 2011/171 esas, 2012/1454 karar sayılı ilamına konu eylemle ilgili mükerrer dava olduğu ve davanın reddine karar verilmesi gerektiği yönündeki kanun yararına bozma istemi üzerine Yargıtay 11. Ceza Dairesinin 24.11.2016 tarihli ve 2016/3011 esas, 2016/7845 karar sayılı ilamıyla “... İstanbul 37. Asliye Ceza Mahkemesi'nin 18.10.2012 tarihli 2011/171 esas ve 2012/1454 karar sayılı hükmünün CMK'nin 309. maddesi uyarınca BOZULMASINA, bozma nedenine göre aynı maddenin 4. fıkrasının (d) bendi uyarınca karar verilmesi mümkün olduğundan, Şişli Cumhuriyet Başsavcılığı'nın 21.03.2011 tarihli 2010/51154 soruşturma, 2011/5852 esas ve 2011/1774 iddianame sayılı iddianamesiyle sanık hakkında açılan mükerrer davanın CMK'nin 223. maddesinin 7. fıkrası gereğince REDDİNE, hükmolunan cezanın çektirilmemesine...” şeklinde karar verilmesine rağmen mahkeme tarafından yeniden esasa kaydedilen kamu davası hakkında davanın reddine ilişkin verilen hükmün hukuki değerden yoksun ve temyizen incelenecek hüküm niteliğinde olmadığı anlaşılmakla, dosyanın incelenmeksizin mahalline İADESİNE, 25.10.2021 tarihinde oy birliği ile karar verildi.
