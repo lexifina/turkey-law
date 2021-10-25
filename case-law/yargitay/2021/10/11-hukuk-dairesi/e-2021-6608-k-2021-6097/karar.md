@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/6608 E. , 2021/6097 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 11. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Manavgat 4. Asliye Hukuk Mahkemesi’nce verilen 17.12.2020 tarih ve 2020-47/275 sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesi’nce verilen 02.06.2021 tarih ve 2021-698/1012 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ise de Uyap sistemi üzerinden 13.10.2021 tarihinde davacı vekili tarafından verilen temyizden vazgeçme dilekçesi de dikkate alınarak, dosyanın incelemesinin evrak üzerinde yapılmasına karar verildikten sonra dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+İstinaf Mahkemesince verilen karar, davacı vekilince temyiz edilmiş ise de, davacı vekili tarafından ibraz edilen 13/10/2021 tarihli dilekçe ile temyiz isteminden feragat edilmiştir. Temyiz eden davacı vekili tarafından ibraz edilen dosyada mevcut vekaletname örneği incelendiğinde vekile temyizden feragat etme yetkisinin tanınmış olduğu görülmüştür.HMK’nın 307. (HUMK’nın 91'inci) maddesine göre feragat, iki taraftan birinin netice-i talebinden vazgeçmesidir. Bu itibarla, davacı vekilinin temyiz isteminin usulüne uygun bulunan feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin feragat nedeniyle REDDİNE, ödediği peşin temyiz harcının isteği halinde temyiz eden davacıya iadesine, 25/10/2021 tarihinde oybirliğiyle karar verildi.
