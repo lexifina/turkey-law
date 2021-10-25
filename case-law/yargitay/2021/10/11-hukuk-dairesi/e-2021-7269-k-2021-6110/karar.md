@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/7269 E. , 2021/6110 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Ankara 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 08.06.2016 gün ve 2015-220/186 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın incelenmesinde; mahkemece verilen kararın ve davacı vekilinin temyiz dilekçesinin davalı Türk Patent ve Marka Kurumu’nun resmi elektronik posta hesabına tebliğ edildiği, 7201 sayılı Tebligat Yasası'nın 11. maddesi gereğince vekil vasıtasıyla takip edilen işlerde tebligatın vekile yapılması esas olmakla davalı Kurumun vekil ile temsil ediliyor olması sebebiyle yapılan tebligatın mevcut hali ile usulsüz olduğu, ayrıca kararı temyiz eden davacı vekili Av. ...’un vekaletnamesinin dosya içerisinde olmadığı anlaşıldığından, temyiz incelemesi yapılabilmesi için gerekçeli kararın ve davacı vekilinin temyiz dilekçesinin usulüne uygun olarak davalı Kurum vekilinin adresine tebliğin sağlanması, yasal temyiz ve temyize cevap süresinin beklenilmesi ile vekaletnameye ilişkin eksikliğin giderilerek her halükarda davacı vekilinin temyiz itirazlarının incelenmesi için iade edilmek üzere dosyanın yerel mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının yerel mahkemeye GERİ ÇEVRİLMESİNE, 25/10/2021 tarihinde oybirliğiyle karar verildi.
