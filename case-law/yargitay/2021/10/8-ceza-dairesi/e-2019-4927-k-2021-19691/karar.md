@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2019/4927 E. , 2021/19691 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Sanık hakkında TCK'nın 223/1. maddesinde düzenlenen ulaşım araçlarının kaçırılması veya alıkonulması suçundan zamanaşımı süresi içerisinde dava açılması mümkün görülmüştür.
+Sanık müdafinin, yokluğunda verilen kararın tebliğ edildiği tarihte sanığın yurt dışında olması nedeniyle talep ettiği eski hale getirme ile birlikte yaptığı temyiz başvurusu hakkında karar verme yetkisinin CMK.nun 42/1. maddesine göre hükmü temyizen incelemekle görevli Yargıtay'a ait olduğu anlaşılmakla; yokluğunda verilen kararın sanığa usulüne uygun tebliğ edilmediği, bu sebeple öğrenme üzerine yapılan sanık müdafinin temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede; yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Oluşa ve tüm dosya kapsamına göre, olay günü katılan ile aralarında husumet bulunan ve aracıyla seyir halinde olan sanığın, yine yanında eşi tanık ... varken aracıyla seyir halinde olan katılanı görüp takip ettiği, bunu fark eden katılanın aracıyla u dönüşü yaparak farklı istikamete doğru gittiği, sanığın da arkasından gidip korna çalarak ve selektör yaparak katılanın aracını durdurmak istediği, katılan durmayınca sanığın aracıyla katılanın aracının önünü kesip durduğu, daha sonra sanığın aracından inerek katılanın aracına doğru gittiği ve katılana hitaben "aracından in, sana soracağım" diyerek sağ elinin işaret parmağını salladığı, katılanın aracında inmeyip sanığa karşılık vermediği, bunun üzerine sanığın tekrar aracına geri dönerek araç içerisinden adli emanetin 2014/19 sırasına kayıtlı bulunan plastik PVC parçasını eline alarak katılanın aracına doğru ilerlediği, bunun üzerine katılanın aracıyla geri geri giderek olay yerinden uzaklaştığı,
+sanığın da arkasından koştuğu ancak yetişemediği olayda, sanığın aracıyla katılanın aracının önünü kesip durdurduktan sonra katılanın aracıyla geri geri manevra yapıp olay yerinden uzaklaşması nedeniyle sanığın eylemi tamamlayamadığı anlaşılmakla, TCK.nın 35. maddesi uyarınca eylemin teşebbüs aşamasında kaldığı gözetilmeksizin sanık hakkında tamamlanmış suçtan hüküm kurulması,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 25.10.2021 gününde oybirliğiyle karar verildi.
