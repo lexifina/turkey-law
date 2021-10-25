@@ -1,0 +1,14 @@
+9. Hukuk Dairesi 2021/10271 E. , 2021/14859 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+...
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davacı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Dosyadaki yazılara, toplanan delillerle, kararın dayandığı kanuni gerektirici sebeplere göre, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi (A.A.Ü.T)’nin 13. maddesi gereğince “(1) Bu tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için bu tarifenin ikinci kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (7 nci maddenin ikinci fıkrası, 10 uncu maddenin üçüncü fıkrası ile 12 nci maddenin birinci fıkrası, 16 ncı maddenin ikinci fıkrası hükümleri saklı kalmak kaydıyla) bu tarifenin üçüncü kısmına göre belirlenir. (2) Ancak, hükmedilen ücret kabul veya reddedilen miktarı geçemez. (3) Maddi tazminat istemli davanın kısmen reddi durumunda, karşı taraf vekili yararına bu tarifenin üçüncü kısmına göre hükmedilecek ücret, davacı vekili lehine belirlenen ücreti geçemez. (4) Maddi tazminat istemli davaların tamamının reddi durumunda avukatlık ücreti, bu tarifenin ikinci kısmının ikinci bölümüne göre hükmolunur.”
+Somut olayda; açılan davanın "zararının tazminine yönelik" olduğu ve Mahkemece davanın reddine karar verilmiş olup Avukatlık Asgari Ücret Tarifesi'nin 13. maddesinin 4. üncü fıkrasına göre avukatlık ücreti, bu Tarifenin ikinci kısmının ikinci bölümüne göre hükmolunur hükmü gereğince davalı yararına takdir edilmesi gereken vekalet ücreti 4.080,00 TL olması gerekirken 10.550,00 TL nispi vekalet ücretine hükmedilmesi hatalı olup bozma sebebi ise de, bu yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432/6, 438/7. maddeleri uyarınca kararın düzeltilerek onanmasına karar verilmiştir.
+SONUÇ: Hükmün 3.üncü bendinin tahsis şerhi ile ; "Davalı taraf yararına Avukatlık Asgari Ücret Tarifesi uyarınca 10.550,00 TL vekalet ücretinin davacıdan alınarak davalılara ödenmesine," şeklinde düzeltilmiş ise de "10.550,00 TL" rakamlarının çıkartılarak yerine "4.080,00 TL" rakamlarının yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan temyiz karar harcının istek halinde ilgiliye iadesine, 25.10.2021 gününde oybirliğiyle karar verildi.
