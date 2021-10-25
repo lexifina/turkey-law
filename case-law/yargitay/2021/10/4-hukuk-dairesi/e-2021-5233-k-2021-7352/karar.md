@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/5233 E. , 2021/7352 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davası üzerine, Uyuşmazlık Hakem Heyeti tarafından davanın reddine ve İtiraz Hakem Heyeti tarafından davacı vekilinin itirazının reddine dair verilen kararın davacı vekili tarafından süresi içinde temyizi istenilmekle, temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+-K A R A R-
+Davacı vekili; davalı ... sigorta tarafından sigortalı araç ile meçhul aracın yaptığı kaza sonucunda, ... Sigorta tarafından sigortalanan araçta yolcu olarak bulunan davacının yaralanıp malul kaldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 42.000,00 TL. maluliyet tazminatının avans faiziyle birlikte davalılardan müteselsilen tahsilini talep etmiştir.
+Davalı ... Sigorta vekili; davacı, sigortalı aracın sürücüsü olduğundan zarardan sorumlu olmadıklarını da belirterek davanın reddini savunmuştur.
+Davalı Güvence Hesabı vekili, davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyeti tarafından; resmi belge niteliğindeki kaza tespit tutanağında kazanın tek taraflı olduğu ve sürücünün davacı olduğunun tespit edildiği; davacı ve eşinin olaydan 4 ay sonraki ifadelerinde sürücünün davacının eşi Esma olduğunu beyan ettiği, resmi belgelerin aksine olan beyanlara itibar edilemeyeceği, davacının kazada tek ve tam kusurlu olduğu gerekçesiyle, davanın reddine dair verilen karara davacı vekili tarafından yapılan itiraz üzerine, İtiraz Hakem Heyeti tarafından, davacı vekilinin itirazının reddine karar verilmiş; karar, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine; özellikle, aksi ispatlanana kadar geçerli resmi belge niteliğinde olan kaza tespit tutanağının aksinin davacı yanca ispat edilemediğine ilişkin kabulün yerinde görülmesine göre, davacı vekilinin bütün temyiz itirazlarının reddi ile İtiraz Hakem Heyeti kararının ONANMASINA; dosyanın, hakem dosyasının saklanması kararını veren ... 1. Asliye Ticaret Mahkemesi'ne gönderilmesine ve aşağıda dökümü yazılı 14,90 TL kalan onama harcının temyiz eden davacıdan alınmasına 25/10/2021 gününde oybirliğiyle karar verildi.
