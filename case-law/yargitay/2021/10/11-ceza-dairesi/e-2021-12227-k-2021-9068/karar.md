@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/12227 E. , 2021/9068 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+HÜKÜM : Mahkûmiyet
+
+Ankara Cumhuriyet Başsavcılığının 19.04.2016 tarih ve 2016/18243 Esas sayılı iddianamesi ile defter kayıt ve belgeleri gizleme suçundan açılan kamu davasına ilişkin olarak, Ankara 13. Asliye Ceza Mahkemesinin 2017/104 Esas ve 2017/90 Karar sayılı dosyası kapsamında yapılan yargılamada sanığın beraatine hükmolunduğu ve katılan vekilinin istinaf talebi üzerine Bölge Adliye Mahkemesince 5271 sayılı CMK’nin 280/2. maddesi uyarınca ilk derece mahkemesinin beraat kararı kaldırılarak, mahkûmiyet hükmü kurulmuş ise de; UYAP üzerinden yapılan incelemede, sanık hakkında aynı mükellefiyetine ve aynı takvim yılına ilişkin defter ve belgelerin ibraz edilmediği belirtilerek, Ankara Cumhuriyet Başsavcılığının 22.03.2016 tarih ve 2016/14029 Esas sayılı iddianamesi ile kamu davası açıldığı, Ankara 17. Asliye Ceza Mahkemesi’nin 2016/279 Esas ve 2017/111 Karar sayılı kararı ile sanığın mahkûmiyetine hükmolunduğu, bu kararın da 26.04.2017 tarihinde kesinleştiğinin anlaşılması karşısında; belirtilen dava dosyasının getirtilerek incelenmesi, onaylı bir suretinin dosya arasına alınması, mükerrer dava açıldığının tespiti halinde 5271 sayılı CMK'nin 223/7. maddesi uyarınca davanın reddine karar verilmesi gerekirken, bu husus araştırılmadan sanık hakkında mahkûmiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5271 sayılı CMK'nin 302/2. maddesi uyarınca hükmün BOZULMASINA, dosyanın Ankara Bölge Adliye Mahkemesi 10. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 25.10.2021 tarihinde oy birliğiyle karar verildi.
