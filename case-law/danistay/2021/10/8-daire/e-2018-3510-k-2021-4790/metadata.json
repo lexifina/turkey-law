@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "8. Daire",
+  "chamber_as_listed": "8. Daire",
+  "esas_no": "2018/3510",
+  "karar_no": "2021/4790",
+  "decision_date": "2021-10-25",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=743289900",
+  "source_id": "743289900",
+  "source_sha256": "6ee4c8467ce3c4c3763160c98a8ac27218fdbc3af205fee17100207bc6b04446",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:743289900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
