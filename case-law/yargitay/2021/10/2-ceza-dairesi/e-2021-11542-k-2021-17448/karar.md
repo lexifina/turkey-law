@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2021/11542 E. , 2021/17448 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1. Suça konu cüzdanın, mağdurun iş yerinde bulunan tezgah üzerinden çalınması şeklinde gerçekleşen sanığın eyleminin suç tarihi itibariyle 5237 sayılı TCK’nın 142/1-b maddesinde düzenlenen suçu oluşturduğu gözetilmeden aynı Kanun’un 141/1 maddesi uyarınca uygulama yapılmak suretiyle eksik ceza tayini,
+2. Dosya içerisinde yer alan 03.03.2010 tarihli dilekçe ile mağdurun, zararının tamamının giderildiğini ifade etmesi karşısında, sanık hakkında hırsızlık suçundan kurulan hükümde TCK'nın 168/2. maddesinde belirtilen etkin pişmanlık hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+3. Sanığa atılı banka veya kredi kartlarının kötüye kullanılması suçu için TCK'nın 245/1. maddesinde, suç tarihinde yürürlükte bulunduğu şekliyle, üç yıldan altı yıla kadar hapis ve beş bin güne kadar adli para cezası yaptırımlarının her ikisinin de birlikte öngörüldüğü, kanunda hapisle birlikte öngörülen adli para cezasının gün sayısının alt sınırının gösterilmediği hallerde aynı Kanun'un 52/1. maddesi gereğince alt sınırın beş gün olduğu; somut olayda sanık hakkında yüklenen suçtan dolayı temel hapis cezasının kanun maddesinde gösterilen alt sınırdan belirlendiği halde, aynı gerekçe ile adli para cezasının gün sayısının 5 gün yerine, 30 gün olarak belirlenmesi suretiyle TCK'nın 245/1 ve 52/1. maddelerine açıkça aykırı davranılması sonucu, fazla adli para cezasına hükmedilmesi,
+Kabule göre de;
+4. Sanık hakkında banka veya kredi kartlarının kötüye kullanılması suçundan 5237 sayılı TCK'nın 245/1, 245/5 maddeleri gereğince tayin olunan 2 yıl hapis ve 20 gün adli para cezasından aynı Kanun'un 62/1. maddesi gereğince 1/6 oranında indirim yapılırken, hesap hatası sonucu “16 gün adli para cezası” yerine “14 gün adli para cezasına” hükmolunması ve TCK’nın 50/1-a maddesine göre günlüğü 20 TL. den paraya çevrilirken 320 TL yerine 280 TL adli para cezasına hükmolunmak suretiyle eksik ceza tayini,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, bozma sonrası kurulacak hükümde 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, 25.10.2021 gününde oy birliğiyle karar verildi.
