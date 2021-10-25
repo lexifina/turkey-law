@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2019/3853 E. , 2021/19661 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kişiyi hürriyetinden yoksun kılma, silahla tehdit
+HÜKÜMLER : Beraat
+
+Gereği görüşülüp düşünüldü:
+Sanık ... ile mağdure Sümeyye arasında gönül ilişkisinin mevcut olduğu, tarafların olay tarihinden bir gün önce buluşmak için sözleştikleri, bu durumun dosya içerisinde yer alan mesaj çıktı tutanakları ile sabit olduğu, mağdureden bu buluşma tarihinden sonra 6 gün haber alınmadığı, her ne kadar mağdurenin rızası hilafına olarak sanıklar tarafından zorla tutulduğuna dair dosya kapsamında delil bulunamadığından sanıkların 15-18 yaş aralığında olan mağdureyi rızasına dayalı olarak yanlarında tuttuklarının kabulü gerektiği göz önüne alınarak, sanıkların TCK'nın 234/3. maddesi uyarınca cezalandırılmaları gerekirken yazılı şekilde beraatlerine karar verilmesi,
+Yukarıda yer alan kabule bağlı olarak,
+1) 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK.nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK.nın 234/3. maddesi kapsamındaki çocuğun alıkonulması suçunun uzlaştırma kapsamında olması karşısında; uzlaştırma işlemi yapılıp sonucuna göre sanıkların hukuki durumunun değerlendirilmesinde zorunluluk bulunması;
+2) Dairemizin 2020/2463 Esas sayılı dosyasında 01.10.2020 tarihli kararla, somut norm denetimi yoluyla iptal istemli başvuru üzerine Anayasa Mahkemesinin 14.01.2021 gün ve 2020/81 Esas, 2021/4 sayılı Kararı ile 5271 sayılı Ceza Muhakemesi Kanununa 17.10.2019 tarih ve 7188 sayılı Kanunun 31. maddesiyle eklenen geçici 5. maddesinin "01.01.2020 tarihi itibariyle... hükme bağlanmış ve kesinleşmiş dosyalarda .... basit yargılama usulü uygulanmaz" bölümündeki hükme bağlanmış" ibaresinin Anayasanın 38. maddesine aykırı olduğuna ve iptaline karar verilmiştir.
+2709 sayılı Türkiye Cumhuriyeti Anayasasının 38. maddesinde suçun kanuniliği ve cezanın kanuniliği güvence altına alınmıştır. Avrupa İnsan Hakları Sözleşmesinin 7/1. maddesinde de aynı güvencelere yer verilerek "lehe kanunun uygulanması ilkesi" benimsenmiştir.
+Maddi ceza hukukuna ilişkin hükümler içeren basit yargılama usulünün "hükme bağlanmış dosyalarda" uygulanmasını engelleyen 5271 sayılı CMK.nın geçici 5. maddesinin (d) bendindeki "hükme bağlanmış" ibaresinin basit yargılama usulü yönünden Anayasa Mahkemesi tarafından iptal edilmesi nedeniyle temyiz davasına konu dosyalarda lehe hükümler içeren CMK.nın 251/3. maddesinin uygulanması imkanının doğması ve bu konuda mahkemesince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümşerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 25.10.2021 gününde oybirliğiyle karar verildi.
