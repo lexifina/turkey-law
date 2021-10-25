@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2021/21559 E. , 2021/13417 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanıklar lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Kabule göre;
+1. Dosya içerisinde KEMT varakası bulunmadığı, sanıkların alınan savunmalarında, haklarında hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmasını talep etmesi ve hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmasına engel halin bulunmaması hususları nazara alınarak Gümrük İdaresi'nce tespit edilen eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplamından oluşan gümrük vergilerinin kamu zararı olduğunun sanıklara bildirilmesi ve sonucuna göre gerektiğinde 5271 sayılı CMK'nun 231/9. maddesi hükümleri gözetilerek bir karar verilmesi gerektiğinin gözetilmemesi,
+2. Sanıklar hakkında takdiri indirim uygulama maddesinin 5237 sayılı TCK’nun 62/1. maddesi yerine TCK'nun 62/1-2. maddesinin yazılması suretiyle CMK’nun 232/6. maddesine aykırı davranılması,
+3. 5237 sayılı TCK'nun 51/7. maddesi gereğince sanıkların denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilmesi gerektiği halde infazı kısıtlayacak şekilde ertelenen cezanın infaz kurumunda çektirilmesine karar verilmesi,
+4. Ele geçen kaçak eşyanın, 5607 sayılı Kanunun 13/1. maddesi yollamasıyla 5237 sayılı TCK’nun 54/4. maddesi uyarınca; müsaderesine karar verilmesi gerekirken TCK’nun 54/1. maddesi gereğince yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, katılan Gümrük İdaresi vekili ile sanık ... müdafii ve sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 25.10.2021 tarihinde oy birliğiyle karar verildi.
