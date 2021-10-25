@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2021/7821 E. , 2021/6122 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Kocaeli 3. Asliye Hukuk Mahkemesi’nce verilen 15.10.2019 gün ve 2019-25/404 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava, yargılamanın yenilenmesi talebine ilişkin olup, dosyanın incelenmesinde ilk derece mahkemesince 15/09/2019 tarihinde istinaf yolu açık olmak üzere davacı vekilinin iade-i muhakeme talebinin reddine karar verildiği, davacı vekilinin istinaf kanun yolu başvurusu üzerine Sakarya Bölge Adliye Mahkemesince yargılamanın iadesine konu mahkemece daha önce 20/12/2012 tarihinde verilip Yargıtay incelemesinden geçen kararın Bölge Adliye Mahkemelerinin faaliyete geçmesinden önce verildiği ve HUMK hükümlerine tabi olduğu gerekçesi ile dava dosyasının temyiz incelemesi yapılmak üzere Yargıtay (Kapatılan) 19 Hukuk Dairesi’ne gönderilmek üzere geriye çevrilmesine karar verildiği anlaşılmıştır.
+5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkındaki Kanun'un 25. ve geçici 2'inci maddeleri uyarınca kurulan ve yargı çevreleri belirlenen Bölge Adliye Mahkemeleri, 20.07.2016 tarihinde göreve başlamıştır.
+6100 sayılı HMK'nın 341. maddesinde istinaf yoluna başvurulabilen kararlar, 361. ve 362. maddelerinde de temyiz edilebilen ve temyiz edilmeyen kararlar belirlenmiştir.
+Bu durumda, mahkemece temyiz incelemesi için gönderilen dava dosyasında verilen 15/09/2019 tarihli karar yeni bir davanın kararı niteliğinde olup bölge adliye mahkemelerinin faaliyete geçtiği tarihten sonra verilmiştir. Karar bu aşamada temyiz kanun yoluna tabi olmadığından, dosyanın Sakarya Bölge Adliye Mahkemesi’ne gönderilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, kanun yolu değerlendirmesi yapılmak üzere dosyanın Sakarya Bölge Adliye Mahkemesi’ne tetkiksiz iadesine, 25.10.2021 tarihinde oybirliğiyle karar verildi.
