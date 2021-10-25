@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2021/5978 E. , 2021/9083 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜMLER : Mahkumiyet
+
+Sanık hakkında “2009,2010 ve 2011 takvim yıllarında sahte fatura kullanma” suçlarından açılan kamu davasında; sanığın savunmasında, sahte fatura kullanmadığını beyan etmesi karşısında; maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+1)Faturaları düzenleyen mükellefler hakkında tanzim edilen vergi tekniği raporlarının ilgili vergi dairesinden getirtilmesi,
+2)Aynı mükellefler hakkında ilgili takvim yılında sahte fatura düzenleme suçundan dava açılıp açılmadığının araştırılması; dava açılmış ise dosyaların getirtilerek incelenmesi ve ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+3)Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için; faturaları düzenleyen mükellefe ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgeler ile faturaları düzenleyen mükellefin yeterli mal girişi veya üretimi olup olmadığına ilişkin belgelerin getirtilmesi, faturaları düzenleyen mükellef ile kullanan mükellefin ticari defter ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+4) Dosya kapsamında bulunan vergi müfettişi .. tarafından düzenlenen 07.02.2014 tarihli vergi inceleme raporlarında bahsi geçen sanığın yetkilisi olduğu mükellefiyete ilişkin daha önce vergi müfettişi ... tarafından tanzim edilen 17.05.2013 tarihli 2013-A-1632/24-25 sayılı vergi inceleme raporlarının dosya kapsamına alınması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükümleri kurulması ,
+5)Kabule göre de;
+a)5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamade açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; Düzce Cumhuriyet Başsavcılığının 18.04.2014 tarihli iddianamesi ile 213 sayılı VUK’nin 367. maddesine göre dava şartı olan mütalaa ve vergi suçu raporuna uygun olarak sanık hakkında, "2009, 2010 ve 2011 sahte fatura kullanma" suçlarından kamu davası açıldığı, “sahte fatura düzenleme” suçundan açılmış bir dava bulunmadığı gibi birbirinden ayrı ve bağımsız suçlar olan "sahte fatura düzenleme" ve “sahte fatura kullanma” suçlarının birbirine dönüşemeyeceği gözetilmeden, kararın gerekçe bölümünde sanığın fiillerinin sahte fatura düzenleme ve kullanma olarak nitelendirilerek iddianame dışına çıkılarak “sahte belge düzenleme ve kullanma“ suçlarından hükümler kurulması yasaya aykırı,
+b)5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 25.10.2021 tarihinde oy birliğiyle karar verildi.
