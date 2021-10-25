@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/7793 E. , 2021/6128 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 14. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada İstanbul 6. Asliye Ticaret Mahkemesi’nce verilen 16.10.2017 tarih ve 2014-381/685 sayılı kararın asıl ve birleşen davada davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin başvuru nedenleri yerinde görülmemekle birlikte, İlk Derece Mahkemesinin istinafa konu kararının gerekçesi düzeltilmek üzere kaldırılarak, davanın esası hakkında yeniden hüküm kurulmasına dair İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi’nce verilen 10.06.2021 tarih ve 2019-1068/743 sayılı kararın Yargıtayca incelenmesi asıl ve birleşen davada davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Hükmü temyiz eden asıl ve birleşen davaların davacı vekili Av. ...’nun vekaletnamesi süreli olup, 25.01.2017 tarihine kadar geçerlidir. Bu tarihten sonrası için vekaletin devam ettiğine dair dosyada bilgi bulunmadığı anlaşılmaktadır. Asıl ve birleşen davaların davacısını temsil eden avukata yeni vekaletname verilmiş ise temin edilerek gönderilmesi, verilmemiş ise gereği yapıldıktan sonra gönderilmek üzere dosyanın mahalline geri çevrilmesine karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksik hususun tamamlanması için dava dosyasının mahkemesine GERİ ÇEVRİLMESİNE, 25/10/2021 tarihinde oybirliğiyle karar verildi.
