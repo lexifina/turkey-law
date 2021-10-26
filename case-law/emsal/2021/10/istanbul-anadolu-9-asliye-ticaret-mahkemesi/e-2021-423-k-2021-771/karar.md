@@ -1,0 +1,30 @@
+T.C. İstanbul Anadolu 9. ASLİYE TİCARET MAHKEMESİ
+
+GEREKÇELİ KARAR
+
+ESAS NO : 2021/423 Esas
+KARAR NO : 2021/771
+
+DAVA : İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 25/06/2021
+KARAR TARİHİ : 26/10/2021
+
+DAVA :
+Davacı vekili Mahkememize sunduğu 25/06/2021 havale tarihli ve aynı tarihte harçlandırdığı dava dilekçesinde özetle; müvekkil şirketin davalıya vermiş olduğu ------ karşılık düzenlediği faturalardan kaynaklanan alacağı ödenmediği için alacağını tahsil etmek amacı ----- dosyasından icra takibi başlatıldığını, davalı---- ile sunulan itiraz dilekçesi ile "alacaklı görünen tarafa böyle bir borçlarının bulunmadığı"------ edildiğini ve takibin durduğunu, müvekkilin davalı---- için--- ve bu ---- olarak düzenlediği faturalardan kaynaklı alacaklarının davalı tarafça ödenmediğini, müvekkilin davalıdan taleplerinin sonuçsuz kaldığını ve ------ bedeli için düzenlenen faturalara ilişkin alacağın ödenmediği gibi, yapılan takibe de haksız ve mesnetsiz olarak itiraz edildiğini, davalı tarafın faturalardan kaynaklı alacaklar için bir kısım ödemeler yaptığını,---- dosyasına yapılan itirazın iptaline ve takibin devamına, haksız ve mesnetsiz itirazı nedeni ile davalının % 20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesine, yargılama giderleri ile vekalet ücretinin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+SAVUNMA :
+Davalı vekili Mahkememize--- havale tarihli cevap dilekçesinde özetle: davanın görevsiz mahkemede açıldığını, görev itirazı nedeniyle davanın usulden reddine, şimdilik esasa ilişkin açıklamaları saklı tutmakla---- birlikte haksız ve dayanaksız davanın reddine, yargılama giderleri ve vekalet ücretinin davacıya yükletilmesine karar verilmesini talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE KANAAT :
+Dava, taraflar arasındaki hizmet ilişkisinden kaynaklı faturaya dayalı itirazın iptali davasıdır.
+Görev mahkemeye ilişkin olumlu dava şartıdır. (HMK 114/I-c maddesi)
+Mahkemelerin görevi, ancak kanunla düzenlenir. Göreve ilişkin kurallar, kamu düzenindendir.( HMK 1 maddesi)
+Mahkeme tarafından dava şartlarının bulunup bulunmadığını davanın her aşamasında resen araştırılır. (HMK 115 maddesi)
+Ticari davalar TTK. 4. maddesinde mutlak ve nispi ticari davalar düzenlenmiştir. Uyuşmazlığın Türk Ticaret Kamumda düzenlenen bir hususa ilişkin olması veya davanın --- görüleceğine dair açık bir yasal düzenlemenin bulunması halinde mutlak ticari dava, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan uyuşmazlıklarda ise nispi ticari dava sözkoııusu olup mahkememizin görev alanı içinde kalacaktır.
+TTK nun 5. maddesine göre; Asliye ticaret mahkemeleri tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işleri ile özel kanunlardan doğan özel hükümler uyarınca ticaret mahkemesinde görülecek diğer dava ve işlere Asliye Ticaret Mahkemesinde bakmakla görevlidir.
+Dava,-------dayalı alacağın tahsili amacıyla başlatılan takibe vaki itirazın iptali istemine ilişkindir. Davanın taraflarından olan davacı tacir ise de, davalı ---- olmadığı gibi, dava konusu ihtilaf da TTK'da yer alan mutlak ticari davalardan değildir. Bu itibarla davanın görülmesi gereken mahkeme Asliye Hukuk Mahkemesidir.
+6102 sayılı TTK'nın 6335 sayılı kanunla değişik 5. maddesi uyarınca asliye hukuk mahkemeleri ile ticaret mahkemeleri arasındaki ilişki iş bölümü ilişkisi olmaktan çıkarılıp görev ilişkisine dönüştürülmüştür. Dava, 6335 sayılı Yasa ile değişik 6102 sayılı TTK'nın 5. maddesi hükmünün yürürlüğe girdiği ------ açılmıştır. Görev, 6100 sy. HMK'nın 1. maddesi hükmü gereği kamu düzenine ilişkin olduğundan mahkemece yargılamanın her safhasında kendiliğinden gözetilmelidir. Bu durumda mahkemece, Asliye Hukuk Mahkemesi’ne görevsizlik kararı verilmesi gerekirken, işin esasına girilerek yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup, bozmayı gerektirir.--------- adına kullanan Mahkememizce, uyuşmazlık konusu hakkında, yargılama sonunda(Ay. m.141); toplanan deliller, iddia ve savunma hep birlikte değerlendirildiğinde; tüm bu yasal düzenlemeler ve somut olay birlikte değerlendirildiğinde, her ne kadar davacı tacir ise de davalının tacir olmadığı, dava konusu ihtilafın da TTK'da yer alan mutlak ticari davalardan olmadığı, uyuşmazlığın her iki taraf içinde ticari iş niteliğinde olmadığı anlaşıldığından iş bu davada görevli Mahkemenin 6100 sayılı HMK.'nın 4/1-a maddesi uyarınca Asliye Hukuk Mahkemeleri olduğu kanaatine varılmakla görev dava şartı olduğundan HMK.nın 115/2.maddesi uyarınca mahkememizin görevsizliğine ve davanın usulden reddine, karar vermek gerekmiş aşağıdaki hüküm kurulmuştur.
+HÜKÜM : Gerekçesi yukarıda ayrıntılı olarak açıklandığı üzere;
+1-Mahkememizin GÖREVSİZLİĞİNE, bu nedenle 6100 sayılı HMK'nın 115/2. Maddesi uyarınca dava şartı noksanlığından davanın usulden REDDİNE,
+2-Taraflardan birinin, karar süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içinde Mahkememize başvurarak, dava dosyasının görevli mahkemeye gönderilmesini talep etmesi halinde dosyanın görevli ------ gönderilmesine,
+3-Yasal süre içinde Mahkememize başvurarak, dava dosyasının görevli mahkemeye gönderilmesi talep edilmediği takdirde, Mahkememize davanın açılmamış sayılmasına karar verileceğinin iş bu kararın tefhim/tebliği ile İHTARINA,
+4-Dava dosyasının talep üzerine gönderilmesi halinde yargılama giderlerine görevli mahkemece hükmedilmesine,
+Dair, taraf vekillerinin yüzüne karşı, diğerlerinin yokluğunda, gerekçeli kararın taraflara tebliğinden itibaren 2(iki) hafta içerisinde mahkememize veya mahkememize gönderilmek üzere bulunulan yer yada başka bir yer Asliye Ticaret Mahkemesine verilecek bir dilekçe ile başvurmak ve istinaf harç ve masraflarını karşılamak koşulu ile İstanbul Bölge Adliye Mahkemesi'ne istinaf yolunun açık olduğu, istinaf dilekçesinde istinaf edilen hususlar ile nedenlerinin belirtilmesinin gerektiği, süresi içerisinde kararın istinaf edilmemesi halinde hükmün kesinleşeceği ve infaz edilebileceği açıklanmak suretiyle açık duruşmada verilen karar açıkça okunup usulen anlatıldı.
