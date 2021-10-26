@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/4122 E. , 2021/19742 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi uyarınca açıklanması geri bırakılan hükmün sanığın denetim süresi içinde yeni bir suç işlemesi sebebiyle yeniden ele alınıp hükmün açıklanmasına karar verildiğinde, aynı Kanunun 231/11. maddesi hükmü uyarınca önceki hükümde değişiklik yapılmadan aynen açıklanması, ancak kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumu değerlendirerek, cezanın yarısına kadar belirlenecek bir kısmının infaz edilmemesi ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesi veya seçenek yaptırımlara çevrilmesine dair cezanın bireyselleştirilmesi hükümlerinin tatbik edilebileceği, bunun dışındaki hususlarda hükmün değiştirilemeyeceği gözetilmeden, denetim süresi içerisinde suç işlediği anlaşılan sanık hakkında hükmün aynen açıklanması ile yetinilmesi gerekirken, 29.12.2011 tarihli hükmün açıklanmasının geri bırakılması kararında sanık hakkında 5237 sayılı TCK.nın 109/2-3.a, TCK.nın 35/2 maddeleri uygulanmış iken hükmün açıklanması sonucu verilen 19.03.2014 tarihli kararda TCK.nın 61/5. maddesinde belirtilen sıralama da gözetilmeksizin TCK.nın 35. maddesinin aynı Kanunun 109/3-a ve 109/5. maddesinden önce uygulandığı gibi ayrıca açıklanması ertelenmiş hükümde yer almayan TCK.nın 109/5. Maddesinin de tatbiki suretiyle CMK.nın 231/11 maddesine aykırı davranılması,
+Yasaya aykırı, katılan Hazine vekili ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 26.10.2021 gününde oybirliğiyle karar verildi.
