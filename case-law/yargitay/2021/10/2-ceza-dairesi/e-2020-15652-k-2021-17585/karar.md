@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2020/15652 E. , 2021/17585 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın, Karmen oto yıkama adlı işyerinde gördüğü müştekiden konuşmak için telefonunu istediği ve akabinde müştekiye ait telefonla gündüz vakti olay yerinden uzaklaştığı somut olayda; olay yerine ilişkin dosya içeriğinde herhangi bir görgü tespit tutanağının, olay yeri inceleme raporunun ve keşif tutanağının bulunmadığının anlaşılması karşısında; öncelikle mağdurun suçun işlendiği yer hususunda net beyanının alınması, gerekirse mahallinde keşif yapılarak telefonun çalındığı yerin iş yeri veya eklentisi niteliğinde bir yer olup olmadığı tespit edilerek, iş yeri veya eklentisi ise sanığın eyleminin 5237 sayılı TCK'nın 142/2-h. maddesinde düzenlenen suçu, değil ise aynı Kanun'un 141/1. maddesine uyan suçu oluşturacağı, sanığın eyleminin TCK’nın 141. maddesi kapsamında kaldığının belirlenmesi durumunda 02.12.2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile yeniden düzenlenen uzlaştırma hükümleri doğrultusunda TCK'nın 141/1. maddesinde düzenlenen suçun uzlaşma kapsamına alındığı nazara alınarak, uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, bozma sonrası kurulacak hükümde 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, 26/10/2021 tarihinde oybirliğiyle karar verildi.
