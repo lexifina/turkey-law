@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/5602 E. , 2021/13568 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 556 sayılı KHK'ya muhalefet
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığa ait işyerinde yapılan aramada yalnızca, üzerlerinde .... Licensing LLC. firması adına tescilli markaların bulunduğu taklit ürünlerin ele geçirilmesi ve bu firmanın sanık hakkında hukuken geçerli bir şikayetinin bulunması karşısında, tebliğnamedeki düşünceye iştirak edilmemiştir.
+1- Yerel Mahkemece, sanığın işyerinde sadece bir kalem ürün ele geçirildiği ve bu nedenle sanığın suç kastı bulunduğu hususunda kesin bir kanaat oluşmadığı şeklindeki gerekçe ile beraat kararı verilmişse de; 20/10/2015 tarihli arama ve elkoyma tutanağına göre sanığın işlettiği ... Ucuzluk Dünyası adlı iş yerinde yapılan aramada, üzerlerinde “...” marka ve logosu bulunan toplam onbir çift çorabın raflarda ele geçirilmesi, sanığın savunmalarında bu çorapları tanımadığı bir seyyar satıcıdan alıp, 1,5 TL etiketle satışa sunduğunu ancak taklit ürün satmanın suç olduğunu bilmediğini beyan ederek atılı suçlamayı tevil yollu ikrar etmesi, 27/11/2015 tarihli bilirkişi raporunda yer alan fotoğraflardan dava konusu çorapların üzerinde katılan adına tescilli markaların iktibas yolu ile taklit edildiğinin anlaşılması ve yaptığı iş gereği sanığın katılan firma adına tescilli markayı taşıyan ürünlerin taklit olduklarını bilebilecek durumda olması karşısında; yüklenen suçun unsurlarının oluştuğu gözetilmeden, dosya ile uyumlu olmayan ve yerinde görülmeyen gerekçe ile sanığın mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+2- Sanığa ait işyerinde yapılan aramada yalnızca, üzerlerinde ...Licensing LLC. firması adına tescilli markaların bulunduğu taklit ürünler ele geçirildiği halde, şikayetçi .... Company L.P. firmasının da gerekçeli karar başlığında katılan olarak gösterilmesi,
+Kanuna aykırı ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, HÜKMÜN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 26/10/2021 tarihinde oy birliğiyle karar verildi.
