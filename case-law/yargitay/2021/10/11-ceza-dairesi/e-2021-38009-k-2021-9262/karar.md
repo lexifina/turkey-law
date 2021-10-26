@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/38009 E. , 2021/9262 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+
+Yargıtay 15. Ceza Dairesinin 19/03/2019 tarih, 2017/6197 Esas 2019/2415 Karar sayılı bozma ilamından sonra mahkemece dosyanın uzlaştırmacıya tevdi edildiği, ilk uzlaştırma teklifinin yapıldığı 26.04.2019 tarihi ile uzlaşmanın sağlanamadığına ilişkin raporun uzlaştırma bürosuna verildiği tarih olan 10.07.2019 tarihleri arasında Ceza Muhakemesi Uzlaştırma Yönetmeliğinin 34. maddesi uyarınca zamanaşımı süresinin durduğu süre de gözetilerek yapılan temyiz incelemesinde;
+Sanığa yüklenen “Güveni kötüye kullanma” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 26.03.2009 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık müdafisi ile katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 26.10.2021 tarihinde oy birliği ile karar verildi.
