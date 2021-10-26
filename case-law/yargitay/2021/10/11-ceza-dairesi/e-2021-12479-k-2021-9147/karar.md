@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/12479 E. , 2021/9147 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Sahte fatura düzenleme, Defter, kayıt ve belgeleri gizleme
+HÜKÜMLER : İstinaf başvurusunun reddi, Düzeltilerek istinaf başvurusunun reddi
+
+Sanık hakkında 2010 ve 2011 takvim yıllarında sahte fatura düzenleme ile defter, kayıt ve belgeleri gizleme suçlarından açılan davada, bölge adliye mahkemesi tarafından ilk derece mahkemesince sahte fatura düzenleme suçlarından verilen mahkumiyet hükümlerine yönelik istinaf başvurularının esastan reddine, defter, kayıt ve belgeleri gizleme suçundan verilen mahkumiyet hükmünün ise kaldırılarak düzeltilerek istinaf başvurusunun esastan reddine karar verildiği, katılan vekilinin sanık hakkında defter, kayıt ve belgeleri gizleme suçundan verilen düzeltilerek istinaf başvurusunun reddi kararına yönelik 08.12.2020 tarihli dilekçe ile temyiz talebinde bulunduğu ve tebliğnamede sadece temyiz isteminin reddine dair karara yönelik sanık müdafisinin temyiz istemi hakkında görüş bildirildiği, defter, kayıt ve belgeleri gizleme suçuna ilişkin bölge adliye mahkemesinin düzeltilerek istinaf başvurusunun reddi kararına yönelik katılan vekilinin temyiz istemi hakkında görüş bulunmadığının anlaşılması karşısında, bu hususta ek tebliğname düzenlendikten sonra iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.10.2021 tarihinde oy birliğiyle karar verildi.
