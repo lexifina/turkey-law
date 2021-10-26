@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2020/6538 E. , 2021/12034 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf itirazlarının reddine, davalı vekilinin istinaf itirazlarının kabulü ile Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmasına ilişkin yukarıda gün ve sayıları yazılı kararının Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş, davalı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 26/10/2021 günü usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden taraf vekillerinin yokluklarında incelemenin evrak üzerinden yapılmasına karar verilerek, dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı yapılan istinaf başvurusunun Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince davacı idare yönünden reddi, davalı yönünden kabulüne karar verilerek ilk derece mahkemesinin kararı kaldırılmak suretiyle HMK'nun 353/1-b-3 maddesi uyarınca yeniden hüküm kurulmuş, bu karar taraf vekillerine temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki ... İlçesi, ... Köyü 163 ada 2 parsel sayılı taşınmaza 2942
+sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesinde, kamulaştırmadan arta kalan5541,81 m2'lik kısımın kullanım amacı, yüzölçümü ve geometrik şekli dikkate alındığında bu kısımda %15 değer kaybı olacağı kabul edilerek 6100 sayılı HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 26/10/2021 gününde oybirliğiyle karar verildi.
