@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2020/6539 E. , 2021/12035 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda; İlk Derece Mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun Ankara Bölge Adliye Mahkemesinin 14. Hukuk Dairesince HMK’nun 353/1-b-1 maddesi uyarınca esastan reddine dair hükmün duruşmalı olarak Yargıtay’ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, duruşma için belirlenen 26/10/2021 günü taraf vekillerinin yüzlerine karşı duruşmaya başlanarak sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne dair verilen karara karşı; davalı idare vekilince yapılan istinaf başvurusunun Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince HMKnın 353/1-b-1 maddesi uyarınca esastan reddine dair verilen karar davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; ilk derece mahkemesince dava konusu taşınmazın23 nolu parselasyon planı uyarınca uygulamaya alındığı, uygulama sonucu tapuya tescillerin yapıldığı ve kesinleştiği 1967 yılı itibariyle, 6785 sayılı İmar Kanunu'nun 42. maddesinin Anayasa Mahkemesi'nin 22.11.1963 tarih ve 1963/65-278 sayılı Kararı ile iptal edildiği ve bu kararın 14.01.1964 tarih ve 11606 sayılı Resmi Gazetede yayımlanarak yürürlüğe girdiği, 3194 sayılı İmar Kanunu'nun 18. madde hükmüne benzeri düzenlemeyi içeren 1605 sayılı Kanunla yapılan düzenlemenin yürürlüğe girdiği 11.07.1972 tarihine kadar zayiat
+ya da düzenleme ortaklık payı adı altında yapılan kesintilerin yasal dayanağının kalmadığı, ayrıca taşınmazda yapılan kesintilerin zayiat adı altında değil, yola terk olarak ayrıldığı da dikkate alınarak, arsa niteliğindeki Sincan mahallesi 234parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve alınan rapor uyarınca bedelinin tahsiline, ilişkin ilk derece mahkemesi tarafından verilen karara karşı davalı idare vekilinin istinaf başvuru talebinin 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, aleyhine temyiz olunan davacılar yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 3.050,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 26/10/2021 gününde oybirliğiyle karar verildi.
