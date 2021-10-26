@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/12920 E. , 2021/9235 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Beraat
+
+1-Sanıklar hakkında, gerekçeli kararda atılı suçu işlediklerine dair delil elde edilemediği kabul edilerek beraatlerine karar verildiği halde, kısa kararda atılı suçun yasal unsurlarının oluşmadığı ve atılı suçun sanıklar tarafından işlendiğinin sabit olduğu belirtilerek CMK 223/2-c maddesi uyarınca beraatlerine karar verildiği belirtilmek suretiyle hükmün karıştırılması,
+2- Sanıklar hakkında, katılanı saman satma bahanesi ile arayarak katılanın, sanık ...'ın banka hesabına 2.500,00 TL yatırmasını sağladıktan sonra samanları göndermeyerek dolandırıcılık suçunu işledikleri iddiasıyla açılan kamu davasında; katılanın beyanları, banka kayıtları, cep telefon HTS kayıtları, tanık beyanları, temyiz dışı sanık ...'ün beyanı ve tüm dosya kapsamı ile sanıkların birlikte hareket ederek, bir şekilde saman ihtiyacı olduğunu öğrendikleri katılanın kendilerine para göndermesini sağlayarak üzerilerine atılı dolandırıcılık suçunu işlediklerinin sabit olduğu gözetilmeden, eksik inceleme ve yetersiz gerekçeyle beraatlerine karar verilmesi yasaya aykırı,
+3- Kabule göre de; sanıklara yüklenen dolandırıcılık suçu nedeniyle, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. madde fıkraları gereğince uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri zorunluluğu,
+Bozmayı gerektirmiş, Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 26.10.2021 tarihinde oy birliğiyle karar verildi.
