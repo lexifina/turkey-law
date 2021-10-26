@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/11906 E. , 2021/9158 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Sahte fatura düzenleme
+
+I-Sanık hakkında 2009 ve 2010 takvim yıllarında sahte fatura düzenleme suçlarından verilen mahkumiyet hükümlerine yönelik sanık müdafisinin temyiz nedenlerinin incelenmesinde:
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık müdafisinin temyiz nedenleri yerinde görülmediğinden, 5271 sayılı CMK'nin 302/1. maddesi uyarınca temyiz isteminin ESASTAN REDDİNE,
+II-Sanık hakkında 2008 takvim yılında sahte fatura düzenleme suçundan verilen mahkumiyet hükmüne yönelik sanık müdafisinin temyiz nedenlerinin incelenmesine gelince;
+Sanığa yüklenen "2008 takvim yılında sahte fatura düzenleme" suçunun Kanun’daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5271 sayılı CMK'nin 302/2. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun‘un 303/1-a maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi uyarınca DÜŞMESİNE, dosyanın ilk derece mahkemesine, karardan bir örneğin Konya Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 26.10.2021 tarihinde oy birliğiyle karar verildi.
