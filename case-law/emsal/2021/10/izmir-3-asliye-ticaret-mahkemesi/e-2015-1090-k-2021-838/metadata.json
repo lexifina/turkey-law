@@ -1,0 +1,14 @@
+{
+  "court": "İzmir 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İzmir 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2015/1090",
+  "karar_no": "2021/838",
+  "decision_date": "2021-10-26",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=690419800",
+  "source_id": "690419800",
+  "source_sha256": "36924f321df41a1635fba7798417d57a43330aa504f41a09385e3b5adfe6eb3e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:690419800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
