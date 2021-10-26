@@ -1,0 +1,26 @@
+T.C.
+İZMİR
+2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2020/302 Esas
+KARAR NO : 2021/888
+
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 29/06/2020
+KARAR TARİHİ : 26/10/2021
+İŞLEMDEN KALDIRILMA T. : 26/10/2021
+Mahkememizde görülmekte bulunan davanın yapılan açık yargılamasının sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı 06/07/2021 tarihli duruşmaya katılmamış, mazeret bildirmemiş ve dosya işlemden kaldırılmıştır. Davacı davasını 3 ay içinde yenilememiştir. Bu nedenle 6100 s. HMK.nın 150. Maddesi uyarınca davanın açılmamış sayılmasına karar verilmiştir.
+HÜKÜM: Gerekçesi açıklandığı üzere;
+1-Dosyanın işlemden kaldırılma tarihi olan 06/07/2021 tarihinden itibaren aradan 3 ay geçmiş olmasına rağmen dava taraflarca takip edilip yenilenmediğinden 6100 s. HMK.nın 150/5. maddesi uyarınca davanın 26/10/2021 tarihi itibariyle AÇILMAMIŞ SAYILMASINA;
+2- Esas defterindeki kaydın bu şekilde kapatılmasına,
+3- Harçlar kanunu gereğince alınması gereken 59,30-TL harcın peşin alınan 54,40-TL harçtan mahsubu ile bakiye 4,90-TL harcın terkin sınırları içinde kaldığından alınmasına yer olmadığına,
+4- Davacı tarafından yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+Dair tebliğden itibaren 2 hafta içinde İzmir Bölge Adliye Mahkemesinde istinaf yolu açık olmak üzere, tarafların yokluğunda dosya üzerinde yapılan inceleme sonucunda karar verildi. 26/10/2021
+
+Katip ...
+e-imza
+
+Hakim ...
+e-imza
