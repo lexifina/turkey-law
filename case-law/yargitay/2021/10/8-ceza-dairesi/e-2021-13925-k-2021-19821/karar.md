@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2021/13925 E. , 2021/19821 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : 6136 sayılı Yasaya aykırılık, genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme
+HÜKÜMLER : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Sanık hakkında “genel güvenliği tehlikeye düşürme ve 6136 sayılı Kanun’a Muhalefet” suçlarından yapılan yargılama sonunda; 5237 sayılı TCK.nın 170/1-c, 62. maddeleri uyarınca 2 ay 15 gün hapis cezası ve 6136 sayılı Kanun 13/1, 62. maddeleri uyarınca 10 ay hapis ve 375,00 TL adli para cezası ile cezalandırılmasına karar veren İzmir 17. Asliye Ceza Mahkemesince verilen 05.05.2016 gün ve 2016/288 Esas, 2016/304 Karar sayılı hükmün sanık tarafından temyizi üzerine, Dairemizin 06.06.2021 gün ve 2021/5596 Esas, 2021/15788 Karar sayılı onama ve bozma ilamına karşı, Yargıtay Cumhuriyet Başsavcılığının 15.09.2021 gün ve KD-2021/98339 sayılı itiraznamesi ile itiraz edilmesi üzerine dosya Daireye gönderilmekle, itirazın kabulü ile gereği düşünüldü;
+Sanığa yüklenen suçların yasa maddelerinde öngörülen cezasının türü ve üst sınırı itibariyle tabi olduğu 5237 sayılı TCK.nın 66/1-e ve 67/4. maddelerinde belirlenen 12 yıllık olağanüstü dava zamanaşımı süresinin, hükmün açıklanmasının geri bırakılmasındaki durma süresi de eklendikten sonra suç tarihi olan 16.07.2007 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla; sanığın temyiz itirazları bu nedenle yerinde görülmekle hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak;yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322.maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nın 66/1-e, 67/4 ve CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 26.10.2021 gününde oybirliğiyle karar verildi.
