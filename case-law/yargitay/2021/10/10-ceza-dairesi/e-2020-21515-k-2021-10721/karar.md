@@ -1,0 +1,19 @@
+10. Ceza Dairesi 2020/21515 E. , 2021/10721 K.
+
+"İçtihat Metni"Mahkeme : İZMİR Bölge Adliye Mahkemesi 17. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Sanıkların mahkûmiyetlerine dair İzmir 12. Ağır Ceza Mahkemesinin 14.02.2020 tarih 2019/32 esas ve 2020/61 karar sayılı ilamına yönelik istinaf istemlerinin esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenin sıfatı, başvurusunun süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1- Sanık ... hakkında kurulan hükmün incelenmesinde :
+Sanık ... müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteminin, 696 sayılı KHK'nın 100. maddesi ve 7079 sayılı Kanunun 94. maddesi ile değişik 5271 sayılı CMK'nın 299. maddesi uyarınca takdiren reddine karar verilerek, duruşmasız olarak inceleme yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınıp, sanık ... müdafinin temyiz dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Sanıklar hakkında uyuşturucu madde ticareti yapma suçundan kurulan mahkûmiyet hükmüne yönelik istinaf talebinin esastan reddine dair İzmir Bölge Adliye Mahkemesi 17. Ceza Dairesinin kararı hukuka uygun bulunduğundan, sanık ... müdafii ile sanık ...’in temyiz istemleri yerinde görülmediğinden CMK'nın 302/1. maddesi uyarınca temyiz istemlerinin ESASTAN REDDİNE,
+2- Sanık ... hakkında kurulan hükmün incelenmesinde;
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınıp, sanığın temyiz dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile aşağıda belirtilen dışında yaptırımın doğru biçimde belirlendiği anlaşıldığından yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 28/04/2015 tarih, 2014/462 esas, 2015/135 karar ve 2014/848 esas, 2015/136 karar sayılı kararlarında da belirtildiği üzere; sanığın 08.02.2017 tarihinde gizli soruşturmacılara kokain sattığı, aynı gün diğer sanık ...’in gizli soruşturmacıya TCK’nın 188/4-b bendi kapsamında kalan yerde daha ağır sonuç doğurmayacak biçimde uyuşturucu madde satması eylemine iştirak ettiği, 14.02.2017 tarihinde ise hakkındaki hüküm kesinleşen diğer sanık ...’ın gizli soruşturmacıya 188/3 kapsamında mdma etken maddeli hap satışına iştirak ettiği, gizli soruşturmacı görevlendirilmesi halinde gerçek anlamda bir “alım-satım” söz konusu olmadığı, sanığın cezası belirlenirken ağır sonuç doğuracak bir eylemin belirlenip sonuç cezanın buna göre belirlenmesi gerektiği gözetilmeden sanığın cezasının TCK’nın 188/4 a-b maddeleri birlikte uygulanmak suretiyle temel hapis ve adli para cezasının alt sınırın üzerinde belirlenerek sanık hakkında fazla ceza tayini,
+Kanuna aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmü BOZULMASINA,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın İzmir 12. Ağır Ceza Mahkemesine, kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 17. Ceza Dairesine gönderilmesine,
+26.10.2021 tarihinde oy birliği ile karar verildi.
