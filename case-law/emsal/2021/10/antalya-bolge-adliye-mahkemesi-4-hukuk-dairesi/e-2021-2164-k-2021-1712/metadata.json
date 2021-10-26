@@ -1,0 +1,14 @@
+{
+  "court": "Antalya Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "Antalya Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2021/2164",
+  "karar_no": "2021/1712",
+  "decision_date": "2021-10-26",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=693935800",
+  "source_id": "693935800",
+  "source_sha256": "3320714a2b02cec9c63bd4ef39e1e33e4be6d890e676bbcdf718f88f4c02e995",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:693935800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
