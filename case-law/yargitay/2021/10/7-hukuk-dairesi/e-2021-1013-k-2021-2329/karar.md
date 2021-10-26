@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2021/1013 E. , 2021/2329 K.
+
+"İçtihat Metni"7. Hukuk Dairesi
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+Davacılar vekili tarafından, davalı aleyhine 28/09/2018 tarihinde verilen dilekçeyle önalım hakkından kaynaklanan tapu iptali ve tescil talep edilmesi üzerine yapılan duruşma sonunda davanın hak düşürücü süreden reddine dair verilen 09/05/2019 tarihli hükmün istinaf yoluyla incelenmesi davacılar vekili tarafından talep edilmiştir. İstanbul Bölge Adliye Mahkemesi 7. Hukuk Dairesince istinaf talebinin esastan reddine dair verilen kararın Yargıtayca, duruşmalı olarak incelenmesi davacılar vekili tarafından istenilmekle, tayin olunan 26/10/2021 günü için yapılan tebligat üzerine temyiz eden davacılar vekili gelmedi. Karşı taraftan davalılar vekili Av. ...geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenin sözlü açıklaması dinlendi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içeriğindeki tüm kağıtlar incelenerek gereği görüşülüp düşünüldü:
+
+KARAR
+Yapılan yargılamaya ve dosya içeriğine göre temyiz olunan bölge adliye mahkemesi kararı ve dayanılan gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle Bölge Adliye Mahkemesi kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 3.050,00TL Yargıtay duruşma vekalet ücretinin davacılardan alınarak davalıya verilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 26/10/2021 tarihinde oy birliğiyle karar verildi.
