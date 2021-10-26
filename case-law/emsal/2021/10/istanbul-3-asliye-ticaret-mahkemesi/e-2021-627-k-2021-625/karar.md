@@ -1,0 +1,26 @@
+T.C.
+İSTANBUL
+3. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2021/627 Esas
+KARAR NO : 2021/625
+
+DAVA : Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat)
+DAVA TARİHİ : 25/09/2021
+KARAR TARİHİ : 26/10/2021
+
+Mahkememizde görülmekte olan Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat) davasının yapılan açık yargılamaları sonunda :
+GEREĞİ DÜŞÜNÜLDÜ :
+Davacı vekili 25/09/2021 tarihli dava dilekçesinde özetle : 16.10.2015 tarihinde ...’nde meydana gelen trafik kazasında , ... plakalı ... aracın kusurlu olarak müvekkilinin kullandığı ... plakalı araca çarpması sonucu müvekkil ağır şekilde yaralandığını, kazadan sonra müvekkilinin ... Devlet Hastanesi'nde tedavi altına alındığını, müvekkilinin kaza sebebi ile sağ ve sol bacağında kırıklar oluştuğunu, oluşan kırıklar sebebi ile sağ ayak bileğinden ayağına kadar tamamen platinle sarıldığını ve müvekkilinin sağ ayağında kalıcı aksama ve maluliyet oluştuğunu, kazaya sebebiyet veren ve kusurlu bulunan ... Plakalı ... A.Ş. den poliçeli olduğunu, Başbakanlık Makamının 07.08.2015 tarih ve 24316 sayılı Onayı ile, mali bünye zafiyeti içerisinde bulunan ... Sigorta A.Ş.’nin tüm branşlardaki ruhsatları Hazine Müsteşarlığınca iptal edildiğini, ve yönetimi ... Hesabı’na devrettiğini, bu nedenle iş bu davanın ... Hesabı aleyhine açıldığını, kaza sebebi ile ... 8.Asliye Ticaret Mahkemesi'nin ... E, ... K. Sayılı dosyasından ... Hesabı aleyhine açtıkları davada Adli Tıp Kurumundan alınan kusur raporun göre ... Hesabı'nın sorumluluğunda olan ... plakalı araç sürücüsünün %40 oranında kusurlu olduğu tespit edildiğini ve hesap bilirkişi raporu akabinde mahkeme karar verdiğini, ... Hesabı tarafından mahkeme kararının istinaf edilmesi üzerine İstanbul BAM 9. HD kararı ile maluliyet raporunun Özürlülük Ölçütü Yönetmeliğine göre alınması ve akabinde yeniden hesap raporu alınması gerekçesi ile kaldırıldığını, yargılamaya ... 8. Asliye Ticaret Mahkemesi ... Esas sayılı dosyadan devam edilerek istinaf mahkemesi kararı gereği istinaf kararında belirlenen kıstaslara göre özürlülük ölçütü yönetmeliğine göre İÜ Adli Tıp Anabilim Dalı Başkanlığı'ndan alınan raporda ; müvekkilin kazaya bağlı olarak ; %8 oranında sürekli özürlü olduğu, 9 aylık geçici iş göremezlik durumu ve 9 aylık bakıcıya ihtiyaç duyacağı süre olduğu tespit edildiğini, belirtilen mahkeme dosyasından istinaf kararı doğrultusunda yeniden alınan bilirkişi ek raporuna göre müvekkilinin sürekli iş göremezlik, geçici iş göremezlik ve bakıcı gideri tazminatları hesaplanmış ve alınan 20.08.2021 tarihli ek raporun sonuç bölümü 2 ve 3 maddelerindeki teknik faiz indirimli TRH esas alınanan kısmına göre hesaplanan ve artan tazminat miktarları için arabuluculuk sürecinde de anlaşma sağlanamaması üzerine birleştirme talepli iş bu davanın açılmasında zaruret hasıl olduğunu, izah olunan sebeplere binaen tarafları ve dava konusu aynı olan ... 8.Asliye Ticaret Mahkemesi'nin ... Esas sayılı dosyası ile iş bu dosyanın birleştirilmesini , fazlaya ilişkin hakları saklı kalmak kaydı ile, şimdilik; 2.045. TL Geçici İş Göremezlik Tazminatının 31.12.2015 dava tarihinden itibaren davalıdan yasal faizi ile tahsilini, 13.650.TL Sürekli İş Gücü Tazminatının 31.12.2015 dava tarihinden itibaren yasal faizi ile davalıdan tahsilini, 13.889.TL Bakıcı Giderinin 31.12.2015 dava tarihinden itibaren yasal faizi ile davalıdan tahsilini , yargılama gideri ve avukatlık ücretinin davalıya yükletilmesine karar verilmesini talep ve dava etmiştir.
+Mahkememizce ... 8. Asliye Ticaret Mahkemesi'nin ... esas sayılı dosyası getirtilmiş, incelenmesinde; davacı ... - tarafından 16/10/2015 tarihinde Tazminat davası açılmış olduğu, yargılama sonucunda verilen 2015/1273 Esas-2017/944 Karar Sayılı kararın İstanbul Bam 9. Hukuk Dairesi Başkanlığı'nın 2015/1273 Esas-2017/944 E.K. Sayılı ilamı ile kaldırılmasına karar verildiği dava dosyasının ... 8. ATM' nin 2020/217 Esas sırasına kayıt edildiği ve halen derdest olduğu görülmüştür.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 166. maddesinde "Aynı yargı çevresinde yer alan, aynı düzey ve sıfattaki Hukuk Mahkemelerinde açılmış davalar aralarında bağlantı bulunması durumunda davanın her aşamasında talep üzerine veya kendiliğinden ilk davanın açıldığı mahkemede birleştirilebilir. Birleştirme kararı 2. davanın açıldığı mahkemede verilir ve bu karar diğer mahkemeyi bağlar." düzenlemesi yer almaktadır. Somut olayda yukarıda incelenen ... 8 Asliye Ticaret Mahkemesi'nin ... Esas sırasında kayıtlı dava ve mahkememizde açılan iş bu dava arasında hukukî ve fiilî bağlantı bulunduğu uyuşmazlığın aynı akdi ilişkiye dayalı olduğu anlaşılmakla HMK 166 maddesi uyarınca aşağıdaki şekilde hüküm kurmak gerektiği kanaatine varılmıştır.
+HÜKÜM / Ayrıntısı ve gerekçesi yukarıda açıklandığı üzere;
+1-Mahkememizin 2021/627 Esas sırasında kayıtlı iş bu dava ile ... 8 Asliye Ticaret Mahkemesi'nin ... Esas sırasında kayıtlı dava arasında hukukî ve fiilî bağlantı bulunması nedeniyle her iki davanın BİRLEŞTİRİLMESİNE, yargılamaya ... 8. Asliye Ticaret Mahkemesi'nin ...Esas sayılı davası üzerinden devamına,
+2-Mahkememiz esasının bu şekilde kapatılmasına,
+Dair, HMK 168 maddesi uyarınca nihai karar ile birlikte İstinaf yolu açık olmak üzere dosya üzerinde yapılan inceleme sonucunda oy birliği ile karar verildi.26/10/2021
+
+Katip
+☪e-imzalıdır.
+
+Hakim
+☪e-imzalıdır.
