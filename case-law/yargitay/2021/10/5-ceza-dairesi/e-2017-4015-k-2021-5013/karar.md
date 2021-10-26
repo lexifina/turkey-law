@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2017/4015 E. , 2021/5013 K.
+
+"İçtihat Metni"İNCELENEN KARARIN;
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Edimin ifasına fesat karıştırma
+...
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında edimin ifasına fesat karıştırma suçundan kamu davası açıldığı, 3628 sayılı Yasa'nın 17 ve 18. maddelerine göre Hazinenin bu suçun zarar göreni olduğu, bu sıfatının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için Maliye Bakanlığı Başhukuk Müşavirliği ve Muhakemat Genel Müdürlüğünün dava ve duruşmalardan haberdar edilmesi gerektiği, diğer yandan aynı Kanun'un 260/1. maddesine göre kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada Hazinenin duruşmadan haberdar edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; evvela davanın ve hükmün Hazineye bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde anılan tebligat noksanlığının giderilmesi ile tebellüğ belgesinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesi, hükmün temyiz edilmesi halinde ise bu konuda ve keza O yer Cumhuriyet savcısı tarafından 16/06/2014 tarihli temyiz (süre tutum) dilekçesi verildiği halde gerekçeli temyiz layihasının dosya içerisinde yer almadığı anlaşılmakla; hükmü temyiz eden 37381 sicil numaralı Cumhuriyet savcısı, görevinden ayrılmış ise Cumhuriyet başsavcısı veya görevlendirilecek başka bir Cumhuriyet savcısı tarafından temyizin hangi sanıklar hakkında ve sanıklar lehine mi yoksa aleyhine mi olduğu hususunu içeren gerekçeli temyiz layihasının düzenlenmesi sağlandıktan, lehe yapılmış temyizden feragat edildiği takdirde CMK’nin 266/1-2. cümlesi gereğince sanıklara feragate rızaları olup olmadığı da sorulup, açıklanan eksikliğin tamamlanmasından, gönderilecek dilekçenin içeriğine göre gerektiğinde bu hususta da ek tebliğname düzenlenmesinden, ayrıca Yargıtay C.Başsavcılığının 20/06/2017 tarihli ve 5-2014/300609 sayılı tebliğnamesinin sanık ... müdafi Av. ...'ya tebliğinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/10/2021 tarihinde oy birliğiyle karar verildi.
+
+Yzl. İşl. Md.
+...
