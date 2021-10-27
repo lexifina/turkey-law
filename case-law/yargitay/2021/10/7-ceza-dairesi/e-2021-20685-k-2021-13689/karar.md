@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/20685 E. , 2021/13689 K.
+
+"İçtihat Metni"KARAR
+
+2918 sayılı Karayolları Trafik Kanunu'nun 48/5 ve 48/9. maddelerine aykırı davranmak eyleminden dolayı kabahatli ... hakkında, 1.228,00 Türk lirası idarî para cezası uygulanmasına ilişkin Espiye Trafik Denetleme Şube Müdürlüğünün 14/11/2020 tarihli ve MA 64804948 sayılı ve 3.516,00 Türk lirası idarî para cezası uygulanmasına ilişkin aynı Müdürlüğün 14/11/2020 tarihli ve MA 64803794 sayılı tutanakları ile 2 yıl 6 ay süreyle sürücü belgesinin geri alınmasına dair 14/11/2020 tarihli ve SR28-1500 sayılı idarî yaptırım karar tutanağına karşı yapılan başvuru üzerine, 3.516,00 Türk lirası idarî para cezası karar tutanağının ve sürücü belgesinin geri alınmasına dair bahse konu tutanağın "2 yıl süreyle" kısmının iptaline ilişkin Espiye Sulh Ceza Hâkimliğinin 30/12/2020 tarihli ve 2020/417 değişik iş sayılı kararına yönelik itirazın kabulü ile anılan kararın kaldırılmasına dair mercii GİRESUN Sulh Ceza Hâkimliğinin 20/01/2021 tarihli ve 2021/174 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 06.05.2021 tarihli kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 22.06.2021 tarihli ve KYB. 2021/69192 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 271/2. maddesinde yer alan, "İtiraz yerinde görülürse merci, aynı zamanda itiraz konusu hakkında da karar verir." şeklindeki hükmü karşısında, mercii Giresun Sulh Ceza Hakimliğince itirazın kabulü ile itirazın konusu hakkında da bir karar verilmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriğindeki hususlar yerinde görüldüğünden, Giresun Sulh Ceza Hakimliğinin 20.01.2021 tarih, 2021/174 D.İş sayılı kararının 5271 sayılı CMK'nun 309/4-a maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine, 27.10.2021 tarihinde oy birliğiyle karar verildi.
+
+Yazı İşleri Müd. Y.
+...
