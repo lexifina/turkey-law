@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/4224 E. , 2021/7794 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen karara davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetinin 13/12/2018 tarih ve 2018/İHK-10922 sayılı itirazın kısmen kabul kısmen reddine dair kararının süresi içinde davacı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+- K A R A R -
+Davacı vekili; 18/08/2017 tarihinde davalıya sigortalı ... plakalı araç ile seyir halindeyken gerçekleşen tek taraflı kazada yolcu olan davacının desteği ...'ın vefat ettiğini, müvekilinin destekten yoksun kaldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 48.000,00 TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile davalı taraftan tahsiline karar verilmesini talep etmiş, dava değerini 90.486,00 TL'ye yükseltmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kabulü ile 90.486,00 TL'nin 29/12/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı sigorta şirketinden alınarak başvuru sahibine ödenmesine karar verilmiş, davalı vekilinin karara itirazı üzerine İtiraz Hakem Heyetince itirazın kısmen kabul kısmen reddine, davalı itirazının vekalet ücreti yönüyle kabulü ile başvuru sahibi lehine 2.180,00 TL maktu vekalet ücreti verilmesi şeklinde kararın düzeltilmesine, kararın diğer bölümlerinin aynen geçerli olduğuna dair verilen karara karşı davacı vekili tarafından temyiz yoluna başvurulmuştur.
+Dosya içerisindeki bilgi ve belgelere, Sigorta Hakem Heyetinin kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 14,90 TL kalan onama harcının temyiz eden davacıdan alınmasına, 27/10/2021 günündü oybirliğiyle karar verildi.
