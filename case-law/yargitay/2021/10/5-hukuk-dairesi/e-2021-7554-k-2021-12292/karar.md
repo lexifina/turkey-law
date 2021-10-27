@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2021/7554 E. , 2021/12292 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Mustafakemalpaşa Organize Sanayi Bölgesi tüzel kişiliği adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, taraf vekillerinin istinaf başvurusu üzerine Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nce uyulan bozma kararı uyarınca istinaf isteminin davalı yönünden esastan reddine, davacı idare yönünden ise kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı kaldırlmak suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Mustafakemalpaşa Organize Sanayi Bölgesi tüzel kişiliği adına tescili istemine ilişkindir.
+Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nce uyulan bozma kararı gereğince inceleme ve işlem yapılarak davanın kabulüne karar verilmiş olup, hüküm davalı vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki Mustafakemalpaşa ilçesi, Güllüce mahallesi 1897 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanunu'nun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesinde bir isabetsizlik görülmemiştir.
+Davalı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 27/10/2021 gününde oybirliğiyle karar verildi.
