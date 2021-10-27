@@ -1,0 +1,29 @@
+T.C. BAKIRKÖY 4. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2021/221 Esas
+KARAR NO : 2021/961
+
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 09/03/2021
+KARAR TARİHİ : 27/10/2021
+KARARIN YAZILDIĞI TARİH : 01/11/2021
+Davacı vekili tarafından açılan Kıymetli Evrak İptali davasının Mahkememizde yapılan açık
+yargılaması sonucunda:
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili mahkememize vermiş olduğu dava dilekçesi ile; Keşidecisi ... Tekstil Grup San ve Tic A.Ş olan, ... Bankası A.Ş ...şubesine ait, ... çek numaralı, .... 27/06/2015 keşide tarihli, 4.953,52-TL bedelli, ... çek numaralı, ... 23/06/2015 keşide tarihli, 4.285,63-TL bedelli, ... çek numaralı, .... 07/10/2014 keşide tarihli, 5.000,00-TL bedelli, ... çek numaralı, .... 13/11/2015 keşide tarihli, 1.278,00-TL bedelli, ... çek numaralı, ... 18/11/2015 keşide tarihli, 1.000,00-TL bedelli, ... çek numaralı, ... 12/12/2015 keşide tarihli, 6.150,00-TL bedelli, ... çek numaralı, ... 06/04/2015 keşide tarihli, 931,00-TL bedelli, ... çek numaralı, ... 16/06/2016 keşide tarihli, 50.000,00-TL bedelli, ... çek numaralı, .... 17/06/2016 keşide tarihli, 1.345,20-TL bedelli, ... çek numaralı, ... 13/07/2016 keşide tarihli, 1.325,00-TL bedelli, ... çek numaralı, ... 29/07/2016 keşide tarihli, 80.000,00-TL bedelli, .... çek numaralı, .... 02/08/2016 keşide tarihli, 722,75-TL bedelli, .... çek numaralı, ... 29/12/2014 keşide tarihli, 5.425,00-TL bedelli toplam 13 adet çekin zayi olduğunu, bütün aramalara rağmen bulunamadığını, çeklerin zayi nedeniyle iptaline karar verilmesini talep ve dava etmiştir.
+TTK' ya göre ticaret sicil gazetesinde birer hafta arayla 3 kez kayıp ilanı yaptırılmış, ticaret sicil gazetesinin dosyada mevcut 25 Mart 2021 tarih 10295 sayılı, 02 Nisan 2021 tarih 10301 sayılı, 12 Nisan 2021 tarih 10307 sayılı ilanların yapılmış, dosyada mevcut ... Bankasının 31/08/2021 havale tarihli yazısında; ... çek numaralı, .... 23/06/2015 keşide tarihli, 4.285,63-TL bedelli, ... çek numaralı, ... 07/10/2014 keşide tarihli, 5.000,00-TL bedelli, ... çek numaralı, ... 13/11/2015 keşide tarihli, 1.278,00-TL bedelli, ... çek numaralı, ... 18/11/2015 keşide tarihli, 1.000,00-TL bedelli, ... çek numaralı, .. 12/12/2015 keşide tarihli, 6.150,00-TL bedelli, ... çek numaralı, ... 06/04/2015 keşide tarihli, 931,00-TL bedelli, ... çek numaralı, ... 16/06/2016 keşide tarihli, 50.000,00-TL bedelli, ... çek numaralı, ... 17/06/2016 keşide tarihli, 1.345,20-TL bedelli, ... çek numaralı, .. 29/07/2016 keşide tarihli, 80.000,00-TL bedelli, ... çek numaralı, ... 29/12/2014 keşide tarihli, 5.425,00-TL bedelli çeklerin bankaya ibraz edilmediği, davacı vekili 27/10/2021 havale tarihli dilekçesi ile; ... çek numaralı, ... 27/06/2015 keşide tarihli, 4.953,52-TL bedelli, ... çek numaralı, ... 13/07/2016 keşide tarihli, 1.325,00-TL bedelli ve ... çek numaralı, ... 02/08/2016 keşide tarihli, 722,75-TL bedelli çekler hakkındaki talebinden feragat ettiğini, diğer 10 adet çek yönünden kabulüne karar verilmesini talep ettiği anlaşılmıştır.
+Dava hukuki niteliği itibariyle TTK 757 vd madelerine göre çek iptali davasıdır.
+Yapılan yargılama sonucu dosya mahkememizce kül olarak değerlendirildiğinde; dava dilekçesindeki davacı vekilinin talebi, ticaret sicil gazetesinde yapılan ilanlar, bankadan gelen cevabi yazıdan, davaya konu iptali istenen 10 adet çekin davacı elinde iken kaybedildiği, verilen yasal sürede mahkememize 3. Şahıslar tarafından çeklerle ilgili herhangi bir başvurunun olmadığı, çeklerin bankaya ibraz edilmediği, dolayısıyla zayii olduğu anlaşıldığından yukarıda açıklanan nedenlerle davacının davasının 10 adet çek yönünden kabulüne, ..., ... ve ... nolu 3 adet çek yönünden feragat sebebiyle reddine karar vermek gerektiği sonuç ve kanaatine varılarak aşağıdaki hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-Davacı vekilinin açmış olduğu çek iptali davasının KISMEN KABULÜ ile, Keşidecisi ... Tekstil Grup San ve Tic A.Ş olan, ... Bankası A.Ş ...şubesine ait, ... çek numaralı, ...06/2015 keşide tarihli, 4.285,63-TL bedelli, ... çek numaralı, ... 07/10/2014 keşide tarihli, 5.000,00-TL bedelli, ... çek numaralı, ... 13/11/2015 keşide tarihli, 1.278,00-TL bedelli, ... çek numaralı, .... 18/11/2015 keşide tarihli, 1.000,00-TL bedelli, ... çek numaralı, ... 12/12/2015 keşide tarihli, 6.150,00-TL bedelli, ... çek numaralı, ... 06/04/2015 keşide tarihli, 931,00-TL bedelli, ... çek numaralı, .... 16/06/2016 keşide tarihli, 50.000,00-TL bedelli, ... çek numaralı, ... 17/06/2016 keşide tarihli, 1.345,20-TL bedelli, ... çek numaralı, ... 29/07/2016 keşide tarihli, 80.000,00-TL bedelli, ... çek numaralı, ... 29/12/2014 keşide tarihli, 5.425,00-TL bedelli çeklerin zayi nedeniyle iptaline,
+Keşidecisi ... Tekstil Grup San ve Tic A.Ş olan, ... Bankası A.Ş ...şubesine ait, ... çek numaralı, ... 27/06/2015 keşide tarihli, 4.953,52-TL bedelli, ... çek numaralı, .... 13/07/2016 keşide tarihli, 1.325,00-TL bedelli ve ... çek numaralı, ... 02/08/2016 keşide tarihli, 722,75-TL bedelli çekler yönünden davacı vekilinin açmış olduğu çek iptali davasının feragat nedeniyle REDDİNE,
+2-Davanın niteliği gereği yargılama giderinin davacı üzerinde bırakılmasına,
+3-Alınması gereken 59,30 TL karar harcı peşin alındığından başkaca harç alınmasına yer olmadığına,
+4-Karar kesinleştikten sonra bakiye gider avansının davacıya iadesine,
+Dair, 6100 sayılı Hukuk Muhakemeleri Kanununun 341vd. maddeleri gereğince (5235 sayılı Kanunun 2. maddesi ve İİK 263. maddesi de dikkate alınarak) gerekçeli kararın tebliğinden itibaren 2 hafta içinde mahkememize verilecek veya başka bir mahkeme aracılığıyla gönderilecek dilekçe ile İstanbul Bölge Adliye Mahkemesi ilgili Hukuk Dairesi nezdinde istinaf kanun yolu açık olmak üzere dosya üzerinde yapılan inceleme sonucunda karar verildi. 27/10/2021
+
+Katip ...
+¸e-imzalıdır.
+
+Hakim ...
+¸e-imzalıdır.
