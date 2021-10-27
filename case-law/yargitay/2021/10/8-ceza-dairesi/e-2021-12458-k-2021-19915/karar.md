@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2021/12458 E. , 2021/19915 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine göre, sanığın sair temyiz itirazının reddine, ancak;
+Suç tarihi itibariyle 5252 sayılı Yasanın 4, 5/2. maddelerine göre hapis cezası yanında tayin olunan temel adli para cezasının 450 TL'den fazla olamayacağı gözetilmeden, suç tarihinden sonra 23.01.2008 günü yürürlüğe giren 5728 sayılı Yasa ile değişik 6136 sayılı Yasanın 13/1. madde ve fıkrasına göre fazla adli para cezası tayin edilmesi, ayrıca bozmadan önce verilen 22.11.2007 tarihli kararda kısa süreli hapis cezasının TCK.nın 50/1-a ve 52/2. maddeleri gereğince 7.300 TL adli para cezasına çevrilip taksitlendirildiği ve bu karara karşı aleyhe temyiz yoluna başvurulmadığı gözetilmeden bozma sonrası açıklanan mahkumiyet hükmünde hapis cezasının paraya çevrilmemesi suretiyle CMUK.nın 326/son maddesinde yer alan kazanılmış hak kuralının ihlal edilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususların, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 1. bendindeki "30 gün" ibaresinin çıkarılarak yerine "450 TL", 2. bendindeki "25 gün" ibaresinin çıkarılarak yerine "375 TL" ibaresinin yazılması, hükmün 5. bendinin hükümden çıkarılarak yerine ''CMUK 326/son maddesi uyarınca sanığın kazanılmış hakkı gözetilerek cezasının 6.000 TL ve 375 TL adli para cezası üzerinden infazına, adli para cezasının 20 eşit taksitle tahsiline" ibaresi eklenmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27.10.2021 gününde oybirliğiyle karar verildi.
