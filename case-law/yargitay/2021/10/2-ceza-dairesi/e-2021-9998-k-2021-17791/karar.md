@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/9998 E. , 2021/17791 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığının ihlali, tehdit
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararın kesinleştiği 09/09/2011 tarihinde zamanaşımının durduğu ve hükmün açıklanmasına esas alınan ihbara konu suçun işlendiği 19/06/2013 tarihinde yeniden işlemeye başlayacağı, bu nedenle zamanaşımı süresinin dolmadığı belirlenerek yapılan incelemede,
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15/04/2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın suç tarihi itibariyle uzlaşma kapsamında bulunan konut dokunulmazlığının ihlali suçunu uzlaşma kapsamına girmeyen tehdit suçu ile birlikte işlediğinin anlaşılması karşısında; 5271 sayılı Kanun’un 253/3.maddesinde “uzlaştırma kapsamına giren bir suçun, bu kapsama girmeyen bir başka suçla birlikte işlenmiş olması halinde de uzlaşma hükümleri uygulanmaz” hükmü uyarınca, uzlaşma hükümlerinin uygulanamayacağı, birlikte işlenen TCK'nın 106/1-1. maddesinde düzenlenen tehdit suçunun hüküm tarihinden sonra 02.12.2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile uzlaşma kapsamına alınması ve bu nedenle CMK'nın 253/3. maddesinin 2. cümlesinde yer alan engelin ortadan kalkmış olması nedeniyle sanık hakkında konut dokunulmazlığının ihlali ve tehdit suçlarından usulünce uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı istem gibi BOZULMASINA, 27/10/2021 gününde oy birliğiyle karar verildi.
