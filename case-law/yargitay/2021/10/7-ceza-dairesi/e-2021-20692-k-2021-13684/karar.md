@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/20692 E. , 2021/13684 K.
+
+"İçtihat Metni"KARAR
+
+2918 sayılı Karayolları Trafik Kanunu'na aykırılıktan kabahatli ... hakkında Bursa Trafik Denetleme Şube Müdürlüğünün 11/08/2020 tarihli ve MA 59601897 sıra numaralı trafik idarî para cezası karar tutanağı ile uygulanan 288,00 Türk lirası idarî para cezası tutanağına karşı yapılan başvurunun reddine dair BURSA 5. Sulh Ceza Hâkimliğinin 22/12/2020 tarihli ve 2020/4281 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 03/05/2021 tarihli kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 22/06/2021 tarihli ve KYB. 2021/69775 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, 11/08/2020 tarihinde kabahatlinin üzerine kayıtlı ... plakalı aracıyla 2918 sayılı Karayolları Trafik Kanunu'nun 73/C maddesinde yer alan "Seyir hâlinde cep ve araç telefonu ile benzer haberleşme cihazlarını kullanan sürücüler 235 Türk lirası, maddenin diğer hükümlerine uymayanlar 108 Türk lirası para cezası ile cezalandırılırlar" şeklindeki düzenlemeye muhalefet ettiğinden bahisle hakkında idari para cezasına hükmedildiği anlaşılmakla, dosya kapsamında mevcut 20/10/2020 tarihli Bursa Trafik Denetleme Şube Müdürlüğünün Kgys ve Pts görüntü inceleme formunda ... plakalı aracın 11/08/2020 tarihinde Bursa ilinde herhangi bir kaydına rastlanmadığı tespiti ile, muterizin anılan tarihte aracın Sinop ilinde bulunduğu beyanı ve buna ilişkin dayanak belge sunması karşısında, itirazın kabulü yerine, hatalı şekilde Pts kayıtlarında aracın Bursa ilinde olduğundan da bahisle yazılı şekilde itirazın reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriğindeki hususlar yerinde görüldüğünden, BURSA 5. Sulh Ceza Hakimliğinin 22.12.2020 tarih, 2020/4281 D.İş sayılı kararının 5271 sayılı CMK'nun 309/4-d maddesi uyarınca BOZULMASINA, kabahatli hakkında uygulanan idari para cezasının kaldırılmasına, 27.10.2021 tarihinde oy birliğiyle karar verildi.
+
+Yazı İşleri Müd. Y.
+...
