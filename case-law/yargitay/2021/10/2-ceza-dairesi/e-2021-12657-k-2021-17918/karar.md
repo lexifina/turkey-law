@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2021/12657 E. , 2021/17918 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın yokluğunda verilen kararın, sanığın son bilinen adresine MERNİS şerhi yazılmaksızın tebliğe çıkarılması gerektiği gözetilmeden, sanığın ifadesinde bildirdiği adresten kısmen farklı olan MERNİS adresinde ve MERNİS şerhi yazılarak, sanığın yakınına 08/02/2016 tarihinde yapılan karar tebliği işleminin geçersiz olması nedeniyle sanığın öğrenme üzerine sunduğu 04/04/2016 tarihli temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+I- Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan kurulan hükme ilişkin temyiz isteminin incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15/04/2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında bulunan ve tekerrüre esas alınan ... 1. Asliye Ceza Mahkemesinin 08/03/2013 tarihli ve 2011/175 esas, 2013/84 karar sayılı kararının, özel belgede sahtecilik suçundan verilen hükmün açıklanmasının geri bırakılması kararına ilişkin olduğunun anlaşılması karşısında; 5237 sayılı TCK'nın 58/1. maddesine göre tekerrüre esas teşkil etmediği ve sanığın adli sicil kaydında tekerrüre esas alınabilecek mahiyette başkaca bir mahkumiyet kaydının bulunmadığı hususu gözetilmeden, 5237 sayılı TCK'nın 58/6. maddesi gereğince sanık hakkında mükerrirlere özgü infaz rejiminin ve buna bağlı olarak denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 1412 sayılı CMUK'nın 321.maddesi gereğince isteme aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından sanık hakkında 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkartılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II- Hırsızlık suçundan kurulan hükme ilişkin temyiz isteminin incelenmesinde;
+Yargılamanın yapıldığı esas mahkemesince sorgusu yapılmamış olan sanığın, alt sınırı beş yıl ve daha fazla hapis cezasını gerektiren hırsızlık suçu için istinabe suretiyle sorgusunun yapılamayacağı gözetilmeden, 5271 sayılı CMK’nın 196/2. maddesine aykırı şekilde istinabe suretiyle yapılan sorgusu esas alınmak suretiyle hükümlülük kararı verilerek savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA, 27/10/2021 gününde oy birliğiyle karar verildi.
