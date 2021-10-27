@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/11271 E. , 2021/9328 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+
+Sanık hakkında '' defter, kayıt ve belgeleri gizleme'' suçundan açılan kamu davasında; ayrıntıları Yargıtay Ceza Genel Kurulunun 23.11.1999 tarihli ve 1999/11-273/288 sayılı kararında açıklandığı üzere, defter ve belgelerin “çalındığı-kaybolduğu-bulunmadığı” ileri sürülerek ibrazından kaçınılması hâlinde VUK'nin 139. maddesinde yazılı durumların ve usulüne uygun tebligatın aranmasına gerek bulunmaması nedeniyle, tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, Cumhuriyet savcısının diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1-) Defter, kayıt ve belgeleri gizleme suçunda suç tarihinin, defter, kayıt ve belgelerin ibrazına ilişkin istem yazısının tebliğ edilmesinden itibaren, ibraz için verilen sürenin bitimini izleyen tarih olduğu; defter, kayıt ve belgeleri isteme yazısının 30.03.2011 tarihinde tebliğ edilmesi ve ibraz için 15 günlük süre verilmesi nedeniyle, suç tarihinin “15.04.2010” olduğu; 03.07.2009 tarihli Resmî Gazete’de yayımlanarak yürürlüğe giren ve suç tarihinde yürürlükte bulunan 5409 sayılı Kanun'un 23. maddesiyle değişik 213 sayılı Vergi Usul Kanunu’nun 359/a-2. maddesi gereğince hapis cezasının alt sınırının 18 ay olduğu gözetilmeden, temel cezanın 1 yıl olarak belirlenmesi suretiyle eksik ceza tayini,
+2-) Kabule göre de; yargılama gideri olarak hesaplanan miktarın CMK'nin 324/4. maddesine 6352 sayılı Kanun’un 100. maddesiyle eklenen değişiklik doğrultusunda terkin edilecek miktar olan 20,00 TL'nin altında olması nedeniyle hazineye yükletilmesi yerine sanıktan tahsiline karar verilmesi,
+Yasaya aykırı Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 27.10.2021 tarihinde oy birliğiyle karar verildi.
