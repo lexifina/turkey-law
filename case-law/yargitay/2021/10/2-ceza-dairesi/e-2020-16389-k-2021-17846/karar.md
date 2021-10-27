@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2020/16389 E. , 2021/17846 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında Konya 10. Asliye Ceza Mahkemesinin 2012/338 E. - 2012/903 K. ve 25/12/2012 tarihli karar ile suç eşyasının satın alınması veya kabul edilmesi suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın kesinleştiği 15/01/2013 tarihinden itibaren 5 yıllık denetim süresi içerisinde kasten suç işlemesi nedeniyle bildirim yapılan Konya 11. Asliye Ceza Mahkemesinin 2013/716 E. - 2013/2797 K. sayılı mahkumiyetine konu suçun 5237 sayılı TCK’nın 165/1. maddesinde yazılı suç eşyasının satın alınması veya kabul edilmesi suçuna ait olduğu ve 5271 sayılı CMK'nın 253. maddesinde 24.10.2019 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun'un 26. maddesi ile yapılan değişiklik sonrası TCK'nın 165/1. maddesinde düzenlenen suçun uzlaşma kapsamına alındığı ve sanığın adli sicil kaydında denetim süresi içerisinde işlemiş olduğu diğer ilamın Konya 15. Asliye Ceza Mahkemesinin 2016/503 Esas ve 2016/528 Karar sayılı kararı uyarınca yine TCK’nın 165. maddesinde yazılı suç şyasının satın alınması veya kabul edilmesi suçuna ait olduğu ve bunun da uzlaşmaya tabi olduğu, bunlardan başka ihbara konu olabilecek kesinleşmiş bir suçu bulunmadığı anlaşıldığından, öncelikle ihbar dosyası yönünden uzlaşma işlemi yapılıp sonucuna göre sanık hakkında açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı istem gibi BOZULMASINA, 27/10/2021 tarihinde oy birliğiyle karar verildi.
