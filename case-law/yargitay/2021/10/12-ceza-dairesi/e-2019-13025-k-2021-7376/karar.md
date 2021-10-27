@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/13025 E. , 2021/7376 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+...
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre; 19/05/2015 günü saat 13.15 sıralarında sanığın sevk ve idaresindeki beton mikseri ile meskun mahal dışı, 110 km/ h hız sınırının bulunduğu, bölünmüş, iki şeritli, 7.10 metre genişliğindeki, düz ve eğimsiz yolda seyir halindeyken, kaza mahali olan toprak dolgu ile doldurulmuş orta refüj aralığından "U" dönüşü yapmak için manevra yaparak sol şeridin tamamını ve sağ şeridinde bir kısmını kapattığı esnada, sol arkasından aynı yöne seyreden ...'in idaresindeki otomobilin, mikserin sol arka kısmına çarpması şeklinde meydana gelen olayda, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, asli kusurlu olarak üç kişinin ölümüne sebebiyet veren sanık hakkında, adalet ve hakkaniyet kuralları uyarınca cezada orantılılık ilkesi gözetilerek alt sınırdan biraz daha uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin ceza miktarına, kusur durumuna ve sair nedenlere ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 27/10/2021 tarihinde oybirliğiyle karar verildi.
