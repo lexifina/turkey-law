@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2021/17006 E. , 2021/16518 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Kararın verildiği tarihte sanığın cezaevinde olduğu ve karar eteğinde “tutuklu bulunduğu ceza infaz kurumu ve tutukevi müdürüne beyanda bulunmak suretiyle veya bu hususta bir dilekçe vererek kanun yollarına başvurabileceği” açıklanıp kendisine bildirilmeyerek 5271 sayılı CMK'nın 291/1. maddesi yollamasıyla 263/1. maddesine aykırı davranılarak sanığın yanıltıldığı, bu itibarla; sanığın öğrenme üzerine 17.05.2016 tarihinde verdiği temyiz dilekçesinin süresinde olduğunun kabulü ile tebliğnamede yer alan red düşüncesine iştirak edilmemiş, müştekiler ... ve ...’e yönelik ayrı ayrı mala zarar verme suçlarından sanık hakkında kurulan mahkumiyet hükümlerinin yapılan incelemesinde;
+02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK.nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen 5237 sayılı TCK.nın 151/1. Maddesi kapsamındaki mala zarar verme suçunun uzlaştırma kapsamına alındığı, suç tarihi itibariyle mala zarar verme suçu yönünden yapılan uzlaşma teklifinin hukuki değeri olmadığı nazara alınarak, müştekiler ile uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması;
+Bozmayı gerektirmiş, sanık ...’ın temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 27/10/2021 tarihinde oybirliği ile karar verildi.
