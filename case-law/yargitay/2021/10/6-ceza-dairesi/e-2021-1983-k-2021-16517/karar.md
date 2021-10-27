@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2021/1983 E. , 2021/16517 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında kurulan hükümde, TCK'nın 53. maddesinin 1. fıkrasındaki hak yoksunluklarının uygulanması hususunda bir karar verilmemiş ise de, anılan madde ve fıkrada belirtilen hak yoksunluklarının uygulanması hapis cezasına mahkumiyetin kanuni sonucu olup, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15/04/2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-TCK’nın 152/2-a maddesinde düzenlenen mala zarar verme suçunun nitelikli halinin tehlike suçu olduğu, tipiklik unsurunun sadece yakarak, yakıcı ya da patlayıcı madde kullanarak işlenmesi yeterli olmayıp eylemin ayrıca tehlike oluşturması durumda suçun oluşacağı, somut olay açısından bu tehlikenin ne şekilde gerçekleştiği açıklanıp karar yerinde tartışılmadan yazılı şekilde uygulma yapılması,
+2-Sanığın eyleminin 152/2-a maddesini oluşturmadığının tespit edilmesi halinde; 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK.nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen 5237 sayılı TCK.nın 151/1. maddesi kapsamındaki mala zarar verme suçunun uzlaştırma kapsamına alındığı, suç tarihi itibariyle mala zarar verme suçu yönünden yapılan uzlaşma teklifinin
+hukuki değeri olmadığı nazara alınarak, müştekiler ile uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması;
+Bozmayı gerektirmiş, sanık ...’un temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 27.10.2021 tarihinde oy birliği ile karar verildi.
