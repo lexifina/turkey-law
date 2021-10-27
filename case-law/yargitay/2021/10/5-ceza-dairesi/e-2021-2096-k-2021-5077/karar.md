@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2021/2096 E. , 2021/5077 K.
+
+"İçtihat Metni"
+
+4733 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; ... 1. Asliye Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... 1. Asliye Ceza Mahkemesince verilen birleştirme kararı üzerine ... 1. Asliye Ceza Mahkemesince verilen 11/09/2020 tarih ve 2019/583 E. 2020/312 K. sayılı yetkisizlik kararının mahiyeti itibarıyla karşı birleştirme kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayların anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ... suçları yönünden hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 1. Asliye Ceza Mahkemesinin 2019/418 Esas sayılı davası ile ... 1. Asliye Ceza Mahkemesinin 2019/583 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın ... 1. Asliye Ceza Mahkemesinin 2019/418 Esas sayılı dosyası üzerinden yürütülmesine, ... 1. Asliye Ceza Mahkemesinin 2019/418 Esas 2020/55 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/10/2021 tarihinde oy birliğiyle karar verildi.
