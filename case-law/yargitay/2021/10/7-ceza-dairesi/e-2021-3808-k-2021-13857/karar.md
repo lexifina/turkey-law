@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/3808 E. , 2021/13857 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Tüm dosya kapsamının incelenmesinde olay günü sanık ... sevk ve idaresinde bulunan içerisinde haklarında tefrik kararı verilen ... ve ...'nın yolcu olarak bulunduğu 31 R 3688 plaka sayılı araçta usulüne uygun yapılan incelemede aracın bagaj kısmında 35 paket 225 gr lık ... marka çayın, 16 paket 450 gr. Çayın, 10 paket 250 grlık Kharta çayın, 150 paket ... marka nargile tütününün, 260 paket alata marka nargile jelatininin, 1390 paket 100 gr'lık Hamwi Coffe marka kahvenin ele geçirildiği, her ne kadar sanık atılı suçlamayı kabul etmeyerek taksicilik yaptığını,eşyaların aracına yolcu olarak aldığı yabancı uyruklu diğer sanıklara ait olduğunu beyan etmiş ise de, yakalanan eşyaların miktarı, dinlenen tutanak tanıklarının ifadelerinden aracın kapalı kasa kısmının tamamına yakın şekilde kaçak eşya ile dolu olduğu ve malzemelerin bir kısmının dışarıdan da görülebilecek şekilde bulunduğunu ifade etmeleri,sanığın resmi olarak taksicilik işiyle iştigal etmediğine dair yapılan zabıta araştırması tutanağı karşısında sanığın haklarında tefrik kararı verilen sanıklarla birlikte iştirak halinde işlediği atılı suçtan dolayı mahkumiyetine ve haricen sanığa ait olduğu anlaşılan nakil aracının da müsaderesi yerine delillerin takdirinde hataya düşülerek yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 27/10/2021 tarihinde oy birliğiyle karar verildi.
