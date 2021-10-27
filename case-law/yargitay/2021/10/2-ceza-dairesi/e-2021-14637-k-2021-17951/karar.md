@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2021/14637 E. , 2021/17951 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Düşme
+
+Dosya incelenerek gereği düşünüldü:
+Oltu Asliye Ceza Mahkemesinin 21/01/2014 tarihli mahkumiyet hükümlerinin sanığın temyizi üzerine Yargıtay 18. Ceza Dairesinin 05/05/2016 tarihli, 2015/25695 E. 2016/9719 K. Sayılı ilamı ile onanarak kesinleştikten sonra infaz aşamasında o yer Cumhuriyet Başsavcılığının 6763 Sayılı Kanun ile yapılan değişiklik uyarınca mala zarar verme suçu yönünden uzlaşma hükümlerinin uygulanıp uygulanmayacağı hususundaki 05/12/2016 tarihli yazısı üzerine mahkemenin 20/12/2016 tarihli ek kararı ile mala zarar verme suçu yönünden infazın durdurulmasına karar verilerek dosyanın uzlaşma bürosuna gönderildiği, tarafların uzlaştığı yönündeki rapor üzerine mahkemenin 03/03/2017 tarihli ek kararı ile de mala zarar verme suçundan verilen 6000 TL adli para cezasının uzlaşma nedeni ile düşürülmesine karar verildiği anlaşılmış olup, bu kararın infaza ilişkin olması nedeniyle temyiz kabiliyeti bulunmayıp 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 98. maddesi uyarınca çektirilecek cezanın kısmen veya tamamen yerine getirilmesi ile ilgili mahkemece verilecek kararlar aynı Kanun'un 101/3. maddesi gereğince itiraza tabi olduğundan, CMK'nın 264. maddesine göre de kanun yolunun ve merciin belirlenmesinde yanılma başvuranın hakkını ortadan kaldırmayacağından, Cumhuriyet Savcısının 16.03.2017 tarihli dilekçesi itiraz niteliğinde kabul edilerek itirazının merciince incelenerek esastan karar verilmek üzere dosyanın incelenmeksizin mahalline istem gibi İADESİNE, 27.10.2021 tarihinde oybirliğiyle karar verildi.
