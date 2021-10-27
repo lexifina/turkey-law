@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/1211 E. , 2021/7338 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Sanıklar hakkında; TCK'nın 85/1, 62/1, 50/1-a, 52/2-4 maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ... hakkında tayin edilen hapis cezasının, adli para cezasına çevrilmesi sırasında 15.200 TL yerine 15.000 TL adli para cezasına hükmedilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Olay günü ...’in, sanık ...’a ait tarlada biçerdöver ile buğday biçtiği sırada tarladan geçen elektrik hattının geçtiği iki direk arasından ilerlerken elektrik akımına kapılarak öldüğü olayda, Kuvvet Akım Tesisi Yönetmeliği 44. maddeye göre tarlalarda en küçük düşey mesafenin 6 metre olması gerektiği belirtildiği halde olay yerinde yapılan incelemede, tarladan geçen elektrik tellerinin yerden yüksekliğinin 3,5 metre ila 4 metre olduğunun tespiti karşısında, DEDAŞ tarafından 26.07.2012 tarihli sözleşme ile Derik ilçesinin elektrik şebekesinin arıza bakım onarım işlerinin... Yapı Grup Elektrik İnşaat Tahhahhüt Ticaret Sanayi Limited Şirketine verildiği anlaşılmakla, anılan şirkette mesül müdür olup koordinatör mühendis olarak görev yapan sanık ...’in, görevlerinin gerekliliğini yerine getirmeyerek asli kusuru ile, sanık ...’ın ise enerji nakil hattlarının güvenli seviyeye çekilmeden 3,75 metre yüksekliğindeki biçerdöverin tarlada çalışmasına müsaade ederek tali kusur ile taksirle bir kişinin ölümüne neden oldukları görülmekle, sanıklar hakkında mahkemece tayin edilen hükümlerde bir isabetsizlik bulunmamakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların mahkumiyet kararlarının kanuna aykırı olduğuna ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 27.10.2021 tarihinde oybirliğiyle karar verildi.
