@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/13151 E. , 2021/7353 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suçlar : 2863 sayılı Kanuna aykırılık, mala zarar verme
+Hüküm : 2863 Sayılı Kanuna aykırılık suçundan;
+CMK’nın 223/2-a maddesi uyarınca ayrı ayrı beraat
+Mala zarar verme suçundan; CMK’nın 223/2-a maddesi uyarınca ayrı ayrı beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatine ilişkin hüküm katılan Kültür ve Turizm Bakanlığı vekili tarafından, mala zarar verme suçundan sanıkların beraatine ilişkin hüküm, katılanlar... ve ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında katılanlara ait tarlada kültür varlığı bulmak amacıyla izinsiz kazı yaptıkları, bu kazı esnasında tarlada bulunan duvarın yıkılmasına yol açtıkları iddiasıyla 2863 sayılı Kanuna aykırılık ve mala zarar verme suçlarından açılan kamu davası ile ilgili olarak; sanıkların aşamalardaki savunmalarında atılı suçlamaları kabul etmedikleri, olayı gören tarafsız bir tanığın bulunmadığı, olay tutanağında toprağın nemli olup olmadığı, çukurun yeni açılıp açılmadığı yönünde herhangi bir tespite yer verilmediği, inşaat mühendisi ve arkeolog bilirkişi eşliğinde mahallinde icra edilen keşif neticesinde düzenlenen bilirkişi raporlarında suça konu yer ve çevresinin sit alanı dışında kaldığı, kapı görünümlü eski kalıntının çok eski olduğundan kendiliğinden yıkılmış olduğu, ayrıca kazı yapılan yerin ise fiiliyatta arsanın engebeli olmasından kaynaklandığını, kazı yapılmamış ve duvarlar ile zemine kazı yapılarak zarar verilmemiş durumda olduğu, söz konusu yerde kaçak kazı yapıldığına ilişkin ize ya da bulguya rastlanmadığı, dolayısıyla 2863 sayılı Kanuna aykırı bir durumun söz konusu olmadığının belirtildiği dikkate alınarak sanıklar hakkında 2863 sayılı Kanuna aykırılık ve mala zarar verme suçlarından beraat kararı verilmesinde isabetsizlik bulunmadığı anlaşılmakla;
+Yapılan yargılama sonunda, atılı suçların yasal unsurlarının oluşmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin ve katılanların kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükümlerin kısmen isteme aykırı olarak ONANMASINA, 27/10/2021 tarihinde oybirliğiyle karar verildi.
