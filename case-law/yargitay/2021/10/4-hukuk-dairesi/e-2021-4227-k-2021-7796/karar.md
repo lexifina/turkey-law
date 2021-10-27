@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2021/4227 E. , 2021/7796 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen karara davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetinin 28/01/2020 tarih ve 2020/İHK-2243 sayılı itirazın kısmen kabul kısmen reddine dair kararının süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+
+- K A R A R -
+
+Davacı vekili; 15/12/2015 tarihinde davalının trafik sigortacısı olduğu aracın yaya konumundaki davacıya çarpmasıyla oluşan kaza sonucunda yaralanan davacının malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 50,00 TL sürekli sürekli iş göremezlik, 50,00 TL geçici iş göremezlik olmak üzere toplam 100,00 TL tazminatın davalıdan tahsiline karar verilmesini talep etmiş, dava değerini 46.630,00 TL'ye yükseltmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kısmen kabulü ile taleple bağlı kalınarak 46.630,00 TL sürekli iş göremezlik zararının 31/01/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden alınarak başvuru sahibine ödenmesine karar verilmiş, davalı vekilinin karara itirazı üzerine İtiraz Hakem Heyetince davalı vekilinin itirazlarının kısmen kabulüne, Uyuşmazlık Hakem Heyeti kararının kaldırılarak davacı başvuru sahibinin sürekli iş göremezlik talebinin kısmen kabulü ile 39.081,47 TL bakiye iş göremezlik tazminatının 31/01/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden alınarak başvuru sahibine ödenmesine, bakiye sürekli iş göremezlik talebi ile geçici iş göremezlik talebinin reddine dair verilen karara karşı davalı vekili tarafından temyiz yoluna başvurulmuştur.
+5684 sayılı Sigortacılık Yasasının 30/12 maddesi gereği sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir. Bu durumda, davalı aleyhine kabul edilen tazminat miktarı 40.000,00 TL'lik kesinlik sınırının altında olduğundan karar kesin niteliktedir. Bu sebeple davalı yönünden temyiz isteminin miktar itibariyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz dilekçesinin İtiraz Hakem Heyeti kararının kesin olması nedeniyle REDDİNE, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine, 27/10/2021 gününde oybirliğiyle karar verildi.
