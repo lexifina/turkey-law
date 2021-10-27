@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2017/9618 E. , 2021/9325 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜMLER : Mahkumiyet
+
+A) 2008 takvim yılında sahte fatura düzenleme suçundan kurulan mahkumiyet hükmüne yönelik sanığın temyizinin incelenmesinde:
+Sanığa yüklenen “2008 takvim yılında sahte fatura düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabule 31.12.2008 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+B) 2009 takvim yılında sahte fatura düzenleme suçundan kurulan mahkumiyet hükmüne yönelik sanığın temyizinin incelenmesinde:
+Sanık hakkında “2009 takvim yılında sahte fatura düzenleme“ suçundan açılan kamu davasında; sanığın savunmasında, rapor çıkarması ve sigorta yapması için kimliğini...’e verdiğini, bu kişinin adına şirket kurduğunu, okuma yazması olmadığını, suça konu faturaları düzenlemediğini beyan etmesi, şirket kuruluş belgelerinde ve iş yeri yoklama fişinde sanığın ismi altında imza yerine parmak izi bulunduğunun anlaşılması karşısında, maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+1) Göksel Açıkgöz isimli kişinin açık kimlik bilgilerinin tespiti ile tanık olarak çağrılması, duruşmada çekinme hakkı hatırlatıldıktan sonra dosyada bulunan faturalar gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, inkârı halinde, temin edilecek yazı ve imza örnekleri ile faturalardaki yazı ve imzaların adı geçen kişiye ait olup olmadığı hususunda bilirkişi incelemesi yaptırılması,
+2) Faturaları kullanan şirket yetkilileri veya kişiler tanık sıfatıyla duruşmaya çağrılarak CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatıldıktan sonra sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıkları, sanığı tanıyıp tanımadıkları ve faturaların düzenlenmesi konusunda sanığın bir iştiraki bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükmü kurulması,
+3) Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 27.10.2021 tarihinde oy birliğiyle karar verildi.
