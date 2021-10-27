@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2021/13394 E. , 2021/19861 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+
+Gereği görüşülüp düşünüldü:
+CMK.nın 196/2. maddesinde “Sanık, alt sınırı beş yıl ve daha fazla hapis cezasını gerektiren suçlar hariç olmak üzere, istinabe suretiyle sorguya çekilebilir....... sorgusundan önce sanığa ifadesini esas mahkemesi huzurunda vermek isteyip istemediği sorulur.” şeklindeki düzenleme karşısında, sanığın, istinabe suretiyle Denizli 4. Asliye Ceza Mahkemesince sorgusu yapılırken ifadesini esas mahkemesi huzurunda vermek istediğine ilişkin bir talebinin olmadığı, savunmasını yaptığı ve yargılamaya konu suç için yasada öngörülen hapis cezasının alt sınırının beş yıldan az olduğu anlaşılmakla; sanığın savunmasının istinabe yoluyla alınması ve yokluğunda yargılamaya devamla hüküm kurulması savunma hakkının kısıtlanması niteliğinde olmadığından, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Sanık hakkında TCK.nın 245/1. maddesi uyarınca tayin olunan 3 yıl hapis cezasından TCK.nın 43/1. maddesi gereği 1/4 oranında artırım yapılırken hapis cezasının hesap hatası sonucu 3 yıl 9 ay yerine, 3 yıl 7 ay 15 gün olarak, TCK.nın 62. maddesi gereği 1/6 oranında indirim yapılırken hapis cezasının hesap hatası sonucu 3 yıl 1 ay 15 gün yerine, 3 yıl 7 gün olarak belirlenmesi suretiyle sanık hakkında eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçların oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, sübuta, eksik araştırmaya, zararı giderdiğine, lehe hükümlerin uygulanması gerektiğine ilişkin ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.10.2021 gününde oybirliğiyle karar verildi.
