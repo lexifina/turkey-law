@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2021/7947 E. , 2021/9793 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Yargılamanın yenilenmesi sonrasında, TCK’nın 7/2 ve 5252 sayılı Kanunun 9/3. maddeleri delaletiyle TCK'nın 314/2, 62/1, 53/1-2, 58/9, 63. maddeleri ve 3713 sayılı Kanunun 5. maddesi uyarınca mahkumiyet
+Temyiz Edenler : Sanık müdafileri
+
+Yeniden yargılama talebi kabul edilip duruşma açılarak yapılan yargılama sonunda verilen mahkumiyet hükmünün hükümlü müdafiileri tarafından temyiz edildiği anlaşılmakla;
+Dosya incelenerek gereği düşünüldü:
+1-Yargılamanın yenilenmesi halinde yeniden yapılacak duruşma sonucunda mahkeme, önceki hükmü onaylar veya hükmün iptali ile dava hakkında yeniden hüküm verir. (Madde 323/1).
+Söz konusu yasal düzenlemeye göre, yargılamanın yenilenmesi talebini alan mahkemenin öncelikle davanın kabule değer olup olmadığını duruşmasız olarak incelemesi, kabule değer bulmazsa reddetmesi (Madde 319/1), kabule şayan bulursa dayanılan delilleri toplaması, tarafların görüşlerini de alarak ya, yargılamanın yenilenmesi istemini esassız olması nedeniyle duruşma yapılmaksızın reddetmesi (Madde 321/1), ya da yargılamanın yenilenmesine ve duruşmanın açılmasına karar vermesi (Madde 321/2) gerekir. Yargılamanın yenilenmesine karar vermişse bu kez serbestlik kuralı gereğince yeni bir yargılama yapacak, toplanan delilleri mevcut delillerle birlikte tartışıp değerlendirerek maddi gerçeğe ulaşmaya çalışacak ve sonuçta, önceki hükmü onaylayacak veya hükmün iptali ile dava hakkında yeniden hüküm verecektir (Madde 323/1).
+Bu açıklamalar ışığında; yeniden yargılama talebini kabule değer bulup, tarafların görüşünü alıp duruşma açarak yargılamanın yenilenmesi nedeni olarak ileri sürülen delilleri toplayan yerel mahkemece, CMK'nın 311/1-e maddesi kapsamında değerlendirdiği delilin hükme esas alınıp alınmayacağını da belirledikten (CMK 230/l-b maddesi) ve tüm delillerin serbestlik kuralı çerçevesinde tartışılmasından (CMK 216 ve 217. maddeler) sonra, önceki hükmün yerinde olduğunun anlaşılması halinde onaylanmasına karar verilmesi ile yetinilmesi gerekirken infazda tereddüde yol açacak biçimde yeniden hüküm kurulması suretiyle CMK'nın 323/1.maddesine muhalefet edilmesi,
+2-UYAP’ta ve temyiz incelemesine konu dosya içerisine bulunmadığı anlaşılan, Mahkemece sanık lehine ve aleyhine olarak hükme esas alınan tüm delil, bilgi ve belgeler ile iddianame örneğinin temyiz denetimine elverişli biçimde yeniden yapılan yargılamada dosya içerisine konularak dizi pusulasına bağlanması gerektiğinin gözetilmemesi,
+Kanuna aykırı, hükümlü müdafilerinin temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükmün öncelikle bu sebeplerden dolayı BOZULMASINA, dosyanın...13. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.10.2021 tarihinde oybirliğiyle karar verildi.
