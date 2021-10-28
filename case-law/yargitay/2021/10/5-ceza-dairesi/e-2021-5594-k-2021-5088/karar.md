@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2021/5594 E. , 2021/5088 K.
+
+"İçtihat Metni"KARAR
+
+5809 sayılı Elektronik Haberleşme Kanunu'na muhalefet suçundan şüpheli ... hakkında yapılan soruşturma esnasında, suç yeri itibarıyla dosyanın Trabzon Cumhuriyet Başsavcılığına gönderilmesine dair Konya Cumhuriyet Başsavcılığının 02/11/2020 tarihli ve 2020/54390 soruşturma, 2020/4359 sayılı yetkisizlik kararını müteakip, bu kez suç yeri bakımından dosyanın Giresun Cumhuriyet Başsavcılığına gönderilmesine ilişkin Trabzon Cumhuriyet Başsavcılığınca verilen 25/11/2020 tarihli ve 2020/13723 soruşturma, 2020/2401 sayılı yetkisizlik kararı üzerine, Trabzon Cumhuriyet Başsavcılığının yetkili savcılık olarak belirlenmesine dair merci Rize Ağır Ceza Mahkemesinin 23/12/2020 tarihli ve 2020/1504 Değişik iş sayılı Kararının;
+Dosya kapsamına göre, müştekinin bilgi ve rızası dışında adına kayıtlı 0 539 922 40 78 numaralı cep telefonu hat aboneliği satış sözleşmesinin Aydınlar Köprübaşı Mahallesi No:51 Giresun adresinde faaliyet gösteren Sahil Unlu Gıda Sanayi ve Ticaret Limited Şirketi isimli bayide düzenlenmesi karşısında, suç yerinin Giresun Cumhuriyet Başsavcılığının yargı çevresinde kaldığı gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu'nun 309. maddesi uyarınca bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü ifadeli 23/03/2021 gün ve 94660652-105-53-1772-2021-Kyb sayılı Kanun yararına bozmaya atfen Yargıtay C.Başsavcılığından tebliğname ile Daireye ihbar ve dava evrakı ile birlikte gönderilmekle gereği düşünüldü:
+Kanun yararına bozma istemine dayanan ihbarname münderecatı yerinde görüldüğünden talebin kabulü ile Rize Ağır Ceza Mahkemesince verilen 23/12/2020 tarihli ve 2020/1504 Değişik iş sayılı Kararın CMK'nin 309. maddesi uyarınca BOZULMASINA, bozma sebebine nazaran müteakip işlemlerin mercince yapılmasına, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 28/10/2021 tarihinde oy birliğiyle karar verildi.
+
+Yzl. İşl. Md.
+...
