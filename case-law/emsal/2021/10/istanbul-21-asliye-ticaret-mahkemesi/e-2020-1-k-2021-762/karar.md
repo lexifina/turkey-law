@@ -1,0 +1,54 @@
+T.C.
+İSTANBUL
+21. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2020/1 Esas
+KARAR NO : 2021/762
+DAVA : Tazminat (Haksız Fiilden Kaynaklanan)
+DAVA TARİHİ : 02/01/2020
+KARAR TARİHİ : 28/10/2021
+
+Mahkememizde görülmekte olan Tazminat (Haksız Fiilden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesi ile, davalı sigorta şirketi nezdinde ... poliçe numaralı karayolları motorlu araçlar zorunlu mali sorumluluk poliçesi ile sigortalı davalı ...'e ait ... plaka sayılı aracın, ... TC Kimlik numaralı dava dışı ... sevk ve idaresinde iken 19/06/2019 tarihinde davacıya ait ... plaka sayılı ticari araca %100 kusurlu olarak arkadan çarparak maddi hasarlı trafik kazası meydana gelmesine sebebiyet verdiğini, davacı aracının 2017 model olup kaza neticesinde değişen parçaları olduğundan ve tramer kayıtlarında kazalı olarak görüneceğinden dava tarihindeki kazasız emsallerine göre fiyatının düştüğünü ve davacı aracınnda değer kaybı oluştuğunu, kaza sebebiyle aracın 09/07/2019 - 24/07/2019 tarihleri arasında serviste kaldığını ve davacının 15 günlük kazanç kaybına uğradığını, davalıların müştereken ve müteselsilen davacının zararını gidermesi gerektiğini beyanla, fazlaya ilişkin tüm yasal hakları saklı kalmak kaydıyla davacıya ait araçta oluşan değer kaybı için şimdilik 1.000,00TL ve davacının kazanç kaybı için şimdilik 2.500,00TL'nin kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine ve yargılama giderleri ile ücreti vekaletin davalılara yükletilmesine karar verilmesini talep ve dava etmiştir.
+Davalı ... Sigorta vekili cevap dilekçesi ile, ... plaka sayılı aracın müvekkili şirkete Zorunlu Mali Mesuliyet (Trafik) Sigorta poliçesi ile davalı ... adına sigortalı olduğunu, bu poliçeden dolayı 19.06.2019 kaza tarihi itibariyle sorumluluğun sigortalının kusuru oranında olmak üzere maddi zararlarda araç başına azami 36.000,00TL ile sınırlı olduğunu, davacı aracında meydana gelen dava konusu hasarın davacının KASKO sigortacısı dava dışı ... Sigorta AŞ tarafından tespit edilip onarımının yaptırılmış olduğunu, müvekkili şirkete sigortalısının kusuru oranında rücu edildiğini ve hasar dosyası açıldığını, rücu edilen 10.509,00TL hasar bedelinin davalı şirketçe davacının kasko şirketine 24.10.2019 tarihinde ödendiğini, değer kaybı talebi için hasar dosyası açıldığını ve 123,71TL değer kaybı meydana geldiği tespit edilerek 01.11.2019 tarihinde ödendiğini, kazanç kaybının teminat kapsamında bulunmadığını, müvekkilinin temerrüde düşmediğini beyanla, davanın reddine, davalı şirketin maddi tazminat yönünden sorumlu bulunması durumunda sorumluluğun azami limit ile sınırlı olacağına, kaza tarihinden itibaren faiz talebinin reddine, yargılama gideri ve vekalet ücretinin davacıya yüklenmesine karar verilmesini talep etmiştir.
+Davalı ..., usulüne uygun dava dilekçesi tebliğine rağmen davaya cevap vermemiştir.
+DELİLLER VE GEREKÇE:
+Dava; davacının maliki olduğu araçta dava konusu kaza sonucu meydana gelen değer ve kazanç kaybının davalılardan müşterek ve müteselsilen tahsiline karar verilmesi istemine ilişkindir.
+Davalı şirketten dava konusu hasar dosya örneği, ... nden dava konusu araçların trafik kayıtları ve Sigorta ve Bilgi Gözetim Merkezinden davalıya ait aracın Tramer kaydı celp edilmiş, incelenmiş ve dosyamız arasına konulmuştur.
+Taraf iddia ve savunmaları ile gerçekleşen kazada tarafların kusur durumları, davacı aracında değer kaybı meydana gelip gelmediği, davacının kazanç kaybına uğrayıp uğramadığı ile bunların miktarı ve davalıların bunlardan sorumlu olup olmadığının tespiti için bilirkişi incelemesi yapılmasına karar verilmiş, dosyanın tevdi edildiği makine mühendisi 03/12/2020 tarihli raporunda özetle:
+"KUSUR YÖNÜNDEN:
+a) Davalı tarafa ait ... plaka sayılı araç sürücüsü dava dışı ...’in %100 (Yüzde yüz) oranında kusurlu olduğu,
+b) Dava konusu ... plaka sayılı araç sürücüsü dava dışı ... ’ın kusursuz olduğu,
+c) Söz konusu kazaya ait ... SBM Kaza İhbar Nolu TRAMER kaydındaki kazaya karışan araç sürücülerinin MUTABAKATLA sonuçlanan kusur durumu değerlendirmesi dikkate alındığında; ... plaka sayılı dava konusu araç sürücüsünün kusursuz (%0) olduğu, diğer ... plaka sayılı araç sürücüsünün (%100) kusurlu olarak tespit edildiği görülmüş olup, TRAMER kusur durumu ile tarafımca tespit edilen kusur durumunun uyumlu olduğu,
+DEĞER KAYBI YÖNÜNDEN:
+d) Davalı Sigorta Şirketi tarafından %100 kusurlu olan, sigortalısı ... plakalı araç için tanzim edilen ve kaza tarihi olan 19/06/2019 gününde geçerli, ... nolu, başlangıç ve bitiş tarihi 22/02/2019-22/02/2020 olan Zorunlu Mali Mesuliyet (Trafik) Sigorta poliçesi bulunduğu,
+e) Dava konusu ... plaka sayılı ... marka/tip, 2017 model araç ile ilgili "Karayolları Motorlu Araçlar Z.M.S. Sigortası Genel Şartları" tebliği ekinde yer alan tablo kullanılarak yapılan hesaplamada değer kaybı tutarı 110,68 TL hesaplanmış ise de,
+f) KTK.m.90’da yer alan “ve genel şartlar”da ifadesinin Anayasa Mahkemesi tarafından iptal edildiği dikkate alınarak değer kaybı yönünden aşağıdaki yönteme göre değerlendirme yapılmış olup,
+g) Anayasa Mahkemesi Kararı doğrultusunda; dava konusu ... plaka sayılı ... marka/tip, 2017 model araçda oluşan değer kaybı için davaya konu edilen ve davalının tazmin etmesi istenilen toplam değer kaybı tutarının (Aracın serbest piyasa koşullarında dava konusu kazadan önceki 2. el piyasa rayiç değeri ile dava konusu kazadan sonraki 2. el piyasa rayiç değeri arasındaki fark) kaza tarihi itibariyle “Ayrıntıları yukarıda açıklanan nedenlerle” serbest piyasa koşullarında 1.900,00 TL olabileceği kanaatine varılmış olup, sürücünün kusur oranı da dikkate alındığında; (1.900,00 TL Değer Kaybı Tutarı x %100 Kusur oranı) 1.900,00 TL olabileceği,
+Davalı sigorta şirketi cevap dilekçesinde “..davacıya ait araç üzerinde 123.71-TL değer kaybı meydana geldiğinin tespit edildiğini ve tespit edilen bu miktarın davacı vekiline 01.11.2019 tarihinde ödendiğini ve cevap dilekçe ekinde Banka Ödeme Dekontu” bulunduğunun belirtildiği, ancak gerek dilekçe ekinde gerekse dosya kapsamında ödeme dekontuna rastlanılmadığı,
+KAZANÇ KAYBI YÖNÜNDEN:
+h) Dava konusu aracın arka kısım hasarının-onarımı için gereken makul sürenin 5 (iş günü) olabileceği,
+i) Davacı tarafın hasar-onarım süresince aracı kullanamamaktan doğan zararın kaza tarihi itibariyle 5 gün X 200 TL/gün= 1.000,00 TL X %100 sürücü kusur oranı = 1.000,00 TL olabileceği" yönünde görüş bildirilmiştir.
+Davacı 21/04/2021 tarihli dilekçesi ile davasını ıslah etmiş, ıslah harcını yatırmıştır.
+Tüm dosya kapsamı birlikte değerlendirildiğinde; davalı sigorta şirketinin sigortalısı diğer davalı ...' ün meliki olduğu ... plaka sayılı araç ile davacıya ait ... plaka sayılı aracın 19/06/2019 tarihinde maddi hasarlı trafik kazasına karıştığı hususunda ihtilaf bulunmamaktadır. Yanlar arasındaki uyuşmazlık gerçekleşen kazada tarafların kusur durumu, oluşan hasar nedeni ile davacı aracında değer kaybı meydana gelip gelmediği ve davacının kazanç kaybına uğrayıp uğramadığı hususlarındadır. Bilirkişi raporunda davalının sigortalısının gerçekleşen kazada tam kusurlu olduğu, davacının ise kusursuz olduğu yönünde görüş bildirilmiş, mahkememizce de kazanın oluş şekline göre kusur durumlarının takdirinde bir isabetsizlik görülmemiştir. Araçta meydana gelen değer kaybı bedelinin 1.900,00 TL, kazanç kaybının ise 1.000,00 TL olduğu raporlanmıştır. Bilirkişi raporunun hesaplama yönteminin Yargıtay uygulaması doğrultusunda ve denetime elverişli olduğu anlaşılmıştır. Davalı sigorta şirketi sigortalısının kusuru oranında gerçekleşen zarardan poliçe limiti dahilinde( 36.000,00 TL ) sorumludur. Davalının sigortalısının kazada tam kusurlu olduğu sabittir. Davacı değer kaybına ilişkin talebini davalı sigortanın daha önce yaptığı ödemenin mahsubundan sonra 1.776,00 TL olarak ıslah etmiştir. Davacı dava dilekçesinde kazanç kaybı talebini davalı sigortaya da yöneltmiş ise de yerleşik Yargıtay içtihatları ile sabit olduğu üzere ZMMS sigortacısının kazanç kaybından sorumluluğu bulunmamaktadır. Buna göre bu istemin sigorta şirketi yönünden reddine karar verilmiştir. Davadan önce sigorta şirketine müracaat edildiği, buna göre sigorta şirketinin 08.11.2019 tarihinde, davalı ...' ün ise kaza tarihinde temerrüde düştüğü belirlenmiştir. Açıklanan nedenlerle davanın değer kaybı yönünden ıslah edilen tutar gibi her iki davalı yönünden kabulü ile kazanç kaybına ilişkin talebin ise bilirkişi raporu doğrultusunda davalı ... yönünden kısmen kabulüne karar verilerek aşağıdaki şekilde hüküm tesis etmek gerekmiştir.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Davacının davasının;
+A-Değer kaybı yönünden kabulü ile; taleple bağlı kalınarak 1.776,00 ₺ değer kaybı tazminatının davalı ... için kaza tarihi olan 19.06.2019, diğer davalı sigorta için temerrüt tarihi olan 08.11.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte müşterek ve müteselsilen davalılardan alınarak davacıya verilmesine,
+B-Kazanç kaybı yönünden davanın kısmen kabulü ile; 1.000,00 ₺'nin kaza tarihi olan 19.06.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'den alınarak davacıya verilmesine, fazlaya ilişkin istemin ile davalı sigorta şirketine yönelik bu talebin reddine,
+2-Kabul edilen dava değeri üzerinden hesaplanan 189,62 ₺ harçtan peşin alınan 59,78 ₺'nin mahsubu ile bakiye 129,84 ₺ harcın( davalı sigorta şirketi 121,31 TL ile sınırlı olmak kaydıyla) davalılardan alınarak hazineye ödenmesine,
+3-Davacı tarafça peşin olarak yatırılan 59,78 TL peşin harç ile 44,40 TL başvurma harcının davalılardan alınarak davacıya verilmesine,
+4-Davacı tarafından tebligat, müzekkere, bilirkişi ücreti ve sair giderler için sarfedilen toplam 997,70 TL yargılama giderinin kabul/red oranına göre 647,70 ₺'nin( davalı sigorta şirketi 414,37 TL den sorumlu olmak kaydıyla) davalılardan alınarak davacı tarafa verilmesine, bakiye kalanın davacı üzerinde bırakılmasına,
+5-Zorunlu Arabuluculuk başvurusu nedeniyle harcanan 1.320,00TL'nın davanın kabul ve red oranına göre hesaplanan 463,06 ₺'sinin davacıdan; 856,94 ₺'sinin ise( davalı sigorta şirketi 548, 24 TL den sorumlu olmak kaydıyla) davalılardan alınarak Hazineye irat kaydına,
+7-Kabul edilen dava değeri ve Avukatlık Asgari Ücret Tarifesine göre hesap ve takdir edilen 2.776,00 ₺ vekalet ücretinin( davalı sigorta şirketi 1.776,00 TL den sorumlu olmak kaydıyla) davalılardan alınarak davacıya verilmesine,
+8-Reddedilen dava değeri ve Avukatlık Asgari Ücret Tarifesinin 13. Maddesine göre hesap ve takdir edilen 1.500,00 ₺ vekalet ücretinin davacıdan alınarak davalı sigorta şirketine verilmesine,
+9-Dosyada artan gider avansının karar kesinleştiğinde yatırana iadesine,
+Dair, tarafların yokluğunda HMK 341 maddesi uyarınca miktar itibari ile KESİN olmak üzere karar verildi. 08/11/2021
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
+
+"Bu belge 5070 Sayılı Kanun hükümlerince elektronik imza ile imzalanmıştır."
