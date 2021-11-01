@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2021/3374 E. , 2021/9821 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Nitelikli hakaret, Türkiye Cumhuriyeti, Devletin kurum ve organlarını aşağılama
+Hüküm : 1-)TCK'nın 125/3-a, 62, 53. maddeleri uyarınca mahkumiyet, 2-)TCK'nın 301/1, 62, 53. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, O yer Cumhuriyet savcısı ile sanık müdafiinin temyiz dilekçelerinde ileri sürdükleri yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-)Sanık hakkında Türkiye Cumhuriyeti Hükümeti ve devletin yargı organlarını alenen aşağılama suçundan hüküm kurulurken hükmolunan temel cezadan TCK’nın 62. maddesi uyarınca 1/6 oranında takdiri indirim yapılırken 10 ay hapis cezası yerine hesap hatası sonucu 1 yıl 3 ay hapis cezasına hükmolunması suretiyle yazılı şekilde fazla ceza tayini,
+2-)Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 E. 2015/85 sayılı iptal kararı ile TCK'nın 53. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+Bozmayı gerektirmiş olduğundan hükümlerin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususların aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 2. bendinin 2. paragrafında yer alan “ 1 yıl 3 ay hapis cezası” ibaresi çıkartılarak yerine “10 ay hapis cezası” ibaresinin eklenmesi ve hükümdeki TCK'nın 53. maddesinin uygulanmasına ilişkin kısımlarının bütünüyle çıkarılarak yerlerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ibaresi yazılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükümlerin ayrı ayrı DÜZELTİLEREK ONANMASINA, 01.11.2021 tarihinde oybirliğiyle karar verildi.
