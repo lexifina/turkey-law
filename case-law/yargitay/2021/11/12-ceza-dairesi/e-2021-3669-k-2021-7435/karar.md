@@ -1,0 +1,6 @@
+12. Ceza Dairesi 2021/3669 E. , 2021/7435 K.
+
+"İçtihat Metni"Mahkemesi
+
+Taksirle yaralama suçundan sanık ...'in 5237 sayılı Türk Ceza Kanununun 89/1, 22/3, 62 ve 52/2. maddeleri gereğince 4.000,00 Türk Lirası adli para cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına, katılan kendisini vekil ile temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesi uyarınca 3.400,00 Türk Lirası vekalet ücretinin Hazineden alınarak sanığa verilmesine dair ... 5. Asliye Ceza Mahkemesinin 27/02/2020 tarihli ve 2019/441 esas, 2020/155 sayılı kararına karşı katılan vekili ve sanık müdafii tarafından yapılan itirazların reddine ilişkin mercii ... 6. Ağır Ceza Mahkemesinin 17/03/2020 tarihli ve 2020/174 değişik ... sayılı kararını kapsayan dosya incelendi.
+Dairemizin 2021/3669 Esas sayılı dosyasının UYAP ortamında sorgulanması sonucu, ... 6. Ağır Ceza Mahkemesinin 2020/174 değişik ... sayılı dosyasının ve bu dosyanın dayanağı olan ... 5. Asliye Ceza Mahkemesinin 2019/441 - 2020/155 sayılı dosyasının UYAP kaydının bulunmadığı anlaşılmakla; eksikliğin mahallinde giderilmesinden sonra iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01/11/2021 tarihinde oybirliğiyle karar verildi.
