@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2021/831 E. , 2021/2493 K.
+
+"İçtihat Metni"MAHKEMESİ : Turhal 2. Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 12/12/2013 tarihinde verilen dilekçeyle mirasın hükmen reddi talep edilmesi üzerine Yargıtay 14. Hukuk Dairesinin bozma ilamına uyularak yapılan duruşma sonunda; davanın kabulüne dair verilen 11/04/2019 tarihli hükmün istinaf yoluyla incelenmesi davalı Gelir İdaresi Başkanlığı vekili ve davalı ...Ş. vekili tarafından talep edilmiştir. Samsun Bölge Adliye Mahkemesi 1. Hukuk Dairesince istinaf talebinin esastan reddine dair verilen kararın davalı Gelir İdaresi Başkanlığı vekili ve davalı ...Ş. vekili tarafından temyiz edilmesi üzerine süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içeriğindeki tüm kağıtlar incelenerek gereği düşünüldü.
+KARAR
+Yapılan yargılamaya, toplanan delillere, dosya içeriğine, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, davalı kurum harçtan muaf olduğundan harç alınmasına yer olmadığına, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 01/11/2021 tarihinde oy birliği ile karar verildi.
