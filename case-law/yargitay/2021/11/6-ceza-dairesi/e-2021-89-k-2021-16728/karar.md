@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/89 E. , 2021/16728 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Sanık hakkında 25.09.2013 tarihinde düzenlenen tutanakta köprüleme yaparak kayıt dışı elektrik tükettiğinin belirlendiği, karşılıksız yararlanma suçu bakımından özel bir etkin pişmanlık düzenlemesi olan TCK'nun 168/5. maddesi gereğince ve kanun koyucunun amacı doğrultusunda katılan kurumun uğradığı zararı, vergisi dahil suç tutanağı ile belirlenmiş veya belirlenecek olan cezasız tutarı, ödemesi halinde hakkında kamu davası açılamayacağının, ödeme süresi ve yerinin soruşturma merciince sanığa bildirilmeden, bildirime ilişkin belge denetime esas şekilde dosyaya konmadan, sanığa dava açılmasını engelleme imkanı tanınmadan kamu davası açılması karşısında; bunun iddianamenin iadesi sebebi olduğu gözetilmeden kabul edilip yapılan yargılamada, bilirkişi raporunda bildirilen 974 liralık bedele dair sanığa belirtilen bildirimin yapılması ve sonucuna göre hakkında etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının takdiri gerekirken, eksik işlem ile yazılı şekilde hüküm kurulması,
+2-28.06.2014 tarihinde 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 81. maddesi ile değişik 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 106/3. maddesi ile “hükümlü adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile kamuya yararlı bir işte çalıştırılmasına karar verileceği, buna uymaması hâlinde kalan kısmın tamamının açık ceza infaz kurumunda yerine getirileceği” düzenlemesi getirildiği hâlde, anılan düzenleme dikkate alınmaksızın ödenmeyen adlî para cezasının hapse çevrileceği ihtarının yapılması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye kısmen uygun olarak BOZULMASINA, 01.11.2021 gününde oy birliğiyle karar verildi.
