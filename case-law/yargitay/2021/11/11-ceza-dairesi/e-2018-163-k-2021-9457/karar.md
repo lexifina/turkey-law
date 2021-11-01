@@ -1,0 +1,19 @@
+11. Ceza Dairesi 2018/163 E. , 2021/9457 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+
+A) Sanık hakkında “2006, 2007 ve 2008 takvim yıllarında sahte fatura düzenleme” suçlarından kurulan mahkûmiyet hükümlerine yönelik sanığın temyizinin incelenmesinde:
+Sanığa yüklenen “2006, 2007 ve 2008 takvim yıllarında sahte fatura düzenleme” suçunun Kanun’daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabulle 31.12.2006, 31.12.2007 ve 31.12.2008 olan suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+B) Sanık hakkında “2009 takvim yılında sahte fatura düzenleme” suçundan kurulan mahkûmiyet hükmüne yönelik sanığın temyizinin incelenmesinde:
+1)Sanık hakkında “2009 takvim yılında sahte fatura düzenleme” suçundan açılan kamu davasında; sanığın savunmasında, sahte fatura düzenlemediğini beyan etmesi karşısında; maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+a)Suça konu faturaları kullanan şirketler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorulması, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+b)Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması, dava açılmış ise dosyalarının getirtilip incelenerek ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+c)Faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile faturaları düzenleyen mükellefin yeterli üretimi, mal girişi ya da stoku olup olmadığı da araştırılıp, karşılaştırmalı bilirkişi incelemesi yaptırılması, sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile hüküm kurulması,
+
+d) Suç tarihinin tespiti bakımından; sanığın 2009 takvim yılında düzenlediği faturalara ilişkin fatura tarihlerinin ilgili vergi dairesi müdürlüğünden de sorulmak suretiyle tespit edilmesi suretiyle, sahte fatura düzenleme suçunda suç tarihinin en son düzenlenen fatura tarihi olduğu da dikkate alınarak, zamanaşımının gerçekleşip gerçekleşmediği ortaya konulup,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükmü kurulması,
+2)Kabule göre de;
+a)Aynı takvim yılı içerinde birden fazla sahte fatura düzenleme eylemlerinde TCK’nin 43. maddesi gereğince zincirleme suç hükümlerinin uygulanması gerektiği gözetilmeden eksik ceza tayini, yasaya aykırı,
+b)5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, aleyhe temyiz bulunmadığından ceza miktarı itibarıyla kazanılmış hakkın saklı tutulmasına, 01.11.2021 tarihinde oy birliğiyle karar verildi.
