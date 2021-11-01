@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2021/4308 E. , 2021/7424 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Özel hayatın gizliliğini ihlal
+
+Özel hayatın gizliliğini ihlal suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya kapsamına göre; sanığın aynı kurumda beraber çalıştıkları katılanın müdürlük makamına yakışmadığı gerekçesi ile katılanın dansçı bir bayan ile çekilmiş resimlerini mektup aracılığı ile bir milletvekiline gönderdiği iddia edilen olayda, yerel mahkemece sanık hakkında özel hayatın gizliliğini ihlal suçundan mahkumiyete hükmedilmesi üzerine dairemizce yapılan incelemede; Tarım-Orman Çalışanları Birliği Sendikası tarafından gönderilen 10.02.2015 tarihli yazı, 04.11.2014 tarihli ... Kriminal Polis Laboratuvarı tarafından verilen suça konu mektup üzerindeki imzanın sanığa ait olmadığına ilişkin ekspertiz raporu karşısında, sanığın atılı suçu işlediğine dair her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı anlaşıldığından sanığın beraatine karar verilmesi gerektiği gerekçesi ile hükmün bozulması üzerine yerel mahkemece duruşma açılıp sanığın savunması alındıktan sonra sanık hakkında beraate hükmedilmesinde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin sanığın cezalandırılmasına yeterli delil bulunduğuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 01.11.2021 tarihinde oybirliğiyle karar verildi.
