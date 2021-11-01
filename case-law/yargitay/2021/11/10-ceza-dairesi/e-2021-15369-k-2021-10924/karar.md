@@ -1,0 +1,20 @@
+10. Ceza Dairesi 2021/15369 E. , 2021/10924 K.
+
+"İçtihat Metni"Mahkeme : İZMİR Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+1- Sanık ... hakkındaki hakkındaki hükme yönelik temyiz isteminin incelenmesinde:
+Hükmün, süresinde sanık ve müdafii tarafından temyiz edilmesinden sonra sanığın, tutuklu bulunduğu ... ve ... T Tipi Kapalı Ceza İnfaz Kurumları aracılığı ile gönderdiği 18/08/2021, 06/10/2021, 27/10/2021 tarihli dilekçelerinde yer alan, "...cezamın onaylanmasını istiyorum" şeklindeki dilekçelerinin açıklattırılması için bulunduğu ceza infaz kurumuna yazılan müzekkereye verilen cevabî yazının ekindeki 27/10/2021 tarihli dilekçede, sanığın, "...temyiz isteğimden vazgeçerek onaylanmasını istiyorum" şeklinde beyanda bulunması karşısında, talebinin temyiz isteğinden vazgeçme niteliğinde olduğu anlaşıldığından, temyizden vazgeçme nedeniyle hükmün İNCELENMESİNE YER OLMADIĞINA,
+2- Sanık ... hakkındaki hakkındaki hükme yönelik temyiz isteminin incelenmesinde:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri de dikkate alınarak sanık ve müdafinin dilekçelerindeki temyiz sebeplerinin hükmün hukuki yönlerine ilişkin olduğu belirlenerek anılan sebeplere göre yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+1- Sanığa verilen adli para cezasının TCK’nın 52/4. maddesi uyarınca taksitlendirilmesine karar verildikten sonra kararda “ ödenmeyen adli para cezasının hapse çevrileceğinin ihtarı” belirtilmeyerek TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanıkların durumunun yeniden belirlenmesinde zorunluluk bulunması,
+3- İzmir Kriminal Polis Laboratuvarınca alınan şahit numunenin de müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden İzmir Bölge Adliye Mahkemesi 3. Ceza Dairesinin 06/04/2021 tarihli 2021/676 esas ve 2021/743 karar sayılı hükmünün 5271 sayılı CMK'nın 302/2-4. maddesi gereğince BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanunun 303. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesi hükmünün,
+1- Hüküm fıkrasının, sanığa verilen adli para cezasının taksitlendirilmesine ilişkin paragraflarına “... tamamının bir seferde tahsil edileceğinin” ibaresinden sonra gelmek üzere “ve ödenmeyen adli para cezasının hapse çevrileceğinin ” ibaresinin eklenmesi,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili bölümlerde “ 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ” ibaresinden sonra gelmek üzere “ve 7242 sayılı Kanunla yapılan değişiklikler” ibaresinin yazılması,
+3- Hüküm fıkrasının müsadereye ilişkin bölümünde yer alan "hint keneviri ve ambalajlar" ibaresinden sonra gelmek üzere "ile İzmir Kriminal Polis Laboratuvarınca alınan şahit numunenin " ibaresinin eklenmesi,
+Suretiyle, diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükmünün DÜZELTİLEREK TEMYİZ İSTEMİNİN ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki salıverilme talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Fethiye Ağır Ceza Mahkemesine, kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine 01/11/2021 tarihinde oy birliği ile karar verildi.
