@@ -1,0 +1,6 @@
+7. Ceza Dairesi 2021/20169 E. , 2021/13949 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında hükmün açıklanmasının geri bırakılmasına ilişkin kararın kaldırılmasına dair İstanbul Anadolu 4. Ağır Ceza Mahkemesinin 11/06/2015 tarihli ve 2015/611 Değişik İş sayılı kararı aleyhine kanun yararına bozma isteminin yerinde görülerek, Yargıtay (Kapatılan) 19. Ceza Dairesi'nin 02/06/2016 tarih, 2016/95 Esas, 2016/18972 Karar sayılı ilamı ile anılan kararın bozulması üzerine, İstanbul Anadolu 4. Ağır Ceza Mahkemesinin 23/08/2016 tarih, 2016/1238 Değişik İş sayılı kararı ile hükmün açıklanmasının geri bırakılması kararına yönelik itirazın reddine karar verildiği, böylece itiraz yasa yoluna ilişkin incelemenin tamamlanmış olduğu ve hükmün açıklanmasının geri bırakılması kararının Kızkulesi Yayınclık Tanıtım Eğt. Tur. Dan. San. ve Dış Tic. Ltd. Şti. hakkında verilen güvenlik tedbirine hükmedilmesine yer olmadığına ilişkin kararı da kapsayacağından kararın temyizinin olanaklı bulunmadığı anlaşılmakla dosyanın incelenmeksizin iadesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 01/11/2021 tarihinde oy birliğiyle karar verildi.
