@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/10361 E. , 2021/5224 K.
+
+"İçtihat Metni"
+
+5607 sayılı Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; ... 1. Asliye Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 1. Asliye Ceza Mahkemesinin 2019/296 E- 2021/685 K sayılı kararı ile davanın ... 1. Asliye Ceza Mahkemesinin 2020/1432 E sayılı dosyası ile birleştirilmesine karar verilmiş olması nedeniyle ... 1. Asliye Ceza Mahkemesinin birleştirme kararı verebileceği ... mahkemelerine ait bir dosyanın mevcut olmadığı her iki mahkemenin dava dosyaları arasında, sanık ... yönünden şahsi, hukuki ve fiili irtibat bulunmakla beraber, diğer sanıklar yönünden irtibat bulunmadığı anlaşılmakla, ... dışındaki sanıklar hakkında yetki hususu değerlendirilmek üzere davanın tefrikinin mümkün bulunmasına nazaran ... 1. Asliye Ceza Mahkemesinin 2020/1432 E. 2021/775 K. sayılı birleştirme kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/11/2021 tarihinde oy birliğiyle karar verildi.
