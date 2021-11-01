@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/36940 E. , 2021/9432 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Sanığın yokluğunda verilen hükmün, Tebligat Kanunu'nun 10/1. maddesi uyarınca dosyada bilinen en son adresi olan duruşmada bildirdiği adresine 7201 sayılı Tebligat Kanunu'nun 21/1. maddesine göre tebliğ edilmesi gerekirken, doğrudan Tebligat Kanunu'nun 21/2. maddesi gereğince yapılan tebliğ işleminin usulsüz olduğu anlaşılmakla, öğrenme üzerine 24.10.2019 tarihli temyiz isteminin süresinde olduğu kabul edilerek ve üzerine atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı kararına yanlış anlam verilerek 5237 sayılı TCK'nin 53/1-b maddesinin uygulanmasına karar verilmemesi isabetsizliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozma üzerine yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün ONANMASINA, 01.11.2021 tarihinde oy birliğiyle karar verildi.
