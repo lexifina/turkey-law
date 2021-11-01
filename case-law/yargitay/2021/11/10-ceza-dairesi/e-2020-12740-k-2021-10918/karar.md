@@ -1,0 +1,21 @@
+10. Ceza Dairesi 2020/12740 E. , 2021/10918 K.
+
+"İçtihat Metni"Mahkeme : ANTALYA Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1.Mahkûmiyet; Antalya 7. Ağır Ceza Mahkemesinin 13/09/2018 tarih, 2017/398 esas ve 2018/348 sayılı kararı
+2. İstinaf başvurusunun esastan reddi; Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesinin 25/04/2019 tarih 2018/2025 esas ve 2019/806 karar sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edenlerin sıfatı, başvuruların süresi, kararların niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri de dikkate alınarak sanık ve müdafinin dilekçelerindeki temyiz sebeplerinin hükmün hukuki yönlerine ilişkin olduğu belirlenerek anılan sebeplere göre yapılan incelemede,
+Tekerrüre esas sabıkası bulunan sanık hakkında TCK'nın 58. maddesi uyarınca tekerrür hükümlerinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların yukarıdaki eleştiri ile aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+1- Sanığa verilen adli para cezasının TCK’nın 52/4. maddesi uyarınca taksitlendirilmesine karar verildikten sonra kararda “ödenmeyen adli para cezasının hapse çevrileceğinin ihtarı” belirtilmeyerek TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanıkların durumunun yeniden belirlenmesinde zorunluluk bulunması,
+3-Adli Emanetin 2017/8480 sırasında kayıtlı olan 30 TL paranın, uyuşturucu madde ticaretinden elde edildiğine ilişkin kuşku sınırlarını aşan, kesin ve yeterli delil bulunmadığı gözetilmeden, sanığa iadesi yerine, yazılı şekilde TCK'nın 55. maddesi uyarınca müsaderesine karar verilmesi,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesinin 25/04/2019 tarihli 2018/2025 esas ve 2019/806 karar sayılı hükmünün 5271 sayılı CMK'nın 302/2-4. maddesi gereğince BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanunun 303. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesi hükmünün,
+1-Hüküm fıkrasının, sanığa verilen adli para cezasının taksitlendirilmesine ilişkin paragraflarına “... geri kalan kısmın tamamının tahsil edileceğinin” ibaresinden sonra gelmek üzere “ve ödenmeyen adli para cezasının hapse çevrileceğinin ” ibaresinin eklenmesi,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili bölümlerde “ 08/10/2015 tarih 140-85 E.K. sayılı kararı ” ibaresinden sonra gelmek üzere “ve 7242 sayılı Kanunla yapılan değişiklikler” ibaresinin yazılması,
+3 - Hüküm fıkrasının kazanç müsaderesine ilişkin bölümünden "350" ibaresinin çıkarılarak, yerine “320” ibaresinin yazılması, “..TCK'nın 55/1 maddesi uyarınca MÜSADERESİNE” ibaresinden sonra gelmek üzere “sanık ...’ın üst aramasından ele geçen uyuşturucu madde ticareti yapma suçundan elde edildiğine dair delil bulunmayan 30 TL paranın sanık ...’a iadesine” ibaresinin eklenmesi,
+Suretiyle, diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükmünün DÜZELTİLEREK TEMYİZ İSTEMİNİN ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki salıverilme talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Antalya 7. Ağır Ceza Mahkemesine, kararın bir örneğinin Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 01/11/2021 tarihinde oy birliği ile karar verildi.
