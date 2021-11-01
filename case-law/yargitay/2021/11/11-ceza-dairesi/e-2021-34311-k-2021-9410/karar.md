@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/34311 E. , 2021/9410 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Suç tarihinde katılanı arayıp kendilerini polis olarak tanıtan şahısların, "telefonuna yüklü miktarda para geleceğini, bu olayı araştırdıklarını, onu kurtaracaklarını, aksi halde cezaevine gireceğini" söyleyerek ikna ettikleri katılanın eve gelen sanığa tanesi 20 gr olan 5 adet burma bilezik ve yaklaşık 3.000 TL parayı teslim ettiği, katılanın sanığı teşhis ettiği, bu suretle sanığın dolandırıcılık suçunu işlediğinin iddia edildiği olayda; arayan kişilerin kendilerini kamu görevlisi olarak tanıtması karşısında, eylem 5237 sayılı TCK'nin 158/1-L maddesinde öngörülen nitelikli dolandırıcılık suçunu oluşturuyor ise de, suç tarihi itibarıyla sanık lehine olan TCK'nin 157/1. maddesinde düzenlenen dolandırıcılık suçunu oluşturduğu ve bu suçun da, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK’nİn 253. ve 254. madde fıkraları gereğince uzlaştırma kapsamında kaldığı anlaşılmakla, uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun tayin ve takdiri zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 01.11.2021 tarihinde oy birliğiyle karar verildi.
