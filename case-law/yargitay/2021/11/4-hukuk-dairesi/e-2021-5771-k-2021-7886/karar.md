@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2021/5771 E. , 2021/7886 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazası sonucu ölüm nedeniyle maddi tazminat istenmesi üzerine Uyuşmazlık Hakemince yapılan inceleme sonucunda; başvurunun kabulüne dair verilen kararın davalı vekilinin başvurusu üzerine yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davalının itirazının kısmen kabulüne, uyuşmazlık hakem heyeti kararının vekalet ücreti yönünden düzeltilmesine, kararın bu şekilde düzeltilmiş olarak icrasına, diğer itirazların reddine dair verilen 23/10/2019 tarih ve 2019/İHK-15003 sayılı kararın taraf vekillerince süresi içinde temyizi istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hâkimi tarafından hazırlanan rapor ile dosya incelenerek gereği görüşüldü.
+
+-K A R A R-
+
+Davacılar vekili; 21/03/2018 tarihinde davacılar desteğinin kullandığı motosiklete, plakası ve sürücüsü tespit edilemeyen aracın arkadan çarpması sonucu meydana gelen trafik kazasında desteğin hayatını kaybettiğini, kazada arkadan çarpma kuralını ihlal eden aracın tam kusurlu olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla toplam 5.100,00 TL destekten yoksun kalma tazminatının davalıdan tahsiline karar verilmesini istemiş; 01/06/2019 tarihli ıslah dilekçesiyle talebi davacı baba için 76.476,60 TL’ye, davacı anne için 87.469,98 TL ye yükseltmiştir.
+Davalı ... vekili; başvurunun reddi gerektiğini savunmuştur.
+Uyuşmazlık Hakem Heyetince; iddia, savunma ve toplanan delillere göre ikinci ıslahın dikkate alınmayacağı, kazanın meydana gelmesinde plakası ve sürücüsü tespit edilemeyen aracın tamamen kusurlu olduğu, otopsi tutanağına göre belirlenen ölüm sebebine göre müterafik kusur indirimi uygulanmadığı gerekçesiyle, başvurunun kabulü ile davacı baba için 76.476,60 TL ve davacı anne için 87.370,36 TL destekten yoksun kalma tazminatının 30/03/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacılara verilmesine, davacılar lehine tam vekalet ücretine karar verilmiş; karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince; davalının itirazının kısmen kabulü ile uyuşmazlık hakem heyeti kararının vekalet ücreti yönünden düzeltilmesine, davalının diğer itirazlarının reddine karar verilmiş; itiraz hakem heyeti kararı davalı vekili ile vekalet ücreti yönünden davacılar vekilince temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun
+İtiraz Hakem Heyeti kararının ONANMASINA, aşağıda dökümü yazılı 8.961,10 TL kalan onama harcının temyiz eden davalıdan alınmasına, 01/11/2021 gününde oybirliğiyle karar verildi.
