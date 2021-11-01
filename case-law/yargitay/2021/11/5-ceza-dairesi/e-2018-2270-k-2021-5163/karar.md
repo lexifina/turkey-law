@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2018/2270 E. , 2021/5163 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanık ... müdafin zamanaşımı nedeniyle kamu davalarının düşürülmesine ilişkin hükümleri temyizde hukuki yararı bulunmadığından, adı geçen sanık müdafin temyiz isteminin 5320 sayılı Yasa'nın 8/1. maddesi de gözetilerek CMUK'un 317. maddesi uyarınca REDDİNE, sanıklar hakkında ihaleye fesat karıştırma ve özel belgede sahtecilik suçlarından kamu davası açıldığı, CMK'nin 260/1 ile 3628 sayılı Yasa'nın 17 ve 18. maddelerine göre ... ile Aile ve Sosyal Hizmetler Bakanlığının bu suçların zarar göreni oldukları ve vekillerinin 31/01/2012 tarihli hükme yönelik 30/10/2012 ve 19/10/2012 tarihli, incelemeye konu
+
+hükme yönelik de 04/12/2014 ve 25/11/2014 tarihli dilekçeleriyle temyiz yasa yoluna başvurmak suretiyle katılma iradesi gösterdikleri ancak mahkemece bu konuda bir karar verilmemesi sebebiyle kanun yolu muhakemesinde yargılama konusu suçlar yönünden davaya katılma ve Ceza Muhakemesi Kanunu'nun mağdur ... katılanlar için öngördüğü haklardan yararlanma olanağına sahip bulundukları nazara alınarak, 3628 sayılı Yasa'nın 18 ile CMK'nin 260 ve 237/2. maddeleri uyarınca ... ile Aile ve Sosyal Hizmetler Bakanlığının davaya katılan olarak KABULÜNE, incelemenin katılanlar Hazine ve ... ile ... vekillerinin temyiz itirazlarıyla SINIRLI OLARAK YAPILMASINA karar verildikten sonra gereği düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Kamu davalarının zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi uyarınca düşmesi yerine düşürülmesine karar verilmesi,
+Kanuna aykırı, katılanlar vekillerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321. maddesi gereğince hükümlerin BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK'un 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasında yer alan "düşürülmesine" ibaresinin "5271 sayılı CMK'nin 223/8. madde ve fıkra hükmü uyarınca düşmesine” şeklinde değiştirilmesi suretiyle sair yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA 01/11/2021 tarihinde oy birliğiyle karar verildi.
