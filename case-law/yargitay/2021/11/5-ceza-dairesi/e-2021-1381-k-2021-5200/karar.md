@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2021/1381 E. , 2021/5200 K.
+
+"İçtihat Metni"
+
+Koruma tedbiri nedeniyle tazminat davası talebi hakkında yapılan yargılama sırasında; ... 8. Asliye Hukuk Mahkemesiyle ... 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C. Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İnceleme konusu olayda görev ihtilafı meydana getiren, ... 7. Ağır Ceza Mahkemesince verilen kararın, 5235 sayılı Adli Yargı İlk Derece Mahkemeleriyle Bölge Adliye Mahkemelerinin Kuruluş Görev ve Yetkileri Hakkında Kanunun 25 ve geçici 2. maddeleri uyarınca kurulan ve yargı çevreleri belirlenen bölge adliye mahkemelerinin tüm yurtta göreve başlama tarihi olan 20/07/2016 tarihinden sonraya ait olmasına ve anılan Yasanın 37/4. maddesi gereğince bölge adliye mahkemesi ceza dairelerinin görevleri arasında "Kanunlarla verilen diğer görevleri yapma" hususunun da bulunmasına göre;
+Aynı bölge adliye mahkemesi yargı çevresinde bulunan ... 7. Ağır Ceza Mahkemesiyle ... 8. Asliye Hukuk Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlıklarının çözüm yeri CMK'nin 17. maddesi uyarınca ortak yüksek görevli ... Bölge Adliye Mahkemesi ceza dairesi olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/11/2021 tarihinde oy birliğiyle karar verildi.
