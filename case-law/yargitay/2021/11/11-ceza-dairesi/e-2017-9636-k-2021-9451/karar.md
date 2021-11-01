@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/9636 E. , 2021/9451 K.
+
+"İçtihat Metni"İNCELENEN KARARIN;
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhteviyatı itibarıyla yanıltıcı belge düzenleme
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafisinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1) 5271 sayılı CMK'nin 5728 sayılı Kanunla ile değişik 231/5. maddesi uyarınca mahkemece hükmolunan iki yıl veya daha az süreli hapis veya adli para cezasına ilişkin hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak, yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. Somut olayda anılan suç nedeniyle meydana gelmiş bulunan belirlenebilir ve hesaplanabilir bir maddi zararın var olup olmadığı zarar bulunuyor ise yargılama aşamasında suçtan kaynaklanan zararın giderilip giderilmediği araştırılarak, sonucuna göre sanık hakkında CMK’nin 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verilip verilmeyeceği tartışılmadan, adli sicil kaydına göre engel mahkûmiyeti bulunmayan ve hakkında takdiri indirim uygulanarak cezası ertelenen sanık hakkında, “kurum zararının giderilmediği” şeklindeki hatalı gerekçe ile CMK'nin 231. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+2) 5237 sayılı TCK'nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 01.11.2021 tarihinde oy birliğiyle karar verildi.
