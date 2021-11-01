@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/8200 E. , 2021/9475 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+
+Burhaniye Cumhuriyet Başsavcılığı‘nın 04.03.2015 tarihli ve 2015/335 Esas sayılı iddianamesi ile sanık ...’nın, 07.11.2014 ve 12.12.2014 tarihlerinde nüfus cüzdanı talep belgesine istinaden, kardeşi olan ... adına nüfus müdürlüğünden iki farklı tarihte sahte nüfus cüzdanı çıkardığı iddiasıyla kamu davası açıldığı ve buna ilişkin yargılamanın Burhaniye 1. Ağır Ceza Mahkemesinin 2015/74 Esas ve 2016/229 Karar sayılı dosyası ile İzmir Bölge Adliye Mahkemesi 13. Ceza Dairesinin 2017/272 Esas ve 2017/1133 Karar sayılı dosyaları kapsamında yapıldığı; temyiz konusu dosyada ise, sanığın 07.11.2014 tarihli resmi belgede sahtecilik eylemi yönünden Edremit Cumhuriyet Başsavcılığının 27.04.2015 tarihli ve 2015/1074 Esas sayılı iddianamesi ile mükerrer kamu davası açıldığının anlaşılması karşısında; 5271 sayılı CMK’nin 223/7. maddesinde yer alan “Aynı fiil nedeniyle, aynı sanık için önceden verilmiş bir hüküm veya açılmış bir dava varsa, davanın reddine karar verilir.” hükmü uyarınca davanın reddine karar verilmesi gerekirken, sanık hakkında mahkûmiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafisinin ve Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 01.11.2021 tarihinde oy birliğiyle karar verildi.
