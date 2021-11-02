@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/12350 E. , 2021/9571 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Suça konu plakalı aracın müsaderesine
+
+Suça konu ... plakalı araç için düzenlenmiş ... adına tescilli (1) adet "Y-334374" seri numaralı motorlu araç trafik belgesi ve (1) adet "AK-205778" seri numaralı motorlu araç tescil belgesinin yasal sahibinin sanık ... olduğu, Kriminal incelenmesi sonucunda tespit edilen "96291" motor numaralı ve "..." Şasi numaralı aracın ... plaka sayılı Ford marka Cargo 2520 tipi 1995 model kamyon cinsi araç olduğu ve ruhsat bilgilerinin ise yasal sahibi ... Otomotiv Sanayi ve Ticaret A.Ş. isimli şirket olduğu anlaşılan olayda aracın motor numarası ve tescil bilgilerinin sonradan değiştirildiği iddiasıyla resmi belgede sahtecilik suçundan açılan kamu davasında, müsadereye konu aracın suçun konusunu oluşturduğu gözetilerek yapılan incelemede;
+5237 sayılı TCK'nin 54. maddesi uyarınca iyi niyetli üçüncü kişilere ait olmamak koşuluyla, kasıtlı bir suçun işlenmesinde kullanılan veya suçun işlenmesine tahsis edilen ya da suçtan meydana gelen eşyanın müsadere edilebileceği, ... plaka sayılı aracın 2198 sayılı Karayolları Trafik Kanunu'nun 32. maddesinin 3. fıkrasındaki "Üzerinde teknik değişiklik yapılan araçlar, değişikliğin şartlara uygun olarak yapıldığı belgelenip bu durum ilgili tescil bürosunda tescil edilinceye ve tescil belgesine işleten tarafından yazdırılıncaya kadar trafikten men edilir." hükmü uyarınca, idari yönden gereği yapılmak üzere, ilgili Trafik Tescil Şube Müdürlüğüne teslimi yerine müsaderesine hükmolunması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükmün BOZULMASINA, 02.11.2021 tarihinde oy birliğiyle karar verildi.
