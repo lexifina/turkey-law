@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2021/3425 E. , 2021/7499 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki belediye otobüsü ile geceleyin meskun mahalde seyri sırasında yolcu indirmek için durakta durduğu, bir kısım yolcuları indirdikten sonra kapıları kapatmaya başladığı, orta kapının tam olarak kapanmasını beklemeden hareket aldığı, bu sırada inmekte geç kalan katılanın kapanmakta olan kapıyı aralamak suretiyle otobüsten aşağı inmeye çalıştığı, vücudunun önemli bir kısmını dışarı çıkarabildiği ancak; kapının sırt çantasına sıkışması sebebiyle düştüğü, otobüsün hareket etmesiyle tekerin sağ bacağı üzerinden geçmesi sonucu hayati tehlike geçirecek, hayati fonksiyonlarına etkisi 6. derece kırık olacak şekilde yaralandığı, kapıların tam olarak kapanmasını beklemeden hareket eden sanığın, kapanmakta olan kapıyı açmaya çalışarak inmeye çalışan katılan gibi eş değer kusurlu olduğu olayda;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin sanığın kusuru bulunmadığına yönelik yerinde görülmeyen sair temyiz itirazlarının reddiyle hükmün istemeye uygun olarak, ONANMASINA, 02/11/2021 tarihinde oybirliğiyle karar verildi.
