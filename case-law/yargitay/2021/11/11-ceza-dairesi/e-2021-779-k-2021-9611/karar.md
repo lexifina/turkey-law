@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/779 E. , 2021/9611 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+
+5271 sayılı CMK’nin 231/8. fıkrası gereğince, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 05.06.2009 tarihinden deneme süresi içinde işlenen ikinci suçun işlendiği 18.02.2010 tarihine kadar dava zamanaşımı süresinin durduğu gözetilerek ve çeki bankaya 15.01.2007 tarihinde ibraz eden Yunus Baydar'ın polis huzurunda verdiği 09.03.2007 tarihli ifadesine göre suça konu çeki yaklaşık dört ay önce borcuna karşılık sanıktan aldığını beyan etmesi karşısında suç tarihinin kasım/2006 olduğu belirlenerek yapılan incelemede;
+Sanığa yüklenen resmi belgede sahtecilik suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği bu itibarla sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun‘un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun'un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi uyarınca DÜŞMESİNE, 02.11.2021 tarihinde oy birliğiyle karar verildi.
