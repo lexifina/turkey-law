@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/3868 E. , 2021/7493 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanıkların mahkumiyetlerine ilişkin hüküm sanık ..., sanık ... Varçin müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+KLV İnşaat şirketi tarafından yapımı devam eden yol çalışmasının harfiyatı nedeniyle dolgu malzemesi getirmek üzere dolum alanında bulunan aynı şirkette çalışan kamyon şoförü sanık ...’ın kamyona malzeme yüklenmesini beklediği sırada kaynak ustası olarak çalışan işçinin cama tıklatarak aracın altına girdiğini sanığa işaret verdiği ve burada aracın davlumbazının tamrini yaptığı sırada kepçeyle sanığın aracına yüklemeyi tamamlayan tanık işçi ...’in kornaya basarak yüklemenin tamam olduğuna dair işaretinin ardından sanık ...’ın aracın altında bulunan işçiyi kontrol etmeden hareket etmesi üzerine kamyonun tekeri altında ezilen işçinin hayatını kaybettiği, işveren şirkette işin işleyişini kontrol eden, malzeme temini ile koordineyi yapan, idare ve iletişimi sağlayan yani işveren vekili gibi hareket eden proje müdürü olarak görev yapan sanık ...'in söz konusu dolum alanında irtibatı sağlayacak işaretçi çalıştırmaması, uygun ... organizasyonunu sağlamaması, hiç bir güvenlik önlemi almayarak ... güvenliğini işçilerin insiyatifine terketmesi nedeniyle tali kusurlu olduğunun diğer sanık ...’ın da aracın altında bulunan kazalı işçiyi kontrol etmeden aracı hareket ettirmesi nedeniyle tali kusurlu olduğunun kabul edildiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık ... ile sanık ... müdafinin kusur durumuna, katılanların ise cezanın ertelenmesine yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 02/11/2021 tarihinde oybirliğiyle karar verildi.
