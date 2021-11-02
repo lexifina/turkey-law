@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/3045 E. , 2021/9606 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+
+5271 sayılı CMK’nin 231/8-son cümle uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 12.06.2009 tarihinden, denetim süresi içinde ikinci suçun işlendiği 27.06.2009 tarihine kadar dava zamanaşımı süresinin durduğu gözetilerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanunu‘nun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanığa yüklenen 765 sayılı TCK'nin 350/3. maddesinde düzenlenen “Sahte Trafik Tescil ve Trafik Belgesi Tanzim Ettirmek ve Kullanmak” suçunun suç tarihinde yürürlükte olan 765 sayılı TCK’de öngörülen cezasının türü ve süresine göre, 765 sayılı TCK’nin 102/4 ve 104/2. maddelerinde düzenlenen olağanüstü dava zamanaşımının, suç tarihinden açıklanması geri bırakılan hükmün açıklandığı tarihe kadar gerçekleştiği ve kamu davasının düşmesine karar verilmesi gerektiği gözetilmeden, yargılamaya devamla sanık hakkında açıklanması geri bırakılan hükmün açıklanması suretiyle mahkûmiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün, bu sebepten dolayı 5320 sayılı Kanun‘un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun‘un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddeleri uyarınca DÜŞMESİNE, 02.11.2021 tarihinde oy birliğiyle karar verildi.
