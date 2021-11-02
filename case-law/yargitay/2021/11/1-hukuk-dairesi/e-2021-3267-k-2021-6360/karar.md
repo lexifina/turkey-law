@@ -1,0 +1,39 @@
+1. Hukuk Dairesi 2021/3267 E. , 2021/6360 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 12. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki tapu iptali ve tescil davasından dolayı yapılan yargılama sonunda, İlk Derece Mahkemesince verilen davanın açılmamış sayılmasına ilişkin kararın, davacılar vekili tarafından istinaf edilmesi üzerine, Ankara Bölge Adliye Mahkemesi 12. Hukuk Dairesi tarafından yapılan inceleme sonucunda; istinaf başvurusunun HMK’nın 353/1-b/1 maddesi gereğince esastan reddine dair verilen karar, süresi içinde davacılar vekili tarafından temyiz edilmekle; temyiz dilekçesinin kabulüne karar verildikten sonra, dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı ... ve arkadaşları, çekişmeli 114 ada 1, 118 ada 3, 144 ada 69, 150 ada 1, 152 ada 6, 17, 153 ada 7, 12, 178 ada 100 ve 203 parsel sayılı taşınmazların kök muris ... ......’den intikal eden taşınmazlar olduğunu, kendi murisleri ...’ın da bu taşınmazlar üzerine payının olduğunu belirterek, tapu kayıtlarının iptali ile miras payları oranında adlarına tescil istemiyle dava açmışlardır.
+II. CEVAP
+Davalılar cevap dilekçesi vermemiştir.
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin 18.04.2018 tarihli ve 2015/247 E. 2018/111 K. sayılı kararıyla; HMK 150/6 maddesi gereğince işlemden kaldırılan dosyanın birden fazla takipsiz bırakılamayacağından davanın açılmamış sayılmasına karar verilmiştir.
+IV. İSTİNAF
+1. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davacılar vekili istinaf başvurusunda bulunmuştur.
+2.İstinaf Nedenleri
+Mahkeme kararının usul ve yasaya aykırı olduğundan kararın kaldırılmasını talep etmiştir.
+3. Gerekçe ve Sonuç
+Ankara Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 26.06.2018 tarih 2018/1251 E. 2018/1026 K. sayılı kararı ile, HMK 342 ve 355. maddeleri gereğince istinaf talebinde bulunan tarafın istinaf sebeplerini ve gerekçesini bildirmesini açık olarak göstermesi gerektiği, gösterilmemesi durumunda kamu düzenine aykırılık bulunduğu takdirde istinaf incelemesinin resen yapılacağı, somut olayda davacılar vekilini istinaf sebeplerini bildirmemiş olması, kamu düzeni yönünde de bir eksiklik bulunmaması nedeniyle istinaf başvurusunun HMK’nın 353/1-b/1 maddesi gereğince esastan reddine karar verilmiştir.
+V. TEMYİZ
+1.Temyiz Yoluna Başvuranlar
+Ankara Bölge Adliye Mahkemesi 12. Hukuk Dairesinin yukarıda belirtilen kararına karşı süresi içinde davacılar vekili temyiz isteminde bulunmuştur.
+2. Temyiz Nedenleri
+Davacılar vekili temyiz dilekçesinde; 12.03.2018 tarihli duruşmada tamamlama harcı eksik olduğundan tamamlanıncaya kadar dosyanın müracaata kaldırılmasına karar verildiğini, 23.02.2018 tarihinde harç yatırılmış olmasına rağmen yatırılmamış gibi görülerek bir sonraki celsede dosyanın tamamen işlemden kaldırıldığı, oysa 13.02.2018 tarihli celseden önce bütün keşif masraflarının yatırıldığı ve keşiflerin tamamlandığı, tamamlama harcının yatırılmamasının dosyanın işlemden kaldırılmasına sebep olmadığını, dosyaya mazeret göndererek yokluklarında karar verilmesini istemiş oldukları halde mazeretlerinin yok sayılarak dosyanın işlemden kaldırıldığını işlemin usul ve yasaya aykırı olduğunu bu nedenle verilen hükmün bozulmasını talep etmiştir.
+3. Gerekçe
+3.1. Uyuşmazlık ve Hukuki Nitelendirme
+Uyuşmazlık, kadastro öncesi nedene dayalı tapu iptali ve tescili istemine ilişkindir.
+3.2. İlgili Hukuk
+3.2.1 492 sayılı Harçlar Kanunu'nun “Nispi harçlarda ödeme zamanı” başlıklı 28. maddesinin 1. fıkrasında “(1) sayılı tarifede yazılı nispi harçlar aşağıdaki zamanlarda ödenir” denildikten sonra 23.07.2010 tarihli ve 6009 sayılı Kanun’un 18. maddesi ile değişik (a) bendinde “Karar ve ilam harcı” alt başlığı ile “Karar ve ilam harçlarının dörtte biri peşin, geri kalanı kararın verilmesinden itibaren iki ay içinde ödenir. Şu kadar ki, ölüm ve cismani zarar sebebiyle açılan maddi ve manevi tazminat davalarında peşin alınan harcın oranı yirmide bir olarak uygulanır. Bakiye karar ve ilam harcının ödenmemiş olması, hükmün tebliğe çıkarılmasına, takibe konulmasına ve kanun yollarına başvurulmasına engel teşkil etmez.” düzenlemesine yer verilmiştir.
+3.2.2 Dava açılırken peşin olarak ödenmesi gereken harcın eksik ödenmesi hâlinde eksik harcın ne şekilde tamamlatılacağı 492 sayılı Harçlar Kanunu'nun 30. maddesinde açıklanmıştır.
+"Muhakeme sırasında tesbit olunan değerin, dava dilekçesinde bildirilen değerden fazla olduğu anlaşılırsa, yalnız o celse için muhakemeye devam olunur, takip eden celseye kadar noksan değer üzerinden peşin karar ve ilam harcı tamamlanmadıkça davaya devam olunmaz. Hukuk Usulü Muhakemeleri Kanununun 409 uncu maddesinde gösterilen süre içinde dosyanın muameleye konulması, noksan olan harcın ödenmesine bağlıdır." Buna göre, yargılama sırasında tespit olunan dava değerinin, dava dilekçesinde bildirilen değerden fazla olduğu anlaşılırsa, yalnız o celse için yargılamaya devam olunacağı, takip eden celseye kadar noksan değer üzerinden peşin karar ve ilam harcı tamamlanmadıkça davaya devam olunamayacağı, harç tamamlanıncaya dek dosyanın müracata bırakılacağı açıktır.
+3.2.3 Aynı Kanun’un “Harcı ödenmeyen işlemler” başlığını taşıyan 32. maddesinde ise, “Yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemler yapılmaz. Ancak ilgilisi tarafından ödenmeyen harçları diğer taraf öderse işleme devam olunmakla beraber bu para muhakeme neticesinde ayrıca bir isteğe hacet kalmaksızın hükümde nazara alınır.” hükmü getirilmiştir.
+3.2.4 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK’nın konu ile ilgili 150’inci maddesinin birinci fıkrası “Usulüne uygun şekilde davet edilmiş olan taraflar, duruşmaya gelmedikleri veya gelip de davayı takip etmeyeceklerini bildirdikleri takdirde dosyanın işlemden kaldırılmasına karar verilir.”
+3.2.5 Aynı maddenin altıncı fıkrası “İşlemden kaldırılmasına karar verilmiş ve sonradan yenilenmiş olan dava, ilk yenilenmeden sonra bir defadan fazla takipsiz bırakılamaz. Aksi hâlde dava açılmamış sayılır.” şeklinde düzenlenme yer almaktadır.
+3.2.6 Muhakeme sırasında tespit olunan değerin, dava dilekçesinde bildirilen değerden fazla olduğu anlaşılırsa, yalnız o celse için muhakemeye devam olunur, takip eden celseye kadar noksan değer üzerinden peşin karar ve ilam harcı tamamlanmadıkça davaya devam olunmaz. Hukuk Usulü Muhakemeleri Kanununun 409 uncu maddesinde gösterilen süre içinde dosyanın muameleye konulması, noksan olan harcın ödenmesine bağlıdır. 3.2.7 İstinafın kapsamını Kanun'un 355. maddesi belirlemiş olup bu madde hükmü dikkate alındığında kamu düzenine aykırılık hâlleri dışında istinaf dilekçesinde belirtilen istinaf sebepleri ile sınırlı olarak inceleme yapılır; bu kapsamda istinaf sebebi ile bağlı kalınmak kaydı ile bu konudaki delillerin toplanması ve incelenmesi söz konusu olur. İlk derece mahkemesince yapılan yargılama tümüyle tekrarlanmayıp sadece yanlışlık ya da eksiklik tespit edilen noktalarda yargılama yapılarak deliller toplanıp değerlendirildikten sonra, kararın düzeltilmesi sağlanmaktadır. Nitekim Kanun'un 357. madde hükmüne göre, bölge adliye mahkemesince re’sen göz önünde tutulacaklar dışında, ilk derece mahkemesinde ileri sürülmeyen iddia ve savunmalar dinlenemez, yeni delillere dayanılamaz.
+3.3. Değerlendirme
+3.3.1 Dosya içeriğine, toplanan delillere, Bölge Adliye Mahkemesi’nin kararında dayandığı yasal ve hukuksal gerekçeye ve özellikle kararın (V./3.2.7) numaralı bendinde yer verilen mevzuat ışığında yazılı şekilde karar verilmesinde bir isabetsizlik bulunmamaktadır.
+VI. SONUÇ:
+Açıklanan nedenlerle; davacılar vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370 inci maddesi uyarınca ONANMASINA, aşağıda yazılı 44,80 TL bakiye onama harcının temyiz eden davacılardan alınmasına, 02/11/2021 tarihinde kesin olmak üzere oybirliğiyle karar verildi.
