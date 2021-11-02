@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2020/7263 E. , 2021/12390 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı idare vekilince yapılan istinaf başvurusunun Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince kabulü ile HMK’nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında hüküm kurulmasına ilişkin yukarıda gün ve sayıları yazılı kararının duruşmalı olarak Yargıtay’ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, duruşma için belirlenen 02/11/2021 günü taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, sözlü açıklamaları da dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin verilen karara karşı davalı idare vekilince yapılan istinaf başvurusunun Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince kabulü ile; HMK’nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında hüküm kurulmasına dair verilen karar davalı idare vekilince temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362/1-a maddesi gereğince, miktar veya değeri her paydaş için 72.070,00TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup, bu kararlar aleyhine temyiz yoluna başvurulamaz.
+Bu nedenle; davacı ... ve ... dışındaki davacılar yönünden davalı idare vekilinin temyiz isteminin reddine karar verildikten sonra, davacı ... ve ... yönünden temyiz itirazlarının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... mahallesi 994 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve alınan rapor uyarınca bedelinin tahsiline ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kabulü ile mirasçı davacıların, murislerinden intikal eden paylarına isabet eden bedeller yeniden hesaplanmak suretiyle 6100 sayılı HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, aleyhine temyiz olunan davacılar yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 3.050,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 02/11/2021 gününde oybirliğiyle karar verildi.
