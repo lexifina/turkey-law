@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/23594 E. , 2021/7911 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+-K A R A R-
+
+5684 sayılı Sigortacılık Kanunu’nun 30/12. maddesinde “… Beş bin Türk Lirasının altındaki uyuşmazlıklar hakkında verilen hakem kararları kesindir. Beş bin Türk Lirası ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı kararın Komisyonca ilgiliye bildiriminden itibaren on gün içinde bir defaya mahsus olmak üzere Komisyon nezdinde itiraz edilebilir… İtiraz talebi münhasıran bu talepleri incelemek üzere Komisyon tarafından teşkil edilen hakem heyetlerince incelenir… Bu uyuşmazlıklar hakkında bu madde uyarınca yapılan itiraz üzerine verilen karar kesindir. Kırk bin Türk Lirasının üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebilir. Ancak, tahkim süresinin sona ermesinden sonra karar verilmiş olması, talep edilmemiş bir şey hakkında karar verilmiş olması, hakemlerin yetkileri dahilinde olmayan konularda karar vermesi ve hakemlerin, tarafların iddiaları hakkında karar vermemesi durumlarında her hâlükarda temyiz
+yolu açıktır…” hükmü düzenlenmiştir.
+Somut olayda, başvuran çift taraflı kazada cismani zarara uğradığını belirterek fazlaya ilişkin hakları saklı kalmak ve belirsiz alacak olarak açtığı davasında 800,00 TL sürekli iş göremezlik, 100,00 TL geçici iş göremezlik ve 100,00 TL bakıcı gideri talebinde bulunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmalık Hakem Heyetince başvurunun kabulüne 800,00 TL Sürekli iş göremezlik, 100,00 TL geçici İş göremezlik ve 100,00 TL bakıcı gideri olmak üzere toplam 1.000,00 TL maddi tazminatın 23/07/2020 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden alınarak başvurana verilmesine kesin olarak karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir. Belirsiz alacak davası olarak yapılan başvurunun kesin olduğundan söz edilemez.
+Temyiz incelemesinin yapılabilmesi için yukarıda açıklanan nedenlerle kararın itiraza açık olması gözetilerek Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince davalı vekilinin itirazı hakkında bir karar verilmesi, için dosyanın Sigorta Tahkim Komisyonuna iletilmek üzere saklayan ... Anadolu 11.Asliye Ticaret Mahkemesine GERİ ÇEVRİLMESİNE 02/11/2021 tarihinde oybirliğiyle karar verildi.
