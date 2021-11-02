@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/5723 E. , 2021/7958 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince başvurunun kabulüne dair karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 23/10/2019 tarih 2018/İHK-14870 sayılı itirazın kabulüne dair verilen kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü.
+-K A R A R-
+Davacı vekili; 16/08/2016 tarihinde davalı ... nezdinde ... poliçesi ile sigortalı bulunan aracın yaya konumda olan davacıya çarpması sonucunda davacının yaralandığını ve malul kaldığını belirterek fazlaya ilişkin haklarını saklı tutarak 5.001,00 TL sürekli ve geçici iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faiz ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslahla talebini 42.039,00 TL’ye yükseltmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Uyuşmazlık Hakem Heyetince; başvuranın talebinin kabulüne, 39.437,00 TL sürekli iş göremezlik, 2.602,00 TL geçici iş göremezlik tazminatı olmak üzere toplam 42.039,00 TL tazminatın 12/03/2019 tarihinden itibaren işleyecek yasal faizle birlikte başvurana ödenmesine karar verilmiş; karara karşı davalı vekili tarafından yapılan itiraz üzerine İtiraz Hakem Heyetince; davalı vekilinin itirazının kabulü ile başvuran davacının başvurusunun usulden reddine karar verilmiş, İtiraz Hakem Heyeti kararı davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre verilen süreye rağmen uygun yönetmeliğe göre düzenlenmiş raporu sunmayınca davacı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda dökümü yazılı 14,90 TL kalan onama harcının temyiz eden davacıdan alınmasına 02/11/2021 gününde oybirliğiyle karar verildi.
