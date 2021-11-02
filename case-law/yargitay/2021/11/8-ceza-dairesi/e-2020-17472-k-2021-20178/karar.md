@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2020/17472 E. , 2021/20178 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair temyiz itirazlarının reddi, ancak;
+... Kriminal Polis Laboratuvarı Müdürlüğü’nün 28.10.2008 tarihli ekspertiz raporunda, 24.03.2008 günü meydana gelen “kavga etme ve kavgada silah kullanıması” olayında ... Polis merkezi amirliğinin 2008/SN.522 sayılı ve Kod:6593 sırasında geçici alıkonulan 1 adet kovanın dava konusu silahtan atıldığı ve Sarıçam Polis Merkezi Aimirliği’nin 04.11.2008 tarihli yazısı içeriğinde ... Polis merkezi Amirliğinin 2008/SN.522 sayılı tahkikat evrakının ... Cumhuriyet Başsavcılığı 2008/15329 Soruşturma nuralası ile işlem gördüğünün bildirildiği gözetildiğinde 6136 sayılı Yasaya aykırılık suçunun kesintisiz suçlardan olması ve iddianamenin düzenlenmesi ile hukuki kesintinin oluşması karşısında, sanığın mükerrer cezalandırılmasının önlenmesi bakımından sanık hakkında bahsi geçen 24.03.2008 tarihli olaya ilişkin olarak 6136 sayılı Yasaya aykırılık suçundan dava açılıp açılmadığı belirlenip mümkün olduğunda davaların birleştirilmesi, aksi halde incelenerek dosya içerisine alınıp bu davayı ilgilendiren delillerin onaylı örnekleri dosyaya konulduktan sonra tüm deliller birlikte değerlendirilerek sanığın hukuki durumunun buna göre takdir ve tayini gerektiği gözetilmeden, eksik incelemeyle yazılı biçimde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1.maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi gereğince BOZULMASINA, 02.11.2021 tarihinde oybirliğiyle karar verildi.
