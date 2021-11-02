@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2021/2315 E. , 2021/9832 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi :Malatya 1. Ağır Ceza Mahkemesinin 05.11.2019 tarih ve 2017/243 – 2019/312 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma, Kamu Kurum ve Kuruluşlarının Zararına Dolandırıcılık, Resmi Belgede Sahtecilik
+Hüküm : 1- Sanıklar ... ve ...'un TCK’nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62/1, 53/1-2-3, 58/9, 63 maddeleri gereğince mahkumiyetlerine,
+2-Sanıklar hakkında Kamu kurum ve kuruluşlarının zararına dolandırıcılık ve Resmi belgede sahtecilik suçlarından CMK'nın 223/2-e bendi uyarınca beraatlerine ilişkin yapılan istinaf başvurularının ayrı ayrı esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurularının süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanıklar hakkında resmi belgede sahtecilik ve nitelikli dolandırıcılık suçları yönünden suçtan doğrudan doğruya zarar görmeyen ve bu nedenle de davaya katılma hakkı bulunmayan ... Başkanlığı vekilinin davaya katılmasına ilişkin verilen karar hukuki değerden yoksun olup hükmü temyiz yetkisi vermeyeceğinden CMK'nın 296/1. maddesi gereğince temyiz talebinin REDDİNE,
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 20.10.2009 tarihli, 2009/1-85 Esas ve 2009/242 sayılı kararında ayrıntıları açıklandığı üzere; sanıklardan birisinin savunulmasının diğer sanık yönünden savunmada zaafiyet yarattığı durumlarda menfaat uyuşmazlığı bulunduğunun kabulü gerektiği, silahlı terör örgütüne üye olma suçundan yargılanan ve karı koca olan sanıkların, kovuşturma aşamasında birbirleriyle ilgili vermiş oldukları ifadeler, özellikle sanık ...'un kovuşturma aşamasında "Adına kayıtlı olan ve ByLock tespiti yapılan hattın zaman zaman eşi olan diğer dosya sanığı tarafından kullanıldığına" yönelik savunması nazara alındığında; aynı avukat tarafından savunulması nedeniyle menfaat çatışmasının oluştuğu anlaşılmakla, sanıkların ayrı ayrı müdafiler yerine ortak müdafii tarafından savunmalarının yapılması suretiyle 1136 sayılı Avukatlık Kanununun 38/1 ve 5271 sayılı CMK’nın 152. maddelerine aykırı davranılması,
+Kanuna aykırı, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı BOZULMASINA, sanık ...'un tutuklulukta geçirdiği süre, atılı suç için kanun maddelerinde öngörülen ceza miktarı ve bozma nedeni gözetilerek sanıklar müdafiinin tahliye talebinin reddi ile tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Malatya 1. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Gaziantep Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.11.2021 tarihinde oybirliğiyle karar verildi.
