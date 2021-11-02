@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2021/13119 E. , 2021/20143 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesinde yer alan "denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar..." şeklindeki hüküm karşısında, sanık hakkındaki hükmün açıklanmasının geri bırakılması kararının 27/04/2010 tarihinde kesinleştiği, ihbara konu ... 40. Asliye Ceza Mahkemesinin 2014/1527 Esas, 2015/358 Karar sayılı dosyasında mahkemenin 11/01/2016 tarihli ek kararı ile karar tebliğinin usulüne uygun olmadığı gerekçesi ile hükmün infazının durdurulmasına ve kesinleşme işleminin iptaline karar verildiği anlaşılmakla; denetim süresi içerisinde yeni bir suç işlemesi sebebiyle CMK.nın 231/11. madde ve fıkrası uyarınca açıklanabilmesi için kesinleşmiş bir mahkumiyet kararının bulunması zorunlu olup sanığın işlediği iddia edilen sonraki suç kesinleşmediğinden sanığın bu süre içerisinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı araştırılarak sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde hükmün açıklanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 02.11.2021 gününde oybirliğiyle karar verildi.
