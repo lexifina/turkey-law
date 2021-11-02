@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/23026 E. , 2021/18235 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız Yararlanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanıkların iş yerinde yapılan denetimde, bir gün önce borçtan dolayı doğalgaz kesilip sayaç söküldüğü halde düz bağlantı yapılarak sayaçsız doğalgaz kullandıklarının tespit edilmesi karşısında; 6352 sayılı Yasa'nın yürürlüğe girdiği 05.07.2012 tarihi sonrasında işlenen karşılıksız yararlanma suçlarında 5237 sayılı TCK'nın 163/3. ve 168/5. maddelerine göre soruşturma aşamasında Cumhuriyet Başsavcılığınca katılan kurumun vergili ve cezasız gerçek zararı bilirkişiye hesaplattırılıp, sanıklara miktar da belirtilip usulüne uygun süre verilmek suretiyle “bilirkişinin hesapladığı kurumun vergili ve cezasız gerçek zararını soruşturma tamamlanmadan önce tamamen tazmin edilmesi durumunda hakkında kamu davası açılmayacağına” dair bildirimde bulunulması gerektiği ve bildirim sonrası verilen sürede kurumun gerçek zararı soruşturma tamamlanmadan önce tamamen tazmin edilmesi halinde bu bir dava şartı olduğundan TCK'nın 168/5. maddesine göre kamu davasının açılamayacağı ve eğer soruşturma aşamasında bu ihtar işlemi yapılmamış olmasına rağmen sanıklar tarafından kovuşturma aşamasında müşteki kurumun zararının tamamen karşılanması halinde bu ödemenin soruşturma aşamasında yapılmış gibi kabul edilerek sanıklar hakkında CMK'nın 223/8. maddesi uyarınca kovuşturma şartı gerçekleşmediğinden düşme kararı verilmesi gerekeceği nazara alınarak, somut olayda da bu açıklamalar ışığında sanıklara soruşturma aşamasında ödeme ihtarı yapılmamış olması, kovuşturma aşamasında da bilirkişi raporu alınmadığı, bilirkişi raporuyla tespit edilecek olan vergili cezasız zarar miktarını ödemesi halinde davanın düşmesine karar verileceği ihtarında bulunulmaması karşısında, belirtilen şekilde işlem yapılıp sonucuna göre sanıkların hukuki durumunun tayin ve takdirinde zorunluluk bulunması,
+
+Bozmayı gerektirmiş, sanıkların temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme aykırı olarak BOZULMASINA, 02/11/2021 tarihinde oybirliğiyle karar verildi.
