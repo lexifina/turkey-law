@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/4237 E. , 2021/20123 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Somut olayda; katılan ...' un suç tarihinden önce sanık ...'ın emlakçı dükkanında çalıştığı, sanık ...'ın şehir dışına çıkması üzerine işyeri anahtarını katılana bıraktığı, katılanın kendisine teslim edilen anahtarı sanık ...'ın babasına bırakarak işten ayrıldığı, şehir dışından döndüğünde bu durumu öğrenen sanık ...'ın yanında diğer sanık ... ile birlikte katılanın çalıştığı işyerine giderek katılanı zorla arabaya bindirip ıssız bir yere götürdükleri, sanık ...'ın kayışla, sanık ...'ın çeki ipi demiri ile katılanı darp ederek basit tıbbi müdahale ile giderilemeyecek şekilde yaraladıktan sonra aracın bagajına koyup almış oldukları işyerine getirip bıraktıklarının anlaşılması karşısında sanıkların eyleminin kül halinde cebir uygulamak suretiyle kişiyi hürriyetinden yoksun kılma niteliğinde olup, sanıklar tarafından gerçekleştirilen kasten yaralamanın suçun unsuru olduğundan ayrı bir suç olarak değerlendirilmeyeceği gözetilmeksizin yazılı şekilde eylemin bölünerek kasten yaralama ve kişiyi hürriyetinden yoksun kılma suçlarından ayrı ayrı mahkumiyet hükümleri kurulması,
+Yasaya aykırı, sanık ... müdafii ile sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 02.11.2021 gününde oybirliğiyle karar verildi.
