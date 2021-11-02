@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2021/9994 E. , 2021/9529 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVACILAR :
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Somut olayda borçlular hakkında ipoteğin paraya çevrilmesi yolu ile başlatılan takibe karşı borçluların icra mahkemesine verdiği dilekçede, sair iddialarla hesap kat ihtarının usule uygun tebliğ edilmediği bu nedenle icra emri gönderilemeyeceği iddiasında bulunulduğu ve dairemizce karar düzeltme talebinin kabulü üzerine yapılan bozmada borçlulara ihtarname tebliğlerinin usule uygun olup olmadığı incelenerek oluşacak sonuca göre karar verilmesi gerektiği yönünde bozulduğu mahkemece bozmadan sonra HMK'nun 320/4. maddesi uyarınca davanın açılmamış sayılmasına karar verildiği görülmektedir.
+İİK'nun 18/3. maddesi; “Aksine hüküm bulunmayan hallerde icra mahkemesi, şikayet konusu işlemi yapan icra dairesinin açıklama yapmasına ve duruşma yapılmasına gerek olup olmadığını takdir eder; duruşma yapılmasını uygun gördüğü takdirde ilgilileri en kısa zamanda duruşmaya çağırır ve gelmeseler bile gereken kararı verir” hükmünü içermektedir.
+Borçlunun icra mahkemesine başvurusu İİK.nun 16. maddesi kapsamında şikayet niteliğinde olup, şikayetçi borçlunun geçerli bir mazeret bildirmemiş ve duruşmaya gelmemiş olması, HMK'nun 150/1. maddesine göre dosyanın işlemden kaldırılmasını ve sonuçta 150/4. maddesi uyarınca davanın açılmamış sayılmasına karar verilmesini gerektirmez.
+O halde mahkemece, borçlular yönünden başvurunun şikayet niteliğinde olduğu gözetilerek işin esasının incelenmesi gerekirken, yazılı şekilde davanın açılmamış sayılması yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 02.11.2021 gününde oybirliğiyle karar verildi.
