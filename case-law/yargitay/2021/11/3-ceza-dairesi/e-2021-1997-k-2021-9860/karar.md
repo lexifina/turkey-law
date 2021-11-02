@@ -1,0 +1,21 @@
+3. Ceza Dairesi 2021/1997 E. , 2021/9860 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : ... 2. Ağır Ceza Mahkemesinin 01.03.2018 tarih ve 2017/184 - 2018/86 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Sanık ...; 26.10.2016)
+Hüküm : 1-Sanık ... hakkında; TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62/1, 53, 58/6-9, 63/1.
+maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi,
+2-Sanık ... hakkında; CMK'nın 280/2. maddesi uyarınca ... 2. Ağır Ceza Mahkemesinin 01.03.2018 tarihli ve 2017/184 - 2018/86 sayılı kararının kaldırılarak; TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62/1, 53, 58/9, 63. maddeleri uyarınca mahkumiyet
+Temyiz edenler : Sanıklar müdafileri
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurularının süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Tayin olunan cezaların süresi itibariyle yasal şartları oluşmadığından, sanıklar müdafilerinin duruşma istemlerinin CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Ⅰ-)Sanık ... hakkında silahlı terör örgütüne üye olma suçundan kurulan mahkumiyet hükmüne yönelik yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA,
+ⅠⅠ-)Sanık ... hakkında silahlı terör örgütüne üye olma suçundan kurulan mahkumiyet hükmüne yönelik yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+Örgüt mensubu olduğu kabul edilen sanıklar hakkında verilen hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak doğrudan ve yalnızca TCK'nın 58/9. maddesinin gösterilmesi gerekirken yazılı olduğu şekilde ayrıca TCK'nın 58/6. maddesinin de yazılması,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazı yerinde görülmüş olduğundan hükmün bu nedenle BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmeden CMK'nın 303/1-c maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümdeki tekerrür uygulamasına dair kısımların bütünüyle çıkarılarak yerine “Sanığın örgüt mensubu olmak suçundan mahkumiyetine karar verilmiş olmakla, sanığa verilen hapis cezasının 5237 sayılı TCK’nın 58/9. maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine ve ayrıca sanık hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına," ibaresi eklenmesi suretiyle diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın ... 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için ... Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.11.2021 tarihinde oybirliğiyle karar verildi.
