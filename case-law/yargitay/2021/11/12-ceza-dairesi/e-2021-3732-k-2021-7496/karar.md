@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2021/3732 E. , 2021/7496 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm müşteki tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, idaresindeki açık kasa kamyonetle gündüzün şehir içindeki 3,40 metre genişliğindeki etrafındaki çalıların görüşü engellediği yolda seyri sırasında kaza mahalli olan sağa doğru keskin viraja geldiğinde karşı yönden seyir halinde bulunan motosiklet sürücüsü Dursun’un virajı dar dönmesi sebebiyle 8 metre fren iziyle sanığın aracının sol ön far kısmına çarpması sonucu motosiklette bulunan katılanın hayati fonksiyonlarına etkisi 6. derece kırık olacak şekilde yaralandığı, çarpma noktasının katılanın seyir yönü olan sol tarafa 1,80 metre sanığın tarafına ise 1,60 metre mesafede olması sebebiyle sanığın seyir istikametine ayrılan bölümde olduğu ile sanığın kullandığı aracın genişliği de dikkate alındığında, sanığın yolun sağına doğru aracını iyice yaklaştırdığı ve kazanın önlenmesi adına alabileceği başkaca tedbir bulunmadığından kendisine atfı kabil bulunmadığının anlaşıldığı olayda;
+Bozma ilamına uyularak yapılan yargılama sonunda, yüklenen suç açısından sanığın taksirinin bulunmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanın eksik araştırmaya yönelik yerinde görülmeyen sair temyiz itirazının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 02/11/2021 tarihinde oybirliğiyle karar verildi.
