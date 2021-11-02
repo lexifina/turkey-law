@@ -1,0 +1,26 @@
+Danıştay 5. Daire Başkanlığı 2018/4391 E. , 2021/3431 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2018/4391
+Karar No : 2021/3431
+
+TEMYİZ EDEN (DAVACI) : …
+VEKİLLERİ : Av. …, Av. …
+
+KARŞI TARAF (DAVALI) : … Bakanlığı / …
+VEKİLİ : Av. …
+
+İstemin Özeti : Davalı idare bünyesinde Büyükelçi olarak görev yapan davacı tarafından, 23/07/2016 tarih ve 29779 sayılı Resmi Gazete'de yayımlanan 667 sayılı Olağanüstü Hal Kapsamında Alınan Tedbirlere İlişkin Kanun Hükmünde Kararnamenin 4/1-(f) maddesi uyarınca kamu görevinden çıkarılmasına ilişkin Dışişleri Bakanlığının … tarih ve … sayılı işleminin iptaline karar verilmesi istemiyle açılan davanın reddi yolunda verilen … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin …Bölge İdare Mahkemesi … İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: FETÖ/PDY terör örgütü ile irtibat veya iltisakını gösteren somut herhangi bir bilgi, belge ya da bulgu ortaya konulmadan dava konusu işlemin tesis edildiği, hakkında yürütülen ceza yargılamasının işbu dava konusu işlemden sonra açıldığı, bu haliyle hakkında yürütülen ceza yargılamasının varlığı veya tutuklama kararının bulunmasının kamu görevinden çıkarılmasına gerekçe gösterilemeyeceği, hakkında yürütülen ceza yargılaması sonucunda mahkumiyetine karar verilmiş ise de anılan kararın henüz kesinleşmediği, kesinleşmemiş mahkumiyet kararı ile davalı idarece ara karar gereği dosyaya sunulan ancak tarafına tebliğ edilmeyen bilgi ve belgelerin bu şekliyle hükme esas alınamayacağı, ByLock programı kullanıcısı olmadığı, masumiyet karinesinin ihlal edildiği, savunma hakkı tanınmadığı, adil yargılanma hakkının, suç ve cezaların kanuniliği ilkesinin, gerekçeli karar hakkının ihlal edildiği, dava konusu işlemin hukuka aykırı olduğu belirtilerek Bölge İdare Mahkemesi kararının bozulması gerektiği ileri sürülmektedir.
+Davalı İdarenin Savunmasının Özeti: 667 sayılı Kanun Hükmünde Kararname'nin 4/1-(f) maddesinde, terör örgütleri veya Milli Güvenlik Kurulu'nca devletin milli güvenliğine karşı faaliyette bulunduğuna karar verilen yapı, oluşum veya gruplar ile üyeler arasındaki bağın sübut derecesinde ortaya konulmasının aranmadığı, idarece yapılacak değerlendirmenin yeterli görüldüğü, dava konusu kararın hukuka ve mevzuata uygun olarak tesis edildiği belirtilerek temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : …
+Düşüncesi : Temyiz isteminin reddi ile usul ve yasaya uygun olan İdare Dava Dairesi kararının gerekçe eklenmek suretiyle onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 17. maddesinin ikinci fıkrası uyarınca davacının duruşma istemi yerinde görülmeyerek, gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin varlığı halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirisine uymamaktadır.
+Diğer yandan, davacı hakkında yürütülen ceza yargılaması neticesinde, … Ağır Ceza Mahkemesinin … tarih ve E:…, K:.. sayılı kararında yer alan ''...her ne kadar sanığın, kendisini alacağı cezadan kurtarmaya matuf olarak aşamalarda inkar etse de, silahlı terör örgütü üyelerinin kendi aralarında iletişim amaçlı kullandıkları Bylock isimli şifreli ve gizli mesajlaşma ve iletişim yazılımını 22.09.2014 tarihinden itibaren … ve … ve … IMEİ numaralı cihazlar üzerinden 22.09.2014 tarihinden itibaren kullandığının tespit edildiği, sanığın getirtilen CGNAT kayıtlarından Bylock programının kullandığı hedef IP numaralarına 45 adet bağlantı kaydının tespit edildiği, örgütün amaçları doğrultusunda örgüt lehine faaliyetlerde bulunduğu, bu yöndeki tespit edilen eylemlerin sanığın silahlı örgütün kuruluş amaçlarını, faaliyet ve eylemlerini benimseyerek gönüllü olarak örgüt hiyerarşisi içerisinde olmayı tercih etmek suretiyle, örgütün yapısına dahil olduğuna, FETÖ/PDY nin amaç ve ilkelerini gerçekleştirebilmek amacıyla örgüt stratejisini benimsediğine dair kesin delil teşkil ettiği ve bu yöndeki iddia ile tereddütsüz olarak örtüştüğü, bu haliyle sanığın eyleminin sübut bulduğu.'' tespitleri dikkate alındığında davacının örgütün gizli haberleşme programı olan Bylock programını kullandığı sonucuna varılmıştır.
+… Bölge İdare Mahkemesi ... İdare Dava Dairesinin yukarıda belirtilen kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 02/11/2021 tarihinde oybirliğiyle kesin olarak karar verildi.
