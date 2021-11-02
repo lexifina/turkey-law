@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2021/6433 E. , 2021/2612 K.
+
+"İçtihat Metni"7. Hukuk Dairesi
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+Davacı vekili tarafından, 02.01.2020 tarihinde verilen dilekçeyle tapu iptali ve tescil talep edilmesi üzerine yapılan duruşma sonunda davanın reddine dair verilen 23.03.2021 tarihli hükmün Samsun Bölge Adliye Mahkemesince istinaf yoluyla incelenmesi davacılar vekili tarafından talep edilmiştir. Samsun Bölge Adliye Mahkemesi 1. Hukuk Dairesince istinaf talebinin esastan reddine dair verilen kararın davacılar vekili tarafından temyiz edilmesi üzerine Samsun Bölge Adliye Mahkemesi 1. Hukuk Dairesi tarafından 29.07.2021 tarihli ek kararı ile temyiz talebinin reddine karar verilmiştir. Temyiz talebinin reddine dair ek kararın davacılar vekili tarafından temyiz edilmesi üzerine dosya ve içeriği incelenerek gereği görüşülüp düşünüldü.
+K A R A R
+Hükmü temyiz eden tarafa ilamın tebliğ edildiği gün ile temyiz dilekçesinin mahkemeye veriliş günü arasında yasada öngörülen temyiz süresi geçmiştir. Mahkemece bu yön saptanmak suretiyle verilen temyiz isteminin reddine ilişkin kararda bir isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Samsun Bölge Adliye Mahkemesi 1. Hukuk Dairesinin ek kararının ONANMASINA, onama harcı peşin alındığından yeniden harç alınmasına yer olmadığına, dosyanın ilk derece mahkemesine, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 02.11.2021 tarihinde oy birliği ile karar verildi.
