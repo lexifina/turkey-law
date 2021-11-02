@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/10708 E. , 2021/9549 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri gizleme
+HÜKÜM : Beraat
+
+Sanık hakkında “defter ve belgeleri gizleme” suçundan kamu davası açıldığı, ancak bu suçlara ilişkin Vergi Denetim Kurulu ...'nın 11/12/2012 havale tarihli yazısında bahsi geçen ve 213 sayılı Vergi Usul Kanunu’nun 367. maddesi uyarınca dava şartı olan Rapor Değerlendirme Komisyonunun 14/11/2012 tarih ve 214 sayılı mütalaa yazısının dosya içerisinde bulunmadığı anlaşılmış ise de, zamanaşımı olumsuz bir muhakeme şartı olarak kovuşturmaya engel olacağından sanığa yüklenen “defter ve belgeleri gizleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanığın sorgusunun yapıldığı 22/05/2013 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 02.11.2021 tarihinde oy birliğiyle karar verildi.
