@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2021/4772 E. , 2021/2585 K.
+
+"İçtihat Metni"7. Hukuk Dairesi
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl ve birleştirilen davada davacılar vekili tarafından, asıl ve birleştirilen davada davalı aleyhine 30.06.2010 gününde verilen dilekçe ile elatmanın önlenmesi, ecrimisil ve tazminat; birleştirilen davada 13.04.2012 gününde verilen dilekçe ile tazminat talebi üzerine Yargıtay 1. Hukuk Dairesinin bozma ilamına uyularak yapılan duruşma sonunda; asıl davanın kısmen kabulüne, birleştirilen davanın kabulüne dair verilen 09.04.2019 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi asıl ve birleştirilen davada davalı vekili tarafından istenilmekle, tayin olunan 02.11.2021 günü için yapılan tebligat üzerine temyiz eden davalı- birleştirilen dava davalısı vekili Av. ... ile karşı taraftan davacı- birleştirilen dava davacıları vekili Av. Egemen Aktaş geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlenildi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği görüşülüp düşünüldü.
+K A R A R
+Mahkemece, Yargıtay 1. Hukuk Dairesinin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 3.050,00TL Yargıtay duruşma vekalet ücretinin davalıdan alınarak davacılara verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 02/11/2021 tarihinde oy birliği ile karar verildi.
