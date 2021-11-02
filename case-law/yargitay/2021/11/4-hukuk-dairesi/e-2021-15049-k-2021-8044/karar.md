@@ -1,0 +1,15 @@
+4. Hukuk Dairesi 2021/15049 E. , 2021/8044 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı vekilince istenmiş olmakla duruşma için tayin edilen 27.10.2021 Çarşamba günü davalı vekili Av. ... ile davacı vekili Av. ... geldiler. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan tarafların vekilleri dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili; 26/05/2015 tarihinde davalının sigortacısı olduğu aracın karıştığı tek taraflı kaza sonucu davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak üzere şimdilik toplam 5.100 TL tazminatın davalıdan tahsiline karar verilmesini talep etmiş, talep miktarını 154.228,51 TL olarak artırmıştır.
+Davalı vekili, talebinin reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, davacının talebinin kabulü ile 154.228,51 TL'nin 30/03/2017 tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmiş; karara karşı davalı vekilince itiraz edilmesi üzerine itirazın reddine karar verilmiş; karar, davalı vekili tarafından temyiz edilmiştir.
+1-Dava, trafik kazası nedeni ile cismani zarara dayalı maddi tazminat istemine ilişkindir.
+Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamının tespiti açısından maluliyetin varlığı ve oranının doğru bir şekilde belirlenmesi gerekmektedir. Söz konusu belirlemenin ise Adli Tıp Kurumu ihtisas dairesi veya üniversite hastanelerinin adli tıp anabilim dalı bölümleri gibi kuruluşlarının çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman doktor heyetinden kaza tarihi olan 26/08/2015 tarihinde yürürlükte olan yönetmelik hükümleri dikkate alınarak yapılması gerekmektedir.
+Somut olayda, uyuşmazlık hakem heyetince ... Üniverstesi Eğitim ve Araştırma Hastanesi Engelli Sağlık Kurulu raporunda %21 olarak belirlenen maluliyet oranı hükme esas alınmıştır.
+Maluliyet oranının tespiti açısından kaza tarihi itibari ile yürürlükteki Özürlülük Ölçütü Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine uygun şekilde usulüne uygun, denetime ve hüküm kurmaya elverişli olacak şekilde davacının maluliyet derecesi ve oranının belirlenmesi amacıyla,
+önceki raporun da irdelendiği yeni bir rapor alınıp sonucuna göre hüküm kurulması gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile kararın BOZULMASINA, 3.050,00 TL vekalet ücretinin davacıdan alınarak duruşmada vekille temsil olunan davalıya verilmesine, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine, 02/11/2021 tarihinde oybirliğiyle karar verildi.
