@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2021/17153 E. , 2021/16784 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : Yerel mahkeme kararı kaldırılarak yeniden kurulan mahkumiyet
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık müdafinin temyiz isteminin; yasal ve yeterli olmayan gerekçe yargılamaya konu edilen ve hüküm kurulan TCK’nın 142/2-h maddesi ile önceki hükmün kurulduğu TCK 142/1-a maddesi arasındaki hukuki durum tartışılmadan, sanığa daha ağır cezadan mahkumiyet kararı verilmesinin hukuka aykırı olduğuna yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+5237 sayılı TCK'nın 53. maddesinin uygulaması yönünden, 24.11.2015 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren Anayasa Mahkemesi’nin 08.10.2015 gün, 2014/140-2015/85 Esas ve Karar sayılı kararın ve 15.04.2020 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7242 sayılı Yasanın 10. maddesinin infaz aşamasında gözetilmesi olanaklı kabul edilmiştir.
+Oluş ve dosya içeriğine göre, sanık ...’ın, müştekinin imam olarak görev yaptığı Aksekili camine girerek cami içerisinde toplam 200 TL bozuk para bulunan yardım paralarını çalması şeklinde gelişen olayda, sanık hakkında nitelikli hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.
+Ayrıca dosyada CMK'nın 289. maddesinde sayılan hukuka kesin aykırılık hâllerinin herhangi birinin varlığı da tespit edilememiştir.
+
+Yapılan yargılamaya, dosya içeriğine göre, sanık hakkında nitelikli hırsızlık suçundan kurulan hükümde ileri sürülen temyiz sebepleri yönünden bir isabetsizlik bulunmadığı anlaşılmakla, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, sanık ... müdafiinin yerinde görülmeyen TEMYİZ İSTEMİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKMÜN ONANMASINA, dosyanın CMK’nın 304/1. maddesi uyarınca dosyanın ... Asliye Ceza Mahkemesi’ne, kararımızın bir örneğinin de ... Bölge Adliye Mahkemesi 8. Ceza Dairesi'ne gönderilmesine, 02.11.2021 tarihinde oybirliği ile karar verildi.
