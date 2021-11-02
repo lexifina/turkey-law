@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/4565 E. , 2021/7933 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+-K A R A R-
+
+6100 sayılı HMK'nun 314. maddesi "Sulh, hüküm kesinleşinceye kadar her zaman yapılabilir. (2)(Ek:22/7/2020-7251/30 md.) Sulh, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesi veya bölge adliye mahkemesince sulh doğrultusunda ek karar verilir. (3)(Ek:22/7/2020-7251/30 md.) Sulh, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı sulh hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir" düzenlemesini içermektedir.
+Davalı vekili, dosya temyiz dilekçesi ile tarafların sulh olduğuna dair 30/03/2020 tarihli beyan dilekçesini dosyaya sunmuştur. Tarafların sulh olduğu bildirildiğinden sulh ve ibra belgeleri de getirtilerek ve davacının vekaletnamesinde yetkisi de kontrol edilip ek karar verilmesi için davacının davadan sulh iradesi ile ilgili ek karar verilebilmesi için dosyanın İtiraz Hakem Heyeti kararının saklanması kararını veren ... Asliye Ticaret Mahkemesine gönderilmesine karar vermek gerekmiştir.
+SONUÇ: Dosyanın yerel mahkemesine işlemsiz olarak İADESİNE, 02/11/2021 gününde oybirliğiyle karar verildi.
