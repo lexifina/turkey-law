@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2021/8995 E. , 2021/9495 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 20. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin taraflarca istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... 4. İcra Hukuk Mahkemesi'nin 02/07/2020 tarih ve 2019/153 E. 2020/327 K. sayılı kararına karşı taraflarca istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nin 02/06/2021 tarih ve 2020/1783 E. 2021/1623 K. sayılı davacının istinaf başvurusunun esastan reddine davalının istinaf başvurusunun kısmen kabulüne, ilk derece mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı taraflarca temyiz yoluna başvurulduktan sonra, taraf vekillerinin 15/09/2021 havale tarihli dilekçeleri ile vekaletnamelerindeki yetkilerine dayanarak temyizden feragat ettikleri anlaşılmakla, temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ : Taraf vekillerinin temyiz istemlerinin feragat nedeniyle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 366 ve 349/2. maddeleri uyarınca (REDDİNE), 02/11/2021 gününde oybirliğiyle karar verildi.
