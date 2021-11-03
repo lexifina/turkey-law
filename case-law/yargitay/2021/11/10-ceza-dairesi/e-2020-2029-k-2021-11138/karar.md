@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2020/2029 E. , 2021/11138 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1-Mahkûmiyet; Bakırköy 19. Ağır Ceza Mahkemesinin 10/05/2019 tarih, 2018/92 esas ve 2019/217 karar
+2-İstinaf başvurusunun esastan reddi; İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesinin 31/10/2019 tarih, 2019/3329 esas ve 2019/2532 karar
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteğinin, 08.03.2018 tarihli Resmi Gazete’de yayınlanarak yürürlüğe giren 7079 sayılı Kanunun 94. maddesi ile 5271 sayılı CMK'nın 299/1-1. cümlesine getirilen değişiklik uyarınca takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınıp, sanık müdafilerinin dilekçelerinde belirttikleri temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Sanığın, kullanıcı sanık ...’den ele geçen net 0,1 gr kokaini sattığına dair, tanık ...’in sonradan döndüğü kolluktaki müdafisiz beyanı dışında mahkûmiyetine yetecek her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı; sanığın sürücülüğünü yaptığı ... plaka sayılı araçta yapılan aramada şoför koltuğu altında bulunan cepte 11 adet 1,5 gr kokain ele geçirilmiş ise de; kollukça sanığın ikameti ile ... plaka sayılı araçta arama yapılması için talepte bulunulmasına karşın Cumhuriyet savcısınca sadece sanığın evinde arama yapılması için karar verildiğinin anlaşılması karşısında, söz konusu araçta arama yapılmasına ilişkin olarak CMK'nın 116, 117 ve 119. maddelerine uygun şekilde "adli arama kararı" veya “yazılı adli arama emri” alınmadan, araçta arama yapılması hukuka aykırıdır. Bu arama sonucu ele geçen kokain ise hem “suçun maddi konusu” hem de “suçun delili” olup hukuka aykırı yöntemle elde edildiğinden, hükme esas alınamayacağı gözetilerek, somut olayda suçun maddi konusunun bulunmaması nedeniyle suçun unsurları oluşmadığından, sanık hakkında beraat kararı verilmesi gerekirken, yazılı şekilde mahkûmiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde olduğundan hükmün BOZULMASINA, bozma nedenine göre sanığın SALIVERİLMESİNE, başka suçtan hükümlü veya tutuklu olmadığı takdirde serbest bırakılmasının sağlanması için ilgili Cumhuriyet Başsavcılığı'na yazı yazılmasına,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik CMK'nın 304/1. maddesi uyarınca dosyanın Bakırköy 19. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 03/11/2021 tarihinde oy birliği ile karar verildi.
