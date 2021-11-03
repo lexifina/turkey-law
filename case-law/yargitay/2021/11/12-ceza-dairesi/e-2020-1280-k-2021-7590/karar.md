@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2020/1280 E. , 2021/7590 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 13.50 sıralarında sanık ...'ın idaresindeki otomobil ile meskun mahal dışında, bölünmemiş, iki yönlü, 7.2 metre genişliğinde, yatay güzergahta düz, düşey güzergahta eğimsiz, asfalt ve kuru zeminli yolda gündüz vakti, açık havada seyir halinde iken önünde aynı istikamete seyir halinde olan plaka ve sürücü tespit edilemeyen aracı sollama yaparak geçmek istediği sırada önündeki aracın sola manevra yapması nedeniyle araca çarpmamak için sol tarafa yöneldiği ve sol taraftaki bankete girerek bankette bulunan mucura aracını kaptırması neticesinde direksiyon hakimiyetini kaybedip seyir istikametine göre yolun sağ tarafından çıkarak şarampole girdiği, taşlara çarparak takla atıp devrilmesi neticesinde sanığın araında yolcu olarak sağ ön koltukta bulunan ...'ın vefat ettiği, 15.10.2014 tarihli kaza tespit tutanağı, 31.10.2014 tarihli trafik bilirkişi raporu ve ... Trafik İhtisas Dairesi Başkanlığı'nın 17.06.2015 tarihli bilirkişi raporları gereği sanığın tali kusurlu olduğunun anlaşıldığı olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusur durumuna ve tayin olunan cezanın miktarına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 03/11/2021 tarihinde oybirliğiyle karar verildi.
