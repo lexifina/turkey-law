@@ -1,0 +1,21 @@
+4. Hukuk Dairesi 2021/6181 E. , 2021/8149 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti'nce başvurunun kabulüne dair karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 31.05.2018 tarih 2018/İHK-4401 sayılı itirazın reddine dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalıya sigortalı aracın karıştığı kazadan dolayı müvekkilinin maluliyeti bulunduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.100,00 TL tazminatın tahsilini talep ve dava etmiş; 06.04.2018 tarihli dilekçesi ile dava değerini 124.913,49 TL’ye yükseltmiştir.
+Davalı vekili, davanın reddi gerektiğini savunmuştur.
+Sigorta Tahkim Komisyonu tarafından, başvurunun kabulü ile 124.913,49 TL’nin 01.08.2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak başvuru sahibine verilmesine karar verilmiş; hükme karşı davalı vekili itiraz yoluna başvurmuştur. İtiraz Hakem Heyetince itirazın reddine dair karara karşı davalı vekili temyiz yoluna başvurmuştur.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince:
+Dava, trafik kazası sonucu yaralanma nedeniyle maddi tazminat istemine ilişkindir.
+Davaya konu kaza ve dava tarihi itibariyle yürürlükte olan 5510 sayılı Kanun'un 21. maddesinin 4. fıkrasında "iş kazası, meslek hastalığı ve hastalık, üçüncü bir kişinin kusuru nedeniyle meydana gelmişse, sigortalıya ve hak sahiplerine yapılan veya ileride yapılması gereken ödemeler ile bağlanan gelirin başladığı tarihteki ilk peşin sermaye değerinin yarısı, zarara sebep olan üçüncü kişilere ve şayet kusuru varsa bunları çalıştıranlara rücu edilir" düzenlemesine yer verilmiştir.
+Dosya kapsamından, davalıya SGK tarafından davacıya dava konusu kaza nedeniyle rücuya tabi ödeme yapıldığı belirtilerek 6.200,48 TL borç bildirim belgesi gönderildiği anlaşılmaktadır. Bu durumda Sigorta Tahkim Komisyonu'nca; ... Başkanlığınca rücuya tabi ödeme yapılıp yapılmadığı araştırılarak ödeme yapılmışsa rücuya tabi ilk peşin sermaye değerinin 5510 sayılı Kanun'un 21. maddesi hükmü gereği tazminattan düşülmesi suretiyle
+davacı tarafın talep edebileceği tazminat miktarının belirlenmesi gerekirken eksik incelemeye dayalı yazılı şekilde karar verilmesi isabetli olmamıştır. Kararın bu nedenle bozulması gerekir.
+3.Somut olayda, Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince kendisini vekille temsil ettiren davacı yararına tam ve nispi vekalet ücretine hükmedilmiş, İtiraz Hakem Heyeti tarafından davalı vekilinin itirazının reddine karar verilmiştir.
+5684 Sayılı Sigortacılık Kanunu 30/17. maddesi ve 19.01.2016 tarihli ve 29598 sayılı Resmi Gazetede yayımlanan Sigortacılıkta Tahkime İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin 6. maddesi ile Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16. maddesinin 13. fıkrasına "(13) (Ek: RG-19/1/2016-29598) tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir." hükmü eklenmiştir.
+Uyuşmazlık Hakem Heyetince verilen kararda davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16/13 maddesinin uygulanması gerektiği göz önüne alınarak AAÜT'nin 17. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi, ancak hesaplanan miktarın maktu ücretin altında kalması halinde maktu ücrete hükmedilmesi gerekirken yazılı şekilde vekalet ücretine hükmedilmesi doğru görülmemiştir. Kararın bu nedenle de bozulması gerekir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) ve (3) no’lu bentlerde açıklanan nedenlerle BOZULMASINA, diğer temyiz itirazlarının (1) no’lu bentte açıklanan nedenlerle reddine, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 03/11/2021 gününde oybirliğiyle karar verildi.
