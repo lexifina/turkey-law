@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/20310 E. , 2021/16928 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Anayasanın 40/2. CMK’nın 34/2 ve 232/6. maddelerine göre hüküm fıkrasında verilen karara karşı kanun yollarına başvurma olanağı bulunup bulunmadığının ve başvurma olanağı var ise süresi, mercii ve şekillerinin tereddüte yer vermeyecek biçimde açıkça gösterilmesi gerekirken, karar duruşmasında ... H Tipi Kapalı Ceza ve İnfaz Kurumunda hükümlü olduğu anlaşılan sanık ...'ın yüzüne karşı verilen 09/06/2015 tarihli hükmün yasa yolu bildiriminde CMK’nın 263. maddesi gereğince duruşma sonunda zabıt kâtibine veya tutuklu bulunduğu ceza infaz kurumu ve tutukevi müdürüne beyanda bulunmak suretiyle veya bu hususta bir dilekçe vererek kanun yoluna başvurabileceği belirtilmediğinden kanun yoluna başvuru yöntemi hususunda tereddüt oluştuğundan sanığın temyiz istemi mahiyetinde olan 03/09/2020 tarihli ve sonrasında yaptığı temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddine ilişkin ilgili ek kararların kaldırılmasına karar verilerek yapılan incelemede;
+Sanığın eylemine uyan 5237 sayılı TCK'nın 142/1-b maddesinde tanımlanan nitelikli hırsızlık suçu için öngörülen cezanın türü ve üst sınırına göre, aynı Kanunun 66/1-e, 67/4. maddelerinde öngörülen 12 yıllık uzamış dava zamanaşımının, suç tarihi olan 26/03/2009 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında nitelikli hırsızlık suçundan dolayı açılan kamu davasının 5271 sayılı CMK'nın 223/8. maddesi uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 03/11/2021 gününde oybirliğiyle karar verildi.
