@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/15047 E. , 2021/8100 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı vekilince istenmiş olmakla duruşma için tayin edilen 02.11.2021 Salı günü davacı vekili Av. Muhammet İkbal Alsancak ile davalı vekili Av. ... geldiler. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan tarafların vekilleri dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 17.Hukuk Dairesi'nin 09/04/2018 gün ve 2015/9016 Esas 2018/3923 karar sayılı ilamında "dava konusu kazada vefat edenlerin hak sahipleri veya yaralananlar tarafından açılan davalar ve doğrudan yapılan tazminat başvurularının tespit edilmesi, ilgili hasar dosyaları, mahkeme kararları, ödeme dekont ve makbuzları getirtilerek, kaza başına teminat limitinden davacıya düşen payın belirlenmesi (garame hesabı) yönünden hesap raporu alınıp sonucuna göre karar verilmesi gerektiği" gerekçesiyle hükmün bozulmasına karar verilmiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonrasında davanın ıslah beyanı gözetilerek ve talep ile bağlı kalınarak kabulü ile 2.791,87-TL geçiçi ve 53.604,53-TL sürekli işgöremezlik tazminatı olmak üzere toplam 56.396,40-TL maddi tazminatın 16/02/2013 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, bozmaya uygun karar verilmiş olmasına, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, 3.050,00 TL vekalet ücretinin davalıdan alınarak duruşmada vekille temsil olunan davacıya verilmesine, aşağıda dökümü yazılı 2.889,32 TL kalan onama harcının temyiz eden davalıdan alınmasına, 03/11/2021 gününde oybirliğiyle karar verildi.
