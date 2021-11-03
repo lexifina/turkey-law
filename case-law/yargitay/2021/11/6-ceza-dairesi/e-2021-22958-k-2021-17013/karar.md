@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2021/22958 E. , 2021/17013 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1. maddesi, “Bölge adliye mahkemelerinin, 26.9.2004 tarihli ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2'nci maddesi uyarınca Resmî Gazetede ilân edilecek göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanununun 322'nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326'ncı maddeleri uygulanır.” şeklinde düzenlenmiştir.
+7 Kasım 2015 tarihli ve 29525 sayılı Resmi gazetede Bölge Adliye Mahkemelerinin 20/07/2016 tarihinde tüm yurtta göreve başlayacağı ilan edilmiş ve aynı tarihte Bölge Adliye Mahkemeleri faaliyete başlamıştır.
+Görüldüğü üzere, Bölge Adliye Mahkemelerinin faaliyete başlama tarihi olan 20/07/2016 tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanununun 322'nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326'ncı maddelerinin uygulanacağı, 20/07/2016 tarihinden sonra verilen kararlar hakkında ise 5271 sayılı Ceza Muhakemesi Kanunu hükümlerinin uygulanacağı anlaşılmaktadır.
+Bu açıklamalar ışığında uyuşmazlık konusu değerlendirildiğinde; sanık hakkında nitelikli hırsızlık suçundan verilen mahkûmiyet hükmünün 15/10/2014 tarihinde kesinleştiği, dosyanın yeniden ele alınması sonrasında 15/12/2020 tarihinde hüküm kurulduğu, anılan hükmün de sanık tarafından temyiz edildiğinin anlaşılması karşısında; sanık hakkında ... 24. Asliye Ceza Mahkemesince 15.12.2020 gün ve 2020/632 esas ve 2020/866 karar sayılı hükmün Bölge adliye mahkemelerinin göreve başladığı 20/07/2016 tarihinden sonra verilmiş bulunması nedeniyle kanun yolu incelemesinin istinaf olduğu anlaşılmakla, gereğinin mahallince yapılması için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 03/11/2021 gününde oy birliği ile karar verildi.
