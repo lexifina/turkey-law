@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2021/4319 E. , 2021/8116 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti'nce başvurunun kabulüne dair verilen karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 31/12/2019 tarih 2019/İHK-17342 sayılı itirazın kabulü ile başvurunun reddine dair verilen kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Davacı vekili, 22/07/2016 tarihinde meydana gelen çift taraflı trafik kazasında, davalı ... şirketi nezdinde Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Kaza Sigorta poliçesi ile sigortalı bulunan araçta yolcu olarak bulunan müvekkilinin yaralandığını ve malul kaldığını belirterek, fazlaya ilişkin haklarını saklı tutarak 5.000 TL Koltuk Ferdi Kaza tazminatının temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvuranın talebinin kabulü ile 5.000 TL koltuk ferdi kaza tazminatının 30/03/2018 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak başvurana verilmesine karar verilmiş, davalı vekilinin itirazı üzerine İtiraz Hakem Heyetince davalının itirazlarının kabulü ile Uyuşmazlık Hakem Heyeti kararının kaldırılarak, başvurunun reddine karar verilmiş, İtiraz Hakem Heyeti kararı davacı vekili tarafından süresi içerisinde temyiz edilmiştir.
+5684 sayılı Sigortacılık Yasasının 30/12.maddesi gereği sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir.
+40.000,00 TL'lik kesinlik sınırı, davacı yönünden reddedilen miktara göre belirlenecektir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince başvurunun kabulü ile 5.000 TL tazminata hükmedildiğine, davalı vekilinin itirazı üzerine İtiraz Hakem Heyetince davalının itirazlarının kabulü ile Uyuşmazlık Hakem Heyeti kararının kaldırılarak, başvurunun reddine karar verildiğine, Uyuşmazlık Hakem Heyeti tarafından verilen karara karşı davacı tarafın itiraz etmemiş olmasına göre, İtiraz Hakem Heyeti kararı ile davacı aleyhine reddedilen kısım miktar itibariyle kesin niteliktedir.
+Bu nedenle, davacı tarafın temyiz isteminin miktar yönünden reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz dilekçesinin, kararın kesin olması nedeniyle REDDİNE, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 03/11/2021 gününde oybirliğiyle karar verildi.
