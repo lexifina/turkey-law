@@ -1,0 +1,11 @@
+7. Hukuk Dairesi 2021/6929 E. , 2021/2614 K.
+
+"İçtihat Metni"7. Hukuk Dairesi
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVALILAR : Hazine vd.
+
+K A R A R
+Dava, orman niteliğinde olduğu savunmasının bulunduğu taşınmazda zilyetliğe dayalı tapu iptali ve tescil ilişkindir.
+2797 sayılı Yargıtay Kanununun 6723 sayılı Kanunun 21. maddesi ile değişik 60/3. maddesi gereğince, Yargıtay Birinci Başkanlık Kurulunun Hukuk Dairelerinin işbölümünü düzenleyen 02.07.2021 tarihli ve 2021/211 sayılı Kararına ve davanın açıklanan niteliğine göre temyiz inceleme görevi Yargıtay (8.) Hukuk Dairesine ait bulunmaktadır.
+SONUÇ: Yukarıda belirtilen nedenlerle dosyanın sözü edilen görevli Yüksek Daire Başkanlığına GÖNDERİLMESİNE, 03/11/2021 tarihinde oy birliğiyle karar verildi.
