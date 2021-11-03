@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/25040 E. , 2021/9737 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜMLER : Mahkumiyet
+
+Sanığın yokluğunda verilen hükmün, yakalama kararı üzerine Mahkemece ifadesi alınırken bildirdiği adrese yapılan tebligatın iade edilmesi üzerine, aynı adrese 7201 sayılı Tebligat Kanunu’nun 35. maddesi uyarınca tebliğ edildiği anlaşılmış ise de; Tebligat Kanunu'nun 35. maddesine esas olacak şekilde önceden yapılmış geçerli tebligat bulunmaması nedeniyle yapılan tebligat işleminin usulsüz olduğu, sanığın öğrenme üzerine yaptığı temyiz başvurusunun süresinde olduğu anlaşılmakla, eski hale getirme ve temyiz isteminin kabulüne karar verilerek yapılan incelemede;
+A) Sanık hakkında nitelikli dolandırıcılık suçundan verilen mahkumiyet hükmüne yönelik sanığın temyizinin incelenmesinde ;
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+B) Sanık hakkında resmi belgede sahtecilik suçundan verilen mahkumiyet hükmüne yönelik sanığın temyizinin incelenmesinde ;
+Sanığa yüklenen “resmi belgede sahtecilik” suçunun Kanun'daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 30.06.2008 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla, sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 03.11.2021 tarihinde oy birliğiyle karar verildi.
