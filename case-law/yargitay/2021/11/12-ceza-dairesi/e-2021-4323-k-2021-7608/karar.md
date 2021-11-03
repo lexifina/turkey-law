@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2021/4323 E. , 2021/7608 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Asliye Ceza Mahkemesi
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2, 62/1. maddeleri gereğince 3 ay 10 gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair ... 1. Sulh Ceza Mahkemesinin 18.02.2014 tarih 2013/915 esas 2014/176 karar sayılı, 19.03.2014 tarihinde kesinleşmesi yapılan kararını müteakip denetim süresi içerisinde 23.08.2014 tarihinde trafik güvenliğini tehlikeye sokma suçunu işlediği ve ... 4. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 17/04/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak verilen kararın Dairemizce bozulması üzerine yapılan yargılama neticesinde kurulan hüküm incelendi:
+CMK'nın 251. ve devamı maddeleri incelendiğinde, basit yargılama usulünün uygulanıp uygulanmama hususunun hakimin tercihine bırakıldığı anlaşılmakla, Dairemizin bozma ilamı üzerine yapılan yargılama sırasında, 5271 sayılı CMK'nın 17.10.2019 tarihli ve 7188 sayılı Kanunun 24. maddesi ile birlikte ''Basit Yargılama Usulü'' başlıklı 251. maddesinin yeniden düzenlenmiş olması ve yapılan düzenlemeden sonra incelenen hükmün kurulmuş olması karşısında, tebliğnamede bu konuda bozma öneren görüşe iştirak edilmemiştir.
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+1.31 promil alkollü halde araç kullanarak kaza yapan sanık hakkında kurulan mahkumiyet hükmünde bir isabetsizlik görülmemekle;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, lehe hükümlerinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddi ile hükmün isteme aykırı olarak ONANMASINA, 03.11.2021 tarihinde oybirliğiyle karar verildi.
