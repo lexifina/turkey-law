@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2021/22162 E. , 2021/14372 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tutanağı ve dosya kapsamına göre, kolluk görevlilerinin yol kontrolü sırasında durdurulan yolcu otobüsünde önleme araması kararına istinaden yapılan aramada sanık tarafından Çanakkale'ye gönderilmek üzere teslim edilen koli içerisinde toplam 26 karton kaçak sigara ele geçirilmesi şeklinde gerçekleşen olayda; sanık aşamalarda üzerine atılı suçlamayı kabul etmemiş ise de, Dairemiz uygulamalarına göre ele geçen sigaraların miktar itibarıyla ticari mahiyette olduğu ve kişisel kullanım miktarının üzerinde bulunduğu gözetilerek, sanığın ticari amaçla kaçak sigara bulundurduğunun kabulü ile mahkumiyetine karar verilmesi gerekirken, oluşa ve dosya kapsamına uymayan gerekçe ile yazılı şekilde beraatine hükmedilmesi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekillerinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5271 sayılı CMK'nun 302/2. maddesi gereğince BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Yasanın 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın Ankara Bölge Adliye Mahkemesi 7. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 04/11/2021 tarihinde oy birliğiyle karar verildi.
