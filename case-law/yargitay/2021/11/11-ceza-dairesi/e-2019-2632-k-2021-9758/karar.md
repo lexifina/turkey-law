@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2019/2632 E. , 2021/9758 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜMLER : Mahkumiyet, beraat
+
+A) Sanık ... hakkında “2009 takvim yılında sahte fatura düzenleme” suçundan kurulan beraat hükmüne yönelik katılan vekilinin temyizinin incelenmesinde:
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı Mahkemece kabul ve takdir kılınmış olmakla, katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+B) Sanık ... hakkında “2005, 2006, 2007 ve 2008 takvim yıllarında sahte fatura düzenleme” suçlarından kurulan beraat hükümlerine yönelik katılan vekilinin temyizinin incelenmesinde:
+Sanığa yüklenen “2005, 2006, 2007 ve 2008 takvim yıllarında sahte fatura düzenleme” suçlarının Kanundaki cezalarının türü ve üst sınırlarına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabule 31.12.2005, 31.12.2006, 31.12.2007 ve 31.12.2008 suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+C) Sanıklar ... ve ... hakkında kurulan hükümlere yönelik katılan vekili ve sanık ...’in temyizlerinin incelenmesinde:
+UYAP aracılığıyla MERNİS üzerinden ulaşılan nüfus kayıtlarına göre; sanık ...’ın hükümden sonra 03.02.2021 tarihinde, sanık ...’in hükümden sonra 04.05.2021 tarihinde öldükleri belirlendiğinden, bu durumun kesin olarak tespiti halinde 5237 sayılı TCK’nin 64/1 ve 5271 sayılı CMK’nin 223/8. maddeleri uyarınca kamu davalarının düşmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekili ve sanık ...’in temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 04.11.2021 tarihinde oy birliği ile karar verildi.
