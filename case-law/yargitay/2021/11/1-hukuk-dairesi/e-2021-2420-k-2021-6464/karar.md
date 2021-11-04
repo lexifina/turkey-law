@@ -1,0 +1,15 @@
+1. Hukuk Dairesi 2021/2420 E. , 2021/6464 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacı, mirasbırakanı...in 4482 parsel sayılı taşınmazını davalı oğlu...a devrettiğini, 05.08.2010 tarihinde çekişme konusu taşınmazda kat mülkiyetinin kurulması nedeniyle 3 adet bağımsız bölümün oluştuğunu, davalı ...’ın 1 nolu bağımsız bölümü 17.09.2013 tarihinde dava dışı ...'e satış suretiyle devrettiğini, diğer 2 ve 3 nolu bağımsız bölümlerin davalı ... adına tescil edildiğini, işlemin mirasçılardan mal kaçırma amacıyla ve muvazaalı olarak yapıldığını ileri sürerek, miras payı oranında tapu kaydının iptali ile adına tesciline karar verilmesini istemiştir.
+Davalı ..., çekişme konusu taşınmazı bedeli karşılığında iktisap ettiğini, muvazaanın olmadığını belirterek davanın reddini savunmuştur.
+Dahili davalı ..., bedeli karşılığında taşınmazı devraldığını, iyi niyetli üçüncü kişi konumunda bulunduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne ilişkin olarak verilen ilk karar Dairece özetle; “...getirtilen kayıtlardan çekişme konusu 4482 parsel sayılı taşınmazda 05.08.2010 tarihinde kat mülkiyeti kurulduğu ve anılan taşınmazda 3 adet bağımsız bölümün bulunduğu, davalının 1 nolu bağımsız bölümü 17.09.2013 tarihinde dava dışı ...'e satış suretiyle devrettiği anlaşılmaktadır….O halde, kendiliğinden (resen) gözetilmesi zorunlu bulunan anılan yasal düzenlemeler gözetilmek suretiyle, mahkemece davacı tarafa seçimlik hakkının hatırlatılması, bu yöndeki usulü eksikliğin giderilmesi ve sonucuna göre işlem yapılarak ondan sonra bir karar verilmesi gerekirken, yazılı olduğu üzere hüküm kurulmuş olması doğru değildir...” gerekçesiyle bozulmuş, bozma ilamına uyularak yapılan yargılama sonucunda mahkemece, temliklerin muvazaalı olduğu gerekçesiyle davanın kabulüne dair verilen karar Dairece bu kez; “…eldeki davada mirasbırakan ...’un diğer çocuklarından mal kaçırmasını gerektirecek bir nedenin varlığı ortaya konulamamış, davanın kabulüne karar verilmesi halinde kendilerinin de pay istemeleri muhtemel mirasçılar olan kardeşleri ...temlikin muvazaalı olmadığını, satışın gerçek bir satış olduğunu beyan etmişlerdir. Bu durumda iddianın ispat edildiğini söyleyebilme imkanı yoktur. Hal böyle olunca, davanın reddine karar verilmesi gerekirken, delillerin takdirinde yanılgıya düşülerek davanın kabulüne karar verilmesi doğru değildir....” gerekçesiyle bozulmuş, bozma ilamına uyularak yapılan yargılama sonucunda davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...’ün raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+
+-KARAR-
+
+Hükmüne uyulan bozma kararında gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacının yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, davacıdan harç peşin alındığından başkaca harç alınmasına yer olmadığına, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 04/11/2021 tarihinde oybirliğiyle karar verildi.
