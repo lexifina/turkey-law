@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2021/12828 E. , 2021/20432 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Yargıtay 14. Ceza Dairesi'nin 27.10.2015 tarih ve 2013/8574 Esas, 2015/9834 sayılı Kararı ile sanık hakkında kişiyi hürriyetinden yoksun kılma suçundan Afyonkarahisar 2. Ağır Ceza Mahkemesi'nin 2010/143 Esas, 2011/143 Karar sayılı dosyasından verilen mahkumiyet hükmünün onanmasına karar verildiği, Yargıtay Cumhuriyet Başsavcılığı'nın 30.15.2015 tarih ve 2013/256123 sayılı itirazı üzerine Dairece yapılan incelemede itiraz nedenleri yerinde görülmediğinden bahisle dosyanın Yargıtay Ceza Genel Kuruluna gönderilmesine karar verildiği, Yargıtay Ceza Genel Kurulunun 03.03.2020 tarih ve 2016/14-1039 Esas, 2020/147 Karar sayılı kararı ile de, Yargıtay 14. Ceza Dairesi'nin 27.10.2015 tarih ve 2013/8574 Esas, 2015/9834 Karar sayılı onama kararının kaldırılmasına, Afyonkarahisar 2. Ağır Ceza Mahkemesi'nin 2010/143 Esas, 2011/143 Karar sayılı kararının bozulmasına ve dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na tevdi edilmesine karar verilmesi üzerine mahkemece bozmaya uyularak yapılan yargılama sonucu verilen hüküm kesin nitelikte olmayıp, temyizi kabil olduğundan, hüküm fıkrasının kanun yolu kısmında kararın kesin olduğunun belirtilmesi ile 22.09.2020 tarihinde yapılan kesinleştirme işleminin hukuki değerden yoksun olduğu kabul edilerek ve 28.09.2020 tarihli temyiz isteminin reddine dair ek karar kaldırılarak yapılan incelemede;
+Kabule göre de;
+Yüklenen suç nedeniyle oluşan maddi bir zarar bulunmaması ve suç tarihinin 6545 sayılı Yasanın yürürlük tarihi olan 18.06.2014'ten önce olması da dikkate alındığında engel sabıkası bulunmayan sanık hakkında erteleme hükümlerinin uygulanmasından önce lehe olan hükmün açıklanmasının geri bırakılması kararı verilip verilmeyeceğinin tartışılması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, 04.11.2021 gününde oybirliğiyle karar verildi.
