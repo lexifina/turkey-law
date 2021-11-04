@@ -1,0 +1,16 @@
+7. Hukuk Dairesi 2021/3086 E. , 2021/2682 K.
+
+"İçtihat Metni"7. Hukuk Dairesi
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasından dolayı mahal mahkemesinden verilen hüküm davalı ... vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R
+Dairemizin 18.02.2021 tarihli mahalline iade kararının gereğinin tam olarak yerine getirilmediği anlaşıldığından bu defa mahalline iade kararımız daha dikkatlice okunarak ve yeni bir yazışmaya sebebiyet verilmeksizin en kısa zamanda yerine getirilerek;
+7201 sayılı Tebligat Kanunu, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunla değiştirildikten sonra, gerçek kişilere yapılacak tebligatla ilgili olarak iki aşamalı bir yol benimsenmiştir.
+a) Bu kanun değişikliğine göre, muhatabın adres kayıt sistemindeki adresine, Kanunun 21/2. maddesi uyarınca doğrudan tebligat yapılması mümkün değildir. Muhataba çıkarılan ilk tebligat, öncelikle bilinen veya gösterilen en son adresine, mavi renkli zarf kullanılmaksızın ve adres kayıt sistemindeki adres olduğuna ilişkin şerh verilmeksizin Kanunun 10. maddesine göre normal bir şekilde çıkarılmalıdır. Muhatabın bu adreste bulunmaması durumunda, tebliğ memurunca Kanunun 20 ve 21. maddesinin birinci fıkrası ile Tebligat Yönetmeliğinin 29. maddesi uyarınca, muhatap lehine olan araştırmalar yapılarak tebligatın kendisine ulaşması ve bilgilendirme işlemlerinin yerine getirilmesi gerekir.
+b) Muhatabın gösterilen adresten sürekli olarak ayrılması ve yeni adresinin de tebliğ memurunca tespit edilememesi durumunda, tebliğ evrakının tebligatı çıkaran mercie geri gönderilmesi gerekir. Ancak bu aşamadan sonra, Kanunun 10/2 ve Yönetmeliğin 16/2. maddeleri nazara alınarak, tebliğ evrakının açık mavi renkli zarfla, adresin muhatabın adres kayıt sistemindeki yerleşim yeri adresi olduğu belirtilerek, Kanunun 21/2. maddesine göre tebliği mümkün olabilecektir.
+Tebligat Kanununun 10/2 ve 21/2. maddeleri farklı şekilde yorumlanarak, başka adresi bilinmediği gerekçesiyle muhatabın adres kayıt sistemindeki yerleşim yeri adresine doğrudan doğruya 21/2. maddesine göre tebligat çıkartılması ve bu hükme göre tebliğ edilmesi, yukarıda belirtilen hükümlere aykırı olduğundan ve muhatabın savunma hakkını kısıtlayacağından usulüne uygun değildir.
+Yukarıdaki ilkeler ışığında somut olaya gelince, gerekçeli kararın, davalılar ... ile ...’ın bilinen en son adresine tebliği denenmeksizin doğrudan MERNİS adresine Tebligat Kanununun 21.maddesine göre tebliğ edildiği bahsi geçen tebliğlerin usulsüz olduğu görülmüştür. Bu nedenle, adı geçenlere 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde gerekçeli kararın tebliği ile temyiz süresinin beklenmesi,
+Davalılardan ...’un mirasçılarını gösterir mirasçılık belgesinin temin edilmesi, davada taraf olmayan mirasçıları varsa bu kişilere gerekçeli kararın tebliği ile temyiz süresinin beklenmesi,
+Davalılardan ...’ın mirasçılarını gösterir mirasçılık belgesinin temin edilmesi, davada taraf olmayan mirasçıları varsa bu kişilere gerekçeli kararın tebliği ile temyiz süresinin beklenmesi, daha sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın MAHKEMESİNE İADESİNE, 04.11.2021 tarihinde oybirliği ile karar verildi.
