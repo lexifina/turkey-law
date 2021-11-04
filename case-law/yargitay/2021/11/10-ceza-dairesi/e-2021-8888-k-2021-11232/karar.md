@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2021/8888 E. , 2021/11232 K.
+
+"İçtihat Metni"Mahkeme : ... 3. Asliye Ceza Mahkemesi
+Suç : Kenevir ekme
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipinin doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında verilen ... Asliye Ceza Mahkemesinin 06.02.2008 tarihli 2008/2 esas ve 2008/16 karar sayılı mahkûmiyet hükmünün yalnızca sanık tarafından temyiz edildiği ve sonuç olarak hükmedilen 10 ay hapis cezasının ertelendiği ve bunun kazanılmış hak oluşturduğu gözetilmeden, bozma sonrası sanık hakkında hükmedilen hapis cezasının aynen bırakılması ve buna bağlı olarak TCK.nın 53. maddesinin uygulanması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan CMUK'un 321. maddesi gereğince hükmün BOZULMASINA; ancak bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; kısa süreli hapis cezalarının ertelenmesi durumunda TCK'nın 53. maddesinin uygulama imkanı olmaması nedeniyle hak yoksunluklarına ilişkin hüküm fıkrasının 5 numaralı bölümünün hükümden çıkarılarak yerine, sanığın kazanılmış hakkını oluşturan ... Asliye Ceza Mahkemesinin 06.02.2008 tarihli 2008/2 esas ve 2008/16 sayılı kararındaki şekliyle; “Sanığa verilen hapis cezasının sanığın şahsi-sosyal ve sabıka durumu gözönüne alınarak, 5237 sy. TCK 51/1 maddesi uyarınca ERTELENMESİNE, sanığa ihtarına, sanığın ertelenen hapis cezası gözönüne alınarak 5237 SY.TCK 51/3 maddesi uyarınca taktiren 1 yıl denetim süresine tabi tutulmasına, ancak 5237 SY.TCK 51/6 maddesi uyarınca taktiren sanığın kişiliği ve sosyal durumu gözönüne alınarak denetim süresi içinde sanığa yükümlülük yüklenmesine yer olmadığına, infazın da buna göre yapılmasına” ibaresinin yazılması suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 04.11.2021 tarihinde oy birliği ile karar verildi.
