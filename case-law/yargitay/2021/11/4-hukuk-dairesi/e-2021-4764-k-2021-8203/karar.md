@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/4764 E. , 2021/8203 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim yargılaması sonucunda Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen başvurunun kısmen kabulüne dair karara karşı davacı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince verilen 21.06.2019 tarih 2019/İHK-6997 sayılı itirazın kısmen kabulüne dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili Sigorta Tahkim Komisyonu başvurusunda; 27/05/2017 tarihinde davacının yolcu olduğu davalı tarafından zorunlu karayolu yolcu taşımacılığı koltuk ferdi kaza poliçesi düzenlenen aracın karıştığı tek taraflı trafik kazasında yaralanarak en az % 39,8 malul kaldığını, ferdi kaza teminatının ödenmesi amacıyla davalı tarafa yapılan başvurunun sonuçsuz kaldığını beyanla, fazlaya ilişkin hakları saklı kalmak üzere 50.000,00 TL tazminatın temerrüt tarihinden işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince tüm dosya kapsamına göre; başvurunun kısmen kabulü ile 785,50 TL tazminatın 30.10.2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; karara karşı davacı vekilince itiraz edilmesi üzerine itiraz hakem heyetince; davacı vekilinin faiz türüne ilişkin itirazının kabulü ile faiz türü dışındaki UHH kararının aynen infazına, kararın sonuç 5.1 kısmının "başvurunun kısmen kabulü ile 785,50 TL tazminatın 30/10/2018 tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline, 49.214,50 TL yönünden sabit görülmeyen davanın reddine." şeklinde düzeltilmesine karar verilmiş; itiraz hakem heyeti kararı temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, hakem kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü 14,90 TL kalan onama harcının temyiz eden davacıdan alınmasına, 04/11/2021 gününde oybirliğiyle karar verildi.
