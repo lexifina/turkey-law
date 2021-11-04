@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2021/8077 E. , 2021/20431 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Kişiyi hürriyetinden yoksun kılma
+HÜKÜMLER : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Hükmolunan cezanın süresi itibariyle kabulünde yasal olanak bulunmayan sanık ... müdafinin duruşma talebinin CMK.nın 299. maddesi uyarınca reddi ile, dosya üzerinden yapılan incelemede;
+Sanıklar hakkında hukuki bir ilişkiye dayanan alacağın tahsili amacıyla yağma suçundan dönüşen tehdit ve kasten yaralama ile kişiyi hürriyetinden yoksun kılma suçlarından kamu davası açıldığı, kişiyi hürriyetinden yoksun kılma suçu ile yağma suçlarının birbirinin unsuru, ağırlaştırıcı ya da hafifletici nedeni olmadığı, fiilin tekliğinden bahsedilemeyeceğinden fikri içtima kurallarının da uygulanma ihtimalimin bulunmadığı, bu nedenle her suçtan ayrı ayrı hüküm kurulması gerektiğinden ve mağdurun basit tıbbi müdahale ile giderilebilecek şekilde yaralanmasından dolayı şahsına zarar geldiğinden tebliğnamedeki bozma düşüncelerine iştirak edilmemiştir.
+Sanıkların üzerine atılı kişiyi hürriyetinden yoksun kılma suçunu silahla ve birden fazla kişi ile birlikte işlemesi karşısında, hüküm fıkrasında uygulama maddesi olarak sadece 5237 sayılı TCK.nın 109/3-b maddesinin gösterilmesi ile TCK.nın 3 ve 61. maddeleri gereğince temel ceza belirlenirken, aynı Kanunun 109/3-a-b maddesindeki birden fazla nitelikli halin gerçekleştiği gözetilerek, temel hapis cezasının alt sınırdan uzaklaşmak suretiyle tayin edilmesi gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olaarak açıklanan gerekçeye göre, sanıklar müdafilerininin, sanıkların suç işleme kastı olmadığına, suçun unsurları oluşmadığına, mağdurun şikayetçi olmadığına, TCK.nın 110. maddesinin, 29. maddesinin ve 21/2. maddesinin uygulanması gerektiğine, tehdit ve yaralama suçlarının kişiyi hürrriyetinden yoksun kılma suçunun unsuru olduğuna, TİB kayıtlarının istenmesi gerektiğine yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 04.11.2021 gününde oybirliğiyle karar verildi.
