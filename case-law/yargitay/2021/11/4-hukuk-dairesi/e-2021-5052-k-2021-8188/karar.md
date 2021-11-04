@@ -1,0 +1,17 @@
+4. Hukuk Dairesi 2021/5052 E. , 2021/8188 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı itirazın reddine dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, 04.04.2018 tarihinde davalının trafik sigortacısı olduğu aracın yaya olarak bulunan müvekkiline çarpması sonucunda yaralandığını belirterek,belirsiz alacak davası olarak fazlaya ilişkin hakları saklı kalmak kaydıyla 5.100,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş,talep arttırım dilekçesi ile talebini 261.528,24 TL’ye yükseltmiştir.
+Davalı vekili, başvurunun reddini savunmuştur.
+Sigorta Hakem Heyeti tarafından, iddia, savunma, yapılan yargılama ve toplanan delillere göre; başvurunun kısmen kabulü ile 260.328,24 TL tazminatın 28.03.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; karara davalı vekili tarafından itiraz edilmiştir.
+Sigorta İtiraz Hakem Heyeti tarafından itirazın kısmen kabulü ile Uyuşmazlık Hakem Heyeti kararının kaldırılarak yeniden hüküm kurulmasına; başvurunun kısmen kabulü ile 251.592,45 TL sürekli maluliyet,7.214,04 TL geçici maluliyet olmak üzere toplam 258.806,49 TL tazminatın 28.03.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline dair karar, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
+5684 Sayılı Sigortacılık Kanunu 30/17 md. ve 19.01.2016 tarihli ve 29598 sayılı Resmi Gazetede yayımlanan Sigortacılıkta Tahkime İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin 6. maddesi ile Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16/13 maddesine "Tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir." hükmü eklenmiştir.
+İtiraz Hakem Heyetince verilen kararda davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16/13 maddesinin uygulanması gerektiği göz önüne alınarak hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi gerekirken yazılı şekilde vekalet ücretine hükmedilmesi doğru değil bozma sebebi ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden, kararın 6100 Sayılı HMK’nın 370/2. Maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin sair temyiz itirazlarının REDDİNE; (2) nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyetinin kararının 6.3. nolu bendindeki “26.566,45”rakamının hükümden çıkartılarak, yerine "5.313,29" rakamının yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 04/11/2021 gününde oybirliğiyle karar verildi.
