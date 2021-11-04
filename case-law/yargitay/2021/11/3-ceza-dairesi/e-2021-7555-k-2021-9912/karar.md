@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2021/7555 E. , 2021/9912 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : ... 4. Ağır Ceza Mahkemesinin 29.01.2021 tarih ve 2020/115 - 2021/63 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1., TCK'nın 53, 58/9. maddeleri uyarınca hükmedilen mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; yerinde görülmeyen sair temyiz sebeplerinin reddine, ancak;
+1-TCK'nın 61. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle, 3/1. maddesinde düzenlenen orantılılık ilkesi çerçevesinde; suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, konusunun önem ve değeri, meydana getirdiği zarar ve tehlikenin ağırlığı ile sanığın kasta dayalı kusurunun ağırlığı, güttüğü amaç ve saik de göz önünde bulundurularak hukuka, vicdana, dosya kapsamına uygun olarak makul bir cezaya hükmedilmesi, gerekçelerin de cezaların şahsiliği ilkesine uygun bulunması, keyfilikten uzak olması, sanığın yargılama sırasında izlenen kişiliği ile ilgili bilgi ve belgelerin oluşa ve tüm dosya kapsamına göre yerinde takdir edildiğini göstermesi gerekir.
+Yukarıda açıklanan ilkeler doğrultusunda; sanığın toplanan deliller ve dosya kapsamına göre sanığın örgütteki konumu ve kaldığı süre ile faaliyetlerindeki nitelik, yoğunluk ve çeşitlilik itibariyle temel cezanın tayininde asgari hadden uzaklaştırmayı gerektirir bir sebep bulunmadığından suçun unsurlarının ayrıca teşdit sebebi kabul edilerek 5237 sayılı TCK'nın 61/3 maddesine muhalefet edilerek yazılı gerekçe ile fazla ceza tayini,
+2-Takdiri indirim nedeni olarak; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failinin geleceği üzerindeki olası etkileri gibi hususların göz önünde bulundurulması gerektiği gözetilmeden geçmişte hakkında herhangi bir suç kaydı ve sabıkası bulunmayan, dosyaya yansıyan olumsuz bir davranışı tespit edilemeyen sanık hakkında yeterli olmayan gerekçe ile TCK’nın 62. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden BOZULMASINA, mevcut delil durumu, verilen ceza miktarı ve tutuklulukta geçirilen süre dikkate alınarak tahliye talebinin reddine, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın ... 4. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için ... Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.11.2021 tarihinde oybirliğiyle karar verildi.
