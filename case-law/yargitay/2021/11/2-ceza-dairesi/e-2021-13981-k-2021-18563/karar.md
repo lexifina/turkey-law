@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2021/13981 E. , 2021/18563 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Hükümlü hakkında İnegöl 3. Asliye Ceza Mahkemesinin 05.04.2011 tarihli ve 2010/35 Esas - 2011/136 Karar sayılı ilamı ile hırsızlık suçundan hapis cezasına hükmedildiği, kararın Yargıtay 2. Ceza Dairesinin 03.04.2013 tarih, ...Karar sayılı ilamı ile onanarak kesinleştiği 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı Kanun'un 253. maddesi ile uzlaştırma hükümlerinin yeniden düzenlenmesi nedeniyle uyarlama yargılaması yapılarak mahkemenin 12.09.2017 tarihli kararı ile uzlaşmanın sağlanması nedeniyle kamu davasının düşürülmesine karar verildiği, Yargıtay Ceza Genel Kurulunun 17.05.2011 gün, 66-96 sayılı kararında da açıklandığı gibi, 01.06.2005 tarihinden sonra gerçekleştirilen kanun değişiklikleri nedeniyle uyarlama yargılamasının tabi olacağı ilkelerin 5252 sayılı Kanun’un 9. maddesine göre değil, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 98. ilâ 101. maddelerine göre belirlenmesi gerektiği, uyarlama yargılaması sonucunda verilen kararlara karşı başvurulabilecek kanun yolunun ise 5275 sayılı Kanun’un 101/3. fıkrası uyarınca itiraz yasa yolu olduğu, bu kararların temyizi mümkün olmadığından, CMK'nın 264. maddesine göre de, kanun yolunun ve merciinin belirlenmesinde yanılma, başvuranın hakkını ortadan kaldırmayacağından, o yer Cumhuriyet savcısının temyiz dilekçesi itiraz niteliğinde kabul edilerek itiraz merciince karar verilmek üzere dosyanın incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04/11/2021 gününde oy birliğiyle karar verildi.
