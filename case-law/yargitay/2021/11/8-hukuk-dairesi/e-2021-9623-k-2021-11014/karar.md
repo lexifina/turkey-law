@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/9623 E. , 2021/11014 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda verilen hükmün tashihine yönelik ek karar talebi Mahkemece reddedilmiş olup, ek kararın davacı vekilince temyiz edilmesi üzerine; dosya incelendi, gereği düşünüldü:
+K A R A R
+Taraflar arasında, ... İli ... İlçesi Konakçılar Mahallesinde 1997 yılında yapılan arazi kadastrosu sırasında davalı adına tespiti yapılan 128 ada 46 parsel sayılı taşınmazın, orman olduğu iddiasıyla açılan, kadastro tespitinin iptali ve taşınmazın Hazine adına devlet ormanı olarak tescili istemli davanın yapılan yargılaması sonucunda Mahkemece, dava konusu 128/46 parsel sayılı taşınmazla ilgili kadastro tespit tutanağının iptali ile taşınmazın ... adına tesciline karar verilmiş ve hüküm, temyiz edilmeksizin 04.01.2000 tarihinde kesinleşmiştir.
+Davacı ... Müdürlüğüne izafeten Pazar Orman İşletme Müdürlüğü vekili, 17.02.2014 tarihinde, ... adına kurulan tescil hükmünün, Hazine adına tesciline şeklinde tashihini talep etmekle, Mahkemece ek kararla, hükmün tashihi ve tavzihi müesseselerinin HMK’nin 304. madde ve devamında düzenlendiği, eldeki davada Hazine adına değil de ... adına tescil hükmü kurulmuş olması maddi bir hata olarak kabul edilse dahi bu yola ancak hükmün icrası tamamlanıncaya kadar başvurulabileceği, somut olayda taşınmazın tapuya tescilinin yapıldığı belirtilerek tashih talebinin reddine karar verilmiş ve iş bu ek karar davacı ... İdaresi vekili tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve ilâmda belirlenip dayanılan gerektirici sebeplere göre yerinde olmayan temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan tashih talebinin reddine ilişkin 12.05.2014 tarihli ek kararın ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 7139 sayılı Kanun'un 33. maddesi uyarınca Orman İdaresi'nden harç alınmasına yer olmadığına,
+05.11.2021 tarihinde oy birliğiyle karar verildi.
