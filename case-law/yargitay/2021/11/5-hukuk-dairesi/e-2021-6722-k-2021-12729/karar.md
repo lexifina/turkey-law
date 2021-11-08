@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2021/6722 E. , 2021/12729 K.
+
+"İçtihat Metni"MAHKEMESİ : Erzurum Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kamulaştırmasız el atma nedeniyle tazminat talebinin kabulü ve ecrimisil talebinin reddine ilişkin verilen ilk derece mahkemesinin kararına karşı, taraf vekillerinin istinaf başvurusu üzerine Erzurum Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nin istinaf isteminin kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.
+İlk derece mahkemesince kamulaştırmasız el atma nedeniyle tazminat talebinin kabulü ve ecrimisil talebinin reddine ilişkin olarak verilen karara karşı, taraf vekillerince yapılan istinaf başvuru talebinin Erzurum Bölge Adliye Mahkemesi 4. Hukuk Dairesi’nce kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında verilen karar davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; davalı vekilince yapılan istinaf başvurusunun kabulü ile Tutak Asliye Hukuk Mahkemesi’nin 2017/49 Esas - 2018/53 Karar sayılı kararı ortadan kaldırılarak, arazi niteliğindeki Ağrı İli, ... İlçesi, ... Köyü 129, 130, 190, 85, 93 ve 106 parsel sayılı taşınmazlara 2942 sayılı Kamulaştırma Kanunu’nun 11/1-f maddesi uyarınca olduğu gibi kullanılması halinde getireceği net geliri üzerinden değer biçilerek; nohut üretim masrafının brüt gelirin 1/3 ünden az olamayacağından bahisle hükmün tazminat ve ecrimisil bedellerine ilişkin bölümleri ile değer azalışı ve davalı idare harçtan muaf olduğundan harca ilişkin bendinin 6100 sayılı HMK'nın 353/1-b-2 maddesi uyarınca hükmün düzeltilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davalı idare harçtan muaf olduğundan harç alınmamasına, 08/11/2021 gününde oybirliğiyle karar verildi.
