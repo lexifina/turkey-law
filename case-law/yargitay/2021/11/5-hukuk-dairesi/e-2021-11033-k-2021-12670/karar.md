@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2021/11033 E. , 2021/12670 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Nüfus kaydının düzeltilmesine ilişkin olarak açılan davada ... Asliye Hukuk ile ... Anadolu 14. Asliye Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar bölge adliye mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı bölge adliye mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+- K A R A R -
+Dava, nüfus kaydının düzeltilmesi istemine ilişkindir.
+... Asliye Hukuk Mahkemesince, davacının dava tarihindeki güncel ve bilinen yerleşim yerinin Ataşehir/... olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+... Anadolu 14. Asliye Hukuk Mahkemesince ise, davacının UYAP sisteminden alınan nüfus kayıtlarında mernis adresi incelendiğinde, Merkez Mevki Merkez Küme Evleri no:30 Örtülü .../... adresinde ikamet ettiği, kayıt düzeltim isteyen davacı tarafından kesin yetki kuralına uygun şekilde açıldığı gerekçesiyle yetkisizlik kararı verilmiştir.
+Somut olayda, davacı dava dilekçesi ile ... İlçesi, ... Köyü nüfusuna kayıtlı ... TC kimlik numaralı ...'in sağ olarak nüfus kayıtlarında kardeşi olarak göründüğünü, kendisinin gerek ölü gerek sağ böyle bir kardeşinin bulunmadığını, ... İlçesi, ... Köyü nüfusuna kayıtlı ... TC kimlik numaralı ...'in nüfus kayıtlarından düşürülmesine karar verilmesini talep ve dava etmiştir.
+5490 sayılı Nüfus Hizmetleri Kanununun 36. maddesinin 1/a bendine göre nüfus kayıtlarına ilişkin düzeltme davaları, düzeltmeyi isteyen şahıslar ile ilgili resmî dairenin göstereceği lüzum üzerine Cumhuriyet savcıları tarafından yerleşim yeri adresinin bulunduğu yerdeki görevli asliye hukuk mahkemesinde açılması gerekir. Bu yer mahkemesinin yetkisi itiraza tabi olmayıp kamu düzenine ilişkin kesin yetkidir. Dolayısıyla mahkemece itiraz olup olmadığına bakılmaksızın bu husus mahkemece resen gözetilir.
+Dosya kapsamından, nüfus kaydının düzeltilmesi istenilen ...’in dava tarihi itibariyle yerleşim yeri adresinin bulunmadığı, mernis adresinin boş olduğu, nüfusa kayıtlı olduğu yerin ise .../... olduğu anlaşılmaktadır. Bu nedenle davanın ... Asliye Hukuk Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddesi gereğince ... Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 08/11/2021 gününde oybirliğiyle karar verildi.
