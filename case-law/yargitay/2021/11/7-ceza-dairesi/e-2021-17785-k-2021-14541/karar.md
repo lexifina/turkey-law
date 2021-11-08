@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2021/17785 E. , 2021/14541 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6831 sayılı Yasaya muhalefet
+HÜKÜM :Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık müdafii, yokluğunda verilen ancak sanığın yüzüne karşı 22.03.2016 tarihinde tefhim edilen hükmü, 5320 sayılı Kanunun 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nun 310/1. maddesinde öngörülen bir haftalık süre geçtikten sonra temyiz etmiş ise de, mahkeme tarafından temyiz süresinin sanık müdafiine gerekçeli kararın tebliğinden itibaren başlayacağı belirtilerek, sanığın yanıltıldığı, bu nedenle sanık müdafiinin bu yanıltmadan yararlanarak hükmü süresinde temyiz ettiği kabul edilerek yapılan incelemede,
+Sanık hakkında 6831 sayılı Kanuna Aykırılık eylemiyle ilgili olarak mahkemece verilen hükmün açıklanmasının geri bırakılmasına dair kararın 16.09.2011 tarihinde kesinleştiği, sanığın denetim süresi içinde 05.08.2014 tarihinde işlediği başka kasıtlı suçtan kurulan hükmün kesinleşmesi ve ihbarı üzerine hükmün açıklandığı, CMK’nun 231/8-c maddesi uyarınca hükmün açıklanmasının geri bırakılması kararının kesinleştiği tarih ile sanığın denetim süresi içinde yeni suç işlediği tarih arasında zamanaşımının durduğu kabul edilerek yapılan incelemede,
+Suç tarihi itibariyle sanığa isnat edilen suçun gerektirdiği cezanın türü ve üst sınırına göre davanın 5237 sayılı TCK'nun 66/1-e ve 67. maddelerinde öngörülen 8 yıllık olağan, 12 yıllık olağanüstü zamanaşımı süresine tabi bulunması, suç tarihi olan 01/06/2005 tarihinden inceleme tarihine kadar 12 yıllık olağanüstü zamanaşımı süresinin gerçekleşmiş bulunduğunun anlaşılmakla sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanık hakkındaki davanın zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, 08.11.2021 tarihinde oybirliğiyle karar verildi.
