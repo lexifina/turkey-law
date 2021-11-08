@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2021/1289 E. , 2021/9942 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Bursa 8. Ağır Ceza Mahkemesinin 23.01.2019 tarih ve 2017/82 - 2019/19 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 62, 53/1, 58/9, 63, 3713 sayılı Kanunun 5. maddeleri uyarınca hükmedilen hapis cezalarına ilişkin istinaf başvurularının esastan reddi müdafileri
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatları, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Hükmedilen cezanın süresine göre koşulları bulunmadığından sanık ... müdafiinin duruşmalı inceleme isteminin CMK’nın 299. maddesi gereğince reddine,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu anlaşılmakla; Sanık ..., ... eşi ve sanıklar müdafilerinin yerinde görülmeyen sair temyiz nedenlerinin reddine, ancak;
+1- TCK’nın 62. maddesinin uygulanması bakımından takdiri indirim nedeni olarak; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın faillerinin geleceği üzerindeki olası etkileri gibi hususlar göz önüne alınarak dosya kapsamına ve hakkaniyete uygun, olaya özgülenmiş ilgili ve yeterli gerekçeye istinaden bir indirim oranının takdir ve tespit edilmesi gerekirken, kendi içinde de çelişki oluşturan “duruşmalardaki saygılı tutum ve davranışları ile sözlü–yazılı savunmalarındaki örgütsel tavır ve beyanları” şeklinde gerekçe ile anılan maddenin uygulanması ve fakat indirim oranının mutad uygulama dışında 1/9 olarak belirlenmesi suretiyle fazla ceza tayini,
+2- Örgüt mensubu olduğu kabul edilen sanıklar hakkında verilen hapis cezalarının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak doğrudan ve yalnızca TCK'nın 58/9 maddesinin gösterilmesi gerekirken yazılı olduğu şekilde 58/6 maddesinin yazılması,
+Kanuna aykırı olup, sanık ..., ... eşi ve sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı BOZULMASINA, sanıkların tutuklulukta geçirdiği süreler, atılı suç için kanun maddelerinde öngörülen ceza miktarı ve bozma nedeni gözetilerek tahliye taleplerinin reddi ile tutukluluk hallerinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Bursa 8.Ağır Ceza Mahkemesine, kararın bir örneğinin Bursa Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.11.2021 tarihinde oybirliğiyle karar verildi.
