@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2021/2163 E. , 2021/7651 K.
+
+"İçtihat Metni"İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Dava Tarihi : 02/10/2017
+Hüküm : Düzeltilerek istinaf başvurusunun esastan reddi
+
+Davacının tazminat talebinin reddine ilişkin hükme yönelik, ... Bölge Adliye Mahkemesi 11. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 08.06.2020 tarihli, 2020/687 Esas, 2020/2028 Karar sayılı " düzeltilerek istinaf başvurusunun esastan reddine " ilişkin kararı davacı tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan ... 3. Ağır Ceza Mahkemesinin 2007/97 Esas – 2008/323 Karar sayılı ceza dosyası kapsamında, davacının yağma suçundan 09.08.2006 – 15.05.2008 tarihleri arasında 1 yıl 9 ay 6 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 31.10.2008 tarihinde kesinleştiği, tutuklama tarihi itibariyle davanın yürürlükte bulunan 5271 sayılı Ceza Muhakemeleri Kanununa tabi olduğu anlaşılmakla;
+01.03.2021 tarihli tutanak içeriğine göre davacının 250.000 TL maddi, 250.000 TL manevi tazminatın ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece, davanın bir yıllık yasal süre geçtikten sonra açıldığı gerekçesi ile davanın reddedilmesi üzerine davacı tarafından yapılan istinaf başvurusu üzerine Bölge Adliye Mahkemesince yapılan istinaf incelemesi sonucunda düzeltilerek istinaf başvurusunun esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacının mağduriyetinin zerrece gözetilmediğine ilişkin temyiz itirazlarının reddiyle, usul ve Kanuna uygun bulunan ... Bölge Adliye Mahkemesi 11. Ceza Dairesinin 08.06.2020 tarihli, 2020/687 Esas, 2020/2028 Karar sayılı düzeltilerek istinaf başvurusunun esastan reddine ilişkin karara karşı yapılan temyiz isteminin 5271 sayılı CMK'nın 302/1. maddesi uyarınca isteme uygun olarak ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için ... 7. Ağır Ceza Mahkemesi'ne; kararın bir örneğinin de ... Bölge Adliye Mahkemesi 11. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 08.11.2021 tarihinde oybirliğiyle karar verildi.
