@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/11438 E. , 2021/7723 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62/1, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık sürücü ... sevk ve idaresinde bulunan ... plaka sayılı araç ile meskun mahal içerisinde, tek yönlü, iki şeritli, asfalt kaplama yolda Mardin istikametinden Kızıltepe ilçesine seyir halinde iken Selen Kışlası önünde sağ şeritten sola geçerken, önünde seyreden katılan ... yönetimindeki 33 R 8524 Plaka sayılı minibüse tehlikeli biçimde yaklaşarak sol arka tarafından çarpması akabinde katılanın direksiyon hakimiyetini kaybetmesi ile yoldan çıkarak banket üzerinden yol kenarındaki istinat duvarına çarparak devrilmesi sonucu sanık asli kusurlu olarak katılan sürücü ... hayati tehlike geçirmez, basit tıbbi müdahale ile giderilemez ve kırığın hayati fonksiyonlara etkisi orta (2) derece olacak nitelikte, katılanın aracında yolcu olarak bulunanlardan katılan ...'ın hayati tehlike geçirir, basit tıbbi müdahale ile giderilemez, kırığın hayati fonksiyonlara etkisi orta (3) derece olacak ve yüzünde sabit iz oluşacak nitelikte, diğer yolcu katılan ...'ın ise hayati tehlike geçirmez, basit tıbbi müdahale ile giderilemez ve kırığın hayati fonksiyonlara etkisi ağır (6) derecede olacak nitelikte yaralanmalarına sebebiyet verdiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın oluşa, kusur durumuna ve sair nedenlere ilişkin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 08/11/2021 tarihinde oybirliğiyle karar verildi.
