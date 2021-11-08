@@ -1,0 +1,14 @@
+{
+  "court": "Bakırköy 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bakırköy 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/338",
+  "karar_no": "2021/1029",
+  "decision_date": "2021-11-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=728153900",
+  "source_id": "728153900",
+  "source_sha256": "cf2215bbbf4a343a4070d60cb213700a46229b4c45a0280397b7a275aac02446",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:728153900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
