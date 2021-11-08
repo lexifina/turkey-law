@@ -1,0 +1,27 @@
+T.C.
+İSTANBUL
+5. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2021/700 Esas
+KARAR NO : 2021/829
+
+DAVA TARİHİ : 01/11/2021
+KARAR TARİHİ : 08/11/2021
+
+Mahkememizde görülmekte olan İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekilinin mahkememize sunmuş olduğu 01/11/2021 tarihli dava dilekçesinde özetle; müvekkilinin KHK ile kurulmuş sermayesinin tamamının devlete ait 4046 sayılı yasa özelleştirme kapsamına alınmış kamu kurumu olduğu, mülkiyeti kurumlarına ait ... Limanının Özelleştirme Yüksek Kurulunun ... tarih ... kararı ile işletilmesinin devrine karar verildiği, 30.06.1997 tarihinde ... A.Ş. ile Liman İşletme Hakkı Devir Sözleşmesinin yürürlüğe girdiği, bilahare ... A.Ş.nin hisselerinin davalı şirkete devredildiği, hali hazırda limanı davalı şirketin işlettiği, devir sözleşmesinin Mad.4. kapsamında davalı şirketten alınan Vergi Dairesinden tasdikli Ayrıntılı Gelir Tablosu, Bilanço ve Diğer Faaliyetlerden Olağan Gelir ve Karlar ile Olağan Dışı Gelir ve Karlar Gelir ve Karlar Hesaplarına ait muavin defter dökümleri (bilgi, belgeler üzerinde yapılacak denetimler sonucu ortaya çıkacak TDİ payı alacakları saklı kalmak kaydıyla) devir sözleşmesi kapsamında inceleme yapıldığı, sözleşmenin 4.madde devir teslime konu limanı açık ve kapalı alanlarından elde edilecek hasılatın yeryıl için %25, devir teslim yapılacak limanın kullanımında bulunan kapalı ve açık alanlar içinde yapılacak faaliyet dışı işlemler ile faiz, komisyon vb. diğer faaliyet dışı gelirlerden elde edilecek hasılattan %2 (akaryakıt hasılatından %5) pay alınacağı, vergi dairesine ibraz edilen mali tablolardaki rakamlar esas alınmak suretiyle hesaplanan bedelin kuruma tabloların Vergi Dairesine ibrazını müteakiben 30 gün içinde TDİ’ye ödeneceği, sözleşmeye göre 2020 yılı için Vergi Dairesine ibraz edilen, Tasdikli Ayrıntılı Gelir Tablosu, Bilanço ve Diğer Faaliyetlerden Olağan Gelir ve Karlar ile Olağan Dışı Gelir ve Karlar Hesaplarına ait muavin defter dökümleri üzerinden yapılan incelelemeler doğrultusunda Muhasebe Sistemi Genel Uygulama Tebliğinde belirtilen açıklamalara uygun 2020 yılı için 236.634,04 USD tutarında TDİ payı hesaplandığı, İşletme Devir Hakkı Sözleşmesinde belirtilen süre içerisinde kuruluşun hesaplarına yatırılması istendiği, müvekkili kurum tarafından hesaplanan dava konusu alacağın taraflar arasında akdedilen işletme hakkı devir sözleşmesine ve hukuka uygun olduğu için davalının takibe itirazının kötü niyetli olduğu, kurum tarafından özelleştirilen tüm limanlardada 1997 yılından buyana aynı esaslarla hesaplamalar yapıldığı, şimdiye kadar hiç bir itirazda bulunulmadığı, davalının şirket tarafından işletilen faize itiraz edilmişsede faizin sözleşmenin 38. Mad.de yazılı ödemelerin vadesinde yapılmaması durumunda dözviz bazında aylık %1 gecikme faizi uygulanacaktır maddesine uygun olduğu, sözleşmede davalının yıllık mali tablolarını Vergi Dairsine ibrazını müteakip 30 gün içerisinde ödenecektir maddesi olduğu, davalının 30 gün sonunda kısmi ödemede bulunduğuda göz önüne alınarak tebligat süresi eklenmek suretiyle itirazda bulunulan kısım için sözleşme faizi işletildiği, davalının itirazının sözleşmeye ve hukuka aykırı olduğu beyanıyla, takibin devamına, itirazın kötü niyetli olmasından dolayı %20’si oranında icra inkar tazminatına hükmedilmesine, yargılama masraflarıyla vekalet ücretinin davalıya yükletilmesine karar verilmesini talep ve dava etmiştir.
+Mahkememizce ... 15. Asliye Ticaret Mahkemesi'nin ... Esas sayılı dosyası celp edilmiş, incelenmesinde, dosyanın taraflarının mahkememiz dosyası ile aynı olduğu, davanın 30/10/2019 tarihinde açıldığı, halen derdest olduğu, dava konusu uyuşmazlığın, aynı sözleşmesel ilişkiden kaynaklandığı görülmüştür.
+Mahkememizce ... 3. Asliye Ticaret Mahkemesi'nin ...Esas sayılı dosyası celp edilmiş, Uyap sistemi üzerinden gönderildiği görülen ... 3.Asliye Ticaret Mahkemesi dosyası mahkememiz dosyası içerisine alınmıştır.
+Her iki dosya kapsamı birlikte değerlendirildiğinde, her iki dava dosyasının taraflarının aynı olduğu, her iki davanın konusunun aynı hukuki ilişkiden kaynaklandığı, biri hakkında verilen hükmün diğerini etkileyebilecek nitelikte olduğu, bekletici mesele yapılmasının usul ekonomisine aykırı olduğu, her iki dosya arasında fiili ve hukuki irtibat bulunduğu, tarih itibariyle daha sonra açılmış olan dosyanın mahkememizin 2021/700 Esas sayılı dosyası olduğu anlaşılmakla usul ekonomisi ilkesi gereğince HMK m.166/1 gereğince mahkememiz dosyasının ... 15. Asliye Ticaret Mahkemesi'nin... Esas sayılı dosyası ile birleştirilmesine yargılamaya ilk davanın açıldığı dosya üzerinden devam edilmesine, mahkememizin esasının bu şekilde kapatılmasına karar vermek gerekmiş ve aşağıdaki gibi hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerden dolayı;
+1-Mahkememizin 2021/700 Esas sayılı dosyası ile ... 15. Asliye Ticaret Mahkemesi'nin ... Esas sayılı dosyası arasındaki hukuki ve fiili irtibatın bulunması, usul ekonomisi açısından, birlikte yargılamanın yapılması gerektiğinden mahkememizin 2021/700 Esas sayılı dosyasının, tarih itibariyle daha önce tevzi edilip harçlandırılmış olan ... 15. Asliye Ticaret Mahkemesi'nin ... Esas numaralı dosyası ile BİRLEŞTİRİLMESİNE,
+2-Mahkememiz esasının birleştirme nedeni ile kapatılmasına,
+3-Harç ve masrafların esas hüküm ile birlikte nazara alınmasına,
+Dair dosya üzerinde yapılan inceleme sonucunda tarafların yokluğunda esas hükümle birlikte İSTİNAF yolu açık olmak üzere karar verildi. 08/11/2021
+
+Katip ...
+¸¸
+
+Hakim ...
+¸¸
