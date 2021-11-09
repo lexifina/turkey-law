@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/1431 E. , 2021/8519 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalılar ... ve ... mirascıları, ..., ..., .... ..., ..., ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı ... idaresi, davalı ... hakkında vergi borcu nedeniyle aleyhine takip yaptıklarını, takibin sonuçsuz kaldığını, dava konusu araçları diğer davalı kardeşi ...’ye devrettiğinden, bu tasarrufların iptaline karar verilmesini istemiştir.
+Mahkemenin davanın reddine ilişkin kararı,Yargıtay ...Hukuk Dairesinin 30.04.2019 tarih 2016/18235 Esas, 2019/5426 Karar sayılı ilamı ile, davanın 6183 sayılı Yasanın 24 ve devamı maddelerine dayanılarak açılmış tasarrufun iptali istemine ilişkin olduğu halde İİK’nun 277 ve devamı maddelerine göre değerlendirme yapılması isabetsiz olduğu, 6183 sayılı Yasa’nın 28/1 maddesine göre üçüncü dereceye kadar kan hısımları ile eşler ve ikinci dereceye kadar (bu derece dahil) sıhri (kayın) hısımları arasındaki tasarruflar bağış niteliğinde olup iptali gerektiği, somut olayda davalı borçlu ile üçüncü kişi arasında kardeşlik ilişkisi olduğundan aralarındaki tasarrufun bağış niteliğinde olduğu borçluya ödeme emrinin 22.05.2012 tarihinde tebliğ edilerek takibin kesinleşmiş olmasına rağmen mahkemece davacı kurumun borçluya herhangi bir bildirim yapmadığı şeklindeki bir gerekçe ile davanın reddine karar verilmesinin usul ve yasa aykırı olduğu gerekçesiyle bozulmuş, bozmadan sonra davanın kabulüne karar verilmiş, hüküm ... ve ... mirascıları, ..., ..., ..., ..., ..., ... tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve bozmaya uygun olarak karar verilmiş bulunmasına göre ... ve ... mirascıları, ...., ..., ..., ..., ..., ...‘ın tüm temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 1.020,03 TL kalan onama harcının temyiz eden davalılardan alınmasına 09/11/2021 gününde oybirliğiyle karar verildi.
