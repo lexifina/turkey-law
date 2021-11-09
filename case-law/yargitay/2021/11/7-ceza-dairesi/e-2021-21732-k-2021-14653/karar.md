@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/21732 E. , 2021/14653 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükmün düzeltilerek istinaf başvurusunun esastan reddi ile beraat ve müsadere
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında mahkeme kararı ile iş yerinde yapılan aramada ele geçen doldurulmuş sigaralar nedeniyle 5607 sayılı Yasaya muhalefet suçundan kamu davası açılmış olup, dava konusu doldurulmuş sigaralara ait tütün, sigara kağıdı, makaron ve sigara filtrelerinin yabancı menşeili olduklarının tespiti halinde sanığın eyleminin suç tarihi ve ele geçen eşyanın niteliğine göre 5607 sayılı Yasanın 3/5. maddesi kapsamında olacağı, yerli olduklarının tespiti halinde ise tütünler yönünden suç tarihinde yürürlükte bulunan 4733 sayılı Yasanın 8/5-o maddesinde belirtilen ve idari yaptırımı gerektiren kabahati oluşturacağı cihetle, sanık hakkında 06.07.2017 tarihli idari yaptırım karar tutanağı ile 4733 sayılı Yasanın 8/5-o maddesi gereğince idari para cezası da verildiği gözetilerek, suça konu doldurulmuş sigaralara ait tütün, sigara kağıdı, makaron ve sigara filtrelerinin yerli ya da yabancı menşeili olup olmadıklarının belirlenmesi açısından alanında uzman bilirkişiden rapor alınarak sonucuna göre sanığın hukuki durumunun tayin ve tespiti gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5271 sayılı CMK'nun 302/2. maddesi gereğince BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Yasanın 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın Bursa Bölge Adliye Mahkemesi 5. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 09.11.2021 tarihinde oy birliğiyle karar verildi.
