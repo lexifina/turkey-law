@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2020/10748 E. , 2021/11115 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki alacak davasının mahkemece yapılan yargılaması sonucunda, davalı ... yönünden davanın reddine, davalı ... yönünden davanın kısmen kabulüne yönelik olarak verilen hüküm, davacı vekili tarafından duruşmasız, davalı ... vekili tarafından duruşmalı olarak temyiz edilmekle; duruşma günü olarak belirlenen 09/11/2021 tarihinde davalı vekili yetki belgesine istinaden Av. ...geldi. Karşı taraftan gelen olmadı. Açık duruşmaya başlandı ve hazır bulunan vekilin sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat 14.00'e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın bozmaya uygun olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 3.050 TL Yargıtay duruşması vekalet ücretinin davacıdan alınıp davalıya verilmesine, 4,90 TL bakiye temyiz harcının davacıya, 13.576,60 TL bakiye temyiz harcının davalı ...'ya yükletilmesine, 6100 sayılı HMK'nun Geçici Madde 3 atfıyla 1086 sayılı HUMK'nun 440. maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içinde karar düzeltme yolu açık olmak üzere, 09/11/2021 tarihinde oy birliği ile karar verildi.
