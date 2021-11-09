@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2018/13150 E. , 2021/5476 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+CMK'nin 260/1. maddesine göre katılan sıfatını alabilecek surette zimmet suçundan zarar gören Hazinenin kanun yoluna başvurma hakkının bulunması ve hükmün süresi içinde vekili tarafından temyiz edilmesi karşısında, 3628 sayılı Kanun'un 18. maddesindeki "...Hazine avukatının yazılı başvuruda bulunması halinde Maliye Bakanlığı, başvuru tarihinde müdahil sıfatını kazanır" düzenlemesinin verdiği yetkiye ve CMK'nin 237/2. maddesine dayanılarak Hazinenin zimmet suçundan açılan kamu davasına KATILAN OLARAK KABULÜNE karar verildikten sonra gereği düşünüldü:
+1163 sayılı Kooperatifler Kanunu'nun Ek 2/son maddesi gereğince, suçtan zarar gören Tarım ve Orman Bakanlığının, kooperatifler ve üst kuruluşlarının yönetim ve denetim kurulu üyeleri ile memurları hakkında görevlerine ilişkin olarak işledikleri suçlardan dolayı açılan kamu davalarına katılma hakkı olduğu, bu sıfatının gereği olarak CMK'nin 233 ve 234. maddeleri gereğince kovuşturma evresinde sahip olduğu davaya katılma ve diğer haklarını kullanabilmesi için dava ve duruşmalardan haberdar edilmesi gerektiği halde, usulen dava ve duruşmalar bildirilmeden, davaya katılma ve Ceza Muhakemesi Kanunu'nun mağdur ... katılanlar için öngördüğü haklardan yararlanma olanağı sağlanmadan yargılamaya devam edilerek yazılı şekilde hükümler kurulması,
+
+Sanık ...'ın hükümden sonra 24/04/2018 tarihinde öldüğü UYAP sisteminden temin edilen nüfus kaydından anlaşıldığından, bu husus mahallinde araştırılarak sonucuna göre 5237 sayılı TCK'nin 64 ve 5271 sayılı CMK'nin 223/8. maddeleri gereğince bir karar verilmesi lüzumu,
+Kanuna aykırı, katılan ... suçtan zarar gören bakanlık vekilleri ile O yer C.Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA 09/11/2021 tarihinde oy birliğiyle karar verildi.
