@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/38170 E. , 2021/10046 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Sanık hakkında tekerrüre esas alınan ilamın 5237 sayılı TCK'nin 157/1. maddesinde yazılı dolandırıcılık suçuna ilişkin olduğu ve bu suçun 5271 sayılı CMK'nin 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alındığının anlaşılması karşısında, 6763 sayılı Kanun’un 35. maddesi ile değişik CMK'nin 254. maddesi uyarınca aynı Kanun'un 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemlerinin yerine getirilip getirilmediği araştırıldıktan sonra sonucuna göre söz konusu ilam ya da tekerrüre esas teşkil eden adli sicil kaydında yer alan diğer ilamlar esas alınarak TCK'nin 58. maddesinin uygulanıp uygulanmayacağı hususunun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanık hakkında Dolandırıcılık suçundan hüküm kurulurken, 5237 sayılı TCK'nin 204/1 ve 43/1. Maddeleri gereğince belirlenen "2 yıl 6 ay" hapis cezası üzerinden, TCK'nin 62/1. Maddesine göre (1/6) oranında indirim yapılırken "2 yıl 1 ay" hapis cezası yerine hesap hatası yapılarak " 1 yıl 13 ay" hapis cezasına karar verilmesi suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık müdafisinin temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA, 09.11.2021 tarihinde oy birliğiyle karar verildi.
