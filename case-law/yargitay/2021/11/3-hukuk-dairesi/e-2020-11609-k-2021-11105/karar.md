@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2020/11609 E. , 2021/11105 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK(TÜKETİCİ) MAHKEMESİ
+
+Taraflar arasındaki ayıplı mal davasının mahkemece yapılan yargılaması sonucunda; davanın kısmen kabul kısmen reddine yönelik olarak verilen hüküm, davacı vekili tarafından duruşmasız, davalı vekili tarafından duruşmalı olarak temyiz edilmekle; duruşma günü olarak belirlenen 09/11/2021 tarihinde davacı vekili Av. ... ile davalı vekili Av. ... geldiler. Açık duruşmaya başlandı ve hazır bulunan vekillerin sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat 14.00'e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın bozmaya uygun olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 3.050 TL Yargıtay duruşması vekalet ücretinin karşılıklı alınıp birbirlerine verilmesine, 3.097,20 TL bakiye temyiz harcının temyiz eden davalıya yükletilmesine, 54,40 TL peşin alınan temyiz harcının davacıya istek halinde iadesine, 6100 sayılı HMK'nın geçici madde 3 atfıyla 1086 sayılı HUMK'nın 440. Maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 09/11/2021 tarihinde oy birliği ile karar verildi.
