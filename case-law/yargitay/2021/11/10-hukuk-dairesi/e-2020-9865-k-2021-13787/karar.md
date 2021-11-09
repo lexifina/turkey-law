@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2020/9865 E. , 2021/13787 K.
+
+"İçtihat Metni"Mahkemesi : ... Bölge Adliye Mahkemesi .... Hukuk Dairesi
+
+Dava, iş kazasından kaynaklanan maddi ve manevi tazminat istemlerine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı davalı tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi .... Hukuk Dairesince istinaf başvurusunun kabulüne, ilk derece mahkemesi kararının kaldırılmasına, davanın kısmen kabulüne karar verilmiştir.
+... Bölge Adliye Mahkemesi .... Hukuk Dairesince verilen kararın, davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Vekil ile takip edilen davalarda vekaletnamenin ibrazını düzenleyen 6100 sayılı HMK’nun 76., vekaletnamesiz dava açılması ve işlem yapılması halini düzenleyen HMK’nun 77. ve dava şartlarını düzenleyen HMK’nun 114/f maddeleri uyarınca usulüne uygun düzenlenmiş vekaletnamenin dosya içerisinde bulunması zorunludur.
+Davalı ... Gıda San. ve Tic. A.Ş. vekili olarak kararı temyiz eden Av.... adına düzenlenmiş vekaletnamenin süreli ve 15/01/2018 tarihine kadar geçerli olduğu, kararın davalı şirket adına Av.... tarafından 18/09/2020 tarihinde, vekaletnamenin süresinin dolmasından sonra temyiz edildiği anlaşılmakla;
+Hukuk Muhakemeleri Kanunu’nun 77. maddesi gereğince; adı geçen avukata davalı ... Gıda San. ve Tic. A.Ş. vekili olduğuna ilişkin yeni vekaletnamenin ibrazı için kesin süre içerir muhtıra tebliğ edilip, vekaletname ibraz edilememesi halinde, karar ilamının davalı asile tebliğ edilmesinden ve temyiz süresinin geçmesinden ve gerektiğinde 6100 sayılı HMK’nın 366. Maddesinin yollaması ile 346. maddelesindeki prosedürün işletilmesinden sonra gönderilmesi için dosyanın bölge adliye mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının yukarıda belirtilen noksanlıklar giderilip dosya geldikten sonra incelenmesine, 09/11/2021 gününde oybirliğiyle karar verildi.
