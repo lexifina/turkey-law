@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/23248 E. , 2021/10001 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+
+5271 sayılı CMK'nin 294/1. maddesinde yer alan “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır.” ile aynı Kanun’un 295/1. maddesindeki "Temyiz başvurusunda temyiz nedenleri gösterilmemişse temyiz başvurusu için belirlenen sürenin bitmesinden veya gerekçeli kararın tebliğinden itibaren yedi gün içinde hükmü temyiz olunan bölge adliye mahkemesine bu nedenleri içeren bir ek dilekçe verilir" şeklindeki düzenlemeler gözetildiğinde;Ankara Bölge Adliye Mahkemesi 10.Ceza Dairesi tarafından duruşma açılarak 06.11.2018 tarihinde katılan vekilinin hazır olduğu oturumda sanıkların beraatine karar verildiği, bu karardan sonra katılan vekilinin 09.11.2018 havale tarihli temyiz sebebi içermeyen şekilde süre tutum dilekçesi verdiği ancak katılan vekiline CMK 295/1.maddesi gereğince gerekçeli karar tebliği yapılmadığı anlaşılmakla, katılan vekiline 06.11.2018 tarihli gerekçeli kararın tebliği ile sunması halinde temyiz sebeplerini içerir gerekçeli temyiz dilekçesinde eklenmesinden sonra Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.11.2021 tarihinde oy birliğiyle karar verildi.
