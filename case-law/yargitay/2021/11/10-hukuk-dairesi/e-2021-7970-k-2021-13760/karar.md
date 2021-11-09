@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2021/7970 E. , 2021/13760 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Dava, iş kazası sonucu vefat eden sigortalının hak sahiplerinin maddi zararlarının giderilmesi istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı, davalılar vekilinin istinafa başvurması üzerine, ... Bölge Adliye Mahkemesi ....Hukuk Dairesince istinaf istemlerinin esastan reddine, davacılar vekilinin istinaf başvurularının kabulü ile yeniden esas hakkında kabul kararı verilmiştir.
+... Bölge Adliye Mahkemesi ....Hukuk Dairesince verilen kararın davalılar vekili tarafından süresi içersinde temyiz edilmesi üzerine (Kapatılan) 21. Hukuk Dairesince Bölge Adliye Mahkemesi kararının bozulmasına karar verilmiştir.
+Bozmaya direnen ... Bam ... Hukuk Dairesince verilen kararın davalılar vekilleri tarafından temyiz edildiği anlaşıldıktan, Yargıtay Hukuk Genel Kurulu tarafından temyiz incelemesi yönünden dosya dairemize iade edildikten sonra ve düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava dosyası her ne kadar temyiz incelemesi için Dairemize gönderilmiş ise de;
+1- Davacı çocuk ...’un yargılamanın devamı sırasında 18 yaşını ikmal ederek dava ehliyetini kazandığı dikkate alınarak bu tarih itibariyle vekili olarak görev yapan Av....’i görevlendirdiğine ilişkin vekâletnamesinin dosya kapsamında bulunmadığı anlaşılmakla iş bu davacıya ait vekâletin temin edilerek dosyaya eklenmesi, vekaletin temin edilememesi halinde ise ilk derece mahkemesi ve bölge adliye mahkemesinin kararları ile davalılar tarafından verilen temyiz dilekçelerinin iş bu davacı asile tebliğ edilerek tebligat parçasının dosyaya eklenmesi,
+
+2- 6098 sayılı TBK’nun 513/1. maddesinde “Sözleşmeden veya işin niteliğinden aksi anlaşılmadıkça sözleşme, vekilin veya vekâlet verenin ölümü, ehliyetini kaybetmesi ya da iflası ile kendiliğinden sona ermiş olur. Bu hüküm, taraflardan birinin tüzel kişi olması durumunda, bu tüzel kişiliğin sona ermesinde de uygulanır.” düzenlemesi yer almaktadır.
+Somut olayda “Davalı ... ve ... San. Tic. Ltd. Şti.’nin” 16.10.2017 tarihinde Ticaret Siciline tescil olan birleşme kaydıyla dava harici “... Mermer San. Tic. Ltd. Şti.’ne” devrolduğu bu şekilde tüzel kişiliğinin sona erdiği ve vekalet ilişkisinin sona erdiği anlaşılmakla anılan davalı şirketin devrolmak suretiyle taraf sıfatını kazanan “... Mermer San. Tic. Ltd. Şti.’ne” kararın usulüne uygun tebliğ edilmemiş olduğu anlaşılmaktadır.
+O halde davalı sıfatı kazanan “... Mermer San. Tic. Ltd. Şti.’nin” devraldığı şirketin vekili olarak görev yapan Av....’ın devralan bu yeni şirket adına düzenlendiği vekaleti varsa vekaletin temin edilerek dosyaya eklenmesi, vekaletin temin edilememesi halinde ise ilk derece mahkemesi ve bölge adliye mahkemesinin kararları ile temyiz dilekçelerinin iş bu devralan ...Mermer San. Tic. Ltd. Şti.’ne tebliğ edilerek tebligat parçasının dosyaya eklenmesi için, dosyanın Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE, 09.11.2021 gününde oybirliğiyle karar verildi.
