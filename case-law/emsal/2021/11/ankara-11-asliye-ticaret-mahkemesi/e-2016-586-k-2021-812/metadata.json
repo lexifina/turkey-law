@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 11. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 11. Asliye Ticaret Mahkemesi",
+  "esas_no": "2016/586",
+  "karar_no": "2021/812",
+  "decision_date": "2021-11-09",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=713823800",
+  "source_id": "713823800",
+  "source_sha256": "ea9353d40cc1cdfecf446ae48f2daeda30c8fa22d68006a84aa46f634adc4ef3",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:713823800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
