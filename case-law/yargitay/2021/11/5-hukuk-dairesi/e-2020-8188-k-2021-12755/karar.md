@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/8188 E. , 2021/12755 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki mülkiyeti davacıya ait taşınmazın kesinleşen orman tahdit sınırı içinde kalması nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı, davalı Hazine vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte ... 2. Asliye Hukuk Mahkemesi'nin 2016/449 E. - 2017/442 K. sayılı kararının Yargıtay'ca incelenmesi davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, mülkiyeti davacıya ait taşınmazın kesinleşen orman tahdit sınırı içinde kalması nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı davalı Hazine vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nce HMK'nın 353/1 -b-1 maddesi uyarınca esastan reddine dair verilen hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; kapama fındık bahçesi niteliğindeki ... İli, ... İlçesi, ... Köyü 425 ve 330 parsel sayılı taşınmazlara net fındık geliri esas alınarak değer biçilmesinde ve alınan rapor uyarınca TMK'nın 1007. maddesi uyarınca bedelin davalı Hazineden tahsiline ilişkin ilk derece mahkemesinden verilen karara karşı davalı Hazine vekili tarafından yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1 -b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, 09/11/2021 gününde oybirliğiyle karar verildi.
