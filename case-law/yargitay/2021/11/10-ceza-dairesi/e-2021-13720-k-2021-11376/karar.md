@@ -1,0 +1,16 @@
+10. Ceza Dairesi 2021/13720 E. , 2021/11376 K.
+
+"İçtihat Metni"Mahkeme : ... 21. Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hükümler : 1- Kullanma suçu yönünden tedavi ve denetimli serbestlik tedbiri
+2- İftira suçu yönünden mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+7201 sayılı Tebligat Kanununun 10/2. madde ve fıkrasının, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntemin benimsenmiş olması karşısında, öncelikle bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, 7201 sayılı Tebligat Kanununun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanunun 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından tebligata 7201 sayılı Tebligat Kanununun 23/1-8 ve Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, Tebligat Kanununun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği gözetilmeksizin, sanığın yokluğunda verilen kararın sanığın MERNİS adresine doğrudan Tebligat Kanununun 21/2. maddesi gereği tebliğ edildiğinin dolayısıyla tebligatın usulsüz olduğunun anlaşılması karşısında; sanığın 10/03/2014 tarihli eski hale getirme talebi ile temyiz isteğinin öğrenme üzerine ve süresinde olduğu kabul edilerek yapılan incelemede;
+A- Sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan verilen hükmün incelenmesinde:
+Kullanmak için uyuşturucu veya uyarıcı madde satın alma, kabul etme veya bulundurma suçundan dolayı, 5237 sayılı TCK'nın 191. maddesinin 2. fıkrası gereğince
+verilen “tedavi ve/veya denetimli serbestlik tedbiri uygulanmasına” ilişkin kararlar ile bu kararların devamı niteliğindeki kararlar sözü edilen fıkraya 14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Kanunun 20. maddesi ile eklenen son cümleye göre, durma kararı niteliğinde olup itiraz kanun yoluna tabi olması nedeniyle, 5271 sayılı CMK'nın 264/2. maddesi uyarınca, itirazla ilgili gerekli kararın yetkili ve görevli itiraz merciince verilmesi için, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+B- Sanık hakkında iftira suçundan verilen hükmün incelenmesinde:
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+09/11/2021 tarihinde oy birliği ile karar verildi.
