@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2021/10868 E. , 2021/13981 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten yaralama
+HÜKÜMLER : 1) Didim (Yenihisar) 2. Asliye Ceza Mahkemesinin 25/04/2019 tarih ve 2018/344 Esas - 2019/219 Karar sayılı kararı ile, sanık hakkında nitelikli kasten yaralama suçundan, 5237 sayılı TCK’nin 86/1, 86/3-e, 87/3, 29, 62, 53. ve 58. maddeleri uyarınca 1 yıl 3 ay hapis cezası ile mahkumiyetine;
+2) ... Bölge Adliye Mahkemesi 4. Ceza Dairesinin 02/12/2020 tarih ve 2020/820 Esas - 2020/2455 Karar sayılı kararı ile, sanık hakkında nitelikli kasten yaralama suçundan kurulan, ilk derece Mahkemesinin kararının kaldırılmasına ve sanığın nitelikli kasten yaralama suçundan, 5237 sayılı TCK’nin 86/1, 86/3-b-e, 87/3, 29, 62, 53. ve 54. maddeleri uyarınca gereği 1 yıl 7 ay 20 gün hapis cezası ile mahkumiyetine dair;
+TÜRK MİLLETİ ADINA
+... Bölge Adliye Mahkemesi 4. Ceza Dairesinin 02/12/2020 tarih ve 2020/820 Esas - 2020/2455 Karar sayılı kararının sanık müdafii tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+İlk derece mahkemesinin sanık hakkında TCK’nin 86/1, 86/3-e, 87/3, 29, 62, 53. ve 58. maddeleri uyarınca 1 yıl 3 ay hapis cezasına dair kararın bölge adliye mahkemesince kaldırılarak, sanığın TCK’nin 86/1, 86/3-b-e, 87/3, 29, 62, 53. ve 54. maddeleri gereği 1 yıl 7 ay 20 gün hapis hapis cezasına mahkum edilmiş olması nedeniyle 5271 sayılı CMK’nin 286/2-b maddesi gereğince hükmün temyizi kabil kararlardan olduğu belirlenerek yapılan incelemede;
+... Bölge Adliye Mahkemesi 4. Ceza Dairesinin 02/12/2020 tarih ve 2020/820 Esas-2020/2455 Karar sayılı “istinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanığın kasten yaralama suçundan mahkumiyetine dair” hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanık müdafiinin, sanığın atılı suçu işlemediğine ve beraatine karar verilmesi gerektiğine, verilen cezanın fazla olduğuna, lehe hükümlerin uygulanması gerektiğine, eksik inceleme yapıldığına, meşru müdafa hükümlerinin uygulanması gerektiğine, verilen kararın usul ve yasaya aykırı olduğuna yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince isteme uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Didim (Yenihisar) 2. Asliye Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.11.2021 gününde oy birliğiyle karar verildi.
