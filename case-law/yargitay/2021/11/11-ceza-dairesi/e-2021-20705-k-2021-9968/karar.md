@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2021/20705 E. , 2021/9968 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Kamu kurum ve kuruluşlarının zararına dolandırıcılık, Özel belgede sahtecilik
+HÜKÜMLER : Beraat
+
+Sanıklardan ...'in Antalya Medical Park Özel Hastanesinde nöroloji uzmanı olarak çalıştığı, ...'in ...Eczanesinin sahibi olduğu, ...'ün ise bu eczanede kalfa olarak çalıştığı, sadece migren rahatsızlığı olan hasta ...'nın 11.10.2011 tarihinde sanık ...'ya migren tanısı ile muayene olduğu halde sanık tarafından bu hastaya migren tanısı dışında hastanın bilgisi haricinde epilepsi, yaygın aksiyete bozukluğu ve polinorapati teşhislerini de içeren aile hekiminin raporu bulunmaksızın raporsuz olarak reçete yazılıp reçete de bu hastalıklara yönelik ilaçlar yazıldığı, bu ilaçların sanıklar ...ve Halil'in yönlendirmesiyle ...Eczanesinden alınmış gibi gösterilip ilaçların hasta ...'ya teslim edilmeyerek sahte reçete ile katılan kurumun zarara uğratıldığı ve bu şekilde sanıkların kamu kurumunun zararına dolandırıcılık ile özel belgede sahtecilik suçlarını işlediklerinin iddia olunduğu kamu davasında;
+A) ...'ya ait rapor ve buna bağlı olarak reçetelenen ilaçların migren hastalığında kullanılan ilaçlardan olup olmadığı araştırılarak sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerekirken, eksik inceleme ve araştırma ile beraat hükümleri kurulması,
+B) Eldeki dosya ile aynı gün incelenen Dairemizin 2021/29918 Esas sırasında kayıtlı dosyasındaki Antalya 6. Ağır Ceza Mahkemesinin 23.12.2015 tarih ve 2014/79 E.-2015/612 K. sayılı dava dosyasına konu olaylarda, suç ve iddianame tarihlerine göre hukuki kesintinin gerçekleşip gerçekleşmediğinin belirlenmesi bakımından dosyaların birleştirilmesi ve bundan sonra tüm delillerin birlikte değerlendirilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, katılan vekili ve Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 09.11.2021 tarihinde oy birliğiyle karar verildi.
