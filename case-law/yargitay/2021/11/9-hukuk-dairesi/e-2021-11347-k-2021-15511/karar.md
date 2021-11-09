@@ -1,0 +1,11 @@
+9. Hukuk Dairesi 2021/11347 E. , 2021/15511 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılardan ..., ... ve ... Büyükşehir Belediye Başkanlığı vekilleri tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Dosyadaki yazılara, delillerin takdirinde bir isabetsizlik bulunmamasına ve kararın bozmaya uygun olmasına göre davalılardan ... ile ...’nün tüm, ... Büyük Şehir Belediyesi Başkanlığı’nın aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Mahkemece davalılardan ... yönünden davanın husumet nedeniyle reddine karar verilmiş, ancak davada vekil ile temsil ettirilmiş olmalarına rağmen lehlerine vekâlet ücretine hükmedilmemiştir. Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 7. maddesinin 2. bendine uygun olarak husumetten red nedeniyle davalı lehine vekâlet ücretine hükmedilmesi gerekirken, anılan davalı lehine vekâlet ücreti takdir edilmemesi hatalı ise de; bu yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca kararın düzelterek onanmasına karar verilmiştir.
+SONUÇ:Temyiz olunan kararın hüküm fıkrasında yer alan “... hakkındaki davanın husumet yönünden reddine yasa değişikliği nedeniyle karar verildiğinden vekalet ücreti taktirine yer olmadığına,” paragrafının tamamen çıkarılarak yerine;
+“Davalı ... Belediye Başkanlığı davada kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre belirlenen 4.080,00 TL vekâlet ücretinin davacıdan tahsili ile adıgeçen davalı Belediye Başkanlığına verilmesine" paragrafının yazılmasına, hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan temyiz karar harcının talep halinde davalı ... Belediye Başkanlığı'na iadesine, 09/11/2021 gününde oy birliğiyle karar verildi.
