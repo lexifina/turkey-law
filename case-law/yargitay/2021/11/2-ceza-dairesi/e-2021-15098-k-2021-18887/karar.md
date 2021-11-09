@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2021/15098 E. , 2021/18887 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Temyiz isteminin reddi
+
+Dosya incelenerek gereği düşünüldü:
+Mahkemece yapılan yargılama sonucunda sanığa verilen 03.04.2018 tarihli ve 2018/240 Esas, 2018/278 Karar sayılı5237 sayılı TCK’nın 142/2-h, 143/1, 168/1, 62. maddeleri gereğince 2 yıl 1 ay hapis cezasından ibaret mahkumiyet kararının, hükümlü tarafından istinaf edilmesi üzerine Gaziantep Bölge Adliye Mahkemesi 8. Ceza Dairesince gerçekleştirilen inceleme neticesinde anılan hükmün, istinaf başvurusunun esastan reddine dair 09.04.2019 tarihli ve 2018/2839 Esas, 2019/817 sayılı kararın 5271 sayılı CMK’nın 286/2-a maddesi uyarınca kesin olarak verilmesinin ardından hükümlünün 7188 sayılı Kanunla temyiz yolunun açıldığı gerekçesiyle temyiz talebinde bulunması üzerine Gaziantep 23. Asliye Ceza Mahkemesinin 06/11/2019 ve 20/12/2019 tarihli ek kararlarıyla da temyiz isteminin reddine karar verildiği ve Dairemizin 11/03/2020 tarih ve 2020/826 Esas sayılı ilamı ile; bu kararların yok hükmünde olduğu belirlenerek, Gaziantep Bölge Adliye Mahkemesi 8. Ceza Dairesinin temyiz talebinin reddine ilişkin 14/11/2019 tarihli ek kararının onanmasına karar verildiği halde, Gaziantep 23. Asliye Ceza Mahkemesinin 17/01/2020 tarihli dosya gönderme formunda, mahkemece verilen 20/12/2019 tarihli ek kararın sanık tarafından 24/12/2019 tarihli dilekçeyle temyiz edilmesi nedeniyle temyiz incelemesi yapılmak üzere dosya tekrar gönderilmiş ise de Dairemizin anılan ilamı ile daha önce incelenip karara bağlandığı, dolayısıyla yapılacak bir işlem bulunmadığı anlaşılmakla, dosyanın istem gibi incelenmeksizin mahalline gönderilmek üzere İADESİNE, 09.11.2021 gününde oybirliğiyle karar verildi.
