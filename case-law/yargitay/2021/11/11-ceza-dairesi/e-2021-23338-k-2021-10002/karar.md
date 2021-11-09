@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/23338 E. , 2021/10002 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+
+Katılanın yetkilisi olduğu ... ilaç Aş de satış ve temsil yetkilisi olarak çalışan sanığın kendisine anlaşmalı eczanelere bırakması ve tahsilatını şirkete vermesi için teslim edilen faturalı kozmetik ürünlerini teslim etmesi gereken yerlere bırakmayarak kendi menfaati dahilinde mal edinerek kullandığı iddia olunan olayda, sanığın tahsilat görevi olmadığını beyan etmesine rağmen katılanın sanığın tahsilat görevi bulunduğunu beyan etmesi karşısında gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından sanık ile katılan şirket arasında sanığın görev tanımını ve sınırlarını belirleyen bir sözleşme olup olmadığının araştırılması, alanında uzman bilirkişilerce katılan şirketin defter, kayıt ve belgeleri incelenerek sanığa hangi faturalara bağlanmış hangi malların teslim edildiğinin, bu mallardan ne meblağda hangi malın teslim edilmesi gereken eczanelere teslim edilmediğinin araştırılıp rapor düzenlenmesi, akabinde sanığın eyleminin takdir ve tayini gerekirken eksik inceleme ve araştırma ile hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, CMUK'nin 302/2. maddesi uyarınca hükmün BOZULMASINA, dosyanın İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesine gönderilmesine 09.11.2021 tarihinde oy birliğiyle karar verildi.
