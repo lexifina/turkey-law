@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/12983 E. , 2021/7796 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii, katılanlar Muharrem ve ... vekili, katılan ... vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre katılanlar Muharrem ve ... vekili ile katılan ... vekilinin bilinçli taksir hükümlerinin uygulanması gerektiğine, sanık müdafinin takdiri indirim hükümlerinin uygulanması ve müvekkili hakkında beraat kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddine; ancak;
+Sanık idaresindeki minibüsle, gündüz vakti, meskun mahalde, iki şeritli bölünmüş asfalt kaplama caddede sağ şeritte seyrederken, dönel kavşağa geldiğinde, manevra kurallarına uymayarak sola dönüş yaptığı esnada, aracının sol yan ve ön kapı kısımlarına, arkasından düz gelen sürücü Halil idaresindeki motosikletin ön kısımlarıyla çarpması şeklinde meydana gelen ve iki kişinin ölmesi ile sonuçlanan olayda, taksirli suçlar açısından temel cezanın belirlenmesinde; TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle, aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, asli kusurlu olarak meydana getirdiği kaza sonucu iki kişinin ölmesine neden olan sanık hakkında, ... ve hakkaniyet kuralları uyarınca cezada orantılılık ilkesi gözetilerek alt sınırdan daha fazla uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması;
+Kanuna aykırı olup, sanık müdafii, katılanlar Muharrem ve ... vekili, katılan ... vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 09/11/2021 tarihinde oybirliğiyle karar verildi.
