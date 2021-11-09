@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/12146 E. , 2021/10008 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Sahte fatura düzenleme, defter, kayıt ve belgeleri gizleme
+
+A) Sanık ... hakkında 2009 takvim yılında sahte fatura düzenleme suçundan verilen mahkumiyet hükmüne yönelik sanık müdafisinin temyizinin incelenmesinde;
+5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 311. maddesine göre, eski hale getirme talebiyle birlikte temyiz talebinde de bulunulması halinde inceleme merci Yargıtay'ın ilgili dairesi olduğundan; Mahkemenin 16.09.2013 tarihli ek kararının hukuki dayanaktan yoksun ve yok hükmünde olduğu kabul edilerek yapılan incelemede;
+Sanığın yokluğunda verilip, sorgusunda bildirdiği son adresine çıkartılan tebligatın bu adresten, adres bırakmadan ayrıldığı belirtilerek iade edilmesi üzerine, sanığın MERNİS adresine Tebligat Kanunu'nun 21/2. maddesine göre 24.06.2013 tarihinde usulüne uygun olarak tebliğ edilen hükmün, sonradan atadığı müdafii tarafından 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 310. maddesinde öngörülen bir haftalık yasal süreden sonra 16.09.2013 tarihli dilekçe ile temyiz edildiği anlaşıldığından; temyiz isteminin 1412 sayılı CMUK’nin 317. maddesi uyarınca REDDİNE,
+B) Sanık ... hakkında "2009 ve 2010 takvim yıllarında sahte fatura düzenleme ve defter, kayıt ve belgeleri gizleme" suçlarından verilen mahkumiyet hükümlerine yönelik sanık müdafisinin temyizinin incelenmesinde;
+Sanığa yüklenen "2009, 2010 takvim yıllarında sahte fatura düzenleme ve defter, kayıt ve belgeleri gizleme" suçlarının Kanun'daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanık hakkında mahkûmiyet hükmünün kurulduğu 14/05/2013 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık müdafisinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı
+
+Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 09.11.2021 tarihinde oy birliğiyle karar verildi.
