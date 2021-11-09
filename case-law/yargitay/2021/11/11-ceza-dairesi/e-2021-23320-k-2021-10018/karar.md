@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/23320 E. , 2021/10018 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+
+Sanığın halı ve mobilya ticareti yapan katılanın yanında çalıştığı ve katılanın üzerine kayıtlı ... plaka numaralı araçla katılanın sattığı mobilyaları müşterilerin adreslerine teslim ve montajı konusunda görevli olduğu, olay tarihi olan 20.05.2008 de belirtilen aracı katılanın izni, bilgisi ve rızası olmaksızın götürdüğü ve geri getirmeyip mal edindiği iddia olunan olayda; davaya konu araç üzerinde 20.05.2008 sonrası kesilen ilk trafik cezalarının araştırılarak adına ceza kesilen kişilerin temin edilip aracın hangi sebeple kendilerinde bulunduğu ve kimden aldıklarının sorulmasının ardından, olay sonrasında aracı kullanan bu kişilerin sanıkla bağlantılarının olup olmadığının araştırılması, sonucuna göre aracın sanık tarafından bu kişilerin kullanımına verildiğinin tespiti halinde sanığın TCK 155/2.maddesinde düzenlenip 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaştırmaya tabi kılınan hizmet nedeni ile güveni kötüye kullanma suçundan mahkumiyeti yerine beraatine hükmedilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, maddesi uyarınca hükmün BOZULMASINA, dosyanın İstanbul Bölge Adliye Mahkemesi 21. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 09.11.2021 tarihinde oy birliğiyle karar verildi.
