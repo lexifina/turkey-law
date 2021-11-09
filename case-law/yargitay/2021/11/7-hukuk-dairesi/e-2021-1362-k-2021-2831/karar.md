@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2021/1362 E. , 2021/2831 K.
+
+"İçtihat Metni"7. Hukuk Dairesi
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 08/10/2013 ve 10/06/2014 tarihinde verilen dilekçelerle asıl davada ipoteğin kaldırılması; birleştirilen davada ipotek bedelinin uyarlanması talep edilmesi üzerine Yargıtay 14. Hukuk Dairesinin bozma ilamına uyularak yapılan duruşma sonunda; asıl davanın reddine, birleştirilen davanın kabulüne dair verilen 05/12/2019 tarihli hükmün Yargıtayca, duruşmalı olarak incelenmesi asıl davada davacılar ve birleştirilen davada davalılar vekili tarafından istenilmekle, tayin olunan 09/11/2021 günü için yapılan tebligat üzerine temyiz eden davacılar- karşı davalılar vekili Av. ... ile karşı taraftan davalılar- karşı davacılar vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içeriğindeki tüm kağıtlar incelenerek gereği görüşülüp düşünüldü:
+K A R A R
+Mahkemece, Yargıtay 14. Hukuk Dairesinin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 3.050,00TL Yargıtay duruşma vekalet ücretinin asıl davada davacı- birleştirilen davada davalılardan alınarak birleştirilen davada davacı- asıl davada davalılara verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 09/11/2021 tarihinde oy birliği ile karar verildi.
