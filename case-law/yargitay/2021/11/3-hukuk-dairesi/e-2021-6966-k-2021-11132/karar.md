@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2021/6966 E. , 2021/11132 K.
+
+"İçtihat Metni" Davacı-birleşen İstanbul 12. Asliye Ticaret Mahkemesi 2009/249 E. sayılı dosyanın davalısı ... ile davalı -birleşen İstanbul 12. Asliye Ticaret Mahkemesi 2009/249 E. sayılı dosyanın davacısı ... Havacılık San.ve Tic. A.Ş. arasında görülen itirazın iptali ve teminat senetlerinin iadesi davalarına dair İstanbul 14. Asliye Ticaret Mahkemesinden verilen 03/12/2020 günlü ve 2017/832 E.-2020/801 K. sayılı hükmün onanması hakkında dairece verilen 21/05/2021 günlü ve 2021/2427 E.-2021/5259 K. sayılı ilama karşı davacı -birleşen İstanbul 12. Asliye Ticaret Mahkemesi 2009/249 E. sayılı dosyanın davalısı tarafından süresinde kararın düzeltilmesi istenilmiştir.
+Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Düzeltilmesi istenilen Yargıtay ilamında benimsenen mahkeme kararındaki gerekçelere göre düzeltme dileğinde ileri sürülen sebepler HUMK'nın 440. maddesindeki yazılı hallerden hiç birisine uymadığından vaki düzeltme isteğinin REDDİNE, 490,00 TL para cezasının düzeltme isteyenden alınarak hazineye gelir kaydettirilmesine, 09/11/2021 tarihinde oy birliği ile karar verildi.
