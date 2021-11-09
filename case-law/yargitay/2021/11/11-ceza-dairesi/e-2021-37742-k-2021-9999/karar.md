@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/37742 E. , 2021/9999 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Temyiz isteminin reddi
+
+7249 sayılı yasa 10. maddesi ile 1136 sayılı Avukatlık Yasası 59.maddeye eklenen; "Avukatların, avukatlık veya Türkiye Barolar Birliği ya da baroların organlarındaki görevlerinden doğan veya görev sırasında işledikleri suçlar nedeniyle verilen bölge adliye mahkemesi ceza dairelerinin kararları hakkında 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanununun 286 ncı maddesinin ikinci fıkrası uygulanmaz." şeklindeki yasal düzenlemenin 15.07.2020 tarihinde yürürlüğe girdiği, usul hukukunda yapılan değişiklikliklerin ‘’derhal uygulanma prensibine’’ tabi olduğu ancak bu durumun yasa yürürlüğe girmeden evvel verilen‘’kesinleşmemiş ve kesin olarak verilmemiş’’hükümler bakımından derhal uygulanabileceği, bu tarihten evvel kesinleşmiş yahut kesin olarak verilmiş hükümlerde uygulama imkanının bulunmadığı, ayrı bir yasal düzenleme ile Avukatlık Yasasında kesin olarak verilmiş hükümlere de uygulanabileceği yönünde bir istisna yer almadığı, bu kapsamda 7249 sayılı yasa 10.maddesi ile gelen değişikliğin 15.07.2020 tarihinden sonra verilen hükümler için derhal uygulanır olduğu kabul edilerek yapılan incelemede;
+7249 sayılı yasanın 10.maddesinin 15.07.2020 tarihinden sonra verilen hükümler için temyiz yolunu açtığı, 15.01.2019 tarihli hükmün hüküm tarihi itibarı ile kesin nitelikte olup temyizi kabil olmadığı, sanığın bu tarih itibarı ile hükmü temyiz hak ve yetkisinin bulunmadığı anlaşılmakla, sanığın temyiz taleplerinin 5271 sayılı CMK’nın 298. maddesi gereğince REDDİNE, 09.11.2021 tarihinde oybirliğiyle karar verildi.
