@@ -1,0 +1,59 @@
+T.C. ANKARA 2. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: 2021/474 Esas - 2021/678
+TÜRK MİLLETİ ADINA
+YARGILAMA YETKİSİNİ KULLANAN
+
+T.C.
+ANKARA
+2. ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+ESAS NO : 2021/474 Esas
+KARAR NO : 2021/678
+
+HAKİM :....
+KATİP :....
+
+DAVACI :....
+VEKİLİ : Av....
+
+DAVALI :...
+
+DAVA : Alacak (Bankacılık İşlemlerinden Kaynaklanan)
+DAVA TARİHİ : 12/02/2020
+KARAR TARİHİ : 09/11/2021
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 17/11/2021
+
+Mahkememizde görülmekte olan Alacak (Bankacılık İşlemlerinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA:
+Davacı vekili dava dilekçesinde özetle; davalının, müvekkili bankanın ... Bulvar Şubesinin müşterisi olduğunu, davalıya 15.02.2016 tarihli 6.000.000,00 TL bedelli ve 08.10.2013 tarihli 3.000.000,00 TL bedelli kredi sözleşmeleri ile nakit ve gayrinakit krediler kullandırıldığını, Firmanın borçlarını vadesinde ödememesi üzerine Beşiktaş 17. Noterliğinin 26.12.2018 tarih ve 87580 yevmiye numaralı ihtarına ve ihtarın eki hesap ekstresinin borçlu ve kefillere gönderildiğini, ayrıca kredi kartı borçları nedeni ile de Ankara 66. Noterliğinin 14.02.2019 tarih 4100 yevmiye nolu hesap ekstresine müstenit kat ihtarının keşide edildiğini, kredilerin teminatında Ankara/Çankaya/Çayyolu-1 mah 44054 ada 2 parsel kayıtlı 4. Kat 18 nolu bölüm üzerinde Çankaya Tapu Müdürlüğünün 01.03.2018 tarih ve 30539 yev ipotek belgesi ile 1.500.000 TL 1. derecede tesis edilen ipotek bulunduğunu, borçlu hakkında Ankara 2.Asliye Ticaret Mahkemesinin 2018/744 E. Sayılı dosyasından konkardato başvurusunda bulunulduğunu, firmaya 18.10.2018 tarihinde geçici mühlet, 17.01.2019 tarihinde kesin mühlet verildiğini, konkardato talep eden firmanın konkordato komiser heyeti tarafından 27.03.2019 tarihinde yapılan ilan ile alacaklıların alacaklarını bildirilmesinin talep edildiğini, Bankanın fazlaya ilişkin her türlü talep, gerektiğinde ilave bildirim, beyan ve dava hakkı saklı kalmak kaydıyla yapılan hesaplamada olabilecek hatalar ve yanlışlıklar müstesna olmak üzere firmadan olan alacağın 17.01.2020 olan kesin mühlet tarihi itibari ile alacağın 3.062.718,34 TL nakdi 273.655,79 TL gayrinakdi ve 210.586,78 TL faiz alacağı olarak bildirildiğini, firma tarafından konkordato başvurusunda bulunulan mahkeme dosyasından Bankanın alacağının 3.166.136.-TL lik kısmının kabul edildiğini, Banka tarafından alacak bildiriminden sonra yapılan araştırmada kesin mühlet tarihi olan 17.01.2020 tarihi itbari ile nakdi Banka alacağının 3.352.822,75 TL olduğunun tespit edildiğini, firma tarafından 01.07.2019 tarihinde 130.000.-TL lik ödeme yapıldığını, söz konusu tutar firmaca kabul edilen ve Bankaca bildirilen alacak rakamından düşüldüğünde, firmaca kabul edilen tutar 3.036.136 .-TL olmakta iken Bankaca bildirilen alacağın 3.222.822,75 TL olduğunu, her iki tutar arasında 186.686,75 TL lik fark bulunduğunu belirtilerek davalının 186.686,75 TL borçlu olduğunun tespitini ve söz konusu bedelinin faizi ile birlikte ödenmesine, yargılama giderleri ve vekalet ücretinin karşı taraf aleyhine hükmedilmesine karar verilmesini talep ve dava etmiştir.
+CEVAP:
+Davalı vekili, cevap dilekçesine özetle; Başol Yapı Malzemeleri Tic. Ltd. Şti.'nin Ankara 2. Asliye Ticaret Mahkemesi'nin 2018/744 Esas sayılı dosyası ile yapmış olduğu konkordato başvurusu sonucu, davalı firmaya 18.10.2018 tarihinde geçici mühlet, 17.01.2019 tarihinde ise kesin mühlet verildiğini, davalı firmanın konkordato başvurusunun nihayetinde olumlu sonuçlandığını, Ankara 2. Asliye Ticaret Mahkemesi'nin 2018/744 Esas 2019/1034 Karar ve 13.11.2019 tarihli kararı ile konkordato projesi tasdik olduğunu, davalı şirketin tasdik olunan konkordato projesi "rehinli alacaklılar dışındaki kalan tüm borçların 30.11.2019 tarihinde başlamak üzere, herhangi bir tenzilat öngörülmeksizin faizsiz olarak 38 ay eşit taksitte" ödenmesi yönünde olduğunu, davalı şirketin tasdik olunan konkordato projesi kapsamında 30.11.2019 tarihinde ödemelerine başlanıldığını ve halen düzenli borçlarını ödemeye devam ettiğini, yapılması planlanan alacaklılar kurulu toplantısı uyarınca tüm alacaklılara alacaklarını bildirmeleri için davet mektubu gönderildiğini, bu kapsamda davacının 03.04.2019 tarihli yazısı ile alacak bildirimi yaptığını, davacı bankanın 03.04.2019 tarihli alacak kaydında da bildirdiği üzere geçici mühlet tarihi olan 18.10.2018 tarihi itibari ile 3.071.560.43.-TL ana para alacakları bulunduğunu, anılan nedenlerle, davacı bankanın kesin mühlet tarihine kadar faiz işleterek açtığı iş bu davanın reddi gerekeceğini belirterek davanın reddine, yargılama gideri ve vekalet ücretinin davacı üzerinde bırakılmasına karar verilmesini talep etmiştir.
+GEREKÇE:
+Dava, İİK md. 308/b maddesine göre açılmış alacak istemine ilişkindir.
+Bu maddeye göre açılan davalar genel hükümlere tabi olduğundan her dava kendine ait usul hükümlerine göre yürütülecektir.
+2004 sayılı İİK'nın 308/b maddesinde ise; ''Alacakları itiraza uğramış olan alacaklılar, tasdik kararının ilânı tarihinden itibaren bir ay içinde dava açabilirler.
+Tasdik kararını veren mahkeme, konkordato projesi uyarınca çekişmeli alacaklara isabet eden payın, kararın kesinleşmesine kadar borçlu tarafından, mahkemece belirlenen bir bankaya yatırılmasına karar verebilir. Süresi içinde dava açmamış olan alacaklılar, bu paydan ödeme yapılmasını talep edemezler; bu durumda yatırılan pay borçluya iade edilir.'' hükmü yer almaktadır.
+Ankara .... ATM tarafından yapılan yargılama sonucunda 25/05/2021 tarih ve 2020/100 Esas, 2021/416 Karar sayılı kararı ile; "... Dava, konkordato sürecinde olan davalının konkordato projesi kapsamında, davacı bankanın kabul edilmeyen bakiye alacak talebinin tahsiline ilişkin alacak davasıdır.
+Ankara .... ATM'nin 2018/744 esas sayılı dosyasının celbi Uyap üzerinden sağlanmış olup dosyamız arasına alınmıştır. Dosyanın incelenmesinde; konkordato başvurusu sonucunda davalı firma hakkında 18.10.2018 tarihinde geçici mühlet, 17.01.2019 tarihinde ise kesin mühlet kararının verildiği görülmüştür.
+... ... Alınteri Bulvarı Şubesine müzekkere yazılarak 15/02/2016 tarihli 6.000.000,00 TL bedelli ve 08/10/2013 tarihli 3.000.000,00 bedelli kredi sözleşmesi ve eklerinin istenilmesine karar verilmiş olup 21/02/2020 tarihli cevabi yazı dosyamız arasına alınmıştır.
+Dosyanın konusunda uzman bankacı bilirkişiye tevdi ile tarafların beyan ve iddialarını karşılar, mahkememizce tespit edilen uyuşmazlık noktaları ile sınırlı olmak üzere var ise davacı alacağının tespitinin yapılması istenilmiş olup 25/01/2021 tarihli bilirkişi raporu dosyamız arasına alınmıştır.
+Bilirkişi Raporunda Özetle; Davacı banka vekilince borçlu firmaca kabul edilen tutarın 3.036.136 .-TL olmakta iken Bankaca bildirilen alacağın 3.222.822,75 TL olduğunu, her iki tutar arasında 186.686,75 TL lik fark bulunduğu belirtilerek davalının 186.686,75 TL borçlu olduğunun tespitini ve söz konusu bedelinin faizi ile birlikte ödenmesine karar verilmesinin talep edildiği göz önünde bulundurlduğunda da; hesaplanan toplam alacağın 3.254,452,39 TL olduğu ve davacı bankaca belirtilen / bildirilen alacak olan 3.222.822,75 TL nin üstünde hesaplandığı görüş ve kanaatine varılmıştır.
+Taraf vekillerinin itirazlarını karşılar ek rapor tanzimi için dosyanın yeniden bilirkişiye tevdiine karar verilmiş olup, 19/04/2021 tarihli bilirkişi raporu dosyamız arasına alınmıştır.
+Bilirkişi Ek Raporunda Özetle; davacı bankanın 18.10.2018 geçici mühlet tarihinden 15.02.2019 tarihine kadar toplam her iki DBS hesabından 822.838,67 TL (707.343,92+115.494,75) davalı firma adına kendi kaynağından ödemede bulunduğunun tespit edildiği, bu durumda da ; 2.764.763,10 TL asıl alacak, 26.042,09 TL İşlemiş faiz , 1.302,06 TL % 5 BSMV 2.792.107,25 TL toplam 822.838,67 TL DBS anapara borcu 614,945,92 TL 551.682,80 TL firmanın yaptığı ödemeler mahsup edildiğinde 3.063.263,12 TL toplam alacak tespit edildiği görüş ve kanaatine varılmıştır.
+Tüm dosya kapsamı birlikte değerlendirildiğinde; taraflar arasında kredi sözleşmesi akledildiğine ilişkin ihtilaf bulunmamakla birlikte uyuşmazlığın konkortodo sürecinde olan davalının konkordoto projesi kapsamında kabul edilen borç dışında davacıya bakiye borcunun bulunup bulunmadığı, davacı bankanın alacağının hangi tarih itibariyle hesaplanacağı hususlarına ilişkindir.
+Hakimler Savcılar Kurulu .... Dairesinin 03/04/2018 tarihli 538 sayılı kararının 9. bendinde, adi konkordatodan kaynaklanan taleplerden (İcra ve İflas Kanunu 285 ila 308 h maddeleri) kaynaklı davalara üçten fazla Asliye Ticaret Mahkemesi bulunan yerlerde 1,2 ve 3 numaralı Asliye Ticaret Mahkemelerinin bakacağı ve bu mahkemelerin İhtisas Mahkemeleri olarak belirlenmesine karar verilmiştir.
+Hakimler ve Savcılar Kurulu Genel Sekreterliği' nin 18/05/2021 tarihli yazısı; " ... Adi konkordatodan kaynaklanan talepler ( İcra ve İflas Kanunu 285 ila 308/h maddeleri) için açılan davaların " İİK'nun 285. Maddesinden başlayıp 308/h maddesine kadar olan maddeleri kapsadığı, İİK'nun 308/b maddesinden kaynaklanan uyuşmazlıkların, aynı karar ile belirlenen ihtisas mahkemelerinde görülmesi gerektiği,...) şeklindedir.
+İİK'nın 308/b maddesinde, alacakları itiraza uğramış olan alacaklıların tasdik kararının ilanı tarihinden itibaren 1 ay içerisinde dava açabilecekleri, tasdik kararı veren mahkemenin konkordato projesi uyarınca çekişmeli alacaklara isabet eden payın, kararın kesinleşmesine kadar borçlu tarafından, mahkemece belirlenen bir bankaya yatırılmasına karar verilebileceği, aynı kanunun 2. fıkrasında söz konusu talep yönünden görevin "Tasdik kararını veren mahkemeye" ait olduğu düzenlenmiştir. Yukarıda değinilen düzenlemeler uyarınca davaya bakmakta görevli Mahkemenin tasdik kararını veren Ankara .... Asliye Ticaret Mahkemesi olduğu anlaşıldığından davanın usulden reddine dair aşağıdaki şekilde karar verilmiştir. ...." gerekçesi ile dosyanın Mahkememize gönderilmesine karar verilmiş olup, yukarıdaki esasa kaydedilmiştir.
+Mahkememizce yapılan yargılama sonucunda; her ne kadar Ankara ....Asliye Ticaret Mahkemesi tarafından söz konusu karar ile; ihtisas mahkemesi olarak belirlenen Ankara ...Asliye Ticaret Mahkemeleri görevli olduğu gerekçesiyle görevsizlik kararı verilmiş ise de; iş bu davada konkordato hükümlerini uygulanmayıp genel hükümler uyarınca alacağın varlığının tespit edileceği, alacağın varlığı tespit edildikten sonra 7101 sayılı Yasa ile değişiklikten önceki İİK. 302 ve değişiklikten sonraki İİK. 308/b maddesi uyarınca davacıya sadece alacağını yatırılan teminattan tahsil etme imkanının tanındığı kabul edildiği ve konkordato hükümleri uygulanmaksızın genel hükümler doğrultusunda sadece maddi hukuk anlamında alacağın tespitine yönelik olarak açılan iş bu davanın konkordato konusunda uzmanlık gerektirmediği, HSK'nın 03.04.2018 tarih ve 538 sayılı kararı kapsamında kaldığının kabul edilemeyeceğinden davanın ilk tevzi edildiği Ankara ....Asliye Ticaret Mahkemesi'nde görülmesi gerektiğinden, mahkememizin görevli olmaması nedeniyle dava şartı yokluğundan (görev) davanın usulden reddine dair, aşağıdaki şekilde karar verilmiştir. (Ankara BAM .... H.D.'nin 21/10/2021 Tarih ve 2021/ 1362-1321 E/K sayılı Emsal Kararı.)
+HÜKÜM: Yukarıda açıklanan gerekçeler uyarınca;
+1-Davanın dava şartı (Görev) yokluğundan USULDEN REDDİNE,
+2-Karar kesinleştiğinde ve talep halinde dosyanın Ankara .... ATM'ye GÖNDERİLMESİNE,
+3-İstinaf yoluna başvurulmadan kararın kesinleşmesi halinde dosyanın re'sen yargı yerinin belirlenmesi için Ankara Bölge Adliye Mahkemesi'ne GÖNDERİLMESİNE,
+4-Yargılama harç ve giderlerinin görevli mahkeme tarafından karara BAĞLANMASINA,
+Dair, davacı vekilinin yüzüne karşı davalı tarafın yokluğunda, kararın tebliği tarihinden itibaren 2 hafta içinde Ankara Bölge Adliye Mahkemesine istinaf yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 09/11/2021
+
+Katip ....
+E-imzalıdır
+
+Hakim....
