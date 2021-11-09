@@ -1,0 +1,14 @@
+{
+  "court": "Konya 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Konya 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/797",
+  "karar_no": "2021/579",
+  "decision_date": "2021-11-09",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=726396100",
+  "source_id": "726396100",
+  "source_sha256": "ae84607b315df2c638317405b7c2da792b42c06452f88452101225caffed4284",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:726396100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
