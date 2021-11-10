@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/15381 E. , 2021/11103 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+K A R A R
+Davacı ... ve arkadaşları vekili tarafından, davalı hakkında açılan ecrimisil talepli davada yapılan yargılama sonucunda davanın reddine karar verilmiş, hükmün davacılar vekili tarafından temyiz edilmesi üzerine, Dairemizin 02.06.2021 tarih ve 2021/1260 Esas, 2021/4679 Karar sayılı kararı ile anılan hükmün bozulmasına karar verilmiş ve davalı vekili tarafından kararın düzeltilmesi istenilmiştir.
+Davacı ... ve arkadaşları vekili, karar düzeltme aşamasında dosyaya sunduğu dilekçe ile davadan feragat ettiklerini bildirmiştir.
+Davadan feragat geniş kapsamlı bir beyan olup, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (HMK'nin) 309. maddesi gereği kati bir hükmün neticelerini doğurur. Feragatin geçerliliği karşı tarafın muvafakatına da bağlı değildir. Feragat beyanı etkisini onu yapanın tek yönlü irade beyanı ile gösterir. HMK'nin 7251 sayılı Kanun ile değişik 310. maddesine göre davadan feragat, hüküm kesinleşinceye kadar her zaman yapılabilir. Feragat, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesince feragat doğrultusunda ek karar verilir. Feragat dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir. HMK'nin 311. maddesine göre ise, feragat kesin hüküm gibi hukuki sonuç doğurur.
+Bu durumda, karar kesinleşinceye kadar davadan feragatin mümkün olduğu, karar düzeltme aşamasında davacılar vekili tarafından verilen dilekçe ile davadan feragat edildiği, davadan feragat hakkında karar verme yetkisi Yerel Mahkemeye ait bulunduğu anlaşıldığından, karar düzeltme incelemesi yapılmaksızın, davadan feragat hususunda ek karar verilmesi için dosyanın Yerel Mahkemeye gönderilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın yukarıda açıklanan doğrultuda davadan feragate yönelik ek karar verilmesi için Yerel Mahkemeye GÖNDERİLMESİNE, 10.11.2021 tarihinde oy birliğiyle karar verildi.
