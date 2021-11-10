@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2021/5881 E. , 2021/12995 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazların davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, taraf vekillerinin istinaf başvurusu üzerine Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nin istinaf isteminin kısmen kabulü ile HMK'nın 353/1-b-3 maddesi uyarınca ilk derece mahkemesi kararı kaldırılmak suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazların davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı taraf vekillerince yapılan istinaf başvurusunun kısmen kabulü ile Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nce HMK'nın 353/1-b-3 maddesi uyarınca ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmuş, karar taraf vekillerince vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; taraf vekillerinin istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesi kararı ortadan kaldırılarak, arazi niteliğindeki Sincan İlçesi, Yenikent/İlyakut Mahallesi 107 ada 28 parsel (ifrazen 107 ada 268 parsel)sayılı taşınmaza, 2942 sayılı Kamulaştırma Kanunu’nun 11/1-f maddesi uyarınca İlçe Tarım Müdürlüğünün değerlendirme tarihi olan 2017 yılı verileri esas alınarak, domates ve biber münavebesi uygulanıp, masraflara sermaye faizi vd. eklenmeden, objektif değer artışı ise %100 oranında uygulanmak suretiyle değer biçilerek 6100 sayılı HMK'nın 353/1-b-3 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1- Davacı idarece fazla depo edilen bedel 102.681,70-TL olduğu halde, hükümde 102.231,70-TL olarak gösterilmesi,
+2-Avrupa İnsan Hakları Mahkemesi'nin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesi'nin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alındığında davacı idare lehine vekalet ücretine hükmedilmemesi gerektiğinin düşünülmemesi,
+Doğru değil ise de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nin 2019/2558 Esas – 2021/756 Karar sayılı ilamının hüküm fıkrasının;
+a- (B) bendinin 3 numaralı alt bendindeki (102.231,70-TL) ibaresinin ayrı ayrı çıkartılmasına, yerlerine ayrı ayrı (102.681,70-TL) ibaresinin yazılmasına,
+b- Vekalet ücretine ilişkin (B) bendinin 6 numaralı alt bendinin hükümden çıkartılmasına,
+Hükmün böylece HMK'nın 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi'ne GÖNDERİLMESİNE, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 10/11/2021 gününde oybirliğiyle karar verildi.
