@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/6040 E. , 2021/8640 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen karara davacı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetinin 22/04/2020 tarih ve 2020/İHK-8574 sayılı itirazın reddine dair kararının süresi içinde davacı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+- K A R A R -
+Davacı vekili; 12/12/2012 tarihinde davacının sürücüsü olduğu ... plakalı araç ile davalının sigortacısı olduğu ... plakalı aracın karıştığı kazada davacının yaralanarak malul kaldığını, davalıya yapılan başvuru sonucu ödeme yapılmışsa alınan güncel maluliyet raporuna göre maluliyetin ilk ödemeye esas alınan oranın üzerinde çıktığını ve zararının tam olarak karşılanmadığını belirterek sürekli iş göremezlik , geçici iş göremezlik ve bakıcı gideri zararı olmak üzere fazlaya ilişkin haklar saklı kalmak kaydıyla şimdilik 15.000,01 TL tazminatın temerrüt tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, dava değerini 44.890,59 TL'ye yükseltmiştir.
+Davalı vekili; 2 yıllık hak düşürücü süre geçtikten sonra yapılan başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, dava şartı yokluğu sebebiyle başvurunun usulden reddine karar verilmiş, davacı vekilinin karara itirazı üzerine İtiraz Hakem Heyetince itirazın kabulü ile itiraza konu kararın kaldırılmasına, başvurunun esastan reddine dair verilen karara karşı davacı vekili tarafından temyiz yoluna başvurulmuştur.
+Dosya içerisindeki bilgi ve belgelere,Sigorta Hakem Heyetinin kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 4,90 TL kalan onama harcının temyiz eden davacıdan alınmasına 10/11/2021 gününde oybirliğiyle karar verildi.
