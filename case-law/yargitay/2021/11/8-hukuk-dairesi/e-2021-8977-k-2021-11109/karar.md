@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2021/8977 E. , 2021/11109 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+K A R A R
+
+Davacı ... vekili tarafından, ... Kadastro Mahkemesinde açılan kullanım kadastrosuna itiraz davası sonunda 29.04.2014 tarihinde verilen görevsizlik kararının temyizi üzerine, Yargıtay 20. Hukuk Dairesinin 22.02.2016 tarihli ilamıyla hükmün onanmasına kararı verilmiş, görevsizlik kararına istinaden dava dosyasının gönderildiği ... 2. Asliye Hukuk Mahkemesince 14.11.2017 tarihinde verilen davanın reddine ilişkin karar, davacı vekili tarafından temyiz edilmiştir.
+6100 sayılı HMK'nin 373/4. maddesi; "Yargıtayın bozma kararı üzerine ilk derece mahkemesince bozmaya uygun olarak karar verildiği takdirde, bu karara karşı temyiz yoluna başvurulabilir." hükmünü, Geçici 3/2. maddesi ise; "Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanun'un 26.09.2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur. Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." hükmünü içermektedir.
+Yukarıda açıklanan yasa maddelerinin düzenleniş amacı, bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlara karşı Yargıtay yoluna başvurulmasını ve karar kesinleşinceye kadar kanun yolu denetiminin Yargıtay tarafından yapılmasını sağlamaktır. Diğer bir anlatımla, Yargıtay’ın verdiği bozma kararları üzerine verilen kararların tekrar Yargıtay denetiminden geçmesi amaçlanmıştır.
+Somut uyuşmazlıkta, ... Kadastro Mahkemesinin görevsizlik kararı, Yargıtay 20. Hukuk Dairesi' nin ilamı ile onanarak, uyuşmazlığın esasına yönelik her hangi bir denetim yapılmadan dava dosyası mahkemesine iade edilmiş ve temyiz inceleme istemine konu karar 14.11.2017 tarihinde ... 2. Asliye Hukuk Mahkemesince verilmiş olup, karar tarihi itibariyle 6100 sayılı HMK'nin 373/4. maddesi uyarınca başvurulması gereken kanun yolu istinaftır.
+Bu itibarla; incelemenin Bölge Adliye Mahkemesi tarafından yapılması gerektiğinden, kanun yolu incelemesi yapılabilmesi için ilgili Bölge Adliye Mahkemesine gönderilmek üzere dosyanın Yerel Mahkeme'ye iadesine karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın ilgili Bölge Adliye Mahkemesi Hukuk Dairesine gönderilmek üzere Yerel Mahkemeye İADESİNE, 10.11.2021 tarihinde oy birliğiyle karar verildi.
