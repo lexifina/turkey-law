@@ -1,0 +1,24 @@
+3. Ceza Dairesi 2021/2084 E. , 2021/9979 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : ... 15. Ağır Ceza Mahkemesinin 14.10.2019 tarih ve 2018/194 - 2019/462 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 3-5/1, TCK'nın 62/1, 53/1-2-3, 58/9, 63 maddeleri uyarınca mahkumiyet kararına yönelik istinaf başvurusunun esastan reddi
+Temyiz edenler : Sanıklar ... ve ... müdafileri
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Hükmolunan cezanın süresine göre şartları bulunmadığından sanıklar müdafilerinin duruşmalı inceleme isteminin CMK'nın 299. maddesi uyarınca REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, yapılan incelemede;
+I-Sanık ... yönünden;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği
+
+ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçelerinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA,
+II-Sanık ... yönünden;
+1-Yargıtay Ceza Genel Kurulunun 26.09.2017 tarih, 2017/16.MD-956 E. 2017/370 sayılı kararı ile onanarak kesinleşen Dairemizin İlk Derece Mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas, 2017/3 sayılı kararında; “ByLock iletişim sisteminin FETÖ/PDY Silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren bir delil olacağı"nın kabul edildiği gözetilerek;
+ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, ByLock kullanıcısı olduğuna dair delilin atılı suçun sübutunun tayini açısından belirleyici nitelikte olması karşısında, ilgili birimlerden getirtilecek ayrıntılı ByLock tespit ve değerlendirme raporunun CMK'nın 217. maddesi uyarınca sanık ve müdafiine okunup diyecekleri sorulduktan sonra bir karar verilmesi; değerlendirme ve tespit tutanağının temin edilememesi halinde, operatör kayıtları ile eşleştirmesi yapılmak üzere Bilgi Teknolojileri ve İletişim Kurumundan getirtilen CGNAT kayıtları ve dosya içerisindeki HTS sonuçları karşılaştırılıp belirtilen hat üzerinden ByLock kullanan kişinin sanık olup olmadığı doğrultusunda bilirkişiden teknik rapor alınması suretiyle tüm delillerin birlikte değerlendirilmesi neticesinde sanığın hukuki durumunun takdir ve tayini gerekirken eksik soruşturma ile yazılı şekilde hüküm kurulması,
+2- Sanığın örgüte müzahir gazete ile dergiye abone olmasının ve örgütle iltisaklı Kimse Yok mu Derneğine bağış yaparak yardımda bulunmasının örgütsel faaliyet olarak kabul edilemeyeceği gözetilmemesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı CMK'nın 302/2. maddesi uyarınca hükmün BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın ... 15. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için ... Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.11.2021 tarihinde oybirliğiyle karar verildi.
