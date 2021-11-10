@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/36091 E. , 2021/10081 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+1) Hüküm tarihinde, davanın görüldüğü yer mahkemesinin yargı çevresi dışında Metris 1 Nolu T Tipi Kapalı Ceza İnfaz Kurumunda başka suçtan hükümlü olduğu anlaşılan sanığın, duruşmadan bağışık tutulmak isteyip istemediği sorulmadan ve bu hususta bir karar alınmadan, hükmün tefhim olunduğu oturumda hazır bulundurulması veya SEGBİS yolu ile duruşmaya katılması sağlanıp, yüzüne karşı hüküm verilmesi gerektiği gözetilmeden, yokluğunda yargılamaya devam edilip karar verilmek suretiyle 5271 sayılı CMK'nin 193 ve 196. maddelerine aykırı davranılarak savunma hakkının kısıtlanması,
+2) Katılanın uzlaşma teklifini kabul etmesi üzerine uzlaştırma bürosu tarafından sanığın eski MERNİS adresine iadeli taahhütlü davetiye gönderildiği, ancak sanığın tanınmadığı gerekçesiyle evrakın iade edildiği, bu nedenle taraflar arasında uzlaşma sağlanamadığı şeklinde rapor düzenlenmiş ve uzlaşmanın gerçekleşmediğine ilişkin bu rapor esas alınıp sanığın mahkumiyetine karar verilmiş ise de; büronun muhataba ulaşamaması durumunda öncelikle muhatabın bilinen son adresine tebliğ yapması, tebligatın iade gelmesi durumunda bu defa muhatabın MERNİS adresinin tespitini yaparak tebligat parçası üzerine adresin MERNİS adresi olduğu ve 7201 sayılı Kanun'un 21/2. maddesi uyarınca işlem yapılmasını belirterek tebliğ yapması gerektiği gözetilmeden, düzenlenen usulüne aykırı uzlaşma raporu esas alınarak yargılamaya devamla mahkumiyet hükmü kurulması,
+Yasaya aykırı, katılanların temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 10.11.2021 tarihinde oy birliğiyle karar verildi.
