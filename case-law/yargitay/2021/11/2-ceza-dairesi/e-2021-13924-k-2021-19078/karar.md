@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2021/13924 E. , 2021/19078 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü:
+İncelenen dosyada hükmün açıklanmasına konu Akyurt Asliye Ceza Mahkemesinin 2009/24 Esas - 2009/95 Karar nolu hükmünün sanık ve temyiz dışı sanıklar müdafii tarafından temyiz edilmesi üzerine; Yargıtay 2. Ceza Dairesinin 03/12/2012 tarihli 2012/11461 Esas- 2012/47308 Karar sayılı kararı ile hırsızlık suçu yönünden aleyhe temyiz bulunmadığından 3 yıl 1 ay hapis cezası olarak onandığı, iş yeri dokunulmazlığını bozma ve mala zarar verme suçları yönünden hükmün açıklanmasının geri bırakılmasına ilişkin karar verildiği ve denetim süresinde sanığın başka bir suç işlemesi üzerine ihbarda bulunularak açıklandığının anlaşılması karşısında, dosyaya uygun tartışma, niteleme ve buna dair gerekçesi oluşa uygun olarak aynen açıklandığı yerinde görülerek, tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiş, kabul ve uygulamaya göre ise iş yeri dokunulmazlığını ihlal suçundan hükmün açıklanması sırasında hüküm fıkrasında suç adının konut dokunulmazlığını ihlal olarak yazılmış olması, mahallinde düzeltilmesi mümkün yazım hatası olarak kabul edilmiş; iş yeri dokunulmazlığı suçu birden fazla kişi tarafından birlikte işlendiği halde sanık hakkında bu suçtan kurulan hükümde TCK'nın 119/1-c maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün isteme aykırı olarak ONANMASINA, 10.11.2021 gününde oybirliğiyle karar verildi.
