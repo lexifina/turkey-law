@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/26178 E. , 2021/10173 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık, banka veya diğer kredi kurumlarınca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla dolandırıcılık, basit dolandırıcılık, resmi belgede sahtecilik, banka veya kredi kartlarının kötüye kullanılması, 5464 sayılı banka kartları ve kredi kartları kanununa aykırılık,
+
+Sanığa isnat edilen kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık, basit dolandırıcılık, resmi ve özel belgede sahtecilik suçlarından katılan sıfatını alabilecek surette doğrudan doğruya zarar gören ... İletişim Hizmetleri A.Ş., ... ... A.Ş ve ... İletişim Hizmetleri A.Ş.'nin 5271 sayılı CMK’nın 237. maddesi gereğince davaya katılma ve 260/1. maddesi uyarınca da yasa yollarına başvurma hakkı bulunmasına rağmen, duruşmadan haberdar edilmediği gibi gerekçeli kararın da tebliğ edilmediği anlaşılmakla, gerekçeli kararın ilgili şirketlere usulüne uygun tebliği ve kararı temyiz ettikleri takdirde temyiz dilekçesinin de eklenerek ek tebliğname düzenlenmesinden sonra iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.11.2021 tarihinde oy birliğiyle karar verildi.
