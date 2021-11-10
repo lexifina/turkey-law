@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2020/15329 E. , 2021/19039 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Katılana ait motosikletin 15/05/2015 günü çalındığı, 25/07/2015 günü tanık ...’in plakasız bir motosikleti kullanırken görülerek kolluk görevlilerince yakalandığı, motosikletin incelenmesinde, plakasının bulunmadığı, motor ve şase numaralarının kazındığı, toplama motosiklet olduğunun tespit edildiği, kriminal incelemede yapılan kimyasal işlem ile sadece motosikletin motor numarasına ulaşılabildiği, motor kısmının katılana ait olduğunun tespit edildiği, tanık...’ın ifadesinde, motosikleti kısa bir süre önce sanık ...’den emaneten aldığını beyan ettiği, sanık ...’in aşamalardaki savunmalarında ise, motosiklet tamir dükkanlarının olduğunu, dükkana kim tarafından getirildiğini bilmediği motosiklet parçalarını toplayarak söz konusu motosikleti yaptığını, motor ve şase numaralarının kazıntı olduğu hususunda bilgisinin olduğunu, çalıntı olduğunu bilmediğini savunduğu anlaşılmış ise de, motosiklet tamirciliği yapan sanığın, motor numarası kazınmış haldeki motosiklet veya motor kısmını satın alması veya kabul etmesi, kimden aldığı hususunda herhangi bir beyanda bulunmaması hususları bir arada değerlendirildiğinde, sanığın satın aldığı motosiklet veya parçasının suç eşyası olduğunu veya olabileceğini öngörebilecek konumda bulunması nedeniyle sanığın suç eşyasının satın alınması veya kabul edilmesi suçundan mahkumiyeti yerine, kanıtların takdirinde yanılgıya düşülerek yazılı şekilde beraatine karar verilmesi,
+2- 24/10/2019 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun'un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanığın eylemine uyan TCK'nın 165/1. maddesinde düzenlenen suçun uzlaşma kapsamına alındığı nazara alınarak, uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 10/11/2021 gününde oy birliğiyle karar verildi.
