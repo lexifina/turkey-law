@@ -1,0 +1,23 @@
+1. Ceza Dairesi 2021/10817 E. , 2021/14010 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Neticesi sebebiyle ağırlaşmış kasten yaralama, tehdit, mala zarar verme, 6136 sayılı Kanun'a aykırılık
+HÜKÜMLER :1)Kayseri 3. Ağır Ceza Mahkemesinin 19/12/2019 tarih ve 2019/71 Esas, 2019/611 Karar sayılı kararı ile;
+a)Sanık hakkında, mağdur ...’a yönelik kasten yaralama suçundan; TCK'nin 86/1, 86/3-e, 87/1-d, 53, 58, 63. maddeleri uyarınca 6 yıl 18 ay hapis cezası ile mahkumiyetine,
+b) Sanık hakkında, katılanlar ... ve ...'a yönelik zincirleme biçimde silahla tehdit suçundan; TCK’nin 106/2-a, 43/1-2, 53, 58, 63, maddeleri uyarınca, 2 yıl 6 ay hapis cezası ile mahkumiyetine,
+c) Sanık hakkında, katılanlar ... ve ...'a yönelik mala zarar verme suçundan; TCK’nin 151/1, 53, 58, 63. maddeleri uyarınca, 4 ay hapis cezası ile mahkumiyetine,
+d)Sanık hakkında, katılan ... Kılıçarslan'a yönelik silahla tehdit suçundan; TCK’nin 106/2-a, 53, 58, 63. maddeleri uyarınca, 2 yıl hapis cezası ile mahkumiyetine,
+e)Sanık hakkında, katılan ... Kılıçarslan'a yönelik mala zarar verme suçundan; TCK’nin 151/1, 53, 58, 63. maddesi uyarınca 4 ay hapis cezası ile mahkumiyetine,
+f)Sanık hakkında 6136 sayılı Kanun'a aykırılık suçundan 6136 sayılı Kanun'un 13/1. maddesi, TCK'nin 53, 58, 63, 54. maddeleri uyarınca 1 yıl hapis ve 600 TL adli para cezası ile mahkumiyetine,
+2)Kayseri Bölge Adliye Mahkemesi 1. Ceza Dairesinin 17/12/2020 tarih ve 2020/905 Esas, 2020/1323 Karar sayılı kararı ile;
+a)Sanık hakkında katılanlar ..., ... ve ...'a yönelik silahla tehdit ve mala zarar verme suçları ile 6136 sayılı Kanun'a aykırılık suçundan verilen mahkumiyet hükümlerine yönelik istinaf başvurularının esastan reddine,
+b) Sanık hakkında, mağdur ...’a yönelik kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik istinaf başvurularının kabulü ile yeniden hüküm kurulmak suretiyle sanık hakkında TCK'nin 86/1, 86/3-e, 87/3, 53, 58, 63. maddeleri uyarınca 4 yıl 3 ay hapis cezası ile mahkumiyetine,
+Kayseri Bölge Adliye Mahkemesi 1. Ceza Dairesinin 17/12/2020 tarih ve 2020/905 Esas, 2020/1323 Karar sayılı kararının sanık ve müdafii tarafından CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+1)Sanık ... İmer hakkında, katılanlar ..., ... ve ...'a yönelik silahla tehdit ve mala zarar verme suçları ile 6136 sayılı Kanun'a aykırılık suçundan verilen mahkumiyet hükümlerine yönelik temyiz sebeplerinin incelenmesinde;
+5271 sayılı CMK'nin 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları, miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından; sanık ve müdafiinin bu suçlara yönelen temyiz istemlerinin CMK'nin 298/1. maddesi uyarınca REDDİNE,
+2)Sanık ... İmer hakkında, mağdur ...’a yönelik kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde;
+Sanık hakkında ilk derece mahkemesince hükmolunan hapis cezasının 5 yılın üzerinde olması nedeniyle bölge adliye mahkemesi kararının temyize tabi olduğunun tespiti ile yapılan incelemede;
+Sanık ... İmer hakkında, mağdur ...’a yönelik ''neticesi sebebiyle ağırlaşmış kasten yaralama'' suçundan, Kayseri 3.Ağır Ceza Mahkemesince kurulan mahkumiyet hükmüne yönelik sanık ve müdafii tarafından istinaf yoluna başvurulması üzerine duruşmalı yapılan inceleme neticesinde; istinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanık hakkında TCK'nin 86/1, 86/3-e, 87/3, 53, 58, 63. maddeleri uyarınca 4 yıl 3 ay hapis cezası ile mahkumiyetine, dair Kayseri Bölge Adliye Mahkemesi 1. Ceza Dairesinin 17/12/2020 tarih ve 2020/905 Esas, 2020/1323 Karar sayılı kararında isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin; sanığın atılı suçu işlemediğine ve beraatine karar verilmesi gerektiğine, verilen cezanın fazla olduğuna, lehe hükümlerin uygulanması gerektiğine, eksik incelemeye, kararın usul ve yasaya aykırı olduğuna yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince isteme uygun olarak TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince ''Kayseri 3. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin Kayseri Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere'' Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.11.2021 gününde oy birliğiyle karar verildi.
