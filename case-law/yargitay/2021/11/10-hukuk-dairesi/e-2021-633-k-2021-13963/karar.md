@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2021/633 E. , 2021/13963 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, davalı Kurum tarafından kesilen ölüm aylığının, çalışamayacak derecede malul olduğundan bahisle kesildiği tarihten itibaren yeniden bağlanması gerektiğinin tespiti istemine ilişkindir
+Mahkemece uyulan bozma ilamı sonrası davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan ve Yargıtay incelemesinin duruşmalı olarak yapılmasını isteyen davacı vekilinin talebi, (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü Muhakemeleri Kanununun 438. maddesine göre; sayılı ve sınırlı olarak gösterilen hâllerden hiçbirine uymadığından, temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteğin reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, sair temyiz itirazlarının reddi gerekir.
+2-Mahkemece uyulan bozma ilamı sonrası Adli Tıp 2. Üst Kurulu raporu nazarında yazılı şekilde karar verilmiş ise de, mahkeme kararı sonrası 28.09.2021 tarihli Resmi Gazete’de yayımlanıp aynı tarihte yürürlüğe giren Maluliyet Ve Çalışma Gücü Kaybı Tespiti İşlemleri Yönetmeliği ile 03/08/2013 tarihli ve 28727 sayılı Resmî Gazete’de yayımlanan Maluliyet Tespiti İşlemleri Yönetmeliğinin yürürlükten kaldırıldığı anlaşılmıştır.
+Yargılama safhasında yürürlüğe giren söz konusu mevzuat kapsamında da değerlendirme yapılması gerektiğinden, mahkemece 28.09.2021 tarihli Maluliyet Ve Çalışma Gücü Kaybı Tespiti İşlemleri Yönetmeliği kapsamında, maluliyetin bulunup bulunmadığı konusunda Adli Tıp Kurumu İkinci Üst Kurulu’ndan rapor alınıp (maluliyetin varlığına dair tespit yapıldığı takdirde, daha sonraki bir tarih belirtilmediği sürece, maluliyet başlangıcının yönetmeliğin yürürlük tarihi olduğu gözetilmek kaydıyla) sonucuna göre karar verilmelidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 10.11.2021 gününde oybirliğiyle karar verildi.
