@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/40282 E. , 2021/10141 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında resmi belgede sahtecilik suçundan yapılan yargılama sonucunda; Turgutlu 2. Asliye Ceza Mahkemesinin 26.05.2015 tarihli, 2014/171 Esas ve 2015/731 Karar sayılı hükmün sanık müdafisi tarafından temyizi üzerine Yargıtay 15. Ceza Dairesinin 26.04.2016 tarihli, 2016/443 Esas ve 2016/3977 Karar sayılı "onama" kararına karşı Yargıtay Cumhuriyet Başsavcılığının 04.10.2021 tarihli yazısı ile sanık lehine itiraz yasa yoluna başvurulması üzerine Dairemize gönderilen dava dosyası ve ekleri yeniden incelenerek gereği görüşüldü:
+Yargıtay Cumhuriyet Başsavcılığının itiraz gerekçeleri yerinde görülmekle, 6352 sayılı Kanunun 99. maddesiyle eklenen 5271 sayılı CMK'nin 308. maddesinin 3. fıkrası uyarınca İTİRAZIN KABULÜNE,
+Yargıtay 15. Ceza Dairesince verilen 26.04.2016 tarihli, 2016/443 Esas ve 2016/3977 Karar sayılı "onama" kararının sanık ... yönünden KALDIRILMASINA,
+Hüküm tarihinde, davanın görüldüğü yer mahkemesinin yargı çevresinde Turgutlu A3 Tipi Kapalı Ceza İnfaz Kurumunda başka suçtan hükümlü olduğu anlaşılan sanığın, duruşmadan bağışık tutulmak isteyip istemediği sorulmadan ve bu hususta bir karar alınmadan, hükmün tefhim olunduğu oturumda hazır bulundurulması veya SEGBİS yolu ile duruşmaya katılması sağlanıp, yüzüne karşı hüküm verilmesi gerektiği gözetilmeden, yokluğunda yargılamaya devam edilip karar verilmek suretiyle 5271 sayılı CMK'nin 193 ve 196. maddelerine aykırı davranılarak savunma hakkının kısıtlanması,
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, bozma nedenine göre sanık hakkında dolandırıcılık suçundan kurulan hükmün İNFAZININ DURDURULMASINA, infaz kapsamında sanığın başka bir suçtan tutuklu ya da hükümlü olmadığı takdirde SERBEST BIRAKILMASINA, Yargıtay 15. Ceza Dairesince verilen 26.04.2016 tarihli, 2016/443 Esas ve 2016/3977 Karar sayılı sayılı ilamının diğer sanık ... yönünden aynen muhafazasına, 10.11.2021 tarihinde oy birliğiyle karar verildi.
