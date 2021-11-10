@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2021/1106 E. , 2021/11151 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki alacak davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; ilk derece mahkemesince 05/04/2017 tarihli ek kararla (temyiz dilekçesinin kesin karara yönelik verildiği gerekçesiyle) davacı vekilinin temyiz dilekçesinin reddine karar verilmiş olup, bu defa davacı vekilince yasal süresi içinde ilk derece mahkemesinin 05/04/2017 tarihli ek kararı temyiz edilmiş olmakla, temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyanın incelenmesinden, davacı vekilinin dava dilekçesinde fazlaya ilişkin hakları saklı tutularak alacak isteminde bulunduğu anlaşıldığından, dava dilekçesinde belirtilen değere göre kararın kesin olduğu kabul edilemeyeceğinden usul ve yasaya uygun bulunmayan 05/04/2017 tarihli temyiz talebinin reddine dair ek karar kaldırılarak, davacı vekilinin temyiz talebi esasa yönelik olarak incelenmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 14,90 TL bakiye temyiz harcının temyiz edene yükletilmesine, 6100 sayılı HMK'nın Geçici Madde 3 atfıyla 1086 sayılı HUMK'nın 440. maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içinde karar düzeltme yolu açık olmak üzere, 10/11/2021 tarihinde oy birliği ile karar verildi
