@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/15203 E. , 2021/10106 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+1-)Katılan ...'in ... isimli internet sitesinden satılık araç gördüğü ve ilanda yer alan telefon numarasını aradığı, telefonla yaptığı pazarlık üzerine anlaştıkları ve kendisinden istenilen 100 TL kaporayı söylenilen hesap numarasına gönderdiği, katılan görüştüğü telefon numarasını tekrar aradığında telefonlarına cevap verilmediği, bu suretle sanığın dolandırıcılık suçunu işlediği iddiası ile açılan kamu davasında; Yargıtay Ceza Genel Kurulunun 11.06.2013 tarih ve 2013/15-239 esas, 2013/289 sayılı kararında açıklandığı üzere, sanığın internet sitesine ilan vererek bu sistem üzerinden katılandan menfaat temin etmesine göre, bilişim sistemi olan internetin araç olarak kullanıldığının anlaşılması karşısında; eyleminin TCK’nin 158/1-f maddesindeki "bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık" suçunu oluşturduğu gözetilmeden suç vasfında yanılgıya düşülerek basit dolandırıcılık suçundan hüküm kurulması, yasaya aykırı,
+2-)Kabule göre de; sanığa yüklenen dolandırıcılık suçu nedeniyle, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34.maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. madde fıkraları gereğince uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun tayin ve takdiri zorunluluğu,
+Bozmayı gerektirmiş, Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 10.11.2021 tarihinde oy birliğiyle karar verildi.
