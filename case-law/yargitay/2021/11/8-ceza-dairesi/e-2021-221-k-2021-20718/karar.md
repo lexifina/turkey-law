@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2021/221 E. , 2021/20718 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Banka veya kredi kartlarının kötüye kullanılması, kişiyi hürriyetinden yoksun kılma
+HÜKÜMLER : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Sanığın kişiyi hürriyetinden yoksun kılma suçunu silahla ve birden fazla kişi tarafından birlikte işlemesi karşısında, TCK'nın 3. ve 61. maddeleri gereğince temel ceza belirlenirken, aynı Kanunun 109/3-a-b maddesindeki birden fazla nitelikli halin gerçekleştiği gözetilerek, temel hapis cezasının alt sınırdan uzaklaşmak suretiyle tayin edilmesi gerektiğinin gözetilmemesi; sanığın aynı suç işleme kararının icrası kapsamında mağdur adına farklı bankalardan verilen kredi kartlarıyla birden fazla kez para çekmesi karşısında; sanık hakkında başkasına ait banka veya kredi kartının izinsiz olarak kullanılması suçundan hüküm kurulurken TCK.nın 43. maddesinde düzenlenen zincirleme suç hükümlerinin uygulanmaması suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedenleri yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, dosya içeriğine göre, sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Ulusal Yargı Ağı Projesi(UYAP) üzerinden yapılan incelemede, sanığın tekerrüre esas alınan Siirt (Kapatılan) Sulh Ceza Mahkemesi'nin 25.04.2007 tarihli 2006/368 Esas, 2007/184 Karar sayılı ilamına yönelik Siirt Cumhuriyet Başsavcılığı'nın talebi üzerine yapılan uyarlama yargılaması neticesinde, söz konusu ilamın 6352 sayılı Yasanın geçici 2. maddesi gereği tüm sonuçlarıyla ortadan kaldırıldığının anlaşılması karşısında, sanık hakkında tekerrür hükümlerinin uygulanması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, 1 nolu hükmün tekerrüre ilişkin 10. bendi, 2 nolu hükmün tekerrüre ilişkin 8. bendinin tamamen çıkartılması suretiyle sair yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 10.11.2021 gününde oybirliğiyle karar verildi.
