@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/4296 E. , 2021/20740 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kişiyi hürriyetinden yoksun kılma, iş ve çalışma hürriyetinin ihlali
+HÜKÜMLER : Beraat
+
+Gereği görüşülüp düşünüldü:
+Bekilli Denizli hattında yolcu taşımacılığı yapan sanıklar ile müştekiler arasında yolcu taşıma meselesi yüzünden tartışma çıktığı ve müşteki ...'nin şoförlüğünü, katılan ...'in ise muavinliğini yaptığı ... plakalı minibüsün garaj dışından yolcu alması nedeni ile sanıkların, müştekilerin kullanımdaki aracı kendi araçları ile ön ve arkadan sıkıştırmak sureti ile trafikte gitmesini engelledikleri, ayrıca müştekilerin minibüsünde bulunan yolcuların biletlerini alarak indirmeye çalıştıkları iddialarına dayanan olayda, katılan ... ve müşteki ...'nin iddiaları, sanıkların kısmi ikrar niteliğindeki savunmaları, ihbar üzerine olay yerine gelen kolluk ekiplerince düzenlenen "müştekilere ait minibüsün, sanıklara ait minibüslerin arasında olduğuna" dair olay tutanağı ve olay anında müştekilere ait minibüste yolcu olarak bulunan tanıklar ..., ..., ... ve ...'un soruşturma aşamasındaki anlatımlarında açıkça " Sanık ...'ın minibüsün önünü kestiğini, diğer minibüsün de arkalarına yanaştığını" belirtmeleri karşısında, hazırlık aşamasında dinlenilen ve olayın tek delili olan tanıkların mahkeme huzurunda dinlenilmeleri gerekirken, açık adresleri tespit edilemediği ve kendilerine ulaşılamadığından bahisle yetersiz gerekçe ile dinlenmesinden vazgeçilmesine karar verilmesi sureti ile eksik inceleme ile yazılı şekilde sanıkların beraatlerine karar verilmesi,
+Yasaya aykırı, Cumhuriyet Savcısının ve katılan ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 10.11.2021 gününde oybirliğiyle karar verildi.
