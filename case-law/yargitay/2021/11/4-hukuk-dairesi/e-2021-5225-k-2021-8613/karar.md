@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/5225 E. , 2021/8613 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazasından kaynaklanan yaralanma nedeniyle maddi tazminat istenmesi üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; davacının davasının kabulüne dair verilen kararın davalı vekilinin başvurusu üzerine yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davalı vekilinin itirazının kabulü ile davanın usulden reddine dair verilen 18/11/2018 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+-K A R A R-
+Davacı vekili 14.03.2018 tarihli Sigorta Tahkim Komisyonuna başvurusunda; 25.08.2012 tarihinde davacının yolcu olarak bulunduğu araç ile ... poliçesi bulunmayan aracın karıştığı kaza sonucu davacının yaralandığını, kazadan sonra davalı tarafça kısmi ödeme yapıldığını belirterek fazlaya dair talep hakkı saklı kalmak üzere şimdilik 5.000,00 TL maddi tazminatın faizi ile davalıdan tahsilini talep etmiş, dava değerini 62.005,00 TL olarak ıslah etmiştir.
+Davalı vekili; davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, davanın kabulü ile 62.005,00 TL’nin 03.03.2015 tarihinden itibaren yasal faizi ile davalıdan tahsiline karar verilmiş; Uyuşmazlık Hakem Heyeti kararına karşı davalı vekilince itiraz edilmesi üzerine itirazın kabulü ile hakem kararının kaldırılmasına, davanın usul yönünden reddine karar verilmiş; İtiraz Hakem Heyeti kararı, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 23,40 TL kalan onama harcının temyiz eden davacıdan alınmasına, 10/11/2021 gününde oy birliğiyle karar verildi.
