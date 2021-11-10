@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "esas_no": "2021/2349",
+  "karar_no": "2021/2969",
+  "decision_date": "2021-11-10",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=696003400",
+  "source_id": "696003400",
+  "source_sha256": "7663c59957fa13973fb1d8ef228201476c4196ca54ffce92438a5af61de27d9a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:696003400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
