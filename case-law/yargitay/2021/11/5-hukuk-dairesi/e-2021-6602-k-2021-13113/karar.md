@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2021/6602 E. , 2021/13113 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı, davalı ve davacı idare vekilinin istinaf başvurusu üzerine Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte Taşova Asliye Hukuk Mahkemesi'nin 2019/138 E. - 2020/115 K. sayılı kararın Yargıtay'ca incelenmesi davalı ve davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin verilen karara karşı davacı idare vekili ve davalı tarafından yapılan istinaf başvurusunun Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nce HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş olup, hüküm davalı ve davacı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra Taşova Asliye Hukuk Mahkemesinin 2019/138 E.- 2020/115 K. sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; kapama meyve bahçesi niteliğindeki ... İli, ... İlçesi, ... Köyü ... ada ... ve ... parsel sayılı taşınmazlara 2942 sayılı Kamulaştırma Kanunu'nun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Dava konusu taşınmazların tapudan yol olarak terkinine dair hüküm kurulması gerekirken bu hususta daha önce karar verildiğinden bahisle yeniden karar verilmesine yer olmadığına ilişkin hüküm kurulması,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının; 2 nolu bendinde yer alan (dair Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin 13/11/2018 tarih ve 2018/4818 Esas, 2018/4833 Karar sayılı kaldırma kararı öncesi kesin nitelikte karar verildiğinden yeniden karar verilmesine yer olmadığına,) kelimelerinin hüküm fıkrasından çıkartılmasına,
+Hükmün böylece HMK'nın 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi'ne GÖNDERİLMESİNE, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 11/11/2021 gününde oybirliğiyle karar verildi.
