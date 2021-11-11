@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2020/30346 E. , 2021/19292 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, trafik güvenliğini tehlikeye sokma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dairemizce de kabul edilerek uygulanan Yargıtay Ceza Genel Kurulu’nun 30.01.2007 tarih ve 2007/3-9 Esas, 2007/18 sayılı kararında belirtildiği üzere; 5271 sayılı CMK'nın 232/6 ve 34/2. maddeleri ile 1412 sayılı CMUK’nın 310. maddesine göre kararda başvurulacak yasa yolu, başvuru yapılacak mercii, başvurunun şekli, süresi ve bu sürenin ne şekilde başlayacağını kapsayacak ve hiçbir duraksamaya, yanıltıcı ifadeye yer vermeyecek biçimde yapılması gerektiği nazara alındığında, başka suçtan hükümlü olup son duruşmada hazır edilen temyiz dışı sanık ...’in yüzüne karşı verilen hükmün yasa yolu bildiriminde öncelikle yasa yolu süresi ve sürenin ne zaman başlayacağı ve yine CMK'nın 263'üncü maddesine göre sanığın bulunduğu cezaevi aracılığıyla vereceği dilekçe ile kararı temyiz edebileceğinin belirtilmemesi nedeniyle, gerekçeli kararın sanığa usulüne uygun şekilde (Sanığın cezaevinde olması halinde cezaevinde bizzat okunup anlatılarak tebliği, aksi halde son ifadesinde bildirdiği son bilinen adresine kararın tebliği, bu adrese de tebliğ yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliğ edilerek, tebliğ belgesi ile birlikte verilmesi halinde temyiz dilekçesi de eklenmesi ve ek tebliğname düzenlendikten sonra incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 11.11.2021 gününde oybirliğiyle karar verildi.
