@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2021/6957 E. , 2021/14052 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Sanık müdafiinin duruşmalı inceleme istemlerinin 7079 sayılı Kanun'un 94. maddesi ile değişik 5271 sayılı CMK’nin 299. maddesi uyarınca reddiyle, incelemenin dosya üzerinden yapılması uygun görülmekle;
+... Bölge Adliye Mahkemesi .... Ceza Dairesinin 05/06/2020 tarih ve 2020/668 (E), 2020/407 (K) sayılı "istinaf başvurularının düzeltilerek esastan reddine" dair kararın tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanık müdafiinin; sübuta, eksik araştırma ile karar verildiğine, lehe delillerin dikkate alınmadığına, hukuka aykırı olarak elde edilen delillere itibar edilemeyeceğine, takdiri indirim maddesinin uygulanması gerektiğine, katılan ... vekilinin; hükmedilen cezanın az olduğuna yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK'nin 302/1. maddesi uyarınca usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, sanık hakkında hükmolunan ceza miktarı itibariyle sanık müdafiinin tahliye talebinin reddine,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince "... Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ... Bölge Adliye Mahkemesi ... Ceza Dairesine gönderilmek üzere" Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11/11/2021 gününde oy birliğiyle karar verildi.
