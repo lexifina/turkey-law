@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2021/11358 E. , 2021/11160 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+K A R A R
+Yargıtay 16. Hukuk Dairesi’nin 17.10.2018 tarihli ve 2015/20138 Esas, 2018/5879 Karar sayılı ilamı ile, davalılar ..., ..., ..., ... ve ... adına yapılan tebligatların usulsüz olduğu gerekçesiyle, gerekçeli kararın usulüne uygun olarak tebliğ edilmesi için dosyanın geri çevrilmesine karar verilmiş, ancak geri çevirme kararının gerekleri tam olarak yerine getirilmemiştir. Şöyle ki; geri çevirme kararında adı geçen davalılardan ... adına gerekçeli karar iki kez tebliğe çıkartıldığı, bir kez eşinin, bir kez de kardeşinin davalının ölü olduğunu beyan etmesi üzerine tebligatın iade edildiği, Mahkeme tarafından yargılama sırasında ve temyiz incelemesi sırasında alınan nüfus kayıt örneğinde ise davalının halen sağ olarak göründüğü anlaşılmaktadır.
+Hal böyle olunca; davalı ...' in hayatta olup olmadığı hususunda oluşan çelişkinin giderilebilmesi için Mahkemece, davalının ölü olup olmadığı araştırılarak, ölü olduğunun anlaşılması halinde, nüfus kayıtlarına bu hususun işlenmesi için müzekkere yazılması, ardından verasete esas nüfus kayıtları kapalı kayıt kalmayacak şekilde getirtilerek, tespit edilen mirasçılarına; hayatta olduğunun anlaşılması halinde ise adı geçen davalıya, gerekçeli kararın usulüne uygun olarak tebliğ edilmesi, temyiz süresinin beklenilmesi ve bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 11.11.2021 tarihinde oy birliğiyle karar verildi.
