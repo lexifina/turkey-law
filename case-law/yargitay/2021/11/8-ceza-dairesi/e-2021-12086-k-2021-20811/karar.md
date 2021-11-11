@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2021/12086 E. , 2021/20811 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Beraat, eşya iade
+
+Gereği görüşülüp düşünüldü:
+5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1. maddesinin, "Bölge adliye mahkemelerinin, 26.09.2004 tarih ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2 nci maddesi uyarınca Resmî Gazete'de ilân edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanununun 322 nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326 ncı maddeleri uygulanır. (Ek cümle: 1/7/2016-6723/33 md.) Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." şeklinde düzenlendiği, sanık hakkında 6136 sayılı Yasaya aykırılık suçundan verilen hükmün açıklanmasının geri bırakılmasına dair kararın, sanığın itirazı üzerine Bilecik Ağır Ceza Mahkemesi tarafından 05.05.2016 tarihli kararla ortadan kaldırılması üzerine yeniden yapılan yargılama sonucu verilen mahkumiyet hükmü, bölge adliye mahkemelerinin göreve başladığı 20.07.2016 tarihinden sonra verilmiş olduğundan kanun yolu incelemesinin istinaf olduğu, hükmün daha önce Yargıtay denetiminden geçmediği, bu nedenle kanun yolu incelemesinin Adana Bölge Adliye Mahkemesi Ceza Dairesince değerlendirilmesi gerektiği anlaşılmakla; katılanın istinaf talebi ile ilgili gereğinin mahallince yapılması için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 11.11.2021 gününde oybirliğiyle karar verildi.
