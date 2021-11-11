@@ -1,0 +1,5 @@
+5. Hukuk Dairesi 2021/13181 E. , 2021/13067 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava konusu taşınmaz, "6292 sayılı kanun gereği satış işlemi" edinme sebebi ile ... Belediyesi adına tapuya tescillidir. Ancak, ... Belediyesinin malik olmasına sebep olan işlem, tapu kaydında bu şekilde yazılı olsa da, yasal anlamda 6292 sayılı kanun gereği satış işlemi olmayıp, 6292 sayılı yasanın 8. maddesi gereğince taşınmazın proje alanı olması nedeniyle Belediye adına tahsis edilmiş olmasından kaynaklanan devir işlemidir. Dava konusu taşınmaz, dava tarihi itibarıyla 6292 sayılı Kanun gereğince şerh sahibine veya üçüncü bir şahsa henüz satılmadığından satış işleminin ve bunun sonucu meydana gelen tapu kaydının yolsuz şekilde oluşmuş olması da mümkün değildir. Bu nitelikteki davanın temyiz incelemesini yapma görevi ... Birinci Başkanlık Kurulu'nun 02.07.2021 tarih ve 211 sayılı kararı uyarınca ... 8. Hukuk Dairesi'ne ait bulunduğundan ve dosya ... 8. Hukuk Dairesinden aidiyet kararı ile geldiğinden görevli dairenin belirlenmesi için dosyanın Hukuk İşbölümü İnceleme Kuruluna GÖNDERİLMESİNE, 11/11/2021 gününde oybirliğiyle karar verildi.
