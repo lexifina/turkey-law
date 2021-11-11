@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2021/13337 E. , 2021/11175 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+K A R A R
+Dosya içinde, kararın, davalı ..., ..., ... , ... ve müdahil ... ’a tebliğine ilişkin bir belge veya bilgi bulunmamaktadır. Bu nedenle kararın;
+1. Davalı ...’e (TC:...), karar tarihinden sonra öldüğü anlaşılan davalı ...’in (TC:...) tespit edilecek mirasçılarına ve müdahil ... ’ın sağ ise kendisine ölü ise mirasçılarına 7201 sayılı Tebligat Kanunu ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi;
+2. Dosya içerisinde, davalı ... kızı ... ’ın mirasçısı ve oğlu olduğu belirtilen ... oğlu ... tarafından Av. ... ’a verilen 25.04.1961 tarihli vekaletname bulunduğu, ancak sonrasında 18.12.1986 tarihinde ... ’ın kendisine bozma öncesi 1971/91 Esas sayılı karar tebliği yapıldığı ve dosya içerisinde nüfus kaydının bulunmadığı anlaşılmakla; 25.04.1961 tarihli vekaletnamede yer alan ...’a ilişkin bilgiler de dikkate alınarak ... ’ın nüfus bilgilerinin etraflıca araştırılması, şayet sağ ise kendisine ölü ise tespit edilecek mirasçılarına kararın 7201 sayılı Tebligat Kanunu ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi;
+3. Karar başlığında davalı ... oğlu ... ismiyle yer alan kişinin aslında Ali oğlu ... (TC:...) olduğunun dosya kapsamından anlaşıldığı ve ölü olduğu, mirasçılarından ...’e (TC:...) karar tebliği yapılmış ise de diğer mirasçılarına kararın tebliğ edilmediği anlaşılmakla; ... oğlu ...’in tespit edilecek tüm mirasçılarına kararın 7201 sayılı Tebligat Kanunu ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi; bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 11.11.2021 tarihinde oy birliğiyle karar verildi.
