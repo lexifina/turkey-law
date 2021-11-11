@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2021/866 E. , 2021/1406 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 11. Hukuk Dairesi
+MAHKEMESİ : Diyarbakır 1. Asliye Hukuk Mahkemesi (Ticaret Mahkemesi sıfatıyla)
+
+- K A R A R -
+
+Dava,iflasın kapatılması istemine ilişkin olup mahkemece iflasın kapatılmasına dair verilen karara karşı ilgili kişi SGK tarafından istinaf kanun yoluna başvurulması üzerine Gaziantep Bölge Adliye Mahkemesi 11.Hukuk Dairesince eldeki dava dosyasında iflas kararı kesinleştikten sonra karar verilmişse de iflas kararı ile bağlantılı olarak ek karar niteliğinde hüküm kurulduğundan, kanun yolu incelemesi yapması gereken üst mahkemenin temyiz mahkemesi durumundaki Yargıtay olması gerektiği belirtilerek dosyanın mahal mahkemesine geri çevrilmesine karar verilmiş ve dosya Dairemize gönderilmiştir.
+20.07.2016 tarihinden sonra verilen kararlara karşı istinaf kanun yoluna bu tarihten önce verilen kararların kesinleşmesine kadar ise HUMK'nın 427 ile 454. madde hükümlerinin uygulanmasına devam olunacağı HMK'nın geçici 3. maddesinin 2. bendi hükmüdür. İflasın kapatılmasına ilişkin dava iflas kararından ayrı bir davadır. Kaldı ki somut olayda ek karar ile iflasın kapatılması kararı verilmemiş olup ayrı bir esasa kaydedilerek karar verilmiştir. Bu nedenle 14.02.2019 karar tarihi itibariyle verilen karar istinaf incelemesine tabii olacaktır. Bu durumda Gaziantep Bölge Adliye Mahkemesi11. Hukuk Dairesinin istinaf incelemesi yapması gereken dosyayı aksi düşünceyle Dairemize göndermesinde isabet bulunmamış kararın kaldırılarak istinaf incelemesi için dosyanın Gaziantep Bölge Adliye Mahkemesi 11. Hukuk Dairesine gönderilmek üzere ilk derece mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, Gaziantep Bölge Adliye Mahkemesi 11.Hukuk Dairesi’nin 28.11.2019 tarih ve 2019/1243 E. - 2019/1531 K. sayılı kararının KALDIRILMASINA ve istinaf kanun yolu incelemesi yapılmak üzere dosyanın Gaziantep Bölge Adliye Mahkemesi 11. Hukuk Dairesi’ne, gönderilmek üzere ilk derece mahkemesine iadesine, 11.11.2021 tarihinde oy birliğiyle karar verildi.
