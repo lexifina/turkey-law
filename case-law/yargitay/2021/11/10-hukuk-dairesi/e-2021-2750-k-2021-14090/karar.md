@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2021/2750 E. , 2021/14090 K.
+
+"İçtihat Metni"Bölge Adliye Mahkemesi : ... Bölge Adliye Mahkemesi 34. Hukuk Dairesi
+No : 2020/1561-2020/1555
+İlk Derece Mahkemesi : ... 12. İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı davalı Kurum vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 34. Hukuk Dairesince istinaf başvurusunun esastan reddine, kararın davalı Kurum vekili tarafından temyizi üzerine de temyiz isteminin süre aşımı nedeniyle reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 34. Hukuk Dairesince verilen ek kararın, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+7036 sayılı yasanın 7/3 fıkrası yollamasıyla uygulanan 6100 sayılı yasanın 366. ve 345. maddeleri uyarınca istinaf kararlarına karşı temyiz başvuru süresi, kararın tebliğinden itibaren iki haftadır. 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı gereğince temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır.
+Bölge Adliye Mahkemesinin, istinaf başvurusunun esastan reddine dair 25.11.2020 tarihli kararının davalı kuruma 25.12.2020 tarihinde usulüne uygun olarak tebliğ edildiği, davalı Kurum vekilinin 25.01.2021 tarihinde iki haftalık yasal süreden sonra temyiz isteğinde bulunduğu, Bölge Adliye Mahkemesince 28.01.2021 tarihinde verilen ek kararla davalı Kurum’un temyiz başvurusunun süresinde yapılmamış olması nedeniyle 7036 sayılı yasanın 7/3 maddesi gereğince reddine verildiği, davalı Kurum vekili tarafından ek kararın temyiz edildiği anlaşılmıştır.
+Yukarıda sözü edilen yasa ve İçtihadı Birleştirme Kararı hükmüne aykırı olarak hükmü temyiz eden davalı Kurum vekili tarafından temyiz dilekçesinin, yasal süresi içerisinde verilmediği, Mahkemece verilen ek kararın, 7036 sayılı yasanın 7/3 fıkrası yollamasıyla uygulanan 6100 sayılı yasanın 366. ve 345. maddeleri hükmüne uygun olduğu anlaşıldığından, davalı Kurum vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan temyiz talebinin reddine ilişkin Bölge Adliye Mahkemesince verilen ek kararın onanması gerekmektedir.
+SONUÇ: Yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi Ek Kararının ONANMASINA, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, 11/11/2021 gününde oybirliğiyle karar verildi.
