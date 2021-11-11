@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2021/7294 E. , 2021/11585 K.
+
+"İçtihat Metni"Mahkeme : KUŞADASI 2. Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Aralarındaki bağlantı nedeniyle Dairemizin 2021/12803 esasında kayıtlı Kuşadası 4. Asliye Ceza Mahkemesinin 06/04/2016 gün, 2015/296 esas ve 2016/511 karar sayılı dosyası ile birlikte incelenmiştir.
+Sanık hakkında, incelemeye konu 07/03/2016 tarihli eylemi nedeniyle 12/04/2016 tarihli iddianameyle kullanmak için uyuşturucu madde bulundurmak suçundan dava açıldığı ancak UYAP sorgulamasında 29/02/2016 tarihli başka bir eylemi nedeniyle de 12/04/2016 tarihli iddianame ile kullanmak için uyuşturucu madde bulundurmak suçundan başka bir dava açıldığı ve Kuşadası 4. Asliye Ceza Mahkemesinin 2016/428 esas sayılı dosyasında derdest olduğu, ayrıca 07/03/2016 tarihli eylemi nedeniyle 12/04/2016 tarihli iddianame düzenlenmeden önce 26/03/2016 tarihli başka bir eylemi nedeniyle kullanmak için uyuşturucu madde bulundurmak suçundan dava açılan sanık hakkında İzmir Bölge Adliye Mahkemesinin 21/11/2018 tarih ve 2018/289 esas 2018/362 karar sayılı ilamıyla mahkûmiyetine karar verildiği ve kararın kesinleştiği, üç suç arasında hukuki kesintinin bulunmadığı anlaşılmakla; bahsi geçen dosyaların aslı veya onaylı örneğinin getirtilip denetime imkan verecek şekilde incelenen dosya arasına konulması ve tüm deliller değerlendirilerek her üç suçun “bir suç işleme kararının icrası kapsamında” işlenip işlenmediğinin, sanık hakkında TCK’nın 43. maddesinde düzenlenen zincirleme suç hükümlerinin uygulanıp uygulanamayacağının belirlenmesi; zincirleme suç oluşturduğunun kabul edilmesi halinde, ağır sonuç doğuran suç esas alınarak belirlenecek cezanın, zincirleme suç nedeniyle TCK'nın 43. maddesi gereğince artırılması ve böylece bulunacak sonuç cezanın, kesinleşen hükümdeki sonuç cezadan “fazla olması halinde” aradaki fark kadar “ek cezaya hükmolunması”, aksi halde “ek ceza verilmesine yer olmadığına" karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin, hükmün BOZULMASINA, 11/11/2021 tarihinde oy birliği ile karar verildi.
