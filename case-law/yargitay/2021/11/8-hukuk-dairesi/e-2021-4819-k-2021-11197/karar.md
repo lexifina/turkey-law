@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/4819 E. , 2021/11197 K.
+
+"İçtihat Metni"MAHKEMESİ : Niğde 2. Asliye Hukuk Mahkemesi
+
+Taraflar arasında Niğde 2. Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hükme karşı davacı Hazine tarafından istinaf yoluna başvurulması üzerine, Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davacı Hazine vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+... İli ... İlçesinde 3402 sayılı Yasa'nın 22/a maddesi uyarınca yapılan uygulama kadastrosu sırasında, ... köyü çalışma alanında ve tapuda davalı ... adına kayıtlı eski 3129 parsel sayılı 7.000,00 metrekare yüzölçümündeki taşınmaz, 171 ada 22 parsel numarasıyla ve 7.811,74 metrekare yüzölçümlü olarak tespit edilmiştir.
+Davacı ..., tapuda adına kayıtlı bulunan eski 3125 parsel sayılı 11.100,00 metrekare yüzölçümündeki taşınmazın, uygulama kadastrosu sonucu 171 ada 23 parsel numarasıyla ve 10.696,33 metrekare yüzölçümlü olarak tespit gördüğünü, taşınmazının yüzölçümünün küçüldüğünü öne sürerek, eski hale getirilmesi istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın reddine karar verilmiş, hükme karşı davacı Hazine vekili tarafından istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verilmiş ve iş bu karar, davacı Hazine vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine temyiz edenin sıfatına göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 11.11.2021 tarihinde oy birliğiyle karar verildi.
