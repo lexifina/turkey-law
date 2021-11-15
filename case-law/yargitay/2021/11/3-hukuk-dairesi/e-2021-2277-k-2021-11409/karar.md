@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2021/2277 E. , 2021/11409 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki menfi tespit davasına dair Sandıklı Asliye Hukuk (Tüketici) Mahkemesinden verilen 10.11.2015 günlü ve 2015/282 Esas – 2015/520 Karar sayılı hükmün onanması hakkında Dairemizce verilen 08.12.2020 günlü ve 2020/3808 Esas – 2020/7452 Karar sayılı ilama karşı davacı tarafından kararın düzeltilmesi istenilmiştir.
+Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyanın incelenmesinde; davacı vekilinin karar düzeltme dilekçesinin davaı vekiline tebliğ edildiğine dair herhangi bir bilgi ve belgenin bulunmadığı görülmekle, karar düzeltme dilekçesi adı geçen davalı vekiline tebliğ edilmiş ise, buna dair tebligat parçasının temin edilerek; tebliğ edilmemiş ise, karar düzeltme dilekçesinin davalı vekiline Tebligat Kanunu hükümlerine uygun şekilde tebliği ile tebligat parçasının dosyaya alınması ve davalı yönünden karar düzeltme cevap süresi beklenerek bundan sonra dosyanın karar düzeltme incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine, GERİ ÇEVRİLMESİNE, 15.11.2021 günü oybirliği ile karar verildi.
