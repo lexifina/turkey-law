@@ -1,0 +1,17 @@
+1. Ceza Dairesi 2021/7343 E. , 2021/14124 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten Öldürme
+HÜKÜM :1)Tokat 1. Ağır Ceza Mahkemesinin 11/07/2018 gün ve 2017/231 E. - 2018/210 K. sayılı ilamı ile sanık hakkında 5237 sayılı TCK'nin 81, 62, 53. maddeleri uyarınca; 25 yıl hapis cezası ile cezalandırılmasına ve hak yoksunluğuna ilişkin kararı.
+2)Bu kararın istinafı üzerine ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 13/12/2018 gün ve 2018/3166 E. 2018/3202 K. sayılı ilamı ile istinaf başvurularının düzeltilerek esastan reddine dair kararı,
+3)Bu kararın temyizi üzerine Yargıtay 1. Ceza Dairesinin 13/01/2020 tarih 2019/3570 E. 2020/23 K. sayılı ilamı ile bozma kararı verilerek dosyanın mahkemesine gönderilmesi üzerine,
+4)Tokat 1. Ağır Ceza Mahkemesinin 16/11/2020 gün ve 2020/82 E. 2020/307 K. sayılı ilamı ile sanık hakkında 5237 sayılı TCK'nin 81, 62, 53. maddeleri uyarınca; 25 yıl hapis cezası ile cezalandırılmasına ve hak yoksunluğuna ilişkin kararı.
+
+TÜRK MİLLETİ ADINA
+Tokat 1. Ağır Ceza Mahkemesinin 16/11/2020 gün ve 2020/82 Esas 2020/307 Karar sayılı kararının sanık müdafii ve katılan ... tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü;
+Sanık hakkında hükmedilen hapis cezasının beş yılın üzerinde olması nedeniyle bölge adliye mahkemesi kararının temyize tabi olduğu belirlenerek yapılan incelemede;
+Sanık hakkında maktule yönelik kasten öldürme suçundan Tokat 1. Ağır Ceza Mahkemesinin 11/07/2018 gün ve 2017/231 Esas 2018/210 Karar sayılı ilamı ile 5237 sayılı TCK'nin 81, 62, 53. maddeleri uyarınca 25 yıl hapis cezası ile cezalandırılmasına dair mahkumiyet kararına ilişkin ... Bölge Adliye Mahkemesi 1. Ceza Dairesince 13/12/2018 gün ve 2018/3166 Esas 2018/3202 Karar sayılı ilamı istinaf başvurularının düzeltilerek esastan reddine karar verildiği, bu kararın sanık müdafiince yasal süresi içerisinde temyizi üzerine Dairemizin 03/07/2020 tarih 2020/955 Esas 2020/1615 Karar sayılı bozma ilamı üzerine Tokat 1. Ağır Ceza Mahkemesinin 16/11/2020 gün ve 2020/82 Esas 2020/307 Karar sayılı ilamı ile sanığın 5237 sayılı TCK'nin 81/1, 62, 53, 63. maddeleri gereğince 25 yıl hapis cezası ile cezalandırılmasına dair bozma üzerine verilen kararının, tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; katılan ...'ın takdiri indirim nedenlerine, lehe hükümlerin tatbikinin usul ve yasaya aykırı olduğuna; sanık müdafiinin dilekçesinde ve duruşmalı incelemede ileri sürdüğü eksik incelemeye, sanığın faili olduğu suç tarihinde cezai ehliyetinin mevcut olmadığına, haksız tahrike yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, hükmolunan ceza miktarı ve tutuklulukta geçen süre göz önüne alındığında, sanık müdafiinin tahliye talebinin REDDİNE,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/4. maddesi gereğince “Tokat 1. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15/11/2021 gününde oy birliğiyle karar verildi.
+15/11/2021 gününde verilen işbu karar Yargıtay Cumhuriyet savcısı ...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ... (CMK)'in yokluğunda 18/11/2021 gününde usulen ve açık olarak anlatıldı.
