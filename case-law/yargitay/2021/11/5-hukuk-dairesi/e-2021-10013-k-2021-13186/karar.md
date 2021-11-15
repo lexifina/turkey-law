@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2021/10013 E. , 2021/13186 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtay'ca incelenmesi, davacı vekili tarafından istenilmekle, dosya incelendi, gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava dilekçesinde, davacının sahibi olduğu bağımsız bölümün yanlış hesaplanarak tescil edildiğini, dairelerin konumu, metrekaresi ve değerleri aynı veya birbirine yakın olmasına rağmen müteahhit tarafından kendi lehine arsa paylarını düzenleyerek diğer maliklere haksızlık yaptığını belirterek davacıya ait olan bağımsız bölümün arsa payındaki yanlışlığın düzeltilerek tapuya işlenmesi istenilmiştir.
+Mahkemece davanın kabulüne dair verilen 30/05/2016 tarihli kararın davalı tarafça temyiz edilmesi üzerine Yargıtay 20. Hukuk Dairesi'nin 06/12/2018 tarih ve 2017/2556 Esas, 2018/7917 Karar sayılı ilamıyla “.. somut olayda; anataşınmazda kat mülkiyeti kurulması sırasındaki belgeler ile arsa paylarının düzenlenmesine yönelik listede davacının imzasının olduğu anlaşıldığından, davacının bizzat kendisi tarafından kurulmuş olan kat mülkiyetindeki arsa paylarının düzeltilmesini istemekte iyiniyetli sayılamayacağı ve bu davayı açmakta korunmaya değer hukuki yararının bulunmadığının dikkate alınmamış olması doğru görülmediğinden” hükmün bozulmasına karar verilmiştir.
+Mahkemece bozmaya uyularak yapılan yargılama neticesinde davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına ve gereği yerine getirilerek, arsa paylarındaki orantısızlık iddiasının somut ve haklı nedenlerle ortaya konulmadığı ve kat irtifakı tescili üzerinden uzunca bir süre geçmiş olduğu dikkate alınarak yazılı olduğu şekilde davanın reddine karar verilmesinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usule ve yasaya uygun olan hükmün ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 15/11/2021 gününde oybirliğiyle karar verildi.
