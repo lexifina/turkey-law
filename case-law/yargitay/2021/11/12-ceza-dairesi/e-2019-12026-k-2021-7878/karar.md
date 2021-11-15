@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2019/12026 E. , 2021/7878 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanık hakkında verilen mahkumiyete ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Olay günü saat 09:10 sıralarında sanık ...’nın sevk ve yönetimindeki kamyonetle ... yönünden ... yönüne seyrederken, olay yerinde önünde seyreden ...’in sevk ve yönetimindeki otomobilin sol arkasına çarpıp, otomobilin yolun sağındaki şarampole yuvarlanmasıyla iki kişinin hayatını kaybettiği, iki kişinin de basit tıbbi müdahale ile giderilebilir şekilde yaralandığı olayda; sanığın sevk ve yönetimindeki kamyonetle gündüz vakti bölünmüş yolda yola gereken dikkatini vermeden hızını trafik şartlarına göre ayarlamadan kontrolsüzce tehlike arz edecek tarzda seyretmesi neticesinde, araca hakim olamayıp, önünde yolun sağında aynı yönde nizami surette seyreden otomobilin sol arkasına çarpmasıyla neden olduğu olayda dikkat ve özen yükümlülüklerine uymadığından asli kusurlu olduğu anlaşılmakla, mahkemenin kabul ve takdirinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusur durumuna, seçenek yaptırımların uygulanması gerektiğine; katılanlar vekilinin de ceza miktarına ilişkin temyiz itirazlarının reddiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA, 15.11.2021 tarihinde oy birliğiyle karar verildi.
