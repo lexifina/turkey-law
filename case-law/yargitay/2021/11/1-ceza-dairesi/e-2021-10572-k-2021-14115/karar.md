@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2021/10572 E. , 2021/14115 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+TÜRK MİLLETİ ADINA
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanığın yargılama konusu eylemleri, 5237 sayılı TCK’nin 86/2. maddesi kapsamında yer alan “Basit Kasten Yaralama” suçuna ilişkin ise de sanık hakkında Alanya Cumhuriyet Başsavcılığınca hazırlanan 2012/57 numaralı iddianame ile TCK'nin 116/4, 119/1-c maddeleri gereğince cezalandırılması istemiyle dava açıldığı anlaşılmakla, 5271 sayılı CMK'nin 251/8. maddesinin "Basit yargılama usulü, bu kapsama giren bir suçun, kapsama girmeyen başka bir suçla birlikte işlenmiş olması hâlinde uygulanmaz." ve 14.07.2021 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 5271 sayılı CMK’nin 251. maddesinin 1. fıkrasına 7331 sayılı Kanun ile eklenen “175'inci maddenin ikinci fıkrası uyarınca duruşma günü belirlendikten sonra basit yargılama usulü uygulanmaz.” şeklindeki hükümler karşısında, sanık hakkında basit yargılama usulü uygulanamayacağından tebliğnamenin bozma düşüncesine iştirak edilmemiştir.
+Toplanan deliller karar yerinde incelenip, sanık ...’ın katılan ...’e yönelik kasten yaralama suçunun sübutu kabul, takdiri indirim nedenlerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma nedeni dışında verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanığın bir sebebe dayanmayan ve yerinde temyiz sebeplerinin reddine, ancak;
+Katılan ... hakkında 22.11.2011 tarihinde düzenlenen raporda "kafada alın bölgesinin üstünde 5 cm. düzensiz kesi" olduğunun belirtildiği halde, katılanın tüm raporları ve tedavi evrakları ile birlikte en yakın Adli Tıp Şube Müdürlüğüne muayene edilmek üzere sevkedilip TCK'nin 86 ve 87. maddeleri kapsamında yaralanmasının sabit ize neden olup olmadığının belirlenmesine yönelik adli raporu alındıktan sonra, sanığın hukuki durumunun tespit ve tayini gerektiği gözetilmeksizin eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 1412 sayılı CMUK’un 326/son maddesine göre sanığın kazanılmış haklarının saklı tutulmasına, 15.11.2021 gününde oy birliğiyle karar verildi.
