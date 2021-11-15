@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2020/2430 E. , 2021/7923 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Kanununun 28. ve Yargıtay İç Yönetmeliğinin 37. maddeleri gereğince yerel mahkemelerce verilen kararların temyiz yolu ile incelenmesinde Yargıtay Cumhuriyet Başsavcılığınca o konudaki hukuki görüşün açıklandığı bir tebliğname düzenlenmesi gerekmekte olup, Uyap ortamında yapılan incelemede, davacı vekili tarafından 18.08.2016 havale tarihli dilekçe ile ... Anadolu 10. Ağır Ceza Mahkemesinin 22.06.2016 tarihli ve 2016/56 Esas, 2015/404 Karar sayılı ilamına karşı temyiz isteminde bulunulduğu, ancak, 05.07.2020 tarihli tebliğnamede davacı vekilinin temyiz istemi ile ilgili olarak görüş belirtilmediği, yine davalı vekilinin temyiz dilekçesinin davacı vekiline tebliğ edildiğine ilişkin belgeye dosya içerisinde rastlanılmadığı anlaşıldığından, davalı vekilinin temyiz dilekçesi davacı vekiline tebliğ edilmiş ise tebligat parçasının dosyaya konulması, tebliğ edilmemiş ise temyiz dilekçesinin davacı vekiline tebliği ile katılma yoluyla kararı temyiz etmesi halinde temyiz dilekçesi ve davacı vekilinin temyiz istemi ile ilgili görüş bildirilmek ve düzenlenecek ek tebliğname ile birlikte gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.11.2021 tarihinde oybirliğiyle karar verildi.
