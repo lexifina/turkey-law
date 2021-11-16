@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/23229 E. , 2021/15097 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM :Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Yol uygulamasında sanığa ait valizlerde usulüne uygun olarak yapılan aramada 149 karton kaçak sigaranın ele geçirildiği olayda; mahkemece 6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18-son maddesinin yollamasıyla 3/5. madde uyarınca temel ceza belirlendikten ve aynı yasanın 3/10. son maddesi uyarınca artırım yapıldıktan sonra hüküm tarihinde yürürlükte bulunan 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Yukarıdaki fıkralarda tanımlanan suçların konusunu oluşturan eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir" şeklindeki düzenleme uyarınca 2/3 ila 1/3 olarak belirlenen indirim oranlarının ele geçen eşyanın miktarına göre değerlendirilmesi gerektiği gözetilerek, suç tarihinde dava konusu kaçak sigaranın gümrüklenmiş değerinin pek hafif olması karşısında, sanık hakkında cezada 2/3 oranında indirim yapılması gerekirken yazılı şekilde hüküm tesisi,
+2- 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği, sanığa soruşturma aşamasında etkin pişmanlık konusunda ihtarat yapılmadığı cihetle, talimat mahkemesince sanığa tebliğ edilen 05/06/2020 tarihli tensip zaptında indirim oranının 1/2 olarak bildirilmesi gerekirken yazılı şekilde 1/3 olarak bildirilerek sanığın yanıltılması ve hakkında ödemediğinden bahisle etkin pişmanlık hükümlerinin uygulanmaması,
+3- Dava konusu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 16/11/2021 tarihinde oy birliğiyle karar verildi.
