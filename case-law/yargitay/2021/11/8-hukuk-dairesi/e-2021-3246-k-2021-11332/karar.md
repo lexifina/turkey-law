@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2021/3246 E. , 2021/11332 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup, hükmün davacılar vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü.
+K A R A R
+Mahkemenin verdiği karar Yargıtay tarafından bozulmuş olup, uyulan bozma ilamında özetle; “yetersiz araştırma ile karar verilmesinin isabetsiz olduğu belirtilerek; öncelikle çekişmeli taşınmazlara ait arazi kadastrosu sırasında düzenlenen çekişmeli taşınmaz ve komşularını gösterir arazi kadastro pafta haritası, arazi kadastrosuna ait ölçü krokisi, hesap cetveli, ölçü cetveli, arazi kadastrosunun yapıldığı tarihe en yakın tarihli hava fotoğrafları, temin edilebilen en eski ve güncel ortofoto ve uydu fotoğrafları getirtildikten sonra harita mühendisi sıfatına sahip önceki bilirkişiler dışında oluşturulacak üç kişilik uzman bilirkişi kurulu eliyle uygulama kadastrosunun denetlemesinin istenmesi, yöntemince araştırma ve incelemenin yapılması, bundan sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmesi” gereğine değinilmiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu dairesinde hüküm tesis edildiğine göre yerinde olmayan temyiz itirazlarının reddi ile usul, kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 44,40 TL peşin harcın onama harcına mahsubu ile kalan 14,90 TL'nin temyiz eden davacılardan alınmasına, 16.11.2021 tarihinde oy birliğiyle karar verildi.
