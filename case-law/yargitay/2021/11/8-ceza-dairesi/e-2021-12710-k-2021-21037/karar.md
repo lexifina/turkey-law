@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2021/12710 E. , 2021/21037 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkalarına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Sanık hakkında resmi belgede sahtecilik suçundan açılan kamu davası ile ilgili hüküm kurulmadığı, zamanaşımı süresi içerisinde bu hususta karar verilebileceği ve temyize konu bir hüküm bulunmadığı anlaşıldığından, Cumhuriyet Savcısının resmi belgede sahtecilik suçuna ilişkin temyiz istemi hakkında bir inceleme yapılmamıştır.
+Düzce İl Emniyet Müdürlüğü Kaçakçılık ve Organize Suçlarla Mücadele Şube Müdürlüğünce sanık ...’ın ... plaka sayılı araç ile Düzce iline uyuşturucu madde getireceği yönünde elde edilen istihbari bilgiler üzerine olay günü sanığın yönetimindeki ... plaka sayılı aracın durdurulduğu sanık ve yanında bulunan babasının kimlikleri kontrol edildiğinde, sanığın kimliğinin üzerinde olmadığını söyleyerek mağdur ...’e ait kimlik bilgilerini verdiği, kolluk güçlerinin arama yapmak üzere sanık ve babasını polis merkezine intikal ettirdikleri sırada babası ...’ın sanığın gerçek kimliğini polis memurlarına açıkladığı, sanığın üst aramasında ... adına düzenlenmiş sürücü belgesi fotokopisinin, araç içerisinde yapılan aramada ise uyuşturucu madde ele geçirildiği olayda tüm işlemler sanığın kimlik bilgileriyle yapılmış ise de; sanığın işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla mağdurun kimlik bilgilerini kullanmak suretiyle yüklenen suçu işlediği, mağdur adı ile belge tanzim edilmemesinin suç oluşumunu engellemeyeceği gözetilerek tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre; sanığın kararın usul ve yasaya aykırı olduğuna yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 16.11.2021 gününde oybirliğiyle karar verildi.
