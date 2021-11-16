@@ -1,0 +1,7 @@
+1. Hukuk Dairesi 2021/3342 E. , 2021/6848 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 6. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı ... Bölge Adliye Mahkemesi 6. Hukuk Dairesinden verilen 15/03/2018 gün ve 2018/73 Esas - 2018/216 Karar sayılı karar davacılar vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 16/11/2021 Salı günü için yapılan tebligat üzerine temyiz eden davacılar vekili Avukat ... ile temyiz edilen davalı Hazine vekili Avukat ... ve ... geldiler, duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Dosya incelendi, gereği görüşüldü:
+Dava konusu taşınmaza revizyon gören Şubat 1327 tarih, 102 nolu tapu kaydının tesisinden itibaren tüm tedavüllerini gösterir şekilde ayrıntılı kayıtlar (eksiksiz ve tedavülleri birbiriyle bağlantılı olacak şekilde) onaylı örneklerinin mahalli Tapu Müdürlüğünden (eski yazı tapu kayıtlarının Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından) ayrı ayrı sorulup getirtilmesi, Tapu kaydında malik olarak belirtilen kök muris ... oğulları ... ile tapu maliki ...nin verasete esas olacak şekilde nüfus aile kayıt tablosunun Nüfus Müdürlüğünden getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 16.11.2021 gününde oybirliğiyle karar verildi.
