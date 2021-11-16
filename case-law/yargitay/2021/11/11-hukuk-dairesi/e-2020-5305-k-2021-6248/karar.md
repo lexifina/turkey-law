@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2020/5305 E. , 2021/6248 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasındaki davadan dolayı Yalova 2. Asliye Hukuk Mahkemesi’nce verilen 01.10.2019 tarih ve 2019/298 E. - 2019/511 K. sayılı asıl kararın Yargıtayca incelenmesi davalı vekili, 15.01.2020 tarih ve 2019/298 E. - 2019/511 K. sayılı ek kararın ise davacı vekilince istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın incelenmesinde; mahkemece, 01.10.2019 tarihinde, dava konusuz kaldığından karar verilmesine yer olmadığına ve davacı lehine yargılama gideri ve vekalet ücretine hükmedilmesine karar verildiği, hükmün davalı vekili tarafından 16.10.2019 tarihinde süresinde temyiz edildiği, davalı vekilinin 14.11.2019 tarihli dilekçesi ile hükmün yargılama giderleri ve vekalet ücreti yönünden tashihi isteminde bulunduğu, mahkemece 15.11.2019 tarihli kararla davalı vekilinin tashih talebinin kabulüne, yargılama giderlerinin davacı üzerinde bırakılmasına, davacı aleyhine vekalet ücretine hükmedilmesine karar verildiği, davalı vekilinin 13.12.2019 tarihinde temyiz talebinden feragat ettiği, mahkemece 10.01.2020 tarihinde davalı vekilinin temyiz talebinin reddine karar verildiği, davacı vekilinin 13.01.2020 tarihinde mahkemece verilen 01.10.2019 tarihli kararı temyiz ettiği, davacı vekili tarafından temyiz edilen 01.10.2019 tarihli karar, davalı vekilinin 13.12.2019 tarihinde temyizden feragat dilekçesi sunması üzerine kesinleştiğinden, mahkemece 15.01.2020 tarihinde davacı vekilinin temyiz talebinin reddine karar verilmiş, mahkemece verilen 15.01.2020 tarihli kararı davacı vekili temyiz etmiştir.
+1- Davalı vekilinin, mahkemece verilen 01.10.2019 tarihli kararı temyiz ettiği, 13.12.2019 tarihinde de temyiz talebinden feragat ettiği, davalının vekaletnamesinde temyizden feragat yetkisi bulunmamasına rağmen, mahkemece, 10.01.2020 tarihinde davalı vekilinin temyiz talebinin reddine dair verdiği ek kararın taraf vekillerine tebliğ edilmediği,
+2- Davacı vekilinin, 13.01.2020 tarihinde mahkemece verilen 01.10.2019 tarihli asıl kararı temyiz ettiği, mahkemece, davacı vekili tarafından temyiz edilen 01.10.2019 tarihli kararın, davalı vekilinin 13.12.2019 tarihinde temyizden feragat dilekçesi sunması üzerine kesinleştiğinden, 15.01.2020 tarihinde davacı vekilinin temyiz talebinin reddine dair ek karar verildiği, bu kararın davalı vekiline tebliğ edilmediği anlaşılmış olmakla,
+Bu itibarla temyiz incelemesi yapılabilmesi için; 10.01.2020 tarihli ek kararın taraflara, 15.01.2020 tarihli ek kararın da davalı vekiline tebliği ile temyiz süresinin geçmesi beklenerek Dairemize gönderilmesi için dosyanın mahal mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan eksikliklerin tamamlanması için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 16/11/2021 tarihinde oybirliğiyle karar verildi.
