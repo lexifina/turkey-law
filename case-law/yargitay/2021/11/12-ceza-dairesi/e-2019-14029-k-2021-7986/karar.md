@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/14029 E. , 2021/7986 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 22/3, 62/1, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; sanık müdafinin bilinçli taksir koşullarının oluşmadığına ilişkin sair temyiz itirazlarının reddine, ancak;
+Sanığın idaresindeki araç ile gündüz vakti, 12 metre genişliğindeki, çarpma noktası ...Sokak kavşağına kadar iki yönlü, ...Sokağı kavşağından sonra tek yönlü olan ve kontrolsüz kavşak öncesinde devamlı yol orta çizgisi dolayısı ile sollama yasağı bulunan yolda; önünde seyreden ticari taksiyi solladığı esnada, sağ taraftan yola giren yayaya çarptığı olayda;
+5237 sayılı TCK'nın 53/6. maddesinde, belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkumiyet hâlinde, üç aydan az ve üç yıldan fazla olmamak üzere, bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebileceğinin düzenlendiği; devamında ise “Yasaklama ve geri alma hükmün kesinleşmesiyle yürürlüğe girer ve süre cezanın tümüyle infazından itibaren işlemeye başlar." hükmünün yer almasına rağmen; mahkemece "Karar kesinleştikten sonra sanığın sürücü belgesine 3 yıl 4 ay süreyle TCK'nun 53/6. uyarınca el konulmasına " biçiminde karar verilerek TCK'nun 53/6. maddesine aykırılığa yol açılması;
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün TCK’nın 53/6. maddesinin düzenlendiği paragrafın hükümden çıkarılarak yerine "Sanık hakkında verilen cezanın mahiyeti gereği 5237 sayılı TCK'nın 53/6. maddesi gereğince, hükmün kesinleşmesinden itibaren ve sanık hakkında verilen cezanın tamamen infazından itibaren geçerli olmak üzere, takdiren 3 yıl süre ile sanığın sürücü belgesinin geri alınmasına” cümlesinin yazılması suretiyle, sair yönleri usul ve kanuna aykırı bulunan hükmün DÜZELTİLEREK ONANMASINA, 16.11.2021 tarihinde oy birliğiyle karar verildi.
