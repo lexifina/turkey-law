@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2020/12116 E. , 2021/7940 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 50/1-a, 52/2. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın sevk ve idaresindeki çekici ve buna bağlı romörkle gündüzün meskun mahal dışında bulunan çift şeritli 10 metre platform genişliği bulunan bölünmüş yola yol kenarındaki benzinlikten kontrolsüzce çıkış yaptığı sırada bölünmüş yol üzerinde sağ şeritten seyretmekte olan Erdinç idaresindeki otomobilin, romörkün orta kısmına, aracın dönüşe devam etmesi nedeniyle sol arka lastik kısmına çarpması sonucu 3 kişinin nitelikli şekilde yaralanmasına sebebiyet verdiği, geçiş önceliğine riayet etmeden, bölünmüş yol üzerinde seyretmekte olan aracın geçişini beklemeden kontrolsüzce yola çıkan sanığın tam kusurlu olduğunun kabul ve tespit edildiği olayda,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusur durumuna ve katılanlar vekilinin cezanın az olduğuna yönelik yerinde görülmeyen temyiz itirazlarının reddine ancak;
+Yargıtay Ceza Genel Kurulunun 07.07.2009 tarih ve 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saiki" ve (f) bendinde yer alan ''failin kasta dayalı kusurunun ağırlığı'' gerekçesine dayanılamayacağının gözetilmemesi,
+Kanuna aykırı olup, sanık müdafinin ve katılanlar vekilinin temyiz sebepleri bu nedenle yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının (1) ile numralandırılan paragrafındaki “suç işleme sebep ve saikleri ile” ibaresinin hükümden çıkarılmak suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,16/11/2021 tarihinde oybirliğiyle karar verildi.
