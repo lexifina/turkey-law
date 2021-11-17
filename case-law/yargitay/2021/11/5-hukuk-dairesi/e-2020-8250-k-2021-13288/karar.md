@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2020/8250 E. , 2021/13288 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı, davalı Hazine vekilinin istinaf başvurusu üzerine Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte Samsun 3. Asliye Hukuk Mahkemesi'nin 2017/354 E. - 2018/45 K. sayılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+İlk derece Samsun 3. Asliye Hukuk Mahkemesi'nce davanın kabulü ile 306.922,16-TL tazminatın 08.06.2017 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak tapudaki ve veraset ilamındaki hisseleri oranında davacılara verilmesine ilişkin olarak verilen karara karşı, davalı Hazine vekili tarafından yapılan istinaf başvurusunun Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nce esastan reddine karar verilmiş olup; hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanununun 362/1-a maddesi gereğince, miktarı veya her paydaş için değeri 47.530,00-TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamaz.
+Bu nedenle; davalı Hazine vekilinin temyiz dilekçesinin davacı ... yönünden reddine karar verildikten sonra, diğer davacılar yönünden incelenmesinde;
+Dosyanın incelenmesinden, dava konusu Samsun İli, Tekkeköy İlçesi, Yağbasan Köyü 30 parsel sayılı, 42.267m² yüzölçümlü, taşınmaz davacı ... ile diğer davacılar murisi Hatice Üren adına kayıtlı iken tapu kaydına 12/02/2009 tarihinde “satılamaz devredilemez (orman)” şerhi konulduğu, Orman Genel Müdürlüğü tarafından açılan tapu iptal ve tescil davası sonucunda Samsun 4. Asliye Hukuk Mahkemesinin 2017/17 esas, 2017/109 karar sayılı kararı ile taşınmazın A ile işaretli 15253,14 m²si ile B2 ile işaretli 758,18 m²lik kısımlarının tapusunun iptali ile orman vasfı ile Hazine adına tesciline karar verildiği, kararın temyiz incelemesinden geçmeksizin 08/06/2017 tarihinde kesinleştiği, eldeki davanın 26/07/2017 tarihinde açıldığı anlaşılmaktadır.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki Samsun İli, Tekkeköy İlçesi, Yağbasan Köyü 30 parsel sayılı taşınmaza gelir metodu esas alınarak değer biçilmesine ve taşınmazın gerçek bedelinin TMK'nın 1007. maddesi gereğince davalı Hazineden tahsiline ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK’nın 370. maddesi gereğince ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, 17/11/2021 gününde oybirliğiyle karar verildi.
