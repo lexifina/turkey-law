@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2021/4922 E. , 2021/10330 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 32. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının dosyası dairemize gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+2004 sayılı İcra ve İflas Kanunu'nun 364/2. ve 366. maddesine istinaden 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 366. maddesi atfıyla temyizde de kıyas yoluyla uygulanması gereken aynı Kanunun 344. maddesinde; istinaf dilekçesi verilirken gerekli harç ve giderlerin tamamının ödeneceği, bunların hiç ödenmediği veya eksik ödenmiş olduğu sonradan anlaşılırsa, mahkeme tarafından verilecek 1 haftalık kesin süre içinde tamamlanmasının gerektiği aksi halde istinaf başvurusundan vazgeçmiş sayılacağı hususunun istinaf edene yazılı olarak bildirileceği, verilen süre içinde harç ve giderler tamamlanmadığı takdirde, mahkemece istinaf başvurusunun yapılmamış sayılmasına karar verileceği, bu kararın da istinaf edilmesi halinde; 346. maddenin ikinci fıkrasının kıyasen uygulanacağı hükmüne yer verilmiştir.
+Somut olayda; alacaklı ...Yönetimi A.Ş. tarafınca temyiz dilekçesi verilirken temyiz harçlarının ödenmediği görülmektedir.
+Bu durumda, temyizde de kıyas yoluyla uygulanması gereken 6100 sayılı Kanunun 344. maddesi gereğince, kararı temyiz eden alacaklı tarafa; temyiz harçlarını 1 haftalık kesin süre içerisinde tamamlaması aksi halde temyiz başvurusundan vazgeçmiş sayılacağı meşruhatını içeren muhtıra tebliğ edilerek bu husustaki tebligat parçası ve muhtırada belirtilen temyiz harçlarının ödenmesi halinde ödemeye ilişkin belgelerle birlikte gönderilmesi için dosyanın Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE, 17/11/2021 tarihinde oy birliğiyle karar verildi.
