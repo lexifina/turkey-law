@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2021/7696 E. , 2021/2998 K.
+
+"İçtihat Metni"7. Hukuk Dairesi
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+KARAR
+Dava, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarılan Hazine adına kayıtlı taşınmazda kullanım şerhi verilmesi istemine ilişkindir.
+Yargıtay Büyük Genel Kurulunun işbölümüne dair 23.01.2020 tarihli ve 2020/1 sayılı Kararı ile davanın niteliği gereği temyiz inceleme görevi Yargıtay 16. Hukuk Dairesi tarafından yapılmış; bu karara karşı HUMK'nun 440. maddesi gereği karar düzeltme isteminde bulunulmuştur.
+İşbölümünü düzenleyen Yargıtay Büyük Genel Kurulunun 2020/1 ve Yargıtay Birinci Başkanlık Kurulunun 2021/211 sayılı Kararın ortak hükümler başlığı altında 3. madde gereğince karar düzeltme istemlerinin temyiz incelemesini yapan Daire tarafından yapılması gerektiğinden dosyanın Yargıtay 8. Hukuk Dairesine GÖNDERİLMESİNE, 17/11/2021 tarihinde oy birliğiyle karar verildi.
