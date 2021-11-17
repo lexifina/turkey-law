@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2021/7629 E. , 2021/13394 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 35. Hukuk Dairesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar vekilleri ile bir kısım davalılar vekilleri tarafından istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacılar vekili, müvekkillerine ait bağımsız bölümün ilavesi ile arsa paylarının yeniden düzenlenerek tapuya tescilini istemiştir.
+Mahkemece davanın reddine karar verilmiş, davacılar vekilleri ile bir kısım davalılar vekili istinaf başvurusunda bulunmuştur. İstanbul Bölge Adliye Mahkemesi 35. Hukuk Dairesi'nce istinaf başvurularının esastan reddine karar verilmiş, karar, davacılar vekilleri ile davalı ... vd. vekili ve davalı ... vd. vekili tarafından temyiz edilmiştir.
+634 sayılı Kat Mülkiyeti Kanunu'nun 44. maddesine göre,“ Anagayrimenkulün üstüne kat ilavesi veya mevcut çekme kat yerine tam kat yapılması veya zemin veya bodrum katlarında veya arsanın boş kısmında 24'üncü maddenin ikinci fıkrasında yazılı yerlerin sonradan yapımı veya ilavesi için:
+a) Kat malikleri kurulunun buna oybirliğiyle karar vermesi;
+b)Anagayrimenkulün bu inşaattan sonra alacağı duruma göre, yapılan yeni ilaveler de dahil olmak üzere bütün bağımsız bölümlerine tahsis olunacak arsa paylarının, usulüne göre yeniden ve oybirliğiyle tesbit edilmesi;
+c) İlave edilecek yeni bağımsız bölüme tahsis edilen arsa payı üzerinde, tapu memuru huzurunda yapılacak resmi senetle, 14'üncü maddeye göre kat irtifakı kurularak bunun, anagayrimenkulün bütün bağımsız bölümlerinin kat mülkiyeti kütüğündeki irtifaklar hanesine tescil edilmesi ve anagayrimenkulün kapanan eski kütük sayfasiyle 13'üncü madde hükmüne göre bağlantı sağlanması; şarttır.”
+Kat Mülkiyeti Kanununun uygulanmasından kaynaklanıp konusu doğrudan para alacağına ilişkin olmayan davalar, niteliği gereği maktu harç ve maktu vekalet ücretine tabidir.
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere ve HMK'nın 355. maddesindeki kamu düzenine aykırılık halleri re'sen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp; KMK'nın 44. maddesi gereğince anayapının üstüne bağımsız bölüm ilavesi veya çekme katın tam kata çevrilmesi için tüm kat maliklerinin oybirliği ile karar vermeleri ve buna göre arsa payını belirlemeleri gerektiği dikkate alınıp gerekçelendirilerek istinaf başvurularının reddine karar verilmesinde bir isabetsizlik bulunmadığından, yerinde olmayan temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün HMK'nın 370. maddesi gereğince ONANMASINA, HMK'nın 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 35. Hukuk Dairesi'ne GÖNDERİLMESİNE, davacılar ve bir kısım davalılardan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 17/11/2021 gününde oybirliğiyle karar verildi.
