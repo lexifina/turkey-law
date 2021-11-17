@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2021/10884 E. , 2021/13385 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili, davalının kat maliklerinin rızası olmadan kapı açarak ortak alana müdahalede bulunduğunu, şahsına ait eşyalar koyarak kendine kullanım alanı oluşturduğunu, geçişi engellemek için demir çitler yaptırdığını, davaya konu olan ortak alana açılan projeye aykırı yapılan kapının ve demir çitlerin kaldırılmasını, bahçenin eski hale getirilmesini ve davalının müdahalesinin önlenmesini talep etmiştir.
+Mahkemece, davanın kısmen kabulü ile projeye aykırı ve tüm maliklerin onayı alınmadan açılan kapı ve ortak bahçeye salıncak kurulması, dolap ve diğer eşyaların konulması suretiyle yapılan müdahalenin menine, karar kesinleştiğinde davalı tarafça müdahalenin giderilmemesi halinde kal giderleri davalı tarafından karşılanmak üzere cebri icra yolu ile müdahalenin kaldırılmasına, apartman bahçesinin demir çit ile çevrilmesi, kilit takılması, A bloğu diğer bloklardan korkulukla ayrılması ve kapı önüne mermer döşenmesinin davalı tarafından yapıldığı kanıtlanamadığından buna ilişkin davanın reddine karar verilmiş, davalı tarafından istinaf başvurusunda bulunulmuştur. Antalya Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nce istinaf başvurusunun esastan reddine karar verilmiş, davalı kararı temyiz etmiştir.
+1-Davalı, ilk derece mahkemesi kararından sonra bağımsız bölümünü 12.11.2019 tarihinde devrettiğini beyan etmiş olduğuna göre, mahkemece bu husus araştırılarak projeye aykırı müdahale edildiği belirtilen bağımsız bölümün devir edildiğinin anlaşılması halinde HMK'nın 125. maddesine göre işlem yapılarak oluşacak sonuca göre karar verilmesi gerektiğinden hükmün bozulması gerekmiştir.
+Ayrıca;
+2-Karar gereğinin yerine getirilmesi için davalı uygun bir süre verilmemesi,
+3-2004 sayılı İİK'nın 30. maddesinde ilamların infazı düzenlenmiş olup, mahkemece yapılacak işe hükmedilmesi ile yetinilmesi gerekirken, “karar kesinleştiğinde davalı tarafça müdahalenin giderilmemesi halinde kal giderleri davalı tarafından karşılanmak üzere cebri icra yolu ile müdahalenin kaldırılmasına” karar verilmesi,
+Doğru görülmemiştir.
+Davalının temyiz itirazları açıklanan nedenlerle kabulü ile Antalya Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin 26/03/2021 tarih ve 2019/1881 E. - 2021/455 K. sayılı kararının kaldırılmasına, Denizli 1. Sulh Hukuk Mahkemesi'nin 05/09/2019 tarih ve 2018/9 E. - 2019/1073 K. sayılı kararın BOZULMASINA, kararın bir örneğinin Antalya Bölge Adliye Mahkemesi 6. Hukuk Dairesi'ne, dosyanın ilk derece mahkemesine GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 17/11/2021 gününde oybirliğiyle karar verildi.
