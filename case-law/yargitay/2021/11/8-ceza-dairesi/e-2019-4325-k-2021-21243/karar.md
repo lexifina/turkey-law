@@ -1,0 +1,15 @@
+8. Ceza Dairesi 2019/4325 E. , 2021/21243 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kişiyi hürriyetinden yoksun kılma, hakaret, şantaj
+HÜKÜMLER : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+1-Sanık hakkında hakaret suçundan kurulan hükme yönelik temyiz incelemesinde;
+6217 sayılı Yasanın 26. maddesiyle 5320 sayılı Yasaya eklenen geçici 2. maddesi uyarınca, sanık hakkında doğrudan tayin olunan adli para cezasının miktarına göre hükmün kesin nitelikte olduğu anlaşılmakla; yerel mahkeme tarafından CMUK'nın 317. maddesi uyarınca temyiz isteminin reddine karar verilmesinde bir isabetsizlik görülmediğinden, sanığın temyiz itirazının reddiyle usul ve yasaya uygun bulunan temyiz isteminin reddine ilişkin ek kararın ONANMASINA,
+2-Sanık hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükme yönelik temyiz incelemesinde;
+Müşteki ...'ın, sanık tarafından aranarak kızını kaçırdığını ve ona tecavüz edeceğini söylemesi üzerine aynı gün içerisinde Kayseri Cumhuriyet Başsavcılığına müracaatından sonra sanığın mağduru babası ...e teslim ettiği, olay tarihinde henüz 4 yaşında olması nedeniyle adli görüşme sağlanamayan mağdure Yağmur'un, annesine, sanığın eliyle sırtına ve yüzüne vurduğuna dair anlatımı ve bu anlatımı destekleyen doktor raporuna göre, alıkoyma eylemi sırasında cebir kullanan sanığın eyleminin TCK'nın 109/2. maddesi kapsamında kaldığı ve TCK'nın 110. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanma koşulları oluşmadığı anlaşıldığından, tebliğnamedeki (1) ve (3) nolu bozma düşüncelerine iştirak edilmemiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanığın, eksik araştırma ve inceleme ile hüküm kurulduğuna ve lehe hükümlerin uygulanmadığına yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA,
+3-Sanık hakkında şantaj suçundan kurulan hükme yönelik temyiz incelemesinde;
+5237 sayılı TCK'nın 107/2. madde ve fıkrasında tanımlanan şantaj suçunun oluşabilmesi için, kendisine veya başkasına yarar sağlamak maksadıyla bir kişinin şeref veya saygınlığına zarar verecek nitelikteki hususların açıklanacağı veya isnat edileceği tehdidinde bulunulması gerektiği, somut olayda, sanığın, müşteki ...'ı telefonla arayarak kızını kaçırdığını söyleyip eşini kendisine getirmesini, yoksa kızına tecavüz edeceğini belirttiği iddia edilen sözlerin TCK'nın 106/1-1. maddesinde düzenlenen tehdit suçu kapsamında değerlendirilmesi gerektiği gözetilmeden, suç vasfında hataya düşülerek yazılı şekilde şantaj suçundan mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. ve 326/son maddeleri gereğince ceza miktarı yönünden kazanılmış hakkı saklı kalmak kaydıyla BOZULMASINA, 18.11.2021 gününde oybirliğiyle karar verildi.
