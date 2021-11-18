@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2021/5737 E. , 2021/13465 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın usulden reddine ilişkin ilk derece mahkemesinin kararına karşı, davacı idare vekilinin istinaf başvurusu üzerine İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte Alaşehir 1. Asliye Hukuk Mahkemesinin 2019/595 E. - 2020/351 K. sayılı kararın Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince, bedelin bloke edilmemesi nedeniyle davanın usulden reddine ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesince esastan reddine karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesinin esastan ret kararı kaldırıldıktan sonra, Alaşehir 1. Asliye Hukuk Mahkemesinin 2019/595 Esas – 2020/351 Karar sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; ilk derece mahkemesince tespit edilen kamulaştırma bedelinin bloke edilmesi için davacı idare vekiline 2942 sayılı Kamulaştırma Kanununun 10/8 maddesi uyarınca usulüne uygun olarak verilen yasal süreler içerisinde bedel depo edilmediğinden davanın reddine karar verilmiş ise de, dosyaya sunulan 31.05.2021 tarihli banka dekontuna göre davacı idarenin istinaf karar tarihinden sonra depo kararını yerine getirdiği anlaşıldığından, usul ekonomisi gözetilerek, davalı tarafın da beyanı alınmak suretiyle sonucuna göre işin esasına girilip karar verilmesi gerektiğinden,
+Davacı idare vekilinin temyiz itirazları doğrultusunda Alaşehir 1. Asliye Hukuk Mahkemesi'nin 2019/595 Esas – 2020/351 Karar sayılı hükmünün HMK’nın 371. maddesi uyarınca BOZULMASINA, HMK’nın 373/1. maddesi uyarınca kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi'ne GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 18/11/2021 gününde oybirliğiyle karar verildi.
