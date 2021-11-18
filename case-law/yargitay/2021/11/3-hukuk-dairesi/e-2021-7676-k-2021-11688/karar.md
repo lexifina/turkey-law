@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2021/7676 E. , 2021/11688 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 2. ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen tazminat davasının görevsizlik nedeniyle reddine yönelik olarak verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davalı tarafın istinaf başvurusunun esastan reddine yönelik olarak verilen karar, süresi içinde davalı vekili tarafından temyiz edilmiş, bölge adliye mahkemesi tarafından ek kararla temyiz isteminin reddedilmesi üzerine, davalı vekili tarafından bu kez ek karara karşı temyiz yoluna başvurulmuş olmakla; dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+6100 sayılı HMK’nın 353/1-a-3 ve 362/1-c maddeleri uyarınca; ilk derece mahkemelerince verilen görevsizlik kararları hakkında istinaf incelemesi sonucunda verilen Bölge Adliye Mahkemesi kararları kesindir.
+İstinaf incelemesi sonucunda verilen karar hakkında, bölge adliye mahkemesince temyiz yoluna başvurulamayacağı saptanmış olmakla birlikte; hükmün HMK m.362/1-c maddesi uyarınca kesin olduğundan bahisle temyiz dilekçesinin reddine karar verilmesi gerekirken, uyuşmazlığın miktarı itibariyle kesin olduğu belirtilmek suretiyle yazılı şekilde karar verilmesi doğru değil ise de; sonucu itibariyle doğru olan ek karara yönelik davalı tarafın temyiz isteminin reddi ile yasaya uygun bulunan red kararının 6100 sayılı HMK'nun 370/1. Maddesi uyarınca onanmasına karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı tarafın temyiz isteminin reddi ile yasaya uygun bulunan red kararının 6100 sayılı HMK'nun 370/1. maddesi uyarınca ONANMASINA, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 18/11/2021 tarihinde oy birliği ile karar verildi.
