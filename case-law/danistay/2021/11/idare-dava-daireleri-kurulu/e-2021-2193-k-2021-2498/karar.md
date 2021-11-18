@@ -1,0 +1,75 @@
+DANIŞTAY İDARİ DAVA DAİRELERİ KURULU 2021/2193 E. , 2021/2498 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İDARİ DAVA DAİRELERİ KURULU
+Esas No : 2021/2193
+Karar No : 2021/2498
+
+TEMYİZ EDEN (DAVALI) : ... Genel Müdürlüğü
+VEKİLİ : Av. ...
+KARŞI TARAF (DAVACI) : ...
+
+İSTEMİN KONUSU : ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı ısrar kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: ... Polis Meslek Yüksekokulu'nda 4. sınıf emniyet müdürü olarak görev yapan davacının, 2014 yılı performans değerlendirme notunun 3,17 (iyi) olarak düzenlenmesine ilişkin işlemin iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararıyla;
+3201 sayılı Emniyet Teşkilat Kanunu'nun 85.; Emniyet Genel Müdürlüğü Kurum İçi Bireysel Performans Değerlendirme Yönetmeliği'nin 5, 10/1, 11 ve 13. madde hükümlerine yer verildikten sonra,
+Geçmiş sicil ve performans notu ortalaması çok iyi derecede olan ve hakkında herhangi bir soruşturma, disiplin cezası, olumsuz davranış, iş ve eylemleri bulunmadığı anlaşılan davacıya ait 2014 yılı performans değerlendirme formunun ve dolayısıyla değerlendirme notunun objektif bir değerlendirme sonucunda düzenlenmediği sonucuna varıldığından, hukuka uygunluk bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
+Daire kararının özeti: Danıştay Beşinci Dairesinin 11/11/2020 tarih ve E:2016/23249, K:2020/5056 sayılı kararıyla;
+04/07/2012 tarih ve 28343 sayılı Resmî Gazete'de yayımlanan Emniyet Genel Müdürlüğü Kurum İçi Bireysel Performans Değerlendirme Yönetmeliği'nin 8, 9, 10, 12 ve 13. madde hükümlerine yer verildikten sonra,
+Davacının 2014 yılı performans puanının 3,17 olarak belirlendiği, bu puanın, "iyi" olarak değerlendirilen performans puan türü olduğu, Performans Değerlendirme Formunda yer alan performans değerlendirme ölçütleri için yapılan puanlamalarda, Emniyet Genel Müdürlüğü Kurum İçi Bireysel Performans Değerlendirme Yönetmeliği'nin 10. maddesinin 6. fıkrasında sayılan ve aynı Yönetmelik'in 13. maddesinin 1. fıkrasının (a) bendinde tanımlanan "gözlenen performans ortalamanın çok altında" ölçeğinin seçilmediği, dolayısıyla Performans Gözlem ve Takip Formuna olumsuz ve somut bilgi niteliğindeki kayıt girişinin zorunlu olmadığı, diğer taraftan dava konusu 2014 yılı performans döneminde davacının aynı Yönetmelik'in 10. maddesinin 2. fıkrasında bahsedilen ve anılan Forma girilmesi gereken "kayda değer" bir performansının da bulunmadığı, ayrıca hak edilen puanın daha yüksek seviyede olması gerektiği yönündeki iddiaların somut bilgi ve belgeler ile delillendirilmediği anlaşıldığından, dava konusu işlemde hukuka aykırılık görülmediği,
+Bu itibarla, dava konusu işlemin iptali yönündeki İdare Mahkemesi kararında hukuki isabet bulunmadığı sonucuna varılarak ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararının bozulmasına karar verilmiştir.
+İlk Derece Mahkemesi ısrar kararının özeti: ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararıyla; dava konusu işlemin iptali yolundaki ilk kararda ısrar edilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davalı idare tarafından, performans değerlendirme sisteminin, yürürlükten kaldırılan sicil sistemi uygulamasından farklılık gösterdiği, Kurum İçi Bireysel Performans Değerlendirme sisteminde, her ölçütün hangi davranışları içermesi gerektiği hususunun göstergeler ile belirlendiği, bu sistemin, personelin görevi içerisinde gösterdiği davranışları nasıl sergilediğini gözlemleme imkânı bulunan amirlerinin ölçek seçerek doğru, tarafsız, adil ve objektif değerlendirme yapmasına olanak sağladığı; geçmiş dönemde başarılı olan bir personelin ilerleyen dönemlerde de aynı başarıyı sergileyeceği veya başarısız olan bir personelin ilerleyen dönemlerde de başarısız olacağı kabulünün hiçbir yönetim anlayışı ile bağdaşmayan bir yaklaşım olduğu; Performans Değerlendirme Sisteminin, personelin performans dönemi içerisinde gerçekleştirmiş olduğu işlerin niteliğine baktığı, sistemin bunu sağlayabilmek için destekleyici modüller ile dönemin tümüne yayıldığı ve performansın dönem içinde takibini sağladığı; davacının 2014 yılı performans değerlendirme puanı (3,17) yeterli olarak verildiği, bunun iyi performans değerlendirme puanı olduğu, doğru, tarafsız, adil ve objektif değerlendirme yapılarak verilmiş olduğu ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Davacı tarafından, savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ ... 'ÜN DÜŞÜNCESİ : Temyiz isteminin kabulü ile ısrar kararının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay İdari Dava Daireleri Kurulunca, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, dosya tekemmül ettiğinden yürütmenin durdurulması istemi hakkında ayrıca bir karar verilmeksizin gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+MADDİ OLAY :
+Davacının ... Polis Meslek Yüksekokulu emrinde 4. sınıf emniyet müdürü olarak görev yaptığı dönemde 2014 yılı performans değerlendirme notu 3,17 (iyi) olarak belirlenmiştir.
+Bunun üzerine temyizen incelenen dava açılmıştır.
+
+İLGİLİ MEVZUAT :
+3201 sayılı Emniyet Teşkilat Kanunu'nun "Personelin performansının değerlendirilmesi" başlıklı 85. maddesinde "(Değişik: 24/10/2011 – KHK-661/16 md.) Emniyet Genel Müdürlüğünün stratejik plan ve hedefleri doğrultusunda, emniyet teşkilatı çalışanlarının iş başarılarının değerlendirilmesine imkan sağlayacak kurum içi bireysel performans değerlendirme sistemi oluşturulur.
+Performans değerlendirme sonuçları hizmet gerekleri yanında personelin; başarı, yeterlilik ve ehliyetlerinin tespitinde, performansının geliştirilmesinde, kıdem sırasının tespitinde, rütbe terfiinde, görevde yükselmesinde, asli memurluğa atanmasında, branş işlemlerinde, eğitim ihtiyaçlarının belirlenmesi ve eğitiminde, ödüllendirilmesinde, istihdamında ve görev yeri değişikliğinde kullanılabilir.
+Performansın iyileştirilmesi için alınması gerekli görülen tedbirleri görüşerek önerilerde bulunmak üzere, merkezde Performans Değerlendirme Kurulu oluşturulur.
+Performans değerlendirmesi yılda en az bir kez yapılır. Değerlendirme sisteminin oluşturulması ve uygulanması, yetersizlik, hizmet içi eğitim, değerlendirme amirleri, haklarında performans değerlendirmesi yapılmayacaklar ve yapılamayanlar, Performans Değerlendirme Kurulunun oluşumu ve çalışmasına ilişkin usul ve esaslar, itiraz başvurusunun yöntemi ve diğer hususlar İçişleri Bakanlığınca çıkarılan yönetmelikle düzenlenir. Performans değerlendirme formunda yer alacak performans değerlendirme ölçütleri ile ihtiyaç duyulan bilgiler Emniyet Genel Müdürlüğünce belirlenir." hükümleri bulunmaktadır.
+04/07/2012 tarih ve 28343 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren Emniyet Genel Müdürlüğü Kurum İçi Bireysel Performans Değerlendirme Yönetmeliği'nin (Yönetmelik);
+"Değerlendirme zamanı" başlıklı 8. maddesinde; "Yıllık değerlendirme, aday memurlar hariç olmak üzere, 1 Ocak-31 Aralık tarihleri arası dönemi kapsar."
+"Formlar" başlıklı 9. maddesinde; ''Personelin performansının değerlendirilmesinde "performans gözlem ve takip formu" ile "performans değerlendirme formu" olmak üzere iki form kullanılır. Personelin performans değerlendirme puanını belirleyen esas form, performans değerlendirme formudur.''
+"Performans Gözlem ve Takip Formu" başlıklı 10.maddesinde; '' (...)
+(2) Değerlendirme amirleri, personelinin çalışmalarını takip ederek performans değerlendirme formundaki değerlendirme ölçütleri doğrultusunda olumlu ya da olumsuz olarak kayda değer gördüğü hususları içeren mütalaalarını, Performans Bilgi Sisteminde (PBS) bulunan performans gözlem ve takip formuna tarih, konunun özeti ve konu ile ilgili mütalaasını belirterek kaydeder. (...)
+(6) Personelin “Gözlenen performans ortalamanın çok üzerinde” veya “Gözlenen performans ortalamanın çok altında” ölçekleri seçilerek değerlendirilebilmesi için performans gözlem ve takip formunda ilgili performans alanlarının her birindeki performans değerlendirme ölçütlerinden en az biri için bu değerlendirmeler ile irtibatlı olacak en az bir olumlu veya olumsuz kaydın bulunması zorunludur. Bu şekilde girilen bilgilerin personelin iş performansını etkileyecek nitelikte olumsuz davranışlar içermesi gerekir. (...)''
+''Performans Değerlendirme Formu" başlıklı 12. maddesinde; "(1)... performans değerlendirme formu aşağıdaki unsurları içerir. (...) b) Performans değerlendirme ölçütleri: Hakkında performans değerlendirmesi yapılan personelin, performans değerlendirilmesinde kullanılan ve performans değerlendirme alanı içerisinde bulunan görevi ile ilgili göstermesi beklenilen davranışlardır. (...) (5) Performans değerlendirme formu doldurulurken değerlendirilen personelin değerlendirme dönemi içerisindeki PBS’de yer alan; izin, rapor, ödül, sürücü belgesi sınıfı, ceza ve soruşturma bilgileri ile formun doldurulmasında ihtiyaç duyulacak diğer bilgiler, değerlendirme amirlerine PBS’de gösterilir. (...)"
+"Değerlendirme Ölçeği" başlıklı 13. maddesinin 1. fıkrasında; "Performans Değerlendirme Formundaki değerlendirme ölçütlerinin karşısında aşağıdaki ölçekler yer alır ve bu ölçeklere aşağıdaki puanlar verilir.
+a) "Gözlenen performans ortalamanın çok altında" ölçeği: Gözlemlenen davranışın o performans değerlendirme ölçütü için ortalamanın çok altında olduğunu ve bu davranışın çoğu zaman gerçekleştirildiğini ifade eden istisnai bir durumdur. Bu ölçeğin karşılığı 1 puandır.
+b) “Gözlenen performans ortalamanın altında, geliştirilmeye ihtiyacı var” ölçeği: Gözlemlenen davranışın o performans değerlendirme ölçütü için ortalamanın altında olduğunu ifade eder ve bu davranışın zaman zaman tekrarlandığını gösterir. Bu ölçeğin karşılığı 2 puandır.
+c) (Değişik:RG-31/12/2014-29222 4.mükerrer) “Gözlenen performans ortalama düzeyde” ölçeği: Gözlemlenen davranışın o performans değerlendirme ölçütü için ortalama düzeyde olduğunu ifade eder. Bu ölçeğin karşılığı 3 puandır.
+ç) “Gözlenen performans ortalamanın üzerinde” ölçeği: Gözlemlenen davranışın o performans değerlendirme ölçütü için ortalamanın üzerinde olduğunu ifade eder ve bu davranışın çoğu zaman gerçekleştirildiğini gösterir. Bu ölçeğin karşılığı 4 puandır.
+d) "Gözlenen performans ortalamanın çok üzerinde" ölçeği: Gözlemlenen davranışın o performans değerlendirme ölçütü için ortalamanın çok üzerinde olduğunu, ortalamanın üzerinde fazladan gayret gösterildiğini ve bu ortalamanın üzerindeki davranışın sürekli gerçekleştirildiğini ifade eden istisnai bir durumdur. Bu ölçeğin karşılığı 5 puandır."
+hükümlerine yer verilmiştir.
+
+HUKUKİ DEĞERLENDİRME :
+2011 yılında yürürlüğe giren 6111 sayılı Kanun ile kamu personeline yönelik sicil notu uygulaması kaldırılmış ve bu doğrultuda 3201 sayılı Kanun'un 85. maddesinde değişiklik yapılarak, emniyet teşkilatı çalışanlarının iş başarılarının değerlendirilmesine imkân sağlayacak kurum içi bireysel performans değerlendirme sisteminin uygulanması öngörülmüş, bu Kanun hükmüne dayalı olarak da 04/07/2012 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren Yönetmelikle, sicil notu uygulamasında kullanılandan tamamen farklı bir metotla, farklı ölçüt ve göstergelerin bulunduğu bireysel performans değerlendirme sisteminin uygulanmasına ilişkin usul ve esaslar düzenlenmiştir.
+Yönetmelik hükümlerinin incelenmesinden; Emniyet teşkilatında çalışan personelin performans değerlendirmesinde ''performans gözlem takip formu'' ve ''performans değerlendirme formu''nun kullanıldığı, bunlardan "performans gözlem ve takip formu"nun; personelin performansının yıl boyu izlenmesini, performans değerlendirme formu doldurulurken değerlendirme amirlerinin değerlendirme hatalarına düşmemelerini sağlamayı amaçlayan ve değerlendirme amirinin, doğru, tarafsız, adil ve objektif bir değerlendirme yapabilmesine imkân sağlamak amacıyla, kayıt giren amirin kanaat ve algısına dayalı mütalaasını belirttiği, esas değerlendirmeye hazırlayıcı nitelikte, sadece değerlendirme amirlerinin göreceği ve bilgi edinme hakkı kapsamı dışında olan form olup, personelin iş performansına ilişkin değerlendirmeleri içermekte iken, "performans değerlendirme formu"nun, personelin performans değerlendirme puanını belirleyen form özelliğini taşıdığı anlaşılmaktadır.
+Aynı hükümler uyarınca, performans değerlendirme formundaki değerlendirme ölçütlerinin karşısında, karşılığı 1, 2, 3, 4 ve 5 puan olan değerlendirme ölçeklerinin bulunduğu, performans gözlem ve takip formuna, bu ölçeklerden karşılığı 1 puan olan "gözlenen performans ortalamanın çok altında" ölçeği için olumsuz ve karşılığı 5 puan olan "gözlenen performans ortalamanın çok üzerinde" ölçeği için olumlu veri girişinin zorunlu olduğu, bunun yanı sıra, karşılığı 2, 3 ve 4 puan olan ölçekler için performans gözlem ve takip formuna veri girişi zorunluluğu bulunmasa da, esas işlem olan performans değerlendirme puanı verme konusunda idareye tanınan takdir yetkisinin kamu yararı ve hizmet gerekleriyle sınırlı olduğu ve bu açıdan yargı denetimine tabi bulunduğu kuşkusuzdur.
+Uyuşmazlıkta, davacının 2014 yılı performans puanının 3,17 olarak belirlendiği, bu puanın, "iyi" olarak değerlendirilen performans puan türü olduğu, Performans Değerlendirme Formunda yer alan performans değerlendirme ölçütleri için yapılan puanlamalarda, yukarıda anılan Emniyet Genel Müdürlüğü Kurum İçi Bireysel Performans Değerlendirme Yönetmeliği'nin 10. maddesinin 6. fıkrasında sayılan ve aynı Yönetmelik'in 13. maddesinin 1. fıkrasının (a) bendinde tanımlanan "gözlenen performans ortalamanın çok altında" ölçeğinin seçilmediği, dolayısıyla Performans Gözlem ve Takip Formuna olumsuz ve somut bilgi niteliğindeki kayıt girişinin zorunlu olmadığı, diğer taraftan dava konusu 2014 yılı performans döneminde davacının aynı Yönetmelik'in 10. maddesinin 2. fıkrasında bahsedilen ve anılan Forma girilmesi gereken "kayda değer" bir performansının da bulunmadığı, ayrıca hak edilen puanın daha yüksek seviyede olması gerektiği yönündeki iddiaların somut bilgi ve belgeler ile delillendirilmediği anlaşıldığından, dava konusu işlemde hukuka aykırılık görülmemiştir.
+Bu itibarla, dava konusu işlemin iptali yolundaki temyize konu ... İdare Mahkemesinin ısrar kararında hukuki isabet bulunmamaktadır.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davalı idarenin temyiz isteminin kabulüne;
+2. Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı ısrar kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın anılan Mahkemeye gönderilmesine,
+4. Bu kararın tebliğ tarihini izleyen günden itibaren 15 (onbeş) gün içinde karar düzeltme yolu açık olmak üzere, 18/11/2021 tarihinde oyçokluğu ile karar verildi.
+
+KARŞI OY
+X- Temyiz edilen kararla ilgili dosyanın incelenmesinden; ... İdare Mahkemesince verilen ısrar kararının usul ve hukuka uygun bulunduğu, dilekçede ileri sürülen temyiz nedenlerinin kararın bozulmasını gerektirecek nitelikte olmadığı anlaşıldığından, davalı idarenin temyiz isteminin reddi ile ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı ısrar kararının onanması gerektiği oyuyla, karara katılmıyoruz.
