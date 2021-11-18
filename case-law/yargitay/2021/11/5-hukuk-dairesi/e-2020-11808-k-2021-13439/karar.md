@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2020/11808 E. , 2021/13439 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda; ilk derece mahkemesince davacılar tarafından davalı ... Belediyesi Başkanlığı aleyhine açılan davanın, davalı ...'nın pasif husumet ehliyeti bulunmadığından dava şartı yokluğu sebebiyle usulden reddine, davacılar tarafından davalı ... aleyhine açılan davanın kabulüne ilişkin olarak verilen karara karşı, davalı ... vekili tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesinin 5. Hukuk Dairesince HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine dair hükmün duruşmalı olarak Yargıtayca incelenmesi davalı ... vekili tarafından verilen dilekçe ile istenilmiş olmakla, duruşma için belirlenen 18/11/2021 günü usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden taraf vekillerinin yokluklarında incelemenin evrak üzerinden yapılmasına karar verilerek, dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davalı ... hakkında açılan davanın husumet yokluğu nedeni ile reddine, davalı ... aleyhine açılan davanın kabulüne ilişkin olarak verilen karara karşı, davalı ... vekili tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince esastan reddine karar verilmiş olup, hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki dava konusu İstanbul ili, ... ilçesi, .... mahallesi, .... ada 197 parsel sayılı taşınmaza emsal incelemesi yapılarak değer biçilmesine ve alınan rapor uyarınca bedelinin davalı idareden tahsiline ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde isabetsizlik görülmemiştir. Davalı ... vekilinin temyiz itirazları yerinde olmadığından, usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davalı ...'ndan aşağıda yazılı kalan harcın alınmasına ve peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 18/11/2021 gününde oybirliğiyle karar verildi.
