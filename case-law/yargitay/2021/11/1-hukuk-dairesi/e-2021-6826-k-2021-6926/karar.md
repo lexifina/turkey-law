@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2021/6826 E. , 2021/6926 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacılar, mirasbırakanları ...’ın ... ada ... parsel sayılı taşınmazını davalı derneğe hayır amaçlı olarak bağışladığını, davalı derneğin tüzüğünde böyle bir amaç olmadığını, taşınmazın kız Kur’an kursu olarak kullanıldığını ancak davalının kira bedeli aldığını, taşınmazın amaca uygun kullanılmadığını ileri sürerek, davalı adına olan tapu kaydının iptali ile mirasbırakan adına veya veraset ilamındaki payları oranında adlarına tescilini istemiştir.
+Davalı, hak düşürücü sürenin dolduğunu belirterek, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne ilişkin olarak verilen karar Dairece özetle; “….Bilindiği üzere; tapuda kayıtlı olmayan taşınmazlar, taşınır mal niteliğindedir. Tapusuz taşınmazlarda zilyetlikten ibaret olan hakkın devri suretiyle yapılan elden bağışlama sözleşmeleri hiçbir şekil koşuluna bağlı değildir. Bağış işlemi zilyetliğin devri ile gerçekleşir. Somut olayda, tapusuz taşınmazın davalı adına tespit ve tescili mirasbırakanın bağışlaması ile gerçekleşmiş ise de; mirasbırakanın ölüm tarihi olan 09/06/2001 tarihinde yürürlükte bulunan 818 sayılı Borçlar Kanunu'nun 246. maddesinde mirasçıların bağıştan rücu haklarının bulunmadığı tartışmasızdır. Bir başka ifade ile 6101 sayılı T.B. Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanunun 1. maddesi gereğince, mirasbırakanının ölüm tarihine göre mirasçıların rücu hakkını düzenleyen TBK'nın 297/3. mad. uygulama yeri bulunmamaktadır. Hal böyle olunca davanın reddine karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı olduğu üzere hüküm tesisi isabetsizdir. Kabule göre de TMK'nın 28. maddesi gereğince ölümle şahsiyet son bulduğu halde, mirasbırakan adına tescil hükmü kurulması da hatalıdır...” gerekçesiyle bozulmuş, bozma ilamına uyularak yapılan yargılama sonucunda davanın reddine karar verilmiştir.
+Karar, davacılar vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...’ün raporu okundu. Dosya incelendi, gereği görüşülüp düşünüldü.
+-KARAR-
+Hükmüne uyulan bozma kararında gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacıların yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, harç peşin alındığından başkaca harç alınmasına yer olmadığına, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 18/11/2021 tarihinde oybirliğiyle karar verildi.
