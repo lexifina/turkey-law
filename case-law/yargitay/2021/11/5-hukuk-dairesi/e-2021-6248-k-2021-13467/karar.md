@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2021/6248 E. , 2021/13467 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, davacı idare vekilinin istinaf başvurusu üzerine İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin istinaf isteminin kısmen kabulü ile HMK'nın 353/1-b-3 maddesi uyarınca ilk derece mahkemesi kararı kaldırılmak suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekilince yapılan istinaf başvurusunun kısmen kabulü ile yeniden esas hakkında karar verilmesine ilişkin İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesince verilen hüküm, davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; kısmen kapama zeytin bahçesi, kısmen arazi niteliğindeki Manisa İli, Akhisar İlçesi, Musaca Köyü 157 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesine ve tespit edilen bedelin davalı tarafa ödenmesine ilişkin ilk derece mahkemesinden verilen karara karşı davacı idare vekilince yapılan istinaf başvurusunun kısmen kabulü ile karar kesinleştiğinde ödenmek üzere üçer aylık vadeli hesapta nemalandırılan kısmın derhal ödenmesi yönünden hükmün 6100 sayılı HMK'nın 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Kamulaştırmanın amacı ve davacı idare vekilinin talebi gözetilerek dava konusu taşınmazın davacı idare adına tescili ile yetinilmesi gerekirken, taşınmazın tapudan gölet olarak terkinine karar verilmesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;
+İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 2019/2008 Esas - 2021/418 Karar sayılı ilamının hüküm fıkrasının (B) harfi ile gösterilen bendinin (1) numaralı alt bendinde yer alan (gölet olması nedeniyle tapu sicilinden terkinine) ibaresinin hükümden çıkartılmasına, yerine (davacı idare adına tesciline) ibaresinin yazılmasına,
+Hükmün böylece HMK'nın 370/2. maddesi gereğince DÜZELTİLEREK ONANMASINA, HMK’nın 373/1. maddesi uyarınca kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesine GÖNDERİLMESİNE, 18/11/2021 gününde oybirliğiyle karar verildi.
