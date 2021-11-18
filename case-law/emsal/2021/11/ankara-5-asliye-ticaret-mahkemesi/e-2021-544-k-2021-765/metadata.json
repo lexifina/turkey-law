@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 5. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 5. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/544",
+  "karar_no": "2021/765",
+  "decision_date": "2021-11-18",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=712257800",
+  "source_id": "712257800",
+  "source_sha256": "2289818e80bad9adf879873fe3c7a78ee4890b5a0810a82f7f419d9071904c3a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:712257800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
