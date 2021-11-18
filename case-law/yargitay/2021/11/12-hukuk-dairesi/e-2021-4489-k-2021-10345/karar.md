@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2021/4489 E. , 2021/10345 K.
+
+"İçtihat Metni"MAHKEMESİ : Konya Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+1-Borçlunun temyiz isteminin incelenmesinde;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının REDDİNE,
+2-Alacaklının temyiz itirazlarının incelenmesinde;
+Borçlunun maaşının 1/4 dışında, ek ders ücreti üzerine konulan haczin kaldırılması istemiyle icra mahkemesine başvurduğu, ilk derece mahkemesince borçlunun şikayetinin kabulü ile borçlunun ek ders ücretinin tamamına konulan Haczin Kaldırılmasına ve borçlunun maaş ve ek ders ücreti toplamının ¼’ü oranında hesap edilen 1.262,62 TL üzerinden haczin devamına,,karar verildiği; Bölge Adliye Mahkemesi' nce ilk derece mahkemesinin kararının kaldırılmasına, şikayetin kısmen kabulü ile davacı borçlunun maaş ve ek ders ücreti toplamının ¼’ü oranında hesap edilen 1.262,62 TL üzerinden haczin devamına, fazlaya ilişkin talebin reddine, karar verildiği anlaşılmıştır.
+Borçlunun sadece ek ders ücretinin üzerine konulan haczin kaldırılmasına yönelik icra mahkemesine başvurduğu görülmektedir.
+İİK'nun 83. maddesinde kısmen haczi caiz olan şeyler sayılmış olup, ek ders ücretlerinin maaştan sayılacağına ilişkin herhangi bir hüküm bulunmamaktadır. Bu durumda bu ücretin tamamının haczedilmesine yasal bir engel yoktur.
+O halde bölge adliye mahkemesince taleple bağlılık ilkesini düzenleyen HMK'nun 26. maddesi gereğince talepten fazlasına hükmedilemeyeceği için ek ders ücretine konulan haczin kaldırılmasına yönelik şikayetin reddi gerekirken şikayetin kısmen kabulü ile borçlunun almış oldığı maaş ve ek ders ücretinin bir bütün olarak kabul edilerek bu miktar üzerinden ¼ oranında hesap edilen 1.262 TL yönünden haczin devamına karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile Konya Bölge Adliye Mahkemesi 7. Hukuk Dairesi'nin 01/03/2021 tarih ve 2021/316 E. - 2021/382 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA, harç alınmasına yer olmadığına, dosyanın Bölge Adliye Mahkemesine gönderilmesine, 18/11/2021 gününde oy birliğiyle karar verildi.
