@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2021/5333 E. , 2021/7004 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada;
+Davacı ... ve arkadaşları, tapu kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak; kadastro sonucunda mera vasfıyla sınırlandırılan 108 ada 26 ve 116 ada 113 parsel sayılı taşınmazların adlarına tescili istemiyle dava açmışlardır.
+Davalı Hazine, taşınmazın mera vasfında olduğunu ileri sürerek davanın reddini savunmuştur.
+Mahkemece davacı tarafın tutunduğu tapu kaydının taşınmazlara uyduğu gerekçesiyle davanın kabulüne dair verilen önceki tarihli hüküm, Yargıtay 16.Hukuk Dairesince “Gökdere Köyü Tüzel kişiliğine husumet yöneltilip taraf teşkili sağlanmaksızın işin esası hakkında karar verilmesinin isabetsizliğine” değinilerek sair yönler incelenmeksizin bozulmuştur.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonunda; dayanak kaydın gayrisabit hudutlu olduğu, miktarınca dava dışı taşınmaza revizyon gördüğü, taşınmaz üzerinde tarımsal faaliyetin de bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacılar vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 19.11.2021 Cuma günü için yapılan tebligat üzerine temyiz eden davacılar ... ve arkadaşları vekili Avukat ... ile temyiz edilen davalı Hazine vekili Avukat ... geldiler, davetiye tebliğine rağmen diğer davalı ve davacılar gelmediler, duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Dosya incelenerek gereği görüşüldü:
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 24.11.2020 tarihinde yürürlüğe giren Avukatlık Asgari Ücret Tarifesi gereğince gelen temyiz edilen vekili için 3.050.00.-TL. duruşma vekâlet ücretinin ve aşağıda yazılı 4,90 TL bakiye onama harcının temyiz eden davacılardan alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 19/11/2021 gününde oybirliği ile karar verildi.
