@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/21868 E. , 2021/17774 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın yokluğunda verilen ... 3. Asliye Ceza Mahkemesi’nin 01.07.2005 gün ve 2003/70 esas, 2005/959 sayılı kararının son kısmında yer alan kanun yolu açıklamasında 7 günlük temyiz süresinin ne zaman başlayacağının belirtilmediğinin anlaşılması karşısında; bu şekilde yazılan hükümdeki tefhimin T.C. Anayasasının 40/2, 5271 sayılı CMK'nın 34/2, 232/6 ve 291/2. maddelerinde öngörülen yöntemlere uygun yapılmadığı ve Yargıtay Ceza Genel Kurulunun 07.10.2008 gün 2008/1-192 esas ve 2008/214 sayılı kararı ışığında; yanıltıcı tarzdaki kanun yolu açıklaması düzeltilmedikçe ve düzeltilmiş şekliyle ilgiliye tebliğ edilmedikçe hüküm kesinleşemeyeceğinden, sanığın temyiz talebinin süresinde olduğu kabul edilerek yapılan incelemede;
+Sanığın eylemine uyan 765 sayılı TCK'nın 493/1-son, 522. maddelerinin ve 01/06/2005 tarihinde yürürlüğe giren 5237 sayılı TCK'nın aynı suça uyan 142/1-b, 143, 116/2-4, 119/1-c, 66/1-d, 67/4. maddelerinin ayrı ayrı ve bir bütün olarak uygulanması sonucu, anılan Yasanın 7/2, 5252 sayılı Yasanın 9/3. maddeleri ışığında, zamanaşımı bakımından 765 sayılı TCK'nın daha lehe olduğu ve bu suç için öngörülen cezanın türü ve üst sınırına göre, aynı Yasanın 102/3 ve 104/2. maddelerinde öngörülen cezanın türü ve üst sınırına göre, aynı Yasanın 102/3 ve 104/2. maddelerinde öngörülen 10 yıllık genel dava zamanaşımının, hüküm tarihi 01/07/2005 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak sanık hakkında açılan kamu davalarının 5271 sayılı CMK'nın 223/8. maddesi uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 22/11/2021 tarihinde oy birliği ile karar verildi.
