@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2021/11019 E. , 2021/14247 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler sanık tarafından temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanık hakkında, müştekiler ... ve ...’e yönelik basit kasten yaralama suçundan verilen mahkumiyet kararlarına yönelik yapılan incelemede;
+14.07.2021 tarih 31541 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7331 sayılı Kanun'un 23.maddesi ile değişik 5271 sayılı CMK'nin 251. maddesine eklenen “175 inci maddenin ikinci fıkrası uyarınca duruşma günü belirlendikten sonra basit yargılama usulü uygulanmaz.” şeklindeki düzenleme de gözetilerek, basit yargılama usulünün uygulanamayacağı belirlenerek tebliğnamedeki bu husustaki bozma görüşüne iştirak olunmamıştır.
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+1) Hükmün gerekçe kısmının 4 nolu bölümünde sanık hakkında, 5271 sayılı CMK’nin 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılmasına karar verildiğinden bahsedilip, hüküm kısmında uygulanmamak suretiyle hükmün karıştırılması,
+2) 5275 sayılı Kanun'un 108/2. maddesinde, “Tekerrür nedeniyle koşullu salıverme süresine eklenecek miktar, tekerrüre esas alınacak cezanın en ağırından fazla olamaz.” hükmü ve CGK'nin 22.01.2013 tarih, 2012/6-143 Esas ve 2013/8 Karar sayılı kararı gereğince sanık hakkında, TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına karar verildiği halde, tekerrüre esas alınan ilamın hükümde gösterilmemesi,
+3) Kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi ve 15/04/2020 tarihinde yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile 5237 sayılı TCK’nin 53. maddesinin 3. fıkrasının 1. cümlesine “ertelenen veya” ibaresinden sonra gelmek üzere “denetimli serbestlik tedbiri uygulanarak cezası infaz edilen” ibarelerinin eklenmesi nedenleriyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK 326/son maddesi gereğince ceza miktarı açısından sanığın kazanılmış hakkının dikkate alınmak suretiyle CMUK’un 321. maddesi uyarınca BOZULMASINA, 22.11.2021 gününde oy birliğiyle karar verildi.
