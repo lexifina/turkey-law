@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2021/6273 E. , 2021/8863 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince başvurunun kabulüne dair karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 30/01/2019 tarih 2019/İHK-475 sayılı itirazın kısmen kabulüne dair verilen kararın süresi içinde davacı vekili ve davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Nisbi harca tabi davalarda, hükmü temyiz eden davalının temyiz ilam harcının 1/4'nü peşin olarak yatırması gerekir (10.5.1965 gün ve 1/1 sayılı İçtihadı Birleştirme Kararı). Dosya içerisinde nispi harcın yatırıldığına dair makbuza rastlanılmamış olup temyiz eden davalı ...’nın peşin temyiz harcını eksik olarak maktu yatırdığı anlaşılmaktadır. Bu durumda davalı ...’na eksik harcı ikmal etmesi için 6100 sayılı HMK'nın 366. maddesi yollamasıyla uygulanan 344. maddesi uyarınca mehil verilmesi, süresi içinde harç ikmal edildiği takdirde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi, süresi içinde harç yatırılmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi için dosyanın hakem kararını saklayan İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'ne GERİ ÇEVRİLMESİNE, 22/11/2021 gününde oybirliğiyle karar verildi.
