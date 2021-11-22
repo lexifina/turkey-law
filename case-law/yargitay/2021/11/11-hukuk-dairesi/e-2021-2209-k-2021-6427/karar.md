@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2021/2209 E. , 2021/6427 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Konya 1. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 09.09.2020 tarih ve 2020-171/674 sayılı kararın Yargıtayca incelenmesi taraf vekilleri tarafından istenmiş ise de Uyap sistemi üzerinden 29.09.2021 tarihinde davacı vekili tarafından verilen temyizden vazgeçme dilekçesi de dikkate alınarak, dosyanın incelemesinin yapılmasına karar verildikten sonra temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı şirketin yurt dışında birçok ülkede yatırılan paraların istenildiği her an geri çekilebileceği ve karşılığında yüksek oranda faiz verileceği garantisi ile müvekkilinin davalı tarafa para verdiğini, ancak ödenen paranın bir türlü geri alınamadığını ileri sürerek, 20.000,00 TL’nin davalıdan tahsiline karar verilmesini istemiştir.
+Davalı şirket vekili, davanın reddine karar verilmesini istemiştir.
+Mahkemece Dairemiz bozma ilamına uyularak yapılan yargılama sonucunda, davanın 7194 Sayılı Kanunun 41. maddesi kapsamında olduğu gerekçesiyle dava hakkında karar verilmesine yer olmadığına karar verilmiştir.
+1-Mahkemece verilen karar, davacı vekilince temyiz edilmiş ise de, davacı vekili tarafından Uyap üzerinden ibraz edilen 30.09.2021 tarihli dilekçe ile temyiz isteminden feragat edilmiştir. Temyiz eden davacı vekili tarafından ibraz edilen dosyada mevcut vekaletname örneği incelendiğinde vekile temyizden feragat etme yetkisinin tanınmış olduğu görülmüştür. HMK’nın 307. (HUMK’nın 91'inci) maddesine göre feragat, iki taraftan birinin netice-i talebinden vazgeçmesidir. Bu itibarla, davacı vekilinin temyiz isteminin usulüne uygun bulunan feragat nedeniyle reddine karar vermek gerekmiştir.
+2-Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve 7194 sayılı Yasa'nın 41. maddesiyle 3332 sayılı Yasa'ya eklenen geçici 4. maddesi gereğince dava hakkında karar verilmesine yer olmadığına dair karar vermekle yetinilmesi gerekirken davalı tarafın ileri sürdüğü zamanaşımı def’inin ve hak düşürücü süre itirazının incelenmesinin sonuca etkili olmamasına göre, davalı vekilinin temyiz itirazlarının reddiyle kararın onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz isteminin feragat nedeniyle REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının reddiyle kararın ONANMASINA, dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı bakiye 4,90 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, ödediği peşin temyiz harcının isteği halinde temyiz eden davacıya iadesine, 22/11/2021 tarihinde oybirliğiyle karar verildi.
