@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2021/13082 E. , 2021/21340 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre sair temyiz itirazlarının reddine, ancak;
+Ceza Genel Kurulu'nun 03.04.2018 tarih ve 2017/853 Esas, 2018/135 Karar sayılı ilamı ve 09.02.2016 tarih ve 2014/71 Esas, 2016/42 Karar sayılı ilamı da gözetildiğinde, bozma öncesi verilen ve yalnızca sanık tarafından temyiz edilen 08/05/2008 tarihli hükümde, hükmolunan hapis cezasının adli para cezasına çevrildiği ve taksitlendirildiği gözetilmeden, bozma kararından sonra hakkında hükmün açıklanmasının geri bırakılmasına karar verilen ancak denetim süresi içerisinde kasıtlı suç işlemesi nedeniyle hakkındaki hükmün açıklanmasına karar verilen sanık hakkında CMUK.nun 326/son maddesine aykırı olarak adli para cezasına çevirme ve taksitlendirme hükümleri uygulanmayarak kazanılmış hak kuralının ihlal edilmesi,
+08.10.2012 tarihli hükmün açıklanmasının geri bırakılması kararında suç eşyasının müsaderesine karar verilmiş ise de; müsadere kararı güvenlik tedbiri olmakla birlikte hükmün bir parçası niteliğinde olup, hükmün açıklanmasının geri bırakılması kararı ile birlikte verilen müsadere kararı da bu hükme bağlı olduğundan askıda bir karar olup, hüküm açıklanıncaya kadar hukuki sonuç doğurma yeteneği bulunmamaktadır. Açıklanan nedenle 6136 sayılı Yasa kapsamında kalan silahın TCK.nın 54/4. maddesi uyarınca müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı
+CMUK.nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükme " Adli Emanetin 2008/126 sırasında kayıtlı silahın 5237 sayılı TCK.nın 54/4. maddesi gereğince müsaderesine" ve "1412 sayılı CMUK.nın 326/son maddesi gereğince sanığın kazanılmış hakları gözetilerek, verilen kısa süreli hapis cezasının 5237 sayılı TCK.nın 50/1-a ve 52/2. maddesi günlüğü takdiren 20 TL den para cezasına çevrilerek neticeten 6000 TL adli para cezası üzerinden ihfazına, verilen para cezasının TCK.nın 52/4. maddesi uyarınca birbirini takip eden 15 ayda ve eşit taksitte ödenmesine"ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 22.11.2021 gününde oybirliğiyle karar verilmiştir.
