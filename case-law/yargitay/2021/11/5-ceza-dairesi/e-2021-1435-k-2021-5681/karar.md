@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/1435 E. , 2021/5681 K.
+
+"İçtihat Metni"Koruma tedbirleri nedeniyle tazminat talebi üzerine yapılan yargılama sırasında; ... 23. Ağır Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 2. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan ... 23. Ağır Ceza Mahkemesince yetkisizlik kararı ile dosyanın ... Ağır Ceza Mahkemesi'ne gönderildiği, ... Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 22/11/2021 tarihinde oy birliğiyle karar verildi.
