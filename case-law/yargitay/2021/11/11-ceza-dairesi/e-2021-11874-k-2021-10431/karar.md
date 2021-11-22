@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/11874 E. , 2021/10431 K.
+
+"İçtihat Metni"İNCELENEN KARARIN;
+MAHKEMESİ :Ceza Dairesi
+SUÇ : Sahte fatura düzenleme
+
+A) Katılan vekilinin sanıklar ..., ... ve ... hakkında “2006 ve 2007 takvim yıllarında sahte fatura düzenleme” suçlarına ilişkin verilen istinaf başvurusunun düzeltilerek esastan reddi kararına yönelik temyizinin incelenmesinde:
+Sanıklara yüklenen “2006 ve 2007 takvim yıllarında sahte fatura düzenleme” suçunun Kanun’daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının gerçekleştiği ve sanıklar hakkındaki kamu davasının düşmesine karar verilmesi gerektiği yönündeki hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, katılan vekilinin temyiz nedenleri yerinde görülmediğinden, temyiz isteminin 5271 sayılı CMK'nin 302/1. maddesi uyarınca ESASTAN REDDİNE,
+B) Katılan vekilinin sanıklar ..., ..., ..., ..., ..., ..., ..., ... ve ... hakkında “2008 takvim yılında sahte fatura düzenleme” suçuna ilişkin verilen istinaf başvurusunun düzeltilerek esastan reddi kararına yönelik temyizinin incelenmesinde:
+Sanıklara yüklenen "2008 takvim yılında sahte fatura düzenleme" suçuna ilişkin dava zamanaşımının, suç tarihinden hüküm tarihine kadar dolmadığı gözetilmeden, düşme hükmü kurulmak suretiyle istinaf başvurusunun düzeltilerek esastan reddine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5271 sayılı CMK'nin 302/2. maddesi uyarınca BOZULMASINA; ancak, sanıklara yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu hususun yeniden yargılama yapılmasını gerektirmediği anlaşılmakla, 5271 sayılı CMK'nin 303/1-a maddesindeki yetkiye dayanılarak, kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, dosyanın ilk derece mahkemesine, karardan bir örneğin İzmir Bölge Adliye Mahkemesi 22. Ceza Dairesine gönderilmesine, 22.11.2021 tarihinde oy birliği ile karar verildi.
