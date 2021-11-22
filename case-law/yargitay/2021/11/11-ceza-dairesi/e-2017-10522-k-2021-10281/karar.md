@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/10522 E. , 2021/10281 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+
+Sanık hakkında 2009 takvim yılında sahte fatura kullanma suçundan açılan kamu davasında; sahte fatura kullanma suçunda suç tarihinin, sahte faturalar hangi vergi türünde kullanılmışsa bu vergiye göre sunulması gereken son beyanname tarihi olması, 2009 yılının 7, 8 ve 9. aylarına ilişkin KDV yönünden yapılan inceleme ile sınırlı olarak davaya konu 14.06.2013 tarihli ve 2013-A-180/20 sayılı vergi inceleme raporununun düzenlendiğinin anlaşılması karşısında; suç tarihinin “25.10.2009” olduğu gözetilerek yapılan incelemede:
+Sanığa yüklenen “2009 takvim yılında sahte fatura kullanma” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 25.10.2009 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 22.11.2021 tarihinde oy birliğiyle karar verildi.
