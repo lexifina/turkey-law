@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/2334 E. , 2021/8119 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Başkale Cumhuriyet Başsavcılığının 2013/767 sayılı soruşturma dosyası kapsamında, davacının ortağına ve davacının yetkilisi olmadığı şirkete ait 3.000 kg çaylara 21.08.2013 tarihinde el koyulduğu, yapılan soruşturma sonunda davacı hakkında kovuşturmaya yer olmadığına karar verildiği, kararın 24.03.2014 tarihinde kesinleştiği, el koyma tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu,
+Davacının 100.000,00 TL maddi tazminatın el koyma tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece, 14.975,24 TL maddi tazminatın el koyma tarihinden itibaren işleticek yasal faizi ile davalıdan alınarak davacıya verilmesine hükmedilmesi üzerine Dairemizce yapılan incelemede, el koymaya konu olan çayın davacıya ait olmadığının, dava dışı davacının ortağı ve temsilcisi olduğu Oğuztürk Tarım Hayvancılık İnşaat Sanayi Ticaret Limited Şirketine ait olduğunun ayrıca davaya esas vekaletnamenin çayların maliki şirketi temsilen değil de asaleten davacı tarafından kendi adına verildiğinin anlaşılması karşısında, şirket adına açılmayan davanın aktif husumet yokluğu nedeniyle reddine karar verilmesi gerekirken yazılı şekilde kısmen kabulüne karar verilmesi, gerekçeleri ile bozulması üzerine yerel mahkemece duruşma açılıp, davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin tüm temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 22.11.2021 tarihinde oybirliğiyle karar verildi.
