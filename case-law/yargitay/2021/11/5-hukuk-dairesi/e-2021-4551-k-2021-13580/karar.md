@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2021/4551 E. , 2021/13580 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı, davalı idare vekilinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte Enez Asliye Hukuk Mahkemesi'nin 2016/107 E. - 2019/34 K. sayılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne, ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesince 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş olup, hüküm davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki Edirne İli Enez İlçesi, ... Köyü 105 ada 2 parsel sayılı taşınmazın taraflar arasında görülüp kesinleşen Enez Asliye Hukuk Mahkemesinin 2016/36 E, - 2016/110 K. sayılı davada tespit edilen bedeli esas alınmak suretiyle davanın kabulüne karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davalı idare harçtan muaf olduğundan harç alınmamasına, 22/11/2021 gününde oybirliğiyle karar verildi.
