@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/38081 E. , 2021/10311 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanunu'na aykırılık
+
+İzmir Cumhuriyet Başsavcılığının 24.07.2013 tarihli iddianamesi ile sanık hakkında açılan ve tefrik edilip ayrı bir esasa kaydedilen kamu davasının yapılan yargılaması sonunda İzmir 5. Asliye Ceza Mahkemesinin 07.03.2017 tarihli, 2015/62 Esas ve 2017/101 Karar sayılı ilamı ile sanık hakkında kurulan beraat hükmünün temyiz edilmesi üzerine dosyanın Yargıtay’a gönderilmesine karar verildiği anlaşılmıştır.
+5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8/1. maddesinin, "Bölge adliye mahkemelerinin, 26.9.2004 tarihli ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2’nci maddesi uyarınca Resmî Gazetede ilân edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanunu'nun 322 nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326 ncı maddeleri uygulanır. (Ek cümle: 1/7/2016-6723/33 md.) Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." şeklinde düzenlendiği, sanık hakkında kurulan hükmün bölge adliye mahkemelerinin göreve başladığı 20/07/2016 tarihinden sonra verilmiş bulunması nedeniyle kanun yolu incelemesinin istinaf olduğu anlaşılmakla, istinaf talebinin mercisince incelenmesi için dosyanın incelenmeksizin mahalline İADESİNE, 22.11.2021 tarihinde oy birliği ile karar verildi.
