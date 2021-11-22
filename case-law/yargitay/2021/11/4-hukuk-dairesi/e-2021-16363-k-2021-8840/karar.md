@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/16363 E. , 2021/8840 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Dava; İİK 277 ve devamı maddelerine dayalı tasarrufun iptali istemine ilişkindir.
+Mahkemece hükmüne uyulan Yargıtay(Kapatılan) ...Hukuk Dairesi’nin 09.07.2018 tarih, 2016/2600 Esas ve 2018/6944 Karar sayılı bozma ilamında; "davanın dayanağını teşkil eden icra takip dosyasında yapılan 18/10/2011 tarihli haciz sırasında tutulan tutanağın İİK.nın 105. maddesi uyarınca geçici aciz vesikası niteliğinde olduğu anlaşıldığından, dava şartının gerçekleştiği kabul edilerek davanın esasına girilmesi, tarafların delillerinin toplanması, davalılar arasındaki tasarrufların İİK'nun 277, 278, 279 ve 280. maddeleri gereğince iptale tabi olup olmadığının değerlendirilmesi ve sonucuna göre karar verilmesi" gereğine değinilmiştir.
+Mahkemece, bozmaya uyularak yapılan yargılamada toplanan delillere göre; Davanın kabulü ile;... Mahallesi 6370 ada 3 parsel J Blok 7.Kat 16 nolu bağımsız bölümün 01/04/2010 tarihli 3212 yevmiye sayılı davalı ... tarafından davalı ...'ya devrine ilişkin tasarrufun iptaline,.... İcra Müdürlüğü'nün 2009/3895 Esas dosyasından yapılan takip konusu alacak ve fer'ileri toplamı ile sınırlı olmak üzere İİK'nın 283/1. maddesi gereğince davacı tarafa dava konusu taşınmazı sattırarak alacaklarını elde etme yetkisi verilmesine, karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre, davalılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 837,49TL kalan onama harcının temyiz eden davalılardan alınmasına 22/11/2021 gününde oybirliğiyle karar verildi.
