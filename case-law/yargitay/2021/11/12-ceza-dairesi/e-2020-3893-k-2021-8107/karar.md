@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2020/3893 E. , 2021/8107 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 5.365,62 TL maddi, 12.000,00 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Kırıkkale Ağır Ceza Mahkemesinin 2012/164 esas 2013/25 karar sayılı ceza dosyası kapsamında, davacının kasten öldürme suçundan 02.01.2012- 16.08.2012 tarihleri arasında 227 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 15.09.2014 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu,
+Gerekçeli karar başlığında, ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün ''yakalama veya tutuklama sonrası KYO veya beraat kararı verilmesi halinde tazminat'' olarak, ''08.01.2015'' olan dava tarihinin ''04.01.2012'' olarak yazılması, mahallinde düzeltilebilir yazım yanlışlığı olarak kabul edilmiştir.
+Davacının 17.873,70 TL maddi, 50.000,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 5.365,62 TL maddi, 12.000,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmesinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin, davanın reddi gerektiğine, hükmedilen tazminat miktarının fahiş olduğuna, reddedilen miktar üzerinden davalı lehine vekalet ücreti ödenmesi gerektiğine, davacı vekilinin, hükmedilen tazminat miktarının az olduğuna ilişkin tüm temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 22.11.2021 tarihinde oybirliğiyle karar verildi.
