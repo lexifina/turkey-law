@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2021/35725 E. , 2021/10401 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+
+1- Sanık ... hakkında “2008 takvim yılında sahte fatura düzenleme” suçundan verilen düşme hükmüne yönelik sanığın temyizinin incelenmesinde:
+Sanığın hükümden sonra 26.03.2021 tarihli dilekçesi ile temyizden feragat ettiği anlaşılmakla, bu sanık yönünden dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+2- Sanıklar hakkında “2008 takvim yılında sahte fatura düzenleme” suçundan verilen düşme hükümlerine, sanık ... hakkında “2009 ve 2010 takvim yıllarında sahte fatura düzenleme” suçlarından verilen beraat hükümlerine yönelik katılan vekilinin temyizlerinin incelenmesinde:
+Sanıklara yüklenen “2008 takvim yılında sahte fatura düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiği ve sanıklar hakkındaki kamu davalarının düşmesine karar verilmesi gerektiği; sanık ... hakkında “2009 ve 2010 takvim yıllarında sahte fatura düzenleme” suçundan yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı Mahkemece kabul ve takdir kılınmış olmakla, katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA,
+3- Sanık ... hakkında “2009 ve 2010 takvim yıllarında sahte fatura düzenleme suçlarından kurulan beraat hükümlerine yönelik katılan vekilinin ve vekalet ücretiyle sınırlı olarak sanık ... müdafisinin temyizlerinin incelenmesi:
+Bozmaya uyularak yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, katılan vekilinin temyiz nedenleri yerinde görülmemiştir, ancak;
+1136 sayılı Kanun’un 168. maddesi ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca, beraat eden ve kendisini vekil ile temsil ettiren sanık lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+
+Yasaya aykırı, sanık ... müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun, aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına “4.080,00 TL maktu avukatlık ücretinin hazineden alınarak beraat eden ve kendisini vekil ile temsil ettiren sanık ...'a verilmesine” cümlesi eklenmek suretiyle, hükümlerin DÜZELTİLEREK ONANMASINA, 22.11.2021 tarihinde oy birliğiyle karar verildi.
