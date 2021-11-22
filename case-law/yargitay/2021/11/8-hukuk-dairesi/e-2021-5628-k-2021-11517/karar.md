@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/5628 E. , 2021/11517 K.
+
+"İçtihat Metni"MAHKEMESİ : Burhaniye Kadastro Mahkemesi
+
+Taraflar arasında Burhaniye Kadastro Mahkemesinde görülen dava sonucunda verilen hükme karşı davacı ... tarafından istinaf yoluna başvurulması üzerine İzmir Bölge Adliye Mahkemesi 16. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davacı ... tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Uygulama kadastrosu sırasında, ... İlçesi, ... Mahallesi, ... mevkii çalışma alanında ve tapuda davacı adına kayıtlı bulunan 2131 parsel sayılı 6380 metrekare yüzölçümündeki taşınmaz, 513 ada 236 parsel numarasıyla ve 5933,26 metrekare yüzölçümlü olarak tespit edilmiştir
+Davacı; ... İlçesi, ... Mahallesi, ... mevkiinde bulunan 2131 parsel sayılı, 6380 metrekare yüzölçümlü, bağ niteliğindeki taşınmazın maliki olduğunu, ancak yeni yapılan kadastro ölçüm ve tespiti sonucu taşınmazın yüzölçümünde yaklaşık 500 metrekarelik azalma olduğunu, yeniden yapılan tespitin iptali ile taşınmazın yüzölçümünün tapuda olduğu gibi 6380 metrekare olarak tespit ve tesciline karar verilmesini talep etmiştir.
+Mahkemece, davanın reddine, karar verilmiş, hükmün davacı ... tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince davacı ... 'ın istinaf başvurusunu esastan reddine, karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 35,90 TL peşin harcın onama harcına mahsubu ile kalan 23,40 TL'nin temyiz edenden alınmasına, 22.11.2021 tarihinde oy birliğiyle karar verildi.
