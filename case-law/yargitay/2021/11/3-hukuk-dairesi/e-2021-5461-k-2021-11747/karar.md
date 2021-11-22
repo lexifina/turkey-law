@@ -1,0 +1,11 @@
+3. Hukuk Dairesi 2021/5461 E. , 2021/11747 K.
+
+"İçtihat Metni"MAHKEMESİ :TÜKETİCİ MAHKEMESİ
+
+Taraflar arasındaki alacak davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacılar, ayrı ayrı yaptıkları sözleşme ile davalı şirketten 2011 yılında devre mülk satın aldıklarını, dava konusu devre mülkün 2013 yılında teslim edileceğinin taahhüt edildiğini, devre mülkün tesliminin talep edilmesine rağmen davacılara ayrı ayrı teslim edilmediğini, emsal ve rayiç kira bedellerinin 3.000,00-TL olduğunu öğrendiklerini, davalı firmadan ödemeyi talep ettiklerini, davalı firma tarafından ödemenin yapılmadığını beyan ederek her bir davacı için ayrı ayrı olmak üzere devre mülk hakkı ile ilgili olarak 2013, 2014 ve 2015 yılları için 9.000,00-TL’den toplam 18.000,00-TL’nin taraflarına ödenmesini talep etmişlerdir.
+Davalı, davanın reddine karar verilmesini dilemiştir.
+Mahkemece, bozmaya uyularak davanın kısmen kabulüne karar verilmiş, hüküm, davalı tarafından temyiz edilmiştir.
+Dava, taraflar arasında yapılan devremülk satış sözleşmesinden kaynaklanmaktadır. Ancak taraflar arasında düzenlenen devremülk satış sözleşmesinin tapuda resmi şekil şartına tabi olmasına rağmen bu şekil şartına uyulmadığından geçersiz olduğu ve geçersiz sözleşme nedeniyle de davacıların kullanamadıkları döneme ilişkin kira bedeli taleplerinin olduğu gözetildiğinde bu taleplerinin kabulü mümkün değildir. Bu durumda, geçersiz satış sözleşmesi nedeniyle taraflar yalnızca aldıklarını iade ile yükümlüdür. Davacılar, geçersiz sözleşmeye dayalı olarak cezai şart ve sair taleplerde bulunamaz. Mahkemece, cezai şarta ilişkin bedel talebinin reddine karar verilmesi gerekirken yazılı gerekçelerle davanın kısmen kabulüne karar verilmiş olması usul ve yasaya aykırı olup, bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davalı yararına BOZULMASINA, 301,00 TL peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nın geçici madde 3 atfıyla 1086 sayılı HUMK'nın 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 22/11/2021 tarihinde oy birliği ile karar verildi.
