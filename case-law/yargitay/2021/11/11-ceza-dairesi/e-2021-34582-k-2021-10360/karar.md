@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/34582 E. , 2021/10360 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8/1. maddesinin, "Bölge adliye mahkemelerinin, 26.9.2004 tarihli ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2’nci maddesi uyarınca Resmî Gazetede ilân edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanunu'nun 322 nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326 ncı maddeleri uygulanır. (Ek cümle: 1/7/2016-6723/33 md.) Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." şeklinde düzenlendiği, somut olayda sanık hakkında incelemeye konu 13.04.2017 tarihli hükmün daha önce Yargıtay incelemesinden geçmemiş, Gaziantep Bölge Adliye Mahkemesi 15. Ceza Dairesi'nin 08.12.2016 tarih, 2016/35 Esas, 2016/108 Karar sayılı bozma ilamı sonrasında verilmesi nedeniyle kanun yolu incelemesinin istinaf olduğu anlaşılmakla, istinaf talebinin mercisince incelenmesi için dosyanın incelenmeksizin mahalline İADESİNE, 22.11.2021 tarihinde oy birliğiyle karar verildi.
