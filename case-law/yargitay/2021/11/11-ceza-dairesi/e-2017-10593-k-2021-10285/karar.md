@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2017/10593 E. , 2021/10285 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+
+A) 2009 takvim yılında sahte fatura kullanma suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafisinin temyizinin incelenmesinde:
+Suça konu faturaların KDV indiriminde kullanılması nedeniyle, gerekçeli karar başlığında “2009” şeklinde yanlış gösterilen suç tarihinin, Mahkemece “25.01.2010” olarak düzeltilmesi ile 5237 sayılı TCK’nin 53. maddesinin uygulanmasına ilişkin Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık müdafisinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+B) 2010 takvim yılında sahte fatura kullanma suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafisinin temyizinin incelenmesinde:
+Suça konu faturaların KDV indiriminde kullanılması nedeniyle, gerekçeli karar başlığında “2010” şeklinde eksik gösterilen suç tarihinin, Mahkemece “25.02.2010” olarak düzeltilmesi ile 5237 sayılı TCK’nin 53. maddesinin uygulanmasına ilişkin Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafisinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Suça konu faturaların yalnızca Ocak ayına ilişkin KDV indiriminde kullanıldığı ve aynı beyannamede birden fazla sahte fatura kullanılmasının zincirleme suç oluşturmadığı gözetilmeden, sanık hakkında TCK’nin 43/1. maddesinin uygulanması,
+
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından 5237 sayılı TCK’nin 43/1. maddesinin uygulanmasına ilişkin bölümün çıkartılması, TCK’nin 62/1. maddesinin uygulanmasına ilişkin bölümden “3 yıl 1 ay 15 gün” ibaresinin çıkartılıp yerine “2 yıl 6 ay” yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 22.11.2021 tarihinde oy birliğiyle karar verildi.
