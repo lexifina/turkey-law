@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2021/6245 E. , 2021/8177 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Taksirle öldürme
+Hüküm : İstinaf başvurusunun esastan reddi
+
+Taksirle öldürme suçundan sanıkların mahkumiyetine ilişkin hükme yönelik yapılan istinaf incelemesi sonucunda istinaf başvurusunun esastan reddine ilişkin karar, sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklara isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem 765 sayılı (mülga) Türk Ceza Kanununun 455/2. maddesinde yaptırıma bağlanmış olup, anılan suç 5237 sayılı TCK’nın 7/2. maddesi yollamasıyla lehe neticeler doğuran aynı Kanunun 102/3. maddesi uyarınca 10 yıllık zamanaşımına tabidir. Dava zamanaşımını kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre 104/2. maddesi uyarınca en fazla yarı oranında uzayacağından, suç tarihi olan 07.04.2005 tarihinden itibaren 765 sayılı TCK’nın 102/3. ve 104/2. maddelerinde öngörülen 15 yıllık olağanüstü zamanaşımı, incelemeden önce 07.04.2020 tarihinde gerçekleşmiş ve 5271 sayılı CMK'nın 223/9. maddesinde düzenlenen derhal beraat kararı verilmesine yönelik şartların da oluşmadığı anlaşılmakla, sanıklar müdafinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün sair yönleri incelenmeksizin, gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, 765 sayılı TCK’nın 102/3, 104/2. ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince kamu davasının isteme uygun olarak DÜŞMESİNE, 23/11/2021 tarihinde oybirliği ile karar verildi.
