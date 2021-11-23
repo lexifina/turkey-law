@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2021/3021 E. , 2021/17879 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Nitelikli hırsızlık, konut dokunulmazlığını ihlal, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, sanık müdafiinin diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Katılanın kollukça alınan beyanı ve dosya kapsamı içeriğine göre atılı suçların Aralık 2014 yılı ile 2015 Şubat ayının ortaları arasında belirsiz bir günde işlenmiş olduğu dikkate alındığında, sanığın Mesudiye Asliye Ceza Mahkemesinin 04.12.2014 tarihli kesinleşen mahkumiyetinin zaman aralığı belirlenebilen suç tarihleri itibariyle sanık lehine tekerrüre esas alınamayacağından sanığın ... 7. Asliye Ceza Mahkemesinin 2008/1190 Esas, 2010/2144 Karar sayılı 05.05.2014 tarihinde kesinleşen 1 yıl 8 ay hapis cezasına ilişkin mahkumiyetinin tekerrüre esas alınması zorunluluğu,
+Bozmayı gerektirmiş, sanık ... müdafinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hükümlerden TCK’nın 58. maddesinin uygulanmasına ilişkin bölümlerin çıkartılarak, yerlerine "Sanığın ... 7. Asliye Ceza Mahkemesinin 05.05.2014 tarihinde kesinleşen, 2008/1190 Easas, 2010/2144 Karar sayılı ilamı ile 1 yıl 8 ay hapis cezasına hükümlü olduğu ve sanığın söz konusu ilamının tekerrüre esas teşkil ettiği anlaşılmakla; sanığın cezasının TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına" cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 23/11/2021 tarihinde oy birliği ile karar verildi.
