@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2021/14324 E. , 2021/21373 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Sanığın eyleminin cebir, tehdit kullanmak suretiyle kişiyi hürriyetinden yoksun kılma suçunu oluşturduğu kabul edilmesine rağmen, önce 5237 sayılı TCK.nın 109/1, daha sonra 109/2. maddeleri tatbik olunmak suretiyle kademeli uygulama yapılması, ceza miktarı itibarıyla sonuca etkili olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılamaya dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Ceza Genel Kurulu'nun 03.04.2018 tarih ve 2017/853 Esas, 2018/135 Karar sayılı ilamı ve 09.02.2016 tarih ve 2014/71 Esas, 2016/42 Karar sayılı ilamı da gözetildiğinde, bozma öncesi verilen ve yalnızca sanık müdafii tarafından temyiz edilen 22.10.2007 tarihli hükümde, hükmolunan hapis cezasının ertelendiği gözetilmeden, bozma kararından sonra hakkında hükmün açıklanmasının geri bırakılmasına karar verilen ancak denetim süresi içerisinde kasıtlı suç işlemesi nedeniyle hakkındaki hükmün açıklanmasına karar verilen sanık hakkında CMUK.nın 326/son maddesine aykırı olarak erteleme hükümleri uygulanmayarak kazanılmış hak kuralının ihlal edilmesi,
+2-Sanık hakkında CMUK.nın 326/son maddesi uyarınca kazanılmış hak nedeniyle cezasının 6 ay 20 gün üzerinden infazına karar verilmesi gerekirken, sonuç cezanın 6 ay 20 gün olarak belirlenmesi,
+Yasaya aykırı ise de yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün 6. paragrafı çıkarılarak yerine “CMUK.nın 326/son maddesi uyarınca kazanılmış hak nedeniyle sanığın cezasının 6 ay 20 gün hapis cezası üzerinden infazına” ibaresi yazılması ve 9. paragraf çıkarılarak yerine "1412 sayılı CMUK.nın 326/son maddesi gereğince sanığın kazanılmış hakları gözetilerek, verilen kısa süreli hapis cezasının 5237 sayılı TCK.nın 51/1 maddesi uyarınca ERTELENMESİNE, TCK.nın 51/3 maddesi uyarınca bir yıl denetim süresi belirlenmesine, denetim süresinin herhangi bir yükümlülük belirlenmeden veya uzman kişi görevlendirilmeden geçirilmesine" ibarelerinin eklenmesi suretiyle diğer yönleri usul ve Yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23.11.2021 gününde oybirliğiyle karar verildi.
