@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2021/12866 E. , 2021/19614 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK’nın 231. maddesinin 8. fıkrasında, hükmün açıklanmasının geri bırakılması halinde, denetim süresi içinde dava zamanaşımının duracağı ve maddenin 11. fıkrasında, denetim süresi içinde kasten yeni bir suç işlenmesi halinde mahkemece hükmün açıklanacağı düzenlenmiş olup, duran zamanaşımının, denetim süresi içinde işlenen suçtan dolayı verilen hükümlülük kararının kesinleşmesi koşuluyla suçun işlendiği tarihte yeniden işlemeye başlayacağı, dosya kapsamına göre sanık bakımından hükmün açıklanmasının geri bırakılması kararının kesinleştiği 09.09.2011 günü itibariyle duran zamanaşımının kesinleşen sonraki mahkûmiyete konu suçun işlendiği 02.08.2015 günü yeniden işlemeye başladığı belirlenerek yapılan incelemede;
+Sanık ... ile temyiz dışı sanık ...a ait araziden geçen, katılan kuruma ait içme suyunu sağlayan boruların, yanlarında işçi olarak çalışan ...'e verdiği talimat üzerine iş makinası ile kırılmasına neden olması şeklinde gerçekleşen eylemine uyan TCK'nın 152/1-d. maddesinde belirtilen suç için öngörülen cezanın üst sınırına göre, TCK'nın 66/1-e, 66/2 ve 67/4. maddeleri uyarınca hesaplanan 12 yıllık zamanaşımının, 18/04/2004 olan suç tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının, 5271 sayılı CMK'nın 223/8. maddesi gereğince isteme uygun olarak DÜŞÜRÜLMESİNE, 23.11.2021 gününde oy birliğiyle karar verildi.
