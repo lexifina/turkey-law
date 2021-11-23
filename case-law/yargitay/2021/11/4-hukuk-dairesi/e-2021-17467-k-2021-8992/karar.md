@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2021/17467 E. , 2021/8992 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacı vekili ve davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı vekili; davacı görevli olarak meydana gelen başka bir trafik kazası nedeniyle işaretleme yaparken, diğer görevliler de yavaşlama işareti yaptığı halde davalıların sürücüsü, maliki ve trafik sigortacısı olan aracın trafik şeridine girip davacıya çarparak yaralanmasına neden olduğunu, kazanın meydana gelmesinde davalı tarafın tamamen kusurlu bulunduğunu belirterek tedavi gideri iş göremezlik zararı ve diğer maddi zararlar açısından 2.000,00 TL maddi tazminat ile 10.000,00 TL manevi tazminatın sigorta şirketini maddi tazminatla sorumlu tutarak, kaza tarihinden itibaren reeskont faizi ile davalılardan tahsilini talep etmiş, ıslah dilekçesi ile talebini gerçekleşmiş maddi zarar olarak 28.449,64 TL, iş gücü kaybı olarak 29.192,83 TL, tedavi gideri olarak 3.002,40 TL'ye yükseltmiştir.
+Davalı ... vekili, davalı ... ve ... davanın reddini savunmuştur.
+Mahkemece, bozma ilamına uyularak yapılan yargılama, iddia, savunma ve toplanan delillere göre,davanın kısmen kabulü ile 29.192,83 TL iş gücü kaybı zararının kaza tarihi olan 16/07/2008 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya (mirasçılarına) verilmesine (davalı ... yönünden sorumluluğun poliçe limiti ile sınırlı tutulmasına),5.000,00 TL manevi tazminatın kaza tarihi olan 16/07/2008 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan ... ve ...'ten tahsil edilerek davacıya (mirasçılarına) verilmesine karar verilmiş; hüküm davacı vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, bozmaya uygun karar verilmiş olmasına, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekili ve davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün
+ONANMASINA, aşağıda dökümü yazılı 59,30 TL temyiz peşin harcının onama harcına mahsubuna ve aşağıda dökümü yazılı 1.971,00 TL kalan onama harcının temyiz eden davalı ...'den alınmasına 23/11/2021 gününde oybirliğiyle karar verildi.
