@@ -1,0 +1,17 @@
+7. Ceza Dairesi 2020/458 E. , 2021/15400 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan ... İdaresi vekilinin temyiz istemine göre sanık ... hakkında kurulan hükmün temyizen incelenmesinde;
+UYAP'tan alınan güncellenmiş nüfus kayıt örneğinden sanığın hükümden sonra 30/11/2015 tarihinde öldüğü anlaşıldığından, 5237 sayılı TCK'nun 64. maddesi uyarınca kamu davasının düşürülmesi hususunun mahallince değerlendirilmesinin gerekmesi,
+Bozmayı gerektirmiş olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA,
+II) Sanıklar ... ve ... ile katılan vekilinin temyiz istemine göre yapılan incelemede incelemesinde;
+29/01/2010 tarihli olay tutanağı ve dosya kapsamına göre, sanıkların içinde bulunduğu İran'dan Türkiye'ye Esendere Gümrük Kapısından giriş yaparak ülkeye giren Yüksekova Efeler civarında uygulama noktasında durdurulan yolcu otobüsünde yapılan aramada 145 koli muz, 150 kasa kivi, 175 kg toz şeker, 35 kg çay, 10 teneke peynir, 15 koli kek, 120 kg pirinç, 35 karton sigara, 3 adet battaniye, 10 koli şekerlemenin ele geçirilmesi şeklinde gerçekleşen olayda, aynı otobüste yolcu olarak bulunmaları dışında birlikte hareket ettiklerine dair yeterli delil bulunmayan sanıkların beraberlerinde getirmiş oldukları eşyaların nelerden ibaret olduğu tespit edilip, her bir sanığa ait olan eşyanın ticari mahiyet ve miktarda olup olmadığı değerlendirildikten sonra sanıkların hukuki durumlarının takdir ve tayini yerine eksik inceleme ve araştırmaya dayalı yetersiz gerekçelerle yazılı şekilde hüküm kurulması,
+Kabule göre;
+1-Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanıklar lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2-Katılan ... ve Ticaret Bakanlığı lehine hükmolunan vekalet ücretinin atılı suçu birlikte işleyen sanıklardan eşit olarak alınması yerine yazılı şekilde karar verilmesi,
+3-Anayasa Mahkemesinin 24/11/2015 gün ve 29542 sayılı Resmi Gazetede yayımlanan 08/10/2015 gün ve 2014/140 Esas 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen hükümlerin yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanıklar ... ve ... ile katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 23/11/2021 tarihinde oy birliğiyle karar verildi.
