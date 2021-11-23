@@ -1,0 +1,19 @@
+T.C.
+KAYSERİ
+BÖLGE ADLİYE MAHKEMESİ
+4. HUKUK DAİRESİ
+DOSYA NO: 2021/1154
+KARAR NO: 2021/1179
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: Kayseri 2. Asliye Ticaret Mahkemesi
+NUMARASI:2020/439 Esas, 2021/210 Karar
+KARAR TARİHİ: 26/03/2021
+DAVA TÜRÜ: İtirazın İptali
+KARAR TARİHİ: 23/11/2021
+KARARIN YAZILDIĞI TARİH: 23/11/2021
+6100 Sayılı HMK. nun 352.maddesi uyarınca yapılan ön inceleme sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ: Dava, taraflar arasındaki danışmanlık sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine vaki itirazın iptali davasıdır. Kayseri 1.Asliye Hukuk Mahkemesine açılan itirazın iptali davasının açık yargılaması sonucunda, 26/03/2019 tarih 2018/289 esas-2019/126 karar sayılı kararı ile; HMK' nın 150/5 maddesi gereğince davanın açılmamış sayılmasına karar verildiği, verilen kararın davacı vekilince istinafı üzerine dosyanın Ankara Bölge Adliye Mahkemesine gönderildiği, Ankara Bölge Adliye Mahkemesi 4.Hukuk Dairesince istinaf incelemesi yapılarak 02/07/2019 tarih ve 2019/1329 esas ve 2019/1154 karar sayılı kararı ile davanın açılmamış sayılmasına dair verilen kararın kaldırılarak dosyanın ilk derece mahkemesi Kayseri 1.Asliye Hukuk Mahkemesine gönderilmesi üzerine 2019/255 esasına kaydının yapıldığı, Kayseri 1.Asliye Hukuk Mahkemesi'nin 05/03/2020 tarih ve 2019/255 E - 2020/88 sayılı kararı ile görevsizlik kararı vererek dosyanın Kayseri 2.Asliye Ticaret Mahkemesine gönderildiği, Kayseri 2.Asliye Ticaret Mahkemesi'nin 26/03/2021 tarih ve 2020/439 E - 2021/210 sayılı kararı ile davanın kısmen kabul kısmen reddine karar verildiği, bu kararın istinafı üzerine dosyanın Kayseri Bölge Adliye Mahkemesi 6.Hukuk Dairesine gönderilmesine karar verildiği, Kayseri Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 27/09/2021 tarih 2021/1150 esas ve 2021/1529 karar sayılı ilamı ile ;694 sayılı KHK ile 5235 Sayılı Kanuna eklenen Ek 1. Maddesinin; "Bölge Adliye Mahkemelerinin yargı çevresinin 25.madde uyarınca değişmesi halinde bu değişikliğin uygulanması için Resmî Gazetede belirlenen tarihten önce İlk Derece Mahkemelerince verilen kararların istinaf incelemesinde karar tarihi itibari ile yetkili Bölge Adliye Mahkemelerinin yargı çevresinin değiştiği gerekçesiyle yetkisizlik kararı verilemez. Yargı çevresinin değiştirilmesinden önce istinaf incelemesinden geçen dosyalar, yeniden istinaf incelemesine konu edilmesi halinde de ilk incelemeyi yapan bölge adliye mahkemesince sonuçlandırılır." hükmüne ve HSK'nın 26/06/2019 tarih ve 230 karar nolu kararı ile Kayseri Bölge Adliye Mahkemesi'nin ve Kayseri 6. Hukuk Dairesinin yargı çevresine ve görevine ilişkin düzenlemenin 02/09/2019 tarihi itibariyle uygulanmasına karar verilmiş olduğundan dairelerinin inceleme yetkisi ve görevi bu tarihten sonra verilen nihai kararlara ilişkin olduğundan 5235 sayılı kanunun Ek 1. maddesi gereğince işbu istinaf kanun yoluna başvurusunu incelemek yetkisi dosyada ilk istinaf incelemesini yapmış olan Ankara Bölge Adliye Mahkemesi 4. Hukuk Dairesi'ne ait olduğundan, Dairelerinin Yetkisizliğine, Dosyanın yetkili Ankara Bölge Adliye Mahkemesi 4. Hukuk Dairesi'ne gönderilmek üzere ilk derece mahkemesine geri çevrilmesine karar verilmiş olmasına rağmen sehven Dairemize gönderildiği anlaşıldığından dosyanın ilk derece mahkemesine gönderilmek üzere Kayseri Bölge Adliye Mahkemesi 6.Hukuk Dairesine gönderilmesine karar vermek gerekmiş, aşağıdaki hüküm tesis edilmiştir.
+K A R A R :Yukarıda açıklanan gerekçeler ile, Dosyanın Ankara Bölge Adliye Mahkemesi 4.Hukuk Dairesine gönderilmek üzere İlk Derece Mahkemesine geri çevrilmesine karar verilmiş olmasına rağmen sehven Dairemize gönderildiği anlaşıldığından iş bu dosyanın İlk Derece Mahkemesine gönderilmek üzere Kayseri Bölge Adliye Mahkemesi 6.Hukuk Dairesine İADESİNE,
+Dosya üzerinde yapılan ön inceleme sonucunda, oy birliği ile kesin olarak karar verildi.23/11/2021
