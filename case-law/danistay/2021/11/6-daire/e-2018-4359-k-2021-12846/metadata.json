@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "6. Daire",
+  "chamber_as_listed": "6. Daire",
+  "esas_no": "2018/4359",
+  "karar_no": "2021/12846",
+  "decision_date": "2021-11-23",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=732907200",
+  "source_id": "732907200",
+  "source_sha256": "eadac9c196987d44a5d1c2cb3e340a51b59f6d01a418da299291a82f0c8394a5",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:732907200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
