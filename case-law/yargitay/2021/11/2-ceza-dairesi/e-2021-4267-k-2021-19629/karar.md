@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2021/4267 E. , 2021/19629 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü:
+1-Sanık hakkında mala zarar verme suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+14/04/2011 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 31/03/2011 tarih ve 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3000 TL. dahil adli para cezasına mahkumiyet hükümlerinin temyizi mümkün olmadığından sanık ve vasisinin temyiz isteminin 1412 sayılı CMUK'nın 317. maddesi gereğince REDDİNE,
+2-Sanık hakkında hırsılık suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+5271 sayılı CMK’nın 231. maddesinin 8. fıkrasında, hükmün açıklanmasının geri bırakılması halinde, denetim süresi içinde dava zamanaşımının duracağı ve maddenin 11. fıkrasında, denetim süresi içinde kasten yeni bir suç işlenmesi halinde mahkemece hükmün açıklanacağı düzenlenmiş olup, duran zamanaşımının, denetim süresi içinde işlenen suçtan dolayı verilen hükümlülük kararının kesinleşmesi koşuluyla suçun işlendiği tarihte yeniden işlemeye başlayacağı, dosya kapsamına göre sanık bakımından hükmün açıklanmasının geri bırakılması kararının kesinleştiği 09/12/2010 günü itibariyle duran zamanaşımının kesinleşen sonraki mahkûmiyete konu suçun işlendiği 21.06.2013 günü yeniden işlemeye başladığı belirlenerek yapılan incelemede;
+Sanık ...'nın, müştekinin ikametinin kapı kilit göbeği kırmak suretiyle içeri girerek, 2 adet bayan saati, 4 adet bayan yüzüğü, 1 adet vcd. 1 adet müzik seti, 1 adet receiver, maaş ve kredi kartlarını çalması şeklinde gerçekleşen eylemine uyan, TCK’nın 142/1-b maddesinde öngörülen cezanın üst sınırına göre TCK'nın 66/1-e, 66/2 ve 67/4. maddeleri uyarınca hesaplanan 12 yıllık zamanaşımı süresinin, 20/03/2006 olan suç tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ve vasisinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle istem gibi DÜŞÜRÜLMESİNE, 23.11.2021 gününde oy birliğiyle karar verildi.
