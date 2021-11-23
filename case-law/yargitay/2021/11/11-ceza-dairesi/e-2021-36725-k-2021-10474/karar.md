@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/36725 E. , 2021/10474 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Yargıtay (Kapatılan) 15. Ceza Dairesinin 10.05.2017 tarihli, 2015/9460 Esas ve 2017/10630 Karar sayılı bozma ilamından sonra mahkemece dosyanın uzlaştırma bürosuna tevdi edildiği ve ilk uzlaştırma teklifinin yapıldığı 12.09.2017 tarihi ile uzlaşmanın sağlanamadığına ilişkin raporun uzlaştırma bürosuna verildiği 14.09.2017 tarihleri arasında Ceza Muhakemesinde Uzlaştırma Yönetmeliği'nin 34. maddesi uyarınca zamanaşımı süresinin durduğu gözetilerek yapılan incelemede;
+Sanığa yüklenen “Dolandırıcılık” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 27.10.2006 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık müdafisinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 23.11.2021 tarihinde oy birliğiyle karar verildi.
