@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2021/5638 E. , 2021/15435 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul(Kapatılan) 3.Fikrî ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 556 sayılı KHK'ya muhalefet
+...
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Yargıtay Cumhuriyet Başsavcılığı'nın 27/01/2021 tarihli eksikliği giderme talep yazısına rağmen, ...., ... S.P.A., ... S.A., ..., ...S.P.A. ve ...S.P.A. firmaları vekillerinin şikâyet hakkı sahibi olduklarını gösteren belgeleri ibraz edememesi karşısında; marka hakkı sahibi ...., ... S.P.A., ... S.A., ..., ...S.P.A. ve ...S.P.A. firmalarının sanık hakkında şikâyet tarihi itibarıyla hukuken geçerli bir şikâyetlerinin bulunmadığı gözetilerek, sadece geçerli vekaletname ve yetki belgesiyle şikayette bulunan katılan ... ... S.A., ...., ... S.A., ... A.G., ... International, ... S.A., ... ve ... firmaları vekillerinin şikayetlerine dayalı olarak ilgili firmalar yönünden hüküm tesisi gerekirken; geçerli şikayetleri bulunmayan firmaların da davaya katılmasına karar verilip lehlerine vekalet ücretine hükmedilmesi,
+2-Uzlaşma teklifinde bulunulduğu tarihte uzlaşma hükümlerinin uygulanmasına yasal olanak bulunmadığı halde, kollukta düzenlenen matbu form üzerinde sanık uzlaşmayı kabul etmediğine dair seçeneği imzalamışsa da, bir hakkın doğmadan önce kullanılması söz konusu olamayacağından, uzlaşma teklifinin hukuken geçerli olmadığı anlaşılmakla, 02/12/2016 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle Ceza Muhakemesi Kanunu’nun 253. maddesinde değişiklik yapılarak madde içeriğinden “etkin pişmanlık hükümlerine yer verilen suçlar ile” ibaresinin çıkarılması nedeniyle özel bir etkin pişmanlık hükmü olan (suç ve karar tarihinde yürürlükte bulunan) 556 sayılı Kanun Hükmünde Kararnamenin 61/7. maddesinin aynı Kanun Hükmünde Kararnamenin 61/A maddesinde düzenlenen satışa arz etme veya satma suçu yönünden de uzlaştırma kurumunun uygulanmasına engel teşkil etmemesi, uzlaştırmanın soruşturma ve kovuşturmalarda mutlaka öncelikle uygulanması zorunlu bir maddi ceza hukuku ve ceza muhakemesi hukuku kurumu olması karşısında, sanık hakkında 6763 sayılı Kanunun 34. maddesiyle değişik CMK’nun 253. ve 254. maddelerinin uygulanması zorunluluğu,
+Bozmayı gerektirmiş, sanık müdafii ile katılan ... vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 23/11/2021 tarihinde oy birliğiyle karar verildi.
+
+Yazı İşleri Müd. Y.
+...
