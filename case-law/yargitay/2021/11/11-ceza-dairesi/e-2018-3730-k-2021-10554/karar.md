@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2018/3730 E. , 2021/10554 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tefecilik, sahte fatura düzenleme, muhteviyatı itibariyle yanıltıcı belge düzenleme
+
+A) Sanıklar ... ve ... hakkında tefecilik, sanık ... hakkında 2007, 2008, 2009 takvim yıllarında sahte fatura düzenleme suçlarından verilen mahkumiyet hükümlerine yönelik sanıklar müdafilerinin temyizinin incelenmesinde;
+Sanık ...’ye yüklenen “2007, 2008, 2009 takvim yıllarında sahte fatura düzenleme” ve her iki sanığa yüklenen “tefecilik” suçlarının Kanundaki cezalarının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, sahte fatura düzenleme suçları için 30.12.2007, 26.07.2008, 01.09.2009, tefecilik suçu için 01.01.2009 suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanıklar müdafilerinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+B)Sanık ... hakkında muhteviyatı itibariyle sahte belge düzenleme suçundan verilen mahkumiyet hükmüne yönelik sanık müdafisinin temyizinin incelenmesinde;
+Sanık müdafisinin duruşmalı inceleme isteminin, hükmolunan cezanın süresine göre koşulları bulunmadığından, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 318. maddesi uyarınca reddine oy birliğiyle karar verildikten sonra gereği görüşüldü;
+5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmalarda ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık müdafisinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 23.11.2021 tarihinde oy birliğiyle karar verildi.
