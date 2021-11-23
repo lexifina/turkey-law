@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2020/11659 E. , 2021/13658 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+İHBAR OLUNAN: ... Vek.Av.Ahmet Kına
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedeli ile ecrimisilin tahsili davasından dolayı yapılan yargılama sonunda; İlk Derece Mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı ve davalı idare vekilleri tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesince HMK’nun 353/1-b-1 maddesi uyarınca esastan reddine dair hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davacı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 23/11/2021 günü temyiz eden ihbar olunan idare vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden temyiz eden diğer taraf vekillerinin yoklularında duruşmaya başlanarak ihbar olunan idare vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedeli ile ecrimisilin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare ile davacı vekillerinin istinaf başvurusunun ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince esastan reddine, ihbar olunan ...'nün başvurusunun ise istinaf itirazının reddine, karar verilmiş olup; hüküm, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... İli, Merkez İlçesi, ... mahallesi 666 ada 8 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve emsal kira sözleşmesi esas alınarak ecrimisil bedelinin tespiti ile davalı idareden tahsiline karar verilmesine ilişkin ilk derece ./..
+mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, aşağıda yazılı kalan harcın davalı idareden alınmasına, davacıdan peşin alınan temyiz harcı ve taraflardan peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, ihbar olunan idare harçtan muaf olduğundan harç alınmasına yer olmadığına, 23/11/2021 gününde oybirliğiyle karar verildi.
