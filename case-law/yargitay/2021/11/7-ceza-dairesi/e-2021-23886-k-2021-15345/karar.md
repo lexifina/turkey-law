@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2021/23886 E. , 2021/15345 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+l
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan .... şirketinin yetkilisi tarafından ... irtibat bürosu yetkilisi ...’e verilen asıl vekaletname fotokopisi okunaklı olmayıp içeriği anlaşılamadığından,
+Öncelikle katılan vekilinden asıl vekaletnamenin okunaklı bir örneğinin temin edilmesi, sunulacak olan bu vekaletnamede “Bir gümrük davasını ya da diğer davaları takip etme anlaşması vaka bazında mektup, telefaks veya e-posta iletişimi ile yapılacaktır.” şeklindeki kısıtlamanın bulunması halinde iş bu dava dosyasında şikayet hakkının kullanılması amacıyla marka sahibi .... firmasının yetkilileri tarafından kendilerine verilmiş izin içeren mektup, telefaks veya elektronik posta iletisinin tercüme edilmiş asıllarının veya onaylı örneklerinin bulunup bulunmadığı hususları da sorulup, şikayet tarihinden sonra düzenlenen vekaletnamelerin bu dosyaya konu dava yönünden kullanılamayacağı ihtaratı da yapılarak, şikayet tarihini de kapsar şekilde vekaletnamede dahil, talep edilen belgelerin denetime imkan verecek şekilde dosyaya eklenmesinden sonra iade edilmek üzere mahalline gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 23/11/2021 tarihinde oy birliğiyle karar verildi.
