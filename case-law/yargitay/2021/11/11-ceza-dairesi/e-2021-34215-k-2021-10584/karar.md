@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/34215 E. , 2021/10584 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Dolandırıcılık, özel belgede sahtecilik
+
+Sanık ...’un, ... adına düzenlenmiş nüfus cüzdanı, sürücü belgesi ve ... Bankası kredi kartı fotokopilerini teslim ederek oto kiralama işi yapan katılan ...’den ... plakalı aracı 4 günlüğüne 400 TL karşılığında anlaşarak kiraladığı, 25.10.2013 tarihli oto kiralama sözleşmesini de ... kimliği ile imzaladığı, aracın katılana süresi içinde teslim edilmediği ve sanığın bu şekilde dolandırıcılık ile özel belgede sahtecilik suçlarını işlediği iddia olunan olayda; Nüfus Müdürlüğü'nün maddi varlığı olan nüfus cüzdanı ve Emniyet Müdürlüğü’nün maddi varlığı olan sürücü belgesi kullanılarak eylemin gerçekleştirildiğinin iddia olunması karşısında, eylemlerinin 5237 sayılı TCK'nin 158/1-d maddesi kapsamında öngörülen nitelikli dolandırıcılık suçunu oluşturup oluşturmadığı ve aralarındaki hukuku ve fiili irtibart nedeniyle özel belgede sahtecilik suçuna ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilmeden, yargılamaya devamla sanığın mahkumiyetine hükmedilmesi,
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca sanığın kazanılmış haklarının saklı tutulmasına, 23.11.2021 tarihinde oy birliğiyle karar verildi.
