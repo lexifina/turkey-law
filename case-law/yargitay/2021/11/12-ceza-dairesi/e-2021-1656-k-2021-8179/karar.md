@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2021/1656 E. , 2021/8179 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 51/1-3. maddesi uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü, alacakaranlık vakitte aydınlatmalı, meskun mahal içi, iki şeritli iki yönlü asfalt yolda, sanık sevk ve idaresindeki traktör ve arkasına takılı bulunan yeşil ve kırmızı renkli iki adet römork ile seyri sırasında kavşak mahalline geldiğinde sola manevra ile dönüşe geçmeden önce arkasında iki adet römorkun bulunduğunu dikkate alıp gerisini yeterince kontrol ederek dönüşünü sağlaması, dönüşünü geniş kavisle yapması gerekirken bu hususlara riayet etmediğinden döndüğü esnada arkasından gelip aynı istikamete seyir halinde olan motosikletin ön kısmıyla traktörün sol kısmında bulunan akü ve gövde kısmına çarparak traktörün alt kısmına sıkışması neticesinde motosiklet sürücüsünün hayatını kaybetmesi ile sonuçlanan olayda, asli kusurlu sanık hakkında taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı dikkate alınarak alt sınırdan yeterli miktarda uzaklaşılarak tayin edilen ceza miktarı bakımından mahkemenin takdirinde isabetsizlik görülmediğinden, tebliğnamede bu yönde bozma öneren görüşe iştirak edilmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin ceza miktarına, CMK'nın 231. maddesi hükümlerinin uygulanması gerektiğine ilişkin, katılan vekilinin ceza miktarına, erteleme hükümlerinin uygulanmaması gerektiğine ve sair nedenlere ilişkin temyiz itirazlarının reddi ile hükmün isteme aykırı olarak ONANMASINA; 23/11/2021 tarihinde oybirliğiyle karar verildi.
