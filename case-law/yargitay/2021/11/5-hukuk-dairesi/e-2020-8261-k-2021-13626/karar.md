@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/8261 E. , 2021/13626 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+Mahkemece, bozma kararına uyularak davanın kabulü ile toplam 61.101,75 TL tazminat bedelinin değerlendirme tarihinden itibaren yasal faizi ile birlikte davalı Hazineden alınarak davacılara verilmesine karar verilmiş; hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Dosyanın incelenmesinden; dava konusu Çarşamba ilçesi, Beyyenice köyü, 278 parsel sayılı, 19.725,00 m² yüzölçümlü, arazi vasıflı taşınmazın 10/01/1972 tarihinde satış yoluyla davacıların murisine devredildiği, Hazine tarafından açılan dava sonucunda Çarşamba 2. Asliye Hukuk Mahkemesi'nin 2006/150 Esas - 2007/219 Karar sayılı ilamı ile kıyı kenar çizgisinde kalmasından dolayı taşınmazın tamamının tapusunun iptali ile tescil harici bırakılmasına karar verildiği, kararın 10.11.2007 tarihinde kesinleştiği, eldeki davanın 14.05.2014 tarihinde 10 yıllık zamanaşımı süresi içerisinde açıldığı anlaşılmaktadır.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, tapu kaydı mahkeme kararı ile iptal edilen arazi niteliğindeki Çarşamba ilçesi, Beyyenice köyü, 278 parsel sayılı taşınmaza gelir metodu esas alınarak tazminata hükmolunmasında bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, 23/11/2021 gününde oybirliğiyle karar verildi.
