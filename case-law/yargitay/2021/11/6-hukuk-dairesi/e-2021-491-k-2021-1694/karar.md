@@ -1,0 +1,15 @@
+6. Hukuk Dairesi 2021/491 E. , 2021/1694 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesi
+MAHKEMESİ : İstanbul Anadolu 29. Asliye Hukuk Mahkemesi
+
+- K A R A R -
+
+Davacı arsa sahibi, davalı iş yüklenici ile aralarındaki kat karşılığı inşaat sözleşmesinden kaynaklanan alacağın tahsilini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Yerel mahkeme kararı, davalı vekilince istinaf edilmiştir.
+İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesi, dosya kapsamında İstanbul Anadolu 29. Asliye Hukuk Mahkemesi'nin 29/12/2015 tarih ve 2015/463 esas, 2015/485 karar sayılı kararı ile görevsizlik kararı verildiği, bu kararın temyiz edilmeksizin kesinleştiği, dosyanın gönderildiği İstanbul Anadolu 4. Tüketici Mahkemesi'nin 17/11/2016 tarih ve 2016/615 esas, 2016/2017 karar sayılı hükmüne karşı istinaf yoluna başvurulmuş ise de, yerel mahkemece verilen ilk karar bölge adliye mahkemelerinin göreve başladığı 20.07.2016 tarihinden önce verildiğinden HUMK hükümlerinin uygulanması gerektiği, bu nedenle istinaf değil temyiz incelemesinin yapılması gerekçesiyle dosyanın mahal mahkemesine iadesine karar verilmiş ve dosya Dairemize gönderilmiştir.
+20.07.2016 tarihinden sonra verilen kararlara karşı istinaf kanun yoluna bu tarihten önce verilen kararların kesinleşmesine kadar ise HUMK'nın 427 ile 454. madde hükümlerinin uygulanmasına devam olunacağı HMK'nın geçici 3. maddesinin 2. bendi hükmüdür.
+Kanunun bu hükmünde kanun koyucu, yargılamanın bir aşamasında Yargıtay tarafından bir görüş bildirilmiş olması halinde dosyanın nihai olarak kesinleşmesine kadar HUMK hükümlerinin uygulanmasını amaçlamaktadır. Yargılama sırasında dosyayı nihai olarak sonuçlandırmayan görev ve yetkiye ilişkin kararın Yargıtay yoluna başvurulmadan kesinleşmiş olması durumunda Yargıtayın dosyanın usul ve esasıyla ilgili bir görüş bildirmediği izahtan varestedir. Böyle bir halde kanunun geçici 3. maddesi 2. bendi uygulama yeri bulmayacak, istinaf incelemesine tabii olacaktır. İstinaf taraflara ikinci bir yargılama hakkı tanımakta olup bu husus tarafların lehine kabul edilen hukuki bir düzenlemedir. Kanunlarda yorum yapılırken lehe olan yorumun yapılması evrensel hukukun gereklerindendir.Bu gerekçeler doğrultusunda İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesinin istinaf incelemesi yapması gereken dosyayı aksi düşünceyle Dairemize göndermesinde isabet bulunmamış kararın kaldırılarak istinaf incelemesi için dosyanın İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesine gönderilmek üzere ilk derece mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesi’nin 02.12.2020 tarih ve 2020/1845 E.-2020/1400 K. sayılı kararının KALDIRILMASINA ve istinaf kanun yolu incelemesi yapılmak üzere dosyanın İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesi’ne, gönderilmek üzere ilk derece mahkemesine İADESİNE, 23.11.2021 tarihinde oy birliğiyle karar verildi.
