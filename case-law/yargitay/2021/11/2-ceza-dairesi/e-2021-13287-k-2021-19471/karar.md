@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2021/13287 E. , 2021/19471 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme, başkasına, başkasına ait kimlik veya kimlik bilgilerini kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın eylemine uyan 5237 sayılı TCK'nın 268. maddesinin yollamasıyla 267/1. maddesinde düzenlenen iftira suçu yönünden; TCK'nın 267/8. maddesi uyarınca iftira suçundan dolayı dava zamanaşımının, mağdurun fiili işlemediğinin sabit olduğu tarihten itibaren işlemeye başlayacağı, sanığın kimlik bilgilerini kullandığı mağdur ...hakkında Bakırköy 19. Asliye Ceza Mahkemesinin 27/11/2014 tarih, 2014/354 Esas, 2014/585 Karar sayılı ilamı ile verilen beraat kararının 20/01/2015 tarihinde kesinleştiği, zamanaşımın 20/01/2015 tarihinden itibaren işlemeye başlayacağı, bu itibarla; zamanaşımı süresinin dolmadığı belirlenerek yapılan incelemede;
+Katılan sıfatını alabilecek şekilde suçtan zarar gören, davaya katılma hakkı bulunan müşteki 'ın, 5271 sayılı CMK'nın 260/1. maddesi uyarınca yasa yollarına başvurma hakkının bulunduğu, müştekiye kovuşturma evresinde yöntemine uygun şekilde 5271 sayılı CMK'nın 234/1-b-1. maddesi uyarınca duruşma gününü bildiren tebligatın yapılmadığı, bu nedenle müştekinin sanık hakkında açılan davadan usulüne uygun olarak haberdar edilmediği ve davaya katılabilmesi için olanak tanınmadığının anlaşılması karşısında, yasa yollarına başvurma hakkı bulunan ve yokluğunda hüküm verilen müştekiye hükmün tebliğinin gerektiği gözetilerek, gerekçeli kararın müştekiye usulüne uygun olarak tebliğ edilmesi, tebligat belgesi ve sunması halinde temyiz dilekçesi de eklenerek incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 23/11/2021 tarihinde oybirliğiyle karar verildi.
