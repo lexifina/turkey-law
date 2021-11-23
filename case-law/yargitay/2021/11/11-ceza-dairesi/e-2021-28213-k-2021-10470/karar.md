@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/28213 E. , 2021/10470 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Dolandırıcılık, resmi belgede sahtecilik
+
+Sanığın, katılan ...'ye ait sürücü belgesini bir şekilde temin edip üzerine kendi fotoğrafını yapıştırarak diğer katılanlar ... ve ... şirketlerinden GSM abonelik işlemleri yaptırmak suretiyle temin ettiği hatları kullanıp menfaat temin ettiğinin iddia ve kabul olunduğu olayda; kamu kurumu olan Trafik Tescil Şube Müdürlüğü'nün maddi varlıklarından sayılan sürücü belgesinin kullanılması karşısında, eylemlerinin 5237 sayılı TCK'nin 158/1-d maddesinde düzenlenen kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık ile bağlantı nedeniyle 5809 sayılı Elektronik Haberleşme Kanunu'nun 56/2. maddesi delaletiyle 63/10 madde 2. cümleye muhalefet suçlarını oluşturup oluşturmayacağına ilişkin delilleri takdir ve değerlendirme görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilmeden, yargılamaya devamla sanığın mahkumiyetine hükmedilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 326/son maddesi gereğince ceza miktarları yönünden kazanılmış hakkının gözetilmesine, 23.11.2021 tarihinde oy birliğiyle karar verildi.
