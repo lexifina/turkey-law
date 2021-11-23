@@ -1,0 +1,27 @@
+4. Ceza Dairesi 2021/11441 E. , 2021/27348 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, görevi yaptırmamak için direnme, kasten yaralama
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede,
+A- Sanığa yükletilen hakaret eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu,
+Anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükmü etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak,
+TCK'nın 53/1-b maddesinde yer alan hak yoksunluğunun uygulanmasına ilişkin hükmün, Anayasa Mahkemesi'nin 08/10/2015 tarihli ve 2014/140 esas, 2015/85 sayılı kararıyla iptal edilmesi nedeniyle uygulama olanağının ortadan kalkmış olması,
+Bozmayı gerektirmiş ve sanık ...’nın temyiz iddiaları bu nedenle yerinde görüldüğünden hükmün bu nedenle BOZULMASINA, 5320 sayılı Kanun'un 8/1. madde ve fıkrası aracılığıyla 1412 sayılı CMUK’nın 322. maddesi uyarınca bu aykırılık, yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte bulunduğundan, temyiz edilen kararın açıklanan noktasının; tebliğnameye kısmen uygun olarak, “TCK’nın 53/1-b maddesinde yer alan hak yoksunluklarının uygulanmasına ilişkin kısmın karardan çıkartılması” biçiminde HÜKMÜN DÜZELTİLEREK ONANMASINA,
+B- Sanık hakkında görevi yaptırmamak için direnme ile kasten yaralama suçundan kurulan mahkumiyet hükümlerinin temyiz incelemesinde ise, başkaca nedenler yerinde görülmemiştir.
+Ancak,
+1- Sanık hakkında görevi yaptırmamak için direnme suçundan kurulan hükümde,
+a) Dairemizce de benimsenen Ceza Genel Kurulu'nun 2013/13-293 esas, 2013/297 karar sayılı ve 11/06/2013 tarihli kararında da kabul edildiği üzere TCK'nun 43. maddesinin ikinci fıkrası; "Aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi durumunda da, birinci fıkra hükmü uygulanır" hükmünü içermekte olup, zincirleme suçtan farklı bir müessese olan ve aynı neviden fikri içtima olarak kabul edilen bu durumda, fiil yani hareket tektir ve bu fiille aynı suç birden fazla kişiye karşı işlenmektedir. Burada, hareket tek olduğu için, fail hakkında bir cezaya hükmolunacağı, ancak bu cezanın kanunun 43/1. maddesine göre artırılacağı öngörülmüştür. Ancak burada kastedilen, fiil ya da hareketin, doğal anlamda değil hukuki anlamda tekliğidir. Hakaret suçunun farklı mağdurlara karşı tek fiille gerçekleştirildiğinden söz edilebilmesi için hakaretin mutlaka ortak söz veya davranışlarla gerçekleştirilmiş olması şart değildir. Her bir mağdura veya mağdurlardan bazılarına özel olarak hitap edilerek hakaret içeren sözler söylenmiş veya davranışlarda bulunmuş olsa bile objektif bir gözlemcinin bakış açısıyla bakıldığında failin hareketlerinin tek bir iradi karara dayalı olduğu, aralarında yer ve zaman bakımından bağlantı bulunduğu, bu nedenle bir bütünlük oluşturduğu sonucuna ulaşılması durumunda, fiilin hukuken tek olduğu kabul edilmelidir.
+Yukarıdaki açıklamalar ışığında somut olayda, sanığın hastanede polis odasında katılan ...‘i yaralaması ve adli rapor alınması için hastaneye götürüldüğü esnada ise ...’a karşı tehdit etmesi şeklinde kabul edilen eylemlerinin bir bütün halinde hukuki olarak tek bir görevi yaptırmamak için direnme suçunu oluşturduğu, hakkında TCK’nın 265/1. maddesi gereğince bir kez mahkumiyetine karar verilerek cezasından TCK'nın 43. maddesi uyarınca arttırım yapılması gerektiği gözetilmeden, iki ayrı hüküm kurulması,
+b) Kabule görede,
+TCK'nın 53/1-b maddesinde yer alan hak yoksunluğunun uygulanmasına ilişkin hükmün, Anayasa Mahkemesi'nin 08/10/2015 tarihli ve 2014/140 esas, 2015/85 sayılı kararıyla iptal edilmesi nedeniyle uygulama olanağının ortadan kalkmış olması,
+2- Sanık hakkında mağdur ...’ya yönelik kasten yaralama suçundan kurulan hükmün incelenmesinde ise,
+17/10/2019 gün ve 7188 sayılı Kanun'un 24. maddesiyle değişik CMK’nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK’ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin Anayasa Mahkemesinin 14/01/2021 tarihli ve 2020/81 Esas, 2021/4 karar sayılı kararıyla “basit yargılama usulü” yönünden Anayasa’nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK’nın 251/1. maddesi kapsamına giren suç yönünden Anayasa’nın 38. maddesi ile 5237 sayılı TCK’nın 7 ve CMK’nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanık ...’nın temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 23/11/2021 tarihinde oy birliğiyle karar verildi.
