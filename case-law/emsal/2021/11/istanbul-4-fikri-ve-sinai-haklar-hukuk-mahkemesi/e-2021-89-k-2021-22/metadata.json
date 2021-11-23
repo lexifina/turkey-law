@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 4.Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul 4.Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2021/89",
+  "karar_no": "2021/22",
+  "decision_date": "2021-11-23",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=738297400",
+  "source_id": "738297400",
+  "source_sha256": "f4f0474725929059bd0d47b9349639a7240c5a31aee273f149cca50175c4a6b6",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:738297400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
