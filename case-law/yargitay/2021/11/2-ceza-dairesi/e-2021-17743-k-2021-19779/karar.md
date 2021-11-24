@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2021/17743 E. , 2021/19779 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında hırsızlık suçundan mahkumiyet kararı verildiği, bu kararın Ankara Bölge Adliye Mahkemesi’nin 15. Ceza Dairesince incelenmesi üzerine 1 yıl 6 ay hapis cezası olarak belirlenen düzelterek esastan ret kararının sanığa 09.07.2020 tarihinde tebliğ edilmesi üzerine, sanığın tebliğ tarihi itibariyle vesayet altında olduğunu belirterek eski hale getirme talepli dilekçe verdiği, mahkemesi tarafından Eskişehir Ağır Ceza Mahkemesine itirazı kabil olmak üzere eski hale getirme isteminin reddine dair verilen 10.06.2021 tarih, 2018/144 E. 2018/645 K. sayılı ek kararda itiraz merciinin yanlış gösterilmesi nedeniyle sanığın yanıltıldığı, bu konuda inceleme ve karar verme görevinin Yüksek Yargıtay’ a ait olduğu kabul edilerek yapılan incelemede;
+Sanık, vesayet altında olduğunu belirterek istinaf kararının vasiye tebliğ edilmesi gerektiğini ileri sürmüş ise de; bu hususta kovuşturma aşamasında herhangi bir delil ileri sürülmediği gibi, eski hale getirme talebi ile birlikte kısıtlılığa dair bir belgenin ibraz edilmediği dikkate alınarak, 09.07.2020 tarihinde sanığa tebliğ edilen Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesinin 29.06.2020 gün ve 2018/2751 - 2020/745 esas sayılı hükmünün 5271 sayılı CMK’nın 291. maddesi gereğince 15 günlük yasal temyiz süresinden sonra 25/01/2021 tarihli dilekçe ile temyiz edildiği anlaşılmakla, sanığın temyiz isteminin 5271 sayılı CMK’nın 298/1. maddesi gereğince istem gibi REDDİNE, 24.11.2021 gününde oy birliğiyle karar verildi.
