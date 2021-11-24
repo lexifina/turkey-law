@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2021/13108 E. , 2021/11638 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonucunda Mahkemece verilen davanın reddine dair kararın davacı ... İdaresi vekili ve davalı Hazine vekili tarafından temyiz edilmesi üzerine Yargıtay (Kapatılan) 16. Hukuk Dairesinin 21.10.2020 tarihli ve 2020/8675 Esas, 2020/4548 Karar sayılı ilamı ile onanmasına karar verilmiştir. Davacı ... İdaresi ve davalı Hazine vekili tarafından süresinde kararın düzeltilmesi istenmiş olmakla dosya incelendi,gereği düşünüldü:
+K A R A R
+Dosya muhtevasına, dava evrakı ile tutanaklar münderecatına ve Yargıtay ilâmında açıklanan gerektirici sebeplere ve dava konusu ... İli ... İlçesi ... Mahallesi 154 ada 56 parsel sayılı taşınmazın kesinleşen orman sınırları dışında olduğu belirlenerek hüküm kurulduğuna göre yerinde olmayan ve HUMK'un 440. maddesinde yazılı hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, anılan Kanun'un 442. maddesi uyarınca (6100 Sayılı HMK'nin Geçici 3. maddesi gereğince 1086 Sayılı HUMK'un 427 ila 454. maddeleri yürürlükte bulunduğundan) takdiren 490,00'ar TL para cezasının karar düzeltme isteyenlerden alınarak Hazineye irad kaydına ve 7139 sayılı Kanun'un 33. maddesi uyarınca Orman İdaresi'nden harç alınmasına yer olmadığına, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına 24.11.2021 tarihinde oy birliğiyle karar verildi.
