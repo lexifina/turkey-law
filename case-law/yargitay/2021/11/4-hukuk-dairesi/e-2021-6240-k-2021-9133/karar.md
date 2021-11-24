@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/6240 E. , 2021/9133 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazası nedeniyle maddi tazminat davası üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun kabulüne dair verilen karara davalı vekili tarafından yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davalı tarafın itirazının kabulü ile başvurunun reddine dair verilen kararın süresi içinde davacı tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü.
+K A R A R
+Davacı vekili; davalı tarafından “zorunlu karayolu taşımacılık mali sorumluluk sigortası poliçesi” ile sigortalanan ticari minübüste yolcu olarak bulunan müvekkilinin, 21/08/2012 tarihinde tek taraflı gerçekleşen trafik kazasında yaralandığını ve malul kaldığını belirterek fazlaya ilişkin haklarını saklı tutarak 15.000,00 TL sürekli maluliyet tazminatı, 100,00 TL geçici iş göremezlik tazminatı, 100,00 TL geçici bakıcı gideri tazminatı, 1.000,00 TL tedavi gideri, 354 TL rapor ücretinin temerrüt tarihinden avans faizi ile davalıdan tahsili isteminde bulunmuş; talep artırım dilekçesi ile istemini 53.067,02 TL’ye yükseltmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, hesap bilirkişi raporu hükme esas alınarak 53.067,02 TL maddi tazminatın 09/07/2019 tarihinden avans faizi ile birlikte davalı ... şirketinden tahsiline karar verilmiş; Uyuşmazlık Hakem Heyeti kararına karşı davalı tarafından itiraz edilmesi üzerine, itirazın kabulü ile uyuşmazlık hakem heyeti kararının kaldırılmasına, taşımanın ücret karşılığı olmadığı ve zorunlu karayolu taşımacılık mali sorumluluk sigortası kapsamında değerlendirilemeyeceği gerekçesi ile davanın reddine karar verilmiş; İtiraz Hakem Heyeti kararı, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerekçeye, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan davacı vekilinin temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA, aşağıda dökümü yazılı 14,90 TL kalan onama harcının temyiz eden davacıdan alınmasına, 24/11/2021 gününde oybirliğiyle karar verildi.
