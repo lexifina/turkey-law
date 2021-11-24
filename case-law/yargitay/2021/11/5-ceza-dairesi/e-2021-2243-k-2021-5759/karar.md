@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/2243 E. , 2021/5759 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Mersin 2. Ağır Ceza Mahkemesiyle Antalya 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sadece ... yönünden şahsi, hukuki ve fiili irtibat bulunmakla beraber, diğer sanıklar yönünden irtibat bulunmadığı, her iki dosyada sanık ... hakkındaki mevcut delillerin onaylı örneklerinin getirtilmesinin mümkün bulunması hususlarına nazaran, davaların birlikte yürütülmesinde yarar görülmediğinden Mersin 2. Ağır Ceza Mahkemesinin 2019/77 Esas sayılı davası ile Antalya 3. Ağır Ceza Mahkemesinin 2020/484 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Antalya 3. Ağır Ceza Mahkemesinin 2020/484 Esas 2020/451 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 24/11/2021 tarihinde oy birliğiyle karar verildi.
