@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2020/3372 E. , 2021/10752 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Sahte fatura düzenleme, defter, kayıt ve belgeleri gizleme
+
+1) Defter, kayıt ve belgeleri gizleme suçundan verilen beraat hükmüne yönelik katılan vekilinin temyizinin incelenmesinde;
+Bakırköy 3. Asliye Ceza Mahkemesinin 17/07/2013 tarih 2013/116 Esas ve 2013/825 Karar sayılı kararı ile defter, kayıt ve belgeleri gizleme suçu yönünden hükmün açıklanmasının geri bırakılmasına karar verildiği ve kararın 09.09.2015 tarihinde kesinleştiği; aynı tarihli kararla sanık hakkında 2007 takvim yılında sahte fatura düzenleme suçundan verilen mahkumiyet hükmünün ise temyiz edildiği, Dairemizce söz konusu hükmün bozulması nedeniyle sahte fatura düzenleme suçu yönünden bozma sonrası yapılan yargılamada, sanık hakkında defter, kayıt ve belgeleri gizleme suçundan yeniden kurulan hükmün mükerrer olması nedeniyle hukuki değerden yoksun olduğu ve temyizinin mümkün bulunmadığı anlaşıldığından, katılan vekilinin temyiz isteminin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 317. maddesi uyarınca istem gibi REDDİNE,
+2) 2007 takvim yılında sahte fatura düzenleme suçundan verilen düşme hükmüne yönelik katılan vekilinin temyizinin incelenmesine gelince;
+Bozmaya uyularak yapılan yargılamada, sanığa yüklenen 2007 takvim yılında sahte fatura düzenleme suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden hüküm tarihine kadar gerçekleştiği ve sanık hakkındaki kamu davasının düşmesine karar verilmesi gerektiği mahkemece gerekçeleri gösterilerek kabul ve takdir kılınmış olmakla; katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 24.11.2021 tarihinde oy birliğiyle karar verildi.
