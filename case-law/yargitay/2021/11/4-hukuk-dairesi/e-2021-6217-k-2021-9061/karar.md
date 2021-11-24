@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/6217 E. , 2021/9061 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+-K A R A R-
+
+1-İtiraz Hakem Heyetince verilen kararın davalı ... vekili tarafından temyizi üzerine dosya Dairemize gönderilmiş ise de, yapılan temyiz incelemesinde, yerel mahkemece Hakem Heyetinin kararının saklanmasına karar verildiği, gerekçeli kararın taraflara tebliğ edildiğine dair dosyada ve Uyap bilgi sisteminde, bilgi ve belgeye rastlanılmadığı anlaşılmıştır.
+5684 sayılı Sigortacılık Kanunu'nun 30. maddesinin 23. fıkrasında, bu kanunda hüküm bulunmayan hallerde Hukuk Usulü Muhakemeleri Kanunu'nun hükümlerinin sigortacılıktaki tahkim hakkında da kıyasen uygulanacağı belirtilmiş, karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanunu'nun tahkim usulüne ilişkin tebligatı düzenleyen 438. maddesinde de, taraflarca aksi kararlaştırılmadıkça tebligatın 11.02.1959 tarihli ve 7201 sayılı Tebligat Kanunu hükümlerine göre yapılacağı düzenlenmiştir. Bu itibarla hakem kararı kendisine verilen mahkeme, Hakem Kararının kendisine verildiğini ve kararın neden ibaret olduğunu iki tarafa da yazılı olarak tebliğ etmelidir. Her iki taraf hakkında da temyiz süresi ancak bu tebliğ tarihinden itibaren işlemeye başlar.
+Yukarıda açıklanan nedenlerle mahkeme kararının taraflara tebliğ edildiğine ilişkin tebligat parçası dosya içerisinde yer almamakta olup taraflara gerekçeli kararın tebliğ edilip edilmediğinin belirlenerek tebliğ edilmiş ise tebligat parçasının dosya içerisine eklenmesi, tebliğ edilmemiş ise Tebligat Kanunu'nun hükümlerine göre usulüne uygun tebliği ile temyiz süresinin beklenmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi,
+2-Dairemize temyiz incelemesine gönderilen saklanmasına karar verilen hakem dosyasında ıslah dilekçesi ve harç makbuzu ile davaya konu trafik kazasına yönelik kaza tespit tutanağının dosya arasında ve UYAP sisteminde olmadığı görülmekle söz konusu evrakların da denetime olanak sağlanması bakımından dosya arasına konulması ve ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın İHH kararını saklayan İstanbul Anadolu 5. Asliye Ticaret Mahkemesine ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 24/11/2021 tarihinde oybirliğiyle karar verildi.
