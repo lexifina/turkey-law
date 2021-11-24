@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2021/14302 E. , 2021/9043 K.
+
+"İçtihat Metni"Taraflar arasındaki tasarrufun iptali davası hakkında ... 3. Asliye Hukuk Mahkemesinden verilen 17.06.2015 gün, 2014/801 E- 2015/257 K sayılı hükmün ... 17 Hukuk Dairesinin 03.11.2020 gün 2019/401 E- 2020/6423 K sayılı kararı ile Onanmasına karar verilmiş olup, davalı ... İnş. Enerji Güvenlik Tarım Akaryakıt Medikal Temizlik Tic. Ve San Ltd. Şti vekili tarafından süresi içinde kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R
+Temyiz ilamında bildirilen gerektirici nedenler karşısında Hukuk Usulü Muhakemeleri Kanunu’nun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442/3. ve 4421 sayılı Kanunun 2. ve 4/b-1. maddeleri gereğince takdiren 490,00 TL para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine ve aşağıda dökümü yazılı 10,30 TL kalan red harcının karar düzeltme isteyen davalı ... İnş. Enerji Güvenlik Tarım Akaryakıt Medikal Temizlik Tic. ve San Ltd. Şti'den alınmasına, 24/11/2021 tarihinde oybirliğiyle karar verildi.
