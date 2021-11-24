@@ -1,0 +1,15 @@
+6. Ceza Dairesi 2021/1629 E. , 2021/18248 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde, usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Olay tarihinde müştekiye ait motosikletin park halinde iken çalındığı, sanık ve arkadaşı tanık ...'ın olaydan 26 gün sonra suça konu motosiklet ile seyir halinde iken yakalandıkları, motorun vitesi yamuk ve düz kontak halde, motor ve şaşe numaraları kazınmış şekilde olduğu,sanığın söz konusu motosikleti ...’den aldığını beyan ettiği, ...’in ise atılı suçlamayı inkar ederek hakkında hırsızlık suçundan beraat kararı verilip kesinleştiğinin anlaşılması karşısında; sanığın eyleminin 142/1.e maddesinde tanımlanan hırsızlık suçunu oluşturduğu gözetilmeden hatalı nitelendirmeyle TCK'nın 165/1. maddesi ile uygulama yapılması,
+Kabule göre de;
+1- Hükümden sonra 24/10/2019 tarihinde 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 165. maddesinde tanımı yapılan suç eşyasının satın alınması veya kabul edilmesi suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+2- 28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Yasa'nın 81. maddesi ile değişik 106/3. maddesi uyarınca adli para cezalarının ödenmesi halinde kamuya yararlı bir işte çalışma tedbirine de karar verilebileceği gözetilerek, sanık hakkında kurulan hükümde infaz yetkisini de kısıtlar şekilde adli para cezasının ödenmemesi halinde hapse çevrileceğinin ihtar edilmiş olması
+3- 5237 sayılı TCK’nın 53/1-2-3. maddesinde öngörülen belli hakları kullanmaktan yoksun bırakılma tedbirlerinin, kasten işlenen suçlarda mahkumiyetin yasal sonucu olduğu ve hükmedilen ceza süresine bakılmaksızın uygulanması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'un temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 1412 sayılı CMUK’nun 326/son maddesi gereğince ceza miktarı yönünden sanığın kazanılmış hakkının korunmasına, 24.11.2021 tarihinde oy birliğiyle karar verildi.
