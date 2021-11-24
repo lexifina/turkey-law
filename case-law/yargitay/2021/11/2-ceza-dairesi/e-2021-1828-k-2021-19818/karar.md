@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/1828 E. , 2021/19818 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nin 53/1. maddesine göre, anılan madde ve fıkrada belirtilen hakları kullanmaktan yoksun bırakılmanın, kasten işlenmiş bir suçtan dolayı verilen hapis cezasına mahkumiyetin kanuni sonucu olması karşısında, 5237 sayılı TCK'nin 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak,
+1- 28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 65. maddesiyle 5237 sayılı TCK.nun 152/2-son maddesinde yapılan değişikliğe göre, mala zarar verme suçunun yakarak, yakıcı veya patlayıcı madde kullanılarak işlenmiş olması halinde arttırım miktarının öngörüldüğü bölümde yer alan, “verilecek ceza iki katına kadar artırılır” cümlesindeki “iki katına” ibaresinin çıkartılarak yerine “bir katına” ibaresinin eklenmiş olması gözetilmeden sanıklar hakkında mala zarar verme suçundan TCK’nın 152/1-a maddesi uyarınca verilen cezanın aynı Kanun’un 152/2-a maddesi uyarınca bir buçuk kat arttırılması suretiyle fazla ceza tayini,
+2- Sanıklar ... ve ... hakkında tekerrür uygulamasına esas alınan ilamların kesinleşme tarihlerinin suç tarihinden sonra olmaları nedeniyle TCK'nın 58.maddesi uygulamasına esas alınamayacağının gözetilmemesi,
+3- 5271 sayılı CMK'nun 324. maddesinin 2. ve 3. fıkraları gereğince her bir sanığın sebebiyet verdiği yargılama gideri ile ortak yargılama giderinden payına düşen miktarın toplamından sorumlu tutulması gerekirken yargılama giderlerinin eşit oranda alınmasına hükmedilmesi suretiyle 5271 sayılı CMK'nun 326/2 maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanıkların temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme aykırı olarak BOZULMASINA, 24.11.2021 gününde oy birliğiyle karar verildi.
