@@ -1,0 +1,26 @@
+T.C. İstanbul Anadolu 12. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2021/483 Esas
+KARAR NO: 2021/913
+DAVA: Şirketin İhyası
+DAVA TARİHİ: 04/08/2021
+KARAR TARİHİ: 24/11/2021
+Mahkememizde görülmekte olan Şirketin İhyası davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; ----kayıtlı davalı ------ borcundan dolayı ---- şirket aleyhine açılan tasarrufun iptali davasında; davalı ----gereği resen sicilden terkin edildiği anlaşıldığından şirketin ihyası için dava açılmak üzere taraflarına yetki ve süre verildiğini tüm bu nedenlerle------, yargılama gideri ve vekalet ücretinin davalı tarafa yükletilmesine karar verilmesini talep ve dava etmiştir.
+Davalılardan ----- vekili cevap dilekçesinde özetle, davacı tarafça açılan davanın reddi ile yargılama giderlerinin ve vekalet ücretinin davacı tarafa yükletilmesine karar verilmesini talep etmiştir.
+Diğer davalıya Tebligat Kanunu'nun 35. Maddesi uyarınca gönderilen tebligat iade edilmiş ve davalı duruşmaya katılmamıştır.
+Mahkememizce; ---- ihyası istenilenşirketin hangi nedenle, hangi usulle, hangi yasal düzenleme gereği, hangi tarihte terkin edildiği hususu sorulmuş,----sayılı dosyası ve ------dosyası celp edilerek incelenmiştir.
+Dava, TTK geçici 7.maddesi uyarınca sicilden resen terkin edilmiş olan şirketin ihyası isteğine ilişkindir.
+Dava dilekçesinde davalı olarak gösterilen ------ terkinle sona ermiştir. Tüzel kişiliği sona eren şirket, hak ehliyetini ve bunun usul hukukundaki yansıması olan taraf ehliyetini (HMK m.50) kaybeder.
+Taraf ehliyetinin bulunması HMK 114/1-d maddesi uyarınca dava şartıdır.
+Tüm dosya kapsamı bir bütün olarak değerlendirildiğinde; davalı şirketin ticaret sicilinden resen terkin edildiği, şirketin tüzel kişiliğinin bulunmadığı, hukuk düzeninde var olmadığı, davalı şirketin tüzel kişiliği bulunmadığından taraf ehliyetinin bulunmadığı, HMK'nun 114/1-d maddesi uyarınca taraf ve dava ehliyetine sahip olunmasının dava şartı olduğu, HMK'nın 115. maddesine göre dava şartlarının her aşamada mahkemece kendiliğinden gözetilmesinin gerektiği sebebiyle, davalı şirket aleyhine açılan davanın usulden reddine karar vermek gerekmiştir.
+TTK'nın geçici 7. maddesinde belirtilen şartların gerçekleşmesi halinde ------ tarafından şirketin sicil kaydı terkin edilir. Terkin edilmeden önce, TTK'nın geçici 7/4-a maddesi uyarınca, kapsam dâhilindeki şirket ve kooperatiflerin ------ kayıtlı son adreslerine ve sicil kayıtlarına göre şirket veya kooperatifi temsil ve ilzama yetkilendirilmiş kişilere bir ihtar yollanır. Yapılacak ihtar, ilan edilmek üzere ------aynı gün gönderilir. TTK'nın geçici 7/2. maddesine göre, davacı veya davalı sıfatıyla devam eden davaları bulunan şirket veya kooperatiflere bu madde hükümleri uygulanmaz. TTK'nın geçici 7. maddesine göre açılan şirket ihyası davalarında husumet sadece ------ yöneltilir. Tasfiye memurları veya yöneticilerine husumet yöneltilmez, davaya dahil edilmeleri gerekmez.
+TTK'nin geçici 7.maddesinin 15.fıkrasının son cümlesi uyarınca, ticaret sicilinden kaydı silinen şirketin alacaklıları veya hukuki menfaati bulunanlar, haklı sebeplere dayanarak, silinme tarihinden itibaren 5 yıl içinde mahkemeye başvurarak şirket veya kooperatifin ihyasını isteyebilir.
+Celp edilen belgelere ve tüm dosya kapsamına göre, şirketin TTK geçici 7. maddesi kapsamında ----- tarihinde sicil kaydı resen terkin edildiği anlaşılmıştır. İşbu davanın açılış tarihinin ise --- olduğu göz önünde bulundurulduğunda ---- hakkında kanunda değişiklik yapılmasına dair ---------- kaydı silinen şirket ve kooperatifin alacaklıları ile hukuki menfaatleri bulunanlar haklı sebeplere dayanarak silinme tarihinden itibaren --- yıl içinde mahkemeye başvurarak şirket ve kooperatifin ihyasını isteyebilir" hükmü göz önünde bulundurulduğunda silinme tarihinden dava açılma tarihine kadar ---- yıldan fazla sürenin olduğu anlaşılmıştır. TTK'nın geçici 7/2. maddesine göre, davacı veya davalı sıfatıyla devam eden davaları bulunan şirket veya kooperatiflere bu madde hükümleri uygulanmaz hükmü bulunmakta ise de, işbu davanın açılış sebebi olan ------- dosyasının dava açılış tarihi ise------olup, şirketin terkin tarihinden sonrası olduğu, dolayısıyla da yasal hak düşürücü süre içerisinde davanın açılmadığı dikkate alındığında, aynı mahiyettek-------- ilamı da nazara alınarak; davacının, davalı ----- aleyhine açtığı davasının hak düşürücü süre nedeniyle reddine karar vermek gerektiği kanısına varılarak aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM (Yukarıda Açıklanan Nedenlerle):
+1-Davalı şirket aleyhine açılan davanın HMK'Nın 114/1-d ve 115/2 maddeleri uyarınca dava şartı yokluğu nedeniyle usulden reddine,
+2-Davalı ------ aleyhine açılan davanın hak düşürücü süre nedeniyle reddine,
+3-Harçlar kanunu uyarınca alınması gereken 59,30 TL harç dava açılırken peşin olarak alındığından başkaca harç alınmasına yer olmadığına,
+4-Davacı tarafından yapılan masrafların kendi üzerinde bırakılmasına,
+5-Davacı tarafından yatırılan gider avansının kullanılmayan kısmının 6100 sayılı HMK md. 333 uyarınca karar kesinleştiğinde davacıya iadesine,
+Dair; davacı vekilinin yüzüne, davalı vekilinin ve davalı şirketin yokluğunda, gerekçeli kararın taraflara tebliğinden itibaren iki hafta içinde ------Adliye Mahkemesinde istinaf yasa yolu açık olmak üzere oybirliğiyle verilen karar açıkça okunup usulen anlatıldı. 24/11/2021
