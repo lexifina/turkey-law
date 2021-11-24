@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/2517 E. , 2021/5766 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; ... Ağır Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosyaların içeriğine, 18/06/2019 tarihinde gerçekleştiği iddia edilen eylem yönünden ... Ağır Ceza Mahkemesine tevzi edilen 03/12/2019 tarihli iddianame düzenlendikten ve hukuki kesinti gerçekleştikten sonra, ... 1. Ağır Ceza Mahkemesine tevzi edilen 13/07/2020 tarihli iddianameye konu 24/02/2020 tarihli eylemin işlendiğinin iddia olunmasına, varsa ortak delillerin onaylı örneklerinin temininin de mümkün bulunmasına göre bu aşamada davaların birlikte yürütülmesinde yarar görülmediğinden ... Ağır Ceza Mahkemesinin 2019/298 Esas sayılı davası ile ... 1. Ağır Ceza Mahkemesinin 2020/177 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, ... Ağır Ceza Mahkemesinin 16/02/2021 tarihli 2019/298 Esas, 2021/58 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 24/11/2021 tarihinde oy birliğiyle karar verildi.
