@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2021/3428 E. , 2021/7156 K.
+
+"İçtihat Metni"MAHKEMESİ : ANTALYA BÖLGE ADLİYE MAHKEMESİ 8. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Dava, kadastro öncesi nedene dayalı tapu kaydının iptali ve tescil istemine ilişkindir.
+Davacı ..., Alanya İlçesi Kayabaşı Mahallesinde yapılan kadastro çalışmaları sonucunda kazandırıcı zamanaşımı zilyetliği nedeniyle 144 ada 3, 146 ada 6, 205 ada 31 ve 34 parsel sayılı 1.702.33, 101.35, 4.510.37 ve 1.650.97 metrekare yüzölçümündeki taşınmazların davalı ... adına; 244 ada 7 parsel sayılı 2.043.63 metrekare yüzölçümündeki taşınmazın davalı ... adına tespit ve tescil edildiğini ancak tutanağın gerçeği yansıtmadığını dava konusu taşınmazların kök muris ...dan geldiğini ve terekesinin mirasçılar arasında taksim edilmediğini ileri sürerek miras yoluyla gelen hakka dayanarak tapu kayıtların iptali ile miras payı oranında adına tescilini istemiştir.
+Davalı ... ve ... taşınmazların kök muris İsmail’den geldiği hususunun doğru olduğunu ancak murisin terekesinin taksim edildiğini, dava konusu taşınmazların taksim sonucu kendilerine kaldığını, taşınmazlarda zilyet olduklarını ve ... bu beyanlara ek olarak muristen satın aldığını belirterek davanın reddini savunmuşlardır.
+İlk derece mahkemesince davalı tarafın sunduğu taksim sözleşmesinin fiili hayata geçmediği, davalıların taksim olgusunu ispatlayamadıkları gerekçesi ile davanın kabulüne temyize konu çekişmeli taşınmazların tapu kayıtlarının iptali ile 3/ 32 payın davacı adına kalan 29/32 payın ise kayıt maliki davalı taraf üzerinde bırakılmasına karar verilmiş, davalılar vekilinin istinafı başvurusu üzerine Antalya Bölge Adliye Mahkemesi 8. Hukuk Dairesince istinaf talebinin 6100 sayılı HMK’nun 353/1-b.1 maddesi gereğince esastan reddine karar verilmiştir.
+Karar, davalı ... ve ... vekili tarafından süresinde temyiz edilmiş olmakla; dosya incelendi, gereği görüşüldü.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 14,90 TL bakiye onama harcının temyiz eden davalılardan alınmasına, 24/11/2021 gününde kesin olmak üzere oybirliği ile karar verildi.
