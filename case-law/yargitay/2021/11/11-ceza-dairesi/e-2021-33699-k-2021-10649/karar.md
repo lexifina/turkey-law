@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/33699 E. , 2021/10649 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+
+Sanığın, katılanın yetkilisi olduğu şirketten kiraladığı aracı, kiralama süresi sona ermesine rağmen iade etmediği, bu suretle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda; sanığa yüklenen güveni kötüye kullanma suçunun takibi şikayete bağlı olup, mağdurun 18.05.2016 tarihli duruşmada alınan beyanında şikayetinden vazgeçtiğinin anlaşılması karşısında, TCK’nin 73/6. maddesi uyarınca sanıktan şikayetten vazgeçmeyi kabul edip etmediği sorularak, kabul ettiği takdirde sanık hakkında açılan kamu davasının şikayetten vazgeçme nedeniyle TCK’nin 73/4 ve 5271 sayılı CMK’nin 223/8. maddeleri gereğince düşmesine karar verilmesi gerektiği, kabul etmemesi halinde ise hükümden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK’nin 253. ve 254. madde fıkraları gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, Cumhuriyet savcısı ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 24.11.2021 tarihinde oy birliğiyle karar verildi.
