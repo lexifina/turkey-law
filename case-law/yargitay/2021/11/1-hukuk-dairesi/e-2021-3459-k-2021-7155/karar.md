@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2021/3459 E. , 2021/7155 K.
+
+"İçtihat Metni"MAHKEMESİ : ERZURUM BÖLGE ADLİYE MAHKEMESİ 4. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava tapu iptali ve tescil istemine ilişkindir.
+Davacı Hazine, asıl ve birleşen dava dosyalarında Yüksekova İlçesi ... Köyünde yapılan kadastro sonucu ... ada ... parsel sayılı 12.607.42 metrekare yüzölçümündeki taşınmazın davalı ... adına, ... ada ... ve .. parsel sayılı 91.150.25 ve 11.659.61 metrekare yüzölçümündeki taşınmazların davalı ... ve arkadaşları adlarına, ... ada ... ve ... parsel sayılı 15.997.67 ve 5.378.95 metrekare yüzölçümündeki taşınmazların davalı ... ve ... adlarına belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle tespit ve tescil edildiğini ancak taşınmazların toprak tevzi komisyonunca oluşturulan 07.11. 1963 tarih 291 nolu tapu kaydı kapsamında ve toprak tevzinin ... parsel sayılı taşınmazı içerisinde kaldığını, davalıların zilyet olduğuna ilişkin tespitin hatalı olduğunu, taşınmazların 1936 yılından bu yana nizasız fasılasız Hazinenin hüküm ve tasarrufu altında olduğunu ileri sürerek tapu kaydına dayanarak çekişmeli taşınmazların tapu kaydının iptali ile Hazine adına tescilini istemiştir.
+Davalılar, davanın reddini savunmuştur.
+İlk derece Mahkemesince 1963 yılı öncesinde 3402 sayılı Kadastro Kanunun 14. 46 maddeleri ile TMK’nın 713. maddesinde belirtilen zilyetlikle kazanma koşullarının davalılar yararına oluştuğu gerekçesiyle davanın reddine karar verilmiş; davacı Hazine vekilinin istinaf başvurusu üzerine Erzurum Bölge Adliye Mahkemesi 4. Hukuk Dairesince istinaf talebinin 6100 sayılı HMK’nun 353/1-b.1 maddesi gereğince esastan reddine karar verilmiştir.
+Karar, davacı Hazine vekili tarafından süresinde temyiz edilmiş olmakla; dosya incelendi gereği görüşüldü.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 492 sayılı Harçlar Kanunu'nun değişik 13. maddesinin j. bendi gereğince Hazineden harç alınmasına yer olmadığına 24/11/2021 gününde kesin olmak üzere oybirliği ile karar verildi.
