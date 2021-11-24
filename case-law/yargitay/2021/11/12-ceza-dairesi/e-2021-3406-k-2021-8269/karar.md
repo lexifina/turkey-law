@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2021/3406 E. , 2021/8269 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5271 sayılı CMK'nın 231/11. maddesi uyarınca hükmün açıklanması ile TCK'nın 85/1, 62/1, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirle öldürme suçundan yapılan yargılama sonucunda, sanığın TCK’nın 85/1, 62/1. maddesi gereğince 1 yıl 8 ay hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Kayseri 5. Asliye Ceza Mahkemesinin 08.04.2014 tarih 2013/71 esas, 2014/219 karar sayılı, 16.04.2014 tarihinde kesinleşmesi yapılan kararını müteakip denetim süresi içerisinde 17.09.2018 tarihinde trafik güvenliğini tehlikeye sokma suçundan Kayseri 9. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 04/02/2021 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Kayseri 5. Asliye Ceza Mahkemesi 16/03/2021 tarihli ve 2021/131 esas 2021/259 karar sayılı ilamını kapsayan dosya incelendi;
+Sanığın gece vakti, idaresindeki otomobil ile meskun mahalde yer alan kontrolsüz kavşağa giriş yaptığında, kavşaklarda geçiş önceliği kuralında riayaet etmeden kavşağa giren bisiklet sürücüsü ile çapışmaları neticesinde bisiklette yolcu olarak bulunan ...'nin öldüğü olayda, tali kusurlu olan sanık hakkında mahkemece tayin edilen hükümde bir isabetsizlik görülmemekle,
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, kararın kanuna aykırı olduğuna, ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 24.11.2021 tarihinde oybirliğiyle karar verildi.
