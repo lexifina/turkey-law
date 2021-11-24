@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2021/4900 E. , 2021/13755 K.
+
+"İçtihat Metni"MAHKEMESİ : Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, davacı idare vekilinin istinaf başvurusu üzerine Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nin istinaf isteminin kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun kısmen kabulü ile Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nce HMK’nın 353/1-b-2 maddesi uyarınca hükmün ödeme, faiz ve tescile ilişkin bentlerinin düzeltilerek yeniden esas hakkında karar verilmiş olup; hüküm davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki Kocaeli İli, ... İlçesi, ... Mahallesi 211 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanunu'nun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve tespit edilen bedelin bloke ettirilerek davalı tarafa ödenmesine, dava konusu taşınmazın davalı adına olan tapu kaydının iptali ile yol olarak terkinine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kısmen kabulü ile hükmün ödeme, faiz ve tescile ilişkin bentlerinin düzeltilerek HMK'nın 353/1-b-2 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Kamulaştırmadan arta kalan 97,51 m2'lik kısmın tamamının bedeline hükmedilerek bu kısmın idare adına tesciline karar verilmiş ise de maddi hata sonucu alanın 91,51 m2 olarak belirtilmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nin 2020/1623E- 2021/330K sayılı ilamının (B) harfli bölümünün 3. paragrafındaki (91,51) sayısının hükümden çıkartılmasına, yerine (97,51) sayısının yazılmasına,
+Hükmün böylece HMK'nın 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi'ne GÖNDERİLMESİNE, 24/11/2021 gününde oybirliğiyle karar verildi.
