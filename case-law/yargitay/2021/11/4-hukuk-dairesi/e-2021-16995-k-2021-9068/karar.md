@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/16995 E. , 2021/9068 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen tazminat davası üzerine yapılan yargılama sonunda davanın kısmen kabulüne ilişkin verilen hüküm davacı vekili ve davalı vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Hükmüne uyulan Yargıtay (Kapatılan)17. Hukuk Dairesi’nin 06.10.2020 tarih 2019/683 Esas 2020/5123 Karar sayılı ilamında özetle “ Trafik kazalarına bağlı acil hal teşkil eden tedavi giderlerinden özel veya devlet hastanesi ayrımına gidilmeksizin ve SUT konusunda bir değerlendirme yapılmaksızın “tüm” tedavi giderleri Sosyal Güvenlik Kurumunca karşılanacaktır. Bu durumda; mahkemece, bilirkişi tarafında SUT'a göre hesaplama yapan alternatife göre karar verilmesi doğru görülmediği” hususlarına değinilmiş, Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda, davanın kısmen kabulü ile; 16.779,42 TL'nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine, davacının fazlaya ilişkin isteminin reddine karar verilmiş, karar; davacı vekili ve davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma ilamı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, ve bozma ile kesinleşen yönlere ilişkin inceleme yapılmasının mümkün olmamasına göre, davacı vekilinin ve davalı vekilinin yerinde olmayan tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA 492 Sayılı Harçlar Yasasının 13/J maddesi uyarınca davalıdan harç alınmamasına, aşağıda dökümü yazılı 59,30 TL peşin harcın onama harcına mahsubuna 24/11/2021 gününde oybirliğiyle karar verildi.
