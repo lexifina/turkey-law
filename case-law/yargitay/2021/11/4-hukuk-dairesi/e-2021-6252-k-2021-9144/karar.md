@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/6252 E. , 2021/9144 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazası nedeniyle maddi tazminat davası üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun kabulüne dair verilen karara davalı vekili tarafından yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davalı tarafın itirazının kabulüne dair verilen kararın süresi içinde davacı vekili tarafından vekalet ücretine yönelik temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü.
+K A R A R
+Davacı vekili; plakası tespit edilemeyen bir araç ile müvekkilinin yolcu olarak içinde bulunduğu motosiklet arasında 06/02/2015 tarihinde gerçekleşen çift taraflı trafik kazasında müvekkilinin yaralandığını ve malul kaldığını belirterek fazlaya ilişkin haklarını saklı tutarak 5.200,00 TL geçici ve sürekli maluliyet tazminatının temerrüt tarihinden ticari faizi ile beraber davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçesi ile sürekli maluliyet maddi tazminat istemini 98.188,46 TL’ye yükseltmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Uyuşmazlık Hakem Heyetince; davanın kabulü ile 98.188,46 TL maddi tazminatın 22/09/2017 tarihinden yasal faizi ile davalıdan tahsiline karar verilmiş; karara karşı davalı vekili tarafından aleyhine hükmedilen vekalet ücretine yönelik yapılan itiraz üzerine İtiraz Hakem Heyetince; itirazın kabulü ile Uyuşmazlık Hakem Heyetince verilen kararın kaldırılmasına, davanın kabulü ile 98.188,46 TL sürekli iş göremezlik tazminatının 22/09/2017 tarihinden yasal faizi ile davalıdan tahsili ile davacı yararına 2.180,00 TL vekalet ücreti takdir edilmesine karar verilmiş, itiraz hakem heyeti kararı vekalet ücretine yönelik davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerekçeye, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine, itiraz hakem heyetince davacı yararına hükmedilen vekalet ücretinin Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16/13 maddesi ile AAÜT'nin 13. ve 17. maddelerine uygun olmasına göre davacının yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA, aşağıda dökümü yazılı 14,90 TL kalan onama harcının temyiz eden davacıdan alınmasına, 24/11/2021 gününde oybirliğiyle karar verildi.
