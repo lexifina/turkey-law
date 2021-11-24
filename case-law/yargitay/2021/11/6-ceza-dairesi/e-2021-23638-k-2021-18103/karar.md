@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2021/23638 E. , 2021/18103 K.
+
+"İçtihat Metni"
+Nitelikli hırsızlık suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu’nun 142/1-b, 143, 35 ve 62. maddeleri gereğince 6 ay 7 gün hapis cezası ile cezalandırılmasına dair ... 7. Asliye Ceza Mahkemesi'nin 01/10/2020 tarihli ve 2020/137 esas, 2020/421 sayılı kararına karşı, Adalet Bakanlığı'nın 07/04/2021 gün ve 94660652-105-20-2388-2021-Kyb sayılı yazısı ile Yargıtay Cumhuriyet Başsavcılığı'nın 17/05/2021 gün ve 2021/49779 sayılı ihbarnamesiyle Dairemize gönderildiği,
+
+MEZKUR İHBARNAMEDE;
+
+Dosya aslının diğer sanıklar haklarında verilen hükümler yönünden temyiz incelemesine esas olmak üzere Yargıtay Cumhuriyet Başsavcılığına gönderilmiş olması nedeniyle onaylı dosya sureti üzerinden yapılan incelemede,
+Dosya kapsamına göre, sanık hakkında nitelikli hırsızlık suçundan hüküm kurulurken 5237 sayılı Türk Ceza Kanunu'nun 142/1-b ve 143. maddeleri gereğince belirlenen 2 yıl 4 ay hapis cezasından aynı Kanun'un 35. maddesi uyarınca 3/4 oranında indirim yapılmasını takiben anılan Kanun'un 62. maddesi gereğince 1/6 oranındaki indirimin bu miktar üzerinden hesaplanması suretiyle sonuç olarak 5 ay 25 gün hapis cezası yerine, hesap hatası sonucunda 6 ay 7 gün hapis cezasına hükmedilmesinde karar verilmesinde isabet görülmediğinden anılan kararın bozulması gerektiğinin ihbar olunduğu anlaşılmıştır.
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+
+Dosya kapsamına göre, ... 7. Asliye Ceza Mahkemesince sanık hakkında nitelikli hırsızlık suçundan cezaya hükmolunurken sonuç cezanın 5 ay 25 gün hapis cezası yerine yazılı şekilde fazla cezalar tayin edilmesi nedeniyle kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığı'nın ihbar yazısı incelenen dosya içeriğine göre yerinde görülmüş olduğundan KABULÜ ile nitelikli hırsızlık suçundan sanık ... hakkında ... 7. Asliye Ceza Mahkemesinin 01/10/2020 tarihli ve 2020/137 esas, 2020/421 karar sayılı hükmün 5271 sayılı CMK'nın 309. maddesi uyarınca BOZULMASINA, bozma uygulamaya yönelik olduğundan aynı maddenin 4. fıkrasının (d) bendi gereğince, sanık ... hakkında nitelikli hırsızlık suçu ile ilgili hüküm fıkralarının 5237 sayılı TCK'nın 35. ve 62. maddelerinin uygulanmasına ilişkin kısımlarında yer alan “ 7 ay 15 gün” ve “6 ay 7 gün” ibarelerinin çıkarılarak yerlerine sırasıyla “7 ay” ve “5 ay 25 gün” ibarelerinin eklenmesi ve sanık hakkında sonuç cezanın “5 ay 25 gün hapis cezası” olarak belirlenmesine, karardaki diğer hususların aynen yerinde bırakılmasına, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 24/11/2021 tarihinde oy birliğiyle karar verildi.
