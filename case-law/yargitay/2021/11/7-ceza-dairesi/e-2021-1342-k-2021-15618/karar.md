@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/1342 E. , 2021/15618 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, kumaşların ve aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+22.12.2014 tarihinde saat 12.00 sıralarında kolluk görevlilerince yapılan uygulamada ...'un sevk ve idaresindeki ... plakalı araç şüphe üzerine durdurularak Kilis Sulh Ceza Hakimliğinin 2014/661 D.İş sayılı kararına istinaden araçta yapılan aramada 60 top kumaş ele geçirilmesi şeklinde gerçekleşen olayda; dosyaya sunulan... tarafından düzenlenmiş faturaya itibar edilerek sanıkların beraatine karar verilmiş ise de; bahsi geçen faturanın ilgili şirket kaydında bulunup bulunmadığının, düzenlendiği gün ve saat olarak gerçeğe uygunluğunun, suça konu kumaşların menşeinin, fatura ile uyumlu olup olmadığının ve değerinin tespiti ile eşyanın cinsinin faturada suni deri olarak belirtildiği ancak ele geçen eşyanın kumaş olduğu, faturadaki eşyanın bedeli ile KEMT varakasında belirtilen tutar arasında orantısızlık bulunduğu, Kilis ili ile Gaziantep arasındaki mesafe ve faturanın teslim saati de dikkate alındığında bahse konu faturanın yakalanma sonrası düzenlenmiş olma ihtimali gözetilerek dava konusu tüm belgeler konusunda uzman bilirkişiye tevdi edilerek eşyanın cins, miktar, menşei ve sair özellikleri itibariyle araştırılarak neticesine göre sanıkların hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik inceleme ile yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 24/11/2021 tarihinde oy birliğiyle karar verildi.
