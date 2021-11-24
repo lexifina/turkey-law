@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2019/5326 E. , 2021/27499 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, tehdit
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi, kararın niteliği ile suç tarihine göre dosya görüşüldü.
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler, gerekçe içeriğine göre ve tebliğnamede sanık ... hakkındaki hükme yönelik görüş belirtilmiş ise de, ...’ın temyiz isteminin hakkında verilen mahkumiyet hükümlerine yönelik olduğu anlaşılmakla, sanık ... hakkındaki hüküm temyiz incelemesi dışında bırakılarak, yapılan incelemede;
+Hükmün açıklanmasının geri bırakılması kararı verilebilmesi için; CMK'nın 231. maddesinin 6. fıkrası uyarınca, sanığın daha önce kasıtlı bir suçtan mahkûm olmamış bulunması, mahkemece, sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işleyemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iadesi, suçtan önceki hâle getirme veya tazmin suretiyle tamamen giderilmesi hükmünün getirildiği; erteleme kararı için ise, TCK'nın 51. maddesinin 1. fıkrası uyarınca, sanığın daha önce üç aydan fazla hapis cezası ile cezalandırılmamış olması ve suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işleyemeyeceği konusunda mahkemede bir kanaatin oluşması hükmünün getirildiği cihetle her iki kurumun birlikte uygulanmasına veya uygulanmamasına karar verilmesi zorunlu değilse de, pişmanlık ve ilerde suç işlemeyeceğine ilişkin subjektif gerekçe gösterilirken kendi içinde çelişkiye neden olunmaması gerektiği de gözetilerek, sanığın suçu işlemedeki pişmanlığı ve erteleme hâlinde bir daha suç işlemeyeceği kanaatine varılarak hapis cezası ertelendiği hâlde, hükmün açıklanmasının geri bırakılması durumunda sanığın suç işleme eğilimi dikkate alındığında kişilik özellikleri itibariyle ileride yeniden suç işlemeyeceği yönünde kanaatine varıldığından bahisle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilerek, hükümde çelişkiye düşülmesi,
+Kanuna aykırı ve sanık ...’ın ileri sürdüğü nedenler yerinde görüldüğünden, tebliğnameye uygun olarak HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 24/11/2021 tarihinde oy birliğiyle karar verildi.
