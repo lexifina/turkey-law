@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2021/30447 E. , 2021/27536 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hakaret, tehdit
+HÜKÜMLER : Mahkumiyet, temyiz isteminin reddi
+
+KARAR
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle; temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ile temyiz sebebine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından CMK'nın 288 ve 294. maddeleri kapsamında sanık ...’in belirttiği hukuka aykırılık nedenleri ile CMK’nın 289. maddesinde sayılan kesin hukuka aykırılık halleri de gözetilerek, Ortaca 1. Asliye Ceza Mahkemesinin 19/01/2017 gün, 2016/259 E. ve 2017/21 K. sayılı kararıyla sanık hakkında hakaret suçundan verilen mahkumiyet kararının İzmir Bölge Adliye Mahkemesi 12. Ceza Dairesi’nin 08/01/2018 gün, 2017/2191 E. ve 2018/30 K. sayılı kararıyla kaldırılarak, sanık hakkında verilen mahkumiyet hükmünün temyiz edildiği ve ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artıran bölge adliye mahkemesi kararlarının, 5271 sayılı CMK’nın 286/2-b. maddesi uyarınca temyiz edilebilir nitelikte olduğunun anlaşılması karşısında; temyiz isteminin reddine ilişkin 13/02/2018 gün ve 2017/2191 E. ve 2018/30 K. sayılı ek karar kaldırılarak yapılan incelemede ;
+İstinaf başvurusunun esastan reddine dair verilen Bölge Adliye Mahkemesi kararına yönelik sanık ...’in temyizinin; hüküm mahkemesince eksik inceleme ile karar verildiğine, lehe olan hükümlerin uygulanmadığına, istinaf başvurusunun esastan reddi kararının usul ve Yasaya aykırı olduğuna yönelik olduğu, ancak kurulan hükümde bozmayı gerektirecek bir hukuka aykırılık bulunmadığından, istinaf başvurusunun esastan reddine dair karar hukuka uygun bulunmakla sanık ...’in temyiz istemi yerinde görülmediğinden, İzmir Bölge Adliye Mahkemesi 12. Ceza Dairesi’nin kararına yönelik temyiz isteminin, tebliğnameye uygun olarak, CMK'nın 302/1. maddesi uyarınca TEMYİZ İSTEMİNİN ESASTAN REDDİNE,
+28/02/2019 tarihinde yürürlüğe giren 7165 sayılı Kanun’un 8. maddesi ile değişik 5271 sayılı CMK’nın 304/1. maddesi gereğince Ortaca 1. Asliye Ceza Mahkemesine, kararın bir örneğinin ise İzmir Bölge Adliye Mahkemesi 12. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24/11/2021 tarihinde oy birliğiyle karar verildi.
