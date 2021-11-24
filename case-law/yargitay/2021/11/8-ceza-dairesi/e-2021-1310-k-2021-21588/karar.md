@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2021/1310 E. , 2021/21588 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kamu görevlisine görevinden dolayı hakaret, trafik güvenliğini tehlikeye sokma, başkalarına ait kimlik veya kimlik bilgilerinin kullanılması, görevi yaptırmamak için direnme
+HÜKÜMLER : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Anayasanın 40/2, CMK'nın 34/2, 232/6. maddelerine göre hüküm fıkrasında verilen karara karşı kanun yollarına başvurma olanağı bulunup bulunmadığının ve başvurma olanağı var ise süresi, mercii ve şekillerinin tereddüte yer vermeyecek şekilde açıkça gösterilmesi gerekirken, başka bir suçtan cezaevinde tutuklu bulunan sanık ...'un yüzüne karşı verilen kararda CMK'nın 263. maddesi gereğince tutuklu bulunduğu ceza infaz kurumu ve tutukevi müdürüne beyanda bulunmak suretiyle veya bu hususta dilekçe vererek kanun yoluna başvurabileceği belirtilmediğinden kanun yoluna başvuru yöntemi hususunda tereddüt oluştuğundan, sanık ...'un temyizinin süresinde olduğu kabul edilerek yapılan incelemede;
+1- Sanık ... hakkında kamu görevlisine karşı görevinden dolayı hakaret, görevi yaptırmamak için direnme ve başkalarına ait kimlik veya kimlik bilgilerini kullanma ve sanık ... hakkında kamu görevlisine karşı görevinden dolayı hakaret suçlarından kurulan hükümlere ilişkin temyiz incelemesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, suçların oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanıkların, sübuta ilişkin ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2- Sanık ... hakkında trafik güvenliğini tehlikeye sokmak suçundan kurulan hükme ilişkin temyiz incelemesinde;
+Sanığın ehliyetsiz bir şekilde Ankara çevre yolu üzerinde gece vakti arka stop lambaları çalışmayan araç kullanması şeklinde gelişen olayda; dosya kapsamında sanığın kişilerin hayat, sağlık ve malvarlığı açısından tehlikeli olabilecek şekilde sevk ve idare ettiğinin delillerinin bulunmadığı, sadece ehliyetsiz olması ve arka stop lambaları çalışmayan araç kullanmasının, kasten işlenen trafik güvenliğini tehlikeye sokma suçunu oluşturmayacağı dikkate alınarak, unsurları oluşmayan atılı suçtan sanığın beraati yerine, yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 24.11.2021 gününde oybirliğiyle karar verildi.
