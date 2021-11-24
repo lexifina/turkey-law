@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2020/2205 E. , 2021/6530 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Konya 2. Asliye Ticaret Mahkemesi'nce verilen 11.09.2018 gün ve 2018-40/585 sayılı kararı bozan Daire'nin 21.01.2020 gün ve 2019-5303/629 sayılı kararı aleyhinde davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacılar vekili, müvekkillerinin ülkenin önde gelen ve rakiplerinin aksine kar eden şirketler olduğunu, davalı .....'nün www.aktifkulis.com adlı internet sitesinin sahibi, yöneticisi ve köşeyazarı, .....'ın genel yayın yönetmeni ve köşe yazarı, ....'in içerik sağlayıcısı olduğunu,.....'ın şirketi karalayıcı açıklamalarda bulunup diğer davalılarla fikir ve eylem birliği içinde hareket ettiğini, anılan sitede sistemli ve sürekli müvekkilleri aleyhine ticari sırları ile ilgili gerçeğe aykırı yayınlar yapıldığını, faaliyetlerinin kötülendiğini, zarar ettiği izlenimi verildiğini, sitedeki yayınların hüsnüniyet kaidelerine ve kişilik haklarına aykırılık taşıdığını, toplumda yanlış algılamalara sebep verdiğini, arama motorlarında bu yazıların çıktığını, site okuyucularının yanlış yönlendirildiğini, piyasa üzerinde olumsuz bir etki bıraktığını, sitenin sırf müvekkillerine zarar verme kastı ile kurulduğunu, gerçek niyetin eski çalışan... Üstündağ'a medya sözcülüğü yapmak olduğunu, yayınların haber vasfının ötesinde, hakaret ve yersiz ithamlar içerdiğini ileri sürerek davalıların bu eylemlerinin hukuka aykırılığının tespitini, haksız rekabet ve haksız saldırıların men'ini, siteye erişimin engellenmesini, Konya Şeker A.Ş. için 70.000,00 TL, Anadolu Birlik Holding A.Ş. için 30.000,00 TL olmak üzere 100.000,00 TL manevi tazminatın avans faizi ile birlikte tahsilini, hükmün ilanını talep ve dava etmiştir.
+Davalılar ve vekilleri davanın reddini istemiştir.
+Mahkemece, idda, savunma, uyulan bozma ilamı ve tüm dosya kapsamına göre, davalılar ..... bakımından davanın kısmen kabulü ile diğer davalılar yönünden reddine dair verilen kararın davacılar vekilince temyizi üzerine karar Dairemizce Davalı ... yönünden bozulmasına karar verilmiştir.
+Davalı ... vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre davalı ... vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 10,30 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 520,95 TL para cezasının karar düzeltilmesini isteyen davalı ...'dan alınarak Hazine'ye gelir kaydedilmesine, 24/11/2021 tarihinde oybirliğiyle karar verildi.
