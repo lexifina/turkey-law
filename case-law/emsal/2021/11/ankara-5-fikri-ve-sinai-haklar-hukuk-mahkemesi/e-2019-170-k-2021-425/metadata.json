@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 5. Fikri ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "Ankara 5. Fikri ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2019/170",
+  "karar_no": "2021/425",
+  "decision_date": "2021-11-24",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=851255800",
+  "source_id": "851255800",
+  "source_sha256": "56bab5659e45f0eaf4e98bab18e381a0f0f5161779b01f0779be282c78ffcafe",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:851255800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
