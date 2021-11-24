@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2021/23450 E. , 2021/9103 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen 22/05/2021 tarih ve 2021.E.46466, 2021/61117 K. Sayılı başvurunun usulden reddine dair kararının süresi içinde davacı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+
+-K A R A R-
+
+Davacı vekili; davalıya kasko poliçesiyle sigortalı ... plakalı aracın park halindeyken plakası belirlenemeyen bir aracın çarpması sonucu araçta meydana gelen hasar nedeniyle fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 3.422,00 TL'nin sigorta şirketine yapılan başvurunun ret edildiği tarihten itibaren avans faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun usulden reddine kesin olarak karar verilmiş; karar davacı vekili tarafından temyiz edilmiştir.
+14.06.2007 tarih, 26552 Sayılı Resmi Gazete'de yayımlanan ve aynı tarihte yürürlüğe giren 5684 sayılı Sigortacılık Kanunu’nun 30. maddesinin 12. fıkrasında;"Beş bin Türk Lirasının altındaki uyuşmazlıklar hakkında verilen hakem kararları kesindir.Beş bin Türk Lirası ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı kararın Komisyonca ilgiliye bildiriminden itibaren on gün içinde bir defaya mahsus olmak üzere Komisyon nezdinde itiraz edilebilir. (Ek cümle: 3/4/2013-6456/45 md.)... Beşbin Türk Lirası ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararları bu madde uyarınca süresinde itiraz başvurusunda bulunulmaması hâlinde kesinleşir. (Ek cümle: 3/4/2013-6456/45 md.) Bu uyuşmazlıklar hakkında bu madde uyarınca yapılan itiraz üzerine verilen karar kesindir. (Ek cümle: 3/4/2013-6456/45 md.) Kırk bin Türk Lirasının üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebilir." hükümleri yer almaktadır.
+Eldeki davada başvuru sahibi vekilince 3.422,00 TL tazminat talebinde bulunulurken fazlaya dair haklar saklı tutulmuş olup davada talep edilecek üst sınır tazminat miktarı da belli olmadığından Hakem Heyetince verilen karar talebin içeriğine ve HMK hükümlerine göre itirazı kabil kararlardandır.
+Temyiz incelemesinin yapılabilmesi için Tahkim Komisyonu İtiraz Hakem Heyetince bir karar verilmesi gerektiğinden ve yukarıda açıklanan nedenlerle Hakem Heyetince verilen karar kesin nitelikte olmadığı; öncelikle Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince başvuru sahibinin itirazı hakkında işin esasına girilerek bir karar verilmesi, kararın temyiz edilmesi halinde temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın İstanbul Anadolu 10. Asliye Ticaret Mahkemesine İŞLEMSİZ İADESİNE, 24/11/2021 gününde oybirliğiyle karar verildi.
