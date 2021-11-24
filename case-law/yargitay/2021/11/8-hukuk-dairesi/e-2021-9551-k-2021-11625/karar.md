@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2021/9551 E. , 2021/11625 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+K A R A R
+
+1. Dosyanın incelenmesinde; temyize konu davanın öncesinde ...... (kapatılan) Kadastro Mahkemesinin 2008/62 Esas sırasına kayıtlı iken, Yargıtay (kapatılan) 20. Hukuk Dairesinin 2011/9422 Esas sayılı bozma ilamından sonra 2012/2 Esas sırasına kaydedildiği, daha sonra ... (...) Kadastro Mahkemesine devredilerek 2012/133 Esas sırasına kaydedildiği, dosya içerisinde 2008/62 Esas sayılı dosyaya ilişkin tarafların cevap ve beyan dilekçeleri, bir kısım vekaletnameler, müzekkere cevapları, keşif tutanağı, bilirkişi raporları, gerekçeli karar, temyiz dilekçeleri vs.nin bulunmadığı, 2012/2 Esas sayılı dosya kapsamında taraflar adına çıkarılan tebligatların dosya içerisinde bulunmadığı, 2012/133 Esas sayılı dosya kapsamında da bir kısım müzekkere cevapları, tarafların UYAP kayıtlarında yer alan beyan dilekçeleri, yine temyiz dilekçeleri ile Yargıtay (kapatılan) 20. Hukuk Dairesinin 2015/7945 Esas sayılı geri çevirme ilamına ilişkin belgelerin dosya içerisinde bulunmadığı, bu hali ile dosyanın temyiz incelemesine eksiksiz olarak gönderilmediği anlaşılmakla dosya içerisinde yer alan dizi pusulasında numaralandırılan tüm evrakın eksiksiz olarak dosya içerisine alınması,
+2. İncelenmesi gerekli görüldüğünden; Fındıklı Asliye Hukuk Mahkemesinin 1971/19 Esas, 1971/256 Karar sayılı dosyası ile 1964/5 Esas, 1964/22 Karar sayılı dosyasının aslının ya da okunaklı onaylı örneğinin tüm belgeleri ile noksansız ve sıralı olarak bulunduğu yerden temin edilip gönderilmesi,
+3. İncelenmesi gerekli görüldüğünden; ... (...) Kadastro Mahkemesinin 2012/137 Esas (bozma ilamından sonra aldığı esas numarası tespit edilerek) sayılı dosyasının aslının tüm belgeleri ile noksansız ve sıralı olarak bulunduğu yerden temin edilip gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 24.11.2021 tarihinde oy birliğiyle karar verildi.
