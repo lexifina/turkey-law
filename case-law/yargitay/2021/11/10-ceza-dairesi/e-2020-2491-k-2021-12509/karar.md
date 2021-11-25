@@ -1,0 +1,16 @@
+10. Ceza Dairesi 2020/2491 E. , 2021/12509 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Mahkûmiyet: Kırklareli 1. Ağır Ceza Mahkemesinin 14/11/2019 tarih, 2019/167 esas ve 2019/397 sayılı kararı
+2- İstinaf başvurusunun esastan reddi: İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesinin 05/03/2020 tarih, 2020/962 esas ve 2020/530 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm sanık müdafii tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurusunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteminin, 696 sayılı KHK'nın 100. maddesi ve 7079 sayılı Kanunun 94. maddesi ile değişik 5271 sayılı CMK'nın 299. maddesi uyarınca takdiren reddine karar verilerek, duruşmasız olarak inceleme yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlerin sanık tarafından gerçekleştirildiğinin saptandığı, eylemlere uyan suç tipi ile aşağıda belirtilen dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Kullanıcı sanık ...'nin soruşturma aşamasında kollukta müdafisiz alınan beyanını mahkemede inkar ettiği, diğer kullanıcı sanık ...'un aşamalarda alınan beyanlarında yaşadığı unutkanlık nedeniyle kimden uyuşturucu aldığını hatırlamadığını söylediği, dosya içerisindeki olay tutanaklarına göre de sanıkla kullanıcı sanıklar ... ve ... arasında bir alışverişin görülmediği anlaşıldığından, sanığın aleyhine mahkûmiyetine yeterli delil bulunmadığı aşamada, kollukta müdafii eşliğinde alınan beyanında eşi olan temyiz dışı sanık ...'nın çöpe atmak isterken yakalandığı 19 parça uyuşturucu maddeyi ...'in haberi olmadan montunun cebine koyduğunu ve kullanıcı sanıklar ... ve ...'da ele geçen maddeleri kendisinin verdiğini söylemek suretiyle kendi suçunun ortaya çıkmasına
+yardım ettiği anlaşıldığından, sanık hakkında TCK'nın 192/3. maddesindeki etkin pişmanlık hükmünün uygulanması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde olup, İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesinin, 05/03/2020 tarih, 2020/962 esas ve 2020/530 karar sayılı kararı hukuka aykırı bulunduğundan, 5271 sayılı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, tutuklama koşullarında değişiklik olmaması ve tutuklu kalınan süre göz önüne alınarak sanığın tutukluluk halinin devamına,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Kırklareli 1. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 25/11/2021 tarihinde oy birliği ile karar verildi.
