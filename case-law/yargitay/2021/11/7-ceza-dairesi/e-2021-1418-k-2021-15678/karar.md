@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/1418 E. , 2021/15678 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tutanağı ve dosya kapsamına göre, kolluk görevlileri tarafından yapılan yol kontrolünde durdurulan 01 DBH 94 plakalı yolcu otobüsünde önleme araması kararına istinaden yapılan aramada, otobüsün bagaj kısmında bulunan 7 adet valiz içerisinde toplam 6346 paket kaçak sigara ele geçirilmesi şeklinde gerçekleşen olayda; sanığın aşamalarda alınan savunmalarında suça konu sigaraların kendisine ait olmadığını ve üzerine atılı suçlamayı kabul etmediğini beyan ettiği, sigara paketleri üzerinden alınan parmak izlerinin incelenmesi sonucunda düzenlenen ekspertiz raporlarında ... ve ... isimli şahıslara ait parmak izlerinin tespit edildiği, mahkemece bu isimlerden yalnızca ...'nın tanık sıfatıyla ifadesinin alındığı cihetle, parmak izi tespit edilen ve mahkemece dinlenilmeyen diğer şahısların da dinlenilmesi, gerektiğinde suç duyurusunda bulunulması ve bu şahıslar hakkındaki soruşturmanın sonucu beklenerek, dava açılması halinde dosyaların birleştirilmesi, dava açılmaması halinde ise soruşturma evrakının getirtilip incelenmesi, ilgili belge örneklerinin onaylı suretlerinin dosya içerisine alınması, ayrıca sanık ... ile parmak izi tespit edilen şahıslar arasında irtibat bulunup bulunmadığının tespiti bakımından HTS kayıtlarının celp edilmesi ve deliller hep birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi,
+Kabule göre de;
+Suça konu kaçak sigaraların 5607 sayılı Yasanın 13/1. maddesi delaleti ile TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 25/11/2021 tarihinde oy birliğiyle karar verildi.
