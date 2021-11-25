@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/6312 E. , 2021/9200 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+5684 sayılı Sigortacılık Kanunu'nun uyuşmazlık tarihinde yürürlükte bulunan 6456 sayılı Kanun'la değiştirilen 30. maddesinin 12. fıkrasında; 5.000,00 TL'nin altındaki uyuşmazlıklar hakkında verilen hakem kararlarının kesin olduğu; 5.000,00 TL ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı kararın Komisyonca ilgiliye bildiriminden itibaren on gün içinde bir defaya mahsus olmak üzere Komisyon nezdinde itiraz edilebileceği; 40.000,00 TL'nin üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebileceği belirtilmiştir.
+Somut olayda; davacı, sürekli iş göremezlik, geçici iş göremezlik ve bakıcı gideri olmak üzere 1.000,00 TL tazminatın davalıdan tahsilini istemiş, alınan bilirkişi raporu sonrası 27.345,26 TL'sına dava miktarı ıslah edilmiş ve Uyuşmazlık Hakem Heyeti tarafından başvurunun kısmen kabulü ile 26.845,26,00 TL'nin davalıdan tahsiline dair verilen karara karşı taraf vekillerinin itirazı üzerine; İtiraz Hakem Heyeti'nce; başvuranın itirazının reddine, davalı ... şirketinin itirazının ise kısmen kabulü ile 24.714,46 TL'nin davalıdan tahsiline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Davacı lehine hükmedilen tazminata ilişkin karar, anılan yasanın yürürlüğünden sonra verildiğinden, reddedilen miktar itibariyle davacı yönünden kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay'ca da temyiz isteminin reddine karar verilebileceğinden, davacı vekilinin temyiz dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına ilişkin temyiz dilekçesinin REDDİNE; dosyanın, hakem kararının saklanması kararını veren .... Asliye Ticaret Mahkemesi'ne GÖNDERİLMESİNE, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 25/11/2021 gününde oybirliğiyle karar verildi.
