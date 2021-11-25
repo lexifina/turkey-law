@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/33635 E. , 2021/10874 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇLAR : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜMLER : Mahkumiyet
+
+5271 sayılı CMK’nin 231/8-son cümlesi uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 05.07.2012 tarihinden, denetim süresi içinde ikinci suçun işlendiği 26.01.2015 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+Daha önce hakkında hükmün açıklanmasının geri bırakılması kararı verilen ve denetim süresi içinde kasten yeni bir suç işleyen sanıkla ilgili olarak yapılan ihbar sonrası açılan duruşmada hüküm açıklanmış ise de; duruşmaya gelmediği takdirde, hakkındaki hükmün açıklanacağına dair meşruhatlı duruşma davetiyesinin öncelikle 7201 sayılı Tebligat Kanunu'nun 21/1. maddesine göre bilinen son adresinde sanığa tebliğinin yapılarak, sanığın adreste bulunmaması halinde tebliğ memurunun tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim ederek ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirmesi gerektiği gözetilmeden sanığın bilinen son adresi yerine doğrudan MERNİS adresine çıkarılan tebligatın esas alınarak hüküm kurulması suretiyle sanığın savunma hakkının kısıtlanması,
+Yasaya aykırı, sanık eşi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 25.11.2021 tarihinde oy birliğiyle karar verildi.
