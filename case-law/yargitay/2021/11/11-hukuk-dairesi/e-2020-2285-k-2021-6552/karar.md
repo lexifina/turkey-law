@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2020/2285 E. , 2021/6552 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 4. Fikri ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 08.05.2019 gün ve 2018-107/147 sayılı kararı onayan Daire'nin 26.02.2020 gün ve 2019-3771/2077 sayılı kararı aleyhinde davalı TPMK vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davalı şirketin 2011/36563 sayılı ve ''HUD Formslim'' unsurlu marka başvurusuna, müvekkilinin 2000/24089, 2000/25298, 2002/02839 sayılı “ETİ FORM” “FORMDAKAL”, “SLİM” v.b. unsurlu markalarını mesnet göstererek yaptığı itirazın, TPMK YİDK tarafından reddedildiğini, oysa müvekkilinin “FORM” ve “SLİM” ibareli markalarını ilk olarak 1990 yılında tescil ettirdiğini ve bu marka üzerinde büyük yatırımlar yaptığını, müvekkile ait Form markasının tanınmış marka sıfatına haiz olduğunu, davalı markasının tescil olunmasının 556 sayılı KHK’nın 8/1-b ve 8/4 maddelerine aykırı olduğunu iddia ederek, YİDK kararının iptaline, tescil edilmiş ise markanın hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı TPMK vekili; iptali istenen Kurum kararının yerinde olduğunu savunarak davanın reddini istemiştir.
+Davalı şahıs davaya cevap vermemiştir.
+Mahkemece uyulan bozma ilamına göre davanın kabulüne, Türk Patent'in 2014-M-1228 sayılı YİDK kararının iptaline, dava konusu marka tescilli olmadığından hükümsüzlük konusunda karar verilmesine yer olmadığına dair verilen karar davalı TPMK vekilinin temyizi üzerine Dairemizce onanmıştır.
+Bu kez davalı TPMK vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı TPMK vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı TPMK vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 10,30 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 520,95 TL para cezasının karar düzeltilmesini isteyen davalı TPMK'dan alınarak Hazine'ye gelir kaydedilmesine, 25/11/2021 tarihinde oybirliğiyle karar verildi.
