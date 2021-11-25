@@ -1,0 +1,28 @@
+10. Hukuk Dairesi 2021/7139 E. , 2021/14847 K.
+
+"İçtihat Metni"Bölge Adliye Mahkemesi : ... Bölge Adliye Mahkemesi 33. Hukuk Dairesi
+No : 2019/1101-2021/274
+İlk Derece Mahkemesi : ... 8. İş Mahkemesi
+No : 2012/209-2019/148
+
+Dava, rücuan tazminat istemine ilişkindir.
+İlk derece mahkemesince hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiş, karara davacı kurum vekili tarafından istinaf yoluna başvurulmuş, ... Bölge Adliye Mahkemesi 33. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 33. Hukuk Dairesi kararının, davacı kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen rapor ve dosyadaki belgeler incelendi, gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1) DAVACININ İSTEMİ
+Davacı vekili tarafından verilen dava dilekçesinde özetle; kurum sigortalısı ...'ın 18.10.2008 tarihinde geçirdiği iş kazası sonucu sürekli iş göremez duruma girdiğini, kazada davalı işverenin kusurlu bulunduğunu, tazminat davasında da işverene %80 kusur verildiğini, kazalıya gelir bağlandığını, geçici iş göremezlik ödeneği ödendiğini ve tedavi gideri sarf edildiğini belirterek şimdilik 22.000 TL'nin işleyecek yasal faizleri ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+2) DAVALILAR CEVABI
+Davalı tarafından herhangi bir cevap verilmemiştir.
+3) MAHKEME KARARI
+a) İlk derece mahkemesi kararı
+İlk derece mahkemesi tarafından, davanın kabulüne karar verilmiştir.
+b) Bölge adliye mahkemesi kararı
+İstinaf başvurusunun esastan reddine karar verilmiştir.
+4) TEMYİZ TALEBİ
+Davacı vekili tarafından sunulan temyiz dilekçesi ile, Bölge Adliye Mahkemesi kararının hukuka aykırı olduğu gerekçesiyle ilgili karar temyiz edilmiştir.
+5) DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE
+Dava ehliyeti, kişinin bizzat veya vekili aracılığıyla bir davayı davacı veya davalı olarak takip etme ve usuli işlemleri yapabilme ehliyetidir. Dava ehliyeti, medeni hakları kullanma ehliyetinin usul hukukunda büründüğü şekildir; dolayısıyla, medeni hakları kullanma ehliyetine ( fiil ehliyetine ) sahip gerçek ve tüzel kişiler dava ehliyetine de sahiptirler.
+Taraf sıfatına gelince; bir hakkı dava etme yetkisi ( dava hakkı ) kural olarak o hakkın sahibine aittir. Bir hakkın sahibinin kim olduğu, dolayısıyla o hakkı dava etme yetkisinin kime ait olduğu, ( o davada davacı sıfatının kime ait olacağı ) tamamen maddi hukuk kurallarına göre belirlenir. Ancak, bir davanın davacısının o dava yönünden davacı sıfatına sahip bulunmadığının belirlenmesi halinde, mahkeme dava konusu hakkın mevcut olup olmadığını inceleyemeyeceği ve sıfat yokluğundan davanın reddine karar vermek zorunda olduğu için, taraf sıfatı usul hukukunun da düzenleme alanındadır.
+Eş söyleyişle, sıfat, dava konusu sübjektif hak (dava hakkı) ile taraflar arasındaki ilişkidir. Taraf ehliyeti, dava ehliyeti ve davayı takip yetkisi, davanın taraflarının kişilikleriyle ilgili olduğu halde, taraf sıfatı dava konusu sübjektif hakka ilişkindir (Baki Kuru-Ramazan Arslan-Ejder Yılmaz, Medeni Usul Hukuku, 7. baskı, ... 1995, s. 231). Bu nedenle, davanın tarafları, taraf ehliyetine sahip olmalıdır. Yani, bir davada taraf olabilmek için, ya, hakiki şahıs; ya da, hükmi şahıs olmak gerekir. Zira, taraf ehliyeti, medeni hukukun haklardan istifade ehliyetine tekabül eder ( Saim Üstündağ, Medeni Yargılama Hukuku, C. I-II, 7. Baskı, ... 2000, s.288).Yargıtay Hukuk Genel Kurulunun 06.06.2007 tarih, 2007/10-358 Esas, 2007/337 Karar sayılı kararında da benimsendiği üzere; ticari şirketin tüzel kişiliği ticaret sicilinden silinmesi (terkini) ile sona erer. Tüzel kişiliğin sona ermesi için tasfiye işlemlerinin eksiksiz yapılmış olması gerekir. Şayet tasfiye işlemleri gerektiği gibi tamamlanmamış ve tasfiyesi gereken hususlar eksik bırakılmış ise, tüzel kişilik ticaret sicilinden silinse bile şirketin tüzel kişiliğinin sona erdiğinin kabulü olanaksızdır. Bu durumda, tüzel kişiliğin yeniden ihyasına gidilerek taraf teşkili sağlanmak suretiyle yargılamanın devamının sağlanması gerekir. Şu halde yapılması gereken iş; anılan HGK kararı çerçevesinde, tüzel kişiliği sona eren davalı şirketin ihyası için tasfiye memurluğu ile Ticaret Siciline husumet yöneltilerek ayrı bir dava açılması için davacı tarafa uygun bir süre verilmeli, dava açıldığı takdirde bu davanın sonucu beklenmeli, tüzel kişiliğin yeniden ihyası halinde, taraf teşkili sağlanarak, sonucuna göre karar verilmelidir.
+Somut olayda; hakkındaki davada hüküm kurulan davalı... Ltd Şti’nin 18.02.2015 tarihinde ticaret sicilinden re’sen terkin edildiği, bu durumda taraf ehliyeti bulunmayan adı geçen davalı şirket adına karar verildiği anlaşılmış olmakla, anılan davalı şirket hakkında ihya yapılması için yasal prosedür işletilmek suretiyle ihyasına dair karar alındıktan sonra, usulüne uygun şekilde taraf teşkilinin sağlanması ve sonrasında karar verilmesi gerekirken, yanılgılı değerlendirme ve infazı mümkün olmayacak şekilde, karar verilmiş olması usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve ... Bölge Adliye Mahkemesi 33. Hukuk Dairesinin istinaf başvurusunun esastan reddine dair kararı kaldırılarak ilk derece mahkemesince verilen hüküm bozulmalıdır.
+SONUÇ: ... Bölge Adliye Mahkemesi 33. Hukuk Dairesi kararının HMK m.373/1 maddesi gereğince kaldırılarak temyiz edilen ilk derece mahkemesi hükmünün yukarıda açıklanan nedenlerle BOZULMASINA, dosyanın kararı veren ilk derece mahkemesine, kararın bir örneğinin ise Bölge Adliye Mahkemesine gönderilmesine 25.11.2021 gününde oy birliği ile karar verildi.
