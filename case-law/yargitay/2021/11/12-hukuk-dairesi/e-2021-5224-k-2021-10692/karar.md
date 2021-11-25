@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2021/5224 E. , 2021/10692 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Mersin 3. İcra Hukuk Mahkemesi'nin 31/12/2020 tarih ve 2020/655 E. 2020/663 K. sayılı kararına karşı davacı vekili tarafından istinaf yoluna başvurulduğu, Adana Bölge Adliye Mahkemesi 10. Hukuk Dairesinin 08/03/2021 tarih ve 2021/430 Esas, 2021/580 K. sayılı istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1. maddesi uyarınca esastan reddi kararına karşı davacı vekili tarafından temyiz yoluna başvurulduktan sonra, aynı vekilin 26/10/2021 havale tarihli dilekçesi davadan ve temyizden feragat ettiği tespit edilmiştir.
+Davacı vekilinin 26/10/2021 tarihli davadan ve temyizden feragati dikkate alınarak, HGK'nun 20.09.1995 tarih ve 1995/12-661 E.-1995/763 K. sayılı kararında da benimsendiği üzere davadan ve temyiz isteminden feragat edilen durumlarda öncelikle davadan feragat hakkında ilk derece mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Davacının davadan feragatı hakkında ilk derece mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 25/11/2021
