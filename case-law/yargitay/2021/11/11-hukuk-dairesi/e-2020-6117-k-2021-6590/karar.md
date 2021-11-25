@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2020/6117 E. , 2021/6590 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Tavşanlı 2. Asliye Hukuk Mahkemesi'nce verilen 18.07.2017 gün ve 2016-564/495 sayılı kararı onayan Daire'nin 08.01.2020 gün ve 2019-1449/176 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin davalı şirkete 380.- TL ve 150.000 Alman Markı sermaye ödeyerek kurucu ortak olduğunu, 2007 yılından itibaren sermaye azaltılması nedeniyle şirketin tüm ortaklarına şirket sermayesindeki paylarının %80'i oranında iade yapılacağının bildirildiğini, bu karar doğrultusunda müvekkiline 380,00 TL'ye karşılık olarak yalnız 5.300.- TL, 150.000 Alman Markı'na karşılık olarak ise yalnız 86.840,00 TL ödeme yapıldığını ancak ödenmeyen eksik kısım bulunduğunu ileri sürerek, davalı şirketin sermaye azaltımı kapsamında müvekkiline ödenmesi gereken meblağın ticari avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılamaya göre, davacıya ödenen miktarlar dışında başkaca ödenmesi gereken eksik bir tutarın bulunmadığı, bu nedenle davacının sermaye azaltılması sonrası eksik ödeme yapıldığı iddiasının yerinde olmadığı gerekçesiyle davanın reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine Dairemizce onanmıştır.
+Davacı vekili bu kez karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 10,30 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 520,95 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 25/11/2021 tarihinde oybirliğiyle karar verildi.
