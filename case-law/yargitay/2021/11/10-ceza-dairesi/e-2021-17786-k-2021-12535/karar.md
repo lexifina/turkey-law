@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2021/17786 E. , 2021/12535 K.
+
+"İçtihat Metni"Mahkeme : ... Bölge Adliye Mahkemesi 5. Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen hüküm sanık müdafii tarafından temyiz edilmekle temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Aralarındaki bağlantı nedeniyle Dairemizin 2020/15312 esasına kayıtlı sanıklar ... ve ... hakkındaki ... Bölge Adliye Mahkemesi 5. Ceza Dairesinin 13/07/2020 tarih, 2019/5704 esas ve 2020/1999 karar sayılı dosyası ile birlikte incelenmiştir.
+CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanık müdafiinin dilekçesindeki temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede,
+TCK'nın 188/5. maddesinin uygulanması için müşterek faillerin "aynı yönde" hareket etmeleri ve bir olay üzerinde aynı amaç doğrultusunda üç veya daha fazla sanığın iradelerinin birleşmesi gerektiği; somut olayda bağlantılı dosya sanığı Mesut’un suça konu uyuşturucu maddelerin sahibi olduğu ve maddeleri satması için sanık ...’a verdiği, bağlantılı dosyanın diğer sanığı Asım’ın ise, sanık ...’a ait maddeleri bulunduran kişi konumunda olup sanık ... ile uyuşturucu madde ilişkisinin varlığı konusunda dosyada delil bulunmadığı, bu nedenle sanıkların eylemlere TCK'nın 37. maddesi anlamında "aynı yönde fiili birlikte gerçekleştiren" konumunda iştirak etmediklerinin anlaşılması karşısında, sanık hakkında hükmolunan temel ceza üzerinden, koşulları bulunmadığı halde, TCK'nın 188/5. maddesi uyarınca artırım yapılarak fazla cezaya hükmedilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde olup ... Bölge Adliye Mahkemesi 5. Ceza Dairesinin, 16/05/2019 tarih, 2019/244 esas ve 2019/1472 sayılı kararı hukuka aykırı bulunduğundan CMK'nın 302/2. maddesi uyarınca, BOZULMASINA,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile CMK'nın 304/2. maddesine eklenen (a) bendi uyarınca dosyanın ... 10. Ağır Ceza Mahkemesine; kararın bir örneğinin ... Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 25.11.2021 tarihinde oy birliği ile karar verildi.
