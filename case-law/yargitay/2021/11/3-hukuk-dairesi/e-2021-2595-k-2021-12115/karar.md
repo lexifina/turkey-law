@@ -1,0 +1,13 @@
+3. Hukuk Dairesi 2021/2595 E. , 2021/12115 K.
+
+"İçtihat Metni"MAHKEMESİ :TÜKETİCİ MAHKEMESİ
+
+Taraflar arasındaki sözleşmenin feshi ve bedel iadesi davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı; tatil hakkı kazandığından bahisle davet edildiği davalı şirkete ait işyerindeki satış merkezinde, davalı şirket elemanlarının yoğun baskıları sonucunda 20/12/2003 tarihli devre tatil sözleşmesi imzaladığını, sözleşmenin haksız şartlar içerdiğini, cayma belgesinin verilmediğini, bu nedenlerle fesih koşullarının oluştuğunu, yapı kullanım izninin de bulunmadığının anlaşıldığını ileri sürerek; sözleşmenin iptali ile ödediği 4.850 Euronun faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı; davacının tesisi görerek sözleşmeyi imzaladığını, tesisten faydalandığını, kapıdan satışın söz konusu olmadığını süresinde cayma hakkını kullanmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, cayma hakkının süresinde kullanılmadığı gerekçesiyle davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Taraflar arasında imzalanan devre tatil sözleşmesine konu tesise ait olduğu bildirilen benzer dosyalara ibraz edilen ... Belediyesinin 4/10/2007 tarihli yazısında; ... clup adı altında işletilen alana ait taşınmaza 1999 yılında, 2126,68 metrekare apart konut, cafeterya ve idari bina için 2001 yılında 720 metrekarelik otel için ve 2004 yılında ise 3321,18 metrekarelik apart için ruhsat verildiğini, bu bölümlerden 720 metrekarelik kısmına yapı kullanma izin belgesi verildiği bildirilmiştir.
+O halde mahkemece, sözleşmeye konu devre tatil alanı için yapı kullanma izninin bulunup bulunmadığı, kullanıma hazır olup olmadığı, tesisin sözleşme şartlarını taşıyıp taşımadığı hususları gerektiğinde Belediye ve ilgili kurumlardan sorulup araştırılarak sonucuna uygun bir karar verilmelidir.
+Mahkemece, davacının bu yöndeki iddiaları üzerinde durularak, gerekli araştırma ve inceleme yapılarak bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde karar verilmesi usul ve kanuna aykırı olup, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nın 428 inci maddesi uyarınca davacı yararına BOZULMASINA, harçtan muaf olan davacıdan peşin alınan temyiz harçlarının istek halinde iadesine, 6100 sayılı HMK'nın geçici madde 3 atfıyla 1086 sayılı HUMK'nın 440 ıncı maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 25/11/2021 tarihinde oy birliği ile karar verildi.
