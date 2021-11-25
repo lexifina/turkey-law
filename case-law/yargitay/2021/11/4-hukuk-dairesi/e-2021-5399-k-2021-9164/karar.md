@@ -1,0 +1,18 @@
+4. Hukuk Dairesi 2021/5399 E. , 2021/9164 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı itirazın reddine dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, müvekkiline ait, davalıya kasko sigortalı aracın, yanması sonucunda hasarlandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL maddi tazminatın hasar tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş,talebini 75.629,35 TL’ye yükseltmiştir.
+Davalı vekili, kaza ile ilgili olarak sürücü değişikliği yapıldığını ileri sürerek davanın reddini savunmuştur.
+Davalı vekili, başvurunun reddini savunmuştur.
+Sigorta Hakem Heyeti tarafından, iddia, savunma, yapılan yargılama ve toplanan delillere göre; başvurunun kabulüne karar verilmiş; karara davalı vekili tarafından itiraz edilmiştir.
+Sigorta İtiraz Hakem Heyeti tarafından itirazın reddine dair karar, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2- Dava, kasko sigorta sözleşmesine dayalı tazminat istemine ilişkindir.
+Kasko Sigortası Genel Şartlarının 3.3.1.2. maddesine göre, onarım masraflarının, sigortalı taşıtın rizikonun gerçekleştiği tarihteki değerini aşması ya da taşıtın onarım kabul etmez bir hale gelmesi halinde taşıt tam hasara uğramış sayılacaktır. Bu durumda değeri tamamen ödenen araç ve aksamı, talep ettiği takdirde sigortacının malı olur. Görüldüğü üzere davalı ... şirketi meydana gelen hasar bedelini tamamen poliçe limitleri içerisinde ödeme yükümlülüğü altında olup, sigortalı araç hurdasını sigorta ettirenin kendisine verilmesi istenmedikçe, hurda bedelinin tazminattan düşülmesi olanaklı değildir. Ancak davalı ... şirketi, poliçe limiti dahilinde gerçek zararı karşılamakla yükümlüdür. Sigortalı aracın pert olması halinde, hasarlı aracın kimin uhdesinde bırakılacağı hususunda tercih hakkı sigortalıya aittir.
+Uyuşmazlık Hakem Heyetince, aracın rayiç değeri ve hurda bedeline ilişkin bedel toplamına hükmedilmiştir. Davaya konu olan aracın hurdasının sigortalı da mı yoksa davalı kasko şirketinde mi olduğu araştırılmadan karar verilmesi doğru görülmemiştir.
+Buna göre,yukarıdaki açıklamalar karşısında Kasko Sigortası Genel Şartlarına göre hasarlı aracın trafikten çekme (veya hurda) belgesi de istenerek, davacı vekiline araç hurdasının istenip istenilmediğinin sorulması, hurda bedelinin davalı sigortada kalmasının talep edilmesi halinde; davacı tarafından aracın trafik kaydı üzerindeki takyidatlardan ari (temiz) olarak davalı sigortacıya teslimi kaydı ile belirlenen tazminatın davacıya ödenmesine şeklinde karar verilmesi, aksi takdirde bilirkişi tarafından belirlenen bedelden sovtaj bedeli mahsup edilerek tazminata hükmedilmesi gerekirken yazılı olduğu şekilde araç hurdasının kimde kaldığı tespit edilmeden sanki davalının üzerinde kalmış gibi aracın rayiç değeri ile hurda bedeline karar verilmesi doğru görülmemiş bozmayı gerektirmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE; (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA; peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine, 25/11/2021 gününde oybirliğiyle karar verildi.
