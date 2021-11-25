@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "Ceza Genel Kurulu",
+  "chamber_as_listed": "Ceza Genel Kurulu",
+  "esas_no": "2019/575",
+  "karar_no": "2021/587",
+  "decision_date": "2021-11-25",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=736468500",
+  "source_id": "736468500",
+  "source_sha256": "0b94eaae686855d98732c6d9d9c2d5a152cb4a1d3046d666ad01150e4654a83a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:736468500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
