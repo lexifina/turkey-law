@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2021/7406 E. , 2021/14946 K.
+
+"İçtihat Metni"
+Mahkemesi : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Dava, ödeme emirlerinin iptali istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı Kurum vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi .... Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+Temyiz olunan karar “7036 Sayılı İş Mahkemeleri Kanununun 7/3. maddesi ile 6100 sayılı Yasanın 366/1 maddesinin yollamasıyla aynı Yasanın 346/1 maddesi gereğince kesinlik nedeniyle temyiz yoluna başvuru dilekçesinin reddine,” ilişkin ... Bölge Adliye Mahkemesi 34. Hukuk Dairesinin 06.05.2021 tarihli ek kararıdır.
+... Bölge Adliye Mahkemesi .... Hukuk Dairesinin 06/05/2021 tarihli ek kararının davalı Kurum vekilince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü, aşağıdaki karar tesbit edildi.
+6100 sayılı HMK’nın 362/1-a maddesi uyarınca, Bölge Adliye Mahkemelerinin miktar veya değeri kırk bin Türk Lirasını (bu tutar dâhil) geçmeyen davalara ilişkin kararların temyiz yoluna başvurulamayacağı hükme bağlanmıştır. HMK ek madde 1 hükmüne göre de, 362. maddedeki parasal sınırların, her takvim yılı başından geçerli olmak üzere, Maliye Bakanlığınca her yıl tespit ve ilan edilen yeniden değerleme oranında artırılması suretiyle uygulanacağı belirtilmiştir.
+Yukarıda belirtildiği şekilde, iş mahkemelerinin kararlarının istinaf incelemesi sonucu Bölge Adliye Mahkemelerince verilen kararlarda karar tarihine göre kesinlik sınırı: 20.07.2016 - 01.12.2016 tarihleri arasında 5.000,00 TL; 02.12.2016 tarihi sonrası için 40.000,00 TL; 01.01.2017 sonrası için 41.530,00 TL ve 01.01.2018 tarihi sonrası için 47.530,00 TL, 01.01.2019 tarihi sonrası için 58.800,00 TL, 01.01.2020 tarihi sonrası için 72.070,00 TL, 01.01.2021 tarihi sonrası için ise 78.630,00 TL dir.
+Somut olay incelendiğinde, davacının alacak istemli olarak açtığı davada ödeme emirlerine konu borç miktarının 6.358,42 TL olup yukarıda değinilen temyiz (kesinlik) sınırının altında bulunduğu ve dolayısıyla kararın kesin olduğu anlaşılmakla, ek karara yönelik davalı Kurum vekilinin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan ... Bölge Adliye Mahkemesi ... Hukuk Dairesinin 06.05.2021 tarihli ek kararın ONANMASINA, 25/11/2021 gününde oybirliğiyle karar verildi.
