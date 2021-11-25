@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/6160 E. , 2021/11738 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasında Erdemli 2. Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hükmün müdahil vekili tarafından istinaf edilmesi üzerine Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesince, istinaf başvurusunun esastan reddedilmiş olup bu kez müdahil vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Kullanım kadastrosu sonucunda, ... İlçesi ... Mahallesi çalışma alanında bulunan 103 ada 197 parsel sayılı 5.453,56 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine, 6831 sayılı Kanun'un 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı şerhi verilerek Hazine adına tespit ve tescil edilmiştir.
+Davacı ..., miras yoluyla gelen hakka ve taşınmazın kendi fiili kullanımında olduğu iddiasına dayanarak, lehine kullanıcı şerhi verilmesi istemiyle dava açmış; yargılama sırasında müdahil ..., aynı hukuki nedene dayanarak davaya katılmıştır.
+Mahkemece yapılan yargılama sonunda; davacı ...'nin davasının kabulüne, taşınmazın beyanlar hanesine "Bu taşınmaz ...'nin kullanımındadır" şerhinin yazılmasına, müdahilin davasının reddine karar verilmiş, hükmün müdahil vekili tarafından istinaf edilmesi üzerine Adana Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verilmiş ve iş bu karar, müdahil vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre, yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK' nin 370. maddesi uyarınca ONANMASINA, 35.90 TL peşin harcın onama harcına mahsubu ile kalan 23.40 TL'nin temyiz eden müdahilden alınmasına, 25.11.2021 tarihinde oy birliğiyle karar verildi.
