@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2021/2540 E. , 2021/7216 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacı, davalılar adına tespit ve tescil edilen ... ada ... parsel sayılı taşınmazın öteden beri Hazineye ait olduğunu ve davalıların bir ilgisinin bulunmadığını, taşınmazın uzun süredir kullanılmadığını davalıların zilyetliğinin de olmadığını ileri sürerek, tapu iptali ve Hazine adına tescil istemiştir.
+Davalı ..., davaya cevap vermemiş; diğer davalılar ise, çekişmeli taşınmazın 1.3.1926 tarihli miras bırakanları adına kayıtlı tapu kaydı kapsamında kalan yerlerden olduğunu, taşınmazı 30 yılı aşkın süredir nizasız ve fasılasız malik sıfatıyla imar ve ihya ederek kullandıklarını, iddiaların doğru olmadığını belirterek, davanın reddini savunmuşlardır.
+Mahkemece, davanın kabulüne ilişkin olarak verilen karar Dairece; “…Hemen belirtilmelidir ki, 3402 sayılı Kadastro Kanununun 14. maddesinin koşullarının gerçekleşip gerçekleşmediğinin ispatı davalı tarafa aittir.Oysa mahkemece, zilyetlik konusunda davalı tarafın delilleri sorulup saptanmadan ve değerlendirilmeden, sadece tespit bilirkişilerinin bilgilerine başvurulmuş olmasının doğru olduğu söylenemez. Öte yandan; her nekadar çayır niteliğindeki bir taşınmazın otunu biçmek suretiyle kullanılmış olmasının iktisaba elverişli nitelikte olduğu kabul edilmekte ise de, yılın belirli mevsimlerinde hayvan otlatmak suretiyle zilyet edinmenin iktisap sağlayacak nitelikte olmadığı da açıktır. Ne var ki mahkemece anılan hususlar üzerinde durulmamıştır.Hal böyle olunca; iddia ve savunma doğrultusunda taraf delillerinin toplanması, toplanan ve toplanacak olan delillerin birlikte değerlendirilmesi ve sonucuna göre bir karar verilmesi gerekirken, noksan soruşturmayla yetinilerek yazılı olduğu üzere hüküm kurulmuş olması isabetsizdir...”gerekçesiyle bozulmuş, mahkemece bozma ilamına uyularak yapılan yargılama sonucunda davanın reddine karar verilmiştir.
+Karar, davacı Hazine vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...’ün raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+-KARAR-
+Hükmüne uyulan bozma kararında gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacı Hazinenin yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA,492 Sayılı Harçlar Kanunu'nun değişik 13. maddesinin j. bendi gereğince Hazineden harç alınmasına yer olmadığına
+kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 25/11/2021 tarihinde oybirliğiyle karar verildi.
