@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2021/9508 E. , 2021/11733 K.
+
+"İçtihat Metni"MAHKEMESİ: İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesi
+
+Taraflar arasında Yalova 1. Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hükme karşı davalı vekili tarafından istinaf yoluna başvurulması üzerine İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davalı vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... İdaresi, ... Kadastro Mahkemesinin 2013/222 Esas sayılı dava dosyasında verilip kesinleşen kararı gerekçe göstererek, davalı adına kayıtlı bulunan ... İli ... İlçesi ... 128 ada 32 parsel sayılı taşınmazın 4.731,18 m2'lik kısmının orman olduğunu ve tahdit sınırları içerisinde kaldığını belirterek, bu kısmın tapu kaydının iptali ile orman vasfıyla Hazine adına tesciline karar verilmesi istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonucunda; dava konusu ... İli ... İlçesi ... Köyü 128 ada 32 parselin B harfi ile gösterilen 4.731,20 m2'lik bölümünün tapu kaydının iptali ile orman vasfıyla Hazine adına tesciline karar verilmiş, hükmün davalı vekili tarafından istinaf edilmesi üzerine Bölge Adli Mahkemesince, istinaf başvurusunun esastan reddine karar verilmiş ve iş bu karar, davalı tarafça temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 35,90 TL peşin harcın onama harcına mahsubu ile kalan 23,40 TL'nin temyiz edenden alınmasına, 25.11.2021 tarihinde oy birliğiyle karar verildi.
