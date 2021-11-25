@@ -1,0 +1,18 @@
+7. Ceza Dairesi 2019/6153 E. , 2021/15594 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanıklar lehine hükümler içermesi, yine aynı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Kabule göre de;
+1-Sanıklar hakkında takdiri indirim uygulama maddesinin 5237 sayılı TCK'nun 62/1. maddesi yerine TCK'nun 62.maddesinin yazılması suretiyle CMK'nun 232/6. maddesine aykırı davranılması,
+2-Doğrudan verilen adli para cezasının bir gün karşılığının belirlenmesi sırasında TCK'nun 52/2. madde ve fıkrası yerine TCK'nun 52. madde ve fıkrasına atıf yapılmak suretiyle CMK'nun 232/6. maddesine muhalefet edilmesi,
+3-Hapis cezası ertelenen sanıklara 5237 sayılı TCK'nun 51/7. maddesi gereğince denetim süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceği ile TCK'nun 51/8. maddesi gereğince denetim süresinin iyi halli olarak geçirilmesi halinde hapis cezasının infaz edilmiş sayılacağına dair ihtarların yapılmaması,
+4-Suçtan doğrudan zarar gören ve katılma hakkı bulunan Gümrük İdaresi lehine verilen vekalet ücreti ile yargılama giderlerinin sanıklardan eşit oranda alınması gerektiğinin gözetilmemesi,
+5-Dava konusu eşyanın müsaderesi sırasında uygulama maddesi olan TCK'nun 54/4. madde ve fıkrası yerine TCK'nun 54. maddesinin gösterilmesi suretiyle CMK'nun 232/6. maddesine muhalefet edilmesi,
+6-Gerekçeli karar başlığında suç tarihinin ''10.03.2015'' yerine ''2015'' olarak gösterilmesi,
+7-5271 sayılı CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesinin objektif koşulları bakımından engel halleri bulunmadığı gibi sanıkların hükmün açıklanmasının geri bırakılması müessesesinden yararlanmak istediklerini söylemelerine
+rağmen mahkemece, KEMT varakasında yer alan gümrüklenmiş değer dahil olan dava konusu eşyanın “ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler” toplam tutarı olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre gerektiğinde 5271 sayılı CMK'nun 231/9. madde ve fıkrası da gözetilerek bir karar verilmesi gerekirken, sanıkların kurum zararını karşılamadığı şeklindeki yasal olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına hükmedilmesi,
+Bozmayı gerektirmiş, katılan vekili ve sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 25/11/2021 tarihinde oy birliğiyle karar verildi.
