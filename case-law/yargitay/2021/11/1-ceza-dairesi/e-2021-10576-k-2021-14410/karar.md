@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2021/10576 E. , 2021/14410 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Katılan ...'in katılan sıfatını aldıktan sonra, UYAP sisteminden alınan güncellenmiş nüfus kayıt örneğine göre 06.05.2020 tarihinde vefat ettiği, 5271 sayılı CMK'nin 243. maddesi uyarınca katılmanın hükümsüz kaldığı gözetilerek, mahkemece gerekçeli kararın katılanın mirasçılarına tebliği üzerine, ... ve ...'in süresinde temyiz dilekçesi verip kararı temyiz ederek katılma iradesini gösterdikleri anlaşılmakla, 5271 sayılı CMK'nin 237 ve 260/1. maddeleri gereğince kamu davasına katılmalarına karar verilerek yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanık ...'in katılan ...'a yönelik kasten yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği mahkemece kabul ve takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmemiş olduğundan, katılanların; cezanın az olduğuna, haksız tahrik hükümlerinin uygulanmaması gerektine, sanık müdafiinin; eksik incelemeye, sanığın beraatine karar verilmesi gerektiğine yönelen ve yerinde görülmeyen temyiz istemlerinin reddiyle, hükmün tebliğnamedeki düşünceye uygun olarak ONANMASINA, 25.11.2021 gününde oy birliğiyle karar verildi.
