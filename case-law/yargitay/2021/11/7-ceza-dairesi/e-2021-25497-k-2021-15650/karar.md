@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/25497 E. , 2021/15650 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Suç tarihi ve ele geçen eşyanın niteliğine göre sanığın eyleminin 11/04/2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. maddesi kapsamında kaldığı, ancak suç tarihinden sonra ise 28/06/2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan Yasanın 3/5, 3/10. madde ve fıkraları kapsamında bulunduğu nazara alınarak suç tarihinde yürürlükte olan 6455 sayılı Yasa ile değişik 5607 sayılı Yasa ile 6545 ve 7242 sayılı Yasalar ile değiştirilen 5607 sayılı Yasanın 3/18. maddesinin yollamasıyla 3/5, 3/10, 3/22, 5/2 ve TCK'nun 43. maddeleri somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanığın hukuki durumunun tayin ve takdiri gerekirken yazılı şekilde hüküm tesisi,
+2-7242 sayılı Yasa ile 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca, kovuşturma aşamasında etkin pişmanlık uygulanmasının olanaklı hale geldiği anlaşılmakla, sanığa kaçak eşyanın gümrüklenmiş değerinin iki katı tutarını ödemesi halinde cezasında indirim yapılacağı hususu ihtar edilip ödemesi için makul bir süre verildikten sonra sonucuna göre bir hüküm kurulması gerektiğinin gözetilmemesi,
+3-Sanık hakkında 5607 Yasa uyarınca temel ceza belirlendikten ve TCK'nun 43. maddesi uyarınca gerekli artırım ve takdiri indirim nedenleri uygulandıktan sonra Dairemizin 2015/10912 E- 2015/15406 K. sayılı ilamıyla 05.05.2015 tarihinde reddedilmek suretiyle Karakoçan Asliye Ceza Mahkemesi'nin 2013/68 E-2014/130 K. sayılı ilamıyla kesinleşen 1 yıl 8 ay hapis ve 80,00 TL adli para cezasının mahsubuna karar verilmesi ile yetinilmesi gerekirken, yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 25/11/2021 tarihinde oy birliğiyle karar verildi.
