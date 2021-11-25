@@ -1,0 +1,16 @@
+7. Hukuk Dairesi 2021/1389 E. , 2021/3215 K.
+
+"İçtihat Metni"7. Hukuk Dairesi
+
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+İskenderun Cumhuriyet Başsavcılığının 09.01.2006 tarihli ihbar yazısıyla vasiyetnamenin açılması istenmesi üzerine talebin kabulüne dair verilen 18/06/2007 günlü hükmün Yargıtayca incelenmesi mirasçı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KARAR
+Dava, vasiyetnamenin açılması isteğine ilişkindir.
+Mirasbırakan ...'a ait İskenderun 3. Noterliğince düzenlenen 21//10/1997 tarihli 2040 yevmiye sayılı vasiyetnamenin açılıp okunması istenmiştir.
+Mahkeme; davanın kabulü ile vasiyetnamenin açılıp okunduğunun tespitine karar vermiş, hüküm mirasçı ... vekili tarafından temyiz edilmiştir.
+Vasiyetname, geçerli olup olmadığına bakılmaksızın, tesliminden başlayarak bir ay içinde mirasbırakanın yerleşim yeri Sulh Hakimi tarafından açılır. Vasiyetname açılırken bilinen mirasçılar ve diğer ilgililer, açılması sırasında diledikleri takdirde hazır bulunmak üzere çağrılır ve okunur. (TMK.md.596) Vasiyetnamenin açılışını müteakip mirasta hak sahiplerinin her birine, vasiyetnamenin kendilerine ilişkin kısımlarının onaylı bir örneği tebliğ olunur. (TMK.md.597) Lehine karşılıksız kazandırma yapılan kimselerin ve mirasçıların adresleri belli değilse kendilerine vasiyet ilanen tebliğ edilir. (TMK.md.597/2) Sulh Hakimi, vasiyetnamenin kendisine teslimini müteakip gerekli koruma önlemlerini alır, olanak varsa ilgilileri dinleyerek yasal mirasçılara terekenin geçici olarak teslimine yahut resmen yönetilmesine karar verir. ( TMK. md. 595/3)
+Vasiyetnamenin açılıp okunduğunun tespit edilmesinin amacı, mirasçıları ve lehine kazandırma yapılan kişileri bilgilendirme ve yasal haklarını kullanmayı temine yönelik bir işlemdir.
+Bu nedenle, Sulh Hakiminin görevi, TMK.'nın 596 ve Tüzüğün 36/2.maddesine uygun olarak vasiyetnameyi açıp, lehine kazandırma yapılan kişi ile yasal mirasçılarına vasiyetnamenin onaylı bir örneğini tebliğ ederek, vasiyetnamenin açılması sırasında hazır bulunmak üzere çağrılmasını sağlamaktır.
+Somut olayda, mirasçı ...’a vasiyetname tebliğ edilmeden vasiyetnamenin açılıp okunduğunun tespitine dair hüküm kurulmuştur. Kendisine tebligat yapılmayan mirasçının vasiyetnamenin içeriğinden bilgi sahibi olmadığından Türk Medeni Kanununun 559/1. maddesinde düzenlenen iptal davasını açma, TMK’nun 571/1. maddesinde düzenlenen tenkis davasını açma, TMK’nun 606/2. maddesi gereğince vasiyetname ile atanmış mirasçılar yönünden mirası red süresinin başlaması, TMK’nun 598/2. maddesi gereğince ilgililerin bir aylık itiraz süresinin başlaması ile bu sürenin itirazsız geçmesi durumunda lehine tasarrufta bulunulan kimseye atanmış mirasçı veya vasiyet alacaklısı olduğunu gösteren belgenin verilebilmesi ve bunun gibi sonuçlar doğmayabilecektir. O halde mirasçılardan ...’a vasiyetname tebliğ edilmeden tespit hükmü kurulması doğru görülmediğinden hükmün bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın yatırana iadesine, 25.11.2021 tarihinde oy birliğiyle karar verildi.
