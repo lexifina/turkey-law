@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/16580 E. , 2021/9174 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın maddi tazminat yönünden karar verilmesine yer olmadığına, manevi tazminatın ise kısmen kabulüne dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, 10.08.2008 tarihinde davalıların trafik sigortacısı,sürücüsü olduğu araç ile müvekkillerinin desteği ...'ın sevk ve idaresindeki motosikletin karıştığı trafik kazası neticesinde destekleri ...’in vefat ettiğini belirterek,fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik her bir davacı için 10.000,00’er TL destekten yoksun kalma tazminatı ile 10.000,00’er TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre; maddi tazminat yönünden konu kalmayan davaya karar verilmesine yer olmadığına, manevi tazminat yönünden davanın kabulü ile davacı ... için 10.000,00 TL manevi tazminatın olay tarihi 10/08/2008’den işleyecek yasal faizi ile birlikte davalı ...’dan tahsiline, davacı ... Yaman için 10.000,00 TL manevi tazminatın olay tarihi 10/08/2008’den işleyecek yasal faizi ile birlikte davalı ...’dan tahsiline, karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın bozmaya uygun olmasına, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 1.024,65 TL kalan onama harcının temyiz eden davalı ...'dan alınmasına, 25/11/2021 gününde oybirliğiyle karar verildi.
