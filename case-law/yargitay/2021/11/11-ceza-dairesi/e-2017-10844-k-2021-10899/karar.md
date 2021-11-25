@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2017/10844 E. , 2021/10899 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Sahte fatura kullanma, defter, kayıt ve belgeleri gizleme
+
+Sanığa yüklenen “2008 yılında sahte fatura kullanma ve defter ve belge gizleme” suçlarının Kanundaki cezasının türü ve üst sınırına göre, 2008 yılında sahte fatura kullanma suçu için 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, faturaların KDV beyannamesinde kullanılması sebebiyle en aleyhe kabulle 25.01.2009 olan suç tarihinden temyiz inceleme tarihine kadar; defter, kayıt ve belgeleri gizleme suçu için 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanığın sorgusunun yapıldığı 17.09.2013 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 25.11.2021 tarihinde oy birliğiyle karar verildi.
