@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2021/4010 E. , 2021/13871 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 39. Hukuk Dairesi
+
+Taraflar arasındaki bedeli ödenen taşınmazın tapusunun iptali ile idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, davalılar vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 39. Hukuk Dairesi'nin istinaf isteminin kabulü ile ilk derece mahkemesi kararı kaldırılılmak suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, bedeli ödenen taşınmazın tapusunun iptali ile idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalılar vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 39. Hukuk Dairesi'nce kabulü ile ilk derece mahkemesinin kararı kaldırılarak davanın reddine karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; dava konusu taşınmazın 11614 metrekarelik bölümüne el atıldığı, el atılan bölümdeki davalıların paylarının karşılığı olarak 1.231.769 TL bedel ödendiği, paya göre ödenmesi gereken bedelde bir isabetsizlik olmadığı, davalılara fazla ödenen bedel bulunmadığı anlaşıldığından ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kabulü ile ilk derece mahkemesi kararı kaldırılarak davanın reddine ilişkin 6100 sayılı HMK'nın 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmamasına, 25/11/2021 gününde oybirliğiyle karar verildi.
