@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2021/27243 E. , 2021/10866 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Sanığın üzerine atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Katılan vekilinin 25.12.2013 tarihli duruşmada soruşturma evresindeki kısmi iade nedeni ile sanık hakkında etkin pişmanlık hükümlerinin uygulanmasına rıza göstermediğini ifade ettiği anlaşıldığından, tebliğnamedeki bu hususta bozma isteyen düşünceye iştirak edilmemiş ve Dairemizce de benimsenen, Yargıtay Ceza Genel Kurulunun 23.01.2018 tarihli, 2017/463 Esas ve 2018/20 Karar sayılı ve 23.01.2018 tarihli, 2015/962 Esas ve 2018/16 Karar sayılı ilamlarında da belirtildiği üzere; hükmolunan adli para cezasının ödenmemesi halinde uygulanacak olan 5275 sayılı Kanun’un 106/3. maddesinde, 28.06.2014 tarihli Resmi Gazete’de yayımlanan 6545 sayılı Kanun'un 81. maddesiyle yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafisinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Sanık lehine bozma sonrası yargılama giderinin sanığa yükletilemeyeceğine dair 5271 sayılı CMK'nın 325. maddesine muhalefet edilmesi,
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından “114 TL dava masrafı, 8,40 TL posta gideri, 230,40 TL toplam” ibarelerinin hükümden çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25.11.2021 tarihinde oy birliğiyle karar verildi.
