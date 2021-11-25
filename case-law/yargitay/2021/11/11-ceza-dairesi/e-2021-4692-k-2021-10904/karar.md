@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/4692 E. , 2021/10904 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+
+Kemalpaşa Cumhuriyet Başsavcılığının 22.06.2012 tarihli ve 2012/623 Esas sayılı iddianamesi ile sanık hakkında “2008 takvim yılında sahte fatura kullanma" suçundan kamu davası açılmasına rağmen, iddianame dışına çıkılarak “2008 takvim yılında sahte fatura düzenleme” suçundan mahkûmiyet hükmü kurulması yasaya aykırı ise de, zamanaşımının olumsuz bir muhakeme şartı olarak kovuşturmaya engel olduğu anlaşılmakla;
+Sanığa iddianamede yüklenen "2008 takvim yılında sahte fatura kullanması suçu" ile mahkemece kabul edilen “2008 takvim yılında sahte fatura düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 25.11.2021 tarihinde oy birliğiyle karar verildi.
