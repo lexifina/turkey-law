@@ -1,0 +1,14 @@
+{
+  "court": "Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2021/866",
+  "karar_no": "2021/1482",
+  "decision_date": "2021-11-25",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=704634200",
+  "source_id": "704634200",
+  "source_sha256": "33a6bc36ffb1f1963b0de5e06b48cc3c5f7d2cc9cc5854ecb244b73dd699a454",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:704634200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
