@@ -1,0 +1,6 @@
+7. Ceza Dairesi 2021/16921 E. , 2021/15698 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 2.Fikrî ve Sınaî Haklar Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5846 sayılı Kanuna aykırılık suçundan sanık ...’ın mahkumiyeti ile hapis cezasının ertelenmesine ilişkin İstanbul 2. Fikri ve Sınai Haklar Ceza Mahkemesi'nin 27/12/2007 tarih ve 2006/96 E.-2007/1360 K. sayılı kararına müteakip, sanığın denetim süresi içerisinde yeniden suç işlemesi nedeniyle erteli cezanın aynen infazına dair İstanbul 2. Fikri ve Sınai Haklar Ceza Mahkemesi'nin 24/05/2016 tarih ve 2015/492 E.-2016/283 K. sayılı kararın infaza yönelik olduğu, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 98. ve 101. maddeleri uyarınca infaz aşamasında verilen kararların temyizi değil itirazı mümkün olduğu ve 5271 sayılı CMK'nun 264. maddesine göre de kanun yolunun ve merciin belirlenmesinde yanılma başvuranın hakkını ortadan kaldırmayacağından sanığın temyiz dilekçesi itiraz niteliğinde kabul edilerek itiraz merciince incelenmesi için, hükmün incelenmeksizin mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 29/11/2021 tarihinde oy birliğiyle karar verildi.
