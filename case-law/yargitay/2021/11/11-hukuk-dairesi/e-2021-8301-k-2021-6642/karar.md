@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/8301 E. , 2021/6642 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 20. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada İzmir Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 19.04.2018 tarih ve 2017/160 E- 2018/66 K. sayılı kararın taraf vekilleri tarafından istinaf edilmesi üzerine, istinaf isteminin reddine-kabulüne dair İzmir Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nce verilen 01.07.2021 tarih ve 2020/399 E- 2021/620 K. sayılı kararın Yargıtayca incelenmesi asıl davada davalı-birleşen davada davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın yapılan ilk incelemesinde; kararı temyiz eden asıl dava davalısı birleşen dava davacısı vekili tarafından birleşen davanın temyizi ile ilgili temyiz yoluna başvuru harcının yatırılmadığı anlaşılmakla, asıl dava ile ilgili olarak asıl dava davalısı birleşen dava davacısı vekilinin temyiz isteminin incelenmesi için eksik temyiz harcının ikmali konusunda HMK’nun 344. maddesi uyarınca gerekli yasal prosedürün uygulanarak sonucuna göre işlem yapılması ve her halükarda asıl dava davalısı birleşen dava davacısı vekilinin temyiz istemlerinin incelenmesi için iade edilmek üzere dosyanın Bölge Adliye Mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle dava dosyasının Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE, 29/11/2021 tarihinde oybirliğiyle karar verildi.
