@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/9464 E. , 2021/11769 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesi
+
+Taraflar arasında Hendek 1. Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hükme karşı davacı vekili ve davalı vekili tarafından istinaf yoluna başvurulması üzerine, İstanbul Bölge Adliye Mahkemesi 37.Hukuk Dairesince, davalı vekilinin istinaf başvurusunun reddine, davacı vekilinin istinaf başvurusunun kısmen kabulüne karar verilmiş olup, bu kez davalı vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sonucunda, ... İlçesi ... Köyü çalışma alanında bulunan 448 parsel sayılı 1.969,97 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı adına tespit ve tescil edilmiştir.
+Davacı ... İdaresi, taşınmazın orman sayılan yerlerden olduğunu belirterek, orman vasfıyla Hazine adına tescili istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın kabulüne, 448 parselin tapu kaydının iptali ile Hazine adına tesciline karar verilmiş, hüküm davacı vekili ve davalı vekili tarafından istinaf edilmekle, İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesinin 26.04.2018 tarihli ve 2018/60-2018/533 Esas-Karar sayılı ilamıyla davalı vekilinin istinaf başvurusunun reddine, davacı vekilinin istinaf başvurusunun kabulü ile 448 parselin orman vasfıyla Hazine adına tesciline karar verilmiş ve iş bu karar davalı vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 35.90 TL peşin harcın onama harcına mahsubu ile kalan 23.40 TL'nin temyiz edenden alınmasına 29.11.2021 tarihinde oy birliğiyle karar verildi.
