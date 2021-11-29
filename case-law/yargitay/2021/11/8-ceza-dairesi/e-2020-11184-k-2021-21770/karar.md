@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2020/11184 E. , 2021/21770 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Kişiyi hürriyetinden yoksun kılma, kasten yaralama
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+
+Kayseri Bölge Adliye Mahkemesi 7. Ceza Dairesince verilen temyiz isteminin reddine dair ek karar temyiz edilmekle dosya incelenerek, gereği görüşülüp düşünüldü:
+Yüzüne karşı usulüne uygun tefhim edilen Kayseri 9. Asliye Ceza Mahkemesi hükmüne yönelik CMK'nın 273/1. maddesinde belirtilen yedi günlük yasal süreden sonra istinaf başvurusunda bulunan katılanın, 5271 sayılı CMK'nın 279/1-b maddesi gereğince istinaf başvurusunun reddine karar verildiği, CMK'nın 279/1-son maddesi uyarınca istinaf başvurusunun reddine ilişkin kararlar itiraza tabi olup, itiraz mercii sıfatıyla Kayseri Bölge Adliye Mahkemesi 8. Ceza Dairesince de 03.07.2020 tarih, 2020/50 değişik iş sayılı kararı ile vaki itirazın reddine karar verildiği, bu kararın niteliği itibari ile temyiz edilemez olması nedeniyle Kayseri Bölge Adliye Mahkemesi 7. Ceza Dairesinin katılanın temyiz isteminin CMK.nın 296/1. maddesine göre reddine dair ek kararın usul ve yasaya uygun olduğu anlaşıldığından, ek karara yönelik temyiz isteminin CMK'nın 298. maddesine göre REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 1165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK.nın 304/1. maddesi uyarınca dosyanın Kayseri 9. Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için Kayseri Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 29.11.2021 gününde oybirliğiyle karar verildi.
