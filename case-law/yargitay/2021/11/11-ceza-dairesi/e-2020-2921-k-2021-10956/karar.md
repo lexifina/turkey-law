@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2020/2921 E. , 2021/10956 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhteviyatı itibariyle yanıltıcı fatura düzenleme
+
+Sanığa yüklenen “2006 takvim yılında muhteviyatı itibariyle yanıltıcı fatura düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabulle 31.12.2006 olan suç tarihinden hüküm tarihine kadar gerçekleştiği; sanığa yüklenen “2007 takvim yılında muhteviyatı itibariyle yanıltıcı fatura düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanığın sorgusunun yapıldığı 10.05.2011 tarihinden hüküm tarihine kadar gerçekleştiği ve kamu davasının zamanaşımı nedeniyle düşmesine karar verilmesi gerektiği gözetilmeden, yargılamaya devamla mahkûmiyet hükümleri kurulması,
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımları nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 29.11.2021 tarihinde oy birliğiyle karar verildi.
