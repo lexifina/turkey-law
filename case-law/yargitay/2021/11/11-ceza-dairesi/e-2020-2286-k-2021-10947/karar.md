@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2020/2286 E. , 2021/10947 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1) Mahkemece uyulmasına karar verilen, Dairemizin 04.12.2018 tarihli 2016/5825 Esas ve 2018/9804 Karar sayılı bozma ilamına konu, Mahkemenin 18.11.2013 tarihli 2013/369 Esas ve 2013/588 Karar sayılı ilamınına yönelik aleyhe temyiz bulunmadığı, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 326/son maddesi uyarınca sanığın ceza miktarı itibarıyla kazanılmış hakkının bulunduğu gözetilmeden, fazla ceza tayini,
+2) Kabule göre de; sanığın suç tarihi itibarıyla adli sicil kaydı bulunmadığı, adli sicil kaydındaki hükmün açıklanmasının geri bırakılması kararının suç tarihinden sonra kesinleştiği, hükmün açıklanmasının geri bırakılması kararının davayı sonuçlandıran ve uyuşmazlığı çözen bir hüküm niteliğinde olmadığı, dolayısıyla suç tarihi itibarıyla sanığın kasten işlediği suçtan dolayı kesinleşmiş mahkûmiyet hükmünün bulunmadığı, ayrıca 5271 sayılı CMK'nin 231. maddesinin 8. fıkrasına eklenen 2. cümle hükmünün suç tarihinden sonra 18.06.2014 tarihinde yürürlüğe girdiği gözetilmeden; hakkında takdiri indirim uygulanarak bir daha suç işlemeyeceği kanaati oluşması nedeniyle cezası ertelenen sanık hakkında "daha önce hükmün açıklanmasının geri bırakılmasıma dair karar verildiği" gerekçesi ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 29.11.2021 tarihinde oy birliğiyle karar verildi.
