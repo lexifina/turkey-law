@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2021/24338 E. , 2021/9275 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen 11/08/2021 tarih ve 2021/İHK-25694 sayılı kararın, süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili 04/03/2021 tarihli başvurusunda; 26/08/2020 tarihinde davalıya sigortalı aracın davacının sürücüsü olduğu araçla çarpışması sonucu meydana gelen çift taraflı trafik kazasında davacının % 5.3 oranında malul kaldığını belirterek, belirsiz alacak olarak fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik toplam 5.000,00 TL tazminatın davalıdan tahsilini talep etmiş; 15/05/2021 tarihli dilekçesiyle talebini 45.891,45 TL'ye yükseltmiştir.
+Davalı vekili; başvurunun reddi gerektiğini savunmuştur.
+Uyuşmazlık Hakem Heyetince; başvurunun kabulü ile 45.891,45 TL maddi tazminatın 03/02/2021 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince; davalının itirazının kısmen kabulü ile uyuşmazlık hakem heyeti kararının kaldırılmasına ve yeniden hüküm kurulmak suretiyle başvurunun kısmen kabulü ile 10.089,10 TL maddi tazminatın 03/02/2021 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsil edilerek başvurana verilmesine, 35.802,35 TL miktarındaki sürekli iş göremezlik tazminatına ilişkin talebin usulden reddine karar verilmiş; itiraz hakem heyeti kararı taraf vekillerince temyiz edilmiştir.
+5684 sayılı Sigortacılık Yasasının 30/12. maddesi gereği sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir.
+Bu durumda, başvuru sahibi (davacı) aleyhine reddedilen (35.802,35 TL) tazminat miktarı ile davalı aleyhine hükmedilen (10.089,10 TL) tazminat miktarı, 40.000,00 TL'lik kesinlik sınırının altında olduğundan, karar kesin niteliktedir. Bu sebeple başvuran (davacı) ile davalı yönünden temyiz isteminin miktar itibariyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, taraf vekillerinin temyiz dilekçelerinin itiraz hakem heyeti kararının kesin olması nedeniyle REDDİNE, peşin alınan harcın istek halinde temyiz eden taraflara geri verilmesine 29/11/2021 gününde oybirliğiyle karar verildi.
