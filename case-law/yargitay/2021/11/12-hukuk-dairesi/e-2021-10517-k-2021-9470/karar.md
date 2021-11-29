@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2021/10517 E. , 2021/9470 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 21. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararı Dairemize gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... Bölge Adliye Mahkemesi 21. Hukuk Dairesi’nce verilen 25.02.2021 tarih ve 2019/785 Esas, 2021/281 Karar nolu kararının davalı ... vekili tarafından adli yardım talepli olarak temyiz edilmesi üzerine, Yargıtay 11. Hukuk Dairesi’nin 24/02/2021 tarih 2021/3238 E.-2021/4033K. sayılı kararıyla davalı vekilinin adli yardım talebinin reddine karar verildiği, kararın itirazen incelenmesinin adı geçen davalı ... vekili tarafından istenilmesi üzerine dosyanın HMK’nun 337. maddesi uyarınca Dairemize gönderildiği anlaşılmıştır.
+Sosyal hukuk devletinin bir gereği olarak kabul edilmiş olan adli yardım, ekonomik bakımdan yetersiz olan kimselere, yargı organları önünde haklarını arayabilmeleri veya savunma yapabilmeleri için parasal kolaylıklar sağlanması anlamına gelir. Bu anlamdaki kolaylıklar yargılama giderlerinden muafiyet ve ücretsiz hukuki yardım sağlanması yoluyla gerçekleştirilebilir (... ./ ... ./ ... / ... .: ... Usul Medeni Usul Hukuku, Cilt III, ... 2017, s. 2410-2411).
+Adli yardım 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334 ve devamı maddelerinde düzenlenmiştir. Anılan maddelere göre adli yardımın şartları “ödeme gücünden yoksun olma” ve “talebin açıkça dayanaktan yoksun olmaması”dır. Adli yardım isteğinde bulunan kimsenin, kendisi ve ailesinin geçimini önemli ölçüde zor duruma düşürmeksizin gereken yargılama giderlerini kısmen veya tamamen ödeme gücünden yoksun olması gerekir (m. 334/1). Yabancıların adli yardımdan yararlanabilmeleri ayrıca karşılıklılık şartına bağlıdır. (m. 334/3)
+Adli yardım talebinde bulunan kimsenin yargılama giderlerini karşılayabilecek durumda olmadığını gösteren mali durumuna ilişkin belgeleri de mahkemeye ibraz etmesi gerekir (m. 336/2). Adli yardım talebinde bulunanın ödeme gücünden yoksun olup olmadığı bu belgeler incelenerek belirlenecektir.
+Somut olayda adli yardım talebine ilişkin temyiz dilekçesi ekinde herhangi bir belge sunulmadığı görülmektedir.
+Açıklanan nedenle Yargıtay 11. Hukuk Dairesi'nin adli yardım talebinin reddine ilişkin kararı yasaya uygun olduğundan, davalı ... vekilinin yerinde bulunmayan itirazlarının reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin yerinde görülmeyen itirazlarının HMK’nun 337/2. maddesi gereğince REDDİNE, 29/11/2021 gününde oybirliği ile kesin olarak karar verildi.
+HK/S.A.
