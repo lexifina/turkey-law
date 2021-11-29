@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2020/4718 E. , 2021/21762 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kişiyi hürriyetinden yoksun kılma, güveni kötüye kullanma
+HÜKÜMLER : Beraat
+
+Gereği görüşülüp düşünüldü:
+Katılanlar ... ve ...'un aşamalardaki istikrarlı beyanları ve bu beyanları destekleyen doktor raporu ve tüm dosya kapsamına göre, 04.06.2013 tarihinden bir hafta önce sanığın, katılan ...'dan, arkadaşı Recep ile konuştuğunu söyleyerek laptopunu bir geceliğine isteyip sonra iade edeceğine dair söz verdiği halde, katılanların tüm aramalarına rağmen laptopu iade etmediği, 04.06.2013 günü de sanığın, aldığı bilgisayarı geri vereceğini söyleyerek katılan ...'i çağırıp aracıyla ikametinin önünden aldığı, katılan ... araca bindikten sonra "hadi gidip laptopu alalım" deyip aracı katılanın bilmediği bir mandıraya doğru sürdüğü, katılan ...'i mandıraya götürüp burada "siz beni polise mi şikayet edecektiniz, seni burada öldürsem kimsenin haberi olmaz, seni kesip köpeklere yedirsem cesedini bulamazlar" şeklinde tehdit edip 15-20 dakika boyunca tuttuktan sonra gitmek istediğini söyleyen katılan ...'i darp etmeye başladığı, çevrede bulunan kişilerin müdahalesi ile darp eylemini sonlandırdığı ve katılanı araca bindirip kendisine yakıt ve sigara parası bulması için ikametinin önünde bıraktığı olayda, sanığın, katılan ...'a yönelik TCK'nın 157/1. maddesinde düzenlenen dolandırıcılık; katılan ...'a yönelik TCK'nın 109/2. maddesinde düzenlenen kişiyi hürriyetinden yoksun kılma suçlarını işlediği sabit olduğu halde, yeterli olmayan gerekçe ile yazılı şekilde hükümler kurulması,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 29.11.2021 gününde oybirliğiyle karar verildi.
