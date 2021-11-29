@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/2861 E. , 2021/5949 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 11. Ağır Ceza Mahkemesiyle Gaziantep 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık yönünden şahsi, hukuki ve fiili irtibat bulunmakla beraber, Gaziantep 3. Ağır Ceza Mahkemesindeki dosyanın geldiği aşama ve her iki dosyada mevcut delillerin onaylı örneklerinin getirilmesi olanağı nazara alındığında davaların birlikte yürütülmesinde yarar görülmediğinden Gaziantep 3. Ağır Ceza Mahkemesinin 2019/457 Esas sayılı davası ile Adana 11. Ağır Ceza Mahkemesinin 2020/110 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Adana 11. Ağır Ceza Mahkemesinin 25/06/2020 gün ve 2020/110 E. 2020/106 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/11/2021 tarihinde oy birliğiyle karar verildi.
