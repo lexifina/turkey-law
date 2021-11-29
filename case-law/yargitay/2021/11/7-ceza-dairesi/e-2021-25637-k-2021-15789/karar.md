@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2021/25637 E. , 2021/15789 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizin 06.01.2020 tarihli 2019/8911 Esas, 2020/66 Karar sayılı bozma ilamı üzerine; sanık hakkında Eruh Asliye Ceza Mahkemesinin 11/03/2020 tarih ve 2020/12 Esas, 2020/60 Karar sayılı dosyasından verilen mahkumiyet kararının sanık tarafından temyiz edilmesi üzerine, dosyanın Yargıtay Cumhuriyet Başsavcılığı'nın 25/10/2020 tarihli yazısı ile 7242 sayılı Yasanın 63. maddesi uyarınca mahalline iadesine karar verildiği,
+İade üzerine; dosyanın yeniden esasa kaydedilerek tensip zaptı düzenlenmesi, tarafların davadan haberdar edilerek duruşma açılması ve sanık hakkında 7242 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/22. ve 5/2. maddelerinin somut olaya uygulanıp uygulanmayacağı değerlendirilerek sanık hakkında yeni bir hüküm kurulması gerektiği gözetilmeden, bu usule uyulmadan ve yeni bir hüküm kurulmadan mahkemece 31/12/2020 tarihli ek karar ile dosyanın temyiz incelenmesi yapılmak üzere yeniden Yargıtaya gönderildiği anlaşılmış ise de; temyiz incelemesine konu bir karar bulunmadığı gözetilerek usule aykırı olarak gönderilen dosyanın gereği mahallinde değerlendirilmek üzere, incelenmeksizin iadesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 29.11.2021 tarihinde oy birliğiyle karar verildi.
