@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/17902 E. , 2021/9293 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Hükmüne uyulan bozma ilamında özetle; davalı Prof. Dr. ...'ün Hukuk Tarihi ve İslam Hukuku alanlarında uzmanlaştığı, diğer davalı ...'nın başkanı olduğu, Başbakanlık Osmanlı Arşivinde Uzman Müşavir ve Devlet Arşivleri Danışma Kurulu üyeliği sıfatlarıyla araştırmalarda bulunduğu, tarihçi ve araştırmacı yazar ve öğretim görevlisi olarak ifade ve yayın özgürlüğü kapsamında yoruma yer vermeksizin elde edilen belgeye kitabın bir sayfasında yer verildiği ve bu özgürlük çerçevesinde kaleme alınan eserde, davacının kardeşine yönelik kasti ifadeler ve kişilik haklarına saldırı bulunmadığı gözetildiğinde, davanın tümden reddi gerektiğine değinilmiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda; uyulan bozma kararında belirtildiği üzere, uzman bir araştırmacı - akademisyen olan davalının yorum katmaksızın; ifade ve yayın özgürlüğü kapsamında ele geçirilen bir belgeye kitabında yer verdiği; kitapta, davacının kardeşine yönelik olarak, davalının kendi ifadelerinin bulunmadığı ve kişilik haklarının ihlali niteliğinde yorum söz konusu olmadığı anlaşıldığından davanın reddine karar verilmiş; karar, davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara ve mahkemece uyulan bozma gereğince karar verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda dökümü yazılı 59,30 TL temyiz peşin harcın onama harcına mahsubuna, 29/11/2021 gününde oy birliğiyle karar verildi.
