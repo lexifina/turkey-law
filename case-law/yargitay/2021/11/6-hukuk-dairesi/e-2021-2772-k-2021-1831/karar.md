@@ -1,0 +1,14 @@
+6. Hukuk Dairesi 2021/2772 E. , 2021/1831 K.
+
+"İçtihat Metni"MAHKEMESİ :İstanbul Bölge Adliye Mahkemesi 45. Hukuk Dairesi
+İLK DERECE MAHKEMESİ :İstanbul 1. Asliye Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı olan bölge adliye mahkemesi hukuk dairesince verilen kararın temyizen tetkiki davacılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacılar vekili, müvekkili şirkete konkordato mühleti verilmesi ve gerekli tedbirlerin alınması halinde borçlarını vadeli olarak eşit taksitlerle ödeyebileceğini ileri sürerek, konkordatonun tasdikini talep ve dava etmiştir.
+İlk Derece Mahkemesince; davacı şirketlerin konkordato projesinde başarı şansının bulunmadığı, borçlunun mal varlığının korunması açısından iflasın açılmasında yarar bulunduğu gerekçesiyle konkordato talebinin reddine, davacı şirketlerin iflasına karar verilmiştir. Karara karşı davacılar vekilince istinaf kanun yoluna başvurulması üzerine, İstanbul Bölge Adliye Mahkemesi 45. Hukuk Dairesince, her iki şirketin konkordato kaynağının, konkordatoya tabi borçlarını ödemeye yetmediği, revize proje sunmadıkları, konkordato teklifinin hiçbir alacaklı tarafından kabul edilmediği, İİK 305. maddesinde yer alan tasdik şartlarının oluşmadığı, her iki şirket yönünden sunulan projenin başarıya ulaşmasının mümkün olmadığı gerekçesiyle istinaf başvurusunun esastan reddine karar verilmiştir.
+Kararı, davacılar vekili temyiz etmiştir.
+1-İİK 287/5. maddesinin yollaması ile 292/ son fıkrası gereğince “Mahkeme, bu madde uyarınca karar vermeden önce borçlu ve varsa konkordato talep eden alacaklı ve alacaklılar kurulunu duruşmaya davet eder; diğer alacaklıları ise gerekli görürse davet eder” hükmünü içermektedir.
+Somut olayda, konkordato talep eden borçlu şirketlerin yetkili temsilcilerinin yargılama sırasında mahkemeye çağrılarak dinlenmediği, mahkemece bu hükmün yerine getirilmediği dosya kapsamından anlaşılmıştır. Bu durumda, konkordato talep eden borçlu şirketlerin yetkililerinin mahkemeye çağrılarak dinlenmeden yazılı şekilde karar verilmesi doğru görülmemiştir.
+2-Bozma sebebine göre, davacılar vekilinin temyiz itirazlarının şimdilik incelenmesine yer olmadığına karar verilmiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 45. Hukuk Dairesi 2020/1958 Esas, 2020/8 Karar sayılı ve 20.01.2021 günlü kararının kaldırılarak ilk derece mahkemesi hükmünün resen BOZULMASINA, 2. bentte açıklanan nedenlerle, bozma sebebine göre davacılar vekilinin temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz edene iadesine, 6100 sayılı HMK 373. madde hükümleri gözetilerek dosyanın ilk derece mahkemesine, karardan bir örneğin ise İstanbul Bölge Adliye Mahkemesi 45. Hukuk Dairesine gönderilmesine, 29.11.2021 gününde oy birliğiyle karar verildi.
