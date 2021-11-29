@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/5044 E. , 2021/21835 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+Olay gecesi saat 23:00 sıralarında dosyası tefrik edilerek katılana yönelik eylemi nedeniyle TCK.nın 109/1. maddesi uyarınca Yunak Cumhuriyet Başsavcılığı'nın 2013/164 soruşturma numarası üzerinden soruşturması yürütülen ve hakkında kamu davası açılan ...'in katılanı telefonla aradığı, katılanın tren garında olduğunu söylemesi üzerine ..., ... ve sanık ...'nin hep birlikte ford focus bir araç ile tren garına geldikleri, katılanın aracı görünce çalıntı olabileceğini düşünerek araca binmemek için tren garının içerisine kaçtığı, bu sırada sanık ...'nin tahta saplı ekmek bıçağını çıkarıp katılan ...'a yönelterek "oğlum yanlış yapma çık dışarı" diye bağırdığı ve tekrar bıçağı cebine koyduğu, katılanın da bunun üzerine sanık ...'nin yanına gittiği, bu esnada dosyası tefrik edilen sanık ...'in katılanı zorla araca bindirdiği, bu durumun katılanın aşamalarda verdiği istikrarlı beyanı ile sanık savunması ve dosya kapsamında yer alan diğer sanıkların soruşturma aşamasında alınan ifadeleri ile sabit olduğu ve sanık ... ile ...'in birlikte hareket etmek sureti ile katılana yönelik olarak TCK.nın 109/2, 3-a-b maddelerinde yer alan suçu işledikleri anlaşıldığından, sanık ... hakkında açılan kamu davasının akıbetinin araştırılarak sonucuna göre mümkünse davaların birleştirilerek birlikte görüldükten sonra sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılanın temyiz itirazı bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA, 29.11.2021 gününde oybirliğiyle karar verildi.
