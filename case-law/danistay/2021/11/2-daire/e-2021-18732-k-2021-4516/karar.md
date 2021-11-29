@@ -1,0 +1,15 @@
+Danıştay 2. Daire Başkanlığı 2021/18732 E. , 2021/4516 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2021/18732
+Karar No : 2021/4516
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİNE İLİŞKİN KARAR
+
+Sağlık Bakanlığına bağlı Tatvan Devlet Hastanesinde, 657 sayılı Devlet Memurları Kanunu'nun 4/B maddesi uyarınca sözleşmeli sağlık teknikeri olarak görev yapan davacı ... vekili Av. ... tarafından; 657 sayılı Kanun'un 4/A maddesi kapsamında kadroya atanması talebiyle yapılan başvurunun reddine ilişkin işlemin iptaline karar verilmesi istemiyle Sağlık Bakanlığına karşı açılan davada; uyuşmazlığın, davacının kadrolu Devlet memurluğuna ilk kez atanma talebinin reddedilmesinden kaynaklandığı, davanın görüm ve çözümünde 2577 sayılı İdari Yargılama Usulü Kanunu'nun 32/1. maddesinde düzenlenen genel yetki kuralı uyarınca işlemi tesis eden yer idare mahkemesi olan Ankara İdare Mahkemesinin yetkili olduğu gerekçesiyle Van 3. İdare Mahkemesince verilen ... E:... , K:... sayılı davanın yetki yönünden reddine ilişkin karar ile uyuşmazlığın davacının kadrolu Devlet memurluğuna ilk kez atanmasına ilişkin olmadığı, 2577 sayılı Kanun'un 33. maddesinin 1. fıkrası kapsamında olduğu, özel yetki kuralı uyarınca davanın görüm ve çözümünde, davanın açıldığı tarihte davacının görevli bulunduğu yer olan Van ilinin idari yargı yetkisi yönünden bağlı bulunduğu Van İdare Mahkemesinin yetkili olduğu gerekçesiyle Ankara 14. İdare Mahkemesince verilen ... günlü, E:... , K:... sayılı davanın yetki yönünden reddine ilişkin karar üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya, Danıştay Onuncu Dairesinin 07/06/2021 günlü, E:2021/4714, K:2021/3528 sayılı gönderme kararı ile Dairemize iletilmesi üzerine 2577 sayılı İdari Yargılama Usulü Kanunu'nun 43/1-b maddesi uyarınca incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "Kamu görevlileri ile ilgili davalarda yetki" başlıklı 33. maddesinin 1. fıkrasında "Kamu görevlilerinin atanması ve nakilleri ile ilgili davalarda yetkili mahkeme, kamu görevlilerinin yeni veya eski görev yeri idare mahkemesidir." kuralına yer verilmiştir.
+Dosyanın incelenmesinden; Sağlık Bakanlığına bağlı Tatvan Devlet Hastanesinde, 657 sayılı Devlet Memurları Kanunu'nun 4/B maddesi uyarınca sözleşmeli sağlık teknikeri olarak görev yapan davacı tarafından; 657 sayılı Kanun'un 4/A maddesi kapsamında kadroya atanması talebiyle yapılan başvurunun reddine ilişkin işlemin iptaline karar verilmesi istemiyle bakılan davanın açıldığı anlaşılmaktadır.
+Bu durumda, uyuşmazlığın 2577 sayılı Kanun'un 33 maddesinin 1. fıkrası kapsamında kamu görevlisinin atanmasına ilişkin olduğu, bu itibarla davanın görüm ve çözümünde, davanın açıldığı tarihte davacının görevli bulunduğu yer olan Van ilinin idari yargı yetkisi yönünden bağlı olduğu Van İdare Mahkemesinin yetkili olduğu sonucuna varılmıştır.
+Açıklanan nedenlerle; dava dosyasının, davanın görüm ve çözümünde yetkili olduğu belirlenen Van 3. İdare Mahkemesine gönderilmesine, kararın Ankara 14. İdare Mahkemesi ile taraflara bildirilmesine, 29/11/2021 tarihinde oybirliğiyle karar verildi.
