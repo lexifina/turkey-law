@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2020/6945 E. , 2021/6666 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Tokat 2. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 14.01.2020 tarih ve 2019/416 E. - 2020/19 K. sayılı kararın Yargıtay'ca incelenmesi davacı ve asli müdahil vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin satın almış olduğu dava dışı ...'e ait taşınmaz üzerinde Vakıflar Genel Müdürlüğünün haczi olması nedeniyle, haczin kaldırılması için anılan idarenin davalı nezdindeki hesabına idare alacağını yatırmak için davalı bankaya gittiğini, ancak davalı bankanın müvekkilinden tahsil ettiği parayı ... hesabına geçmesi gerekirken, taşınmazı satan ...'in davalı banka nezdindeki kredi borcu hesabına geçtiğini, oysa müvekkilinin bu şekilde bir talebinin bulunmadığını, anılan hesaba yanlış aktarılan paranın iadesinin talep edildiği halde davalı tarafından paranın iade edilmediğini ileri sürerek, 48.184,25 TL'nin temerrüt faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddine karar verilmesini talep etmiştir.
+Asli müdahil vekili, davacının dava dışı ...'e ait taşınmazı hacizli olarak satın aldığını, haciz şerhinin kaldırılması için müvekkilinin alacağının davalı nezdindeki hesaba davacı tarafından yatırılmasının istenildiğini, ancak davalı bankanın davacının talebi dışında yatırılan parayı kendi alacağının olduğu hesaba geçtiğini ileri sürerek, davacı tarafından yatırılan paranın müvekkilinin alacaklısı olduğu icra dosyası hesabına aktarılmasına karar verilmesini talep etmiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda, asıl ve asli müdahale davalarının reddine karar verilmiştir.
+Kararı, davacı ve asli müdahil vekilleri temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davacı ve asli müdahil vekillerinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı ve asli müdahil vekillerinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 4,90 TL temyiz ilam harcının temyiz eden davacı ve asli müdahil'den ayrı ayrı alınmasına, 29/11/2021 tarihinde oybirliğiyle karar verildi.
