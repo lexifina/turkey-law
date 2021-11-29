@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/7313 E. , 2021/11018 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Sahte fatura düzenleme ve sahte fatura kullanma
+
+Gerekçeli karar başlığında 12.06.2013 şeklinde yanlış yazılan suç tarihinin, 2008 takvim yılında sahte fatura kullanma suçunda 03.03.2008 tarihli suça konu faturanın KDV beyannamesinde kullanılması nedeniyle “25.04.2008” olduğu, 2008 takvim yılında sahte fatura düzenleme suçunda suç tarihinin düzenlenen fatura tarihi olan 11.03.2008 olduğu belirlenerek yapılan incelemede;
+Sanıklara yüklenen “2008 takvim yılında sahte fatura kullanma ve düzenleme” suçlarının Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla Cumhuriyet savcısının ve katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 29.11.2021 tarihinde oy birliği ile karar verildi.
