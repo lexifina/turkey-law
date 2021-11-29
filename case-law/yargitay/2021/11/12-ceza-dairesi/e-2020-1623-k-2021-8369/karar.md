@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2020/1623 E. , 2021/8369 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 3.965,49 TL maddi ve 11.350,00 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Diyarbakır 5. Ağır Ceza Mahkemesinin 2009/445 Esas - 2012/434 Karar sayılı ceza dosyası kapsamında, davacının silahlı terör örgütüne üye olma suçundan 07/12/2008 - 21/07/2009 tarihleri arasında 226 gün tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 12/03/2014 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 243.500,00 TL maddi, 50.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 5.109,84 TL maddi, 5.250,00 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmesi üzerine dairemizce yapılan incelemede, davacı lehine takdir edilecek maddi tazminatın 3.965,49 TL olarak belirlenmesi gerekirken 5.109,84 TL olarak belirlenmesi ve davacı lehine belirlenen ölçütlere uymayacak miktarda az manevi tazminata hükmolunması gerekçeleri ile hükmün bozulması üzerine yerel mahkemece duruşma açılıp, 3.965,49 TL maddi, 5.109,84 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verildiği anlaşılmakla;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; davacı vekilinin tazminat miktarlarının az olduğuna ve sair nedenlere, davalı vekilinin kararın usul ve yasaya aykırı olduğuna, davacı lehine fazla miktarda tazminata hükmedildiğine, davalı lehine vekalet ücretine hükmedilmemesine ve sair nedenlere ilişkin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 29/11/2021 tarihinde oybirliğiyle karar verildi.
