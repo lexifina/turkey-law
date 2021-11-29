@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/6096 E. , 2021/11756 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep Kadastro Mahkemesi
+
+Taraflar arasında Gaziantep Kadastro Mahkemesinde görülen dava sonucunda verilen hükme karşı davacı vekili tarafından istinaf yoluna başvurulması üzerine, Gaziantep Bölge Adliye Mahkemesi 16. Hukuk Dairesince istinaf başvurusunun kabulüne karar verilmiş olup, bu kez davalı vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... İlçesi ... Köyü çalışma alanında bulunan 2521 parsel sayılı 6.580 m2 yüzölçümündeki taşınmaz, davalı Hazine adına tespit edilmiştir.
+Davacı ..., taşınmazın tespit tarihinden evvel 20 yılı aşkın süredir zilyetliğinde olduğunu öne sürerek, tespitin iptali ile taşınmazın adına tescili istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın reddine, çekişmeli taşınmazın tespit gibi tapuya tesciline karar verilmiş, hükme karşı davacı vekili tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince, davacı vekilinin istinaf başvurusunun kabulüne, 6100 sayılı HMK'nin 353/(1)-b.2 maddesi gereğince yerel mahkeme hükmünün kaldırılmasına ve davanın kabulü ile ... İli ... Mahallesinde bulunan 2521 parsel numaralı taşınmazın kadastro tespitinin iptaline, taşınmazın ... T.C. kimlik numaralı davacı ... adına, tespitteki yüzölçümüyle ve "bağ yeri" vasfıyla tapuya kayıt ve tesciline karar verilmiş ve iş bu karar davalı Hazine vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 29.11.2021 tarihinde oy birliğiyle karar verildi.
