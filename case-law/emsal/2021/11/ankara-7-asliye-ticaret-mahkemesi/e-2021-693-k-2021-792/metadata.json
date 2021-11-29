@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 7. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 7. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/693",
+  "karar_no": "2021/792",
+  "decision_date": "2021-11-29",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=712271300",
+  "source_id": "712271300",
+  "source_sha256": "bfbb6ec83ed2ee0b9b322c64d1b2bb78f636e90d25fc916eb352b2e729da8eba",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:712271300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
