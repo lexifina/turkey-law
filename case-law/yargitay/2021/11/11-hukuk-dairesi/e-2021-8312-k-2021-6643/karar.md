@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/8312 E. , 2021/6643 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 12. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada İstanbul 17. Asliye Ticaret Mahkemesi’nce (Denizcilik Mahkemesi Sıfatıyla) verilen 24.03.2021 tarih ve 2020/171 E- 2021/175 K. sayılı kararın asıl ve birleşen davada davacılar vekilleri tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair İstanbul Bölge Adliye Mahkemesi 12. Hukuk Dairesi'nce verilen 01.09.2021 tarih ve 2021/1189 E- 2021/1208 K. sayılı kararın duruşmalı olarak Yargıtayca incelenmesi asıl ve birleşen davada davacılar vekilleri tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın incelenmesinde; asıl davaya konu İstanbul Anadolu 20. İcra Müdürlü'ğünün 2019/20660 Esas sayılı icra dosyasının UYAP’da kayıtlı bir kısım evraklarının dosya içerisinde bulunduğu, takip talebi ve ödeme emrinin ise bu evraklar arasında bulunmadığı anlaşılmış olup, temyiz incelemesinin yapılması için gerekli olan icra dosyasındaki takip talebi ve ödeme emrine ilişkin eksikliğin giderilerek asıl ve birleşen dosya davacıları vekillerinin temyiz itirazları incelenmek üzere tekrar Dairemize gönderilmesi için dosyanın Bölge Adliye Mahkemesi’ne geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksikliğin tamamlanması için dava dosyasının Bölge Adliye Mahkemesi’ne GERİ ÇEVRİLMESİNE, 29/11/2021 tarihinde oybirliğiyle karar verildi.
