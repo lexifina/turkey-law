@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/4321 E. , 2021/21884 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kişiyi hürriyetinden yoksun kılma
+HÜKÜMLER : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+1- 7201 sayılı Tebligat Kanunu'nun 10/2. maddesinin, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun’un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, bu adrese tebliğ yapılması gerektiği, dosya kapsamına göre yokluğunda verilen kararın katılan ...’e doğrudan MERNİS adresine Kanun’un 21/2. maddesine göre tebliğ edildiği, adresin kapalı olduğu ve bu şekliyle tebligat işleminin usulsüz olduğunun anlaşılması karşısında; gerekçeli kararın usulüne uygun olarak katılana tebliğ edilerek, tebligat belgesi ve sunması halinde temyiz dilekçesi de eklenerek incelenmek üzere iadesinin sağlanması,
+2-Sanık Nurettin Tekin hakkında, kişi hürriyetinden yoksun kılma suçundan kurulan mahkumiyet hükmüne yönelik 30.01.2013 tarihli temyiz başvurusu ile ilgili olarak tebliğnamede görüş bulunmadığı anlaşılmakla, anılan sanığın temyiz talepleri hakkında ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 30.11.2021 gününde oybirliğiyle karar verildi.
