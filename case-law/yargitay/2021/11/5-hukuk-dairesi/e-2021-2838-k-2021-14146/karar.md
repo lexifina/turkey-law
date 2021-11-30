@@ -1,0 +1,22 @@
+5. Hukuk Dairesi 2021/2838 E. , 2021/14146 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davalı ... vd. vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 30/11/2021 günü temyiz eden davacı idare ve davalı ... vd. vekillerinin yüzlerine karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davalı ... vd. vekilinin yokluğunda duruşmaya başlanarak sözlü açıklamalar da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, karar, taraf vekillerince temyiz edilmiştir.
+Arsa niteliğindeki ... ili ... ilçesi ... köyü 359 parsel sayılı taşınmaz mal ile emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak zeminine değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Mahkemece ilk kararla tespit edilen bedelin karar tarihi itibariyle davalıya ödenmesine hükmedildiği halde, bozma ilamı sonrası infazda tereddüt oluşturacak şekilde tespit edilen bedel ile kıymet takdir raporunda belirlenen bedel arasındaki farkın kararın kesinleşmesi ile davalıya ödenmesine karar verilmesi,
+Doğru olmadığı gibi;
+2-Anayasa Mahkemesinin 27/11/2020 gün 31317 sayılı Resmi Gazetede yayımlanan 16/07/2020 tarih 2018/104 Esas, 2020/39 Karar sayılı kararı ile 7139 sayılı
+Kanunla Değişik Kamulaştırma Kanunun 10/8. Fıkrasının dördüncü cümlesi; “idarenin kıymet takdir komisyonunca tespit edilen bedelden az olması durumunda hâkim tarafından tespit edilen bedel, fazla olması durumunda idarenin kıymet takdir komisyonunca tespit ettiği bedel, peşin ve nakit olarak hak sahibi adına, kalanı ise bedele ilişkin kararın kesinleşmesine kadar üçer aylık vadeli hesapta nemalandırılmak ve kesinleşen karara göre hak sahibine verilmek üzere” bölümü ile yedinci cümlesinde yer alan “idarenin kıymet takdir komisyonunca tespit ettiği bedelden fazla olması halinde fazla olan tutarın bloke edildiğine” ibaresinin Anayasa’ya aykırı olduğu ve iptal edildiği nazara alınarak fark kamulaştırma bedeline dava tarihinden 4 ay sonrasından başlayarak Dairemiz karar tarihine kadar yasal faiz işletilmesi ve derhal ödenmesi,
+3-Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alınarak, davanın niteliği gereği davacı idare lehine vekalet ücretine hükmedilmemesi,
+Gerektiğinden;
+a)Gerekçeli kararın hüküm fıkrasının 3 numaralı bendinin a ve b harfleri ile gösterilen bölümü ile 4 numaralı bendinin a ve b harfleri ile gösterilen bentlerinin hüküm fıkrasından tümüyle çıkartılmasına,
+Gerekçeli kararın hüküm fıkrasının 3 numaralı bendinde (384.617,94 TL'nin) ibaresinden sonra (kararın kesinleşmesi beklenmeksizin davalı tarafa derhal ödenmesine) cümlesinin yazılmasına,
+b)Gerekçeli kararın hüküm fıkrasının 4 numaralı bendinden (karar tarihi olan 29/09/2020) ibaresinin çıkartılmasına, yerine (5.Hukuk Dairesi ilam tarihi olan 30.11.2021) ibaresinin yazılmasına,
+Gerekçeli kararın hüküm fıkrasının 4 numaralı bendininin devamına (kararın kesinleşmesi beklenmeksizin ödenmesine) cümlesinin yazılmasına,
+c) Gerekçeli kararın hüküm fıkrasının davacı idare lehine hükmedilen vekalet ücretine ilişkin 7.bendinin tümüyle çıkartılmasına,
+Kalan bent numaralarının buna göre teselsül ettirilmesine,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, temyiz eden davacı idare ve davalı ... vd. yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 3.050,00-TL. vekalet ücretinin karşılıklı olarak verilmesine, 30/11/2021 gününde oybirliğiyle karar verildi.
