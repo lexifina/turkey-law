@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2019/1167 E. , 2021/11144 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5809 sayılı Kanun'a aykırılık
+
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 2011/4-22 Esas, 2011/22 Karar ve 2011/3-368 Esas, 2012/14 Karar sayılı ilamlarında belirtildiği üzere; 5320 sayılı Kanun'un 8. maddesi gereğince hüküm tarihi itibariyle uygulanması zorunlu olan 1412 sayılı CMUK'nin 305. maddesi uyarınca; kurulan hükümler kesin olup, bu hükümler hakkında temyiz yasa yoluna başvurulamayacağı gözetilerek, 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrasında yer alan hüküm ve 5237 sayılı TCK'nin 52/2. maddesindeki hüküm birlikte değerlendirildiğinde; somut olayda sanığın 5809 sayılı Kanun kapsamında en üst sınırdan (100 gün) cezalandırılıp TCK'nin 52/2. gereğince bir gün karşılığı da en üst sınırdan (100 TL) hesaplanarak adli para cezasına hükmedilmesinde dahi sonuç cezanın 10.000 TL adli para cezasını geçmeyeceği ve 10.000 TL’ye kadar olan beraat hükümlerinin 1412 Sayılı CMUK’nin 305/1-2 maddesinde düzenlenen kesinlik sınırının altında kalacağı ve temyiz olanağının bulunmadığı anlaşıldığından, katılanın temyiz nedenleri bu itibarla yerinde görülmediğinden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 317. maddesi uyarınca REDDİNE, 30.11.2021 tarihinde oy birliği ile karar verildi.
