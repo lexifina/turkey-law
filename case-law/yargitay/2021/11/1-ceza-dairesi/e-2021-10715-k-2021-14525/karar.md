@@ -1,0 +1,21 @@
+1. Ceza Dairesi 2021/10715 E. , 2021/14525 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürme
+HÜKÜMLER :A) Sanık ... yönünden: maktule yönelik kasten öldürme suçundan CMK’nin 223/2-b maddesi uyarınca beraatine dair Elazığ 4. Ağır Ceza Mahkemesinin 05/12/2019 tarih ve 2019/10 esas 2019/151 sayılı kararı.
+B) Sanık ... yönünden:
+1) Maktule yönelik kasten öldürme suçundan TCK’nin 81/1, 29, 53, 54, 63. maddeleri uyarınca 18 yıl hapis cezasıyla cezalandırılmasına dair Elazığ 4. Ağır Ceza Mahkemesinin 05/12/2019 tarih ve 2019/10 Esas 2019/151 sayılı kararı.
+2) Bu kararın istinafı üzerine “istinaf başvurularının esastan reddine” dair; Diyarbakır Bölge Adliye Mahkemesi 1. Ceza Dairesinin 26/05/2021 tarih ve 2021/730 esas, 2021/635 sayılı kararı.
+
+TÜRK MİLLETİ ADINA
+
+Diyarbakır Bölge Adliye Mahkemesi 1. Ceza Dairesinin 26/05/2021 tarih ve 2021/730 Esas, 2021/635 sayılı kararı ile Elazığ 4. Ağır Ceza Mahkemesinin 05/12/2019 tarih ve 2019/10 Esas 2019/151 sayılı kararının, katılan ... vekili ile katılan ... tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Katılan ... vekilinin duruşmalı inceleme isteminin 7079 sayılı Kanun'un 94. maddesi ile değişik 5271 sayılı CMK’nin 299. maddesi uyarınca reddiyle, incelemenin dosya üzerinden yapılması uygun görülmekle;
+Gereği görüşülüp düşünüldü:
+Sanık ... hakkında ilk derece mahkemesince hükmolunan ceza miktarının, 5 yıl hapis cezasının üzerinde olması nedeniyle hükümlerin, 5271 sayılı CMK’nin 286/2-a maddesi uyarınca temyize tabi olduğunun tespiti ile yapılan incelemede;
+Sanık ... hakkında maktule yönelik kasten öldürme suçundan CMK’nin 223/2-b maddesi uyarınca beraatine ve sanık ... hakkında maktule yönelik kasten öldürme suçundan TCK’nin 81/1, 29, 53, 54, 63. maddeleri uyarınca 18 yıl hapis cezasıyla cezalandırılmasına dair Elazığ 4.Ağır Ceza Mahkemesince kurulan hükümlerin temyizi üzerine , Dairemizin 08/03/2021 tarih ve 2020/3022 Esas, 2020/3441 sayılı kararı ile;
+“Sanık ... hakkında maktul ... ...’a yönelik kasten öldürme suçu nedeniyle verilen mahkeme kararının 05.12.2019 tarihinde açıklandığı ve CMK'nin 272. maddesi uyarınca istinaf kanun yoluna tabi olduğu anlaşıldığından, mercide yanılma nedeniyle CMK'nin 264. maddesi gözetilerek sanık ... ... müdafiinin maktul ... ...’a karşı işlenen suçla ilgili isteminin istinaf olarak kabulüyle, esası incelenmeyen dosyanın yetkili ve görevli Bölge Adliye Mahkemesine gönderilmesine” karar verilmiş,
+Bunun üzerine Diyarbakır Bölge Adliye Mahkemesi 1.Ceza Dairesinin 26/05/2021 tarih ve 2021/730 esas, 2021/635 sayılı “istinaf başvurularının esastan reddine” ilişkin kararının temyiz edilmesi üzerine,
+Sanık ... hakkında maktule yönelik kasten öldürme suçundan beraatine dair Elazığ 4. Ağır Ceza Mahkemesinin 05/12/2019 tarih ve 2019/10 Esas 2019/151 sayılı kararının ve sanık ... hakkında maktule yönelik kasten öldürme suçundan kurulan mahkumiyet hükmüne yönelik Diyarbakır Bölge Adliye Mahkemesi 1. Ceza Dairesinin 26/05/2021 tarih ve 2021/730 Esas, 2021/635 sayılı “istinaf başvurularının esastan reddine” ilişkin kararının katılan ... vekili ile katılan ...’ın temyiz sebepleriyle sınırılı olarak yapılan temyiz incelemesinde;
+Diyarbakır Bölge Adliye Mahkemesi 1. Ceza Dairesinin 26/05/2021 tarih ve 2021/730 Esas, 2021/635 sayılı “istinaf başvurularının esastan reddine” dair hükmü ile Elazığ 4. Ağır Ceza Mahkemesinin 05/12/2019 tarih ve 2019/10 esas 2019/151 sayılı hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; katılan ... vekili ile katılan ...’ın eksik incelemeye, suç niteliğine, haksız tahrik indirimi yapılmaması gerektiğine, sanık ... hakkında mahkumiyet kararı verilmesi gerektiğine, yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Elazığ 4. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Diyarbakır Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30/11/2021 gününde oy birliği ile karar verildi.
