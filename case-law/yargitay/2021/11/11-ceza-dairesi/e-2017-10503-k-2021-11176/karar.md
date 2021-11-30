@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/10503 E. , 2021/11176 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanunun'a aykırılık
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafisinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1) 5271 sayılı CMK'nin 5728 sayılı Kanun ile değişik 231/5. maddesi uyarınca mahkemece hükmolunan iki yıl veya daha az süreli hapis veya adli para cezasına ilişkin hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak, yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmekte olup incelenen dosyada, defter, kayıt ve belgeleri gizleme suçu neticesinde oluşan herhangi bir somut maddi zarar bulunmadığı halde, ileride suç işlemeyeceği kanaatiyle cezası ertelenen ve engel adli sicil kaydı bulunmayan sanık hakkında, hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmaması,
+2) Defter ve belge isteme yazısının 16.10.2012 tarihinde tebliğ edilmesi nedeniyle, defter ve belgelerin ibrazı için verilen 15 günlük sürenin sonu olan suç tarihinin, gerekçeli karar başlığında "01.11.2012" tarihi yerine "2012" olarak yanlış gösterilmesi yasaya aykırı,
+3) 5237 sayılı TCK'nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 30.11.2021 tarihinde oy birliğiyle karar verildi.
