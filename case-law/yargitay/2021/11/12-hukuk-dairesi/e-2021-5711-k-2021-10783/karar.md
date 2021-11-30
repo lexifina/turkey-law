@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2021/5711 E. , 2021/10783 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 22. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın dosyası Dairemize gönderilmiş olup, dava dosyası için düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Bölge Adliye Mahkemesi kararının, alacaklı ...’e tebliğ edilip yasal temyiz süresinin geçmesi beklendikten sonra tebliğ mazbatası ile birlikte gönderilmesi için,
+2-Dosyanın incelenmesinde, borçlu ... Tekstil Turizm İnşaat Otomotiv Sanayi ve Dış Ticaret A.Ş.nin Bölge Adliye Mahkemesi kararını temyiz ettiğine dair 19/03/2021 tarihli temyiz yoluna başvurma ve karar harç makbuzunun dosyada mevcut olduğu, borçlunun temyiz dilekçesi içeriğinin incelenmesinde ise; tarafı, esas ve karar numarası farklı başka bir dosya ile ilgili olduğu görülmekle varsa borçlu ... Tekstil Turizm İnşaat Otomotiv Sanayi ve Dış Ticaret A.Ş.nin ... Bölge Adliye Mahkemesi 22. Hukuk Dairesi 2020/1269 E. 2021/286 K. sayılı kararının temyiz edildiğine ilişkin temyiz dilekçesi örneği ile Bölge Adliye Mahkemesi kararının borçluya tebliğ edildiğine dair tebliğ mazbatasının temin edilerek birlikte gönderilmesi, yoksa bu hususun tutanağa bağlanması ve usuli eksikliklerin giderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 30.11.2021 gününde oybirliğiyle karar verildi.
