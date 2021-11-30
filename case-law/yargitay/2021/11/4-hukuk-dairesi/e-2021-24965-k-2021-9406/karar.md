@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/24965 E. , 2021/9406 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkime ilişkin tazminat davasının yapılan yargılaması sonunda; İtiraz Hakem Heyeti tarafından taraf vekillerinin itirazının reddine dair verilen kararın davalı vekili tarafından süresi içinde temyizi üzerine dosya incelendi gereği düşünüldü,
+K A R A R
+5684 sayılı Sigortacılık Kanunu'nun 30 maddesinin 12. fıkrası gereği sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 tarih ve 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtayca da temyiz isteminin reddine karar verilebilir. Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kısmen kabulü ile ... için 20.000,00 TL ve ... için 20.000,00 TL olmak üzere toplam 40.000,00 TL manevi tazminatın 11/03/2019''dan itibaren işleyecek avans faizi ile davalıdan alınarak başvuranlara verilmesine, fazlaya ilişkin istemlerin reddine hükmedilmiş; Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince, davalı vekilinin itiraz başvurusunun reddine karar verilmiştir. Karar, temyiz eden davalı bakımından miktarı itibariyle kesin nitelikte olduğundan; davalı vekilinin temyiz isteminin miktar yönünden reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz dilekçesinin İtiraz Hakem Heyeti kararının kesin olması nedeniyle temyiz isteminin REDDİNE, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 30/11/2021 gününde oybirliğiyle karar verildi.
