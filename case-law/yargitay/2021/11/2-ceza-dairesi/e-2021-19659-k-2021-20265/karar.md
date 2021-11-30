@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2021/19659 E. , 2021/20265 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+Dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, sanığın etkin pişmanlık hükümlerinden yararlanması gerektiğine, takdiren ve teşdiden belirlenen 6 yıl 8 ay hapis cezasının haksız, hukuka aykırı ve ölçüsüz olduğuna, sanığa zararı giderme imkanı tanınmadan hüküm kurulmasının hukuka, hakkaniyete ve adil yargılanma hakkına aykırı olduğuna ve cezanın alt sınırdan belirlenmesi gerektiğine ilişkin olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, istinaf başvurusunun esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, sanığın tutuklu kaldığı süre ve infaz hükümleri nazara alınarak sanığın TAHLİYESİNE, başka suçtan tutuklu veya hükümlü olmadığı takdirde salıverilmesi için ilgili yer Cumhuriyet başsavcılığına yazı yazılmasına, bilgi edinilmesi amacıyla tahliye kararının bir örneğinin de Yargıtay Cumhuriyet Başsavcılığına gönderilmesine, 30.11.2021 gününde oy birliğiyle karar verildi.
