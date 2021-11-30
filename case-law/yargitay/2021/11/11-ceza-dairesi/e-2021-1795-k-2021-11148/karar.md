@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/1795 E. , 2021/11148 K.
+
+"İçtihat Metni"İNCELENEN KARARIN;
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Resmi belgede sahtecilik, dolandırıcılık
+
+Sanıkların fikir ve eylem birliği içinde ... plakalı çalıntı aracın motor ve şase numarası başta olmak üzere kimlik bilgilerini içeren muhtelif ünite numaralarını değiştirip, sigorta şirketinden pert kaydı bulunan, ekonomik değerini kaybetmiş, ağır hasarlı, ... plaka sayılı aynı marka araca uyarladıkları ve bu şekilde üzerinde sahtecilik yapılan aracı hileli hareketlerle 16.07.2008 tarihinde ... 9. Noterliğince düzenlenen 21735 yevmiye numaralı taşıt satış sözleşmesi ile ... isimli şahsa sattıkları iddia edilen somut olayda; sanığın eylemlerinin kamu kurumu olan Emniyet Genel Müdürlüğü ile Trafik Tescil Müdürlüğünün maddi varlıkları olan sürücü belgesi, trafik ve tescil belgeleri ile plakalarının kullanılması suretiyle gerçekleştirilmesi karşısında, sübutu halinde 5237 sayılı TCK’nin 158/1-d maddelerinde öngörülen "nitelikli dolandırıcılık" ile hukuki ve fiili bağlantı nedeniyle resmi belgede sahtecilik suçlarını oluşturup oluşturmayacağını belirleme ve delilleri değerlendirme görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanıkların ve Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 30.11.2021 tarihinde oybirliği ile karar verildi.
