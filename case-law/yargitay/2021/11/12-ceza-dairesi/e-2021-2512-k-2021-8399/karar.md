@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2021/2512 E. , 2021/8399 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+
+Taksirle yaralama suçundan sanıkların mahkumiyetine ilişkin hüküm, sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+CMK’nın 252. maddesindeki “251 inci madde uyarınca verilen hükümlere karşı itiraz edilebilir. Süresi içinde itiraz edilmeyen hükümler kesinleşir. İtiraz üzerine hükmü veren mahkemece duruşma açılır ve genel hükümlere göre yargılamaya devam olunur. Taraflar gelmese bile duruşma yapılır ve yokluklarında 223 üncü madde uyarınca hüküm verilebilir. Taraflara gönderilecek davetiyede bu husus yazılır. Duruşmadan önce itirazdan vazgeçilmesi hâlinde duruşma yapılmaz ve itiraz edilmemiş sayılır.” şeklindeki düzenleme karşısında bozma ilamı sonrası sanıklar hakkında CMK’nın 251. madde hükmü uygulanarak verilen mahkumiyet hükmünün itiraz kanun yoluna tabi bulunduğu, aynı Kanunun 264. maddesi uyarınca kabul edilebilir bir başvuruda mercide yanılmanın başvuranın hakkını ortadan kaldırmayacağı, mahkemece verilen kararın temyize değil, itiraza tabi olduğu nazara alınarak, sanıklar müdafinin 20/04/2021 havale tarihli temyiz isteminin, itiraz mahiyetinde olduğu değerlendirilerek CMK'nın 264/2. maddesi uyarınca dosyanın merciine gönderilmesi gerektiği, bu aşamada dairemizce incelenecek bir hüküm bulunmadığı anlaşılarak dosyanın isteme uygun olarak incelenmeksizin mahalline iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 30/11/2021 tarihinde oybirliğiyle karar verildi.
