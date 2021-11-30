@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/38779 E. , 2021/11086 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+
+7035 sayılı Kanun ile değişik 5271 sayılı CMK'nin 291/1. maddesinin Bölge Adliye Mahkemeleri tarafından verilen kararlara ilişkin temyiz süresini düzenlediği, daha önce Yargıtay incelemesinden geçen dosyalara ilişkin temyiz süresinin CMUK'nin 310. maddesine göre 1 hafta olduğu, ancak verilen hükümde temyiz süresi 15 gün olarak gösterilmek suretiyle tarafların yanıltıldığı anlaşıldığından, 17.11.2020 tarihinde sanığa tefhim edilen hükme yönelik, sanığın 30.11.2020 tarihli temyiz dilekçesinin süresinde olduğu kabul edilerek yapılan incelemede;
+Sanığa isnat edilen ve üst sınırı iki yıl veya daha az süreli hapis ve adli para cezasını cezasını gerektiren “güveni kötüye kullanma” suçundan dolayı hükümden önce, 16.03.2021 tarihi ve 31425 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 14.01.2021 tarih, 2020/81 Esas ve 2021/4 Karar sayılı kararı ile 5271 sayılı Ceza Muhakemesi Kanunu’na 17.10.2019 tarih ve 7188 sayılı Kanun'un 31. maddesiyle eklenen geçici 5. maddesinin (d) bendinde yer alan “hükme bağlanmış” ibaresinin basit yargılama usulü yönünden Anayasa’ya aykırı bulunarak iptal edilmiş olması karşısında, sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükmün BOZULMASINA, 30.11.2021 tarihinde oy birliğiyle karar verildi.
