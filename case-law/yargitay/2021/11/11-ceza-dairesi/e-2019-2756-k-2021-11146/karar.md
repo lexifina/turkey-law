@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2019/2756 E. , 2021/11146 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+
+Sanığın sahte fatura kullandığı iddiasıyla açılan davada, suça konu faturaları düzenleyen mükellefler hakkındaki karşıt inceleme raporları ile sahte fatura düzenleme suçundan yetkilileri haklarında açılan dava dosyalarının içeriği, tanık beyanları, suça konu faturaların sanığın emtia alışlarının %99,46'sına tekabül etmesi ve ödemeleri tevsik edici belgelerin ibraz edilmemesi karşısında, 5271 sayılı CMK'nin 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendirip suçun sübutu yönünden vicdani kanıya ulaşan Mahkemenin takdir ve kabulünde bir isabetsizlik görülmediğinden, tebliğnamedeki bozma düşüncesine iştirak edilmemiş; 5237 sayılı TCK'nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık müdafisinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 30.11.2021 tarihinde oy birliğiyle karar verildi.
