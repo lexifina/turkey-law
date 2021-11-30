@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2021/9686 E. , 2021/11795 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı Hazine temsilcisi tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü.
+K A R A R
+Mahkemenin verdiği karar Yargıtay tarafından bozulmuş olup, uyulan bozma ilamında özetle; “Mahkemece yapılan araştırma ve incelemenin yetersiz olduğuna değinilerek, eski tarihli resmi belgeler üzerinde çekişmeli ... İlçesi ... Mahallesi 404 ada 2 parsel sayılı taşınmazın orman sayılan yerlerden olup olmadığının, orman değilse davacılar lehine zilyetlikle iktisap koşullarının oluşup oluşmadığının yöntemince araştırılarak varılacak sonuca göre bir karar verilmesi” gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda; davanın kabulüne, çekişmeli taşınmazın kadastro tespit tutanağının iptaline, davacı ... mirasçıları adına miras payları oranında tapuya tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu dairesinde hüküm tesis edildiğine göre yerinde olmayan temyiz itirazlarının reddi ile usul, kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 30.11.2021 tarihinde oy birliğiyle karar verildi.
