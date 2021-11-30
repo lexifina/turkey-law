@@ -1,0 +1,19 @@
+1. Ceza Dairesi 2020/5568 E. , 2021/14523 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli kasten öldürme
+HÜKÜMLER :1) Çanakkale 1. Ağır Ceza Mahkemesinin 13/09/2019 tarih ve 2019/30 Esas, 2019/483 sayılı kararı ile;
+a) Sanık ... hakkında: maktule yönelik kasten öldürme suçundan TCK’nin 81/1, 29, 53, 58. maddeleri uyarınca 18 yıl hapis cezasıyla,
+b) Sanık ... hakkında: maktule yönelik kasten öldürme suçundan TCK’nin 81/1, 53, 58. maddeleri uyarınca müebbet hapis cezasıyla cezalandırılmalarına dair kararı.
+2) Hükümlerin CMK’nin 280/2. maddesi uyarınca kaldırılarak;
+a) Sanık ... hakkında: maktule yönelik nitelikli kasten öldürme suçundan TCK’nin 82/1-a, 29, 62, 53, 58. maddeleri uyarınca 20 yıl hapis cezasıyla,
+b) Sanık ... hakkında: maktule yönelik nitelikli kasten öldürme suçundan TCK’nin 82/1-a, 62, 53, 58. maddeleri uyarınca müebbet hapis cezasıyla cezalandırılmalarına dair ; Bursa Bölge Adliye Mahkemesi 1.Ceza Dairesinin 19/10/2020 tarih ve 2019/3890 Esas, 2020/1660 sayılı kararı
+
+TÜRK MİLLETİ ADINA
+
+Bursa Bölge Adliye Mahkemesi 1. Ceza Dairesinin 19/10/2020 tarih ve 2019/3890 Esas, 2020/1660 sayılı kararının, sanıklar müdafileri ile Bölge Adliye Mahkemesi Cumhuriyet savcısı tarafından 5271 sayılı CMK'nin 291 ve 295. maddelerinde belirtilen süreler içinde aynı Kanunun 294. maddesi uyarınca gerekçeli olarak temyiz edildiği anlaşılmıştır.
+Sanıklar müdafilerinin duruşmalı inceleme isteminin 696 sayılı Kanun Hükmünde Kararnamenin 100.maddesi ve 7079 sayılı Kanunun 94.maddesi ile değişik 5271 sayılı CMK’nin 299. maddesi uyarınca reddiyle,incelemenin dosya üzerinden yapılması uygun görülmekle;
+Gereği görüşülüp düşünüldü:
+Sanıklar hakkında hükmedilen ceza miktarlarının 5 yıl hapis cezasının üzerinde olması nedeniyle hükümlerin, 5271 sayılı CMK’nin 286/2-a maddeleri uyarınca temyize tabi olduğunun tespiti ile yapılan incelemede;
+Sanık ... hakkında maktule yönelik kasten öldürme suçundan TCK’nin 81/1, 29, 53, 58. maddeleri uyarınca 18 yıl hapis cezasıyla, sanık ... hakkında maktule yönelik kasten öldürme suçundan TCK’nin 81/1, 53, 58. maddeleri uyarınca müebbet hapis cezasıyla cezalandırılmalarına dair Çanakkale 1. Ağır Ceza Mahkemesince kurulan hükümlere karşı sanıklar müdafileri ile Cumhuriyet savcısı tarafından istinaf başvurularında bulunulması üzerine, istinaf başvurularının kabulü ile duruşma açılarak yeniden kurulan hükümlerle, sanık ... hakkında maktule yönelik nitelikli kasten öldürme suçundan TCK’nin 82/1-a, 29, 62, 53, 58. maddeleri uyarınca 20 yıl hapis cezasıyla, sanık ... hakkında maktule yönelik nitelikli kasten öldürme suçundan TCK’nin 82/1-a, 62, 53, 58. maddeleri uyarınca müebbet hapis cezasıyla cezalandırılmalarına ilişkin Bursa Bölge Adliye Mahkemesi 1.Ceza Dairesinin 19/10/2020 tarih ve 2019/3890 Esas, 2020/1660 sayılı kararında bir isabetsizlik görülmemiş olduğundan, anılan karara karşı süresi içerisinde temyiz talebinde bulunan sanık ... müdafiinin suç niteliğine, haksız tahrikin derecesine, sanık ... müdafinin suç niteliğine, sanığın fail değil suça yardım eden olarak cezalandırılması gerektiğine, Bölge Adliye Mahkemesi Cumhuriyet savcısının sanık ...’ın fail değil suça yardım eden olarak cezalandırılması gerektiğine yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA, sanıklar hakkında hükmolunan ceza miktarları ile tutuklulukta kaldığı süreler dikkate alınarak, müdafilerinin tahliye istemlerinin REDDİNE,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Çanakkale 1. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Bursa Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30/11/2021 gününde oy birliği ile karar verildi.
