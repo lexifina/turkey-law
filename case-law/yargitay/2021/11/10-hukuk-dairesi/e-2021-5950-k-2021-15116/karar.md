@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2021/5950 E. , 2021/15116 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi .... Hukuk Dairesi
+
+Dava, iş kazasından kaynaklanan maddi ve manevi tazminat istemlerine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı davalılar tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi.... Hukuk Dairesince istinaf başvurularının kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına ve davanın kısmen kabulüne karar verilmiştir.
+... Bölge Adliye Mahkemesi .... Hukuk Dairesince verilen kararın, davacı ve davalılardan ... Elektrik Dağıtım A.Ş. vekillerince temyiz edilmesi ve davalılardan ...Elektrik Dağıtım A.Ş. vekili tarafından da duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 02/11/2021 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü, duruşmalı temyiz eden davalı ... adına Av. ...ile davacı adına Av. ... ve davalı ... İletişim A.Ş. adına Av. ... geldiler. Duruşmaya başlanarak, hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği
+1-... 28. İş Mahkemesi’nin 2016/368 Esas sayılı sürekli iş göremezlik oranının tespiti istemine ilişkin dava dosyasının aslı veya onaylı örneğinin celp edilerek dosyaya eklenmesi,
+
+2-Hukuk Muhakemeleri Kanunu’nun 77. maddesi gereğince; davalı ... İletim A.Ş. vekili Av....‘a adı geçen davalının vekili olduğuna ilişkin vekaletname ibrazı için kesin süre içerir muhtıra tebliğ edilmesi, vekaletname ibrazı halinde aynen; ibraz edilmemesi halinde ise bölge adliye mahkemesi karar ilamı ile davacı tarafın gerekçeli temyiz dilekçesinin varsa davalı ... İletim A.Ş.‘nin usulüne uygun düzenlenmiş vekaletnamesi veya yetki belgesi bulunan diğer bir vekiline yoksa davalı asile yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde HMK’nın 344. maddesinde öngörülen prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 30/11/2021 gününde oybirliğiyle karar verildi.
