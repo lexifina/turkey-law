@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2019/4812 E. , 2021/21872 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Sanık hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Sanığın ihbar üzerine polisler tarafından yakalandığı ve yönetimindeki ticari araç içerisinde, 1949 adet sahte para ele geçirildiği ve yakalandığı sırada kardeşi olan mağdur ...’ın kimlik bilgilerini kullandığı, ... ismi üzerinden soruşturma başlatıldığı bu nedenle sanığın, mağdurun ismi üzerinden yargılanması yapılarak mahkumiyetine karar verildiği ve ilamın infazına başlanıldığı ancak; 15.02.2012 tarihinde Şanlıurfa merkezde polisler tarafından yapılan kimlik kontrolünde, mağdur un kimliğini ibraz ederek kendisinin ... olduğunu bildirmesi üzerine, emniyet tarafından yapılan araştırmada ...’ın cezaevinde olduğu ve bu nedenle mağdurun, sanık ile aynı kimliği kullandığı gerekçesiyle yakalandığı ve 15.02.2012 tarihininde 02:10 ve 13:30 saatleri arasında gözaltına alındığı anlaşılmakla, 08.06.2012 tarihli kriminal rapor ile cezaevindeki sanık ile mağdurun parmak izi ve fotoğraflarının kıyaslanması sonucunda mağdur ...’ın, infaz edilen parada sahtecilik suçunu işlemediğinin tespiti üzerine, yeniden yapılan yargılamada, mağdur ... hakkında parada sahtecilik suçundan kurulan hükmün iptali ile bu suçtan beraatine, sanık ... hakkında ise parada sahtecilikten ve iftira suçundan mahkumiyetine karar verildiği ve kararın Yargıtay denetiminden geçerek kesinleştiği anlaşılmakla; sanığın eyleminin TCK.nın 267/4 delaletiyle TCK.nın 109/1. maddesindeki suçu oluşturduğu gözetilmeden, suç vasfında yanılgıya düşülerek yazılı şekilde TCK.nın 109/2. maddesi uyarınca cezalandırılmasına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA 30.11.2021 gününde oybirliği ile karar verildi.
