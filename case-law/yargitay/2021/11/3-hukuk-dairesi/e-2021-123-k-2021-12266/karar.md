@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2021/123 E. , 2021/12266 K.
+
+"İçtihat Metni"MAHKEMESİ : KOCAELİ 1. ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen itirazın iptali davasının reddine dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davacı tarafın istinaf başvurusunun esastan reddine yönelik olarak verilen karar, davacı vekili tarafından duruşmalı olarak temyiz edilmekle; duruşma günü olarak belirlenen 30/11/2021 tarihinde davacı asil ile vekilleri Av. ... ve Av. geldiler. Karşı taraftan gelen olmadı. Hazır bulunan asil ve vekillerin sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat 14.00'e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Bölge Adliye Mahkemesince, davacı vekilinin temyiz başvurusunun, bölge adliye mahkemesi ilamının davacı vekiline, e-tebliğin mevzuatı gereği 06/10/2020 günü tebliğ edildiği, buna göre davacının temyiz başvuru süresinin, bu tarih itibariyle iki haftalık sürenin sonu olan 20/10/2020 gününün mesai saatinde (elektronik ortamda yapılacak işlemler için gün sonunda) sona erdiği ve 28/10/2020 tarihinde temyiz süresini geçirdikten sonra temyiz kanun yoluna başvurulduğundan davacı tarafın temyiz başvurusunun süre yönünden reddine dair verilen 02/11/2020 tarihli ek karar ile temyiz dilekçesinin reddine karar verilmiş, bu ek
+kararın süresi içerisinde davacı vekilince temyiz edilmesi üzerine yapılan incelemede mahkemenin temyiz dilekçesinin reddine dair 02/11/2020 tarihli ek kararının usul ve yasaya uygun olduğu anlaşılmakla ek kararın ONANMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 30/11/2021 tarihinde oy birliği ile karar verildi
