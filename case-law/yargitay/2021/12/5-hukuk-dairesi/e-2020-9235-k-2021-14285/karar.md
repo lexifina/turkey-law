@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2020/9235 E. , 2021/14285 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini, birleştirilen dava ise TMK'nın 1007. maddesi uyarınca zararın tazminine ilişkin açılan ilk davada saklı tutulan bölümün tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini, birleştirilen dava ise TMK'nın 1007. maddesi uyarınca zararın tazminine ilişkin açılan ilk davada saklı tutulan bölümün tahsili istemine ilişkindir.
+Mahkemece, bozma kararına uyularak asıl davanın kabulü ile toplam 10.000,00-TL tazminat bedelinin 22.01.2010 tarihinden, birleştirilen davanın kabulü ile toplam 204.416,75-TL tazminat bedelinin 10.02.2012 işleyecek yasal faizi ile birlikte davalı Hazineden alınarak davacıya verilmesine karar verilmiş; hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Dosyanın incelenmesinden; dava konusu ... İli, ... İlçesi, ... Mahallesi, 2718 parsel sayılı, 4.035 m² yüzölçümlü arsa vasıflı taşınmazın, Orman Genel Müdürlüğü tarafından açılan dava sonucunda ... 4. Asliye Hukuk Mahkemesi'nin 2008/421 Esas - 2008/5088 Karar sayılı ilamı ile taşınmazın tamamının tapusunun iptali ile orman vasfı ile Hazine adına tesciline karar verildiği, kararın temyiz incelemesinden geçerek 15.09.2009 tarihinde kesinleştiği, eldeki davanın 22.01.2010 tarihinde 10 yıllık zamanaşımı süresi içerisinde açıldığı anlaşılmaktadır.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, tapu kaydı mahkeme kararı ile iptal edilen arsa niteliğindeki ... İli, ... İlçesi, ... Mahallesi, 2718 parsel sayılı taşınmaza emsal karşılaştırması yapılarak tazminata hükmolunmasında bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, 01/12/2021 gününde oybirliğiyle karar verildi.
