@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2020/8258 E. , 2021/14237 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+DAVACILAR : ... vd. Vek.Av....
+
+Taraflar arasındaki tapu kaydının mahkeme kararıyla iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'un 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı, davalı Hazine vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte ... 1. Asliye Hukuk Mahkemesi'nin 2017/163 E. - 2017/698 K. sayılı kararının Yargıtay'ca incelenmesi davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, tapu kaydının mahkeme kararıyla iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'un 1007. maddesi uyarınca tazmini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı Hazine vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Dosya içindeki bilgi ve belgelere, kararın dayandığı gerekçelere göre; dava konusu ... İli, ... İlçesi, ... Mahallesi 1038 parsel sayılı taşınmazın Orman Genel Müdürlüğü tarafından açılan dava sonucunda ... 1. Asliye Hukuk Mahkemesinin 2012/706 - 2014/127 E/K. sayılı kararı ile taşınmazın 8269.05 m²'lik kısmının orman olduğu gerekçesiyle tapusunun iptaline ve orman vasfı ile Hazine adına tesciline karar verildiği, kararın temyiz incelemesinden geçerek 02.02.2016 tarihinde kesinleştiği, eldeki davanın 14.04.2017 tarihinde 10 yıllık zamanaşımı süresi içerisinde açıldığı anlaşılmaktadır.
+Arsa niteliğindeki dava konusu taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve taşınmazın gerçek bedelinin TMK'nın 1007.maddesi gereğince davalı Hazineden tahsiline karar verilmesine ilişkin ilk derece mahkemesince verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, 01/12/2021 gününde oybirliğiyle karar verildi.
