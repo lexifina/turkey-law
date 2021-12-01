@@ -1,0 +1,22 @@
+4. Hukuk Dairesi 2021/4274 E. , 2021/9574 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı itirazın reddine dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Başvuran vekili; davacı desteğinin sürücüsü olduğu tescilsiz motosiklet ile dava dışı ...sevk ve idaresindeki aracın karıştığı kazada davacı desteğinin vefat ettiğini 1.000,00 TL belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL'nin davalıdan tahsilini talep etmiş, 06/06/2017 tarihli dilekçesi ile talebini 41.807.91 TL olarak yükseltmiştir.
+Davalı vekili, başvurunun reddini savunmuştur.
+Sigorta Uyuşmazlık Hakem Heyeti tarafından, iddia, savunma, yapılan yargılama ve toplanan delillere göre; başvuru sahibi ... için 41.807,91 TL tazminat talebinin kabulü ile davalıdan tahsiline
+
+karar verilmiş; karara davalı vekili tarafından itiraz edilmiştir.
+Sigorta İtiraz Hakem Heyeti tarafından uyuşmazlık hakem heyetince verilen karara davalı vekilinin yapmış olduğu itirazın reddine
+dair karar, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bentler kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
+... Yönetmeliği'nin 9. maddesine göre, ... trafik sigortası bulunmayan araçların neden olduğu zararları teminat altına alınmaktadır.
+2918 sayılı KTK'nın 91. maddesinde; motorlu araçların trafik sigortası yaptırmalarının zorunlu olduğu, ... Yönetmeliğinin 9. maddesinde; trafik sigortası bulunmayan araçların neden olduğu bedensel zararlar için Güvence Hesabına başvurulabileceği, belirtilmiş, motorlu bisikletin tanımının yapıldığı 2918 sayılı KTK'nin 3.maddesinde; motorlu bisikletin, silindir hacmi 50 cc'yi geçmeyen içten patlamalı motorla donatılmış ve imal hızı saatte 50km den az olan bisiklet olduğu düzenlenmiş, 2918 sayılı KTK'nın 103. maddesinde ise; motorsuz taşıtlar ile motorlu bisiklet sürücülerinin hukuki sorumluluğunun genel hükümlere tabi bulunduğu öngörülmüştür.
+Somut olayda, trafik kazası tespit tutanağında desteğin kullandığı tescilsiz araç için araç cinsi bölümünde 3 numara motobisiklet kısmı işaretlenmiş olup model marka kısmında mobilet yazmaktadır, dosyadaki ifadelerde aracın motorlu bisiklet olduğundan bahsedilmiştir. Her ne kadar İtiraz Hakem Heyetince dosyada mübrez resmi belgelerde ve ifade tutanaklarda dava konusu kazaya karışan aracın motosiklet olduğu anlaşılmakta olup aksini ispata elverişli delil ve belge davalı tarafından dosyaya sunulmadığı belirtilmiş ise de bu konuda araştırma yapılmadığından dosya kapsamından aracın trafik sigortası yaptırması zorunlu bir araç olup olmadığı anlaşılamamaktadır.
+Bu durumda itiraz hakem heyetince trafik sigortası bulunmayan araç nedeniyle zararın doğduğu ve davalı ...'nın zarardan sorumlu olduğu davacı tarafça iddia edildiğine göre, aracın trafik sigortası yaptırması zorunlu araçlardan olduğunun ispat yükünün de davacı üzerinde olduğu gözetilmek suretiyle; ceza dosyası da irdelenerek, söz konusu motosiklete ilişkin bilgilerin sorulması, davacıların desteğinin idaresindeki tescilsiz motosiklete ilişkin fatura var ise faturanın sunulması için davacı tarafa uygun bir süre verilip belgenin temin edilmesi; bahsi geçen motosikletin davacı elinde bulunması halinde, araç üzerinde, aksi halde ceza mahkemesi dosya kapsamında elde edilen CD ve fotoğraflar üzerinden uzman makine mühendisi marifetiyle inceleme yapılıp araç motor silindir hacminin belirlenmesi; silindir hacminin 50 cm küpün üzerinde trafik sigortası yapılması zorunlu araçlardan olduğunun anlaşılması halinde davalı ...'nın sorumlu olduğu gözetilerek işin esasına girilmesi gerekirken aracın niteliği konusunda eksik inceleme yapılarak sonucuna göre karar verilmesi gerektiğinin gözetilmemesi yanılgıya dayalı olup karar bu yönüyle bozulmuştur.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine, 01/12/2021 gününde oybirliğiyle karar verildi.
