@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/7531 E. , 2021/11262 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+
+Kullanılan son fatura tarihinin 27/07/2007 olması ve suça konu faturaların gelir stopaj vergisinde kullanılmaları nedeniyle suç tarihinin "21.08.2007" olduğu belirlenerek ve 5271 sayılı CMK’nin 231/8-son cümlesi uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 06/06/2014 tarihinden, denetim süresi içinde ikinci suçların işlendiği 19/06/2015 ve 18/07/2015 tarihlerine kadar dava zamanaşımlarının durduğu gözetilerek yapılan incelemede;
+Sanıklara yüklenen “2007 takvim yılında sahte fatura kullanma” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 21/08/2007 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanıklar müdafilerinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 01.12.2021 tarihinde oy birliğiyle karar verildi.
