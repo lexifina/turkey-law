@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2019/4891 E. , 2021/22031 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kişiyi hürriyetinden yoksun kılma, tehdit
+HÜKÜMLER : Beraat
+
+Gereği görüşülüp düşünüldü:
+Sanık ... ve sanık ... haklarında kişiyi hürriyetinden yoksun kılma, sanık ... hakkında tehdit suçundan kurulan hükümlere yönelik katılan ... (...) vekilinin temyiz talebinin incelenmesinde;
+Tüm dosya kapsamında, katılan ... (...)'nin 6 ay önce akrabası olan sanık ... ile nişanlandığı ancak bir süre sonra tartışmaya başlayıp olay tarihi itibari ile de görüşmedikleri, mağdurenin olay günü sabah saat 06:50 sıralarında işe gitmek için evinden çıktığı sırada, sanıkların da yolda araç içinde bekledikleri, sanık ...'ın araçtan çıkarak mağdurenin yanına gelip kolundan tutup, ağzını kapatarak zorla aracın arkasına bindirdiği ve sanık ...'nin aracı kullanarak olay yerinden ayrıldıkları, mağdurenin işe gitmediğini öğrenen ablası ve abisinin mağdurenin telefonuna ulaşamamaları üzerine kendilerini arayan sanık ...'den mağdurenin kaçırıldığını öğrenmeleri üzerine Emniyet birimine giderek durumu bildirdikleri, sanık ...'ın araç içinde seyir halindeyken mağdureye "benimle evlenmezsen seni öldürürüm" şeklinde söylediği mağdurenin de "beni kaçırırsan kendimi öldürürüm" şeklinde konuşması akabinde, sanığın mağdureyi Uzunköprü'de bulunan annesinin yanına bıraktığı anlaşılmakla; alınan Adli Rapor'a göre mağdurenin basit tıbbi müdahale ile giderilir şekilde yaralanması, mağdure ve tanık beyanları ile sanıkların tevilli ikrarları karşısında, tehdit suçunun kişiyi hürriyetinden yoksun kılma suçunun unsuru olduğu ve sanıkların sübut bulan eylemlerine uyan 5237 sayılı Türk Ceza Kanunu'nun 109/2, 109/3-b,f., 109/5. maddelerinde düzenlenen kişiyi hürriyetinden yoksun kılma suçundan ayrı ayrı mahkumiyetleri yerine, yasal ve yerinde olmayan gerekçe ile yazılı şekilde hükümler kurulması,
+Yasaya aykırı, katılan ... (...) vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nın 321. maddesi gereğince BOZULMASINA, 01.12.2021 gününde oybirliğiyle karar verildi.
