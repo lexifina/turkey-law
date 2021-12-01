@@ -1,0 +1,9 @@
+1. Hukuk Dairesi 2021/9370 E. , 2021/7393 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : ELATMANIN ÖNLENMESİ
+
+-KARAR-
+Asıl dava, çaplı taşınmaza el atmanın önlenmesi, birleştirilen 2005/372 Esas sayılı dava harici satış sözleşmesine dayalı tapu iptali ve tescil, birleştirilen 2012/85 Esas sayılı dava harici satış senedinin iptali isteklerine ilişkin olup, yerel mahkemece el atmanın önlenmesi talebine ilişkin 2015/200 Esas sayılı asıl dava ile harici satış senedinin iptali isteğine ilişkin 2012/85 Esas sayılı davanın reddine, tapu iptali ve tescil talebine ilişkin birleştirilen 2005/372 Esas sayılı davanın ise kabulüne karar verilmiş, karar asıl ve birleştirilen 2012/85 Esas sayılı davada davacı-birleştirilen 2005/372 Esas sayılı davada davalılar vekili tarafından süresinde temyiz edilmiş, 2015/85 Esas sayılı dava için temyiz başvuru harcı ve temyiz karar harcı, 2005/372 Esas sayılı dava için ise temyiz başvuru harcının yatırılması için muhtıra tebliğ edilmiş, ancak anılan her iki dava için belirtilen harçların yatırılmaması nedeniyle Mahkemece 28.05.2021 tarihli ek karar ile 2012/85 Esas ve 2005/372 Esas sayılı davalar yönünden temyiz isteğinden vazgeçmiş sayılmasına karar verilmiş, ek karara karşı temyize gelinmediğinden, sadece 2015/200 Esas sayılı el atmanın önlenmesi isteğine ilişkin asıl dava için davacılar vekilinin temyiz itirazları inceleme konusu kalmıştır.
+Yargıtay Birinci Başkanlık Kurulunun 02.07.2021 tarihli ve 211 sayılı kararı ile aynen kabul edilen ve 09.07.2021 günü Resmi Gazete'de yayımlanarak yürürlüğe giren hukuk dairelerine ilişkin iş bölümü uyarınca bu davanın temyiz incelemesi Yargıtay 7. Hukuk Dairesine ait bulunmaktadır.
+Hâl böyle olunca, 2797 sayılı Yargıtay Kanunu'nun 23.07.2016 tarihinde yürürlüğe giren 6723 sayılı Kanun'un 21. maddesi ile değişik 60/3. maddesi gereğince dosyanın Yargıtay 7. Hukuk Dairesine GÖNDERİLMESİNE, 01.12.2021 tarihinde oybirliğiyle karar verildi.
