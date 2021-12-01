@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/23772 E. , 2021/18599 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır'', aynı Kanunun 294. maddesinin ''temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar'' şeklinde düzenlendiği de gözetilerek yapılan incelemede;
+28.06.2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 62. maddesi ile değişik 5237 sayılı TCK'nın 142/2-h ve 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırı dikkate alınarak, 5271 sayılı CMK’nın 150/3. maddesi uyarınca sanık ...’a atanan zorunlu müdafiinin karar duruşmasında hazır olması gerektiği gözetilmeden, yargılamaya devam edilerek aynı Kanunun 188/1 ve 289/1-e-h maddelerine aykırı davranılması suretiyle sanığın savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanık ...’un temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin hükmün öncelikle bu nedenle CMK'nın 302/2. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, CMK’nın 304/2-a maddesi gereğince dosyanın gereğinin ifası için İstanbul 38. Asliye Ceza Mahkemesine, karardan bir örneğin İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmesine, 01.12.2021 tarihinde oy birliğiyle karar verildi.
