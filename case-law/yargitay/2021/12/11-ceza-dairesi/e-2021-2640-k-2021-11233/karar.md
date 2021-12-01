@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/2640 E. , 2021/11233 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+
+Gerekçeli karar başlığında “2001,2002,2003“ şeklinde eksik yazılan suç tarihlerinin, en aleyhe kabulle 31.12.2001,31.12.2002 ve 31.12.2003 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+5271 sayılı CMK’nin 231/8-son cümlesi uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 13.11.2009 tarihinden, denetim süresi içinde ikinci suçun işlendiği 30.09.2013 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+5237 sayılı TCK’nin 7 ve 5252 sayılı TCK’nin Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9. maddeleri karşısında; sanığa yüklenen “sahte fatura düzenleme” suçunun Kanundaki cezasının miktarı ve üst sınırına göre, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nin 102/4 ve 104/2. maddelerinde öngörülen olağanüstü dava zamanaşımının 31.12.2001, 31.12.2002 ve 31.12.2003 olan suç tarihlerinden hüküm tarihine kadar gerçekleştiği gözetilmeden yargılamaya devamla mahkumiyet hükmü kurulması yasaya aykırı sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen, bu hususta aynı kanunun 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 01.12.2021 tarihinde oy birliğiyle karar verildi.
