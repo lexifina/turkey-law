@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2021/8075 E. , 2021/12353 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki kira sözleşmesinden kaynaklanan itirazın iptali davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde taraf vekillerince temyiz edilmesi üzerine; dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dairemizin 26/05/2021 tarihli ve 2021/2956 Esas 2021/3532 Karar sayılı kararı ile; kararı cevapla birlikte temyiz eden davacı vekili tarafından verilen temyiz dilekçesine ilişkin temyiz harçlarının yatırıldığına dair dosyada herhangi bir bilgi ve belgeye rastlanılamadığı gibi bu dilekçenin karşı tarafa tebliğine dair belgeye de rastlanılamadığı gerekçesiyle dosya mahkemesine iade edilmiştir.
+Dairemizin yukarıda anılan geri çevirme kararı gereklerinin yerine getirildiğine dair dosyada herhangi bir bilgi ve belgeye rastlanılamamıştır.
+Bu durumda, mahkemece, geri çevirme kararının içeriği dikkatlice okunmak suretiyle temyiz incelemesinin daha fazla uzamasına sebebiyet verilmemesi açısından, yeniden yazışmaya mahal vermeksizin, aksi davranışın sorumluluk gerektirdiği de göz önüne alınarak, titizlikle temyiz harçlarının yedi günlük kesin süre içerisinde tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususunun temyiz eden davacı tarafa yazılı olarak bildirilmesi, verilen süre içinde temyiz harçları tamamlanmadığı takdirde mahkeme kararının temyiz edilmemiş sayılmasına karar verilerek ilgilisine tebliğ edilmesi, verilen süre içinde temyiz harçlarının tamamlanması veya mahkeme kararının temyiz edilmemiş sayılmasına dair verilen kararın tebliğinden itibaren yedi gün içinde temyiz edilmesi halinde temyiz dilekçesinin karşı tarafa tebliğ edilerek inceleme yapılmak üzere Dairemize gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 01/12/2021 tarihinde oy birliği ile karar verildi.
