@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/14304 E. , 2021/20345 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü:
+Sanığın eylemini gece vakti ve birden fazla kişi ile birlikte işlemiş olması nedeniyle TCK’nın 116/4 ve 119/1-c maddeleri uyarınca zamanaşımı süresinin dolmadığı anlaşılmakla yapılan incelemede;
+5271 sayılı CMK’nın 231. maddesinin 8. fıkrasında, hükmün açıklanmasının geri bırakılması halinde, denetim süresi içinde dava zamanaşımının duracağı ve maddenin 11. fıkrasında, denetim süresi içinde kasten yeni bir suç işlenmesi halinde mahkemece hükmün açıklanacağı düzenlenmiş olup, duran zamanaşımının, denetim süresi içinde işlenen suçtan dolayı verilen hükümlülük kararının kesinleşmesi koşuluyla suçun işlendiği tarihte yeniden işlemeye başlayacağı, dosya kapsamına göre sanık bakımından hükmün açıklanmasının geri bırakılması kararının kesinleştiği 02/07/2014 tarihi itibariyle duran zamanaşımının kesinleşen sonraki mahkûmiyete konu suçun işlendiği 23/01/2016 günü yeniden işlemeye başladığı belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında CMUK'nın 326/son maddesi uyarınca kazanılmış hakka konu olan cezanın 6000 TL adli cezası olduğu ve infazın bu miktar üzerinden yapılmasına karar verilmesi gerektiği gözetilmeden, kazanılmış hak oluşturduğundan bahisle sanığın 6000 TL adli cezası ile cezalandırılmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “CMUK'nın 326-son amir hükmü uyarınca kazanılmış hak ilkesi gözetilerek sanığın önceki yargılamada olduğu gibi neticeten 6000 TL ADLİ PARA CEZASI İLE CEZALANDIRILMASINA" cümlesinin çıkarılarak yerine "CMUK'nın 326/son maddesi uyarınca kazanılmış hak nedeniyle, sanık hakkında hükmolunan 1 yıl 8 ay hapis cezasının 6000 TL adli para cezası üzerinden infazına” ibaresinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 01/12/2021 tarihinde oybirliğiyle karar verildi.
