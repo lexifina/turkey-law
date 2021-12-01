@@ -1,0 +1,18 @@
+1. Ceza Dairesi 2021/9848 E. , 2021/14559 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜMLER : 1) Kayseri 1. Ağır Ceza Mahkemesinin 03.10.2016 tarih ve 2016/146 Esas - 2016/299 Karar sayılı kararı ile; TCK'nin 86/1, 86/3-e, 87/1-c, 62/1,53/1 63, 54. maddeleri gereğince "5 yıl" hapis cezasına mahkumiyet.
+2) Katılan vekilinin istinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanığın kasten öldürmeye teşebbüs suçundan TCK'nin 81/1, 35/2, 62/1, 53/1, 54, 63. maddeleri gereğince "8 yıl 4 ay" hapis cezasına mahkumiyete dair; ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 15.12.2016 tarih ve 2016/29 Esas - 2016/136 Karar sayılı kararı.
+
+TÜRK MİLLETİ ADINA
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 15.12.2016 tarih ve 2016/29 Esas - 2016/136 Karar sayılı kararının, sanık müdafiileri tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Sanık hakkında hükmedilen hapis cezasının 5 yılın üzerinde olması nedeniyle bölge adliye mahkemesince verilen kararın temyize tabi olduğu belirlenerek yapılan incelemede;
+Sanık hakkında kasten yaralama suçundan ilk derece mahkemesince kurulan mahkumiyet hükmüne karşı sanık müdafii ve katılan vekili tarafından süresinde istinaf kanun yoluna başvurulması üzerine "istinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanığın kasten öldürmeye teşebbüs suçundan mahkumiyetine" ilişkin ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 15.12.2016 tarih ve 2016/29 Esas - 2016/136 Karar sayılı kararında bozma sebebi dışında isabetsizlik görülmemiş olduğundan; sanık müdafilerinin, haksız tahrik hükümlerinin uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz sebeplerinin reddine,
+Ancak;
+Oluşa ve dosya kapsamına göre sanığın evinin yanında bulunan ve maliki tarafından kullanılmaması nedeniyle hayvan gübresi döktüğü yeri olay tarihinde traktörü ile sürmeye çalışan katılanın yanına giderek ve kiralandığından da haberi olmaksızın bulunduğu yeri sürmemesi konusunda uyardığı olumsuz cevap aldığında küçük boyda ve hareket halindeki traktöre bir yandan binmeye çalışırken bir yandan da hamili olduğu bıçağı savurmak suretiyle onu yaraladığı sırada yere düştükten sonra oğlu ve eşinin gelerek onu götürdüklerinin anlaşıldığı olayda, tarafların amca oğlu olup aralarında bir kırgınlık olmakla birlikte öldürmeyi gerektirecek nitelikte bir husumet olmaması, traktörün tarla sürür vaziyette dolayısıyla hedefin hareketli olması, sanığın yarı binili vaziyette rastgele savurduğu bıçağın sanığın yüz ve boyun bölgesine gelmekle birlikte hayati tehlike yaratmayacak nitelikte olması, sayısı ve vurduktan sonra yere düştüklerinde müsait ve imkan olmasına rağmen katılanın beyanına göre bir daha vurmadığı ve ciddi bir engel yokken eylemini sonlandırdığı bu haliyle sanığın dış aleme yansıyan hareketleri karşısında suç kastının yaralama olduğunun kabulü yerine kasten öldürmeye teşebbüsten hüküm kurulması,
+Bozmayı gerektirdiğinden, sanık müdafilerinin temyiz istemleri bu sebeple yerinde görüldüğünden, ... Bölge Adliye Mahkemesi 1. Ceza Dairesi 15.12.2016 tarih ve 2016/29 Esas - 2016/136 Karar sayılı kararının 5271 sayılı CMK'nin 302/2. maddesi gereğince BOZULMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.12.2021 gününde Üyeler ... ve ...'ın kararın onanması gerektiği şeklindeki karşı oyları nedeniyle oy çokluğuyla karar verildi.
