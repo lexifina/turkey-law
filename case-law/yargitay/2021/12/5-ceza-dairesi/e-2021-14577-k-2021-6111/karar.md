@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/14577 E. , 2021/6111 K.
+
+"İçtihat Metni"
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Mersin 8. Ağır Ceza Mahkemesiyle İzmir 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayların anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçları yönünden hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Mersin 8. Ağır Ceza Mahkemesinin 2021/160 Esas sayılı davası ile İzmir 7. Ağır Ceza Mahkemesinin 2019/414 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın İzmir 7. Ağır Ceza Mahkemesinin 2019/414 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/12/2021 tarihinde oy birliğiyle karar verildi.
