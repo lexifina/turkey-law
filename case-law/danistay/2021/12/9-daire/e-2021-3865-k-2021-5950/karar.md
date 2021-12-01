@@ -1,0 +1,22 @@
+Danıştay 9. Daire Başkanlığı 2021/3865 E. , 2021/5950 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+DOKUZUNCU DAİRE
+Esas No : 2021/3865
+Karar No : 2021/5950
+
+TEMYİZ EDEN (DAVALI) : … Başkanlığı-…
+
+KARŞI TARAF (DAVACI) : … Ulaşım Araçları San. ve Tic. Ltd. Şti.
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : Davacı tarafından 29/11/2011 tarihinde ödenen 259.846,37TL damga vergisinin iadesi istemiyle yapılan düzeltme-şikayet başvurusunun reddine ilişkin ... tarih ve ... sayılı işlemin iptali istemiyle açılan davayı; Danıştay Dokuzuncu Dairesince dava konusu damga vergisinin yarısına ilişkin olarak verilen bozma kararına uymak suretiyle kabul eden … Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararının, dilekçede ileri sürülen iddialarla temyizen incelenerek bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI: Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ …'İN DÜŞÜNCESİ: İleri sürülen iddialar Vergi Mahkemesi kararının bozulmasını gerektirecek nitelikte bulunmadığından, temyiz isteminin reddi gerekeceği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dokuzuncu Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+Vergi mahkemesi kararlarının Danıştay tarafından bozulması halinde yeniden verilecek kararlara karşı yapılacak temyiz başvuruları vergi mahkemesince bozma esaslarına uyulmuş olup olmadığı yönünden incelenebileceğinden ve olayda, Vergi Mahkemesince bozma kararına uyularak karar verildiği anlaşıldığından, temyiz isteminin reddine ve kararın onanmasına, 2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 01/12/2021 tarihinde oybirliğiyle karar verildi.
