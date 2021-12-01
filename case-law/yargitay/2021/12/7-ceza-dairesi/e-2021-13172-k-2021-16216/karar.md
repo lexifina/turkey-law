@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/13172 E. , 2021/16216 K.
+
+"İçtihat Metni"
+
+2918 sayılı Karayolları Trafik Kanunu'na muhalefet etmekten kabahatli ... hakkında 2.248,00 Türk lirası idarî para cezası uygulanmasına dair Karayolları Genel Müdürlüğü 3. Bölge Müdürlüğünün 26/03/2020 tarihli ve IB 506901 sayılı idarî yaptırım kararına karşı yapılan başvurunun reddine ilişkin Kadınhanı Sulh Ceza Hâkimliğinin 04/06/2020 tarihli ve 2020/100 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 05.10.2012 tarihli kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 27/10/2020 tarihli ve KYB. 2020/90646 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, muterizin idarî para cezası karar tutanağının tanzim edildiği tarihten önce idari para cezasına konu olan 41 YM 120 plakalı otomobilini dosyada örneği mevcut olan Beşiktaş 26. Noterliğinin 04/05/2018 tarihli ve 29379 yevmiye numaralı araç satış sözleşmesi ile Küçük Uluslararası Nakliyat Sanayi ve Ticaret Limited Şirketi'ne satmış olduğunun anlaşılması karşısında, itirazın kabulü yerine, yazılı şekilde reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriğindeki hususlar yerinde görüldüğünden, Kadınhanı Sulh Ceza Hakimliğinin 04.06.2020 tarih, 2020/100 D.İş sayılı kararının 5271 sayılı CMK'nun 309/4-d maddesi uyarınca BOZULMASINA, kabahatli hakkında uygulanan idari yaptırım kararının kaldırılmasına, 01.12.2021 tarihinde oy birliğiyle karar verildi.
