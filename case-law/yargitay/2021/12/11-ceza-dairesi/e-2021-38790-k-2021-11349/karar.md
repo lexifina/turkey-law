@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/38790 E. , 2021/11349 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+
+Sanığın üzerine atılı güveni kötüye kullanma suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+1)Sanığa isnat edilen ve üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren “ Güveni kötüye kullanma" suçundan dolayı kurulan hükümden sonra, 16/03/2021 tarih ve 31425 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 14/01/2021 tarihli 2020/81 Esas ve 2021/4 Karar sayılı kararı ile 5271 sayılı Ceza Muhakemesi Kanunu’na 17/10/2019 tarih ve 7188 sayılı Kanun'un 31. maddesiyle eklenen geçici 5. maddesinin (d) bendinde yer alan “hükme bağlanmış” ibaresinin, basit yargılama usulü yönünden Anayasa’ya aykırı bulunarak iptal edilmiş olması karşısında; sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+2)Kabule göre de;
+a)Bozma ilamına konu edilen hükümde sanık hakkında güveni kötüye kullanma suçundan 5 ay hapis cezasına hükmolunduğu ve anılan hükmün sanık tarafından temyiz edilip, aleyhe temyiz bulunmaması nedeniyle, bu hususun 5320 sayılı Kanun'un 8/1. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'nin 326/son maddesi gereğince sanık yönünden kazanılmış hak teşkil ettiği gözetilmeden, sanık aleyhine hüküm doğuracak şekilde bozma ilamından sonra yapılan yargılama sonunda, sanık hakkında 5 ay hapis ve 80 TL adli para cezasının uygulanmasına hükmedilerek CMUK'nin 326/son maddesinde düzenlenen kazanılmış hak kuralının ihlal edilmesi,
+b)Sanığın tekerrüre esas alınan K.Çekmece 6 Asliye Ceza Mahkemesinin 2009/1790 Esas ve 2009/2053 Karar sayılı ilamına konu TCK’nin 157/1 maddesindeki dolandırıcılık suçunun 02/12/2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. maddesine göre uzlaşma kapsamına alındığı anlaşılmakla; bu suç yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılıp, sonucuna göre sanık hakkında TCK 58.md.nin uygulanıp uygulanmayacağına karar verilmesi gerektiğinin gözetilmemesi,
+
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 01.12.2021 tarihinde oy birliğiyle karar verildi.
