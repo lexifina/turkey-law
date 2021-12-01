@@ -1,0 +1,8 @@
+1. Hukuk Dairesi 2021/5664 E. , 2021/7432 K.
+
+"İçtihat Metni"
+MAHKEMESİ : HATAY 1. ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı Hatay 1. Asliye Hukuk Mahkemesinden verilen 09/10/2020 gün ve 2019/269 - 2020/199 sayılı karar davacı ... v.d. tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 01/12/2021 Çarşamba günü için yapılan tebligat üzerine temyiz eden davacı ... v.d. vekili Avukat..., davalı Hazine vekili Avukat ...... geldiler. Davetiye tebliğine rağmen diğer davacı ve davalılar gelmediler. Yokluklarında duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Dosya incelenerek gereği görüşüldü:
+Mahkemece temyiz istemi nedeniyle gönderilen dosyanın incelenmesinde, birleşen Hatay 1. Asliye Hukuk Mahkemesinin 1988/717 Esas, 1996/563 Esas, 2006/25 Esas sayılı dosyalarının dosya arasında olmadığı gibi, eldeki dosyanın da 2008 yılı öncesine ait kısmının bulunmadığı anlaşılmakla; eldeki dava dosyasının eki niteliğinde olan tüm dosyaların mahkeme arşivi veya dosya eklerinin bulunabileceği diğer yerlerden sıkıca ve titizlikle araştırılması, dosyanın eki niteliğinde olan ancak gönderilmeyen başka dosya ve belgelerin bulunması halinde eldeki dosya ile birleştirilmesi, bulunamaması halinde bu hususun resmi belge ile tevsik edilmesi; bu aşamada yapılacak tüm işlemlerin tutanağa bağlanması, bulunan dosya ve eklerinin dosya içerisine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 01/12/2021 tarihinde oybirliğiyle karar verildi.
