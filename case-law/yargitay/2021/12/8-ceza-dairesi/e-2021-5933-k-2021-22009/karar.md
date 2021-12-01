@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2021/5933 E. , 2021/22009 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Banka veya kredi kartlarının kötüye kullanılması
+HÜKÜMLER : Beraat
+
+Gereği görüşülüp düşünüldü:
+Oluşa ve tüm dosya kapsamına göre; müşteki ...’nin Finansbank’a ait kredi kartı ile katılan şirkette yapılan harcamalar dışında 16.08.2007 tarihinde www...., 18.08.2007 Microsoft Adrenter ve 19.08.2007 tarihlerinde yapılan iki adet harcamaya ilişkin itiraz dilekçesi sunmuş olması, müşteki ...’nin kredi kartından yapılan harcamalara yönelik Terme Cumhuriyet Başsavcılığına şikayette bulunduğunu beyan etmesi, katılan şirket vekilinin satın alınan reklam hakkı karşılığında yayınlanan reklamlar son kullanıcılar tarafından tıklandıkça reklam hakkı alan site sahiplerine müvekkili şirket tarafından belli oranda bir ödeme yapıldığını belirtmesi karşısında; müşteki ...’nin kredi kartları ile yapılan diğer harcamalara ilişkin araştırma yapılarak kim veya kimler tarafından ne şekilde alışveriş yapıldığının tespiti, Terme Cumhuriyet Başsavcılığından müşteki ...’nin şikayeti üzerine soruşturma yapılıp yapılmadığı sorulmasına, yapılmış ise soruşturma ve kovuşturma evraklarının onaylı örneğinin dosya arasına alınması, reklam hakkı nedeniyle katılan şirket tarafından site sahiplerine yapılan ödemenin ne şekilde yapıldığı katılan şirketten sorulmasına, banka aracılığıyla yapılmış ise ödeme yapılan banka hesaplarının kim veya kimlere ait olduğu belirlenmesi suretiyle tüm delillerin birlikte değerlendirilerek sanıkların hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik araştırmayla yazılı biçimde beraat kararları verilmesi,
+Yasaya aykırı, katılan şirket vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nın 321. maddesi gereğince BOZULMASINA, 01.12.2021 gününde oybirliğiyle karar verildi.
