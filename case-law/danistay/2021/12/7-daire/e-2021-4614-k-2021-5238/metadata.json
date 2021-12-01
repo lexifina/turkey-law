@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "7. Daire",
+  "chamber_as_listed": "7. Daire",
+  "esas_no": "2021/4614",
+  "karar_no": "2021/5238",
+  "decision_date": "2021-12-01",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=737002900",
+  "source_id": "737002900",
+  "source_sha256": "01eaf2623983a8a487e8b7d0179d9155930112b55225e2fcab72c9c939b3f8cb",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:737002900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
