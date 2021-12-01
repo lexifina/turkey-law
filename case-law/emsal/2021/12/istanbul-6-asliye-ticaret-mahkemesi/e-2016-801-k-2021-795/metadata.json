@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 6. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 6. Asliye Ticaret Mahkemesi",
+  "esas_no": "2016/801",
+  "karar_no": "2021/795",
+  "decision_date": "2021-12-01",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=706963700",
+  "source_id": "706963700",
+  "source_sha256": "aa8a24859e47e820f13be26c467435a03279572d3a0a1fed6e998c42accad9b8",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:706963700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
