@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2021/11487 E. , 2021/11824 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davacı Hazine'nin davasının kısmen kabulüne, kısmen reddine karar verilmiş olup hükmün davacı Hazine vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü.
+K A R A R
+Mahkemenin verdiği karar Yargıtay tarafından bozulmuş olup, uyulan bozma ilamında özetle; "Taraflar arasında kesin hüküm teşkil eden Asliye Hukuk Mahkemesinin 1953/37-117 Esas ve Karar sayılı dosyası ile fen bilirkişi raporu ve krokisinin usulünce çekişmeli taşınmaza uygulanarak kapsamının belirlenmesi, kesin hüküm kapsamında kalmayan bölüm için tespite esas tapu kaydının tesisisinden itibaren getirtilerek yöntemince uygulanması" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda, davanın reddi ile temyize konu 11 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu dairesinde hüküm tesis edildiğine göre yerinde olmayan temyiz itirazlarının reddi ile usul, kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına 01.12.2021 tarihinde oy birliğiyle karar verildi.
