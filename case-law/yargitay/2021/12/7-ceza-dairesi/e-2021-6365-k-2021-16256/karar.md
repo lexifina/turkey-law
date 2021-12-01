@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/6365 E. , 2021/16256 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay günü ihbar üzerine durdurulan sanığın sürücülüğündeki araçta kaçak akaryakıt ele geçirilmesi şeklinde gerçekleşen olayda;
+Sanığın aşamalarda alınan savunmalarında araçta şoför olarak çalıştığını, genelde İran'a yük taşındığını, aracı iki gün önce aracın diğer şoföründen teslim aldığını, araç İran'dan geldiği için akaryakıtın oradan alınmış olabileceğini beyan ettiği ancak dosya kapsamında aracın ülkeye giriş çıkış tarihlerine dair tespit bulunmadığı görüldüğünden, söz konusu aracının ülkeye giriş çıkış kayıtlarının araştırılması, giriş çıkış kayıtlarının var olduğunun belirlenmesi halinde, ... plakalı aracın muafiyet kapsamında getirebileceği akaryakıt miktarının ilgili mercilerden araştırılması ve muafiyet kapsamında getirildiğinin tespiti halinde sanığın üzerine atılı suç oluşturmadığından beraatine, giriş çıkış kayıtlarının olmadığının belirlenmesi halinde ise ticari olarak kullanılan araçta ele geçen kaçak akaryakıt bakımından sanığın mahkumiyetine karar verilmesi gerektiği halde eksik inceleme ve araştırma ile yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanık ...’ın, katılan ... İdaresi adına Hazine vekilinin ve o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 01.12.2021 tarihinde oy birliğiyle karar verildi.
