@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2021/16484 E. , 2021/20541 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü:
+Sanığın kapıları kilitli olmayan araçtan müştekiye ait çantayı çalması şeklindeki eylemine uyan 765 sayılı TCK'nın 491/1 ve 102/4. maddeleri ile 5237 sayılı TCK'nın aynı suça uyan 141/1 ve 66/1-e. maddelerinin ayrı ayrı bir bütün olarak uygulanması sonucu, anılan Kanun'un 7/2, 5252 sayılı Kanun'un 9/3. maddeleri ışığında, zamanaşımı süresi bakımından 765 sayılı Yasa hükümlerinin sanık yararına olduğu belirlenerek yapılan incelemede;
+Sanığın üzerine atılı ve eylemine uyan 765 sayılı TCK'nın 491/1. maddesindeki hırsızlık suçu için öngörülen cezanın türü ve üst sınırına göre, aynı Kanun'un 102/4. maddesinde belirtilen 5 yıllık zamanaşımının, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 15.09.2009 tarihi itibariyle durduğu ve sanığın denetim süresi içerisinde işlediği kasıtlı suçtan dolayı verilen hükmün kesinleşmiş olması karşısında, denetim süresi içerisindeki suçun işlendiği 20.12.2010 günü yeniden işlemeye başladığı dikkate alındığında, 02.11.2006 olan ilk mahkumiyet tarihinden 28.01.2021 olan son mahkumiyet hüküm tarihine kadar geçtiği gözetilerek kamu davasının zamanaşımı nedeniyle düşürülmesi yerine yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının, 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle istem gibi DÜŞÜRÜLMESİNE, 02.12.2021 gününde oybirliğiyle karar verildi.
