@@ -1,0 +1,9 @@
+1. Hukuk Dairesi 2021/5274 E. , 2021/7514 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : YARGILANMANIN YENİLENMESİ
+
+Taraflar arasındaki davadan dolayı ... 4. Asliye Hukuk Mahkemesinden verilen 25/11/1998 gün ve 1997/275 Esas, 1998/718 Karar sayılı karar davalı vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 02/12/2021 Perşembe günü için yapılan tebligat üzerine temyiz eden davalı ... vekili Avukat .... geldi. Başka gelen olmadı. Duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekilin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Dosya incelenerek gereği görüşüldü.
+Bölge Adliye Mahkemeleri 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 25. ve geçici 2. maddeleri uyarınca kurulmuş ve Adalet Bakanlığının 07.11.2015 tarihli 29525 sayılı Resmi Gazete'de yayınlanan kararı uyarınca tüm yurtta 20.07.2016 tarihinde göreve başlamışlardır. 6100 sayılı Hukuk Muhakemeleri Kanununun 341. maddesi uyarınca İlk Derece Mahkemelerinden verilen nihai kararlar istinaf yoluna tabidir.
+Görülmekte olan davada uyuşmazlık, yargılamanın yenilenmesi istemine ilişkin olup, 20.07.2016 tarihinden sonra karar verilmiştir. Yargılamanın yenilenmesi istemi ayrı bir dava olup, karar tarihi itibariyle kanun yolu değerlendirilmesi yapılmalıdır.
+Hal böyle olunca, yukarıda açıklanan nedenlerle kanun yolu inceleme görevi Bölge Adliye Mahkemesine ait olduğundan, kanun yolu değerlendirmesi yapmak üzere dosyanın ilgili Bölge Adliye Mahkemesi Hukuk Dairesine gönderilmek üzere yerel mahkemesine İADESİNE, alınan peşin harcın istek halinde yatırana iadesine, 02/12/2021 tarihinde oybirliğiyle karar verildi.
