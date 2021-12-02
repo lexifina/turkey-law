@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/5857 E. , 2021/9652 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazası sonucu ölüm nedeniyle maddi tazminat davasının Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun kabulüne dair verilen 20/10/2017 günlü kararın davalı vekilinin başvurusu üzerine yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davalı vekilinin itirazının reddine dair verilen 25/01/2018 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Davacı vekili, davalıya zorunlu mali mesuliyet sigortası ile sigortalı olan ... plakalı aracın yapmış olduğu tek taraflı kaza neticesinde başvuranın eşi desteğin vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 4.000,00 TL destekten yoksun kalma tazminatının ve 1.000,00 TL cenaze defin giderinin temerrüt tarihinden itibaren işleyecek avans faizi birlikte tahsilini talep etmiş; yargılama sırasında detekten yoksun kalma tazminatı talebini 94.471,80 TL'ye cenaze defin gideri talebini 3.294,00 TL’ye yükseltmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, 94.471,80 TL destekten yoksun kalma tazminatı, 3.294,00 TL. cenaze ve defin gideri, olmak üzere toplam 97.765,80 TL'nin 12/05/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; davalı vekilinin itirazı üzerine İtiraz Hakem Heyetince, davalı vekilinin itirazının reddine karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 5.044,69 TL kalan onama harcının temyiz eden davalıdan alınmasına 02/12/2021 gününde oybirliğiyle karar verildi.
