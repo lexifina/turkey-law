@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2021/2718 E. , 2021/6140 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... Anadolu 69. Asliye Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... 1. Ağır Ceza Mahkemesi'ne nitelikli dolandırıcılık suçundan açılan davada mahkemece eylemin basit dolandırıcılık kapsamında kaldığından bahisle görevsizlik kararı verilip dosyanın ... 2. Asliye Ceza Mahkemesine gönderilmesi üzerine, ... 2. Asliye Ceza Mahkemesince yetkisizlik kararı ile dosyanın ... Anadolu 69. Asliye Ceza Mahkemesine gönderildiği, ... Anadolu 69. Asliye Ceza Mahkemesince eylemin nitelikli dolandırıcılık suçu kapsamında kaldığı gerekçesi ile görevsizlik kararı verilip ... 1. Ağır Ceza Mahkemesine gönderilmesine karar verilip uyuşmazlığın çözümü için dairemize gönderilmiş ise de;
+İncelenen dosya içeriğine göre; ... Anadolu 69. Asliye Ceza Mahkemesi ile ... 1. Ağır Ceza Mahkemesi arasında görev uyuşmazlığı çıkamayacağı, ... Anadolu 69. Asliye Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı da bulunmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 02/12/2021 tarihinde oy birliğiyle karar verildi.
