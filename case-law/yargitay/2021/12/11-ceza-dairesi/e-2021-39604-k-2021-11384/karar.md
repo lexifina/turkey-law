@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/39604 E. , 2021/11384 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Sanığın, suç tarihinde katılanın işyerine gelerek kendisini polis olarak tanıtıp, "senin sattığın telefon çalıntı çıktı, senden alış veriş yapan şahsın şu anda hastanede alkol kontrolü yapılıyor, buraya sonra getirip yüzleştireceğiz, sen bana 225 TL ver bu işi kapatalım" dediği, katılanın da inanarak 200 TL para verdiği, bu suretle dolandırıcılık suçunu işlediğinin iddia edildiği olayda; kendisini kamu görevlisi olarak tanıtması karşısında, eylemin hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 14. maddesi ile 5237 sayılı TCK'nin 158/1.maddesine eklenen (L) bendi kapsamında öngörülen nitelikli dolandırıcılık suçunu oluşturup oluşturmadığına ilişkin delillerin takdiri ile lehe yasa değerlendirmesinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış hakkının saklı tutulmasına, 02.12.2021 tarihinde oy birliğiyle karar verildi.
