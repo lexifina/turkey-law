@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/6374 E. , 2021/9686 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti'nce davanın usulden reddine dair karara karşı davacı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 19/10/2019 tarih ve 2019/İHK-14479 sayılı itirazın kabulü ile itiraza konu kararın kaldırılmasına yeniden hüküm kurulmasına davanın kabulüne, dair verilen kararın süresi içinde davacı vekili ve davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Davacı vekili; 24/02/2018 tarihinde davalı tarafından ... ile sigortalanan araçta müvekkilinin yolcu olarak bulunduğunu, aracın tek taraflı trafik kazası neticesinde yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 20.000,00 TL sürekli iş göremezlik tazminatının ticari faizi ile tahsili isteminde bulunmuş, talebini 16/10/2019 tarihli dilekçesi ile 57.115,59 TL olarak artırmıştır.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun usulden reddine karar verilmiş, karar davacı vekilinin itirazı üzerine İtiraz Hakem Heyeti’nce itirazın kabulü ile kararın kaldırılmasına, başvurunun kabulüne 57.115,59 TL tazminatın 20/09/2019 tarihinden itibaren yasal faizi ile davalıdan tahsiline karar verilmiş, karar davacı ve davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekili ve davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan İtiraz Hakem Heyeti kararının ONANMASINA, aşağıda dökümü yazılı 14,90 TL kalan onama harcının temyiz eden davacıdan ve aşağıda dökümü yazılı 3.857,16 TL kalan onama harcının temyiz eden davalıdan alınmasına 02/12/2021 gününde oybirliğiyle karar verildi.
