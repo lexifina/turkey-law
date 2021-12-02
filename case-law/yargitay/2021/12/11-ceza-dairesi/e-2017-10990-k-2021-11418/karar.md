@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/10990 E. , 2021/11418 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+
+Sanığın adli sicil kaydında tekerrüre esas ilamı olduğu halde sanık hakkında TCK.nin 58. maddesi uyarınca mükerrirler hakkındaki infaz rejimin uygulanmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+1)213 sayılı Kanun'un 139/2. maddesine göre incelemenin dairede yapılmasını gerektiren nedenlerden birinin varlığı önceden belirlenmeden faaliyetini sürdüren mükelleflere defter ve belgelerin ibrazı için yapılan tebligatların hukuken geçerli olmayacağı, dosya arasında bulunan vergi suçu raporu ve ekindeki belgelerden defter ve belge istenmesine ilişkin yazının tebliğ edildiği 24.01.2013 tarihi itibariyle sanığın işyerinin faal olduğunun anlaşılması karşısında, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi açısından, incelemenin dairede yapılmasına imkan veren 213 sayılı Kanun'un 139/2. maddesindeki istisnalardan birinin varlığının önceden belirlenip belirlenmediğinin incelemeyi yapan vergi denetmeninden sorulup, buna ilişkin bir tespiti varsa belgesini dosyaya ibrazının istenmesi aksi takdirde, yapılan tebligatın hukuki geçerliliği bulunmayacağından atılı suçun yasal unsurlarının oluşmayacağı gözetilmeden eksik inceleme ile yazılı şekilde hüküm kurulması yasaya aykırı,
+2)Kabule göre de; 5237 sayılı TCK'nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 02.12.2021 tarihinde oy birliğiyle karar verildi.
