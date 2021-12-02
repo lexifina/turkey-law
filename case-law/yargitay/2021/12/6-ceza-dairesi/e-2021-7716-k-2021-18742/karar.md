@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2021/7716 E. , 2021/18742 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Şantaj, yağma, hakaret, tehdit
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında Yağma, şantaj ve basit yaralama suçlarından kurulan beraat hükümlere yönelik katılan vekilinin temyiz başvurusunun yapılan incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp kararın dayandığı gerekçeye ve hakimin takdirine göre katılan vekilinin temyiz itirazı yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+II-Sanık hakkında hakaret ve tehdit suçlarından kurulan hükümlere yönelik katılan vekilinin temyiz başvurusunun yapılan incelenmesinde ise;
+Dosya arasına ibraz edilen katılan ile sanık arasındaki yazışmalarda sanığın katılanı öldürmekle tehdit ettiği anlaşılmakla sanığın eyleminin hakaret suçunun yanında TCK'nın 106/1-1. cümlesindeki tehdit suçunu oluşturduğu anlaşılmakla;
+Hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 3. fıkrasında yer alan ''Etkin pişmanlık hükümlerine yer verilen suçlar ile'' ibaresinin madde metninden çıkarıldığı, 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek sanığın eylemine uyan 5237 sayılı TCK'nın 106/1. maddesinde tanımı yapılan tehdit suçunun da uzlaşma kapsamına alındığı; aynı Yasanın 125/1. maddesinde düzenlenen hakaret suçu yönünden ise uzlaşma önerisinin yapıldığı tarihte 5271 sayılı CMK’nın 253/3. maddesinde engel bulunduğu gözetilerek yeni düzenleme karşısında sanığa hakaret suçu yönünden de uzlaşma önerisinde bulunulması gerektiği anlaşılmış olmakla; TCK'nın 2. ve 7. maddeleri de gözetilerek, atılı suçlar yönünden 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 02.12.2021 tarihinde oy birliği ile karar verildi.
