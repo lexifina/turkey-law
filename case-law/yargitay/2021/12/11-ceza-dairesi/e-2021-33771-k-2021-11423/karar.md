@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/33771 E. , 2021/11423 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+
+Sanığın, "... Rent A Car" isimli işletmenin sahibi olan katılandan adına araç kiraladığı, kira süresinin bitmesine rağmen kiraladığı aracı teslim etmediği, bu nedenle hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia ve kabul olunan somut olayda; suça konu aracın, TCK'nın 155/2 maddesinde tanımlanan mahiyette bir hizmet veya meslek dolayısıyla sanığa tevdii ve teslim edilmemiş olması sebebiyle, sanığın katılandan kiralayıp teslim aldığı suça konu aracı iade etmemesi şeklinde sübut bulan eyleminin, hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan uzlaşma kapsamına alınan TCK'nin 155/1.maddende öngörülen “güveni kötüye kullanma” suçunu oluşturduğu gözetilmeden, suç vasfında hataya düşülerek yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu sebeplerten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 02.12.2021 tarihinde oy birliğiyle karar verildi.
