@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/10683 E. , 2021/11446 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+
+1-Sanık ... hakkında defter, kayıt ve belgeleri gizleme suçundan kurulan beraat hükmünün incelenmesinde;
+Sanığa yüklenen “defter, kayıt ve belgeleri gizleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanığın sorgusunun yapıldığı 04.07.2013 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+2-Sanık ... hakkında defter, kayıt ve belgeleri gizleme suçundan kurulan beraat hükmünün incelenmesinde;
+213 sayılı VUK'nin 367. maddesi gereğince dava şartı olan mütalaanın sanık ... için verildiği ve sanık hakkında “defter, kayıt ve belgeleri gizleme” suçundan verilmiş bir mütalaa bulunmadığı halde İstanbul Cumhuriyet Başsavcılığının 11.04.2013 tarihli ve 2013/23377 Esas sayılı iddianamesi ile sanık hakkında da defter, kayıt ve belgeleri gizleme suçundan kamu davası açıldığının anlaşılması karşısında; sanık hakkında defter, kayıt ve belgeleri gizleme suçundan mütalaa verilip verilmeyeceği ilgili kurumdan sorularak, sonucuna göre hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, yargılamaya devamla beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 02.12.2021 tarihinde oy birliğiyle karar verildi.
