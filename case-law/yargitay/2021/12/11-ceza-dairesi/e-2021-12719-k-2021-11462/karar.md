@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2021/12719 E. , 2021/11462 K.
+
+"İçtihat Metni"İNCELENEN KARARIN;
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Resmi belgede sahtecilik, bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+
+A) Sanık ... hakkında “bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık” suçundan verilen beraat ve sanık ... hakkında verilen düşme hükümlerinin temyiz incelemesinde;
+Bozmaya uyularak yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçun sanık ... tarafından işlendiğinin sabit olmadığı; sanık ...’nin hükümden önce 30.05.2014 tarihinde öldüğü tespit edilmekle, hakkında açılan kamu davasının, 5271 sayılı CMK'nin 223/8. maddesi uyarınca ölüm nedeniyle düşürülmesi gerektiği mahkemece gerekçeler gösterilerek kabul ve takdir kılınmış olmakla, katılanın temyiz nedenleri yerinde görülmediğinden beraat ve düşmeye ilişkin hükümlerin ONANMASINA,
+B) Sanık ... hakkında “resmi belgede sahtecilik” suçundan verilen beraat hükmünün temyiz incelemesinde;
+Sanığa yüklenen resmi belgede sahtecilik suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 10.10.2007 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılanın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 02.12.2021 tarihinde oy birliğiyle karar verildi.
