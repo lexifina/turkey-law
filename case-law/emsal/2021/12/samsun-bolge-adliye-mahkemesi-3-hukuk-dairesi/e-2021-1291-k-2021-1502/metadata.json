@@ -1,0 +1,14 @@
+{
+  "court": "Samsun Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "chamber_as_listed": "Samsun Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "esas_no": "2021/1291",
+  "karar_no": "2021/1502",
+  "decision_date": "2021-12-03",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=704856400",
+  "source_id": "704856400",
+  "source_sha256": "b2c7a77efb0ff21676297c68e8ebec6616e24bc4868595de7b83375e7b6ecd0a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:704856400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
