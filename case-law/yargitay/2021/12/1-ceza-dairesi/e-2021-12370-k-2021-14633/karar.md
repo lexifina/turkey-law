@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2021/12370 E. , 2021/14633 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Kasten öldürme suçundan şüpheli ... ... hakkında yapılan soruşturma evresi sonunda Trabzon Cumhuriyet Başsavcılığınca düzenlenen 03/03/2021 tarihli ve 2021/2358 soruşturma, 2021/1085 esas, 2021/135 sayılı iddianamenin iadesine dair Trabzon 3. Ağır Ceza Mahkemesinin 15/03/2021 tarihli ve 2021/57 iddianame değerlendirme sayılı kararına karşı yapılan itirazın reddine ilişkin mercii Trabzon 1. Ağır Ceza Mahkemesinin 05/04/2021 tarihli ve 2021/368 değişik iş sayılı kararı ile ilgili olarak;
+5271 sayılı Ceza Muhakemesi Kanunu'nun "Yargılamaya katılamayacak hâkim" başlıklı 23. maddesinin 1. fıkrasındaki "Bir karar veya hükme katılan hâkim, yüksek görevli mahkemece bu hükme ilişkin olarak verilecek karar veya hükme katılamaz.” şeklindeki düzenlemeye aykırı olacak şekilde, iddianamenin iadesine ilişkin kararda görev alan Hakim ...'un (215141), bu karara yönelik itiraz üzerine mercii sıfatıyla karar veren heyette de üye hakim olarak görevli olduğu gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 22/06/2021 gün ve 94660652-105-61-10671-2021-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Trabzon 1. Ağır Ceza Mahkemesinin 05/04/2021 tarihli ve 2021/368 değişik iş sayılı kararının 5271 sayılı CMK'nin 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.12.2021 gününde oy birliğiyle karar verildi.
