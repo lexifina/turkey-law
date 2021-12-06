@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/3069 E. , 2021/6222 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; ... 1. Ağır Ceza Mahkemesiyle ... Anadolu 16. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamelerde olayın anlatılış biçimine ve her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 1. Ağır Ceza Mahkemesinin 2020/111 Esas sayılı dava dosyası ile ... Anadolu 16. Ağır Ceza Mahkemesinin 2020/44 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, ... Anadolu 16. Ağır Ceza Mahkemesinin 20/10/2021 tarihli ve 2020/44 Esas 2021/392 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın ... Anadolu 16. Ağır Ceza Mahkemesinin 2020/44 Esas dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/12/2021 tarihinde oy birliğiyle karar verildi.
