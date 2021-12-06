@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2021/19131 E. , 2021/20675 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü:
+Sanığa verilen cezanın miktarı itibariyle sanık müdafiinin duruşma talebinin CMK'nın 299. maddesi gereğince reddine karar verilerek ve adli tatil içerisinde biten temyiz süresi CMK'nın 331/1-4. maddesi gereğince adli tatilin bittiği günden itibaren 3 gün uzatılmış sayılacağından, 06/07/2018 tarihinde tebliğ edilen hükmü 08/08/2018 tarihinde temyiz eden sanık müdafiinin temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, teşhis işleminin usule aykırı olduğu, alt sınırdan uzaklaşılarak hüküm kurulmasının usule aykırı olduğu, tanık beyanlarının somut olayı aydınlatmadığı takdiri indirim hükmünün uygulanması gerektiğine yönelik olduğu belirlenerek anılan sebeplere göre yapılan incelemede;
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, 06/12/2021 tarihinde oy birliğiyle karar verildi.
