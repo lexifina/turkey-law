@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2020/3089 E. , 2021/11558 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+
+Sanığa yüklenen suçlardan zarar görüp kamu davasına katılma hakkı bulunan şikayetçi kurumun vekili aracılığıyla katılma talebinde bulunduğu, Mahkemece talep hakkında olumlu ya da olumsuz bir karar verilmediği anlaşılmış ise de; katılan sıfatını alabilecek olan şikayetçi kurumun, 5271 sayılı CMK'nin 260/1. maddesi gereğince yasa yoluna başvurma hakkı bulunduğu kabul edilip aynı Kanun'un 237/2. maddesi uyarınca davaya katılan, vekilinin de katılan vekili olarak kabulüne karar verilerek yapılan incelemede;
+Sanığa yüklenen “2008 ve 2009 takvim yıllarında sahte fatura kullanma” suçlarının Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan bozma öncesinde sanığın mahkûmiyetine hükmedildiği 24.11.2011 tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden yargılamaya devamla beraat hükümleri kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 06.12.2021 tarihinde oy birliği ile karar verildi.
