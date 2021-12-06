@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2021/5493 E. , 2021/6190 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+CMK'nin 260/1. maddesine göre zimmet suçundan katılan sıfatını alabilecek surette zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükmün 21/05/2021 havale tarihli dilekçe ile vekili tarafından temyiz edilmesi karşısında, 3628 sayılı Kanun'un 18. maddesindeki "...Hazine avukatının yazılı başvuruda bulunması halinde Maliye Bakanlığı, başvuru tarihinde müdahil sıfatını kazanır" düzenlemesinin verdiği yetkiye ve CMK'nin 237/2. maddesine dayanılarak Hazinenin kamu davasına katılan olarak KABULÜNE karar verildikten sonra gereği düşünüldü:
+Sanığa isnat olunan nitelikli zimmet suçunun, suç tarihinde yürürlükte olan 765 sayılı TCK'nin 202/2. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanun'un 102/2. maddesinde belirtilen 15 yıllık asli dava zamanaşımı süresine tabi olduğu, zamanaşımını kesen son işlem olan 06/07/2005 tarihli mahkumiyet hükmü ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasa'nın 322/1 ve 5271 sayılı CMK'nin 223/8. maddeleri uyarınca sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE 06/12/2021 tarihinde oy birliğiyle karar verildi.
