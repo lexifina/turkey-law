@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2021/8607 E. , 2021/6889 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ(ASLİYE TİCARET MAHKEMESİ SIFATIYLA)
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasındaki davadan dolayı Kahramanmaraş 4. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 29.06.2021 gün ve 2018/264 E. - 2021/148 K. sayılı hükmün Yargıtayca incelenmesi davalı vekili ve katılma yoluyla davacı vekili tarafından istenmiş, davalı vekilinin temyiz dilekçesinin süresi içinde, davacı vekilinin ise süresi dışında verildiği anlaşılmış olmakla, dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+1- 5219 sayılı Kanun ile yapılan değişiklik sonucu karar tarihinde yürürlükte bulunan HUMK 427. maddesinde öngörülen kesinlik sınırı, 5236 sayılı Kanun'un 19. maddesiyle HUMK'ya eklenen Ek-Madde 4'te öngörülen yeniden değerleme oranı da dikkate alındığında 2021 yılı için 4.270.- TL TL'dir. Davalı aleyhine hükmedilen meblağın 3.393,00 TL olduğu ve yukarıda yazılı madde hükmüne göre temyiz sınırının altında kaldığı anlaşılmaktadır. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün, 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebileceğinden davalı vekilinin temyiz isteminin miktardan reddine karar vermek gerekmiştir.
+2- Davacı vekili hükmü katılma yoluyla temyiz etmişse de; katılma yolu ile temyiz, asıl temyize sıkı sıkıya bağlı olup davalı vekilinin temyiz istemi kesinlik sınırı nedeniyle reddedildiğinden davacının katılma yolu ile temyiz isteminin de reddi gerekeceğinden ve ayrıca temyize cevap dilekçesinin 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 5236 sayılı Kanun ile değiştirilmeden önceki 433. maddesinde öngörülen 10 günlük süre içinde verilmediği anlaşıldığından davacı vekilinin katılma yoluyla temyiz isteminin reddi gerekmiştir.
+SONUÇ: Yukarıdaki (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz isteminin miktar yönünden REDDİNE, (2) numaralı bentte açıklanan nedenlerle, davacı vekilinin katılma yoluyla temyiz isteminin REDDİNE, ödedikleri peşin temyiz harcının istekleri halinde temyiz edenlere iadesine, 06/12/2021 tarihinde oybirliğiyle karar verildi.
