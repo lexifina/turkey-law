@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/9466 E. , 2021/11970 K.
+
+"İçtihat Metni"MAHKEMESİ : Hendek 1. Asliye Hukuk Mahkemesi
+
+Taraflar arasında Hendek 1. Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hükme karşı davalı ... vekili tarafından istinaf yoluna başvurulması üzerine İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesince, istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davalı ... vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... İdaresi vekili, ... İli ... İlçesi ... Mahallesi çalışma alanında orman kadastrosunun 1987 yılında yapılıp kesinleştiğini, kadastro çalışmaları sırasında 232 ada 28 parsel sayılı taşınmazın davalılar adına tescilinin yapıldığını, bu çalışma ile devlet ormanlarında daraltma yapıldığını, kadastro çalışmaları ile orman sınır hatlarının uyumlu olmayıp düzeltmeler için yapılan çalışmalar incelendiğinde dava konusu taşınmazın tamamen orman tahdidi içerisinde kaldığının anlaşıldığını ileri sürerek, kadastro tespitinin iptali ile orman vasfıyla Hazine adına tescili istemiyle dava açmıştır.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece yapılan yargılama sonunda; davanın kabulüne, ... İli ... İlçesi ... Mahallesi 232 ada 28 parsel sayılı taşınmazın davalı ... adına olan tapu kaydının iptali ile orman vasfıyla Maliye Hazinesi adına tapuya kayıt ve tesciline karar verilmiş, hükmün davalı ... vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf talebinin esastan reddine karar verilmiş ve iş bu karar, davalı ... vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine, temyiz nedenlerine ve temyiz edenlerin sıfatına göre yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 06.12.2021 tarihinde oy birliğiyle karar verildi.
