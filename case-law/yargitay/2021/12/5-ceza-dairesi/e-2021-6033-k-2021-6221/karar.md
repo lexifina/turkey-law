@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2021/6033 E. , 2021/6221 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+CMK'nin 260/1. maddesine göre katılan sıfatını alabilecek surette ihaleye fesat karıştırma suçundan zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükümlerin 05/12/2017 havale tarihli dilekçe ile vekili tarafından temyiz edilmesi karşısında, 3628 sayılı Kanun'un 18. maddesindeki "...Hazine avukatının yazılı başvuruda bulunması halinde Maliye Bakanlığı, başvuru tarihinde müdahil sıfatını kazanır" düzenlemesinin verdiği yetkiye ve CMK'nin 237/2. maddesine dayanılarak Hazinenin sanıklar hakkında ihaleye fesat karıştırma suçundan açılan kamu davasına katılan olarak KABULÜNE, Hazinenin görevi kötüye kullanma suçundan doğrudan zarar görmesi söz konusu olmadığından vekilinin anılan suçtan verilen hükümlere yönelik temyiz isteminin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 317. maddesi uyarınca REDDİNE, başvurularının kapsamına göre incelemenin katılan Hazine vekilinin ihaleye fesat karıştırma suçundan kurulan beraat hükümlerine, ... dışındaki sanıklar müdafin ise vekalet ücretine yönelik temyiz itirazlarıyla SINIRLI OLARAK YAPILMASINA karar verildikten sonra gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan yerinde görülmeyen ... dışındaki sanıklar müdafi ile katılan vekilinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA 06/12/2021 tarihinde oy birliğiyle karar verildi.
