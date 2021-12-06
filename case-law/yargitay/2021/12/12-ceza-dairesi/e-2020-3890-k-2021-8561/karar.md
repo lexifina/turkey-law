@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/3890 E. , 2021/8561 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan ... 9. Ağır Ceza Mahkemesinin 2006/208 esas 2012/283 karar sayılı ceza dosyası kapsamında, davacının suç işlemek amacıyla örgüt kurma ve uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçlarından 03.04.2006-21.04.2011 tarihleri arasında gözaltına ve tutuklu kaldığı, tutuklama müzekkeresinin 06.04.2006-23.07.2010 ile 18.11.2010-21.04.2011 tarihleri arasında infaz gördüğü ve toplamda 1726 gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 18.12.2014 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Gerekçeli karar başlığında, ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün ''Yakalama veya tutuklama sonrası KYO veya beraat kararı verilmesi halinde tazminat'' olarak yazılması, mahallinde düzeltilmesi mümkün yazım hatası olarak görülmüştür.
+Davacının 150.000,00 TL maddi, 150.000,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 27.744,67 TL maddi, 70.000,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmesinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin ve davacı vekilinin tüm temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 06.12.2021 tarihinde oybirliğiyle karar verildi.
