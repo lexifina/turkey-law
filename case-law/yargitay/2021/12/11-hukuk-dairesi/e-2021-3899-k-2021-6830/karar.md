@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2021/3899 E. , 2021/6830 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Konya 2. Asliye Ticaret Mahkemesi'nce verilen 03.07.2020 gün ve 2020/207 - 2020/366 sayılı kararı onayan Daire'nin 01.02.2021 gün ve 2020/7174 - 2021/633 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davalı şirketin yurt dışında birçok ülkede yatırılan paraların istenildiği her an geri çekilebileceği ve karşılığında yüksek oranda faiz verileceği garantisi ile müvekkilinin davalı şirkete para verdiğini, ancak ödenen paranın bir türlü geri alınamadığını ileri sürerek müvekkilinin davalı şirkete ortak olmadığının tespiti ve alacak talep etmiştir.
+Davalılar davanın reddine karar verilmesini istemiştir.
+İlk derece mahkmesince, uyulan bozma ilamı sonrasında yapılan yargılamada davanın 05.12.2019 tarihinde 7194 sayılı Yasa'nın 41. maddesiyle 3332 sayılı Yasa'ya eklenen geçici 4. maddesi kapsamında olduğu gerekçesiyle davalı şirket ile ilgili açılan davada karar verilmesine yer olmadığına, mahkemenin bozma öncesi verdiği tahsil hükmü davalılardan ... yönünden kesinleştiğinden davalı ... yönünden yeniden bir karar verilmesine yer olmadığına karar verilmiş, karar davacı vekili ve davalı şirket vekili tarafından temyiz edilmiş, Dairemizce onanmıştır.
+Davacı vekili bu kez karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, alınması gereken 123,60 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca, takdiren 520,95 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine’ye gelir kaydedilmesine, 06/12/2021 tarihinde oybirliğiyle karar verildi.
