@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2020/7763 E. , 2021/8574 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat talebinin dayanağı olan ... 2. Ağır Ceza Mahkemesinin 2015/267 Esas ve 2015/357 Karar sayılı ceza dosyası kapsamında, davacının uyuşturucu madde ticareti yapma veya sağlama suçundan 14/03/2013 - 10/03/2015 tarihleri arasında 1 yıl 11 ay 24 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 01/02/2016 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu,
+Davacının 100.000,00 TL maddi, 100.000,00 TL manevi tazminatın gözaltı tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 20.498,48 TL maddi, 30.000,00 TL manevi tazminatın gözaltı tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre,
+1-Dairemizin yerleşik kararlarında da vurguladığı üzere, nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer gözetilmek suretiyle, hak ve nesafet ilkelerine uygun, makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak ve emsal uygulamaların da altında kalacak şekilde eksik manevi tazminata hükmolunması,
+2-Maddi tazminatın, davacının tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanan ‘’20.185,8’’ TL yerine, bu miktarın üstünde ‘’20.498,48’’ TL olarak tayin edilmesi suretiyle, davalı aleyhine fazla maddi tazminata hükmolunması,
+Kanuna aykırı olup, davacı vekilinin ve davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 06.12.2021 tarihinde oy birliğiyle karar verildi.
