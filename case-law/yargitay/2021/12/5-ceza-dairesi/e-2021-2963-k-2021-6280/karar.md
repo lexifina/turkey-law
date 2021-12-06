@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/2963 E. , 2021/6280 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; ... 5. Ağır Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında hukuki ve fiili irtibat bulunmadığı, suç nitelikleri ve olaylar farklı olduğu gibi her iki dosyada mevcut delillerin onaylı örneklerinin getirilmesi olanağı nazara alındığında, davaların birlikte yürütülmesinde yarar görülmediğinden, ... 5. Ağır Ceza Mahkemesinin 2020/405 Esas sayılı davası ile ... 2. Ağır Ceza Mahkemesinin 2018/350 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, ... 5. Ağır Ceza Mahkemesinin 10/12/2020 gün ve 2020/405 E. 2020/503 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/12/2021 tarihinde oy birliğiyle karar verildi.
