@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/9471 E. , 2021/11566 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+
+Katılan vekilinin yokluğunda verilip usulüne uygun olarak 30.06.2016 tarihinde tebliğ olunan hükmü, 04.07.2016-08.07.2016 tarihleri arasındaki resmi tatil olan ramazan bayramının bitmesini müteakip ilk iş günü olan11.07.2016 tarihinde süresinde temyiz ettiği anlaşıldığından, tebliğnamedeki ret isteyen düşünceye iştirak edilmemiştir.
+Defter, kayıt ve belgeleri gizleme suçunun, varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunan defter ve belgelerin vergi incelemesine yetkili kimselere ibraz edilmemesi ile oluştuğu, defter ve belgeleri saklama sorumluluğunun sanığa ait olduğu, 213 sayılı VUK’nin 253. maddesi uyarınca defter ve belgelerin ait olduğu yılı takip eden takvim yılından başlamak üzere 5 yıl süre ile saklama ve istendiğinde ibraz edilme zorunluluğu bulunduğu nazara alındığında; somut olayda da; 2010 takvim yılına ait defter ve belgelerin 10.07.2015 tarihli yazı ile sanığın vergi dairesine bildirdiği ikamet adresinde usule uygun şekilde tebliğ edilmek suretiyle istenildiği halde ibraz edilmediğinin anlaşılması karşısında, sanığın tüm unsurları itibarıyla oluşan "defter, kayıt ve belgeleri gizleme" suçundan mahkumiyeti yerine beraatine hükmolunması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 06.12.2021 tarihinde oy birliğiyle karar verildi.
