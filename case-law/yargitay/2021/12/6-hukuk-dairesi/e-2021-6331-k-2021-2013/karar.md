@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2021/6331 E. , 2021/2013 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı, yargılama sırasında elinde olmayan bir belgenin yargılamanın bitiminden sonra elde edilebildiği gerekçeleriyle yargılamanın yenilenmesi talebinde bulunmuştur.
+Mahkemece, yargılamanın yenilenmesi şartlarının oluşmadığı gerekçesiyle yargılamanın yenilenmesi talebinin reddine karar verilmiştir.
+Karar, davacı vekili tarafından temyiz edilmiştir.
+Yargılamanın yenilenmesi HUMK 449 ve 381/1, Harçlar Kanunu’nun 10. maddelerinde açıkça düzenlendiği üzere bağımsız bir dava niteliğindedir. Mahkemelerce ilk davadan bağımsız olarak ayrı bir esasa kaydedilerek karar verilir.
+5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkındaki Kanun’un 25 ve geçici 2. maddeleri uyarınca kurulan Bölge Adliye Mahkemeleri 20.07.2016 tarihinde göreve başlamış olup, bu tarihten sonra verilen kararlar istinaf incelemesine tabi olması kanun gereğidir. Bu nedenle az yukarıda belirtildiği üzere yeni ve ayrı bir karar olan iade-i muhakeme kararları istinaf kanun yolu incelemesine tabi olmalıdır. Kaldı ki, 7251 sayılı Kanun’un 47. maddesi ile 6100 sayılı HMK’nın geçici 3. maddesinin 2. fıkrasındaki 454 ibaresi 444 olarak değiştirilmiş olup bu değişiklikle iade-i muhakeme talepleri hakkında verilen kararlar hakkında HUMK hükümlerinin uygulanmayacağı açık bir şekilde belirlenmiştir. Usul hükümlerinde yapılan değişiklik derdest davaları da kapsayacak şekilde derhal uygulanır.
+Tüm bu hususlar nazara alındığında yargılamanın yenilenmesi talepleri hakkında 20.07.2016 tarihinden sonra verilen ilk derece mahkemeleri kararlarına HMK hükümleri uygulanacağından bu kararlar istinaf incelemesine tabidir. Bu gerekçelerle istinaf incelemesi yapılması için dosyanın Bölge Adliye Mahkemesine gönderilmek üzere ilk derece mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan sebeplerle ilk derece mahkemesince 01.07.2021 tarihinde verilen kararın istinaf incelemesine tabi olduğundan istinaf incelemesi yapılması için dosyanın ilgili Bölge Adliye Mahkemesine gönderilmek üzere ilk derece mahkemesine İADESİNE, 06.12.2021 tarihinde oy birliğiyle karar verildi.
