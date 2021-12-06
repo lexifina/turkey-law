@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2021/9451 E. , 2021/11964 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi 37. Hukuk Dairesi
+
+Taraflar arasında Gebze 4. Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hükmün davalılar vekili tarafından istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi 37. Hukuk Dairesince, istinaf başvurusunun esastan reddedilmiş olup, bu kez davalılar tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... İdaresi vekili, ... İli ... İlçesi ... Mahallesinde bulunan 949 parsel sayılı taşınmazın, kesinleşmiş orman kadastrosuna göre orman sınırları içerisinde kaldığından özel mülkiyete konu olamayacağını ileri sürerek, taşınmazın tapu kaydının iptali ile devlet ormanı vasfıyla Hazine adına tescili istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davaya konu taşınmazın, kesinleşmiş orman kadastro haritasına göre orman sayılan yerlerden olduğu, orman ve toprak muhafaza karakteri taşıdığı, bitişiğindeki orman alanlarıyla bütünlük oluşturduğu, ormanların tapu ve zilyetlik yoluyla kazanımının mümkün olmadığı gerekçesiyle davanın kabulüne karar verilmiş, hükmün davalılar vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf talebinin esastan reddine karar verilmiş ve iş bu karar, davalılar tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 35.90 TL peşin harcın onama harcına mahsubu ile kalan 23.40 TL'nin temyiz edenden alınmasına, 06.12.2021 tarihinde oy birliğiyle karar verildi.
