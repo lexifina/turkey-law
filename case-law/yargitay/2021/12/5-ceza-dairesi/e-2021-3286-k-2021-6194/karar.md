@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/3286 E. , 2021/6194 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 1. Ağır Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 1. Ağır Ceza Mahkemesi tarafından ... Nöbetçi Ağır Ceza Mahkemesine, ... 1. Ağır Ceza Mahkemesi tarafından ise ... Nöbetçi Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği ancak dosyanın ilgili mahkemeye gönderilmeden Dairemize gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/12/2021 tarihinde oy birliğiyle karar verildi.
