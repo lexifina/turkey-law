@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/10818 E. , 2021/11544 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa aykırılık
+
+A)Vergi Denetim Kurulu ... Küçük ve Orta Ölçekli Mükellefler Grup Başkanlığının 12.09.2012 tarihli yazısında bahsi geçen ve 213 sayılı Vergi Usul Kanunu’nun 367. maddesi uyarınca dava şartı olan Rapor Değerlendirme Komisyonunun 27.07.2012 tarihli ve 89 sayılı mütalaa yazısının dosya içerisinde bulunmadığının anlaşılması karşısında; öncelikle söz konusu komisyon mütalaasının denetime olanak verecek şekilde dosya içerisine alınması ile mütalaanın sanık hakkında 2011 takvim yılında sahte fatura düzenleme suçuna ilişkin olup olmadığının tespit edilmesi,
+B)Komisyon mütalaasının sanık hakkında 2011 takvim yılında sahte fatura düzenleme suçuna ilişkin olduğunun tespiti halinde;
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; ... Cumhuriyet Başsavcılığının 25.01.2013 tarihli iddianamesi ile 213 sayılı VUK’nin 367. maddesine göre dava şartı olan mütalaa ve vergi suçu raporuna uygun olarak sanık hakkında, "Sahte Fatura Düzenleme" suçundan kamu davası açıldığı, “Sahte Fatura Kullanma” suçundan açılmış bir dava bulunmadığı gibi birbirinden ayrı ve bağımsız suçlar olan "Sahte Fatura Düzenleme" ve “Sahte Fatura Kullanma” suçlarının birbirine dönüşemeyeceği gözetilmeden, “Sahte Fatura Kullanma” suçundan mahkûmiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 06.12.2021 tarihinde oy birliğiyle karar verildi.
