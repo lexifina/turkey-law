@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2021/10193 E. , 2021/15456 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, uyulan bozma ilamı sonrasında yapılan yargılama sonucunda konusu kalmayan davanın esası hakkında karar verilmesine yer olmadığına karar verilmiştir.
+Hükmün, davacı ve davalı vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+7256 sayılı yapılandırma kanunu çerçevesinde borcun tamamının ödenmiş olması, yapılandırmanın karşılıklı anlaşmayı içermesi, davacı Kurumun yapılandırmayı kabul ederek alacağın tamamını belirlemesi, 7256 sayılı Yasa’nın ortak hükümler başlıklı 3. maddesinin 13/a fıkrasının son kısmındaki “Borçlularca, bu kanun hükümlerinden yararlanılmak üzere davadan vazgeçilmesi halinde idarece de ihtilaflar sürdürülmez” ibaresi karşısında, Kurumun ihtilafı sürdürememesi ile aynı maddenin 13/ç fıkrasının “Bu Kanun hükümlerinden yararlanılmak üzere vazgeçilen davalarda verilen kararlar ile hükmedilen yargılama gideri, avukatlık ücreti ve fer’ileri talep edilmez ve bu alacaklar için icra takibi yapılamaz. Vazgeçme tarihinden önce ödenmiş olan yargılama giderleri ve avukatlık ücretleri geri alınmaz.” hükmü gereği kurum lehine vekalet ücreti takdiri usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; Hükümde yer alan “Davacı tarafından yapılan tebligat ve bilirkişi kurul gideri olarak kullanılan toplam 2.632,20 TL yargılama giderinin davalıdan tahsili ile davacıya verilmesine; davacı tarafından yatırılan gider avansından kullanılmayan kısmın karar kesinleştiğinde davacıya iadesine” ve “Davacı kendisini bir vekille temsil ettirdiğinden yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi Hükümleri uyarınca 4.080,00 TL ücreti vekaletin davalıdan tahsili ile davacıya verilmesine” sözcüklerinin silinerek, hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 06.12.2021 gününde oybirliğiyle karar verildi.
