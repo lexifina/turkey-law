@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/4930 E. , 2021/11576 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+
+1) Sanık hakkında resmi belgede sahtecilik suçundan kurulan beraat hükmünde soruşturma aşamasında el konulan suça konu ... plakalı araç hakkında bir karar verilmediği, sanığın, hüküm kesinleştikten sonra aracın tarafına iade edilmesi talebinde bulunması üzerine, dosyanın ele alınarak aracın change bir araç olduğu, söz konusu aracın kullanılmasının, bulundurulmasının, alım, satımının suç olduğu gerekçesiyle talebin reddine ve aracın müsaderesine karar verilmiş ise de; suça konu araç hakkında CMK’nin 256 ve 257. maddeleri uyarınca duruşma açılarak karar verilmesi gerektiği gözetilmeden, dosya üzerinden yazılı şekilde karar verilmesi,
+2) 5237 sayılı TCK'nin 54. maddesi uyarınca iyi niyetli üçüncü kişilere ait olmamak koşuluyla, kasıtlı bir suçun işlenmesinde kullanılan veya suçun işlenmesine tahsis edilen ya da suçtan meydana gelen eşyanın müsadere edilebileceği, somut olayda; dosyada fotokopisi bulunan motorlu araç trafik tescil müracaat ve işlem belgesinden araç malikinin sanık ... olduğu ve sanığın sahtecilik suçunu işlediği tespit edilemediğinden 2198 sayılı Karayolları Trafik Kanunu'nun 32. maddesinde belirtilen işlemler tamamlandıktan sonra hak sahibine iade edilmek üzere idareye teslimi yerine yazılı şekilde talebin reddine ve TCK’nin 54. maddesi uyarınca müsaderesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, ek kararın 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 06.12.2021 tarihinde oy birliğiyle karar verildi.
