@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/3101 E. , 2021/6251 K.
+
+"İçtihat Metni"
+
+İdari para cezasına itiraz üzerine yapılan yargılama sırasında; ... 2. İdare Mahkemesiyle ... 1. Sulh Ceza Hakimliği arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+2247 sayılı Uyuşmazlık Mahkemesinin Kuruluş ve İşleyişi Hakkında Kanunun 14/1. maddesi gereğince iki farklı yargı mercii arasında oluşan olumsuz görev uyuşmazlığının çözüm yerinin Uyuşmazlık Mahkemesi olduğu, ... 2. İdare Mahkemesi tarafından uyuşmazlık hakkında 05/12/2019 tarih ve 2019/1081 E. 2019/724 K. sayılı ilamı ile davanın görev yönünden reddine karar verildiği, ... 1. Sulh Ceza Hakimliği tarafından ise 30/10/2020 tarih ve 2020/345 D. İş sayılı ilamı ile talebin görev yönünden reddine karar verildiği, bunun üzerine yargı yolunun belirlenmesi için dosyanın Uyuşmazlık Mahkemesine gönderilmesi gerekirken Dairemize gönderildiği anlaşıldığından, incelenmeyen dosyanın Uyuşmazlık Mahkemesine gönderilmesinin temini bakımından Yargıtay C.Başsavcılığına TEVDİNE 06/12/2021 tarihinde oy birliğiyle karar verildi.
