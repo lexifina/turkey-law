@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2020/3131 E. , 2021/11563 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu, duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; sanık hakkında sahte fatura kullanma suçundan kamu davası açıldığı gibi birbirinden ayrı ve bağımsız suçlar olan sahte fatura kullanma ve sahte fatura düzenleme suçlarının birbirine dönüşmeyeceği de gözetilmeden, iddianame dışına çıkılmak suretiyle dava konusu yapılmayan sahte fatura düzenleme suçundan 213 sayılı Kanun'un 367. maddesi gereğince mütalaa bulunmadığından bahisle düşme kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak sanığa yüklenen sahte fatura kullanma suçundan mütalaa verilmeyeceğinin anlaşılması karşısında, yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının kovuşturma şartının gerçekleşmemesi nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 06.12.2021 tarihinde oy birliği ile karar verildi.
