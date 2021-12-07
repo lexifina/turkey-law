@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/23708 E. , 2021/19111 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜMLER : Mahkumiyet
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız bozulmasını istediği temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir." ve aynı Kanunun 301. maddesinin "Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek, temyiz dilekçelerinde gösterilen hususlar ile re’sen incelenmesi gereken konular yönünden CMK'nın 288 ve 289. maddeleri kapsamında olduğu belirlenerek anılan sebebe yönelik yapılan incelemede;
+Oluş ve dosya içeriğine göre, sanıklar ..., ... ve ... hakkında nitelikli yağma suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı ve sanıklar ... ve ... ile müdafilerinin ve sanık ... müdafinin temyiz itirazları yerinde görülmediğinden;
+Usul ve yasaya uygun olan Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesinin 18/06/2021 gün ve 2021/2191 E. 2021/2388 K. sayılı “esastan red ve düzeltilerek esastan red” kararlarına yönelik temyiz istemlerinin esastan reddi ile hükmün 5271 sayılı CMK'nın 302/1. maddesi uyarınca, tebliğnameye uygun olarak ONANMASINA, CMK‘nin 7165 Sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Samsun 4. Ağır Ceza Mahkemesine, kararın bir örneğinin Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmesine, 07/12/2021 tarihinde oybirliği ile karar verildi.
