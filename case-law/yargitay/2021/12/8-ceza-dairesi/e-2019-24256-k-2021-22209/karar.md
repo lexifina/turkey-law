@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2019/24256 E. , 2021/22209 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanığın hakkında verilen cezanın teşdiden verilmesinin, takdiri indirimin uygulanmamasının yasaya aykırı olduğuna yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 07.12.2021 gününde oybirliğiyle karar verildi.
