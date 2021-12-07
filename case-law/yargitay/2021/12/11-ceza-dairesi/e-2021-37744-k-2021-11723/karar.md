@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/37744 E. , 2021/11723 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Sahte fatura düzenleme, Banka Kartları ve Kredi Kartları Kanunu'na aykırılık
+
+Mükellefiyet kaydının 14.08.2009 tarihinde re’sen terkin edilmesi, son matrahlı KDV beyannamesi verilme ve POS cihazından çekim yapma tarihinin Ağustos/2009 olması, tüm dosya kapsamından bu tarihten sonra fatura düzenlendiği ve POS cihazından çekim yapıldığına dair delil bulunmaması nedeniyle suç tarihinin, en aleyhe kabulle "31.08.2009" olduğu belirlenerek yapılan incelemede;
+Bozma üzerine yapılan yargılamada, sanığa yüklenen “2009 takvim yılında sahte fatura düzenleme" ve "Banka Kartları ve Kredi Kartları Kanunu’na aykırılık” suçlarının tabi olduğu Kanundaki cezalarının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık müdafisinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 07.12.2021 tarihinde oy birliğiyle karar verildi.
