@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/34438 E. , 2021/11757 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK'nin 288. maddesinde yer alan " Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.", aynı Kanun'un 294. maddesindeki "Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir." ve aynı Kanun'un 301. maddesindeki " Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar." şeklindeki düzenlemeler gözetildiğinde, sanığın temyiz dilekçesinde, hapis cezasının para cezasına çevrilmesini istemiş olması karşısında hükmün neden dolayı bozulmasını istediğini belirttiği anlaşılmakla, tebliğnamedeki düşünceye iştirak edilmeyerek yapılan incelemede;
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla sanığın temyiz nedenleri yerinde görülmediğinden, 5271 sayılı CMKnin 302/1. maddesi uyarınca temyiz isteminin ESASTAN REDDİNE, dosyanın ilk derece mahkemesine, kararın bir örneğinin Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesi'ne gönderilmesine, 07.12.2021 tarihinde oy birliğiyle karar verildi.
