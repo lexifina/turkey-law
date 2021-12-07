@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2021/12391 E. , 2021/14735 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Kardeşe karşı basit yaralama suçundan sanık ...'un, 5237 sayılı Türk Ceza Kanunu'nun 86/2, 86/3-a, 29/1, ve 62/1. maddeleri gereğince 3 ay 22 gün hapis cezası ile cezalandırılmasına, cezasının 5237 sayılı Kanun'un 58. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine dair ... 5. Asliye Ceza Mahkemesinin 25.03.2021 tarihli ve 2020/453 Esas, 2021/297 Karar sayılı kararına karşı Adalet Bakanlığının 12.08.2021 tarihli ve 2021/14748 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığının 07.09.2021 tarihli ve 2021/104283 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+5237 sayılı Türk Ceza Kanunu’nun 58/4. maddesindeki “kasıtlı suçlarla taksirli suçlar ve sırf askerî suçlarla diğer suçlar arasında tekerrür hükmü uygulanmaz.” şeklindeki düzenlemeye nazaran, sanığın tekerrüre esas alınan Pertek Asliye Ceza Mahkemesinin 10.05.2017 tarihli ve 2015/127 Esas, 2017/69 sayılı kararının taksirle yangına neden olma suçuna ilişkin olduğu ve tekerrüre esas alınamayacağı gözetilmeden, hükmolunan cezanın yazılı şekilde mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+
+TÜRK MİLLETİ ADINA
+
+Sanığın tekerrüre esas alınan taksirle yangına neden olma suçundan erteli hapis cezasına dair Pertek Asliye Ceza Mahkemesinin 10.05.2017 tarihli ve 2015/127 Esas, 2017/69 Karar sayılı kararına konu mahkumiyet hükmünün, 5237 sayılı TCK’nin 58/4. maddesindeki “kasıtlı suçlarla taksirli suçlar ve sırf askerî suçlarla diğer suçlar arasında tekerrür hükmü uygulanmaz.” şeklindeki düzenlemeye göre kasıtlı suçlarla taksirli suçlar arasında tekerrür hükümlerinin uygulanması mümkün değildir.
+Sanığın adli sicil kaydında tekerrüre esas olabilecek başka bir ilamı da bulunmamaktadır. 5237 sayılı TCK’nin 86/2. maddesinde seçimlik ceza olarak adli para ve hapis cezaları öngörüldüğünden Yargıtay Ceza Genel Kurulunun 25.09.2018 tarih ve 2015/1066 Esas, 2018/373 Karar sayılı kararı da göz önüne alınarak mahkemece adli para cezası da tercih edilebilir.
+Bu nedenle, Adalet Bakanlığının kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; ... 5. Asliye Ceza Mahkemesinin 25.03.2021 tarihli ve 2020/453 Esas, 2021/297 Karar sayılı kararının 5271 sayılı CMK'nin 309/4. maddesi gereğince kanun yararına BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.12.2021 gününde oy birliğiyle karar verildi.
