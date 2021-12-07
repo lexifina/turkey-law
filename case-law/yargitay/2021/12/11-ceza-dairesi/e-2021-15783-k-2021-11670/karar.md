@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/15783 E. , 2021/11670 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sigorta bedelini almak amacıyla dolandırıcılık
+
+Hayvancılık yapan sanığın, çiftlikteki 76 hayvandan 44 tanesi hakkında sigorta poliçesi düzenlettiği, daha sonra sigortasız ineklerden bir tanesinin ölmesi üzerine ... kulak küpe numaralı sigortalı hayvanın küpesini ölen ineğin kulağına takıp, eksper çağırarak hasar tespit raporu düzenlettiği, sigortalama işlemi öncesi çekilen görüntüler ile ölüm sonrası çekilen görüntüler karşılaştırılığında ineklerin farklı olduğunun tespit edildiği ve sanığın sigortalanmamış bir hayvanı ölünce, katılan şirketten hasar tazminatı alabilmek için ölen hayvanın kulak numarası ile sigortalanmış sağlıklı hayvanın kulak numarasını değiştirdiği ve bu şekilde üzerine atılı sigorta bedelini almak maksadıyla dolandırıcılığa teşebbüs suçunu işlediği iddia olunan somut olayda; hasar gördüğü ihbar edilen hayvanın, sigortalanan hayvan olmadığının basit bir incelemeyle belirlenmiş olması karşısında, dolandırıcılık suçunun hile unsurunun somut olayda bulunmadığı, sanığın eyleminin aldatma özelliğinden yoksun olması nedeniyle dolandırıcılık suçunun yasal unsurlarının oluşmadığı gözönünde bulundurularak sanığın beraatine karar verilmesi gerekirken, mahkumiyetine hükmedilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 07.12.2021 tarihinde oy birliğiyle karar verildi.
