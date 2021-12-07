@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/24020 E. , 2021/11705 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+
+Sanık ...’in katılanın işlettiği ... Otomatik Garaj Kapı sistemleri San. Tic. Şirketinde işçi olarak çalıştığı, sanığın iş yaparken kullanması için dükkanda bulunan işyeri adına faturalı ... markalı akülü matkap, Leıca Disto D2 Laser Metre, 37 adet Mıtto 2-G kumandayı, iki adet markasız ayarlı penseleri, papağan pense, normal pense, yan keski, 10 luk ve 8 lik hilti uçları, 10 ve 13 lük cırcır anahtarlarının iş yerinden aldığı, ...İlkokuluna yapılan otomatik kapı bedelini okul görevlisi ... adlı şahıstan tahsil edip uhdesine geçirdiği iddia olunan olayda; sanığın aşamalarda gayri resmi ortak olduklarını, katılanın ise sanığın işçisi olduğunu ve ortaklıkları olmadığını beyan etmesi karşısında, Eks şirketi çalışanlarına dair SGK kayıtlarının getirtilmesi, sanığın katılanla ortak olduklarına dair bilgisi olduklarını beyan ettiği, ..., İnşaat firma sahibi ..., ... İnşaat sahibi ..., ... inşaat görevlisi ... isimli kişilerin açık kimlik ve adres bilgilerinin tespit edilerek tanık olarak dinlenmelerinden sonra, sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik inceleme ve araştırma ile hüküm kurulması,
+Yasaya aykırı, katılanın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5237 sayılı CMK'nin 302. maddesi uyarınca hükmün BOZULMASINA, dosyanın Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 07.12.2021 tarihinde oy birliğiyle karar verildi.
