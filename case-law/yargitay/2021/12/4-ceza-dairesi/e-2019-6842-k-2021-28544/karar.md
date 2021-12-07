@@ -1,0 +1,16 @@
+4. Ceza Dairesi 2019/6842 E. , 2021/28544 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+1- Sanıklar ..., ..., ...,..., ... ile ... hakkında kasten yaralama ve tehdit suçlarından verilen beraat hükümlerinin temyiz incelemesinde,
+Sanıklar ..., ..., ...,..., ... ile ... hakkında atılı suçlara ilişkin yasa maddesinde öngörülen cezalarının üst sınırı uyarınca, 5237 sayılı TCK'nın 66/1-e. ve 67/2. maddelerine göre, suçların tabi bulunduğu 8 yıllık olağan dava zamanaşımının savunma tarihlerinden itibaren dolduğu anlaşıldığından, katılan ... ile O Yer Cumhuriyet Savcısının temyiz nedenleri yerinde görülmekle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, tebliğnameye kısmen aykırı olarak, başkaca yönleri incelenmeksizin hükümlerin BOZULMASINA, ancak, yeniden yargılama yapılmasını gerektirmeyen bu hususta CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkında açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle, 5237 sayılı TCK'nın 66/1-e. ve CMK'nın 223/8. maddeleri gözetilerek DÜŞMESİNE,
+2- Sanık ... hakkında kasten yaralama suçundan kurulan hükümlerin temyiz incelemesinde ise, başkaca nedenler yerinde görülmemiştir.
+Ancak,
+a) Hükümden sonra 24/10/2019 tarihinde yürürlüğe giren, 7188 sayılı Kanun'un 26. maddesi ile değişik CMK'nın 253. maddesinin maddesi uyarınca uzlaştırma kapsamına giren bir suçun, bu kapsama girmeyen bir başka suçla birlikte aynı mağdura karşı işlenmiş olması hâlinde uzlaştırma hükümlerinin uygulanamayacağının hüküm altına alındığı, somut olayda birlikte işlenen silahla kasten yaralama suçu ile kasten yaralama suçunun mağdurunun farklı olması karşısında, CMK’nın 253. maddesi gereğince sanık hakkında ...’na yönelik kasten yaralama suçundan usulünce uzlaştırma işlemleri yerine getirilerek, sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesi gerektiği,
+b) 17/10/2019 gün ve 7188 sayılı Kanun'un 24. maddesiyle değişik CMK’nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK’ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “ hükme bağlanmış” ibaresinin Anayasa Mahkemesinin 14/01/2021 tarihli ve 2020/81 Esas, 2021/4 karar sayılı kararıyla “basit yargılama usulü” yönünden Anayasa’nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK’nın 251/1. maddesi kapsamına giren suçlar yönünden Anayasa’nın 38. maddesi ile 5237 sayılı TCK’nın 7 ve CMK’nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirdiğinden, sanık ...’in temyiz nedenleri yerinde görülmekle, tebliğnameye aykırı olarak, HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 07/12/2021 tarihinde oy birliğiyle karar verildi.
