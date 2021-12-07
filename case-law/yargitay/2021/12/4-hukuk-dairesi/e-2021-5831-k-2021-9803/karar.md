@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/5831 E. , 2021/9803 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+-K A R A R-
+Hukuk Muhakemeleri Kanununun 344 ve devamı maddelerine göre temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek bir haftalık kesin süre içinde tamamlanması aksi halde temyizden vazgeçilmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde mahkeme kararının temyiz edilmemiş sayılmasına karar verilir.
+Dosya kapsamından; davacı vekilince 07.01.2020 tarihinde hükmün temyiz edilerek maktu temyiz harcının yatırıldığı, ancak dosyanın Yargıtay'a gönderilebilmesi için yatırılması gereken eksik harç ve masrafların yatırılmadığı, buna ilişkin mahkemece 17.09.2020 tarihli muhtıra ile eksik harç ve masrafların muhtıranın tebliğinden itibaren 1 haftalık kesin süre içerisinde mahkemeler veznesine yatırılması aksi takdirde HMK’ nun 344. madde hükmü gereğince kararın temyiz edilmemiş sayılmasına karar verileceğinin ihtar edilerek bildirildiği, muhtıranın davacı vekiline 23.09.2020 tarihinde tebliğ edildiği anlaşılmaktadır.
+Şu halde, davacı tarafından eksik harç ve masrafların yatırıldığına dair belgenin varsa dosyaya eklenmesi, yoksa yukarıda açıklandığı şekilde işlem yapılması için dosyanın İtiraz Hakem Heyeti kararını saklayan ... 9. Asliye Ticaret Mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine (İtiraz Hakem Heyeti kararını saklayan ... 9. Asliye Ticaret Mahkemesine) GERİ ÇEVRİLMESİNE, 07/12/2021 gününde oybirliğiyle karar verildi.
