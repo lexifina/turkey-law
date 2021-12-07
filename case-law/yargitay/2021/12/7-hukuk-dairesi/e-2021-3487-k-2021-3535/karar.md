@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2021/3487 E. , 2021/3535 K.
+
+"İçtihat Metni"7. Hukuk Dairesi
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : İstanbul Anadolu 22. Asliye Hukuk Mahkemesi
+Davacı vekili tarafından, davalı aleyhine 27.12.2018 tarihinde verilen dilekçeyle elatmanın önlenmesi ve ecrimisil talep edilmesi üzerine yapılan duruşma sonunda; elatmanın önlenmesi talebinin kabulüne, ecrimisil davasının ise kısmen kabulüne dair verilen 27.12.2018 tarihli hükmün İstanbul Bölge Adliye Mahkemesince istinaf yoluyla incelenmesi davalı vekili tarafından talep edilmiştir. İstanbul Bölge Adliye Mahkemesi 1. Hukuk Dairesince davalı vekilinin istinaf talebinin men'i müdahale yönünden esastan reddine, ecrimisil yönünden ise usulden reddine dair verilen kararın Yargıtayca, duruşmalı olarak incelenmesi davalı tarafından adli yardım talepli istenilmekle, tayin olunan 07.12.2021 günü için yapılan tebligat üzerine temyiz eden davalı asıl ... geldi. Başka gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenin sözlü açıklaması dinlenildi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği görüşülüp düşünüldü.
+KARAR
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, temyiz olunan kararda yazılı gerekçelere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, davalının adli yardım talebi kabul edildiğinden harç alınmasına yer olmadığına, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 07/12/2021 tarihinde oy birliği ile karar verildi.
