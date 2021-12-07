@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/3225 E. , 2021/6307 K.
+
+"İçtihat Metni"
+
+Göçmen kaçakçılığı yapma suçundan sanık ... ve... hakkında yapılan yargılama sırasında; ... 2. Asliye Ceza Mahkemesiyle ... 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosyaların içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olayları ve suç tarihleri yönünden hukuki, fiili ve şahsi irtibat bulunmadığı, varsa ortak delillerin onaylı örneklerinin temininin de mümkün bulunmasına göre bu aşamada davaların birlikte yürütülmesinde yarar görülmediğinden ... 2. Asliye Ceza Mahkemesinin 2020/614 Esas sayılı davası ile ... 3. Asliye Ceza Mahkemesinin 2020/540 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, ... 2. Asliye Ceza Mahkemesinin 20/01/2021 gün ve 2020/614 Esas 2021/37 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/12/2021 tarihinde oybirliğiyle karar verildi.
