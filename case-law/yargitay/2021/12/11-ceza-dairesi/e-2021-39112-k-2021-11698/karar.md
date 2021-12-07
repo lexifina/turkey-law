@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/39112 E. , 2021/11698 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+
+İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesi'nin, 13.09.2018 tarihli, 2018/1687 Esas ve 2018/2204 Karar sayılı ilamında sanığın üzerine atılı nitelikli dolandırıcılık suçundan, doğrudan zarar görenin ilgili kurum olduğu, şikayetçi ...'ın davaya konu nitelikli dolandırıcılık suçundan doğrudan zarar görmemesi nedeniyle davaya katılma hakkının bulunmadığı gerekçesi ile sıfat yokluğu nedeniyle istinaf talebinin reddine kararı verildiği, 5271 sayılı CMK'nin 279/1-b maddesinde düzenlenen “Bölge adliye mahkemesine başvurunun, başvuranın buna hakkı bulunmadığının anlaşılması halinde istinaf başvurusunun reddine karar verilir. Bu kararlar itiraza tabidir.” hükmü gereğince, bölge adliye mahkemesinin istinaf başvurusunun reddine ilişkin kararına itiraz yolu açık olup temyiz olanağı bulunmadığı ve 5271 sayılı CMK'nin 264. maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda merciin belirlenmesinde yanılma, başvuranın haklarını ortadan kaldırmayacağından temyiz dilekçesinin itiraz dilekçesi olarak kabulü ile görevli ve yetkili Bölge Adliye Mahkemesince itiraz konusunda inceleme yapılması için, dosyanın incelenmeksizin mahalline İADESİNE, 07.12.2021 tarihinde oy birliği ile karar verildi.
