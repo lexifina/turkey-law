@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/2459 E. , 2021/8597 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü, gündüz vakti, meskun mahal içinde sanığın sevk ve idaresindeki kamyonet ile kaza mahalli dört yönlü kontrolsüz kavşakta sola dönüş yaptığı sırada sanığın dönüş yaptığı yoldan gelerek düz seyreden motorsiklet ile çarpışmaları neticesinde motorsiklet sürücüsünün hayatını kaybetmesi ile sonuçlanan olayda, asli kusurlu olan sanık hakkında mahkeme tarafından tayin edilen ceza miktarının yerinde olduğu anlaşılmakla, tebliğnamede bu yönde bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın eksik incelemeye, ceza miktarına, raporlar arasında çelişki olduğuna, tanık beyanına ve sair nedenlere ilişkin temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulunun 05.03.2020 tarihli ve 2018/12-399 esas 2020/154 karar sayılı ilamında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (f) bendinde yer alan ''failin kasta dayalı kusurunun ağırlığı'' gerekçesine ve (g) bendinde yer alan "failin güttüğü amaç ve saiki" gerekçesine dayanılamayacağının gözetilmemesi;
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak; yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün birinci bendinde yer alan "kastına dayanan" ve "suç sebep ve saikleri" ibarelerinin çıkarılması ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 07/12/2021 tarihinde oybirliğiyle karar verildi.
