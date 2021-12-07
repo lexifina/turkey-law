@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2021/5199 E. , 2021/8596 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 62, 50/4-1a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sorgun ilçesinde faaliyet gösteren Yozgat Şeker Fabrikasında meydana gelen patlamada fabrikada elektrik bakım başteknisyeni olarak çalışan ...'ın öldüğü, patlama olayının fabrikanın rafineri santrifüj katında pano odasındaki elektrik panoları üzerindeki şeker şerbetinin temizlenmesi için kullanılan solventin kompresörlü su püskürtmeyle panolara püskürtülmesi sırasında solvent buharının aniden alev alıp patlaması sonucu meydana geldiği, parlayıcı, patlayıcı özellikteki hekzan-metanol karışımı kimyasal maddenin güvenlik bilgi formunu temin etmeyen, tehlikeli ortamda tedbirden yoksun, yanlış ve hatalı çalışma yapılmasına engel olmayan, bu hususta gerekli iş düzenini ve iş disiplinini oluşturmayan, işçinin insiyatifine terke eden bu maddenin satın alınmasında ve fabrikaya getirilerek kullanmasında etkili olan ve bu maddenin sipariş talepnamesinde ölen baş elektrikçi ...'dan sonra imzaları bulunan, fabrika organizasyon şemasına göre elektrik atölyesinden sorumlu makine elektrik mühendisi sanık ... ile işletme müdür yardımcısı temyiz dışı sanık ... ve fabrika teknik müdür yardımcısı temyiz dışı sanık ...’ın tali kusurlu olarak ölüme sebebiyet verdiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik incelemeye, beraat kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 07.12.2021 tarihinde oybirliğiyle karar verildi.
