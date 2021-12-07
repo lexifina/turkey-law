@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/22922 E. , 2021/18938 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Anayasanın 40/2, CMK’nın 34/2 ve 232/6. maddelerine göre hüküm fıkrasında verilen karara karşı kanun yollarına başvurma olanağı bulunup bulunmadığının ve başvurma olanağı var ise süresi, mercii ve şekillerinin tereddüte yer vermeyecek biçimde açıkça gösterilmesi gerekirken, başka suçtan cezaevinde hükümlü bulunan sanık ...’ın yüzüne karşı verilen kararda CMK’nın 263. maddesi gereğince duruşma sonunda zabıt kâtibine veya tutuklu bulunduğu ceza infaz kurumu ve tutukevi müdürüne beyanda bulunmak suretiyle veya bu hususta bir dilekçe vererek kanun yoluna başvurabileceği belirtilmeyerek kanun yoluna başvuru yöntemi hususunda tereddüt oluşturulduğundan, 27.01.2016 tarihinde tefhim edilen hükmü, 10.02.2016 tarihinde yapılan tebliğ üzerine 12.02.2016 tarihinde temyiz eden sanığın temyiz isteminin süresinde olduğunun kabulü ile yapılan incelemede;
+Yargıtay incelemesine tabi olan ve kesinleşmesi halinde infaza verilecek hükmün, açıklanan hüküm olması karşısında; 5271 sayılı CMK'nın 230 ve 223. maddeleri gereğince kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçe ile hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan önceki karara yollama yapılmak suretiyle Anayasa'nın 141/3 ve 5271 sayılı CMK'nın 34, 230, 232, ve 289/1-g (1412 sayılı CMUK'un 308/7) maddelerine aykırı davranılarak hükmün gerekçesiz bırakılması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 07/12/2021 tarihinde oybirliğiyle karar verildi.
