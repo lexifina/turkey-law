@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2021/162 E. , 2021/14506 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş, davalı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 07/12/2021 günü usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden taraf vekillerinin yokluklarında incelemenin evrak üzerinden yapılmasına karar verilerek, dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.
+Dosyadaki bilgi ve belgelere göre yapılan incelemede;
+1-Dava konusu taşınmazın ilk karar tarihinden sonra 26.06.2014 tarihinde dava dışı ... oğlu ... ...’ye satıldığı anlaşılmış olup, 2942 sayılı Kamulaştırma Kanununun 4650 sayılı Kanunla değişik 14/5. maddesi uyarınca taşınmazı satın alan yeni malik davaya dahil edilerek sonucuna göre karar verilmesi gerektiği gözetilmeden, halihazırda malik olmayan davalı lehine hüküm kurulması,
+Kabule göre de,
+2-Dava konusu taşınmazın tapu kaydında dava dışı ... oğlu ... ... lehine intifa hakkı bulunduğu ve dosya kapsamındaki tapu müdürlüğünün cevabi yazısından intifa hakkının devam ettiği anlaşılmaktadır.
+Bu nedenle, tapu kaydında lehine intifa hakkı bulunan adı geçenin nüfus kaydı getirtilerek sağ olduğunun anlaşılması halinde davaya dahil etmesi için davacı idareye ./..
+süre verilip, taraf teşkili sağlandıktan sonra, kamulaştırma bedelinin intifa hakkı sona erinceye kadar bir milli bankaya çıplak mülkiyet sahibi adına yatırılarak bu bedelin nemalarından intifa hakkı sahibinin yararlanmasına, intifa hakkı sona erdiğinde adı geçen paydaşa ödenmesine karar verilmesi gerekirken bu hususun gözetilmemesi,
+3-İlk kararda taşınmazın kamulaştırmadan arta kalan kısmında değer düşüklüğü bedeline hükmedilmediği ve bu hususta bozma yapılmadığı halde davacı idarenin usuli kazanılmış hakkı ihlal edilmek suretiyle yazılı şekilde fazla bedel tespit edilmesi,
+4-Dava konusu taşınmaz ilk karar gereği ifraz edilmiş olduğu halde yazılı şekilde kök parsel üzerinden hüküm kurulması,
+Doğru olmadığı gibi;
+5-Anayasa Mahkemesi'nin 27/11/2020 gün 31317 sayılı Resmi Gazete'de yayımlanan 16/07/2020 tarih 2018/104 Esas - 2020/39 Karar sayılı kararı ile 7139 sayılı Kanunla Değişik Kamulaştırma Kanunu'nun 10/8. fıkrasının dördüncü cümlesinin; “idarenin kıymet takdir komisyonunca tespit edilen bedelden az olması durumunda hâkim tarafından tespit edilen bedel, fazla olması durumunda idarenin kıymet takdir komisyonunca tespit ettiği bedel, peşin ve nakit olarak hak sahibi adına, kalanı ise bedele ilişkin kararın kesinleşmesine kadar üçer aylık vadeli hesapta nemalandırılmak ve kesinleşen karara göre hak sahibine verilmek üzere” bölümü ile yedinci cümlesinde yer alan “idarenin kıymet takdir komisyonunca tespit ettiği bedelden fazla olması halinde fazla olan tutarın bloke edildiğine” ibaresinin Anayasa’ya aykırı olduğu ve iptal edildiği nazara alınarak fark bedelin derhal ödenmesi gerektiğinden,
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle şimdilik sair hususlar incelenmeksizin HUMK'nun 428.maddesi gereğince BOZULMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 07/12/2021 gününde oybirliğiyle karar verildi.
