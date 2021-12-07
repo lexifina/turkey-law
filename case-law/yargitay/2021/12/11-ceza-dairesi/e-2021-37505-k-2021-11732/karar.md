@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/37505 E. , 2021/11732 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+
+Bozma üzerine yapılan yargılamada, sanığa yüklenen “defter, kayıt ve belge gizleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanığın sorgusunun yapıldığı 04.01.2013 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve sanık hakkındaki kamu davasının düşmesine karar verilmesi gerektiği Mahkemece gerekçeleri gösterilerek kabul ve takdir kılınmış olmakla; katılan vekilinin düşme hükmüne yönelik temyiz nedenleri yerinde görülmediğinden reddine, ancak;
+1136 sayılı Avukatlık Kanunu'nun 168. maddesi ve hüküm tarihindeki Avukatlık Asgari Ücret Tarifesi'nin 14/4. maddesinde yer alan “beraat eden ve kendisini vekil ile temsil ettiren sanık yararına hazine aleyhine maktu avukatlık ücretine hükmedilir.” şeklindeki düzenleme nazara alındığında; sanık hakkında açılan kamu davasının düşmesine karar verildiğinin anlaşılması karşısında, kendisini vekille temsil ettiren sanık lehine vekalet ücretine hükmedilemeyeceğinin gözetilmemesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından vekalet ücreti ödenmesine ilişkin kısmın çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 07.12.2021 tarihinde oy birliğiyle karar verildi.
