@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2021/5943 E. , 2021/11116 K.
+
+"İçtihat Metni"MAHKEMESİ : Konya Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+
+1)Asıl dosya (2020/14 Esas) yönünden şikayetçi vekilinin temyiz itirazlarının incelenmesinde;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının REDDİNE,
+2)Birleşen dosya (2020/15 Esas) yönünden şikayetçi vekilinin temyiz itirazlarının incelenmesine gelince;
+02.3.2005 tarih ve 5311 sayılı Kanun'un 26. maddesi ile değişik 2004 sayılı İcra ve İflas Kanunu'nun 365/1. maddesine göre; istinaf yoluna başvurma, yasal süre geçtikten sonra yapılır veya istinaf yoluna başvurulmasına olanak bulunmayan bir karara veya vazgeçme nedeniyle itiraz veya şikayetin reddine yahut süresi geçmiş bir şikayete ilişkin olursa, HMK'nun ilgili hükümleri gereğince istem icra mahkemesince reddedilir, 365/son maddesine göre ise; bölge adliye mahkemesi, birinci fıkra kapsamına girdiği halde reddine karar verilmemiş başvuruyu geri çevirmeyip doğrudan kesin karara bağlar.
+Somut olayda, birleşen dava dosyasına konu iptali istenen işlem İflas İdaresi işlemi olmayıp İflas Müdürlüğünün 06.02.2020 tarihli kararına ilişkin olduğu, işbu haliyle anılan İlk Derece Mahkemesi kararının İİK.'nun 363/1.maddesi uyarınca kesin nitelikte olmadığı anlaşılmakla Bölge Adliye Mahkemesince şikayetçinin istinaf başvurusunun esasının incelenmesi gerekirken, kararın kesin nitelikte olduğu gerekçesi ile istinaf dilekçesinin reddine yönelik kararı isabetsiz olup Bölge Adliye Mahkemesi kararının bozulması gerekmiştir.
+SONUÇ :Şikayetçinin temyiz itirazlarının kabulü ile, Konya Bölge Adliye Mahkemesi 7. Hukuk Dairesi'nin 14.04.2021 tarih ve 2021/558 E. - 2021/634 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA, peşin alınan temyiz harcının istek halinde iadesine, dosyanın kararı veren Bölge Adliye Mahkemesine gönderilmesine, 07.12.2021 gününde oy birliğiyle karar verildi.
