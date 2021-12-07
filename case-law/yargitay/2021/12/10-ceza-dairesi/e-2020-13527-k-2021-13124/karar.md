@@ -1,0 +1,19 @@
+10. Ceza Dairesi 2020/13527 E. , 2021/13124 K.
+
+"İçtihat Metni"Mahkeme : İZMİR Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Uşak 1. Ağır Ceza Mahkemesinin 04/04/2019 tarihli,
+2019/16 esas ve 2019/127 sayılı mahkûmiyet hükmü
+2- İstinaf başvurusunun esastan reddi; İzmir Bölge Adliye
+Mahkemesi 3. Ceza Dairesinin 05/03/2020 tarih, 2019/2523
+esas ve 2020/332
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteğinin, 08/03/2018 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7079 sayılı Kanun'un 94. maddesi ile 5271 sayılı CMK'nın 299/1-1. cümlesine getirilen değişiklik uyarınca takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ve müdafiinin dilekçelerinde belirttikleri temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipinin doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Fiziki takip, olay ve yakalama tutanakları, iletişimin tespiti kararları ve tüm dosya kapsamına göre; sanığın, uyuşturucu maddeleri aldığını beyan ettiği ve haklarındaki soruşturmalar ayrı yürütülen ..., ..., ..., ... hakkındaki soruşturmaların akıbeti araştırılarak dava açılmış ve derdest olması halinde davaların birleştirilmesi, hüküm verilmiş ve kesinleşmiş ise dava dosyalarının getirilmesi ve ayrıca iletişimin tespiti tutanaklarının aslı veya onaylı örneklerinin dosyaya konulması, sanığa okunması ve tüm deliller birlikte tartışılarak sonucuna göre sanık hakkında TCK'nın 192/3. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının değerlendirilmesi gerektiğinin gözetilmemesi,
+2- Mahkemece, 30/03/018 tarihli tutanak ve ekindeki uydu fotoğrafında uyuşturucu madde ticareti yapma suçunun meydana geldiği yerin Hasan Zeki Boz Anadolu Lisesi'ne 79,17 metre mesafede olduğu belirtildiği gerekçesiyle TCK'nın 188/4-b maddesi gereğince sanığın cezasında artırım yapılmış ise de, sanığın uyuşturucu madde sattığı yerin, belirtilen yere mutad ulaşım yolları ile (yaya yürüme ya da araçla tespit edilecek) mesafesinin iki yüz metreden yakın olup olmadığının gerektiğinde keşif de yapılmak suretiyle kesin olarak tespit edilerek belirlendikten sonra, TCK'nın 188/4-b maddesinin uygulanması gerekirken kolluk tarafından dosya arasına konulan uydu fotoğraflarına dayanılarak eksik araştırma ile hüküm kurulması,
+Yasaya aykırı, sanık ve müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olup, İzmir Bölge Adliye Mahkemesi 3. Ceza Dairesinin 05/03/2020 tarihli ve 2019/2523 esas ve 2020/332 sayılı kararı hukuka aykırı bulunduğundan, 5271 sayılı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, suçun niteliğine, tutuklu kalınan süreye, bozma sebebine, tutuklama koşullarında bir değişiklik bulunmamasına göre sanık hakkındaki tahliye talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Uşak 1. Ağır Ceza Mahkemesine, kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine, 07/12/2021 tarihinde oy birliği ile karar verildi.
