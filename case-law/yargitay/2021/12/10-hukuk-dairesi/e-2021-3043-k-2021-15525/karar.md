@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2021/3043 E. , 2021/15525 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi... Hukuk Dairesi
+
+İş kazasından kaynaklanan maddi ve manevi tazminat davasının yapılan yargılaması sonunda; ilk derece mahkemesince ilâmda yazılı nedenlerle davanın kısmen kabulüne dair verilen karar karşı davalı vekili tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi ...Hukuk Dairesince istinaf başvurusunun süre aşımı nedeniyle usulden reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi .... Hukuk Dairesince verilen kararın, davalı avukatı tarafından duruşmalı olarak temyiz edilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 07/12/2021 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü duruşmalı temyiz eden davalı adına gelen olmadı. Davacı asil ... ve adına Av. ... geldiler. Duruşmaya başlanarak, hazır bulunan avukatın sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, davacı Avukatı yararına takdir edilen 3.050,00 TL. duruşma Avukatlık parasının davalıya yükletilmesine, 07.12.2021 gününde oybirliğiyle karar verildi.
