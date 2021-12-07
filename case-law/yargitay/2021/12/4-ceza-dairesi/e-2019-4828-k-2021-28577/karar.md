@@ -1,0 +1,24 @@
+4. Ceza Dairesi 2019/4828 E. , 2021/28577 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, şantaj, hakaret, kişilerin huzur ve sükununu bozma
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanık hakkında hakaret ve tehdit suçlarından kurulan hükümlerin temyiz incelenmesinde, kararlarda öngörülen cezaların nitelik ve niceliklerine göre, verildikleri tarih itibarıyla hükümlerin temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca, sanık ...’in tebliğnameye uygun olarak TEMYİZ İSTEMİNİN REDDİNE,
+2-Sanık hakkında kişilerin huzur ve sükununu bozma ve şantaj suçlarından kurulan hükümlerin temyizinde;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+a-Kişilerin huzur ve sükununu bozma suçu ile korunan hukuki yarar kişi özgürlüğünün korunması ve bireyin, psikolojik ve ruhsal bakımdan rahatsız edilmemesi ve yaşamını sağlıklı bir şekilde sürdürmesi olarak tanımlanmaktadır. Bu suçun oluşabilmesi için, kanun metninde yazılı bulunan telefon etme, gürültü yapma yada aynı maksatla, hukuka aykırı bir davranışta bulunulması eylemlerini bir kez yapmasının yeterli olmadığı, eylemlerin ısrarla tekrarlanması süreklilik arz etmesi ve sırf kişilerin huzur ve sükununu bozma saiki ile işlenmesi gerekmektedir. Somut olayda mesaj içeriklerine göre, sanığın hakaret ve tehdit içeren mesajlar dışında katılana başka bir mesaj gönderdiğine dair bir kaydın bulunmaması karşısında, TCK'nın 123. maddesinde düzenlenen kişilerin huzur ve sükununu bozma suçunun sırf huzur ve sükunu bozma saikinin somut olayda ne şekilde oluştuğu yöntemince açıklanmadan sanık hakkında mahkumiyet kararı verilmesi,
+b-Şantaj TCK'nın 107.maddesinde; "(1) Hakkı olan ya da yükümlü olduğu bir şeyi yapacağından veya yapmayacağından bahisle, bir kimseyi kanuna aykırı veya yükümlü olmadığı bir şeyi yapmaya veya yapmamaya ya da haksız çıkar sağlamaya zorlayan kişi, bir yıldan üç yıla kadar hapis ve beşbin güne kadar adli para cezası ile cezalandırılır."
+"(2) Kendisine veya başkasına yarar sağlamak maksadıyla bir kişinin şeref veya saygınlığına zarar verecek nitelikteki hususların açıklanacağı veya isnat edileceği tehdidinde bulunulması halinde de birinci fıkraya göre cezaya hükmolunur." şeklinde düzenlenmiştir.
+Şantajın, ikinci fıkrasında düzenlenen şeklinde, fail kendisine veya bir başkasına menfaat temin etmek için, bir başkasına şeref ve saygınlığına zarar verecek nitelikteki hususların açıklanacağı veya isnat edileceği tehdidinde bulunmaktadır. Eğer fail herhangi bir fayda elde etmeye çalışmadan yalnızca şeref ve saygınlığına zarar verecek nitelikteki hususların açıklanacağı tehdidinde bulunursa, eylem şantaj değil, sair tehdit suçunu oluştururacaktır.
+İkinci fıkrada yer alan suçun öğelerinden olan "yarar" kavramı sadece maddi çıkarları değil, fail veya 3. kişinin yararına olan her durumu kapsamaktadır.
+Somut olayda, sanığın, müştekiye gönderdiği mesajlar ve mahkemece kabul edilen sözler çerçevesinde şantaj suçunun "yarar sağlama" öğesinin gerçekleşmediği ve eylemin sair tehdit suçu kapsamında kaldığı gözetilmeksizin suç vasfında yanılgıya düşülerek yazılı şekilde şantaj suçundan hüküm tesisi,
+3-(2) nolu bozmaya uyulması halinde;
+a)Sanık hakkında TCK'nın 107/1. maddesinde düzenlenen şantaj eyleminden dava açılması ancak bu eylemin sair tehdit suçuna dönüşmesi karşısında; sair tehdit ve kişilerin huzur ve sükununu bozma suçlarının CMK'nın 253 ve 254. maddeleri uyarınca uzlaşmaya tabi olması nedeniyle yöntemine uygun olarak uzlaşma önerisinde bulunulması ve sonucuna göre sanığın hukuki durumunun belirlenmesi zorunluluğu,
+b)Uzlaşmanın sağlanamaması halinde ise;
+17/10/2019 gün ve 7188 sayılı Kanun'un 24. maddesi ile 5271 sayılı CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK’ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14/01/2021 tarihli ve 2020/81 E. 2021/4 sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar vermesi karşısında, temyiz incelemesi yapılan ve CMK’nın 251/1. maddesi kapsamına giren suçlar yönünden; Anayasanın 38. maddesi ile 5237 sayılı TCK'nın 7 ve CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanık ...’in temyiz nedenleri yerinde görüldüğünden, tebliğnameye kısmen uygun olarak HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 07/12/2021 tarihinde oy birliğiyle karar verildi.
