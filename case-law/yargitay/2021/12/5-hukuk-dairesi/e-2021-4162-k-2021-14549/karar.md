@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2021/4162 E. , 2021/14549 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Talebin kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı ... Belediye Başkanlığı ve ... vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Talep, kesinleşmiş mahkeme kararına dayanak fen bilirkişi raporundaki koordinatların infaz elverişli olmadığından bahisle mahkeme kararının tavzihi istemine ilişkindir.
+Mahkemece, talebin kabulü ile 02/11/2020 tarihli fen bilirkişisi ...'un ... raporuna göre el atılan kısımların yüzölçümün değişmeden koordinat noktaları belirtmek suretiyle hükmün tavzihine karar verilmiş; tavzih kararı, davalı ... ile ... Belediye Başkanlığı vekilince temyiz edilmiştir.
+Dosya içindeki bilgi ve belgelere, kararın dayandığı gerekçeye göre ve HMK'nın 305. maddesi gereğince tavzih kararı verilmesi doğru ise de; ...'nün temyiz dilekçesinde hükme esas alınan bilirkişi raporundaki koordinatların kesinleşmiş orman kadastro verileri ile uyumsuz olduğunun bildirildiği dikkate alınarak, dava konusu taşınmazın 6292 sayılı Kanun'un 11. maddesinin 10. fıkrası gereğince yapılan çalışmalar sonucu kesinleşmiş Orman Kadastro verileri dosya içine alındıktan sonra dava konusu taşınmaz başında fen bilirkişi marifetiyle yeniden keşif yapılarak dava konusu taşınmazda davalı ...'nca el atılan ve bedeline hükmedilen 12 pafta 6077 parselde 238,64 m2 ile aynı pafta 6078 parselde 108,77 m2'lik kısımların koordinatlarının belirlenmesi hususunda ek rapor alınarak sonucuna göre hükmün tavzihine karar verilmesi gerekirken eksik inceleme ile hüküm kurulması,
+Doğru görülmemiştir.
+Davalı ... ile ... Belediye Başkanlığı vekillerinin temyiz itirazları yerinde görüldüğünden 05.10.2020 tarihli tavzih kararının açıklanan nedenlerle HUMK'un 428. maddesi gereğince BOZULMASINA, davalı ... Belediye Başkanlığı ve ...'nden peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 07/12/2021 gününde oybirliğiyle karar verildi.
