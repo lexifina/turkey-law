@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/37368 E. , 2021/11740 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Sahte belge düzenleme, defter ve kayıt ve belgeleri gizleme
+HÜKÜMLER : Düşme
+
+Sanıklara yüklenen ''2007 takvim yılında sahte belge düzenleme'' suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının daha önce dolması nedeniyle, sanıklar hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle düşürülmesi yerine olağan dava zamanaşımı nedeniyle düşürülmesi, sonuca etkili olmadığından bozma nedeni yapılmamıştır.
+Sanıklara yüklenen “2008 takvim yılında sahte belge düzenleme" ile "defter, kayıt ve belgeleri gizleme” suçlarının Kanundaki cezalarının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanıklar hakkında Dairemizin 16.04.2019 tarih, 2017/3580 Esas ve 2019/3909 Karar sayılı bozma ilamı öncesi mahkumiyet hükümlerinin kurulduğu “25.12.2012“ tarihinden hüküm tarihine kadar gerçekleştiği, ''2007 takvim yılında sahte belge düzenleme'' suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiği ve sanıklar hakkındaki kamu davalarının düşmesine karar verilmesi gerektiği Mahkemece gerekçeleri gösterilerek kabul ve takdir kılınmış olmakla; katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA, 07.12.2021 tarihinde oy birliğiyle karar verildi.
