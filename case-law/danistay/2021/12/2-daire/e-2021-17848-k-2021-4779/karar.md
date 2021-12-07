@@ -1,0 +1,42 @@
+Danıştay 2. Daire Başkanlığı 2021/17848 E. , 2021/4779 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2021/17848
+Karar No : 2021/4779
+
+TEMYİZ EDEN (DAVALI) : … Genel Müdürlüğü
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVACI) : …
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … İdare Mahkemesince verilen … günlü, E:…, K:… sayılı kararın temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava Konusu İstem : Dava; … İl Emniyet Müdürlüğünde 3. sınıf emniyet müdürü olarak görev yapan davacı tarafından, "hizmet dışında resmi sıfatın gerektirdiği saygınlığı ve güven duygusunu sarsacak eylem ve davranışlarda bulunmak" fiilini işlediğinden bahisle Emniyet Teşkilatı Disiplin Tüzüğü'nün 6/B-5 maddesi uyarınca 6 ay kısa süreli durdurma cezası ile tecziye edilmesi gerekmekte ise de aynı Tüzük'ün 15. maddesi gereğince bir alt ceza olan 8 gün aylık kesimi cezası ile cezalandırılmasına ilişkin … günlü, … sayılı Emniyet Genel Müdürlüğü Yüksek Disiplin Kurulu kararının iptali istemiyle açılmıştır.
+… İdare Mahkemesinin … günlü, E:…, K:… sayılı kararıyla davanın reddine hükmedilmiş olup; anılan karar Danıştay Beşinci Dairesinin 26/09/2017 günlü, E:2016/17120, K:2017/20359 sayılı kararıyla bozulmuştur.
+İlk Derece Mahkemesi Kararının Özeti: Bozma kararına uymak suretiyle verilen ... İdare Mahkemesinin temyize konu kararıyla; davacının disiplin hukukunu ilgilendiren bir yönü bulunmayan ve disiplin suçu oluşturmayan hizmet dışında meslektaşlarıyla yapmış olduğu kişisel ve özel telefon görüşmelerindeki beyanlarının bir disiplin suçu olarak değerlendirilerek kendisine disiplin cezası verilmesinin Anayasa'nın 20. maddesi ile Avrupa İnsan Hakları Sözleşmesi'nin 8. maddesi uyarınca "özel hayata ve aile hayatına saygı hakkı"nın ihlali sonucunu doğuracağından, dava konusu işlemde hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline hükmedilmiştir.
+
+TEMYİZ EDENİN İDDİALARI: Davalı idare tarafından, davacının eylemine uyan disiplin cezası ile cezalandırıldığı, dava konusu işlemde hukuka aykırılık bulunmadığı ileri sürülerek Mahkeme kararının bozulması istenilmektedir.
+
+KARŞI TARAFIN CEVABI : Cevap verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ : …
+DÜŞÜNCESİ : Mahkeme kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Hüküm veren Danıştay İkinci Dairesince, Danıştay Başkanlık Kurulunun 18/12/2020 günlü, K:2020/62 sayılı kararı uyarınca doğrudan Dairemiz esasına alınan dosyada, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, dosyanın tekemmül ettiği görüldüğünden davalı idarenin yürütmenin durdurulması istemi hakkında karar verilmeksizin gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME :
+İdare ve vergi mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı halinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. DAVALI İDARENİN TEMYİZ İSTEMİNİN REDDİNE,
+2. … İdare Mahkemesince verilen … günlü, E:…, K:… sayılı kararın ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan davalı idare üzerinde bırakılmasına,
+4. Dosyanın Mahkemesine gönderilmesine,
+5. 2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren (15) onbeş gün içinde Danıştayda karar düzeltme yolu açık olmak üzere, 07/12/2021 tarihinde oybirliğiyle karar verildi.
