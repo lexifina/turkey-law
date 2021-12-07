@@ -1,0 +1,14 @@
+{
+  "court": "Adana Bölge Adliye Mahkemesi 9. Hukuk Dairesi",
+  "chamber_as_listed": "Adana Bölge Adliye Mahkemesi 9. Hukuk Dairesi",
+  "esas_no": "2021/1036",
+  "karar_no": "2021/1447",
+  "decision_date": "2021-12-07",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=706670500",
+  "source_id": "706670500",
+  "source_sha256": "5239eaa5e080c2deca536b5f963b9760008c4791973fcd4637dbeb06a8ac961f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:706670500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
