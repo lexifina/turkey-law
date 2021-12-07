@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2021/4755 E. , 2021/20798 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Kapatılan Sultandağı Asliye Ceza Mahkemesince yapılan yargılama sonucu 11/02/2010 tarih ve 2009/24 E., 2010/26 K. sayılı kararı ile sanık hakkında hırsızlık suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği, ihbar neticesinde hükmün açıklandığı ve Çay Asliye Ceza Mahkemesinin 30/12/2013 tarih 2013/361 E. ve 2013/563 K. sayılı ilamı ile mahkumiyetine karar verildiği, hükmün temyizi üzerine Yargıtay 13. Ceza Dairesi tarafından 20.10.2016 tarih ve 2015/9742 E. - 2016/14007 K. sayılı ilamı bozulmasına, bozma sonrası aynı mahkemenin 18/04/2017 tarih, 2016/888 E. ve 2017/422 K. sayılı ilamı kurulan mahkumiyet hükmünün temyizi üzerine yine Yargıtay 13. Ceza Dairesi tarafından 20.03.2019 tarih ve 2018/707 E. - 2019/4422 K. sayılı ilamı ile incelenip onanmasına karar verildiği, ancak sanık hakkında daha önce de hükmün açıklandığı gözetilmeden Çay Asliye Ceza Mahkemesinin 13/05/2016 tarih, 2016/366 E. 2016/485 K. sayılı ilam ile hükmün tekrar açıklanarak mükerrer uygulama yapıldığı ve dosyanın Dairemize temyiz incelemesine geldiği anlaşılmakla; dosyalar arasında bulunan hukuki ve fiili bağlantı sebebiyle sanığın temyiz talebinin de aynı daire tarafından incelenmesinin uygun görüldüğü, ancak Yargıtay 1. Başkanlık Kurulu'nun 03/11/2020 tarihli ve 245 sayılı kararıyla 13. Ceza Dairesinin kapatılarak dosyalarının 6. Ceza Dairesine devredilmesi nedeniyle, işin incelenmesi Yargıtay Yüksek 6. Ceza Dairesi'nin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın 6. Ceza Dairesine GÖNDERİLMESİNE, 07.12.2021 gününde oy birliğiyle karar verildi.
