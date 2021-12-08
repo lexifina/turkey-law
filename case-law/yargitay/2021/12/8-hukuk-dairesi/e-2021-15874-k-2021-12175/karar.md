@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/15874 E. , 2021/12175 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Sakarya 4. Asliye Hukuk Mahkemesi hükmüne karşı, davacılar vekili tarafından istinaf yoluna başvurulması sonunda İstanbul Bölge Adliye Mahkemesi 6. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş, davacılar vekilinin Bölge Adliye Mahkemesi kararını duruşma istemli temyizi üzerine Dairemizin 15.02.2021 tarihli ve 2019/5580 Esas, 2021/1225 Karar sayılı ilamı ile duruşma istemi değerden reddedilerek istinaf isteminin esastan reddine dair Bölge Adliye Mahkemesi kararının onanmasına karar verilmişti. Davacılar vekili tarafından duruşmalı olarak kararın düzeltilmesi istenilmiş olmakla, Dairece dosya incelendi, gereği düşünüldü:
+K A R A R
+Öncelikle davacılar vekilinin temyiz aşamasındaki duruşma talebinin gerekçesiz reddedildiği iddiası maddi hata düzeltim talebi olarak kabul edildiğinde, Dairemiz onama ilamında görüldüğü üzere duruşma talebinin değerden reddedildiği görülmektedir.
+6100 sayılı Hukuk Muhakemeleri Kanunu'na 6217 Sayılı Kanun'la ilave edilen geçici 3. maddenin (1.) bendinde, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanun'un 26.09.2014 tarihli ve 5236 Sayılı Kanun'la yapılan değişiklikten önceki 427 ila 454. madde hükümlerinin uygulanmasına devam olunacağı hükme bağlanmış, HMK'de Yargıtay kararlarına karşı karar düzeltme yolu düzenlenmemiştir.
+Bu durum karşısında, üç dereceli yargılama sistemine geçiş ile karar düzeltme yolu kaldırıldığından, Dairemizin 15.02.2021 tarihli ve 2019/5580 Esas, 2021/1225 Karar sayılı ilamı ile mahkeme kararı şekli anlamda kesinleşmiş olup, bu nedenle davacılar vekilinin karar düzeltme istemine ilişkin başvuru dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda yazılı sebepten ötürü davacılar vekilinin karar düzeltme dilekçesinin REDDİNE, peşin alınan karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 08.12.2021 tarihinde oy birliğiyle karar verildi.
