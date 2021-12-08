@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/34473 E. , 2021/11904 K.
+
+"İçtihat Metni"İNCELENEN KARARIN;
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Katılanı ev telefonundan arayan sanıkların kendilerine ... Emniyet Müdürlüğünden arıyormuş izlenimi verdikleri ve katılanın adının internet dolandırıcılığına karıştığını, hemen bir araca binerek Emniyet Müdürlüğüne gelmesini istedikleri, araçtan inince de kendilerini telefonla aramasını söyledikleri, Emniyet Müdürlüğüne gitmek için yola çıkan katılanın sanıkların verdiği telefon numarasını araması üzerine, sanıkların kendilerini polis olarak tanıtarak banka hesaplarına toplamda 20.470,00 TL yatırmasını sağladıkları iddia olunan olayda; sanıkların kendilerini kamu görevlisi olarak tanıtmaları karşısında, eylemlerinin hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 14. maddesi ile eklenen TCK'nin 158/1-L maddesine göre lehe olup, aynı kanunun 157/1. maddesinde düzenlenen basit dolandırıcılık suçunu oluşturduğu, TCK 157.maddesinde düzenlene dolandırıcılık suçunun ise 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. madde fıkraları gereğince uzlaşmaya tabi olduğu anlaşılmakla, uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanıkların hukuki durumlarının takdir ve tayini zorunluluğu,
+Bozmayı gerektirmiş, sanık ... müdafisi, sanıklar ... ve ... müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 08.12.2021 tarihinde oy birliğiyle karar verildi.
