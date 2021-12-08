@@ -1,0 +1,14 @@
+{
+  "court": "Diyarbakır Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Diyarbakır Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/69",
+  "karar_no": "2021/148",
+  "decision_date": "2021-12-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=714847100",
+  "source_id": "714847100",
+  "source_sha256": "8c4f95a0001cf91570605a24088dccb012356a43d75e4c432632c027b6f30fce",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:714847100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
