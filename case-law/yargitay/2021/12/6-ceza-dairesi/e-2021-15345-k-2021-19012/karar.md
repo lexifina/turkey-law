@@ -1,0 +1,14 @@
+6. Ceza Dairesi 2021/15345 E. , 2021/19012 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+15.04.2020 gün ve 31100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesiyle 5237 sayılı TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Katılanın ikamet ettiği binanın merdiven boşluğuna bırakmış olduğu motosikletinin 13.10.2015 günü saat 23:00 ila 09.00 saatleri arasında çalındığı, kolluk görevlileri tarafından 15.10.2015 tarihinde sanık tarafından kullanılırken ele geçirildiği, sanığın motosikleti bırakarak yaya olarak kaçtığı, 17.11.2015 tarihinde de yakalandığı anlaşılan olayda; suça konu motosikletin sanık kullanırken ele geçmiş olması, sanığın aşamalarda motosikleti ismini bilmediği Türkçe bilmeyen Suriyeli bir şahıstan satın aldığını savunmuş ise de, ruhsatla alınıp satılan motosikleti kimden aldığını ispat edemeyen ve buna dair de kanıt sunamayan sanığın eyleminin 5237 sayılı TCK'nın 142/2-h maddesinde düzenlenen nitelikli hırsızlık suçunu oluşturduğu düşünülmeden, suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması,
+Kabule göre de;
+2-Hükümden sonra 24/10/2019 tarihinde 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 165. maddesinde tanımı yapılan suç eşyasının satın alınması veya kabul edilmesi suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’nın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğname gerekçesine aykırı olarak BOZULMASINA, 1412 sayılı CMUK'nun 326/son maddesi uyarınca ceza miktarı yönünden sanığın kazanılmış hakkının korunmasına, 08/12/2021 tarihinde oy birliğiyle karar verildi.
