@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2021/18824 E. , 2021/20930 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın 26/02/2018 tarihli ve devamında sunduğu dilekçelerindeki anlatımından temyiz başvurusu ile birlikte eski hale getirme isteminde de bulunduğunun anlaşılmasına, eski hale getirme isteği hakkındaki karar verme yetkisinin, 5271 sayılı CMK'nın 42/1. maddesi uyarınca Yargıtay'ın ilgili dairesine ait olmasına göre, mahkemenin 02/03/2018 tarihli, 2014/255 Esas, 2014/468 Karar sayılı ek kararının kaldırılmasına karar verilerek yapılan incelemede;
+Karar tarihinde Silivri 2. No’lu ... Kapalı Ceza İnfaz Kurumunda başka suçtan hükümlü olarak bulunan sanığa hükmün 11/11/2014 tarihinde yüze karşı tefhim edildiği, ancak cezaevinde bulunan sanığa yapılan yasa yolu bildiriminde, CMK'nın 263. maddesine göre yasa yolu başvurusunun gerçekleştirileceğinin belirtilmemesi nedeniyle, sanığın temyiz isteminin süresinde olduğu kabul edilerek yapılan temyiz incelemesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15/04/2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın suç tarihinde......adlı işyerinden 2 adet 6’lı ... marka yumurta, 2 adet Dove marka sabun, 1 adet ... marka şampuan, 1 adet ... marka zeytinyağlı tereyağı ve 1 adet Sütaş marka kaşar peynirini çalmaya teşebbüs ettiğinin anlaşıldığı olayda, suça konu eşyanın değerine ilişkin mağdurun herhangi bir beyanının bulunmadığı gibi bu konuda dosya içerisinde değer tespit tutanağının da bulunmadığının anlaşılması karşısında; çalınmaya teşebbüs edilen eşyanın suç tarihindeki değeri tespit edilerek, sonucuna göre sanık hakkında 5237 sayılı TCK'nın 145. maddesinin uygulanıp uygulanmayacağının tartışılması gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA, 08/12/2021 gününde oy birliğiyle karar verildi.
