@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2021/8743 E. , 2021/10463 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm :TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 221/4-2, 53, 58/9, 62, 63 maddeleri uyarınca verilen mahkumiyete ilişkin karar
+Temyiz edenler : Sanık ve müdafii
+
+Yargıtay 16. Ceza Dairesinin bozma kararı üzerine 7165 sayılı Kanun ile değişik CMK'nın 307. maddesi uyarınca ilk Derece Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Bozmaya uyularak yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık ve müdafiinin temyiz dilekçelerinde ileri sürdükleri nedenler aşağıda belirtilen husus haricinde yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+Sanık hakkında silahlı terör örgütüne üye olmak suçundan kurulan mahkumiyet hükmünde 3713 sayılı Kanunun 5/1. maddesi uygulanarak tayin edilen 12 yıl hapis cezasından TCK'nın 221/4-2 maddesi uyarınca 1/3 oranında indirim yapılması esnasında cezanın 8 yıl yerine hatalı bir şekilde 9 yıl hapis cezası olarak belirlendikten sonra TCK'nın 62. maddesi uyarınca da 1/6 oranında indirim yapılarak sonuç cezanın 6 yıl 8 ay hapis cezası olarak belirlenmesi gerekirken yazılı şekilde 7 yıl 6 ay olarak hatalı hesaplanması suretiyle fazla ceza tayini,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların CMK’nın 303/1 maddesi uyarınca düzeltilmesi mümkün bulunduğundan hükmün 3. fıkrasından “9 yıl” ibaresinin çıkartılarak yerine “8 yıl”, yine hükmün 4. fıkrasından ''7 yıl 6 ay'' ibaresinin çıkartılarak ''6 yıl 8 ay'' ibaresinin yazılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın ...2. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.12.2021 tarihinde oybirliğiyle karar verildi.
