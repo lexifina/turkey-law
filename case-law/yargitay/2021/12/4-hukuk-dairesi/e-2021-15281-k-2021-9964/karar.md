@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2021/15281 E. , 2021/9964 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+MAHKEMESİ : Adana 4. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davacı vekilince istenmiş olmakla duruşma için tayin edilen 07.12.2021 Salı günü davacı vekili Av. ... geldi. Davalılar adına gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı vekili dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkilinin davalı ... Ltd. Şti’nden alacaklı olduğunu, davalı borçlu aleyhine ... 35. İcra Müdürlüğü’nün 2016/13365- 20202- 20489 sayılı dosyalar ile takip yapıldığını, takiplerin kesinleştiğini, davalı borçlunun adına kayıtlı mal varlığına rastlanılmadığını, davalı borçlunun adına kayıtlı gayrımenkulleri diğer davalıya mal kaçırma gayesi ile devredildiğinin tespit edildiğini beyan ederek davalılar arasındaki tasarrufların iptalini talep ve dava etmiştir.
+Davalılar davanın reddini talep etmiştir.
+Mahkemece toplanan deliller ve tüm dosya kapsamına göre davanın reddine karar verilmiş, hüküm davacı vekili tarafından istinaf edilmiş, Adana Bölge Adliye Mahkemesi 3. Hukuk Dairesince istinaf talebinin esastan reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+İlk Derece Mahkemesince verilen karara yönelik olarak davacı vekili tarafından yapılan istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesince esastan verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi, HMK'nın 371. maddesinin uygulanmasını gerektirici nedenlerin de bulunmamasına, ticaret sicil kayıtlarına göre davalılar arasında organik bağ olduğunun, davalılar arasında kötü niyetin de ispat edilememiş olmasına göre davacı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava
+dosyasının ilk derece Mahkemesine, Dairemiz karar örneğinin ise Bölge Adliye Mahkemesine gönderilmesine, duruşmada vekille temsil olunmayan davalılar yararına vekalet ücreti takdirine yer olmadığına, aşağıda dökümü yazılı 04,90 TL kalan onama harcının temyiz eden davacıdan alınmasına, 08.12.2021 gününde oybirliği ile karar verildi.
