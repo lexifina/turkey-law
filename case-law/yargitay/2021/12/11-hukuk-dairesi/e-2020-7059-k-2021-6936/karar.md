@@ -1,0 +1,16 @@
+11. Hukuk Dairesi 2020/7059 E. , 2021/6936 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Ankara 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce bozmaya uyularak verilen 02.07.2020 tarih ve 2020/16 E. - 2020/145 K. sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; müvekkilinin "TM TERCİH+ŞEKİL" ibareli 16 ve 41. sınıftaki ürün ve hizmetleri içeren 2004/19864 sayılı markanın sahibi olduğunu, davalının "TERCİHİST OKULLARI" ibareli, 41/1-8. sınıf hizmetleri içeren marka tescil başvurusunda bulunduğunu, 2016/47111 kod numarası verilen başvurunun Resmî Marka Bülteni'nde ilân olunduğunu, bunun üzerine iltibas vakıasına dayanarak başvurunun reddi istemi ile itirazda bulunduklarını, itirazların önce Markalar Dairesi ve nihai olarak YİDK tarafından 2017/M-819 sayılı kararla reddedildiğini, kararın haksız ve hukuka aykırı olduğunu, "TERCİHİST OKULLARI" ibareli başvurunun tescilinin müvekkilinin TERCİH esas ve ayırt edici unsurlu markası ile iltibasa sebebiyet vereceğini ileri sürerek YİDK kararının iptaline ve davalı markasının hükümsüzlüğü ile sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili, müvekkili kurum kararının usul ve yasaya uygun bulunduğunu savunarak davanın reddini istemiştir.
+Davalı şirket vekili, markalar farklı olduğundan ortalama tüketicilerin davacı markalarıyla başvuru konusu işareti karıştırmasının mümkün olmadığını, iltibas oluşturmayacağını savunarak davanın reddini istemiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılamaya ve dosya kapsamına göre; davacının itirazına mesnet markası “TM TERCİH +ŞEKİL” ile davalı başvurusu “TERCİHİST OKULLARI” ibaresi arasında 556 sayılı KHK'nın 8/1-b maddesi uyarınca karıştırılma ihtimalinin varlığı değerlendirilirken markaların birbirlerine olan görsel, sescil ve kavramsal benzerlikleri yanında, markaya konu unsurların ayırt edicilik gücünün de dikkate alınması gerektiği, somut olayda, amaç, tercih ve yöntem belirten “TERCİH” ibaresinin tescil kapsamındaki 41. sınıf hizmetler yönünden ayırt ediciliği bulunmayan, tanımlayıcı bir ibare olduğu ve kimsenin tekeline bırakılacak ibarelerden olmadığı, markalar bir bütün olarak karşılaştırıldığında aralarında 556 sayılı KHK 8/1-b maddesi anlamında karıştırılma ihtimali bulunmadığı, dava konusu TPMK YİDK’nın 2017/M-819 sayılı kararının yerinde olduğu gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 4,90 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 08/12/2021 tarihinde oybirliğiyle karar verildi.
