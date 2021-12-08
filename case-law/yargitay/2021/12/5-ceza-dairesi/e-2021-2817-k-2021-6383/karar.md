@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/2817 E. , 2021/6383 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanıklar ... ve diğerleri hakkında yapılan yargılama sırasında; Karşıyaka 2. Ağır Ceza Mahkemesiyle İstanbul 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olayları, suç tarihleri ve müştekileri yönünden hukuki ve fiili irtibat bulunmadığı anlaşılmakla; davaların birlikte yürütülmesinde yarar görülmediğinden Karşıyaka 2. Ağır Ceza Mahkemesinin 2020/247 Esas sayılı dava dosyası ile İstanbul 9. Ağır Ceza Mahkemesinin 2019/400 Esas sayılı dava dosyalarının BİRLEŞTERİLMESİNE YER OLMADIĞINA, Karşıyaka 2. Ağır Ceza Mahkemesinin 26/11/2020 gün ve 2020/247 Esas ve 2020/373 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davaların ayrı ayrı yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/12/2021 tarihinde oy birliğiyle karar verildi.
