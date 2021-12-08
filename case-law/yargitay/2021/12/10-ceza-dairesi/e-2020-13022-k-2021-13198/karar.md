@@ -1,0 +1,15 @@
+10. Ceza Dairesi 2020/13022 E. , 2021/13198 K.
+
+"İçtihat Metni"Mahkeme : ANTALYA Bölge Adliye Mahkemesi 12. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Mahkûmiyet; Antalya 6. Ağır Ceza Mahkemesinin 25/03/2019 tarih, 2018/588 esas ve 2019/183 sayılı kararı 2- İstinaf başvurusunun esastan reddi; Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesinin 23/10/2019 tarih, 2019/756 esas ve 2019/211 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenlerin sıfatı, başvurularının süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteminin tayin olunan hapis cezasının süresine göre 5271 sayılı CMK'nın 299. maddesi uyarınca reddine karar verilerek, duruşmasız olarak inceleme yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanık ve müdafiinin temyiz istemlerinin CMK'nın 294/2. maddesi kapsamında hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere yönelik olarak yapılan incelemede;
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipinin doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Olay tutanağı içeriğine, sanığın savunmasına, suç konusu uyuşturucu maddenin ele geçiriliş biçimine ve dosya kapsamına göre; suç tarihinde Antalya Havalimanı iç hatlar terminalinde şüphe üzerine sanığın ve hakkındaki mahkûmiyet kararı temyiz edilmeksizin kesinleşen diğer sanık ...’un yakalandıkları, sanık ...’un üstünde suç konusu uyuşturucu maddenin ele geçirildiği olayda; kollukta ifadesi önce alınan sanık ...’un soyut beyanı dışında aleyhine delil bulunmadığı aşamada ikrarı ile suçunun ortaya çıkmasına hizmet ve yardım eden sanık ... hakkında TCK’nın 192. maddesinin 3. fıkrasında öngörülen etkin pişmalık hükmünün uygulanması gerektiğinin gözetilmemesi
+Yasaya aykırı, sanık ve müdafiinin temyiz itirazları bu nedenlerle yerinde olduğundan, hükmün BOZULMASINA, bozmanın niteliğine göre; beyanları ile sanık ...’in mahkum olmasını sağlayan sanık ...’un CMK’nın 306. maddesi uyarınca bozmadan yararlandırılmasına,
+Sanık ...’in hakkındaki bozma sebebine ve tutuklu kaldığı süreye göre sanık ...’in TAHLİYESİNE, başka suçtan tutuklu ve hükümlü olmadığı takdirde serbest bırakılması için ilgili Cumhuriyet Başsavcılığına müzekkere yazılmasına,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Antalya 6. Ağır Ceza Mahkemesine, kararın bir örneğinin Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesine gönderilmesine, 08/12/2021 tarihinde oy birliği ile karar verildi.
