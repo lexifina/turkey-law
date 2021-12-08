@@ -1,0 +1,19 @@
+4. Hukuk Dairesi 2021/6534 E. , 2021/9938 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı itirazın reddine dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Başvuran vekili; davalı şirkete sigortalı aracın karıştığı kaza nedeniyle araçta yolcu olarak bulunan davacının yaralandığını, alınan rapora göre maluliyetini %39 olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 5000 TL nin davalıdan tahsilini talep etmiş, 14/02/2018 tarihli dilekçesi ile talebini 293.944.93 TL olarak yükseltmiştir.
+Davalı vekili, başvurunun reddini savunmuştur.
+Sigorta Uyuşmalık Hakem Heyeti tarafından, iddia, savunma, yapılan yargılama ve toplanan delillere göre; başvuru sahibinin talebini kabulüne 293.944.93 TL tazminatın 22/08/2017 tarih itibariyle işleyecek yasal faizi ile birlikte davalıdan tahsiline, karar verilmiş; karara davalı vekili tarafından itiraz edilmiştir.
+Sigorta İtiraz Hakem Heyeti tarafından uyuşmazlık hakem heyetince verilen karara davalı vekilinin yapmış olduğu İtirazın reddine
+dair karar, davalı vekili tarafından temyiz edilmiştir.
+1-Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle tazminat istemine ilişkindir.
+Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir. Söz konusu belirlemenin ise Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşların çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikayetler dikkate alınarak oluşturulacak uzman doktor heyetinden, haksız fiilin gerçekleştiği tarihte yürürlükte olan mevzuat hükümleri dikkate alınarak yapılması gerekmektedir.
+Maluliyete ilişkin alınacak raporların 11/10/2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğüne, 11/10/2008 tarihi ile 01/09/2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliğine, 01/09/2013 tarihinden sonra Maluliyet Tespiti İşlemleri Yönetmeliğine, 01/06/2015 tarihinden sonra da Özürlülük Ölçütü Sınıflandırması Ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmeliğine uygun olarak düzenlenmesi gerekir.
+16/09/2016 kaza tarihi itibari ile Özürlülük Ölçütü Sınıflandırması Ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmeliği yürürlükte olup davacı tarafından dosyaya ibraz edilen 08/05/2017 tarihli Dokuz Eylül Üniversitesi Adli Tıp Anabilim Dalı Başkanlığı tarafından hazırlanan rapor kaza tarihinde yürürlükte olmayan Çalışma Gücü Ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre hazırlanmıştır. O halde Tahkim Komisyonu tarafından yukarıda açıklanan ilkelere göre kaza tarihinde yürürlükte olan Özürlülük Ölçütü Sınıflandırması Ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmeliğe göre davacının maluliyet oranının belirlenmesi yönünde rapor alınması, maluliyet raporunda belirlenen oranlara göre aktüer raporu alınarak sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiştir.
+3-Bozma neden ve şekline göre davalı vekilinin sair temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA, (2) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir. Peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 08/12/2021 gününde oybirliğiyle karar verildi.
