@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2021/38067 E. , 2021/11882 K.
+
+"İçtihat Metni"İNCELENEN KARARIN;
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+
+A)Sanık hakkında “2007 takvim yılında sahte fatura düzenleme” suçundan verilen ret hükmüne yönelik katılan vekilinin temyizinin incelenmesinde;
+Sanık hakkında aynı fiil nedeniyle mükerrer açılan kamu davasının 5271 sayılı CMK’nin 223/7. maddesi uyarınca reddine karar verilmesi gerektiği Mahkemece gerekçeleri gösterilerek kabul ve takdir kılınmış olmakla; katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+B)Sanık hakkında “2008 takvim yılında sahte fatura düzenleme” suçundan verilen mahkumiyet hükmüne yönelik katılan vekilinin temyizinin incelenmesinde;
+Sanığa yüklenen“2008 takvim yılında sahte fatura düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+C)Sanık hakkında “2009 takvim yılında sahte fatura düzenleme” suçundan verilen ceza verilmesine yer olmadığı hükmüne yönelik katılan vekilinin temyizinin incelenmesinde;
+Adana Cumhuriyet Başsavcılığının 13.09.2011 tarihli ve 2011/18535 Esas sayılı iddianamesi ile sanık hakkında 2009 takvim yılında sahte fatura düzenleme suçundan da kamu davası açılmış ise de; 213 sayılı VUK'nin 367. maddesi uyarınca kovuşturma şartı olan mütalaanın 2007 ve 2008 takvim yıllarında sahte fatura düzenleme suçuna ilişkin olduğu, atılı suç yönünden sanık hakkında verilmiş bir mütalaa bulunmadığı anlaşılmakla mahkeme tarafından öncelikle 213 sayılı VUK'nin 367. maddesi gereğince dava şartı olan mütalaanın verilip verilmeyeceğinin Vergi Dairesi Başkanlığından sorulması, verilmeyeceğinin anlaşılması durumunda dava şartı yokluğu nedeni ile davanın düşmesine karar verilmesi gerekeceği gözetilmeden, yargılamaya devamla ceza verilmesine yer olmadığına hükmedilmesi
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 08.12.2021 tarihinde oy birliğiyle karar verildi.
