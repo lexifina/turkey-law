@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/18900 E. , 2021/10005 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki trafik kazasından kaynaklanan maddi tazminat istemine davasının yapılan yargılaması sonunda;kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... vekili ve feri müdahil Axa Sigorta A.Ş. vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Hükmüne uyulan bozma ilamında özetle; bilirkişi raporları arasındaki kusur durumuna ilişkin çelişki giderilmeden karar verilmesinin doğru olmadığı, mahkemece, İTÜ'den seçilecek bilirkişi heyetinden çelişkilerin giderilmesi yönünde kaza tespit tutanağı tanık beyanlarınında irdelendiği gerekçeli rapor alınarak sonucuna göre karar verilmesi gereğine değinilmiştir.
+Mahkemece bozma ilamına uyularak, bozma ilamı doğrultusunda tanzim olunan ek raporda belirlenen gerçek zararın 31.800,00 TL olduğu, kazanın oluşumunda davacının % 50 oranında kusurlu olduğu, bu nedenle davacının gerçek zararı olan 31.800,00 TL’den % 50 oranında kusur tenzili yapıldığında davacının dava konusu kaza sebebiyle davalılardan 15.900,00 TL talep edebileceği gerekçesiyle davanın kısmen kabulü ile 15.900,00 TL'nin kaza tarihi olan 20/04/2013 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ... ile ...'dan müşterek ve müteselsilen alınarak davacıya verilmesine karar verilmiş; hüküm, davalı ... vekili ve feri müdahil Axa sigorta A.Ş. vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davalı ... vekili ve feri müdahil Axa Sigorta A.Ş. vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 814,12 TL kalan onama harcının temyiz eden davalı ... ve feri müdahil Axa Sigorta A.Ş'den alınmasına 08/12/2021 gününde oybirliğiyle karar verildi.
