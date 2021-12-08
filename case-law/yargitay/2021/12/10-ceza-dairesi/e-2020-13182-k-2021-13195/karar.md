@@ -1,0 +1,18 @@
+10. Ceza Dairesi 2020/13182 E. , 2021/13195 K.
+
+"İçtihat Metni"Mahkeme : KONYA Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Mahkûmiyet; Afyonkarahisar 1. Ağır CezaMahkemesinin 29.05.2019 - 2018/676 esas ve 2019/282 sayılı kararı
+2- Hükmün düzeltilerek istinaf başvurusunun esastan reddi; Konya Bölge Adliye Mahkemesi 3. Ceza Dairesinin 12.09.2019 - 2019/2055 esas ve 2019/2226 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenlerin sıfatı, başvurularının süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ve müdafiinin dilekçelerinde belirttikleri temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Tekerrüre esas alınan Afyonkarahisar 1. Asliye Ceza Mahkemesinin 2011/247 esas ve 2012/542 karar sayılı ilamının suç tarihi olan 22.09.2018 tarihinden sonra 25.06.2019 tarihinde kesinleşmesi nedeniyle tekerrüre esas alınamayacağı, ancak; adli sicil kaydında yer alan ilamlardan tekerrüre esas oluşturan Afyonkarahisar 2. Asliye Ceza Mahkemesinin 2011/199 esas ve 2013/44 karar sayılı ilamının tekerrüre esas alınması gerektiğinin gözetilmemesi,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili olarak 15/04/2020 tarihinde yürürlüğe giren 7242 sayılı Kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, CMK'nın 302. maddesi gereğince hükmün BOZULMASINA, ancak bu aykırılıkların yeniden duruşma yapılmaksızın aynı Kanun'un 303. maddesi gereğince düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesi hükmünün;
+1-) TCK'nın 58. maddesinin uygulanması ile ilgili bölümün hükümden çıkarılması ve yerine “Sanığın adli sicil kaydında yer alan Afyonkarahisar 2. Asliye Ceza Mahkemesinin 2011/199 esas ve 2013/44 karar sayılı hırsızlık suçundan 16/11/2015 infaz tarihli "2 yıl 4 ay" hapis cezasına ilişkin ilamın 5237 sayılı TCK'nın 58. maddesinin 6 ve 7. fıkraları uyarınca tekerrüre esas alınarak sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezasının infazından sonra sanık hakkında denetimli serbestlik tedbirinin uygulanmasına” ibaresinin yazılması,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesinin 08/10/2015 tarihli iptal kararından ve 7242 sayılı Kanun'un 10. maddesinde yapılan değişiklikten sonra oluşan durumuna göre, sanık hakkında, TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması,
+Suretiyle, diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK TEMYİZ İSTEMİNİN ESASTAN REDDİNE,
+CMK'nın 304. maddesi uyarınca dosyanın Afyonkarahisar 1. Ağır Ceza Mahkemesine, kararın bir örneğinin Konya Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine, 08/12/2021 tarihinde oybirliği ile karar verildi.
