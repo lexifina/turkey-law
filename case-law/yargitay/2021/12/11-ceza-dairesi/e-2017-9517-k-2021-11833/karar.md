@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/9517 E. , 2021/11833 K.
+
+"İçtihat Metni"İNCELENEN KARARIN;
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+
+Sanık hakkında yapılan vergi incelemesi sonucunda düzenlenen vergi suçu raporu ve 21/05/2013 tarihli komisyon mütalaasında, 2008, 2009, 2010 ve 2011 takvim yıllarında sahte fatura düzenleme suçlarından mütalaa verilmesine rağmen, bu suçlarla ilgili dava açılmamış ise de, bu hususta Cumhuriyet Savcılığınca ayrıca işlem yapılması; sanık hakkında “2008, 2009 ve 2010 takvim yıllarında sahte fatura kullanma” suçlarından da kamu davası açıldığı halde bu suçlardan hüküm kurulmamış ise de, mahkemesince, her zaman hüküm kurulması ve 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüş; aynı takvim yılı içinde birden fazla sahte fatura kullanma eyleminin zincirleme suç oluşturduğu ve sanık hakkında TCK'nin 43. maddesi hükümlerinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni sayılmamıştır.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık müdafisinin temyiz nedenleri yerinde görülmediğinden eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün ONANMASINA, 08.12.2021 tarihinde oy birliğiyle karar verildi.
