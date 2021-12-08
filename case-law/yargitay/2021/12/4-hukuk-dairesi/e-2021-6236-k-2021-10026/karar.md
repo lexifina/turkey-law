@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/6236 E. , 2021/10026 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazası nedeniyle maddi tazminat davası üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun kabulüne dair verilen karara davalı vekili tarafından yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davalı tarafın itirazının vekalet ücreti yönünden kabulü ile diğer itirazların reddine dair verilen kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü.
+KARAR
+Davacı vekili; müvekkilinin, 30/04/2018 tarihinde davalı tarafından ZMS ile sigortalanan araçta yolcu olduğunu, tek taraflı gerçekleştirilen kazada müvekkilinin yaralandığını ve malul olduğunu beyan ederek, fazlaya ilişkin hakları saklı kalmak üzere 5.000,00 TL sürekli maluliyet tazminatının temerrüt tarihinden avans faizi ile tahsilini talep etmiş, ıslahla talebini 99.757,21 TL ye yükseltmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, davacının talebinin kabulü ile 99.757,21 TL maddi tazminatın 26/11/2018 tarihinden yasal faizi ile birlikte davalı ... şirketinden tahsiline karar verilmiş; Uyuşmazlık Hakem Heyeti kararına karşı davalı tarafından itiraz edilmesi üzerine, davalının vekalet ücretine yönelik itirazının kabulüne, davacı yararına vekalet ücretinin 2.725 TL olarak düzeltilmesine, uyuşmazlık hakem heyeti kararının sair kısımlarının aynen infazına karar verilmiş; İtiraz Hakem Heyeti kararı, davacı vekili tarafından vekalet ücretine yönelik temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan davacı vekilinin temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda dökümü yazılı 14,90 TL kalan onama harcının temyiz eden davacıdan alınmasına 08/12/2021gününde oybirliğiyle karar verildi.
