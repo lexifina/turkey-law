@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 18. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 18. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/108",
+  "karar_no": "2021/876",
+  "decision_date": "2021-12-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=741356200",
+  "source_id": "741356200",
+  "source_sha256": "4f79d91a5e254f71c8ee666df27acc85e84109d66cc3aa0dc0bd862ebc3e82d4",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:741356200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
