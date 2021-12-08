@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "2. Ceza Dairesi",
+  "chamber_as_listed": "2. Ceza Dairesi",
+  "esas_no": "2020/18681",
+  "karar_no": "2021/20869",
+  "decision_date": "2021-12-08",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=710871000",
+  "source_id": "710871000",
+  "source_sha256": "eeff4dbb6700edf73e3f0d63ccfacebc9e886fdc2a183f3287ee93ea9dde8547",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:710871000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
