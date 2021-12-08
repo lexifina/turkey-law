@@ -1,0 +1,18 @@
+10. Ceza Dairesi 2020/12414 E. , 2021/13276 K.
+
+"İçtihat Metni"Mahkeme : ADANA Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Mahkûmiyet: Mersin 10. Ağır Ceza Mahkemesinin 12/03/2019 tarihli, 2019/50 esas ve 2019/136 sayılı kararı
+2- İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ve müdafiinin temyiz isteklerinin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+1- Sanığa verilen adli para cezasının taksitlendirilmesi sırasında, adli para cezasının taksitlendirilmesine yasal dayanak oluşturan TCK'nın 52/4. maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine aykırı davranılması ve “taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceğine" karar verildikten sonra "ödenmeyen adli para cezasının hapse çevrileceğinin'' belirtilmemesi,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, Adana Bölge Adliye Mahkemesi 5. Ceza Dairesinin 27/05/2019 tarihli 2019/1356 esas ve 2019/1045 karar sayılı hükmünün CMK'nın 302/2-4. maddesi gereğince BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanun'un 303. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesi hükmünün,
+1- Sanığa verilen adli para cezasının taksitlendirilmesine ilişkin paragrafın hüküm fıkrasından çıkarılarak yerine “TCK’nın 52/4. maddesi uyarınca sanığa verilen adli para cezasının birer aylık eşit aralıklar ile 24 eşit taksitte ödenmesine, taksitlerden birinin zamanında ödenmemesi halinde tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına” ibaresinin yazılması,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesinin 08.10.2015 tarihli iptal kararı ile 7242 sayılı Kanunla yapılan değişiklikler sonrası oluşan durumuna göre, sanık hakkında TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin eklenmesi,
+Suretiyle hukuka aykırılığın DÜZELTİLEREK diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükmüne yönelik temyiz isteminin ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki salıverilme talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik CMK'nın 304/1. maddesi uyarınca dosyanın Mersin 10. Ağır Ceza Mahkemesine; kararın bir örneğinin Adana Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 08/12/2021 tarihinde oy birliği ile karar verildi.
