@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2021/17911 E. , 2021/20933 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Dikili ağaç, fidan veya bağ çubuğuna zarar verme
+HÜKÜM : Beraat
+Dosya incelenerek gereği düşünüldü:
+İlk derece mahkemesince sanıklar hakkında dikili ağaç, fidan veya bağ çubuğuna zarar verme suçundan 10 ay hapis cezasına hükmedildiği, sanıkların istinaf talepleri üzerine Antalya Bölge Adliye Mahkemesi 11. Ceza Dairesince, mahkumiyet hükümlerinin ortadan kaldırılmasına ve sanıkların atılı suçtan beraatlerine karar verildiği anlaşılmakla, Antalya Bölge Adliye Mahkemesi 11. Ceza Dairesince verilen beraat kararlarının temyizi kabil olduğu belirlenerek yapılan temyiz incelemesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, katılan vekilinin temyiz isteminin, dosya kapsamındaki delillere göre sanıkların üzerlerine atılı suçu işlediklerinin sabit olduğu ve sanıkların cezalandırılması gerektiğine ilişkin olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanıklar hakkında katılana yönelik atılı suçtan verilen beraat kararlarında herhangi bir isabetsizlik bulunmadığı ve beraat kararları hukuka uygun bulunduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Antalya Bölge Adliye Mahkemesi 11. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA, 08/12/2021 gününde oy birliğiyle karar verildi.
