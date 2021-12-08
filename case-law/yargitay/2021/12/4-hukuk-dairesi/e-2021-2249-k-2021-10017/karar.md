@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/2249 E. , 2021/10017 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan 17. Hukuk Dairesinin 14/05/2019 tarih 2018/4063 esas ve 2019/6091 karar sayılı ilamında; “...Trafik kazalarından kaynaklanan tedavi giderleri konusunda Sosyal Güvenlik Kurumu'na yeni yükümlülükler getiren ve sigorta şirketleri ile arasındaki ilişkileri düzenleyen 6111 Sayılı Kanun, 25.02.2011 tarihinde yürürlüğe girmiş, eldeki dava ise Yasa'nın yürürlüğünden sonra 03.05.2012 tarihinde açılmıştır. Davanın Yasa'nın yürürlüğe girmesinden sonra açılması karşısında, SGK'nın yasal hasım olarak kendiliğinden davaya dahil olacağını kabul etmek mümkün değildir. Hukukumuzda dahili davalı diye bir kurum bulunmamakta olup, davada taraf sıfatı bulunmayan Sosyal Güvenlik Kurumu aleyhine hüküm kurulmuş olması doğru görülmemiştir...” hususlarına değinilerek hükmün bozulmasına karar verilmiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda; davalı ...Ş. yönünden açılan davanın reddine, dahili davalı SGK yönünden dosyada taraf sıfatı bulunmadığından karar verilmesine yer olmadığına karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisinde, bozmaya uygun karar verilmiş olmasına kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 4,90 TL kalan onama harcının temyiz eden davacıdan alınmasına 08/12/2021 gününde oybirliğiyle karar verildi.
