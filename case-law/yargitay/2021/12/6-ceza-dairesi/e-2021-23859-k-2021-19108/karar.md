@@ -1,0 +1,16 @@
+6. Ceza Dairesi 2021/23859 E. , 2021/19108 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli yağma, kasten yaralama, kişiyi hürriyetinden yoksun bırakma
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hükmedilen cezanın tür ve süresi itibarıyla koşulları bulunmadığından sanıklar ..., ... ve ... müdafiilerinin duruşmalı inceleme istemlerinin 5271 sayılı CMK'nun 299. maddesi uyarınca reddine karar verilerek;
+I- Sanıklar ..., ..., ... hakkında kasten yaralama ve kişiyi hürriyetinden yoksun bırakma suçlarından kurulan hükümlere yönelik incelemede;
+Hükmolunan cezaların miktarları ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanıklar ..., ... ve ... müdafiilerinin temyiz itirazlarının 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE,
+II- Sanıklar ..., ..., ... hakkında nitelikli yağma suçundan kurulan mahkumiyet hükümlerine yönelik temyiz istemine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanıklar ..., ... ve ... müdafiilerinin temyiz dilekçelerinde ileri sürdükleri sebeplere yönelik incelemede;
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede, usul ve yasaya aykırılık bulunmadığı anlaşılmakla, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Türkçe bilmeyen yabancı uyruklu müşteki için görevlendirilen tercüman giderinin, 5271 sayılı CMK'nın 324/5. maddesine göre yargılama gideri sayılmayacağı ve devlet hazinesinden karşılanması gerekeceği değerlendirilmeden sanıktan tahsiline karar verilmesi,
+Bozmayı gerektirmiş, sanıklar ..., ... ve ... müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5271 sayılı CMK'un 303/1-h maddesinin verdiği yetkiye dayanılarak, hükümdeki tercüman gideri kısmının çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 5271 sayılı CMK’nın 304/1. maddesi uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin ... Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmesine, 08.12.2021 tarihinde oy birliği ile karar verildi.
