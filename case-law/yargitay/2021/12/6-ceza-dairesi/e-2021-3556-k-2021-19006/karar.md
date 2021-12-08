@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2021/3556 E. , 2021/19006 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında yapılan yargılama sonucunda atılı suçtan hükmün açıklanmasının geri bırakılması kararı verildiği, kararın kesinleşmesinden sonra sanığın denetim süresi içinde kasten yeni bir suç işlemesi nedeniyle hükmün açıklanmasının geri bırakılması kararı kaldırılarak, hükmün açıklanmasına karar verildiği, sanık hakkında denetim süresi içerisinde işlediği ihbara konu Milas 1. Asliye Ceza Mahkemesi’nin 18/12/2012 tarih, 2012/626 Esas ve 2012/628 sayılı ilamındaki mahkumiyetin TCK'nın 141/1. maddesinde tanımı yapılan hırsızlık suçuna ilişkin olması ve hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141/1. maddesinde tanımı yapılan hırsızlık suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; sanık ile müşteki arasında 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yapılması için dosyanın yeniden değerlendirilmesi lüzumu karşısında, ihbara konu suça ilişkin belirtilen işlemlerin akıbetinin mahkemesinden sorulup sonucuna göre hükmün açıklanıp açıklanamayacağının tartışılması zorunluluğu,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 08/12/2021 tarihinde oy birliğiyle karar verildi.
