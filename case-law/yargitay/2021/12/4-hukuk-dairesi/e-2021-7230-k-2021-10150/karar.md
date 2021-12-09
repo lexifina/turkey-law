@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/7230 E. , 2021/10150 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince başvurunun kabulüne dair karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 09/08/2019 tarih 2019/22534 sayılı itirazın kısmen kabulüne dair verilen kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+K A R A R
+Davacı vekili Sigorta Tahkim Komisyonuna başvurusunda; 09/08/2011 tarihinde müvekkilinin sürücüsü olduğu araç ile davalı tarafından sigortalanan aracın karıştığı kaza sonucu müvekkilinin yaralandığını ve maluliyetinin oluştuğunu belirterek fazlaya ilişkin haklar saklı kalmak kaydıyla 5.000,00 TL sürekli iş göremezlik ve 100,00 TL geçici iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmesini talep etmiş, dava değerini 200.000,00 TL’ye yükseltmiştir.
+Davalı vekili, başvurunun reddine karar verilmesini talep etmiştir
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kabulü ile 200.000,00 TL tazminatın 16.03.2019 tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline, başvuran kendini vekille temsil ettirdiğinden 17.950,00 TL nisbi ve tam vekalet ücretinin davalı taraftan alınarak davacıya ödenmesine karar verilmiştir. Uyuşmazlık Hakem Heyeti kararına karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetince davalı vekilinin itirazının vekalet ücreti yönünden kabulüne, kararın düzeltilerek davacı lehine 3.590,00 TL vekalet ücreti ödenmesine karar verilmiştir. İtiraz Hakem Heyeti kararı, davacı vekili tarafından vekâlet ücreti yönünden temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan İtiraz Hakem Heyeti kararının ONANMASINA ve aşağıda dökümü yazılı 36,30 TL kalan onama harcının temyiz eden davacıdan alınmasına 09/12/2021 gününde oybirliğiyle karar verildi.
