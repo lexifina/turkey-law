@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/39076 E. , 2021/12012 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+
+Sanıklar hakkında nitelikli dolandırıcılık suçundan yapılan yargılama sonucunda; Bergama Ağır Ceza Mahkemesinin 02.07.2014 tarihli 2013/24 Esas ve 2014/131 Karar sayılı hükümlerinin sanıklar ... ve ... tarafından temyizi üzerine Yargıtay (kapatılan) 15. Ceza Dairesinin 24.02.2021 tarihli 2017/30977 Esas ve 2021/1882 Karar sayılı "onama" kararına karşı Yargıtay Cumhuriyet Başsavcılığının 01.10.2021 tarihli yazısı ile itiraz yasa yoluna başvurulması üzerine Dairemize gönderilen dava dosyası ve ekleri yeniden incelenerek gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının itirazı yerinde olduğundan KABULÜ ile
+Yargıtay (kapatılan) 15. Ceza Dairesinin 24.02.2021 tarihli, 2017/30977 Esas ve 2021/1882 Karar sayılı "onama" kararının nitelikli dolandırıcılık suçu yönünden KALDIRILMASINA karar verilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, mahkemenin oluşa uygun inanç ve takdiri ile incelenen dosya içeriğine göre, sanıkların diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+5237 sayılı TCK'nin 158. maddesinin 1. fıkrasının (e), (f), (i), (k) ve (l) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerektiği gözetilmeksizin, TCK'nin 158/1-f maddesi gereğince temel ceza belirlenirken önce suçtan elde olunan haksız menfaat dikkate alınmaksızın, gün adli para cezası belirlenip daha sonra doğrudan suçtan elde olunan haksız menfaat miktarının iki katı adli para cezası belirlenmek suretiyle ceza tayini,
+
+Yasaya aykırı, sanıkların temyiz nedenleri bu itibarla yerinde görüldüğünden 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca nitelikli dolandırıcılık suçu yönünden hükümlerin BOZULMASINA, sanıklar hakkındaki İNFAZIN DURDURULMASINA, infaz kurumuna alınmış iseler başka suçtan hükümlü veya tutuklu olmadıkları taktirde salıverilmeleri için müzekkere yazılmasına, 09.12.2021 tarihinde oy birliği ile karar verildi.
