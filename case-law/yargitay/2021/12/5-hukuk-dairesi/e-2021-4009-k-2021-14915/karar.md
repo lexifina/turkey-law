@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2021/4009 E. , 2021/14915 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi 39. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın reddine ilişkin ilk derece mahkemesinin kararına karşı, davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 39. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte ... 4. Asliye Hukuk Mahkemesi'nce 2018/27 E. - 2020/5 K. sayılı kararın Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın reddine ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 39 Hukuk Dairesi'nce esastan reddine karar verilmiş olup; hüküm, davacı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 39. Hukuk Dairesi'nin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra ... 4. Asliye Hukuk Mahkemesi'nin 2018/27 E. - 2020/5 K. sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; tespit edilen kamulaştırma bedelinin bloke edilmesi için davacı idare vekiline verilen süreler içerisinde kamulaştırma bedeli depo edilmemiş ise de, temyiz dilekçesi ekinde sunulan banka dekontlarına göre davacı idarenin karar tarihinden sonra depo kararını yerine getirdiği anlaşıldığından, usul ekonomisi de gözetilerek işin esasına girilip karar verilmesi gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle, davacı idare vekilinin temyiz isteminin kabulü ile bozmanın niteliğine göre “sair hususlar incelenmeksizin” HMK'nın 371. maddesi uyarınca BOZULMASINA, HMK’nın 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 39. Hukuk Dairesi'ne GÖNDERİLMESİNE, 09/12/2021 gününde oybirliğiyle karar verildi.
