@@ -1,0 +1,18 @@
+4. Hukuk Dairesi 2021/6307 E. , 2021/10089 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen 03/11/2019 tarih, 2019/İHK-15369 sayılı itirazın reddine dair kararın, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili, 12/02/2012 tarihinde müvekkilinin yolcu olarak bulunduğu araç ile davalı tarafından ... ile sigortalanan aracın kazası neticesinde yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL sürekli iş göremezlik, 100,00 TL geçici iş göremezlik, 100,00 TL bakıcı gideri ve 1.140,00 TL adli tıp raporu bedeli olmak üzere toplam 6.340,00 TL’nin temerrüt tarihinden yasal faizi ile davalıdan tahsili isteminde bulunmuş, talebini 10/05/2019 tarihli dilekçesi ile 42.484,00 TL’ye artırmıştır.
+Davalı vekili, davanın reddini savunmuştur.
+Uyuşmalık Hakem Heyetince, başvurunun kabulü ile 42.484,00 TL’nin 08/02/2019 tarihinden yasal faizi ile davalıdan tahsiline karar verilmiş, İtiraz Hakem Heyeti tarafından davalının itirazının reddine karar verilmiştir. Karar, davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Dava, trafik kazası sonucu oluşan bedensel zarar nedeniyle maddi tazminat istemine ilişkindir.
+5684 sayılı Sigortacılık Kanunu'nun 30/17. md. ve 19.01.2016 tarihli ve 29598 sayılı Resmi Gazete'de yayımlanan Sigortacılıkta Tahkime İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin 6. maddesi ile Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16. maddesinin 13. fıkrasına "tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir" hükmü eklenmiştir.
+Karar tarihinde yürürlükte bulunan AAÜT'nin 17/2. maddesinde ise "Sigorta Tahkim Komisyonları, vekalet ücretine hükmederken, Tarifenin ikinci kısmının ikinci bölümünde asliye mahkemeleri için öngörülen ücretin altında kalmamak kaydıyla Tarifenin üçüncü kısmına göre avukatlık ücretine hükmeder. Tarifenin üçüncü kısmına göre nisbi avukatlık ücretine hükmedilen durumlarda da talebi kısmen ya da tamamen reddedilenler aleyhine tarifeye göre hesaplanan nisbi ücretin beşte birine hükmedilir" düzenlemesi yapılmıştır.
+Açıklanan nedenlerle; İtiraz Hakem Heyeti'nce davacı lehine hükmedilecek vekalet ücretine ilişkin olarak Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16/13 maddesinin uygulanması gerektiği göz önüne alınarak AAÜT'nin 13. maddesi ve AAÜT'nin 17. maddesi gereğince, maktu vekalet ücretinin altında kalmamak kaydıyla, hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi gerekirken, fazla vekalet ücretine karar verilmesi doğru olmamıştır. Ne var ki, belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, kararın 6100 sayılı HMK'nın 370/2. maddesi uyarınca davalının temyiz sebepleri gözetilerek düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda (1) no’lu bentte gösterilen nedenlerle, davalı vekilinin diğer temyiz itirazlarının reddine; (2) no’lu bentte gösterilen nedenlerle, Uyuşmazlık Hakem Heyeti kararının 3. bendinde yer alan "5.023,24 TL" rakamı çıkartılarak yerine "2.725,00 TL." rakamının yazılmasına, kararın bu biçimde DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 09/12/2021 gününde oybirliğiyle karar verildi.
