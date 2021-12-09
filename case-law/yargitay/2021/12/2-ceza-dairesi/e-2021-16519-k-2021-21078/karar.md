@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2021/16519 E. , 2021/21078 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü:
+İlk derece mahkemesince geceleyin konut dokunulmazlığının ihlali suçundan sanık hakkında beraat kararı verildiği, katılan ... Politikalar Bakanlığı vekilinin istinaf talebi üzerine Ankara Bölge Adliye Mahkemesi 16. Ceza Dairesince davanın yeniden görülmesine karar verilerek, duruşma açılıp ilk derece mahkemesi kararı kaldırılıp, sanık hakkında geceleyin konut dokunulmazlığının ihlali suçundan mahkumiyetine hükmedildiği anlaşılmakla, hükmün temyizi kabil olduğu belirlenerek yapılan temyiz incelemesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin, mağdur ile beraber yaşadıkları için evin anahtarının kendisinde de olduğuna, mağdurun şikayetinden vazgeçtiğine, suçun yasal unsurlarının oluşmadığına ilişkin olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanık hakkında mağdura yönelik eylemi sebebiyle geceleyin konut dokunulmazlığının ihlali suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, ilk derece mahkemesinin kararı kaldırılarak yeniden kurulan karar hukuka uygun bulunduğundan, sanığın yerinde görülmeyen temyiz itirazının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Ankara Bölge Adliye Mahkemesi 16. Ceza Dairesi'nin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile hükmün ONANMASINA, 09/12/2021 gününde oybirliğiyle karar verildi.
