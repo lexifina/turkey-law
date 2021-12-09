@@ -1,0 +1,14 @@
+{
+  "court": "Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesi",
+  "chamber_as_listed": "Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesi",
+  "esas_no": "2020/566",
+  "karar_no": "2021/1577",
+  "decision_date": "2021-12-09",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=713902500",
+  "source_id": "713902500",
+  "source_sha256": "ee2f6c45f3aec870203cda806d842d81c678507d1ca88bcd6d514fd53108a894",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:713902500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
