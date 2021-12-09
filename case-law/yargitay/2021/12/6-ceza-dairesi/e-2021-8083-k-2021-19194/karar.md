@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/8083 E. , 2021/19194 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli yağma
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yağma suçu, hırsızlığın zor kullanılmak suretiyle gerçekleştirilme halidir. Yağma, başkasının zilyetliğindeki taşınabilir bir malın zilyedin rızası olmaksızın faydalanmak amacıyla cebir veya tehdit kullanmak suretiyle alınmasıdır. Yağma icrai kuvvetle işlenebilen bir suç tipidir. Kullanılan cebir ve tehdidin kişinin malı teslim etmeye veya alınmasına ses çıkarmamaya yöneltmeye elverişli olmalıdır. Cebir–şiddet, mağduru men ederek ve zorlayarak failin istediği davranışa sokacak fiillerdir. Mağdurun elinde veya üstünde taşıdığı bir eşyanın mağdurun direnmesine fırsat kalmadan ani bir hareketle çekip alınması durumunda yağma suçundaki cebir unsurundan bahsedilemez. Başka bir anlatımla yağma suçunun oluşumu için mağdurun direnç göstermesi, bu direncin kırılması için cebir uygulanması ya da en baştan mağdurun direnebileceği öngörülerek direnmesini engellemek amacıyla zor kullanılması şarttır.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde;
+Olay günü gece 02:00 sırasında sanıklardan Tayfun'un müştekinin elindeki çantayı kayışından çekerek aldığı olayda, sanığın suça konu eşyayı tek bir hareketle çekip aldığı, suça konu eşyaya uygulanan şiddet sırasında çekip alma sonucu oluşan yaralamanın eylemi yağmaya dönüştürmediği, sanığın eyleminin mağdurun direncini kırmaya yönelik şiddet olmadığı dolayısıyla yağma suçundaki zor unsurunun gerçekleştiğinin kabulünün olanaklı olmadığı, bu hali ile eylemin 5237 sayılı TCK'nın 142/2-b maddesine uyan nitelikli hırsızlık suçunu oluşturduğu dikkate alınmadan, suçun hukuki vasfının takdirinde yanılgıya düşülerek yerinde ve yeterli olmayan gerekçeyle yazılı şekilde uygulama yapılması,
+Bozmayı gerektirmiş, sanık ... ve müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 09.12.2021 tarihinde oybirliği ile karar verildi.
