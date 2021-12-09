@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2019/6960 E. , 2021/28926 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Beraat
+
+KARAR
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+CMK'nın 170. maddesinin 3, 4 ve 6. fıkraları uyarınca, iddianamede mağdur veya suçtan zarar görenlerin kimliği, yüklenen suç ve uygulanması gereken kanun maddeleri mevcut delillerle ilişkilendirilerek yüklenen suçu oluşturan olaylar gösterilmeli, aynı Kanunun 225. maddesine göre de, hüküm ancak iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilmelidir. Ayrıntıları Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 21/02/2012 gün 4/570-51 sayılı kararında açıklandığı üzere, soruşturma evresinde elde ettiği kanıtlardan ulaştığı sonuca göre iddianameyi hazırlamakla görevli iddia makamı, CMK'nın 225/1. maddesi uyarınca kovuşturma aşamasının sınırlarını belirlemektedir. Bu bakımdan iddianamede yüklenen suçun unsurlarını oluşturan fiil/fiillerin nelerden ibaret olduğunun hiçbir duraksamaya yer bırakmayacak biçimde açıklanması zorunludur. Böylelikle sanık, iddianameden üzerine atılı suçun ne olduğunu hiçbir kuşkuya yer vermeyecek şekilde anlamalı, buna göre savunmasını yapabilmeli ve kanıtlarını sunabilmelidir. İddianame, sanığa isnat edilen ve suç sayılan maddi fiilleri açıkça göstermeli, hukuki nitelendirmesi yapılan fiilin kanunda karşılığı olan suç ve cezası hakkında bilgi içermelidir. İsnat edilen suçun dayanağı olan maddi olaylar hakkında savunmasını yapabilecek şekilde sanığın bilgilendirilmemesi, Avrupa İnsan Hakları Sözleşmesi'nin adil yargılanma hakkına ilişkin 6/3-a maddesinin ihlaline de yol açacaktır. Bu sebeple, bir olayın açıklanması sırasında başka bir olaydan söz edilmesi o olay hakkında dava açıldığını göstermeyecek, dava konusu yapılacak eylemin iddianamede bağımsız olarak anlatılması ve sevk maddesinin belirtilmesi gerekecektir.
+Bu açıklamalar ışığında somut olay incelendiğinde; iddianame içeriğine göre sanık hakkında, doktor olan katılana yönelik TCK’nın 106/1. maddesinin ilk cümlesinde düzenlenen tehdit suçundan kamu davası açıldığı, iddiaya konu tehdit eylemiyle sınırlı olamak koşuluyla, kovuşturma aşamasında alınan ifadelerde, sarf edildiği iddia edilen tehdit sözlerindeki farklılığın, açılmamış dava olarak nitelendirilemeyeceği, gerekli görülmesi halinde CMK'nın 226. maddesi uyarınca sanığa ek savunma hakkı verilerek, toplanan tüm deliller tartışılıp sonucuna göre sanığın hukuksal durumunun belirlenmesinin gerektiği gözetilmeden, yerinde olmayan gerekçeyle beraat hükmü kurulması,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz nedenleri yerinde görülmekle, tebliğnameye uygun olarak, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayıp sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 09/12/2021 tarihinde oy birliğiyle karar verildi.
