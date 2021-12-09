@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2021/23117 E. , 2021/19190 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ... duruşmalı inceleme isteminde bulunmuş ise de 01.02.2018 tarih ve 7079 sayılı kanunun 94. maddesiyle değişik 5271 sayılı CMK’nın 299. maddesi gereğince takdiren duruşmasız olarak yapılan incelemede;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık ve sanık müdafiinin temyiz isteminin aleyhe delil olmadığı, soruşturma aşamasında teşhis işlemi yapılmadığı, kovuşturma aşamasında katılanın, sanık aleyhine teşhis yapamadığı, diğer iki sanığın suçu sanık ...'in üzerine yıkmak istedikleri hususlarına yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Oluş ve dosya içeriğine göre, olay günü akşam vakti müşteki ...'in kızı... ile birlikte konsere gitmek amacıyla yaya olarak yürüdüğü sırada sanıkların müştekiye "sen yanlış tarafa gelmişsin, geri dön aşağıya inmen lazım" dedikleri, sonrasında müştekinin elinde bulunan cep telefonunu çekip almak istedikleri, müştekinin vermek istemeyerek direndiği, müştekiye vurup direncini kırarak telefonu alıp kaçtıkları ve müştekinin basit tıbbi müdahale ile giderilebilecek şekilde hafif nitelikte yaralandığı olayda sanık hakkında nitelikli yağma suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.
+Ayrıca dosyada CMK'nın 289. maddesinde sayılan hukuka kesin aykırılık hâllerinin herhangi birinin varlığı da tespit edilememiştir.
+Yapılan yargılamaya, dosya içeriğine göre, sanık hakkında nitelikli yağma suçundan kurulan hükümde ileri sürülen temyiz sebepleri yönünden bir isabetsizlik bulunmadığı anlaşılmakla, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, sanık ... ve müdafiinin yerinde görülmeyen TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKMÜN ONANMASINA, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 09.12.2021 tarihinde oybirliği ile karar verildi.
