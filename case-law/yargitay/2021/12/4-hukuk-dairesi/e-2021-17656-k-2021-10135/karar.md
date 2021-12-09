@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/17656 E. , 2021/10135 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki işyeri sigortasından kaynaklanan rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 22/06/2020 günlü kararın Yargıtay’ca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Davacı vekili; 07/09/2014 tarihinde meydana gelen aşırı yağış sonrası davalıların maliki, bakım ve onarımından sorumlu oldukları ana kanalizasyon şebekesinin taşarak geri teptiğini ve davacı şirkete sigortalı ... Tekstil İmalat Sanayi Ltd. Şti.'nin hasara uğradığını, 60.876,00 TL'lik tazminatın 05/12/2014 tarihinde sigortalısına ödendiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla sigortalısına ödenen 60.876,00 TL'nin 05/12/2014 tarihi itibariyle değişen oranda avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili; davanın ticari nitelikte bir dava olduğunu ve Asliye Ticaret Mahkemesinin görev alanına girdiğini belirterek davanın görevsizlik nedeniyle reddine, aksi halde esas yönünden davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, yapılan yargılama sonucunda alınan bilirkişi raporu doğrultusunda; davanın kısmen kabulü ile TBK 52/1 maddesi gereği %30 oranında indirim yapılarak 51.993,55 TL'nin ödeme tarihi olan 05/12/2014 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsili ile davacıya ödenmesine, fazlaya ilişkin istemin reddine karar verilmiş; hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisinde, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere davacı vekili ve davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 59,30 TL temyiz peşin harcının onama harcına mahsubuna ve aşağıda dökümü yazılı 2.663,76 TL kalan onama harcının temyiz eden davalıdan alınmasına 09/12/2021 gününde oybirliğiyle karar verildi.
