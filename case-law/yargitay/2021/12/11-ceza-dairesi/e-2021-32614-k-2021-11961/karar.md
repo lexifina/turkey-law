@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/32614 E. , 2021/11961 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Sanık ...'ın ... Organizasyon Danışmanlık Limited Şirketinin, diğer sanık ...'in ... Telekomünikasyon Temizlik İşleri San. Tic. Limited Şirketinin yetkilisi oldukları, katılanın daha önce aldığı bir hizmet bulunmamasına rağmen katılanı telefonla arayıp yaşam destek hattından aradıklarını, borcu olduğunu, ödememesi halinde icra yoluyla tahsil edileceğini belirtip katılanı aldatarak menfaat temin etmek suretiyle dolandırıcılık suçunu işledikleri iddia edilen olayda; sanıkların ticari faaliyet kapsamında şirket yetkilisi olarak hareket ettiklerinin iddia olunması karşısında eylemlerinin 5237 sayılı TCK'nin 158/1-h maddesinde öngörülen tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdir ve değerlendirme görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hükümler kurulması,
+Yasaya aykırı, sanıklar müdafilerinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca sanıkların kazanılmış haklarının saklı tutulmasına, 09.12.2021 tarihinde oy birliğiyle karar verildi.
