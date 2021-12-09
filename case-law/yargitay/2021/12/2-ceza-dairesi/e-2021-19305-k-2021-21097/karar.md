@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2021/19305 E. , 2021/21097 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında TCK'nın 142/2-h maddesi uyarınca cezalandırılması istemiyle kamu davası açıldığı ilk derece mahkemesince eylemin güveni kötüye kullanma suçu olarak nitelendirilip, sanık hakkında şikayetten vazgeçme nedeni ile düşme kararı verildiği, o yer Cumhuriyet savcısının istinaf talebi üzerine Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesince davanın yeniden görülmesine karar verilerek, duruşma açılıp ilk derece mahkemesi kararı kaldırılıp, sanık hakkında hırsızlık suçundan mahkumiyetine hükmedildiği anlaşılmakla, hükmün temyizi kabil olduğu belirlenerek yapılan temyiz incelemesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek; sanık müdafiinin temyiz isteminin, sanığın atılı suçu işlediğine dair kesin ve inandırıcı delilin olmadığına, kararın usul ve yasaya aykırı olduğuna ilişkin olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+UYAP ortamından alınan nüfus kayıt örneğine göre, sanığın karar tarihinden sonra 11/01/2020 tarihinde öldüğü anlaşılmakla, TCK’nın 64/1. ve CMK'nın 223/8. maddeleri uyarınca, ölüm nedeniyle hakkında düşme kararı verilip verilmeyeceğinin yerel mahkemece değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan sebepten dolayı istem gibi BOZULMASINA, CMK'nın 304/2-b maddesi gereğince dosyanın Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesince gönderilmesine, 09/12/2021 gününde oybirliğiyle karar verildi.
