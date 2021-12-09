@@ -1,0 +1,16 @@
+11. Hukuk Dairesi 2021/1147 E. , 2021/7029 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Bakırköy 5. Asliye Ticaret Mahkemesi'nce verilen 09.09.2015 gün ve 2010/478 - 2015/606 sayılı kararı onayan Daire'nin 12.02.2020 gün ve 2019/4675 - 2020/1317 sayılı kararı aleyhinde davacı TMSF vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, bazı noksanlıkların ikmali için mahalline gönderilen dosyanın eksikliklerin giderilmesinden sonra gönderildiği anlaşılmakla,
+dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili; TSMF'nin 13/02/2004 tarih ve 13 sayılı 09/02/2014 tarih ve 51 sayılı kararları ile Uzan grubuna ait şirketlerin temettü hariç ortaklık hakları ile yönetim denetime TMSF tarfından el konulduğunu, davacı Prime Prodüksiyon Hizmetleri A.Ş.'nin fon tarafından yönetim ve denetime el konulan 74 adet medya grubu şirketinden bir tanesi olduğu, fon kurulu tarafından göreve getirilen yeni medya gurubu yönetimince söz konusu grup şirketlerinin muhasebe kayıtlarının incelemeye alındığı, bu inceleme neticesinde kasada olması gereken nakit ve çek tutarları ile mevcutlar arasında farklar bulunduğunun tespit edildiğini ve denetim kurulu raporunun tanzim edildiğini, denetim kurulu raporu uyarınca şirket kasasında mevcut açığın fiili olarak şirket kasasına ödenmemekle birlikte fiktif olarak ödenmiş gibi gösterilen apel ödemelerinden kaynaklandığını, davalıların bir kısmının figüran ortak, bir kısmının hakim ortak konumunda bulunduklarını, diğer davalıların da değişik kademelerde yönetici ve denetici sıfatlarının olduğunu, davalıların el ve iş birliği içinde bulunduklarını, muvazaalı ve organize hareket ederek bu zararı meydana getirdiklerini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 788.000.-TL’nin faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Bir kısım davalılar ve vekilleri, zamanaşımı def’inde bulunmuş, davalıların sorumluluklarının bulunmadığını savunarak davanın reddini istemiştir.
+Mahkemece yapılan yargılama, toplanan delillere göre, davalı ... ....n ölü olduğu anlaşılmakla ölü kişi aleyhine dava açılamayacağından bu davalı yönünden davanın reddine, davalılar ..... hakkında açılan davanın HMK'nın 150. maddesi gereğince açılmamış sayılmasına, diğer davalılar aleyhine açılan davanın reddine davanın reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine Dairemizce onanmıştır.
+Davacı vekili bu kez karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı TMSF vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı TMSF vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, davacı TMSF harç ve cezadan muaf olduğundan harç alınmasına yer olmadığına, 09/12/2021 tarihinde oybirliğiyle karar verildi.
