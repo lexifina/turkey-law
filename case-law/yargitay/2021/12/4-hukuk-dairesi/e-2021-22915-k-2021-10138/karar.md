@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/22915 E. , 2021/10138 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve arkadaşları vekili Av. ... tarafından, davalı ... ve diğeri aleyhine 02/01/2008 gününde verilen dilekçe ile trafik kazası sonucu gerçekleşen ölüm nedeniyle maddi manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 29/06/2021 günlü kararın Yargıtay’ca incelenmesi davacılar vekili ile davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Hükmüne uyulan Dairemizin 21/09/2020 tarih 2020/558 esas ve 2020/2881karar sayılı ilamında; “…hatır taşıyıcısı durumunda olmayan müteselsil sorumlu kendi kusuru oranına göre belirlenen miktar ve hatır taşıyıcısı durumunda olan müteselsil sorumlu ise kendi kusuruna isabet edenden hatır nedeniyle indirim yapıldıktan sonra geri kalan miktarla sorumlu olmak üzere tazminat alacaklısına karşı müteselsilen sorumlu olacak biçimde karar verilmelidir.…” gerekçesi ile hükmün bozulmasına karar verilmiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiş; hüküm, davacılar vekili ile davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içerisinde, bozmaya uygun karar verilmiş olmasına kararın dayandığı delillerle yasaya uygun gerektirici nedenlere göre davacılar vekili ile davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 59,30 TL peşin harcın onama harcına mahsubuna ve aşağıda dökümü yazılı 1.945,78 TL kalan onama harcının temyiz eden davalı ...'den alınmasına 09/12/2021 gününde oybirliğiyle karar verildi.
