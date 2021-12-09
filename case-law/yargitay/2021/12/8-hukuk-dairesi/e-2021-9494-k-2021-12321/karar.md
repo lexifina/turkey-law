@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2021/9494 E. , 2021/12321 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasında ... 3. Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hükmün davalılar vekili tarafından istinaf edilmesi üzerine Antalya Bölge Adliye Mahkemesi 8. Hukuk Dairesince, istinaf başvurusunun kısmen kabulüne, ilk derece mahkemesi kararının kaldırılmasına ve yeniden hüküm kurulmasına karar verilmiş olup, bu kez davalılar vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... İdaresi vekili, ... İlçesi ... Köyünde kain 542 ve 544 parsel sayılı taşınmazların kesinleşen orman sınırında kaldığını ileri sürerek, tapu kayıtlarının iptali ile Hazine adına tescili istemiyle ile dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın kabulüne, taşınmazların orman vasfıyla Hazine adına tesciline karar verilmiş, hükme karşı davalılar vekili tarafından istinaf yoluna başvurulması üzerine Antalya Bölge Adliye Mahkemesi 8. Hukuk Dairesince, istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesi kararının kaldırılmasına ve yeniden hüküm kurulmasına karar verilmiş ve iş bu karar, davalılar vekili tarafınca temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 35,90 TL peşin harcın onama harcına mahsubu ile kalan 23,40 TL'nin temyiz edenden alınmasına, 09.12.2021 tarihinde oy birliğiyle karar verildi.
