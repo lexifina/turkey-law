@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2021/2643 E. , 2021/6410 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Temyiz dilekçelerinin içeriğine göre; sanık ... hakkında rüşvet alma suçundan verilen beraat hükümlerinin katılan ... ve suçtan zarar gören Hazine vekilleri, sanık ... hakkında rüşvete aracılık etme suçundan verilen beraat hükümlerinin suçtan zarar gören Hazine vekili, sanık ... hakkında icrai davranışla görevi kötüye kullanma suçundan verilen beraat hükmünün O yer Cumhuriyet savcısı ve katılan ... vekili, sanık ...
+... hakkında rüşvete aracılık etme suçundan verilen beraat hükümlerinin suçtan zarar gören Hazine vekili, sanık ... hakkında rüşvet alma suçundan verilen beraat hükmünün O yer Cumhuriyet savcısı, icrai davranışla görevi kötüye kullanma suçundan verilen beraat hükmünün ise O yer Cumhuriyet savcısı ve katılan ... vekili tarafından temyiz edildiği ancak tebliğnamede bu hususlarda görüş bulunmadığı anlaşıldığından, açıklanan noksanlıkların giderilip ek tebliğname düzenlenmesinden, öte yandan Adli Emanetin 2012/615 Esas sırasında kayıtlı belgelerin dosya arasında bulunmadığı anlaşılmakla, söz konusu belgelerin varsa diğer ekleriyle birlikte denetime olanak sağlayacak biçimde asıllarının veya onaylı suretlerinin dosya arasına alınmasından sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 09/12/2021 tarihinde oy birliğiyle karar verildi.
