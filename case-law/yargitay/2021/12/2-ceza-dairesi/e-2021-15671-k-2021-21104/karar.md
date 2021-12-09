@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2021/15671 E. , 2021/21104 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, başkasına ait kimlik veya kimlik bilgilerinin kullanılması, resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1- Sanık hakkında başkasına ait kimlik veya kimlik bilgilerinin kullanılması ile resmi belgede sahtecilik suçlarından kurulan hükümlerin temyizinin incelenmesinde;
+Sanığın eylemlerine uyan 5237 sayılı TCK'nın 268/1. ve 204/1. maddelerinde düzenlenen başkasına ait kimlik veya kimlik bilgilerinin kullanılması ile resmi belgede sahtecilik suçları için öngörülen cezaların türü ve üst sınırlarına göre, aynı Kanun'un 66/1-e ve 67/4. maddelerinde belirtilen 12 yıllık dava zamanaşımının, suçun işlendiği 07/08/2007 tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle istem gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davalarının, 5271 sayılı CMK'nın 223/8. maddesi gereğince DÜŞÜRÜLMESİNE,
+2- Sanık hakkında hırsızlık suçundan kurulan hükmün temyizinin incelenmesinde;
+Sanığın eylemine uyan TCK'nın 142/2-b maddesinde öngörülen cezanın üst sınırına göre, aynı Kanun'un 66/1-d ve 67/4. maddelerine göre hesaplanan 15 yıl ve 22 yıl 6 aylık zamanaşımı sürelerinin dolmadığı anlaşılmakla, tebliğnamedeki görüşe iştirak edilmemiş, dosya kapsamına göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Adli sicil kaydında tekerrüre esas alınabilecek nitelikte birden fazla ilam bulunan sanık hakkında, 5275 sayılı Kanun'un 108/2. maddesi gözetilerek en ağır cezaya konu hükümlülüğün tekerrüre esas alınması gerektiği gözetilmeden birden fazla hükümlülüğün tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görüldüğünden hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA, ancak bu aykırılığın 1412 sayılı CMUK'nın 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkartılarak yerine “Denizli 3. Asliye Ceza Mahkemesi'nin 05/07/2005 tarih 2004/27 E. 2005/483 K. sayılı ilamı ile hırsızlık suçundan verilen 10 ay hapis cezasını içeren mahkumiyet hükmünün tekerrüre esas olduğu anlaşılmakla, 5237 sayılı TCK'nın 58/6. maddesi gereğince sanığa hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına” ibaresinin eklenmesine karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09/12/2021 gününde oybirliğiyle karar verildi.
