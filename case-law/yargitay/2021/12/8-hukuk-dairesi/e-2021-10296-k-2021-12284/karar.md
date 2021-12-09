@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/10296 E. , 2021/12284 K.
+
+"İçtihat Metni"MAHKEMESİ : Çubuk Asliye Hukuk Mahkemesi
+
+Taraflar arasında Çubuk Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hükmün davalı Hazine tarafından istinaf edilmesi üzerine Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesince, istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davalı Hazine tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Kullanım kadastrosu sırasında, ... İli ... İlçesi ... Mahallesi çalışma alanında bulunan 5240 parsel sayılı 4.567,16 m2 yüzölçümündeki taşınmaz, bahçe niteliği ile, Hazine adına tespit ve tescil edilmiş, taşınmazın beyanlar hanesine, 6831 sayılı Kanun'un 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarıldığı ve davalıların kullanımında olduğuna dair şerh verilmiştir.
+Davacı ... idaresi, taşınmazın eylemli orman olduğunu ileri sürerek, orman (ağaçlık) vasfıyla Hazine adına tapuya tescili istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın kabulüne, dava konusu taşınmazın tapu kaydının beyanlar hanesindeki şerhlerin silinmesine, taşınmazın bahçe olan niteliğinin orman (ağaçlık) olarak değiştirilmesine, diğer hususların aynen bırakılmasına karar verilmiş, hükme karşı davalı Hazine tarafından istinaf yoluna başvurulmakla, Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesince, davalı Hazine'nin istinaf başvurusunun HMK' nin 353/(1)-b.1 maddesi gereğince esastan reddine karar verilmiş ve iş bu karar, davalı Hazine tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, harçtan muaf olduğundan Hazineden harç alınmasına yer olmadığına, 09.12.2021 tarihinde oy birliğiyle karar verildi.
