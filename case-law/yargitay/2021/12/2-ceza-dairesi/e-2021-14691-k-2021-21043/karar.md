@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2021/14691 E. , 2021/21043 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Muhafaza görevini kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+İlk derece mahkemesince sanık hakkında atılı muhafaza görevini kötüye kullanma suçundan kamu davasının düşürülmesine kararı verildiği, katılanın istinaf talebi üzerine Adana Bölge Adliye Mahkemesi 2. Ceza Dairesince davanın yeniden görülmesine karar verilerek, ilk derece mahkemesi kararı kaldırılarak sanık hakkında beraat kararı verildiği anlaşılmakla, hükmün temyizi kabil olduğu belirlenerek yapılan temyiz incelemesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek katılan vekilinin isteminin, suçun sübut bulduğuna ilişkin olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanık hakkında muhafaza görevini kötüye kullanma suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Adana Bölge Adliye Mahkemesi 2. Ceza Dairesinin kararına yönelik temyiz isteminin ESASTAN REDDİ ile hükmün ONANMASINA, 09.12.2021 gününde oybirliğiyle karar verildi.
