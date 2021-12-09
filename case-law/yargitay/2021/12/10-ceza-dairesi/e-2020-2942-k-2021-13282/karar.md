@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2020/2942 E. , 2021/13282 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Mahkûmiyet; Bakırköy 8. Ağır Ceza Mahkemesinin, 10.05.2019 tarihli, 2018/482 esas ve 2019/169 sayılı kararı
+2- İstinaf isteminin esastan reddi; İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesinin 24/12/2019 tarihli, 2019/3389 esas ve 2019/2924 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm sanık müdafii tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınıp, sanık müdafiinin dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+19.08.2018 tarihli olay tutanağına göre sanığın ismi, eşgali, beraberindeki temyiz dışı sanık ...'nin ismi, eşgali, ... plakalı araçla ilgili bilgileri verilerek uyuşturucu madde satışı yaptıklarına ilişkin ihbar yapıldığı, bunun üzerine yapılan çalışmada ... plakalı aracın yakalandığı, sanığın ve temyiz dışı sanık ...’nin de içinde bulunduğu araç durdurulduğunda, haklarında somut suç şüphesi oluştuktan sonra adli arama kararı ya da yazılı arama emri bulunmadığı aşamada sanığın iç çamaşırına saklamış olduğu kaba üst araması ile bulunamayacak bir yerde uyuşturucu maddelerin ele geçirildiği, yazılı adli arama emri ya da arama kararını gerektiren bu olayda adli arama kararı ya da yazılı arama emri bulunmaksızın yapılan aramanın hukuka aykırı olduğu, hukuka aykırı arama sonucu ele geçirilen uyuşturucu maddelerin “suçun maddi konusu” ve “suçun delili” olarak hükme esas alınamayacağı gözetilerek, somut olayda suçun maddi konusunun bulunmaması nedeniyle suçun unsurları oluşmadığından, sanığın atılı suçtan beraati yerine mahkûmiyetine karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesinin kararı hukuka aykırı bulunduğundan, 5271 sayılı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, bozmanın niteliğine göre sanığın bu suçtan TAHLİYESİNE, başka bir suçtan hükümlü ya da tutuklu bulunmadığı takdirde salıverilmesinin sağlanması için ilgili Cumhuriyet Başsavcılığına yazı yazılmasına,
+Bozmanın hakkındaki mahkûmiyet hükmün istinaf incelemesinden geçerek kesinleşen temyiz dışı sanık ...’ye CMK’nın 306. maddesi gereğince SİRAYETİNE,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Bakırköy 8. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 09/12/2021 tarihinde oy birliği ile karar verildi.
