@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/37067 E. , 2021/12056 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+(Kapatılan) Yargıtay 15. Ceza Dairesinin 07.06.2018 tarihli, 2015/8962 Esas ve 2018/4384 Karar sayılı bozma ilamından sonra mahkemece dosyanın uzlaştırmacıya tevdi edildiği, ilk uzlaştırma teklifinin yapıldığı 27.01.2020 tarihi ile uzlaşmanın sağlanamadığına ilişkin raporun uzlaştırma bürosuna verildiği 31.01.2020 tarihleri arasında 5271 sayılı CMK'nın 253/21. maddesi uyarınca zamanaşımı süresinin durduğu 4 günlük süre de gözetilerek yapılan temyiz incelemesinde;
+Sanığın eylemine uyan “Dolandırıcılık" suçunun Kanundaki cezasının üst sınırına göre tabi olduğu 5237 sayılı TCK'nin 66/1-e maddesinde öngörülen olağan dava zamanaşımı süresinin hüküm tarihi itibariyle henüz dolmadığı gözetilmeden yazılı şekilde kamu davasının zamanaşımı nedeniyle düşürülmesine karar verilmesi,
+Yasaya aykırı olup, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak; sanığa yüklenen suçun Kanundaki cezasının türü ve üst sınırına göre 5237 sayılı TCK'nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının kesen son sebep olan sanığın sorgusunun yapıldığı 14.12.20212 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu hususun yeniden yargılama gerektirmediği anlışılmakla 1412 sayılı CMUK'nin 322. maddesindeki yetkiye dayanılarak kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 09.12.2021 tarihinde oy birliği ile karar verildi.
