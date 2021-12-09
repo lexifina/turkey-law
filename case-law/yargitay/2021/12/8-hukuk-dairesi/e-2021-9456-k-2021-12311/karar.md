@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2021/9456 E. , 2021/12311 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesi
+
+Taraflar arasında ... 2. Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hükme karşı davacı ... İdaresi vekili tarafından istinaf yoluna başvurulması üzerine, Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davacı ... İdaresi vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı ... İdaresi vekili, ... İli ... İlçesi ... Mahallesi 105 ada 142 parsel nolu taşınmazın 5.672.329,44 m2 yüzölçümlü olarak orman vasfıyla Hazine adına tescil edildiğini, 3402 Sayılı Kadastro Kanunu'na göre yapılan kadastro çalışmasının kesinleşmesinin ardından İl Gıda Tarım ve Hayvancılık Müdürlüğü'nün 19.02.2015 tarih ve 2671 sayılı yazısı ile Kadastro Müdürlüğünden mükerrer kadastro yapıldığı iddiası ile düzeltme talebinde bulunduğunu ve yapılan düzeltme işlemi neticesinde düzenlenen raporda (A) harfi ile gösterilen 1.527.330,92 m2'lik kısmın düşülerek geriye kalan 4.144.998,52 m2' lik alanın yeni parsel yüzölçümü olarak belirlendiğini, ancak taşınmazın tamamının orman olduğunu belirterek, söz konusu düzeltme işleminin iptali istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda; mükerrer kadastro bulunduğu ve bu nedenle düzeltme raporunda herhangi bir hukuka aykırılığın bulunmadığı gerekçesiyle davanın reddine karar verilmiş, hükmün, davacı ... İdaresi vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusu esastan reddedilmiş ve iş bu karar davacı ... İdaresi vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 7139 sayılı Kanun'un 33. maddesi uyarınca Orman İdaresi'nden harç alınmasına yer olmadığına,
+09.12.2021 tarihinde oy birliğiyle karar verildi.
