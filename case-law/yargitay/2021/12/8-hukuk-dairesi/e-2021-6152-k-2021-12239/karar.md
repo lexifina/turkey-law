@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/6152 E. , 2021/12239 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Batı Kadastro Mahkemesi
+
+Taraflar arasında Ankara Batı Kadastro Mahkemesinde görülen dava sonucunda verilen hükme karşı davacı ... tarafından istinaf yoluna başvurulması üzerine, Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davacı ... tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Uygulama kadastrosu sırasında, ... İli ... İlçesi ... Mahallesi çalışma alanında ve tapuda ... adına kayıtlı bulunan eski 74 parsel sayılı 157 metrekare yüzölçümündeki taşınmaz, 226 ada 3 parsel numarasıyla ve Kadastro Komisyon Kararı uyarınca 145,52 metrekare yüzölçümlü olarak; ... adına tapuda kayıtlı bulunan eski 73 parsel sayılı 242 metrekare yüzölçümündeki taşınmaz, 226 ada 4 parsel numarasıyla ve 255,67 metrekare yüzölçümlü olarak tespit edilmiştir.
+Davacı ..., uygulama kadastrosu sırasında kendisine ait taşınmazın sınırının yanlış belirlendiğini ve bunun davalıya ait 226 ada 4 parsel sayılı taşınmazdan kaynaklandığını ileri sürerek dava açmıştır
+Mahkemece yapılan yargılama sonunda; davanın reddine, çekişmeli taşınmazların uygulama tespiti gibi tapuya tesciline karar verilmiş, hükme karşı davacı ... tarafından istinaf yoluna başvurulması üzerine, Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesince istinaf başvurusu reddedilmiş ve iş bu karar davacı ... tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 35.90 TL peşin harcın onama harcına mahsubu ile kalan 23.40 TL'nin temyiz eden davacı ...'den alınmasına, 09.12.2021 tarihinde oy birliğiyle karar verildi.
