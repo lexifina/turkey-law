@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2021/13420 E. , 2021/14972 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+İcra takibine itiraza ilişkin olarak açılan davada ... İcra Hukuk ve ... 11. İcra Hukuk Mahkemeleri'nce ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar bölge adliye mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı bölge adliye mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanun'un 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-KARAR-
+Dava, davacı aleyhine davalı tarafından başlatılan kambiyo senetlerine mahsus haciz yolu ile takipte, yetkiye, borca itiraz ile takibin iptali istemine ilişkindir.
+... İcra Hukuk Mahkemesi'nce, takip dayanağı çekin ...'da keşide edilmeleri, muhatap bankanın bulunduğu yerin ve borçlunun ikametgahının da ... olması karşısında, yetkili yer ... İcra Dairesi olup, ... İcra Müdürlüğü yetkisiz olduğundan davacı-borçlunun yetki itirazının kabulüne karar verilerek mahkemenin yetkisizliğine karar verilmiştir.
+... 11. İcra Hukuk Mahkemesi'nce, icra dosyası ile ilgili yapılacak itirazların ve şikayetlerin icra dairesinin bulunduğu yerdeki icra mahkemesine yöneltilmesi ve ilgili mahkemece karara bağlanması gerektiği gerekçesiyle yetkisizlik kararı verilmiştir.
+İİK'nın 4. maddesi gereğince, takip hangi icra dairesinden başlamış ise bu takiple ilgili itiraz ve şikayetler, takibin yapıldığı yer icra müdürlüğünün bağlı olduğu icra mahkemesinde çözümlenir. Bu husus, kamu düzenine ilişkin kesin yetki niteliğindedir.
+Somut olayda; ... İcra Müdürlüğü'nün 2020/72 E. sayılı takip dosyasının davacı aleyhine kambiyo senetlerine özgü haciz yoluyla takip başlatıldığı, davacının takibinin hem yetki hem de borca yönünden iptalini talep ettiği anlaşılmıştır. Bu durumda uyuşmazlığın takibin yapıldığı icra dairesinin bağlı bulunduğu ... İcra Hukuk Mahkemesi'nde görülüp sonuçlandırılması gerekmektedir.
+Yukarıda açıklanan nedenlerle; HMK’nın 21 ve 22. maddeleri ile 5235 sayılı Kanun'un 36/3. maddesi gereğince ... İcra Hukuk Mahkemesi'nin YARGI YERİ OLARAK BELİRLENMESİNE, 13/12/2021 gününde oybirliğiyle karar verildi.
