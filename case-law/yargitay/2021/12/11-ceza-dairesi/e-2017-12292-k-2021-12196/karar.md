@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/12292 E. , 2021/12196 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+
+Sanık hakkında defter, kayıt ve belgeleri gizleme suçundan açılan kamu davasında; 19.04.2012 tarihli adres tespit tutanağı içeriğine göre; ödevli şirketin belirtilen adreste bulunmadığı, faaliyetinin olmadığı, iş yerinin kapalı olduğunun belirlendiği, bunun üzerine sanığın ikametgah adresinde bizzat sanığa tebliğ yapıldığı, söz konusu mükellefiyetin 21.06.2011 tarihinde re’sen terk ettirildiği bu suretle tebligat tarihinde söz konusu iş yerinin faal olmadığı tüm dosya kapsamından anlaşılmakla tebliğnamede bozma isteyen görüşe iştirak edilmemiş, suç tarihinin sanığa ibraz için verilen 15 günlük sürenin bitimini izleyen tarih olduğu gözetildiğinde; gerekçeli karar başlığında 2012 olarak eksik yazılan suç tarihinin "17.08.2012" olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 13.12.2021 tarihinde oy birliğiyle karar verildi.
