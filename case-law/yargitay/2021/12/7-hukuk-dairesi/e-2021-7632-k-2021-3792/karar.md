@@ -1,0 +1,18 @@
+7. Hukuk Dairesi 2021/7632 E. , 2021/3792 K.
+
+"İçtihat Metni"7. Hukuk Dairesi
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki mirasçılık belgesinin iptali ve yeni mirasçılık belgesi verilmesi davasından dolayı mahal mahkemesinden verilen hüküm bir kısım davalılar vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+_ K A R A R _
+7201 sayılı Tebligat Kanununun;
+1) "Bilinen Adreste Tebligat" kenar başlıklı 10. maddesinin birinci ve ikinci fıkralarında, "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır.
+Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.",
+2) "Tebliğ imkansızlığı ve tebellüğden imtina" kenar başlıklı 21. maddesinde, "Kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir ve memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilir. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.
+Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.
+Muhtar, ihtiyar heyeti azaları, zabıta amir ve memurları yukarıdaki fıkralar uyarınca kendilerine teslim edilen evrakı kabule mecburdurlar.",
+3) "Yaş ve ehliyet şartı" kenar başlıklı 22. maddesinde, "Muhatap yerine kendisine tebliğ yapılacak kimsenin görünüşüne nazaran onsekiz yaşından aşağı olmaması ve bariz bir surette ehliyetsiz bulunmaması lazımdır.",
+4) “Aynı konutta oturan kişilere veya hizmetçiye tebligat” kenar başlıklı 16. maddesinde, “Kendisine tebliğ yapılacak şahıs adresinde bulunmazsa tebliğ kendisi ile aynı konutta oturan kişilere veya hizmetçilerinden birine yapılır.” Kanunun 16. maddesine göre yapılan tebligatın geçerli olabilmesi için, muhatabın adreste bulunmama sebebinin tespiti, muhatap ile muhatap adına tebligatın yapılacağı kimsenin aynı konutta birlikte oturan kişi veya hizmetçi/daimi çalışan olması gerekir.
+Somut olaya gelince; Yargıtay 14. Hukuk Dairesinin bir önceki mahalline iade kararının tam olarak yerine getirilmediği anlaşıldığından bu kez dikkatlice okunarak ve yeni bir yazışmaya sebebiyet verilmeksizin, aksi davranışın hukuki sorumluluk doğuracağı göz önüne alınmak suretiyle;
+UYAP üzerinden yapılan incelemede, davalılardan ...’ın mirasçısı Suna Barlas’ın vefat etmiş olduğu, nüfus kaydına göre mirasçıları olduğu tespit edilen Adil Kuvvet, Fatma Kuvvet ve Atilla Kuvvet’e gerekçeli kararın tebliğ edilmediği görülmüştür. Bu nedenle, adı geçen davalıların adreslerine 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde gerekçeli kararın tebliği sağlanarak ve yasal temyiz süresi beklenildikten sonra, temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın MAHKEMESİNE İADESİNE, 13.12.2021 tarihinde oy birliği ile karar verildi.
