@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2020/9719 E. , 2021/8731 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının talebinin kısmen kabulüyle 1.565,45 TL maddi, 3.000 TLmanevi tazminatın davalıdan alınarak davacıyaverilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat talebinin dayanağı olan ... 8. Asliye Ceza Mahkemesinin 2012/549 Esas - 2013/389 Karar sayılı ceza dosyası kapsamında, davacının dolandırıcılık suçudan 06.04.2012 – 20.06.2012 tarihleri arasında 75 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünü 22/04/2015 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 5.000 TL maddi, 5.000 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece duruşma açılıp, davanın kısmen kabulüne 1.565,45 TL maddi, 3.000 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek faizi ile birlikte davalıdan alınarak davacıya verilmesine hükmedildiği anlaşılmakla;
+Davacı lehine hükmedilen manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve tazminat davasının kesinleşeceği tarihe kadar yasal faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti ile belirlenen ölçütlere uygun miktarda takdir edildiği anlaşılmakla, tebliğnamede bu husuta bozma içeren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre;
+Maddi tazminatın, davacının tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanan "1.729,44" TL yerine, hatalı bilirkişi raporuna dayanılarak bu miktarın altında kalacak şekilde ‘’1.565,45’’ TL olarak tayin edilmesi suretiyle, davacı lehine eksik maddi tazminata hükmolunması,
+Kanuna aykırı olup, davacı vekilinin ve davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 13.12.2021 tarihinde oy birliğiyle karar verildi.
