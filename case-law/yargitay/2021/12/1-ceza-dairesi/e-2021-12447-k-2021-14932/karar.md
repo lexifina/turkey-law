@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2021/12447 E. , 2021/14932 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Eşe karşı basit yaralama suçundan sanık ...’in 5237 sayılı Türk Ceza Kanunu'nun 86/2, 86/3-a ve 52/2. maddeleri uyarınca 3.000,00 Türk lirası adli para cezası ile cezalandırılmasına dair Tufanbeyli Asliye Ceza Mahkemesinin 17.12.2020 tarihli ve 2020/58 Esas, 2020/226 Karar sayılı kararına karşı Adalet Bakanlığının 12.07.2021 tarihli ve 2021/11633 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığının 06.09.2021 tarihli ve 2021/94458 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, sanık hakkında Eşe karşı basit yaralama suçundan kurulan mahkûmiyet hükmü yönünden 5237 sayılı TCK'nin 86/2. maddesi gereğince belirlenen 150 gün adli para cezasından aynı Kanun'un 86/3-a maddesi uyarınca 1/2 oranında artırım yapılırken hesap hatası yapılarak 225 gün adli para cezası yerine 180 gün adli para cezasına hükmedilmesini takiben aynı Kanun'un 62. maddesi uyarınca 1/6 oranında indirim yapılarak 187 gün adli para cezası yerine 150 gün adli para cezasına hükmedilmesine ve anılan Kanun’un 52/2. maddesi gereğince bir gün karşılığı 20,00 Türk lirası hesabı ile paraya çevirme işlemi sonucunda da 3.740,00 Türk lirası yerine, 3.000,00 Türk lirası adli para cezasına karar verilmek suretiyle eksik ceza tayin edilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+
+TÜRK MİLLETİ ADINA
+
+Sanık hakkında 5237 sayılı TCK’nin 86/2. maddesine göre belirlenen 150 gün adli para cezasından TCK’nin 86/3-a maddesine göre (1/2) oranında artırım yapılırken 225 gün yerine 180 gün, TCK’nin 62. maddesine göre (1/6) oranında indirim yapılırken 187 gün yerine 150 gün adli para cezasına hükmedilmesi ve sonuç olarak hükmedilen gün para cezasının günlüğü 20 TL’den adli para cezasına çevrilirken 3.740,00 TL adli para cezası yerine, hesaplama hatası sonucu 3.000,00 TL adli para cezasına hükmedilmesi suretiyle fazla ceza verilmesinde isabet görülmemiştir.
+Bu nedenle, Adalet Bakanlığının kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Tufanbeyli Asliye Ceza Mahkemesinin 17.12.2020 tarihli ve 2020/58 Esas, 2020/226 Karar sayılı kararının 5271 sayılı CMK'nin 309/4. maddesinin (c) bendi gereğince aleyhte sonuç doğurmayacak ve yeniden yargılama yapılmayacak şekilde KANUN YARARINA BOZULMASINA, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.12.2021 gününde oy birliğiyle karar verildi.
