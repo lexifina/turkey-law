@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2021/18124 E. , 2021/21251 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Beraat
+Dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek Bölge Adliye Mahkemesi Cumhuriyet savcısı temyiz isteminin; temyiz dışı sanık ...’in, sanık ...’la ile birlikte olay yerinde olduklarına yönelik beyanı, adli tıp kurumu raporuna göre kamera kayıtları ile sanığın fotoğrafının benzerlik göstermesi, sanığın sabıkalı kişiliği dikkate alındığında mahkumiyetine yeterli kesin ve inandırıcı delil bulunduğuna yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanık hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, ilk derece mahkemesinin mahkumiyet kararı kaldırılarak kurulan beraat kararı hukuka uygun bulunduğundan, Bölge Adliye Mahkemesi Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesinin kararına yönelik temyiz isteminin esastan reddi ile hükmün istem gibi ONANMASINA, 13.12.2021 gününde oybirliğiyle karar verildi.
