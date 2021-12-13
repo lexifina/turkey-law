@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/10362 E. , 2021/6607 K.
+
+"İçtihat Metni"
+
+Dolandırıcılık, suç işleme amacıyla örgüt kurma ve suç işleme amacıyla kurulan örgüte üye olma suçlarından sanık ... Duran ve diğer sanıklar hakkında yapılan yargılama sırasında; ... 13. Asliye Ceza Mahkemesiyle ... 29. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 29. Asliye Ceza Mahkemesinin 2016/1026 Esas sayılı davası ile ... 13. Asliye Ceza Mahkemesinin 2020/496 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın ... 29. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, ... 29. Asliye Ceza Mahkemesinin 02/06/2021 gün ve 2016/1026 E. 2021/350 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/12/2021 tarihinde oy birliğiyle karar verildi.
