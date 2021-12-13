@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2018/123 E. , 2021/12205 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+
+5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile sanık hakkında tekerrüre esas alınan İzmir 13.Asliye Ceza Mahkemesinin 15.10.2012 kesinleşme tarihli, 2006/240 Esas ile 2007/366 Karar sayılı ilamındaki mahkûmiyetin, TCK'nin 165/1. maddesinde düzenlenen suç eşyasının satın alınması suçuna ilişkin olması ve hükümden sonra 24.10.2019 tarihli Resmi Gazete'de yayınlanan 7188 sayılı Kanun'un 26. maddesi ile 5271 sayılı CMK'nin 253. maddesinde yapılan değişiklikle bu suçun uzlaşma kapsamına alındığının anlaşılması karşısında; tekerrüre esas alınan bu ilam sebebi ile uyarlama yargılaması yapılıp yapılmadığı araştırılmak ve ayrıca tekerrüre esas alınacak başka ilam olup olmadığı da değerlendirilmek suretiyle, tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasıfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 13.12.2021 tarihinde oy birliğiyle karar verildi.
