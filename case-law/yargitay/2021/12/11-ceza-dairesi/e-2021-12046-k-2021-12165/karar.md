@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2021/12046 E. , 2021/12165 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+
+A) Sanık ... hakkında verilen istinaf başvurusunun esastan reddi kararına yönelik katılan vekilinin temyizinin incelenmesinde:
+5271 sayılı CMK'nin 286/2-g maddesi uyarınca, on yıl veya daha az hapis cezasını veya adli para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararları ile ilgili olarak istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizinin mümkün olmadığı, atılı suçun 7188 sayılı Kanun’un 29. maddesi ile 5271 sayılı Ceza Muhakemesi Kanunu’na eklenen 286. maddenin 3. fıkrasında belirtilen temyiz edilebilecek suçlar arasında da yer almadığı anlaşılmakla; katılan vekilinin temyiz isteminin 5271 sayılı CMK'nin 298. maddesi uyarınca REDDİNE,
+B) Sanık ... hakkında kurulan mahkûmiyet hükmüne yönelik katılan vekilinin ve sanık müdafisinin temyizlerinin incelenmesinde:
+Gerekçeli karar başlığında “2015” şeklinde eksik yazılan suç tarihinin, “26.11.2015 olarak Mahkeme tarafından düzeltilmesi ile uzun süreli hapis cezası ertelenen sanık hakkında kasten işlenmiş suçtan dolayı hapis cezasına mahkûmiyetin kanuni sonucu olan ve kazanılmış hakka konu edilmeyen 5237 sayılı TCK’nin 53. maddesinin uygulanmasına karar verilmemesi isabetsizliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, katılan vekili ile sanık müdafisinin temyiz nedenleri yerinde görülmediğinden, 5271 sayılı CMK'nin 302/1.maddesi uyarınca temyiz istemlerinin ESASTAN REDDİNE, dosyanın ilk derece mahkemesine, karardan bir örneğin İstanbul Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmesine, 13.12.2021 tarihinde oy birliği ile karar verildi.
