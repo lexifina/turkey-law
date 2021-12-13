@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2021/6897 E. , 2021/15032 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 2942 sayılı Kamulaştırma Kanunu’nun 31/b maddesi gereğince taşınmazın tapu kaydına konulan şerhin terkini davasından dolayı yapılan yargılama sonunda: Konusuz kalan dava hakkında karar verilmesine yer olmadığına ilişkin verilen ilk derece mahkemesinin kararına karşı, davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin istinaf isteminin kısmen kabulü ile ilk derece mahkemesi hükmünün vekalet ücretine ilişkin bendinin düzeltilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 2942 sayılı Kamulaştırma Kanunu’nun 31/b maddesi gereğince taşınmazın tapu kaydına konulan şerhin terkini istemine ilişkindir.
+İlk derece mahkemesince konusuz kalan dava hakkında karar verilmesine yer olmadığına ilişkin olarak verilen karara karşı, davalı idare vekilince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi’nce kısmen kabulü ile hükmün vekalet ücretine ilişkin bendinin HMK'nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında hüküm kurulmasına dair verilen karar, davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; dava konusu taşınmazdan geçirilen enerji nakil hattı nedeniyle davalı idare lehine tapu kaydına Kamulaştırma Kanunu'nun 31/b maddesi uyarınca konulan şerhin yargılama devam ederken terkin edildiği anlaşıldığından, konusuz kalan dava hakkında karar verilmesine yer olmadığına ilişkin ilk derece mahkemesinden verilen karara karşı, davalı idare vekilince yapılan istinaf başvurusunun kabulü ile hükmün vekalet ücretine ilişkin bendinin 6100 sayılı HMK'nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 13/12/2021 gününde oybirliğiyle karar verildi.
+zş
