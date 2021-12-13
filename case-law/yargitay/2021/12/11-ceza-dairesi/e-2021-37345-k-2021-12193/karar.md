@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/37345 E. , 2021/12193 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Resmi belgede sahtecilik, suç eşyasının satın alınması veya kabul edilmesi
+
+Sanığın yokluğunda verilen gerekçeli kararın sorgusunda bildirdiği adresine gönderildiği ve tebliğ edilemeden iade gelmesi üzerine, Tebligat Kanunu'nun 35. maddesine göre yapılan tebliğ işleminin, aynı adrese daha önce yapılmış bir tebligat bulunmadığından geçersiz olduğu belirlenerek ve sanığın öğrenme üzerine temyizinin süresinde olduğu kabul edilerek yapılan incelemede;
+Sanığa yüklenen "resmi belgede sahtecilik" ve "suç eşyasının satın alınması veya kabul edilmesi" suçlarının Kanundaki cezalarının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 01.03.2007 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 13.12.2021 tarihinde oy birliğiyle karar verildi.
