@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/9468 E. , 2021/12379 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesi
+
+Taraflar arasında İstanbul Anadolu 8. Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hükmün davacı ... İdaresi vekili ve davalı Hazine vekili tarafından istinaf edilmesi üzerine, İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesince istinaf başvurusunun reddine karar verilmiş olup, bu karar davacı vekili ve davalı Hazine vekili tarafından temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+... İlçesinde 3402 sayılı Kanun'un Ek 4. maddesine göre yapılan kullanım kadastrosu sırasında, ... Mahallesi çalışma alanında bulunan 102 ada 3 parsel sayılı 200,42 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine, orman sınırları dışına çıkarıldığı ve 2007 yılından beri ...' in kullanımında olduğu şerhi verilerek, bahçe vasfıyla Hazine adına tespit edilmiştir.
+Davacı ... İdaresi, taşınmazın eylemli orman olduğunu ileri sürerek, orman vasfıyla Hazine adına tescili istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne, 09.09.2016 tarihli bilirkişi raporunda A harfi ile gösterilen 30.42 metrekarelik kısmın tapu kaydının iptali ile orman vasfıyla Hazine adına tesciline karar verilmiş, hüküm, davacı ... İdaresi vekili ve davalı Hazine vekili tarafından istinaf edilmekle, İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesince istinaf başvurusunun reddine karar verilmiş ve iş bu karar, davacı ... İdaresi vekili ve davalı Hazine vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre yerinde görülmeyen, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının HMK'nin 370. maddesi uyarınca ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 7139 sayılı Kanun'un 33. maddesi uyarınca Orman İdaresi'nden harç alınmasına yer olmadığına, 13.12.2021 tarihinde oy birliğiyle karar verildi.
