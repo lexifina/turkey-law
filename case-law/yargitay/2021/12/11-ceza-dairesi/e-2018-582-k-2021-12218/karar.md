@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2018/582 E. , 2021/12218 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+
+Yüklenen suçtan doğrudan doğruya zarar gören ve 16/07/2014 tarihli dilekçesi ile katılma talebinde bulunan, ancak katılma talebiyle ilgili herhangi bir karar verilmeyen şikayetçi vekilinin katılma talebinin CMK'nin 237/2. maddesi uyarınca kabulü ile şikayetçi kurumun katılan, vekilinin de katılan vekili olarak kabulüne karar verilerek, sanık müdafisinin mahkumiyet hükmüne yönelik temyizi ile katılan vekilinin vekalet ücreti verilmesi gerektiğine ilişkin temyiz istemiyle sınırlı olarak yapılan incelemede;
+1)213 sayılı VUK'nin 139. maddesine göre; “vergi incelemeleri, esas itibarıyla incelemeye tabi olanın iş yerinde yapılır. İş yerinin müsait olmaması, ölüm, işin terk edilmesi gibi zaruri sebeplerle incelemenin iş yerinde yapılması imkansız olur veya mükellef ve vergi sorumluları isterlerse inceleme dairede yapılabilir.” şeklindeki düzenleme karşısında, iş yeri faal olan mükelleflere, defter ve belgelerin vergi dairesine getirilmesi için yapılan tebligatlar hukuki sonuç doğurmayacağından gizleme suçunun unsurlarının oluşmayacağı nazara alındığında; defter ve belgelerini ibraz etmesi için çıkartılan tebligatın, sanığın çalışanına 27.11.2013 tarihinde işyeri adresinde tebliğ edildiği anlaşılmakla, incelemenin dairede yapılmasına imkan veren VUK’nin 139/2. maddesindeki istisnalardan birinin varlığının önceden belirlenip belirlenmediğinin incelemeyi yapan vergi denetmeninden sorulması, iş yeri dışında inceleme yapılması gerektiğine ilişkin bir tespiti varsa buna ilişkin belgenin dosyaya ibrazının istenmesi ve sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik araştırma ve inceleme neticesinde mahkumiyet hükmü kurulması yasaya aykırı,
+2)Kabule göre de;
+a)Sanığın mahkumiyetine karar verildiği halde kendisini vekil ile temsil ettiren katılan lehine hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca maktu vekalet ücretine hükmolunmaması yasaya aykırı,
+
+b)5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafisi ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 13.12.2021 tarihinde oy birliğiyle karar verildi.
