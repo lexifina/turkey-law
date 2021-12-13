@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2021/27651 E. , 2021/17082 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, müsadere
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Yasa ile 5607 sayılı Yasanın 3/5. maddesinde yapılan değişiklik öncesi anılan maddede öngörülen hapis cezası üst haddinin 2 yıl olduğu gözetilerek;
+17/10/2019 tarihli ve 7188 sayılı Kanunun 24. maddesi ile yeniden düzenlenen 5271 sayılı CMK’nun 251/1. maddesine göre, “Asliye ceza mahkemesince, iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir.” şeklindeki hükme, 7188 sayılı Kanunun 31. maddesinde yer alan geçici 5/1-d. maddesi ile “01/01/2020 tarihi itibariıyla kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarda seri muhakeme usulü ile basit yargılama usulü uygulanmaz.” şeklinde sınırlama getirilmiş ise de, Anayasa Mahkemesi’nin, 19/08/2020 tarihli ve 31218 sayılı Resmi Gazete’de yayımlanan, 25/06/2020 tarihli, 2020/16 Esas ve 2020/33 Karar sayılı iptal kararı ile “...kovuşturma evresine geçilmiş...” ibaresine ilişkin esas incelemenin aynı bentte yer alan “...basit yargılama usulü...” yönünden Anayasa'ya aykırı olduğuna ve iptaline karar verildiği, böylece “kovuşturma evresine geçilmiş basit yargılama usulü uygulanabilecek dosyalar yönünden iptal kararı” verildiği anlaşılmakla; her ne kadar Anayasa Mahkemesi kararları geriye yürümez ise de, CMK’da yapılan değişikliklerin derhal uygulanması ilkesi geçerli olmakla birlikte, iptal kararının sonuçları itibarıyla maddi ceza hukukuna ilişkin olduğu, zira CMK’nun 251/3. maddesinde “Basit yargılama usulü uygulanan dosyalarda sonuç ceza dörtte bir oranında indirilir” şeklindeki düzenleme gereği maddi ceza hukuku anlamında sanık lehine sonuç doğurmaya elverişli olduğundan TCK'nun 7. ve CMK’nun 251. maddeleri uyarınca dosyanın “basit yargılama usulü” yönünden değerlendirilmesinde zorunluluk bulunması,
+Kabule göre de;
+1- Suça konu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı
+TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+2- Davaya katılan olarak kabulüne karar verilen Gümrük İdaresi kendisini vekille temsil ettirmesine karşın, katılan adına Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmemesi,
+3- Bozma üzerine yapılan yargılamanın uyarlama yargılaması niteliğinde bulunmadığı gözetilerek, sanık aleyhine yargılama giderine hükmolunmaması suretiyle CMK’nun 325/1 maddesine muhalefet edilmesi,
+Yasaya aykırı, sanık müdafii ile katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 13.12.2021 günü oy birliği ile karar verildi.
