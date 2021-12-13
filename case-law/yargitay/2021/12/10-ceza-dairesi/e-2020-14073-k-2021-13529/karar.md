@@ -1,0 +1,20 @@
+10. Ceza Dairesi 2020/14073 E. , 2021/13529 K.
+
+"İçtihat Metni"
+İNCELENEN KARARLA
+İLGİLİ BİLGİLER
+Mahkeme : ... Bölge Adliye Mahkemesi ... Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen hüküm sanık müdafii tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteğinin, 7079 sayılı Kanun'un 94. maddesi ile değişik 5271 sayılı CMK’nın 299/1. maddesi uyarınca takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+İstanbul Anadolu Cumhuriyet Başsavcılığı Adli Emanet Memurluğunun 2021/17709 sırasında kayıtlı emanetler konusunda talep halinde mahkemesince karar verilmesi mümkün görülmüştür.
+CMK’nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmanın toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+1) Sanığa verilen adli para cezasının taksitlendirilmesi sırasında ödenmeyen adli para cezasının hapse çevrileceği yerine TCK’nın 52/4. maddesinin son cümlesine aykırı olacak şekilde öncelikle kamuya yararlı işte çalışmaya, yine yerine getirilmez ise hapse çevrileceğine karar verilmesi,
+2) Kısa kararın hüküm kısmında TCK’nın 53. maddesinin uygulanmasına ilişkin hükme yer verilmesine rağmen, gerekçeli kararda yer verilmemesi suretiyle çelişkiye düşüldüğü, ancak TCK’nın 53. maddesinin kısa kararda gösterilmemesi sanık yönünden kazanılmış hak oluşturmayacağından ve hükümden sonra TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz isteği bu nedenlerle yerinde görülmüş olduğundan, CMK'nın 302. maddesi gereğince hükmün BOZULMASINA, ancak bu aykırılıkların yeniden duruşma yapılmaksızın aynı Kanun'un 303. maddesi gereğince düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesi hükmünün;
+1) Hüküm fıkrasının, sanığa verilen adli para cezasının taksitlendirilmesine ilişkin paragrafından “öncelikle kamuya yararlı işte çalışmaya, yine yerine getirilemez ise hapse çevrileceğinin” ibaresinin çıkartılması ve yerine “hapse çevrileceğinin” ibaresinin eklenmesi,
+2) TCK'nın 53. maddesinin uygulanması ile ilgili bölümün kısa karardaki hüküm fıkrasından çıkarılması ve kısa karar ile gerekçeli kararın hüküm kısmında sanığa verilen sonuç cezaya ilişkin paragraftan sonra gelmek üzere “24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 esas ve 2015/85 sayılı kararı ile TCK’nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve aynı maddede 7242 sayılı Kanun’la yapılan değişiklikler gözetilerek oluşan duruma göre, sanıklar hakkında TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması,
+Suretiyle, hukuka aykırılığın DÜZELTİLEREK diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükmüne yönelik temyiz isteğinin ESASTAN REDDİNE,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik CMK'nın 304/1. maddesi uyarınca dosyanın .... Ağır Ceza Mahkemesine, kararın bir örneğinin ...Bölge Adliye Mahkemesi .... Ceza Dairesine gönderilmesine, 13/12/2021 tarihinde oy birliği ile karar verildi.
