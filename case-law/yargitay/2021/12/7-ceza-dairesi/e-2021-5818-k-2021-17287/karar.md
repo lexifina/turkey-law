@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2021/5818 E. , 2021/17287 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Hâkimliği
+SUÇ : İthalat, İhracat ve Diğer Kambiyo İşlemlerinde Muvazza
+HÜKÜM : Görevsizlik ve usulden red
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Tebliğnamede; ''sanık'', ''suç'' ve ''suç tarihi'' gibi anlatımlara yer verilmiş ve suçun dosya kapsamı ile uygun olmayan '' İthalat, ihracat ve diğer kambiyo işlemlerinde muvazza'' olduğu belirtilmiş ise de, muteriz vekili tarafından müvekkili hakkında düzenlenen idari yaptırım kararının kaldırılmasına yönelik yapılan başvuru uyarınca verilen görevsizlik kararının temyiz edildiği anlaşılarak yapılan incelemede;
+5271 sayılı CMK’nun 223. maddesinin 10. fıkrası uyarınca adli yargı dışındaki yargı mercilerine yönelik görevsizlik kararları, yasa yolu açısından hüküm sayılmakta ve hükümlerin tabi olduğu temyiz yasa yoluna bağlı bulunmaktadır. Nitekim dairemizce de benimsenen Ceza Genel Kurulu'nun 27.10.2009 tarih ve 2009/206-250 sayılı kararında belirtildiği gibi burada söz konusu olan karar, 5271 sayılı CMK’nun 223/10. fıkrası anlamında ve suçlarla ilgili yapılan yargılamada verilmiş olan görevsizlik kararıdır.
+Bu duruma göre 5326 sayılı Kabahatler Kanunu kapsamındaki idari yaptırım kararına karşı, sulh ceza hakimliğine başvuru üzerine, idari yaptırım kararının sulh ceza hakimliğince incelenebilecek kararlardan olmadığı gerekçesiyle anılan Kanunun 28/1-b maddesine göre verilen başvurunun (görev yönünden) reddi veya bu anlamdaki görevsizlik kararları temyiz yasa yoluna tabi olmayıp, 14.04.2011 gün 27905 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 6217 sayılı Kanunun 27. maddesiyle değişik Kabahatler Kanununun 29. maddesi uyarınca "Ceza Muhakemesi Kanununa göre" itiraza tabi olup, temyiz dilekçesi itiraz mahiyetinde kabul edilerek mahallinde değerlendirilmek üzere dosyanın incelenmeksizin iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.12.2021 tarihinde oy birliğiyle karar verildi.
