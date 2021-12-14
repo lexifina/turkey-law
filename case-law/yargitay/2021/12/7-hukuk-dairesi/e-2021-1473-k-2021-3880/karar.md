@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2021/1473 E. , 2021/3880 K.
+
+"İçtihat Metni"7. Hukuk Dairesi
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 13/04/2010 tarihinde verilen dilekçeyle meranın aidiyetinin tespiti talep edilmesi üzerine Yargıtay 14. Hukuk Dairesinin bozma ilamına uyularak yapılan duruşma sonunda davanın kısmen kabulüne dair verilen 09/03/2020 tarihli hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili, duruşmasız olarak incelenmesi davalı vekili tarafından istenilmekle, tayin olunan 14/12/2021 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraftan davalı ... vekili Av. Aslıhan Aydın ile davalı Hazine vekili Av. Dilara Güven geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içeriğindeki tüm kağıtlar incelenerek gereği görüşülüp düşünüldü:
+K A R A R
+Mahkemece, Yargıtay 14. Hukuk Dairesinin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 3.815,00TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalı ... Köyüne Tüzel Kişiliğine verilmesine, 3.815,00TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalı Hazineye verilmesine, 3.815,00TL Yargıtay duruşma vekalet ücretinin davalı ... Kişiliğinden alınarak davacıya verilmesine aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 14/12/2021 tarihinde oy birliğiyle karar verildi.
