@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2021/6642 E. , 2021/10279 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen karara davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetinin itirazın kısmen kabulüne dair verilen kararının süresi içinde davacı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+-K A R A R-
+
+Davacı vekili, 11/09/2021 tarihinde müvekilinin yolcu olduğu aracın karıştığı trafik kazasında davacının yaralanadığını ve %14 oranında malül kaldığını belirterek fazlaya ilişkin hakları saklı kalmak üzere şimdilik 5.000,00 TL maddi tazminatın temerrüd tarihinden itibaren işleyecek temerrüd faizi ile birlikte davalıdan tahsilini talep etmiştir.Yargılama sırasında dava değerini 70.719,64 TL'ye yükseltmiştir.
+Davalı vekili, başvurunun reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince başvurunun kabulü1ü ile 133.255,00 TL sürekli iş görmezlik tazminatının 05/02/2018 tarihinden itibaren temerrüd faizi ile davalıdan tahsiline karar verilmiş hükme karşı davalı vekilince itiraz edilmiştir.İtiraz Hakem Heyetince davalı vekilinin UHH tarafından hükmedilen vekalet ücretine ilişkin itirazının kabulü ile sair itirazların reddine ,buna göre UHH kararının 3. bendinde yer alan “13.410,40 TL”rakamı çıkarılarak yerine “2.682,00 TL”rakamı yazılmak suretiyle kararın düzeltilmesine karar verilmiş,işbu karar davacı tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, bir usulsüzlük bulunmamasına, Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16. maddesinin 13. Fıkrasına eklenen (Ek:RG-19/1/2016-29598) tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir hükmü karşısında itiraz hakem heyetince davacı lehine takdir edilen vekalet ücretinin hukuka uygun olmasına göre davacı vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 13,40 TL kalan onama harcının temyiz eden davacıdan alınmasına 14/12/2021 gününde oybirliğiyle karar verildi.
