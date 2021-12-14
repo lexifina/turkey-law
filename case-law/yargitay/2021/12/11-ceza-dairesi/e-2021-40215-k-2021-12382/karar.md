@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/40215 E. , 2021/12382 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Dolandırıcılık
+
+02.12.2016 tarih ve 29906 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34.maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. madde fıkraları gereğince dolandırıcılık suçunun uzlaştırmaya tabi olması karşısında dosyanın uzlaştırma bürosuna tevdi edildiği ve ilk uzlaştırma teklifinin yapıldığı 13.05.2017 tarihi ile uzlaşmanın sağlanamadığına ilişkin raporun uzlaştırma bürosuna verildiği 02.06.2017 tarihleri arasında Ceza Muhakemesinde Uzlaştırma Yönetmeliği'nin 34. maddesi uyarınca zamanaşımı süresinin durduğu gözetilerek yapılan incelemede;
+Sanığa yüklenen dolandırıcılık suçunun Kanundaki cezasının türü ve üst sınırına göre 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5271 sayılı CMK'nin 302/2. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun'un 303/1-a maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi gereğince DÜŞMESİNE, dosyanın ilk derece mahkemesine, karardan bir örneğin İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesine gönderilmesine, 14.12.2021 tarihinde oy birliğiyle karar verildi.
