@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/3194 E. , 2021/6637 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık ve suç işlemek amacıyla örgüt kurma suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; ... 1. Ağır Ceza Mahkemesiyle ... Anadolu 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosyaların içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olayları ve suç tarihleri yönünden hukuki, fiili ve şahsi irtibat bulunmadığı, varsa ortak delillerin onaylı örneklerinin temininin de mümkün bulunmasına göre bu aşamada davaların birlikte yürütülmesinde yarar görülmediğinden ... 1. Ağır Ceza Mahkemesinin 2019/469 E. sayılı davası ile ... Anadolu 9. Ağır Ceza Mahkemesinin 2019/216 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, ... 1. Ağır Ceza Mahkemesinin 10/12/2020 gün ve 2019/469 E. 2020/324 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/12/2021 tarihinde oy birliğiyle karar verildi.
