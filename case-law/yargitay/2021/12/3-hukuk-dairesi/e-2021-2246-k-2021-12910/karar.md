@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2021/2246 E. , 2021/12910 K.
+
+"İçtihat Metni"MAHKEMESİ : SAKARYA 1. ASLİYE HUKUK (TÜKETİCİ) MAHKEMESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen menfi tespit ve istirdat davasının kabulüne dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davalı ...Ş. vekilinin istinaf başvurusunun esastan reddine, davacı vekilinin istinaf başvurusunun kısmen kabulüne yönelik olarak verilen kararın, süresi içinde davalı ...Ş. vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyanın incelenmesinden, bölge adliye mahkemesi kararının davalı ... A.Ş.' yi temsilen Av. ... 'ye tebliğ edildiği ancak adı geçen vekile verilen vekaletnamenin süreli olarak verildiği ve bu sürenin 13/02/2019 tarihinde bittiği görülmekle, 13/02/2019 tarihinden sonra, davalı ... A.Ş. tarafından davayı takip eden avukata verilen harçlandırılmış vekaletname suretine de dosyada rastlanamadığından, varsa bu tarihten sonrası için verilen vekaletnamenin ilgilisinden temin edilerek dosya arasına alınması; aksi halde bölge adliye mahkemesi kararının davalı ... A.Ş.'ye tebliğ edilerek temyiz süresi beklendikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın bölge adliye mahkemesine GERİ ÇEVRİLMESİNE, 14/12/2021 tarihinde oy birliğiyle karar verildi.
