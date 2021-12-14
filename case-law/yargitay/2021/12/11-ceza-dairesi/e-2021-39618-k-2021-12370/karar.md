@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/39618 E. , 2021/12370 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Dolandırıcılık
+
+Sanığın, katılan ile yarı yarıya ortak olduğu ve ayrı ayrı münferiden temsile yetkili olduğu ... Turizm İşletmeleri isimli şirket adına kayıtlı taşınmazı, ...'e değerinin altında 8.000 TL bedelle muvazaalı şekilde satarak menfaat sağladığı iddia edilen olayda;
+Sanığın savunmasında taşınmaz satışından elde edilen geliri yine katılan ile kendilerine ait ... Ltd. Şti.’nin borçlarının ödendiğini savunması karşısında maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından; paranın gönderildiği tarih itibariyle ... isimli şirketin işçi,vergi vb. borcunun olup olmadığının araştırılması bu konuda bilirkişi raporu alınması ile toplanan delillerin sonucuna göre sanığın ... Turizm isimli şirkette münferiden temsile yetkili ortak olması nedeniyle suç kastının bulunması durumunda eylemin 5237 sayılı TCK’nın 155/2. maddesinde düzenlenen ve 24/10/2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma kapsamında kalan hizmet nedeniyle güveni kötüye kullanma suçunu oluşturacağı gözetilmeden eksik araştırma ile suç vasfında hataya düşülerek yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri yerinde görüldüğünden, hükmün 5271 sayılı CMK'nin 302/2, 304/2 maddeleri uyarınca BOZULMASINA, dosyanın İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesi’ne gönderilmesine,14.12.2021 tarihinde oy birliğiyle karar verildi.
