@@ -1,0 +1,33 @@
+Danıştay 10. Daire Başkanlığı 2021/6216 E. , 2021/6262 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2021/6216
+Karar No : 2021/6262
+
+DAVACI: … Birliği
+VEKİLLERİ : Av. …, Av. …
+
+DAVALI : … Bakanlığı / ANKARA
+
+DAVANIN_ÖZETİ : Davacı tarafından,
+a) 27/03/2002 tarih ve 24708 sayılı Resmî Gazete'de yayımlanan Özel Hastaneler Yönetmeliğinin, 07/08/2021 tarih ve 31561 sayılı Resmî Gazete'de yayımlanan Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 1. maddesi ile değiştirilen ek 5. maddesinin 1. fıkrasının (e) bendinin (3) numaralı alt bendinde yer alan "60 yaşını dolduran tabipler" ibaresinin,
+b) 15/02/2008 tarih ve 26788 sayılı Resmî Gazete'de yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmeliğin, 07/08/2021 tarih ve 31561 sayılı Resmî Gazete'de yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin 1. maddesi ile değiştirilen ek 1. maddesinin 4. fıkrasında yer alan "60 yaşını dolduran tabipler" ibaresinin,
+iptali ve yürütülmesinin durdurulması istenilmiştir.
+
+DANIŞTAY TETKİK HAKİMİ : …
+DÜŞÜNCESİ : 2577 sayılı İdari Yargılama Usulü Kanunu'nun 5. maddesine uygun bulunmayan dava dilekçesinin reddi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onuncu Dairesince, 2577 sayılı Kanun'un 14. maddesi uyarınca Tetkik Hakiminin raporu ve sözlü açıklamaları dinlenildikten sonra gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "Aynı dilekçe ile dava açılabilecek haller" başlığını taşıyan 5. maddesinin 1. fıkrasında, her idari işlem aleyhine ayrı ayrı dava açılacağı; ancak, aralarında maddi veya hukuki yönden bağlılık ya da sebep-sonuç ilişkisi bulunan birden fazla işleme karşı bir dilekçe ile de dava açılabileceği belirtilmiştir.
+Aynı Kanun'un 14. maddesinin 3. fıkrasında, dilekçelerin görev ve yetki, idari merci tecavüzü, ehliyet, idari davaya konu olacak kesin ve yürütülmesi gereken bir işlem olup olmadığı, süre aşımı, husumet ve Kanun'un 3. ve 5. maddelerine uygun olup olmadıkları yönlerinden sırasıyla inceleneceği; 15. maddesinin 1. fıkrasının (d) bendinde, dilekçelerin 3. ve 5. maddelere uygun olmadıklarının tespiti halinde, otuz gün içinde bu maddelere uygun şekilde yeniden düzenlenmek veya noksanları tamamlanmak üzere dilekçelerin reddine karar verileceği; aynı maddenin 5. fıkrasında da, 1. fıkranın (d) bendine göre dilekçenin reddedilmesi üzerine yeniden verilecek dilekçelerde aynı yanlışlıklar yapıldığı takdirde davanın reddedileceği hükmüne yer verilmiştir.
+27/03/2002 tarih ve 24708 sayılı Resmî Gazete'de yayımlanan Özel Hastaneler Yönetmeliği, özel hastanelerin tesis, hizmet ve personel standartlarının tespit edilmesine, sınıflandırılmasına, sınıflarının değiştirilmesine, amaca uygun olarak teşkilatlandırılmasına ve bunların açılmalarına, faaliyetlerine, kapanmalarına ve denetlenmelerine ilişkin usûl ve esaslar düzenlenmek amacıyla yürürlüğe konulmuş olup, gerçek kişiler ve özel hukuk tüzel kişilerine ait hastaneleri kapsamaktadır.
+15/02/2008 tarih ve 26788 sayılı Resmî Gazete'de yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmeliği ise; ayakta teşhis ve tedavi yapılan özel sağlık kuruluşlarının yapılandırılmaları, ruhsatlandırma işlemleri, faaliyetleri ve faaliyetlerine son verilmesi, denetimleri ve diğer hususlar ile ilgili usûl ve esaslar düzenlenmekte olup, ayakta teşhis ve tedavi hizmeti sunulan ve özel sağlık kuruluşu olarak tanımlanan tıp merkezleri, poliklinikler, laboratuvarlar, müesseseler ve muayenehaneler ile bu kuruluşların işletenlerini kapsamaktadır.
+07/08/2021 tarih ve 31561 sayılı Resmî Gazete'de yayımlanan Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 1. maddesi ile, Özel Hastaneler Yönetmeliğinin ek 5. maddesinin 1. fıkrasının (e) bendinin (3) numaralı alt bendi, "60 yaşını dolduran tabipler ile engellilik oranı en az yüzde 60 olan tabipler özel hastanelerde boş kadro şartı aranmaksızın çalışabilir. Bu fıkra kapsamında çalışan hekimler 1219 sayılı Kanunun 12 nci maddesine uygun olmak kaydıyla planlama kapsamındaki iki özel sağlık kuruluşunda daha çalışabilir. Bu kuruluşlardan bir tanesi çalıştığı il dışında planlama kapsamındaki bir özel sağlık kuruluşu da olabilir." yönünde değişikliğe gidilmiştir.
+Yine aynı tarihli Resmî Gazete'de yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin 1. maddesi ile de, Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmeliğin ek 1. maddesinin 4. fıkrası, "60 yaşını dolduran tabipler ile engellilik oranı en az yüzde 60 olan tabipler özel sağlık kuruluşlarında boş kadro şartı aranmaksızın çalışabilir. Bu fıkra kapsamında çalışan hekimler 1219 sayılı Kanunun 12 nci maddesine uygun olmak kaydıyla planlama kapsamındaki iki özel sağlık kuruluşunda daha çalışabilir. Bu kuruluşlardan bir tanesi çalıştığı il dışında planlama kapsamındaki bir özel sağlık kuruluşu da olabilir.” yönünde değişikliğe gidilmiştir.
+Davacı tarafından, her iki düzenlemede yer alan "60 yaşını dolduran tabipler" ibaresi aleyhine aynı dilekçe ile görülen dava açılmıştır.
+Dava konusu edilen düzenlemeler aynı içerikte olmakla birlikte, bu düzenlemeler arasında maddi veya hukuki yönden bağlılık ya da sebep-sonuç ilişkisi bulunmadığı, dava konusu düzenlemelerin yer aldığı Yönetmeliklerin amaç ve kapsamlarının birbirinden farklılık arz ettiği dikkate alındığında, ayrı ayrı değerlendirilmeleri ve hukuka uygunluk denetimlerinin ayrı ayrı yapılması gerektiği sonucuna varılmıştır. Bu nedenle, her idari işlem aleyhine ayrı dilekçe ile dava açılması gerekmektedir.
+Bu haliyle, dava dilekçesinin 2577 sayılı Kanun'un 5. maddesine uygun biçimde düzenlenmediği anlaşılmaktadır.
+Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 15. maddesinin 1. fıkrasının (d) bendi uyarınca bu kararın tebliğinden itibaren 30 (otuz) gün içinde 5. maddeye uygun şekilde, yukarıda belirtilen hususlar göz önüne alınarak ayrı ayrı dilekçelerle, gerekli harç ve posta ücreti yatırılmak suretiyle yeniden dava açmakta serbest olmak üzere DAVA DİLEKÇESİNİN REDDİNE, 2577 sayılı Kanun'un 15. maddesinin 5. fıkrası hükmüne göre dilekçenin reddi üzerine yeniden verilen dilekçede aynı yanlışlıklar yapıldığı takdirde davanın reddedileceği hususunun davacıya duyurulmasına, yapılan yargılama giderlerinin davacı üzerinde bırakılmasına, … TL yürütmenin durdurulması harcı ve artan posta ücretinin istemi halinde davacıya iadesine, kesin olarak 14/12/2021 tarihinde oy birliğiyle karar verildi.
