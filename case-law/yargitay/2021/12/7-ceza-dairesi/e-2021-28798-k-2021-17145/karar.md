@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/28798 E. , 2021/17145 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizin 02/06/2020 tarih, 2020/224 Esas, 2020/7162 Karar sayılı ilamı ile Ankara Bölge Adliye Mahkemesi 7. Ceza Dairesi'nin 26/02/2019 tarih, 2017/1023 Esas, 2019/301 Karar sayılı kararının bozulmasına ve 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın gereği için Ankara Bölge Adliye Mahkemesi 7. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na tevdiine karar verildiği halde, dosyanın ilk derece mahkemesi olan Kayseri 1. Asliye Ceza Mahkemesi'ne gönderilerek anılan Kayseri 1. Asliye Ceza Mahkemesi'nce 24/12/2020 tarih, 2020/885 Esas, 2020/1046 Karar sayılı hükmün kurularak temyiz incelemesi için dosyanın Dairemize gönderildiği görülmüş ise de, Dairemizin 02/06/2020 tarihli ilamı uyarınca bozma sonrası yargılamaya Ankara Bölge Adliye Mahkemesi 7. Ceza Dairesi'nce devam edilmesi gerektiği, Kayseri 1. Asliye Ceza Mahkemesi'nce verilen 24/12/2020 tarihli kararın hukuki değerden yoksun olduğunun anlaşılması karşısında; temyiz incelemesi yapılmasına yer olmadığına, Dairemizin 02/06/2020 tarih, 2020/224 Esas, 2020/7162 Karar sayılı ilamı uyarınca işlem yapılmak üzere dosyanın Ankara Bölge Adliye Mahkemesi 7. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 14/12/2021 tarihinde oy birliğiyle karar verildi.
