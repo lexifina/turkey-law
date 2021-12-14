@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/3183 E. , 2021/6626 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık ve suç işlemek amacıyla örgüt kurma suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... 6. Ağır Ceza Mahkemesiyle ... 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosyaların içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olayları ve suç tarihleri yönünden hukuki, fiili ve şahsi irtibat bulunmadığı, varsa ortak delillerin onaylı örneklerinin temininin de mümkün bulunmasına göre bu aşamada davaların birlikte yürütülmesinde yarar görülmediğinden ... 6. Ağır Ceza Mahkemesinin 2019/257 E. sayılı davası ile ... 5. Ağır Ceza Mahkemesinin 2020/122 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, ... 6. Ağır Ceza Mahkemesinin 15/02/2021 gün ve 2019/257 E. 2021/62 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/12/2021 tarihinde oy birliğiyle karar verildi.
