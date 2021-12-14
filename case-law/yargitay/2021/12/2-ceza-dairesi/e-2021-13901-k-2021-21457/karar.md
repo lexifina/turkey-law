@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2021/13901 E. , 2021/21457 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, görevi yaptırmamak için direnme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+O yer Cumhuriyet Savcısı’nın temyiz talebinin, sanıklar ... ve ... hakkında kamu malına zarar verme ve görevi yaptırmamak için direnme suçlarından verilen beraat hükümleri ile sanıklar ..., ..., ... ve ... hakkında kamu malına zarar verme suçundan verilen beraat hükmüne yönelik olduğunun tespiti yapılan incelemede;
+A- Sanıklar ... ve ... hakkında kamu malına zarar verme suçundan verilen beraat kararlarına yönelik temyiz talebinin incelenmesinde;
+Sanıklar ... ve ...'un, diğer sanıklar ..., ... ve ... ile aralarında bulunan husumet nedeniyle, Kuşadası Jandarma Karakol Komutanlığı önünde kavga ettikleri, daha sonra içeri giren sanıkların arasında yaşanan arbede nedeniyle karakol giriş kapısının PVC kısmının alt tarafının ve 1.Asayiş Tim çalışma odasının kapı camının kırıldığı iddiası ile sanıklar ... ve ... hakkında açılan kamu davasına göre, TCK’nın 152/1-a maddesinde tanımlanan kamu malına zarar verme suçunun gerektirdiği cezanın üst sınırına göre, aynı Yasanın 66/1-e. maddesinde belirtilen 8 yıllık asli zamanaşımı süresinin, hakkında beraat kararı verilen sanıklar ... ve ...’un sorgusunun yapıldığı 22.10.2013 tarihinden, incelemenin yapıldığı tarihe kadar geçmiş bulunması,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz talebi bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak sanıklar hakkındaki kamu davasının 5271 sayılı CMK'nın 223/8 maddesi uyarınca zamanaşımı nedeniyle DÜŞÜRÜLMESİNE,
+B- Sanıklar ... ve ... hakkında kamu malına zarar verme suçundan, sanıklar ... ve ... hakkında görevi yaptırmamak için direnme ve kamu malına zarar verme suçlarından verilen beraat kararlarına yönelik temyiz talebinin incelenmesinde;
+1- UYAP'tan alınan nüfus kayıt örneğine göre, sanık ...’in hüküm tarihinden sonra 06/08/2017 tarihinde öldüğü ve ölüm kayıtlarının nüfusa işlendiğinin anlaşılması karşısında, 5237 sayılı TCK'nun 64. ve 5271 sayılı CMK'nun 223/8. maddeleri gereği kamu davasının düşürülmesine karar verilmesinde zorunluluk bulunması,
+2-Sanıkların savunmaları, müştekilerin anlatımı, olay yeri kamera kaydına ilişkin bilirkişi raporu, olay yeri inceleme raporu, ekli fotoğraflar ve tüm dosya içeriği ile sanık ...’nin yüklenen kamu malına zarar verme suçunu, sanıklar ... ve ...’in de yüklenen görevi yaptırmamak için direnme ve kamu malına zarar verme suçlarını işlediklerinin kanıtlandığı gözetilmeyerek mahkumiyetleri yerine, yerinde olmayan gerekçe ile beraatlarına karar verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı kısmen istem gibi BOZULMASINA, 14.12.2021 gününde oy birliğiyle karar verildi.
