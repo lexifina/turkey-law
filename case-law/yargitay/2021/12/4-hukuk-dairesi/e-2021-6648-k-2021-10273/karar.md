@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/6648 E. , 2021/10273 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetince itirazın kabulüne dair verilen karara karşı süresi içinde davacı vekili tarafından temyiz yoluna başvurulmakla, dosya incelendi, gereği düşünüldü;
+-K A R A R-
+Davacı vekili 02/06/2016 tarihinde müvekilinin içinde yolcu olarak bulunduğu ve davalı ... nezdinde sigortalı aracın sebeb olduğu kazada yaralandığını belirterek fazlaya ilişkin hakkı saklı kalmak üzere şimdilik 5.100,00TL tazminatının davalıdan alınmasını talep ve dava etmiştir. Bilirkişi raporu doğrultusunda dava değerini 69.492,11TL'ye yükseltmiştir.
+Davalı vekili, savcılık sovuşturma dosyasında uzlaştırma ile takipsizlik kararı verildiğinden davanın reddini savunmuştur.
+Sigorta Tahkim Komiyonu Uyuşmazlık Hakem Heyetince, başvurunun kısmen kabulü ile 63.517,11 TL'nin 25/07/2017 tarihinden itibaren işleyecek yasal faizi ile davalı ... şirketinden alınarak başvurana ödenmesine karar verilmiş hükme karşı davalı vekili itiraz yoluna başvurmuştur. İtiraz Hakem Heyetince itirazın kabulüne, CMK hükümlerine göre uzlaşma sağlandığından UHH kararının kaldırılarak başvuru sahibinin başvurusunun reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, uzlaşma raporu ilam mahiyetinde olduğundan ve uzlaşmanın sağlanması halinde, soruşturma konusu suç nedeniyle tazminat davası açılamayacağından, açılan davanın reddinde isabetsizlik bulunmamasına göre, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA, aşağıda dökümü yazılı 23,40 TL kalan onama harcının temyiz eden davacıdan alınmasına, 14/12/2021 gününde oybirliğiyle karar verildi.
