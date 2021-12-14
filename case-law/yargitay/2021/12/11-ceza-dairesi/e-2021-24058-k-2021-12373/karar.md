@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/24058 E. , 2021/12373 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+
+Sanığın, katılan ... Tim Grup Ortak Sağlık Birimi ve Sağlık Ticaret AŞ.de şirket alacakların takibatını yapma, tahsilat yapma, tahsilatı şirket kasasına teslim etmekle görevli çalışan olduğu, 02.07.2016 - 08.09.2017 tarihleri arasında müşterilerden farklı zamanlarda tahsil etmiş olduğu toplam 6.021,00TL yi şirkete teslim etmeyip mal edindiği iddia olunan olayda; SGK kayıtları getirilerek sanığın görevi ve akabinde resmi maaşının ne kadar olduğunun tespiti, sanığın yazılı beyanında geçen ve dosya arasında bulunan makbuzlarla elden ödeme aldığı gösterilen çalışanlar ..., ..., ... ve ...’un konu ile ilgili beyanlarının alınması, katılan şirketin resmi maaşların dışında çalışanlarına elden maaş ödemesi de yaptığının anlaşılması durumunda bu meblağın tespiti, sanıkla katılan şirket arasında işçi alacağından kaynaklı açılmış dava olup olmadığının araştırılması, tespiti halinde denetime elverişli şekilde onaylı örneğinin dosya arasına alınmasını ardından sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ve araştırma ile hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5271 sayılı CMK'nin 302/2. maddesi uyarınca hükmün BOZULMASINA, dosyanın İzmir Bölge Adliye Mahkemesi 13. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 14.12.2021 tarihinde oy birliğiyle karar verildi.
