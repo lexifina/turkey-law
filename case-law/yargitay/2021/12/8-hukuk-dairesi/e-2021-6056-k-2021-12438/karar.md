@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/6056 E. , 2021/12438 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 16. Hukuk Dairesi
+
+Taraflar arasında Burhaniye Kadastro Mahkemesinde görülen dava sonucunda verilen hükme karşı davacı ... vekili tarafından istinaf yoluna başvurulması üzerine, İzmir Bölge Adliye Mahkemesi 16. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davacı ... vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Uygulama kadastrosu sırasında, ... İlçesi ... Mahallesi çalışma alanında ve tapuda davacı ... adına kayıtlı bulunan eski 325 parsel sayılı 1.225,00 metrekare yüzölçümündeki taşınmaz, 603 ada 8 parsel numarasıyla ve 1.205,90 metrekare yüzölçümlü olarak; davalı ... ve müşterekleri adına tapuda kayıtlı bulunan eski 6057 parsel sayılı 1.995,00 metrekare yüzölçümündeki taşınmaz ise, 603 ada 31 parsel numarasıyla ve 1.992,84 metrekare yüzölçümlü olarak tespit edilmiştir.
+İtirazı kadastro komisyonunca reddedilen davacı ..., uygulama kadastrosu sırasında Hazineye ait taşınmazın yüzölçümünün eksildiğini, eksikliğin davalılara ait taşınmazdan kaynaklandığını ileri sürerek dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın reddine, çekişmeli taşınmazların uygulama tutanakları gibi tapuya kayıt ve tescillerine karar verilmiş, hükmün, davacı ... vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf talebinin HMK’nin 353/(1)-b.1 maddesi gereğince esastan reddine karar verilmiş ve iş bu karar, davacı ... vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 14.12.2021 tarihinde oy birliğiyle karar verildi.
