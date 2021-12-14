@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2020/546 E. , 2021/8874 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Dosya içeriğine göre; olay gecesi sanığın sevk ve idaresindeki kamyonetle, aydınlatmanın bulunmadığı tehlikeli virajlı ve eğimli köy yolunda seyirle geldiği menfez üstünde yoldan çıkarak uçurumdan aracı ile birlikte yuvarlanması şeklinde meydana gelen olay neticesinde, sanığın aracında bulunan mağdurlardan ...'ın yaşamını tehlikeye sokacak, kemik kırığı meydana gelecek ve duyularından veya organlarından birinin işlevinin yitirilmesine neden olacak şekilde yaralandığı, mağdur ...'ın ise hayat fonksiyonlarına orta ve 2. derece etkili kemik kırığı meydana gelecek ve yüzde sabit iz niteliğinde olacak şekilde yaralandığı, sanığın tamamen kusurlu eylemi ile kazaya sebebiyet vermesi ve mağdurların yaralanmalarının niteliği gözetildiğinde sanık hakkında tayin edilen temel ceza miktarının isabetli olduğu; yine olay sonrası yapılan ölçümde 119.86 mg/dl alkollü olduğu tespit edilen sanığın almış olduğu alkolün etkisi ile kazaya sebebiyet vermesi karşısında sanık hakkında TCK'nın 22/3. maddesinde anlatımını bulan bilinçli taksir koşullarının oluştuğu anlaşılmakla;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin ceza miktarına, lehe hükümlerin uygulanmaması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 14.12.2021 tarihinde oybirliğiyle karar verildi.
