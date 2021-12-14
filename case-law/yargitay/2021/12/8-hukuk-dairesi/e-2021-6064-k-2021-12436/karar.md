@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/6064 E. , 2021/12436 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun Kadastro Mahkemesi
+
+Taraflar arasında Samsun Kadastro Mahkemesinde görülen dava sonucunda verilen hükme karşı davacı ... ve arkadaşları vekili tarafından istinaf yoluna başvurulması üzerine, Samsun Bölge Adliye Mahkemesi 2. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davacı ... ve arkadaşları vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Kullanım kadastrosu sırasında, ... İlçesi ... Mahallesi çalışma alanında bulunan 362 ada 80 parsel sayılı 8.931,76 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmazın 31.12.2011 tarihinden önce olmak suretiyle 2000 yılından beri ... oğlu ...’ın kullanımında olduğu şerhi yazılarak tarla vasfıyla davalı Hazine adına tespit edilmiştir.
+Davacı ... ve arkadaşları, miras yoluyla gelen hakka dayanarak, kök murisin mirasçıları adına payları oranında kullanıcı şerhi verilmesi istemiyle dava açmışlardır.
+Mahkemece yapılan yargılama sonunda; davanın reddine, çekişmeli taşınmazın tespit gibi tesciline karar verilmiş, hükmün, davacı ... ve arkadaşları vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf talebinin esastan reddine karar verilmiş ve iş bu karar, davacı ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 35.90 TL peşin harcın onama harcına mahsubu ile kalan 23.40 TL'nin temyiz edenden alınmasına, 14.12.2021 tarihinde oy birliğiyle karar verildi.
