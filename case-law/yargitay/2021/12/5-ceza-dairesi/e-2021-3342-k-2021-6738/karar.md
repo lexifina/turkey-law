@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/3342 E. , 2021/6738 K.
+
+"İçtihat Metni"
+
+Tehdit ve hakaret suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 1. Asliye Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olayları ve suç tarihleri yönünden hukuki ve fiili irtibat bulunmadığı, varsa ortak delillerin onaylı örneklerinin temininin de mümkün bulunmasına göre bu aşamada davaların birlikte yürütülmesinde yarar görülmediğinden ... 1. Asliye Ceza Mahkemesinin 2018/1259 E. sayılı davası ile ... 2. Asliye Ceza Mahkemesinin 2017/443 E. sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, ... 1. Asliye Ceza Mahkemesinin 19/02/2021 gün ve 2018/1259 E. 2021/397 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 15/12/2021 tarihinde oy birliğiyle karar verildi.
