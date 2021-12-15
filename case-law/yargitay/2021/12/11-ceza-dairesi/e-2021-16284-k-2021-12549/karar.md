@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/16284 E. , 2021/12549 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Sanığın, Yeniasır Gazetesine verdiği “1996 model, Lpg'li, vizeli, 4.000 TL'ye satılık Kartal” ilanını arayan katılan ile anlaşarak katılandan 300 TL kapora istediği, katılanın da bu parayı ... Bankasından ... T.C Kimlik numaralı sanığın adına havale ettiği, sanığın 30.05.2011 tarihinde ... Merkezde buluşarak aracın satış işlemlerini noterden yapıp aracı katılana teslim etmeyi taahhüt ettiği, katılanın tanık ... ile birlikte aracı teslim almak üzere ...'e gittikleri ancak sanığın aracı ...'e getirmeyip dedesinin vefat ettiği bahanesiyle katılanı oyaladığı, daha sonra da katılanın sanık ile irtibatının kesildiği iddia edilen olayda; sanığın eylemini gazete ilanları vererek gerçekleştirmesi ve katılan ile yüz yüze gelmemesi nedeniyle eyleminin TCK'nin 158/1-g maddesinde düzenlenen basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle dolandırıcılık suçunu oluşturduğu gözetilmeksizin suç vasfında yanılgıya düşülerek basit dolandırıcılık suçundan hüküm kurulması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış hakkın gözetilmesine, 15.12.2021 tarihinde oy birliğiyle karar verildi.
