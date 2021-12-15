@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2021/3992 E. , 2021/19580 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında 23.10.2000 tarih ve 1994/224 Esas, 2000/305 Karar sayılı hükümle konut dokunulmazlığını ihlal suçundan 1 ay 5 gün hapis cezası verilip, 647 sayılı Yasanın 4. maddesi gereği 175.000 TL ağır adli para cezasına çevrildiği ve bu cezanın da 647 sayılı Kanunun 6. maddesi uyarınca ertelenmesine karar verildiği, kararın 06.11.2000 tarihinde kesinleştiği, kesinleşme tarihinden sonra denetim süresi içerisinde 11.10.2001 tarihinde Bafra Ağır Ceza Mahkemesinin 25.05.2011 gün 2011/12 esas, 2011/69 karar sayılı mahkumiyet ilamında belirtildiği üzere, parada sahtecilik suçunu işlediği ve söz konusu hükmün 16/05/2012 tarihinde kesinleşmesi sebebiyle, sanık hakkında konut dokunulmazlığını ihlal suçundan verilen 175.000 TL ağır adli para cezasına ilişkin ertelenmiş hükmün aynen infazına karar verildiğinin anlaşılması karşısında; verilen 13.01.2016 tarihli bu kararın, 5728 sayılı Yasanın geçici 1. maddesinin 2. fıkrası ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 98 ve 101. maddeleri uyarınca itiraza tabi olduğu ve 5271 sayılı CMK'nın 264. maddesine göre de kanun yolunun ve merciin belirlenmesinde yanılma başvuranın hakkını ortadan kaldırmayacağından, sanığın istemi itiraz niteliğinde olduğu kabul edilerek, itirazın merciince incelenmesi için dosyanın incelenmeksizin mahalline İADESİNE, 15.12.2021 tarihinde oy birliğiyle karar verildi.
