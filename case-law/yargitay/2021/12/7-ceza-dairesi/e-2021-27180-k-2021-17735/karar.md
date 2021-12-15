@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/27180 E. , 2021/17735 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM :Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihinde yürürlükte olan 5607 sayılı Yasanın 5/2. fıkrasının "Yedinci fıkrası hariç, 3 üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek, soruşturma evresi sona erinceye kadar suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hâzinesine ödediği takdirde, hakkında, bu kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında indirilir. Bu fıkra hükmü, mükerrirler hakkında veya suçun bir örgütün faaliyeti çerçevesinde işlenmesi halinde uygulanmaz" hükmünü içerdiği, 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında da etkin pişmanlık uygulamasının olanaklı hale geldiği, 5607 sayılı Yasanın 5/2-son cümlesinin "Soruşturma evresinde ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır" hükmünü içerdiği, sanığa soruşturma aşamasında etkin pişmanlık konusunda ihtarat yapılmadığı cihetle, soruşturma aşamasında etkin pişmanlıktan faydalanma imkanı olduğu bildirilmeyen sanık hakkında hükmolunan cezadan 1/2 oranında indirim yapılması gerekirken 1/3 oranında indirim yapılmak suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 15/12/2021 tarihinde oy birliğiyle karar verildi.
