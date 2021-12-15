@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2020/8412 E. , 2021/15256 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 37. Hukuk Dairesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptali nedeniyle uğranılan zararın TMK'nın 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı, davalı ... vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 37. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte ... 3. Asliye Hukuk Mahkemesi'nin 2016/261 E. - 2017/279 K. sayılı kararının Yargıtay'ca incelenmesi davalı ... vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, tapu kaydının mahkeme kararı ile iptali nedeniyle uğranılan zararın TMK'nın 1007. maddesi uyarınca tazmini  istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı ... vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 37. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davalı ... vekilince temyiz edilmiştir.
+Dosyada bulunan bilgi ve belgelere, kararın dayandığı gerekçelere göre; dava konusu ... ili, Merkez ilçesi, ... köyü, 1079 (eski 79) parsel sayılı, 2.486,01 m2 yüzölçümlü taşınmazın, Orman Genel Müdürlüğü tarafından açılan dava sonucunda ... 1.Asliye Hukuk Mahkemesi'nin 2013/606 Esas, 2014/1028 Karar sayılı ilamı ile tamamının tapusunun iptali ile orman vasfı ile Hazine adına tesciline karar verildiği, kararın temyiz incelemesinden geçerek 04/03/2016 tarihinde kesinleştiği, eldeki davanın 03/05/2016 tarihinde 10 yıllık zamanaşımı süresi içerisinde açıldığı anlaşılmıştır.
+Dava konusu taşınmaza emsal kıyaslaması yapılarak değer biçilmesinde ve taşınmazın gerçek bedelinin TMK'nın 1007. maddesi gereğince davalı ...'den tahsiline karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı ... vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davalı ... harçtan muaf olduğundan harç alınmamasına, 15/12/2021 gününde oybirliğiyle karar verildi.
