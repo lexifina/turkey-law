@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/5872 E. , 2021/6694 K.
+
+"İçtihat Metni"
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar haklarında iddianame yerine geçen görevsizlik kararıyla zimmet ve zimmet suçunun işlenmesine kasten göz yummak suretiyle denetim görevinin ihmali suçlarından kamu davası açıldığı, kovuşturma aşamasında kamu davasından haberdar edilmeyen ve bu suçun zarar göreni olan Orman Genel Müdürlüğüne izafeten ... Orman İşletme Müdürlüğünün hükümleri temyiz hakkı bulunduğu, adı geçen kurumun bu sıfatının gereği olarak CMK'nin 233 ve 234. maddeleri gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için duruşmadan haberdar edilmesi gerektiği halde, usulen dava ve duruşmalar bildirilmeden, davaya katılma ve Ceza Muhakemesi Kanunu’nun mağdur ve katılanlar için öngördüğü haklardan yararlanma olanağı sağlanmadan yargılamaya devam edilerek yazılı şekilde hükümler kurulması,
+Kanuna aykırı, sanıklar müdafileri ile suçtan zarar gören vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi de gözetilerek CMUK'un 321. maddesi uyarınca BOZULMASINA 15/12/2021 tarihinde oy birliğiyle karar verildi.
