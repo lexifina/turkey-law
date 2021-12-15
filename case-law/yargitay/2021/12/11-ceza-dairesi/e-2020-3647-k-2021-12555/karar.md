@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2020/3647 E. , 2021/12555 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme, defter, kayıt ve belgeleri gizleme
+
+Bozmaya uyularak yapılan yargılamada, sanığa yüklenen “2006 takvim yılında sahte fatura düzenleme" ile "defter, kayıt ve belgeleri gizleme ” suçlarının Kanundaki cezalarının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, sahte fatura düzenleme suçu yönünden en aleyhe kabulle "31/12/2006", defter, kayıt ve belgeleri gizleme suçu yönünden "14/12/2007" olan suç tarihlerinden hüküm tarihine kadar gerçekleştiği; sanığa yüklenen "2007 takvim yılında sahte fatura düzenleme" suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanığın sorgusunun yapıldığı 24/06/2010 tarihinden hüküm tarihine kadar gerçekleştiği ve sanık hakkındaki kamu davalarının düşmesine karar verilmesi gerektiği Mahkemece gerekçeleri gösterilerek kabul ve takdir kılınmış olmakla; katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA, 15.12.2021 tarihinde oy birliğiyle karar verildi.
