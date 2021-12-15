@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2021/14495 E. , 2021/12578 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Sanığın üzerine atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı belirlenerek ve CMK'nin 253/21 maddesi gereğince "şüpheli, mağdur veya suçtan zarar görenden birine ilk uzlaşma teklifinde bulunulduğu" tarih ile uzlaştırma raporunun düzenlendiği tarihe kadar zamanaşımı süresinin durduğu gözetilerek yapılan incelemede;
+Olay tarihinde sanığın, faili meçhul iki kişi ile beraber, hayvancılık yapan katılanın yanına giderek, kendisini Sezayi Şahin olarak tanıttığı, katılanın oturduğu yere yakın, ... demiryolu yol inşaatında çalıştığını, kamyon ve kepçeleri olduğunu söyleyip katılanda güven oluşturduktan sonra katılandan kurbanlık hayvan istediği, yapılan pazarlık sonucu 6 adet küçük baş hayvan için 2.850 TL karşılığından anlaştıkları, sanığın katılana sadece 50 TL verdiği, kalan parayı da üç gün sonra, yani arefe günü vereceğini söylediği ve kendisi adına kayıtlı telefon numarası verip ayrıldığı, katılanın defalarca aramasına rağmen parasını alamadığı, olaydan yıllar geçmesine rağmen katılanın zararını karşılamadığı, sanığın baştan itibaren, kimliği ve çalıştığı işle ilgili aldatıcı bilgi vererek dolandırma kastıyla hareket ettiği anlaşıldığından, dolandırıcılık suçundan mahkumiyeti yerine yazılı şekilde beraatine hükmedilmesi,
+Kabule göre de;
+Gerekçede, eylemin hukuki ihtilaf mahiyetinde kaldığının kabulü gerektiğinden dolandırıcılık suçunun yasal unsurlarının oluşmadığı açıklanmasına karşın hükümde, yüklenen suçun sanık tarafından işlendiğinin sabit olmaması nedeni ile CMK'nin 223/2-e maddesi gereğince beraat hükmü kurulmak suretiyle gerekçe ile hüküm arasında çelişkiye yol açılması,
+Yasaya aykırı, katılanın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 15.12.2021 tarihinde oy birliğiyle karar verildi.
