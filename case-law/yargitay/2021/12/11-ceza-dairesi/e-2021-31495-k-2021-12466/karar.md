@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/31495 E. , 2021/12466 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+
+Sanık hakkında yapılan yargılama sonucunda atılı suçtan hükmün açıklanmasının geri bırakılması kararı verildiği, kararın kesinleşmesinden sonra sanığın denetim süresi içinde kasten yeni bir suç işlemesi nedeniyle hükmün açıklanmasının geri bırakılması kararı kaldırılarak, hükmün açıklanmasına karar verildiği, sanığın denetim süresi içinde işlediği TCK'nin 106/1-1. maddesinde düzenlenen tehdit suçunun 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. madde fıkraları gereğince uzlaşma kapsamına alındığı ve uzlaştırma işleminin yapılması için dosyanın yeniden değerlendirilmesi lüzumu karşısında ihbara konu suça ilişkin belirtilen işlemlerin akıbetinin mahkemesinden sorulup, denetim süresi içerisinde işlenen başkaca suç olup olmadığı da araştırılarak sonucuna göre sanığın hukuki durumunun takdir ve tayin edilmesinde zorunluluk bulunması,
+Kabule göre de;
+Sanığa yüklenen ve 5237 sayılı TCK’nin 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçu nedeniyle, 24/10/2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 15.12.2021 tarihinde oy birliğiyle karar verildi.
