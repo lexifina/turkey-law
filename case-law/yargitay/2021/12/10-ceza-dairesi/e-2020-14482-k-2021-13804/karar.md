@@ -1,0 +1,19 @@
+10. Ceza Dairesi 2020/14482 E. , 2021/13804 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : a) Mahkûmiyet; İstanbul 12. Ağır Ceza Mahkemesi’nin
+04/04/2019 tarihli 2019/85 esas ve 2019/147 sayılı kararı
+b) İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm sanık müdafii tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri de dikkate alınarak sanık müdafiinin dilekçesindeki temyiz sebeplerinin hükmün hukuki yönlerine ilişkin olduğu belirlenerek anılan sebeplere göre yapılan incelemede;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+1- Adli para cezasının ödenmemesi halinde infazı kısıtlar şekilde yasal ihtara rağmen ödenmeyen adli para cezasının öncelikle 5275 sayılı Kanun’un 106/3. maddesi gereğince Cumhuriyet savcılığının kararı ile hapse çevrilerek kamuya yararlı bir işte çalıştırılma kararı verilerek bu karar doğrultusunda infazına, bu karara ilişkin infaz şekline de uyulmaması halinde hapis cezası olarak infazına karar verileceğinin sanığa ihtarına karar verilmesi,
+2- Hükümden sonra TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz isteği bu nedenlerle yerinde görülmüş olduğundan, CMK'nın 302. maddesi gereğince hükmün BOZULMASINA, ancak bu durumların yeniden duruşma yapılmaksızın aynı Kanunun 303. maddesi gereğince düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesi hükmünün;
+1- Hüküm fıkrasının, sanığa verilen adli para cezasının taksitlendirilmesine ilişkin bölümünden "Cumhuriyet Savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına, günlük çalışma süresi en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenip, hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması halinde çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirileceğinin ihtarına," ibaresinin çıkartılması ve yerine “...geri kalan taksitlerin muaceliyet kespedeceğinin” ibaresinden sonra gelmek üzere “ve ödenmeyen para cezasının hapse çevrileceğinin” ibaresinin eklenmesi,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili bölümde "...iptal kararından sonra oluşan durumuna" ibaresinden sonra gelmek üzere “ve 7242 sayılı Kanun'la yapılan değişikliklere” ibaresinin yazılması,
+Suretiyle, hukuka aykırılıkların DÜZELTİLEREK diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükmüne yönelik TEMYİZ İSTEĞİNİN ESASTAN REDDİNE,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın İstanbul 12. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesi'ne gönderilmesine, 15.12.2021 tarihinde oy birliği ile karar verildi.
