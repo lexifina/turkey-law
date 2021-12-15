@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/15238 E. , 2021/10396 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı vekilince istenmiş olmakla duruşma için tayin edilen 01/12/2021 Çarşamba günü davalı vekili Av. ... geldi. Davacı adına gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davalı vekilinin dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili 03/05/2017 tarihli Sigorta Tahkim Komisyonuna başvurusunda; 24/09/2012 tarihinde davacının yolcu olduğu aracın karıştığı çift taraflı kazada davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak üzere 5.000,00 TL tazminatının temerrüt tarihinden itibaren faizi ile davalıdan tahsilini talep etmiş, dava değerini 72.923,00 TL olarak ıslah etmiştir.
+Davalı vekili; davanın reddini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, davanın kabulü ile 72.923,00 TL tazminatın 25/09/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden alınarak başvurana ödenmesine karar verilmiş; Uyuşmazlık Hakem Heyeti kararına karşı davalı vekilince itiraz edilmesi üzerine davalı vekilinin itirazının reddine karar verilmiş; İtiraz Hakem Heyeti kararı, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan İtiraz Hakem Heyeti kararının ONANMASINA, duruşmada vekille temsil olunmayan davacı yararına vekalet ücreti takdirine yer olmadığına,ve aşağıda dökümü yazılı 3.736,03 TL kalan onama harcının temyiz eden davalıdan alınmasına 15/12/2021 gününde oybirliğiyle karar verildi.
