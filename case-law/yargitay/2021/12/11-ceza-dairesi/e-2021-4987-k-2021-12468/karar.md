@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/4987 E. , 2021/12468 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Gerçeğe aykırı nüfus cüzdanı talep belgesi düzenleme
+
+5271 sayılı CMK’nin 231/8-son cümlesi uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 06.10.2008 tarihinden, denetim süresi içinde ikinci suçun işlendiği 04.06.2009 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanunu’nun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9. maddeleri karşısında; sanığa yüklenen ve 765 sayılı TCK'nin 355. maddesinde düzenlenen “gerçeğe aykırı nüfus cüzdanı talep belgesi düzenlemek” suçunun Kanundaki cezasının türü ve üst sınırına göre, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nin 102/4 ve 104/2. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık müdafisinin temyiz nedenleri yerinde görülmediğinden 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükmün BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle, 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 15.12.2021 tarihinde oy birliğiyle karar verildi.
