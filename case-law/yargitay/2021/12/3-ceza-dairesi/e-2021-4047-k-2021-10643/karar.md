@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2021/4047 E. , 2021/10643 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Terör örgütü propagandası yapmak
+Hüküm : CMK’nın 223/2-a maddesi gereğince beraat kararı
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle beraate ilişkin hükmün ONANMASINA, 15.12.2021 tarihinde oybirliğiyle karar verildi.
