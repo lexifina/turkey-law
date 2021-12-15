@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/4237 E. , 2021/10377 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki maddi tazminat davası üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun kabulüne dair verilen karara davacı vekili ile davalı vekili tarafından yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davalı tarafın itirazının reddine , davacının itirazının kabulüne dair kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+- K A R A R -
+Davacı vekili; davalıya restoranım pastenem paket sigorta poliçesi ile sigortalı iş yerinde 02/10/2019 tarihinde hırsızlık sonucu meydana gelen zarar nedeniyle fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL'nin temerrüt tarihinden işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiş; dava değerini 61.152,00 TL'ye yükseltmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kabulü ile 5.000,00 TL'nin 19/11/2019 tarihinden itibaren işleyecek avans faizi ile birlikte davalı ... şirketinden alınarak başvuru sahibine ödenmesine karar verilmiş, davacı vekili ile davalı vekilinin karara itirazı üzerine İtiraz Hakem Heyetince davacı tarafın itirazlarının kabulüne, sigorta şirketinin itirazlarının reddine, kararın kaldırılmasına, talebin kabulü ile 61.152,00 TL hasar bedelinin 19/11/2019 tarihinden itibaren işleyecek avans faizi ile birlikte davalı ... şirketinden alınarak başvuru sahibine ödenmesine dair verilen karara karşı davalı vekili tarafından temyiz yoluna başvurulmuştur.
+Dosya içerisindeki bilgi ve belgelere, Sigorta Hakem Heyetinin kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 3.137,89 TL kalan onama harcının temyiz eden davalıdan alınmasına 15/12/2021 gününde oybirliğiyle karar verildi.
