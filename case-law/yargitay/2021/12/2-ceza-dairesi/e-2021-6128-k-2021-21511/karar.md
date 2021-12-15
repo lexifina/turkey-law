@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2021/6128 E. , 2021/21511 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü:
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükmün isteme uygun olarak ONANMASINA, 15/12/2021 tarihinde oybirliğiyle karar verildi.
