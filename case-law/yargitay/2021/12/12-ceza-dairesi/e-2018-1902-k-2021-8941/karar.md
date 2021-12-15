@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/1902 E. , 2021/8941 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : CMK’nın 223/2-c maddesi uyarınca beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Nevşehir Kültür ve Tabiat Varlıklarını Koruma Kurulunun 12/11/1999 gün ve 1123 sayılı kararı ile belirlenen kentsel sit alanında yer alan Nevşehir ili Merkez ilçesi Göreme beldesindeki 4 pafta 733 ve 735 parsellerde, Nevşehir Kültür Varlıklarını Koruma Bölge Kurulunun 15.12.2012 tarih 504 ve 506 sayılı kararları ile onaylanan rölöve ve restorasyon projelerine aykırı izinsiz uygulamalarda bulunulduğu iddiasıyla sanık hakkında açılan kamu davasında; sanığın sorumlu müdürü olduğu Halis Turizm Limited şirketi tarafından sunulan yeni tadilat projesinin kurulun 28.02.2015 tarih 1512 -1514 sayılı kararları ile uygun bulunarak onaylandığı, mahallinde icra edilen keşif neticesinde inşaat mühendisi ve arkeolog tarafından düzenlenen 07.05.2015 tarihli bilirkişi raporunda, suça konu aykırılıkların kurul tarafından onaylanan tadilat projesine uygun hale getirildiği, keşif tarihi itibariyle 2863 sayılı Kanunun 9. maddesine aykırı fiziki ve inşai müdahale olmadığının belirtildiği dikkate alınarak suç kastı bulunmayan sanık hakkında beraat kararı verilmesinde isabetsizlik bulunmadığı anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin kararın usul ve yasaya aykırı olduğuna, eksik inceleme ile hüküm kurulduğuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 15/12/2021 tarihinde oybirliğiyle karar verildi.
