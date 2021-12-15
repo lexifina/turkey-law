@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/7021 E. , 2021/10422 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası sonunda itirazın kabulüne dair verilen itiraz hakem heyetinin 2019/İHK-13611 sayılı ve 10/10/2019 günlü kararının süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+5684 sayılı Sigortacılık Yasasının 30/12. maddesi gereği sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01/06/1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir. İtiraz Hakem Heyeti; başvurunun kısmen kabulüne, 15.000,00 TL sürekli işgöremezlik tazminatı, 500,00 TL geçici işgöremezlik tazminatı ve 354,00 TL rapor ücreti olmak üzere toplam 15.854,00 TL tazminatın 18.12.2018 tarihinden işleyecek yasal faizi ile birlikte davalıdan alınarak başvuru sahibine ödenmesine, ıslah yoluyla istenen fazlaya ilişkin talebin zamanaşımı nedeniyle reddine, karar verdiğine göre davacı tarafça ıslah ile toplamda 29.789,92 TL talep edilmiş olduğundan ve 40.000,00 TL'lik kesinlik sınırı olduğundan, başvuran aleyhine reddedilen tazminat miktarı itibariyle karar kesin niteliktedir. Davacı yönünden temyiz isteminin miktar yönünden reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz dilekçesinin İtiraz Hakem Heyeti kararının kesin olması nedeniyle REDDİNE, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 15/12/2021 gününde oybirliğiyle karar verildi.
