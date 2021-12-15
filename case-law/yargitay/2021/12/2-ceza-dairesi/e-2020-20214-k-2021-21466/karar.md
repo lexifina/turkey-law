@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2020/20214 E. , 2021/21466 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-...Ortaokulundan çalınan ve sanığa satılan 2 adet bilgisayar kasasının çalınması olayı ile ilgili olarak ... ve ... adlı şahıslar hakkında yürütülen soruşturmanın sonucunun araştırılmadığı anlaşıldığından; adı geçen şahıslar hakkında dava açılıp açılmadığı, açılmış ise akibeti araştırılarak kanıtların birlikte değerlendirilmesi açısından CMK'nın 8. ve 11. maddeleri gereğince davaların mümkünse birleştirilmesi, aksi halde denetime olanak vermesi bakımından diğer dosyaya ait evrakın aslı ya da onaylı suretleri getirtilip dosya içerisine konularak tüm deliller birlikte değerlendirilip sonucuna göre sanığın hukuki durumunun tayin ve tespiti gerekirken, eksik kovuşturma ile yazılı şekilde karar verilmesi,
+Kabule göre de;
+2-24/10/2019 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun'un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanığın eylemine uyan TCK'nın 165/1. maddesinde düzenlenen suç eşyasının satın alınması veya kabul edilmesi suçunun uzlaşma kapsamına alındığı nazara alınarak, uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+3-18/06/2014 tarihinde kabul edilip 28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesi gereğince “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün, hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” hükmü de gözetilerek, sanığa hükümde infaz yetkisini de kısıtlar şekilde adli para cezalarının ödenmemesi halinde hapse çevrileceğinin ihtar edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 15/12/2021 tarihinde oy birliğiyle karar verildi.
