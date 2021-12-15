@@ -1,0 +1,74 @@
+T.C. BURSA BAM 5. HUKUK DAİRESİ Esas-Karar No: ............
+T.C.
+BURSA
+BÖLGE ADLİYE MAHKEMESİ
+5. HUKUK DAİRESİ
+
+DOSYA NO : ..........
+KARAR NO : ........
+
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+
+BAŞKAN : .........
+ÜYE : .......
+ÜYE : ............
+KATİP :..........
+İNCELENEN KARARIN
+MAHKEMESİ : BURSA 2. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 04/11/2020
+NUMARASI : ........ E. .........K.
+DAVACI : ...........
+VEKİLİ : Av. ..........
+DAVALI : B................
+DAVANIN KONUSU : TESPİT
+KARAR TARİHİ : 15/12/2021
+KARAR YAZIM TARİHİ : 15/12/2021
+Bursa 2. Asliye Ticaret Mahkemesinin 04/11/2020 tarih, ............... E-K sayılı kararının istinaf incelemesi neticesinde;
+TALEP:
+Davacı vekili, davalı şirketin sicile kayıtlı adresinde kain taşınmazın mülk sahibinin müvekkiline başvurduğunu, davalı şirket ile yapılan kira sözleşmesinin 19.02.2020 tarihinde feshedildiğini belirterek, davalı şirketin adres değişikliğinin resen yapılmasını istediğini, bunun üzerine TTK’nın 33. ve Ticaret Sicil Yönetmeliğinin 36. maddesi gereğince, davalı şirket ve müdürüne tebligat yapılarak 30 gün içinde yeni adresin tescilinin istendiğini, ancak yasal süre içinde herhangi bir bildirim yapılmadığını, TTK’nın 33. maddesine göre, görevli ticaret mahkemesinin tescili gerekli olan hususun bulunduğu sonucuna varırsa, bunun tescilini sicil müdürüne emredeceğinin düzenlendiğini ileri sürerek, davalı şirketin yeni adresinin tespiti ile ticaret sicil müdürlüğüne tescilini talep ve dava etmiştir.
+İLK DERECE MAHKEMESİ KARARININ ÖZETİ;
+Mahkemece, TTK’nın geçici 7/11 maddesine göre, yapılan ilan ve ihtarlara rağmen, süresi içinde cevap vermeyen veya tasfiye memurunu bildirmeyen yahut durumunu kanuna uygun hale getirmeyen veyahut faaliyette bulunduğunu adres ve kayıtlarıyla bildirmeyen şirketlerin ticaret sicilinden resen silineceği, şirketin adreste bulunmamasının bu adresi terk anlamına gelmeyeceği gibi, yeni adresinin mahkemece bulunmasının da mümkün olmadığı, şirketin iradesi yok sayılarak merkezinin burası olduğunun tespit edilemeyeceği, şirket adresinin ancak ortaklar kurulu kararı ile değiştirilebileceği, sicil adresinin en büyük işlevinin tebligatların buraya yapılması olduğu, adresini değiştirip sicile bildirmeyen şirketin adresine yapılan tebligatların geçerli olacağı, davacının TTK’nın geçici 7/11 maddesine göre işlem yapması gerektiği, davalı şirketin adresinin tespitini istemesinde hukuki yarar bulunmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ:
+Davacı vekili, davalı şirketin sicile kayıtlı adresinde kain taşınmazın mülk sahibinin müvekkiline başvurduğunu, davalı şirket ile yapılan kira sözleşmesinin 19.02.2020 tarihinde feshedildiğini belirttiğini, bunun üzerine TTK’nın 33. ve Ticaret Sicil Yönetmeliğinin 36. maddesi gereğince, davalı şirket ve müdürüne tebligat yapılarak 30 gün içinde yeni adresin tescilinin istendiğini, ancak yasal süre içinde herhangi bir bildirim yapılmadığını, TTK’nın geçici 7. maddesinin 01.07.2015 tarihine kadar durumları tespit edilen şirketlere yönelik terkin işlemini kapsadığını, dava konusu olayın anılan tarihten sonra meydana geldiğini, TTK’nın geçici 7/11 maddesinin tatbikinin mümkün olmadığını belirterek, istinaf isteminde bulunmuştur.
+DELİLLERİN DEĞERLENDİRİLMESİ:
+Dava, davalının yeni adresinin tespiti ve ticaret sicile tescili istemine ilişkindir.
+İnceleme, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
+TTK’nın 32. ve Ticaret Sicil Yönetmeliğinin 34. maddesine göre, sicil müdürü tescil için aranan kanuni şartların var olup olmadığını incelemekle yükümlüdür. Tescil edilecek hususların gerçeği tam olarak yansıtmaları, üçüncü kişilerde yanlış izlenim yaratacak nitelik taşımamaları ve kamu düzenine aykırı olmamaları şarttır.
+TTK’nın 33. maddesine göre, tescili zorunlu olup da kanuni şekilde ve süresi içinde tescili istenmemiş olan veya 32 nci maddenin üçüncü fıkrasındaki şartlara uymayan bir hususu haber alan sicil müdürü, ilgilileri, belirleyeceği uygun bir süre içinde kanuni zorunluluklarını yerine getirmeye veya o hususun tescilini gerektiren sebeplerin bulunmadığını ispat etmeye çağırır.
+(2) Sicil müdürünce verilen süre içinde tescil isteminde bulunmayan ve kaçınma sebeplerini de bildirmeyen kişi, sicil müdürünün teklifi üzerine mahallin en büyük mülki amiri tarafından bin Türk Lirası idari para cezasıyla cezalandırılır.
+(3) Süresi içinde kaçınma sebepleri bildirildiği takdirde, sicilin bulunduğu yerde ticari davalara bakmakla görevli asliye ticaret mahkemesi, dosya üzerinde inceleme yaparak tescili gerekli olan bir hususun bulunduğu sonucuna varırsa, bunun tescilini sicil müdürüne emreder, aksi takdirde tescil istemini reddeder. Süresi içinde tescil isteminde bulunmayan veya kaçınma sebeplerini bildirmeyen kişinin ikinci fıkradaki cezayla cezalandırılması bu fıkra hükmünün uygulanmasına engel oluşturmaz.
+Ticaret Sicili Yönetmeliğinin 36. maddesine göre, tescil edilmesi gereken bir olgunun ilgilisi tarafından tescil ettirilmediğini haber alan müdürlük, tescil başvurusunda bulunmakla yükümlü kişileri, otuz gün içinde tescil başvurusunda bulunmaya veya tescili gerektiren sebeplerin bulunmadığını ispat etmeye çağırır. Bu davette, kanuni dayanaklar gösterilmek suretiyle davetin gerekçesi, tescili gereken belgeler ve tescil yükümlülüğünün yerine getirilmemesinin yaptırımları belirtilir. (2) Birinci fıkra gereğince yapılan çağrı üzerine, süresi içinde tescil isteminde bulunulmaması veya kaçınma sebepleri bildirilmiş olmasına rağmen kaçınma sebeplerinin yeterli görülmemesi halinde müdürlük, durumu sicilin bulunduğu yerdeki ticari davalara bakmakla görevli asliye ticaret mahkemesine bildirir. Mahkemenin tescile hükmetmesi halinde olgu resen tescil edilir. (3) Müdürlükçe verilen süre içinde tescil isteminde bulunmayan ve kaçınma sebeplerini de bildirmeyen kişi, Kanunun 33 üncü maddesinin ikinci fıkrasında öngörülen idari para cezasıyla cezalandırılır. (4) Üçüncü fıkra gereğince idari para cezası verilmesine rağmen, kanuni süre içerisinde tescil isteminde bulunmamakta ısrar edilmesi halinde, müdürlük durumu sicilin bulunduğu yerdeki ticari davalara bakmakla görevli asliye ticaret mahkemesine bildirir.
+Limited şirket tip anasözleşmesinin 4. maddesine göre, tescil ve ilan edilmiş adresinden ayrılmış olmasına rağmen, yeni adresini süresi içinde tescil ettirmemiş şirket için bu durum fesih sebebi sayılır.
+TTK’nın 636/1-a maddesine göre, şirket sözleşmesinde öngörülen sona erme sebeplerinden biri gerçekleşmişse, şirket sona erer.
+Somut olayda, davalı şirketin kiracı olarak bulunduğu sicil adresindeki yerden, kira sözleşmesini feshederek ayrıldığı, bu durumun taşınmaz maliki tarafından davacıya bildirildiği, davacının şirkete ihtarname göndererek adres değişikliğini bildirmesini istediği, davalı tarafından herhangi bir cevap verilmeyince, işbu dava ile davalının yeni adresinin tespiti ve tescilinin istendiği, mahkemece yukarıda açıklanan gerekçelerle davanın reddine karar verildiği görülmüştür. Oysa, TTK’nın 32. ve Ticaret Sicil Yönetmeliğinin 34. maddesine göre, sicil müdürlüğünün tescil için aranan şartların var olup olmadığını, mevcut bir durumda değişiklik olup olmadığını resen incelemesi gerektiği, bu kapsamda davacının, şirketin başka bir adreste faaliyet gösterip göstermediğini araştırması, araştırma sonucunda şirketin adresinin tespit edilmesi durumunda yukarıda anılan TTK’nın 33. ve Ticaret Sicili Yönetmeliğinin 36. maddesine göre işlem yapılması, yapılacak araştırmadan bir sonuç alınamazsa, yukarıda açıklanan anasözleşme hükmü ve TTK’nın 636/1-a maddesi gereğince Ticaret Bakanlığı tarafından şirketin feshi davası açılması gerektiği (Bkz. aynı yönde Yargıtay 11. Hukuk Dairesinin 2007/2041-2007/4977 E. K. sayılı ilamı), ticaret mahkemesinin adresten ayrılan bir şirketin nereye taşındığını araştırması ve bu adresi tescil ettirme görevinin bulunmadığı gibi, davacı tarafından açıklanan işlemler yapılmadan işbu davanın erken açıldığı, bu nedenle davanın açılmasında hukuki menfaatin bulunmadığı, TTK’nın geçici 7. maddesinin, 01.07.2015 tarihinden sonra meydana gelen işlemlere ilişkin olarak uygulanma olanağının olmadığı anlaşıldığından, davanın hukuki yarar bulunmaması nedeniyle usulden reddine karar verilmesi gerekmektedir.
+İlk derece mahkemesince verilen karar sonuç itibariyle doğru ise de, gerekçesi yanlış olduğundan, davacı vekilinin istinaf başvurusunun kabulüne, mahkemenin kararının kaldırılmasına, HMK’nın 353/1-b/2. maddesine göre yeniden esas hakkında hüküm kurulmasına, davanın hukuki yarar bulunmaması nedeniyle usulden reddine karar verilmiştir.
+HÜKÜM: Yukarıda açıklanan gerekçe ile;
+1-Davacı vekilinin istinaf başvurusunun KABULÜ ile;
+Mahkemenin 04/11/2020 tarih,............ E-K sayılı kararının KALDIRILMASINA,
+Davacı tarafından yatırılan istinaf karar harcının isteği halinde davacıya iadesine,
+Davacı tarafından istinaf yargılama gideri yapılmadığından, bu hususta karar verilmesine yer olmadığına,
+2-HMK’nın 353/1-b/2. maddesine göre yeniden hüküm kurulmasına;
+Davanın USULDEN REDDİNE,
+Harçlar Kanunu gereğince alınması gereken 59,30 TL harcın, peşin olarak alınan 54,40 TL harcın mahsubu ile 4,90 TL harcın davacıdan alınarak hazineye irat kaydına,
+Davacı tarafından yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+Davalı tarafından yargılama gideri yapılmadığından bu hususta karar verilmesine yer olmadığına,
+HMK'nın 333. maddesi uyarınca hükmün kesinleşmesinden sonra kullanılmayan gider avansının yatıran tarafa iadesine,
+Dair dosya üzerinde yapılan inceleme sonucu, karar tebliğinden itibaren 2 hafta içinde temyiz yolu açık olmak üzere oy birliği ile karar verildi. 15/12/2021
+
+.........
+Başkan
+........
+e-imza
+.......
+Üye
+.........
+e-imza
+..........
+Üye
+......
+e-imza
+..........
+Katip
+...............
+e-imza
