@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2020/3609 E. , 2021/12568 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi Belgede Sahtecilik
+
+Gerekçeli karar başlığında 11/06/2009 şeklinde yanlış yazılan suç tarihinin, suça konu çekin katılana verilmiş olduğu tarih olan “25/02/2009” olarak mahallinde düzeltilmesi; Bakırköy Cumhuriyet Başsavcılığının 03/04/2014 tarih ve 2014/14809 Esas numaralı iddianamesiyle sanık hakkında nitelikli dolandırıcılık suçundan da dava açılmasına rağmen bu suç yönünden hüküm verilmemiş olduğu anlaşılmakla, görev hususu da nazara alınarak mahkemesince her zaman karar verilmesi mümkün görülmüştür.
+Sanığa yüklenen “resmi belgede sahtecilik” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, "25/02/2009" olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 15.12.2021 tarihinde oy birliğiyle karar verildi.
