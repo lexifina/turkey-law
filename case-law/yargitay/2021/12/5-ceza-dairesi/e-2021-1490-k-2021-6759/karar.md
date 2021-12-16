@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2021/1490 E. , 2021/6759 K.
+
+"İçtihat Metni"
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında edimin ifasına fesat karıştırma suçundan kamu davası açıldığı, kovuşturma aşamasında kamu davasından haberdar edilmeyen ve bu suçun zarar göreni olan Milli Eğitim Bakanlığının hükümleri temyiz hakkı bulunduğu, adı geçen bakanlığın bu sıfatının gereği olarak CMK'nin 233 ve 234. maddeleri gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için duruşmadan haberdar edilmesi gerektiği halde, usulen dava ve duruşmalar bildirilmeden, davaya katılma ve Ceza Muhakemesi Kanunu'nun mağdur ve katılanlar için öngördüğü haklardan yararlanma olanağı sağlanmadan yargılamaya devam edilerek yazılı şekilde hükümler kurulması,
+UYAP sisteminden yapılan sorgulamada; sanıklar hakkında benzer eylemleri nedeniyle edimin ifasına fesat karıştırma suçundan kamu davaları açıldığı tespit edilmiş olmakla, tüm mevcut davaların araştırılarak derdest ise birleştirilmesinden, karara çıkmış ve kesinleşmiş ise onaylı ve okunaklı birer suretlerinin dosya arasına alınmasından sonra tüm delillerin birlikte değerlendirilmesi gerektiğinin gözetilmemesi,
+Sanıklardan ...'un hükümden sonra 08/03/2016 tarihinde öldüğü UYAP sisteminden temin edilen nüfus kaydından anlaşıldığından, bu husus mahallinde araştırılarak sonucuna göre 5237 sayılı TCK'nin 64 ve 5271 sayılı CMK'nin 223/8. maddeleri gereğince bir karar verilmesi lüzumu,
+Kanuna aykırı, O yer Cumhuriyet savcısının ve suçtan zarar gören vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321. maddesi uyarınca BOZULMASINA 16/12/2021 tarihinde oy birliğiyle karar verildi.
