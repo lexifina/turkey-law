@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2021/12120 E. , 2021/11487 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının dosyası dairemize gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+... Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 2021/544 Esas, 2021/867 Karar no ve 05/11/2021 tarihli ek kararına yönelik temyiz istemi üzerine Bölge Adliye Mahkemesince dosya gönderme formu ve dizi pusulasının hazırlandığı, plastik bir dosya içerisine 04/06/2021 tarihli bölge adliye mahkemesi kararı, temyiz dilekçesi, Bölge Adliye Mahkemesinin 06/09/2021 tarihli ek kararı, işbu ek karara yönelik temyiz dilekçesi, bölge adliye mahkemesinin 05/11/2021 tarihli ek kararı ile işbu ek karara ilişkin temyiz dilekçesinin Dairemize gönderildiği, dizi pusulasında yer alan evrakların bir çoğunun gönderilmediği görülmüştür.
+Bölge Adliye Ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmelik’in “Kanun yollarına başvurulması hâlinde dosyanın gönderilmesi için yapılacak işlemler” başlıklı 69/1. maddesinde, “Kanun yollarına başvurulması hâlinde usul kanunlarına göre yapılması gereken işlemler tamamlandıktan sonra dava dosyası, ilgili dairece elektronik ortamda dizi pusulası düzenlenip "Dosya Gönderme Formu" doldurularak, Yönetmeliğin 5 inci maddesinin sekizinci fıkrası saklı kalmak kaydıyla elektronik ortamda Yargıtay’ın ilgili dairesine gönderilir.” düzenlemesine yer verilmiştir.
+Anılan Yönetmelik maddesi gereğince usul ve yasaya uygun olarak dava dosyasının Dairemize gönderilmesi halinde temyiz incelemesi yapılabileceğinden yukarıda bahsi geçen evrakları içeren dosyanın işlemsiz iade edilmesi gerekmiştir.
+SONUÇ: Dosyanın işlemsiz iade edilmesine, 16/12/2021 gününde oy birliğiyle karar verildi.
