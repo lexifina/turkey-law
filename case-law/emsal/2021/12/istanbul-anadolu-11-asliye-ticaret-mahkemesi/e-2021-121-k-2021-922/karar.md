@@ -1,0 +1,32 @@
+T.C. İstanbul Anadolu 11. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2021/121 Esas
+KARAR NO: 2021/922
+DAVA: İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle)
+DAVA TARİHİ: 23/02/2021
+KARAR TARİHİ: 16/12/2021
+Mahkememizde görülmekte olan İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ;
+Davacı vekili dava dilekçesinde özetle; Borçlular aleyhine----sayılı dosyası ile icra takibine girişildiğini, kendilerine -----gönderildiğini, gönderilmiş olan ödeme emrine borçlu tarafından haksız ve mesnetsiz şekilde itiraz edildiğini, -- tarihinde -- sürücüsü olduğu ----- ruhsat sahibi bulunduğu ---- çarpması sonucu yaralamalı trafik kazası meydana geldiğini, kaza sonucu --- malul kaldığını, söz konusu kazaya sebebiyet veren borçlu --- sürücüsü borçlu ---plakalı aracın olay tarihi itibariyle geçerli bir ---- bulunduğunu, sigortacılık---- durumlarda tazminat talep edilebileceği belirtildiğini, buna göre; sigortalının tespit edilememesi durumunda kişiye gelen bedensel zararlar için,
+----- meydana geldiği tarihte geçerli olan teminat tutarları dâhilinde sigortasını yaptırmamış olanların neden olduğu bedensel zararlar için, sigorta şirketinin malî bünye zafiyeti nedeniyle sürekli olarak bütün branşlarda ruhsatlarının iptal edilmesi ya da iflası halinde ödemekle yükümlü olduğu maddî ve bedensel zararlar için, çalınmış veya gasp edilmiş bir aracın karıştığı kazada,---- işletenin sorumlu tutulmadığı hallerde, kişiye gelen bedensel zararlar için,
+--- uygulamaları için faaliyet gösteren ---yapılacak ödemeler için, Zarar görene ödeme yapıldığını,--- sigortacılık kanunu ile güvence hesabı yönetmeliği uyarınca, ------ yasada belirtilen nedenlerle yaptığı ödemeler için zarara neden olan aracın kusurlu sürücüsüne, işletenine ve diğer sorumlulara rücu etme hakkı verildiğini, meydana gelen maluliyeti sonucu kazada zarar gören --- tazminat istemi ile ------- başvuru yaptığını, ---- ödenmiş olduğunu, --- ilgili kanun kapsamında --- kesintisi olan --- olmak üzere toplam ----- tarihinde ödendiğini,
+Haksız olarak yapılan itirazın iptali ile takibin devamına karar verilmesini, yapılmış olan yetki itirazı talebinin reddine,
+borçluların %40 dan aşağı olmamak üzere icra inkar tazminatına mahkum edilmesini, borçluların, borca yetecek miktarda menkul, gayrimenkulleri ile 3. Şahıslardaki hak ve alacaklarının uygun bir teminat karşılığı ihtiyaten haczine karar verilmesini talep ve dava etmiş, bu talebini duruşmada tekrar etmiştir. Taraflara tebligat yapılarak taraf teşkili sağlanmıştır. Davalı taraf duruşmaya gelmedeği gibi her hangi bir cevap vermemiştir.
+Tarafların uhdesinde olan tüm delilleri ibraz ettikleri, getirtilmesi gereken delilleri ilgili yerlerden getirtilerek dosya içine alınmıştır.
+DELİLLER
+*Tüm dosya kapsamı
+----
+İNCELEME VE GEREKÇE: Dava, davacı tarafından ödenen -- araç maliki sürücüsü olan davalılardan tahsili amacıyla açılan takibe itirazın iptaline ilişkindir.
+Hukuk Muhakemeleri Kanunu'nun 1. maddesi gereği göreve ilişkin kurallar kamu düzeni ile ilgili olup mahkemece kendiliğinden dikkate alınması gerekmektedir.
+Dava tarihi itibarı ile yürürlükte bulunan 6102 sayılı Türk Ticaret Kanunu'nun 4/1-a maddesi gereği her iki tarafın ticari işletmesi ile ilgili olup olmadığına bakılmaksızın Türk Ticaret Kanunu'nda düzenlenen hususlar ticari davalardır. TTK 5/1. maddesi gereği ticari davalara bakmakla görevli mahkeme Asliye Ticaret Mahkemeleridir. 6102 sayılı Türk Ticaret Kanunu'nun yürürlüğe girdiği --- tarihinden itibaren Yasanın 5/3. maddesi gereği asliye hukuk mahkemeleri ile Asliye Ticaret Mahkemeleri arasındaki ilişki işbölümü olmaktan çıkmış görev ilişkisi haline gelmiştir. Hukuk Muhakemeleri Kanunu'nun 1. maddesi gereği göreve ilişkin kurallar kamu düzeni ile ilgili olup mahkemece kendiliğinden dikkate alınması gerekmektedir.
+-----yönetmeliğini 16. Maddesinde ise ----- ödeme yapması durumunda --- poliçesi yaptırmakla yükümlü olan ve fakat bu poliçeyi yaptırmayan kişilere karşı ödemiş olduğu miktarı rücu edebileceği düzenlenmiştir.
+---- "Sigortacının sorumlu kişi aleyhine açacağı dava, sigorta poliçesinden doğan bir dava olmayıp; aynen sigortalı kimsenin sorumlu kişiye karşı açmış olduğu bir dava gibidir. Sigortalının muhtelif mahkemelerde dava açma hakkı varsa, aynı hak sigortacının halefiyet hakkına dayanan rücu davası için de söz konusudur." şeklinde vurgulanmaktadır.
+Buna göre eldeki dosyaya baktığımızda davacı güvence hesabı, ----yaptırmakla yükümlü olduğu halde bu poliçeyi yaptırmayan kişinin ödemekle yükümlü olduğu zararı 3. Kişiye ödemiş ve bu 3. kişiye ödemek zorunda kaldığı bedeli de davalı gerçek kişilere rücu etmiştir. Bu durumda görevli mahkemenin tayininde sigortasız araç sürücüsü ile davalı arasındaki ilişkinin hukuki mahiyeti nazara alınır. Yukarıda anılan ---- kararında da belirtildiği gibi eldeki davada davalı gerçek kişi olup uyuşmazlık haksız fiilden kaynaklanmaktadır. Bu tür davalarda görevli mahkeme Asliye Hukuk Mahkemesi olduğu bilinmektedir.
+Somut olayda, davacı, ----- Yönetmeliğin 16. maddesinde sayılan hallerde ödediği tazminatı sorumlu davalıya rücu etmektedir. Davalı gerçek kişi olup, davaya konu aracın da kullanım alanı hususidir. Uyuşmazlığın haksız fiilden kaynaklandığı bu tür davalarda görevli Mahkeme Asliye Hukuk Mahkemesi olduğundan mahkememizin görevsizliğine karar verilerek davaya bakmakla görevli --Nöbetçi Asliye Hukuk Mahkemesinin olduğuna ilişkin aşağıdaki şekilde karar vermek gerekmiştir.
+H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere;
+1-Davaya bakmaya Mahkememiz görevli olmadığından dava şartı yokluğu sebebiyle DAVANIN USÛLDEN REDDİ ile GÖREVSİZLİĞİNE,
+2-Davaya bakmaya ----- Nöbetçi Asliye Hukuk Mahkemesinin GÖREVLİ OLDUĞUNUN TESPİTİNE,
+3-Karar kesinleştikten sonra ve istek halinde HMK 20. Maddesi gereğince iki haftalık süre içinde dosyanın görevli --- Nöbetçi Asliye Hukuk Mahkemesine GÖNDERİLMESİNE,
+4-Kararın kesinleşmesinden itibaren 2 hafta içinde dosyanın görevli mahkemeye gönderilmesinin talep edilmemesi halinde HMK 20 maddesi gereğince DAVANIN AÇILMAMIŞ SAYILMASINA,
+5-Yargılama giderinin görevli Mahkemece değerlendirilmesine,
+6-Kararın talep halinde davacı vekiline ve davalıya tebliğe çıkarılmasına,
+Dair, davacı vekili ile davalıların huzurunda, HMK 345/1. maddesi uyarınca tebliğ tarihinden itibaren 2 haftalık yasal süre içerisinde ---- Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 16/12/2021
