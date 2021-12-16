@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/12089 E. , 2021/12727 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Sahte fatura düzenleme
+
+I- Sanık hakkında "2010 ve 2011 takvim yıllarında sahte fatura düzenleme" suçundan verilen mahkumiyet hükümlerine yönelik sanık müdafisinin temyizinin incelenmesinde:
+5271 sayılı CMK'nin 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendirip “2010 ve 2011 takvim yıllarında sahte fatura düzenleme” suçlarının sübutu yönünden vicdani kanıya ulaşan Mahkemenin takdir ve kabulünde bir isabetsizlik görülmediğinden, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık müdafisinin temyiz nedenleri yerinde görülmediğinden, 5271 sayılı CMK'nin 302/1.maddesi uyarınca temyiz isteminin ESASTAN REDDİNE,
+II- Sanık hakkında "2009 takvim yılında sahte fatura düzenleme" suçundan verilen mahkumiyet hükmüne yönelik sanık müdafisinin temyizinin incelenmesine gelince;
+Sanığa yüklenen "2009 takvim yılında sahte fatura düzenleme" suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e. maddesinde öngörülen olağan dava zamanaşımının, suç tarihinden iddianamenin düzenlendiği 25.07.2018 tarihine kadar kadar gerçekleştiği gözetilmeden, yargılamaya devamla sanık hakkında mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5271 sayılı CMK'nin 302/2. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun‘un 303/1-a maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi gereğince DÜŞMESİNE, dosyanın ilk derece mahkemesine, karardan bir örneğin İzmir Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmesine, 16.12.2021 tarihinde oy birliğiyle karar verildi.
