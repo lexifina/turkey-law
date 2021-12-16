@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/35970 E. , 2021/12709 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+5271 sayılı Ceza Muhakemesi Kanunu'nun 254/2. maddesinde yer alan "Uzlaşma gerçekleştiği takdirde, mahkeme, uzlaşma sonucunda sanığın edimini def'aten yerine getirmesi halinde, davanın düşmesine karar verir. Edimin yerine getirilmesinin ileri tarihe bırakılması, takside bağlanması veya süreklilik arzetmesi halinde; sanık hakkında, 231. maddedeki şartlar aranmaksızın, hükmün açıklanmasının geri bırakılmasına karar verilir. Geri bırakma süresince zamanaşımı işlemez. Hükmün açıklanmasının geri bırakılmasına karar verildikten sonra, uzlaşmanın gereklerinin yerine getirilmemesi halinde, mahkeme tarafından, 231. maddenin on birinci fıkrasındaki şartlar aranmaksızın, hüküm açıklanır." şeklindeki hüküm gereğince söz konusu olayda edimin 15.04.2018 tarihinde yerine getirileceğinin belirtilmesi nedeniyle sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilmesi gerekirken Aydın 1. Ağır Ceza Mahkemesinin 06.03.2018 tarihli ve 2017/523 Esas ve 2017/440 Karar sayılı ek kararı ile '' kamu davasının düşmesine" karar verilmesi,
+Yasaya aykırı, katılanın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca, diğer yönleri incelenmeyen hükmün BOZULMASINA, 16.12.2021 tarihinde oy birliğiyle karar verildi.
