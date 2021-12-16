@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2019/4988 E. , 2021/12682 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+
+1) Sanığın, arkadaşı mağdur ...’a ait kimlik bilgilerini kullanarak muhtarlıktan aldığı nüfus cüzdanı talep belgesiyle nüfus cüzdanı almak için nüfus müdürlüğüne başvurmasından ibaret eyleminin resmi belgede sahtecilik suçunu oluşturduğu gözetilmeden yazılı şekilde resmi belgenin düzenlenmesinde yalan beyan suçundan mahkûmiyetine hükmedilmesi yasaya aykırı,
+2) Kabule göre de;
+a)Sanık hakkında tekerrüre esas alınan Küçükçekmece 1. Asliye Ceza Mahkemesinin 2010/1123 Esas sayılı ilamındaki mahkûmiyetinin, 5237 sayılı TCK'nin 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçuna ilişkin olması ve hükümden sonra 24.10.2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nin 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan hizmet nedeniyle güveni kötüye kullanma suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 6763 sayılı Kanun’un 35. maddesi ile değişik CMK'nin 254. maddesi uyarınca aynı Kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra bu mahkûmiyeti nedeniyle TCK'nin 58. maddesinin uygulanıp uygulanmayacağı veya başkaca tekerrüre esas sabıkası olup olmadığı da belirlenerek sonucuna göre sanık hakkında TCK’nin 58. maddesinin uygulanıp uygulanmayacağının değerlendirilmesinde zorunluluk bulunması,
+B)5237 sayılı TCK'nin 53. Maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesi gerekliliği,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, aleyhe temyiz olmadığından sanığın kazanılmış haklarının saklı tutulmasına, 16.12.2021 tarihinde oy birliğiyle karar verildi.
