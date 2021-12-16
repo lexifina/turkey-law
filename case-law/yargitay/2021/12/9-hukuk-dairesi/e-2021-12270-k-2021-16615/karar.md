@@ -1,0 +1,10 @@
+9. Hukuk Dairesi 2021/12270 E. , 2021/16615 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Y A R G I T A Y K A R A R I
+
+Yargıtay Büyük Genel Kurulunun Yargıtay iş bölümüne ilişkin 22.12.2016 tarih, 398 sayılı kararı uyarınca Yargıtay 18. Hukuk Dairesinin 13.04.2017 tarihi itibariyle kapatılmasına ve Taraflarının sıfatına bakılmaksızın, okutma, eğitim-öğretim ve yetiştirme giderleri ile ilgili olarak yasadan (657, 1416, 5535, 3466, 926, 5401, 4652, 2330, 2547, 3580 ve 3269 sayılı kanunlar ve benzerleri) veya sözleşmeden doğan her türlü davalar sonucu verilen hüküm ve kararların temyizen incelenmesi görevi 13. Hukuk Dairesine verilmiştir. Yargıtay Büyük Genel Kurulunun Yargıtay iş bölümüne ilişkin 07.07.2020 tarih, 173 sayılı kararı ile ise, Yargıtay 13. Hukuk Dairesi’nin 02.09.2020 tarihinden geçerli olmak üzere kapatılmasına, 28.01.2020 tarih ve 31022 sayılı Resmi Gazete'de yayımlanan Yargıtay Büyük Genel Kurulunun 23.01.2020 tarih ve 2020/1 sayılı işbölümü kararı ile 13. Hukuk Dairesine verilen ve bu dairenin arşivinde bulunan işlerin 02.09.2020 tarihi itibariyle 3. Hukuk Dairesine UYAP bilişim sistemi üzerinden devrine karar verilmiştir.
+Taraflar arasındaki uyuşmazlığın niteliğine ve Yargıtay Büyük Genel Kurulunun anılan kararlarına göre, inceleme konusu karar, Yargıtay 18. Hukuk Dairesinin bozma ilamı sonrasında yerel mahkeme tarafından verilen hükme ilişkin olup, Yargıtay Birinci Başkanlık Kurulu kararı uyarınca belirgin şekilde Dairemizin işbölümü alanı içine girmemekte, Yargıtay 18. Hukuk Dairesinin görev alanı içerisine girmektedir. Ancak Yargıtay 1. Başkanlık Kurulunun 22.12.2016 tarih 398 sayılı kararı ve 07.07.2020 tarih 173 sayılı kararlar dikkate alındığında dosyanın temyizen incelenmesi görevi Yargıtay 3.Hukuk Dairesine aittir.
+SONUÇ: Taraflar arasındaki uyuşmazlığın niteliğine, Yargıtay Büyük Genel Kurulunun anılan kararı ve Danıştay kanunu ile bazı kanunlarda değişiklik yapılmasına dair 6723 sayılı kanun'un 10. maddesine göre dosyanın YARGITAY 3. HUKUK DAİRESİNE GÖNDERİLMESİNE, 16.12.2021 tarihinde oybirliği ile karar verildi.
