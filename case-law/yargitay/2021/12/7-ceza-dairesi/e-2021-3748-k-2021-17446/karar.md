@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/3748 E. , 2021/17446 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Yasaya muhalefet
+HÜKÜM :Hükümlülük, erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında isnat edilen eylem için öngörülen cezanın türü ve miktarı açısından 5237 sayılı TCK'nun 66/1-e ve 67/4. maddeleri gereğince eylemin 12 yıllık olağanüstü zamanaşımı süresine tabi bulunduğu, sanık hakkında 25.06.2009 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği, hükmün açıklanmasının geri bırakılması kararının 29.07.2009 tarihinde kesinleştiği, denetim süresi içerisinde sanığın 14.08.2009 tarihinde suç işlemesi üzerine hükmün açıklandığı, buna göre hükmün açıklanmasının geri bırakılması kararının kesinleştiği 29.07.2009 tarihi ile denetim süresi içerisinde işlenen suç tarihi olan 14.08.2009 tarihine kadar zamanaşımının durduğu süre düşüldükten sonra, temyiz incelemesine konu suç tarihi olan 21.03.2009 tarihi itibariyle olağanüstü zamanaşımı süresi temyiz inceleme gününde tamamlanmış bulunduğundan, sanık ve katılan EPDK vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi gereğince hükmün BOZULMASINA, anılan maddeler ve CMK'nun 223/8. maddesi uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, davaya konu kaçak akaryakıtın 5607 sayılı Yasanın 13/1. maddesi yollaması ile 5237 sayılı TCK'nun 54/4. maddesi uyarınca MÜSADERESİNE, tasfiye edilmiş ise tasfiye bedelinin hazineye irad kaydına, 16/12/2021 tarihinde oy birliğiyle karar verildi.
