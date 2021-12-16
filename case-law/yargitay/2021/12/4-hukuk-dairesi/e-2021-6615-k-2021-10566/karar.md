@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/6615 E. , 2021/10566 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen karara karşı davacı vekili ile davalı ...Ş. vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetinin 10/01/2018 tarih ve 2018/İHK-10290 sayılı davacı vekilinin başvurusunun kısmen kabulüne, davalı ...Ş. vekilinin itirazının reddine dair verilen kararının süresi içinde davacı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+K A R A R
+5684 sayılı Sigortacılık Yasasının 30/12.maddesi gereği sigorta tahkim komisyonlarının 40.000 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1/6/1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir. Davacı vekili talebini davalı ...Ş. yönünden talebini 44.855,27 TL'ye, davalı ...Ş. yönünden ise başvuru dilekçesinde belirtilen şekilde 2.500,00 TL olduğunu yinelemiştir. İtiraz Hakem Heyetince davacı vekilinin itirazının kabulü ile 35.967,74 TL’nin davalı ...Ş.’den tahsiline, davalı ...Ş.’ye yönelik itirazların ise reddine karar vermiştir. Bu sebeple karar kesin niteliktedir. Davacı vekilinin temyiz isteminin miktar yönünden reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz dilekçesinin hakem kararının kesin olması nedeniyle REDDİNE, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 16/12/2021 gününde oybirliğiyle karar verildi.
