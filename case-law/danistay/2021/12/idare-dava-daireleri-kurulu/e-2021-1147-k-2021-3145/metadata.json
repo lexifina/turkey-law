@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "İdare Dava Daireleri Kurulu",
+  "chamber_as_listed": "İdare Dava Daireleri Kurulu",
+  "esas_no": "2021/1147",
+  "karar_no": "2021/3145",
+  "decision_date": "2021-12-16",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=753147000",
+  "source_id": "753147000",
+  "source_sha256": "83336539fe8f1e8234f442f4b1ca93e85ea4e6c71869b2a5fe0e6b7be397263e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:753147000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
