@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2021/21220 E. , 2021/21660 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8(1). maddesi, “Bölge adliye mahkemelerinin, 26.9.2004 tarihli ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin kuruluş, görev ve yetkileri hakkında Kanunun geçici 2'nci maddesi uyarınca Resmî Gazete'de ilân edilecek göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye -01.07.2016 tarihli 6723 sayılı Kanundan değişikliği öncesinde fıkra metninde: "Bölge Adliye Mahkemeleri faaliyete geçinceye kadar" ibâresi mevcuttu- kadar Ceza Muhakemeleri Usulü Kanunu'nun 322'nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326'ncı maddeleri uygulanır.” şeklindedir. Bölge Adliye Mahkemeleri ise 20.07.2016 tarihinde faaliyete başlamıştır. Buna göre 15.06.2016 tarihli hükme yönelik temyize ilişkin 5271 sayılı CMK’nın 298. madde hükümleri uygulanması mümkün olmadığından, tebliğnamede temyizin reddi istemine dair görüşe iştirak edilmemiş, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün isteme aykırı olarak ONANMASINA, 16.12.2021 gününde oybirliğiyle karar verildi.
