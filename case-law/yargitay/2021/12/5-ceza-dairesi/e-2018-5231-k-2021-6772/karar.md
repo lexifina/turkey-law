@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2018/5231 E. , 2021/6772 K.
+
+"İçtihat Metni"
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+6360 sayılı Yasa'nın Geçici 1. maddesinin 13. fıkrasındaki "1. maddeye göre tüzel kişiliği kaldırılan belediye ve köylerin mahkemelerde süren davalarında katıldıkları ilçe belediyesi taraf olur" hükmü uyarınca tüzel kişiliği kaldırılan ... Belediyesi yerine ... Belediye Başkanlığının duruşmadan haberdar edildiğine ilişkin bilgi ve belgelere rastlanmadığının anlaşılması karşısında; evvela davanın ... Belediye Başkanlığına haber verildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlığının giderilmesi ile tebellüğ belgesinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/12/2021 tarihinde oy birliğiyle karar verildi.
