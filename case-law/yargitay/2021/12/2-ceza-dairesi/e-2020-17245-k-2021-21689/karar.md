@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/17245 E. , 2021/21689 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre sair temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydına göre, Balıkesir 2. Asliye Ceza Mahkemesinin 2012/601 Esas, 2013/300 Karar sayılı ilamına konu 6136 sayılı Yasaya muhalefet suçundan verilmiş 10 ay hapis ve 500,00TL adli para cezasını içeren ilamın daha ağır olması sebebiyle tekerrüre esas alınması gerektiği gözetilmeden, Balıkesir 2.Asliye Ceza Mahkemesi’nin 2012/382 esas, 2012/818 Karar sayılı ilamı ile TCK’nın 106/1-1 maddesindeki tehdit suçundan verilen 5 ay hapis cezasını içeren ilamın tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanık vasisinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı Kanun'un 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, sanık hakkında Balıkesir 2. Asliye Ceza Mahkemesinin 2012/601 Esas, 2013/300 Karar sayılı ilamının tekerrüre esas alınmasına, ancak aleyhe temyiz bulunmaması nedeniyle 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, Balıkesir 2.Asliye Ceza Mahkemesi’nin 2012/382 esas, 2012/818 Karar sayılı ilamındaki 5 ay hapis cezası esas alınarak belirlenmesine karar verilmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 14/12/2021 gününde oybirliğiyle karar verildi.
