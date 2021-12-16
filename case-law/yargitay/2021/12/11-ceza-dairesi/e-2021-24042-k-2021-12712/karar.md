@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/24042 E. , 2021/12712 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma, trafik güvenliğini tehlikeye sokma
+
+5271 sayılı CMK’nin 231/8-son cümlesi uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 17.04.2009 tarihinden, denetim süresi içinde ikinci suçun işlendiği 10.01.2013 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+1) Sanığa isnat edilen ve üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren ‘‘5237 sayılı TCK'nın 179. maddesinin 2-3. fıkralarında düzenlenen trafik güvenliğini tehlikeye sokma’’ suçundan dolayı kurulan hükümden sonra, 16.03.2021 tarih ve 31425 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 14.01.2021 tarihli 2020/81 Esas ve 2021/4 Karar sayılı kararı ile 5271 sayılı Ceza Muhakemesi Kanunu’na 17.10.2019 tarih ve 7188 sayılı Kanun’un 31. maddesiyle eklenen geçici 5. maddesinin (d) bendinde yer alan “hükme bağlanmış” ibaresinin basit yargılama usulü yönünden Anayasa’ya aykırı bulunarak iptal edilmiş olması karşısında, sanığın hukuki durumunun yeniden değerlendirilmesi gerekliliği,
+2) Sanığa yüklenen ve 5237 sayılı TCK’nin 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçu nedeniyle, 24.10.2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 16.12.2021 tarihinde oy birliğiyle karar verildi.
