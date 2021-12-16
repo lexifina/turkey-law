@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2021/2568 E. , 2021/13121 K.
+
+"İçtihat Metni"SALİHLİ 3. ASLİYE HUKUK MAHKEMESİ (TÜK. MAH. SIF.)
+
+Taraflar arasında ilk derece mahkemesinde görülen maddi - manevi tazminat davasının reddine dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davacı tarafın istinaf başvurusunun reddine yönelik olarak verilen kararın, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, temyiz olunan bölge adliye mahkemesi kararında özellikle davacının cevaba cevap dilekçesinde ve bilirkişi raporuna itiraz dilekçelerinde onam formununun Hasta Hakları Yönetmeliğinin 18. ve 26. maddelerine göre usulüne uygun düzenlenmediğinin belirtmiş olmasına ve dosyada mübrez aydınlatılmış onam formlarının yasal düzenlemelerin aradığı şartları taşıdığının anlaşılmasına göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan bölge adliye mahkemesi kararının 6100 sayılı HMK’nin 370/1 maddesi uyarınca ONANMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine GÖNDERİLMESİNE, 16/12/2021 tarihinde oy birliği ile karar verildi
