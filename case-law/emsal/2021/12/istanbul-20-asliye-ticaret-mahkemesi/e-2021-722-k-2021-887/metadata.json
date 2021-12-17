@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 20. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 20. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/722",
+  "karar_no": "2021/887",
+  "decision_date": "2021-12-17",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=708930300",
+  "source_id": "708930300",
+  "source_sha256": "5163398c7baef85f101e711ea281220ab3f805a725e38a0d5cf1c8b006fbc398",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:708930300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
