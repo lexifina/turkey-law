@@ -1,0 +1,32 @@
+T.C.
+ANTALYA
+BÖLGE ADLİYE MAHKEMESİ
+5. HUKUK DAİRESİ
+
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+
+İNCELENEN KARARIN
+MAHKEMESİ :DENİZLİ ASLİYE TİCARET MAHKEMESİ
+TARİHİ:01/11/2021
+DAVANIN KONUSU:Sigorta (Trafik Sigortası Kaynaklı)
+MAHKEMESİ :TAVAS ASLİYE HUKUK MAHKEMESİ
+TARİHİ:08/09/2021
+DAVANIN KONUSU:Sigorta (Trafik Sigortası Kaynaklı)
+KARAR TARİHİ:17/12/2021
+KARAR YAZIM TARİHİ:17/12/2021
+
+Tarafların İddia ve Savunmalarının Özeti: Davacı vekili dava dilekçesinde özetle; Müvekkilinin maliki ve sürücü olduğu ... plakalı aracın 03/09/2020 tarihinde Denizli İli ... İlçesi ... Mahallesi ... Caddesi üzerinde kendi şeridinde normal hızda ve kurallara uygun bir şekilde seyir halindeyken maliki ve sürücüsü ... olan ... plakalı aracın müvekkilinin aracına çarptığını, müvekkilinin aracında maddi hasar oluştuğunu, davalının tam kusurlu olduğunu, kaza sonrası Tramer Komisyonu'nun oy birliğiyle davalıya ait aracın tam kusurlu müvekkilinin kusursuz olduğunu sonucuna varıldığını, müvekkilinin aracının ana aksamlarının değiştiğini, ciddi anlamda kaporta işçiliği ve boya işçiliği yapıldığını, müvekkilinin aracında 6.543,65 TL maddi hasarın meydana geldiğini, davalı aracın ... A.Ş tarafından ... numaralı poliçe ile sigortalandığını, 21/09/2020 tarihinde değer kaybı talebi için başvuruda bulunduklarını, sigorta şirketinin herhangi bir ödeme yapmadığını, bu nedenlerle alacağı belirli hale getirebilmek için Usul Ekonomisi'ne göre tensiple beraber dosyanın bilirkişiye tevdiine, fazlaya ilişkin talep ve dava haklı saklı kalmak kaydı ile şimdilik müvekkilinin aracından meydana gelen 50,00 TL değer kaybının davalıdan temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte tahsiline, yargılama giderleri ile vekalet ücretinin davalıya yükletilmesine karar verilmesini dava ve talep ettiği, yapılan yargılama sonucunda Denizli Asliye Ticaret Mahkemesinin 01/11/2021 tarih ... Esas ... Karar sayılı kararı ile davaya bakmakla görevle ve yetkili mahkemenin Tavas Asliye Hukuk Mahkemesi Mahkemesi (Asliye Ticaret Mahkemesi olduğu kanaatiyle görevsizliğine karar verildiği, Tavas Asliye Hukuk Mahkemesi (Asliye Ticaret Mahkemesi sıfatıyla)’nin 08/09/2021 tarih ve ... Esas ... Karar sayılı kararı ile davaya bakmakla görevle ve yetkili mahkemenin Denizli Asliye Ticaret Mahkemesi olduğu kanaatiyle karşı görevsizliğine kararı verildiği, her iki mahkeme arasında görev uyuşmazlığının doğduğu, sorunun merci tayini yoluyla çözülebileceği tespit edilmiştir.
+Delillerin Değerlendirilmesi İle Hukuki Sebepler ve Gerekçe:
+Dava, Sigorta (trafik sigortası) istemine ilişkindir.
+Hakimler ve Savcılar Kurulu Genel Kurulu'nun 07/07/2021 tarih ve 608 sayılı kararında; Denizli Asliye Ticaret Mahkemesi yargı çevresinin Denizli ilinin mülki sınırları belirlenmesine işbu kararın 01/09/2021 tarihinden itibaren uygulanmasına karar verildiği, Tavas Asliye Hukuk Mahkemesi (Asliye Ticaret Mahkemesi sıfatıyla)’nin 08/09/2021 tarih ve ... Esas ... Karar sayılı ilamında ise yukarıda açıklanan karar uyarınca görevsizlik kararı verildiği anlaşılmaktadır.
+6100 sayılı HMK’nın 1.maddesinde mahkemelerin görevlerinin ancak kanunla düzenleneceği, görev kurallarının kamu düzenine ilişkin olduğu hükmü, 6102 sayılı Türk Ticaret Kanunu’nun 5. maddesinde ise ticari davaların Asliye Ticaret Mahkemelerinde görüleceği ve Asliye Hukuk Mahkemeleri ile Asliye Ticaret Mahkemeleri arasındaki ilişkinin de görev ilişkisi olduğu belirtilmiştir. 6335 sayılı Kanun'un 2. maddesi ile değişik 6102 sayılı Türk Ticaret Kanunu’nun 5/4. maddesinde ise, yargı çevresinde ayrı bir Asliye Ticaret Mahkemesi bulunmayan yerlerde Asliye Hukuk Mahkemelerine açılan davalarda görev kuralına dayanılmamış olması görevsizlik kararı verilmesini gerektirmeyeceği düzenlendiğinden yargı çevresinde Asliye Ticaret Mahkemesi bulunmayan yerlerde bir ticari uyuşmazlığın çözümü için Asliye Hukuk mahkemesine dava açılması halinde, mahkemece görevsizlik kararı verilmeksizin işin esasının görülmesi gerektiği anlaşılmaktadır.
+Dava açmanın maddi hukuk ve yargılama hukuku bakımından birtakım sonuçları vardır. Dava açmanın yargılama hukukuna ilişkin en önemli sonuçlarından biri davanın açılması anında görevli ve yetkili olan mahkemenin artık sabit hale gelmesidir. Bu ilkeye göre sonradan ortaya çıkan değişiklikler görevi ve yetkiyi etkilemez. Bu çerçevede ortaya çıkan ikinci önemli sonuç da mahkemenin davayı inceleme zorunluluğunun doğmasıdır. Nitekim yasa değişikliklerinde dahi ayrı ve açık bir geçiş hükmü yoksa mahkemeler görevsizlik kararı vererek ellerinde derdest bulunan dosyaları yeni kurulan mahkemeye gönderemezler; bunlara bakıp sonuçlandırmak zorundadırlar.
+Yukarıda açıklanan Hakimler ve Savcılar Kurulu Genel Kurulu kararında, yargı çevresinin belirlenmesine ilişkin kararın 01/09/2021 tarihinden itibaren uygulanmasına karar verildiği, görülmekte olan davaların devri ile ilgili bir düzenlemenin bulunmadığı, söz konusu genel kurul kararının görülmekte olan davaların da devredilmesi gerektiği şeklinde yorumlanarak kapsamının genişletilemeyeceği, 01/09/2021 tarihinden önce açılan eldeki davada görevli ve yetkili mahkemenin (Asliye Ticaret Mahkemesi sıfatıyla) Tavas Asliye Hukuk Mahkemesi olduğu anlaşıldığından Tavas Asliye Hukuk Mahkemesi (Asliye Ticaret Mahkemesi sıfatıyla)’nin 08/09/2021 tarih ve ... Esas ... Karar sayılı görevsizlik kararının kaldırılmasına karar verilmesi gerekir.
+Açıklanan nedenlerle davaya Tavas Asliye Hukuk Mahkemesince (Asliye Ticaret Mahkemesi sıfatıyla) bakılması gerekirken Denizli Asliye Ticaret Mahkemesinin görevli olduğu belirtilerek görevsizlik kararı verilmesi doğru görülmediğinden, Tavas Asliye Hukuk Mahkemesi (Asliye Ticaret Mahkemesi sıfatıyla)’nin 08/09/2021 tarih ve ... Esas ... Karar sayılı görevsizlik kararının kaldırılmasına karar vermek gerekmiş aşağıda hüküm tesis olunmuştur.
+H Ü K Ü M/:
+1-Davaya Tavas Asliye Hukuk Mahkemesi’nce bakılması gerektiği halde davanın Denizli Asliye Ticaret Mahkemesi'nce bakılması gerektiği belirtilerek görevsizlik kararı verilmesi usul ve yasaya aykırı olup, HMK'nın 353/1-a, 353/3 maddeleri gereğince Tavas Asliye Hukuk Mahkemesi (Asliye Ticaret Mahkemesi sıfatıyla)’nin 08/09/2021 tarih ve ... Esas ... Karar sayılı görevsizlik kararının KALDIRILMASINA,
+2-Yargı yeri olarak Tavas Asliye Hukuk Mahkemesi olarak belirlenmesine,
+Dair, dosyanın, davanın yeniden görülmesi için Tavas Asliye Hukuk Mahkemesi’ne gönderilmek üzere Denizli Asliye Ticaret Mahkemesine iadesine dosya üzerinden oy birliği ile KESİN olmak üzere karar verildi.17/12/2021
+
+...
