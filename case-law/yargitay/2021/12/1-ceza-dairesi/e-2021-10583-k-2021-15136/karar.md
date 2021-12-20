@@ -1,0 +1,18 @@
+1. Ceza Dairesi 2021/10583 E. , 2021/15136 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli kasten öldürme
+HÜKÜMLER :1) Niğde 1. Ağır Ceza Mahkemesinin 16/10/2020 tarih ve 2019/238 (E), 2020/157 (K) sayılı kararı ile, sanık hakkında nitelikli kasten öldürme suçundan TCK'nin 82/1-d, 53, 58, 63. maddeleri uyarınca ağırlaştırılmış müebbet hapis cezası ile cezalandırılmasına,
+2) Kararın istinafı üzerine, Kayseri Bölge Adliye Mahkemesi 1. Ceza Dairesinin 10/06/2021 tarih ve 2021/1069 (E) - 2021/1012 (K) sayılı kararı ile, istinaf başvurusnun esastan reddine dair karar
+
+Kayseri Bölge Adliye Mahkemesi 1. Ceza Dairesinin 10/06/2021 tarih ve 2021/1069 (E) - 2021/1012 (K) sayılı kararının sanık müdafii ve katılan kurum vekili tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Sanık müdafiinin duruşmalı inceleme isteminin 7079 sayılı Kanun'un 94. maddesi ile değişik 5271 sayılı CMK’nin 299. maddesi uyarınca reddiyle, incelemenin dosya üzerinden yapılması uygun görülmekle;
+Dosya incelendi.
+Gereği görüşülüp düşünüldü;
+Sanık hakkında hükmedilen hapis cezasının beş yılın üzerinde olması nedeniyle bölge adliye mahkemesi kararının temyize tabi olduğu belirlenerek yapılan incelemede;
+Kayseri Bölge Adliye Mahkemesi 1. Ceza Dairesinin 10/06/2021 tarih ve 2021/1069 (E) - 2021/1012 (K) sayılı “istinaf başvurusunun esastan reddine” dair hükmünün tüm dosya kapsamına göre düzeltme nedeni dışında hukuka uygun olduğu
+anlaşıldığından, sanık müdafiinin, usule, eksik inceleme ile karar verildiğine, sübuta, sanığın cezai ehliyetinin bulunmadığına, cezadan takdire bağlı indirim hükümlerinin uygulanması gerektiğine; katılan kurum vekilinin yerinde görülmeyen temyiz sebeplerinin reddine,
+Ancak;
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 14/1. maddesinin "Kamu davasına katılma üzerine, mahkumiyete ya da hükmün açıklanmasının geri bırakılmasına karar verilmiş ise vekili bulunan katılan lehine tarifenin ikinci kısmın ikinci bölümünde belirlenen avukatlık ücreti sanığa yükletilir." şeklindeki hükmü karşısında, kendisini vekille temsil ettiren katılan Aile ve Sosyal Hizmetler Bakanlığı lehine, sanık aleyhine vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirdiğinden, katılan kurum vekilinin yerinde görülen temyiz sebeplerinin kabulü ile Kayseri Bölge Adliye Mahkemesi 1. Ceza Dairesinin 10/06/2021 tarih ve 2021/1069 (E) - 2021/1012 (K) sayılı "istinaf başvurusunun esastan reddine dair" hükmünün CMK'nin 302/2. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 5271 sayılı CMK'nin 303/1-h maddesi gereğince, hüküm fıkrasının mahsus bölümüne "Katılan Aile ve Sosyal Hizmetler Bakanlığı kendisini vekil ile temsil ettirdiğinden ilk derece mahkemesince verilen hüküm tarihinde yürürlükte bulunan (2020 yılı) Avukatlık Asgari Ücret Tarifesi hükümlerine göre 6.810,00 TL maktu avukatlık ücretinin sanıktan alınarak katılan Aile ve Sosyal Hizmetler Bakanlığına ödenmesine," şeklindeki paragrafın eklenmesi suretiyle TEMYİZ İSTEMLERİNİN DÜZELTİLEREK ESASTAN REDDİ ile HÜKMÜN ONANMASINA, sanık hakkında hükmolunan ceza miktarı ile tutuklulukta kaldığı süre dikkate alınarak müdafiinin tahliye talebinin REDDİNE,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Niğde 1. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Kayseri Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.12.2021 gününde oy birliğiyle karar verildi.
