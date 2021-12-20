@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2021/6128 E. , 2021/12655 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesi
+
+Taraflar arasında Niğde Kadastro Mahkemesinde görülen dava sonucunda verilen hükmün davacı Hazine vekili tarafından istinaf edilmesi üzerine Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davacı Hazine vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı Hazine vekili, ... İli ... İlçesi ... Mahallesi çalışma alanında ve tapuda Hazine adına kayıtlı bulunan eski 2575 yeni 203 ada 119 sayılı parselin yüzölçümünde uygulama kadastrosu sonucunda meydana gelen eksikliğin davalılara ait yeni 203 ada 120, 97, 31, 33, 35, 36 ve 8 parsel sayılı taşınmazların yüzölçümlerinin artışından kaynaklandığını, bu nedenle davalılara ait parsellerdeki 510,38 m2' lik artışın iptal edilerek, Maliye Hazinesine ait yeni 203 ada 119 parsel sayılı taşınmaza birleştirilmesine karar verilmesi istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonucunda; davanın reddine karar verilmiş, hükmün davacı vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine karar verilmiş ve iş bu karar, davacı Hazine vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, harçtan muaf olduğundan Hazineden harç alınmasına yer olmadığına, 20.12.2021 tarihinde oy birliğiyle karar verildi.
