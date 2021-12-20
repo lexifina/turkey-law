@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/4577 E. , 2021/10623 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında İtiraz Hakem Heyetince verilen 24/12/2019 tarih, 2019/İHK-19954 sayılı kararın, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili; davalı ... nezdinde zorunlu mali mesuliyet sigorta poliçesi ile sigortalı bulunan aracın davacının sevk ve idaresindeki yakıtı bittiği için yol üzerinde duran araca çarpması neticesinde 22/05/2017 tarihinde meydana gelen trafik kazasında, müvekkilinin yaralandığını ve malul kaldığını,sigorta şirketi tarafından yapılan ödemenin gerçek zararı karşılamaktan uzak olduğunu, bakiye tazminat talebiyle yapmış oldukları başvurunun sonuçsuz kaldığını, beyanla fazlaya ilişkin haklarını saklı tutarak şimdilik 5.100,00 TL bakiye sürekli iş göremezlik tazminatının davalıdan tahsiline karar verilmesini talep etmiş, 10/09/2019 tarihli dilekçesiyle talebini 72.945,78 TL’ye yükseltmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; kazanın meydana gelmesinde başvuru sahibinin asli ve %75 oranında kusuru bulunduğu,davalı ... şirketinin %25 kusura denk gelen miktarı ödemiş olduğu, bu sebeple sigorta şirketinin sorumluluğu kalmadığı gerekçesiyle başvurunun ıslah miktarı üzerinden reddine, karar verilmiş; karara karşı davacı vekili tarafından yapılan itiraz üzerine İtiraz Hakem Heyetince;davacı vekilinin itirazlarının reddine karar verilmiş, itiraz hakem heyeti kararı davacı vekili tarafından süresi içerisinde temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına, özellikle oluşa uygun olarak düzenlenen bilirkişi raporunun hükme esas alınmasında bir isabetsizlik bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile İtiraz Hakem Heyeti kararının ONANMASINA, aşağıda dökümü yazılı 26,30 TL kalan onama harcının temyiz eden davacıdan alınmasına, 20/12/2021 tarihinde oy birliği ile karar verildi.
