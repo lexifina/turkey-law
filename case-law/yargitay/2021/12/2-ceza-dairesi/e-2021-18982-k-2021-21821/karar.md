@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2021/18982 E. , 2021/21821 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, tehdit, hakaret
+HÜKÜM : Temyiz isteminin reddi
+
+Dosya incelenerek gereği düşünüldü:
+Mahkemece yapılan yargılama sonucunda hükümlünün 5237 sayılı TCK’nın 106/1. maddesinin 1. cümlesi, 62. ve 58. maddeleri gereğince 5 ay hapis, aynı Kanun’un 151/1, 62. ve 58. maddeleri gereğince 3 ay 10 gün hapis, aynı Kanun’un 125/1-4, 62. ve 58. maddeleri gereğince 2 ay 27 gün hapis cezalarıyla mahkûmiyetine dair kurulan 25/01/2018 tarih ve 2016/50 E. - 2018/55 K. sayılı ilamın hükümlü tarafından istinaf edilmeksizin kesinleşmesi üzerine, hükümlü tarafından sunulan 25/10/2019 günlü dilekçe ile “Sonradan yürürlüğe giren 7188 sayılı Kanun uyarınca infazın durdurulmasına karar verilerek dosyanın temyiz incelemesi yapılmak üzere Yargıtay'a gönderilmesinin” talep edilmesi üzerine ilk derece mahkemesince “Hükümlünün yüzüne karşı verilen karara karşı yasal süre içinde istinaf dilekçesi sunmaması, istinaf incelemesinden geçmeden kesinleşmiş olması nedeni ile yasa hükümlerinin hükümlü lehine sonuçlar doğurmadığından yasal şartları oluşmadığından infazın durdurulması ve temyiz kanun yoluna başvuru talebinin reddine” dair verilen 01/11/2019 tarihli ve 2016/50 E. - 2018/55 K. sayılı ek karar temyiz edilmiş ise de;
+Hükümlünün temyiz dilekçesiyle ilgili Bölge Adliye Mahkemesince aynı Kanun’un 296/1. maddesi uyarınca değerlendirme yapılıp karar verilmesi gerekirken bu konuda ilk derece mahkemesince verilen 01/11/2019 tarihli ek kararın hukuken geçersiz olduğu ve ortada temyiz incelemesine konu bir hüküm bulunmadığı anlaşıldığından, hükümlünün dilekçesiyle ilgili Bölge Adliye Mahkemesince değerlendirme yapılması için dosyanın incelenmeksizin mahalline İADE edilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 20/12/2021 gününde oy birliğiyle karar verildi.
