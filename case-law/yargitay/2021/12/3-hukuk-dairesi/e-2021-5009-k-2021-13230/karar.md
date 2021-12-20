@@ -1,0 +1,13 @@
+3. Hukuk Dairesi 2021/5009 E. , 2021/13230 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki alacak davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen kararın, süresi içinde davalı ... ve Ticaret Bakanlığı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı, 5607 sayılı yasa gereğince el konulmak suretiyle muhafaza edilmek üzere muhtelif tarihlerde şirkete bırakılan eşyaların 22.10.2011 ve 21.01.2012 tarihlerinde imha edildiğini, bu tarihe kadar el konulan malların tarafınca muahafaza edildiğini ileri sürerek; fazlaya dair haklar saklı kalmak suretiyle 1.000,00-TL muhafaza ve depolama alacağının tahsiline karar verilmesini istemiş; 16.06.2016 tarihli ıslah dilekçesiyle talep miktarını 66.580,30-TL olarak ıslah etmiştir.
+Davalı, söz konusu talebin yasal dayanaktan yoksun olduğunu, ortada bir alacak bulunmadığını savunarak; davanın reddini dilemiştir.
+Mahkemece; bozmaya uyularak davanın kabulüne, karar verilmiş; hüküm süresi içinde davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, davalının tüm temyiz itirazlarının reddi gerekir.
+2-Harçlar Kanunu' nun 13/j. maddesi gereği, davalı harçtan muaftır. Davacı tarafından dava açılırken yatırılan 25,20 TL başvurma harcının karar kesinleştiğinde ve istek halinde davacıya iadesine karar verilmesi gerekirken davacı üzerinde bırakılmasına, karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+Ne var ki, bu yanlışlıkların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, usulün 438/7.maddesi uyarınca hükmün düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının tüm temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle temyiz edilen kararın "Hüküm" başlıklı bölümünün 2. bendinin hükümden çıkartılarak yerine “Davalı kurum harçtan muaf olduğundan harç alınmasına yer olmadığına, davacı tarafın yatırdığı 25,20-TL başvurma harcı, 25,20-TL peşin harç ve 1.119,95-TL ıslah harcının toplamı olan 1.170,35-TL harcın karar kesinleştiğinde ve talep halinde davacı tarafa iadesine,” cümlesinin yazılmasına, hükmün bu şekilde düzeltilerek ONANMASINA, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK'nın 440.maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 20/12/2021 tarihinde oy birliği ile karar verildi.
