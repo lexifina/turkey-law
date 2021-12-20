@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2021/4262 E. , 2021/6884 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; ... Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... 10. Ağır Ceza Mahkemesine nitelikli dolandırıcılık suçundan açılan davada verilen yetkisizlik kararı üzerine dosyanın gönderildiği ... Ağır Ceza Mahkemesince eylemin nitelikli hırsızlık kapsamında kaldığından bahisle görevsizlik kararı verilip dosyanın ... 4. Asliye Ceza Mahkemesine gönderildiği, ... 4. Asliye Ceza Mahkemesince yetkisizlik kararı ile dosyanın ... Asliye Ceza Mahkemesine gönderildiği, ... Asliye Ceza Mahkemesince eylemin nitelikli dolandırıcılık suçu kapsamında kaldığı gerekçesi ile görevsizlik kararı verilip ... Ağır Ceza Mahkemesine gönderilmesine karar verilip uyuşmazlığın çözümü için dairemize gönderilmiş ise de;
+İncelenen dosya içeriğine göre; ... Asliye Ceza Mahkemesi ile ... Ağır Ceza Mahkemesi arasında görev uyuşmazlığı çıkamayacağı, ... Asliye Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki uyuşmazlığı da oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 20/12/2021 tarihinde oy birliğiyle karar verildi.
