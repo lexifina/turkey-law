@@ -1,0 +1,5 @@
+5. Hukuk Dairesi 2021/203 E. , 2021/15391 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dosya içeriğine göre, uyuşmazlık konusu taşınmazlardan 101 ada 959 parselin 6292 sayılı yasa gereğince satış işlemine konu olmayıp gerçek kişi tarafından açılan kadastro öncesi zilyetliğe dayalı tapu kaydının iptal ve tescil istemine ilişkin olup, Yargıtay Birinci Başkanlık Kurulunun 02/07/2021 tarihli ve 211 sayılı Kararının Yargıtay Hukuk Daireleri arasında İşbölümü kısmının “B) ortak hükümler “başlığının 10.maddesi, bir davada, birden fazla hukuk dairesinin görevine giren uyuşmazlık söz konusu ise, temyiz incelemesi, uyuşmazlığı doğuran asıl hukuki ilişkiye ait hüküm ve kararları inceleyen daire tarafından yapılır ,hükmü gereğince bu nitelikteki davayı temyizen inceleme görevi Yargıtay Birinci Başkanlık Kurulu'nun 02.07.2021 tarih ve 2021/211 sayılı kararı uyarınca Yargıtay 1. Hukuk Dairesi'ne ait bulunduğundan ve dosya Yargıtay 16. Hukuk Dairesinden aidiyet kararı ile geldiğinden görevli dairenin belirlenmesi için dosyanın Hukuk İşbölümü İnceleme Kuruluna GÖNDERİLMESİNE, 20/12/2021 gününde oybirliğiyle karar verildi.
