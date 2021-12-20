@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2021/3472 E. , 2021/8996 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabülü ile 21.043,58 TL maddi, 57.500,00 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Bakırköy 8. Ağır Ceza Mahkemesinin 2014/273 esas 2015/41 karar sayılı ceza dosyası kapsamında, davacının Uyuşturucu veya Uyarıcı Madde Ticareti Yapma veya Sağlama suçundan 18.02.2009-26.01.2012 tarihleri arasında 1072 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 04.03.2015 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Gerekçeli karar başlığında dava adının "Koruma Tedbirleri Nedeni İle Tazminat" yerine ''Yakalama veya Tutuklama Sonrası KYO veya Beraat Kararı Verilmesi Halinde Tazminat'' şeklinde yazılması, mahallinde düzeltilebilir yazım hatası olarak kabul edilmiştir.
+Davacının 200.000,00 TL maddi, 300.000 TL manevi tazminatın dava tarihinden itibaren işletilecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 21.043,58 TL maddi, 37.500,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmesi üzerine Dairemizce yapılan incelemede, davacı lehine belirlenen ölçütlere uymayacak miktarda eksik manevi tazminata hükmolunması, gerekçesi ile hükmün bozulması üzerine yerel mahkemece duruşma açılıp, 21.043,58 TL maddi, 57.500,00 TL manevi tazminatın dava tarihinden itibaren işletilecek yasal faizi ile davalı Hazineden alınarak davacıya ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin tüm temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 20.12.2021 tarihinde oybirliğiyle karar verildi.
