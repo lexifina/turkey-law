@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2021/3846 E. , 2021/19792 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Nitelikli hırsızlık, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜMLER : Mahkumiyet
+TEMYİZ EDENLER : Sanık ... müdafii, sanıklar ..., ...
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Başka suçtan ... T Tipi Kapalı Ceza İnfaz Kurumu’nda hükümlü olduğu anlaşılan sanıklardan ...’ya duruşmalardan vareste tutulma hakkının hatırlatılmadığı ve vareste tutulma talebi de bulunmadığı halde hükmün açıklandığı 26.12.2015 tarihli son oturumda hazır bulundurulmadan hükümlülüğüne karar verilmesi suretiyle 5271 sayılı CMK'nın 193/1, 196/5 ve 289/1-h maddelerine aykırı davranılarak savunma hakkının kısıtlanması,
+2-28.06.2014 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 6545 sayılı Kanun’un 62. maddesi ile değişik 5237 sayılı TCK'nın 142/2-h ve 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırı dikkate alınarak, 5271 sayılı CMK’nın 150/3 ve 196/2. maddeleri uyarınca sanık ...’ya savunması alınmadan önce zorunlu müdafii atanması gerektiği gözetilmeden, yargılamaya devam edilerek aynı Kanun’un 188/1 ve 289/1-e maddesine aykırı davranılması suretiyle sanık ...’nın savunma hakkının kısıtlanması,
+3-Hükümden sonra 24.10.2019 tarihinde 30928 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı TCK'nın 165. maddesinde tanımı yapılan suç eşyasının satın alınması veya kabul edilmesi suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; “suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur” hükmü de gözetilerek 6763 sayılı Kanun’un 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanun’un 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanık ...’ın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafii ile sanıklar ... ve ...’ın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin açıklanan nedenlerle 1412 sayılı CMUK’nın 321. maddesi uyarınca tebliğnameye kısmen uygun kısmen aykırı olarak BOZULMASINA, bozmanın (3) numaralı
+bendinin; 5320 sayılı Kanun'un 8/1. maddesi aracılığı ile 1412 sayılı CMUK'un 325. maddesi uyarınca kararı temyiz etmeyen hükümlü ...’e sirayetine, 20.12.2021 gününde oy birliğiyle karar verildi.
