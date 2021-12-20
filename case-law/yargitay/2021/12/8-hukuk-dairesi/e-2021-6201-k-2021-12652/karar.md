@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2021/6201 E. , 2021/12652 K.
+
+"İçtihat Metni"MAHKEMESİ : Osmaniye Kadastro Mahkemesi
+
+Taraflar arasında Osmaniye Kadastro Mahkemesinde görülen dava sonucunda verilen hükme karşı davacı Hazine vekili tarafından istinaf yoluna başvurulması üzerine, Gaziantep Bölge Adliye Mahkemesi 16. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davacı Hazine vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı Hazine vekili, ... İli ... İlçesi sınırları dahilinde davalı Kadastro Müdürlüğünce 3402 sayılı Kanun'un 22/a maddesi uyarınca yapılan yenileme çalışmalarında devletin hüküm ve tasarrufu altında bulunan taşınmazda azalma meydana geldiğini, komşu parsel olan Akyar Köyü 413 parselde (yeni 3 parsel) 5.777,2 m2 artış olduğunun tespit edildiğini ileri sürerek, Kadastro Kanunu'nun 22/a maddesi gereğince hatalı bir şekilde yapılan işlemin iptaline karar verilmesi istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonucunda; davanın reddine karar verilmiş, hükmün davacı Hazine vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiş ve iş bu karar, davacı Hazine vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre, yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 20.12.2021 tarihinde oy birliğiyle karar verildi.
