@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/11092 E. , 2021/12792 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+
+1) Sanık hakkında “2007 takvim yılı sahte fatura düzenleme” suçundan verilen beraat hükmüne yönelik sanık müdafisinin vekalet ücreti ile sınırlı temyizinin incelenmesinde
+Sanık müdafisinin yüzüne karşı 26.12.2019 tarihinde tefhim olunan hükmün, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 310. maddesinde öngörülen bir haftalık yasal süreden sonra 16.03.2020 tarihli dilekçe ile temyiz edildiği anlaşıldığından; temyiz isteminin 1412 sayılı CMUK’nin 317. maddesi uyarınca REDDİNE,
+2) Sanık hakkında “2006 takvim yılı sahte fatura düzenleme” suçundan verilen düşme hükmüne yönelik katılan kurum vekilinin temyizinin incelenmesinde;
+Bozmaya uyularak yapılan yargılamada, sanığa yüklenen “2006 takvim yılı sahte fatura düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabulle 31.12.2006 olan suç tarihinden hüküm tarihine kadar gerçekleştiği ve sanık hakkındaki kamu davasının düşmesine karar verilmesi gerektiği Mahkemece gerekçeleri gösterilerek kabul ve takdir kılınmış olmakla; katılan kurum vekilinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+3) Sanık hakkında “2007 takvim yılı sahte fatura düzenleme” suçundan verilen beraat hükmüne yönelik katılan kurum vekilinin temyizinin incelenmesinde;
+Sanığa yüklenen “2007 takvim yılı sahte fatura düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabulle 31.12.2007 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan kurum vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 20.12.2021 tarihinde oy birliğiyle karar verildi.
