@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2021/3370 E. , 2021/6959 K.
+
+"İçtihat Metni"
+
+Hükümlü ... hakkında verilen disiplin cezasının onaylanması talebi üzerine yapılan yargılama sırasında; ... İnfaz Hakimliğiyle ... İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İnceleme konusu olayda görev ihtilafı meydana getiren, ... İnfaz Hakimliğince verilen kararın, 5235 sayılı Adli Yargı İlk Derece Mahkemeleriyle Bölge Adliye Mahkemelerinin Kuruluş Görev ve Yetkileri Hakkında Kanun'un 25 ve Geçici 2. maddeleri uyarınca kurulan ve yargı çevreleri belirlenen bölge adliye mahkemelerinin tüm yurtta göreve başlama tarihi olan 20/07/2016 tarihinden sonraya ait olmasına ve anılan Yasanın 37/4. maddesi gereğince bölge adliye mahkemesi ceza dairelerinin görevleri arasında "Kanunlarla verilen diğer görevleri yapma" hususunun da bulunmasına göre;
+Aynı bölge adliye mahkemesi yargı çevresinde bulunan ... İnfaz Hakimliği ile ... İnfaz Hakimliği arasında meydana gelen olumsuz yetki uyuşmazlıklarının çözüm yeri CMK'nin 17. maddesi uyarınca ortak yüksek görevli ... Bölge Adliye Mahkemesi ceza dairesi olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/12/2021 tarihinde oy birliğiyle karar verildi.
