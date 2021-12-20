@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2021/5624 E. , 2021/8968 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 500,00 TL maddi ve 500,00 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Şanlıurfa 2. Ağır Ceza Mahkemesinin 2009/141 Esas - 2010/137 Karar sayılı ceza dosyası kapsamında, davacının uyuşturucu madde ticareti yapma suçundan 07/04/2009 - 30/12/2009 tarihleri arasında 267 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 29/04/2010 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu,
+Davacının 15.000 TL maddi, 20.000 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 2.500 TL maddi, 3.500 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmesi üzerine dairemizce yapılan incelemede, davacının tutuklu kaldığı sürelerin tamamının Şanlıurfa 4. Asliye Ceza Mahkemesinin 2009/711 Esas - 2011/186 Karar sayılı ceza dosyasındaki mahkumiyetinden mahsubuna karar verildiği dikkate alınarak, davacı lehine makul bir miktar maddi ve manevi tazminata hükmolunması gerektiği, gerekçeli karar başlığında dava tarihinin hatalı yazılması, duruşmaya iştirak eden Cumhuriyet savcısının isim ve sicil bilgilerinin yazılmaması gerekçeleri ile hükmün bozulması üzerine yerel mahkemece duruşma açılıp, 500,00 TL maddi, 500,00 TL manevi tazminatın gözaltı tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verildiği anlaşılmakla;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; davacı vekilin ve davalı vekilinin kararın usul ve yasaya aykırı olduğuna, tazminat miktarlarına ve sair nedenlere ilişkin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 20/12/2021 tarihinde oybirliğiyle karar verildi.
