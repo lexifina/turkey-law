@@ -1,0 +1,27 @@
+T.C.
+İZMİR
+5. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2021/843 Esas
+KARAR NO : 2021/855
+
+DAVA : Menfi Tespit (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 02/03/2020
+KARAR TARİHİ : 18/11/2021
+
+Ödemiş .... Asliye Hukuk Mahkemesi' nin 08/09/2021 tarih ... E. ... K. Sayılı gönderme kararı ile mahkememize tevzi edilen Menfi Tespit (Ticari Satımdan Kaynaklanan) davasının yapılan incelemesi sonunda;
+İDDİA: Davacı vekili, Ödemiş Asliye Hukuk Mahkemesi' ne verdiği 02/03/2020 tevzi tarihli dava dilekçesinde özetle; Davalının haksız ve kötü niyetli olarak Ödemiş .... İcra Müdürlüğü' nün ... E. sayılı icra dosyası ile başlattığı bu nedenle takibin durdurulması yönünde ihtiyati tedbir kararı verilmesini, müvekkilinin borçlu olmadığının tespitine, davalının kötü niyetli olması sebebiyle % 20' den aşağı olmamak üzere tazminata hükmedilmesine karar verilmesini talep ve dava etmiştir.
+SAVUNMA: Davalı vekili, Ödemiş .... Asliye Hukuk Mahkemesi' ne verdiği 20/04/2020 havale tarihli cevap dilekçesinde özetle; davacının zaman aşımı itirazlarının süresinde olmadığını, borca yönelik itirazlarının da hukuki dayanaktan yoksun olduğunu, senede karşı senetle ispat kurulunun bulunduğunu belirtmiş, davanın davanın reddine, % 20 kötü niyet tazminatının hüküm altına alınmasına karar verilmesini talep etmiştir.
+İNCELEME VE GEREKÇE :
+Ödemiş .... Asliye Hukuk Mahkemesi' nin 08/09/2021 tarih ... E. ... K. Sayılı gönderme kararı ile; " Hakimler ve Savcılar Kurulu' nun 07/07/2021 tarihli ve 608 sayılı kararı gereğince İzmir Asliye Ticaret Mahkelerinin görevli olması nedeniyle dosyanın İzmir Asliye Ticaret Mahkemesine gönderilmesine karar verilerek ... " gerekçesi ile gönderme kararı verilerek mahkememize gönderilen dosya mahkememiz esasını almıştır.
+Her ne kadar Ödemiş .... Asliye Hukuk (Ticaret) Mahkemesi tarafından esasına kaydedilen iş bu dava açıldığı tarihten itibaren asliye ticaret mahkemesi sıfatı ile incelenmiş ve 08/09/2021 tarih ... E. ... K. sayılı ilamı ile; Hakimler ve Savcılar Kurulu' nun 07/07/2021 tarihli ve 608 sayılı kararı gereğince İzmir Asliye Ticaret Mahkemelerinin görevli olduğu gerekçesi ile gönderme kararı verilerek mahkememize gönderilmiş ise de; hukukumuzda mahkemelerinin görevinin kanun ile düzenlendiği, uyuşmazlık konusunu teşkil eden her hukuki olayın meydana geldiği tarihteki yasal düzenlemelere tabi olduğu ve olayın meydana geldiği zamanda mevcut olan mahkemeler tarafından çözümlenmesi gerektiği, yeni bir mahkemenin kurulması veya bir mahkemenin yargı çerçevesinin değişmesi halinde o mahkemenin kuruluş yasasında zaman bakımından faaliyete geçme gününden önceki uyuşmazlıklara bakacak mahkemeler ile ilgili özel bir düzenleme bulunmadığı takdirde her uyuşmazlığın meydana geldiği tarihte bu işe bakacak olan mahkemece çözümleneceği başka bir anlatım ile her davanın açıldığı koşullara göre görülüp sonuçlandırılması gerektiği, bu kapsamda yapılan incelemede gönderme kararının dayanağı teşkil eden Hakimler ve Savcılar Genel Kurulunun 07/07/2021 tarih ve 608 sayılı kararının 01/09/2021 tarihinden itibaren uygulanmasına karar verildiği, söz konusu kararda 01/09/2021 tarihinden önce açılan ve derdest durumundaki dosyaların ilgili mahkemelerce yargı alanı belirlenmesine konu ihtisas mahkemelerine devredileceğine ilişkin bir düzenleme bulunmadığı, anılan kararın yürürlük tarihinden itibaren açılacak davalarda mahkemenin yargı alanını etkilemesi söz konusu ise de geçmişe etkili olacak şekilde uygulanmasını sağlayan yasal düzenleme bulunmadığından derdest dosyalar yönünden göreve etkisinin söz konusu olamayacağı, mevcut durumda yeni bir mahkeme kurulmasının söz konusu olmadığı, sadece yargı alanı belirlemesinin yapıldığı, bu hali ile dava tarihi itibariyle yetkili olan Ödemiş .... Asliye Hukuk Mahkemesi ile mahkememizin asliye ticaret mahkemelerinin daireleri olduğu ve görevlerinin de aynı olduğu, 6102 sayılı TTK' nin 5/3. ve 4. Maddeleri uyarınca Ödemiş .... Asliye Hukuk Mahkemesi' nin yargılamaya devam etmesi gerektiği göz önüne alındığında dosyanın davanın açıldığı mahal mahkemeye gönderilmesi ve mahkememizce verilen gönderme kararı yerleşik Yargıtay uygulamalarına göre devir ve aktarma mahiyetinde olup, niteliği itibariye kesin olduğundan iki mahkeme arasında oluşan uyuşmazlığın giderilmesi ve yargı yerininin belirlenmesi için İzmir BAM 6. Hukuk Dairesi Bşk' na gönderilmesine dair aşağıdaki şekilde karar vermek gerekmiştir. ( Örnek kararlar Yargıtay Hukuk Genel Kurulu' nun 18/05/2011 tarih 2011/11-233 E. 2011/330 K. - Yargıtay Hukuk Genel Kurulu' nun 04/04/2019 tarih ve 2017/11-10 E. 2019/401 K. - Yargıtay 5. Hukuk Dairesi Bşk' nin 31/05/2021 tarih 2021/660 E. 2021/7985 K. Sayılı ilamları )
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-Hakimler ve Savcılar Genel Kurulu' nun 07/07/2021 tarih ve 608 sayılı kararı gereğince 01/09/2021 tarihinden önce açılan davalara davanın açıldığı mahkeme tarafından bakılması gerektiği anlaşıldığından dosyanın Ödemiş .... Asliye Hukuk ( Ticaret ) Mahkemesi' ne GÖNDERİLMESİNE,
+2-Mahkememiz esasının bu şekilde kapatılmasına,
+3-Harç ve yargılama giderlerine HMK' nin 331/2 md gereğince belirlenecek görevli mahkemece karar verilmesine,
+4-Mahkememiz kararının ile Ödemiş .... Asliye Hukuk ( Ticaret ) Mahkemesi' nin 08/09/2021 tarih ... E. ... K. sayılı kararı doğrultusunda iki mahkeme kararı arasında oluşan uyuşmazlığın giderilmesi ve yargı yerinin belirlenmesi için kararın İzmir Bölge Adliye Mahkemesi 6. Hukuk Dairesi' ne GÖNDERİLMESİNE,
+Dair dosya üzerinde yapılan inceleme sonunda karar verildi. 18/11/2021
+
+Katip ...
+
+Hakim ...
