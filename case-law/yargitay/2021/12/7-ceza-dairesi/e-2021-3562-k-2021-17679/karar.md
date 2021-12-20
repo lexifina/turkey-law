@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/3562 E. , 2021/17679 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Beraat, akaryakıtın müsadere talebinin reddine, iadesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dosyada mevcut 15.12.2014 tarihli olay tutanağına göre, ... İlçesi ... Bölgesi’nde bulunan sanığa ait iş yerinde yapılan aramada, iş yerinde bulunan plastik seyyar tank ve motorin peti ile ... plakalı tankerin yakıt deposundaki marker seviyesi geçersiz olduğu tespit edilen toplam 3.410 litre akaryakıt ele geçirilmesi şeklinde gerçekleşen olayda; soruşturma aşamasında sanığın müdafii eşliğinde, ele geçirilen akaryatın fatura karşılığında alındığını, iş yerindeki araçlara ve plastik tanka boşalttığını beyan etmesi, kovuşturma aşamasında ise, saha çalışmasından elde edilen 2.860 kg atık yakıtın Geri Dönüşüm Sanayiciler Derneği’ne teslim edileceğini, fatura karşılığında alınan 466 kg.lık kısmını ise iş makinalarında kullanılmak üzere plastik tankta ele geçirildiğini, atılı suçu kabul etmediğini beyan etmiş ise de; 19.01.2015 tarihli ...-... raporlarında “Teknik Düzenlemede yer alan değerlere aykırı olduğu, ulusal marker seviyesi geçersiz ve tağşişe yaraya mineral yağ bulunduğu, ayrıca %90 mineral yağ ile %10 solvent içerdiği'' tespit edilen suça konu akaryakıtın bir kısmının araçta ve iş yerindeki plastik tankta ele geçirilmesi, dolayısıyla ele geçen kaçak akaryakıtın ticari amaca yönelik kullanıldığı ve tüm dosya kapsamına göre, 5607 sayılı Yasanın 3/12.maddesinde yazılı atılı suçun sübuta erdiği gözetilerek sanığın mahkumiyeti yerine, yetersiz gerekçe ile yazılı şekilde beraatine karar verilmesi,
+Kabule göre de;
+Suça konu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı, o yer Cumhuriyet Savcısı ile katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 20.12.2021 tarihinde oy birliği ile karar verildi.
