@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2021/5720 E. , 2021/10961 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi ...2. Asliye Ceza Mahkemesinin 06.06.2017 tarih ve 2016/141 - 2017/130 sayılı kararı
+Suç : Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin kurum ve organlarını aşağılama
+Hüküm : TCK’nın 301/1. madde delaletiyle 301/2, 62, 51/1-3-7-8. maddeleri gereğince verilen hapis cezasının ertelenmesine ilişkin karara yapılan istinaf başvurusunun esastan reddine
+
+Bölge Adliye Mahkemesince sanıklar hakkında Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin kurum ve organlarını aşağılama suçuna ilişkin kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmî Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK’nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan kanuna eklenen geçici 5. maddesinin 1/f bendinde belirtilen süre içerisinde temyiz edilmekle, tüm sanıklar hakkındaki hükümlere ilişkin olarak;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-) Somut olayda Evrensel Gazetesinin 15.03.2016 günlü nüshasının 5. sayfasında "Polis ...'de Halkı Taradı: 3 Yaralı" başlığıyla yayımlanan;"Sokağa çıkma yasağı ilan edilen ...'in ... ilçesinde önceki gece yasağın başlamasına saatler kala zırhlı araçlar çarşı merkezinde halkı taradı. Saldırıda 3 yurttaş, ağır yaralandı. Gece yarısından sonra sokağa çıkma yasağının uygulanacağı ...'de çarşı merkezindeki Üç Yol'da zırhlı araçlar halkı taradı. Önceki geceden itibaren sokağa çıkma yasağının ilan edildiği ...'de, eski hastane çevresinde konuşlanan özel harekat polisleri tarafından bir bina ateşe verildi. Eski hastane civarına konuşlanan zırhlı araçlar tarafından mahalleler yaylım ateşine tutuldu. Saldırılarda bir bina özel harekat polisleri tarafından ateşe verildi" şeklindeki abartılı tenkidi havi haber içeriğinin atılı suçu oluşturmayacağı gözetilmeden sanıkların beraatleri yerine yazılı şekilde mahkumiyetlerine karar verilmesi,
+2-) Kabul ve uygulamaya göre de; Temel cezanın TCK'nın 301/2. maddesi delaletiyle TCK'nın 301/1. maddesi gereğince belirlenmesi yerine yazılı şekilde uygulama yapılması,
+Bozmayı gerektirmiş, sanıklar müdafinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın...2. Asliye Ceza Mahkemesine, kararın bir örneğinin...Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.12.2021 tarihinde oybirliği ile karar verildi.
