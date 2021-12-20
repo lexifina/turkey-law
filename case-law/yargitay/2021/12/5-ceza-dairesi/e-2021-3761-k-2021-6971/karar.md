@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2021/3761 E. , 2021/6971 K.
+
+"İçtihat Metni"
+
+Hakaret ve tehdit suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 3. Asliye Ceza Mahkemesiyle ... 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... 3. Asliye Ceza Mahkemesince 17/05/2019 tarih 2019/234 esas, 2019/301 sayılı kararıyla yetkisizlik kararı verilerek dosyanın gönderildiği, ... 16. Asliye Ceza Mahkemesi'nce 16/12/2020 tarih 2019/998 esas, 2020/924 sayılı kararı ile ... 3. Asliye Ceza Mahkemesi'nin yetkili olduğundan bahisle karşı yetkisizlik kararı verildiği ve bu karar ile olumsuz yetki uyuşmazlığının oluştuğu, mükerrer olarak ... 3. Asliye Ceza Mahkemesi'nce verilen 18/02/2021 tarih 2021/89 esas, 2021/98 sayılı kararın hukuki değerden yoksun olduğu kabul edilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 16. Asliye Ceza Mahkemesinin 16/12/2020 gün ve 2019/998 Esas, 2020/924 Karar sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİNE 20/12/2021 tarihinde oybirliğiyle karar verildi.
