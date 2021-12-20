@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/3305 E. , 2021/6876 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 1. Ağır Ceza Mahkemesiyle ... 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosyaların içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olayları ve suç tarihleri yönünden hukuki, fiili ve şahsi irtibat bulunmadığı, varsa ortak delillerin onaylı örneklerinin temininin de mümkün bulunmasına göre davaların birlikte yürütülmesinde yarar görülmediğinden ... 1. Ağır Ceza Mahkemesinin 2020/55 E. sayılı davası ile ... 5. Ağır Ceza Mahkemesinin 2020/122 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, ... 1. Ağır Ceza Mahkemesinin 10/12/2020 gün ve 2020/55 E. 2020/544 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyaların mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/12/2021 tarihinde oy birliğiyle karar verildi.
