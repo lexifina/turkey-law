@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2019/395 E. , 2021/12831 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+
+5604 sayılı Mali Tatil İhdas Edilmesi Hakkında Kanun'un 1. maddesinde, her yıl Temmuz ayının biri ile yirmisi arasında mali tatil uygulanacağı ve aynı Kanun’un 5. maddesinde tatil süresince gerçekleşen tebligat işlemlerinin mali tatilin son gününü izleyen tarihten itibaren 15 gün uzamış sayılacağının öngörüldüğü nazara alındığında; 26.06.2013 tarihli defter ve belge isteme yazısının 05.07.2011 tarihinde tebliğ edilmesi ve 15 günlük sürenin mali tatil içinde dolması nedeniyle süre tatilin son gününü izleyen tarihten itibaren yedi gün uzayacağından, karar başlığında “2011” şeklinde yanlış yazılan suç tarihinin "27.07.2013" olarak mahallinde düzeltilmesi ve 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 20.12.2021 tarihinde oy birliğiyle karar verildi.
