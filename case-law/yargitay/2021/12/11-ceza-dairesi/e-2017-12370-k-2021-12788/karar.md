@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/12370 E. , 2021/12788 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+
+1)Sanık hakkında “defter, kayıt ve belgeleri gizleme suçundan” açılan kamu davasında; sanığın İstanbul'a çalışmak amacıyla gittiğini, bir şirkete bir kısım belgeleri düzenleyip verdiğini, daha sonra adına şirket kurulduğunu öğrendiğini, şirket müdürlüğü gibi bir görevi bulunmadığını savunması karşısında, maddi gerçeğin kuşkuya yer bırakmayacak şekilde belirlenebilmesi açısından; şirketin tarh dosyası ilgili vergi dairesinden getirtilerek, şirketin kuruluşuna ilişkin belgelerdeki yazı ve imzaların sanığa ait olup olmadığının belirlenmesi için, şirketin kuruluş tarihine en yakın, tercihen daha önceki tarihlerde atılmış bol miktarda samimi imza ve yazı örneklerini içerir belgelerin çeşitli kurum ve kuruluşlardan araştırılarak temini, ayrıca huzurda bol miktarda yazı ve imza örnekleri alınarak bilirkişi incelemesi yaptırılmasından sonra sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükmü kurulması yasaya aykırı,
+2)Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 20.12.2021 tarihinde oy birliğiyle karar verildi.
