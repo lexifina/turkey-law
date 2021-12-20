@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/16825 E. , 2021/12827 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+
+1) ... Vergi Dairesi mükellefi olan sanığın, 2008 yılına ait defter ve belgeleri 08.07.2013 tarihinde tebliğ edilen yazı ile istenmesine rağmen yasal süresi içerisinde ibraz etmeyerek atılı defter, kayıt ve belgeleri gizleme suçunu işlediği iddia ve kabul edilen kamu davasında, sanığın suçlamaları kabul etmediği, defter ve belgelerini Ankara 8. Sulh Hukuk Mahkemesine 05.10.2009 tarihinde teslim ettiğini beyan ettiği, sanığın savunması doğrultusunda Vergi Denetim Büro Başkanlığı tarafından Ankara 8. Sulh Hukuk Mahkemesine sanığın 2008 yılı defter ve belgelerini ibraz edip etmediği hususunun sorulduğu, Mahkemece 09.07.2014 tarihinde sanık tarafından 2008 yılına ait defteri kebir ve yevmiye defterini ekte sunduğuna dair dilekçesinin bulunduğunu ancak ne tür belgelerin teslim alındığına dair her hangi bir belge düzenlenmediği ve dosyada bu konuda bir belge bulunmadığı şeklinde cevap verildiği anlaşılmakla; sanığın atılı suçtan beraati yerine delillerin takdirinde hataya düşülerek mahkumiyetine karar verilmesi yasaya aykırı,
+2) Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 20.12.2021 tarihinde oy birliğiyle karar verildi.
