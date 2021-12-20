@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2021/12382 E. , 2021/15505 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtay'ca incelenmesi, bir kısım davalılar vekili tarafından istenilmekle, dosya incelendi, gereği görüşülüp düşünüldü:
+- K A R A R -
+1-Dava dosyasında uyuşmazlık konusu anataşınmazın bulunduğu parsellere ait tüm malikleri gösteren son tapu kaydının dosya arasına alınmadığı anlaşılmakla taraf beyanlarına başvurulmak sureti ile anataşınmazın kurulu olduğu parsel numaraları tespit edilerek ,anataşınmazın üzerinde kurulu olduğu tüm parsel ya da parsellerde kat mülkiyeti veya kat irtifakı kurulup kurulmadığı, birden fazla parselde kurulu ise 5711 sayılı Yasa ile değişik 634 sayılı Kat Mülkiyeti Yasası hükümlerine göre toplu yapı yönetimine geçilip geçilmediği, geçilmiş ise tarihi, 5711 sayılı Yasa ile değişik Kat Mülkiyeti Yasası'nın 66. ve 67. maddeleri gereğince toplu yapıyı oluşturan imar parselleri ve ortak yerlerin tapuda birbirleriyle bağlantıları sağlanmak suretiyle irtibatlandırılıp irtibatlandırılmadığı sorularak buna ilişkin tapu kayıtlarının 8 yönetim planı değişiklik tarihindeki malikleri gösterir 9 ve toplu yapı yönetim planı örneğinin, toplu yapı kurulmamış ise ilgili ada ve parsellere ait tapu kayıtları ile taşınmaza ait yürürlükteki yönetim planları örneklerinin tapu müdürlüğünden,
+2- Site yönetimine ait yönetim planı değişikliği işlem ve kararlarını belirtir toplantı evraklarını içerir karar defterinin ilgili site yönetiminden
+Sorularak alınacak cevap yazılarının dosya içerisine konulmasından ve istenilen hususların yerine getirildiğinin mahkeme hakimince bizzat denetlenmesinden sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine yeniden GERİ ÇEVRİLMESİNE, 20/12/2021 gününde oybirliğiyle karar verildi.
