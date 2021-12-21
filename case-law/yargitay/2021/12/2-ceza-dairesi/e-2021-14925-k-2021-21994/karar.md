@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2021/14925 E. , 2021/21994 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü:
+Mahkemenin 28.10.2009 tarihli ve 2009/1030 E., 2009/959 K. sayılı kararının sanık müdafii tarafından temyizi üzerine Yüksek Yargıtay 13. Ceza Dairesinin 19.12.2013 tarihli ve 2013/36344 E., 2013/40460 K. sayılı ilamı ile bozma karar verildiği, bozma sonrası yapılan yargılama sonucu bozma ilamına uyularak, sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verildiği, sanığın denetim süresi içinde yeni bir suç işlediğinin ihbarı üzerine, 19.02.2014 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin kararın açıklanmasına karar verildiği, bozmadan önce verilen kararın, Yüksek Yargıtay 13. Ceza Dairesinin 19.12.2013 tarihli ve 2013/36344 E., 2013/40460 K. sayılı ilamı ile incelenip sonuçlandırılmış olması ve Yargıtay Birinci Başkanlık Kurulunun 03.11.2020 tarihli ve 245 sayılı kararıyla 13. Ceza Dairesinin kapatılarak dosyalarının Yüksek 6. Ceza Dairesine devredilmesi nedeniyle bozma sonrası kurulan hükmün açıklanmasının geri bırakılmasına ilişkin kararın, açıklanması ile verilen kararı temyizen inceleme görevi 6. Ceza Dairesine ait olduğundan dairemizin GÖREVSİZLİĞİNE, dosyanın Yüksek Yargıtay 6. Ceza Dairesine gönderilmesine, 21.12.2021 gününde oy birliğiyle karar verildi.
