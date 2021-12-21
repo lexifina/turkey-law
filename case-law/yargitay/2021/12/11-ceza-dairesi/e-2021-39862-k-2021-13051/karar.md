@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/39862 E. , 2021/13051 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle dolandırıcılık
+
+Sanıkların ev satışı için gazete ilanı verdikleri, katılanın ilandaki telefonu aradığında sanıkların 10.000 TL'si peşin kalanı taksit olarak satış yapacaklarını belirttikleri, bunun üzerine katılanın sanıklar ile buluştuğu ve sanıkların katılana evi gösterdikleri, katılanın evi almayı kabul etmesi üzerine sanıkların 200 TL aldıkları, ertesi gün birlikte belediyeye gittiklerinde katılanın 1.500 TL daha verdiği, ancak katılanın sanıklara bir daha ulaşamadığı, sanıkların bu şekilde dolandırıcılık suçunu işlediklerinin iddia edildiği olayda; katılanın gazetede gördüğü ilan üzerine, sanıklarla yüzyüze görüşüp, anlaşma yaptıktan sonra toplamda 1700 TL'yi sanıklara elden teslim etmesi karşısında sanıkların, 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. madde fıkraları gereğince uzlaştırmaya tabi olan TCK'nin 157/1. maddesinde düzenlenen basit dolandırıcılık suçundan mahkumiyeti yerine, suç vasfında yanılgıya düşülerek nitelikli dolandırıcılık suçundan hüküm kurulması,
+Yasaya aykırı, sanıklar müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 21.12.2021 tarihinde oy birliğiyle karar verildi.
