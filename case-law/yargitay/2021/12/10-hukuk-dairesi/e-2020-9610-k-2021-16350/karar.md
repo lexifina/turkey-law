@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2020/9610 E. , 2021/16350 K.
+
+"İçtihat Metni"
+Mahkemesi : ... Bölge Adliye Mahkemesi ...Hukuk Dairesi
+
+İş kazasından kaynaklanan maddi ve manevi tazminat davasının yapılan yargılaması sonunda; İlk Derece Mahkemesince ilâmda yazılı nedenlerle davanın kısmen kabulüne dair verilen karara karşı davalılar vekilleri tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi ... Hukuk Dairesince istinaf başvurularının esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi .... Hukuk Dairesince verilen kararın, davalılar vekilleri tarafından temyiz edilmesi ve de davalı .... İnş. Taah. Gıda San. Tic. Ltd. Şti. avukatı tarafından duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 21/12/2021 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü duruşmalı temyiz eden davalı ...İnş. Taah. Gıda San. Tic. Ltd. Şti. adına Av. ... geldi. Davacı ve diğer davalı adına gelen olmadı. Duruşmaya başlanarak, hazır bulunan avukatın sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Denizli Ticaret Sicil Müdürlüğü’nden 0270047019400015 Mersis numaralı, 719- ... Ticaret Sicil numaralı davalı Danta şirketinin 2013 (dahil) ve 2021 (dahil) yılları arasındaki ticaret sicil kaydı değişikliklerinin, bu değişikliklere esas belgelerin ve ticaret sicil gazetesi kayıtlarının celp edilip dosyaya eklenmesinden sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 21/12/2021 gününde oybirliğiyle karar verildi.
