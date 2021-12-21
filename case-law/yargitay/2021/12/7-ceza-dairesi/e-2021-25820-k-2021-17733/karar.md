@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/25820 E. , 2021/17733 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 1219 sayılı Kanuna aykırılık
+HÜKÜM : İlk derece mahkemesince verilen hükümlülük kararının kaldırılarak yerine beraat kararı verilmesi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 3359 sayılı Yasaya muhalefet suçundan verilen beraat hükmüne yönelik şikayetçi vekilinin istinaf başvurusunun 5271 sayılı CMK'nun 279/1-b maddesi uyarınca suçtan zarar görmemesi nedeniyle reddine dair İstanbul Bölge Adliye Mahkemesi 16. Ceza Dairesi'nin kararının 5271 sayılı CMK'nun 279/1. maddesinin son cümlesi uyarınca itiraza tabi olduğu, bu karar yönünden şikayetçi vekilinin itirazı üzerine dosyanın itiraz merciine gönderildiği ve itiraz mercii olan İstanbul Bölge Adliye Mahkemesi 17. Ceza Dairesi'nin 14.07.2020 tarih ve 2020/51 Değişik iş sayılı kararı ile vaki itirazın reddine karar verildiği, şikayetçi vekilinin temyiz talep ve kapsamının sanık hakkında 1219 sayılı Yasaya aykırılık nedeni ile verilen beraat kararına yönelik olduğu anlaşılmakla,
+Açılan kamu davasının niteliğine göre, suçtan doğrudan zarar görmeyen ve bu nedenle davaya katılma hakkı bulunmayan Sağlık Bakanlığının davaya katılma ve hükmü temyize yetkisi bulunmadığı anlaşılmakla, şikayetçi vekilinin temyiz inceleme isteğinin 5271 sayılı CMK'nun 298/1. maddesi gereğince REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın İstanbul 43. Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için İstanbul Bölge Adliye Mahkemesi 16. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.12.2021 tarihinde oy birliğiyle karar verildi.
