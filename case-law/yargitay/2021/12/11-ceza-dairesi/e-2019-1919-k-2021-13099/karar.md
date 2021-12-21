@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2019/1919 E. , 2021/13099 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+
+Katılan ... adına 01.04.2015 tarihli dilekçe ile temyiz isteminden vazgeçtiğini beyan eden Av. ...'ı tevkil eden Av. ... adına düzenlenmiş 17.10.2011 tarihli vekaletnamede temyizden feragat yetkisi bulunmadığı, katılandan vekilinin temyiz isteminden vazgeçme istemine karşı diyeceği sorulup düzenlenecek tutanağın ya da temyizden vazgeçmeyi de içeren vekaletnamenin temininden sonra iadesi için dosyanın tevdiine karar verildiği ancak ...'nin 22.05.2014 tarihinde öldüğünün anlaşılması üzerine katılanın mirasçıları belirlendikten sonra tevdi gereği yerine getirilerek iadesi için dosyanın mahalline gönderildiği, mahallinde mahkemesince Av.... ile müştekinin yasal mirasçıları olan çocukları ... ile ...'nin kayyımı olan ...'e meşruhatlı davetiye gönderildiği ancak yasal süre içinde istenilen belgelerin ibraz edilmediğinin ve davaya katılma taleplerinin de bulunmadığının anlaşılması karşısında şikayetçi adına vekilinin temyiz isteminin 5320 Sayılı Kanunun 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi uyarınca REDDİNE, 21.12.2021 tarihinde oybirliği ile karar verildi.
