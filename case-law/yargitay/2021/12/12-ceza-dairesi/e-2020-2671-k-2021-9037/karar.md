@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2020/2671 E. , 2021/9037 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 62/1, 50/1-a-4, 52/2-4,53/6. maddeleri
+uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı, sanık müdafii ve katılan vekili sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki yolcu minibüsü ile gündüz vakti, Rize-Ardeşen arasında yolcu taşımakta iken, yolcu olarak bulunan ölen ...’ın, ineceği yere yaklaşması üzerine, yanında oturan arkadaşı tanık ...'ın ifadesine göre, ölenin dolmuş şoförünün yanına giderek yol üzerinde inmek istediğini belirttiği ve yerine oturduğu, bunun üzerine sanığın hızını azaltması üzerine ölenin ayağa kalktığı ve kapıya doğru yönelerek, elini demirlerden tuttuğu, bu sırada aracın ortasında bulunan otomatik yolcu kapısını açıldığı, dolmuşun tamamen durmadan açık olan kapısından ölenin indiği sırada dengesini kaybederek yere düştüğü ve kafasını sert bir cisme çarpması sonucu künt kafa travmasına bağlı kafa tası kırıkları ile birlikte gelişen beyin kanaması sonucu öldüğü, sanığın asli kusurlu olduğu ve kabul edildiği olayda; sanığın idaresindeki minibüs ile kapısı açık olarak seyretmediği, indireceği yere yaklaşması üzerine, yavaşladığı anda kapısını açması nedeni ile bilinçli taksirin koşulları oluşmadığından tebliğnamedeki görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; sanık müdafiinin sanığın kusuru olmadığına, hükmün açıklanmasının geri bırakılması gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+Taksirli suçlar açısından temel cezanın belirlenmesinde; TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle, aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, asli kusurlu olarak meydana getirdiği kaza sonucu bir kişinin ölmesine neden olan sanık hakkında, adalet ve hakkaniyet kuralları uyarınca cezada orantılılık ilkesi gözetilerek alt sınırdan uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması;
+
+Bozmayı gerektirmiş olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA; 21.12.2021 tarihinde oybirliğiyle karar verildi.
