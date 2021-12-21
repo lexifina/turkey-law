@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2021/9762 E. , 2021/16325 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, iş kazası sonucu maluliyete uğrayan sigortalının manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, (kapatılan)... Hukuk Dairesinin bozma kararına uyularak ilamında belirtildiği şekilde, davanın reddine karar vermiştir.
+Hükmün , davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, davacı sigortalının iş kazası sebebiyle sürekli iş göremezliğine dayalı manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, davacı tarafın manevi tazminat talebinin, kusurunun diğer kusurluların kusurları ile illiyet bağı kesilecek şekilde sorumlu bulunamayacak nitelikte görülmekle reddine karar verilmiştir.
+Mahkemenin davanın reddine ilişkin 19/06/2018 tarihli ilk kararının, kapatılan 21. Hukuk Dairesi’nin 03/12/2019 tarih ve 2019/2718 E.- 2019/7441 K. sayılı ilamıyla; trafik - işçi sağlığı ve iş güvenliği konularında uzman 3 kişilik bilirkişi heyetine konuyu incelettirmek, olayın meydana gelmesinde işverenin az da olsa kusurlu olduğu ve tarafların dosyada mevcut kusur raporlarına itirazları da gözetilerek, tarafların kusur oranlarını belirler şekilde yöntemince rapor almak gerektiği yönünden bozulduğu, bozmaya uyularak yapılan yargılamada mahkemece alınan 28/03/2021 tarihli kusur bilirkişi heyetinin ek raporunda davacı sigortalının %15 oranında, davalı ...İnş. Tar. Turz. Pet. Oto. San. ve Tic. Ltd. Şti'nin kazalının unuttuğu bal kavanozunun uçuş saatinden önce havaalanına götürülerek kendisine verilmesi yönünde talimatlandırılmış olması ve kazalının bu talimatı yerine getirebilmek amacıyla aracı hızlı kullanması nedeniyle olayın meydana gelmesinde %10 oranında, dava dışı sürücü ...’ın %75 oranında kusurlu olduğunun belirtildiği ancak mahkemenin gerekçesinde, Yargıtay uygulamaları ile kazalı davacının ve de 3. kişinin kusurlarının, davalı işverenin kusurundan ayrı ayrı yüksek olduğunun, birlikte kazadaki kusurlu olan tarafların tamamı aleyhine açılmayan iş bu davada gerek 3. kişinin, gerekse davacının kusur oranlarının, davalı işverenin, kaza ile ilişkisini , illiyet bağını kesecek oranda, yüksek miktarda olduğunun ve (kapatılan) ...Hukuk Dairesi'nin bozma ilamındaki muhalif görüşün de dikkate alındığını belirterek davanın reddine karar verdiği ve dolayısıyla dairenin bozma ilamına uygun şekilde hüküm tesis edilmediği anlaşılmaktadır.
+Mahkemece yapılacak iş, oluşa uygun olarak düzenlenen 28/03/2021 tarihli kusur raporunda belirlenen kusur oranlarını hükme esas alarak davacıya uygun bir manevi tazminata hükmetmekten ibarettir.
+Mahkemece bu maddi ve hukuki olgular nazara alınmaksızın yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz eden ilgiliye iadesine, 21/12/2021 gününde oy birliğiyle karar verildi.
