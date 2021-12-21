@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2020/2486 E. , 2021/9084 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 223/2-c maddesi gereği beraat (katılan sanık ... hakkında)
+TCK'nın 85/2, 62/1 maddeleri ile CMK'nın 231/8 maddesi gereğince hükmün açıklanmasının geri bırakılması (katılan sanık ... hakkında)
+Temyiz edenler : Katılan sanık ... müdafii
+
+Taksirle öldürme suçundan katılan sanık ...'in beraatine ilişkin hüküm, katılan sanık ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+(I)Katılan sanık ... hakkında verilen hükmün açıklanmasının geri bırakılması kararına ilişkin;
+Katılan sanık ... müdafinin 23/12/2015 tarihli temyiz dilekçesinin incelenmesinde, taleplerinin katılan sanık ... hakkında verilen beraat kararına ilişkin olduğu, ayrıca katılan sanık ... hakkında verilen hükmün açıklanmasının geri bırakılması kararının itiraza tabi olduğu ve itiraz mercii İzmir 11.Ağır Ceza Mahkemesinin de bu karar hakkında yapılan itiraz üzerine inceleme yaparak kesin olarak karar verdiği görülmekle bu hususta talep olmadığından inceleme yapılmasına yer olmadığına,
+(II)Katılan sanık ...'in beraatine ilişkin yapılan temyiz itirazlarının incelenmesinde;
+Katılan sanık ..., gündüz vakti, meskun mahal dışı, bölünmüş, asfalt kaplama otoyolda sağ şeritte seyrederken, gideceği istikametin ters yönde kaldığını fark ettiğinde, hareketli trafikte sola yönelerek U dönüşü yapmak için gişelerden ters dönüşle Buca yönüne girmek için manevra yaptığı esnada, aracının sol yan kısmına, sol şeritte düz seyreden katılan sanık sürücü...'in otomobilin ön kısmıyla çarpmasıyla, katılan sanık ... ve ...'in hayati tehlike geçirecek, katılan sanık ...'in aracında yolcu Figen'in ölümü, diğer bir yolcu Sevgi'nin basit tıbbi müdahale ile giderilebilir şekilde yaralanmasıyla sonuçlanan olayda; katılan sanık ...'in yaklaşan araçların hız ile mesafeleri kale almadan geniş açıyla solda kalan şeritlerdeki akan trafiği de dikkate almayarak, U dönüşü yapmak için sola yönelip, nizamlara aykırı şekilde yolu dik kesecek şekilde büyük bölümünü kapatarak, sol şeritten gelerek düz seyreden araç trafiğinin gidiş yönünü kapatarak kazaya sebebiyet verdiği, katılan sanık ...'in yanında seyreden araç sebebiyle U dönüşü yapmakta olan katılan sanık ...'in aracını görmediğinden çarpışmayı önlemek için tedbir almasının mümkün olmaması karşısında mahkemece katılan sanık ...'in kusuru bulunmadığından bahisle hakkında beraat kararı verilmesinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre katılan sanık ... müdafiinin kusur durumuna ve eksik araştırma sonucu hüküm kurulduğuna ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 21/12/2021 tarihinde oybirliğiyle karar verildi.
