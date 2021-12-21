@@ -1,0 +1,45 @@
+T.C.
+İSTANBUL
+13. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2021/232 Esas
+KARAR NO : 2021/953
+
+DAVA : İstirdat (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 05/04/2021
+KARAR TARİHİ : 21/12/2021
+
+Mahkememizde görülmekte olan İstirdat (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+DAVA:
+Davacı vekili dava dilekçesinde özetle;Müvekkili şirket ile davalı arasında 6361 sayılı Finansal Kiralama, Faktoring ve Finansman şirketleri kanunu çerçevesinde 18.02.2019 tarih ve... numaralı finansal kiralama sözleşmesinin akdedildiği ve bu sözleşmenin 6361 sayılı yasanın 22. Maddesi gereğince Finansal Kurumlar Birliği tarafından 18.02.2019 tarihinde ... tescil numarası ile tescil edilerek sözleşme konusu menkullerin, 1 Adet 2019 Model, .. Seri Numaralı (1800)lük Bazlı Laminasyon Makinası “nin davalıya kiralandığını, davalı şirketin Finansal Kiralama Sözleşmesinden doğan kira bedelleri toplamını ve temerrüt faizlerini vadesinde ödemediğinden temerrüde düştüğünü bu nedenle adına ve diğer müşterek borçlu müteselsil kefil muhataplara Beyoğlu ... Noterliği'nin 30.09.2020 tarih ve ... yevmiye numaralı ihtarnamenin keşide edildiğini, Keşide edilen ihtarname ile 60 günlük yasal süre içinde kira borcunun ödemesi aksi taktirde sözleşmelerin fesih edileceği ihtarının yapıldığını, davalının kendisine verilen sürenin sona ermesine rağmen borcunu ödemediğini, davalı şirketin 6361 sayılı Finansal Kiralama Kanunu ve Finansal Kiralama Sözleşmesi hükümlerine göre yükümlülüklerini ve edimlerini verilen süre içerisinde yerine getirmediğini, dolayısıyla sözleşmenin feshedildiğini, sözleşmenin fesih edilmesiyle davalının kiralanan menkul malı müvekkili şirkete iade yükümlülüğünün doğduğunu, davalının kiralananı müvekkili şirkete teslim/iade etmediğinden Istanbul ... Asliye Ticaret Mahkemesinin...D.iş dosyası ile ihtiyati tedbir kararı alındığını ifade ederek, fazaya ilişkin haklarının saklı kalması kaydı ile kiralanan menkul malların aynen teslimine, ihtiyati tedbir kararının hüküm kesinleşene kadar devamına, yargılama gideri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
+CEVAP:
+Davalıya dava dilekçesi, tensip tutanağı ve duruşma gününü bildirir tebligatların usulüne uygun tebliğ edildiği ancak davalının cevap dilekçesi sunmadığı ve duruşmalara da katılmadığı anlaşılmıştır.
+GEREKÇE:
+Dava; Taraflar arasında akdedilen Finansal Kiralama Sözleşmesi'ne konu malın aynen iadesi talebinden ibarettir.
+Davacı vekili davada;Finansal Kurumlar Birliği'nden onaylı 15.02.2019 tarihli... Tescil Numaralı,... Sözleşme Numaralı, Finansal Kiralama Sözleşmesi, Beyoğlu... Noterliğinden 30.09.2020 tarihli... yevmiye numaralı ihtarname, fatura ve teslim tesellüm belgesi, İstanbul ... Asliye Ticaret Mahkemesi'nin ... D. iş sayılı dosyası, bilirkişi incelemesi ve sair yasal her türlü delile dayanmıştır.
+Taraflar arasındaki 15.02.2019 tarihli ve... sözleşme nolu finansal kiralama sözleşmesi 6361 sayılı yasanın 22. maddesi hükmüne uygun olarak ve düzenleme şeklinde yapılmıştır. Sözleşmede yazılı taşınır mallar, kiralayan davacı tarafından kiracı davalıya teslim olunmuştur.
+Mahkememiz tarafından İstanbul ... Asliye Ticaret Mahkemesi'ne müzekkere yazılarak... D.İş sayılı dosyasının incelenmek üzere mahkememize gönderilmesi istenilmiş olup İstanbul ... Asliye Ticaret Mahkemesi tarafından cevaben... D.İş sayılı dosyanın aslının Mahkememize gönderildiği bildirilmiştir.
+Mahkememiz tarafından iddia ve dosya kapsamında toplanan tüm deliller ile tarafların ilişki dönemini kapsayan tarafların 2019, 2020 yıllarına ait ticari defter ve dayanağı belgeler üzerinde bilirkişi incelemesi yaptırılarak, taraflar arasında akdedilen FKS'nin fesih koşullarının oluşup oluşmadığının, oluştu ise FKS'ye konu malların iadesi koşullarının oluşup oluşmadığının ve taraf defterlerinin usulüne uygun düzenlenip düzenlenmediğinin tespiti için dosyanın bilirkişiye tevdine karar verilmiş olup bilirkişi tarafından sunulan 25.10.2021 tarihli raporda ayrıntısı açıklandığı üzere sonuç olarak "... Taraflar arasında 6361 sayılı Finansal Kiralama, Faktoring ve Finansman şirketleri kanunu gereğince 18.02.2019 tarihinde...numaralı Finansal kiralama sözleşmesi akdedilmiş ve bu sözleşme Finansal Kiralama, Faktoring ve Finansman şirketleri kanununun 22. maddesi gereğince Finansal Kiralama, Faktoring ve Finansman şirketleri Birliği tarafından 18.02.2019 tarihinde,...numarası ile tescil edilmiştir.
+Finansal kiralamaya konu olan malın, 6361 Sayılı yasanın 23/1 Maddesi gereğince kiralayan şirketin mülkiyetinde olduğu, Anılan yasanın 24/1-2 maddesi gereğince de, kiracı sözleşmeler süresinde finansal kiralama konusu malların zilyedi olup, malları sözleşmelerde öngörülen şart ve hükümlere göre özenle kullanmak zorunda olduğu, 6361 sayılı yasanın 30. maddesine göre sözleşme süresinin dolması ve sözleşmenin diğer sebeplerle sona ermesi, 31. Maddesi hükmüne göre de, sözleşmenin ihlali hallerinde, 6361 sayılı yasanın 32. Ve 33. Maddeleri gereğince kiracı finansal Kiralama konusu mal yahut malları, kiralayana derhal geri vermekle mükellef olduğundan,
+Dava konusu ...numaralı Finansal Kiralama Sözleşmesi gereği davalı kiracının kira taksitlerini üst üste 2 ve daha çok ödemediği ve davacı tarafından 60 gün önelli ihtara muhatap olduğu, 60 gün sonunda davalının 48.010,27 TL kira borcunu ödemediğinden 6361 sayılı FKK. 31/1 madde hükmü uyarınca davacının kiralanan malın iadesini talep edebileceği yönünde yasal tüm koşulların oluştuğundan,
+Davacı şirketin, davalıdan ; Kiralamanın konusu proforma faturada tanımı yapılan, 1 ADET 2019 MODEL, A0010 SERİ NUMARALI (...)...LAMİNASYON MAKİNASI'nın tüm ekipman ve aksesuarları ile birlikte iadesi talebinde bulanabileceği" tespit ve rapor edilmiştir.
+Bilirkişi raporu davacı vekiline ve davalıya tebliğ edilmiştir.Davacı vekili tarafından rapora karşı beyan dilekçesi sunulmuştur.
+Davalıya ihtaratlı olarak 2019, 2020 yıllarına ait ticari defter ve dayanak kayıtlarını sunması için tebligat çıkartıldığı ancak davalı ihtaratlı tebligata rağmen inceleme günü gelmemiş olup ticari defter ve belgelerini de sunmamıştır.
+Finansal Kiralama konusu mal, 6361 Sayılı yasanın 23/1. maddesi gereğince kiralayan şirketin mülkiyetindedir. Aynı yasa 24/1-2 maddeleri gereğince, kiracı, sözleşme süresinde finansal Kiralama konusu malın zilyedi olup, malı sözleşmede öngörülen şart ve hükümlere göre özenle kullanmak zorundadır. 6361 Sayılı Yasanın 30/1 maddesine göre sözleşmede sürenin dolması ve 31/1. maddesi hükmüne göre de sözleşmenin ihlali hallerde aynı yasanın 32. ve 33. maddeleri gereğince kiracı finansal kiralama konusu mal yahut malları kiralayana derhal geri vermekte yükümlüdür.
+Dosya içeriği ve toplanan tüm deliller birlikte değerlendirildiğinde davalı kiracının Finansal Kiralama bedelini ödemediği, Finansal Kiralama bedelini ödediğini yahut ödemesi gerekmediğini, istenebilir olmadığını, Medeni Yasanın 6. ve HMK “nun 200 ve izleyen maddeleri hükümleri uyarınca yasal delillerle kanıtlayamadığı, davacı tarafın taraflar arasında yapılan Finansal Kiralama Sözleşmesine göre işlem yaptığı anlaşılmıştır. Saptanan hukuksal duruma göre davanın kabulü ile 1 Adet 2019 Model...Seri No'lu (...)'lük Su Bazlı Laminasyon Makinası'nın tüm ekipman ve aksesuarları ile birlikte davalıdan alınarak davacıya iadesi ve teslimine, İstanbul... Asliye Ticaret Mahkemesinin... D.İş sayılı dosyasından verilen ihtiyati tedbir kararının karar kesinleşinceye kadar devamına karar vermek yasal ve yerinde görülmüştür.
+Bu itibarla;
+HÜKÜM:
+Davanın KABULÜ ile;
+1-) 1 ADET 2019 MODEL ...SERİ NO'LU (1800)'LÜK SU BAZLI LAMİNASYON MAKİNASI'nın tüm ekipman ve aksesuarları ile birlikte davalıdan alınarak davacıya iadesi ve teslimine
+2-)İstanbul ... Asliye Ticaret Mahkemesinin ... D.İş sayılı dosyasından verilen ihtiyati tedbir kararının karar kesinleşinceye kadar devamına,
+3-)Harçlar yasası uyarınca alınması gereken 1.366,20-TL nispi karar ve ilam harcından başlangıçta peşin alınan 341,55-TL harcın mahsubu ile bakiye 1.024,65-TL harcın davalıdan tahsili ile hazineye gelir kaydına,
+4-)Davacının yaptığı 59,30-TL başvuru harcı, 341,55-TL Peşin harç, 8,50 -TL vekalet harcı, 1.019,00-TL bilirkişi ücreti ile davetiye masrafı olmak üzere toplam 1.428,35-TL yargılama giderinin davalıdan tahsili ile davacıya verilmesine,
+5-)Davacı duruşmalarda kendisini bir vekil ile temsil ettiğinden hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13/1 maddesi uyarınca 5.100,00-TL maktu vekalet ücretinin davalıdan tahsili ile davacıya verilmesine,
+6-)Davacının gider avansından artan bakiyesinin karar kesinleştiğinde re'sen davacıya/vekiline iadesine,
+Dair davacı vekilinin yüzünde, davalının yokluğunda; tarafların gerekçeli kararı tebliğ tarihinden itibaren iki hafta içerisinde mahkememize verecekleri bir dilekçe ile veya başka bir mahkeme aracılığı ile mahkememize gönderecekleri dilekçe ile HMK 341. madde uyarınca İstanbul Bölge Adliye Mahkemesi nezdinde istinaf yoluna başvurma hakları hatırlatılmak suretiyle verilen karar açıkça okunup usulen anlatıldı. 21/12/2021
+
+Katip
+E-imzalı
+
+Hakim
+E-imzalı
