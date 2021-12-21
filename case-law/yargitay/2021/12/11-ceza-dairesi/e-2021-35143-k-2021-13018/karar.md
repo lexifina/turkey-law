@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/35143 E. , 2021/13018 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+
+5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 311. maddesine göre, eski hale getirme talebiyle birlikte temyiz talebinde de bulunulması halinde inceleme mercii Yargıtay'ın ilgili dairesi olduğundan; er olarak askerliğini yapmakta olan sanığın yokluğunda verilen mahkumiyet hükmünün, 09.05.2014 günü aynı askeri birlikte uzman jandarma olarak görev yaptığı anlaşılan ... isimli şahsa tebliğ edildiği, 7201 sayılı Tebligat Kanunu'nun 14. maddesi uyarınca astsubaylar hariç olmak üzere erata yapılacak tebliğlerin, kıta kumandanı ve müessese amiri gibi en yakın üste yapılması gerektiğinden, gerekçeli kararın tebliği geçersiz olup, yokluğunda verilen hükmün, sanığa tebliğ olunduğuna dair dosyada başkaca belgeye de rastlanmadığından eski hale getirme isteminin yerinde ve sanığın öğrenme üzerine 20.05.2016 tarihinde yaptığı temyiz başvurusunun süresinde olduğu kabul edilerek yapılan incelemede;
+Sanığa yüklenen güveni kötüye kullanma suçu nedeniyle, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34.maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. madde fıkraları gereğince uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun tayin ve takdiri zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 21.12.2021 tarihinde oy birliğiyle karar verildi.
