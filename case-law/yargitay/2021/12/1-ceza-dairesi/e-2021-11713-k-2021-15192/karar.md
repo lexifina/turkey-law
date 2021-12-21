@@ -1,0 +1,18 @@
+1. Ceza Dairesi 2021/11713 E. , 2021/15192 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli kasten öldürme
+HÜKÜMLER : 1) Silifke Ağır Ceza Mahkemesinin 12.02.2021 gün, 2019/517 Esas, 2021/94 Karar sayılı kararı ile; sanık hakkında maktule yönelik nitelikli kasten öldürme suçundan 5237 sayılı TCK'nin 82/1-d, 21/2, 29, 62, 53. maddeleri uyarınca “12 yıl 6 ay ” hapis cezası,
+2) Hükmün sanık müdafileri, katılan ... ve katılan Bakanlık vekilinin istinafı üzerine, ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 31.05.2021 gün, 2021/1059 Esas, 2021/854 Karar sayılı kararı ile; “istinaf başvurularının esastan reddine” dair kararı.
+
+TÜRK MİLLETİ ADINA
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 31.05.2021 gün, 2021/1059 Esas, 2021/854 Karar sayılı kararının, sanık müdafii, Bölge Adliye Mahkemesi Cumhuriyet savcısı, katılan Bakanlık vekili tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Sanık hakkında hükmolunan cezanın 5 yıl hapis cezasının üzerinde olması nedeniyle bölge adliye mahkemesi kararının temyize tabi olduğu belirlenerek yapılan incelemede;
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 31.05.2021 gün, 2021/1059 Esas, 2021/854 Karar sayılı "istinaf başvurularının esastan reddine dair" hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanık müdafiinin; suç vasfına ve haksız tahrik indiriminin üst sınırdan yapılması gerektiğine, katılan Bakanlık vekilinin; doğrudan kast hükümlerinin uygulanması ve sanığa üst hadden indirimsiz ceza verilmesi gerektiğine, bölge adliye Cumhuriyet savcsının doğrudan kast hükümlerinin uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz sebeplerinin reddine,
+Ancak;
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 14/1. maddesinin "Kamu davasına katılma üzerine, mahkumiyete ya da hükmün açıklanmasının geri bırakılmasına karar verilmiş ise vekili bulunan katılan lehine Tarifenin ikinci kısmın ikinci bölümünde belirlenen avukatlık ücreti sanığa yükletilir." şeklindeki hükmü karşısında, kendisini vekille temsil ettiren katılan Aile ve Sosyal Hizmetler Bakanlığı lehine, sanık aleyhine vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirdiğinden, katılan Bakanlık vekilinin yerinde görülen temyiz sebeplerinin kabulü ile ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 31.05.2021 gün, 2021/1059 Esas, 2021/854 Karar sayılı “istinaf başvurularının esastan reddine dair” hükmünün CMK'nin 302/2. maddesi gereğince BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmediğinden 5271 sayılı CMK'nin 303/1-h. maddesi gereğince hüküm fıkrasının mahsus bölümüne “katılan Aile ve Sosyal Hizmetler Bakanlığı kendisini vekil ile temsil ettirdiğinden ilk derece mahkemesince verilen hüküm tarihinde yürürlükte bulunan (2021 yılı) Avukatlık Asgari Ücret Tarifesi hükümlerine göre 8.200,00 TL maktu avukatlık ücretinin sanıktan alınarak katılan Aile ve Sosyal Hizmetler Bakanlığına ödenmesine," şeklindeki paragrafın eklenmesi suretiyle TEMYİZ İSTEMLERİNİN DÜZELTİLEREK ESASTAN REDDİ ile HÜKMÜN ONANMASINA, hükmolunan ceza miktarı ve tutuklulukta geçen süre göz önüne alındığında, sanık müdafiinin tahliye talebinin REDDİNE,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Silifke Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21/12/2021 gününde oy birliğiyle karar verildi.
