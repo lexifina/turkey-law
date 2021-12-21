@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/41824 E. , 2021/13033 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+
+Yargıtay 15. Ceza Dairesinin 04.12.2019 tarihli 2019/12186 Esas ve 2019/14161 Karar sayılı bozma ilamından sonra mahkemece dosyanın uzlaştırmacıya tevdi edildiği, ilk uzlaştırma teklifinin yapıldığı 31.01.2020 tarihinden uzlaşmanın sağlanamadığına ilişkin raporunun uzlaştırma bürosuna verildiği 05.02.2020 tarihine kadar Ceza Muhakemesi Uzlaştırma Yönetmeliğinin 34. maddesi uyarınca dava zamanaşımının durduğu gözetilerek yapılan temyiz incelemesinde;
+Sanığa yüklenen “Güveni Kötüye Kullanma” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 24.10.2009 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık müdafisinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 21.12.2021 tarihinde oy birliğiyle karar verildi.
