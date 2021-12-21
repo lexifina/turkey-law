@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2021/4815 E. , 2021/9074 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm :TCK'nın 179/3-2, 62/1, CMK’nın 251/3, TCK'nın 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+CMK’nın 252. maddesindeki “251 inci madde uyarınca verilen hükümlere karşı itiraz edilebilir. Süresi içinde itiraz edilmeyen hükümler kesinleşir. İtiraz üzerine hükmü veren mahkemece duruşma açılır ve genel hükümlere göre yargılamaya devam olunur. Taraflar gelmese bile duruşma yapılır ve yokluklarında 223 üncü madde uyarınca hüküm verilebilir. Taraflara gönderilecek davetiyede bu husus yazılır. Duruşmadan önce itirazdan vazgeçilmesi hâlinde duruşma yapılmaz ve itiraz edilmemiş sayılır.” şeklindeki düzenleme karşısında bozma ilamı sonrası sanıklar hakkında CMK’nın 251. madde hükmü uygulanarak verilen mahkumiyet hükmünün itiraz kanun yoluna tabi bulunduğu, aynı Kanunun 264. maddesi uyarınca kabul edilebilir bir başvuruda mercide yanılmanın başvuranın hakkını ortadan kaldırmayacağı, mahkemece verilen kararın temyize değil, itiraza tabi olduğu nazara alınarak, sanığın 25/06/2021 havale tarihli temyiz isteminin, itiraz mahiyetinde olduğu değerlendirilerek CMK'nın 264/2. maddesi uyarınca dosyanın merciine gönderilmesi gerektiği, bu aşamada Dairemizce incelenecek bir hüküm bulunmadığı anlaşılarak dosyanın isteme uygun olarak incelenmeksizin mahalline iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 21.12.2021 tarihinde oybirliği ile karar verildi.
