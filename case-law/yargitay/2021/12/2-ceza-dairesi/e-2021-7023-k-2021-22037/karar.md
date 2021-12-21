@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2021/7023 E. , 2021/22037 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5326 sayılı Kabahatler Kanunu'na muhalefet
+HÜKÜM : İdari para cezası verilmesine yer olmadığına
+
+Dosya incelenerek gereği düşünüldü:
+Kabahat eyleminin düzenlendiği 3213 sayılı Maden Kanunu'nun 12/5. maddesinde, nispi nitelikte idari para cezası öngörülmesi nedeniyle, 5326 sayılı Kabahatler Kanunu’nun 20/3. maddesi uyarınca 8 yıllık soruşturma zamanaşımına tabi olduğu ve zamanaşımının dolmadığı belirlenerek yapılan incelemede;
+3213 sayılı Maden Kanunu'nun 12/5. maddesinde yer alan "...bu şekilde maden çıkartılması ve/veya sevk edilmesi Devlet malına karşı işlenmiş fiil sayılır. Bu fiili işleyenler adli takibat yapılmak üzere ilgili makamlara bildirilir." şeklindeki hüküm, suç tarihinden sonra 24.06.2010 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 5995 sayılı Yasa'nın 6. maddesiyle değiştirilmiştir. Buna göre; "ruhsatı olmadan veya başkasına ait ruhsat alanı içerisinde üretim yapıldığının tespiti halinde sevk edilen madene el konulur. Bu fiili işleyenlere, bu fıkra kapsamında üretilmiş olup, el konulan ve el konulma imkanı ortadan kalkmış olan tüm madenin ocak başı satış bedelinin üç katı tutarında idari para cezası uygulanır..." hükmüne yer verilmiştir. Söz konusu değişiklik sonrasında sanığın eyleminin suç olmaktan çıktığı, ancak 5326 sayılı Kabahatler Kanunu'nun 27/7. maddesi uyarınca, kovuşturma konusu fiilin suç değil de kabahat oluşturduğunun anlaşılması halinde, suçtan dolayı beraat kararı verilerek kabahat eylemi için idari yaptırım kararı verilmesi gerektiği gözetilmeden, sadece kabahat eylemi yönünden hüküm kurulduğu anlaşılmakla; hırsızlık suçundan açılan kamu davası ile ilgili zamanaşımı süresi içerisinde bu suçtan dolayı karar verilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin isteme aykırı olarak ONANMASINA, 21.12.2021 gününde oy birliğiyle karar verildi.
