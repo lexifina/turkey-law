@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2021/3763 E. , 2021/13321 K.
+
+"İçtihat Metni"MAHKEMESİ : ERZURUM 3. ASLİYE HUKUK (TÜKETİCİ) MAHKEMESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen malın ayıplı olmasından kaynaklanan misli ile değişim davasının kabulüne dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davalıların istinaf başvurusunun ayrı ayrı esastan reddine yönelik olarak verilen kararın, süresi içinde davalı ... Araç Tur. Taş. Oto. Kir. ve Yardım Hiz. Tic. San. Ltd. Şti. vekili ve duruşma istemiyle davalı ...Ş. vekili tarafından temyiz edilmesi üzerine; temyize konu edilen kararda dava değeri, duruşma sınırının altında olduğundan, duruşma isteğinin miktar yönünden reddiyle, süresinde olduğu anlaşılan temyiz isteğinin incelemesinin evrak üzerinde yapılmasına karar verilerek dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, temyiz olunan bölge adliye mahkemesi kararındaki yazılı gerekçelere ve özellikle, dava konusu aracın her türlü takyidattan ari olarak iade edileceğinin anlaşılmasına göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan bölge adliye mahkemesi kararının 6100 sayılı HMK’nın 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA, 4.661,20'şer TL bakiye temyiz harcının temyiz eden davalılara ayrı ayrı yükletilmesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 21/12/2021tarihinde oybirliği ile karar verildi.
