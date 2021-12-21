@@ -1,0 +1,39 @@
+Danıştay 3. Daire Başkanlığı 2018/499 E. , 2021/6317 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ÜÇÜNCÜ DAİRE
+Esas No : 2018/499
+Karar No : 2021/6317
+
+TEMYİZ EDEN (DAVALI) : … Vergi Dairesi Müdürlüğü
+VEKİLİ : Av. …
+KARŞI TARAF (DAVACI) : …
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : …. Vergi Mahkemesinin …. tarih ve E:…, K:… sayılı kararına yöneltilen istinaf başvurusuna ilişkin … Bölge İdare Mahkemesi …. Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı adına, kanuni temsilcisi olduğu … İnşaat Sanayi ve Ticaret Limited Şirketi'nin 6102 sayılı Türk Ticaret Kanunu'nun geçici 7. maddesi uyarınca ticaret sicilinden re'sen silindiği 18/02/2015 tarihinden önceki 2010 yılında indirim konusu yaptığı katma değer vergilerinin gösterildiği faturaları yasal defterlere kaydetmemesi nedeniyle indirimlerinin reddi suretiyle yeniden oluşturulan beyan tablosu uyarınca 2010 yılının Şubat ila Aralık dönemleri için re'sen salınan bir kat vergi ziyaı cezalı katma değer vergisi ile 213 sayılı Vergi Usul Kanunu'nun 353. maddesinin 1. bendi gereğince kesilen özel usulsüzlük cezasının kaldırılması istemine ilişkindir.
+İlk Derece Mahkemesi kararının özeti: Dava konusu vergi ve cezalara ilişkin ihbarnamelerin 16/11/2015 tarihinde davacının kanuni temsilcisi olduğu şirketin vekiline tebliğinin usulsüz olduğu, davacının ihbarnamelerden şirketin diğer kanuni temsilcisi …'nin uzlaşma talebinde bulunması üzerine 10/03/2016 tarihinde gerçekleştirilen uzlaşma görüşmesi sonucunda haberdar olduğu olayda öğrenme tarihi itibariyle zaman aşımına uğrayan vergi ve cezalarda hukuka uygunluk bulunmadığı gerekçesiyle değinilen vergi ve cezalar kaldırılmıştır.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusunun, usul ve hukuka uygun olduğu sonucuna varılan Vergi Mahkemesi kararının kaldırılmasını sağlayacak nitelikte görülmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca reddine karar verilmiştir.
+TEMYİZ EDENİN İDDİALARI : Davacının 2010 yılında alımlarının bir kısmını sahte faturalarla belgelendirdiği, bu durumun 213 sayılı Vergi Usul Kanunu'nun 30. maddesi uyarınca re'sen takdir nedeni olduğu, sahte faturalarda gösterilen katma değer vergilerinin indiriminin mümkün olmadığı, aynı zaman bu faturalarda yer alan mal ve hizmetler çin fatura alınmamış kabul edileceğinden aynı Kanun'un 353. maddesinin 1. bendi gereğince özel usulsüzlük cezasının kesildiği ileri sürülerek kararın bozulması istenilmektedir.
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+DANIŞTAY TETKİK HÂKİMİ …'IN DÜŞÜNCESİ : Temyiz isteminin reddi gerektiği düşünülmektedir.
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Üçüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+İNCELEME VE GEREKÇE:
+MADDİ OLAY :
+6102 sayılı Türk Ticaret Kanunu'nun geçici 7. maddesi uyarınca 18/02/2015 tarihinde ticaret sicilinden re'sen silinen şirketin kanuni temsilcisi olan davacı adına, … İnşaat Sanayi ve Ticaret Limited Şirketi'nin indirim konusu yaptığı katma değer vergilerinin gösterildiği faturaları yasal defterlere kaydetmemesi nedeniyle katma değer vergisi indirimlerinin reddi suretiyle 2010 yılının Şubat ila Aralık dönemleri için re'sen bir kat vergi ziyaı cezalı katma değer vergisi salınmış, 213 sayılı Kanunu'nun 353. maddesinin 1. bendi gereğince özel usulsüzlük cezası kesilmiştir.
+İLGİLİ MEVZUAT:
+5520 sayılı Kurumlar Vergisi Kanunu'nun, "Tasfiye" başlıklı 17. maddesine 5904 sayılı Kanun'un 6. maddesiyle eklenen ve 03/07/2009 tarihinde yürürlüğe giren 9. fıkrasında, tasfiye edilerek tüzel kişiliği ticaret sicilinden silinmiş olan mükelleflerin tasfiye öncesi ve tasfiye dönemlerine ilişkin olarak salınacak her türlü vergi tarhiyatı ve kesilecek cezaların, müteselsilen sorumlu olmak üzere; tasfiye öncesi dönemler için kanuni temsilcilerden, tasfiye dönemi için ise tasfiye memurlarından herhangi biri adına yapılacağı kurala bağlanmıştır.
+HUKUKİ DEĞERLENDİRME:
+Bir şirketin borçlu kılınabilmesi ancak tüzel kişilik kazandığı tarih ile bu kişiliğin sona erdiği tarih arasındaki zaman diliminde olanaklıdır. Türk Ticaret Kanunu hükümlerine göre şirketlerin tüzel kişilikleri ticaret sicilinden silinmesiyle sona ermektedir. Ticaret sicilinden kaydı silinen ve hukuksal varlığı sona eren bir kurumun bu tarihten sonra haklara sahip olması, borçlu kılınması, temsili, yargı yerlerinden koruma istemesi mümkün değildir. Bu nedenle tasfiye edilerek tüzel kişilikleri sona eren kurumlar vergisi mükellefleri adına, tasfiyeye giriş tarihinden önceki dönemlerle ilgili olsa dahi vergilendirme yapılması mümkün bulunmamaktadır. Tüzel kişiliği sona eren ve bu nedenle borçlandırılmasına hukuken imkan bulunmayan kurumların hukuksal varlığının devam ettiği dönemlere ait olup, ikmalen veya re'sen tarhı gereken vergi ve kesilecek cezalardan sorumlu tutulacaklar konusundaki hukuki boşluk, 5520 sayılı Kanun'un 17. maddesine eklenen ve yukarıda kuralına yer verilen 9. fıkra ile giderilmiştir.
+Buna göre; tüzel kişi kanuni temsilcisinin tasfiyesi tamamlanmış ve ticaret sicilinden kaydı silinmiş tüzel kişiler adına 03/07/2009 tarihinden itibaren yapılacak tasfiyeye giriş tarihinden önceki dönemlere ilişkin tarhiyatların muhatabı olabileceği, başka bir ifadeyle söz konusu tarhiyatların müteselsilen sorumlu olmak üzere kanuni temsilcilerden biri adına yapılabileceği açıktır.
+Yukarıda yer verilen yasal düzenlemeler uyarınca, tarhiyatın doğrudan kanuni temsilciler adına yapılabilmesi, asıl mükellefin tasfiye edilmesi ve tüzel kişiliğinin ticaret sicilinden silinmiş olması koşuluna bağlanmış olup tasfiye ve iflas hallerinde ticaret şirketlerinin mükellefiyetlerinin sona erdirilmesinde süreç; Türk Ticaret Kanunu ve Kurumlar Vergisi Kanunu'ndaki işlemler yerine getirilerek, tasfiye edilme veya iflasın kapanması tescil ve ilan edildikten sonra, tüzel kişiliğin ticaret sicili kayıtlarından terkin edilmesiyle gerçekleşmektedir.
+Ancak davacının kanuni temsilcisi olduğu … İnşaat Sanayi ve Ticaret Limited Şirketi'nin, 6102 sayılı Türk Ticaret Kanunu'nun geçici 7.maddesi uyarınca yapılan ihtar ve Türkiye Ticaret Sicili Gazetesi'nde yayınlanan ilana rağmen süresi içerisinde bildirimde bulunulmadığından, 18/02/2015 tarihinde ticaret sicilinden re'sen silindiği, yani 5520 sayılı Kurumlar Vergisi Kanunu'nun 17. maddesinin 9. fıkrasında yer verilen tasfiye süreci takip edilerek tasfiyesinin sonlandırılmadığı anlaşılmaktadır.
+Bu durumda, tasfiyeye girmeksizin 6102 sayılı Türk Ticaret Kanunu'nun geçici 7.maddesi uyarınca re'sen kaydı silinen şirket kanuni temsilcisi hakkında 5520 sayılı Kanun'un 17. maddesinin 9. fıkrasında öngörülen tasfiye koşulu gerçekleşmediği dikkate alındığında salınan vergi ve kesilen cezalar hukuka uygun düşmediğinden yazılı gerekçeyle verilen kararda sonucu itibarıyla hukuka aykırılık görülmemiştir.
+Nitekim Yasa Koyucu tarafından, 5520 sayılı Kanun'un 17. maddesinin 9. fıkrası kapsamına girmeyen tüzel kişilerin tüzel kişiliklerinin veya tüzel kişiliği olmayan teşekküllerin sona ermesi halinde, sona erme tarihinden önceki dönemlere ilişkin her türlü, vergi tarhiyatı ve ceza kesme işleminde uygulanacak düzenleme eksikliği, 213 sayılı Vergi Usul Kanun'nun 10. maddesine 7103 sayılı Kanun'un 9. maddesi ile eklenen 21/03/2018 tarihinde yürürlüğe giren fıkra ile giderilmiştir.
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1…. Bölge İdare Mahkemesi …. Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararına yöneltilen TEMYİZ İSTEMİNİN REDDİNE,
+2. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, kararın taraflara tebliğini ve bir örneğinin de belirtilen Vergi Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilkderece mahkemesine gönderilmesine, 21/12/2021 tarihinde oybirliğiyle kesin olarak karar verildi.
