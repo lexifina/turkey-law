@@ -1,0 +1,11 @@
+7. Hukuk Dairesi 2021/4656 E. , 2021/4121 K.
+
+"İçtihat Metni"7. Hukuk Dairesi
+MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+
+Davacı vekili tarafından, davalı aleyhine 29/06/2015 tarihinde verilen dilekçeyle muhdesatın aidiyetinin tespiti talep edilmesi üzerine yapılan duruşma sonunda; davanın kısmen kabulüne dair verilen 23/01/2020 tarihli hükmün istinaf yoluyla incelenmesi davacı vekili tarafından talep edilmiştir. Samsun Bölge Adliye Mahkemesi 1. Hukuk Dairesinin istinaf talebinin esastan reddine dair verilen kararın Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 21/12/2021 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... geldi. Karşı taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenin sözlü açıklamaları dinlenildi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği görüşülüp düşünüldü:
+-K A R A R-
+Davacı vekili, ortaklığın giderilmesi davasına konu edilen 280 parsel sayılı taşınmaz üzerindeki yapıların ve ağaçların müvekkili tarafından meydana getirildiğini belirterek; muhdesatın aidiyetinin tespitini talep etmiştir.
+Davalılardan ... ve ... davayı kabul etmiş, diğer davalılar ise davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulüne dair verilen karar hakkında, davacı vekili tarafından istinaf kanun yoluna başvurulmuş, bölge adliye mahkemesince istinaf başvurunun esastan reddine dair verilen karar, davacı vekilince temyiz edilmiştir.
+SONUÇ: Davalılardan ... ve ...ın kabul beyanı, taraflar arasındaki Tokat Sulh Hukuk Mahkemesinin 2015/693 Esas sayılı ortaklığın giderilmesi davası neticesinde satış bedelinin paylaştırılması sırasında göz önünde bulundurulmak üzere, dosya muhtevasına, dava evrakı ile yargılama tutanakları içeriğine, mevcut deliller mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre davacı vekilinin yerinde olmayan temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 21.12.2021 tarihinde oy birliğiyle karar verildi.
