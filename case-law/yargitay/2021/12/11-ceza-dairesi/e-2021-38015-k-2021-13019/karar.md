@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/38015 E. , 2021/13019 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Tebliğnamenin temyiz eden kısmında katılan vekili yazılmış ise de; katılan vekilinin 24.06.2021 tarihli dilekçesi ile kararın onanmasını talep ettiği belirlenerek sanık hakkında “Dolandırıcılık” suçundan verilen mahkûmiyet hükmüne yönelik sanığın temyizinin incelenmesinde;
+Sanığın üzerine atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle mahkemece dosyanın uzlaştırmacıya tevdi edildiği, ilk uzlaştırma teklifinin yapıldığı 19.09.2018 tarihinden uzlaşmanın sağlanamadığına ilişkin raporunun uzlaştırma bürosuna verildiği 01.10.2018 tarihine kadar Ceza Muhakemesi Uzlaştırma Yönetmeliğinin 34. maddesi uyarınca dava zamanaşımının durduğu gözetilerek yapılan temyiz incelemesinde;
+Sanığa yüklenen “Dolandırıcılık” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 26.06.2009 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 21.12.2021 tarihinde oy birliğiyle karar verildi.
