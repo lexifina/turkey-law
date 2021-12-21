@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2021/10526 E. , 2021/21961 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Oluşa ve dosya kapsamına göre; müştekinin 30.05.2013 tarihinde çalındığını farkettiği motosikletinin, kendi imkanları ile yaptığı araştırma neticesinde tanık ...’da olduğunu tespit ettiğinin, tanık ...,’in 05.07.2013 tarihli ifadesinde, yaklaşık 20 gün önce, seyyar hurdacılık yapan üvey kardeşinin suça konu motosikleti getirdiğini, hurda olarak aldığını söylediğini, kendisinin de o tarihte sanayide çalıştığını, işe gidip gelirken kullanmak üzere 50,00 TL karşılığında üvey kardeşi olan sanıktan satın aldığını beyan ettiğinin, sanığın da tüm aşamalarda, Manisa’nın ...,ilçesinde hurda topladığı esnada 17-18 yaşlarında iki gençten suça konu motosikleti 20,00 TL karşılığında hurda olarak satın aldığını, aldığı şahısların ismini bir kağıda yazdığını ama kağıdı kaybettiğini, ...,Köyünden olduklarını, birinin adının ..., olduğunu, diğerini hatırlayamadığını belirttiğinin anlaşılması karşısında; sanık hakkında hırsızlık suçundan açılan davada hırsızlık eyleminin sanık tarafından işlendiğine dair yeterli delil elde edilememiş ise de, satışı tescile tabi motosikleti tanımadığı şahıslardan, belgesiz şekilde satın alması şeklindeki eyleminde, motosikletin suç eşyası olduğunu bilebilecek durumda olduğunun kabulü ile 5237 sayılı TCK’nın 165/1 maddesindeki suçu oluşturduğu gözetilip sanığa ek savunma hakkı verilerek, uzlaşmaya tabi olan suç eşyasının satın alınması veya kabul edilmesi suçundan mahkumiyetine karar verilmesi gerekirken, eylemler bölünerek hırsızlık suçundan beraat, suç eşyasının satın alınması veya kabul edilmesi suçundan ise suç duyurusunda bulunulmasına karar verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, 21.12.2021 gününde oybirliğiyle karar verildi.
