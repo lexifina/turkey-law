@@ -1,0 +1,16 @@
+11. Hukuk Dairesi 2020/7161 E. , 2021/7342 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+(ASLİYE TİCARET MAHKEMESİ SIFATIYLA)
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Bandırma 2. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 08.09.2020 tarih ve 2020/17 E. - 2020/186 K. sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, taraflar arasında “Dane Bezelye Yetiştirme ve Alım” sözleşmesi imzalandığını, sözleşmeye göre, müvekkilinin taraflarca belirlenen bir taşınmazda bezelye yetiştireceğini, olgunlaşan bezelyelerin ise davalı şirkete ait hasat makinesiyle hasat edilerek alınacağını, davalı şirketin sözleşmeyle belirlenen takvimde hasadı gerçekleştirmemesi sebebiyle ürünün zayi olduğunu, müvekkilinin uğradığı zararın davadan önce yaptırılan delil tespitiyle 14.726,88 TL olarak tespit edildiğini, zararın tahsili amacıyla davalı şirket aleyhine yaptıkları takibin davalının haksız itirazı üzerine durduğunu ileri sürerek, itirazın iptalini ve icra inkar tazminatının davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, müvekkiline ait hasat makinesinin başka üreticilere ait tarlalarda hasat yapıldığı esnada hasarlandığını, müvekkilinin vakit kaybetmeksizin yeni bir hasat makinesi temin ettiğini ancak o tarihlerde meydana gelen yağışlar sebebiyle davacı ürününün hasadının bir süre daha gerçekleştirilemediğini, sözleşmenin 4. maddesine göre, söz konusu durumun mücbir sebep niteliğinde olduğunu, davacının tarlada kalan ürünü tohum olarak değerlendirdiğini ve gelir elde ettiğini, hesaplama yapılırken bu yolla elde edilen gelirin mahsubu gerektiğini savunarak, davanın reddini talep etmiştir.
+Mahkemece, Dairemiz bozma ilamına uyularak ve tüm dosya kapsamına göre yapılan yargılama sonucunda; davacı yanca davadan önce yaptırılan delil tespiti neticesinde ibraz edilen bilirkişi raporunda, tarlada kalan ürünün tohumluk olarak dahi kullanamayacak halde olduğu, mahkememizce aldırılan bilirkişi raporlarında da tohumluk olarak bezelye yetiştirilmediği göz önünde bulundurularak davacının uğramış olduğu hasar sebebiyle talep edebileceği tazminatın 14.726,88TL olduğu gerekçesi ile, davanın kabulü ile davalının
+Bandırma 2. İcra Müdürlüğü'nün 2014/5145 Esas sayılı icra dosyasına yaptığı itirazın iptaline, takibin 14.726,88TL asıl alacak ve asıl alacağa takip tarihinden itibaren işleyecek yasal faizi ile birlikte devamına, davacı ve davalı tarafın tazminat taleplerinin ayrı ayrı reddine karar verilmiştir.
+Karara karşı, davalı vekili tarafından temyiz kanun yoluna başvurulmuştur.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 782,03 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 22/12/2021 tarihinde oybirliğiyle karar verildi.
