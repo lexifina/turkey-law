@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/7199 E. , 2021/10887 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda; Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince verilen 05/07/2019- 2019/İHK-6242 sayılı kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+KARAR
+Davacı vekili; davalı ... şirketince kasko sigortasıyla sigortalı 35 DC 8478 plakalı araç sürücüsünün yol açtığı ve sürücüsünün % 100 kusurlu olduğu 29.06.2017 tarihli trafik kazasında başvuru sahibine ait 57 FB 355 plakalı aracın hasarlandığını, eksper raporuyla KDV hariç 94.092,46TL hasar olduğunun tespit edildiğini, aracın ... poliçesini düzenleyen ...Sigorta A.Ş.’den 33.000,00 TL tazminat alındığını, zararın artan kısmından muhatap sigorta şirketinin sorumlu olduğunu, sigorta şirketine hasar onarım gideri için yapılan başvuru sonucu ödeme yapılmadığını beyanla hasar alacakları likit alacak olmadığından HMK 107. maddesi anlamında fazlaya ilişkin haklar saklı kalmak kaydıyla belirsiz alacak davası olarak 100,00 TL onarım giderinin temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
+Davalı vekili; davanın reddi gerektiğini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından; başvuru sahibinin talebinin kısmen kabulü ile 32.000,00TL tazminatın 12.10.2018 tarihinden itibaren işleyecek yasal faiziyle birlikte muhatap sigorta şirketinden tahsili ile başvuru sahibine ödenmesine karar verilmiş; karara karşı davacı vekili tarafından itiraz edilmiş, İtiraz Hakem Heyetince; İtirazın reddine karar verilmiş, karar, davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 14,90 TL kalan onama harcının temyiz eden davacıdan alınmasına 22/12/2021 gününde oybirliğiyle karar verildi.
