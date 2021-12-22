@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/41459 E. , 2021/13217 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+
+Hükümlünün yokluğunda verilen kararın, bilinen son adresine Tebligat Kanunu'nun 21/1. maddesine göre 27.12.2005 tarihinde tebliğ edildiği, 22.02.2006 tarihinde ise bu kez aynı Kanun'un 35. maddesine göre tebliğ edildiği, hükümlü her iki tarihte ... 1 nolu F Tipi Yüksek Güvenlikli Kapalı Ceza İnfaz Kurumunda bulunduğundan her iki tebligat geçersiz ise de; hükümlünün mahkemenin açıklanan nedenle usulsüz kesinleşen mahkumiyet kararının esas ve karar numaralarını belirterek 17.02.2014 tarihinde mahsup talebinde bulunduğu, Tebligat Kanunu'nun 32. maddesinde “tebliğ usulüne aykırı yapılmış olsa bile, muhatabı tebliğe muttali olmuş ise muteber sayılır" hükmü uyarınca sanığın ilgili kararı 17.02.2014 tarihinde öğrendiğinin kabulü ile yasal süresinden sonra 28.08.2018 ve sonraki tarihli dilekçeleri ile temyiz ettiği anlaşıldığından, zamanaşımı yönünden düşme isteyen tebliğname görüşüne iştirak edilmeyerek, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE, 22.12.2021 gününde oybirliğiyle karar verildi.
