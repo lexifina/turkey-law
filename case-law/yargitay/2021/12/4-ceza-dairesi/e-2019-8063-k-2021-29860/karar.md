@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2019/8063 E. , 2021/29860 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, tehdit, 6136 sayılı Kanuna muhalefet
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece bozma üzerine verilen hükümler temyiz edilmekle, başvurunun süresi, kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+7201 sayılı Tebligat Kanunu’nun 10. maddesine uyarınca tebligatın, öncelikle muhatabın beyan ettiği en son adrese MERNİS şerhi olmadan yapılması, bu adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlindeyse, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilerek, Tebligat Kanunu'nun 21/2. maddesine göre MERNİS şerhi tebligatın bu adrese yapılması gerekirken, yokluğunda verilen kararın sanığa doğrudan Tebligat Kanunu'nun 21/2. maddesi gereğince tebliğ edilmesinin usulsüz olduğu ve hükmün açıklanmasının geri bırakılmasına dair kararın kesinleşmemesi nedeniyle denetim süresinin de işlemeye başlamayacağının anlaşılması karşısında, Yargıtay Ceza Genel Kurulu’nun 04/10/2018 tarihli ve 2017/8-952 esas, 2018/403 sayılı kararında açıklandığı üzere, hükmün açıklanmasının geri bırakılması kararının kesinleşmemesi nedeniyle zamanaşımının durmayacağı, denetim süresi başlamadığı için de, bu süre içerisinde kasıtlı suç işlendiğinden bahsedilemeyeceği ve açıklanması geri bırakılan hükmün açıklanması koşullarının bulunmadığı cihetle, Yerel Mahkemece verilen 09/05/2019 tarihli ve 2019/426 esas, 2019/892 sayılı hükmün açıklanmasına ilişkin kararın hukuki değerden yoksun olduğu, hukuki değerden yoksun olan mahkumiyet kararının da dava zamanaşımını kesmeyeceği ve bu nedenle dava zamanaşımını kesen son işlemin, sanık hakkında kurulan ilk mahkumiyet hükmünün olduğu anlaşıldığından, ilk mahkumiyet kararına göre, TCK’nın 66/1-e maddesinde öngörülen 8 yıllık olağan dava zamanaşımının gerçekleşmesi,
+Bozmayı gerektirmiş ve sanık ...’un temyiz nedenleri yerinde görülmekle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, tebliğnameye aykırı olarak, başkaca yönleri incelenmeyen HÜKÜMLERİN BOZULMASINA, ancak, yeniden yargılama yapılmasını gerektirmeyen bu hususta CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle, TCK'nın 66/1-e. 66/2. ve CMK'nın 223/8. maddeleri gözetilerek ayrı ayrı DÜŞMESİNE, 22/12/2021 tarihinde oy birliğiyle karar verildi.
