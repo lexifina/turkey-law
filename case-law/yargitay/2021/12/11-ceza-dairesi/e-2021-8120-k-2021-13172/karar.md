@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/8120 E. , 2021/13172 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Dolandırıcılık, özel belgede sahtecilik, resmi belgede sahtecilik
+
+5271 sayılı CMK’nin 231/8-son cümlesi uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 11.11.2009 tarihinden denetim süresi içinde ikinci suçun işlendiği 11.12.2012 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+5237 sayılı TCK’nin 7 ve 5252 sayılı TCK’nin Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9. maddeleri karşısında; sanığa yüklenen “dolandırıcılık, özel belgede sahtecilik ve resmi belgede sahtecilik” suçlarının Kanundaki cezalarının türü ve üst sınırlarına göre, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nin 102/4 ve 104/2. maddelerinde öngörülen olağanüstü dava zamanaşımının, 19.04.2004 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla, sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 22.12.2021 tarihinde oy birliğiyle karar verildi.
