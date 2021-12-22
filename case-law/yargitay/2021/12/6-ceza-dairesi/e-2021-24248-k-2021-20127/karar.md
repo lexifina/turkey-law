@@ -1,0 +1,18 @@
+6. Ceza Dairesi 2021/24248 E. , 2021/20127 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli yağma, netice sebebiyle ağırlaşmış kasten yaralama
+HÜKÜMLER : İstinaf başvurusunun esastan reddi, temyiz isteminin reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-)Sanık hakkında netice sebebiyle ağırlaşmış kasten yaralama suçundan kurulan mahkumiyet hükmüne ilşkin verilen istinaf başvusunun esastan reddi kararına yönelik yapılan temyiz isteminin reddi kararının yapılan incelemesinde:
+Hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizleri mümkün olmadığından, Bölge Adliye Mahkemesince verilen temyiz isteminin reddine ilişkin 13.09.2021 tarihli, 2021/1103 Esas ve 2021/1464 Karar sayılı ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik sanık müdafiinin temyiz itirazının reddiyle, temyiz isteminin reddine dair ek kararın tebliğnameye uygun olarak ONANMASINA,
+2-)Sanık hakkında nitelikli yağma suçuna ilişkin verilen istinaf başvurusunun esastan reddi kararına yönelik yapılan incelemede:
+Sanık müdafii duruşmalı inceleme isteminde bulunmuş ise de; 01.02.2018 tarihli ve 7079 sayılı Kanunun 94. maddesi ile değişik 5271 sayılı Ceza Muhakemeleri Kanunun 299. maddesi gereğince takdiren duruşmasız olarak yapılan incelemede;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız bozulmasını istediği temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir." ve aynı Kanunun 301. maddesinin "Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek, sanık müdafii, temyiz dilekçesinde özetle; kararın usul ve yasaya aykırı olduğunu, yanlış hukuki nitelendirme yapıldığını, en üst sınırdan hüküm kurulduğunu belirtmiş, anılan temyiz dilekçesinde belirtilen sebeplere yönelik yapılan incelemede;
+Oluş ve dosya içeriğine göre, suç tarihinde sanığın, öz annesi olan mağdurun evine giderek vileda sapı ile onu darp etmek suretiyle kolundan altın bileziklerini sıyırarak aldığı ve masanın üzerinde bulunan mağdura ait aracın anahtarınını da alarak evden ayrılan sanık hakkında 5237 sayılı TCK’nın 149/1a,d, 58. maddelerinden kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.
+Ayrıca dosyada CMK'nın 289. maddesinde sayılan hukuka kesin aykırılık hâllerinin herhangi birinin varlığı da tespit edilememiştir.
+Yapılan yargılamaya, dosya içeriğine göre, sanık hakkında nitelikli yağma suçundan kurulan hükümde ileri sürülen temyiz sebepleri yönünden bir isabetsizlik bulunmadığı anlaşılmakla, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, sanık ... müdafiinin yerinde görülmeyen TEMYİZ İTİRAZININ ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKMÜN ONANMASINA, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na iadesine, 22/12/2021 tarihinde oy birliği ile karar verildi.
