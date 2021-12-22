@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/13634 E. , 2021/18013 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6831 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+7201 sayılı Tebligat Kanunu'nun 21/1. maddesine göre yapılacak tebligatın geçerlilik koşulları Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 30. maddesinde gösterilmiş olup, anılan maddeye göre "adres kayıt sistemindeki yerleşim yeri adresine meşruhat verilerek çıkarılan tebligatlar hariç olmak üzere, muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste geçici olarak bulunmazsa, tebliğ memurunun, adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar heyeti veya meclisi üyeleri, kolluk amir ve memurlarından araştırarak beyanlarını tebliğ mazbatasına yazıp imzalatması, imzadan çekinmeleri halinde bu durumu yazarak imzalaması" gerekmekte olup; anılan Kanunun 21. maddesi ile Tebligat Tüzüğü'nün 28. maddesinde belirtilen esaslara uyulmadığı, tebligatta muhatabın adreste bulunmama sebebinin gösterilmemesi ve en yakın komşusuna haber verildiğine dair bilgiye yer verilmemesi nedeniyle yapılan tebliğ işleminin usulsüz olduğu anlaşılmakla, gıyabi kararın usulüne uygun olarak tebliğinden sonra sanık tarafından temyiz dilekçesi verildiği takdirde bu temyize ilişkin ek tebliğname düzenlenmek suretiyle iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22/12/2021 tarihinde oy birliğiyle karar verildi.
