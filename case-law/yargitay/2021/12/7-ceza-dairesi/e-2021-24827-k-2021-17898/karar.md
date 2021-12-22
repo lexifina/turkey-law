@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/24827 E. , 2021/17898 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 3359 sayılı Kanuna muhalefet
+HÜKÜM : 5271 sayılı CMK'nun 280/2. maddesi uyarınca ...46. Asliye Ceza Mahkemesi'nin 2015/506 Esas - 2018/172 Karar sayılı 21/03/2018 tarihli kararı ile sanık hakkında verilen mahkumiyet hükmünün KALDIRILMASINA, hükümlülük, erteleme
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı CMK'nun 288 ve 294. maddelerinde yer alan düzenlemeler nazara alınıp, aynı Yasanın 289. maddesinde sayılan kesin hukuka aykırılık halleri ile Bölge Adliye Mahkemesi Cumhuriyet Savcısı ve sanık müdafinin temyiz dilekçesinde belirttiği nedenler de gözetilerek yapılan değerlendirmede; Bölge Adliye Mahkemesi tarafından gerçekleştirilen inceleme neticesinde 3359 sayılı Yasaya muhalefet suçundan kurulan mahkumiyet hükmüne ilişkin istinaf başvurusunun kabulü ile anılan hükmün kaldırılarak sanığın 1219 sayılı Yasaya aykırılık suçundan mahkumiyetine dair kurulan hükme yönelik temyiz sebepleri yerinde görülmediğinden, Bölge Adliye Mahkemesi Cumhuriyet Savcısı ve sanık müdafinin temyiz istemlerinin 5271 sayılı CMK'nun 302/1. madde ve fıkrası gereğince ESASTAN REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın ...46. Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için ...Bölge Adliye Mahkemesi 15. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 22.12.2021 tarihinde oy birliğiyle karar verildi.
