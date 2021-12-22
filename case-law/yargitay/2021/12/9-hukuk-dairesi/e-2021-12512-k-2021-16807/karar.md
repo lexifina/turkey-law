@@ -1,0 +1,18 @@
+9. Hukuk Dairesi 2021/12512 E. , 2021/16807 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+...
+DAVA TÜRÜ : ALACAK
+
+Miktar ve değeri temyiz kesinlik sınırını aşmayan taşınır mal ve alacak davalarına ilişkin nihai kararlar 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 427. maddesi uyarınca temyiz edilemez. Kesinlik sınırı kamu düzeni ile ilgilidir. Temyiz kesinlik sınırı belirlenirken yalnız dava konusu edilen taşınır malın veya alacağın değeri dikkate alınır. Faiz, icra (inkar) tazminatı, vekalet ücreti ve yargılama giderleri hesaba katılmaz. Alacağın bir kısmının dava edilmiş olması halinde, kısaca kısmi davada kesinlik sınırı dava edilen miktara göre değil, alacağın tamamına göre belirlenir.
+Mahkemece, 26.05.2021 tarihli ek karar ile kararın kesin olarak verildiği gerekçesi ile temyiz isteğinin reddine karar verilmiş, ek karar davacı vekilince temyiz edilmiştir.
+Somut dosyada; davacı taraf aleyhine reddedilen ve hiç hesaplanmayan alacak talepleri bulunduğundan miktar itibariyle kesinlik sınırına bakılmaksızın temyizinin olanaklı bulunduğunun kabul edilmesi gerektiği karşısında verilen kararın kesinlik sınırının altında kaldığından söz edilemeyeceğinden, davacının temyiz isteminin kesinlik sebebi ile reddine dair karar tesisi hatalı olup, Mahkemece verilen 26.05.2021 tarihli EK KARARIN BOZULARAK ORTADAN KALDIRILMASINA karar verildi.
+Hüküm süresi içinde davacı vekili tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1- Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesinin birinci fıkrasında, Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için bu tarifenin ikinci kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (yedinci maddenin ikinci fıkrası, onuncu maddenin üçüncü fıkrası ile on ikinci maddenin birinci fıkrası, on altıncı maddenin ikinci fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirleneceği, ikinci fıkrasında ise hükmedilen ücretin kabul veya reddedilen miktarı geçemeyeceği düzenlenmiştir.
+Somut olayda; davacı işçi yönünden reddedilen toplam miktar 228,23 TL olup karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'ne göre 228,23 TL davalı lehine vekalet ücreti takdir edilmesi gerekirken, reddedilen miktarı aşacak şekilde davalı lehine 4.080,00 TL vekalet ücreti takdir edilmesi hatalı olup, bozma sebebi ise de bu husus yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:
+Temyiz konusu hükmün 10. bendinin hükümden tamamen çıkarılarak yerine; "10-Davalı kendisini vekil ile temsil ettirdiğinden hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13/2. maddesi gereğince 228,23 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine,” rakam ve sözcüklerinin yazılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istek halinde davacı tarafa iadesine 22.12.2021 tarihinde oybirliği ile karar verildi.
