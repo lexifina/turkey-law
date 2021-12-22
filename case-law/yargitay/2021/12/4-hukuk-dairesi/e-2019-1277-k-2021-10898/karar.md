@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2019/1277 E. , 2021/10898 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : ... 8. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki İlk Derece Mahkemesinde görülen basın yolu ile kişilik haklarına saldırı nedeniyle manevi tazminat davasında verilen davanın esastan reddine ilişkin hüküm hakkında Bölge Adliye Mahkemesi tarafından davacıların başvurusu üzerine yapılan istinaf incelemesi sonucunda; esas yönünden istinaf isteminin reddine ilişkin kararın, süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacılar vekili; davalıların imtiyaz sahibi, yönetim kurulu başkanı, eser sahibi olduğu ... Gazetesinin 01/04/2015 tarihli nüshasında ve aynı tarihli www.aydinlikgazete.com isimli internet sitesinde "havuzcular dikkat dikkat" başlığı ile yayınlanan yazıda yer alan söz ve ifadelerin müvekkillerinin kişilik haklarına saldırı teşkil ettiğini beyan ederek, gazete yayını için her bir davacı yönünden ayrı ayrı 37.000,00 TL manevi tazminat ile internet yayını için her bir davacı yönünden ayrı ayrı 37.000,00 TL manevi tazminatın yayın tarihinden yasal faizi ile beraber davalılardan müştereken ve müteselsilen tahsili ile yayın isteminde bulunmuştur.
+Davalılar, davanın reddine karar verilmesi gerektiğini savunmuşlardır.
+İlk Derece Mahkemesince, dava konusu yayının davacıların kişilik haklarına saldırı niteliğinde olmadığı, basın ve ifade özgürlüğü kapsamında olduğu gerekçesi ile davanın reddine karar verilmiş; karara karşı davacılar vekili tarafından istinaf yoluna başvurulmuş, Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine karar verilmiş; Bölge Adliye Mahkemesi kararı, davacılar vekili tarafından temyiz edilmiştir.
+İlk derece mahkemesince verilen karara yönelik olarak davacılar vekili tarafından yapılan istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesince verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk
+kurallarına aykırı bir yön olmadığı gibi HMK'nın 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre, usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, dosyanın İlk Derece Mahkemesine, karardan bir örneğin Bölge Adliye Mahkemesine gönderilmesine ve aşağıda dökümü yazılı 14,90 TL kalan onama harcının temyiz eden davacılardan alınmasına 22/12/2021 gününde oybirliğiyle karar verildi.
