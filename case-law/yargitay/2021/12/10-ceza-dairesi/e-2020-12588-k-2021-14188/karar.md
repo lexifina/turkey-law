@@ -1,0 +1,13 @@
+10. Ceza Dairesi 2020/12588 E. , 2021/14188 K.
+
+"İçtihat Metni"
+İNCELENEN KARARLA
+İLGİLİ BİLGİLER
+Mahkeme : ...Bölge Adliye Mahkemesi ... Ceza Dairesi
+
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede;
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilen dışında doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Olay tutanağı kapsamına göre, sanığın suç tarihinde 19:30 sıralarında kullanmakta olduğu ...plaka sayılı aracı ile Merkez cami önüne gelerek hakkında kullanmak için uyuşturucu madde bulundurma suçundan ayrı soruşturma yürütülen ...’yı aracına alarak yapılan kesintisiz fiziki takip uyarınca Cumhuriyet caddesi üzerinden ... caddesine, sonrasında da 5122, 5123 ve 5134 isimli sokakları takiben tekrar Cumhuriyet caddesine çıkarak Merkez cami önünde durduğu, ...’yı indirdiği ve ... caddesi istikametine devam ettiği olayda; hareket halindeki araç içinde satış işleminin, dolayısıyla TCK'nın 188/4-b maddesi açısından uyuşturucu madde ticareti yapma suçunun tam olarak nerede gerçekleştiğinin bilinemeyeceği gözetilmeden, sanık hakkında hükmedilen temel ceza üzerinden TCK’nın 188/4-b maddesi uyarınca artırım yapılması ve TCK’nın 61. maddesi uyarınca “birden fazla nitelikli halin bulunması” gerekçesiyle sanık hakkındaki temel cezanın aşağı hadden uzaklaşılarak belirlenmesi suretiyle sanık hakkında fazla ceza tayini,
+2- Gerekçeli karar başlığında suç tarihinin "15.11.2018" yerine "12.11.2018" olarak yazılması
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde olup, ...Bölge Adliye Mahkemesi.... Ceza Dairesinin, 04/09/2019 tarih, 2019/1942 esas ve 2019/1763 sayılı kararı hukuka aykırı bulunduğundan, 5271 sayılı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki tahliye talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın ... Ağır Ceza Mahkemesine, kararın bir örneğinin ... Bölge Adliye Mahkemesi ...Ceza Dairesine gönderilmesine, 22.12.2021 tarihinde oy birliği ile karar verildi.
