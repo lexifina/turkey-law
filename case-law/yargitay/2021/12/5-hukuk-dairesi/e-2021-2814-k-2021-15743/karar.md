@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2021/2814 E. , 2021/15743 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne ilişkin ilk derece mahkemesinin kararına karşı, davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 1. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte ... Asliye Hukuk Mahkemesi'nin 2019/48 E. - 2020/130 K. sayılı kararının Yargıtay'ca incelenmesi davalı idare vekilinin temyizi üzerine miktar itibariyle kesin olduğundan bahisle temyiz talebinin reddine ilişkin olarak verilen ek karar Yargıtayca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.
+İlk derece mahkemesince davanın kısmen kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 1. Hukuk Dairesi'nce esastan reddine karar verilmiş olup, bu karar davalı idare vekilince temyiz edilmiş ... Bölge Adliye Mahkemesi 1. Hukuk Dairesi'nin 01.02.2021 tarih ve 2020/465 E.- 2020/995 K. sayılı ek kararı ile hükmün miktar ve değeri itibariyle kesin olduğu gerekçesiyle davalı idare vekilinin temyiz talebinin reddine karar verilmiş, bu ek karar, davalı idare vekilince süresi içerisinde temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362/1-a maddesi gereğince, miktarı veya her paydaş için değeri 72.070,00-TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup, bu kararlar aleyhine temyiz yoluna başvurulamaz
+Bu nedenle davalı idare vekilinin temyiz talebinin reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan ek kararın HMK'nın 370. maddesi gereğince ONANMASINA, davalı idare harçtan muaf olduğundan harç alınmamasına, 22/12/2021 gününde oybirliğiyle karar verildi.
