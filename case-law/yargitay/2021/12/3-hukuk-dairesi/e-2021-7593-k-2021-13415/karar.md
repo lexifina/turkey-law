@@ -1,0 +1,11 @@
+3. Hukuk Dairesi 2021/7593 E. , 2021/13415 K.
+
+"İçtihat Metni"MAHKEMESİ : MUĞLA SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki ilk derece mahkemesinde görülen alacak davasının kısmen kabulüne dair verilen hüküm hakkında, bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davacının istinaf başvurusunun kabulü ile yeniden kurulan hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+YARGITAY KARARI
+Bölge adliye mahkemesi kararına karşı temyiz isteminde bulunan davacının temyiz başvuru dilekçesinin davalı ...’a Tebligat Kanunu’nun 21/2. maddesine göre tebliğ edildiği görülmüştür.
+7201 Sayılı Tebligat Kanununun bilinen adrese tebligatı düzenleyen 10. maddesinin 1. fıkrasına göre; tebligatın muhatabın bilinen en son adresinde yapılacağı, 6099 Sayılı Kanunun 3. maddesi ile eklenen aynı maddenin 2. fıkrasına göre ise, bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edileceği ve tebligatın bu adrese yapılacağının düzenlendiği, bu açıklamalar doğrultusunda, kişiye önce bilinen en son adresi esas alınarak Tebligat Kanunu'nun 21/1. maddesine göre tebligat çıkartılması, adres tebligata elverişli değilse ya da tebligat yapılamazsa adres kayıt sistemindeki adresine buna ilişkin şerh de düşülerek 21/2. madde uyarınca tebligat çıkartılması gerekmektedir.
+Bu açıklamalar ışığında davalı ...’a yapılan tebligatın incelenmesinde; davalı ...’ın dosya kapsamında bilinen son adresine Tebligat Kanunu'nun 21/1. maddesine göre tebligat çıkartılmadan, adres kayıt sistemindeki adresine tebliğ yapıldığı, anılan tebliğin usulüne uygun olmadığı görülmüştür.
+O halde, davalı ...’ın son adresine temyiz başvuru dilekçesinin usulüne uygun tebliğ edilerek temyiz süresi beklendikten sonra, temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın bölge adliye mahkemesine geri çevrilmesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın bölge adliye mahkemesine GERİ ÇEVRİLMESİNE, 22/12/2021 tarihinde oy birliği ile karar verildi.
