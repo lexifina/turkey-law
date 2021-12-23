@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/2438 E. , 2021/7160 K.
+
+"İçtihat Metni"
+
+Resmi belgede sahtecilik, haberleşmenin gizliliğini ihlal, kişisel verilerin kaydedilmesi, özel hayatın gizliliğini ihlal, suç uydurma, silahlı terör örgütüne üye olma suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 1. Ağır Ceza Mahkemesiyle ... 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamelerde olayların anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 1. Ağır Ceza Mahkemesinin 2021/19 Esas sayılı dava dosyası ile ... 4. Ağır Ceza Mahkemesinin 2018/195 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 4. Ağır Ceza Mahkemesinin 2018/195 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/12/2021 tarihinde oy birliğiyle karar verildi.
