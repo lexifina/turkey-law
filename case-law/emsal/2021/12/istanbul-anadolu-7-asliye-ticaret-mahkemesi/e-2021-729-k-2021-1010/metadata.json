@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 7. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 7. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/729",
+  "karar_no": "2021/1010",
+  "decision_date": "2021-12-23",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=711396800",
+  "source_id": "711396800",
+  "source_sha256": "7f4d87f09cb945e40838969663cc2ea4892797111d4d37d6258895f7c48db7f3",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:711396800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
