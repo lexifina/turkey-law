@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2018/4299 E. , 2021/7105 K.
+
+"İçtihat Metni"
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında edimin ifasına fesat karıştırma suçundan kamu davası açıldığı, CMK'nin 260/1. maddesine göre katılan sıfatını alabilecek surette suçtan zarar görmüş olan ... İl Özel İdaresinin kanun yoluna başvurma hakkının bulunduğu ve bu sıfatının gereği olarak 5271 sayılı CMK'nin 233 ve 234. maddeleri gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için duruşmadan haberdar edilmesi gerektiği halde, usulen dava ve duruşmalar bildirilmeden, davaya katılma ve CMK'nin mağdur ve katılanlar için öngördüğü haklardan yararlanma olanağı sağlanmadan, ayrıca Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Rehberlik ve Teftiş Başkanlığı tarafından düzenlenen 28/06/2012 tarihli ve NÇ.18/2012-2 sayılı inceleme raporu ile bu rapora dayanak belgelerin aslı veya onaylı örnekleri denetime imkan verecek biçimde dosya arasına alınmadan yargılamaya devam edilerek yazılı şekilde hükümler kurulması,
+Kanuna aykırı, O yer Cumhuriyet savcısı ile suçtan zarar gören ... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321. maddesi uyarınca BOZULMASINA 23/12/2021 tarihinde oy birliğiyle karar verildi.
