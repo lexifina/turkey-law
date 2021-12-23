@@ -1,0 +1,18 @@
+4. Hukuk Dairesi 2021/19374 E. , 2021/10944 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen kararın davacı vekili ve davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Başvuru sahibi (davacı) vekili, plakası tespit edilemeyen araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada davacının yaralandığını ve malul kaldığını açıklayıp 45.635,42 TL maddi tazminatın tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, başvurunun reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, iddia, savunma ve toplanan kanıtlara göre; talebin kabulü ile 45.635,42 TL'nin tahsiline karar verilmiş, anılan karara karşı davacı vekili ve davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince taraf vekillerinin itirazının reddine karar verilmiş, karar, davacı vekili ve davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre; davacı vekili ve davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazının reddine karar vermek gerekmiştir.
+Davacı vekilinin temyiz itirazı yönünden yapılan incelemede;
+2-Dava, trafik kazasından kaynaklanan bedensel zarara dayalı iş göremezlik tazminatı istemine ilişkindir.
+Davacı vekili, davacının kazada yaralandığını ve malul kaldığını açıklayıp tazminat talebinde bulunmuş, tazminat hesabına yönelik olarak alınan raporda progresif rant yöntemi ve davacının bakiye ömrünün tespitinde PMF tablosu kullanılmış Hakem Heyetince anılan hesaplama esas alınarak karar verilmiştir. Tazminat hesabında progresif rant yönteminin kullanılmasında isabetsizlik yok ise de bakiye ömrün tespitinde PMF tablosunun esas alınması Dairemizin içtihatlarına uygun değildir.
+Buna göre İtiraz Hakem Heyetince yapılacak iş bilirkişiden, tazminatın belirlenmesi için davacının kaza tarihinden sonraki muhtemel yaşam süresinin belirlenmesinde TRH 2010 tablosu esas alınarak, bilinmeyen/ işleyecek devre hesabı yapılırken, bilinen son gelirin her yıl için % 10 artırılıp % 10 iskonto edilmesi yöntemine uygun biçimde (matematiksel olarak %10 artırım yapılıp %10 eksiltim yapılmasının %0 olmadığı hususuna dikkat edilerek) ek rapor alıp, oluşacak sonuca göre karar vermekten ibaret olup, anılan nedenle kararın bozulmasına karar vermek gerekmiştir.
+Davalı vekilinin temyiz itirazı yönünden yapılan incelemede;
+3-Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından davacının başvurusunun kabulü ile kendisini vekille temsil ettiren davacı yararına 6.947,10 TL vekalet ücretine karar verilmiştir.
+İtiraz Hakem Heyetince başvuru sahibi lehine vekalet ücretine karar verilirken Sigortacılık Kanununun 30. maddesinin 17. fıkrası ve 19/01/2016 tarihli, 29598 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16. maddesinin 13. fıkrasının uygulanması gerektiği gözönüne alınarak AAÜT'nin 13. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında(maktu ücretin altında kalmamak kaydı ile) karar verilmesi gerekirken yazılı şekilde tam nisbi vekalet ücretine karar verilmesi de doğru görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin ve davalı vekilinin sair temyiz itirazının reddine, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile, (3) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile kararın BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacı ile davalıya geri verilmesine, 23/12/2021 gününde oybirliğiyle karar verildi.
