@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2021/3718 E. , 2021/9184 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık, suç işlemek amacıyla örgüt kurma, suç işlemek amacıyla kurulan örgüte üye olma
+Hüküm : 1- Sanık ... hakkında 2863 sayılı Kanuna aykırılık suçu açısından açılan kamu davası hakkında; CMK’nın 223/7. maddesi gereğince davanın reddi
+2- Sanıklar ..., ..., ...., ..., ..., hakkında; suç işlemekamacıyla kurulan örgüte üye olma suçundan; CMK’nın 223/2-e maddesi gereğince beraat
+3- Sanık ... hakkında, 2863 sayılı Kanunun 67/2 ve 74/1. maddelerine aykırılık suçlarından, sanık ... hakkında, 2863 sayılı Kanunun 67/2. maddesine aykırılık suçundan; CMK’nın 223/2-e maddesi gereğince beraat
+4- Sanık ... hakkında, suç işlemek amacıyla örgüt kurma, 2863 sayılı Kanunun 67/1 ve 74/1. maddelerine aykırılık suçlarından; CMK’nın 223/2-e maddesi gereğince beraat
+
+2863 sayılı Kanuna aykırılık, suç işlemek amacıyla örgüt kurma ve suç işlemek amacıyla kurulan örgüte üye olma suçlarından, sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Kanununun 28. ve Yargıtay İç Yönetmeliği'nin 37. maddeleri gereğince yerel mahkemelerce verilen kararların temyiz yolu ile incelenmesinde Yargıtay Cumhuriyet Başsavcılığınca o konudaki hukuki görüşün açıklandığı bir tebliğname düzenlenmesi gerekmekte olup, UYAP ortamında yapılan incelemede, katılan vekili tarafından 01/07/2016 tarihli dilekçe ile, Manisa 2. Asliye Ceza Mahkemesinin 02/05/2016 tarihli ve 2010/190 Esas, 2016/522 Karar sayılı ilamına karşı temyiz isteminde bulunulduğu, ancak, 30/06/2020 tarihli tebliğnamede katılan vekilinin, sanık ... hakkında 2863 sayılı Kanuna suçundan açılan kamu davasının CMK’nın 223/7. maddesi gereğince reddine dair hükme yönelik temyiz istemi ile ilgili olarak görüş belirtilmediği anlaşıldığından; katılan vekilinin, sanık ... hakkında 2863 sayılı Kanuna suçundan açılan kamu davasının CMK’nın 223/7. maddesi gereğince reddine dair hükme yönelik temyiz istemi ile ilgili görüş bildirilmek ve düzenlenecek ek tebliğname ile birlikte gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 23/12/2021 tarihinde oybirliğiyle karar verildi.
