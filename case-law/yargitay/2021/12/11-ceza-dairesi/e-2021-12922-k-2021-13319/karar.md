@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/12922 E. , 2021/13319 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+
+Sanığın katılan şirketteki işinden ayrıldığı ve 4.000 TL alacağına karşılık anlaşmalı petrol istasyonundan akaryakıt alması için kendisine akaryakıt kartı verildiği, ancak değişik tarihlerde 22.000 TL'lik akaryakıt alarak katılan şirketi zarara uğrattığı ve kartı da iade etmediği, bu şekilde atılı suçu işlediği iddia edilen somut olayda; sanığın, ne kadarlık akaryakıt aldığını bilmediğini ve farkında olmadığı yönündeki savunması, yakıt alım kayıtları ve dosya içeriğine göre, sanığın, akaryakıt kartını veriliş amacına aykırı olarak kullanmak suretiyle değişik zamanlarda akaryakıt alması şeklinde sübut bulan eyleminin, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. madde fıkraları gereğince uzlaştırma kapsamında kalan ve zincirleme şekilde işlenen 5237 sayılı TCK'nin 155/1. maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğunun anlaşılması karşısında, mahkumiyeti yerine yanılgılı değerlendirme ile beraatine hükmedilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 23.12.2021 tarihinde oy birliğiyle karar verildi.
