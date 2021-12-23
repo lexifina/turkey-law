@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/1813 E. , 2021/9170 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : CMK’nın 223/2-e maddesi uyarınca ayrı ayrı beraat
+
+2863 sayılı Yasaya muhalefet suçundan sanıkların beraatlerine ilişkin hüküm katılan vekili ve o yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında Üçkuyu köyü, Kocaova mevkiinde, Akşehir gölü kıyısındaki I. derece doğal sit alanında bulunan iki ayrı yerde izinsiz olarak araziyi sürüp, hububat ekmek suretiyle, arazide bulunan bitki örtüsüne zarar verdikleri ve fiziki müdahalede bulundukları iddiasıyla açılan kamu davasında; suç oluşturan fiillerin sanıklar tarafından gerçekleştirilip gerçekleştirilmediği, dava konusu yerlerin fiilen kimin kullanımında olduğu, kim tarafından ekilip biçildiği ile ilgili olarak bilgi ve görgüsü bulunan tanıkların olup olmadığı araştırılıp varsa yeniden keşif yapılıp keşifte beyanları alınarak tereddütsüz şekilde belirlenmesi, ayrıca sanıklar hakkında aynı yerlere ilişkin olarak 2863 sayılı Kanuna muhalefet suçundan açılmış başka dava olup olmadığı, sanık hakkında aynı eylemler nedeniyle mükerrer yargılama yapılıp yapılmadığı, açılmış başka dava var ise müdahale mevkii, tarihi ve müdahalesinin niteliğine ilişkin hususların tereddüte yer vermeyecek biçimde tespiti ile sonucuna göre sanıkların hukuki durumunun takdir ve tayini gerektiği gözetilmeksizin, eksik araştırma ile yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı olup, katılan vekilinin ve o yer Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, hükmün isteme aykırı olarak BOZULMASINA, 23/12/2021 tarihinde oybirliğiyle karar verildi.
