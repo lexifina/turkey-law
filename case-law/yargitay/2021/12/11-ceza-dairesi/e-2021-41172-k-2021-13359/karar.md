@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/41172 E. , 2021/13359 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Resmi belgede sahtecilik, görevi kötüye kullanma
+
+Nazilli Cumhuriyet Başsavcılığının 30.03.2017 tarih ve 2017/657 esas sayılı iddianamesi ile, sanık hakkında resmi belgede sahtecilik, görevi kötüye kullanma ve 5490 sayılı Kanun'a aykırılık suçlarından açılan kamu davasının yargılaması sonucunda Denizli 4. Ağır Ceza Mahkemesinin 16.03.2018 tarihli, 2017/269 Esas ve 2018/94 Karar sayılı kararı ile tüm suçlardan mahkumiyet kararı verildiği, mahkumiyet hükümlerine yönelik istinaf başvurusunda bulunulması üzerine, Antalya Bölge Adliye Mahkemesi 3. Ceza Dairesinin 16.05.2018 tarihli, 2018/719 Esas ve 2018/742 Karar sayılı kararı ile sanık hakkında ilk derece mahkemesi tarafından resmi belgede sahtecilik ve görevi kötüye kullanma suçlarından verilen mahkumiyet hükümlerine yönelik istinaf başvurusunun esastan reddine karar verildiği ve sanığın bu kararlara yönelik temyiz talebinde bulunmasına rağmen tebliğnamede temyize konu olarak ilk derece mahkemesi bilgilerinin yer aldığı anlaşıldığından, belirtilen eksikliğin giderilmesi ve bölge adliye mahkemesi kararına ilişkin görüş bildirilmesi için ek tebliğname düzenlenmesinden sonra iadesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.12.2021 tarihinde oy birliğiyle karar verildi.
