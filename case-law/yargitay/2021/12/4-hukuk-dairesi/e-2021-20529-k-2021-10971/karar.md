@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/20529 E. , 2021/10971 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki maddi tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ...Ş. vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 17. Hukuk Dairesi’nin 15/10/2019 tarih 2017/2323 Esas 2019/9381 Karar sayılı ilamında özetle “ Mahkemece Adli Tıp 3. İhtisas Kurulu'ndan kaza tarihinde yürürlükte olan Maluliyet Tespiti İşlemleri Yönetmelik'ine uygun, davacılar vekilinin itirazlarını karşılar nitelikte ve çelişkiyi giderecek yeni bir rapor alınarak sonucuna göre davacının maddi tazminat talebi hakkında karar verilmesi gerekirken eksik inceleme ve araştırma sonucu hüküm kurulması doğru görülmediği” hususlarına değinilmiş, mahkemece bozma ilamına uyularak yapılan yargılama sonucunda, davanın kabulü ile 5.614,30 TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine karar verilmiş; karar davalı ...Ş. vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma ilamı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı ...Ş. vekilinin yerinde olmayan tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 287,63 TL kalan onama harcının temyiz eden davalı ...Ş'den alınmasına 23/12/2021 gününde oybirliğiyle karar verildi.
