@@ -1,0 +1,14 @@
+{
+  "court": "İzmir 4. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İzmir 4. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/486",
+  "karar_no": "2021/1108",
+  "decision_date": "2021-12-23",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=716098900",
+  "source_id": "716098900",
+  "source_sha256": "f308debf01b4b2a914da7cb640eba9590c736a755461d29d43500b2f27add276",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:716098900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
