@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/2380 E. , 2021/7101 K.
+
+"İçtihat Metni"
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Kamu görevlisi olmayan sanık hakkında rüşvet vermeye teşebbüs suçundan açılan kamu davasında katılan sıfatını alabilecek surette doğrudan zarar görmesi söz konusu olmayan, bu nedenle anılan suçtan kurulan beraat hükmünü temyiz etme hakkı bulunmadığı anlaşılan Emniyet Genel Müdürlüğünün CMK'nin 237. maddesine göre katılma ve temyiz hakkı olmadığı nazara alınarak, iddianame içeriğine, sevklere, mahkumiyet hükümlerinde nitelenen suçlara, temyizin kapsamına, yaptırımı en ağır suçun kamu malına zarar verme olmasına, Yargıtay Büyük Genel Kurulunun 27/01/2017 günlü Resmi Gazete'de yayımlanarak 01/02/2017 tarihi itibarıyla uygulanmaya başlanan 20/01/2017 tarihli ve 2017/1 sayılı iş bölümü Kararına, bu kararın A) Ortak Hükümler kısmında yer alan 7/2. maddesine ve tebliğnamenin düzenlendiği tarihte yürürlükte bulunan Yargıtay Kanunu'nun 14. maddesine göre; temyiz incelemesi yapma görevinin Yüksek 2. Ceza Dairesine ait bulunduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın ilgili Daireye GÖNDERİLMESİNE 23/12/2021 tarihinde oy birliğiyle karar verildi.
