@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/39199 E. , 2021/13382 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Resmi belgede sahtecilik, özel belgede sahtecilik
+
+I-Sanıklar hakkında katılanlar ... ve ...'a yönelik resmi belgede sahtecilik ve özel belgede sahtecilik fiilleri nedeniyle verilen düzeltilerek istinaf başvurusunun esastan reddine dair karara yönelik katılan .... vekilinin temyiz nedenlerinin incelenmesinde:
+Suçun konusunu oluşturan belgelerin şikayetçi kuruma karşı kullanılmaması nedeniyle, sanıklara yüklenen resmi ve özel belgede sahtecilik suçlarından doğrudan zarar görmeyen şikayetçi kurumun kamu davasına katılma ve hükmü temyiz etme hakkının bulunmadığı; usulsüz olarak verilen katılma kararının hükmü temyiz etme yetkisi vermeyeceği anlaşıldığından, şikâyetçi kurum adına vekilinin temyiz isteminin 5271 sayılı CMK'nin 298. maddesi uyarınca REDDİNE,
+II-Sanıklar hakkında katılan ...'ye yönelik resmi belgede sahtecilik ve özel belgede sahtecilik suçları nedeniyle verilen düzeltilerek istinaf başvurusunun esastan reddine dair karara yönelik katılan .... vekilinin temyiz nedenlerinin incelenmesinde:
+Sanıklara yüklenen “resmi ve özel belgede sahtecilik” suçlarının Kanundaki cezalarının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden istinaf inceleme tarihine kadar gerçekleşmesi nedeniyle sanıklar hakkındaki kamu davalarının düşmesine ve bu şekilde düzeltilerek istinaf başvurusunun esastan reddine karar verilmesi gerektiği Mahkemece gerekçeleri gösterilerek kabul ve takdir kılınmış olmakla; katılan vekilinin temyiz nedenleri yerinde görülmediğinden, 5271 sayılı CMK'nin 302/1. maddesi uyarınca temyiz isteminin ESASTAN REDDİNE, dosyanın ilk derece mahkemesine, karardan bir örneğin İzmir Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmesine, 23.12.2021 tarihinde oy birliğiyle karar verildi.
