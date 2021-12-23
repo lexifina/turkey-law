@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/34569 E. , 2021/13415 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+
+15.04.2008 tarih 2008/67 Esas ve 2008/147 Karar sayılı karar ile sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verildikten sonra, kararın kesinleştiği 24.04.2008 tarihi üzerinden denetim süresi olan 5 yıl içerisinde kasten yeni bir suç işlemediği gerekçesiyle 5271 sayılı CMK’nin 231/10. maddesi uyarınca açıklanması geri bırakılan hükmün ortadan kaldırılarak davanın düşürülmesine karar verilmiş ise de; sanığın üzerine atılı suçun kamu kurum ve kuruluşlarının zararına dolandırıcılık suçu olduğu, bu suçtan zarar gören ve davaya katılma hakkı bulunan Gıda Tarım ve Hayvancılık Bakanlığının hükmün açıklanmasının geri bırakılmasına dair karara yönelik itiraz hakkının bulunduğu, ancak söz konusu kararın anılan kuruma tebliğ edilmemiş olması karşısında; sanık hakkında verilen hükmün açıklanmasının geri bırakılması kararının usulüne uygun olarak kesinleşmediği ve bu nedenle denetim süresinin başlamadığı gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, suçtan zarar gören kurum vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükmün BOZULMASINA, 23.12.2021 tarihinde oy birliğiyle karar verildi.
