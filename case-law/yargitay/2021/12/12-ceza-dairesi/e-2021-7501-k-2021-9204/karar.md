@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2021/7501 E. , 2021/9204 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/1, 89/2-e, 62/1, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+26.03.2020 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7226 sayılı Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un geçici 1. maddesinin 2. fıkrasının (a) bendine göre, suç ve ceza, kabahat ve idari yaptırım ile disiplin hapsi ve tazyik hapsi için kanunlarda düzenlenen zamanaşımı sürelerinin, 13.03.2020-15.06.2020 tarihleri arasındaki durma süresinin kapsamı dışında tutulduğu gözetilerek yapılan incelemede;
+Sanığa isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem TCK’nın 89/1,89/2. maddesinde yaptırıma bağlanmış olup, anılan suç aynı Kanunun 66/1-e maddesi uyarınca 8 yıllık zamanaşımına tabidir. Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre TCK’nın 67/4. maddesi uyarınca en fazla yarısına kadar uzayacağından, suç tarihi olan 28.09.2009 tarihinden itibaren 5237 sayılı TCK'nın 66/1-e ve 67/4. maddelerinde öngörülen 12 yıllık zamanaşımı sanık yönünden inceleme tarihinden önce gerçekleşmiş olmakla, dosya içeriği itibariyle de 5271 sayılı CMK'nın 223/9. maddesindeki derhal beraat kararı verilmesini gerektirir şartlar bulunmadığından, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, 5237 sayılı TCK'nın 66/1-e ve 5271 sayılı CMK'nın 223/8. maddeleri gereğince sanık hakkındaki kamu davasının DÜŞMESİNE; 23.12.2021 tarihinde oybirliğiyle karar verildi.
