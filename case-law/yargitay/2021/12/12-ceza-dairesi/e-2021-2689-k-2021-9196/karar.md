@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2021/2689 E. , 2021/9196 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 74 ve CMK'nın 223/8 maddeleri gereği sanıklar hakkında açılan kamu davalarının düşmesine
+
+Taksirle yaralama suçundan sanıklar hakkında kamu davasının düşürülmesine ilişkin hüküm, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1-)Soruşturma aşamasında gönderilen 19/01/2015 tarihli şikayetten vazgeçmeye ilişkin dilekçenin altındaki imzanın katılanın eli mahsulü olup olmadığı hem katılandan sorularak hem de gerektiğinde uzman bilirkişi incelemesine sunularak sonucuna göre sanıkların hukuksal durumlarının takdir ve tayin edilmesi gerekirken, belirtilen hususta kovuşturma genişletilmeden sanıklar hakkında eksik kovuşturmayla düşme kararı verilmesi,
+2-)Bozma ilamını uyulduğu ve anılan imzanın katılana ait olmadığının anlaşılarak yargılamaya devam olunması halinde; sanıklara isnat edilen taksirle yaralama suçu için TCK'nın 89. maddesinin 1. fıkrasında öngörülen temel ceza miktarı itibariyle, 5271 sayılı CMK'nın, 17.10.2019 tarihli ve 7188 sayılı Kanun'un 24. maddesi ile yeniden düzenlenmiş olan ve 251. maddesinin 1. fıkrasında yer alan ''Basit yargılama usulü'' düzenlemesine tabi olacağı; Anayasa Mahkemesinin 19.08.2020 tarihli ve 31218 sayılı Resmi Gazete'de yayımlanan, 25.06.2020 tarihli ve 2020/16 Esas-2020/33 Karar sayılı iptal kararı ile, kovuşturma evresine geçilmiş olan ve basit yargılama usulü uygulanabilecek dosyalar yönünden 7188 sayılı Kanun'un 5. maddesinin 1-d bendinde yer alan düzenlemenin iptal edildiği anlaşıldığından; Anayasa Mahkemesinin anılan iptal kararı doğrultusunda CMK'nın 251. maddesi hükümlerinin değerlendirilmesi gerekmesi;
+Bozmayı gerektirmiş olup, katılanın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı sair yönler incelenmeksizin 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA; 23/12/2021 tarihinde oybirliğiyle karar verildi.
