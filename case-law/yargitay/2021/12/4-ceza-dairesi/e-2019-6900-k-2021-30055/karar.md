@@ -1,0 +1,17 @@
+4. Ceza Dairesi 2019/6900 E. , 2021/30055 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvuruların süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+A-Sanık ... hakkında katılanlar ..., ..., ... ve ...'ye yönelik mala zarar verme ve katılan ...'ye yönelik hakaret eylemlerinden kurulan kararda öngörülen cezaların nitelik ve niceliğine göre, verildiği tarih itibarıyla hükümlerin temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Kanun'un 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca, tebliğnameye uygun olarak, sanık ... müdafisi ile katılanlar ..., ..., ... ve ... vekilinin TEMYİZ İSTEMLERİNİN REDDİNE,
+B-Sanıklar ... ve ... hakkında katılan ...'ye yönelik kasten yaralama, sanık ... hakkında ise katılanlar ..., ..., ..., ... ve ...'ye yönelik kişinin hatırasına yönelik hakaret suçlarından beraat, sanıklar ..., ... ve ... hakkında birbirlerine yönelik hakaret suçundan ceza verilmesine yer olmadığına dair hükümler ile sanık ... hakkında katılanlar ..., ..., ... ve ...'ye yönelik tehdit suçundan kurulan mahkumiyet hükmüne yönelik temyiz istemlerinin incelenmesinde;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+1-Eylemlere ve yükletilen kasten yaralama ile hakaret suçlarından kurulan beraat ve ceza verilmesine yer olmadığına dair hükümlere yönelik, katılan ... vekili ve katılan sanık ... müdafisi, katılanlar ... ile ... vekili ve katılan sanıklar ..., ... ve ... müdafisinin temyiz iddiaları yerinde görülmediğinden, tebliğnameye kısmen uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA,
+2-Sanık ... hakkında tehdit suçundan kurulan hükmün temyizine gelince, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+a-6545 sayılı Kanun'un 72. maddesiyle, CMK’nın 231/8. maddesinde yapılan değişikliğin suç tarihi itibarıyla yürürlükte olmaması nedeniyle, CMK'nın 231. maddesinin uygulanmasına engel mahkumiyeti bulunmayan, hükmün açıklanmasının geri bırakılmasına muvafakat gösteren ve pişmanlığı nedeniyle hapis cezası ertelenen sanığın, kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak, yeniden suç işleyip işlemeyeceği konusunda değerlendirme yapılıp, sonucuna göre bir karar verilmesi gerektiği gözetilmeden, "sanık hakkında daha önce verilmiş hükmün açıklanmasının geri bırakılması kararı bulunduğu" biçimindeki kanuni olmayan gerekçeyle, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nın 106/1. maddesinin ilk cümlesi kapsamındaki tehdit suçunun uzlaştırma kapsamına alındığı anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek uzlaştırma işlemi uygulanıp, sonucuna göre sanığın hukuki durumunun bu kapsamda yeniden değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafisi ile katılanlar ..., ..., ... ve ... vekilinin temyiz nedenleri yerinde görülmekle, tebliğnameye uygun olarak, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayıp sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 23/12/2021 tarihinde oy birliğiyle karar verildi.
