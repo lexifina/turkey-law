@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/3118 E. , 2021/7162 K.
+
+"İçtihat Metni"
+
+Kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek, bulundurmak ve kullanmak suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 3. Asliye Ceza Mahkemesiyle ... 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamelerde olayların anlatılış biçimine ve her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 3. Asliye Ceza Mahkemesinin 03/02/2021 gün ve 2020/435 Esas, 2021/79 sayılı Kararı gerekçesine göre, ... 4. Asliye Ceza Mahkemesinin 2020/636 Esas sayılı davası ile ... 3. Asliye Ceza Mahkemesinin 2020/435 Esas sayılı davasının BİRLEŞTİRİLMESİNE, ... 4. Asliye Ceza Mahkemesinin 26/01/2021 gün ve 2020/636 E. 2021/50 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın ... 4. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/12/2021 tarihinde oy birliğiyle karar verildi.
