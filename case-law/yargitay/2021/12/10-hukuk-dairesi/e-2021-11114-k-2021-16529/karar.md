@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2021/11114 E. , 2021/16529 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi.... Hukuk Dairesi
+
+Dava, ödeme emri iptali istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı Kurum vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi ... Hukuk Dairesince istinaf başvurusunun süre yönünden reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi ... Hukuk Dairesince verilen kararın, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+7036 sayılı İş Mahkemeleri Kanununun 7/3. maddesi yollaması ile 6100 sayılı Hukuk Muhakemeleri Kanunun 345/1 maddesinde “İstinaf yoluna başvuru süresi iki hafta olduğu ve bu sürenin ilamın usulen taraflardan her birine tebliğiyle işlemeye başlayacağı” aynı yasanın sürelerin bitimine ilişkin 92/2 maddesinde ise “Süre; hafta, ay veya yıl olarak belirlenmiş ise başladığı güne son hafta, ay veya yıl içindeki karşılık gelen günün tatil saatinde biteceği”, 7201 sayılı Kanunun Elektronik Tebliğat başlıklı 7/a maddesinde “ Elektronik yolla tebligat, muhatabın elektronik adresine ulaştığı tarihi izleyen beşinci günün sonunda yapılmış sayılacağı”düzenlenmiştir.
+Somut olayda, istinaf kanun yoluna başvurulan kararın, 7201 sayılı Kanunun Elektronik Tebliğat başlıklı 7/a maddesi gereği “23.7.2018 tarihinde ” tebliğ edildiği, uyaptan yapılan sorgulamada istinaf kanun yoluna ise 02.08.2018 tarihinde başvurulduğu, HMK’nun 92/2 maddesindeki düzenleme gereği iki haftalık sürenin 06.8.2018 günü sona ereceği dikkate alındığında kararın süresi içerisinde istinaf yoluna başvurulduğu anlaşılmakta olup Bölge Adliye Mahkemesi Dairesince işin esasına girilmesi gerekirken yazılı şekilde süreden red kararı verilmesi hatalı olup bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve ... Bölge Adliye Mahkemesi ... Hukuk Dairesinin istinaf başvurusunun reddine ilişkin kararı bozulmalıdır.
+SONUÇ: ... Bölge Adliye Mahkemesi... Hukuk Dairesi kararının yukarıda açıklanan nedenlerle HMK’nın 373/2 maddesi gereği BOZULMASINA, dosyanın kararı veren Bölge Adliye Mahkemesine gönderilmesine, 23/12/2021 gününde oybirliğiyle karar verildi.
