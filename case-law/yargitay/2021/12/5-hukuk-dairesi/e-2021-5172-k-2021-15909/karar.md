@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2021/5172 E. , 2021/15909 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 39. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı, davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 39. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte ... 23. Asliye Hukuk Mahkemesi'nin 2014/237 E. - 2019/117 K. sayılı kararın Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekilince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 39. Hukuk Dairesince HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş olup; hüküm, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; davacılar vekiline davalı idare vekilinin istinaf dilekçesinin 16.06.2019 tarihinde tebliğ edildiği, davalı idare vekilinin 26.06.2019 tarihli dilekçesi ile katılma yoluyla istinaf başvurusunda bulunduğu ancak dilekçesiyle birlikte istinaf harç ve giderlerinin yatırılmadığı anlaşılmaktadır.
+Yargıtay’ın istikrar kazanmış uygulamasına göre, 6100 sayılı HMK’nın 344. maddesi çerçevesinde hâkim onayı ile eksik harç ve giderlerin tamamlanması istemiyle bir muhtıra düzenlenmeli ve bu muhtırada yapılması gereken işlemin ne olduğu açıkça ve ilgili tarafın yanılmasına neden olmayacak biçimde gösterilmeli; buna yönelik olarak da ikmal edilecek harç ya da giderin miktarı, yatırılma mercii ve süresi, bunun yapılmamasının sonuçları net biçimde açıklanmalıdır.
+Yapılan incelemede; davalı vekiline 6100 sayılı HMK’nın 344. maddesinde belirtilen şekilde yapılan bir ihtara dosyada rastlanmamış olup, davacılar yönünden istinaf harçlarının tamamlanması halinde istinaf hakkının doğacağı anlaşılmakla, kanunun aradığı şartlarda geçerli bir muhtıra tebliğ etmeksizin davacılar vekilinin istinaf başvurusunun değerlendirilmemesine karar verilmesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan bozmanın niteliğine göre sair hususlar incelenmeksizin ... Bölge Adliye Mahkemesi 39. Hukuk Dairesinin hükmünün açıklanan nedenlerle HMK'nın 371. maddesi uyarınca BOZULMASINA, davacılardan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 23/12/2021 gününde oybirliğiyle karar verildi.
