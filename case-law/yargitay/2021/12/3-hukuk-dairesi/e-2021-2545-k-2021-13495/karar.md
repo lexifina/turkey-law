@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2021/2545 E. , 2021/13495 K.
+
+"İçtihat Metni"MAHKEMESİ : DİYARBAKIR 4. ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen kurum işleminin iptali davasının kısmen kabulüne dair verilen karar hakkında bölge adliye mahkemesince yapılan istinaf incelemesi sonucunda; tarafların istinaf başvurusunun reddine yönelik olarak verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere ve özellikle SGK vekili Av. ...24/12/2017 tarihinde vekillik görevinin sona erdiğine ilişkin dilekçe sunmuş ise de, 1136 sayılı Avukatlık Kanunu’nun 41. maddesinde yer alan; “Belli bir işi takipten veya savunmadan isteği ile çekilen avukatın o işe ait vekalet görevi, durumu müvekkiline tebliğinden itibaren onbeş gün süre ile devam eder.” hükmü gereğince ilk derece mahkemesince yapılan gerekçeli karar tebliğinin usulüne uygun olduğunun anlaşılmasına göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan bölge adliye mahkemesi kararının 6100 sayılı HMK’nun 370/1. maddesi uyarınca ONANMASINA, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 23/12/2021 tarihinde oy birliği ile karar verildi
