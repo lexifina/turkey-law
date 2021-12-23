@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/16470 E. , 2021/13298 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı nazara alındığında; Kemalpaşa Cumhuriyet Başsavcılığının 03.04.2014 tarih ve 2014/539 Esas sayılı iddianamesi ile 213 sayılı VUK’nin 367. maddesine göre dava şartı olan mütalaa ve vergi suçu raporuna uygun olarak sanık hakkında, "2012 yılında muhteviyatı itibariyle yanıltıcı belge düzenlemek" suçundan kamu davası açıldığı, "defter, kayıt ve belgeleri gizleme" suçundan açılmış bir dava bulunmadığı gibi birbirinden ayrı ve bağımsız suçlar olan "muhteviyatı itibariyle yanıltıcı belge düzenlemek" ve "defter, kayıt ve belgeleri gizleme" suçlarının birbirine dönüşmeyeceği gözetilmeden gerekçenin bir kısmında muhteviyatı itibariyle sahte fatura düzenleme, bir kısmında ise defter ve belge gizleme suçundan bahsedilip çelişki yaratılarak ve aynı zamanda iddianame dışına çıkılarak "defter, kayıt ve belgeleri gizleme” suçundan hüküm kurulması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükmün BOZULMASINA, 23.12.2021 tarihinde oy birliğiyle karar verildi.
