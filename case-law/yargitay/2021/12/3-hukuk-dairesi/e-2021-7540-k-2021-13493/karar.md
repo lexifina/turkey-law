@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2021/7540 E. , 2021/13493 K.
+
+"İçtihat Metni"Davacı ..., davalı ... ile temlik eden ... arasındaki menfi tespit davasına dair İstanbul Anadolu 13. Asliye Hukuk Mahkemesinden verilen 12/07/2016 günlü ve 2014/450 E. - 2016/174 K. sayılı hükmün bozulması hakkında Yargıtay (Kapatılan) 13. Hukuk Dairesince verilen 20/12/2018 tarihli ve 2017/1013 E. - 2018/12510 K. sayılı karşı temlik alan ... vekili tarafından kararın düzeltilmesi istenilmiş olup, 3. Hukuk dairesince verilen 15/12/2020 günlü ve 2020/7722 E. - 2020/7842 K. sayılı ilam ile temlik alanın karar düzeltme talebinin kabulü ile, Yargıtay (Kapatılan) 13. Hukuk Dairesinin 20/12/2018 tarihli 2017/1013 E. - 2018/12510 K. sayılı bozma ilamının kaldırılarak mahkeme kararının onanmasına karar verilmiştir. Verilen iş bu karara karşı maddi hatadan bahisle davacı ve temlik eden tarafından kesinleşme şerhinin kaldırılması istenilmiştir.
+Dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı tarafından ve davalılardan ... tarafından verilen dilekçeler ile maddi hata nedeniyle Dairemiz kararının düzeltilmesi istenmiş ise de; Yargıtay 3. Hukuk Dairesince verilen 15/12/2020 tarihli ve 2020/7722E. - 2020/7842 K. Sayılı ilamda maddi hata bulunmadığından; maddi hatanın düzeltilmesine yönelik dilekçelerin reddi gerekmiştir.
+SONUÇ: Açıklanan nedenlerle, davacı ve davalılardan Hacı ...’nin vermiş olduğu maddi hatanın düzeltilmesine yönelik dilekçelerin REDDİNE, 23/12/2021 tarihinde oy birliği ile karar verildi.
