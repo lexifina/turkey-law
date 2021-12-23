@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/10692 E. , 2021/13399 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+
+7035 sayılı Kanun ile değişik 5271 sayılı CMK'nin 291/1. maddesinin Bölge Adliye Mahkemeleri tarafından verilen kararlara ilişkin temyiz süresini düzenlediği, daha önce Yargıtay incelemesinden geçen dosyalara ilişkin temyiz süresinin CMUK'nin 310. maddesine göre 1 hafta olduğu, ancak verilen hükümde temyiz süresi 15 gün olarak gösterilmek suretiyle tarafların yanıltıldığı anlaşıldığından, 03.11.2020 tarihinde tebliğ edilen hükme yönelik sanığın 13.11.2020 tarihli temyiz dilekçesinin süresinde olduğu kabul edilerek yapılan incelemede;
+5271 sayılı CMK’nin 231/8-son cümlesi uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 19.09.2015 tarihinden, denetim süresi içinde ikinci suçun işlendiği 04.06.2017 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+Sanığa yüklenen “resmi belgede sahtecilik“ suçunun, Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanık hakkında mahkûmiyet hükmünün kurulduğu 01.10.2010 tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden, yargılamaya devamla mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususla aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 23.12.2021 tarihinde oy birliğiyle karar verildi.
