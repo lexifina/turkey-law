@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2021/5137 E. , 2021/11222 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : ... 20.Asliye Ceza Mahkemesinin 25.10.2016 tarih ve 2015/332-2016/797 sayılı kararı
+Suç :Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin kurum ve organlarını aşağılama
+Hüküm :TCK'nın 301/2, 62, 51/1-6-7-8 maddeleri uyarınca verilen mahkumiyete ilişkin kararına dair istinaf başvurusunun reddi kararına yönelik 7188 sayılı yasa kapsamında yapılan temyiz isteminin reddine dair ek karar
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+İlk Derece Mahkemesince Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin kurum ve organlarını aşağılama suçundan verilen mahkumiyet kararı 25.11.2016 tarihinde kendisine usulüne uygun şekilde tebliğ edilen sanık müdafiinin, kararı 7 günlük süre geçtikten sonra 06.12.2016 tarihinde istinaf Kanun yoluna başvurduğu, Bölge Adliye Mahkemesinin 26.01.2017 tarihli kararı ile istinaf başvurusunun yasal süre geçtikten sonra yapıldığı gerekçesi ile istinaf başvurusunun reddine karar verildiği, iş bu karara karşı sanık müdafiinin itiraz Kanun yoluna başvurması sonucu... Bölge Adliye Mahkemesi 4. Ceza Dairesi tarafından 22.02.2017 tarihinde talebin reddine dair karar verdiği olayda;
+24.10.2019 tarihinde Resmi Gazete'de yayımlanan 7188 sayılı Kanunun yürürlüğe girmesinden sonra sanık müdafii tarafından 07.11.2019 dilekçesi ile infazın durdurulması ve temyiz talebinde bulunulmuşsa da; temyize konu edilen ilk derece mahkemesinin sanık hakkındaki mahkumiyet kararının süresinde istinaf talebinde bulunulmadığından istinaf aşamasında kesinleştiği,
+24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanun hükümlerinin yasal süresi içinde istinaf hakkını kullanmayan sanık veya müdafiine ek bir temyiz imkanı sağlamadığı ve verilen hüküm yönünden bir yenilik veya değişiklik de getirmediğinden 06.01.2020 tarihli ek kararın usul ve kanuna uygun bulunduğundan temyizin reddine ilişkin kararın ek kararın ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın ... 20. Asliye Ceza Mahkemesine, kararın bir örneğinin... Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.12.2021 tarihinde oybirliğiyle karar verildi.
