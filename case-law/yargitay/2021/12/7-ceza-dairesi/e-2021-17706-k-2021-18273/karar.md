@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/17706 E. , 2021/18273 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6831 sayılı Yasaya aykırılık
+HÜKÜM : ..., ... ve ... hakkında beraat, aracın iadesi, sanıklar ... ve ... hakkında hükümlülük, müsadere, HAGB, nakil araçlarının iadesi
+
+Yerel mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Katılan vekilinin sanık ...'nın suçta kullandığı nakil araçlarının müsaderesi gerektiğine ve lehlerine nispi vekalet ücretine hükmedilmesi gerektiğine yönelik temyiz itirazlarının incelenmesinde;
+5271 sayılı CMK’nun 231/12. madde ve fıkrası uyarınca, hükmün açıklanmasının geri bırakılması kararları itiraza tabi olup kararın temyizi olanaklı bulunmadığından ve hükmün açıklanmasının geri bırakılması kararları dava konusu eşyanın ve nakil aracının müsaderesi ya da iadesi kararlarını da kapsayacağından katılan ... İdaresi vekilinin temyiz dilekçesinin itiraz mahiyetinde kabul edilmesi gerektiğinden gereği mahallinde itiraz merciince değerlendirilmek üzere dosyanın incelenmeksizin iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+II-Katılan vekilinin sanıklar ..., ... ve ... hakkında kurulan beraat hükmü ile atılı suçta kullanıldığı iddia edilen nakil aracının iadesine yönelik temyiz talebinin incelenmesinde;
+Sanıklar hakkında isnat edilen eylem için öngörülen cezanın türü ve miktarı açısından 5237 sayılı TCK'nun 66/1-e maddesi gereğince eylemin 8 yıllık asli dava zamanaşımı süresine tabi bulunduğu, zamanaşımını kesen en son işlem olan sanık ...'in savunmasının alındığı 21.02.2013 tarihi itibariyle öngörülen 8 yıllık asli dava zamanaşımının temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, anılan maddeler ve 5271 sayılı CMK'nun 223/8. maddesi gereğince sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nun 66/1-e ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 27.12.2021 tarihinde oy birliğiyle karar verildi.
