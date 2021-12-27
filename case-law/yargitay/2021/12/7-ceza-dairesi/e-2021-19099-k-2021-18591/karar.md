@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/19099 E. , 2021/18591 K.
+
+"İçtihat Metni"MAHKEMESİ : Fikrî ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 sayılı Yasaya muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+"..." sayılı adreste depo görünümlü yerde bandrolsüz kitap satışı yapıldığını tespit edilmesi üzerine, bahse konu depoda yapılan aramada toplam 6330 adet bandrolsüz kitap ele geçirildiği iddiasıyla açılan kamu davasında, dosya arasında bulunan 18/09/2014 tarihli tespit tutanağında müşteri olarak gelen öğrencilere elbiseciye ait askıda bulunan elbiselerin arkasında gizli vaziyetteki koli ve poşetler içerisinden kitap getirildiğinin ve merdiven altındaki depo görünümlü demir kapılı yerin, iş yeri çalışanı tarafından anahtar ile açılarak siparişin müşteriye verilirken görüldüğünün, müşterilere sorulduğunda ise, kitapları ... Kitapevinden aldıklarını beyan ettiklerinin yazılı olması, her ne kadar tanık sıfatıyla dinlenen han yöneticisi ..., mahkeme huzurunda kitapların kime ait olduğunu bilmediğini beyan etmiş ise de, arama esnasında bahse konu deponun ... Kitapevi sahibi ...’a ait olduğunu açıkça beyan etmesi, tutanak tanıklarının mahkeme huzurunda alınan beyanlarında tutanak içeriğini teyit eder mahiyetteki beyanları ve ele geçen kitap sayısı da göz önünde bulundurulduğunda, sanığın üzerine atılı suçtan mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Kanuna aykırı ve katılan ... vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca, isteme uygun olarak BOZULMASINA, 27.12.2021 tarihinde oy birliğiyle karar verildi.
