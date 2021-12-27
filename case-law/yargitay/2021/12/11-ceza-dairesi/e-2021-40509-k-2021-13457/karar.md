@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/40509 E. , 2021/13457 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+
+Sanığın, Sarıkamış Asliye Ceza Mahkemesi'nin 30.12.2013 tarih, 2012/89 Esas ve 2013/378 Karar sayılı kararıyla TCK'nin 204/1, 62. maddeleri uyarınca 1 yıl 8 ay hapis cezasıyla cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın 01.04.2014 tarihinde kesinleştiği, 03.04.2019 havale tarihli dilekçesiyle denetim süresi dolduğundan hakkındaki hükmün kaldırılmasını talep ettiği, mahkemenin 16.04.2019 tarih, 2012/89 Esas ve 2013/378 Karar sayılı ek kararıyla 5 yıllık denetim süresi içinde suç işlediği, hükmün açıklanmasının geri bırakılması kararının açıklama koşullarının gerçekleştiği gerekçesiyle talebi reddederek, dosyanın yeni esasa kaydedilmesine karar verip yeni esas kaydı ile 13.05.2019 tarihli kararı verdiği anlaşılmakla, temyiz isteminin, dilekçe kapsamına göre 16.04.2019 tarih, 2012/89 Esas ve 2013/378 Karar sayılı ek karara yönelik olduğu kabul edilerek ek kararla sınırlı olarak yapılan incelemede;
+Mahkemece verilen "hükmün açıklanmasının geri bırakılması kararının açıklama koşulları oluştuğundan, sanığın 5 yıllık denetim süresi geçtiğinden hükmün ortadan kaldırılması talebinin reddine" dair kararın CMK'nin 223. maddesinde sayılan hüküm niteliğindeki kararlardan olmadığı ve temyizi mümkün bulunmadığından, dosyanın incelenmeksizin İADESİNE, 27.12.2021 tarihinde oy birliğiyle karar verildi.
