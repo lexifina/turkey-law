@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/4962 E. , 2021/13477 K.
+
+"İçtihat Metni"İNCELENEN KARARIN;
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+
+Sanık hakkında “resmi belgede sahtecilik” suçundan kurulan mahkûmiyet hükmüne yönelik sanık müdafisi ile vekalet ücreti verilmesi gerektiğine ilişkin katılan vekilinin temyiz taleplerinin incelenmesinde:
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafisinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+a- Kasıtlı suçtan hapis cezası ile mahkumiyetin kanuni sonucu olarak uzun süreli hapis cezası ertelenen sanık hakkında TCK'nin 53/1. maddesindeki hak yoksunluklarına hükmedilmesi gerektiğinin gözetilmemesi,
+b- 1136 sayılı Kanun'un 168. maddesi ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca, sanık hakkında mahkumiyet hükmü verildiği halde kendisini vekil ile temsil ettiren katılan lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, katılan vekili ile sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından "Sanığa verilen kısa süreli hapis cezası ertelenmiş olduğundan TCK’nın 53/4 maddesi gereğince bu maddenin 1. ve 2. fıkralarındaki haklardan yoksun bırakılmasına gerek olmadığına" ibaresinin çıkartılıp yerine "Anayasa Mahkemesinin 08.10.2015 tarihli iptal kararı ile oluşan durumuna göre sanık hakkında TCK'nin 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının 1. cümlesinin uygulanmasına" ibaresinin eklenmesi; ve "katılanın kendisini vekil ile temsil ettirdiği anlaşıldığından hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1.800 TL vekalet ücretinin sanıktan alınıp katılana verilmesine" ibaresinin hüküm fıkrasına eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27.12.2021 tarihinde oy birliğiyle karar verildi.
