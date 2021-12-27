@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/5412 E. , 2021/18367 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı CMK'nun 116, 119. maddelerinde arama kararının hangi hallerde ve ne şekilde alınacağı kanun koyucu tarafından açıkça düzenlenmiş olup, sanık ve dava konusu kaçak eşya hakkında mahkemece verilmiş bir arama kararı olmadığı gibi, gecikmesinde sakınca olduğu gerekçesiyle Cumhuriyet Savcısı tarafından da verilmiş bir yazılı arama izni ya da Cumhuriyet Savcısına ulaşılamaması nedeniyle kolluk amirince verilmiş yazılı arama emri de bulunmaması, ayrıca sanığın değişmeyen beyanlarında ele geçirilen kaçak sigaraları içmek için bulundurduğunu savunması karşısında, hukuka aykırı arama sonucu ele geçen eşyanın yasak delil niteliğinde olduğu, Anayasa'nın 38/2. 5271 sayılı CMK'nun 206/2-a, 217/2, 230/1. madde ve fıkralarına göre, hukuka aykırı surette elde edilen delillere dayanılarak mahkumiyet hükmü kurulamayacağı ve sadece bu gerekçeye dayanılarak sanığın beraatine karar verilmesi gerekirken, ele geçen sigara miktarı itibariyle ticari miktarda olduğundan dosya kapsamına uygun olmayan ''sanığın ticari amaçla aldığı yönünde delil elde edilmediği'' şeklindeki gerekçeye dayanılarak beraat kararı verilmiş ise de; neticesi itibari ile hüküm doğru olduğundan bu husus bozma nedeni yapılmamıştır.
+Dava konusu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi delaletiyle TCK’nun 54/4. maddesi gereğince müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bozulmasına ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 322. maddesi uyarınca,
+Hükümden müsadereye ilişkin bendin çıkartılarak yerine “Dava konusu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi delaletiyle TCK’nun 54/4. maddesi gereğince müsaderesine,” ibaresinin eklenmesi ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 27.12.2021 tarihinde oy birliğiyle karar verildi.
