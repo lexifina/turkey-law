@@ -1,0 +1,16 @@
+3. Hukuk Dairesi 2021/7938 E. , 2021/13672 K.
+
+"İçtihat Metni"MAHKEMESİ :TÜKETİCİ MAHKEMESİ
+
+Taraflar arasındaki menfi tespit davasının mahkemece yapılan yargılaması sonucunda, davanın açılmamış sayılmasına yönelik olarak verilen hüküm süresi içinde adli yardım talepli olarak temyiz edilmiş, mahkemece verilen 29/03/2021 tarihli ek karar ile davacı vasisinin adli yardım talebinin reddine karar verilmiş, bu ek kararın davacı vasisi tarafından temyiz edilmesi üzerine, temyiz dilekçesinin kabulüne karar verildikten sonra, dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Adli yardıma ilişkin usul ve esaslar 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 334-340. maddeleri arasında düzenlenmiştir. Kanunun 336. maddesinin üçüncü fıkrasına göre; adli yardım talebi, kanun yollarına başvuru sırasında Yargıtay'a yapılabilir ve talep hakkında duruşma yapılmaksızın karar verilebilir.
+Bu itibarla, davacı vasininin mahkemenin 25/03/2021 tarihli kararını adli yardım talepli temyizi üzerine, adli yardım isteminin yukarıdaki kanun maddesi uyarınca değerlendirme yetkisi Dairemize ait olmasına rağmen, mahkemece hatalı değerlendirme ile 29/03/2021 tarihli ek karar ile bu taleple ilgili değerlendirme yapılmış olması doğru görülmemiş, bu nedenle mahkemenin 29/03/2021 tarihli ek kararı kaldırılarak davacı vasisinin adli yardım isteminin incelenmesine geçilmiştir:
+Adli yardım talebini içeren dilekçe ve dosya kapsamındaki belge ve bilgiler birlikte değerlendirildiğinde; adli yardım talebinde bulunan tarafın, kendisi ve ailesinin geçimini önemli ölçüde zor duruma düşürmeksizin, gereken kanun yoluna başvuru giderlerini kısmen veya tamamen ödeme gücünden yoksun olduğu yönünde kanaat oluşmadığından, adli yardım talebinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle;
+1- Hükmü temyiz eden davacı vasisinin adli yardım talebinin REDDİNE,
+2- Kararın, adli yardım talebi reddedilen tarafa mahkemesince tebliğine,
+3- Adli yardım talebi reddedilen tarafın HMK’nın 337/2. maddesi uyarınca bir hafta içinde mahkemeye dilekçe vermek suretiyle itiraz edebileceğine,
+4-Adli yardım talebinin reddi kararına karşı süresi içinde itiraz edilmesi halinde, dosyanın HMK’nın 337/2. maddesi uyarınca itirazı incelemekle görevli Yargıtay 4. Hukuk Dairesi Başkanlığına gönderilmek üzere Dairemize gönderilmesi,
+5-Adli yardım talebinin reddi kararına karşı itiraz edilmemesi veya itirazın reddedilmesi halinde; HMUK’nın 434/3. Maddesi uyarıca, temyiz harçları ile posta giderlerinin yedi günlük kesin süre içinde tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususunun temyiz edene yazılı olarak bildirilmesi, verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde mahkeme kararının temyiz edilmemiş sayılmasına karar verilmesine ve bu kararın temyiz edene tebliğ edilmesi,
+6-Temyiz eden tarafından, verilen kesin süre içinde temyiz harçları ile posta giderlerinin tamamlanması veya temyiz başvurusunun yapılmamış sayılmasına dair verilen kararın tebliğden itibaren yedi gün içinde temyiz edilerek gerekli giderlerin yatırılması halinde, temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 27/12/2021 tarihinde oy birliği ile karar verildi
