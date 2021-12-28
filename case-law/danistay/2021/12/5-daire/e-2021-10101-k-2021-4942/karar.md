@@ -1,0 +1,14 @@
+Danıştay 5. Daire Başkanlığı 2021/10101 E. , 2021/4942 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2021/10101
+Karar No : 2021/4942
+
+BAĞLANTI KARARI
+
+Davacı … vekili Av. … tarafından, müvekkilinin Kahramanmaraş Sütçü İmam Üniversitesi Rektörlüğü bünyesinde memur olarak görev yapmakta iken 23/07/2016 tarih ve 29779 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 667 sayılı Olağanüstü Hal Kapsamında Alınan Tedbirlere İlişkin Kanun Hükmünde Kararname uyarınca kamu görevinden çıkarılması yönünde tesis edilen Kahramanmaraş Sütçü İmam Üniversitesi Yönetim Kurulunun … tarih ve … sayılı kararının iptaline, bu karar nedeniyle yoksun kaldığı parasal haklarının ödenmesine karar verilmesi istemiyle … Üniversitesi Rektörlüğüne karşı açılan davada; …İdare Mahkemesinin E:… sayısına kayden açılan ve 2577 sayılı Kanun'un 38. maddesinin 4. fıkrası uyarınca bağlantı konusunda bir karar verilmek üzere Dairemize gönderilen dava dosyası ile; davacının 23/07/2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 667 sayılı Olağanüstü Hal Kapsamında Bazı Tedbirlerin Alınması Hakkında Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılmasına karşı Olağanüstü Hal İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin Olağanüstü Hal İşlemleri İnceleme Komisyonu kararının iptali istemiyle … İdare Mahkemesinin E:… sayısına kayden açılan dava dosyası (UYAP üzerinden) birlikte incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 4001 sayılı Kanunla değişik 38. maddesinin 1. fıkrasında, aynı maddi veya hukuki sebepten doğan ya da biri hakkında verilecek hüküm diğerini etkileyecek nitelikte olan davaların bağlantılı davalar olduğu belirtilmiştir.
+Dosyaların incelenmesinden; davacının, 677 sayılı Olağanüstü Hal Kapsamında Bazı Tedbirlerin Alınması Hakkında Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılmasına karşı Olağanüstü Hal İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin Olağanüstü Hal İşlemleri İnceleme Komisyonu kararının iptali istemiyle … İdare Mahkemesi'nin E:… sayısına kayıtlı dosyada açılan dava hakkında verilecek hükmün, davacının, kamu görevinden çıkarılmasına ilişkin … tarih ve … sayılı Kahramanmaraş Sütçü İmam Üniversitesi Yönetim Kurulu kararının iptali istemiyle … İdare Mahkemesinin E:… sayılı dosyasında açılan davayı etkileyeceği açık olduğundan, 2577 sayılı Kanun'un 38. maddesinin 1. fıkrasında öngörülen anlamda her iki dava arasında bağlantı bulunduğu anlaşılmaktadır.
+Açıklanan nedenlerle, bağlantı isteminin kabulü ile her iki davaya bakmak üzere Ankara 21. İdare Mahkemesinin yetkili kılınmasına, dava dosyasının Ankara 21. İdare Mahkemesine iletilmek üzere Kahramanmaraş İdare Mahkemesine gönderilmesine, kararın birer örneğinin taraflara tebliğ edilmesine, 28/12/2021 tarihinde oybirliğiyle karar verildi.
