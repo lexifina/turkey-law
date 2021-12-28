@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/24737 E. , 2021/20443 K.
+
+"İçtihat Metni"
+
+Hırsızlık suçundan sanık hakkında yapılan duruşma sonunda; sanık hakkında verilen mahkumiyet kararına ilişkin ... 3. Asliye Ceza Mahkemesince verilen 06.10.2009 tarih 2008/327 Esas ve 2009/661 Karar sayılı hükmün sanık tarafından temyizi üzerine Dairemizin 25.11.2013 tarih ve 2012/18852 Esas ve 2013/35926 Karar sayılı ilamı ile sanık ... hakkında verilen mahkumiyet kararının onandığı, bu karara karşı, Yargıtay Cumhuriyet Başsavcılığı’nın 03.12.2021 tarih ve KD-2021/137316 sayılı yazısı ile özetle, ... Cumhuriyet Başsavcılığı'nın 29/05/2008 tarih, 2008/2327 Esas ve 2008/1085 nolu iddianamesi'nde sevk maddeleri arasında TCK'nun 58.maddesinin bulunmamasına rağmen, mahkemece sanığa ek savunma hakkı da tanınmadan, sanık hakkında Salihli 2.Asliye Ceza Mahkemesinin 22/05/2007 tarih ve 2005/392 esas, 2007/224 karar sayılı ilamı nedeniyle "cezasının 5237 sayılı TCK 58/6 maddesi gereği mükerrirlere özgü infaz rejimine göre çektirilmesine" karar verilmek suretiyle 5271 Sayılı CMK'na 226 ve 196. maddelerine muhalefet edilmiş olmasına ilişkin olduğu ve Yüksek Yargıtay 6. Ceza Dairesi tarafından esastan inceleme yapılması düşüncesiyle itiraz talebinde bulunulması üzerine dosya Dairemize gönderilmekle okunarak gereği görüşülüp düşünüldü.
+
+T Ü R K M İ L L E T İ A D I N A
+
+Yargıtay Ceza Genel Kurulu'nun 08.05.2012 tarih, 2012/3-153 Esas- 2012/179 Karar sayılı kararında da belirtildiği üzere, sanığa adli sicil kaydı okunduğu için TCK'nın 58. maddesinden ek savunma hakkı verilmesine gerek bulunmadığından Yargıtay Cumhuriyet Başsavcılığı itirazındaki görüşe iştirak edilmemiştir.
+Dairemizin anılan kararında usul ve yasaya aykırı bir yön bulunmaması nedeniyle Yargıtay Cumhuriyet Başsavcılığı'nın 03.12.2021 tarih ve 2021/137316 sayılı itiraz istemi yerinde görülmemiş olduğundan itirazın reddi ile 5271 sayılı CMK’nın 308/2. fıkrası uyarınca Dairemizin 25.11.2013 tarih 2012/18852 - 2013/35926 Karar sayılı sanık hakkındaki onama kararının kaldırılmasına dair itirazı incelemek üzere dosyanın Yargıtay Ceza Genel Kurulu'na GÖNDERİLMESİNE, 28.12.2021 gününde oybirliği ile karar verildi.
