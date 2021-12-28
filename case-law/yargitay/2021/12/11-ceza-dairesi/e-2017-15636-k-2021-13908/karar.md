@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/15636 E. , 2021/13908 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+
+1)Sanık hakkında defter, kayıt ve belgeleri gizleme suçundan açılan kamu davasında; sanığın savunmasında, defter ve belgeleri istem yazısının tebliği tarihinde askerde olduğunu, haberinin olmadığını savunması karşısında, sanığın tebligat tarihinde asker olup olmadığının araştırılarak sonucuna göre hukuki durumunun belirlenmesi gerekirken eksik inceleme ile hüküm kurulması,
+2)Kabule göre de;
+a)5271 sayılı CMK'nin 231/8. maddesine 28.06.2014 tarihli ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun’un 72. maddesi ile eklenen "Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez." şeklindeki hükmün ancak yürürlük tarihinden sonra işlenen suçlar bakımından uygulanabileceği gözetildiğinde, adli sicil kaydındaki hükmün açıklanmasının geri bırakılmasına dair kararların CMK'nin 231/6-a maddesi kapsamında hükmün açıklanmasının geri bırakılmasına karar verilmesine engel teşkil etmediği anlaşılan, engel adli sicil kaydı bulunmayan, duruşmadaki iyi hali nedeniyle hakkında takdiri indirim nedeni uygulanan, hükmolunan hapis cezası ertelenen ve hükmün açıklanmasının geri bırakılmasına karar verilmesini kabul eden sanık hakkında “...daha önce kasıtlı bir suçtan mahkum olması, hakkında hükmün açıklanmasının geri bırakılmasına dair kararların verilmiş olması nedeniyle şartları bulunmadığından ...” şeklindeki yasal olmayan gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi yasaya aykırı,
+b)5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 28.12.2021 tarihinde oy birliğiyle karar verildi.
