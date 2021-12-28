@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/4450 E. , 2021/7459 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık, resmi belgede sahtecilik, hırsızlık ve konut dokunulmazlığının ihlali suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sonunda; ... 4. Asliye Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ... yönünden şahsi ve fiili irtibat bulunmakla beraber, sanık hakkındaki mevcut delillerin onaylı örneklerinin getirtilmesi olanağı da nazara alınarak, davaların birlikte yürütülmesinde yarar görülmediğinden ... 4. Asliye Ceza Mahkemesinin 2015/815 Esas sayılı davası ile ... 2. Asliye Ceza Mahkemesinin 2016/280 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, ... 4. Asliye Ceza Mahkemesinin 13/11/2020 gün ve 2015/815 E. 2020/718 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 28/12/2021 tarihinde oy birliğiyle karar verildi.
