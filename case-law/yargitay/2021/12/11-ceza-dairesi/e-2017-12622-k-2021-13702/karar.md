@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/12622 E. , 2021/13702 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+
+Sanığın suça konu şirketteki hisselerinin tamamını 04.11.2009 tarihinde temyiz dışı diğer sanık ...’a devredip ortaklıktan ayrıldığı, ... müdür olarak tayin edildiği ve dosya içerisindeki vergi suçu ve 2009 yılı KDV inceleme raporlarından suça konu faturaların KDV indiriminde kullanıldığının belirtilmesi karşısında, sanığın ortak ve sorumlu olduğu dönemin 2009 yılının 11. ayında son bulduğu gözetilerek bu sanık bakımından suç tarihinin en aleyhe kabul ile “25.12.2009” olduğu belirlenerek yapılan incelemede;
+Sanığa yüklenen "2009 takvim yılında sahte fatura kullanma" suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 25.12.2009 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 322. maddesinde öngörülen yetkiye dayanılarak, sanık hakkında açılan kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi uyarınca DÜŞMESİNE, 28.12.2021 tarihinde oy birliğiyle karar verildi.
