@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2021/4922 E. , 2021/11411 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Terör örgütü propagandası yapmak
+Hüküm : CMK.’nın 223/2-a maddesi gereğince beraat
+Dosya incelenerek gereği düşünüldü:
+1)Oluş, iddia, mahkeme kabulü ve tüm dosya kapsamına göre; olay tarihinde PKK/KCK silahlı terör örgütüne müzahir yayın organlarının çağrısı üzerine; 2013 yılında Fransa'nın Paris şehrinde öldürülen Sakine Cansız, Leyla Şaylemez ve Fidan Doğan isimli örgüt mensuplarını anmak ve 05.01.2016 tarihinde ...de güvenlik güçleri ile girdikleri çatışmada etkisiz hale getirilen...,...ve ... isimli örgüt mensuplarına karşı yapılan operasyonları protesto etmek amacı ile düzenlenen terör örgütünün propagandasına dönüşen yasadışı yürüyüş ve basın açıklamasına katılan sanığın “öldürülen terör örgütü mensubu kadın şahsa ait resmi taşıdığı ve yine PKK/KCK terör örgütünün gençlik yapılanması YDG-H (Yurtsever Devrimci Gençlik Hareketi)’in ismini değiştirerek oluşturduğu YPS (Yekineyen Parastina Sivil/Sivil Savunma Birlikleri) lehine “Biji Berxwedana YPS-Türkçesi: Yaşasın YPS Direnişi” şeklinde slogan attığı olayda, sanığın eyleminin terör örgütünün cebir, şiddet veya tehdit içeren yöntemlerini meşru gösterecek veya övecek ya da bu yöntemlere başvurmayı teşvik edecek nitelikte olduğu ve atılı suçu oluşturacağı gözetilmeden delillerin değerlendirilmesinde yanılgıya düşülerek mahkumiyeti yerine beraatine hükmolunması,
+Kanuna aykırı, Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 28.12.2021 tarihinde oybirliğiyle karar verildi.
