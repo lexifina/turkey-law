@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/16218 E. , 2021/14052 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Sanığın üzerine atılı dolandırıcılık suçunun 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle dosyanın uzlaştırma bürosuna gönderildiği, ancak uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın tekerrüre esas alınan Antalya 5 SCM'nin 2009/795 Esas, 2010/579 Karar sayılı ilamına konu TCK'nin 155/2. maddesindeki hizmet nedeniyle güveni kötüye kullanma suçunun 24.10.2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nin 253. maddesine göre uzlaşma kapsamına alındığı anlaşılmakla, bu suç yönünden uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun infaz aşamasında gözetilmesi mümkün görülmüş; tekerrüre esas alınan ilamda hapis cezasının yanında adli para cezasına da hükmedilmesi nedeniyle, adli para cezasının tekerrür hükümlerinin uygulanması sırasında dikkate alınmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmalarda ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 28.12.2021 tarihinde oy birliğiyle karar verildi.
