@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/14259 E. , 2021/13899 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+
+7201 sayılı Tebligat Kanunu’nun 11. maddesi gereğince vekil vasıtasıyla takip edilen işlerde tebligatın vekile yapılması gerektiği gözetilmeden, yoklukta verilen hükmün vekil yerine katılan kurum adresine tebliğ edilmesi nedeniyle katılan vekilinin öğrenme üzerine 06.01.2017 tarihinde verdiği temyiz dilekçesinin süresinde olduğu kabul edilip temyiz isteminin reddine ilişkin 30.01.2017 tarihli ek karar kaldırılarak yapılan incelemede;
+Sanığa yüklenen “2011 takvim yılında sahte fatura kullanma” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanığın sorgusunun yapıldığı 17.04.2013 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 28.12.2021 tarihinde oy birliğiyle karar verildi.
