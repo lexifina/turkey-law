@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/12571 E. , 2021/18608 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5809 sayılı Kanuna muhalefet
+HÜKÜM : Sanıklar için önceden verilmiş bir hüküm bulunduğundan CMK'nun 223/7. maddesi gereğince sanıklar hakkında açılan DAVANIN REDDİNE
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Her ne kadar, yerel Mahkemece, sanık hakkında aynı eylem nedeniyle .... Asliye Ceza Mahkemesinin 2014/431 Esas, 2015/761 Karar sayılı dosyası ile kamu davası açıldığı ve karar verildiği gerekçesiyle davanın reddine karar verilmiş ise de dosyanın tetkikinde, anılan .... Asliye Ceza Mahkemesinin 2014/431 Esas sayılı dosyasının, ... Cumhuriyet Başsavcılığının 02.09.2014 tarih, 2014/14260 Sor. sayılı iddianamesi ile sanıkların 5607 sayılı Yasaya muhalefet suçundan cezalandırılması istemi ile açıldığı, yapılan yargılama neticesinde de anılan kararla sanıklar ... ve ...’ın mahkumiyetlerine karar verildiği, incelenen dosyanın ise aynı sanıklar hakkında, ... Cumhuriyet Başsavcılığının 2014/23422 Sor. numaralı dosyası üzerinden yürütülen soruşturma neticesinde, 5809 sayılı Yasaya muhalefet suçundan cezalandırılmaları istemi ile açılan davaya ilişkin olduğu, bu itibarla ret kararına dayanak gösterilen .... Asliye Ceza Mahkemesinin 2014/431 Esas sayılı davaya konu suç ile temyiz incelemesi yapılan 2016/218 Esas sayılı dava dosyasına konu suçun farklı olduğu anlaşılmakla, yargılamaya devam edilip davanın esasına yönelik bir karar verilmesi yerine, yazılı şekilde davanın reddine karar verilmesi,
+Yasaya aykırı, o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca, isteme aykırı olarak, BOZULMASINA, 28.12.2021 tarihinde oy birliğiyle karar verildi.
