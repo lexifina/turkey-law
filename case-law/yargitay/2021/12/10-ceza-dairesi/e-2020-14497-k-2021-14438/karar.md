@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2020/14497 E. , 2021/14438 K.
+
+"İçtihat Metni"Mahkeme : KONYA Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : a) Mahkûmiyet; Konya 3. Ağır Ceza Mahkemesinin 10/10/2019 tarih, 2019/152 esas ve 2019/516 sayılı kararı
+b) Düzeltilerek istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm sanık ve müdafii tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanık ve müdafiinin dilekçelerindeki temyiz sebeplerinin hükmün hukuki yönlerine ilişkin olduğu belirlenerek anılan sebeplere göre yapılan incelemede:
+Sanığın sabıka kaydında yer alan Konya 7. Asliye Ceza Mahkemesinin 2011/670 esas ve 2011/857 karar sayılı ilamı ile nitelikli hırsızlık suçundan verilen ve 27/01/2012 tarihinde kesinleşen 1 yıl 8 ay hapis cezasına ilişkin mahkûmiyetin tekerrüre esas olduğunun, tekerrüre esas alınan bu hükümde ise Konya 1. Sulh Ceza Mahkemesinin 2008/1277 esas ve 2010/258 karar sayılı ilamı ile kullanmak için uyuşturucu madde bulundurma suçundan verilen 10 ay hapis cezasına ilişkin mahkûmiyetin tekerrüre esas alındığının anlaşılması karşısında; ikinci defa tekerrür uygulamasına esas alınan hükümlülüğün “kullanmak için uyuşturucu madde bulundurma” suçuna ilişkin olduğu, 6545 sayılı Kanun'la getirilen TCK'nın 191. maddesindeki değişiklikler ile koşullarının oluşması durumunda, "hükmün açıklamasının geri bırakılması" ve “davanın düşmesi” seçeneklerine de yer verilmesi nedeniyle, tekerrüre esas alınan ilamla ilgili olarak yasal değişiklik sonrası bir uyarlama işlemi yapılıp yapılmadığının araştırılması, yapılmamışsa uyarlama yargılaması yapıldıktan sonra sonucuna göre ikinci kez tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun infaz aşamasında gözetilmesi mümkün görülmüştür.
+TCK'nın 53. maddesinin uygulanması ile ilgili olarak Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile aynı maddede 7242 sayılı Kanunla yapılan değişikliklerin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanık hakkında uyuşturucu madde ticareti yapma suçundan ilk derece mahkemesince kurulan hükmün düzeltilerek istinaf başvurusunun esastan reddine dair Konya Bölge Adliye Mahkemesi 3. Ceza Dairesinin kararı hukuka uygun bulunduğundan, sanık ve müdafiinin yerinde görülmeyen temyiz isteklerinin CMK'nın 302/1. maddesi gereğince ESASTAN REDDİNE,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik CMK'nın 304/1. maddesi gereğince dosyanın Konya 3. Ağır Ceza Mahkemesine, kararın bir örneğinin Konya Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine, 28.12.2021 tarihinde oy birliği ile karar verildi.
