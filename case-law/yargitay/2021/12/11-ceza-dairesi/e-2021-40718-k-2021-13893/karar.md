@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/40718 E. , 2021/13893 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+
+Sanık ...’ün yokluğunda verilen hükmün, 7201 sayılı Tebligat Kanunu'nun 10/1. maddesi uyarınca dosyada bilinen en son adresi olan duruşmada bildirdiği adresine aynı Kanun'un 21/1. maddesine göre tebliğ edilmesi gerekirken, doğrudan MERNİS adresine Tebligat Kanunu'nun 21/2. maddesi gereğince yapılan tebliğ işleminin usulsüz olduğu anlaşıldığından, öğrenme üzerine temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+Sanıklara yüklenen “resmi belgede sahtecilik” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 30.08.2009 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık ... müdafisi ve sanık ... müdafisinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 28.12.2021 tarihinde oy birliğiyle karar verildi.
