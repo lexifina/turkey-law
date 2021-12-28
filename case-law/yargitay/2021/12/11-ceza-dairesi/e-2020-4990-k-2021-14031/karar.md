@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2020/4990 E. , 2021/14031 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafilerinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1)Hükümden önce 19.02.2014 tarih 28918 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanunun 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek ve değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükümleri karşısında; özel hüküm niteliğinde bulunan ve lehe olan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenleme de nazara alınarak, sanığa ön ödeme önerisinde bulunulduktan sonra sanığın hukuki durumunun takdir ve değerlendirilmesinde gerektiğinin gözetilmemesi,
+2)Sanığın eyleminin 5809 sayılı Elektronik Haberleşme Kanunu'na muhalefet suçu kapsamında kaldığı görülmekle, ön ödemenin gerçekleşmemesi halinde; hükümden sonra, 16.03.2021 tarih ve 31425 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 14.01.2021 tarihli, 2020/81 Esas ve 2021/4 Karar sayılı kararı ile 5271 sayılı Ceza Muhakemesi Kanunu’na 17.10.2019 tarih ve 7188 sayılı Kanun’un 31. maddesiyle eklenen geçici 5. maddesinin (d) bendinde yer alan “hükme bağlanmış” ibaresinin, basit yargılama usulü yönünden Anayasa’ya aykırı bulunarak iptal edilmiş olması karşısında sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+
+3)Kabule göre de;
+a)Somut olayda zincirleme suç hükümlerinin uygulanma koşulları bulunmadığı gözetilmeden tayin edilen temel cezanın TCK'nin 43. maddesi uyarınca artırılarak fazla ceza tayini,
+b)5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesi gerekliliği,
+Bozmayı gerektirmiş, sanık müdafilerinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 28.12.2021 tarihinde oy birliğiyle karar verildi.
