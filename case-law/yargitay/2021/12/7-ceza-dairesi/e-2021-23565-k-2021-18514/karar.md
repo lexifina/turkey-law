@@ -1,0 +1,17 @@
+7. Ceza Dairesi 2021/23565 E. , 2021/18514 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere, nakil aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) ... vekilinin temyiz istemine göre yapılan incelemede;
+Suçtan doğrudan zarar görmeyen Tütün ve Alkol Piyasası Düzenleme Kurumu'nun kamu davasına katılmasına karar verilmesi de hükmü temyize yetki vermeyeceğinden, TAPDK yerine müdahil olarak kabul edilen ... vekilinin temyiz isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+II) Sanık ... ve katılan ... İdaresi vekilinin temyiz istemine göre yapılan incelemede;
+Anayasa'nın 40/2, 5271 sayılı CMK'nun 34/2, 231/2. ve 232/6. maddeleri uyarınca karar ve hükümlerde, başvurulabilecek yasa yolu, süresi, başvuru yapılacak mercii ve başvuru yönteminin tereddüde yer vermeyecek şekilde açıkça gösterilmesi gerektiği gözetilerek; Hükümde yasa yolu gösterilirken, sanığın gıyabında verilen kararda 7 günlük temyiz süresinin tebliğ tarihinden itibaren başlayacağının belirtilmesi gerekirken, yanıltıcı şekilde 15 gün denilmek suretiyle sanığın yasa yolunda yanıltıldığı anlaşılmakla, sanık ...'nün temyiz istemi süresinde kabul edilerek yapılan incelemede;
+Mahkemece sanığın adli sicil kaydında bulunan .... Asliye Ceza Mahkemesi'nin 2012/833 Esas, 2013/305 Karar sayılı ilamı ile 4733 sayılı Yasaya muhalefet suçundan verilen erteli 1 yıl 8 ay hapis cezasının tekerrüre esas teşkil ettiği gerekçesiyle 7242 sayılı Yasa ile değişik 5607 sayılı Yasanın 5/2. maddesinin uygulanmamasına karar verilmiş ise de; 5607 sayılı Yasanın 5/2. maddesi “Yedinci fıkra hariç, 3. maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek, soruşturma evresi sona erinceye kadar suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine ödediği takdirde, hakkında bu Kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında indirilir. Bu fıkra hükmü, mükerrirler hakkında veya suçun bir örgüt faaliyeti çerçevesinde işlenmesi halinde uygulanmaz" şeklinde düzenlenmiştir. Buna göre, maddenin ikinci fıkrası uyarınca ödemeye bağlı indirim sebebi olarak öngörülen etkin pişmanlık hükmünün uygulanabilmesi için;
+a-5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun, 7. fıkrası hariç olmak üzere 3. maddesinde tanımlanan suçlardan birinin işlenmiş olması,
+b-Soruşturma aşaması sona erinceye kadar suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar paranın Devlet Hazinesine ödenmesi,
+c-Failin kaçakçılık suçundan mükerrir olmaması,
+d-Kaçakçılık fiilinin bir örgütün faaliyeti çerçevesinde işlenmiş olmaması şartlarının birlikte gerçekleşmesi gerekmektedir..." şeklinde belirtildiği üzere, etkin pişmanlık hükümlerinden istifade şartı olarak failin kaçakçılık suçundan mükerrir olmaması gerektiği, sanığın tekerrüre esas ilamının 4733 sayılı Yasaya muhalefet suçu olduğu, kaçakçılık suçu olmadığı gözetilmeksizin yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, sanığın ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 28/12/2021 tarihinde oy birliğiyle karar verildi.
