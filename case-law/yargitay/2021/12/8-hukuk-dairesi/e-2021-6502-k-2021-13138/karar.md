@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/6502 E. , 2021/13138 K.
+
+"İçtihat Metni"MAHKEMESİ : Elazığ Kadastro Mahkemesi
+
+Taraflar arasında Elazığ Kadastro Mahkemesinde görülen dava sonucunda verilen hükmün davacı Hazine vekili tarafından istinaf edilmesi üzerine Gaziantep Bölge Adliye Mahkemesi 16. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davacı vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Uygulama Kadastrosu sırasında, ... İli ... İlçe ... (...) Mahallesi çalışma alanında ve tapuda ... ve müşterekleri adına kayıtlı bulunan eski 559 parsel sayılı 35.600,00 metrekare yüzölçümündeki taşınmaz, 125 ada 9 parsel numarasıyla ve 37.391,02 metrekare yüzölçümlü olarak tespit edilmiştir.
+Davacı Hazine vekili, uygulama kadastrosu sırasında taşınmazda meydana gelen artışın, taşınmaza komşu tescil harici yerlerden kaynaklandığı iddiasına dayanarak dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne, çekişmeli 125 ada 9 parsel sayılı taşınmazın fen bilirkişilerin 07.05.2018 tarihli raporunda (A) harfi ile gösterilen 1.762,27 metrekare yüzölçümündeki kısmının ifrazı ile tescil harici yere dahil edilmesine, bu şekilde tapuya kayıt ve tesciline karar verilmiş, hükmün davacı Hazine vekili tarafından istinaf edilmesi üzerine Gaziantep Bölge Adliye Mahkemesi 16. Hukuk Dairesince, istinaf talebinin esastan reddine karar verilmiş ve iş bu karar bu kez davacı Hazine vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 29.12.2021 tarihinde oy birliğiyle karar verildi.
