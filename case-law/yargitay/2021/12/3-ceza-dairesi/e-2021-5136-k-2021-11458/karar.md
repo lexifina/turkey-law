@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2021/5136 E. , 2021/11458 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Terör örgütü propagandası yapmak
+Hüküm : 3713 sayılı Kanunun 7/2-1. cümle, 7/2-2. cümle, TCK’nın 53/1, 58/9 maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımın kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanığın temyiz dilekçesinde ileri sürdüğü sair nedenler yerinde görülmediğinden temyiz davasının esastan reddine, ancak;
+1- Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile TCK'nın 53/1. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulması gerektiği lüzumu,
+2- Terör örgütü mensubu olmayan ve adli sicil kaydına göre tekerrüre esas kaydı bulunan sanık hakkında verilen cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak karar yerinde TCK’nın 58/6 maddesinin gösterilmesi gerekirken, uygulama yeri bulunmayan TCK’nın 58/9 maddesi gereğince tekerrür uygulanmasına karar verilmesi,
+3- İlk Derece Mahkemesi gerekçeli karar başlığında suç tarihi olarak silahlı terör örgütünün propagandasını yapma suçunun zincirleme olarak işlenmesi nedeniyle son paylaşımın yapıldığı tarih olan “03.03.2016” tarihi yerine “2016” olarak yazılması,
+Bozmayı gerektirmiş, bu sebepten dolayı hükmün 5320 sayılı Kanunun 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu hususların yeniden yargılama yapılmaksızın CMUK'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, İlk Derece Mahkemesi karar başlığında suç tarihi olarak gösterileren "2016" tarihinin çıkarılarak "03.03.2016" olarak yazılması, sanık hakkındaki hükmün 6. fıkrası ile TCK'nın 53. maddesinin uygulanmasına ilişkin kısmın bütünüyle çıkarılarak yerine sırasıyla "TCK'nın 58/6 maddesi gereğince sanık hakkında mükerrirlere özgü infaz rejiminin uygulanmasına, ayrıca hükmün infazından sonra denetimli serbestlik tedbirlerine tabi tutulmasına" ve "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" cümleleri eklenmek suretiyle sair yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 29.12.2021 tarihinde oybirliğiyle karar verildi.
