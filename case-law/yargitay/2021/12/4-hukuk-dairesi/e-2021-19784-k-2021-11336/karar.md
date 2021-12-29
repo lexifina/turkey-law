@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/19784 E. , 2021/11336 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı vekilince istenmiş olmakla duruşma için tayin edilen 22/12/2021 Çarşamba günü davalı vekili Av. ... geldi, davacı adına gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davalı vekili dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili; 15/07/2018 tarihinde plakası ve sürücüsü tespit edilemeyen aracın yaya konumundaki davacıya çarpmasıyla oluşan kaza sonucunda yaralanan davacının malul kaldığını belirterek; fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL maddi tazminatının temerrüt tarihinden itibaren ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, dava değerini 290.543,84 TL'ye yükseltmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kısmen kabulüne, 202.493,402 TL tazminatın 27/11/2020 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... Hesabından alınarak başvuru sahibine ödenmesine, fazlaya ilişkin talebin reddine karar verilmiş, davalı vekilinin karara itirazı üzerine İtiraz Hakem Heyetince davalının vekalet ücretine yönelik itirazının kabulüne sair itirazlarının reddine dair verilen karara karşı davalı vekili tarafından temyiz yoluna başvurulmuştur.
+Dosya içerisindeki bilgi ve belgelere, Sigorta Hakem Heyetinin kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, duruşmada vekille temsil olunmayan davacı yararına vekalet ücreti takdirine yer olmadığına ve aşağıda dökümü yazılı 10.374,22 TL kalan onama harcının temyiz eden davalıdan alınmasına, 29/12/2021 gününde oybirliğiyle karar verildi.
