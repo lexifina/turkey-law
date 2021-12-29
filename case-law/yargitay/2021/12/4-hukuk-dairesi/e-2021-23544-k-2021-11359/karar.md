@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/23544 E. , 2021/11359 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki yayın yoluyla kişilik haklarının ihlali nedenine dayalı manevi tazminat davasının (adli yardımlı) yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın, davalılar ... Haber Ajansı A.Ş. bakımından kabulüne, davalı...Şirketler Grubu Holding A.Ş. adına açılan davanın husumetten reddine, dair verilen hükmün süresi içinde davacı vekili ve davalı .... vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+
+Hükmüne uyulan bozma ilamında özetle; mahkemece, husumet durumu yeniden değerlendirilerek parantez içerisinde davalı olarak gösterilen "... Haber Ajansının" ayrı bir tüzel kişiliğe sahip olup olmadığı dolayısıyla kendisine husumet yöneltilmesinin mümkün olup olmadığı, ayrıca davalı ...Şirketler Grubu Holding A.Ş.'ye husumet düşüp düşmeyeceği tespit edildikten sonra varılacak sonuca göre hüküm kurulması gereğine değinilmiştir.
+Mahkemece, bozmaya uyulduktan sonra yapılan yargılama sonucunda ...Ticaret Odasından gelen 19/07/2019 tarihli yazı cevabı uyarınca, ...Haber Ajansı A.Ş.'nin yeni unvanının ... Haber Ajansı A.Ş. olduğu tespit edilerek ... Haber Ajansı A.Ş. davaya dahil edilmiş, ... Şirketler Grubu Holding A.Ş.'nin ise ... Haber Ajansı A.Ş.'den farklı bir tüzel kişiliğinin olması, davaya konu haksız fiille herhangi bir bağlantısının bulunmaması nedeniyle davanın ... Şirketler Grubu Holding A.Ş. Bakımından sıfat yokluğundan (husumetten) reddine, davalılar ... TV Reklamcılık ve Filmcilik San. ve Tic. A.Ş. ile ... Haber Ajansı A.Ş. bakımından kabulüne, bu davlılar açısından ayrı ayrı 10.000,00 TL nin dava tarihinden itibaren işleyecek yasal faizi ile tahsiline karar verilmiş; hüküm, davacı vekili ve davalı .... vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kalarak kesinleşmiş olan yönlere ilişkin temyiz itirazlarının incelenmesi olanağı bulunmamasına göre yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA ve aşağıda dökümü yazılı 965,70 TL kalan onama harcının temyiz eden davalılar ... TV Reklamcılık ve Filmcilik San. ve Tic. A.Ş. ile ... Haber Ajansı A.Ş.'den alınmasına 29/12/2021 gününde oybirliğiyle karar verildi.
