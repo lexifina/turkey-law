@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/4700 E. , 2021/7608 K.
+
+"İçtihat Metni"
+
+Görevi kötüye kullanma suçundan sanık ... hakkında yapılan yargılama sırasında; ... 1. Asliye Ceza Mahkemesiyle ... 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... 3. Asliye Ceza Mahkemesi tarafından verilen 06/04/2021 gün ve 2021/658 E. 2021/951 K. sayılı yetkisizlik kararına karşı sanık müdafi tarafından temyiz talebinde bulunulduğu, CMK'nin 18/3. maddesine göre adli yargı içerisindeki mahkemeler bakımından verilen yetkisizlik kararlarının itirazı kabil kararlardan olması göz önünde bulundurulduğunda bu talebin itiraz mahiyetinde değerlendirilmesi gerektiği ve itiraz konusunda mercince bir karar verilmemiş olması nedeniyle ... 3. Asliye Ceza Mahkemesinin yetkisizlik kararının kesinleşmediği, bu nedenle ortada çözümü gereken yetki uyuşmazlığı henüz oluşmadığından, vaki itiraz konusunda mercince karar verilmek üzere dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/12/20201 tarihinde oy birliğiyle karar verildi.
