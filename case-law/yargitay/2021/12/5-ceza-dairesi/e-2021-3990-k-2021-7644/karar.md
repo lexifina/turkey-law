@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/3990 E. , 2021/7644 K.
+
+"İçtihat Metni"
+
+Başkasına ait banka ve kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... ve ... hakkında yapılan yargılama sırasında; ... 19. Asliye Ceza Mahkemesiyle ... 26. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 19. Asliye Ceza Mahkemesinin 2020/378 Esas sayılı dava dosyası ile ... 26. Asliye Ceza Mahkemesinin 2016/300 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, ... 19. Asliye Ceza Mahkemesinin 19/02/2021 gün ve 2020/378 E. 2021/28 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın ... 19. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/12/2021 tarihinde oy birliğiyle karar verildi.
