@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/34058 E. , 2021/14082 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Sanık ...'nin, ... isimli internet sitesine satılık cep telefonu ilanı verdiği ve irtibat numarası olarak hakkında takipsizlik kararı verilen ... adına kayıtlı olan ... nolu telefonu bildirdiği, ilanı gören katılanın bu numara üzerinden sanık ...'ye ulaştığı, yapılan pazarlık sonucu 1.800.TL bedel üzerinde anlaştıkları, katılanın satış bedelini sanık ...'e ait ... Bankası ... Şubesi'nde bulunan hesabına EFT yoluyla gönderdiği, ancak sanık ...'nin parayı çekmesine rağmen ürünü teslim etmeden ortadan kaybolduğu, bu şekilde sanıkların iştirak halinde dolandırıcılık suçunu işledikleri iddia edilen olayda, eylemin 5237 sayılı TCK'nin 158/1-f maddesinde düzenlenen bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delilleri takdir ve değerlendirme görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hükümler kurulması,
+Yasaya aykırı, Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 29.12.2021 tarihinde oy birliği ile karar verildi.
