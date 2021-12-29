@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2021/13 E. , 2021/16850 K.
+
+"İçtihat Metni"
+Mahkemesi : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Dava, Kurum tarafından iptal edilen 13.06.2013-30.06.2013 tarihleri arasında dava dışı işveren ...’ye ait işyerinde geçen hizmetlerin geçerli olduğunun tespiti ile iptal edilen yaşlılık aylığının yeniden kesildiği tarih itibariyle bağlanması ve aksi Kurum işleminin iptali istemlerine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın reddine dair verilen karara karşı davacı vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi .... Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi .... Hukuk Dairesince verilen kararın, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacı vekilinin, karar tarihinden sonra 07.12.2021 tarihli dilekçesi ile davadan feragat ettiği anlaşılmaktadır.
+Feragat, 6100 sayılı HMK'nun 311 nci madde hükmü uyarınca, kesin hüküm sonuçlarını doğurduğu gibi, aynı Kanun'un 309/2 nci maddesi uyarınca karşı tarafın kabulüne de bağlı bulunmamaktadır. Öte yandan, aynı Kanun'un 310 ncu maddesi uyarınca davadan feragat, karar kesinleşinceye kadar her aşamada mümkündür.
+28.07.2020 tarihinde yürürlüğe giren 7251 sayılı Kanun’un 29’uncu maddesi ile HMK’nın 310’uncu maddesine eklenen 3’üncü fıkraya göre, ‘‘Feragat veya kabul, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir'' hükmünü içermektedir.
+7326 sayılı Kanunun “Ortak Hükümler” başlıklı 9. maddesinin 13. fıkrasının ç)bendinde “Bu Kanun hükümlerinden yararlanılmak üzere vazgeçilen davalarda verilen kararlar ile hükmedilen yargılama gideri, avukatlık ücreti ve fer’ileri talep edilmez ve bu alacaklar için icra takibi yapılamaz. Vazgeçme tarihinden önce ödenmiş olan yargılama giderleri ve avukatlık ücretleri geri alınmaz.” şeklinde düzenlenmiştir.
+Somut uyuşmazlıkta, davacı vekilinin 20.10.2020 tarihli karardan sonra 07.12.2021 tarihli dilekçesiyle 7326 sayılı Yasadan yararlanmak amacıyla davadan feragat ettiği anlaşılmıştır. Davacının, Kurum tarafından iptal edilen 13.06.2013 - 30.06.2013 tarih aralığındaki sürelerin geçerli ve fiili olduğunun iddiası yönündeki talebinden feragat edemeyeceği ne var ki; HMK 123. ve 150. maddeleri kapsamında değerlendirme yapılabileceği buna göre de, feragat dilekçesinin değerlendirilerek sonucuna göre ek karar vermek üzere dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine karar verilmiştir.
+SONUÇ: Yukarıda açıklanan sebeple dava dosyasının kararı veren İlk Derece Mahkemesine İADESİNE, 29.12.2021 tarihinde oy birliğiyle karar verildi.
