@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/9213 E. , 2021/13129 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine ve karar verilmesine yer olmadığına karar verilmiş olup, hükmün davacı Hazine vekili tarafından temyiz edilmesi üzerine; dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sonucu, ... İlçesi ... Mahallesi çalışma alanında bulunan 1469 parsel sayılı 11.036,00 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ... kullanımında bulunduğu şerhi yazılarak, tarla vasfıyla ... adına tespit ve tescil edilmiştir.
+Davacı Hazine, ... Mahallesi 1469 parselin 2.366,09 m2' lik bölümünün 2/B kapsamında olmayıp tahdit dışında, 105,33 m2' kısmının ise 2/B kapsamında olmayıp tahdit içinde kaldığını, 1476 parselin 279,47 m2' lik bölümünün 2/B kapsamında olmayıp tahdit dışında kaldığını ileri sürerek, bu bölümler yönünden yapılan kullanıcı tespitinin iptali istemiyle dava açmış, yargılama devam ederken 1476 parsel bakımından davayı atiye bırakmış, davalı tarafça da davanın atiye bırakılması kabul edilmiştir.
+Mahkemece yapılan yargılama sonunda, 1476 parsel nolu taşınmaz hakkındaki dava atiye bırakıldığından, 1476 parsel nolu taşınmaz hakkında karar verilmesine yer olmadığına, 1469 parsel nolu taşınmaz hakkında açılan davanın reddine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre yerinde olmayan temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 29.12.2021 tarihinde oy birliğiyle karar verildi.
