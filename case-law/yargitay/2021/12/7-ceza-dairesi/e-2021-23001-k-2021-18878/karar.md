@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/23001 E. , 2021/18878 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : ... Asliye Ceza Mahkemesi'nin 28/03/2017 tarihli ve 2017/5-126 Esas - Karar sayılı sanık ... hakkında verilen kararın CMK 280/2 maddesi gereğince KALDIRILMASINA, beraat, müsadere
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Alınan ihbarlar ve kollukça yapılan araştırmalar sonucu işyerinde kaçak sigara satışı yapıldığı bilgisine ulaşılması üzerine, sanığa ait ... isimli işyerinde yapılan aramada, tek odadan ibaret işyerinde bulunan üç çekmeceli dolap çekmeceleri çekilmekle çekmecelerin alt kısımlarında ters istikamete açılan çekmece gözlü raylı düzenekler bulunduğu, bu çekmeceler açılmakla 37 paket kaçak sigaranın ele geçirildiği olayda, sanığın işyerinin bir büfe olması, sanığın sigaraları ticari amaçla işyerinde bulundurduğunun ve satışa arz ettiğinin anlaşılması karşısında mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın ... Bölge Adliye Mahkemesi 16. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 29/12/2021 tarihinde oy birliğiyle karar verildi.
