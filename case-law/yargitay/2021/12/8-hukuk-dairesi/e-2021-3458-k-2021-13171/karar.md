@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2021/3458 E. , 2021/13171 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasında Antalya 1. Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hükmün davalı Hazine vekili tarafından istinaf edilmesi üzerine Antalya Bölge Adliye Mahkemesi 8. Hukuk Dairesince,istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davalı Hazine vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmekle; dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sonucu, Kepez İlçesi ... Köyü çalışma alanında bulunan eski 1143 yeni 28133 ada 37 parsel sayılı 1.366 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edildikten sonra, Kadastro Mahkemesinin 1991/456-2190 Esas, Karar sayılı ilamıyla Hazine adına tescil edilmiştir.
+Davacı ..., taşınmazın Orman Yasası'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılan yer olduğunun ve kendi zilyetliğinde bulunduğunun tapuya şerh verilmesi istemi ile dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne, çekişmeli 28133 ada 37 Parsel (Eski 1143 Parsel) sayılı taşınmazın Orman Yasa'sının 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılan yer olduğunun tespiti ile bu hususun tapuya şerh verilmesine, davacının taşınmazda zilyet olduğunun tespiti ile bu hususun tapuya şerh verilmesi yönündeki talebinin reddine karar verilmiş, hükmün davalı Hazine vekili tarafından istinaf edilmesi üzerine Antalya Bölge Adliye Mahkemesi 8. Hukuk Dairesince, istinaf başvurusunun esastan reddine karar verilmiş ve iş bu karar, davalı Hazine vekili tarafından temyiz isteminde bulunulmuştur.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 29.12.2021 tarihinde oy birliğiyle karar verildi.
