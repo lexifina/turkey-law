@@ -1,0 +1,14 @@
+{
+  "court": "Adana 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Adana 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/805",
+  "karar_no": "2021/1200",
+  "decision_date": "2021-12-29",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=903156500",
+  "source_id": "903156500",
+  "source_sha256": "c87542f4e46c5b3bc357860d6b160da63f8a11aa99c7c44746e558e13b927e0f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:903156500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
