@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/3134 E. , 2021/7708 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma ve terör örgütü propagandası yapma suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 8. Ağır Ceza Mahkemesiyle ... 29. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamelerde olayların anlatılış biçimine ve her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 8. Ağır Ceza Mahkemesinin 2021/30 Esas sayılı davası ile ... 29. Ağır Ceza Mahkemesinin 2020/211 Esas sayılı davasının BİRLEŞTİRİLMESİNE, ... 8. Ağır Ceza Mahkemesinin 27/01/2021 tarihli ve 2021/30 E. 2021/36 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın ... 8. Ağır Ceza Mahkemesinin 2021/30 Esas dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/12/2021 tarihinde oy birliğiyle karar verildi.
