@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+44. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F M A H K E M E S İ K A R A R I
+DOSYA NO: 2021/1679
+KARAR NO: 2021/1664
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 7. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 07.10.2021
+NUMARASI: 2021/634 E.
+DAVANIN KONUSU: Menfi Tespit (Hizmet Sözleşmesinden Kaynaklanan)
+İSTİNAF KARAR TARİHİ: 30/12/2021
+Yukarıda yazılı ilk derece mahkemesi kararına karşı, istinaf yasa yoluna başvurulması üzerine yapılan inceleme sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ: Tedbir talep eden davacı dava dilekçesinde özetle; Dava konusu senetteki imzasının kendisine olmadığını, senedin rızası dışında doldurularak icra takibine konulduğunu beyan ederek İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyasındaki takibin dava sonuna kadar durdurulması yönünde ihtiyati tedbir kararı verilmesini talep etmiştir. İlk Derece Mahkemesince 07.10.2021 tarihli ara karar ile; ''icra takibinden sonra açılan menfi tespit davasında icra takibinin durdurulamayacağı gerekçesiyle talebin reddine'' karar verilmiş, karar davacı tarafından istinaf edilmiştir. Davacı istinaf dilekçesinde özetle; Senetteki imza ve yazının kendisine ait olmadığını, yasaya göre menfi tespit davası açma hakkının olduğunu, bu davada icra takibinin durdurulmasına karar verilebileceğini beyan ederek Mahkemece verilen kararın kaldırılmasına karar verilmesini talep etmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Talep, icra takibinden sonra açılan menfi tespit davasında ileri sürülen tedbir talebinin reddine yönelik Mahkeme kararının istinaf incelemesi sonucunda kaldırılması talebidir. 2004 sayılı İİK'nun 72/3.maddesine göre, icra takibinden sonra açılan menfi tespit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez. Anılan hüküm gereği davacının icra takibinin durdurulmasına yönelik ihtiyati tedbir talebinin reddine karar verilmesinde bir isabetsizlik görülmemiştir. Dosyadaki belgelere, duruşma sürecini yansıtan tutanaklar ve gerekçe içeriğine göre, ilk derece mahkemesi kararında ve gerekçede hata edilmediği, kararın usul ve yasaya uygun olduğu anlaşıldığından davacının yerinde bulunmayan istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 7. Asliye Ticaret Mahkemesi'nin 07.10.2021 tarih ve 2021/634 E. sayılı kararına karşı davacı tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE, 2- 492 Sayılı Harçlar Kanunu gereğince alınması gereken 59,30 TL istinaf karar harcı davacı tarafından peşin yatırıldığından yeniden harç alınmasına yer olmadığına, 3- Davacı tarafça istinaf aşamasında yapılan yargılama giderlerinin üzerinde bırakılmasına, 4- Davacı tarafından yatırılan gider avansından harcanmayan kısmın karar kesinleştiğinde iadesine, 5- Karar tebliği, harç tahsil müzekkeresi düzenlenmesi, harç ve avans iadesi işlemlerinin İlk derece Mahkemesince yerine getirilmesine, 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince, dosya üzerinde yapılan inceleme sonucunda ve 6100 Sayılı HMK'nın 362/(1)-f. ve 394/(5). maddeleri gereğince, kesin olmak üzere oy birliğiyle karar verildi. 30/12/2021
