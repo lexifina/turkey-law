@@ -1,0 +1,34 @@
+Danıştay 8. Daire Başkanlığı 2021/915 E. , 2021/7232 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2021/915
+Karar No : 2021/7232
+
+TEMYİZ EDEN (DAVALI) : … Bakanlığı
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVACI) : …
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : …Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Kara Kuvvetleri Komutanlığı Balıkesir Kara Astsubay Meslek Yüksek Okulu Komutanlığı'nda dış kaynaktan muvazzaf astsubay temini kapsamında aday statüsünde "Temel Askerlik ve Astsubaylık Anlayışı Kazandırma Eğitimi" alan davacı tarafından, güvenlik soruşturması ve arşiv araştırmasının olumsuz sonuçlandığından bahisle adaylığına son verilerek 29/11/2019 tarihinde ilişiğinin kesilmesine ilişkin işlemin iptaline karar verilmesi istenilmektedir.
+İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararında; davacının atanacağı görevin niteliği ve hassasiyeti göz önünde bulundurularak, hakkında yaptırılan güvenlik soruşturması ile edinilen bilgi ve belgelerin değerlendirilmesi sonucunda "güvenlik soruşturması olumlu olmak" özel şartını taşımaması ve Türk Silahlı Kuvvetleri bünyesine alınacak şahıslar hakkında karar verirken, idarenin takdir hakkının en uygun adaydan yana kullanılması hususu birlikte değerlendirildiğinde, idarenin takdir yetkisinin davacının dış kaynaktan muvazzaf astsubay temini faaliyetleri kapsamındaki adaylık işlemlerinin sonlandırılması yönünde kullanılmasına ilişkin dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: … Bölge İdare Mahkemesi … İdari Dava Dairesince; güvenlik soruşturması ve arşiv araştırmasında yer alan tespitin, davacının güvenlik soruşturması ve arşiv araştırmasını olumsuz olmasının kabulünü gerektirecek nitelik ve ağırlıkta olmadığı, bunun yanında hakkında Devletin güvenliğini tehlikeye düşürebilecek yasa dışı ideolojik bir görüşü benimsediği, Kurumun güvenliğini ihlal edebilecek tutum ve davranışlar içerisinde bulunduğu, yasadışı yapılanmalara, terör örgütlerine mensubiyeti, irtibatı, iltisakı, sempatizanlığı bulunduğu veya müzahir olduğu veyahut ilgili mevzuatında sayılan diğer hususlarda başka bir tespitin ve/veya bilginin de bulunmaması karşısında, sadece anılan tespite dayanılarak davacının güvenlik soruşturması ve arşiv araştırmasının olumsuz olduğu gerekçesiyle tesis edilen dava konusu işlemde hukuka uyarlık bulunmadığı gerekçesiyle davacının istinaf başvurusunun kabulüne, … İdare Mahkemesi'nin kararının kaldırılmasına, dava konusu işlemin iptaline karar verilmiştir.
+
+DANIŞTAY TETKİK HÂKİMİ …'IN DÜŞÜNCESİ : İstemin kabulü ile Mahkeme kararının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Sekizinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "İdari davalarda genel yetki" başlıklı 32. maddesinde; "Göreve ilişkin hükümler saklı kalmak şartıyla bu Kanunda veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesi, dava konusu olan idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesidir. Bu Kanunun uygulanmasında yetki kamu düzenindendir." hükmü yer almakta olup, dava konusu işleme ilişkin özel bir yetki kuralı da bulunmamaktadır.
+Yukarıda aktarılan yasal düzenleme uyarınca 2577 sayılı Kanunda veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesinin, dava konusu olan idari işlemi yapan idari merciin bulunduğu yerdeki idare mahkemesi olduğu kuşkusuzdur.
+Olayda, muvazzaf astsubay temini kapsamında yapılan seçim aşaması sınavlarında başarılı olan davacının adaylık işlemlerinin, yetkili kurumdan hakkında gelen bilginin Milli Savunma Bakanlığı Aday Değerlendirme Kurulu üyelerince mevzuat hükümleri uyarınca değerlendirilerek, güvenlik soruşturmasının olumsuz olduğuna karar verilmesi neticesinde iptal edildiği anlaşılmış olup, davacının ilişiğinin kesilmesine yönelik işlemin iptali istemiyle … Bakanlığı'na karşı açılan davada, genel yetki kuralı uyarınca uyuşmazlığın görüm ve çözümünde işlemi tesis eden idarenin bulunduğu yer idare mahkemesi olan Ankara İdare Mahkemesi yetkili bulunmaktadır.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. 2577 sayılı Kanun'un 49. maddesine uygun bulunan temyiz isteminin kabulüne,
+2. … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın … Bölge İdare Mahkemesi … İdari Dava Dairesine gönderilmesine, 30/12/2021 tarihinde kesin olarak oybirliği ile karar verildi.
