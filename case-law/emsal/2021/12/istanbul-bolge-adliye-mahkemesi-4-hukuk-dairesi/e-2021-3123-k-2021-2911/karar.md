@@ -1,0 +1,18 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+4. HUKUK DAİRESİ
+DOSYA NO: 2021/3123
+KARAR NO: 2021/2911
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL ANADOLU 13. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 29/09/2021 Tarihli Ara Karar
+NUMARASI: 2020/927 Esas
+DAVA: Genel Kurul Kararının İptali
+İSTİNAF KARAR TARİHİ: 30/12/2021
+Yukarıda yazılı ilk derece mahkemesi kararına karşı istinaf kanun yoluna başvurulmuş olmakla HMK' nın 353.maddesi uyarınca dosya incelendi,
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Davacı vekili dava dilekçesinde; 18.11.2020 tarihli Olağan Genel Kurul Toplantısının, Olağan Genel Kurul Toplantısının Organize Sanayi Bölgeleri Kanunu ve Organize Sanayi Bölgeleri Uygulama Yönetmeliğinde belirlenen usulere aykırı bir şekilde yapılmış olması nedeniyle söz konusu genel kurulun ve iş bu genel kurul toplantısında alınan tüm kararların iptaline, yargılama sonucunda verilecek hüküm kesinleşinceye kadar ileride doğması muhtemel telafisi imkansız zararların önlenmesi amacı ile dava konusu genel kurul kararlarının yürütülmesinin tedbiren geri bırakılması yönünden tedbir kararı verilmesini talep etmiştir. İlk Derece Mahkemesince; 29/09/2021 tarihli ara karar ile tedbir talebinin reddine karar verilmiştir. Verilen karara karşı davacı ... Anonim Şirketi vekilince istinaf yasa yoluna başvurulmuştur. Davacı ... vekili istinaf dilekçesinde; mahkemenin ihtiyati tedbir talebini reddetmesinin usul ve hukuka aykır olduğunu, tedbir talebinin reddine karar verilmesinin müvekkili şirket bakımından geri dönülmez zararlara neden olacağını, davalının kötüniyetli davaranarak kanuna aykırı şekilde kararlar aldığını ileri sürmüştür.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: İstinaf sebepleri ile bağlı kalınarak yapılan incelemede; Dava; OSB genel kurul kararlarının iptaline ilişkindir. 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 389. maddesinde, “(1) Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir. (2) Birinci fıkra hükmü niteliğine uygun düştüğü ölçüde çekişmesiz yargı işlerinde de uygulanır.” hükmü yer almaktadır. Şu durumda, mahkemenin dosya kapsamın uygun gerekçesine ve takdirine; OSB genel kurul kararlarının iptali isteminin yargılamayı gerektirmesine ,deliller toplanmadan ara karar ile nihai hüküm sonucu doğuracak şekilde tedbir kararı verilememesine, ihtiyati tedbir şartlarının mevcut olmamasına göre; davacı vekilinin istinaf isteminin HMK'nın 353/1-b.1 maddesi gereğince esastan reddine karar verilerek, aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-İstanbul Anadolu 13. Asliye Ticaret Mahkemesinin 2020/927 Esas 29/09/2021 tarihli ara kararına kararına karşı davacı ... vekili tarafından yapılan istinaf başvurusunun HMK 353/1/b.1 maddesi gereğince ESASTAN REDDİNE, 2-Harçlar Kanunu uyarınca alınması gerekli 59,30-TL maktu istinaf karar ve ilam harcı peşin alındığından başkaca harç alınmasına yer olmadığına, 3-İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine YER OLMADIĞINA, 4-Yasa yoluna başvuran tarafından yapılan giderlerin üzerinde bırakılmasına, 5-HMK'nın 359. Maddesinin 4. fıkrası gereği karar kesin nitelikte olduğundan kararın taraflara tebliği işleminin ilk derece mahkemesi tarafından yapılmasına, Dosya üzerinde yapılan inceleme sonucunda, HMK'nın 362/1-f. maddesi uyarınca kesin olmak üzere oy birliği ile karar verildi. 30/12/2021
