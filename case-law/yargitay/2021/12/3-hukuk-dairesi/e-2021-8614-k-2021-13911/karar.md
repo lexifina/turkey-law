@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2021/8614 E. , 2021/13911 K.
+
+"İçtihat Metni"Davacı ... Ticaret ve San. A.Ş. ile davalı ... Elektrik Enerjisi İthalat İhracat ve Toptan Ticaret A.Ş. arasındaki kayıp kaçak bedeli, perakende satış bedeli, sayaç okuma bedeli, iletim bedeli, dağıtım bedeli, TRT payı adı altında temsil edilen ücretin iadesi davasına dair Kocaeli 1. Asliye Ticaret Mahkemesinden verilen davanın esası hakkında karar verilmesine yer olmadığına ilişkin 22/12/2020 tarihli ve 2016/776 Esas 2020/572 sayılı karar hakkında, Sakarya Bölge Adliye Mahkemesi 5. Hukuk Dairesi tarafından yapılan istinaf incelemesi sonucunda; istinaf başvurusunun reddine dair 08/04/2021 tarihli ve 2021/333 Esas 2021/379 sayılı kararın onanması hakkında Dairece verilen 21/09/2021 tarihli ve 2021/5014 Esas 2021/8763 sayılı kararın düzeltilmesi davalı vekili tarafından istenilmekle, dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Düzeltilmesi istenilen daire kararı, bölge adliye mahkemesi hukuk dairesine ait kararın temyiz incelemesi sonucunda verilmiştir.
+6100 sayılı HMK'da, bölge adliye mahkemesi hukuk dairesinden verilen kararların onanmasına veya bozulmasına ilişkin Yargıtay kararlarına karşı karar düzeltme yoluna gidileceğine ilişkin bir hüküm bulunmamaktadır.
+SONUÇ: Yukarıda açıklanan nedenlerle dilekçenin REDDİNE, peşin alınan harcın istem halinde düzeltme isteyene iadesine, 30/12/2021 tarihinde oy birliğiyle karar verildi.
