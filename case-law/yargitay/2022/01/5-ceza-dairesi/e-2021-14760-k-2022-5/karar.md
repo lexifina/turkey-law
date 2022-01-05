@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/14760 E. , 2022/5 K.
+
+"İçtihat Metni"
+Devletin birliğini ve ülke bütünlüğünü bozma ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ... hakkında yapılan yargılama sırasında; İstanbul 34. Ağır Ceza Mahkemesiyle Şırnak 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 34. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şırnak 3. Ağır Ceza Mahkemesinin 13/09/2021 gün ve 2021/175 E. 2021/145 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, tutuklama tarihi, sevk maddeleri ve CMK'nin 102/2. maddesindeki sürenin aşılmamış olması nazara alındığında sanığın tahliye talebinin reddine, bu konuda yapılan itirazın ise mahallinde mahkemesince değerlendirilmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/01/2022 tarihinde oy birliğiyle karar verildi.
