@@ -1,0 +1,37 @@
+T.C. BAKIRKÖY 1. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2021/1112 Esas
+KARAR NO : 2022/2 Karar
+
+DAVA : İtirazın İptali (Taşınır Kira Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 29/12/2021
+KARAR TARİHİ : 05/01/2022
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 06/01/2022
+
+Mahkememizde görülmekte olan İtirazın İptali (Taşınır Kira Sözleşmesinden Kaynaklanan) davasının yapılan dosya incelemesi neticesinde;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; müvekkili ile inşaat sektöründe ticari faaliyet sürdürmekte olup davalı firma ile aralarında 30/06/2020 tarihli "İskele Kiralama Sözleşmesi" başlıklı ticari nitelikli taşınır kira sözleşmesi akdedildiğini, davalı tarafça, davacı müvekkilinin kira sözleşmesine konu yükümlülüğünü ifa etmediğin, ancak kendileri tarafından sözleşmeden doğan yükümlük gereğince kira borcunun ödendiğinin iddia olunduğunu, yapılan itirazın hukuka aykırı ve kötü niyetli olduğunu, taraflar arasındaki 30/06/2020 tarihli kira sözleşmesinde aylık kira bedelinin 10.000,00 TL olarak belirlenip, kira süresinin 3 aylık olarak öngörüldüğünü ve sürenin taraflarca uzatılabileceğinin belirtildiğini ve 3 aylık sürenin taraflar arasında uzatıldığını, davalı tarafça yalnız 2 aylık kira bedeli ödediğini ve iş bu ödemelerin ise süresinde yapılmadığını, devam eden ayların ise kira ödemesinin yapılmadığını bildirerek davanın kabulü ile borçlunun yetkiye, borca ve tüm ferilerine itirazının iptali ve takibin Büyükçekmece ... İcra Müdürlüğünün ... esas sayılı dosyası üzerinden devamına, haksız olarak takibe itiraz eden borçlu aleyhine alacağın %20'sinden aşağı olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava; taraflar arasındaki taşınır kira sözleşmesinden kaynaklı itirazın iptali davasıdır.
+Bilindiği üzere 01/10/2011 tarihinden sonra açılan davalarda 6100 sayılı HMK 4. maddesine göre sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın kiralanan taşınmazların, 09/06/1932 tarihli ve 2004 sayılı İcra ve İflas Kanunu'na göre ilamsız icra yolu ile tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu olan davalar ile bu davalara karşı açılan davaları görürler. Bu hükümle eskisine göre kira ilişkisinden doğan davalar bakımından hiçbir sınırlama olmaksızın tüm davalar sulh hukuk mahkemesinin görevine dahil edilmiştir. Bir kira ilişkisinden doğmak şartı ile tüm uyuşmazlıklar için sulh hukuk mahkemesi görevli kılınmıştır. Bu noktada kanun hükmü içeriği açık olup kanunda belirtilen istisnanın ise somut dava ile esasen bir ilgisi bulunmamaktadır.
+Yargılama tarihi itibari ile HMK. 114. maddesi çerçevesinde aranan dava şartlarından birisi ise mahkemenin görevli olmasıdır. HMK. 115/1 maddesi uyarınca dava şartlarının mevcut olup olmadığını davanın her aşamasında mahkeme kendiliğinden araştırır. Bu dava şartı noksanlığını mahkeme tespit eder ise HMK .115/2 maddesine göre usulden ret kararı verir.
+HMK 114.madde ve 115.maddleri uyarınca dava şartları bakımından eldeki dava incelendi.
+Ticari davaları, mutlak ticari davalar, nisbi ticari davalar, yalnızca bir ticari işletmeyle ilgili olmasına rağmen ticari nitelikte kabul edilen davalar olmak üzere üç grubta toplamak mümkündür.
+Mutlak ticari davalar, tarafların tacir olup olmadığına ve işin bir ticari işletmeyi ilgilendirip ilgilendirmediğine bakılmaksızın ticari sayılan davalardır. Mutlak ticari davalar, 6102 sayılı TTK'nın 4/1. maddesinde bentler halinde sayılmıştır. Bunların yanında Kooperatifler Kanunu (m.99), İcra İflas Kanunu (m.154), Finansal Kiralama Kanunu (m.31), Ticari İşletme Rehni Kanunu (m.22) gibi bazı özel kanunlarda belirlenmiş ticari davalar da bulunmaktadır. Bu guruptaki davaların ticari dava sayılabilmesi için taraflarının tacir olması veya ticari işletmeleriyle ilgili olması gibi şartlar aranmaz. TTK'nın 4/1. bendinde sınırlı olarak sayılan davalar arasında yer alması veya özel kanunlarda ticari dava olarak nitelendirilmesi yeterlidir. Bu davalar kanun gereği ticari dava sayılan davalardır.
+Nispi ticari davalar, her iki tarafın ticari işletmesiyle ilgili olması halinde ticari nitelikte sayılan davalardır. 6102 sayıl TTK'nın 4/1. maddesine göre, her iki tarafın ticari işletmesiyle ilgili hususlardan doğan ve iki tarafı da tacir olan hukuk davaları ticari dava sayılır.
+Toplanan deliller ve yapılan açıklamalar ve davanın taşınır kira ilişkisine dayalı itirazın iptali davası olduğu, aksine dair dosya içerisinde herhangi bir delil olmadığı gözetilerek, davacının açtığı davada, mahkememizin görevli olmadığı anlaşılmakla; açılan davanın, HMK'nun 115/2.maddasi uyarınca aynı kanunun 114/1-(c) maddesinde belirtilen dava şartı noksanlığı nedeniyle usulden reddine, mahkememizin görevsizliğine, görevli mahkemenin Bakırköy Sulh Hukuk Mahkemesi olduğuna, 6100 Sayılı HMK'nun 20. maddesi gereğince taraflardan birinin görevsizlik kararı süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten, kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren 2 hafta içerisinde mahkememize başvurarak dava dosyasının görevli mahkemeye gönderilmesini talep etmelerinin gerektiğin, aksi taktirde mahkememizce davanın açılmamış sayılmasına karar verileceğinin ihtaratına, HMK'nun 20 maddesi uyarınca kararın kesinleşmesini müteakip yasal iki haftalık sürede talepte bulunulduğunda dosyanın görevli Bakırköy Sulh Hukuk Mahkemesi'ne tevzi edilmek üzere Bakırköy Hukuk Mahkemeleri Tevzi Müdürlüğü’ne gönderilmesine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın, dava şartı olan 6100 Sayılı HMK'nın 114/1-c maddesinde düzenlenen görev yönünden reddi ile MAHKEMEMİZİN GÖREVSİZLİĞİNE,
+2-6100 Sayılı HMK nın 20/1. maddesi 1. cümlesi uyarınca, kararın kesinleşmesine müteakip talep halinde, dosyanın ve eklerinin yetkili ve görevli mahkeme olan BAKIRKÖY NÖBETÇİ SULH HUKUK MAHKEMESİNE GÖNDERİLMESİNE,
+3-6100 Sayılı HMK nın 20/1. maddesi 1. cümlesi uyarınca, taraflardan herhangi birinin kararın kesinleşmesinden itibaren iki (2) haftalık yasal süre içerisinde Mahkememize başvurarak dava dosyasının görevli ve yetkili mahkemeye gönderilmesini talep etmesi halinde, dosyanın görevli ve yetkili mahkemeye gönderilmesine,
+4- 6100 Sayılı HMK nın 20/1. maddesi 2. cümlesi uyarınca, taraflardan herhangi birinin kararın kesinleşmesinden itibaren iki (2) haftalık yasal süre içerisinde Mahkememize başvurarak dava dosyasının görevli ve yetkili mahkemeye gönderilmesini talep etmemesi halinde, dava dosyasının re'sen ele alınarak, açılmamış sayılmasına karar verilmesine, bu hususun taraflara ihtaratına, (Gerekçeli hükmün tebliği ile ihtaratına)
+5- 6100 Sayılı HMK nın 331/2.nci maddesi 1. cümlesi uyarınca, bu dava dosyasına ilişkin harç ve yargılama giderlerinin görevli ve yetkili mahkemede değerlendirilmesine,
+6- Dava dosyasının kesinleşmesi üzerine, iki (2) haftalık yasal süre içerisinde, taraflardan herhangi birinin, ilgili mahkemeye dava dosyasının gönderilmesini talep etmemesi halinde, ilgili dava dosyasının mahkeme Yazı İşleri Müdürü tarafından mahkeme hakiminin önüne getirilmesine,
+Dair; dosya üzerinden yapılan inceleme sonucunda 6100 sayılı HMK.'nun 341. ve devamı maddeleri gereğince gerekçeli kararın tebliğinden itibaren 2 haftalık süre içerisinde İstanbul Bölge Adliye Mahkemesi nezdinde İSTİNAF kanun yolu açık olmak üzere karar verildi. 05/01/2022
+
+Katip ...
+¸e-imza
+
+Hakim ...
+¸e-imza
