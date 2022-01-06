@@ -1,0 +1,27 @@
+T.C. İstanbul Anadolu 11. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2021/839 Esas
+KARAR NO : 2022/1
+
+KARAR TARİHİ : 06/01/2022
+YAZILDIĞI TARİH : 06/01/2022
+
+Mahkememizde görülmekte olan İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+TALEP:
+Davacı vekili dava dilekçesinde özetle; Müvekkili şirketin davalı taraftan olan alacağının tahsili amacıyla davalı taraf aleyhine ------ Esas sayılı dosyası ile icra takibi başlatıldığını, davalı tarafın icra dosyasına, haksız olarak yapmış olduğu takibe, borca, asıl alacağa, ödeme emrine, takibe, faize, faiz oranına, takip dayanağına ve takibin tüm fer'ilerine itirazları üzerine icra müdürlüğünce takibin durdurulmasına karar verildiğini, dava konusu borç tazminata dayalı olup likit bir alacaktan kaynaklandığını, borcun muaccel olduğundan davalı borçlunun yapmış olduğu itiraz haksız, kötü niyetli ve alacağın tahsilini güçleştirmeye yönelik olduğundan davalı tarafın icra takibine yapmış olduğu itirazlar haksız ve hukuka aykırı olup, söz konusu itirazların iptali ile takibin devamına, itirazların haksız ve kötüniyetli olması sebebiyle de alacağın %20’sinden aşağı olmamak kaydı ile icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava, davacı sigorta şirketinin sigortalısına yapmış olduğu hasar ödemesinin tahsiline ilişkin icra takibine yapılan İtirazın İptali davasıdır.
+Ticari davalar TTK. 4. maddesinde; mutlak ve nispi ticari dava olarak düzenlenmiştir. Uyuşmazlığın Türk Ticaret Kanunu'nda düzenlenen bir hususa ilişkin olması veya davanın ticaret mahkemesinde görüleceğine dair açık bir yasal düzenlemenin bulunması halinde mutlak ticari dava, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan uyuşmazlıklarda ise; nispi ticari dava sözkoınusu olup, ticaret mahkemesi görev alanı içinde kalacaktır. TTK.'nın 5. maddesine göre; Asliye Ticaret Mahkemeleri, tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işleri ile özel kanunlardan doğan özel hükümler uyarınca ticaret mahkemesinde görülecek diğer dava ve işlere bakmakla görevlidir.
+28.11.2013 tarihli Resmî Gazetede yayınlanan 6502 sayılı Tüketicinin Korunması Hakkındaki Kanun, yasanın 87. maddesi gereğince ------- tarihinde yürürlüğe girmiştir.Dava tarihinde yürürlükte bulunan 6502 sayılı Tüketicinin Korunması Hakkındaki Kanunun 3. maddesine göre, tüketici, ticari veya mesleki olmayan amaçlarla hareket eden gerçek------ ----- üzere ticari veya mesleki amaçlarla hareket eden veya onun adına veya hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekalet , bankacılık ve benzeri sözleşmelerde dahil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder. 6502 sayılı yasanın 73.maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür.
+TTK'nun ----- başlığı altındaki 1472. maddesinde ----, hukuken sigortalının yerine geçer. Sigortalının, gerçekleşen zarardan dolayı sorumlulara karşı dava hakkı varsa bu hak, tazmin ettiği bedel kadar, sigortacıya intikal eder.” hükmüne yer verilmiştir.
+Benzer bir davada----- Karar sayılı kararı ile Tüketici Mahkemesinin görevli olduğuna dair karar verilmiştir.
+Davacı ----- sigortalısı dava dışı ------ ikamet ettiği adresinde bulunan --- davalı şirketin----- hırsızlığın meydana geldiği, -----arasında ----sözleşmesi bulunduğu, davalının ayıplı hizmet verdiği iddiasıyla iş bu dava açılmıştır. Dava ----- davalı ile aralarında mevcut sözleşmeyi kat maliklerini temsilen yaptığı ve dava dışı sigortalının, davalı şirketten ----- aldığı gözetildiğinde,------ yönetimi 6502 Sayılı Kanun'un 3. maddesi gereğince tüketici, davalı ------olup, taraflar arasında 6502 Sayılı Kanun'un 3. maddesinde tanımlanan şekilde bir tüketici işlemi bulunmaktadır. Dava 6502 sayılı Tüketicinin Korunması Hakkında Kanunun yürürlüğe girmesinden sonra,---- tarihinde açılmış olmakla 6502 Sayılı Kanun'un 73. maddesi gereğince davaya bakma görevi Tüketici Mahkemesine aittir.-----
+Tarafların sıfatı, davanın niteliği ve dava tarihinde yürürlükte bulunan 6502 sayılı Tüketicinin Korunması Hakkındaki Kanun nedeniyle, istemi inceleyip karara bağlama görevinin ticaret mahkemesinin görevinde bulunmadığı, tüketici mahkemesi görevinde bulunduğu anlaşıldığından davanın görev yönünden reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda Açıklanan Nedenlerle;
+1-Davaya bakmaya Mahkememiz görevli olmadığından dava şartı yokluğu sebebiyle davanın USÛLDEN REDDİNE,
+2-Davaya bakmaya -------GÖREVLİ OLDUĞUNUN TESPİTİNE,
+3-Hukuk Muhakemeleri Kanunu’nun 20/1 maddesi uyarınca,kararın kesinleştiği tarihten itibaren 2 hafta içinde taraflardan birinin Mahkememize başvurması halinde dosyanın görevli --------- Mahkemesine gönderilmesine, dosyanın görevli Mahkemeye gönderilmesi için başvurulmaması halinde davanın açılmamış sayılmasına karar verileceğine,
+4-Yargılama giderinin görevli Mahkemece değerlendirilmesine,
+5-Usul ekonomisi ilkesi gereği; tensip tutanağı düzenlenmeden dosya üzerinden görevsizlik kararı verildiğinden, kararın HMK madde 27/1-2 uyarınca taraflara tebliğine,
+Dair, davacı vekilinin yüzüne, davalının yokluğunda, gerekçeli kararın tebliğinden itibaren 2 hafta içerisinde İstanbul Bölge Adliye Mahkemesi’ne İstinaf Kanun yolu açık olmak üzere verilen karar açıkça okunup, usûlen anlatıldı.
