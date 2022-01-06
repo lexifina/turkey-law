@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 10. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 10. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/632",
+  "karar_no": "2022/2",
+  "decision_date": "2022-01-06",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=716014400",
+  "source_id": "716014400",
+  "source_sha256": "87161877523db40c6c1342c2e368aa9f536223905d72a24f1ab4dff8719d25ce",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:716014400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
