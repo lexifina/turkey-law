@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2021/7307 E. , 2022/61 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 32. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1- Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, hukuki ilişkinin nitelendirilmesine, uyuşmazlığa uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre, davalı/alacaklının aşağıdaki bendin dışındaki temyiz itirazları yerinde görülmemiştir.
+2- Şikayet ödeme emrinin iptaline ilişkin olup, Bölge Adliye Mahkemesince şikayete konu ödeme emrinin “...takip talebine uygun düzenlenmediği...” gerekçesi ile iptaline karar verilmiştir.
+Ödeme emrinin takip talebine uygun düzenlenmesi icra müdürlüğünün sorumluluğunda olup, şikayete konu ödeme emrinin hatalı düzenlenmesinde takip alacaklısı/davalının bir kusuru bulunmadığından davacının yaptığı yargılama giderlerinden sorumlu tutulması hatalı olup, bozma sebebi ise de, bu yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden Bölge Adliye Mahkemesi kararının düzeltilerek onanmasına karar verilmek gerekmiştir.
+SONUÇ:
+Temyiz olunan ... Bölge Adliye Mahkemesi 32. Hukuk Dairesi’nin 26.01.2021 gün ve 2020/860 E. - 2021/165 K. sayılı kararının hüküm fıkrasının 2 numaralı bendinin yargılama giderine ilişkin ikinci paragrafının çıkartılarak, yerine;
+“-Dava açılmasına davalı/alacaklı sebebiyet vermediğinden, davacının yaptığı yargılama giderlerinin üzerinde bırakılmasına,” paragrafının yazılmasına, Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370/2. maddesi uyarınca bu şekli ile DÜZELTİLEREK ONANMASINA, harç alınmasına yer olmadığına, dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 10/01/2022 tarihinde oy birliği ile karar verildi.
