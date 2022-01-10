@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2020/23919 E. , 2022/1455 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜMLER : Beraat
+
+K A R A R
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık hakkında hakaret suçundan verilen beraat kararının da temyiz edilmiş olmasına karşın, Yargıtay Cumhuriyet Başsavcılığının tebliğnamesinde bu hususta görüş bildirilmemiş olduğu,
+Anlaşıldığından, katılan ...'ın temyiz davası isteği hakkında KARAR VERMEYE YER OLMADIĞINA ve dosyanın ek tebliğname düzenlendikten sonra Dairemize yollanılmak üzere Yargıtay Cumhuriyet Başsavcılığına GERİ GÖNDERİLMESİNE, 10/01/2022 tarihinde oy birliğiyle karar verildi.
