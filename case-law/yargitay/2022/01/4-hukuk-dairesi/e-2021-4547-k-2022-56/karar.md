@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/4547 E. , 2022/56 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında İtiraz Hakem Heyetince verilen 14/02/2020 tarih ve 2020/İHK-3598 sayılı kararın, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili; kaza tarihini kapsar geçerli bir trafik sigorta poliçesi bulunmayan araçla davacının içerisinde yolcu olarak bulunduğu aracın çarpışması sonucu 31/07/2018 tarihinde meydana gelen trafik kazası sonucunda, müvekkilinin yaralandığını ve malul kaldığını, tazminat talebiyle yapmış oldukları başvurunun sonuçsuz kaldığını, beyanla fazlaya ilişkin haklarını saklı tutarak şimdilik 4.000,00 TL sürekli, 500,00 TL geçici iş göremezlik tazminatı ve 500,00 TL geçici bakıcı gideri olmak üzere 5.000,00 TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiş, bilirkişi raporu doğrultusunda talebini yükseltmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; usulüne uygun maluliyet raporu ile sigorta şirketine başvuru yapılmadığı gerekçesiyle dava şartı yokluğu sebebiyle başvurunun usulden reddine, karar verilmiş; karara karşı davacı vekili tarafından yapılan itiraz üzerine İtiraz Hakem Heyetince; davacı vekilinin yaptığı itirazın kabulüne, Uyuşmazlık Hakem Heyeti kararının kaldırılmasına, başvurunun kabulü ile 147.218,83 TL tazminatın 03/10/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte sigorta şirketinden alınarak başvurana verilmesine,karar verilmiş, itiraz hakem heyeti kararı davalı vekili tarafından süresi içerisinde temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan İtiraz Hakem Heyeti kararının ONANMASINA ve aşağıda dökümü yazılı 7.596,78 TL kalan onama harcının temyiz eden davalıdan alınmasına 10/01/2022 gününde oybirliğiyle karar verildi.
