@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/6129 E. , 2022/173 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Mahkeme hükmünün aynen infazına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Yol kontrol arama noktasında, ...’dan ...’a gidecek olan yolcu otobüsünün bagaj bölümünde yapılan aramada, 25 numaralı koltukta oturan yolcuya ait olduğunun yapılan araştırma ve tanık beyanlarına göre tespit edildiği belirlenen 149 karton kaçak sigara ele geçirilen olayda; sanığın otobüsün hareket saati geldiğinde kendisi ile birlikte yolculuk edecek olan kuzeni ...’ın hastaneye gittiğini ve yetişemediğini belirterek otobüsü bir süre beklettikten sonra araçtan eşyalarını alarak indiğinin, yolcu bagajlarının yüklemesini yapan muavinin yakalama sırasında araçta bulunan muavin olmadığının, otobüs firmasından istenen yolcu listesinde sanığın ve kuzeninin adına kesilen bilet numaralarının 21 ve 22 numaralar olduğunun, 25 numaralı biletin ise başka bir kişi adına kesildiğinin anlaşılması, yine tanık sıfatıyla dinlenen ve yüklemeyi yapan muavin olan ...’nın alınan beyanında olayı ve bagajı veren kişiyi net olarak hatırlayamadığını, teşhis edemeyeceğini belirtmesi, sanığın beyanlarında da başından beri sigaraların kendisine ait olmadığı yönünde savunma yapması karşısında eşyanın ele geçiriliş şekli ve sanığın savunmasının aksine somut bir kanıt da bulunmaması nedeniyle beraati yerine yazılı şekilde ilk hükmün onaylanmasına ve sanık hakkındaki hükmün aynen infazına karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 10/01/2022 tarihinde oy birliğiyle karar verildi.
