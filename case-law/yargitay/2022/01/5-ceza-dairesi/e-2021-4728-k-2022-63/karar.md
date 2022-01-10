@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/4728 E. , 2022/63 K.
+
+"İçtihat Metni"
+Başkalarına ait banka hesaplarıyla ilişkilendirilerek sahte banka veya kredi kartı üretme, satma ve sahte banka veya kredi kartı kullanmak suretiyle yarar sağlama suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Kayseri 7. Asliye Ceza Mahkemesiyle ... 50. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nin 18/2. maddesi hükmüne ve ... 50. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 7. Asliye Ceza Mahkemesinin 15/10/2020 gün ve 2020/33 E. 2020/312 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/01/2022 tarihinde oy birliğiyle karar verildi.
