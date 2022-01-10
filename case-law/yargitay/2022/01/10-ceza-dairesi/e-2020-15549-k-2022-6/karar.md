@@ -1,0 +1,19 @@
+10. Ceza Dairesi 2020/15549 E. , 2022/6 K.
+
+"İçtihat Metni"Mahkeme : DİYARBAKIR Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Mahkûmiyet; Diyarbakır 13. Ağır Ceza Mahkemesinin 27/03/2020 tarih, 2019/310 esas ve 2020/90 sayılı kararı
+2- İstinaf başvurusunun eleştirilerek esastan reddi; Diyarbakır Bölge Adliye Mahkemesi 3. Ceza Dairesinin 03/07/2020 tarihli 2020/1108 esas ve 2020/399 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenlerin sıfatı, başvuruların süresi, kararların niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteminin, 08/03/2018 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7079 sayılı Kanun'un 94. maddesi ile 5271 sayılı Kanun'un 299/1-1. cümlesine getirilen değişiklik uyarınca; takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ve müdafiinin dilekçelerinde belirttikleri temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+1- Kriminal inceleme yapıldıktan sonra iade edilen uyuşturucu madde ve Diyarbakır Kriminal Polis Laboratuvarınca alınan şahit numune bulunmamasına rağmen müsaderelerine karar verilmesi,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde olduğundan, Diyarbakır Bölge Adliye Mahkemesi 3. Ceza Dairesinin 03/07/2020 tarihli 2020/1108 esas ve 2020/399 karar sayılı hükmünün 5271 sayılı CMK'nın 302/2-4. maddesi gereğince BOZULMASINA, ancak bu hususların yeniden duruşma yapılmaksızın aynı Kanun'un 303. Maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesi hükmünün,
+1- Hükümdeki “Ele geçirilen uyuşturucu maddelerin ve Diyarbakır Kriminal Polis Labaratuvarı Müdürlüğünce muhafaza altına alınan tanık numunelerin 5237 Sayılı Türk Ceza Yasasının 54/4. maddesi gereğince MÜSADERESİNE ve karar kesinleştiğinde bu yönden Diyarbakır Krimanal Polis Labaratuvarı Müdürlüğüne GÖNDERİLMESİNE,” ibaresinin hükümden çıkarılması,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesinin 08.10.2015 tarihli iptal kararı ile 7242 sayılı Kanun'la yapılan değişiklikler sonrası oluşan durumuna göre, sanık hakkında TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması,
+Suretiyle, diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükmünün DÜZELTİLEREK TEMYİZ İSTEMİNİN ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki salıverilme talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Diyarbakır 13. Ağır Ceza Mahkemesine, kararın bir örneğinin Diyarbakır Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine, 10/01/2022 tarihinde oy birliği ile karar verildi.
