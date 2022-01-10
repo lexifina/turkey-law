@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2020/28336 E. , 2022/94 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+I- Sanık hakkında mala zarar verme ve iş yeri dokunulmazlığının ihlali suçlarından kurulan hükümlere yönelik yapılan temyiz itirazlarının incelenmesinde,
+Tekerrüre esas alınan Bakırköy 8. Ağır Ceza Mahkemesinin 2006/196 Esas, 2007/68 Karar sayılı ilamın 19.01.2015 olan kesinleşme tarihinin suç tarihinden sonra olması nedeniyle tekerrüre esas alınamayacağı, sanığın suç tarihi olan 23.12.2010 itibari ile de adli sicil kaydında tekerrüre esas nitelikte başkaca bir mahkumiyet kaydının bulunmadığı hususu gözetilmeden, sanık hakkında mükerrirlere özgü infaz rejiminin ve buna bağlı olarak denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları, bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince isteme aykırı olarak BOZULMASINA; ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan; mala zarar verme ve iş yeri dokunulmazlığının ihlali suçlarına ilişkin hüküm fıkralarından sanık hakkında TCK’nın 58. maddesinin uygulanmasına ilişkin bölümlerin çıkartılmasına karar verilmek suretiyle sair yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA,
+II- Sanık hakkında hırsızlık suçundan kurulan hükme yönelik yapılan temyiz itirazlarına gelince,
+1. Suç tarihi itibari ile 5237 sayılı TCK'nın 7/2. maddesi uyarınca ceza miktarı bakımından sanığın lehine olan ve eylemine uyan 6545 sayılı Kanun ile getirilen değişiklikten önceki haliyle TCK'nın 142/1-b maddesinde temel cezanın 2 yıldan 5 yıla kadar hapis cezası olarak öngörüldüğü ve hükmün gerekçesinde sanığın cezasının alt sınırdan tayinine karar verildiği belirtildiği halde hüküm fıkrasında temel cezanın 3 yıl hapis cezası olarak tayin edilmesi suretiyle fazla ceza tayini,
+2. Tekerrüre esas alınan Bakırköy 8. Ağır Ceza Mahkemesinin 2006/196 Esas, 2007/68 Karar sayılı ilamın 19.01.2015 olan kesinleşme tarihinin suç tarihinden sonra olması nedeniyle tekerrüre esas alınamayacağı, sanığın suç tarihi olan 23.12.2010 itibari ile de adli sicil kaydında tekerrüre esas nitelikte başkaca bir mahkumiyet kaydının bulunmadığı hususu gözetilmeden, sanık hakkında mükerrirlere özgü infaz rejiminin ve buna bağlı olarak denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, 10.01.2022 gününde oybirliğiyle karar verildi.
