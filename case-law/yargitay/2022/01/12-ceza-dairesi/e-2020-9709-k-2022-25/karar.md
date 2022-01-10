@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2020/9709 E. , 2022/25 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında, ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün ''kanun dışı yakalanan veya tutuklanan kişiler için tazminat'' olarak yazılması, mahallinde düzeltilebilir yazım yanlışlığı olarak kabul edilmiştir.
+Tazminat talebinin dayanağı olan... Cumhuriyet Başsavcılığının 2014/1909 soruşturma sayılı dosyası kapsamında, davacının taksirle öldürme suçundan 15.12.2014 – 15.01.2015 tarihleri arasında 31 gün tutuklu kaldığı, yapılan soruşturma sonunda 20.05.2015 tarihinde kovuşturmaya yer olmadığına dair karar verildiği, 26.06.2015 tarihinde kararın kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve Kanunda öngörülen yasal şartların oluştuğu;
+Davacının 2.454,80 TL maddi, 1.500,00 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 1.344,08 TL maddi, 1.500,00 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedildiği anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre;
+Maddi tazminatın, davacının tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanan ‘’917,23’’ TL yerine, hatalı bilirkişi raporuna dayanılarak bu miktarın üstünde kalacak şekilde ‘’1.344,08’’ TL olarak tayin edilmesi suretiyle, davacı lehine fazla maddi tazminata hükmolunması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılama yapmayı gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 1. bendinde davacı lehine hükmolunan maddi tazminat miktarının ‘’917,23’’ TL’ye indirilmesi suretiyle, sair yönleri usul ve Kanuna uygun olan hükmün; DÜZELTİLEREK ONANMASINA, 10.01.2022 tarihinde oy birliğiyle karar verildi.
