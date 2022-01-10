@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2021/12384 E. , 2022/27 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Değişen suç vasfı itibariyle basit yaralama suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu'nun 86/2, 62/1 ve 52/2. maddeleri uyarınca 2.000,00 Türk lirası adli para cezası ile cezalandırılmasına dair... 18. Ağır Ceza Mahkemesinin 10.11.2020 tarihli ve 2019/461 Esas, 2020/315 Karar sayılı kararına karşı Adalet Bakanlığının 13.07.2021 tarihli ve 2021/1967 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığının 17.09.2021 tarihli ve 2021/94564 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Sanığın değişen suç vasfı itibariyle mahkumiyetine karar verilen basit yaralama suçunun uzlaştırma kapsamında bulunduğunun anlaşılması karşısında, 5271 sayılı Kanun’un 254/1. maddesindeki, "Kamu davası açıldıktan sonra kovuşturma konusu suçun uzlaşma kapsamında olduğunun anlaşılması halinde, kovuşturma dosyası, uzlaştırma işlemlerinin 253'üncü maddede belirtilen esas ve usûle göre yerine getirilmesi için uzlaştırma bürosuna gönderilir.” şeklindeki düzenleme uyarınca uzlaştırma işleminin yapılması için dosyanın uzlaştırma bürosuna gönderilmesi ve sonucuna göre sanığın hukuki durumunun takdir ve tayin edilmesi gerektiği gözetilmeksizin yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararların bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+
+TÜRK MİLLETİ ADINA
+
+Sanık hakkında 5237 sayılı TCK’nin 149/1-d, 168/3-1. cümlesi, 53. maddeleri gereğince kamu davasının açıldığı, kovuşturma aşamasında ise eylemin kasten basit yaralama suçunu oluşturduğunun kabulü ile 5237 sayılı TCK’nin 86/2. maddesinin uygulanmasına karar verildiği, sanığa atılı eylemin bu hali ile 5271 sayılı CMK'nin 253. maddesi gereği uzlaşma kapsamında bulunduğu anlaşılmakla; taraflar arasında 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaştırma işlemi yapılması için dosyanın uzlaştırma bürosuna gönderilmesi, uzlaştırma girişiminin başarısızlıkla sonuçlanması halinde yargılamaya devamla hüküm kurulması gerekmektedir.
+Bu nedenle, Adalet Bakanlığının kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden;... 18. Ağır Ceza Mahkemesinin 10.11.2020 tarihli ve 2019/461 Esas, 2020/315 Karar sayılı kararının 5271 sayılı CMK'nin 309/4. maddesi gereğince KANUN YARARINA BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.01.2022 gününde oy birliğiyle karar verildi.
