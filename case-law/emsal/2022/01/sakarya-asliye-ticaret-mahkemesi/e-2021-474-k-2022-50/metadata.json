@@ -1,0 +1,14 @@
+{
+  "court": "Sakarya Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Sakarya Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/474",
+  "karar_no": "2022/50",
+  "decision_date": "2022-01-10",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=740789700",
+  "source_id": "740789700",
+  "source_sha256": "ec36d9aa90edb1ed41b695d56c056fe6393300d93b8c71ff8aa272c4d6031eec",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:740789700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
