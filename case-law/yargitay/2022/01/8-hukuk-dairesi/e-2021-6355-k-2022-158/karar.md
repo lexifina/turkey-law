@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2021/6355 E. , 2022/158 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 16. Hukuk Dairesi
+
+Taraflar arasında ... Sulh Hukuk Mahkemesinde görülen dava sonucunda verilen hükme karşı davalı vekili tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 16. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davalı vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro Müdürlüğünce 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca ...'in talebi üzerine yapılan düzeltme işlemi sırasında ... İli ... İlçesi ... Mahallesi çalışma alanında bulunan ve tapuda ... ve müşterekleri adına kayıtlı olan 247 parsel sayılı 4.890 metrekare yüzölçümündeki taşınmaz, 4.250,56 metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir.
+Davacı ... ve müşterekleri, düzeltme işlemi sırasında kendilerine ait taşınmazın yüzölçümünün eksildiği ve eksikliğin davalıya ait 246 parsel sayılı taşınmazdan kaynaklandığı iddiasına dayanarak dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın kabulüne, ... Kadastro Müdürlüğünün 17.06.2015 tarihli ve 59478718-170.03.03/582396 sayılı düzeltme kararının iptaline karar verilmiş; hükmün, davalı vekili tarafından istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi 16. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş ve iş bu karar, davalı vekili tarafından temyiz edilmiştir.
+6100 sayılı HMK'nin temyiz edilemeyen kararlar başlıklı 362. maddesine göre bölge adliye mahkemelerinin, kira ilişkisinden doğan ve miktar veya değeri itibarıyla temyiz edilebilen alacak davaları ile kira ilişkisinden doğan diğer davalardan üç aylık kira tutarı temyiz sınırının üzerinde olanlar hariç olmak üzere 4'üncü maddede gösterilen davalar ile (23.06.1965 tarihli ve 634 sayılı Kat Mülkiyeti Kanunu'ndan doğup taşınmazın aynına ilişkin olan davalar hariç) özel kanunlarda sulh hukuk mahkemesinin görevine girdiği belirtilen davalarla ilgili kararları hakkında temyiz yoluna başvurulamaz. Bölge Adliyesi Mahkemesi kararında temyiz yolunun açık olduğunun belirtilmesi de bu sonucu değiştirmez.
+Açıklanan kanun maddeleri ve davanın niteliğine göre temyiz istemine konu davanın temyizi kabil olmayan davalardan olduğu belirlenmiş ve belirlenen bu sonuca göre davalı vekilinin temyiz isteminin reddine karar verilmiştir.
+SONUÇ: Yukarıda açıklanan sebeplerle temyiz dilekçesinin 6100 sayılı HMK'nin 362/(1)-b maddesi gereğince REDDİNE, peşin harcın istek halinde temyiz edene iadesine,
+10.01.2022 tarihinde oy birliğiyle karar verildi.
