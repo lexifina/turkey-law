@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/4902 E. , 2022/67 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜMLER : Beraat, mahkumiyet
+
+Sanıkların ... Yapı Denetim Ltd. Şti.'nin ortakları olduğu, ayrıca sanık ...’nın şirketin yetkilisi, sanık ... .....’ün ise denetim elemanı olduğu, 5237 sayılı TCK’nin 6. maddesinde kamu görevlisinin kamusal faaliyetin yürütülmesine atama veya seçilme yoluyla ya da herhangi bir surette sürekli, süreli veya geçici olarak katılan kişi olarak tanımlandığı, 4708 sayılı Kanun'un 2. maddesine göre yapı denetim kuruluşunun Bakanlık'tan izin belgesi ile faaliyette bulunabilen tüzel kişi niteliğinde olup, yapı denetim hizmetinin Bakanlık denetimine tabi olduğu ve anılan Kanun'un 1. maddesinin denetçi mimar ve mühendisin ilgili meslek odasına kayıtlı ve Bakanlıkça kendisine denetçi belgesi verilmiş mühendis ve mimarı tanımladığı nazara alındığında, yapı denetim hizmetinin kamu hizmeti olduğu ve denetçi mimar ve mühendisin bakanlık kontrolü altında iş gören bir kamu görevlisi olduğu, bu itibarla sanıkların üzerine atılı eylemin kamu görevlisinin resmi belgede sahteciliği suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilip görevsizlik kararı verilmesi gerekirken, yargılamaya devamla hükümler kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 10.01.2022 tarihinde oy birliğiyle karar verildi.
