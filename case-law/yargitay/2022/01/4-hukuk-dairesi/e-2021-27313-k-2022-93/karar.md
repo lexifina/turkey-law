@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/27313 E. , 2022/93 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti'nce başvurunun kısmen kabulüne dair verilen karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 10/10/2021 tarih 2021/İHK-33922 sayılı itirazın reddine dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+5684 sayılı Sigortacılık Kanunu'nun 30 maddesinin 12. fıkrası gereği sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1/6/1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir. Uyuşmazlık Hakem Heyeti, başvurunun kısmen kabulü ile 30.094,00 TL araç değer kaybı tazminatının 18/01/2021 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiş, anılan karar davalı vekili tarafından itiraz edilmiştir. İtiraz Hakem Heyeti, davalı vekilinin itirazının reddine karar vermiştir. Davalı kararı temyiz etmiştir. Davalı aleyhine hakem heyeti tarafından hükmedilen tazminat miktarı 40.000,00 TL'lik kesinlik sınırının altında olduğundan karar kesin niteliktedir. Davalı yönünden temyiz isteminin miktar yönünden reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz dilekçesinin İtiraz Hakem Heyeti kararının kesin olması nedeniyle REDDİNE, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine, 10/01/2022 gününde oybirliğiyle karar verildi.
