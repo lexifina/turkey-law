@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/23188 E. , 2022/146 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : İlk derece mahkemesinin 1 ila 9. fıkraları ile 11. ve 12. Fıkralarının hükümden çıkartılarak sanık hakkında beraat, düzeltilerek istinaf başvurusunun esastan reddine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı CMK'nun 288. ve 294. maddelerinde yer alan düzenlemeler nazara alınıp aynı Kanunun 289. maddesinde sayılan kesin hukuka aykırılık halleri ile katılan ... İdaresi vekilinin temyiz dilekçesinde belirttiği nedenler de gözetilerek yapılan değerlendirmede, Bölge Adliye Mahkemesi tarafından gerçekleştirilen inceleme neticesinde, sanık ...'un mahkumiyet hükmüne ilişkin vaki istinaf başvurusunun kabulü ile CMK'nun 280/1-a ve 303/1-a maddeleri gereğince hükmün kısmen kaldırılarak sanığın müsnet 5607 sayılı Yasaya muhalefet suçundan beraatine ilişkin kurulan "düzeltilerek istinaf başvurusunun esastan reddine" dair hükme yönelik temyiz sebepleri yerinde görülmediğinden, katılan ... İdaresi vekilinin temyiz isteminin 5271 sayılı CMK'nun 302/1. madde ve fıkrası gereğince ESASTAN REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarihli ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın Bor Asliye Ceza Mahkemesine, kararın bir örneğinin ise bilgi için ... Bölge Adliye Mahkemesi 10. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.01.2022 tarihinde oy birliğiyle karar verildi.
