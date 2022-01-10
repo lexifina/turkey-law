@@ -1,0 +1,23 @@
+1. Ceza Dairesi 2021/12633 E. , 2022/36 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Basit yaralama suçundan sanık ...'un, 5237 sayılı Türk Ceza Kanunu'nun 86/2, 86/3-a, 62 ve 52/2. maddeleri uyarınca 3.000,00 Türk lirası adli para cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına dair ... 4. Asliye Ceza Mahkemesinin 18.04.2017 tarihli ve 2016/706 Esas, 2017/350 Karar sayılı kararına karşı yapılan itirazın kabulü ile anılan kararın kaldırılmasına ilişkin mercii ... 1. Ağır Ceza Mahkemesinin 09.04.2021 tarihli ve 2021/203 değişik iş sayılı kararına karşı Adalet Bakanlığının 05.10.2021 tarihli ve ... sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığının 15.10.2021 tarihli ve ...sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+5271 sayılı Kanun'un 231. maddesinde yer alan,
+"... (5) (Ek: 6.12.2006-5560/23 md.) Sanığa yüklenen suçtan dolayı yapılan yargılama sonunda hükmolunan ceza, iki yıl veya daha az süreli hapis veya adlî para cezası ise; mahkemece, hükmün açıklanmasının geri bırakılmasına karar verilebilir. Uzlaşmaya ilişkin hükümler saklıdır. Hükmün açıklanmasının geri bırakılması, kurulan hükmün sanık hakkında bir hukukî sonuç doğurmamasını ifade eder.
+(6) (Ek: 6.12.2006-5560/23 md.) Hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için; a) Sanığın daha önce kasıtlı bir suçtan mahkûm olmamış bulunması, b) Mahkemece, sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması, c) Suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın, aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi, gerekir. (Ek cümle: 22.7.2010 - 6008/7 md.) Sanığın kabul etmemesi hâlinde, hükmün açıklanmasının geri bırakılmasına karar verilmez.
+(7) (Ek: 6.12.2006-5560/23 md.) Açıklanmasının geri bırakılmasına karar verilen hükümde, mahkûm olunan hapis cezası ertelenemez ve kısa süreli olması halinde seçenek yaptırımlara çevrilemez..." şeklindeki düzenleme nazara alındığında,
+Dosya kapsamına göre, her ne kadar ... 4. Asliye Ceza Mahkemesince verilen kararın hapis cezasından çevrilen adli para cezası olduğu ve bu itibarla hükmün açıklanmasının geri bırakılamayacağı gerekçesiyle mercii tarafından itirazın kabulüne karar verilmiş ise de; anılan kararda doğrudan adli para cezası tercih edilerek hüküm kurulduğu gibi, hapis cezasından çevrili adli para cezalarına ilişkin olarak da anılan düzenlemede belirtilen objektif ve subjektif şartların oluşması halinde hükmün açıklanmasının geri bırakılmasına karar verilebileceği gözetilmeden, itirazın reddi yerine yazılı şekilde kabulüne karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+
+TÜRK MİLLETİ ADINA
+
+5271 sayılı CMK’nin 231. maddesinde düzenlenen “hükmün açıklanmasının geri bırakılması” müessesesinin uygulanabilmesi için öncelikle,
+- Sanık hakkında kurulan mahkûmiyet hükmünde, hükmolunan cezanın iki yıl veya daha az süreli hapis veya adli para cezasından ibaret olması,
+- Suçun CMK’nin 231. maddesinin 14. fıkrasında yazılı suçlardan olmaması,
+- Sanığın daha önce kasıtlı bir suçtan mahkûm olmamış bulunması,
+- Sanığın hükmün açıklanmasının geri bırakılmasına itirazının bulunmaması,
+Suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın, aynen iade, suçtan önceki hale getirme veya tamamen giderilmesine ilişkin koşulların birlikte gerçekleşmesi gerekmektedir.
+İnceleme konusu somut olayda; sanık ...’un eşini kasten basit yaralama suçundan adli para cezası ile cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına karar verilmiştir. Anılan karara itiraz üzerine merciince itirazın reddi yerine, hapis cezasından çevrili adli para cezalarına ilişkin olarak hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği şeklindeki dosya kapsamına uygun ve yasal olmayan gerekçe ile itirazın kabul edilmesinde isabet görülmemiştir.
+Bu nedenle, Adalet Bakanlığının kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; ... 1. Ağır Ceza Mahkemesinin 09.04.2021 tarihli ve 2021/203 değişik iş sayılı kararının 5271 sayılı CMK'nin 309/4. maddesinin (b) bendi gereğince KANUN YARARINA BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.01.2022 gününde oy birliğiyle karar verildi.
