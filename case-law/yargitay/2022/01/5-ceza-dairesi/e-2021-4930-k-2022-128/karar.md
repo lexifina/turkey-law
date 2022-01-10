@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/4930 E. , 2022/128 K.
+
+"İçtihat Metni"
+Koruma tedbirleri nedeniyle tazminat davasında davacı ... hakkında yapılan yargılama sırasında; Kırklareli 2. Ağır Ceza Mahkemesiyle Gaziantep 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Yargıtay C.Başsavcılığının 20/11/2019 tarihli 2019/108789 sayılı tebliğnamesi ile uyuşmazlığın çözümü için dosyanın gönderilmesi üzerine Dairemizin 12/12/2019 gün ve 2019/8857 Esas 2019/11841 sayılı Kararı ile yetki uyuşmazlığının daha önce çözüldüğü ve Gaziantep 5. Ağır Ceza Mahkemesinin 17/09/2019 gün ve 2019/447 E. 2019/303 K. sayılı kararının yetkisizlik kararının kaldırılmasına karar verildiği, ancak dosyanın Kırklareli 2. Ağır Ceza mahkemesince yeniden Yargıtay C.Başsavcılığına gönderildiği anlaşıldığından, Dairemizce yeniden karar verilmesine yer olmadığına, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/01/2022 tarihinde oy birliğiyle karar verildi.
