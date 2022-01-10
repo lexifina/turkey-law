@@ -1,0 +1,17 @@
+4. Ceza Dairesi 2020/6648 E. , 2022/1594 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece bozma üzerine verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+A- Hakaret suçundan kurulan hüküm yönünden;
+Sanık hakkında, bozma öncesi kararda hakaret suçundan TCK’nın 125/1, 43/1. maddeleri uyarınca 2500 TL adli para cezasına hükmolunduğu ve bu hükme yönelik temyiz isteminin Dairemizin 2017/10305 esas, 2018/8835 karar sayılı ilamıyla, cezanın verildiği tarih itibariyle kesin nitelikte olması sebebiyle reddine karar verildiği gözetilmeksizin, bozma sonrası sanık hakkında aynı eylem yönünden verilen 2500 TL adli para cezasına ilişkin mahkumiyet kararı hukuki değerden yoksun olduğundan, temyiz incelemesine tabi bir hüküm bulunmadığı anlaşıldığından, tebliğnameye aykırı olarak, sanık ...'nın temyiz davası isteği hakkında KARAR VERMEYE YER OLMADIĞINA,
+B- Tehdit suçundan kurulan hükme yönelik temyiz talebine gelince;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- Hükmün açıklanmasına neden olan kasıtlı suçların, TCK'nın 106/1-1. cümlesi ile 125/1. maddesi uyarınca hükmolunan tehdit ve hakaret olması, 02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma hükümlerinin yeniden düzenlenmesi, sanığa isnat edilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunması, hakaret suçunun ise, suç tarihi itibariyle 5271 sayılı CMK’nın 253/3-son cümlesi uyarınca tehditle birlikte işlenmesi nedeniyle uzlaşma kapsamında bulunmadığının anlaşılması ve yeni düzenleme karşısında, hakaret suçu yönünden de uzlaştırma önerisinde bulunulması gerektiğinin anlaşılması karşısında; tehdit ve hakaret suçları yönünden, uyarlama yargılaması yapılıp yapılmadığı araştırılarak, anılan hüküm yönünden uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre, açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesi gerektiğinin gözetilmemesi,
+2- 17/10/2019 gün ve 7188 sayılı Kanunun 24. maddesiyle değişik CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK'ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14/01/2021 tarihli ve 2020/81 esas, 2021/4 sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK'nın 251/1. maddesi kapsamına giren suç yönünden; Anayasa'nın 38. maddesi ile 5237 sayılı TCK'nın 7 ve CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanık ...'nın temyiz nedenleri yerinde görülmüş olduğundan, tebliğnameye aykırı olarak, diğer yönleri incelenmeksizin HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 10/01/2022 tarihinde oy birliğiyle karar verildi.
