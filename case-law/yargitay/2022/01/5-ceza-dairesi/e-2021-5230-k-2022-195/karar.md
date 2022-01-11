@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/5230 E. , 2022/195 K.
+
+"İçtihat Metni"
+Koruma tedbiri nedeniyle tazminat talebi üzerine yapılan yargılama sırasında; Ankara 35. Ağır Ceza Mahkemesiyle İstanbul Anadolu 16. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Ankara 35. Ağır Ceza Mahkemesinin yetkisizlik kararı ile dosyayı İstanbul Ağır Ceza Mahkemesi yerine sehven İstanbul Anadolu Ağır Ceza Mahkemesine gönderdiği, dosyayı ele alan İstanbul Anadolu 16. Ağır Ceza Mahkemesince verilen karşı yetkisizlik kararı ile dosyanın İstanbul Ağır Ceza Mahkemesine gönderilmesi için Ankara 35. Ağır Ceza Mahkemesi yerine Dairemize gönderildiği, İstanbul Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 11/01/2022 tarihinde oybirliğiyle karar verildi.
