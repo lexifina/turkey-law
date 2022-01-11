@@ -1,0 +1,18 @@
+10. Ceza Dairesi 2020/14163 E. , 2022/136 K.
+
+"İçtihat Metni"Mahkeme : ANTALYA Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : a- Mahkûmiyet: Denizli 1. Ağır Ceza Mahkemesi,27/12/2018 - 2018/90 esas ve 2018/628 karar
+b- İstinaf başvurusunun esastan reddi; Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesinin 03/12/2019 tarih, 2019/682 esas ve 2019/1968 sayılı kararı
+Bölge Adliye Mahkemesince verilen hüküm sanıklar müdafileri ile sanıklar ... ve ... taraflarından temyiz edilmekle, temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Dosya kapsamına göre; temyiz incelemesinin duruşmalı olarak yapılmasını gerektirir bir neden görülmediğinden sanıklar ... ve ... müdafilerinin duruşmalı inceleme isteklerinin CMK'nın 299. maddesi uyarınca takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanıklar müdafileri ile sanıklar ... ve ...'ın dilekçelerinde belirttikleri temyiz sebeplerinin hükümlerin hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Gerekçeli karar başlığında suç tarihinin “07/12/2017” yerine “2017” olarak gösterilmesi, mahkeme tarafından düzeltilmesi mümkün maddi hata kabul edilmiştir.
+Tekerrüre esas sabıkası bulunan sanık ... hakkında TCK'nın 58. maddesi uyarınca tekerrür hükümlerinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların yukarıdaki eleştiri ile aşağıda belirtilenin dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanıklara verilen adli para cezasının TCK’nın 52/4. maddesi uyarınca taksitlendirilmesine karar verildikten sonra kararda “ödenmeyen para cezasının hapse çevrileceğinin ihtarı” belirtilmeyerek TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+Kanuna aykırı, sanıklar müdafileri ile sanıklar ... ve ...'ın temyiz itirazları bu nedenlerle yerinde olup, Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesinin, 03/12/2019 tarih, 2019/682 esas ve 2019/1968 sayılı kararı hukuka aykırı bulunduğundan, 5271 sayılı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanun'un 303. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan,
+İlk Derece Mahkemesi hükmünün adli para cezasının taksitlendirilmesine ilişkin hüküm fıkrasında yer alan, “taksitlerden birinin zamanında ödenmemesi halinde kalan para cezasının tamamının defaten tahsiline,” ibaresinden sonra gelmek üzere, “ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına,” ibaresinin eklenmesi
+Suretiyle, diğer yönleri usul ve kanuna uygun olan Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesi hükmünün DÜZELTİLEREK TEMYİZ İSTEMLERİNİN ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanıklar ... ve ... hakkındaki tahliye taleplerinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Denizli 1. Ağır Ceza Mahkemesine; kararın bir örneğinin Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 11/01/2022 tarihinde oy birliği ile karar verildi.
