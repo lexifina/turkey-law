@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2021/19294 E. , 2022/112 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+1-Dairemize temyiz incelemesine gönderilen dosyada, davacıya ait dava konusu dairenin dask poliçesinde adresin Üniversite mah. ... sok. ... Apt. No 16/7 ... ve tapu bilgisinin 1520 ada 90 parsel 55 pafta ve daire yüzölçümü 72 m² olarak belirtilmiş ancak dosya içindeki tapu kaydı ve kadatsro teknisyeni ... düzenlediği belgede dava konusu taşınmazın ... ili ... mah. 1886 ada 1 nolu parsel olduğu ve yine davacı tarafından sunulana tapu belgesinde 1886 ada 2 parsel deki 4 bloklu kargir apartman içindeki D blok 3. kattaki 8 nolu bağımsız bölüm olarak belirtildiği anlaşılmıştır. Dask poliçesinde belirtilen taşınmaz ile tapu kaydında yer alan taşınmazın aynı olup olmadığının tespiti için ... Tapu Sicil Müdürlüğüne yukarıda belirtilen şekilde ayrıntılı müzekkere yazılması verilecek cevabi yazının dosyaya eklenmesi,
+2-Dava konusu taşınmaza ilişkin Sigorta Ekpsertzi raporunun ve İtiraz hakem heyetinde alınan 08/02/2021 tarihli Heyet Bilirkişi raporunun davalıya tebliğ edildiğine dair tebliğ evrakının ve varsa itiraz dilekçesine dosya içinde rastlanmamış olup eklenmesi,belirtilen eksikliklerin tamamlandıktan sonra sonra gönderilmesi için dosyanın Sigorta Tahkim Komisyonu İtiraz Hakem Heyetine iletilmek üzere saklayan İstanbul Anadolu 4. Asliye Ticaret Mahkemesine GERİ ÇEVRİLMESİNE 11/01/2022 tarihinde oybirliğiyle karar verildi.
