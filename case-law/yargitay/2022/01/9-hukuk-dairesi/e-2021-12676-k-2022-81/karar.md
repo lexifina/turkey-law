@@ -1,0 +1,11 @@
+9. Hukuk Dairesi 2021/12676 E. , 2022/81 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Y A R G I T A Y K A R A R I
+
+Dava, alacak istemine istemine ilişkin olup, Mahkemece davanın kısmen kabulüne ilişkin verilen hükmün Dairemizin 21.02.2018 tarihli, 2017/2915 esas 2018/3683 karar sayılı ilamı ile bozulduğu anlaşılmıştır.
+25.10.2017 tarihinde yürürlüğe giren 7036 sayılı İş Mahkemeleri Kanunu’nun 7/3. maddesi gereğince 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun kanun yollarına ilişkin hükümleri, iş mahkemelerince verilen kararlar hakkında da uygulanır. 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 373/5. maddesi gereğince ise, ilk derece mahkemesi veya bölge adliye mahkemesi kararında direnirse, bu kararın temyiz edilmesi durumunda inceleme, kararına direnilen dairece yapılır. Direnme kararı öncelikle incelenir. Daire, direnme kararını yerinde görürse kararını düzeltir; görmezse dosyayı Yargıtay Hukuk Genel Kuruluna gönderir.
+Dairemizin 21.02.2018 tarihli, 2017/2915 esas 2018/3683 karar sayılı bozma ilamına Mahkemece direnilmesi üzerine karar davalı vekili tarafından süresi içinde temyiz edilmekle 6100 sayılı Kanun’un 373/5. maddesi gereğince Dairemizce yapılan incelemede; dava konusu 594,00 TL ücret farkı alacağı ile 8.520,00 TL ilave tediye alacağının kabulüne ilişkin yerel mahkeme kararının, bozmadan sonra yapılan ıslaha değer verilmesi gerekçe gösterilerek Dairemizin 21.02.2018 tarihli ilamı ile bozulmasına hükmedildiği, bozma üzerine yapılan yargılama sonucunda yerel mahkemece bozma konusu kararda direnilmesine hükmedildiği belirtilmiş ise de direnildiği belirtilen karardan farklı olarak dava konusu 8.971,00 TL ücret farkı alacağı ile 9.755,00 TL ilave tediye alacağının hüküm altına aldığı görülmüş olup, yerel mahkemece verilen direnme kararının usuli kazanılmış hak ilkesini ihlal eder nitelikte olduğu ancak bu hususun değerlendirilmesinin Yargıtay Hukuk Genel Kurulunun yetki ve görevi dahilinde olduğu anlaşılmakla, dosyanın temyiz incelemesi için Yargıtay Hukuk Genel Kuruluna gönderilmesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan sebeple dosyanın YARGITAY HUKUK GENEL KURULUNA GÖNDERİLMESİNE, 11.01.2022 tarihinde oybirliği ile karar verildi.
