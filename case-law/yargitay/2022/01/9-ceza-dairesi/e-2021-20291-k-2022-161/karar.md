@@ -1,0 +1,6 @@
+9. Ceza Dairesi 2021/20291 E. , 2022/161 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+İlk derece mahkemesince verilen hüküm eski hale getirme istemli temyiz edilmekle başvurunun muhtevası nazara alınarak dosya tetkik edildi, gereği görüşüldü:
+Mahkemece sanıklar ... ile ... haklarında atılı suçtan gerçekleştirilen yargılama sonucunda yokluklarında verilen hükümlerin tebliğinin ardından süresinde temyiz edilmeyerek kesinleşen kararın infazı kapsamında cezaevine alınan ...’in, mahkemeye sunduğu 19.10.2017 tarihli eski hale getirme istemli temyiz ve infaz durdurma talepli dilekçeyle ilgili değerlendirmeyi yapan mahkemece verilen 17.11.2017 gün ve 2010/556 Esas, 2014/691 sayılı ek kararla vaki infazın durdurulması talebinin reddi ile eski hale getirme istemiyle ilgili Yargıtay İlgili Ceza Dairesince karar verilmesi gerektiğinden bahisle dosyanın gönderilmesi üzerine düzenlenen 09.05.2021 tarihli tebliğnamenin başlık kısmında ... yerine esasen bu yönde talebi bulunmayan dosyanın diğer sanığı ...’ın sanık olarak gösterildiği anlaşıldığından, ek tebliğname hazırlanmak suretiyle söz konusu durum düzeltildikten sonra Dairemize iade edilmek üzere esası incelenmeyen dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.01.2022 tarihinde oy birliğiyle karar verildi.
