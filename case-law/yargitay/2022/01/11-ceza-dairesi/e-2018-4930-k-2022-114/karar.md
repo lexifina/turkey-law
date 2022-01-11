@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2018/4930 E. , 2022/114 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında 2008-2009-2010 takvim yıllarında sahte fatura düzenlediği iddia ve kabul olunan olayda; sanığın savunmasında mükellefiyetinin kendisi adına olduğunu birkaç ay işlettikten sonra faaliyetine devam etmediğini, evraklarının muhasebecisi ...’da bulunduğunu beyan ettiği, tanık olarak dinlenen ...’nın söz konusu belgelerin kendisinde olmadığını bildirmesi nedeniyle sanığın 2008-2009-2010 takvim yıllarında sahte fatura düzenlediği sabit olduğundan tebliğnamedeki bozma isteyen görüşe iştirak edilmemiş, suç tarihinin her takvim yılında düzenlenen son fatura tarihi olduğu gözetilmeden gerekçeli karar başlığında 2008 olarak yazılması mahallinde düzeltilebilir yazım hatası olarak değerlendirilmiş, sahte fatura düzenleme suçunda her takvim yılında işlenen suçların birbirinden ayrı ve kendi içinde zincirleme biçimde işlenmiş bağımsız suçlar olduğu gözetilmeden ve hangi takvim yılından hüküm kurulduğu belirtilmeden 2008-2009-2010 takvim yıllarında sahte fatura düzenleme suçlarından tek bir hüküm kurulması suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiillerin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık müdafisinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 11.01.2022 tarihinde oy birliğiyle karar verildi.
