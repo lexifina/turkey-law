@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2021/16121 E. , 2022/349 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Hükmün açıklanmasının geri bırakılması kararının verilmesinden önce suçtan zarar gören Maliye Hazinesine davanın ihbar edilmemesi ve gerekçeli kararın kuruma tebliğ edilmemesi karşısında, hükmün açıklanmasının geri bırakılması kararının usulünce kesinleşmediği ve beş yıllık denetim süresinin başlamadığı ve 5271 sayılı CMK.nın 231/8. maddesi uyarınca dava zamanaşımının durmadığı ve sanığa yüklenen suçun yasa maddesinde öngörülen cezanın türü ve üst sınırı itibariyle tabi olduğu 5237 sayılı TCK.nın 66/1-e maddesinde belirlenen 8 yıllık olağan dava zamanaşımının, zamanaşımını kesen son işlem olan ilk savunmanın alındığı 13.05.2008 tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden, kamu davasının düşürülmesi yerine, yargılamaya devamla yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı, Hazine vekilinin ve sanık müdafinin temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA; ancak yeniden yargılama yapılamasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen davazamanaşımı nedeniyle 5237sayılı TCK.nın 66/1-e, 67/3. ve CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 11.01.2022 gününde oybirliğiyle karar verildi.
