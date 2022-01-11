@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/23198 E. , 2022/127 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : 08/03/2018 tarih, 2017/48 Esas, 2018/93 Karar sayılı kararının kaldırılmasına, 12/12/2018 tarihli karar ile sanık ... hakkında beraat, iade 28.02.2019 tarihli ek karar ile sanık ... hakkında temyiz talebinin reddine
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Sanık ... müdafiinin temyiz isteminin reddine dair 28/02/2019 tarihli ek karara yönelik temyiz isteminin incelenmesinde;
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nun 286/2-b maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, bölge adliye mahkemesince verilen temyiz isteminin reddine ilişkin 28/02/2019 tarihli, 2018/1659 esas ve 2018/3453 karar sayılı ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik sanık ... müdafiinin temyiz itirazlarının ESASTAN REDDİNE,
+II- Katılan ... İdaresi vekilinin sanık ... hakkında kurulan beraat hükmüne yönelik temyiz isteminin incelenmesinde;
+5271 sayılı CMK'nun 288 ve 294. maddelerinde yer alan düzenlemeler nazara alınıp aynı Yasanın 289. maddesinde sayılan kesin hukuka aykırılık halleri ile katılan ... İdaresi vekilinin temyiz dilekçesinde belirttiği nedenler de gözetilerek yapılan değerlendirmede, Bölge Adliye Mahkemesi tarafından gerçekleştirilen inceleme neticesinde vaki istinaf başvurusunun kabulü ile hükmün kaldırılarak sanık ...'in müsnet suçtan beraatine dair kurulan hükme yönelik temyiz sebepleri yerinde görülmediğinden, katılan ... İdaresi vekilinin temyiz isteminin 5271 sayılı CMK'nun 302/1. madde ve fıkrası gereğince ESASTAN REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Yasanın 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın dosyanın gereği için ... Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için ... Bölge Adliye Mahkemesi 5. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11/01/2022 tarihinde oy birliğiyle karar verildi.
