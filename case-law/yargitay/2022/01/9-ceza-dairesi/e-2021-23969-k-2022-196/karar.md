@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2021/23969 E. , 2022/196 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Taksirle birden fazla kişinin ölümüne sebebiyet verme
+HÜKÜM : Mahkumiyet
+
+İlk derece mahkemesince bozma üzerine verilen hüküm temyiz edilmekle başvurunun muhtevası ve inceleme tarihine kadar getirilen kanuni düzenlemeler nazara alınarak dosya tetkik edildi, gereği görüşüldü:
+Oluşa uygun kabule göre sanığın eyleminin zamanaşımı süresi yönünden lehe sayılıp, 765 sayılı TCK’nın 455/2. maddesinde düzenlenen taksirle birden fazla kişinin ölümüne sebebiyet verme suçunu oluşturup, öngörülen cezanın üst sınırı itibarıyla aynı Kanunun 102/3. maddesinde belirtilen 10 yıllık olağan dava zamanaşımına tabi bulunduğu ve zamanaşımını kesen 16.04.2003 tarihli ilk mahkumiyet hükmü ile bu kararın temyiz incelemesinde bozulmasının ardından müsnet suçtan kurulan hükmün açıklanmasının geri bırakılmasına dair verilen kararın kesinleştiği 10.09.2008 ile denetim süresi içerisinde kasıtlı ikinci suçun işlendiği 12.10.2011 arasında duran süre de nazara alındığında ihbar üzerine mahkemece hükmün açıklandığı 19.09.2019 tarihi arasında bu sürenin geçtiği gözetilerek davanın düşmesine karar verilmesi gerekirken yazılı şekilde hüküm kurulması, kanuna aykırı, sanık müdafisinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5237 sayılı TCK’nın 7/2 ve 5320 sayılı Kanunun 8/1. maddeleri gözetilerek 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Kanunun 322/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca sanık hakkında müsnet suçtan görülen kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 11.01.2022 tarihinde oy birliğiyle karar verildi.
