@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/3540 E. , 2022/107 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanığın eksik inceleme sonucu hüküm kurulduğuna ilişkin temyiz itirazlarının reddine, ancak;
+Sanığın idaresindeki otomobille, gündüz vakti, meskun mahal dışı, yağmurlu havada, ıslak zeminde, eğimli, asfalt kaplama bölünmüş karayolunda seyrederken, olay mahalline geldiğinde, sanığın sevk ve idare hatasıyla, direksiyon hakimiyetini kaybederek, sola yönelerek orta refüj ve karşı yön üzerinden yol dışına çıkarak, takla atması ve şarampole yuvarlanması neticesi sanığın tam kusuruyla, araçta bulunan Sevgül'ün ölümüne, araçta diğer yolcu Muhlis'in yaşamı tehlikeye girecek ve vücudundaki kemik kırıkları hayat fonksiyonlarını 4. dereceden etkileyecek şekilde yaralanmasına sebebiyet verdiği olayda;
+Kazada sanığın durma, fren ya da reaksiyon mesafelerin tespitinin yapılamadığı, dolayısıyla hızının belirlenemediği, olayın meydana geldiği yerde hız sınırının 120 km olduğu ve Dairemizin yerleşik uygulamalarına göre hız aşımının bilinçli taksir koşullarını oluşturması için mahal şartlarının iki katından fazla olması gerektiği de gözetildiğinde hız sınırlarını iki katından fazla aşmayan sanık hakkında bu yönden bilinçli taksir hükümlerinin uygulanmasının mümkün olmadığı gibi olayda bilinçli taksir halini oluşturan başka da bir ihlalinin görülmediğinin anlaşılması karşısında sanık hakkında bilinçli taksir hükümlerinin uygulanması suretiyle fazla ceza tayini yapılması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8/1. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün isteme aykırı olarak BOZULMASINA, 11/01/2022 tarihinde oybirliğiyle karar verildi.
