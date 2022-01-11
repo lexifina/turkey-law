@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/41726 E. , 2022/118 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Düşme
+
+Katılan vekilinin temyiz talebinin sanık hakkında 2007 ve 2008 takvim yıllarında sahte fatura kullanma suçlarından verilen düşme hükümlerine yönelik olduğu belirlenerek yapılan incelemede;
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı nazara alındığında; İzmir Cumhuriyet Başsavcılığının 21.05.2013 tarihli iddianamesi ile 213 sayılı VUK’nin 367. maddesine göre dava şartı olan mütalaa ve vergi suçu raporuna uygun olarak sanık hakkında, "Sahte Fatura Düzenleme" suçundan kamu davası açıldığı, “Sahte Fatura Kullanma” suçundan açılmış bir dava bulunmadığı gibi birbirinden ayrı ve bağımsız suçlar olan "Sahte Fatura Düzenleme" ve “Sahte Fatura Kullanma” suçlarının birbirine dönüşmeyeceği gözetilmeden, “Sahte Fatura Kullanma” suçundan hüküm kurulması yasaya aykırı ise de; sanığa yüklenen suçların Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden hüküm tarihine kadar gerçekleştiği ve sanık hakkındaki kamu davasının düşmesine karar verilmesi gerektiği Mahkemece gerekçeleri gösterilerek kabul ve takdir kılınmış olmakla; katılan vekilinin temyiz nedenleri yerinde görülmediğinden sonucu itibarıyla doğru olan hükümlerin ONANMASINA, 11.01.2022 tarihinde oy birliğiyle karar verildi.
