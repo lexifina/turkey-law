@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 4.Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul 4.Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2021/248",
+  "karar_no": "2022/1",
+  "decision_date": "2022-01-11",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=736720400",
+  "source_id": "736720400",
+  "source_sha256": "72a4a385d358a7358281d18f5204116aaba2f39c874c2eb9966806a0e4092a84",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:736720400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
