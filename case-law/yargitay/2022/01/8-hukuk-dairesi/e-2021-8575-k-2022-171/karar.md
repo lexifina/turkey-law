@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/8575 E. , 2022/171 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacılar ... ve müşterekleri vekili ile asli müdahil Orman İdaresi vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+K A R A R
+Davacı ... ve müşterekleri ile birleşen dosya davacısı ... irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak ... Köyü çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmaz hakkında tescil istemiyle dava açmışlardır. Yargılama sırasında Orman İdaresi çekişmeli taşınmazın orman olduğu iddiası ile davaya katılmıştır. Mahkemece yapılan yargılama sonunda; asıl ve birleşen dosya davacılarının davalarının reddine karar verilmiş; hüküm, Davacı ... ve müşterekleri vekili ile asli müdahil Orman İdaresi vekili tarafından temyiz edilmiştir.
+1.Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve ilâmda belirlenip dayanılan gerektirici sebeplere göre davacı ... ve müşterekleri vekilinin yerinde olmayan temyiz itirazlarının reddi gerekmiştir.
+2.Asli müdahil Orman İdaresinin temyiz itirazlarına gelince; davacı ... İdaresi çekişmeli taşınmazın orman olduğu iddiasıyla davaya müdahil olduğu halde Mahkemece bu hususta olumlu veya olumsuz bir karar verilmemiştir.
+SONUÇ: Yukarda (1) nolu bentte açıklanan nedenle davacı ... ve müşterekleri vekilinin temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenle asli müdahil Orman İdaresi vekilinin temyiz itirazları yerinde görüldüğünden kabulü ile hükmün 6100 sayılı HMK'nin Geçici 3. maddesi yollaması ile 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 71,80 TL peşin harcın onama harcına mahsubu ile kalan 8,90 TL'nin temyiz eden davacı ve müştereklerinden alınmasına, 11.01.2022 tarihinde oy birliğiyle karar verildi.
