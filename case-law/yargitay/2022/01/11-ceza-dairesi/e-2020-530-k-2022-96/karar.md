@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2020/530 E. , 2022/96 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kamu görevlisinin resmi belgede sahteciliği, suç eşyasını satın almak ve saklamak
+HÜKÜM : Mahkumiyet
+
+5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1. maddesinin, "Bölge adliye mahkemelerinin, 26.09.2004 tarih ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2 nci maddesi uyarınca Resmî Gazete'de ilân edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanunun'un 322. maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326. maddeleri uygulanır. (Ek cümle: 01.07.2016-6723/33 md.) Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." şeklinde düzenlendiği, inceleme konusu olan sanık hakkında resmi belgede sahtecilik suçundan asıl hükmün kurulduğu 14.06.2011 tarihinden sonra kazanç müsaderesine konu edilen araçların iadesi ile ilgili 20.02.2018 tarihli ek karar, bölge adliye mahkemelerinin göreve başladığı 20.07.2016 tarihinden sonra verilmiş olup kanun yolu incelemesinin istinaf olduğu anlaşılmakla; sanığın istinaf talebi ile ilgili gereğinin mahallince yapılması için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 11.01.2022 tarihinde oy birliğiyle karar verildi.
