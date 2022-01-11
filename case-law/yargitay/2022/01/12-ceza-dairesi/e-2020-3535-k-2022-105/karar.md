@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2020/3535 E. , 2022/105 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılan ... vekili, katılanlar ... ve ... vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık idaresindeki otomobille, gece vakti, aydınlatmanın bulunmadığı, meskun mahal dışı, üç şeritli, bölünmüş asfalt kaplama otoyolda orta şeritte seyrederken, olay yerine geldiğinde, aracının sağ ön kısımlarıyla, gidiş yönüne göre sağdan kaplamaya giren yayaya çarpmasıyla, yayanın ölümüyle sonuçlanan olayda; yayanın üzerinde koyu renk giysi bulunduğu, fren izi değerlendirildiğinde olay mahallindeki hız sınırlarında seyrettiği, çarpma noktası gözetildiğinde, sanığın çarpmamak için sola direksiyon manevrası yaptığı ve fren tedbirine başvurduğu hususları birlikte ele alındığında, sanığın çarpmayı önlemek için alabileceği başka bir önlem bulunmadığı anlaşıldığından, mahkemece sanık hakkında verilen beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre katılan ... vekilinin eksik inceleme sonucu hüküm kurulduğuna ilişkin, katılanlar ... ve ... vekilinin eksik inceleme sonucu hüküm kurulduğuna ve bilirkişi raporlarının hükme esas almaya elverişli olmadığına dair temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 11/01/2022 tarihinde oybirliğiyle karar verildi.
