@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2021/19944 E. , 2022/295 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+İlk derece mahkemesince hırsızlık ve konut dokunulmazlığının ihlali suçlarından sanık hakkında beraat kararı verildiği, katılanın istinaf talebi üzerine İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesince davanın yeniden görülmesine karar verilerek, duruşma açılıp ilk derece mahkemesi kararı kaldırılarak, sanık hakkında hırsızlık ve konut dokunulmazlığını bozma suçlarından mahkumiyetine hükmedildiği anlaşılmakla, hırsızlık suçundan kurulan hükmün temyizi kabil olduğu belirlenerek yapılan temyiz incelemesinde;
+Sanığın temyiz dilekçesinde temyiz sebepleri gösterdiği anlaşıldığından tebliğnamenin ret düşüncesine iştirak edilmemiştir.
+1- Sanık hakkında konut dokunulmazlığının ihlali suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Sanık hakkında konut dokunulmazlığının ihlali suçundan verilen kararın türü ve karar tarihi gözetildiğinde, 15.02.2019 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 27.12.2018 tarihli, 2018/71 Esas ve 2018/118 Karar sayılı iptal kararından önce kararın verildiği de dikkate alınarak, karar tarihinde yürürlükte bulunan 5271 sayılı CMK'nın 286/2-d maddesi uyarınca, ilk derece mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dahil) hapis cezasının gerektiren suçlar ve bunlara bağlı adli para cezalarına ilişkin her türlü Bölge Adliye Mahkemesi kararlarının temyizinin mümkün olmaması karşısında; sanığın temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE,
+2- Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin, karşı tarafın zararının karşılandığına, beraat etmesi gerektiğine ve temiz bir gelecek kurmak istediğine ilişkin olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, mahkumiyet kararı hukuka uygun bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, 11.01.2022 gününde oy birliğiyle karar verildi.
