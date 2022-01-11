@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/5213 E. , 2022/192 K.
+
+"İçtihat Metni"
+Kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek, bulundurmak ve kullanmak suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 63. Asliye Ceza Mahkemesiyle İskilip Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamelerde olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul Anadolu 63. Asliye Ceza Mahkemesinin 2020/768 Esas sayılı davası ile İskilip Asliye Ceza Mahkemesinin 2020/239 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın İskilip Asliye Ceza Mahkemesinin 2020/239 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/01/2022 tarihinde oy birliğiyle karar verildi.
