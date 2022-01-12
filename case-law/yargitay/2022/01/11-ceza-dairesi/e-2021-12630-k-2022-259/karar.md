@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2021/12630 E. , 2022/259 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Kamu kurum ve kuruluşlarının zararına dolandırıcılık, resmi belgede sahtecilik
+HÜKÜMLER : Beraat
+
+A)Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... hakkında nitelikli dolandırıcılık suçundan kurulan beraat hükümlerinin temyiz incelemesinde;
+Suça konu iş yerinin gerçek bir iş yeri olması, sanıkların katılan kurumun denetim imkanını ortadan kaldıracak mahiyette hileli herhangi bir hareketlerinin bulunmaması, kurumun kendisine bildirilen işyerlerini ve işe giriş bildirgelerini denetleme yetkisinin her zaman bulunduğu, bu sebeple yüklenen suçun unsurlarının oluşmadığı anlaşılmakla; katılan vekilinin temyiz nedenleri yerinde görülmediğinden sonucu itibarıyla doğru olan beraat hükümlerinin ONANMASINA,
+B)Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... hakkında resmi belgede sahtecilik suçundan kurulan beraat hükümlerinin temyiz incelemesinde;
+Sanıklara yüklenen “resmi belgede sahtecilik” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ...., ...’nun sorgularının yapıldığı 04.11.2013 ; sanık ...’ın sorgusunun yapıldığı 22.11.2013; sanık ...’in sorgusunun yapıldığı 26.11.2013; sanık ...’nin sorgusunun yapıldığı 24.12.2013 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+C)Sanık ... hakkında resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından kurulan beraat hükümlerinin temyiz incelemesinde;
+Sanığın UYAP aracılığıyla MERNİS üzerinden ulaşılan nüfus kaydına göre hükümden sonra 24.04.2019 tarihinde öldüğü belirlendiğinden, bu durumun kesin olarak tespiti halinde 5237 sayılı TCK’nin 64/1 ve 5271 sayılı CMK’nin 223/8. maddeleri uyarınca kamu davasının düşmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 12.01.2022 tarihinde oy birliğiyle karar verildi.
