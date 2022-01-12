@@ -1,0 +1,29 @@
+11. Ceza Dairesi 2021/2581 E. , 2022/341 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : Mahkumiyet
+
+Bozmaya uyularak yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık müdafisinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 12.01.2022 tarihinde Başkanvekili ...’ın sanığın eyleminin özel belgede sahtecilik suçunu oluşturduğuna dair karşı oyu ile oy çokluğuyla karar verildi.
+
+KARŞI OY GEREKÇESİ
+
+Dairemizin 12/01/2022 tarih, 2021/2581 Esas, 2021/341 Karar sayılı onama düşüncesine aşağıdaki sebeplerden katılmıyorum.
+A) UYUŞMAZLIĞIN KONUSU:
+Sayın çoğunlukla ortaya çıkan uyuşmazlığın konusu Özel ... Motorlu Taşıt Sürücüleri Kursu müdürü sanık ...’ın eyleminin TCK’nin 204/2. maddesi kapsamında kalıp kalmadığına ilişkindir.
+B) İDDİA:
+Suç tarihinde Özel ...... Motorlu Taşıt Sürücüleri Kursu müdürü olarak görev yapan sanık ...’ın 02.12.2006 ile 27.04.2007 tarihleri arasında yurt dışında bulunan Kubilay Kızılkaya’yı kursta direksiyon eğitimi veren eğitmen olarak göstermek suretiyle atılı resmi belgede sahtecilik suçundan cezalandırılmaları istemiyle TCK’nin 204/2. maddesi sevkiyle kamu davası açıldığı anlaşılmıştır.
+C) YEREL MAHKEMENİN KABULÜ:
+Adana 1. Ağır Ceza Mahkemesince sanığın üzerine atılı eylemin sabit olduğu kabul edilerek TCK’nin 204/2, 62. maddelerince 3 yıl 1 ay 15 gün hapis cezası ile cezalandırılmasına karar verilmiştir.
+D) KONUYA İLİŞKİN YASAL DÜZENLEMELER:
+5580 sayılı Özel Eğitim Kurumları Kanunu'nun 9. maddesinin son fıkrasında; "Kurumlarda görev yapan yönetici, öğretmen, uzman öğretici ve usta öğreticilerin, görevleri sırasında işledikleri suçlardan dolayı 5237 sayılı TCK'nin uygulanması ve ceza kovuşturması bakımından kamu görevlisi sayılır." hükmü yer almaktadır. 573 sayılı Özel Eğitim Hakkında Kanun Hükmünde Kararname ile 652 sayılı Milli Eğitim Bakanlığı'nın Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararname'de konuya ilişkin başkaca bir düzenleme yoktur.
+E) DEĞERLENDİRME:
+5580 sayılı Kanun'un 9/son maddesinde bu görevlilerin kamu görevlisi sayılacağı belirtilmiş olmasına rağmen madde içeriğinde bu kişilerin düzenlediği belgelerin resmi belge sayılacağına dair herhangi bir düzenlemeye yer verilmemiştir.
+Buna karşılık bir kısım özel yasal düzenlemelerde düzenlenen belgelerinde resmi belge sayılacağı açıkça belirtilmiştir.
+Örnek olarak;
+1211 sayılı Türkiye Cumhuriyet Merkez Bankası Kanunu'nun 66. maddesinde "Bankanın her türlü evrak, kayıt, defter ve senetleriyle bunlara dayanan hesap özetleri resmi belge sayılır." hükmüne yer verilmiştir.
+5580 sayılı Kanun'un 9/son maddesinde yer alan "Kamu görevlisi sayılır" şeklindeki düzenleme ile özel eğitim kurumunun görevlileri "görevi kötüye kullanma" suçunun faili olabilirler ya da herhangi bir suçun kamu görevlisi tarafından işlenmesi halinde cezanın artırılacağı öngörüldüğünde cezaları artırılabilir.
+Ancak düzenledikleri belgeler resmi belge sayılamaz.
+Somut olayda, sanıkların düzenledikleri belgeler “özel belge” niteliğindedir.
+TCK'nin 2. maddesinin 3. fıkrasına göre, kanunların suç ve ceza içeren hükümlerinin uygulanmasında kıyas yapılmaz; suç ve ceza içeren hükümler, kıyasa yol açacak biçimde geniş yorumlanamaz.
+F) SONUÇ: Sanıkların fiillerinin TCK’nin 204/2. maddesinde düzenlenen kamu görevlisinin sahteciliği suçunu oluşturduğu yönündeki sayın çoğunluğun onama düşüncesine katılmıyorum. 12.01.2022
