@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2019/9689 E. , 2022/329 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel Belgede Sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanık müdafisinin duruşmalı inceleme isteminin, hükmolunan cezanın süresine göre koşulları bulunmadığından, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 318. maddesi uyarınca reddine oy birliğiyle karar verildikten sonra gereği görüşüldü;
+1-Belgede sahtecilik suçlarında aldatıcılık niteliğinin bulunup bulunmadığının takdirinin mahkemeye ait olduğu ve mahkumiyet hükmüne 22.01.2010 tarihli statik gözlem raporunun aslı ya da suretinin dosya içersinde mevcut olmadığı, aslının aldatma niteliği yönünden bir değerlendirme yapılmadığı da göz önüne alınarak, suça konu belge aslı duruşmaya getirtilip incelenmek suretiyle, özellikleri duruşma tutanağına yazıldıktan sonra aldatıcılık niteliğinin bulunup bulunmadığının tespit edilmesi ve denetime olanak sağlayacak şekilde belge aslının dosya içinde bulundurulması gerektiği gözetilmeden, eksik incelemeyle hüküm kurulması,
+2-Kabule göre de; 4708 sayılı Yapı Denetimi Hakkında Kanunun 9/2. maddesinde, yapı denetim kuruluşunun ortak ve yöneticileri, mimar ve mühendisleri ile laboratuvar görevlilerinin bu Kanun hükümleri çerçevesinde yapmaları gereken denetimi yapmadıkları halde yapmış gibi veya yapmalarına rağmen gerçeğe aykırı olarak belge düzenlemeleri halinde Türk Ceza Kanununun resmi belgede sahtecilik suçuna ilişkin hükümlerine göre cezalandırılacağının düzenlenmesi karşısında; sanığın düzenlediği iddia olunan 22.01.2010 tarihli statik gözlem raporu nedeniyle resmi belgede sahtecilik suçundan hüküm kurulması gerekirken yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık ve müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, ceza miktarı itibarıyla kazanılmış hakkın saklı tutulmasına, 12.01.2022 tarihinde oy birliğiyle karar verildi.
