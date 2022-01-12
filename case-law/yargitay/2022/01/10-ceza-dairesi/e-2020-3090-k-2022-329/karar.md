@@ -1,0 +1,15 @@
+10. Ceza Dairesi 2020/3090 E. , 2022/329 K.
+
+"İçtihat Metni"Mahkeme : ANKARA Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Mahkûmiyet; Kayseri 1. Ağır Ceza Mahkemesinin 19/07/2019 tarih, 2019/89 esas ve 2019/346 sayılı kararı
+2- İstinaf başvurusunun esastan reddi;
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteğinin, 7079 sayılı Kanun'un 94. maddesi ile değişik 5271 sayılı CMK’nın 299/1. maddesi uyarınca takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Sanık hakkında ikinci kez tekerrür hükümlerinin uygulanması kabul edilmiş ise de; ikinci kez tekerrür uygulamasına esas alınan Kayseri 4. Asliye Ceza Mahkemesinin 2015/798 esas ve 202016/258 karar sayılı ilamında tekerrür uygulamasına esas alınan Ankara 12. Sulh Ceza Mahkemesinin 2012/693 esas ve 2013/443 karar sayılı hükümlülüğün "tehdit'' suçuna ilişkin olduğu, 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve TCK’nın 106/1. maddesinde tanımı yapılan tehdit suçunun uzlaşma kapsamına alındığı anlaşılmış olup, tekerrüre esas alınan bu ilamla ilgili olarak yasal değişiklik sonrası bir uyarlama işlemi yapılıp yapılmadığının araştırılarak, yapılmadı ise yapılmasının sağlanarak sanık hakkında ikinci kez tekerrür hükümlerinin uygulanıp uygulanmayacağının infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+TCK'nın 53. maddesinin uygulanması ile ilgili olarak 15/04/2020 tarihinde yürürlüğe giren 7242 sayılı Kanun'la yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanık hakkında uyuşturucu madde ticareti yapma suçundan kurulan mahkûmiyet hükmüne yönelik istinaf başvurusunun esastan reddine dair Ankara Bölge Adliye Mahkemesi 3. Ceza Dairesinin kararı hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz başvurusunun CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık hakkındaki tahliye talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik CMK'nın 304/1. maddesi uyarınca dosyanın Kayseri 1. Ağır Ceza Mahkemesine, kararın bir örneğinin Ankara Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine, 12/01/2022 tarihinde oy birliği ile karar verildi.
