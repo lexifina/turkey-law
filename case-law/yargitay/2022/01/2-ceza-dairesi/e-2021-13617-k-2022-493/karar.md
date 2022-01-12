@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2021/13617 E. , 2022/493 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Susurluk Asliye Ceza Mahkemesi'nin 25/03/2008 gün ve 2007/364 E., 2008/125 K. sayılı kararı ile sanık hakkında kamu malına zarar verme suçundan hükmün açıklanmasının geri bırakılması kararı verildiği, kararın 09/04/2008 tarihinde kesinleşmesinin ardından denetim süresi içinde 12/10/2010 tarihinde "Kullanmak için uyuşturucu veya uyarıcı madde bulundurma” suçunu işlediği ve bu suçtan yapılan kovuşturma sonucunda Bigadiç Sulh Ceza Mahkemesince TCK'nın 191/1 ve 62. maddeleri gereğince 10 ay hapis cezası ile cezalandırılmasına karar verilerek, hükmün açıklanmasının geri bırakılmasına dair kararın açıklanması için ihbarda bulunulması nedeniyle önceki hükmün açıklandığı anlaşılmakta ise de; hükmün açıklanmasına esas alınan mahkumiyetin uyuşturucu madde bulundurmak suçuna ilişkin olup, sanığın güncel adli sicil kaydında denetim süresi içerisinde başkaca kasıtlı suçtan mahkumiyeti bulunmadığından, 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı kanun ile değişik 5237 sayılı TCK'nın 191. maddesi ile 5320 sayılı Kanun'a eklenen geçici 7/2. maddesi uyarınca koşulları oluştuğu takdirde "Davanın düşmesi" ve "Hükmün açıklanmasının geri bırakılması" seçeneklerine de yer verilmesi nedeniyle, öncelikle hükmün açıklanmasına esas alınan bu ilam sebebiyle uyarlama yargılaması yapılarak sonucuna göre sanık hakkındaki hükmün açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın ve o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı BOZULMASINA, 12/01/2022 gününde oy birliğiyle karar verildi.
