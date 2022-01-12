@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2021/21230 E. , 2022/227 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+Dosyanın incelenmesinde; Dairemizin 26/05/2021 tarihli ve 2021/2587 Esas, 2021/1785 Karar sayılı ilamıyla dosyanın geri çevrilmesine karar verildiği, ancak mahkemece gereğinin (1 ve 3 nolu bentler) tam olarak yerine getirilmediği anlaşılmıştır.
+Şu hâlde; Dairemizin yukarıda belirtilen geri çevirme kararı gereğinin usul ekonomisi de gözetilerek yeniden geri çevirme yapılmasına neden olunmayacak şekilde ve yargılamanın uzamasına sebebiyet verilmeksizin Hâkim denetiminde titizlikle yerine getirilmesi için dosyanın ikinci kez geri çevrilmesi gerekmiştir.
+Buna göre;
+1-Dosyanın tetkikinde fiziken, davanın tarafları ile ilgisi olmayan davacı ... ile davalı ... Sigorta arasında görülen 28.06.2018 tarihli 2018/E.31788 ve K-2018/41909 sayılı Uyuşmazlık Hakem Kararı dosyasının eklendiği görülmekle,
+Uyap ortamında rastlanamayan taraflar ... ile ... Sigorta A.Ş. arasındaki temyize konu Uyuşmazlık Hakem Heyeti tarafından verilen 24/04/2018 gün, 2017/E.78795 Esas, 2018/25837 Karar sayılı karara ilişkin İtiraz Hakem Heyetinin 06/07/2018 tarih ve 2018/İ.4239 Esas, 2018/İHK-5564 Karar sayılı karara ait fiziki hakem dosyasının tüm evraklarının eksiksiz şekilde Sigorta Tahkim Komisyonun’dan getirtilerek dosya içerine konulması;
+2-Nisbi harca tabi davalarda temyiz eden davalının ilam harcının 1/4'ünü peşin olarak yatırması gerekmekte olup (10.05.1965 gün ve 1/1 sayılı İBK), dosya içerisinde 59.274,00 TL üzerinden Hesaplanacak nispi harcın yatırıldığına dair makbuza rastlanılmadığından, temyiz eden davalı ... Sigorta A.Ş'nin (maktu harç alındığından) peşin temyiz harcını eksik yatırdığı anlaşılmakla, davalı ... Sigorta A.Ş'ne eksik harcı ikmal etmesi için HMK'nın 344. maddesi uyarınca mehil verilerek, süresi içinde harç ikmal edildiği takdirde dosyanın temyiz incelemesi yapılmak üzere gönderilmesi, süresi içinde harç yatırılmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi,
+3- Davaya konu kazaya ilişkin soruşturma dosyası ve varsa ceza dosyasının aslı veya onaylı örneğinin, ilgili yerden getirtilerek dosya içerisine konulması, ondan sonra temyiz incelemesi yapılmak üzere, usul ekonomisi de gözetilerek yeniden geri çevirme yapılmasına neden olunmayacak şekilde gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 12/01/2022 tarihinde oybirliğiyle karar verildi.
