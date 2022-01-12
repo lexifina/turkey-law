@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/24530 E. , 2022/476 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+CMK.nın 196/2. maddesinde “Sanık, alt sınırı beş yıl ve daha fazla hapis cezasını gerektiren suçlar hariç olmak üzere, istinabe suretiyle sorguya çekilebilir....... sorgusundan önce sanığa ifadesini esas mahkemesi huzurunda vermek isteyip istemediği sorulur.” şeklindeki düzenleme karşısında, sanığın, istinabe suretiyle Çat Asliye Ceza Mahkemesince sorgusu yapılırken ifadesini esas mahkemesi huzurunda vermek istediğine ilişkin bir talebinin olmadığı, savunmasını yaptığı ve yargılamaya konu suç için yasada öngörülen hapis cezasının alt sınırının beş yıldan az olduğu anlaşılmakla; sanığın savunmasının istinabe yoluyla alınması ve yokluğunda yargılamaya devamla hüküm kurulması savunma hakkının kısıtlanması niteliğinde olmadığından, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanığın kastının bulunmadığına, hakkında erteleme ve hükmün açıklanmasının geri bırakılması hükümlerinin uygulanması gerektiğine yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 12.01.2022 gününde oybirliğiyle karar verildi.
