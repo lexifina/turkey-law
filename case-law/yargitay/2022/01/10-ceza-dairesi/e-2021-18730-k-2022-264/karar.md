@@ -1,0 +1,16 @@
+10. Ceza Dairesi 2021/18730 E. , 2022/264 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Mahkûmiyet; Bakırköy 14. Ağır Ceza Mahkemesinin 23/06/2021 tarih, 2019/304 esas ve 2021/225 sayılı kararı
+2- Esastan ret; İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesinin 16/09/2021 tarih, 2021/2359 esas ve 2021/2126 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenlerin sıfatı, başvuruların süresi, kararların niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanık müdafileri süresinde duruşma talebinde bulunmuş iseler de; dosya kapsamı dikkate alınarak 5271 sayılı CMK'nın 299. maddesinin 1. fıkrası uyarınca takdiren duruşma taleplerinin reddine karar verilerek temyiz incelemesi duruşmasız olarak yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafilerinin temyiz dilekçelerinde belirttikleri temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile aşağıda belirtilen dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Suç konusu uyuşturucu maddenin miktarına bağlı olarak önem ve değeri ile oluşturduğu tehlikenin ağırlığı dikkate alınarak TCK'nın 3. maddesindeki orantılılık ilkesi ile aynı Kanunun 61. maddesindeki ölçütlere göre; temel hapis ve adli para cezasının alt sınırdan uzaklaşılarak tayini yerinde ise de, alt sınırdan daha fazla uzaklaşılması gerekirken, temel ceza miktarının 12 yıl hapis ve 1200 gün adli para cezası olarak belirlenmesi suretiyle eksik ceza tayini,
+2- Tüm dosya kapsamına göre; olay yerinde bulunmayan sanığın, içerisinde uyuşturucu madde yakalanan kardeşi Neçirvan Akıncı adına kayıtlı aracın kendisine ait olduğunu beyan etmesi karşısında, kendi beyanı ile uyuşturucu madde ticareti yapma suçunun ortaya çıkmasına hizmet ve yardım etmesi nedeniyle hakkında TCK'nın 192/3. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafilerinin temyiz itirazları bu nedenlerle yerinde olup, İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesinin 16/09/2021 tarih, 2021/2359 esas ve 2021/2126 sayılı kararı hukuka aykırı bulunduğundan, 5271 sayılı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 5271 sayılı CMK’nın 307/4. maddesi uyarınca sonuç ceza yönünden sanığın kazanılmış hakkının saklı tutulmasına, bozma nedeni, tutukluluk süresi ve tutuklama koşullarında değişiklik bulunmadığından sanık hakkındaki tahliye taleplerinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Bakırköy 14. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesi'ne gönderilmesine 12/01/2022 tarihinde oy birliği ile karar verildi.
