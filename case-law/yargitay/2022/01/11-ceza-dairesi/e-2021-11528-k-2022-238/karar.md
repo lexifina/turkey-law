@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/11528 E. , 2022/238 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, katılan vekili ve sanık müdafisinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Sahte fatura kullanma suçunda faturaların farklı beyanname dönemlerinde kullanılması halinde zincirleme sahte fatura kullanma suçunu, faturaların aynı beyanname döneminde kullanılması halinde tek bir sahte fatura kullanma suçunu oluşturduğu, dosya kapsamında bulunan Vergi Suçu Raporu ve eklerine göre, sanığın sahte fatura düzenleyicisi mükelleflerden aldığı faturalarının tamamının 2010 yılının şubat ayına ait olduğu ve Kurumlar vergisinde kullanıldıkları anlaşılmakla sanık hakkında 2010 takvim yılında tek bir sahte fatura kullanma suçu işlendiği gözetilmeden TCK’nin 43. maddesi uygulanarak fazla ceza tayini,
+Yasaya aykırı, katılan vekili ve sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından TCK’nin 43. ve 62. maddelerinin uygulanmasına ilişkin kısımlar çıkarılarak, “3 yıl hapis cezası ile cezalandırılmasına” cümlesinden sonra gelmek üzere “TCK’nin 62. maddesi gereğince 1/6 oranında indirim yapılarak 2 yıl 6 ay hapis cezası ile cezalandırılmasına” cümlesinin eklenmesi suretiyle; diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12.01.2022 tarihinde oy birliğiyle karar verildi.
