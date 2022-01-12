@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/5525 E. , 2022/509 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Sanıkların, mağduru "seninle bir şey konuşacağız" diyerek araca bindirtikten sonra köy yakınlarında bir bahçeye götürerek, ... adlı tanıdıklarının yerini öğrenmek için darp ettikleri, akabinde mağduru aldıkları yere bıraktıkları olayda, sanıklar hakkında tayin edilen cezalardan TCK.nın 110/1. maddesi gereğince indirim yapılmaması gerektiğinin gözetilmemesi ve sanık ...'nin adli sicil kaydında yer alan ... Asliye Ceza Mahkemesinin 2006/195-2007/23 Esas-Karar sayılı basit yaralama suçundan almış olduğu 02.02.2011 kesinleşme tarihli 1 yıl 1 ay 10 gün süreli hapis cezası tekerrüre esas olmasına rağmen, sanık hakkında TCK.nın 58. maddesi gereği tekerrür hükümlerinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanıkların, atılı suçu işlediklerine dair somut bir delil bulunmamasına rağmen haklarında mahkumiyet kararı verilmesinin hukuka aykırı olduğuna dair yerinde görülmeyen temyiz itirazlarının ayrı ayrı reddiyle hükümlerin ONANMASINA, 12.01.2022 gününde oybirliğiyle karar verildi.
