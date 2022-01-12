@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2021/4718 E. , 2022/158 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin bozma ilamı üzerine, mahkemece direnildiği ve Ceza Genel Kurulunun 20/02/2020 tarih 2017/12-459 esas ve 2020/120 karar sayılı ilamı ile direnme hükmünün incelendiği anlaşılmakla;
+5237 sayılı TCK'nın 50. maddesinin sanık hakkında uygulanıp uygulanmamasına karar verilirken, sanığın kişiliği, sosyal ve ekonomik durumu, ölenin de hızı nedeniyle kusurlu olduğu da gözetildiğinde suçun işlenmesindeki özellikler nazara alınarak, dosyaya yansıyan bilgi ve kanıtlar isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle takdir hakkının kullanılmasının gerekliliği karşısında, sanığın sabıkasının ve dosyaya yansıyan olumsuz bir davranışlarının bulunmadığı, iyi hali nedeniyle hakkında TCK'nın 62. maddesinin uygulandığı, ölenlerden Serkan Türk'ün eşi ve çocuklarının, hüküm tarihinden sonra sanığın kendilerine maddi ve manevi tazminat ödemesi yapması nedeniyle şikayetten vazgeçtikleri de dikkate alınarak, emekli olan ve aylık 2500-3000 TL geliri olduğunu beyan eden sanık hakkında mahkemece TCK'nın 50/4. maddesinde belirtilen hapis cezasının adli para cezasına çevrilme hükümlerinin uygulanmasında bir isabetsizlik görülmemekle,
+Ceza Genel Kurul kararına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin, sanık hakkında adli para cezasına çevrilme hükümlerinin uygulanmaması gerektiğine ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 12.01.2022 tarihinde oybirliğiyle karar verildi.
