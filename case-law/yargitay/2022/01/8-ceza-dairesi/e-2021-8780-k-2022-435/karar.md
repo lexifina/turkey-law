@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2021/8780 E. , 2022/435 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun 02.12.2021 tarih, 2021/69-606 esas ve karar sayılı ilamında belirtildiği üzere; 1072 sayılı Rulet, Tilt ve benzeri oyun aletleri ve makineleri hakkında kanun kapsamına giren alet ve makinelerle kumar oynatılması halinde hem TCK'nın 228. maddesinde düzenlenen kumar oynanması için yer ve imkan hazırlama suçu hem de 1072 sayılı Yasaya aykırılık suçlarının birlikte oluşacağı ve sanık hakkında 1072 sayılı Yasaya aykırılık nedeniyle dava açılmadığı anlaşılmakta ise de, 1072 sayılı Yasaya aykırılık suçundan zamanaşımı süresi içinde işlem yapılması mümkün görülmüş ve "Basit yargılama usulü, bu kapsama giren bir suçun, kapsama girmeyen başka bir suçla birlikte işlenmiş olması hâlinde uygulanmaz." şeklindeki 5271 sayılı Ceza Muhakemesi Kanunu'nun 251/8 madde ve fıkrasına göre basit yargılama usulünün uygulanamayacağı anlaşıldığından tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanığın beraat kararı verilmesi gerektiğine yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 12.01.2022 gününde oybirliğiyle karar verildi.
