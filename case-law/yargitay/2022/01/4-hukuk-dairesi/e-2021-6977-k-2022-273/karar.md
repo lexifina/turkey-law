@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/6977 E. , 2022/273 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim yargılaması sonucunda Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen başvurunun reddine dair verilen karara karşı davacı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince verilen itirazın reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili Sigorta Tahkim Komisyonu başvurusunda, 26/11/2018 tarihinde müvekkiline ait davalı şirkete kasko sigorta poliçesi ile sigortalı aracın oğlu ... sevk ve idaresinde iken meydana gelen kazada hasarlandığını, kendinden geçen sürücüyü dava dışı ... Seyahat servis şoförünün hastaneye götürmek için aldığını ve yolu kapatan araç için özel çekici çağırdığını, ... kendisine gelip olay yerine döndüğünde aracın çekilmiş olduğunu, kolluk görevlilerince tutanak tutulmak istenmediğini, sigorta şirketine yapılan başvurunun haksız olarak reddedildiğini beyanla şimdilik 20.000,00 TL (10.000,00 TL değer kaybı, 10.000,00 TL tamir bedeli) tazminatın kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, sürücü olay yerini terk ettiğinden talebin teminat dışı olduğunu beyanla davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince tüm dosya kapsamına göre; başvurunun reddine karar verilmiş; davacı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince; davacı vekilinin itirazının reddine karar verilmiş itiraz hakem heyeti kararı davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, hakem kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan kararın ONANMASINA, aşağıda dökümü yazılı 26,30 TL kalan onama harcının temyiz eden davacıdan alınmasına, 12/01/2022 tarihinde oybirliğiyle karar verildi.
