@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/31510 E. , 2022/366 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemlerinin banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Sanığın, sahibinden.com isimli internet sitesine PS4 oyun aksesuarları ilanı vererek telefonla görüştüğü katılan ...’den talep ettiği ürün bedelinin banka hesabına havale edilmesini sağladığı, kendisine bir daha ulaşılamadığı, bu şekilde katılana karşı nitelikli dolandırıcılık suçunu işlediği iddia olunan olayda; sanığın atılı eylemi işlediğini sabit gören mahkeme kabulünde bir isabetsizlik görülmemiş, yüklenen eylemin, Yargıtay Ceza Genel Kurulunun 16.04.2013 tarihli 2012/15-1407 Esas ve 2013/140 Karar sayılı kararında da vurgulandığı üzere; 5237 sayılı TCK'nin 158/1-f maddesinde öngörülen bilişim sistemlerinin araç olarak kullanılması suretiyle dolandırıcılık suçu kapsamında kaldığı gözetilmeden, suç vasfında yanılgıya düşülerek basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle dolandırıcılık suçundan hüküm kurularak eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık ve müdafisinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 13.01.2022 tarihinde oy birliğiyle karar verildi.
