@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/20468 E. , 2022/335 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda kararda yazılı nedenlerden dolayı davanın açılmamış sayılmasına dair mahkeme kararına karşı davacı vekilinin istinaf başvurusunun reddine dair verilen kararın Yargıtayca incelenmesi, süresi içinde davacı vekili tarafından istenmiş olmakla dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, davalıya sigortalı araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada davacının yaralandığını ve malul kaldığını açıklayıp 5.000,00 TL maddi, 15.000,00 TL manevi tazminatın tahsiline karar verilmesini talep etmiştir.
+Davalılar davanın reddini savunmuşlardır.
+İlk Derece mahkemesince, dosya kapsamı değerlendirilerek; HMK’nin 150. maddesi uyarınca işlemden kaldırılan dosyanın süresi içinde yenilenmediğinden davanın açılmamış sayılmasına karar verilmiş; karara karşı davacı vekili tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince, davacı vekilinin istinaf başvurusunun reddine karar verilmiş; Bölge Adliye Mahkemesi kararı, davacı vekili tarafından temyiz edilmiştir.
+İlk derece mahkemesince verilen karara yönelik olarak davacı vekili tarafından yapılan istinaf başvurusu üzerine HMK'nin 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesince verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nin 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına, davacı vekilinin mazeretini belgelendirmemiş olmasına göre usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, Dairemiz karar örneğinin ise Bölge Adliye Mahkemesine gönderilmesine ve aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacıdan alınmasına 13/01/2022 gününde oybirliğiyle karar verildi.
