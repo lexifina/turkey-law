@@ -1,0 +1,20 @@
+4. Hukuk Dairesi 2021/4082 E. , 2022/338 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında İtiraz Hakem Heyeti tarafından verilen kararın karşı taraf (davalı) vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Başvuru sahibi (davacı) vekili; davalıya trafik sigortalı araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada davacının yaralandığını ve malul kaldığını açıklayıp 44.602,58 TL maddi tazminatın tahsiline karar verilmesini talep etmiştir.
+Karşı taraf (davalı) vekili, davacının araçta hatır yolcusu olduğunu, hatır taşıması nedeni ile tazminattan indirim yapılması gerektiğini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince başvurunun kabulüne karar verilmiş, karara karşı davalı vekilince itiraz edilmesi üzerine, itiraz hakem heyetince davalı vekilinin itirazının kısmen kabulü ile hakem heyeti kararının kaldırılarak davanın kabulü ile 44.602,58 TL’nin tahsiline karar verilmiş, karar, davacı vekili ve davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+Davalı vekilinin temyiz itirazları yönünden yapılan incelemede;
+2-Dava, trafik kazasından kaynaklanan bedensel zarara dayalı maddi tazminat istemine ilişkindir.
+Davacı vekili, davacının, davalıya sigortalı araçta yolcu iken gerçekleşen kazada yaralandığını ve malul kaldığını açıklayıp maddi tazminat talebinde bulunmuş, davalı vekili, davacının araçta hatır için taşındığını savunarak tazminattan indirim yapılmasını talep etmiş, hakem heyetince; davacının hatır yolcusu olmadığı gerekçesi ile bu savunmanın reddine karar verilmiştir. Eksik inceleme ile karar verilemez.
+Genel ilke olarak araçta yolcu olarak taşınan kişinin akrabalık ve iş ilişkisi gibi haller dışında hatır için taşındığı kabul edilmektedir.
+Hatır taşımaları bir menfaat karşılığı olmadığı cihetle, bu gibi taşımalarda tazminattan uygun bir indirim yapılması, gerek öğretide gerekse Yargıtay İçtihatlarında benimsenmiş ve yerleşmiş bulunmaktadır. TBK 51. madde vd gereğince, hâkim, tazminattan mutlaka indirme yapmak zorunda değilse de, bunun dahi gerekçesini kararında tartışması ve nedenlerini göstermesi gerekir.
+Somut olayda, dosya kapsamından davacının ve sürücünün arkadaş oldukları ve gezmek amacı ile araçta bulundukları anlaşılmaktadır. Davacının araçta ücret mukabilinde taşındığı veya araç sürücüsü ile yakın akrabalık ilişkisi içinde olduğu iddia ve ispat edilmediğine göre davacının araçta hatır için taşındığı kabul edilerek Dairenin yerleşmiş içtihatları doğrultusunda hesaplanan tazminattan %20 oranında indirim yapılarak karar verilmek üzere kararın bozulmasına karar vermek gerekmiştir.
+3-Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından başvurunun kabulüne ve kendisini vekille temsil ettiren davacı yararına tam nisbi vekalet ücretine karar verilmiştir. Varılan sonuç dosya kapsamına uygun değildir.
+Sigortacılık Kanununun 30. maddesinin 17. fıkrası ve 19/01/2016 tarihli, 29598 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16. maddesinin 13. fıkrasında vekalet ücretine ilişkin düzenleme getirilmiştir.
+Bu durumda İtiraz Hakem Heyetince başvuru sahibi lehine vekalet ücretine karar verilirken Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16. maddesinin 13. fıkrasının uygulanması gerektiği gözönüne alınarak maktu vekalet ücretinin altında kalmamak kaydıyla, hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine karar verilmesi gerekirken yazılı şekilde tam nisbi vekalet ücretine karar verilmesi de doğru değildir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) ve (3) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile kararın BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 13/01/2022 gününde oybirliğiyle karar verildi.
