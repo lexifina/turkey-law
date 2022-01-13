@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2021/6517 E. , 2022/321 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... 8. İcra Hukuk Mahkemesi'nin 02/04/2018 tarih ve 2018/230 E. 2018/379 K. sayılı kararına karşı davalı tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 21. Hukuk Dairesi'nin 27/11/2018 tarih ve 2018/1782 E. 2018/2732 K. sayılı istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1. maddesi uyarınca esastan reddi kararına karşı davalı tarafından temyiz yoluna başvurulması üzerine Dairemizce; İlk Derece Mahkemesi kararının, bozulduğu, İlk Derece Mahkemesi’nce bozma ilamına uyularak davanın reddine hükmedildiği, kararın davacı vekili tarafından temyiz yoluna başvurulduktan sonra, aynı vekilin 10/01/2022 havale tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkında ilk derece mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Davacı vekilinin davadan feragatı hakkında ilk derece mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın İlk Derece Mahkemesine gönderilmesine,13.01.2022 gününde oy birliğiyle karar verildi.
