@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/16283 E. , 2022/349 K.
+
+"İçtihat Metni"
+Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 20. Ağır Ceza Mahkemesiyle Edirne 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Sanığın 2020 yılından beri ikamet ettiği yer mahkemesinin uyuşmazlığın tarafı olmadığı gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen Ankara 20. Ağır Ceza Mahkemesinin 02/11/2021 tarihli ve 2021/194 E. 2021/260 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, 5271 sayılı CMK'nin 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı, esasa ilişkin inceleme sırasında tutuklama koşullarının mahkemesince değerlendirilme imkanı mevcut olduğunun anlaşılmasına göre bu aşamada sanık müdafin tahliye isteminin REDDİNE, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/01/2022 tarihinde oy birliğiyle karar verildi.
