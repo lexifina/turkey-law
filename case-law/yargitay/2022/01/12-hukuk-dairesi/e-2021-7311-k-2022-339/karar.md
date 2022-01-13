@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2021/7311 E. , 2022/339 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 32. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayete konu icra müdürlüğünce yapılan 29.3.2016 tarihli dosya kapak hesabı tarihi itibariyle bakiye asıl alacağın 423.218,21 TL, takip sonrası faiz alacağının 2.817,59 TL olmak üzere toplam bakiye dosya borcunun 426.035,80 TL olduğunun anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA, harç alınmasına yer olmadığına, 13/01/2022 gününde oy birliğiyle karar verildi.
