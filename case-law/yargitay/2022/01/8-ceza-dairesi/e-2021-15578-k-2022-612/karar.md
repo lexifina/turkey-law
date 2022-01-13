@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2021/15578 E. , 2022/612 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+7035 sayılı Yasanın 21. maddesi ile değişik 5271 sayılı CMK'nın 291. maddesinin 1. fıkrasındaki 15 günlük sürenin istinaf mahkemelerine ilişkin temyiz süresini düzenlediği, daha önce Yargıtay incelemesinden geçen dosyalara ilişkin temyiz süresinin 5320 sayılı Kanunun 8. maddesi uyarınca uygulanmakta olan 1412 sayılı CMUK'nın 310. maddesine göre 1 hafta olduğu halde, sanığın yokluğunda verilen kararda, temyiz süresinin, "Tebliğ tarihinden itibaren bir hafta içinde” başlayacağının belirtilmesi yerine, "Tebliğ tarihinden itibaren 15 gün içinde" başlayacağı ibaresine yer verilmesi suretiyle yanılgı oluşturulduğu, sanığın gerekçeli kararın tebliği üzerine hükmü belirtilen sürede temyiz ettiği anlaşıldığından, temyiz talebinin süresinde olduğu kabul edilerek yapılan incelemede;
+Bozma üzerine yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanığın kararın usul ve yasaya aykırı olduğuna, üzerine atılı suçu işlemediğine, hakkında beraat kararı verilmesi gerektiğine, aramanın usule aykırı yapıldığına, zamanaşımı süresinin dikkate alınmadığına dair temyiz itirazlarının reddiyle hükmün ONANMASINA, 13.01.2022 gününde oybirliğiyle karar verildi.
