@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/3115 E. , 2022/355 K.
+
+"İçtihat Metni"
+Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Van 4. Ağır Ceza Mahkemesiyle İstanbul 13. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamelerde olayların anlatılış biçimine ve her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Van 4. Ağır Ceza Mahkemesinin 04/01/2021 gün ve 2020/316 Esas, 2021/1 sayılı Kararı gerekçesine göre, Van 4. Ağır Ceza Mahkemesinin 2020/316 Esas sayılı davası ile İstanbul 13. Ağır Ceza Mahkemesinin 2015/371 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın İstanbul 13. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/01/2022 tarihinde oy birliğiyle karar verildi.
