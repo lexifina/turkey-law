@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2018/11905 E. , 2022/300 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Rüşvet verme
+HÜKÜM : Ceza verilmesine yer olmadığına
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+CMK'nin 260/1. maddesine göre rüşvet verme suçundan katılan sıfatını alabilecek surette zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükmün vekili tarafından temyiz edilmesi karşısında, 3628 sayılı Yasa'nın 18. maddesinin verdiği yetkiye dayanılarak sanıklar hakkında açılan kamu davasına CMK'nin 237/2. maddesi hükmü uyarınca KATILMASINA, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 14/02/2017 tarihli, 2015/5-95 Esas, 2017/71 sayılı ve benzer Kararlarında da belirtildiği üzere "suçtan zarar görme" kavramının "suçtan doğrudan doğruya zarar görmüş bulunma hali" olarak anlaşılması gerektiği, dolaylı veya muhtemel zararların davaya katılma hakkı vermeyeceği, bu nedenle sanıklar hakkında atılı suçtan açılan kamu davasına CMK'nin 237. maddesine göre suçtan doğrudan zarar görmeyen ... ve ...'ün katılma haklarının olmadığı, bu itibarla hükmü temyiz yetkileri bulunmadığından, 5320 sayılı Yasa'nın 8/1. maddesi de gözetilerek 1412 sayılı CMUK'un 317. maddesi uyarınca vekillerinin temyiz istemlerinin ayrı ayrı REDDİNE, incelemenin katılan Hazine vekilinin temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Dairemizin 2021/11119 Esas sırasında kayıtlı aynı mahkemenin 2013/252 Esas sayılı davası ile temyize konu bu dava arasında suç yönünden fiili ve hukuki bağlantı olduğundan birlikte ele alınarak yapılan incelemede;
+Bu dava ile birlikte incelenen Afyonkarahisar 2. Ağır Ceza Mahkemesinin 2013/252 Esas ve 2014/102 Karar sayılı dava arasında suçun sübutunun değerlendirilmesi ve nitelendirilmesi bakımından CMK'nin 8/1. maddesinde yer aldığı şekilde hukuki ve fiili bağlantı bulunduğundan, bu davanın bahsi geçen dava ile birleştirilmesi sonrasında sanıkların hukuki durumlarının takdir ve tayin edilmesi gerektiğinin nazara alınmaması,
+Kanuna aykırı, katılan Hazine vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321. maddesi uyarınca BOZULMASINA 13/01/2022 tarihinde oy birliğiyle karar verildi.
