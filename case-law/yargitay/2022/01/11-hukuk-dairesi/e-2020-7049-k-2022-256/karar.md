@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2020/7049 E. , 2022/256 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 27.02.2013 gün ve 2012/186 - 2013/48 sayılı kararı onayan Daire'nin 20.01.2020 gün ve 2019/2517 - 2020/552 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin “PANDA” ibareli tanınmış markaların sahibi olduğunu, davalının 2010/4095 sayılı "ŞANDA" ibareli, 29. sınıf ürünleri içeren marka tescil başvurusunda bulunduğunu, başvurunun ilanı üzerine müvekkilince iltibas ve tanınmışlık vakıasına dayanarak başvurunun reddi istemiyle itirazda bulunulduğunu, itirazın nihai olarak YİDK tarafından reddedildiğini, başvurunun tescilinin müvekkilinin tanınmış PANDA esas ve ayırt edici unsurlu markaları ile iltibasa sebebiyet vereceği gibi onların tanınmışlığından haksız yarar sağlayıp itibar ve ayırt edici karakterini zedeleyeceğini iddia ederek YİDK’nın 2012/M-1949 sayılı kararının iptali ile davalı adına tescil edilen markanın hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı kurum vekili, kurum kararının usul ve yasaya uygun olduğunu, markalar arasında karıştırılma ihtimalinin bulunmadığını savunarak davanın reddini istemiştir.
+Davalı şirket vekili cevap dilekçesi sunmamıştır.
+Mahkemece yapılan yargılama sonucunda davanın reddine dair verilen hükmün davacı vekilince temyiz edilmesi üzerine Yargıtay 11. Hukuk Dairesi’nce onanmasına karar verilmiştir.
+Bu kez, davacı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 55,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 709,50 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 13/01/2022 tarihinde oybirliğiyle karar verildi.
