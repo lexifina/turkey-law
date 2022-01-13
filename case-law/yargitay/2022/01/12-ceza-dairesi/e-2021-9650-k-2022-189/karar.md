@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2021/9650 E. , 2022/189 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : CMK’nın 223/2-e maddesi uyarınca beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinde, sanığın Ortaklar beldesinde kültür varlığı bulmak amacıyla izinsiz kazı yaptığından bahisle açılan kamu davası ile ilgili olarak, sanığın aşamalardaki savunmalarında üzerine atılı suçlamayı kabul etmemesi, olay tutanağına göre kolluk kuvvetlerince sanığın kazı yaparken suç üstü yakalanmamış olması, olay yerinde görüldüğüne dair herhangi bir tespitin bulunmaması, tanıkla... ve ... ’un aşamalardaki beyanlarında kazı yapan kişi ya da kişileri görmediklerini beyan etmeleri, tanık ...’un olay yerinde sanık ...’ın olmadığına dair ifadesi, her ne kadar sanık ... kollukta müdafisiz alınan beyanında kazı yaptığı yeri kendisine sanık ...’ın gösterdiğini ve onun isteği üzerine kazı yaptığını belirtmiş ise de, kovuşturma aşamasında talimatla alınan savunmasında soruşturma aşamasındaki beyanını kabul etmediğini, sanık ...’ın kendisini kazı yapmak için çağırmadığını belirtmesi karşısında sanığın savunmasının aksine kültür varlığı bulmak amacıyla izinsiz kazı yaptığına ve atılı suçu işlediğine dair her türlü şüpheden uzak, kesin ve inandırıcı bir delilin bulunmadığı dikkate alınarak sanık hakkında beraat kararı verilmesinde isabetsizlik bulunmadığı anlaşılmakla;
+Bozma ilamına uyularak yapılan yargılama sonunda, atılı suçun sanık tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, kararın usul ve Yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 13/01/2022 tarihinde oybirliğiyle karar verildi.
