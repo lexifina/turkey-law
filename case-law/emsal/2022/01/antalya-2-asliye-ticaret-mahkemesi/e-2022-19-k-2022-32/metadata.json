@@ -1,0 +1,14 @@
+{
+  "court": "Antalya 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Antalya 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/19",
+  "karar_no": "2022/32",
+  "decision_date": "2022-01-14",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=716716800",
+  "source_id": "716716800",
+  "source_sha256": "265fa27c7c4f04febe3a4401e6f3b97d5935fa66115628fda6a36c10da9853a6",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:716716800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
