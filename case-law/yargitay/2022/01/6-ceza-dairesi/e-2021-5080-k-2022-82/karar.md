@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2021/5080 E. , 2022/82 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas olduğu kabul edilen ... 29. Asliye Ceza Mahkemesinin 2011/211 Esas ve 2012/622 Karar sayılı ilamıyla sanığın 5237 sayılı TCK'nın 141/1. maddesi gereğince "hırsızlık" suçundan cezalandırılmasına karar verildiği ancak; 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi gereğince uzlaşma hükümleri yeniden düzenlenerek, tekerrüre esas alınan suçun da uzlaşma kapsamına alındığı; Uyap sisteminden yapılan kontrolde, bu suça ilişkin dosyanın uzlaştırma bürosuna gönderildiği ve tarafların uzlaşması nedeniyle, aynı mahkemenin 18.02.2020 tarihli ek kararı ile söz konusu cezanın uzlaşma nedeniyle tüm sonuçları ile ortadan kaldırılmasına karar verildiği anlaşılmakla; bu hükmün tekerrüre esas alınamayacağı ve sanığın tekerrüre esas olabilecek başka ilamının da bulunmadığı gözetilmeksizin, mükerrir kabul edilerek, verilen hapis cezasının TCK'nin 58/6-7. maddeleri gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanık ...’ün temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “Tekerrür uygulamasına” ilişkin bölümün çıkartılması suretiyle, diğer yönleri usûl ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17/01/2022 tarihinde oy birliğiyle karar verildi.
