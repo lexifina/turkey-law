@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2020/10573 E. , 2022/259 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının talebinin kısmen kabulüyle 3.595 TL maddi, 15.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında, ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün ve ‘’13.12.2013’’ olan dava tarihinin yazılmaması, mahallinde düzeltilebilir yazım yanlışlığı olarak kabul edilmiştir.
+Tazminat talebinin dayanağı olan Ankara 11. Ağır Ceza Mahkemesinin 2009/201 Esas - 2011/289 Karar sayılı ceza dosyası kapsamında, davacının uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan 23.01.2009 – 14.08.2009 tarihleri arasında 203 gün tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünü 28.01.2013 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve Kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 20.000 TL maddi, 30.000 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece duruşma açılıp, davanın kısmen kabulüne 3.595 TL maddi, 12.000 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek faizi ile birlikte davalıdan alınarak davacıya verilmesine hükmedildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre;
+Maddi tazminatın, davacının tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanan ‘’3.564,32’’ TL yerine, hatalı bilirkişi raporuna dayanılarak bu miktarın üstünde kalacak şekilde ‘’3.595’’ TL olarak tayin edilmesi suretiyle, davacı lehine fazla maddi tazminata hükmolunması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılama yapmayı gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 1. bendinde davacı lehine hükmolunan maddi tazminat miktarının ‘’ 3.564,32 TL’’ ye indirilmesi suretiyle, sair yönleri usul ve Kanuna uygun olan hükmün; DÜZELTİLEREK ONANMASINA, 17.01.2022 tarihinde oy birliğiyle karar verildi.
