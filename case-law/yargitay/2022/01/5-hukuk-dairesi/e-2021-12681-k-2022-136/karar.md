@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2021/12681 E. , 2022/136 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtay'ca incelenmesi davalı vekili tarafından istenilmekle, dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+Dava dilekçesinde,davalının anataşınmazda 14 nolu bağımsız bölümün maliki olduğunu, davalının taşınmazda imara ve mimari projeye aykırı tadilatlar yaptığını, ortak alana müdahalelerde bulunduğunu, taşınmazdaki imara mimari projeye aykırılıkların ve ortak alana el atmaların tespitini, tespit edilecek aykırılıklar kaldırılarak taşınmazın eski hale getirilmesi istenilmiştir.
+Mahkemece davanın kabulüne karar verilmiş, hükmün davalı tarafça istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi 2019/1869 Esas, 2021/1433 karar sayılı ilamı ile davalı tarafın istinaf başvurusunun esastan reddine karar vermiştir.Hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere ve HMK'nın 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin , istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp 634 sayılı Kat Mülkiyeti Yasası'nın 19. maddesinin 1. fıkrasında, kat malikleri anataşınmazın bakımı ve mimari durumu ile güzelliğini ve sağlamlığını titizlikle korumaya mecbur olduğu; 2. fıkrasında ise kat maliklerinden birinin, bütün kat maliklerinin beşte dördünün yazılı rızası olmadıkça anataşınmazın ortak yerlerinde inşaat, onarım, tesis ve değişiklik yaptıramayacağı hükmüne uygun karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün HMK'nın 370/1. maddesi gereğince ONANMASINA, HMK'nın 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesi Hukuk Dairesine GÖNDERİLMESİNE, davalıdan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 17/01/2022 gününde oybirliğiyle karar verildi.
