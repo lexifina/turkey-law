@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2021/13710 E. , 2022/71 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+FER'İ MÜDAHİL : SGK
+
+Hizmet süresinin tespiti ile ödenmeyen Sgk primlerinin ödenmesi istemine ilişkin olarak açılan davada ... 22. İş ile ... 6. İş Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar bölge adliye mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı bölge adliye mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+-K A R A R-
+Dava, hizmet süresinin tespiti ile ödenmeyen SGK primlerinin ödenmesi istemine ilişkindir.
+... 22. İş Mahkemesince, davalı şirketin mahkemenin yetki ve görev alanı dışında, ...'de olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+... 6. İş Mahkemesince, ... 22. İş Mahkemesi tarafından dava dilekçesi dahi tebliğ edilmeden tensip zaptı ile yetkisizlik kararı verilerek dosyanın mahkemeye gönderildiği, dosyanın incelenmesinde cevap dilekçesi bulunmadığı, dolayısıyla yetki itirazı olmadan mahkemece res'en yetkisizlik kararı verildiği, davada kesin yetki kurallarının uygulanamayacağı gerekçesiyle yetkisizlik kararı verilmiştir.
+Hizmet tespiti davalarında şu dört yer yetkili sayılır. Birincisi, 7036 sayılı İş Mahkemeleri Kanunu’nun 6. maddesi gereğince işin (hizmetin) yapıldığı yer mahkemesi, ikincisi, yine İş Mahkemeleri Kanunu’nun 6. maddesi ile genel yetki kuralını düzenleyen 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 6. maddesi gereğince işverenin (davalının) ikametgahı mahkemesi, üçüncüsü, genel yetki kuralını düzenleyen 6100 sayılı Hukuk Muhakemeleri Kanununun 6. maddesi ile Sosyal Güvenlik Kurumunun merkezi bulunduğundan ... mahkemeleri, dördüncüsü ise, 6100 sayılı Hukuk Muhakemeleri Kanununun 14. maddesi gereğince hizmetin geçtiği yerin bağlı olduğu Sosyal Güvenlik Kurumu şubesinin bulunduğu yer mahkemesidir. Davacı, seçimlik hakkını kullanarak belirtilen yer mahkemelerinden herhangi birinde dava açarsa, yetkisizlik kararı verilmemesi ve işin esasına girilmesi gerekir.
+Davacı, seçimlik hakkını kullanarak belirtilen yer mahkemelerinden herhangi birinde dava açarsa, yetkisizlik kararı verilmemesi ve işin esasına girilmesi gerekir.
+Yetkinin kamu düzenine ilişkin olmadığı hallerde yetki itirazı cevap dilekçesi ile birlikte ileri sürülmelidir. Kesin yetki kuralı bulunmadığı durumlarda, hâkim re'sen yetkisizlik kararı veremez.
+Hal böyle olunca, mahkemece, somut olaydaki gibi yetkinin kamu düzenine ilişkin olmadığı ve kesin yetkinin bulunmadığı ve usulüne uygun bir yetki itirazı olmadığı durumlarda ise davanın ilk açıldığı mahkemenin yetkili hale geleceği anlaşılmaktadır. Bu nedenle, uyuşmazlığın ... 22. İş Mahkemesinde görülüp sonuçlandırılması gerekir.
+Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri ile ile 5235 sayılı Kanunun 36/3. maddesi gereğince ... 22. İş Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 17/01/2022 gününde oybirliğiyle karar verildi.
