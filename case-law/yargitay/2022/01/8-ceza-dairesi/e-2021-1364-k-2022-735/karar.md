@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2021/1364 E. , 2022/735 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Sanığın, ehliyetsiz olarak araç kullanması nedeniyle trafikte hakkında cezai işlem yapılırken katılan ...'e ait kimlik bilgilerini verdiği ve bu şekilde katılan adına idari para cezası düzenlenmesine neden olduğu iddiasıyla açılan davada sanığın eyleminin TCK.nın 206. maddesinde düzenlenen resmi belgenin düzenlenmesinde yalan beyanda bulunma suçunu oluşturduğu, katılan hakkında idari ya da cezai soruşturma yapılmadığı ve zamanaşımı bakımından TCK'nın 267/8. maddesinin uygulanamayacağı anlaşılan olayda;
+Gerekçeli karar başlığında suç tarihinin "13.05.2008" yerine "2010" olarak yazılması mahallinde düzeltilebilir yazım hatası olarak kabul edilmiştir.
+Sanığa yüklenen suçun yasa maddesinde öngörülen cezasının türü ve üst sınırı itibariyle tabi olduğu 5237 sayılı TCK.nın 66/e ve 67/4. maddelerinde belirlenen 12 yıllık olağanüstü dava zamanaşımı süresinin, 13.05.2008 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılanın temyiz itirazı bu nedenle yerinde görülmekle hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK'nın 66/1-e, 67/4 ve CMK'nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 17.01.2022 gününde oybirliğiyle karar verildi.
