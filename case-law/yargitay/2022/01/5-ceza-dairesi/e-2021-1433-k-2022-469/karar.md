@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/1433 E. , 2022/469 K.
+
+"İçtihat Metni"
+Kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek, bulundurmak ve kullanmak suçundan sanık ... hakkında yapılan yargılama sırasında; Eskişehir 7. Asliye Ceza Mahkemesiyle Bozüyük 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Bozüyük 2. Asliye Ceza Mahkemesince kamu davasının karara bağlandığı anlaşılmakla, bu aşamada davaların birlikte yürütülmesinde yarar görülmediğinden, Eskişehir 7. Asliye Ceza Mahkemesinin 2019/1516 Esas sayılı davası ile Bozüyük 2. Asliye Ceza Mahkemesinin 2018/514 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Eskişehir 7. Asliye Ceza Mahkemesinin 08/12/2020 gün ve 2019/1516 E. 2020/1147 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 17/01/2022 tarihinde oy birliğiyle karar verildi.
