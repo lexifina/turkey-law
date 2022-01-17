@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2019/24026 E. , 2022/701 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin eksik araştırma ile karar verildiğine, lehe hükümlerin uygulanmadığına, alt sınırdan uzaklaşılarak ceza tayin edilmesinin usul ve yasaya aykırı olduğuna yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 17.01.2022 gününde oybirliğiyle karar verildi.
