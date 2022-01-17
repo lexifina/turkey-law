@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/23244 E. , 2022/742 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Sanığın, müşteki ... Gıda San.Tic.Ltd.Şti.’nin bilgisayar sistemine girerek şifreleri ele geçirdiği ve şirket yetkililerine mail atarak para istediği, bu suretle müşteki şirketin bilgisayar sisteminin işleyişini engellediğinin iddia ve kabul edildiği olayda; sanığın ... Bilişim isimli işyerinde internet üzerinden ön ödemeli kart satışı yaptığı, suç tarihinde müşteki şirket çalışanı ... adına yaptığı satışa ilişkin fatura ve kayıtlar ile alışveriş kodunun gönderildiği sms kaydının mevcut olduğu, şirket yetkilileri ile hacker arasında geçen yazışmalardan da gerçek satış yapıldığının anlaşılması karşısında; sanığın aşamalarda değişmeyen savunmasının aksine, dosyada atılı suçu işlediğine dair mahkumiyetine yeterli her türlü şüpheden uzak kesin ve yeterli delil bulunmadığı gözetilerek; kodları bildirilen ön ödemeli kartlarla kimlerin alışveriş yaptığı araştırılıp suçun gerçek faili tespit edildikten sonra hukuki durumu tayin ve takdir edilmeden yüklenen suçtan sanığın mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 17.01.2022 gününde oybirliğiyle karar verildi.
