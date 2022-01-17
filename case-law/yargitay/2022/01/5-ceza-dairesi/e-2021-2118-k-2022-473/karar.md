@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/2118 E. , 2022/473 K.
+
+"İçtihat Metni"
+Uyuşturucu madde ticareti yapma suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Tarsus 1. Ağır Ceza Mahkemesiyle Nevşehir 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Nevşehir 1. Ağır Ceza Mahkemesince kamu davasının karara bağlandığı anlaşılmakla, bu aşamada davaların birlikte yürütülmesinde yarar görülmediğinden, Tarsus 1. Ağır Ceza Mahkemesinin 2020/246 Esas sayılı davası ile Nevşehir 1. Ağır Ceza Mahkemesinin 2020/307 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Tarsus 1. Ağır Ceza Mahkemesinin 18/01/2021 gün ve 2020/246 Esas 2021/9 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 17/01/2022 tarihinde oy birliğiyle karar verildi.
