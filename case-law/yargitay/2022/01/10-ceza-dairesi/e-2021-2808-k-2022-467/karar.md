@@ -1,0 +1,18 @@
+10. Ceza Dairesi 2021/2808 E. , 2022/467 K.
+
+"İçtihat Metni"Mahkeme : ERZURUM Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1) Mahkûmiyet; Ağrı 1. Ağır Ceza Mahkemesinin 19/11/2019 tarihli 2019/40 esas ve 2019/271 sayılı kararı
+2) İstinaf başvurularının esastan reddi; Erzurum Bölge AdliyeMahkemesi 3. Ceza Dairesinin 26/10/2020 tarihli 2020/1459 esas ve 2020/1728 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm sanıklar müdafileri tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvurularının süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+CMK'nın 288 ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanıklar müdafilerinin dilekçelerinde belirttikleri temyiz sebeplerinin hükümlerin hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+1-)Dosya kapsamına göre; müsaderesine karar verilen çekici ve dorse ile ilgili olarak kayıt maliklerinin, elkonulan aracın suçta kullanılacağına dair bilgisi olduğunun tespit edilmemesi, olayda iyi niyetli üçüncü kişi konumunda bulunduğunun kabulüyle ... plakalı çekici ve ... plakalı dorsenin iadesi yerine, müsaderesine karar verilmesi,
+2-)TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanıkların durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Kanuna aykırı, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde olduğundan, Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesinin 26/10/2020 tarihli 2020/1459 esas ve 2020/1728 karar sayılı hükmünün 5271 sayılı CMK'nın 302/2-4. maddesi gereğince BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanun'un 303. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesi hükmünün,
+1-Hüküm fıkrasının araç müsaderesine ilişkin bölümünün çıkartılarak yerine "... plakalı çekici ve ... plakalı dorsenin, suçta kullanılacağına dair kayıt maliklerinin bilgisi olduğunun tespit edilmemesi karşısında, olayda iyiniyetli üçüncü kişi konumunda bulunduklarının kabulüyle ruhsat maliklerine iadesine” ibaresinin yazılması,
+2-TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesinin 08.10.2015 tarihli iptal kararı ile 7242 sayılı Kanun'la yapılan değişiklikler sonrası oluşan durumuna göre, sanıklar hakkında TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması,
+Suretiyle, diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükmünün DÜZELTİLEREK TEMYİZ İSTEMLERİNİN ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık ... hakkındaki tahliye talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Ağrı 1. Ağır Ceza Mahkemesine, kararın bir örneğinin Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine, 17.01.2022 tarihinde oy birliği ile karar verildi.
