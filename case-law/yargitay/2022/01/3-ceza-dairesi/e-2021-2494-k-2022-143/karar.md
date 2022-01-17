@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2021/2494 E. , 2022/143 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Mardin 3. Ağır Ceza Mahkemesinin 26.10.2018 tarih ve 2017/577 – 2018/352 sayılı kararı
+Suç : Devletin birliğini ve ülke bütünlüğünü bozma, nitelikli yağma suçuna teşebbüs
+Hüküm :1-Devletin birliğini ve ülke bütünlüğünü bozma suçundan sanıklar hakkında ayrı ayrı; TCK'nın 302/1, 3713 sayılı Kanunun 5/1, TCK'nın 53, 58/9, 63. maddeleri uyarınca mahkumiyet kararlarına ilişkin istinaf başvurularının esastan reddi
+2-Nitelikli yağma suçuna teşebbüs suçundan sanıklar hakkında ayrı ayrı; TCK'nın 37/1 maddesi yollamasıyla TCK'nın 149/1-f-g, 3713 sayılı Kanunun 5/1, TCK'nın 35/1-2, 53, 63. maddeleri uyarınca mahkumiyet kararlarına ilişkin istinaf başvurularının esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurularının süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanıklar müdafilerinin duruşmalı inceleme istemlerinin, İlk Derece Mahkemesinde silahların eşitliği ve çelişmeli yargılama ilkesi doğrultusunda, savunmaya yeterli imkanın sağlanması ve bu hakkın etkin şekilde kullandırılmış olması, istinaf aşaması ve temyiz denetiminde sınırsız şekilde yazılı savunma imkanının kullanılabilme olanağının bulunması karşısında savunma hakkının kısıtlanması söz konusu olmadığından, 01.02.2018 tarihli ve 7079 sayılı Kanunun 94. maddesi ile değişik CMK’nın 299/1. maddesi uyarınca takdiren REDDİNE,
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Devletin birliğini ve ülke bütünlüğünü bozma suçunda suç tarihinin en son vahim eylemin (yağmaya teşebbüs) gerçekleştirildiği tarih olan 11.07.2017 yerine İlk Derece Mahkemesi gerekçeli karar başlığında 22.07.2017 olarak gösterilmesi, Bölge Adliye Mahkemesi karar başlığında ise suç tarihinin gösterilmemesi mahallinde düzeltilebilir yazım hatası kabul edilmiştir.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükümlere esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanıklar müdafilerinin temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükümlerin ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Mardin 3. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Gaziantep Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.01.2022 tarihinde oybirliğiyle karar verildi.
