@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/1438 E. , 2022/470 K.
+
+"İçtihat Metni"
+Vergi Usul Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 22. Asliye Ceza Mahkemesiyle Bursa 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suç yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İzmir 22. Asliye Ceza Mahkemesinin 2017/323 Esas sayılı davası ile Bursa 1. Asliye Ceza Mahkemesinin 2015/38 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Bursa 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 17/01/2022 tarihinde oy birliğiyle karar verildi.
