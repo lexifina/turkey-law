@@ -1,0 +1,32 @@
+T.C.
+İZMİR
+5. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/4
+KARAR NO : 2022/25
+
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 30/12/2019
+KARAR TARİHİ : 17/01/2022
+
+Tire .... ASHM'nin ... Esas, ... Karar ve 30/09/2021 tarihli ilamı ile görevsizlik kararı verilerek mahkememize tevzi edilen dava dosyası mahkememizin yukarıda belirtilen esasına kaydı yapılmakla ele alındı, incelendi.
+GEREĞİ DÜŞÜNÜLDÜ:
+Dava; ticari satımdan kaynaklanan itirazın iptali istemine ilişkindir.
+Tire .... Asliye Hukuk Mahkemesi’ nin ... Esas, ... Karar ve 30/09/2021 tarihli kararı ile özetle; "görülmekte olan davanın Asliye Ticaret Mahkemeleri'nin görevine giren dava ve işlerden olduğu; Hakimler ve Savcılar Kurulu Genel Kurulu'nun 07/07/2021 tarih ve 608 sayılı kararınca "İzmir Asliye Ticaret Mahkemeleri'nin yargı çevresinin İzmir İlinin mülki sınırları" olarak belirlendiği, İzmir ili mülki sınırları içinde bulunan Mahkememizin işbu davada 07/07/2021 tarihi itibariyle görevsiz hale geldiği anlaşılmakla, dosyanın görevli ve yetkili İzmir Asliye Ticaret Mahkemeleri'ne gönderilmesine ” karar verildiği görülmüştür.
+Verilen kararın kesinleşmesi üzerine dosya mahkememize tevzi edilmiş ve yukarıdaki esas numarasını almıştır.
+08 Temmuz 2021 tarihli 31535 sayılı Resmi Gazete’de yayınlanan, Hakimler ve Savcılar Kurulu Genel Kurulu’nun 07.07.2021 tarihli 608 numaralı kararı ile “İzmir Asliye Ticaret Mahkemeleri yargı çevresi İzmir ilinin mülki sınırları (Karşıyaka Ağır Ceza Mahkemesi yargı çevresi hariç)” şeklinde belirlenmiştir. Anılan kararda, halihazırda açılmış davaların yeni kurulan mahkemeye devredileceğine ilişkin bir düzenleme mevcut değildir.
+Yargıtay Hukuk Genel Kurulu’nun 2017/11-10 esas, 2019/401 karar sayılı, 04.04.2019 tarihli emsal kararı “… Bu açıklamalardan da anlaşılacağı üzere; uyuşmazlık konusunu teşkil eden her hukuki olay, meydana geldiği tarihteki yasal düzenlemelere tabidir ve olayın meydana geldiği zamanda mevcut olan mahkemeler tarafından çözümlenmelidir.
+O hâlde yeni bir mahkeme kurulurken o mahkemenin kuruluş yasasında zaman bakımından faaliyete geçme gününden önceki uyuşmazlıklara bakacak mahkemelerle ilgili özel bir düzenleme bulunmadığı taktirde her uyuşmazlık, meydana geldiği tarihte bu işe bakacak olan mahkemece çözümlenecektir. Başka bir anlatımla her dava açıldığı koşullara göre görülüp sonuçlandırılacaktır. ” şeklindedir.
+Emsal HGK kararının gerekçesi dikkate alınarak somut olay değerlendirildiğinde; 08 Temmuz 2021 tarihli ... sayılı Resmi Gazete’de yayınlanan, Hakimler ve Savcılar Kurulu Genel Kurulu’nun 07.07.2021 tarihli 608 numaralı kararı ile “İzmir Asliye Ticaret Mahkemeleri yargı çevresi İzmir ilinin mülki sınırları (Karşıyaka Ağır Ceza Mahkemesi yargı çevresi hariç)” şeklinde belirlendiği, anılan bu kararda, derdest davaların yeni kurulan mahkemeye devredileceğine ilişkin bir düzenlemenin mevcut olmadığı, İzmir Bölge Adliye Mahkemesi 14.Hukuk Dairesi'nin 16.12.2021 tarihli 2021/1750 Esas 2021/1641 Karar sayılı emsal kararında; "Hakimler ve Savcılar Kurulu Genel kurulu kararında yargı çevresinin belirlenmesine ilişkin kararın 01/09/2021 tarihinden itibaren uygulanmasına karar verildiği, HSK kararında görülmekte olan davaların devri ile ilgili bir düzenlemenin bulunmadığı, söz konusu genel kurul kararının görülmekte olan davaların da devredilmesi gerektiği şeklinde yorumlanarak kapsamının genişletilemeyeceğinden gönderme kararı ile il Ticaret Mahkemesine gönderilemeyeceği.." şeklinde olduğu, Türkiye Cumhuriyet Anayasa’sının 37. Maddesindeki “kanuni hakim güvencesi” ilkesinden hareketle uyuşmazlık konusunu teşkil eden her hukuki olayın, meydana geldiği tarihteki yasal düzenlemelere tabi olması ve olayın meydana geldiği zamanda mevcut olan mahkemeler tarafından çözümlenmesi gerektiği, o hâlde İzmir ilindeki Ticaret Mahkemelerinin yargı çevresinin genişletilmesine ilişkin kararda ve yasada zaman bakımından faaliyete geçme gününden önceki uyuşmazlıklara bakacak mahkemelerle ilgili özel bir düzenleme bulunmadığı taktirde her uyuşmazlığın, meydana geldiği tarihte bu işe bakacak olan mahkemece çözümlenmesi gerektiği, taraflar arasındaki uyuşmazlığı yargılayacak ve çözecek olan mahkeme, uyuşmazlığın doğmasından önce kanunen belli olan Tire ... Asliye Hukuk Mahkemesi’nin (Asliye Ticaret Mahkemesi Sıfatıyla) olup, dava tarihinden sonra yetki alanı HSK kararı ile genişletilmiş olan mahkememizin davaya bakmasına olanak bulunmadığı, görevin dava şartı olduğu, davanın her aşamasında mahkemece kendiliğinden gözetilebileceği, Samsun Bölge Adliye Mahkemesi’nin 02.11.2021 tarih 2021/1511 Esas ve 2021/1353 Karar sayılı kararının ve Ankara Bölge Adliye Mahkemesi’nin 22.11.2021 tarih 2021/1939 Esas ve 2021/1732 Karar sayılı kararının da bu doğrultuda olduğu anlaşılmakla mahkememizin görevsizliği nedeniyle davanın HMK'nın 114/1-c ve 115/2. maddeleri uyarınca usulden reddine, Mahkememiz kararının istinaf yoluna başvurulmaksızın kesinleşmesi halinde mahkememiz ile Tire .... Asliye Hukuk Mahkemesi’ nin(Asliye Ticaret Mahkemesi Sıfatıyla) arasında olumsuz görev uyuşmazlığı çıktığından görevli mahkemenin tayini için HMK' nun 21. ve devamı maddeleri uyarınca yargı yeri belirlenmesi için dosyanın İzmir Bölge Adliye Mahkemesine gönderilmesine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Gerekçesi HMK 294/4 mad. gereğince bir ay içinde açıklandığı üzere;
+1-Davacı tarafından açılan iş bu davada Mahkememizin görevli olmadığı, görevli mahkemenin Tire .... Asliye Hukuk Mahkemesi (Asliye Ticaret Mahkemesi Sıfatıyla) olduğu anlaşılmakla, HMK' nun 114/1-c ve 115/2. maddeleri uyarınca davanın usulden REDDİNE,
+2-Mahkememiz kararının istinaf yoluna başvurulmaksızın kesinleşmesi halinde mahkememiz ile Tire .... Asliye Hukuk Mahkemesi arasında olumsuz görev uyuşmazlığı çıktığından görevli mahkemenin tayini için HMK' nun 21. ve devamı maddeleri uyarınca yargı yeri belirlenmesi için dosyanın İzmir Bölge Adliye Mahkemesine gönderilmesine,
+3-HMK'nun 331. Maddesi uyarınca harç vekalet ücreti ve yargılama giderlerinin görevli mahkemece değerlendirilmesine,
+4-İş bu kararın taraflara tebliğine,
+Dair, dosya üzerinden yapılan inceleme neticesinde, tarafların yokluğunda gerekçeli kararın taraflara tebliğinden itibaren 2 hafta içerisinde, mahkememize veya bulunduğu yerde varsa Asliye Ticaret Mahkemesine, yoksa Asliye Hukuk Mahkemesine verilecek istinaf dilekçesi ile, İzmir Bölge Adliye Mahkemesi nezdinde, istinaf kanun yolu açık olmak üzere karar verildi.17/01/2022
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
