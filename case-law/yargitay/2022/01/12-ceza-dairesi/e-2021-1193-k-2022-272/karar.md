@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2021/1193 E. , 2022/272 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 13,55 TL maddi, 100,00 tazminatın gözaltı tarihi olan 29/01/2009 tarihinden işletilecek yasal faizi ile davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında “koruma tedbirleri nedeniyle tazminat” olan dava türünün “5271 sayılı CMK’nın 141 ve devamı maddeleri gereğince maddi ve manevi tazminat istemi” olarak yazılması mahallinde düzeltilebilir yazım yanlışlığı olarak kabul edilmiştir.
+Tazminat talebinin dayanağı olan Adana 6. Ağır Ceza Mahkemesinin 2015/124 Esas – 2015/356 Karar sayılı ceza dosyası kapsamında, davacının terör örgütü propagandası yapmak, silahlı terör örgütüne üye olmak, korku kaygı ve panik yaratabilecek tarzda silahla ateş etmek, tehlikeli maddeleri izinsiz olarak bulundurmak veya el değiştirmek, yakıcı-patlayıcı madde kullanmak suçlarından 29.01.2009 – 30.01.2009 tarihleri arasında 1 gün gözaltında kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 29.09.2015 tarihinde kesinleştiği, gözaltı tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu,
+Davacının 1.500 TL maddi, 3.500 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 13,55 TL maddi, 100 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmesinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin, hükmedilen tazminat miktarının eksik olduğuna ilişkin tüm temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 17.01.2022 tarihinde oybirliğiyle karar verildi.
