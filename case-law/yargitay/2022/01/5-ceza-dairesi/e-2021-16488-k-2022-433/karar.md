@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/16488 E. , 2022/433 K.
+
+"İçtihat Metni"
+Bilişim sistemlerinin kullanılması suretiyle hırsızlık, resmi belgede sahtecilik, suç işlemek amacıyla kurulan örgüte bilerek ve isteyerek yardım etme, suç işlemek amacıyla örgüt kurma, suç işlemek amacıyla kurulan örgüte üye olma, bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; İzmir 7. Ağır Ceza Mahkemesiyle ... 16. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 16. Ağır Ceza Mahkemesinin 04/11/2021 gün ve 2021/419 E. 2021/459 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 17/01/2022 tarihinde oy birliğiyle karar verildi.
