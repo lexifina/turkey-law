@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/39583 E. , 2022/541 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Resmi belgede sahtecilik, nitelikli dolandırıcılık, banka veya kredi kartlarının kötüye kullanılması
+HÜKÜMLER : Mahkumiyet
+
+Sanık ... hakkında açılan kamu davasının yapılan yargılaması sonunda; Fethiye Ağır Ceza Mahkemesinin 29.05.2018 tarihli, 2014/189 Esas ve 2018/172 Karar sayılı ilamı ile sanığın mahkumiyetine karar verildiği, hükümlerin dosyada yer alan diğer sanık ... müdafisi tarafından istinaf edilmesi üzerine dosyanın Bölge Adliye Mahkemesince bu sanık yönünden incelendiği, sanık ...’nin MERNİS adresine yapılan tebligat işlemlerine rağmen istinaf isteminde bulunmadığından bahisle hakkındaki hükümlerin kesinleştirildiği, kesinleştirme işlemleri sonrasında sanığın sunmuş olduğu dilekçelerin İzmir Bölge Adliye Mahkemesi 13. Ceza Dairesi tarafından eski hale getirme istemi olarak kabul edilerek 22.01.2020 tarihli ek karar ile itiraz yolu açık olmak üzere talebin reddine karar verdiği, bu karara yapılan itirazı inceleyen İzmir Bölge Adliye Mahkemesi 14. Ceza Dairesi ise dilekçelerin eski hale getirme ve temyiz istemini içerdiğinden hüküm kurulmasına yer olmadığına karar vermiş ise de; sanık hakkında istinaf incelemesi yapılmadığı, taleplerin eski hale getirme ve istinaf talebi olarak kabul edilmesi ve Bölge Adliye Mahkemesince incelenmesi gerektiği anlaşıldığından dosyanın incelenmeksizin Bölge Adliye Mahkemesine gönderilmesinin temini için İADESİNE, 17.01.2022 tarihinde oy birliği ile karar verildi.
