@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/42435 E. , 2022/535 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Hükümlünün yokluğunda verilen hükmün 7201 sayılı Tebligat Kanunu’nun 35. maddesi uyarınca tebliğ edildiği anlaşılmış ise de; Tebligat Kanunu'nun 35. maddesine esas olacak şekilde önceden yapılmış geçerli bir tebligat bulunmaması nedeniyle yapılan tebligat işleminin usulsüz olduğu ancak hükümlünün 02.01.2020 tarihli dilekçe ile, hakkında verilen hükmün zamanaşımı nedeniyle düşürülmesi talebinde bulunduğu, Mahkemenin 06.01.2020 tarihli ek kararı ile talebin reddine karar verildiği ve ret kararının hükümlüye cezaevinde 09.01.2020 tarihinde usulüne uygun olarak tebliğ edildiği, ayrıca hükümlünün 23.06.2020 tarihli dilekçe ile hakkında verilen hükmün infazının durdurulması talebinde bulunduğu ve yine 15.01.2021 tarihli dilekçe ile temyiz talebinde bulunduğu, Mahkemenin 20.02.2021 tarihli ek kararı ile temyiz talebinin reddine karar verildiği ve ret kararının hükümlüye cezaevinde 01.03.2021 tarihinde tebliğ edildiği, hükümlünün 02.03.2021 tarihli dilekçe ile temyiz talebinde bulunduğu gözetilerek yapılan incelemede;
+Hükümlünün 02.01.2020 tarihli dilekçe ile öğrendiği Bakırköy 37. Asliye Ceza Mahkemesinin 22.01.2016 tarih, 2015/54 Esas ve 2016/8 Karar sayılı kararını, 15.01.2021 tarihinde temyiz ettiği anlaşılmakla; temyiz isteminin reddine dair Mahkemenin 20.02.2021 tarihli ek kararında bir isabetsizlik bulunmadığı ve hükümlünün temyiz nedenleri yerinde görülmediğinden, temyiz isteminin reddine dair ek kararın ONANMASINA, 17.01.2022 tarihinde oy birliğiyle karar verildi.
