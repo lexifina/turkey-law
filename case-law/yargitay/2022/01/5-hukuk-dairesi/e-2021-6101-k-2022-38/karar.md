@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2021/6101 E. , 2022/38 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, davacı idare vekili ve davalı ... vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nin istinaf isteminin reddi ile HMK'nun 355. maddesi gereğince kamu düzenine ilişkin sebeplerden HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili ve davalı ... vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 8. Hukuk Dairesince esastan reddine, HMK 355. maddesi gereğince kamu düzenine ilişkin sebeplerden, HMK'nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında hüküm kurulmasına dair verilen karar, davacı idare vekilince temyiz edilmiştir.
+Arazi niteliğindeki ... İli, ... İlçesi, ... Mahallesi, ... ve ... parsel sayılı taşınmazlara, 2942 sayılı Kamulaştırma Kanunu'nun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesine ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun esastan reddi ile HMK'nın 355.maddesi uyarınca yapılan incelemede Anayasa Mahkemesi'nin 16.07.2020 tarih ve 2018/104, 2020/39 sayılı iptal kararına istinaden kamulaştırma bedelinin davalıya derhal ödenmesi suretiyle HMK'nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmasına yer olmadığına, 17/01/2022 gününde oybirliğiyle karar verildi.
