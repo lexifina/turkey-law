@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/10411 E. , 2022/449 K.
+
+"İçtihat Metni"
+Kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek, bulundurmak ve kullanmak suçundan sanık ... hakkında yapılan yargılama sırasında; Muş 3. Asliye Ceza Mahkemesiyle Milas 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Milas 3. Asliye Ceza Mahkemesinin 10/03/2021 gün ve 2020/407 Esas, 2021/63 sayılı Kararı ile sanık hakkındaki davada hüküm kurulduğu gözetilerek yapılan incelemede;
+İncelenen dosyaların içeriğine ve Milas 3. Asliye Ceza Mahkemesinin 2020/407 Esas sayılı dava dosyasında karar verilmiş olmasına göre bu aşamada davaların birlikte yürütülmesi mümkün görülmediğinden Muş 3. Asliye Ceza Mahkemesinin 2020/730 Esas sayılı davası ile Milas 3. Asliye Ceza Mahkemesinin 2020/407 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Muş 3. Asliye Ceza Mahkemesinin 2020/730 Esas, 2021/157 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 17/01/2022 tarihinde oy birliğiyle karar verildi.
