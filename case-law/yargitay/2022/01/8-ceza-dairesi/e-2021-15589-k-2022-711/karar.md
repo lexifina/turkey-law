@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2021/15589 E. , 2022/711 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazının reddine, ancak;
+Bozmadan önce verilen ve yalnızca sanık tarafından temyiz edilen 20.05.2009 tarihli hükümde, sanık hakkında hükmedilen hapis cezasının paraya çevrildiği ve neticeden 6.000,00 TL adli para cezası ve 500,00 TL adli para cezası ile cezalandırılmasına karar verildiği ve sanık lehine kazanılmış hak oluşturduğu anlaşıldığından, sanık hakkında hükmedilen cezanın CMUK'nun 326/son maddesi gereğince 6.000,00 TL adi para cezası ve 500,00 TL adli para cezası üzerinden infazına karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, ''Sanığın denetim süresi içerisinde suç işlemeye devam etmesi, denetim süresi içerisinde işlediği suçun vasıf ve mahiyeti değerlendirildiğinde sonuç cezaları ile ilgili herhangi bir tedbir ve seçenek yaptırım uygulanmasına takdiren yer olmadığına'' ibaresinin hükümden çıkarılması ve sanığın 10 ay hapis ve 500,00 TL adli para cezası ile cezalandırılmasına karar verilen fıkradan sonra gelmek üzere ''CMUK.nın 326/son maddesi uyarınca kazanılmış hak nedeniyle sanık hakkında hükmolunan cezanın 6.000,00 TL adli para
+cezası ve 500,00 TL adli para cezası üzerinden infazına, 20 eşit taksitte ve 1' er ay ara ile sanıktan tahsiline" ibaresinin ilavesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA,17.01.2022 gününde oybirliğiyle karar verildi.
