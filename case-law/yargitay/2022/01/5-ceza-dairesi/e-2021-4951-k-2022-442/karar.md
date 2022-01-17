@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/4951 E. , 2022/442 K.
+
+"İçtihat Metni"
+5607 sayılı Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Giresun 1. Asliye Ceza Mahkemesiyle Edremit 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Edremit 1. Asliye Ceza Mahkemesinin 2020/1166 Esas sayılı davası ile Giresun 1. Asliye Ceza Mahkemesinin 2019/203 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Giresun 1. Asliye Ceza Mahkemesinin 2019/203 E. 2021/218 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Giresun 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 17/01/2022 tarihinde oy birliğiyle karar verildi.
