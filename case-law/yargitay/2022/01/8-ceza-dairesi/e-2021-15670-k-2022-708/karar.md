@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2021/15670 E. , 2022/708 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Kesinleşen hükümlerde 1 Haziran 2005 tarihinde sonra yürürlüğe giren Yasaların hükümlü lehine olup olmadığının belirlenmesi için yapılan uyarlama yargılamasının, 5252 sayılı Yasanın 9. maddesiyle bir ilgisi bulunmayıp Yargıtay Ceza Genel Kurulu'nun 17.05.2011 gün, 2011/3-66 Esas, 2011/96 Karar sayılı kararında belirtildiği üzere, 5275 sayılı Yasanın 98. maddesinin uygulanması gerektiği ve verilen karar aynı yasanın 101/3. maddesi uyarınca itiraza tabi olduğu, ayrıca hükümlü hakkında verilen hükmün açıklanmasının geri bırakılmasına yer olmadığına ilişkin kararın da Yargıtay Ceza Genel Kurulu’nun 03.02.2009 gün, 2008/11-250 Esas, 2009/13 Karar sayılı kararında da belirtildiği üzere, 5728 sayılı Yasanın geçici 1. maddesinin 2. fıkrası ve 5275 sayılı Yasanın 98, 101/3. maddeleri uyarınca itiraza tabi olup temyizi olanaklı bulunmadığından hükümlünün temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 317. maddesi uyarınca REDDİNE, mercide yanılma nedeniyle CMK.nın 264. maddesi gözetilerek hükümlünün isteminin itiraz olarak kabulü ile gereğinin mahallinde yerine getirilmesine, 17.01.2022 gününde oybirliğiyle karar verildi.
