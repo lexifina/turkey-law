@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2020/1698 E. , 2022/261 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tapuya tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tapuya tescili istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, karar taraf vekillerince temyiz edilmiştir.
+Arsa niteliğindeki Durak mahallesi 1381 ada 288 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanunu'nun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesinde yöntem itibari ile bir isabetsizlik görülmemiştir. Ancak;
+1- 12.07.2019 tarihli fen bilirkişi raporunda dava konusu taşınmazın geldisinden yola terk ve ifraz edilerek oluştuğu belirtilmiş olup, dava konusu taşınmazın ilk tesisinden itibaren tedavüllü tapu kayıtları getirilip, İmar Kanununun 15 ve 16. maddeleri uyarınca taşınmazın bir kısmının kamuya terk edildiğinin tespiti halinde, Dairemizin yerleşik uygulamalarına göre imar parseli olarak; aksi takdirde kadastro parseli olarak değerlendirilmesi gerektiği düşünülmeden eksik inceleme ile karar verilmesi doğru olmadığı gibi,
+2- Anayasa Mahkemesi’nin 27/11/2020 gün 31317 sayılı Resmi Gazete’de yayımlanan 16/07/2020 tarih 2018/104 Esas, 2020/39 Karar sayılı kararı ile 7139 sayılı Kanunla Değişik Kamulaştırma Kanunu’nun 10/8. fıkrasının dördüncü cümlesinin; “idarenin kıymet takdir komisyonunca tespit edilen bedelden az olması durumunda hâkim tarafından tespit edilen bedel, fazla olması durumunda idarenin kıymet takdir komisyonunca tespit ettiği bedel, peşin ve nakit olarak hak sahibi adına, kalanı ise bedele ilişkin kararın kesinleşmesine kadar üçer aylık vadeli hesapta nemalandırılmak ve kesinleşen karara göre hak sahibine verilmek üzere” bölümü ile yedinci cümlesinde yer alan “idarenin kıymet takdir komisyonunca tespit ettiği bedelden fazla olması halinde fazla olan tutarın bloke edildiğine” ibaresinin Anayasa’ya aykırı olduğu ve iptal edildiği nazara alınarak hüküm kurulması gerektiğinden,
+Hükmün açıklanan gerekçelerle, taraf vekillerinin temyiz itirazlarının kabulü ile HUMK'un 428. maddesi gereğince BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 18/01/2022 gününde oybirliğiyle karar verildi.
