@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2021/11476 E. , 2022/821 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Gereği görüşülüp düşünüldü:
+1- Sanıklar hakkında kasten yaralama suçundan verilen hükümlerin temyiz incelemesinde;
+5271 sayılı CMK.nın 286/2-a maddesi uyarınca ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına karşı istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları temyiz edilemez olduğundan, sanık ... müdafii ve sanık ...'nin temyiz istemlerinin CMK'nın 286/2-a ve 298/1. maddeleri uyarınca REDDİNE,
+2- Sanıklar hakkında Kişiyi hürriyetinden yoksun kılma suçundan verilen hükümlerin temyiz incelemesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanık ... müdafinin sanığın suçsuz olduğuna, delillerin yanlış değerlendirildiğine, şüpheye dayalı mahkumiyet hüküm kurulduğuna, takdiri indirim nedenlerinin uygulanması gerektiğine, sanık ...'nin suçsuz olduğuna, takdiri indirim nedenlerinin uygulanması gerektiğine, alt sınırdan uzaklaşmak suretiyle ceza tayininin usule aykırı olduğuna, dair temyiz itirazları yerinde görülmediğinden 5271 sayılı CMK'nın 302/1. maddesi uyarınca TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın ... Anadolu 45. Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için ... Bölge Adliye Mahkemesi 20. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,18.01.2022 gününde oybirliğiyle karar verildi.
