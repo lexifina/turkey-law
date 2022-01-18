@@ -1,0 +1,29 @@
+Danıştay 6. Daire Başkanlığı 2019/17932 E. , 2022/389 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2019/17932
+Karar No : 2022/389
+
+TEMYİZ EDEN (DAVALILAR) : 1- ...Bakanlığı - ...
+VEKİLİ : Av. ...
+2- ...Büyükşehir Belediye Başkanlığı
+VEKİLİ : Av. ...
+DİĞER DAVALILAR : 1- ...Bakanlığı - ...
+VEKİLİ : ...
+2- ...Belediye Başkanlığı - ...
+VEKİLİ : Av. ...
+KARŞI TARAF (DAVACI) : ...
+VEKİLİ : Av. ...
+İSTEMİN ÖZETİ : İstanbul ili, Başakşehir ilçesi, ...Mahallesi, ...Mevkii, ...pafta, ...sayılı parselde yer alan taşınmazın 1/1000 ölçekli uygulama ve 1/5000 ölçekli nazım imar planlarında "Olimpiyat Park Alanı" olarak ayrıldığı halde, taşınmaz üzerinde bu amaca yönelik herhangi bir işlem yapılmadığı ve taşınmazın kamulaştırılmadığı belirtilerek hukuki el atma nedeniyle mülkiyet hakkının kısıtlandığından bahisle fazlaya ilişkin hakları saklı kalmak kaydıyla 400.000,00 TL. taşınmaz bedelinin dava tarihinden itibaren kamu alacaklarına işletilecek en yüksek oranda faizi ile birlikte ödenmesine karar verilmesi istemiyle açılan davanın kısmen kabulü, kısmen reddi yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 18/01/2018 tarih ve E:2016/13475, K:2018/315 sayılı kararıyla bozulması üzerine, bozma kararına uyularak davanın reddi yolunda ...İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı kararın, davalı idareler Gençlik ve Spor Bakanlığı ile İstanbul Büyükşehir Belediye Başkanlığı tarafından yargılama giderleri ve vekalet ücreti yönünden usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
+
+SAVUNMANIN ÖZETİ : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ ...'IN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Mahkeme kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Karar veren Danıştay Altıncı Dairesince, 29/10/2021 günlü, 31643 sayılı Resmi Gazetede yayımlanan 85 sayılı Cumhurbaşkanlığı Kararnamesinin 1. maddesi uyarınca, 1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin Altıncı Kısmının Dördüncü Bölümünün başlığı "Çevre, Şehircilik ve İklim Değişikliği" şeklinde değiştirildiğinden husumetin Çevre ve Şehircilik Bakanlığı yerine Çevre, Şehircilik ve İklim Değişikliği Bakanlığına yöneltilmesine karar verilerek, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği görüşüldü:
+İdare ve vergi mahkemelerince verilen kararların temyiz yolu ile incelenerek bozulabilmeleri 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+...İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA, dosyanın adı geçen Mahkemeye gönderilmesine, 2577 sayılı Kanunun (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren 15 gün içerisinde kararın düzeltilmesi yolu açık olmak üzere 18/01/2022 tarihinde oybirliğiyle karar verildi.
