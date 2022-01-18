@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2020/5602 E. , 2022/668 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜMLER : Beraat
+
+2006, 2007 ve 2008 takvim yıllarında sahte fatura düzenleme suçundan açından kamu davasında 2006 ve 2007 takvim yıllarında en son Aralık ayında matrahlı beyanname verilmesi nedeniyle suç tarihlerinin en aleyhe kabulle sırasıyla 31.12.2006 ve 31.12.2007; 2008 takvim yılında ise en son Ağustos ayında matrahlı beyanname verilmesi nedeniyle suç tarihinin en aleyhe kabulle 31.08.2008 olduğu belirlenerek yapılan incelemede;
+Sanığa yüklenen "2006 ve 2007 takvim yıllarında sahte fatura düzenleme" suçlarının kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar; sanığa yüklenen “2008 takvim yılında sahte fatura düzenleme“ suçunun ise kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesici son sebep olan sanık hakkında mahkumiyet hükmünün verildiği 22/06/2012 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla, katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağan ve olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 18.01.2022 tarihinde oy birliğiyle karar verildi.
