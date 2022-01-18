@@ -1,0 +1,15 @@
+6. Ceza Dairesi 2021/16713 E. , 2022/376 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli yağmaya teşebbüs
+HÜKÜMLER : Mahkumiyet
+TEMYİZ EDENLER : Sanıklar ve müdafiileri
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanıklar ... ve ... hakkında kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Sanıklardan ...’nin, tekerrüre esas alınan Edremit Sulh Ceza Mahkemesi'nin 25.05.2004 tarih, 2001/991 Esas ve 2004/814 Karar sayılı ilamındaki mahkumiyetinin, 765 sayılı TCK'nın 491/ilk (5237 sayılı TCK'nın 141/1) maddesinde düzenlenen hırsızlık suçuna ilişkin olması ve hükümden sonra 02.12.2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 765 sayılı TCK'nın 491/ilk (5237 sayılı TCK'nın 141/1) maddesinde tanımı yapılan hırsızlık suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur'' hükmü de gözetilerek 6763 sayılı Kanun’un 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanun’un 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilerek, hakkında yukarıda anılan ilamın esas alınarak TCK'nın 58. maddesinin uygulanıp uygulanmayacağının infaz aşamasında gözetilmesi olanaklı kabul edilmiş, bu nedenle belirtilen bu husus bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulu’nun takdirine göre sanıklar ... ve ... ile müdafiilerinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+II-Sanık ... hakkında kurulan hükme yönelik temyiz itirazlarının incelenmesine gelince;
+Katılan ile eşi olan tanığın olay yerinden kaçan üçüncü kişinin yüzünü görmediklerini söylemeleri, sanık ...’nın ikrara yönelik herhangi bir beyanının bulunmaması ve atılı suçu
+işlediği yönünde haklarında mahkumiyet kararı verilen diğer sanıklar ... ile ...’nın atfı cürüm niteliğindeki soyut beyanları dışında her türlü şüpheden uzak, kesin ve inandırıcı, mahkumiyetine yeterli delil elde edilemeyen sanığın üzerine atılı suçtan beraati yerine, hatalı değerlendirme sonucu yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık ... ile müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 18.01.2022 gününde oy birliğiyle karar verildi.
