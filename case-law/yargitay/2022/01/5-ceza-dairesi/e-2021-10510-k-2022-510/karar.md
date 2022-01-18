@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/10510 E. , 2022/510 K.
+
+"İçtihat Metni"
+Devletin birliğini ve ülke bütünlüğünü bozma suçundan sanık ... hakkında yapılan yargılama sırasında; Hakkari 1. Ağır Ceza Mahkemesiyle Mardin 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamelerde olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Hakkari 1. Ağır Ceza Mahkemesinin 2021/87 Esas sayılı davası ile Mardin 2. Ağır Ceza Mahkemesinin 2019/504 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Mardin 2. Ağır Ceza Mahkemesinin 2019/504 Esas dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/01/2022 tarihinde oy birliğiyle karar verildi.
