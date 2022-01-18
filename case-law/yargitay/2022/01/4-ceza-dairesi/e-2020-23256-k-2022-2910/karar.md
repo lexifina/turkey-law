@@ -1,0 +1,17 @@
+4. Ceza Dairesi 2020/23256 E. , 2022/2910 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, kasten yaralama, trafik güvenliğini tehlikeye sokma
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir. Ancak;
+1- Sanığın, katılanı yerine getirdiği kamu görevi nedeniyle yaralaması karşısında; sanık hakkında TCK'nın 86/3-c maddesinin uygulanmaması suretiyle eksik ceza tayini,
+2- 17/10/2019 gün ve 7188 sayılı Kanunun 24. maddesiyle değişik CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK'ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan "hükme bağlanmış" ibaresinin, Anayasa Mahkemesinin 14/01/2021 tarihli ve 2020/81 esas, 2021/4 sayılı kararıyla "basit yargılama usulü" yönünden; Anayasanın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK'nın 251/1. maddesi kapsamına giren suçlar yönünden; Anayasa'nın 38. maddesi ile 5237 sayılı TCK'nın 7 ve CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+3- Tehdit suçuna ilişkin olarak; Anayasanın 141/3, CMK’nın 34, 230 ve 1412 sayılı CMUK’nın 308/7. maddeleri uyarınca, mahkeme kararlarının sanıkları, mağdurları, Cumhuriyet Savcısını ve de herkesi inandıracak ve temyiz denetimine olanak verecek biçimde olması gerekir. Yargıtay'ın gerekçelerde tutarlık denetimini yapabilmesi için; kararın dayandığı tüm veriler ile bu veriler konusunda mahkemenin ulaştığı sonuçların, iddianamenin, savunma ile mağdur ve tanık anlatımlarına ilişkin değerlendirmelerin, hangi kanıtlara hangi nedenle üstünlük tanındığının açık olarak, hükmün gerekçesine yansıtılması ve mahkemece ulaşılan vicdani kanı sonucunda, sanığın hangi eyleminin tehdit suçu sayıldığı açıklandıktan sonra kabul edilen bu eylemin hukuki nitelendirilmesinin yapılması, cezada artırım ve indirim gerektiren nedenlerin kanuni bağlamda tartışılması gerektiği gözetilmeden, kanuni temelden yoksun yetersiz gerekçeyle karar verilmesi,
+4- Kasten yaralama ve tehdit suçlarından kurulan hükümlere ilişkin olarak; sanığın, 30/09/2015 tarihli duruşmadaki lehe hükümlerin uygulanması talebinin, TCK’nın 50. maddesindeki hapis cezasının seçenek yaptırımlara çevrilmesini de kapsadığı gözetilerek, CMK’nın 230/1-d maddesi uyarınca, bu hususta kanuni dayanakları da gösterilerek olumlu veya olumsuz bir karar verilmemesi,
+5- Trafik güvenliğini tehlikeye sokma suçundan kurulan hükümde, sanığın kişiliği, sosyal ve ekonomik durumu göz önüne alınarak hapis cezası adli para cezasına çevrildiği halde, kasten yaralama suçundan kurulan hükümde yetersiz gerekçeyle seçimlik cezalardan hapis cezasının tercih edilmesi suretiyle çelişkiye neden olunması,
+Bozmayı gerektirdiğinden, sanık ...'in temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak, HÜKÜMLERİN BOZULMASINA, yeniden hüküm kurulurken 5320 sayılı Kanunun 8. maddesi gereğince yürürlükte olan 1412 sayılı CMUK'nın 326/son maddesi uyarınca cezayı aleyhe değiştirme yasağının gözetilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 18/01/2022 tarihinde oy birliğiyle karar verildi.
