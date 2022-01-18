@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2021/11689 E. , 2022/583 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Asıl dava, kesilen yetim aylığının kesildiği tarihten itibaren yeniden bağlanarak faiziyle birlikte tahsiline, birleşen dava itirazın iptali istemine ilişkindir.
+Mahkemece, (kapatılan) 21. Hukuk Dairesinin bozma kararına uyularak
+ilâmında belirtildiği şekilde asıl davanın reddine birleşen davanın kabulüne karar verilmiştir.
+Hükmün, davacı birleşen davada davalı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının ilgiliden alınmasına, 18/01/2022 gününde oybirliğiyle karar verildi.
