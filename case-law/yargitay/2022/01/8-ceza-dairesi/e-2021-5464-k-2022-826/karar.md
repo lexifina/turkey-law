@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2021/5464 E. , 2022/826 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Yargıtay Ceza Genel Kurulu' nun 02.12.2021 tarih, 2021/69-606 Esas ve Karar sayılı ilamında belirtildiği üzere; 1072 sayılı Rulet, Tilt ve benzeri oyun aletleri ve makineleri hakkında Kanun kapsamına giren alet ve makinelerle kumar oynatılması halinde hem TCK' nın 228. maddesinde düzenlenen kumar oynanması için yer ve imkan hazırlama suçu hem de 1072 sayılı Yasaya aykırılık suçlarının birlikte oluşacağı ve sanık hakkında 1072 sayılı Yasaya aykırılık nedeniyle dava açılmadığı anlaşılmakta ise de; 1072 sayılı Yasaya aykırılık suçundan zamanaşımı süresi içinde işlem yapılması mümkün görülmüştür.
+... adresindeki kahvehanenin ruhsatsız olması sebebiyle 11.01.2015 tarihinde mühürlendiği ve 15.01.2015 tarihinde yapılan kontrolde mühür fekki yapıldığının tespit edilerek buna göre tutanak tutulduğu; 16.01.2015 tarihinde yapılan kontrolde sanığın mühürlü iş yerini açarak burada kumar oynattığının tespit edildiği olayda, sanığın sorgusunda üzerine atılı suçu işlemediğini savunmasına karşılık, 16.01.2015 tarihli mühür fekki ve mühür zabtında "... çalışmak zorundayız..." dediği, aynı tarihli olay tutanağında işyerinin işletmecisi olarak beyanda bulunduğu ve işyeri yetkilisi sıfatıyla tutanağı imzaladığı, 17.01.2015 tarihli kolluk beyanında işyerini bir gündür işlettiğini beyan etmesi, mahkeme savunmasında 1 haftadır kahvede çalıştığını belirtmesi karşısında sanığın atılı suçlardan mahkumiyeti yerine yazılı şekilde hakkında beraat hükümleri kurulması,
+Yasaya aykırı, Cumhuriyet Savcısının temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi
+uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 18.01.2022 gününde oybirliğiyle karar verildi.
