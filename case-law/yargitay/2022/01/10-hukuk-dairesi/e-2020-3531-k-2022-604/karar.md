@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2020/3531 E. , 2022/604 K.
+
+"İçtihat Metni"Mahkemesi : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+İlk Derece
+Mahkemesi : ... 1. İş Mahkemesi
+
+Dava, davalı Kurumun aylık iptaline ve borç tahakkukuna dair işleminin iptali ile davacının aylığından yapılan kesintilerin iadesi istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı davalı Kurum vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf isteminin esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın temyizen incelenmesi davalı Kurum vekili tarafından istenmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemelerce verilen hükümlerin Hukuk Muhakemeleri Yasası'nın 294. ve 297. maddelerinde tanımlanan unsurları taşıması ve “…taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi…” yönündeki hükümlerinin kararın yazımında dikkate alınması gerekli olup; Mahkemece, 5510 sayılı Yasanın 96’ncı maddesinin “b” fıkrası kapsamında davanın kısmen kabulüne karar verilmiş ise de, faiz başlangıcı yönünden fıkradaki, “…hatalı işlemin tespit tarihinden geriye doğru en fazla beş yıllık sürede yapılan ödemeler toplamı, ilgiliye tebliğ edildiği tarihten itibaren yirmidört ay içinde yapılacak ödemelerde faizsiz, yirmidört aylık sürenin dolduğu tarihten sonra yapılacak ödemelerde ise, bu süre sonundan itibaren hesaplanacak olan kanunî faizi ile birlikte, ilgililerin Kurumdan alacağı varsa bu alacaklarından mahsup edilir, alacakları yoksa genel hükümlere göre geri alınır…” hükmüne uygun olmaksızın ve kararın infazında sorun oluşturabilecek şekilde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: İlk Derece Mahkemesinin hükmünün 1. fıkrasının tamamen silinmesi ile yerine:
+”1-Davanın kısmen kabulü ile;
+Davacının davalı Kurumun 01.07.2010-01.06.2015 tarihleri arasında yaptığı ödemeler nedeniyle toplam 43.365,75 TL yersiz ödeme nedeniyle Kuruma borçlu olduğunun, 37.507,28 TL borçtan sorumlu olmadığının ve davacının tespit edilen bu borcu, 19.04.2018 tarihinden itibaren işleyecek yasal faizi ile geri ödemekle yükümlü olduğunun tespitine, fazla istemin reddine,” cümlesinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 18.01.2022 gününde oy birliğiyle karar verildi.
