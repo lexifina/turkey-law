@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2021/6099 E. , 2022/247 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı, taraf vekillerinin istinaf başvurusu üzerine Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte Bursa 8. Asliye Hukuk Mahkemesinin 2017/196 E. - 2018/448 K. sayılı kararın Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı taraf vekilleri tarafından yapılan istinaf başvurusunun Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nce HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş olup; hüküm, taraf vekillerince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nce verilen istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra Bursa 8. Asliye Hukuk Mahkemesi'nin 2017/196 Esas - 2018/448 Karar sayılı kararının incelenmesinde,
+1- Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; 1/5000 ölçekli nazım imar planında kısmen tarım alanı kısmen demiryolu,kısmen park ve dinlenme alanında kalan dava konusu taşınmazın Bursa 4. Asliye Hukuk Mahkemesi’nin 2012/664 E. - 2013/9 K. sayılı kararı ile 4.074,29 m²'lik kısmının acele kamulaştırılmasına karar verildiği,eldeki kamulaştırmasız el koyma nedeni ile tazminata konu dava dosyasında düzenlenen 26.04.2018 tarihli fen bilirkişi raporunda ise ; dava konusu taşınmaza herhangi bir el atma olmadığı belirtildiği halde ,hükme esas alınan 14.05.2018 ve 9.10.2018 tarihli bilirkişi raporu ve ek raporda ise dava konusu taşınmazın acele kamulaştırılmasına karar verilen bölümün bedelinin hesaplandığı anlaşılmış olup ,dava konusu taşınmaza davalı idare tarafından fiilen el atılıp atılmadığı anlaşılamamıştır. Bu itibarla; mahallinde yeniden keşif yapılarak, dava konusu taşınmaza fiili bir el atma olup olmadığı hususu tespit edilip, el atma olmadığının anlaşılması halinde davanın reddine, aksi takdirde ise işin esasına girilerek hüküm kurulması gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kabule göre de ;
+2- 8.10.2018 tarihli ek rapor ile davacıların payları ile ilgili yapılan hesaplama hatası düzeltirek yeniden hesaplama yapılmış ise de , mahkemece gerekçesi gösterilmeden 05.05.2018 tarihli hatalı pay hesabı yapan bilirikişi raporu doğrultusunda hüküm kurulması,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan Bursa 8. Asliye Hukuk Mahkemesi'nin 2017/196 Esas - 2018/448 Karar sayılı hükmünün açıklanan nedenlerle HMK'nın 371. maddesi uyarınca BOZULMASINA, HMK’nın 373/1. maddesi uyarınca kararın bir örneğinin Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'ne GÖNDERİLMESİNE, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine,18/01/2022 gününde oybirliğiyle karar verildi.
