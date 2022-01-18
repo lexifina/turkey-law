@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2020/11861 E. , 2022/72 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 15. HUKUK DAİRESİ
+İLK DERECE
+MAHKEMESİ : KAYSERİ 1. SULH HUKUK MAHKEMESİ
+Taraflar arasında ilk derece mahkemesinde görülen itirazın iptali ve tahliye davasının kabulüne dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelenmesi sonucunda; davalı tarafın istinaf başvurusunun esastan reddine, davacının istinaf başvurusunun kabulü ile düzelterek yeniden esas hakkında verdiği kararın, duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle duruşma günü olarak belirlenen 16/11/2021 tarihinde davalı vekili Av.... geldi. Karşı taraf adına gelen olmadı. Açık duruşmaya başlandı ve hazır bulunan vekilin sözlü açıklamaları dinlenildikten sonra, eksikliğin giderilmesi için yazılan müzekkere cevabı gelmekle belli gün ve saatte dosyadaki bütün kağıtlar okunarak Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü.
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, temyiz olunan bölge adliye mahkemesi kararında yazılı gerekçelere ve özellikle davalı ...'ın isminin gerekçeli kararda ...olarak yazılmasının mahallinde her zaman düzeltilebilecek maddi hata niteliğinde olup sonuca etkili olmadığının anlaşılmasına göre yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan bölge adliye mahkemesi kararının 6100 sayılı HMK’nın 370/1 maddesi uyarınca ONANMASINA, 9.833,35TL bakiye temyiz harcının temyiz edene yükletilmesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 18/01/2021 tarihinde oybirliği ile karar verildi.
