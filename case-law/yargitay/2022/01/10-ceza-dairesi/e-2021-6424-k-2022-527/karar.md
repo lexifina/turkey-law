@@ -1,0 +1,9 @@
+10. Ceza Dairesi 2021/6424 E. , 2022/527 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL 19. Ağır Ceza Mahkemesi
+Suç : Zehirli madde katma
+Hüküm : Beraat
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+“Zehirli madde katma” suçunun 5237 sayılı TCK'nın ikinci kitabının "topluma karşı suçlar" başlıklı üçüncü kısmının "kamunun sağlığına karşı suçlar" başlığını taşıyan üçüncü bölümünde düzenlenmiş olması; belirtilen özelliği gereğince, şikayetçi ...’ın CMK'nın 237. maddesi uyarınca mağdur veya suçtan zarar gören sıfatıyla bu suçlarla ilgili davalara katılma ve hükmü temyiz etme haklarının olmadığı anlaşıldığından, şikâyetçi vekilinin temyiz inceleme isteğinin, 5320 sayılı Kanun'un 8/1. ve 1412 sayılı CMUK'un 317. maddeleri gereğince REDDİNE, 18.01.2022 tarihinde oy birliği ile karar verildi.
