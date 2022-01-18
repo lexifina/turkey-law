@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2019/24528 E. , 2022/858 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair temyiz itirazın reddine, ancak;
+Sanığın adli sicil kaydındaki ... 2. Asliye Ceza Mahkemesi’nin 2006/610 Esas, 2008/5 Karar sayılı ilamındaki hapis cezaları hakkında 23.06.2008 tarihli ek karar ile hükmün açıklanmasının geri bırakılmasına karar verildiğinin anlaşılması karşısında tekerrür hükümlerinin bu ilamlar bakımından uygulanmasının mümkün olmadığı, ancak sanığa ait adli sicil kaydında yer alan ... 2. Sulh Ceza Mahkemesi’nin 2010/511 Esas, 2011/267 Karar sayılı ilamının tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden 5237 sayılı TCK.nun 58. maddesinin uygulanmasına ilişkin bölüm çıkarılarak yerine, "sanığın, ... 2.Sulh Ceza Mahkemesi’nin 2010/511 Esas, 2011/267 Karar sayılı ilamının tekerrüre esas alınmasına, sanığa verilen cezanın TCK.nın 58/6. madde ve fıkrası gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine ve infazdan sonra denetimli serbestlik tedbirinin uygulanmasına," yazılması suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 18.01.2022 gününde oybirliğiyle karar verildi.
