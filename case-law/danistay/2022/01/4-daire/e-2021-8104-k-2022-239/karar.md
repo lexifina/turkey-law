@@ -1,0 +1,40 @@
+Danıştay 4. Daire Başkanlığı 2021/8104 E. , 2022/239 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+DÖRDÜNCÜ DAİRE
+Esas No : 2021/8104
+Karar No : 2022/239
+
+TEMYİZ EDEN (DAVACI) : … Yedek Parça Metal Kalıp Sanayi Ticaret Limited Şirketi
+KARŞI TARAF (DAVALI) : … Vergi Dairesi Başkanlığı
+(… Vergi Dairesi Müdürlüğü)
+VEKİLİ : Av. …
+İSTEMİN KONUSU : …Vergi Mahkemesinin …tarih ve E:…, K:…sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+YARGILAMA SÜRECİ :
+Dava konusu istem: İdarece davacıya gönderilen yazı olmaksızın davacı tarafından, 2013/3,4,5,11,12 ve 2014/1 dönemlerine ilişkin olarak ihtirazi kayıtla verilen katma değer vergisi düzeltme beyannamelerine istinaden tahakkuk ettirilen katma değer vergisi, damga vergisi, hesaplanan gecikme faizi ile 2013/3,4,5,11, 2014/1 dönemleri için kesilen vergi ziyaı cezalarının kaldırılması istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: Danıştay bozma kararı üzerine Vergi Mahkemesinin temyize konu kararıyla; davacı şirket tarafından, davalı idarenin müeyyideli yazısı olmaksızın, beyanname verme süresi geçirildikten sonra, faturaları kayıtlara intikal ettirilen mükellefler hakkındaki olumsuz tespitler nedeniyle söz konusu faturalar kayıtlardan çıkarılarak verilen katma değer vergisi düzeltme beyannamesine konulan ihtirazi kaydın, süresinden sonra verilen beyanname üzerine tahakkuk eden vergiye dava açılmasına olanak sağlayan bir çekince olarak kabulüne olanak bulunmadığı, bu durumda, davalı idarenin herhangi bir müeyyideli yazısı olmaksızın beyanname verme süresi geçtikten sonra ihtirazi kayıtla düzeltme beyannamesi verilmesi üzerine tesis edilen tahakkukların incelenebilir nitelikte olmadığı kesilen vergi ziyaı cezası ile hesaplanan gecikme faizinde hukuka aykırılık bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle davanın kısmen reddine, kısmen incelenmeksizin redine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı vekili tarafından, iade taleplerinin Vergi Dairesince reddedildiği, Vergi Dairesi tarafından ihtirazi kayıtla beyan vermeye zorlandıkları, aksi yönde verilen Mahkeme kararının bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Cevap verilmemiştir.
+
+TETKİK HÂKİMİ : …
+
+DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Vergi Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dördüncü Dairesince, …Vergi Mahkemesinin …tarih ve E:…, K:…sayılı kararına karşı yöneltilen temyiz istemi Vergi Dava Daireleri Kurulunun 26/05/2021 tarih ve E:2021/186, K:2021/763 sayılı kararı ile bozmaya uygunluk yönünden reddedilerek kararın bozma kapsamı dışında kalan hükümlerine ilişkin temyiz incelemesinin yapılması için Kurulca Dairemize gönderilen dosyada Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+İdare ve vergi mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Temyiz isteminin reddine,
+2. Temyize konu …Vergi Mahkemesinin …tarih ve E:…, K:…sayılı kararının ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına,
+4. 492 sayılı Harçlar Kanunu'na bağlı (3) sayılı Tarife uyarınca, …TL maktu karar harcından, varsa evvelce ödenen harcın mahsubundan sonra kalan harç tutarının temyiz eden davacıdan alınmasına,
+5. Dosyanın anılan Vergi Mahkemesine gönderilmesine,
+6. 2577 sayılı İdari Yargılama Usulü Kanunu'nun (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren onbeş (15) gün içinde karar düzeltme yolu açık olmak üzere, 18/01/2022 tarihinde oybirliğiyle karar verildi.
