@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2021/16567 E. , 2022/849 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen hüküm, temyiz edilmekle dosya incelenerek gereği görüşülüp düşünüldü;
+... Cumhuriyet Başsavcılığının 27.10.2021 tarihli 2018/50759 sayılı itiraznamesi ile ; Dairemizin 12.10.2021 tarihli 2021/12747 Esas, 2021/18892 Karar sayılı ilâmında, CMK.nun 280/1-g maddesi uyarınca duruşma yapılarak karar verilmesi gerektiğinin gözetilmemesi bozmaya konu edilmiş, ancak ilamda bozmaya esas uygulama maddesinin incelemeye konu hükmün Bölge Adliye Mahkemesi kararı olması itibarıyla 5271 sayılı CMK.nun 302. maddesi yerine, "5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi" olarak gösterildiği anlaşıldığından maddi hatanın düzeltilmesi talebinde bulunulması üzerine yapılan incelemede;
+Mahkemece kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle verilen beraat kararları usul ve yasaya uygun bulunduğundan, katılan vekilinin suçun sabit olduğuna, sanığın cezalandırılması gerektiğine yönelik yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK.nın 302/1. maddesi uyarınca TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/2. maddesi uyarınca dosyanın ... .Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için ... Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere ... Cumhuriyet Başsavcılığına TEVDİİNE, 18.01.2022 gününde oybirliğiyle karar verildi.
