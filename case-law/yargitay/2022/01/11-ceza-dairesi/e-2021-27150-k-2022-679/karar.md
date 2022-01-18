@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/27150 E. , 2022/679 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hizmet nedeniyle güveni kötüye kullanma, Özel belgede sahtecilik
+HÜKÜMLER : Mahkumiyet
+
+Sanık ...'in katılan ... Market AŞ. Mamak mağazasında 06/04/2017-25/08/2017 tarihleri arasında kasiyer personel olarak çalıştığı süre içerisinde müşterilerin kasada almayıp bıraktıkları faturaları kendisi alıp sanki ürün iadesi yapılmış gibi gösterip farklı zamanlarda kasadan toplam 18.401.00 TL uhdesine geçirdiği iddia olunan olayda; sanık hakkında sahte oluşturduğu iddia edilen belgelerin hangi belgeler olduğunun dosyadan anlaşılmadığı, sanığın birkaç defa uhdesine para geçirdiğini ifade etmesine karşın bu meblağda parayı uhdesine geçirmediğini beyan etmesi karşısında gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından, sanığın sahte olarak düzenlediği iade belgelerinin hangi belgeler olduğunun, bunun sanık tarafından sahte olarak ne şekilde düzenlendiğinin araştırılması, Mahkemece bu belgelerin incelenmesi ile denetime elverişli olacak şekilde dosya içinde saklanması ve sanığın kaç adet ne kadar meblağlı hangi faturaları iade olarak gösterip toplam ne kadar menfaat temin ettiğinin mağaza defter ve kayıtları ve faturalar üzerinde alanında uzman bilirkişilerce rapor düzenlendikten sonra tespit edilmesi neticesinde sanık hakkında hükümler kurulması gerekirken eksik inceleme ve araştırma ile atılı suçlardan mahkûmiyetlerine hükmedilmesi,
+Yasaya aykırı, katılan vekili ile sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5271 sayılı CMK'nin 302/2. maddesi uyarınca hükmün BOZULMASINA, dosyanın Ankara Bölge Adliye Mahkemesi 11.Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine 18.01.2022 tarihinde oy birliğiyle karar verildi.
