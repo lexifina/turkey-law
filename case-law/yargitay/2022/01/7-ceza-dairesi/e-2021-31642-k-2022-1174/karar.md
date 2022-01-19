@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/31642 E. , 2022/1174 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya muhalefet
+HÜKÜM : Temyiz talebinin reddi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Temyiz isteminin reddine dair mahkemenin 07/06/2021 tarihli, 2020/208 Esas ve 2021/299 Karar sayılı ek kararı usul ve yasaya uygun bulunduğundan, Gümrük İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 19.01.2022 tarihinde oy birliğiyle karar verildi.
