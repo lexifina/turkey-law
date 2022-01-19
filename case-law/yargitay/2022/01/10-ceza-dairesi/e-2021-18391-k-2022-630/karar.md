@@ -1,0 +1,15 @@
+10. Ceza Dairesi 2021/18391 E. , 2022/630 K.
+
+"İçtihat Metni"Mahkeme : ANKARA BATI 3. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Sanık müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteminin, 696 sayılı KHK'nın 100. maddesi ve 7079 sayılı Kanunun 94. maddesi ile değişik 5271 sayılı CMK'nın 299. maddesi uyarınca takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+Ankara Bölge Adliye Mahkemesi 3. Ceza Dairesince verilen düzeltilerek istinaf başvurusunun esastan reddine dair kararın temyiz incelemesi sonucu bozularak, CMK’nın 304. maddesi uyarınca İlk Derece Mahkemesine gönderilmesi üzerine, İlk Derece Mahkemesinin bozmaya uyarak verdiği hüküm,sanık müdafii tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK’nın 288.ve 294.maddelerinde yer alan düzenlemeler ile 289.maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin temyiz dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede;
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlere uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+1- 14/11/2017 tarihli olay tutanağına göre, sanık ... araç içerisinde iken hakkında kullanmak için uyuşturucu madde bulundurma suçundan ayrı işlem yapılan ...’ün araç içine binmesi üzerine uyuşturucu madde satışının aracın içerisinde gerçekleştiği, araçtan inen ...’te suça konu uyuşturucu maddenin ele geçirildiği olayda, Yargıtay Ceza Genel Kurulu’nun 30/03/2021 tarihli ve 2020/327 esas ve 2021/145 sayılı kararında da belirtildiği üzere sanığın eylemini “umumi veya umuma açık yer” kapsamında olmayan araç içerisinde gerçekleştirmiş olması nedeniyle TCK’nın 188. maddesinin dördüncü fıkrasının ( b ) bendinin uygulanamayacağının gözetilmemesi,
+2- TCK’nın 53. maddesinin uygulanması ile ilgili olarak, hükümden önce 15/04/2020 tarihinde yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile yapılan değişikliğin gözetilmemesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazı bu nedenlerle yerinde olduğundan CMK'nın 302/2. maddesi uyarınca hükümlerin BOZULMASINA, bozma nedeni, hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık hakkındaki tahliye talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304. maddesi uyarınca dosyanın Ankara Batı 3. Ağır Ceza Mahkemesine gönderilmesine, 19/01/2022 tarihinde oy birliği ile karar verildi.
