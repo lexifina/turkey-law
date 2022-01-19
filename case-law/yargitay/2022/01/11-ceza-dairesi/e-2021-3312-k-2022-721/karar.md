@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2021/3312 E. , 2022/721 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Sahte fatura düzenleme ve kullanma
+HÜKÜMLER : Mahkumiyet
+
+A)2010 takvim yılında sahte fatura kullanma suçundan verilen mahkumiyet hükmüne yönelik temyiz incelemesinde;
+Sanık hakkında “2010 takvim yılında sahte fatura kullanma” suçundan açılan kamu davasında; sanığın savunmasında, suça konu faturaların gerçek bir ticari ilişkiye dayandığını beyan etmesi karşısında, maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+1)Faturaları düzenleyen mükellefler hakkında tanzim edilen vergi inceleme raporlarının ilgili vergi dairesinden getirtilmesi,
+2)Aynı mükellefler hakkında ilgili takvim yılında sahte fatura düzenleme suçundan dava açılıp açılmadığının araştırılması; dava açılmış ise dosyaların getirtilerek incelenmesi ve ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+3)Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için; faturaları düzenleyen mükellefe ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgeler ile faturaları düzenleyen mükellefin yeterli mal girişi veya üretimi olup olmadığına ilişkin belgelerin getirtilmesi, faturaları düzenleyen mükellef ile kullanan mükellefin ticari defter ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükmü kurulması,
+4)Kabule göre de; sanığın aynı takvim yılı içerisinde farklı beyanname dönemlerinde birden fazla sahte fatura kullanma şeklinde gerçekleşen eylemlerine ilişkin olarak, TCK'nin 43. maddesi uyarınca zincirleme suç hükümleri uygulanmayarak eksik ceza tayini,
+B-2012 takvim yılında sahte fatura kullanma suçundan verilen mahkumiyet hükmüne yönelik temyiz incelemesinde;
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; nazara alındığında;Bafra Cumhuriyet Başsavcılığının 29/01/2015 tarihli iddianamesi ile 213 sayılı VUK’nin 367. maddesine göre dava şartı olan mütalaa ve vergi suçu raporuna uygun olarak sanık hakkında, "Sahte Fatura Düzenleme" suçundan kamu davası açıldığı, “Sahte Fatura Kullanma” suçundan açılmış bir dava bulunmadığı gibi birbirinden ayrı ve bağımsız suçlar olan "Sahte Fatura Düzenleme" ve “Sahte Fatura Kullanma” suçlarının birbirine dönüşmeyeceği gözetilmeden, “Sahte Fatura Kullanma” suçundan mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 2012 takvim yılına ilişkin kurulan hüküm yönünden diğer yönleri incelenmeksizin hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, sonuç ceza miktarı yönünden kazanılmış hakkın saklı tutulmasına, 19.01.2022 tarihinde oy birliğiyle karar verildi.
