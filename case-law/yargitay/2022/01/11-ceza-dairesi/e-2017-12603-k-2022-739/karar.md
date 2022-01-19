@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/12603 E. , 2022/739 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+HÜKÜM : Beraat
+
+Yüklenen suçtan doğrudan doğruya zarar gören ve 12/11/2013 tarihli dilekçesi ile katılma talebinde bulunan, ancak katılma talebiyle ilgili herhangi bir karar verilmeyen şikayetçi vekilinin katılma talebinin CMK'nin 237/2. maddesi uyarınca kabulü ile şikayetçi kurumun katılan, vekilinin de katılan vekili olarak kabulüne karar verilerek yapılan incelemede;
+Sanık hakkında “defter, kayıt ve belgeleri gizleme” suçundan açılan kamu davasında; varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunan defter ve belgelerin vergi incelemesine yetkili kimselere ibraz edilmemesi ile suçun oluştuğu, defter ve belgeleri saklama sorumluluğunun vergi mükellefi olan sanığa ait olduğu , 213 sayılı VUK’nin 253. maddesi uyarınca defter ve belgelerin ait olduğu yılı takip eden takvim yılından başlamak üzere beş yıl süre ile saklama ve istenildiğinde ibraz etme zorunluluğunun bulunduğu nazara alındığında, 2008 takvim yılına ait defter ve belgelerin istenilmesine ilişkin yazının şirket yetkilisi olan sanığın ikametgah adresinde 04/03/2013 tarihinde tebliğ edildiği hâlde, istenilen defter ve belgelerin 15 günlük yasal sürede ibraz edilmediği, sanığın savunmasının yasanın aradığı anlamda mücbir sebep oluşturmadığı gözetilmeden, tüm unsurlarıyla oluşan defter, kayıt ve belgeleri gizleme suçundan sanığın mahkumiyeti yerine, isabetsiz ve hatalı gerekçe ile beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 19.01.2022 tarihinde oy birliğiyle karar verildi.
