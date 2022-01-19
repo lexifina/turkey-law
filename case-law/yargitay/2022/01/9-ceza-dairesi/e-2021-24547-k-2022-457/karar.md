@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2021/24547 E. , 2022/457 K.
+
+"İçtihat Metni"İNCELENEN KARARIN;
+MAHKEMESİ :Ceza Dairesi
+
+Bölge Adliye Mahkemesince bozma üzerine verilen hükümler temyiz edilmekle başvurunun muhtevası nazara alınıp, sanık müdafisinin temyiz isteminin vekalet ücretiyle sınırlı olduğu gözetilerek dosya tetkik edildi gereği görüşüldü:
+Katılan Bakanlık vekili ile mağdurlar ... ve ... vekillerinin temyiz istemlerinin incelenmesinde;
+5271 sayılı CMK'nın 294/1. maddesinde yer alan “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır” şeklindeki düzenleme gözetilerek yapılan değerlendirmede, katılan Bakanlık vekilinin temyiz dilekçesinde herhangi bir temyiz sebebi göstermediği ve suç tarihlerinde on beş yaşından küçük mağdurlar ... ile ...’nin kanuni temsilcileri olan müştekilerin 03.01.2020 ve 06.01.2020 havale tarihli dilekçelerle sanık hakkındaki şikayetlerinden vazgeçtikleri anlaşıldığından, vaki temyiz istemlerinin aynı Kanunun 298. maddesi gereğince REDDİNE,
+Bölge Adliye Mahkemesi Cumhuriyet Savcısı ve sanık müdafisi ile katılan mağdur ... vekilinin temyiz istemlerinin incelenmesine gelince;
+5271 sayılı CMK'nın 288 ve 294. maddelerinde yer alan düzenlemeler nazara alınıp, aynı Kanunun 289. maddesinde sayılan kesin hukuka aykırılık halleri ve Bölge Adliye Mahkemesi Cumhuriyet Savcısı, sanık müdafisi ile katılan mağdur vekilinin temyiz dilekçelerinde belirttikleri nedenler de gözetilerek yapılan değerlendirmede, Bölge Adliye Mahkemesi tarafından bozma üzerine gerçekleştirilen yargılama neticesinde sanığın atılı suçtan (mağdur sayısınca) beraatine dair kurulan hükümlere yönelik temyiz sebepleri yerinde görülmediğinden, Bölge Adliye Mahkemesi Cumhuriyet Savcısı ve sanık müdafisi ile katılan mağdur vekilinin temyiz istemlerinin 5271 sayılı CMK'nın 302/1. madde ve fıkrası gereğince esastan reddiyle hükümlerin ONANMASINA, dosyanın ilk derece mahkemesine, kararın bir örneğinin Samsun Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine, 19.01.2022 tarihinde oy birliğiyle karar verildi.
