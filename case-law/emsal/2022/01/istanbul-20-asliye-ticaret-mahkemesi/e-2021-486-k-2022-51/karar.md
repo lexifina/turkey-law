@@ -1,0 +1,44 @@
+T.C.
+İSTANBUL
+20. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2021/486 Esas
+KARAR NO : 2022/51
+DAVA : İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 31/08/2021
+KARAR TARİHİ : 19/01/2022
+
+Mahkememizde görülmekte olan İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+TALEP: Davacı vekili dava dilekçesinde özetle; Müvekkili şirketin işletmeciliğinde olduğu otoyollardan, davalı şirtete ait araçların ücret ödemeksizin köprü ve otoyol geçişi yapılmış olduğunu, ihlalli geçişlerden dolayı müvekkilinin alacaklı olduğunu, geçiş ücretlerinin süresi içinde ödenmemiş olması üzerine borçlu aleyhine ... İcra Müdürlüğü 2019/... Esas sayılı dosyasında davalıya icra takibini başlattıklarını, davalının icra takibine itiraz ettiğini, itirazın haksız olduğunu, dava şartı olan zorunlu arabuluculuğa başvurulmuş olduğunu, anlaşamama ile sonuçlandığını, isteklerinde yasa değişikliklerine dikkat edildiğini, davalı-borçlu aleyhine başlatılan icra takibinde talep edilen asıl alacağın içinde yer alan gecikme cezalarının 7144 Sayılı Kanun'un 18 inci maddesi ile 6001 Sayılı Karayolları Genel Müdürlüğünün Hizmetleri Hakkında Kanunun 30.maddesinin 5. fıkrasında yapılan değişiklik nedeniyle 10 katından 4 katına indirilmiş olduğunu, işlemiş faiz miktarının davalının temerrüde düştüğü tarihten takip tarihine kadar ticari işlerde uygulanan avans faiz oranı, 4489 sayılı yasa ile değişik 3095 sayılı yasa'nın 2 nci maddesi hükmüne göre değişken bir özellik kazanmış olduğundan davalının temerrüde düştüğü tarihten itibaren Avans Faiz Oranlarındaki değişiklikler dikkate alınarak belirlenmiş olduğunu davalı borçlu tarafından icra takibine haksız bir şekilde itiraz edildiğinden icra takibine konu alacağın %20' sinden aşağı olmamak üzere belirlenecek icra inkâr tazminatının davalıdan tahsil edilmesini, yargılama giderleri ve vekalet ücretinin davalı üzerinde bırakılmasına karar verilmesini talep ve dava etmiştir.
+CEVAP : Davalı tarafa çıkarılan tebligatın usul ve yasaya uygun şekilde tebliğ edilmesine rağmen davalı taraf davaya cevap vermeyerek HMK 128. maddesi gereğince davacının iddialarının tamamını inkar etmiş sayılmıştır.
+DELİLLER : ... İcra Müdürlüğünün 2019/... Esas sayılı icra dosyası, Araç Tescil Kayıtları ve tüm dosya kapsamı.
+.... İcra Müdürlüğü'nün 2019/... esas sayılı icra dosyasının incelemesinde; Davacı tarafından davalı aleyhine 384,75-TL asıl alacak, 45,23-TL işlemiş faiz ve 8,14-TL KDV olmak üzere toplam 438,12-TL ihlalli geçiş alacağının tahsili için ilamsız icra takibi yapıldığı, davalının yasal süresi içinde borcun tamamına, faize ve tüm ferilerine itiraz edilmesi üzerine icra takibinin durduğu anlaşılmıştır.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Mahkememizce yapılan yargılama, taraf beyanları, toplanan deliller ve tüm dosya kapsamına göre; dava, davacı alacaklı tarafından davalı borçlu aleyhine İİK 67 maddesi kapsamında açılan itirazın iptali davasıdır.
+Davacı taraf, icra takibine davalı borçlu tarafça yapılan itirazın iptaline, takibin devamına, kötüniyetli karşı tarafın icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
+Davalı tarafa çıkarılan tebligatın usul ve yasaya uygun şekilde tebliğ edilmesine rağmen davalı taraf davaya cevap vermeyerek ve her hangi bir delil bildirmeyerek HMK 128. maddesi gereğince davacının iddialarının tamamını inkar etmiş sayılmıştır.
+... İcra Müdürlüğü'nün 2019/... esas sayılı icra dosyasının incelemesinde; Davacı tarafından davalı aleyhine 384,75-TL asıl alacak, 45,23-TL işlemiş faiz ve 8,14-TL KDV olmak üzere toplam 438,12-TL ihlalli geçiş alacağının tahsili için ilamsız icra takibi yapıldığı, davalının yasal süresi içinde borcun tamamına, faize ve tüm ferilerine itiraz edilmesi üzerine icra takibinin durduğu anlaşılmıştır.
+Dava zorunlu arabuluculuğa tabi davalardan olup davacı tarafça dosyaya sunulan 07/07/2021 tarihli arabuluculuk son anlaşmazlık tutanağı ile davacı tarafça zorunlu arabuluculuk dava şartının yerine getirildiği ve tarafların anlaşamadığı anlaşılmıştır.
+İhlalli geçişe konu ... plakalı aracın sahiplik bilgilerini gösterir kaydı Uyap sisteminden dosyamız arasına alındığı, 28/12/2017 tarihinden itibaren davalı şirket adına kayıtlı olduğu anlaşılmıştır.
+İhlalli geçişe konu ... plakalı aracın Uyap sisteminden yapılan sorgulamasında 13/10/2020 tarihinden itibaren dava dışı ... adına kayıtlı olduğu, eski sahiplik bilgilerinin Uyap sisteminden temin edilemediği anlaşılmakla, Noterler birliğine yazılan müzekkereye verilen cevapta, ... plakalı aracın 16/01/2018-07/07/2020 döneminde davayı şirket adına kayıtlı olduğu, ihlalli geçişlerin yapıldığı 04/09/2018-27/06/2019 döneminde davalı şirket adına kayıtlı olduğu anlaşılmıştır.
+6001 sayılı Karayolları Genel Müdürlüğünün Hizmetleri Hakkında Kanun’un 30. maddesinin 5. fıkrasında; 4046, 3465 ve 3996 sayılı kanunlar çerçevesinde işletme hakkı verilen veya devredilen otoyollar veya erişme kontrolünün uygulandığı karayollarından geçiş ücretlerini ödemeden geçiş yapan araç sahiplerinden, işletici şirket tarafından geçiş ücreti ödemeden giriş çıkış yaptığı mesafeye ait geçiş ücreti ile birlikte, bu ücretin dört katı tutarında cezanın genel hükümlere göre tahsil edileceği, 7. fıkrasında geçiş ücretlerini ödemeden geçiş yapanlardan, ödemesiz geçiş tarihini izleyen on beş gün içinde yükümlü olduğu geçiş ücretini usulüne uygun olarak ödeyenlere bu maddenin birinci fıkrası ile beşinci fıkrasında belirtilen cezaların uygulanmayacağı belirtilmiştir.
+Tarafların karşılıklı iddia ve savunmaları, incelenen takip dosyası, sunulan kayıtlar, toplanıp değerlendirilen delillere göre; davalı şirketin ... ve ... plakalı araçları ile 04/09/2018-27/06/2019 tarihleri arasında, davacının işletmeciliğinde olan köprü ve otoyollardan geçiş ücreti ödemeden ihlalli geçişler yaptığı, davalının araçlarını ticari amaçla kullandığı, ihlalli geçişlerin zamanında ödenmediğinde sonuçlarının bilincinde olduğu, dava dosyası içeriğinde mevcut İhlalli Geçişler Provizyon Listesine göre davalının araçlarının ihlalli geçiş yaptığı, ihlalli geçiş görüntüleri ile geçiş provizyon listelerindeki geçişlerin eşleştirilmesi sonucunda görüntüler ile liste bilgilerinin örtüştüğü, talep edilebilecek ihlalli geçiş bedelinin 76,95-TL olduğu, yasa gereği 4 katı cezasının 307,80-TL olduğu, takip öncesi işlemiş faizin 47,90-TL ve kdv'sinin 8,62-TL olduğu, davacı tarafın davalıdan toplam 441,27-TL talep hakkının bulunduğu, davacı tarafça 438,12-TL ihlalli geçiş alacağının tahsili için ilamsız icra takibi yapıldığı anlaşılmakla, davacı tarafça açılan davanın kabulü ile, davacı tarafın başlattığı ... İcra Müdürlüğü'nün 2019/... Esas sayılı icra dosyasında borçlu davalı tarafından yapılan itirazın iptaline, takibin takip talebindeki şartlarla kaldığı yerden devamına, anılan durum karşısında takip konusu alacağın likit ve hesap edilebilir nitelikte olması nedeniyle davalı-borçlunun İİK'nın 67/2. maddesine göre hükmolunan asıl alacağın %20 oranında hesaplanan 903,60-TL icra inkar tazminatından da sorumlu olması gerektiği hususu da göz önünde bulundurularak aşağıdaki şekilde hüküm kurulmuştur.
+KARAR : Gerekçesi yukarıda açıklandığı üzere;
+1-Davacı tarafça açılan DAVANIN KABULÜ ile;
+a) Davacı tarafın başlattığı .... İcra Müdürlüğü'nün 2019/... Esas sayılı icra dosyasında borçlu davalı tarafından yapılan İTİRAZIN İPTALİNE, takibin takip talebindeki şartlarla kaldığı yerden devamına,
+b)Hükmolunan asıl alacağın %20'si oranında hesaplanan 76,95-TL icra inkar tazminatının borçlu davalıdan alınarak davacı tarafa verilmesine,
+2-Karar tarihinde yürürlükte bulunan harçlar tarifesi gereğince hükmolunan kısım itibari ile yeteri kadar harç alındığından başkaca harç alınmasına yer olmadığına,
+3-Tarafların zorunlu arabuluculuk sürecinde anlaşamamaları nedeniyle 6325 Sayılı Kanunun 18/A-13 maddesi uyarınca zorunlu arabuluculuk gideri olan 1.320,00-TL'nin davalıdan tahsil edilerek hazineye gelir kaydedilmesine,
+4-Davacı tarafından yatırılan 59,30-TL peşin harç, 59,30-TL başvuru harcı, 24,45-TL posta masrafı olmak üzere toplam 143,05-TL yargılama giderinin davalıdan tahsili ile davacı tarafa verilmesine,
+5-Davacı taraf yargılama sırasında kendisini bir vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT'ye göre hesaplanan 438,12-TL vekalet ücretinin davalıdan tahsili ile davacı tarafa verilmesine,
+6-Taraflarca yatırılan gider avansının karar tebliğ işlemleri tamamlandıktan ve karar kesinleştikten sonra kullanılmayan kısmının yatıran ilgili tarafa resen iadesine,
+Dair, davacı vekilinin yüzüne karşı davalı tarafın yokluğunda miktar itibariyle KESİN olmak üzere verilen karar açıkca okunup usulen anlatıldı. 19/01/2022
+
+Katip ...
+e-imza*
+
+Hakim ...
+e-imza*
+
+* Bu evrak 5070 Sayılı Elektronik İmza Kanunu hükümlerine uygun olarak elektronik imza ile imzalanmıştır.
