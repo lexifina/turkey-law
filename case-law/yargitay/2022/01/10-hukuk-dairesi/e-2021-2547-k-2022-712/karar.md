@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2021/2547 E. , 2022/712 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+İlk Derece
+Mahkemesi : ... 1. Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davacı ve davalılardan ... Sigorta A.Ş. vekilleri tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 8. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 8. Hukuk Dairesince verilen kararın, davacı ve davalılardan ... Sigorta A.Ş. vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+“Hukuk Usûlü Muhakemeleri Kanununun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, kararı veren Hâkim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği hâlde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.”
+Eldeki davada ise, davalılar ... Elk. İnş. San. Tic. Ltd. Şti., ..., ... ve ... vekilinin tek harç yatırmak suretiyle eksik temyiz karar harcı ve temyiz başvuru harcını yatırdığı anlaşılmaktadır. Kararı temyiz eden ve ortak avukatla temsil edilen bu davalılar arasında zorunlu dava arkadaşlığı bulunmadığı anlaşıldığından, kararı temyiz eden her bir davalı adına ayrı ayrı başvurma ve nispi temyiz harcının yatırılması gerekirken, tek bir harç yatırılması suretiyle temyiz harcının eksik yatırıldığı anlaşılmaktadır. Davada ise, yukarıda sözü edilen yasa ve İçtihadı Birleştirme Kararı hükmüne aykırı olarak hükmü temyiz eden davalılar vekili tarafından temyiz dilekçesinin verildiği sırada ve yasal temyiz süresi içerisinde, her bir davalı adına ayrı ayrı nispi temyiz karar harcı ile başvuru harcı alınması gerekirken, sadece tek harç alındığı, bu haliyle gerekli harç ve giderlerin tamamının ödenmediği, anlaşılmaktadır. Böyle olunca da;
+(a) Hukuk Usûlü Muhakemeleri Kanununun anılan maddesinde öngörülen prosedür işletildikten,
+(b) Hükmü temyiz eden tüm davalılar adına temyiz harcının yatırılmaması halinde temyiz harcının hangi davalı adına yatırıldığı tespit edildikten sonra,
+(c) Adına temyiz harcı yatırılmayan davalı yönünden temyiz dilekçesinin reddi yönüne gidilirse ilgili ek kararın adı geçen davalılar vekiline tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan iade edilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 19.01.2022 gününde oy birliğiyle karar verildi.
