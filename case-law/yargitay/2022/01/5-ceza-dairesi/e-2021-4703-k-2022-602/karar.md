@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/4703 E. , 2022/602 K.
+
+"İçtihat Metni"
+6114 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Elazığ 6. Asliye Ceza Mahkemesiyle İzmir 51. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosyaların içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamelerde olayın anlatılış biçimine göre; İzmir 51. Asliye Ceza Mahkemesinin 2020/294 Esas sayılı dosyasında 19/10/2021 tarihinde karar verilmiş olmasına göre, fiilen birleştirilme imkanı bulunmadığından Elazığ 6. Asliye Ceza Mahkemesinin 2020/399 Esas sayılı davası ile İzmir 51. Asliye Ceza Mahkemesinin 2020/294 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, Elazığ 6. Asliye Ceza Mahkemesinin 03/02/2021 gün ve 2020/399 E. 2021/76 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 19/01/2022 tarihinde oy birliğiyle karar verildi.
