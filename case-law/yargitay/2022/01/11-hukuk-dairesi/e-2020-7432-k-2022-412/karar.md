@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2020/7432 E. , 2022/412 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Kocaeli 1. Asliye Ticaret Mahkemesi'nce verilen 07.11.2019 gün ve 2019/88 - 2019/591 sayılı kararı onayan Daire'nin 29.06.2020 gün ve 2020/71 - 2020/3291 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, emekli maaşından bireysel kredi ödemesi kesildiği ve bakiyesinin de Ayışığı Dayanaklı Tüketim Sanayi Tic. Ltd. Şti. ortağı olan kardeşi Niyazi Tepe'nin adına verdiği talimatla kesildiğini öğrendiğini ileri sürerek, emekli maaşından bireysel krediden sonraki bakiyenin kesilmesine son verilmesine ve 12.100,03 TL kesintinin başladığı tarihten itibaren nema ve key ödemeleri ile tüm kesinti ve sosyal haklarının kanuni faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddine karar verilmesini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılamaya göre; davacı tarafından davadışı Nurettin Tepe'ye vekaletname verdiği, bu vekaletnameye dayanılarak verilen virman talimatı ile davacının maaş hesabından kesintiler yapıldığı, vekaletnamede içeriğindeki yetkiler dikkate alındığında vekaletnamenin virman yetkisini de kapsadığı gerekçesiyle davanın reddine dair verilen karar davacı vekilinin temyiz istemi üzerine Dairemizce onanmıştır.
+Bu kez davacı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 55,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 709,50 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 19/01/2022 tarihinde oybirliğiyle karar verildi.
