@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2021/4534 E. , 2022/378 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, davacı idare vekilinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi'nin istinaf isteminin kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun esastan reddi ile Anayasa Mahkemesi'nin iptal kararı gereği derhal ödeme yönünden yeniden esas hakkında karar verilmesine ilişkin İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi'nce verilen hüküm, davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki İstanbul İli, Çatalca İlçesi, Nakkaş Mahallesi 2138 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanunu'nun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve tespit edilen bedelin davalı tarafa ödenmesine, dava konusu taşınmazın davalı adına olan tapu kaydının iptali ile yol olarak terkinine ilişkin ilk derece mahkemesinden verilen karara karşı, davacı idare vekilince yapılan istinaf başvurusunun esastan reddi ile karar kesinleştiğinde ödenmek üzere üçer aylık vadeli hesapta nemalandırılan kısmın derhal ödenmesi yönünden hükmün düzeltilerek 6100 sayılı HMK'nın 353/1-b-2 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Bölge adliye mahkemesinin 13/01/2021 tarihli kararı ile kamulaştırma bedelinin derhal ödenmesine karar verildiği halde, infazda tereddüt oluşturacak şekilde faiz bitiş tarihinin gösterilmemesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;
+İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi’nin 13.01.2021 tarih ve 2020/981-2021/21 E/K. sayılı karar ilamının hüküm fıkrasının;
+a-(2) numaralı bendinde yer alan (tespit edilen bedele 12/02/2019 tarihinden karar tarihine kadar yasal faiz işletilmesine,) ibaresinin çıkarılmasına,
+b-(2) numaralı bendinin ikinci parağrafının tamamen çıkarılarak, yerine (ilk derece mahkemesi kararı ile idarece takdir edilen 107.305,03 TL'lik kısmının kararla birlikte davalıya ödenmesine karar verildiğinden, 12/02/2019 tarihinden ilk derece mahkemesi karar tarihi olan 09/09/2020 tarihine kadar, idare tarafından takdir edilen bedel arasındaki fark olan 101.260,57 TLlik kısmına ise, 12/02/2019 tarihinden Bölge adliye mahkemesi karar tarihi olan 13/01/2021 tarihine kadar işlemiş faizi ile birlikte davalıya ödenmesine,)parağrafının eklenmesine,
+Hükmün böylece HMK'nın 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi'ne GÖNDERİLMESİNE, 19/01/2022 gününde oybirliğiyle karar verildi.
