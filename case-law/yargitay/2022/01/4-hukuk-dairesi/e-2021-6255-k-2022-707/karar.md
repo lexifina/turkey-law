@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/6255 E. , 2022/707 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazası nedeniyle maddi tazminat davası üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun kısmen kabulüne dair verilen karara davacı vekili tarafından yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davacı tarafın itirazının kabulüne dair verilen kararın süresi içinde davalı tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü
+KARAR
+Davacı vekili; müvekkilinin desteğinin 17/10/2017 tarihinde dava dışı araçta yolcu olarak bulunduğunu, bu araç ile davalı ... şirketi nezdinde ... poliçesi ile sigortalı bulunan aracın çarpışmasına bağlı gerçekleşen çift taraflı kazada desteğin vefat ettiğini beyan ederek, fazlaya ilişkin haklarını saklı tutarak 5,000,00 TL destek tazminatının kaza tarihinden avans faizi ile beraber davalıdan tahsiline karar verilmesini talep etmiş; ıslah ile talebini 63.741,87 TL ye yükseltmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, davacının talebinin kısmen kabulü ile 18.404 TL maddi tazminatın 11/01/2018 tarihinden avans faizi ile birlikte davalı ... şirketinden tahsiline karar verilmiş; Uyuşmazlık Hakem Heyeti kararına karşı davacı tarafından itiraz edilmesi üzerine, davacının itirazının kabulüne, uyuşmazlık hakem heyeti kararının kaldırılmasına, davanın kabulü ile 63.741,87 TL maddi tazminatın 11/01/2018 tarihinden avans faizi ile birlikte davalı ... şirketinden tahsiline karar verilmiş; İtiraz Hakem Heyeti kararı, davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan davalı vekilinin temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda dökümü yazılı 4.039,20 TL kalan onama harcının temyiz eden davalıdan alınmasına 19/01/2022 gününde oybirliğiyle karar verildi.
