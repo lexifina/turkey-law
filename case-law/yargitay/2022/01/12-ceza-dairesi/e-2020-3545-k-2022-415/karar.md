@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2020/3545 E. , 2022/415 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, idaresindeki otomobil ile gündüz vakti saat 14.00 sıralarında meskun mahal içinde yer alan hafif virajlı, ıslak zeminli tek yönlü yolda seyri sırasında direksiyon hakimiyetini kaybederek yolun sağ tarafında bulunan kaldırıma aracının sağ ön kısmı ile çarptıktan sonra dönerek sol ön yan kapı kısmıyla yol kenarında bulunan evin duvar ve kapısına çarpması neticesinde aracında yolcu olarak bulunan ...’un ölümüne neden olduğu olayda, sanığın aşamalarda verdiği beyanlarında, aracı kendisinin kullanmadığını, aracı kimin kullandığını bilmediğini, olayı hatırlayamadığını beyan etmiş ise de, sanığın aracında yolcu olarak bulunan Hakan Uygun, ... ve ...'nın tanık sıfatı ile kollukta verdikleri beyanlarında, aracı kullanan kişinin sanık ... olduğunu ifade etmeleri ve dosyada mevcut trafik bilirkişi raporunda sanığın asli kusurlu olduğunun belirtilmesi karşısında, mahkemece sanık hakkında tayin edilen hükümde bir isabetsizlik bulunmamakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, bir nedene dayanmayan temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 19.01.2022 tarihinde oybirliğiyle karar verildi.
