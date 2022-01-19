@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2021/13566 E. , 2022/653 K.
+
+"İçtihat Metni"Mahkeme : ANTALYA Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1-Mahkûmiyet: Denizli 5. Ağır Ceza Mahkemesi 18.12.2020 tarih, 2020/238 esasve 2020/355 sayılı kararı
+2-İstinaf başvurusunun düzeltilerek esastan reddi: 04/03/2021 tarih, 2021/372 esas ve 2021/413 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık ... müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteğinin, 08.03.2018 tarihli Resmi Gazete’de yayınlanarak yürürlüğe giren 7079 sayılı Kanunun 94. maddesi ile 5271 sayılı Kanunun 299/1-1. cümlesine getirilen değişiklik uyarınca takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınıp, sanıkların müdafileri ile sanık ...’ın dilekçelerinde belirttikleri temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+CMK'nın 280/1-a maddesi gereğince Bölge Adliye Mahkemesince "İlk derece mahkemesinin kararında usule veya esasa ilişkin herhangi bir hukuka aykırılığın bulunmadığını, delillerde veya işlemlerde herhangi bir eksiklik olmadığını, ispat bakımından değerlendirmenin yerinde olduğunu saptadığında istinaf başvurusunun esastan reddine, 303 üncü maddenin birinci fıkrasının (a), (c), (d), (e), (f), (g) ve (h) bentlerinde yer alan ihlallerin varlığı hâlinde hukuka aykırılığın düzeltilerek istinaf başvurusunun esastan reddine" karar verilebileceği düzenlenmiş olup, bölge adliye mahkemesince, “Temel cezanın alt sınırdan fazlaca uzaklaşılarak belirlenmesi ile sanıklar ... ve ... hakkında TCK'nın 62. maddesinin uygulanması" hususlarında karar verilebilmesi için, CMK'nın 280/1-c maddesi uyarınca duruşma açılarak, delil değerlendirilmesi yapıldıktan sonra hüküm kurulması gerektiği gözetilmeyerek, CMK'nın 280/1-a maddesi kapsamına girmediği halde, duruşma açılmadan istinaf başvurusunun düzeltilerek esastan reddine karar verilmesi,
+Yasaya aykırı, sanıkların müdafileri ile sanık ...’ın temyiz itirazları bu nedenlerle yerinde olduğundan,diğer yönleri incelenmeksizin hükümlerin BOZULMASINA, hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık ... hakkındaki tahliye talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/2. maddesi uyarınca dosyanın Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesine, kararın bir örneğinin Denizli 5. Ağır Ceza Mahkemesine gönderilmesine, 19/01/2022 tarihinde oy birliği ile karar verildi.
