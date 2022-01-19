@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2021/3635 E. , 2022/393 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR BÖLGE ADLİYE MAHKEMESİ 16. HUKUK DAİRESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasındaki davadan dolayı İzmir Bölge Adliye Mahkemesi 16. Hukuk Dairesinden verilen 28/03/2019 tarihli ve 2018/983 Esas - 2019/299 Karar sayılı kararın Yargıtayca incelenmesi davalı Hazine vekili ve davalı ... Belediye Başkanlığı vekili tarafından istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+Dava, tapusuz taşınmazın tescili istemine ilişkin olup, davanın kabulü hakkındaki mahkeme kararına karşı yapılan istinaf başvurusu üzerine; Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verilmiş; hüküm davalı Hazine vekili ve davalı ... Belediye Başkanlığı vekili tarafından temyiz edilmiştir.
+Bilindiği üzere; 6100 sayılı HMK.'nın 362. maddesinde Bölge Adliye Mahkemelerinin temyiz olunamayan kararları düzenlenmiş, 1/a bendinde de miktar veya değeri kırk bin Türk lirasını (bu tutar dahil) geçmeyen davalara ilişkin kararlar" hükmüne yer verilmiş, 2019 yılı itibarıyla HMK.'nın 362/1-a bendinde belirtilen 40.000.00 TL’lik kesinlik sınırı 58.800,00 TL olarak uygulanmaya başlamıştır.
+Somut olayda, dava 10.000,00 TL değer gösterilerek açılmış ve dava konusu taşınmazın keşfen saptanan değerine göre hesaplanan 52.193.00 TL üzerinden nihai karara bağlanmıştır. Buna göre, dava değerinin 2019 yılı itibarıyla temyiz kesinlik sınırı olan 58.800.00 TL’nin altında kaldığı anlaşılmaktadır.
+Öte yandan, temyiz kesinlik sınırı içinde kalması nedeniyle temyiz kabiliyeti olmayan kararlara karşı temyiz isteği yönünden mahkemece bir karar verilebileceği gibi 01.06.1990 tarihli ve 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da bir karar verilebilir.
+Yukarıda açıklanan nedenden ötürü temyiz kesinlik sınırı içinde kaldığı anlaşılan eldeki dava yönünden davalı Hazine vekilinin ve davalı ... Belediye Başkanlığı vekilinin temyiz dilekçelerinin değerden REDDİNE, dosyanın kararı veren Fethiye 1. Asliye Hukuk Mahkemesine, kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 16. Hukuk Dairesine gönderilmesine, davalı ... Belediye Başkanlığından alınan peşin harcın istek halinde iadesine, 19/01/2022 tarihinde kesin olmak üzere oybirliği ile karar verildi.
