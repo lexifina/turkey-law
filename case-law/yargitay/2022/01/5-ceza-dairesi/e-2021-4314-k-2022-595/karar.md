@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/4314 E. , 2022/595 K.
+
+"İçtihat Metni"
+Hakaret ve kişisel verileri hukuka aykırı olarak ele geçirme veya yayma suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 7. Asliye Ceza Mahkemesiyle Kayseri 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayların anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 7. Asliye Ceza Mahkemesinin 2019/1354 Esas sayılı davası ile Kayseri 1. Asliye Ceza Mahkemesinin 2019/965 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Kayseri 1. Asliye Ceza Mahkemesinin 2019/965 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 19/01/2022 tarihinde oy birliğiyle karar verildi.
