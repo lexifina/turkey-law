@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/4787 E. , 2022/605 K.
+
+"İçtihat Metni"
+İdari para cezasına itiraz üzerine yapılan yargılama sırasında; ... 6. Sulh Ceza Hakimliğiyle Ankara 5. İdare Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+2247 sayılı Uyuşmazlık Mahkemesinin Kuruluş ve İşleyişi Hakkında Kanunun 14/1. maddesi gereğince iki farklı yargı mercii arasında oluşan olumsuz görev uyuşmazlığının çözüm yerinin Uyuşmazlık Mahkemesi olduğu, ... 6. Sulh Ceza Hakimliğince 10/11/2020 gün ve 2020/4567 D. İş sayılı ilamı ile görevsizlik ve yargı yolunun belirlenmesi için dosyanın Uyuşmazlık Mahkemesine gönderilmesine ilişkin karar verilmesine rağmen dosyanın Dairemize gönderildiği anlaşıldığından, incelenmeyen dosyanın Uyuşmazlık Mahkemesine gönderilmesinin temini bakımından Yargıtay C.Başsavcılığına TEVDİNE 19/01/2022 tarihinde oy birliğiyle karar verildi.
