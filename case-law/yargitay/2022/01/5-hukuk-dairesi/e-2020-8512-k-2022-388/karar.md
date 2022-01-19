@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2020/8512 E. , 2022/388 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+
+Taraflar arasındaki kıyı kenar çizgisinde kalan tapu kaydının mahkeme kararı ile iptali nedeniyle uğranılan zararın TMK'nın 1007.maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne ilişkin ilk derece mahkemesinin kararına karşı, davalı Hazine vekilinin istinaf başvurusu üzerine Adana Bölge Adliye Mahkemesi 3. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte Samandağ 2. Asliye Hukuk Mahkemesi'nin 2016/148 E. - 2018/123 K. sayılı kararının Yargıtay'ca incelenmesi davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, kıyı kenar çizgisi içinde kalan taşınmazın tapu kaydının mahkeme kararı ile iptali nedeniyle uğranılan zararın TMK'nın 1007.maddesi uyarınca tazmini istemine ilişkindir.
+İlk derece mahkemesince davanın     kısmen kabulüne ilişkin olarak verilen karara karşı,davalı Hazine vekili tarafından yapılan istinaf başvurusunun Adana Bölge Adliye Mahkemesi 3. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Dosyada bulunan bilgi ve belgelere, kararın dayandığı gerekçelere göre; dava konusu Hatay ili, Samandağ İlçesi, Kapısuyu Mahallesi 10 ada 38 parsel sayılı, 22.000,00 m2 yüzölçümlü taşınmazın Hazine tarafından açılan dava sonucunda Samandağ Asliye Hukuk Mahkemesinin 1995/357 Esas, 2003/ 89 Karar sayılı ilamı ile, kıyı kenar çizgisinde kalan 1.136 m2'lik kısmının tapusunun iptaline karar verildiği, kararın temyiz incelemesinden geçerek 28/07/2006 tarihinde kesinleştiği, eldeki davanın 22/04/2016 tarihinde 10 yıllık zamanaşımı süresi içerisinde açıldığı anlaşılmıştır.
+Dava konusu taşınmaza emsal karşılaştırması yapılarak değer biçilmesine ve taşınmazın gerçek  bedelinin TMK'nın 1007. maddesi gereğince davalı Hazineden tahsiline ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 19/01/2022 gününde oybirliğiyle karar verildi.
