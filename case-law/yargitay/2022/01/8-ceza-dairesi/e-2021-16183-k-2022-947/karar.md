@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2021/16183 E. , 2022/947 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; gereği görüşülüp düşünüldü;
+1-)Sanıklar ..., ... ile sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükme yönelik temyiz istemlerinin incelenmesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanıklar ..., ... müdafisinin ve sanık ...’nın, mağdurun rızası bulunduğuna, suçun oluşmadığına, mağdurun beyanlarının çelişkili olduğuna, üst sınırdan ceza verilmemesi gerektiğine ilişkin temyiz itirazları yerinde görülmediğinden 5271 sayılı CMK'nın 302/1. maddesi uyarınca TEMYİZ İSTEMLERİNİN ESASTAN REDDİNE, dosyanın 28.02.2019 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 7165 sayılı Kanun’un 8.maddesi ile değişik 5271 sayılı CMK 304/1. maddesi gereğince ... 5. Asliye Ceza Mahkemesine, kararın bir örneğinin ... Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2-) Sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+UYAP ortamından alınan nüfus kayıt örneğine göre sanığın hükümden sonra 07.11.2020 tarihinde vefat ettiğinin belirtilmesi karşısında; bu husus araştırılarak, 5237 sayılı TCK.nın 64. ve 5271 sayılı CMK.nın 223/8. maddeleri gereğince ölüm nedeniyle davanın düşürülmesi hususunun mahallince değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle BOZULMASINA, 5271 sayılı CMK'nın 304/2-a maddesi uyarınca yeniden incelenmek ve hüküm verilmek üzere dosyanın; ... 5. Asliye Ceza Mahkemesine, kararın bir örneğinin ... Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 19.01.2022 gününde oybirliğiyle karar verildi.
