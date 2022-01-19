@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2021/10518 E. , 2022/348 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırma Kanunu'nun 17. maddesine dayanan tapu iptal ve tescil davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin istinaf isteminin davalı vekili yönünden esastan reddine, davacı idare vekili yönünden ise kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırma Kanunu'nun 17. maddesine dayanan tapu iptal ve tescil istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince davalılar yönünden esastan reddine, davacı idare vekili yönünde ise kabulü ile HMK'nın 353-1-b-2 maddesi gereğince harç, vekalet ücreti ve yargılama giderlerine ilişkin bentlerin düzeltilmek suretiyle yeniden esas hakkında hüküm kurulmasına dair verilen karar, davalı vekili tarafından temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre davanın kabulüne ilişkin ilk derece mahkemesinden verilen karara karşı davalılar vekilince yapılan istinaf başvurusunun esastan reddine, davacı idare vekilince yapılan istinaf başvurusunun ise kabulü ile HMK'nın 353-1-b-2 maddesi gereğince harç, vekalet ücreti ve yargılama giderlerine ilişkin bentlerin düzeltilmek suretiyle yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 19/01/2022 gününde oybirliğiyle karar verildi.
