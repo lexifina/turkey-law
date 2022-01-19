@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2020/18368 E. , 2022/945 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Hırsızlık suçunun şüphelisi olarak hakkında başlatılan soruşturma kapsamında yakalanarak kimlik bilgileri sorulan sanığın, kendisini amcasının oğlu "..." olarak tanıtıp müştekiye ait kimlik bilgilerini kolluk görevlilerine verdiği ve müşteki hakkında kamu davası açılmasına neden olduğu ve devamla müşteki hakkında yapılan yargılama sonucunda verilen ... 60. Asliye Ceza Mahkemesi’nin 2014/1443 Esas, 2016/103 Karar sayılı beraat kararında, sanık hakkında suç duyurusunda bulunulduğunun anlaşılması karşısında, sanık hakkında hırsızlık suçundan soruşturma yürütülüp yürütülmediğinin araştırılması, yapılmışsa neticesi araştırılıp denetime olanak sağlayacak şekilde evraklarının temin edilmesi, hırsızlık suçuna dair soruşturma yapıldığının ve açılan kamu davası neticesinde suçun işlendiğine dair kesinleşmiş mahkumiyet kararının olduğunun tespiti halinde TCK.nın 268/1. maddesinde yazılı suçun oluşacağı, anılan suçtan soruşturma yapılmadığının ya da beraat ettiğinin tespiti halinde işlenmiş bir suçtan söz edilemeyeceğinden TCK.nın 206/1. maddesinde yazılı suçun oluşacağı gözetilmeden eksik araştırma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. ve 326/son. maddeleri uyarınca BOZULMASINA, 19.01.2022 gününde oybirliğiyle karar verildi
