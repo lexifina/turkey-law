@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2021/12759 E. , 2022/1037 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Sanığın satın aldığını beyan ettiği ve ikametinde yapılan aramada ele geçirilen ruhsatsız tabancanın Kriminal Polis Laboratuvarı Müdürlüğü tarafından yapılan incelenmesi sonucu, davaya konu ses ve gaz tabancasının ateşleme iğnesi, yayı ve emniyet mandalı bulunmadığından çapına uygun ses ve gaz fişekleri ile özel nitelikli hale getirilmiş fişekleri patlatamadığı, bu haliyle 6136 sayılı Yasa kapsamında mütalaa edilemeyeceği ancak esaslı aletli olarak bir ustanın müdahalesi sonucu 6136 sayılı Yasa kapsamında tadilat ile silah haline getirilebileceği, ancak tabanca üzerinde değişiklik yapıldığına ilişkin bir emareye rastlanmadığı şeklindeki raporu ve satın aldığı suça konu silahın kuru sıkı tabanca olduğuna ilişkin savunma karşısında, 6136 sayılı Yasa kapsamında bulunmadığı anlaşılan ele geçen tabancayı bulundurmaktan hakkında dava açılan sanığın beraati ve sanıktan ele geçen kuru sıkı tabancanın 5729 sayılı Ses ve Gaz Fişeği Atabilen Silahlar Hakkında Kanun ile Ses ve Gaz Fişeği Atabilen Silahlara İlişkin Yönetmelik hükümlerine göre işlem yapılmak üzere idareye teslimi yerine, yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nın 321. maddesi gereğince BOZULMASINA, 20.01.2022 gününde oybirliğiyle karar verildi.
