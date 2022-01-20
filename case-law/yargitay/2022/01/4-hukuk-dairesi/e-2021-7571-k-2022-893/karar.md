@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/7571 E. , 2022/893 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetinin 19/09/2018 tarih ve 2018/İHK-7865 sayılı itirazın reddine dair verilen kararının süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+K A R A R
+Davacı vekili; davalının trafik sigortacısı olduğu aracın karıştığı kaza sonucunda araçta yolcu olarak bulunan davacının yaralandığını ve malul kaldığını belirterek, şimdilik 5.000,00 TL maddi tazminatının yasal faiziyle birlikte davalıdan tahsilini talep etmiş; 18/06/2018 tarihli ıslah dilekçesiyle taleplerini 44.408,00 TL'ye yükseltmiştir.
+Davalı vekili; davaya konu alacağın zamanaşımına uğradığını, tazminattan hatır taşıması nedeniyle indirim yapılması gerektiğini belirterek davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyeti tarafından; davanın kabulü ile 44.408,00 TL tazminatın 12/02/2018 tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsiline dair verilen karara davalı vekili tarafından yapılan itiraz üzerine, İtiraz Hakem Heyeti; olay tarihinin 09/02/2010 olduğunu, davalı ... tarafından 05/02/2018 tarihinde 102.582,03 TL tazminat ödemesi yapıldığını, dolayısıyla maluliyet tazminatının kısmi tahsili nedeniyle zamanaşımı süresini kestiğini, tahkim başvurusunun ise 8 yıllık zamanaşımı dolmadan 22/03/2018 tarihinde yapıldığı gerekçesi ile davalının bu yöndeki itirazlarının reddine karar verilmiş; karar, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 2.997,61 TL kalan onama harcının temyiz eden davalıdan alınmasına, 20/01/2022 gününde oybirliğiyle karar verildi.
