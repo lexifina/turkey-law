@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2021/16803 E. , 2022/178 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Amasya Ağır Ceza Mahkemesinin 29.03.2018 tarih ve 2017/711 - 2018/235 sayılı kararı
+Suç : Silahlı Terör Örgütüne Üye Olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62/1, 53, 63, 58/9 maddeleri uyarınca sanıklar ... ve ...'nın mahkumiyetine ilişkin istinaf başvurularının düzeltilerek esastan reddine, sanık ... için mahkumiyet kararının kaldırılarak beraatine dair karar
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyizin sebebine göre dosya incelendi gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Sanık ... ve sanık ... hakkında terör örgütüne üye olma suçu yönünden verilen mahkumiyet hükümlerine yönelik yapılan temyiz taleplerinin incelemesinde;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği,
+aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafilerinin ileri sürdüğü nedenler yerinde görülmediğinden CMK'nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükümlerin ONANMASINA,
+2-Sanık ... hakkında terör örgütüne üye olma suçu yönünden verilen beraat hükmüne yönelik yapılan temyiz talebinin incelemesinde;
+Yargıtay Ceza Genel Kurulu tarafından onanarak kesinleşen Dairemizin İlk Derece Mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 Esas, 2017/3 Karar sayılı kararında ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle; örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde, kişinin örgütle bağlantısını gösteren delil olduğunun kabul edildiği dikkate alınarak, somut dosyada sanığın ByLock kullanıcısı olup olmadığının atılı suçun sübutu açısından belirleyici nitelikte olması karşısında; temyiz aşamasında dosya içerisine geldiği anlaşılan ve sanığın ByLock kullanıcısı olduğunu bildiren ayrıntılı ByLock tespit ve değerlendirme tutanaklarının duruşmada CMK'nın 217/1. maddesi uyarınca sanık ve müdafiine okunarak diyecekleri sorulduktan sonra yargılamaya devamla bir hüküm kurulması gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün sair yönleri incelenmeksizin öncelikle bu nedenle CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine, kararın bir örneğinin bilgi için Amasya Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.01.2022 tarihinde oybirliğiyle karar verildi.
