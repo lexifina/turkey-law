@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2021/12421 E. , 2022/693 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından başlatılan ipoteğin paraya çevrilmesi yoluyla icra takibinde borçlunun ihalenin feshi talebi ile icra mahkemesine başvurduğu, mahkemece ihalenin feshi şikayetinin reddi ile davacı aleyhine ihale bedelinin %10 u oranında para cezasına hükmedildiği, karara karşı borçlunun istinaf talebinde bulunması üzerine Bölge Adliye Mahkemesi’nce istinaf talebinin kabulü ile mahkeme kararının kaldırılmasına, şikayetin kabulü ile ihalenin feshine karar verildiği, karara karşı alacaklının temyiz yoluna başvurduğu görülmüştür.
+İİK’nun 363/1. maddesine göre, istinaf yoluna başvuru süresi, ilk derece mahkemesi kararının tefhim veya tebliğinden itibaren on gündür.
+Somut olayda; ilk derece mahkemesince kararın şikayetçi borçluya 06/04/2021 tarihinde tebliğ edildiği, istinaf talebinin yasal 10 günlük süreden sonra 20/04/2021 tarihinde yapıldığı, buna göre istinaf isteminin süresinde olmadığı tespit edilmiştir.
+O halde; Bölge Adliye Mahkemesi’nce İİK'nun 365/3. maddesi uyarınca istinaf başvurusunun süre aşımından reddine karar verilmesi gerekirken, borçlunun istinaf başvurusunun kabulü ile işin esası incelenerek yazılı şekilde hüküm tesisi isabetsiz olup, Bölge Adliye Mahkemesi kararının bozulması gerekmiştir.
+SONUÇ: ... Bölge Adliye Mahkemesi 18. Hukuk Dairesi'nin 25/10/2021 tarih ve 2021/987 E. - 2021/2028 K. sayılı kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 371. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, HMK'nun 373/2. maddesi gereğince dosyanın Bölge Adliye Mahkemesi’ne gönderilmesine, 20/01/2021 gününde oy birliğiyle karar verildi.
