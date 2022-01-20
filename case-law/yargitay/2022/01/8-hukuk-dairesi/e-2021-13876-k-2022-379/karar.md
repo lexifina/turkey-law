@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2021/13876 E. , 2022/379 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonucunda Mahkemece verilen davanın kabulüne dair kararın davalı vekili tarafından temyiz edilmesi üzerine Dairenin 09.02.2021 tarihli ve 2020/1852 Esas, 2021/1068 Karar sayılı ilamı ile bozulmasına karar verilmiştir. Taraf vekillerince süresinde kararın düzeltilmesi istenmiş olmakla dosya incelendi,gereği düşünüldü:
+K A R A R
+Dosya muhtevasına, dava evrakı ile tutanaklar münderecatına ve Yargıtay ilâmında açıklanan gerektirici sebeplere göre yerinde olmayan ve HUMK'un 440. maddesinde yazılı hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, anılan Kanunun 442. maddesi uyarınca (6100 Sayılı HMK'nin Geçici 3. maddesi gereğince 1086 Sayılı HUMK'un 427 ila 454. maddeleri yürürlükte bulunduğundan) takdiren 660,00'ar TL para cezasının karar düzeltme isteyenlerden ayrı ayrı alınarak Hazineye irad kaydına ve 123,60 TL peşin harcın red harcına mahsubu ile kalan 44,70 TL’nin karar düzeltme isteyen davacı ve davalılardan ayrı ayrı alınmasına, 20.01.2022 tarihinde oy birliğiyle karar verildi.
