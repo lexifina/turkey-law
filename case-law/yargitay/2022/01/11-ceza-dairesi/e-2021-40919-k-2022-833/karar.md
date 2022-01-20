@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/40919 E. , 2022/833 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+1136 sayılı Avukatlı Kanunu'nun 59. maddesine, 15.07.2020 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7249 sayılı Kanun'un 10. maddesi ile eklenen fıkra ile ''Avukatların, avukatlık veya Türkiye Barolar Birliği ya da baroların organlarındaki görevlerinden doğan veya görev sırasında işledikleri suçlar nedeniyle verilen bölge adliye mahkemesi ceza dairelerinin kararları hakkında 04.12.2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanununun 286 ncı maddesinin ikinci fıkrası uygulanmaz.'' şeklindeki düzenleme karşısında, İstanbul Barosuna kayıtlı avukat olarak görev yapan sanık hakkında ilk derece mahkemesince verilen mahkumiyet kararına yönelik istinaf başvurusunun esastan reddine dair kararın temyize kabil olduğu anlaşıldığından, tebliğnamedeki düşünceye iştirak edilmemiştir
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden, 5271 sayılı CMK'nin 302/1.maddesi uyarınca temyiz isteminin ESASTAN REDDİNE, dosyanın ilk derece mahkemesine, karardan bir örneğin İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesine gönderilmesine, 20.01.2022 tarihinde oy birliğiyle karar verildi.
