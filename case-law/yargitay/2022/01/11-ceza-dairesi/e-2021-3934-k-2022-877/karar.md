@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2021/3934 E. , 2022/877 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Kamu görevlisinin resmi belgede sahteciliği, görevi kötüye kullanma
+HÜKÜMLER : Beraat
+
+1) Sanıklar ..., ..., ... ve ... hakkında kamu görevlisinin resmi belgede sahteciliği suçundan kurulan beraat hükümlerine yönelik temyiz incelemesinde;
+Suça konu işe giriş bildirgesinin resmi belge sayıldığına dair suç tarihi itibariyle bir düzenlemenin bulunmaması nedeniyle suçun maddi konusuna ve tipikliğine uymadığından resmi belgede sahtecilik suçunun oluşmayacağı, fikri sahteciliğin cezalandırıldığına dair düzenleme bulunmaması ve elektronik ortamda verilen işe giriş bildirgesinin sahtecilik suçunun maddi konusunu oluşturan belge niteliğini haiz olmadığından özel belgede sahtecilik suçunun da oluşmayacağı, sanıkların eyleminin kanunda suç olarak tanımlanmamış olması nedeniyle yüklenen suçun unsurlarının oluşmadığı anlaşılmakla; katılan vekilinin temyiz nedenleri yerinde görülmediğinden sonucu itibarıyla doğru olan beraat hükümlerinin ONANMASINA,
+2) Sanıklar ...,.... ve ... hakkında görevi kötüye kullanma suçundan kurulan beraat hükümlerine yönelik temyiz incelemesinde;
+Sanıklara yüklenen “görevi kötüye kullanma” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 30.04.2008 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 20.01.2022 tarihinde oy birliğiyle karar verildi.
