@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2021/13017 E. , 2022/1010 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+1- Sanıklar ... ve ... hakkında kurulan hükümlerin temyiz incelemesinde,
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre; sanık ...'in kararın usul ve yasaya aykırı olduğuna, atılı suçu işlediğine yönelik her türlü şüpheden uzak, kesin ve somut delil bulunmadığına, suçun unsurlarının oluşmadığına, diğer sanıklarla fikir ve eylem birliği içerisinde hareket etmediğine, sanık ...'nın kararın usul ve yasaya aykırı olduğuna, gerekli araştırmaların yapılmadığına, olayda kusurunun bulunmadığına, hakkında lehe hükümlerin uygulanması gerektiğine, katılan ...'in sanıklar hakkında takdiri indirim nedenlerinin uygulanmaması ve en üst hadden ceza tayin olunması gerektiğine dair temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2- Sanıklar ... ve ... hakkında kurulan hükümlerin temyiz incelemesine gelince,
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre, yerinde görülmeyen sair temyiz itirazların reddine, ancak;
+Sanıklar ... hakkında atılı suçtan hüküm kurulurken TCK'nın 109/2, 109/3-a-b, 29/1 maddeleri uyarınca belirlenen 5 yıl 3 ay hapis cezası üzerinden, aynı Yasanın 62. maddesi gereği indirim yapıldığı sırada, hapis cezasının 4 yıl 4 ay 15 gün yerine 4 yıl 4 ay 10 gün olarak eksik belirlenmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün 2 ve 3. fıkralarında takdiri indirim nedenlerinin uygulandığı bölümlerde yer alan, "...4 yıl 4 ay 10 gün...'' ibareleri çıkartılarak yerine “...4 yıl 4 ay 15 gün..." ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 20.01.2022 gününde oybirliğiyle karar verildi.
