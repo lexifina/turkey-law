@@ -1,0 +1,22 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+17. HUKUK DAİRESİ
+DOSYA NO: 2018/3151 Esas
+KARAR NO: 2022/70
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: BAKIRKÖY 3. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 18/07/2018
+NUMARASI: 2017/118 Esas, 2018/840 Karar
+DAVANIN KONUSU: İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+KARAR TARİHİ: 20/01/2022
+6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 352. maddesi uyarınca dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekilli dava dilekçesinde özetle; davalıya ait ...,..., ..., ..., ..., ..., ..., ..., ... plakalı araçların müvekkili şirket tarafından işletilen köprü ve otoyoldan ihlalli geçişlerinden kaynaklanan ve ödenmeyen geçiş tutarları ile para cezalarının tahsili amacıyla davalı /borçlu aleyhine Bakırköy ... İcra Müdürlüğü'nün ... E. Sayılı dosyasından takibe girişildiğini, davalı/borçlunun takibe ve borca kısmi itirazı üzerine takibin durduğunu belirterek 4.594,15 TL'lik kısım için itirazın iptali ile takibin devamını, davalı tarafın % 20 oranından az olmamak üzere icra/inkar tazminatı ile mahkumiyetini talep ve dava etmiştir.
+CEVAP: Davalı vekili davanın reddini istemiştir.
+İLK DERECE MAHKEMESİ KARARI: Mahkemece; davanın kısmen kabulüne, davalı/borçlunun Bakırköy ... İcra Müdürlüğü'nün ... Esas sayılı dosyası üzerinden takibine girişilen dava ve takip konusu 4.594,15 TL'lik borcun 2.052,85 TL'lik kısmına vaki itirazının iptali ile takibin bu miktar üzerinden devamına, Takip konusu asıl alacağa - davacının talebi aşılmamak üzere- takip tarihinden itibaren 3095 sayılı Kanun'un 4489 Sayılı Kanun ile değişik 2.md gereğince TC Merkez Bankası tarafından kısa vadeli avans kredilerine uygulanan faiz oranları dikkate alınarak yıllık % 10,50 ve değişen oranlarda basit usulde (3095 S.K. Md 3.) temerrüt faizi uygulanmasına, Likit alacağa vaki haksız itirazı ile takibin durmasına sebebiyet veren davalı/ borçlunun hüküm altına alınan alacağın % 20'si oranında icra/inkar tazminatı ile mahkumiyetine,Yasal değişiklik nedeniyle konusuz kalan fazlaya ilişkin kısım hakkında karar tesisine yer olmadığına karar verilmiştir.
+İSTİNAF SEBEPLERİ: Karar yasal süresi içerisinde davalı vekili tarafından istinaf edilmiştir.
+DELİLLERİN DEĞERLENDİRMESİ VE HUKUKİ NİTELENDİRME: Dava, ihlalli geçiş nedeni ile davalı aleyhinde başlatılan icra takibine itirazın iptali istemine ilişkindir. Yargıtay Hukuk Genel Kurulunun 06.04.2005 tarih ve 2005/3-169 E. 2005/235 K., Yargıtay 7. Hukuk Dairesinin 19.11.2015 tarih ve 2015/34 E. 2015/22872 K. vb. kararlarında da işaret edildiği üzere kesinlik sınırı kamu düzeni ile ilgilidir. 6763 sayılı Kanunun 41. maddesi ile değişik 341/2. maddesinde belirtilen 1.500,00 TL kesinlik sınırı 02/12/2016 tarihinden itibaren 3.000,00 TL'ye çıkarılmış, Ek 1. madde ile de parasal sınırların her takvim yılı başından geçerli olmak üzere yeniden değerleme oranında arttırılacağı düzenlenmiş olup, buna göre kesinlik sınırı 01/01/2017 tarihinden itibaren 3.110,00 TL, 01/01/2018 tarihinden itibaren 3.560,00 TL olarak uygulanacaktır. Somut uyuşmazlıkta mahkemece 2.052,85 TL'lik kısmın kabulüne karar verilmiştir. HMK'nın 346. Maddesi gereğince kesin karara yönelik istinaf başvurusu ile ilgili ilk derece mahkemesince karar verilebileceği gibi bu konuda olumlu yada olumsuz bir karar oluşturulmadan, istinaf incelemesine gönderilen dava dosyaları ile ilgili olarak aynı yasanın 352/1. Maddesi gereğince istinaf mahkemesince de karar verilmesi mümkündür. Bu yasal düzenlemeler karşısında, kanun yoluna başvurusu konu edilen kararın, karar tarihi itibariyle istinaf kanun yoluna başvuran davalı yönünden kesin nitelikte olması nedeniyle davalının istinaf başvurusunun usulden reddine dair karar vermek gerektiği sonuç ve kanaatine varılmış aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf kanun yoluna başvuru talebinin, 6100 sayılı Hukuk Muhakemeleri Kanunun 341/2 ve 352/1-b bentleri gereğince miktar yönünden USULDEN REDDİNE, 2-Hüküm tarihinde yürürlükte bulunan 492 sayılı Harçlar Kanununu gereğince alınması gereken 80,70 TL istinaf maktu karar harcından peşin alınan 35,90 TL harcın mahsubu ile eksik kalan 44,80 TL harcın davalıdan tahsili ile HAZİNEYE GELİR KAYDINA, 3-Davalı tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına, Dosya üzerinden yapılan ön inceleme neticesinde, 6100 sayılı Hukuk Muhakemeleri Kanununun 352 ve 362/1a Maddesi gereğince kesin olmak üzere oybirliği ile karar verildi.20/01/2022
