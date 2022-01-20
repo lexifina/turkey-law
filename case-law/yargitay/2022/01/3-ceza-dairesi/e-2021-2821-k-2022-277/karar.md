@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2021/2821 E. , 2022/277 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Ankara 25. Ağır Ceza Mahkemesinin 30.07.2019 tarih ve 2017/683 – 2019/279 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 62/1, 53/1-2-3, 58/9 maddeleri delaletiyle 58/6, 63. ve 3713 sayılı Kanunun 5/1. maddesi uyarınca mahkumiyet kararına yapılan istinaf başvurularının esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme talebinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü sair nedenler yerinde görülmediğinden reddine, ancak;
+1-Terör örgütüne üye olmak suçundan mahkumiyetine karar verilen sanık hakkında verilen cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken, uygulama maddesi olarak karar yerinde doğrudan ve yalnızca TCK’nın 58/9 maddesinin gösterilmesi gerekirken, anılan maddenin atıf maddesi olarak kabulü ile uygulama yeri bulunmayan TCK’nın 58/6 maddesi gereğince tekerrür hükümlerinin uygulanmasına karar verilmesi,
+2-Silahlı terör örgütüne üye olma suçu temadi eden suçlardan olup yakalanma ile temadi kesileceğinden suç tarihinin 07.02.2019 yerine, İlk Derece ve Bölge Adliye Mahkemeleri gerekçeli karar başlıklarında “2017” olarak yazılması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususun CMK’nın 303/1-c. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hükmün altıncı maddesindeki “5237 sayılı TCK’nın 58/9. maddesi delaletiyle TCK’nın 58/6. maddesinde” ibaresinin çıkarılarak yerine “5237 sayılı TCK’nın 58/9. maddesinde” ibaresi ile İlk Derece ve Bölge Adliye Mahkemelerinin gerekçeli karar başlıklarında bulunan suç tarihlerinin çıkarılarak yerlerine “07.02.2019” ibaresinin yazılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Ankara 25. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 21. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.01.2022 tarihinde oybirliğiyle karar verildi.
