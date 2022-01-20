@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2021/11694 E. , 2022/189 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Bursa 10. Ağır Ceza Mahkemesinin 14.01.2021 tarih ve 2020/205 – 2021/146 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 53, 58/9, 62/1, 63 maddeleri uyarınca mahkumiyetine yönelik istinaf başvurusunu esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Silahlı terör örgütü FETÖ/PDY mensuplarınca gizli haberleşme aracı olarak kullanılan ByLock iletişim ağına dahil olup kullanıldığının tespiti halinde örgüte üyelik yönünden belirleyici delil olacağı cihetle, sanığın ByLock kullanıcısı olup olmadığını ortaya koyan dosyada mevcut ve kullanıcı adı: hkn1616, şifresi: adb3dL, ID'si: 421057 olan ByLock tespit değerlendirme tutanağının sanığa aidiyetinin kuşkuya yer bırakmayacak şekilde tespiti bakımından, tutanağın ID'yi ekleyenlerin verdikleri isimler(Roster) kısmında isimleri yazılı kişiler hakkında FETÖ/PDY terör örgütü ile irtibat ve iltisakları dolayısıyla soruşturma yahut kamu davası bulunup bulunmadığı, var ise bu dosyalarda sanık hakkında ifade yahut beyan olup olmadığı, söz konusu dosyalarda soruşturma yapılan, hakkında dava açılan kişilerin ByLock tespit ve değerlendirme tutanaklarında sanığın ekleyenler - eklenenler kısımında yer alıp almadığı, ayrıca UYAP örgütlü suçlar soruşturma bilgi bankasında sanık hakkında ifade yahut beyan olup olmadığı da araştırılıp varsa denetime imkan verecek şekilde dosya içerisine konulup CMK'nın 217. maddesi uyarınca duruşmada sanık ve müdafiine okunup diyecekleri sorulduktan sonra sonucuna göre bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı BOZULMASINA, müsnet suçun niteliği ve mevcut delil durumuna nazaran sanığın tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Bursa 10. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Bursa Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.01.2022 tarihinde oybirliğiyle karar verildi.
