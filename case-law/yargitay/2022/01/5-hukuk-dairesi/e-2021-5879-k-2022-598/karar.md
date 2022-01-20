@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2021/5879 E. , 2022/598 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırılan muhtesat bedelinin tespiti davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, taraf vekillerinin istinaf başvurusu üzerine Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nin istinaf isteminin davalı yönünden esastan reddine, davacı idare vekili yönünden ise kabulü ile HMK'nın 353/1-b-3 maddesi uyarınca ilk derece mahkemesi kararı kaldırılmak suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırılan muhtesat bedelinin tespiti istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekillerinin istinaf başvurusu üzerine Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince istinaf isteminin davalı yönünden esastan reddine, davacı idare yönünden kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmuş; bu karar, davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; Ankara İli, Altındağ İlçesi, Doğu Mahallesi, 2025 parsel sayılı taşınmaz üzerindeki yapılara değer biçilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kabulü ile taşınmazın üzerinde bulunan yapılara 2942 sayılı Kamulaştırma Kanunu'nun 11/1-h maddesi uyarınca Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca değerlendirme yılına ait Yapı Yaklaşık Birim Maliyetleri Hakkında Tebliğine göre bulunan resmi birim fiyatları esas alınıp yıpranma payı düşülerek değer biçilmesi gerektiğinden, ilk derece mahkemesince hükme esas alınan raporda dava tarihine yapılan eskale kaldırılmak suretiyle; 6100 sayılı HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 20/01/2022 gününde oybirliğiyle karar verildi.
