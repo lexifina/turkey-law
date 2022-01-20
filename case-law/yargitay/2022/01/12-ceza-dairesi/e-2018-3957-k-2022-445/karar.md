@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/3957 E. , 2022/445 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde müşteki ...'ın tarlasında kazı yapıldığını öğrenmesi üzerine kolluk kuvvetlerine müracaat ederek, olaydan 1 yıl evvel köy muhtarı olan sanık ...'ın kepçe ile arazisinde kazı yaptırdığını, o tarihlerde sanık ...'nin, kepçenin ait olduğu şirketin kil aradığını, kendi arazisine baktıklarını, bir kez de müştekinin arazisine bakmak istediklerini söylediğini, sanık ...'nin bu beyanına itibar ederek şikayetçi olmadığını, olay tarihinde komşusu olan tanık ...'ın, kendisine hitaben 2013 yılının Ekim-Kasım aylarında da arazisinin kazıldığını, kazı yapan 3- 4 kişilik grubun yanında sanık ...'nin de bulunduğunu söylediğini, bu sebeple kazıların büyük bir ihtimalle kepçe vasıtasıyla muhtarın tanıdığı 3-4 kişilik grup tarafından yapılmış olabileceğini beyan ettiği, tanık Kibariye'nin aşamalarda, müşteki Ayşe'nin tarlasını icar karşılığı ektiğini, tarlada kazı yapıldığına bizzat şahit olmadığını beyan ettiği, sanıkların da aşamalarda atılı suçlamayı kabul etmedikleri, tüm dosya kapsamından sanıkların kültür varlığı bulmak amacıyla müştekiye ait tarlada kazı yaptıklarına dair delil bulunmadığından, sanıkların beraatine karar verilmesinde isabetsizlik görülmemiştir.
+Bozma ilamına uyularak yapılan yargılama sonunda, yüklenen suçun sanıklar tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik inceleme ile beraat kararı verildiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 20/01/2022 tarihinde oybirliğiyle karar verildi.
