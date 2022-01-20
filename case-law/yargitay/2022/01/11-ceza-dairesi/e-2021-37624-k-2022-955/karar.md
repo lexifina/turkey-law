@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/37624 E. , 2022/955 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Sahte fatura kullanma, sahte fatura düzenleme
+HÜKÜMLER : Mahkumiyet
+
+Yargıtay Ceza Genel Kurulunun 14.04.2009 tarih ve 214/98 sayılı kararında açıklandığı üzere; hüküm ve kararlarda yasa yolu bildiriminin yasa yolu, mercii, şekli ve süresini de kapsayacak şekilde açıkça anlaşılabilir ve her türlü yanıltıcı ifadeden uzak biçimde belirtilmesi zorunlu olup, sanığın yüzüne karşı 25.03.2021 tarihinde verilen hükümde temyiz süresinin başlangıcının yanılgıya yol açacak biçimde "sanık ile Cumhuriyet Savcısı yönünden tefhim tarihinden itibaren" şeklinde belirtildikten sonra "sanıklar ile katılan vekili yönünden kararın tebliğ tarihinden itibaren" denilerek usulüne uygun olarak gösterilmemesi nedeniyle sanığın temyizinin süresinde olduğu kabul edilerek yapılan incelemede;
+A) 2009 takvim yılında sahte fatura kullanma suçundan verilen mahkumiyet hükmü yönünden temyiz incelemesinde;
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+B) 2009 takvim yılında sahte fatura düzenleme suçundan verilen mahkumiyet hükmü yönünden temyiz incelemesinde;
+Sanığa yüklenen “2009 takvim yılında sahte fatura düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 20.01.2022 tarihinde oy birliğiyle karar verildi.
