@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/15399 E. , 2022/866 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+HÜKÜM : Beraat
+
+213 sayılı VUK'nin 139. maddesine göre; “vergi incelemeleri, esas itibarıyla incelemeye tabi olanın iş yerinde yapılır. İş yerinin müsait olmaması, ölüm, işin terk edilmesi gibi zaruri sebeplerle incelemenin iş yerinde yapılması imkansız olur veya mükellef ve vergi sorumluları isterlerse inceleme dairede yapılabilir.” şeklindeki düzenleme karşısında, iş yeri faal olan mükelleflere, defter ve belgelerin vergi dairesine getirilmesi için yapılan tebligatlar hukuki sonuç doğurmayacağından gizleme suçunun unsurlarının oluşmayacağı nazara alındığında; tebligat tarihinde faal olduğu belirtilen iş yerinde inceleme yapılması yerine defter ve belgelerini ibraz etmesi için çıkartılan tebligatın, sanığa 13.09.2013 tarihinde ikamet adresinde tebliğ edildiği anlaşılmakla, incelemenin dairede yapılmasına imkan veren VUK’nin 139/2. maddesindeki istisnalardan birinin varlığının önceden belirlenip belirlenmediğinin incelemeyi yapan vergi denetmeninden sorulması, iş yeri dışında inceleme yapılması gerektiğine ilişkin bir tespiti varsa buna ilişkin belgenin dosyaya ibrazının istenmesi ve sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik araştırma ve inceleme ile beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 20.01.2022 tarihinde oy birliğiyle karar verildi.
