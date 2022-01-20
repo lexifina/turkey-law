@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2022/113 E. , 2022/203 K.
+
+"İçtihat Metni": Edirne 1. Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+- K A R A R -
+Dairemizin 04.11.2021 gün 2021/5575 Esas, 2021/1250 Karar sayılı ilamı ile, davalı ... Proje Taahhüt İnşaat Yapı Malzemeleri Ticaret ve Sanayi Ltd.Şti. vekilinin temyizi üzerine İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesinin 24.06.2021 gün 2020/1156 Esas 2021/1276 Karar sayılı tavzih kararının, temyiz eden davalı yüklenici yararına bozulmasına, peşin alınan harcın istek halinde iadesine, 6100 sayılı HMK. 373. madde hükümleri gözetilerek dosyanın ilk derece mahkemesine, karardan bir örneğinin ise bölge adliye mahkemesi hukuk dairesine gönderilmesine karar verilmiştir.
+Dairemizce bozulmasına karar verilen 24.06.2021 tarihli tavzih kararını veren İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesi olmakla, incelenen dosyanın 6100 sayılı HMK. 373. madde hükümleri gözetilerek Bölge Adliye Mahkemesi'ne gönderilmesi gerektiği halde, sehven dosyanın ilk derece mahkemesine gönderilmesine karar verilmesi, doğru olmamış, bu hususun düzeltilmesi uygun bulunmuştur.
+SONUÇ: Yukarıda açıklanan nedenlerle, Dairemizin 04.11.2021 gün 2021/5575 Esas- 2021/1250 Karar sayılı ilamının "sonuç" bölümünün dördüncü satırında "6100 sayılı HMK. 373. madde hükümleri gözetilerek" kelimesinden sonra gelmek üzere "dosyanın ilk derece mahkemesine, karardan bir örneğin ise bölge adliye mahkemesi hukuk dairesine gönderilmesine" cümlesinin karardan tamamen çıkarılmasına, yerine "dosyanın İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesi'ne gönderilmesine" cümlesinin yazılmasına, Dairemiz ilamındaki maddi hatanın bu şekilde DÜZELTİLMESİNE, 20.01.2022 gününde oy birliğiyle karar verildi.
