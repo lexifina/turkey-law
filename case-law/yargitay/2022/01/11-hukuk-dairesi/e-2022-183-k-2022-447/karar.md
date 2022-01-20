@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2022/183 E. , 2022/447 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 3. Fikri ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 21.05.2019 gün ve 2019/159 - 2019/239 sayılı kararı onayan Daire'nin 26.02.2020 gün ve 2019/3581 - 2020/2052 sayılı kararı aleyhinde davalı şirket vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, bazı noksanlıkların ikmali için mahalline gönderilen dosyanın eksikliklerin giderilmesinden sonra gönderildiği anlaşılmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davacının tanınmış “TAÇ” ibaresini asıl ve tek unsur olarak barındıran çok sayıda tanınmış markanın sahibi olduğunu, davalı şirketin bu markalar ile karıştırılma ihtimali bulunacak şekilde benzer nitelikteki 2010/67905 sayılı “TAÇ MUTFAKLARIN BAŞ TACI+şekil” ibaresini marka olarak tescil ettirmek üzere davalı TPMK’na başvuruda bulunduğunu, davacı tarafça itiraz edildiğini, itirazın ve yeniden inceleme talebinin red edildiğini iddia ederek YİDK kararının iptaline ve tescili halinde markanın hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı Kurum vekili, davanın reddini istemiştir.
+Davalı Taç… Ltd. Şti. vekili, davanın reddini istemiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne dair verilen hükmün davalılar vekillerince temyiz edilmesi üzerine Yargıtay 11. Hukuk Dairesi’nce onanmasına karar verilmiştir.
+Bu kez, davalı Taç … Ltd. Şti. şirket vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı Taç… Ltd. Şti. vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı Taç… Ltd. Şti. vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 55.00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 709,50 TL para cezasının karar düzeltilmesini isteyen davalı Taç ... Ltd.Şti.nden alınarak Hazine'ye gelir kaydedilmesine, 20/01/2022 tarihinde oybirliğiyle karar verildi.
