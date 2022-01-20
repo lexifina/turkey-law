@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/5325 E. , 2022/1113 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Sanıkların üzerine atılı suçu birden fazla kişi ile birlikte ve silahla işlemesi karşısında, sanıklar hakkında hükmolunan cezalarda 5237 sayılı TCK'nın 109/3. maddesi uyarınca arttırım yapılırken "b" bendinin yanında "a" bendinin de uygulanması gerektiğinin gözetilmemesi ile aynı Kanunun 3 ve 61. maddeleri gereğince temel ceza belirlenirken, 109/3-a-b maddesindeki birden fazla nitelikli halin gerçekleştiği dikkate alınarak temel hapis cezalarının alt sınırdan uzaklaşılarak tayin edilmesi gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanıklar ... ile ...'in bir sebebe dayanmayan, sanık ...'ın suçu işlemediğine, sanık ...'nın kararın usul ve yasaya aykırı olduğuna, mağdurun şikayeti bulunmadığına, somut delil olmadığına yönelik, sanık ...'ın ise kararın usul ve yasaya aykırı olduğuna, delil yokluğuna, suçu işlemediğine, ceza miktarının fazla olduğuna, lehe hükümlerin uygulanması gerektiğine yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 20.01.2022 gününde oybirliğiyle karar verildi.
