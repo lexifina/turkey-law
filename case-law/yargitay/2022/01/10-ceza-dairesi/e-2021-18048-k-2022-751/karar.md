@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2021/18048 E. , 2022/751 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL Bölge Adliye Mahkemesi 4. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Bakırköy 14. Ağır Ceza Mahkemesinin 24/06/2021tarihli, 2021/164 esas ve 2021/229 sayılı mahkûmiyet hükmü
+2- İstanbul Bölge Adliye Mahkemesi 4. Ceza Dairesinin16/09/2021 tarihli, 2021/2358 esas ve 2021/1914 sayılı kararı ile istinaf talebinin düzeltilerek esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenin sıfatı, başvurusunun süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteminin, 696 sayılı KHK'nın 100. maddesi ve 7079 sayılı Kanun'un 94. maddesi ile değişik 5271 sayılı CMK'nın 299. maddesi uyarınca takdiren reddine karar verilerek, duruşmasız olarak inceleme yapılmıştır.
+CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanık müdafiinin dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönlerine ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilen dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanığın aşamalardaki savunmalarında; söz konusu uyuşturucu maddeyi işlettiği iş yerinin karşısında iş yeri bulunan ... isimli şahıstan alarak gizli soruşturmacılara teslim ettiğine dair beyanları ve ... hakkında Bakırköy Cumhuriyet Başsavcılığının 2021/55468 soruşturma numaralı dosyası üzerinden soruşturmanın devam etmesi birlikte değerlendirildiğinde, makul süre beklenilerek anılan kişi hakkında dava açılması ve sorgusunun yapılması halinde her iki dosyanın birleştirilmesi, deliller birlikte değerlendirilerek sanık hakkında TCK'nın 192/3. maddesindeki etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağı tartışılmadan eksik araştırma ile hüküm kurulması,Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün BOZULMASINA, tutuklama şartlarında değişiklik bulunmaması ve tutuklu kalınan süre dikkate alınarak sanık hakkındaki tahliye talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesine eklenen (a) bendi uyarınca dosyanın Bakırköy 14. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmesine, 20.01.2022 tarihinde oy birliği ile karar verildi.
