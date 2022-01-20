@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2022/419 E. , 2022/912 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+Dosyanın incelenmesinde; Dairemizin 02/11/2021 tarih ve 2021/5921 Esas ile 2021/7954 Karar sayılı ilamında; taraflar arasında aynı kazadan kaynaklı olarak daha önce Sigorta Tahkim Komisyonu nezdinde görülüp sonuçlanan 2018.E.18902 sayılı başvuruya ilişkin 06/08/2018 tarih ve K-2018/52502 sayılı dosyanın kül halinde(kesinleşmiş ise kesinleşme şerhli karar sureti de eklenerek) dosya arasına alınması ondan sonra gönderilmesi için dosyanın geri çevrilmesine karar verilmiştir. Ancak geri çevirme kararının gereği yerine getirilmemiştir.
+Şöyle ki; geri çevirme kararı üzerine İstanbul Anadolu 7. Asliye Ticaret Mahkemesi tarafından 2018.E.18902 sayılı başvuruya ilişkin 06/08/2018 tarih ve K-2018/52502 sayılı dosyanın gönderilmesi gerekirken 2019.E.18902 sayılı farklı bir başvuruya ilişkin dosyanın gönderildiği anlaşılmıştır. Bu durumda, 2018.E.18902 sayılı başvuruya ilişkin 06/08/2018 tarih ve K-2018/52502 sayılı dosyanın kül halinde(kesinleşmiş ise kesinleşme şerhli karar sureti de eklenerek ve taraf bilgileri kontrol edilmek suretiyle) dosya arasına alınması için dosyanın ikinci kez geri çevrilmesi gerekmektedir.
+Geri çevirme kararının gereklerinin tereddüt oluşturmayacak şekilde ve eksiksiz olarak yerine getirildiğinin yetkili hâkim tarafından denetlenmesi, yargılamanın uzamasına neden olabilecek bu gibi durumların sorumluluğu gerektirdiğinin göz önünde bulundurulması ve temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın İstanbul Anadolu 7. Asliye Ticaret Mahkemesine ikinci kez GERİ ÇEVRİLMESİNE 20/01/2022 tarihinde oybirliğiyle karar verildi.
