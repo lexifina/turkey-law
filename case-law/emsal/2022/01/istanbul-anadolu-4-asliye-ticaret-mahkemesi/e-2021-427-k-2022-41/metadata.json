@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 4. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 4. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/427",
+  "karar_no": "2022/41",
+  "decision_date": "2022-01-20",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=723621900",
+  "source_id": "723621900",
+  "source_sha256": "dd65df118ecb094619498474d99078f2f340c34ef9c6c8c5a716c87d257cc32f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:723621900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
