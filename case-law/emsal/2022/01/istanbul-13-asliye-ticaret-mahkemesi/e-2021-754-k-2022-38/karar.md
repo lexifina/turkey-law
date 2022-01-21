@@ -1,0 +1,36 @@
+T.C.
+İSTANBUL
+13. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2021/754 Esas
+KARAR NO : 2022/38
+
+DAVA : Deniz Ticaret (Deniz Taşımacılığı Kaynaklı)
+DAVA TARİHİ : 26/11/2021
+KARAR TARİHİ : 21/01/2022
+Mahkememizde görülmekte olan Deniz Ticaret (Deniz Taşımacılığı Kaynaklı) davasının yapılan açık yargılaması sonunda,
+DAVA:
+Davacı vekili dava dilekçesinde özetle; müvekkilinin metal atık yönetimi işi ile iştigal etmekte olan bir şirket olduğunu, şirketin faaliyetleri kapsamında ihtiyaç duyulan 25.020 kg alüminyum kabloyu dava dışı üçüncü şahıs olan ve Çin menşeli ..., Ltd. ...'den 32.500,00-USD karşılığında satın aldığını, satın almaya konu 25.020-kg alüminyum kablo ilgili Çin makamlarınca incelendiğini, tasdik edilmiş ve usulüne uygun olarak 05.01.2021 tarihinde Menşe şahadetnamesi ile kayıt altına alındığını,... Ltd. ..., satın alınan malı müvekkil şirkete gönderebilmek için gemi acenteliği işi yapan davalı tarafla anlaştığını, davalı taraf ile satıcı arasında müvekkil lehine ... sayılı konşimento düzenlendiğini, anılan konşimentoda, satın almaya konu 25.020-kg alüminyum kablonun 28 (yirmisekiz) kap biçiminde istiflenerek ve ... numaralı konteyner içinde gemiye yüklendiğini beyan edildiğini ve davalı tarafça işbu beyan imza edilerek onaylandığını, Malın konşimento uyarınca ... isimli ve ... sefer sayılı gemiye yüklendiğini, taşıma yapan ... isimli ve... sefer sayılı gemi, varış limanına geldiğinde... Gümrük Müdürlüğünün ilgili gümrük memuru tarafından geçici kabul belgesi düzenlenerek teslim alındığını, 02.03.2021 tarihinde... sahasında tespit amacıyla açılmış açıldığında içerisinde sadece 1 (bir) kap (yarısından çoğu baş) alüminyum kablo bulunduğunu ve 27 (yirmiyedi) kap manifesto eksiği tespit edilerek keyfiyet tutanakla kayıt altına alındığını, müvekkili şirketin 17.03.2021 tarihli istem dilekçesi ile manifesto noksanıyla gelen malın 4458 sayılı Gümrük Kanunun 16471 Maddesi uyarınca imhasının istendiğini, 17.03.2021 tarihinde Tasfiye Tespit ve Tahakkuk Belgesi düzenlendiğini, ...Gümrük Müdürlüğünün 19.03.2021 tarihli talimatı ile 23.03.2021 tarihli imha kararı Uyarınca Masrafları müvekkil şirket tarafından karşılanmak suretiyle konteynerdan çıkan 1 kap alüminyum kablo imha edildiğini, İmha işlemi sebebiyle ortaya çıkan gümrük hizmet bedeli, imha hizmet bedeli, yolluk ücreti ve ardiye masrafı müvekkili tarafından karşılandığını ve tüm bedellerin eksiksiz olarak ödendiğini beyanla; davanın kabulünü, davalı tarafın TTK'dan doğan yükümlülüğünü yerine getirmemesinden kaynaklı olarak fazlaya dair her türlü dava ve talep haklarımız saklı kalmak kaydıyla ve harca esas değer olmak üzere müvekkilinin yoksun kaldığı 25.020-Kg alüminyum kablo karşılığında ödenen 500,00 USD'nin 02.03.2021 tarihinden itibaren işleyecek USD Mevduata Bankalarca Fiilen Uygulanan Azami Yıllık Faizi ile fiili ödeme günündeki kur üzerinden ödenmesini, Gümrük Hizmet Bedeli olarak ödenen 472,00-TL, İmha Hizmet Bedeli olarak ödenen 5.310,00-TL, Yolluk ücreti olarak ödenen 100,00-TL, Ardiye masrafı olarak ödenen 6.086,43-TL olmak üzere toplam 11.498,43 TL'nin 30.03.2021 tarihinden itibaren işleyecek ticari temerrüt faizi ile birlikte davalıdan alınarak müvekkiline ödenmesini, yargılama giderleriyle, avukatlık ücretinin davalı tarafa yükletilmesi yönünde karar verilmesini talep etmiştir.
+
+CEVAP:
+Davalı vekili cevap dilekçesinde özetle; Davaya konu taşımanın deniz ticaretine ilişkin olduğundan bu durumun ihtilaf dışı olduğunu, bu nedenle davanın Deniz İhtisas Mahkemelerinde ya da Deniz İhtisas Mahkemesi olmayan yerlerde Deniz İhtisas Mahkemesi Sıfatıyla Ticaret Mahkemesinde açılması gerektiğini beyanla, davanın görevli mahkemede açılmamış olması, pasif husumet yokluğu nedeniyle, yetki itirazında bulunduğu, davanın belirsiz alacak davası olarak açılmış olmasından dolayı davanın usulden reddini, yargılama gideri ile vekalet ücretinin karşı tarafa yükletilmesi yönünde karar verilmesini talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Davanın; davacı limited şirketinin karşı tarafın ilgili sefer sayılı gemisinin taşıma senedine bağlı olarak konteynır'ın manifestolu teslimi ile tüm malın bedeli imha ve gümrüğe terk işlemleri nedeniyle katlanmak zorunda kaldığı gümrük hizmet bedeli, yolluk ücreti, imha bedeli ve ardiye bedelinin tahsilinden ibaret olduğu anlaşılmıştır.
+Türk Ticaret Kanunun 1247/1 maddesi;
+"(1) Deniz yoluyla yolcu taşıma sözleşmesi, yolcunun veya yolcu ve bagajının deniz yolu ile taşınması için, taşıyan tarafından veya onun adına ve hesabına yapılan sözleşmedir.
+(2) Devlet ve diğer kamu tüzel kişileri tarafından yapılan ticari yolcu taşıma sözleşmelerine de bu Bölüm hükümleri uygulanır.
+(3) Hava yastıklı araçlar ile yapılan yolcu taşıması bu Bölüm hükümlerine tabi değildir." hükümlerini içermektedir.
+Davaya konu uyuşmazlığın çözümünde deniz ticaretine ilişkin hükümlerin uygulanması gerekmekte olup, taraflar arasındaki uyuşmazlığı çözme görevi Denizcilik İhtisas Mahkemesine aittir.
+TTK m.5/2 uyarınca, bir yerde ticaret davalarına bakan birden çok Asliye Ticaret Mahkemesi varsa HSK tarafından Asliye Ticaret Mahkemelerinden biri veya bir kaçı deniz ticaretine ilişkin hukuk davalarına bakmakla görevlendirilebilir. Bu kapsamda, İstanbul ili sınırlarında görev yapmak üzere deniz ticaretinden doğan uyuşmazlıklara bakmak üzere İstanbul 17.Asliye Ticaret Mahkemesi görevlendirilmiştir.
+Yukarıda belirtilen açıklamalar doğrultusunda ihtisas mahkemesi olarak İstanbul 17. Asliye Ticaret Mahkemesi belirlendiğinden ve davanın İstanbul 17. Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerektiği anlaşılmakla, mahkememizce görev dava şartı yokluğu sebebiyle davanın usulden reddine karar verilmesi gerektiği sonuç ve kanaatine varılmakla;
+HÜKÜM:
+1)İş bu davaya bakmaya Mahkememiz görevli olmadığından HMK 'nun 114/1-c ve 115/2 madde uyarınca Mahkememizin GÖREVSİZLİĞİ sebebiyle davanın dava şartı yokluğundan USULDEN REDDİ ile Mahkememizin GÖREVSİZLİĞİNE, görevli İSTANBUL 17. ASLİYE TİCARET MAHKEMESİ olduğuna,
+2-)H.M.K.'nun 20. maddesi uyarınca taraflardan birinin, bu karar verildiği anda kesin ise bu tarihten itibaren, süresi içerisinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içerisinde Mahkememize başvurarak dosyanın görevli ve yetkili Mahkemesine gönderilmesini talep ettikleri takdirde dosyanın görevli mahkemeye gönderilmesine, süresi içerisinde talep olmaması halinde dosyanın Mahkememizce re'sen ele alınarak davanın açılmamış sayılacağı hususunda karar verileceğinin ihtarına,
+3-)Yargılama giderleri, harç ve vekalet ücreti hususunun H.M.K'nun 331. maddesi uyarınca davaya görevli ve yetkili mahkemede devam edilmesi halinde o mahkemede, davaya başka bir mahkemede devam edilmediği takdirde dosya ele alındığında davanın açılmamış sayılmasına karar verilmesi halinde mahkememizce değerlendirilmesine,
+Taraf davacı ve davalı vekillerinin, tarafların gerekçeli kararı tebliğ tarihinden itibaren iki hafta içerisinde mahkememize verecekleri bir dilekçe ile veya başka bir mahkeme aracılığı ile mahkememize gönderecekleri dilekçe ile HMK 341. madde uyarınca İstanbul Bölge Adliye Mahkemesi nezdinde istinaf yoluna başvurma hakları hatırlatılmak suretiyle karar verildi.21/01/2022
+
+Katip
+e-imzalı
+
+Hakim
+e-imzalı
