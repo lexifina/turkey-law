@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2021/3830 E. , 2022/472 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Erciş Ağır Ceza Mahkemesinin 2008/102 Esas – 2010/223 Karar sayılı ceza dosyası kapsamında, davacının kasten öldürmeye teşebbüs ve 6136 sayılı Kanuna muhalefet suçlarından 10.11.2007 – 19.12.2007 tarihleri arasında 1 ay 9 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 04.11.2010 tarihinde kesinleştiği, tutuklama tarihi itibariyle davanın yürürlükte bulunan 5271 sayılı Ceza Muhakemeleri Kanununa tabi olduğu anlaşılmakla;
+Davacının 2.000 TL maddi, 15.000 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece, 530,92 TL maddi, 3.000 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmesi üzerine dairemizce yapılan incelemede davacı hakkında 27.09.2010 tarihinde verilen hükmün 04.11.2010 tarihinde kesinleştiği, CMK’nın 142/1. maddesinde 1 yıllık süre geçtikten sonra 17.12.2014 tarihinde dava açılması nedeniyle davanın reddine karar verilmesi gerektiği gerekçesi ile hükmün bozulması üzerine yerel mahkemece duruşma açılıp, davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; mahkemece dava açma süresinin geçtiği gerekçe gösterilerek davanın reddine karar verilmesinde usule ve kanuna aykırı yön bulunmadığından, davacı vekilinin kesinleşen beraat kararının tebliğ edilmemesi nedeniyle dava açma süresinin başlamayacağına ilişkin tüm temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 24.01.2022 tarihinde oybirliğiyle karar verildi.
