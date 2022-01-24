@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/5794 E. , 2022/1151 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Oluşa ve dosya kapsamına göre; olay tarihinde 15 yaşından küçük olan mağdurenin sanık ile arkadaş olduğu ve evden kaçarak sanığın ailesi ikametine gidip bir gün orada kaldığı sanığın annesinin mağdurun yaşının küçük olduğunu anlamasıyla bir gün sonra mağduru annesine teslim ettiği olayda; dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 01.12.2015 tarihli 2014/14-198 Esas 2015/428 Karar, 17.02.2015 tarihli 2014/14-307 Esas 2015/8 sayılı Kararları nazara alındığında, onbeş yaşını tamamlamamış olan mağdurenin kendi özgür iradesi ile serbestçe hareket etme hakkı, niteliği itibariyle üzerinde mutlak surette tasarrufta bulunabileceği bir hak olmadığından, bu hakkının ihlaline yönelik olarak suça sanık tarafından gerçekleştirilen eylemle ilgili gösterdiği rıza hukuken geçerli sayılmadığından, sanığın eyleminin 5237 sayılı TCK.nın 109/1,3-f maddesinde düzenlenen kişiyi hürriyetinden yoksun kılma suçunu oluşturduğu gözetilmeden, suç vasfında yanılgıya düşülerek sanığın TCK.nın 234/3. maddesi gereğince beraatine karar verilmesi,
+Yasaya aykırı, mağdur vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321 maddesi gereğince BOZULMASINA, 24.01.2022 gününde oybirliğiyle karar verildi.
