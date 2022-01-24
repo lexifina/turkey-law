@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/9163 E. , 2022/560 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat talebinin dayanağı olan ... 9. Ağır Ceza Mahkemesinin 2014/9 - 2015/306 sayılı ceza dosyası kapsamında, davacının silahla yağma suçundan 30/10/2013 - 21/03/2014 tarihleri arasında 142 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 04/09/2015 tarihinde kesinleştiği, gözaltı tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 150,00 TL maddi, 20.000,00 TL manevi tazminatın ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece davanın reddine hükmedildiği anlaşılmakla;
+Davalı vekilinin temyiz isteminin vekalet ücreti ile sınırlı olduğu belirlenerek yapılan incelemede;
+Davanın tümüyle reddedilmesi karşısında, yargılama sırasında kendisini vekil ile temsil ettiren davalı kurum lehine, yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücreti takdir edilmesi gerekirken, dilekçe yazım ücretine hükmedilmesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün 3. paragrafının “Yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 3.600,00 TL vekalet ücretinin davacıdan alınarak, hazineye verilmesine” şeklinde değistirilmesi suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 24/01/2022 tarihinde oybirliğiyle karar verildi.
