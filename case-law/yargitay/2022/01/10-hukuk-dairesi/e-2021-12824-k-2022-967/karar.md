@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2021/12824 E. , 2022/967 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+İlk Derece
+Mahkemesi :... 6. İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı fer'i müdahil kurum vekilince istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 3. Hukuk Dairesince başvurunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 3. Hukuk Dairesince verilen kararın temyizen incelenmesinin fer'i müdahil Kurum vekili tarafından istenmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre fer'i müdahil Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+2-5510 sayılı Kanun'un Geçici 7. maddesi yollamasıyla uygulanan mülga 506 sayılı Kanun'un 60/G maddesinde "Bu maddenin uygulanmasında; 18 yaşından önce malullük, yaşlılık ve ölüm sigortalarına tabi olanların sigortalılık süresi, 18 yaşını doldurdukları tarihte başlamış kabul edilir. Ancak bu tarihten önceki süreler için ödenen malullük, yaşlılık ve ölüm sigortaları primleri prim ödeme gün sayılarının hesabına dahil edilir" hükmü öngörülmüştür. Maddedeki "malullük, yaşlılık ve ölüm sigortalarına tabi olanlar" sözcüklerinin, sigortalılar yararına bir yorumla, tabi olması gerekenleri de kapsadığının kabulü gerekir. Öte yandan, aynı kanunun Geçici 54. maddesi kapsamında 01.04.1981 tarihinden önce malullük, yaşlılık ve ölüm sigortalarına tescili bulunanlar için bu maddenin yani 18 yaş sınırının uygulanmayacağı belirtilmiştir.
+Buna göre; 08.01.1969 doğumlu olan davacı yönünden sigortalılık başlangıç tarihinin 18 yaşını doldurduğu 8.1.1987 olarak kabulü, bu tarihten önceki hizmet sürelerinin ise, yalnızca prim ödeme gün sayısına dahil edilmesi gerekirken yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370. maddesi gereğince düzeltilerek onanmalıdır.
+O hâlde, fer'i müdahil Kurum vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve ... Bölge Adliye Mahkemesi 3 Hukuk Dairesinin istinaf başvurusunun esastan reddine ilişkin kararı kaldırılarak İlk Derece Mahkemesince verilen hüküm düzeltilerek onanmalıdır.
+S O N U Ç : Hükmün 1 numaralı kısmının HMK’nın 373/1. maddesi gereği silinerek yerine “1-Davanın kabulü ile; ... sicil numaralı davacının ... işyeri sicil numaralı işyerinden 19/09/1984 - 19/02/1985 tarihleri arasında çalıştığının tespitine, 506 sayılı Yasanın 60/G maddesi uyarınca sigortalılık başlangıç tarihinin 18 yaşını doldurduğu 8.1.1987 tarihi olduğunun ve bu tarihten önce olan davalı iş yerinde çalışması yönünden sigorta prim ödeme gün sayısının hesabına dahil edilmesi gerektiğinin tespitine,” ibarelerinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, dosyanın kararı veren ilk derece mahkemesine gönderilmesine, 24.01.2022 gününde oybirliğiyle karar verildi.
