@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2018/1272 E. , 2022/998 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Defter, kayıt ve belgeleri gizleme, sahte fatura düzenleme
+HÜKÜMLER : Beraat
+
+Gerekçeli karar başlığında 2006 gösterilen suç tarihinin, 2006 ve 2007 takvim yıllarında sahte fatura düzenleme suçları yönünden en aleyhe kabulle sırasıyla 31.12.2006 ile 31.12.2007 olarak, defter, kayıt ve belgeleri gizleme suçu yönünden ise 08.11.2011 olduğu belirlenerek yapılan incelemede;
+Sanık ...’ya yüklenen “defter, kayıt ve belgeleri gizleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanığın sorgusunun yapıldığı 14.06.2012 tarihinden, sanıklar ..., ... ve ...’ya yüklenen “2006 ve 2007 takvim yıllarında sahte fatura düzenleme” suçlarının Kanundaki cezalarının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen olağan ve olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 24.01.2022 tarihinde oy birliğiyle karar verildi.
