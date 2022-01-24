@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2021/7753 E. , 2022/737 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin ve ecrimisilin tahsili kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda; Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 1. Hukuk Dairesinin istinaf isteminin esastan reddine dair karar ile birlikte ... Asliye Hukuk Mahkemesince 2017/449 E. - 2019/361 K sayılı kararının yargıtayca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin ve ecrimisilin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 1. Hukuk Dairesi’nce 6100 sayılı HMK‘nın 353/1-b-1 maddesi gereğince esastan reddine karar verilmiş olup; hüküm, davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre dava konusu Muş İli, ... İlçesi, Sultanlı Köyü, 169 parsel sayılı taşınmazın mahallinde yapılan keşif sonucu dava tarihindeki değerinin tespitine ve alınan rapor uyarınca bedelin ve ecrimisilin davalı idareden tahsiline, el atılan taşınmaz nehir yatağına dönüştüğünden, tapudan terkinine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davalı idare harçtan muaf olduğundan harç alınmamasına, 24/01/2022 gününde oybirliğiyle karar verildi.
