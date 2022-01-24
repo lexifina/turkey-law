@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2021/21669 E. , 2022/1296 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasa ile değişik 5607 sayılı Yasanın 5/2. maddesinin "Yedinci fıkrası hariç, 3 üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine;
+a) Soruşturma evresi sona erinceye kadar ödediği takdirde, hakkında bu Kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında,
+b) Kovuşturma evresinde hüküm verilinceye kadar ödediği takdirde, hakkında bu Kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza üçte bir oranında indirilir. Bu husus, soruşturma evresinde Cumhuriyet Savcısı tarafından şüpheliye ihtar edilir. Soruşturma evresinde ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır." hükmünü içermesi karşısında;
+Sanığın kovuşturma aşamasında suç konusu eşyanın gümrükleniş değerin iki katı tutarı yatırarak 06.10.2020 tarihli ödeme makbuzunu dosyaya ibraz ettiği gözetilerek, cezasından 5607 sayılı Yasanın 5/2. maddesi gereğince üçte bir oranında indirim yapılması gerektiğinin gözetilmemesi,
+2- Sanık hakkında kısa süreli hapis cezasının 5237 sayılı TCK'nun 50. maddesinde düzenlenen seçenek yaptırımlarına çevrilip çevrilmeyeceğinin karar yerinde değerlendirilmemesi,
+3- 5237 sayılı TCK’nun 51. maddesinin 1. fıkrasının (a) bendinde; sanığın daha önce üç aydan fazla hapis cezası ile cezalandırılmamış olması koşulu ve (b) bendinde; suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işleyemeyeceği konusunda mahkemede bir kanaatin oluşması hükmü getirilmiş olmakla, adli sicil kaydına göre ertelemeye engel sabıkası olmayan sanığın suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği konusunda mahkemede bir kanaatin oluşup oluşmamasına göre hapis cezasının ertelenmesine karar verilip verilmeyeceğinin tartışılması gerektiği gözetilmeden, yazılı şekilde karar verilmesi.
+4- Hükmün açıklanmasının geri bırakılmasına karar verilmesini kabul ettiğini beyan eden, adli sicil kaydında sabıkası olmayan ve Gümrük İdaresince hesaplanan gümrüklenmiş değerin iki katı olan miktarı da kamu veznesine ödediği için bu haliyle tarafınca giderilecek kamu zararı bulunmayan sanık hakkında, 5271 sayılı CMK'nun 231/6. madde ve fıkrası kapsamında objektif ve subjektif şartlar değerlendirilip gerekçelendirilmeden hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+5- Katılan kurum lehine karar tarihinde geçerli olan vekalet ücreti yerine, 18.12.2014 tarihli karara ilişkin vekalet ücretine hükmedilmesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 24.01.2022 tarihinde oy birliğiyle karar verildi.
