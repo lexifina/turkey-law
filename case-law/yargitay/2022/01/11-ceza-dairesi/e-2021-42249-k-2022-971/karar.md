@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2021/42249 E. , 2022/971 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+HÜKÜM : Beraat
+
+İstanbul Cumhuriyet Başsavcılığına hitaben yazılan 18.12.2014 tarih ve 73397930 sayılı suç duyurusu konulu yazıda, açılacak kamu davasına ilişkin tüm işlemlerden görevli ve yetkili İstanbul Defterdarlığı Muhakemat Müdürlüğünün haberdar edilmesi gerektiğinin belirtilmesi nedeniyle; bu kurum yerine duruşma gününün İstanbul Vergi Dairesi Başkanlığı Fatih Uygulama Grup Müdürlüğüne bildirilmesi usulsüz olup, tebliğnamedeki ret isteyen düşünceye iştirak edilmemiştir.
+İstanbul Muhakemat Müdürlüğüne gerekçeli kararı içerir tebligat yapılmadığı anlaşıldığından, öğrenme üzerine hükmün yasal süresinde temyiz edildiği ve 5271 sayılı CMK’nin kanun yollarına başvurma başlıklı 260/1. maddesindeki “Hakim ve mahkeme kararlarına karşı Cumhuriyet savcısı, şüpheli ve bu kanuna göre katılan sıfatını almış olanlar ile katılma isteği karara bağlanmamış, reddedilmiş veya katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolları açıktır” hükmü karşısında; katılan sıfatını alabilecek surette suçtan zarar görmüş olan ve kovuşturma aşamasında usulüne uygun olarak duruşmadan haberdar edilmediği için davaya katılma talebinde bulunamayan şikâyetçi İstanbul Muhakemat Müdürlüğünün kanun yollarına başvurma hakkı bulunduğu belirlenerek yapılan incelemede;
+Kovuşturmanın her aşamasında kamu davasına katılma hakkı bulunan şikâyetçi kuruma duruşma gününün usulen bildirilip davaya katılma, iddia ve delillerini sunma olanağı sağlanmadan hüküm kurulması suretiyle 5271 sayılı CMK’nin 234/1-b maddesine aykırı davranılması,
+Yasaya aykırı, şikayetçi İstanbul Muhakemat Müdürlüğü vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 24.01.2022 tarihinde oy birliğiyle karar verildi.
