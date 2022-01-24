@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/19686 E. , 2022/1196 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5846 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın yetkilisi olduğu ... adlı iş yerinde yapılan arama neticesinde 107 adet bandrolsüz ve korsan basım kitap ele geçirildiği iddiasıyla açılan kamu davasında, şikayetçi ... Meslek Birliği vekilinin 6 aylık kanuni şikayet süresi içerisinde hak sahipliğini ispatlamaya yönelik hukuken geçerli belgelerini sunduğu anlaşılmakla, sanık hakkında 5846 sayılı Kanunun suç tarihinde yürürlükte bulunan 71/1 ve 81/13. maddelerinin uygulanması gerekmekte ise de, hükümden sonra 17/07/2020 tarih ve 31188 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 12.06.2020 tarih ve 2019/74 E., 2020/29 K. sayılı kararı ile, 5846 sayılı Fikir ve Sanat Eserleri Kanunu'nun 23/01/2008 tarihli ve 5728 sayılı Kanunun 143. maddesiyle değiştirilen 81’inci maddesinin on üçüncü fıkrasında düzenlenen “Bandrol yükümlüğüne aykırılığın aynı eserle ilgili olarak 71’inci maddenin birinci fıkrasının (1) numaralı bendinde tanımlanan suçla birlikte işlenmesi halinde, fail hakkında sadece 71’inci maddeye göre cezaya hükmolunur. Ancak; verilen ceza üçte biri oranında artırılır.” hükmünün iptal edilmiş olması da gözetilerek sanığın eyleminin 5728 sayılı Kanunla değişik 5846 sayılı Kanunun 81/4. maddesine uyduğu halde yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca, isteme kısmen uygun olarak BOZULMASINA, yeniden yapılacak yargılamada CMUK’nun 326/son maddesinin gözetilmesine, 24/01/2022 tarihinde oy birliği ile karar verildi.
