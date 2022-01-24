@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2019/5913 E. , 2022/1184 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Hükmolunan cezanın tür ve miktarına göre sanık ...’ın duruşmalı inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 318. maddesi uyarınca REDDİNE,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Oluşa, katılanın aşamalardaki beyanlarına ve tüm dosya kapsamına göre, olay günü saat 21.00 sıralarında arkadaşlarıyla alışveriş merkezinden çıkıp yakınlardaki metroya binmek için yürüyen katılanı, bir kısım sanıkların önce dövdükleri ardından zorla araçlarına bindirip olay yerinden ayrıldıkları daha sonra diğer sanıkların bulundukları eve götürüp burada da yaklaşık dört saat boyunca sanıkların alıkoyarak, silah gösterip katılanı darp ettikleri, yapılan ihbar üzerine kolluğun sanıklara ulaştığı ve sanıkların saat 01.00 sıralarında katılanı üniversitenin girişinde yaralı halde bıraktıkları olayda, suçun işleniş şekli, kasıtlarının yoğunluğu katılanın adli raporundaki yaralanmalarının niteliği ve atılı suçun silahla ve birden fazla kişi ile birlikte işlenmesi karşısında, TCK'nın 3 ve 61. maddeleri gereğince temel ceza belirlenirken, hem aynı
+Kanunun 109/3-a-b maddesindeki birden fazla nitelikli halin gerçekleştiği hem de yukarıdaki diğer hususların bulunduğu gözetilerek, temel hapis cezasının alt sınırdan uzaklaşmak suretiyle tayin edilmesi gerektiğinin gözetilmemesi suretiyle sanıklar hakkında eksik ceza tayini,
+Yasaya aykırı, katılan ... vekili, sanıklar ... ve ... müdafii, sanık ..., sanık ... ve müdafii, sanıklar ..., ..., ..., ... ve ... müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 24.01.2022 gününde oybirliğiyle karar verildi.
