@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2021/11378 E. , 2022/982 K.
+
+"İçtihat Metni"ahkemesi : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+İlk Derece
+Mahkemesi : ... 1. İş Mahkemesi
+
+Dava, 11.05.1991 tarihinin sigorta başlangıcı olduğunun tespiti ile 11.05.1991 tarihinde 1 günlük çalışmanın tespiti istemlerine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı Kurum vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın, davalılar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6552 sayılı Kanunun 11.09.2014 günü yürürlüğe giren 64. maddesiyle 5521 sayılı İş Mahkemeleri Kanununun 7. maddesine eklenen 4. fıkrada, hizmet akdine tabi çalışmaları nedeniyle zorunlu sigortalılık sürelerinin tespiti talebi ile işveren aleyhine açılan davalarda, davanın Kurum'a re'sen ihbar edileceği, ihbar üzerine davaya davalı yanında fer'î müdahil olarak katılan Kurum'un, yanında katıldığı taraf başvurmasa dahi kanun yoluna başvurabileceği belirtilmiştir.
+Buna karşın, eldeki dava, kanun koyucunun gerçekleştirdiği düzenlemede öngörülen hizmet akdine tabi çalışmaları nedeniyle zorunlu sigortalılık sürelerinin tespiti değil, işverence yasal süresinde verilmekle zorunlu sigortalılık tescilinin dayanağını oluşturan bildirgede işe giriş günü olarak yazılı tarihin Kurumca kabul edilmemesi neticesinde anılan 1 günlük çalışma süresinin geçerliliğinin tespiti niteliğinde olduğundan 5521 sayılı Kanunun 7/4. maddesi kapsamı dışında bulunduğu belirgin olmakla, İlk Derece Mahkemesince, Kurum'un feri müdahil olarak benimsenmesi, vekalet ücreti ve yargılama giderlerinden sorumlu tutulmamış olması ile kurumun karar başlığındaki sıfatının feri müdahil olarak gösterilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun 370. maddesi gereğince verilen karar, düzeltilerek onanmalıdır.
+SONUÇ : İlk Derece Mahkemesi gerekçeli karar başlığındaki '' fer'i müdahil '' sözcüklerinin silinerek yerine ''davalı: ...'' sözcüklerinin yazılmasına; yine hüküm fıkrasının 2. 3. ve 4. bentlerinde yer alan “davalıdan” ibaresinin silinerek yerine, “davalılardan” sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, temyiz harcının istek halinde ilgilisine iadesine, 24/01/2022 gününde oybirliğiyle karar verildi.
