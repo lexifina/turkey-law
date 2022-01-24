@@ -1,0 +1,14 @@
+{
+  "court": "Diyarbakır Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Diyarbakır Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/2244",
+  "karar_no": "2022/241",
+  "decision_date": "2022-01-24",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=728352500",
+  "source_id": "728352500",
+  "source_sha256": "38ab4bc88b1d5b3386da3d988ad300c11fec734388b27c08ec64c55c285e7600",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:728352500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
