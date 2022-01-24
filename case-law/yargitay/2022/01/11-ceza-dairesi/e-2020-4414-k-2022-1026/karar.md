@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2020/4414 E. , 2022/1026 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK’nin 231/8-son cümlesi uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 08.12.2011 tarihinden, denetim süresi içinde ikinci suçun işlendiği 19.04.2014 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+1)Türkiye Cumhuriyeti Anayasası'nın 141/3, CMK'nin 34 ve 230. maddeleri uyarınca mahkeme kararlarının Yargıtay denetimine imkan sağlayacak biçimde açık ve gerekçeli olması, gerekçe bölümünde iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi, bu delillere göre ulaşılan sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması, delillerle sonuç arasında bağ kurulması gerekirken; açıklanan ilkelere uyulmadan gerekçeden yoksun hüküm kurulması yasaya aykırı,
+2)Sanığa isnat edilen ve üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren resmi belgenin düzenlenmesinde yalan beyan suçundan dolayı kurulan hükümden sonra 16.03.2021 tarih ve 31425 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 14.01.2021 tarihli 2020/81 Ebab ve 2021/4 Karar sayılı kararı ile 5271 sayılı Ceza Muhakemesi Kanunu'na 17.10.2019 tarih ve 7188 sayılı Kanun'un 31. maddesiyle eklenen geçici 5. maddesinin (d) bendinde yer alan "hükme bağlanmış" ibaresinin basit yargılama usulü yönünden Anayasa'ya aykırı bulunarak iptal edilmiş olması karşısında, sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükmün BOZULMASINA, 24.01.2022 tarihinde oy birliğiyle karar verildi.
