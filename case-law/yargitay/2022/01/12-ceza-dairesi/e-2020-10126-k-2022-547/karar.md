@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2020/10126 E. , 2022/547 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Iğdır 1. Asliye Ceza Mahkemesinin 2008/484 Esas – 2012/273 Karar sayılı ceza dosyası kapsamında, davacının kişiyi hürriyetinden yoksun kılma suçundan 10.06.2008-11.06.2008 tarihleri arasında 2 gün tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, davanın tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK hükümlerine tabi olduğu anlaşılmakla;
+Davacının 5.000,00 TL maddi, 5.000,00 TL manevi tazminatın tutuklama tarihinden işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece, davacının ve vekilinin hüküm duruşmasında davadan feragat ettikleri gerekçesi ile davanın reddedine hükmedilmiş olup,
+Gerekçeli karar başlığında, ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün ''kanun dışı yakalanan veya tutuklanan kişilere tazminat verilmesi'' olarak yazılması, mahallinde düzeltilebilir yazım yanlışlığı olarak kabul edilmiştir. Avukatlık Asgari Ücret Tarifesinin 6. maddesinde, anlaşmazlık feragat nedeniyle ön inceleme tutanağı imzalanıncaya kadar giderilirse tarife hükümleriyle belirlenen ücretin yarısına hükmolunacağı belirtilmiş ve 6100 sayılı HMK'nın 137 vd. maddelerinde ön incelemenin kapsamı ve yapılacak işlemlerle incelenecek hususlara yer verilmiş ise de, CMK'nın 141 vd. maddeleri uyarınca açılan tazminat davalarında HMK'nın 137 vd. maddeleri hükümleri, dolayısıyla ön incelemeye ilişkin usul ve esaslar uygulanamayacağı, vekalet ücretinin tamamına hükmedilmesi gerekirken maktu vekalet ücretinin yarısına hükmedilmesi temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahkemece feragat nedeni ile davanın reddine karar verilmesinde usul ve kanuna aykırı yön bulunmadığından, davacı vekilinin tüm temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 24/01/2022 tarihinde oybirliğiyle karar verildi.
