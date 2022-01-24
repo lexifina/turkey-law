@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2020/16499 E. , 2022/781 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL (KAPATILAN) 65. Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Denetimli serbestlik tedbirine uyulmaması üzerine mahkûmiyet
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+7201 sayılı Tebligat Kanunu'nun 21/1. maddesine göre usulüne uygun tebliğ yapılabilmesi için, kendisine tebligat yapılacak kimse veya belirtilen maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirmesi gerektiğinden,
+Sanığın yokluğunda verilen 31/01/2013 tarihli hükmün açıklanmasının geri bırakılması kararının Tebligat Kanunu'nun 21. maddesi uyarınca yapılan tebliğ evrakında, muhatabın adreste bulunmama sebebinin sorulduğu ve keyfiyetin haber verildiği konuşusunun kim olduğunun (isimden ve imzadan imtina etmiş olsa dahi daire numarası vs gibi ayırt edici hiçbir özelliğin) belirtilmediği, bu yönüyle yapılan tebliğ işleminin usulsüz olduğu ve bu nedenle kararın da usulsüz olarak kesinleştirildiği dolayısıyla bu kararın kesinleşmediği, buna bağlı olarak da sanığa verilen 01/12/2015 tarihli mahkûmiyet kararının hukuki değerden yoksun olduğu anlaşılmakla, sanığın temyiz dilekçesinin, 31/01/2013 tarihli hükmün açıklanmasının geri bırakılması kararına yönelik olduğu kabul edilerek yapılan incelemede;
+Hükmün açıklanmasının geri bırakılması kararlarının CMK'nın 231. maddesinin 12. fıkrası gereğince itiraz kanun yoluna tabi bulunması nedeniyle, dosyanın incelenmeksizin mahalline İADESİNE, 24.01.2022 tarihinde oy birliği ile karar verildi.
