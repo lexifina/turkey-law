@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2020/8523 E. , 2022/810 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki tapu sicilinin hatalı tutulması nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 4. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... Asliye Hukuk Mahkemesince 2017/168 Esas - 2018/35 Karar sayılı kararının Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, tapu sicilinin hatalı tutulması nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+İlk derece mahkemesince, davanın kabulüne ilişkin olarak verilen karara karşı, davalı Hazine vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince esastan reddine karar verilmiş olup hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Dosyanın incelenmesinden, ... İli, ... İlçesi, ... Köyünde bulunan 16 parsel sayılı 167.600,00 m² yüzölçümlü taşınmazın 16.12.2013 tarihinde alım işlemi ile davacı adına tescil edildiği, 23.02.2017 tarihinde taşınmazın yüzölçümünün 98.000,00 m² olarak düzeltildiği, davacının yüzölçümünde meydana gelen azalma nedeniyle uğradığı zararın tazmini istemli eldeki davanın 06.06.2017 tarihinde açıldığı anlaşılmıştır.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, arazi niteliğindeki ... İli, ... İlçesi, ... Köyü, 16 parsel sayılı taşınmaza gelir metodu esas alınarak değer biçilmesine ve alınan rapor uyarınca bedelinin tahsiline ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK’nın 370. maddesi gereğince ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 25/01/2022 gününde oybirliğiyle karar verildi.
