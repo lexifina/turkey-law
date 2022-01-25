@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2021/6214 E. , 2022/788 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın davalı ... yönünden pasif husumet yokluğundan reddine, davalı ... yönünden kabulüne ilişkin ilk derece mahkemesinin kararına karşı, davacı ve davalı ... vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 3. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte ... 4. Asliye Hukuk Mahkemesi'nin 2018/35 E. - 2020/205 K. sayılı kararının Yargıtay'ca incelenmesi davacı ve davalı ... vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın davalı ... yönünden pasif husumet yokluğundan reddine, davalı ... yönünden kabulüne ilişkin olarak verilen karara karşı, davacı ve davalı ... vekillerince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 3. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davacı ve davalı ... vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... İlçesi, ... Mahallesi, 858 ada, 70 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanunu'nun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve alınan rapor uyarınca bedelinin davalı idareden tahsiline ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı ve davalı ... vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davalı ...'ndan aşağıda yazılı kalan harcın alınmasına, davacıdan peşin alınan temyiz ve taraflardan peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, 25/01/2022 gününde oybirliğiyle karar verildi.
