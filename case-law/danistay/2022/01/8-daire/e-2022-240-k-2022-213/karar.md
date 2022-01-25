@@ -1,0 +1,14 @@
+Danıştay 8. Daire Başkanlığı 2022/240 E. , 2022/213 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2022/240
+Karar No : 2022/213
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ
+
+Davacı … tarafından, 27. dönem Polis Meslek Eğitim Merkezi Sınavı ön sağlık kontrolünde "Polis Meslek Eğitim Merkezi Öğrenci Adayı Olamaz" kararı verilmesine ilişkin işlemin iptali istemiyle … Genel Müdürlüğü'ne karşı açılan davada; dava konusu ilişik kesme işlemi Ankara İlinde bulunan Polis Akademisi Başkanlığı'nda tesis ve ilan edildiği kanaatine varılmakla, uyuşmazlığın görüm ve çözümünde Ankara İdare Mahkemelerinin yetkili olduğuna ilişkin İstanbul 10. İdare Mahkemesi'nin 31/03/2021 tarih ve E:2021/405 K:2021/474 sayılı yetki ret kararı ile dava konusu işlemin, davacının ön sağlık kontrolünü yapan İstanbul Arnavutköy Polis Meslek Eğitim Merkezi 1. Komisyonunca tesis edilmiş olması karşısında, uyuşmazlığın görüm ve çözümünde 2577 sayılı İdari Yargılama Usulü Kanunu'nun 32. maddesinin 1. fıkrası uyarınca dava konusu işlemi tesis eden Arnavutköy Polis Meslek Eğitim Merkezi'nin bulunduğu yer olan İstanbul İlinin idari yargı yetkisi bakımından bağlı olduğu idare mahkemesi olan İstanbul İdare Mahkemesinin yetkili olduğu olduğuna ilişkin Ankara 16. İdare Mahkemesi'nin 30/12/2021 tarih ve E:2021/2339, K:2021/2740 sayılı kararı üzerine ortaya çıkan yetki uyuşmazlığında, 2577 sayılı Yasanın 43. maddesi uyarınca dava dosyası incelenerek işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanununun 32. maddesinde, "Göreve ilişkin hükümler saklı kalmak şartıyla bu Kanunda veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesinin, dava konusu olan idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesidir." hükmü yer almaktadır.
+Dosyanın incelenmesinden; 27. Dönem Polis Meslek Eğitim Merkezi Giriş Sınavı alımları kapsamında İstanbul Arnavutköy Polis Meslek Eğitim Merkezi Müdürlüğü 1. Komisyonunda sağlık kontrolünden geçen davacının, ön sağlık kontrolü aşamasında "sol ayak düz taban" olduğunun tespit edildiği ve ilgili mevzuatta yer alan gerekli şartları taşımadığından bahisle polis meslek eğitim merkezi öğrenci adayı olamayacağına yönelik olarak tesis edilen İstanbul Arnavutköy Polis Meslek Eğitim Merkezi Müdürlüğü'nün 05/03/2021 tarihli kararının iptali istemiyle açıldığı anlaşılan davanın görüm ve çözümünde, yukarıda yer verilen genel yetki kuralı uyarınca işlemi tesis eden idari merciin bulunduğu yer idare mahkemesi olan İstanbul İdare Mahkemesi'nin yetkili olduğu sonucuna ulaşılmıştır.
+Açıklanan nedenlerle, dava konusu uyuşmazlığın görüm ve çözümünde İstanbul İdare Mahkemesi'nin yetkili olduğunun belirlenmesine, dosyanın İstanbul 10. İdare Mahkemesi'ne gönderilmesine, kararın Ankara 16. İdare Mahkemesi'ne ve taraflara bildirilmesine, 25/01/2022 tarihinde oy birliğiyle karar verildi.
