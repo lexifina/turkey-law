@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2021/8689 E. , 2022/596 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 89/3-b, 62, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 17/10/2019 tarihli ve 7188 sayılı Kanunun 24. maddesi yeniden düzenlenmiş olan “Basit Yargılama Usulü” başlıklı 251. maddenin 1. fıkrasında yer alan “Asliye Ceza Mahkemesince iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı 2 yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir." şeklindeki düzenlemeye göre basit yargılama usulünün uygulanıp uygulanmama takdirinin mahkemeye bırakıldığı, bozma ilamına uyularak yapılan yargılamada mahkemece genel hükümlere göre yargılamaya devam edilmesine karar verildiği anlaşılmakla yapılan incelemede;
+Olay günü, gündüz vakti, meskun mahal içi, iki şeritli iki yönlü asfalt yolda sanığın sevk ve idaresindeki otomobil ile yolun solunda yer alan otoparka girmek için sola dönüş yaptığı sırada karşı istikamete ait şeride girmesi üzerine bu şeritte seyreden motosikletin sanığın aracına çarpması neticesinde motosiklet sürücüsünün hayati tehlikeye, 6. derece kemik kırığına ve duyu ve organlarından birinin işlevinin yitirilmesine neden olacak şekilde yaralanması ile sonuçlanan olayda, sanığın asli kusurlu olduğunun kabulü ile mahkumiyet kararı verilmesi bakımından mahkemenin takdirinde isabetsizlik görülmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanık müdafinin basit yargılama usulü uygulanması gerektiğine, kusura, eksik incelemeye, keşif yapılması gerektiğine, TCK'nın 50, 51. ve 231. maddelerinin uygulanmamasının doğru olmadığına ve sair nedenlere ilişkin temyiz itirazlarının reddi ile hükmün isteme aykırı olarak ONANMASINA; 25/01/2022 tarihinde oybirliğiyle karar verildi.
