@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2021/13651 E. , 2022/1363 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Dairemizin bozma ilamında belirtildiği üzere; sahte banka veya kredi kartı üretme, kabul etme ve sahte oluşturulmuş banka veya kredi kartı ile ATM cihazından para çekme ya da alışveriş yapma eylemlerinin mağduru sahte olarak oluşturulan kredi ya da banka kartıyla ilişkilendirilen banka veya finans kuruluşu olup, kartları sahte olarak basılması halinde TCK.nın 245/2. maddesi ile aynı bankanın birden fazla kartının değişik kişiler adlarına farklı zamanlarda basılması halinde aynı yasanın 43. maddesinin, bu şekilde üretilmiş aynı bankaya ait birden fazla kartın veya bir kartın değişik zamanlarda birden fazla kullanılması halinde ise, TCK.nın 245/3, 43. maddelerinin uygulanması gerektiği cihetle,
+Sanığın, aynı bankaya ait (farklı zamanlarda olup olmadığı tespit edilemeyen) sahte kredi kartlarını üretme eyleminden TCK'nın 245/2. maddesi, kredi kartlarının farklı tarihlerde birden fazla kullanılması eylemleri nedeniyle TCK.nın 245/3,43. maddeleri ve fıkrası uyarınca cezalandırılması gerektiği gözetilmeden, eylemlerin tek suç kabulüyle yazılı şekilde hüküm kurulması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak, yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre; sanık ve müdafinin eksik araştırmaya ve sübuta yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 25.01.2022 gününde oybirliğiyle karar verildi.
