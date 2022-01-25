@@ -1,0 +1,33 @@
+Danıştay 6. Daire Başkanlığı 2021/11046 E. , 2022/613 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2021/11046
+Karar No : 2022/613
+
+TEMYİZ EDEN (DAVACILAR) : 1- …
+2- …
+3- …
+4- …
+VEKİLLERİ : Av. …
+
+KARŞI TARAF (DAVALI) : … Belediye Başkanlığı - …
+VEKİLİ : Av. …
+
+MÜDAHİLLER (DAVALI YANINDA) : 1- … Enerji Üretim Bilişim ve İletişim Hiz. İnş. San. A.Ş.
+VEKİLİ : Av. …
+2- …
+VEKİLİ : Av. …
+
+İSTEMİN ÖZETİ : İstanbul İli, Bakırköy İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazda davacılara ait arsa paylarının 6306 sayılı Kanunun 6. maddesinin 1. fıkrası ile bu Kanunun Uygulama Yönetmeliğinin 15. maddesi hükmü gereğince, 2/3 çoğunlukla alınan karara katılmadıklarından bahisle, diğer hissedarlara açık artırma usulü ile 13/02/2020 tarihinde satışının gerçekleştirileceğine dair Bakırköy Belediye Başkanlığı İmar ve Şehircilik Müdürlüğünün … tarih ve … sayılı işlemin iptali istemiyle açılan davanın reddi yolundaki … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun kesin olarak reddine dair … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın davacılar tarafından temyiz edilmesi üzerine, 2577 sayılı İdari Yargılama Usulü Kanununun 48/6. maddesi uyarınca verilen temyiz isteminin reddine ilişkin anılan Bölge İdare Mahkemesi İdari Dava Dairesinin … tarih ve E:…, K:…, Temyiz No:… sayılı kararının, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
+
+SAVUNMALARIN ÖZETİ: Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ …'IN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi İdari Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Karar veren Danıştay Altıncı Dairesince, 2577 sayılı İdari Yargılama Usulü Kanununun 17/2. maddesi uyarınca duruşma yapılmasına gerek görülmeyerek, yürütmenin durdurulması istemi hakkında karar verilmeksizin, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği görüşüldü:
+Bölge İdare Mahkemesi İdari Dava Dairelerince verilen kararların temyiz yolu ile incelenerek bozulabilmeleri 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+… Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…, K:…, Temyiz No:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA, 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdari Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 25/01/2022 tarihinde oybirliğiyle kesin olarak karar verildi.
