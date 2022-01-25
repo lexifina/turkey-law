@@ -1,0 +1,18 @@
+7. Ceza Dairesi 2021/9001 E. , 2022/1578 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, nakil aracının iadesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Sanık ...'nun temyizi üzerine yapılan incelemede;
+Gıyabi kararı 11.11.2014 tarihinde tebellüğ eden sanığın yasal süresinden sonra 20.11.2014 tarihinde temyiz ettiği anlaşılmakla temyiz isteminin 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+II) Katılan ... İdaresi vekilinin temyizinin nakil aracının iadesi kararına yönelik olduğu kabul edilerek yapılan sınırlı incelemede;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan ... İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+III) Sanık ...'nın temyizi üzerine yapılan incelemede;
+1. Suç tarihi ve ele geçen eşyanın niteliğine göre sanığın eyleminin 11/04/2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. maddesi kapsamında kaldığı, ancak suç tarihinden sonra ise 28/06/2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan Yasanın 3/5, 3/10 madde ve fıkraları kapsamında bulunduğu,
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla,
+Suç tarihinde yürürlükte olan 6455 sayılı yasa ile değişik 5607 sayılı Yasa ile 6545 ve 7242 sayılı Yasalar ile değiştirilen 5607 sayılı Yasanın 3/18. maddesinin yollamasıyla 3/5, 3/10, 3/22, 5/2. maddelerinin somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanığın hukuki durumunun tayin ve takdiri ile 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2. Suçtan zarar görmeyen ... Kurumu'nun davaya katılmasına karar verilerek lehine vekalet ücretine hükmedilmesi,
+3. Nakil aracının emanet olarak alınması nedeniyle iadesine karar verilmiş ise de; kayıt malikinin beyanının alınmadığı anlaşılmakla, kayıt malikinin usulüne uygun tebligat ile duruşmadan haberdar edilip, dinlenilmesinin ardından davaya katılma hakkı tanınarak malen sorumlunun iyiniyetli 3. kişi durumunda olup olmadığı tespit edilerek, mahkemece suça konu aracın müsaderesi için gereken şartların gerçekleşip gerçekleşmediğinin değerlendirilmesinden sonra şartların oluştuğunun kabul edilmesi halinde 5237 sayılı TCK’nun 54/3. maddesi uyarınca müsaderenin hakkaniyete uygun olup olmadığı da tartışılarak sonucuna göre aracın müsadere edilip edilmeyeceğine karar verilmesi gerekirken eksik inceleme ve araştırma sonucu yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, sanık ...'nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 25.01.2022 tarihinde oy birliğiyle karar verildi.
