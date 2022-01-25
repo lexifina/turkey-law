@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/23660 E. , 2022/1426 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : İlk derece mahkemesinin kararı kaldırılarak sanık hakkında hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dosya kapsamına göre, iş yerine giden kolluk kuvvetlerine sanık tarafından masanın çekmecesinde bulunan 48 paket sigaranın rızaen teslim edilmesi şeklinde gerçekleşen olayda, sanığın aşamalarda değişmeyen savunmasında ele geçen sigaraları içmek için bulundurduğunu beyan ettiği gözetilerek, sanığa ait iş yerinde arama yapılmasına dayanak teşkil eden mahkemece verilmiş usulüne uygun bir arama kararı olmadığı gibi, gecikmesinde sakınca olduğu gerekçesiyle Cumhuriyet Savcısı tarafından da verilmiş bir yazılı arama izni ya da Cumhuriyet Savcısına ulaşılamaması nedeniyle kolluk amirince verilmiş yazılı arama emri de bulunmaması karşısında, hukuka aykırı arama sonucu ele geçen eşyanın yasak delil niteliğinde olduğu, bu eşyanın kaçak olmasının durumu değiştirmeyeceği nazara alındığında suça konu sigaraları sattığı yönünde ikrarı da bulunmayan sanığın beraatine karar verilmesi gerekirken, Anayasanın 38/2, 5271 sayılı CMK'nun 206/2-a, 217/2, 230/1. madde ve fıkralarına göre hukuka aykırı surette elde edilen delillere dayanılarak yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5271 sayılı CMK'nun 302/2. maddesi gereğince BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Yasanın 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın ... Bölge Adliye Mahkemesi 11. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 25.01.2022 tarihinde oy birliğiyle karar verildi.
