@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2021/5170 E. , 2022/791 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi
+
+Taraflar arasındaki imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, davalı idare vekilinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi'nin istinaf isteminin kısmen kabulü ile harcın maktu olması gerektiğinden bahisle HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın artırılması istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesinin 39. Hukuk Dairesince kısmen kabulü ile harcın maktu olması gerektiğinden bahisle HMK'nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında hüküm kurulmuş; karar, davalı idare vekilince temyiz edilmiştir.
+Dosya içindeki bilgi ve belgelere, kararın dayandığı gerekçeye göre; arsa niteliğindeki Maltepe İlçesi, Zümrütevler Mahallesi 1689 ada 3 parsel sayılı taşınmaza 6745 sayılı Kanunun 35. maddesi ile 2942 sayılı Yasaya eklenen geçici 12. maddesi uyarınca uygulamanın tapuda tescil edildiği tarih değerlendirme tarihi olarak esas alınıp, emsal karşılaştırması sonucu tespit edilen bedelin, Türkiye İstatistik Kurumu tarafından açıklanan Yurt İçi Üretici Fiyat Endeksi tablosuna göre dava tarihine güncellenmesi suretiyle değer biçilmesine ve bedelin davalı idareden tahsiline ilişkin ilk derece mahkemesinin kararına karşı yapılan istinaf başvurusunun kısmen kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 25/01/2022 gününde oybirliğiyle karar verildi.
