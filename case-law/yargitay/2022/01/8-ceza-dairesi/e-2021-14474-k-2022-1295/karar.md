@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2021/14474 E. , 2022/1295 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen kanıtlara, mahkemenin yargılama sonuçlarına uygun olarak oluşan kanaat ve takdirine göre sanığın sair temyiz itirazlarının reddine, ancak:
+Hüküm fıkrasının 5. bendinde hapis cezası adli para cezasına çevrilirken, uygulama maddesi olan TCK'nın 50/1-a madde ve fıkrası yerine TCK'nın 50. maddesi olarak gösterilmesi suretiyle CMK'nın 232/6. madde ve fıkrasına muhalefet edilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 5. bendinde yer alan ''TCK'nın 50. maddesi gereğince'' ibaresi çıkartılarak yerine "TCK'nın 50/1-a madde ve fıkrası" ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 25.01.2022 gününde oybirliğiyle karar verildi.
