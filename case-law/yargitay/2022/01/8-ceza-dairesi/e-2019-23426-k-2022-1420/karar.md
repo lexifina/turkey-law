@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/23426 E. , 2022/1420 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Oluşa, dosya kapsamına, katılanın aşamalardaki istikrarlı beyanlarına göre, olay tarihinde sanığın işletmekte olduğu çağrı merkezince mağdurun arandığı, arayan şahsın mağdura sigorta şirketinden aradığını, daha önceden sigorta başvurusu olduğunu söyleyerek mağdurdan kart bilgilerini istediği, mağdurun da kredi kartı bilgilerini verdiği, daha sonra mağdurun kredi kartından rızası hilafına 295 TL çekim yapıldığı, dosya içerisinde bulunan Türkiye ...'nın 09.05.2014 tarihli cevabi yazısından işlemin şifre girilmeksizin yapıldığının belirtildiği, mağdurun kendisinden sigorta başvurusunda bulunmuşsunuz denilerek kredi kartı bilgilerinin istendiğini, panikle kredi kartı bilgilerini verdiğini beyan ettiği anlaşılmakla; sanığın, suç tarihinde mağdurun iradesinin fesada uğratarak elde ettiği kredi kartı bilgilerini kullanarak rızası dışında para tahsilatı suretiyle atılı TCK.nın 245/1. ve 168/1. maddelerinde düzenlenen başkasına ait banka veya kredi kartlarının kötüye kullanılması suçunu işlediği gözetilmeden mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 25.01.2022 gününde oybirliğiyle karar verildi.
