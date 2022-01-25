@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/9030 E. , 2022/1360 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere, nakil aracın müsaderesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihi ve ele geçen eşyanın niteliğine göre sanıkların eyleminin 11/04/2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. Maddesi kapsamında kaldığı, ancak suç tarihinden sonra 28/06/2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan Yasanın 3/5, 3/10 madde ve fıkraları kapsamında bulunduğu gözetildiğinde;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. Maddesine eklenen "Eşyanın değerinin hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanıklar lehine hükümler içermesi, yine 7242 sayılı Yasanın 62. Maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. Maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla,
+Suç tarihinde yürürlükte olan 6455 sayılı Yasa ile değişik 5607 sayılı Yasa ile 6545 ve 7242 sayılı Yasalar ile değiştirilen 5607 sayılı Yasanın ilgili hükümleri (5607 sayılı Yasanın 3/18. maddesinin yollamasıyla 3/5, 3/10, 3/22 ve 5/2. maddeleri ) somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanıkların hukuki durumunun tayin ve takdiri ile 5237 sayılı TCK'nun 7. Maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. Maddenin 2. fıkrası gözetilerek sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Bozmayı gerektirmiş, sanıkların ve malen sorumlunun temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. Maddesi gereğince yürürlükte bulunan 1412 sayılı CMK'nun 321. Maddesi uyarınca BOZULMASINA, 25/01/2022 tarihinde oy birliğiyle karar verildi.
