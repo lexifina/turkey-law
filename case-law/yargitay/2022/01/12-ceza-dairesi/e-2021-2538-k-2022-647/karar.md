@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2021/2538 E. , 2022/647 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin 05.11.2020 tarih 2017/6340 E. - 2020/5743 K. sayılı bozma ilamı üzerine, mahkemece bozma ilamına uyulup uyulmadığı hususunda bir ara karar verilmemiş ise de, Ceza Genel Kurulunun kararlılık gösteren içtihatlarında da açıkça belirtildiği üzere, mahkemece bozma kararı doğrultusunda uygulama yapılması karşısında, mahkemenin bozmaya eylemli uyduğu değerlendirilerek yapılan incelemede,
+Sanık hakkında Mazıdağı ilçesi... köyü .... mevkiinde temyiz dışı sanıklar ...define aramak amacıyla kazı yaptıkları esnada gözcülük yapan temyiz dışı diğer sanıkla....içerisinde bulunduğu.... plaka sayılı aracı sağladığından bahisle TCK 39/2-b maddesi kapsamında ''yardım eden'' sıfatıyla suça iştirak ettiği iddiasıyla açılan kamu davasında; sanığın savunmasının aksine kazı işine karıştığı, kazıya yardım ettiği ve aracını kazı suçunda kullanılacağını bilerek verip yardım ettiğine dair her türlü şüpheden uzak, kesin, net delil elde edilememesi karşısında sanık hakkında beraat kararı verilmesinde isabetsizlik bulunmadığı anlaşılmakla;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin kararın usul ve yasaya aykırı olduğuna, eksik inceleme ile hüküm kurulduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 26/01/2022 tarihinde oybirliğiyle karar verildi.
