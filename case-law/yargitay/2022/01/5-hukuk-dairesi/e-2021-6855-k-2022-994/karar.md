@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2021/6855 E. , 2022/994 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın reddine ilişkin olarak verilen ilk derece mahkemesinin kararına karşı,davacı idare vekilinin istinaf başvurusu üzerine İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte Menemen 2. Asliye Hukuk Mahkemesi'nin 2018/640 E. - 2020/372 K. sayılı kararın Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R-
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın reddine ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nce esastan reddine karar verilmiş olup; hüküm, davacı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra Menemen 2. Asliye Hukuk Mahkemesi'nin 2018/640 E. - 2020/372 K. sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; tespit edilen kamulaştırma bedelinin bloke edilmesi için verilen yasal süreler içerisinde bedel depo edilmediğinden davanın reddine karar verilmiş ise de, davacı idare vekilinin istinaf ve temyiz dilekçeleri ekinde sunulan banka dekontuna göre ilk derece mahkemesinin karar tarihinden sonra tespit edilen fark bedelin 31.12.2020 tarihinde depo edildiği anlaşıldığından, taraflara davanın esası hakkındaki beyanları sorularak ve usul ekonomisi de gözetilerek işin esasına girilip dosyada mevcut bilirkişi kurulu raporları denetlenmek suretiyle bir karar verilmesi gerekir.
+Bu itibarla davacı idare vekilinin temyiz itirazları yerinde olduğundan Menemen 2. Asliye Hukuk Mahkemesi'nin 2018/640 - 2020/372 E/K sayılı hükmünün açıklanan nedenlerle HMK'nın 371. maddesi uyarınca bozma nedenine göre sair hususlar incelenmeksizin BOZULMASINA, HMK’nın 373/1. maddesi uyarınca kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi'ne GÖNDERİLMESİNE, 26.01.2022 gününde oybirliğiyle karar verildi.
