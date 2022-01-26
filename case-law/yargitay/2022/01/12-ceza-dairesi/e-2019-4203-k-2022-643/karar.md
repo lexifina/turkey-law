@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2019/4203 E. , 2022/643 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, hakkında aynı suçtan hükmün açıklanmasının geri bırakılması kararı verilen temyiz dışı Veysel Soyman ile birlikte yol kenarında yürürken, kolluk kuvvetlerinin içinde bulunduğu sivil aracı görünce saklandığı şimşir ağaçlarının içerisinde yakalandığı olayda, sanığın aşamalardaki savunmalarında üzerine atılı suçlamayı kabul etmeyerek, tarihi eser aramadığını söylediği, dosya kapsamında mevcut 28/04/2014 tarihli müze uzman raporunda sözü edilen kazıların sanık tarafından yapıldığına ya da sanığın, define araştırması yapmaya elverişli cihaz veya aletlerle olay yerinde define araştırdığına dair savunmasının aksine delil elde edilemediği dikkate alınarak sanık hakkında beraat kararı verilmesinde isabetsizlik bulunmadığı anlaşılmakla;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin kararın usul ve yasaya aykırı olduğuna, eksik inceleme ile hüküm kurulduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 26/01/2022 tarihinde oybirliğiyle karar verildi.
