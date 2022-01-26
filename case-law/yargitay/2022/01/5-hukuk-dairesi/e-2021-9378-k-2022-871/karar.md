@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2021/9378 E. , 2022/871 K.
+
+"İçtihat Metni"MAHKEMESİ : Erzurum Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, davalı idare vekilinin istinaf başvurusu üzerine Erzurum Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nce istinaf isteminin kabulü ile HMK'nın 353/1-b-3 maddesi uyarınca ilk derece mahkemesi kararı kaldırılmak suretiyle davanın reddine ilişkin yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekilince yapılan istinaf başvurusunun Erzurum Bölge Adliye Mahkemesi 4. Hukuk Dairesince kabulü ile HMK'nın 353/1-b-3 maddesi uyarınca ilk derece mahkemesi kararı kaldırarak davanın reddine ilişkin yeniden esas hakkında verilen karar, davacı vekili tarafından temyiz edilmiştir.
+Dosya kapsamında; davacıya ait arazi niteliğinde ki taşınmazın bir kısmının baraj nedeniyle sular altında kaldığı, idarenin taşınmaza fiili olarak el attığı ve talebin de el atmaya dayalı tazminat olup, davaya konu taşınmazın mücavir alan kapsamında olmadığı gözetilerek işin esasına girilip karar verilmesi gerekirken 2942 sayılı Kamulaştırma Kanununun 12. maddesinin 6. fıkrası 27/03/2018 tarih ve 30373/2 mükerrer sayılı Resmi Gazete'de yayımlanan 7103 sayılı Kanun uyarınca dava şartı yokluğundan davanın usulden reddine karar verilmesi,
+Doğru görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olduğundan Erzurum Bölge Adliye Mahkemesi 4.Hukuk Dairesi hükmünün açıklanan nedenlerle HMK'nın 371. maddesi uyarınca BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 26/01/2022 gününde oybirliğiyle karar verildi.
