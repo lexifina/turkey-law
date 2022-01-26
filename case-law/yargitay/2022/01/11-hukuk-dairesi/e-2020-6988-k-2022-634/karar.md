@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2020/6988 E. , 2022/634 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 17. Asliye Ticaret Mahkemesi'nce verilen 15.05.2019 gün ve 2019/10 - 2019/234 sayılı kararı onayan Daire'nin 01.06.2020 gün ve 2019/4291 - 2020/2536 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, Malta Bayraklı “GOTİA” isimli geminin 06.10.2002 tarihinde üre yüklü halde seyir etmekte iken Emirgan İskelesine çattığını, çatma nedeniyle iskelede ve geminin bordrosunda hasar meydana geldiğini, çatmanın etkisi ile geminin yakıt tanklarındaki yakıtın denize boşaldığını, yakıtın Emirgan ve Marmara'ya kadar yayıldığını, çevre kirliliği nedeniyle kazanın olduğu yere yakın yerlerde bulunan tekne, kayık, deniz araçları ile ortamda bulunan tüm canlıların zarar gördüğünü, kaza nedeniyle denizsel ortamın fiziksel, kimyasal ve biyolojik yaşamında ekolojik hasar meydana geldiğini ve çevre kirliliğinin oluştuğunu ileri sürerek, fazlaya ilişkin haklar saklı kalmak kaydıyla 2.500.000,00 USD'nin olay tarihinden itibaren hesaplanacak dövize uygulanan en yüksek reeskont faizi ile birlikte ödeme günündeki efektif satış değeri karşılığının davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, iddia,savunma,uyulan bozma ilamı ve bilirkişi raporlarına göre davanın kısmen kabulüne dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizce onanmıştır.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, davacı harç ve cezadan muaf olduğundan harç ve ceza alınmasına yer olmadığına, 26/01/2022 tarihinde oybirliğiyle karar verildi.
