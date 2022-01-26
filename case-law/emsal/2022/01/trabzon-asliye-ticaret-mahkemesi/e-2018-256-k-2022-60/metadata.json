@@ -1,0 +1,14 @@
+{
+  "court": "Trabzon Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Trabzon Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/256",
+  "karar_no": "2022/60",
+  "decision_date": "2022-01-26",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=847955200",
+  "source_id": "847955200",
+  "source_sha256": "b0d5333c15276821c1dd62dceae6e3173cdf6084b13f5b0b3fe961a586449a54",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:847955200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
