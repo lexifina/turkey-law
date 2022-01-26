@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2021/310 E. , 2022/639 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Kayseri 1. Asliye Ticaret Mahkemesi'nce verilen 27.06.2019 gün ve 2019/295 - 2019/598 sayılı kararı onayan Daire'nin 30.09.2020 gün ve 2020/4599 - 2020/3703 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davacı adına kayıtlı olan taşınmazın, Süsler Halı İmalat Sanayi ve Ticaret A.Ş.'nin borcuna teminat teşkil etmek üzere 16.03.1998 tarihinde 20.000,00 TL ve 22.03.l999 tarihinde ise 10.000,00 TL limitli olarak davalı banka lehine ipotek verildiğini, davalı banka tarafından ipoteğin paraya çevrilmesi yoluyla takip başlatıldığını ve %133 faiz talep edildiğini, talep edilen %133 faizin çok fazla olduğunu ve günümüz ekonomik şartlarına aykırı olduğunu, ipotek tesisinden itibaren 13 yılı aşkın süre geçtiğini, asıl alacağın dahi zamanaşımına uğradığını, söz konusu ipoteklerin limitli olduğundan faiz talep edilemeyeceğini, faiz talep edilecekse de günümüz ekonomik ve mali şartlarına uyarlanması gerektiğini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, uyulan bozma ilamı ve tüm dosya kapsamına göre davanın kısmen kabulüne ilişkin kararın davalı vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 55,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 709,50 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 26/01/2022 tarihinde oybirliğiyle karar verildi.
