@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2021/7626 E. , 2022/687 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : İlk derece mahkemesi hükmünün CMK’nın 280/2. maddesi uyarınca kaldırılarak, CMK 223/2-e uyarınca beraat
+
+İzmir Bölge Adliye Mahkemesi 14. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda, Karşıyaka 6.Asliye Ceza Mahkemesinin 31/05/2019 gün ve 2017/510 Esas, 2019/418 Karar sayılı ilamı ile sanık hakkında trafik güvenliğini tehlikeye sokma suçundan tayin edilen hükmün ortadan kaldırılmasından sonra sanık hakkında kurulan beraat hükmüne ilişkin 30/10/2013 gün ve 2019/4565 Esas, 2019/4322 Karar sayılı ilam, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığa isnad olunan trafik güvenliğini tehlikeye sokma suçuna dair TCK'da öngörülen cezanın üst sınırı gözetildiğinde, 5271 sayılı CMK'nın 286/2-d maddesi uyarınca, ilk derece mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dahil) hapis cezasını gerektiren suçlar ve bunlara bağlı adli para cezalarına ilişkin her türlü bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanığın temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/2-a. maddesi uyarınca, dosyanın gereği için Karşayaka 6.Asliye Ceza Mahkemesine; kararın bir örneğinin de İzmir Bölge Adliye Mahkemesi 14. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 26/01/2022 tarihinde oybirliğiyle karar verildi.
