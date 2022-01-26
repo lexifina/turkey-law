@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2021/1820 E. , 2022/298 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Hakkari 1. Ağır Ceza Mahkemesinin 05.03.2019 tarih ve 2018/96 - 2019/76 sayılı kararı
+Suç : Devletin birliğini ve ülke bütünlüğünü bozma, kişiyi hürriyetinden yoksun kılma, kişiyi yerine getirdiği kamu görevi nedeniyle öldürmeye teşebbüs
+Hüküm : 1-TCK’nın 302/1, 3713 sayılı Kanunun 5/1, TCK’nın 62, 53, 58/7-9, 63 maddeleri gereğince kurulan mahkumiyet hükmüne ilişkin istinaf başvurusunun esastan reddi,
+2-Kişiyi hürriyetinden yoksun kılma ve kişiyi yerine getirdiği kamu görevi nedeniyle öldürmeye teşebbüs suçları yönünden İlk Derece Mahkemesi tarafından verilen mahkumiyet kararının kaldırılarak CMK’nın 223/2-a maddeleri gereğince beraate ilişkin hüküm
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz sergilendiği, özleri değiştirmeksizin tartışıldığı, sanığın sübutu kabul olunan hendekte silahlı nöbet tutma eyleminin amaç suçun işlenmesi doğrultusundaki örgütsel bağlılık ile ülke genelindeki organik bütünlüğüne göre, amacı gerçekleştirme tehlikesi yaratabilecek nitelikte olduğu belirlenip, kovuşturma sonuçlarına uygun şekilde suç vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, kişiyi hürriyetinden yoksun kılma ve kişiyi yerine getirdiği kamu görevinden dolayı öldürmeye teşebbüs etme suçlarından verilen beraat kararlarında bir isabetsizlik bulunmadığı, incelenen dosya kapsamına göre verilen hükümde bir isabetsizlik görülmemiş olduğundan O yer Cumhuriyet savcısı ve sanık müdafiinin temyiz itirazlarının reddiyle mahkumiyet ve beraat kararlarına ilişkin hükümlerin ayrı ayrı ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Hakkari 1. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Erzurum Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.01.2022 tarihinde oybirliğiyle karar verildi.
