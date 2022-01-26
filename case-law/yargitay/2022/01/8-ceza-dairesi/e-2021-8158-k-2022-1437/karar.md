@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2021/8158 E. , 2022/1437 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Sanığa yüklenen 6136 sayılı Yasaya muhalefet suçu için yasa maddesinde öngörülen cezaların türü ve üst sınırı itibariyle tabi olduğu 765 sayılı TCK.nın 102/4. ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık olağanüstü dava zamanaşımı süresinin, hükmün açıklanmasının geri bırakılmasına karar verilmesi nedeniyle duran süre de hesap edilerek, suç tarihi olan 06.05.2005 tarihinden son hüküm tarihine kadar gerçekleştiği gözetilmeden sanık hakkında 765 sayılı TCK’nın 102/4. ve 104/2. maddelerine göre düşme kararı vermek gerekirken yargılamaya devamla yazılı şekilde mahkumiyet hükmü kurulması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle TCK.nın 102/4, 104/2. ve CMK.nın 223. maddeleri gözetilerek DÜŞÜRÜLMESİNE, emanetin 2007/152 sırasında kayıtlı suça konu ... seri numaralı 9 mm 5906 model ... marka tabanca ve eklerinin 765 sayılı TCK.nın 36. maddesi uyarınca müsaderesine, 26.01.2022 gününde oybirliğiyle karar verildi.
