@@ -1,0 +1,20 @@
+10. Ceza Dairesi 2021/7166 E. , 2022/883 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1. Mahkûmiyet; Değişen suç vasfıyla xxxxx suçundanmahkûmiyet; Kırklareli 1. Ağır Ceza Mahkemesinin 17/11/2020 tarih, 2020/78 esas ve 2020/293 sayılı kararı
+2.Hükümlerin eleştirilip istinaf başvurularının esastan reddi;İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesinin 15/02/2021 tarih, 2021/239 esas ve 2021/422 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edenlerin sıfatı, başvuruların süresi, kararların niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanık ... müdafii süresinde duruşma talebinde bulunmuş ise de; dosya kapsamı dikkate alınarak 5271 sayılı CMK'nın 299. maddesinin 1. fıkrası uyarınca takdiren duruşma talebinin reddine karar verilerek ve sanık ... yönünden de duruşma talebi bulunmadığından, temyiz incelemeleri sanıklar yönünden duruşmasız olarak yapılmıştır.
+A.Sanık ... hakkındaki hükmün incelenmesinde;
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin temyiz dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, 08/01/2020 tarihli eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile aşağıda belirtilen dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Dosyadaki bilgi ve belgelere göre, sanığın 08/01/2020 tarihli eylemi sabit ise de, 01/10/2019, 14/10/2019, 18/10/2019 ve 05/11/2019 tarihli eylemlerine ilişkin; olay tutanakları, ekspertiz raporları, ifadeler ve soruşturma evraklarının onaysız fotokopi olduğu anlaşıldığından, söz konusu evrakın aslı veya onaylı örneklerinin getirtilerek dosyaya konulması, sanığa okunarak diyeceklerinin sorulması, tüm delillerin birlikte değerlendirilerek, sonucuna göre sonucuna göre sanık hakkında zincirleme suça ilişkin TCK'nın 43. maddesinin uygulanıp uygulanmayacağının belirlenmesi gerekirken eksik araştırma ile hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde olduğundan, hükmün BOZULMASINA, hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık hakkındaki tahliye talebinin reddine,
+B.Sanık ... hakkındaki hükmün incelenmesinde;
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin temyiz dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Sanığın 02/11/2019 tarihli eylemine ilişkin; olay tutanağı, ekspertiz raporu, ifadeler ve soruşturma evraklarının onaysız fotokopi olduğu anlaşıldığından, söz konusu evrakın aslı veya onaylı örneklerinin getirtilerek dosyaya konulması, sanığa okunarak diyeceklerinin sorulması, tüm delillerin birlikte değerlendirilerek, sonucuna göre sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken eksik araştırma ile hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde olduğundan, hükmün BOZULMASINA, hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık hakkındaki tahliye talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Kırklareli 1. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesi'ne gönderilmesine 26/01/2022 tarihinde oy birliği ile karar verildi.
