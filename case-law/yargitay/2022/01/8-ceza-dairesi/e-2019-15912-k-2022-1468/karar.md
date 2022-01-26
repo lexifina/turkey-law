@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2019/15912 E. , 2022/1468 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+1-Sanık ... hakkında kasten yaralama suçlarından, sanık ... hakkında suç delilerini yok etme, gizleme veya değiştirme suçundan kumlan hükme karşı yapılan temyiz isteminin incelemesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık ...’ın suçların subut bulmadığına mahkumiyete yeter delil olmadığına ve beraat kararı verilmesi gerektiğine yönelik, sanık ...’nın ise av tüfeğini kızının haberi olmadan eve sakladığını, beraat kararı verilmesi gerektiğine yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2-Sanık ... ... hakkında sırf saldırıda kullanmak amacıyla silah taşıma suçundan kurulan hükme karşı yapılan temyiz isteminin incelemesinde;
+6136 sayılı Yasanın 15/4. maddesinde tanımlanan suçun tehlike suçu olması ve “taşınması ve bulundurulması yasak olmayan bıçak ve diğer aletlerin bir suçta kullanılmaksızın sırf saldırı amacıyla taşınması halinde oluşacağının” belirtilmesi karşısında, 6136 sayılı Yasa kapsamında olmayan suça konu av tüfeğinin kasten yaralama suçunda kullanıldığı ve sanığın yaralama suçundan da mahkum olduğu anlaşıldığından "sırf saldırıda kullanmak amacıyla taşıma" suçunun unsurunun oluşmadığı anlaşılmakla yüklenen fiilin kanunda suç olarak tanımlanmamış olması nedeniyle sanığın CMK.nın 223/2-a madde ve fıkrası gereğince beraatine karar verilmesi gerekirken yazılı şekilde mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 24.01.2022 gününde oybirliğiyle karar verildi.
