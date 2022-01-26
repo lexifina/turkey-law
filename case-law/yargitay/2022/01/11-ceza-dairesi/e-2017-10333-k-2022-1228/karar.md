@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2017/10333 E. , 2022/1228 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜMLER : Mahkumiyet
+
+Katılan vekilinin temyiz talebinin, dilekçe içeriğine göre 2010 takvim yılında sahte fatura düzenleme suçundan hüküm kurulmamasına yönelik olduğu tespit edilerek yapılan incelemede;
+Ankara Cumhuriyet Başsavcılığının 21/02/2013 tarih 2013/7610 Esas sayılı iddianamesi ile sanıklar ... ve ... hakkında 2010 takvim yılında sahte fatura düzenleme suçundan dava açılmış olduğu anlaşılmakla, mahkemesince her zaman hüküm kurulması mümkün görülmüştür.
+1)Sanıklar ... ve ... hakkında "2011 takvim yılında sahte fatura düzenleme", sanık ... hakkında "2011 ve 2012 takvim yıllarında sahte fatura düzenleme" suçlarından verilen mahkumiyet hükümlerine yönelik sanıklar müdafilerinin temyizlerinin incelenmesinde;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 08.11.2018 tarihli, 2018/427 Esas ve 2018/517 Karar sayılı ilamı ile sahte fatura düzenleme ve kullanma suçlarında suça konu faturaların, 213 sayılı VUK‘nin 230. maddesine göre yalnızca unsurlarının tespiti amacıyla incelenmesinde zorunluluk bulunmadığının anlaşılması ve CMK'nin 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendiren Mahkemenin takdir ve uygulamasında bir isabetsizlik görülmediğinden, tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiş; 5237 sayılı TCK'nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmalarda ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanıklar tarafından işlendiğinin tespit edildiği, suçların vasfının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanıklar müdafilerinin temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA,
+2-Sanık ... hakkında "2011 ve 2012 takvim yıllarında sahte fatura düzenleme" suçlarından verilen mahkumiyet hükümlerine yönelik sanığın temyizinin incelenmesinde;
+Sanığın UYAP aracılığıyla MERNİS üzerinden ulaşılan nüfus kaydına göre hükümden sonra 03/07/2021 tarihinde öldüğü belirlendiğinden, bu durumun kesin olarak tespiti halinde 5237 sayılı TCK’nin 64/1 ve 5271 sayılı CMK’nin 223/8. maddeleri uyarınca kamu davasının düşmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'nin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 26.01.2022 tarihinde oy birliğiyle karar verildi.
