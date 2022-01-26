@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/8808 E. , 2022/952 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007.maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacılar vekili tarafından verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+Mahkemece, bozma kararına uyularak davanın reddine karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelerden, dava konusu taşınmazın bir kısmının kıyı kenar çizgisi içinde kalması nedeniyle Karasu Asliye Hukuk Mahkemesi'nin 30.09.1994 tarihinde kesinleşen 1988/250-1992/41 sayılı kararı ile tapu kaydının iptaline karar verildiği ve bu kararın 2008 yılında infaz edilerek kıyı kenar çizgisinde kalan bölümün tapudan terkininin sağlandığı anlaşılmış olup, 4721 sayılı TMK'nın 705. maddesine göre, mahkeme kararı ile tapunun iptal edilmesi halinde mülkiyetin mahkeme kararının kesinleştiği günde yitirildiği, tapuda yapılan infaz işleminin işari nitelikte olduğu ve bu nedenle Yargıtay 1. Hukuk Dairesinin; ilk kararının temyizi üzerine yapmış olduğu incelemede, tazminat davasındaki zamanaşımının mahkeme kararının tapudaki infaz tarihinden başlayacağına ilişkin kabulünün maddi hataya dayalı olduğu ve iş bu davanın tapu kaydının mahkeme kararı ile iptaline ilişkin hükmün kesinleşmesinden sonra Borçlar Kanununun 146. maddesindeki 10 yıllık zamanaşımı süresi içinde açılmadığı anlaşılmış olup davanın zamanaşımı nedeniyle reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacılar vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 26/01/2022 gününde oybirliğiyle karar verildi.
