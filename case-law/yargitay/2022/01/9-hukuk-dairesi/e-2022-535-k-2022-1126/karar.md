@@ -1,0 +1,36 @@
+9. Hukuk Dairesi 2022/535 E. , 2022/1126 K.
+
+"İçtihat Metni"BÖLGE ADLİYE
+MAHKEMESİ : ... 31. Hukuk Dairesi
+DAVA TÜRÜ : ALACAK
+İLK DERECE
+MAHKEMESİ : ... 4. İş Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin davalı işyerinde belirsiz süreli iş sözleşmesi ile 01/01/2002-15/08/2016 tarihleri arasında kesintisiz olarak elektrikçi kalfası unvanı ile çalıştığını, davacının iş sözleşmesinin 15/08/2016 tarihinde haksız, kötü niyetli ve usulsüz olarak feshedildiğini ileri sürerek, kıdem ve ihbar tazminatları ile fazla mesai ücreti, hafta tatili ücreti, genel tatil ücreti ve yıllık izin ücreti alacaklarının hüküm altına alınmasını talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, uyuşmazlığın çözümünde yabancı hukukun uygulanması gerektiğini, davacının müvekkili şirketin yurtdışı şantiyelerinde en son elektrikçi kalfası olarak çalıştığını, iş sözleşmesinin sona ereceğine ilişkin bildirimde bulunulduğunu savunarak, davanın reddini talep etmiştir.
+İlk Derece Mahkemesi Kararının Özeti:
+İlk Derece Mahkemesince, toplanan deliller ve bilirkişi raporuna dayanılarak, davacının davalı şirketin yurt dışı şantiyelerinde üç dönem halinde 10 yıl, 7 ay, 28 gün elektrikçi kalfası olarak iş sözleşmesi ile çalıştığı, 6,75 USD saat ücreti aldığı ve hesaba esas aylık ücretinin 1.620,00 USD olduğu, akdin tazminat ödenmesini gerektirecek şekilde sonlandırıldığı gerekçesi ile davanın kısmen kabulüne karar verilmiştir.
+İstinaf Başvurusu:
+İlk Derece Mahkemesinin kararına karşı, davalı vekili istinaf başvurusunda bulunmuştur.
+Bölge Adliye Mahkemesi Kararının Özeti:
+Bölge Adliye Mahkemesince, İlk Derece Mahkemesi kararında mahkemenin vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırılık bulunmadığı gerekçesiyle, davalı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1-b.1 ve 355. maddeleri gereğince esastan reddine karar verilmiştir.
+Temyiz Başvurusu:
+Bölge Adliye Mahkemesinin kararına karşı davalı vekili temyiz başvurusunda bulunmuştur.
+Gerekçe:
+1-Mahkeme kararında yazılacak hususlar 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 297. maddesinde belirtilmiştir. Maddeye göre, hüküm sonucu kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin, isteklerin her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların sıra numarası altında açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerekir.
+Öte yandan, kanunun aradığı anlamda oluşturulacak kısa ve gerekçeli kararın hüküm fıkralarının, açık, anlaşılır, çelişkisiz ve uygulanabilir olması gerekmekle birlikte, kararın gerekçesinin de, sonucu ile tam bir uyum içinde, o davaya konu maddi olguların mahkemece nasıl nitelendirildiğini, kurulan hükmün hangi sebeplere ve hukuksal düzenlemelere dayandırıldığını ortaya koyacak, kısaca maddi olgular ile hüküm arasındaki mantıksal bağlantıyı gösterecek nitelikte olması gerekir.
+Zira tarafların o dava yönünden, hukuk düzenince hangi sebeple haklı veya haksız görüldüklerini anlayıp değerlendirebilmeleri ve Yargıtay’ın hukuka uygunluk denetimini yapabilmesi için, ortada, usulüne uygun şekilde oluşturulmuş, hükmün hangi nedenle o içerik ve kapsamda verildiğini ayrıntılarıyla gösteren, ifadeleri özenle seçilmiş ve kuşkuya yer vermeyecek açıklıktaki bir gerekçe bölümünün ve buna uyumlu hüküm fıkralarının bulunması zorunludur.
+Bu husus 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 298/2. maddesinde de “Gerekçeli karar, tefhim edilen hüküm sonucuna aykırı olamaz.” şeklinde özellikle düzenlenmiştir.
+Somut uyuşmazlıkta, Mahkemece karar gerekçesinde davacının, davalının yurt dışı şantiyelerinde 01.01.2002-15.08.2016 tarihleri arasında üç dönem halinde 10 yıl, 7 ay, 28 gün iş sözleşmesi ile çalıştığının kabul edildiği belirtilmesine karşın, 24.12.2018 tarihli ek bilirkişi raporunda davacının aynı tarihler arasında kesintisiz olarak 14 yıl, 6 ay, 3 gün çalıştığı kabulüne göre yapılan hesaplamalar dikkate alınarak talep konusu alacakların hüküm altına alındığı görülmüştür. Bu şekilde gerekçeli karar ile hüküm fıkrası arasında çelişki meydana getirilmesi Hukuk Muhakemeleri Kanunu'nun 298/2. maddesine aykırıdır.
+Mahkemece tarafların iddia ve savunmaları değerlendirilmek ve Yargıtay denetimine elverişli ve infazda tereddüt oluşturmayacak şekilde gerekçe içeren bir karar verilmek üzere hükmün bozulması gerekmiştir.
+2-Kabule göre de; davalı işveren taraflar arasındaki uyuşmazlığa davacının çalıştığı yer hukuku olan Rusya Hukuku’nun uygulanması gerektiğini savunmuştur. İlk Derece Mahkemesince, davacının bu iddiasına değer verilmeksizin, uyuşmazlığa Türk Hukuku uygulanmak suretiyle yargılama sonuçlandırılmış ve istinaf kanun yolu incelemesinde de davalının bu yöndeki istinaf başvurusu; davacının Türk vatandaşı olup, davalının ise Türkiye’de faaliyette bulunan, Türk Ticaret Siciline kayıtlı bir şirket olması karşısında taraflar açısından sıkı ilişki içinde bulundukları hukukun Türk Hukuku olduğu, keza MÖHUK’un 27/1. maddesi gereğince işçinin asgari koruma haklarının saklı kalması gerektiği, yabancı ülke hukukunun olayda uygulanmasının mümkün olmadığı gerekçe gösterilerek reddedilmiştir.
+Taraflar arasında davacının işini ifa ettiği yerin Rusya ülkesinde bulunduğu uyuşmazlık konusu değildir. Ayrıca davacı ile davalı işveren arasında imzalanan 01.03.2012 tarihli belirsiz süreli yurt dışı iş sözleşmesinin tarafların iş ilişkisindeki hak ve yükümlüklerine ilişkin fesih, çalışma süresi, yıllık izin, fazla mesai, hafta tatili ve genel tatil ücreti alacaklarına ilişkin maddelerinde çalışılan ülke mevzuatının uygulanacağının belirtildiği, yine sözleşmenin 16. maddesinde de sözleşme maddelerinde çalışılan ülke mevzuatının geçerli olduğunun belirtildiği hususlardaki ihtilafların çözümünde öncelikle çalışılan ülke mevzuatının uygulanacağının ifade edildiği ve bu suretle tarafların bir hukuk seçimi anlaşması yaptıkları görülmüştür. Davacı, talep konusu yapılan alacakların ilişkin olduğu çalışma döneminde, iş sözleşmesi kapsamında Rusya’da bulunan davalıya ait işyerinde çalışmış olup, bu durumda mutad işyerinin de işçinin işini fiilen yaptığı yer olan Rusya olduğu sabittir.
+Tüm bu hususlar dikkate alındığında, MÖHUK’un 27/1. hükmü kapsamında taraflar arasında 01.03.2012-15.08.2016 tarihleri arasındaki çalışma dönemi yönünden bir hukuk seçimi anlaşması bulunduğundan söz konusu çalışma dönemi yönünden uyuşmazlık hakkında Rusya Hukuku’nun uygulanması gerekmektedir. Bu maddi ve hukuki olgular gözetilmeden yazılı şekilde karar verilmesi de hatalıdır.
+Sonuç:
+Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA, İlk Derece Mahkemesi kararının yukarıda yazılı sebepten dolayı BOZULMASINA, dosyanın kararı veren İlk Derece Mahkemesine, bozma kararının bir örneğinin kararı veren Bölge Adliye Mahkemesine gönderilmesine, peşin alınan temyiz karar harcının istek halinde ilgiliye iadesine, 26.01.2022 tarihinde oybirliği ile karar verildi.
