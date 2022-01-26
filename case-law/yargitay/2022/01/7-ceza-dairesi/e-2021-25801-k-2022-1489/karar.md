@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/25801 E. , 2022/1489 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 6831 sayılı Kanuna muhalefet
+HÜKÜM : Orman alanlarının işgali, ormandan faydalanma ve ağaç kesme suçlarından sanık hakkında verilen ... Asliye Ceza Mahkemesinin 28/11/2017 tarih ve 2015/244 Esas ve 2017/514 karar sayılı ilamının 5271 sayılı CMK'nın 280/2 maddesi uyarınca KALDIRILMASINA, ağaç kesme suçundan beraat, işgal ve faydalanma suçundan hükümlülük, müsadere
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı CMK’nun 288. ve 294. maddelerinde yer alan düzenlemeler nazara alınıp aynı Kanunun 289. maddesinde sayılan kesin hukuka aykırılık halleri ile sanık müdafiinin temyiz dilekçesinde belirttiği nedenler de gözetilerek yapılan değerlendirmede, Bölge Adliye Mahkemesi tarafından gerçekleştirilen inceleme neticesinde vaki istinaf başvurusunun kabulü ile hükmün kaldırılarak sanığın sübut bulan eyleminden mahkumiyetine dair kurulan hükme yönelik temyiz sebepleri yerinde görülmediğinden, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddi ile 5271 sayılı CMK'nun 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik temyiz isteminin ESASTAN REDDİNE,28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Yasanın 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın ... Asliye Ceza Mahkemesi'ne, kararın bir örneğinin bilgi için ... Bölge Adliye Mahkemesi 23. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/01/2022 tarihinde oy birliğiyle karar verildi.
