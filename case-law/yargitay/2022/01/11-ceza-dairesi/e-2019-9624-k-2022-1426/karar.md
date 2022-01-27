@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2019/9624 E. , 2022/1426 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın, kaza sonucu motoru patlayan .... plakalı Lada marka araca, tamirhanesinde bulunan .... plakalı .... marka araca ait motoru, motor numarasında bir değişik yapmadan takması ve bu hususu araç ruhsatına işletmemesi şeklinde gerçekleşen eyleminin; motor numarasında değişiklik yapılmadığından 5237 sayılı Kanun'un 204/1 maddesinde düzenlenen resmi belgede sahtecilik suçunu oluşturmayacağı ancak eylemin suç tarihi itibarıyla yürürlükte bulunan 2918 sayılı Karayolları Trafik Kanunu'nun 32. maddesinde düzenlenen kabahat niteliğinde olduğu gözetilmeden, suçun nitelendirilmesinde hataya düşülerek resmi belgede sahtecilik suçundan mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak sanık lehine bulunan ve eylemine uyan 2918 sayılı Karayolları Trafik Kanunu'nun 32. maddesinde öngörülen idari para cezasının miktarına göre 5326 sayılı Kabahatler Kanunu'nun 20/2-c maddesinde yazılı soruşturma zamanaşımının, eylemin gerçekleştiği 2010 yılı Ocak ayından hüküm tarihine kadar gerçekleştiği anlaşıldığından ve yeniden yargılama yapılmasını gerektirmeyen bu hususta CMUK'nin 322 ve Kabahatler Kanunu'nun 24. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan Kabahatler Kanunu'nun 20/1. maddesi uyarınca sanık hakkında İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA, 27.01.2022 tarihinde oy birliğiyle karar verildi.
