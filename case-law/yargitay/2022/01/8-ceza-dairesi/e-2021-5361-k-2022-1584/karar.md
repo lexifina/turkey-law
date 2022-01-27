@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2021/5361 E. , 2022/1584 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun 17.05.2011 gün, 66-96 sayılı kararında da açıklandığı gibi, 01.06.2005 tarihinden sonra gerçekleştirilen yasa değişiklikleri nedeniyle uyarlama yargılamasının tabi olacağı ilkelerin 5252 sayılı Kanun'un 9. maddesine göre yapılması gerektiği, 5237 sayılı TCK’nın değişikliğine ilişkin kararın değerlendirmesi için yapılan uyarlama yargılaması sonucunda verilen kararlara karşı başvurulabilecek yasa yolunun ise temyiz olduğu gözetilerek yapılan incelemede;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine göre önceki mahkumiyet hükmünün kesinleşmesinden sonra 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK’nın 7. ve 5349 sayılı Yasa ile değişik 5252 sayılı Yasa’nın 9. maddeleri uyarınca mahkemece duruşma açılarak 6136 sayılı Yasanın 13/3, 647 sayılı TCK'nın 81. maddesi uyarınca hükmolunan ceza ile olaya uygulanması gereken 5237 sayılı Yasa hükümleri denetime olanak verecek şekilde uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe hükümler belirlenip sonucuna göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın mağdur olduğu, cezasının infaz edildiğine ilişkin itirazının reddiyle hükmün ONANMASINA, 27.01.2022 tarihinde oybirliğiyle karar verildi.
