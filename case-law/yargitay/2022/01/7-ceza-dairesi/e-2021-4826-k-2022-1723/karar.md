@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2021/4826 E. , 2022/1723 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5809 ve 5607 sayılı Yasalara aykırılık
+HÜKÜM : Sanık hakkında 5809 sayılı Yasaya aykırılık suçundan beraat, 5607 sayılı Yasaya aykırılık suçundan hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Mahkemece sanık hakkında 5809 sayılı Yasaya aykırılık suçundan kurulan 16.04.2013 tarihli beraat hükmünün; Dairemizin 10.03.2020 tarih ve 2016/11838 Esas ve 2011/3706 Karar sayılı kararı ile katılan ... İdaresi'nin temyiz talebinin reddine karar verilmekle kesinleşmesi karşısında; bozma üzerine mahkemece ikinci kez aynı suçtan kurulan beraat hükmünün Gümrük İdaresi vekili tarafından hasren temyize konu edildiği ancak aynı suçtan ikinci kez kurulan beraat hükmünün hukuki değerden yoksun olduğu kabul edilerek yapılan incelemede,
+Sanık hakkında isnat edilen eylem için öngörülen cezanın türü ve miktarı açısından 5237 sayılı TCK'nun 66/1-e maddesi gereğince eylemin 8 yıllık asli dava zamanaşımı süresine tabi bulunduğu, zamanaşımını kesen en son işlem olan sanığın savunmasının alındığı 15.05.2012 tarihinden itibaren 8 yıllık asli dava zamanaşımının hükümden önce dolduğu gözetilmeden zamanaşımı nedeniyle kamu davasının düşürülmesi yerine yazılı şekilde hüküm kurulması.
+Yasaya aykırı olup, O yer Cumhuriyet Savcısnın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 5237 sayılı TCK'nun 66/1-e, 66/2, 67/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE dava konusu kaçak eşyaların 5607 sayılı Yasanın 13/1.maddesi yollamasıyla TCK’nun 54/4. maddesi uyarınca MÜSADERESİNE, 27.01.2022 tarihinde oy birliğiyle karar verildi.
