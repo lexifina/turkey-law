@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/43097 E. , 2022/1464 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+Sanığın yetkilisi olduğu şirketin 2009 yılından sonra gerçek bir ticari faaliyetinin olmadığı, depo, nakliye aracı ve işçisinin bulunmadığı, buna rağmen yüksek tutarlarda faturalar düzenlendiği, fatura bedellerinin tahsiline dair çek senet ibraz edilemediği, yüksek miktarda fatura düzenleyen şirketin emtia alışlarının hemen hemen tamamının sahte belge düzenleyen kişi veya kurumlardan alınmış olduğunun vergi incelemeleri ile tespit edildiği anlaşılmakla, CMK'nin 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendiren Mahkemenin takdir ve uygulamasında bir isabetsizlik görülmediğinden, tebliğnamedeki eksik inceleme ile hüküm kurulduğuna yönelik bozma isteyen düşünceye iştirak edilmemiş; aynı takvim yılı içinde birden fazla sahte fatura düzenleme eyleminin zincirleme suç oluşturduğu ve sanık hakkında TCK'nin 43. maddesi hükümlerinin uygulanması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiillerin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla; sanık müdafisinin temyiz nedenleri yerinde görülmediğinden eleştiri dışında usul ve yasaya uygun bulunan hükümlerin ONANMASINA, 27.01.2022 tarihinde oy birliğiyle karar verildi.
