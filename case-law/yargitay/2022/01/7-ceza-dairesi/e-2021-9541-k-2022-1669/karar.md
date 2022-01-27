@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2021/9541 E. , 2022/1669 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihinde ihbar üzerine, sanık ...'e ait ikamette yapılan aramada samanlıkta 800karton kaçak sigara ele geçirildiği olayda, sanığın suçu işlediği sabit olmadığı gerekçesine dayanılarak beraat karar verilmiş ise de;
+5271 sayılı Ceza Muhakemesi Yasasının 206/2-a, 271/2, 230/1. maddeleri fıkraları da hukuka uygun surette elde edilen delillerin kullanılabileceğini, yani kanuna aykırı elde edilenlerin ise hükme esas alınamayacağı şeklinde açık düzenlemeleri içermektedir.
+Adli aramaların nasıl yapılacağını düzenleyen 5271 sayılı CMK'nun 116. maddesi arama kararı verebilmesi için makul şüphenin bulunması ve aynı Yasanın 119. maddesi aramanın, hakim kararı üzerine veya gecikmesinde sakınca bulunan hallerde Cumhuriyet Savcısının, Cumhuriyet savcısına ulaşılamadığı takdirde, kolluk amirinin yazılı emri ile kolluk görevlilerince yapılabileceği biçimindedir. Bu koşullara uyulmadan yapılan arama kanuna aykırıdır.
+Dosya kapsamına göre; Cumhuriyet Savcısı tarafından gecikmesinde sakınca bulunduğundan bahisle verilmiş yazılı bir arama izni bulunmasına rağmen arama kararında gecikmesinde sakınca bulunan halin gerekçesinin belirtilmediği, dosya içerisinde bulunan 03.03.2014 tarihli arama tutanağının tarih ve saati incelendiğinde aramanın hafta içi mesai saatleri içerisinde yapılmış olması nedeniyle arama kararının savcılık tarafından verilemeyeceği, buna göre yapılan aramanın usul ve yasaya aykırı olduğu, sanığın aşamalardaki savunmalarında ele geçirilen kaçak sigaralardan haberinin olmadığını beyan etmiş olup usulsüz arama sonucu kanuna aykırı olarak elde edilen delil (eşya) dışında sanığın mahkumiyetini gerektirecek başka bir delil de elde edilemediği gözetilerek, sanık hakkında mahkemenin farklı gerekçeyle verdiği beraat kararının netice itibariyle usul ve yasaya uygun olduğu anlaşılmakla;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre O yer Cumhuriyet Savcısı ve katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle sonucu itibarıyla doğru olan hükmün değişik gerekçeyle ONANMASINA, 27/01/2022 tarihinde oy birliğiyle karar verildi.
