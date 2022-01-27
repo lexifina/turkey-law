@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2021/5559 E. , 2022/1095 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tesciline davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, taraf vekillerinin istinaf başvurusu üzerine Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nce istinaf isteminin kabulü ile HMK'nın 353/1-b-3 maddesi uyarınca ilk derece mahkemesi kararı kaldırılmak suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol davacı idare adına tesciline istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun davacı idare yönünden esastan reddine, davalı yönünden ise kabulü ile Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesince HMK'nın 353/1-b-3 maddesi uyarınca ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden esas hakkında hüküm kurulmuş; hüküm, davacı idare vekili tarafından temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki Bursa İli, Osmangazi İlçesi, Alaşar Mahallesi 4460 ada 16 parsel sayılı taşınmaz zeminine 2942 sayılı Kamulaştırma Kanunu'nun 11/1-f maddesi uyarınca gelir metodu esas alınarak , üzerinde bulunan ağaçlara ise yaş, cins ve verim durumlarına göre değer biçilmesine ve dava konusu taşınmazın davalı adına olan tapu kaydının iptali ile yol olarak terkinine karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı davalı vekilince yapılan istinaf başvurusunun kabulü ile objektif değer artış oranının yeniden belirlenmek suretiyle taşınmazın bedelinin tespitine ilişkin 6100 sayılı HMK'nın 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.Ancak;
+İlk derece mahkemesinde bloke edilen fark bedele faiz yürütülmesine karar verildiği halde; bloke edilen 9.500,22 TL faiz bedelinin davacı idareye iadesi yönünde hüküm kurulması,
+Doğru değil ise de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 2019/1220 E-2021/430 K sayılı gerekçeli kararının hüküm fıkrasına ayrı bir bent olarak (Davacı idarece bloke edilen 9.500,22 TL faiz bedeli davalı tarafa ödendi ise davalı taraftan alınarak, ödenmedi ise ilgili bankaca davacı idareye iadesine ) cümlesinin yazılmasına,
+Hükmün böylece HMK'nın 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'ne GÖNDERİLMESİNE, davacı idareden peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 27/01/2022 gününde oybirliğiyle karar verildi.
