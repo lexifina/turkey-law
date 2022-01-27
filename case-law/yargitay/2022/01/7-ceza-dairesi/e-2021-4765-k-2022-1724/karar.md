@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/4765 E. , 2022/1724 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, 5607 sayılı Yasaya muhalefet
+HÜKÜM : Tüm sanıklar hakkında kaçakçılık suçundan açılan kamu davasının zamanaşımı nedeniyle düşürülmesine, sanıklar ..., ..., ... hakkında resmi belgede sahtecilik suçundan açılan kamu davasının zamanaşımı nedeniyle düşürülmesine, sanıklar ..., ..., ..., ..., ..., ..., ..., ... hakkında resmi belgede sahtecilik suçundan açılan kamu davasından beraat
+
+Yerel mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1. maddesinin, "Bölge Adliye Mahkemelerinin, 26.9.2004 tarihli ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2. maddesi uyarınca Resmî Gazetede ilân edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanununun 322 nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326 ncı maddeleri uygulanır. (Ek cümle: 1/7/2016-6723/33 md.) Bu kararlara ilişkin dosyalar Bölge Adliye Mahkemelerine gönderilemez." şeklindeki düzenleme karşısında; Bölge Adliye Mahkemelerinin göreve başlama tarihinden sonra 23/03/2017 tarihinde verilmiş olan hükümlerin istinaf kanun yoluna tabi olduğu anlaşılmakla, istinaf incelemesinin yapılması için dosyanın görevli ve yetkili Bölge Adliye Mahkemesi'nin ilgili dairesine gönderilmek üzere incelenmeksizin İADESİNE, 27.01.2022 tarihinde oy birliğiyle karar verildi.
