@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2021/15999 E. , 2022/1511 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+7188 sayılı Yasa'nın 24. maddesi ile değiştirilen 5271 sayılı CMK.nın 251. maddesinin değişiklik gerekçesinde(gerekçenin 23. maddesinde) yer alan; ‘‘...Asliye Ceza Mahkemesince, iddianamenin kabulünden sonra dosya kapsamı itibariyle yargılamaya konu olayların karmaşık olup olmaması, çözümünde hukuki olgusal herhangi bir sorunla karşılaşılıp karşılaşılmaması, tanık dinlemenin, keşif yapmanın ya da bilirkişi raporu almanın zorunlu olup olmaması gibi hususlar değerlendirilerek, basit yargılama usulünün uygulanıp uygulanmayacağı takdir edilecektir.’’ ifadesi karşısında, değişiklik gerekçesinde belirtilen veya benzeri gerekçelerle basit yargılama usulü uygulanıp uygulanmayacağı konusunda bir karar verilmesi gerekirken, herhangi bir gerekçe gösterilmeksizin basit yargılama usulü uygulanmadan yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 27.01.2022 gününde oybirliğiyle karar verildi.
