@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2019/5840 E. , 2022/1531 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+1- Sanık hakkında tehdit ve hakaret suçlarından verilen beraat hükümlerine yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Mahkemece kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle verilen beraat kararları usul ve yasaya uygun bulunduğundan, katılan vekilinin atılı suçların unsurlarının oluştuğuna, kesin ve inandırıcı deliller olduğuna, usul ve yasaya aykırı karar verildiğine yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2- Sanık hakkında kişiyi hürriyetinden yoksun kılma suçundan verilen mahkumiyet hükmüne yönelik sanık müdafinin temyiz itirazının incelenmesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, incelenen dosya kapsamına göre sanık müdafinin, yerinde görülmeyen temyiz itirazlarının reddine, ancak:
+Sanığın adli sicil kaydındaki ... 3.Asliye Ceza Mahkemesi'nin 2015/397 Esas 2015/407 Karar sayılı ilamının, suç tarihi olan 27.04.2015 tarihinden sonra 23.06.2015 tarihinde kesinleştiği anlaşılmakla, TCK'nın 58/1. maddesinde, "Önceden işlenen suçtan dolayı verilen hüküm kesinleştikten sonra yeni bir suçun işlenmesi halinde tekerrür uygulanır." hükmü karşısında, sözkonusu ilamın, tekerrüre esas alınamayacağı, ancak suç tarihinden önce 01.10.2014 tarihinde kesinleşen ... 1. Asliye Ceza Mahkemesi'nin 2012/79 Esas ve 2012/399 Karar sayılı ilamının esas alınabileceği gözetilmeden yazılı biçimde mükerrirlere özgü infaz rejimine ve denetimli serbestliğe karar verilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden
+TCK'nın 58. maddesinin uygulanmasına ilişkin bölüm çıkartılarak yerine, "Sanık ... 1. Asliye Ceza Mahkemesi'nin 15.10.2012 tarihli, 2012/79 Esas ve 2012/399 Karar sayılı ilamı ile mükerrir olduğundan, hakkında 5237 sayılı TCK'nın 58/6. maddesi gereğince mükerrirlere özgü infaz rejiminin uygulanmasına, cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirlerinin uygulanmasına," yazılması suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27.01.2022 gününde oybirliğiyle karar verildi.
