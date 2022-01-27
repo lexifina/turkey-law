@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 2. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 2. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2020/387",
+  "karar_no": "2022/8",
+  "decision_date": "2022-01-27",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=726943500",
+  "source_id": "726943500",
+  "source_sha256": "766537f290395d574ba6309d3e035b78e2d8ce81da1c6234330b314a7c7a9178",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:726943500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
