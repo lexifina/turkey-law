@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/23019 E. , 2022/1559 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Oluşa ve dosya kapsamına göre sanık aleyhine ... Asliye Hukuk Mahkemesi 2015/110 Esas 2018/467 sayılı dosyasında açılan müdahalenin menni ve kal davasında alınan 11.07.2017 tarihli teknik içeriğinde ... Köyünde tesis kadastro paftasının zeminle uyumlu olmaması (kayma olması) nedeni ile yenileme çalışmaları yapıldığı, yenileme çalışmalarının tamamlanmasının ardından 31.10.2018 tarihinde alınan teknik rapor içeriğinde ise 3402 sayılı Kadastro Kanunu 22/a. maddesi uyarınca yenileme çalışmalarının yapılarak 29.06.2018 tarihinde kesinleştiği ve sanık tarafından yapılan yapının eski 574 parsele (yeni 124 ada 4 parsel) müdahalesinin bulunmadığının tespit edildiği gözetildiğinde, ... Asliye Hukuk Mahkemesi 2015/110 Esas 2018/467 sayılı dosyası tamamının asıl veya onaylı sureti denetime olanak verecek şekilde dosya içerisine getirtilerek, yeniden keşif yapılarak kadastro kanunu kapsamındaki yenileme çalışmaları sonucu düzenlenen tapu kaydı da zeminde uygulanarak bilirkişi raporu alınıp sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırmayla yazılı şekilde hükümler kurulması,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Yasa’nın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 27.01.2022 gününde oybirliğiyle karar verildi.
