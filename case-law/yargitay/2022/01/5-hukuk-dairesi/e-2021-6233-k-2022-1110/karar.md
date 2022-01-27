@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2021/6233 E. , 2022/1110 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, davacılar vekilinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin istinaf isteminin kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacılar vekili tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca hükmün faiz başlangıç tarihi yönünden düzeltilerek yeniden esas hakkında karar verilmiş olup, hüküm davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; taraflar arasında görülüp kesinleşen önceki davada tespit edilen bedel esas alınmak suretiyle davanın kabulüne dair ilk derece mahkemesince verilen karara karşı davacılar vekili tarafından yapılan istinaf başvurusunun kabulü ile dava konusu İstanbul İli, Tuzla İlçesi, Aydınlı Mahallesi, 3869 parsel sayılı taşınmazın değeri asıl dava tarihine göre belirlendiğinden, saklı tutulan bölüm için açılan eldeki ek davada talep edilen bedele de asıl dava tarihi olan 15.06.2010 gününden itibaren yasal faiz yürütülmesi gerektiğinden bahisle hükmün faize ilişkin bendinin HMK'nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, aşağıda yazılı kalan harcın davalı idareden alınmasına ve temyize başvurma harcının Hazineye irad kaydedilmesine, 27/01/2022 gününde oybirliğiyle karar verildi.
