@@ -1,0 +1,14 @@
+{
+  "court": "İzmir Bölge Adliye Mahkemesi 6. Hukuk Dairesi",
+  "chamber_as_listed": "İzmir Bölge Adliye Mahkemesi 6. Hukuk Dairesi",
+  "esas_no": "2022/484",
+  "karar_no": "2022/541",
+  "decision_date": "2022-01-27",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=726859200",
+  "source_id": "726859200",
+  "source_sha256": "297dc709e514f178915b2e583c14eadf099a13ffad6726366a924015b22a987b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:726859200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
