@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/13368 E. , 2022/1468 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Beraat
+
+.... Yapı Tekstil İnş. Gıda Otom.San.ve Dış Tic.Ltd.Şti.nin müdürü olan sanığın, sahte fatura düzenlediği iddiasıyla açılan kamu davasında; sanığın atılı suçlamayı kabul etmemesine karşın, beyannamelerden bir kısmının verilmediği, verilen beyannameler ile mükellef kurum Ba-Bs formu bildirimleri arasında tutarsızlıklar olduğu, mal/hizmet alışının yaklaşık olarak %97'sinin haklarında sahte belge düzenlemekten vergi tekniği raporu tanzim edilen, sahte belge düzenleme fiili kapsamında incelenen, sahte belge düzenlemekten olumsuz tespit bulunan ve mükellefiyetleri re'sen terk ettirilmiş mükelleflerden gerçekleştirildiği, satışı yapılmış görünen malların nakliyesinin mükellef kurumca yapıldığına ilişkin sevk irsaliyelerinin düzenlenmiş olmasına rağmen, mükellef kurumun taşıtının bulunmadığı, araç kiralaması yapılmamış olduğu, satışını yaptıklarını iddia ettiği ürünler hakkında bilgi istendiğinde sanığın bilemediği, tahakkuk ettirilen vergilerin 12,00 TL'lik kısmı hariç ödenmediği, açılış yoklamaları hariç yapılan hiçbir yoklamada mükellef kuruma ulaşılamadığı, işçi, emtia ve gerekli tesisata sahip olunmadığı dosya kapsamından anlaşılmakla; sabit olan 2010-2011 takvim yıllarında zincirleme şekilde sahte fatura düzenleme suçlarından ayrı ayrı mahkumiyeti yerine, beraatine hükmedilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükümlerin bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 27.01.2022 tarihinde oy birliğiyle karar verildi.
