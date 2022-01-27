@@ -1,0 +1,45 @@
+T.C. ADANA 1. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+
+T.C.
+ADANA
+1. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/60
+KARAR NO : 2022/80
+
+BAŞKAN : ... ...
+ÜYE : ... ...
+ÜYE : ... ...
+KATİP : ... ...
+
+DAVACI : ... -
+VEKİLİ : Av. ... - ...
+DAVALILAR : 1- ...- ...
+...
+2- ... -
+...
+DAVA : İtirazın İptali
+DAVA TARİHİ : 21/01/2022
+KARAR TARİHİ : 27/01/2022
+KARARIN YAZILDIĞI TARİH : ...
+
+Mahkememizin yukarıdaki esas numarasına kaydı yapılan İtirazın İptali davasına ilişkin dava dilekçesi ve ekindeki belgeler incelendi;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; davalı şirket ile müvekkili banka arasında imzalanan ve davalı ...'in müşterek borçlu-müteselsil kefil olduğu kredi sözleşmesinden dolayı kullandırılan 1.000.000,00 TL kredinin geri ödenmemesi nedeni ile davalı borçlular hakkında başlatılan icra takibine yapılan itiraz sonucu takibin durduğunu, yapılan itirazın haksız olduğunu, bu nedenlerle davalı borçlular tarafından Adana Banka Alacakları İcra Müdürlüğü'nün 2021/... Esas sayılı takip dosyasına yapılan itirazın iptali ile takibin devamına, alacağın %20'sinden aşağı olmamak üzere icra inkar tazminatına mahkum edilmelerine, yargılama giderleri ile vekalet ücretinin davalı borçlulara yükletilmesine karar verilmesini talep etmiştir.
+Her ne kadar UYAP tevzii işlemi sonucu dava dosyası Mahkememizin yukarıda yazılı esas sırasına kaydedilmiş ise de;
+Hâkimler ve Savcılar Yüksek Kurulu 25.11.2021 tarih ve 1232 sayılı kararı ile 15/12/2021 tarihinden uygulanmak üzere;
+1) 13.01.2011 tarihli ve 6102 sayılı Türk Ticaret Kanunu’nun 4. maddesinin birinci fıkrasının (f) bendinden, 2) 22.11.2001 tarihli ve 4721 sayılı Türk Medeni Kanunu’nun, rehin karşılığında ödünç verme işi ile uğraşanlar hakkındaki 962 ilâ 969. Maddelerinden, 3) 19.10.2005 tarihli ve 5411 sayılı Bankacılık Kanunu’ndan (142. Maddesinde düzenlenenler hariç), 4) 23.02.2006 tarihli ve 5464 sayılı Banka Kartları ve Kredi Kartları Kanunu’ndan, 5) 21.11.2012 tarihli ve 6361 sayılı Finansal Kiralama, Faktoring, Finansman ve Tasarruf Finansman Şirketleri Kanunu’ndan, 6) 06.12.2012 tarihli ve 6362 sayılı Sermaye Piyasası Kanunu’ndan, 7) 20.06.2013 tarihli ve 6493 sayılı Ödeme ve Menkul Kıymet Mutabakat Sistemleri, Ödeme Hizmetleri ve Elektronik Para Kuruluşları Hakkında Kanun’dan, kaynaklanan ve asliye ticaret mahkemesinin görev alanına giren ticari davalara ve ticari nitelikteki çekişmesiz yargı kapsamında gelecek işlere Adana'da 2. Asliye Ticaret Mahkemesi ihtisas mahkemesi olarak belirlendiğinden, dosyanın ilgili ihtisas mahkemesine gönderilmesine karar vermek gerekmiş ve dosya üzerinden yapılan inceleme sonucu aşağıdaki şekilde hüküm kurulmuştur.
+H Ü K Ü M :Yukarıda açıklanan nedenlerle;
+1-Dava dosyasının gereğinin takdir ve ifası için, ihtisas mahkemesi olan Adana 2.Asliye Ticaret Mahkemesi'ne GÖNDERİLMESİNE,
+2-Esasın bu şekilde KAPATILMASINA,
+Dair, dosya üzerinden tarafların yokluğunda ve usuli işlem nedeni ile KESİN olarak oybirliğiyle karar verildi 27/01/2022
+
+Başkan ...
+
+Üye ...
+
+Üye ...
+
+Katip ...
