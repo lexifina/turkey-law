@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2021/4086 E. , 2022/512 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 13. Hukuk Dairesi
+
+Taraflar arasında ... Sulh Hukuk Mahkemesinde görülen dava sonucunda verilen hükme karşı davacı Hazine vekili tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 13. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davacı Hazine temsilcisi tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro Müdürlüğü'nce 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca dava dışı ...’in talebi üzerine yapılan düzeltme işlemi sırasında ... İli ... İlçesi ... Köyü çalışma alanında bulunan ve tapuda Hazine adına kayıtlı olan 207 ada 21 parsel sayılı 271,50 metrekare yüzölçümündeki taşınmaz, 227,74 metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir.
+Davacı Hazine, düzeltme işlemi sırasında kendisine ait taşınmazın yüzölçümünün eksildiği iddiasına dayanarak dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın reddine karar verilmiş; hükme karşı davacı Hazine vekili tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 13. Hukuk Dairesince istinaf başvurusu esastan reddedilmiş olup, bu kez davacı Hazine temsilcisi tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiştir.
+6100 sayılı HMK'nin temyiz edilemeyen kararlar başlıklı 362. maddesine göre bölge adliye mahkemelerinin, kira ilişkisinden doğan ve miktar veya değeri itibarıyla temyiz edilebilen alacak davaları ile kira ilişkisinden doğan diğer davalardan üç aylık kira tutarı temyiz sınırının üzerinde olanlar hariç olmak üzere 4'üncü maddede gösterilen davalar ile (23.06.1965 tarihli ve 634 sayılı Kat Mülkiyeti Kanunu'ndan doğup taşınmazın aynına ilişkin olan davalar hariç) özel kanunlarda sulh hukuk mahkemesinin görevine girdiği belirtilen davalarla ilgili kararları hakkında temyiz yoluna başvurulamaz. Bölge Adliyesi Mahkemesi kararında temyiz yolunun açık olduğunun belirtilmesi de bu sonucu değiştirmez.
+Açıklanan kanun maddeleri ve davanın niteliğine göre temyiz istemine konu davanın temyizi kabil olmayan davalardan olduğu belirlenmiş ve belirlenen bu sonuca göre davacı Hazine temsilcisinin temyiz isteminin reddine karar verilmiştir.
+SONUÇ: Yukarıda açıklanan sebeplerle temyiz dilekçesinin 6100 sayılı HMK'nin 362/(1)-b maddesi gereğince REDDİNE, 31.01.2022 tarihinde oy birliğiyle karar verildi.
