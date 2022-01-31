@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/10751 E. , 2022/767 K.
+
+"İçtihat Metni"
+Şantaj, hakaret ve kişilerin huzur ve sükununu bozma suçlarından sanık ... hakkında yapılan yargılama sırasında; Sivas 6. Asliye Ceza Mahkemesiyle Gökçebey Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Gökçebey Asliye Ceza Mahkemesinin 23/06/2021 gün 2020/402 Esas 2021/328 sayılı Kararı ile sanık hakkındaki davada hüküm kurulduğu gözetilerek yapılan incelemede;
+İncelenen dosyaların içeriğine ve Gökçebey Asliye Ceza Mahkemesinin 2020/402 Esas sayılı dava dosyasında karar verilmiş olmasına göre bu aşamada davaların birlikte yürütülmesi mümkün görülmediğinden Sivas 6. Asliye Ceza Mahkemesinin 2021/201 Esas sayılı davası ile Gökçebey Asliye Ceza Mahkemesinin 2020/402 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Sivas 6. Asliye Ceza Mahkemesinin 26/04/2021 gün ve 2021/201 Esas, 2021/296 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 31/01/2022 tarihinde oy birliğiyle karar verildi.
