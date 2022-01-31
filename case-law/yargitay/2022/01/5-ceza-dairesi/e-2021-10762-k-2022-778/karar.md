@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/10762 E. , 2022/778 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; Antalya 8. Asliye Ceza Mahkemesiyle Sarıgöl Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamelerde olayların anlatılış biçimine ve her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Antalya 8. Asliye Ceza Mahkemesinin 2019/809 Esas sayılı davası ile Sarıgöl Asliye Ceza Mahkemesinin 2020/62 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Sarıgöl Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 31/01/2022 tarihinde oy birliğiyle karar verildi.
