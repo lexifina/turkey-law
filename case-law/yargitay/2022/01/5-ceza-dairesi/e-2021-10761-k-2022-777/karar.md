@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/10761 E. , 2022/777 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik ve resmi belgenin düzenlenmesinde yalan beyan suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Aydın 3. Asliye Ceza Mahkemesiyle Ankara 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamelerde olayların anlatılış biçimine ve her iki mahkemenin dava dosyaları arasında sanıklar ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Aydın 3. Asliye Ceza Mahkemesinin 2019/1192 Esas sayılı davası ile Ankara 10. Ağır Ceza Mahkemesinin 2018/435 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Ankara 10. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 31/01/2022 tarihinde oy birliğiyle karar verildi.
