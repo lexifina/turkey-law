@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/10760 E. , 2022/776 K.
+
+"İçtihat Metni"
+Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Ünye Ağır Ceza Mahkemesiyle Adana 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Adana 4. Ağır Ceza Mahkemesinin 31/12/2021 gün 2020/230 Esas 2021/379 sayılı Kararı ile sanık hakkındaki davada hüküm kurulduğu gözetilerek yapılan incelemede;
+İncelenen dosyaların içeriğine ve Adana 4. Ağır Ceza Mahkemesinin 2020/230 Esas sayılı dava dosyasında karar verilmiş olmasına göre bu aşamada davaların birlikte yürütülmesi mümkün görülmediğinden Ünye Ağır Ceza Mahkemesinin 2020/265 Esas sayılı davası ile Adana 4. Ağır Ceza Mahkemesinin 2020/230 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Ünye Ağır Ceza Mahkemesinin 03/06/2021 gün ve 2020/265 Esas, 2021/139 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 31/01/2022 tarihinde oy birliğiyle karar verildi.
