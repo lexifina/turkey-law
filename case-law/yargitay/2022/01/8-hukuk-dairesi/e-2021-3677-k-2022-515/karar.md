@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/3677 E. , 2022/515 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVA TÜRÜ : Kadastro Tespitine İtiraz
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı ... tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü.
+K A R A R
+Mahkemenin verdiği karar Yargıtay tarafından bozulmuş olup, bozma ilamında özetle; “ Dosya kapsamından davalının, yasal tazyik altında kalmadan 2001 yılından 2010 yılına kadar Hazine'ye ecrimisil ödediği, 28.06.2010 tarihli dilekçe ile taşınmazı satın almak için Mal Müdürlüğüne başvuruda bulunduğunun anlaşıldığı, bu durumda, davalının ecrimisil ödemesi ve taşınmazı satın almak için idareye başvuruda bulunması, Hazinenin üstün mülkiyet hakkını kabul ettiği ve asli zilyet olmadığı anlamına geldiği, öte yandan, devletin hüküm ve tasarrufu altındaki zilyetlikle iktisap edilebilir niteliğindeki yol fazlası boşluk olan taşınmazı, köy tüzel kişiliğinin satış yetkisinin de olmadığı, hal böyle olunca, davanın kabulü ile yol artığı (fazlalığı), kullanılmayan boşluk niteliğindeki, devletin hüküm ve tasarrufu altında bulunan çekişmeli taşınmazın Hazine adına tesciline karar verilmesi” gereğine değinilmiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonunda; davanın kabulüne, çekişmeli 170 ada 59 parsel sayılı taşınmazın kadastro tespitinin iptali ile Hazine adına tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, Mahkemece bozma gereklerine uygun biçimde hüküm verildiğine göre yerinde olmayan temyiz itirazlarının reddi ile Usul ve Kanuna uygun bulunan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 3402 sayılı Kanun'un 36/A maddesi gereğince harç alınmasına mahal olmadığına, 31.01.2022 tarihinde oy birliğiyle karar verildi.
