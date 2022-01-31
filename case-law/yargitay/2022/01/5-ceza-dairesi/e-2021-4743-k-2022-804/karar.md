@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/4743 E. , 2022/804 K.
+
+"İçtihat Metni"
+Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Manavgat 2. Ağır Ceza Mahkemesiyle İzmir 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olayları ve suç tarihleri yönünden hukuki ve fiili irtibat bulunmadığı anlaşılmakla; davaların birlikte yürütülmesinde yarar görülmediğinden Manavgat 2. Ağır Ceza Mahkemesinin 2020/332 Esas sayılı davası ile İzmir 5. Ağır Ceza Mahkemesinin 2020/122 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Manavgat 2. Ağır Ceza Mahkemesinin 2020/332 Esas, 2021/101 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 31/01/2022 tarihinde oy birliğiyle karar verildi.
