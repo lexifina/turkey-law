@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/10652 E. , 2022/912 K.
+
+"İçtihat Metni"
+5607 sayılı kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sonunda; ... 1. Asliye Ceza Mahkemesiyle Köyceğiz Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamelerde olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 1. Asliye Ceza Mahkemesinin 2018/1654 Esas sayılı davası ile Köyceğiz Asliye Ceza Mahkemesinin 2015/420 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Köyceğiz Asliye Ceza Mahkemesinin 2015/420 Esas dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/02/2022 tarihinde oybirliğiyle karar verildi.
