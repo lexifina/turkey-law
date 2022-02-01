@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/7994 E. , 2022/1288 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+Taraflar arasındaki tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti'nce başvurunun kabulüne dair karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 18.03.2020 tarih 2020/İHK-6287 sayılı itirazın reddine dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+KARAR
+Davacı vekili; davalıya ... ile sigortalı aracın karıştığı trafik kazası sonucunda müvekkilinin yaralandığını ve maluliyeti oluştuğunu belirterek fazlaya ilişkin haklarını saklı tutarak 5.100,00 TL tazminatın davalıdan tahsiline karar verilmesini talep etmiş; 07.11.2019 tarihli dilekçesiyle talebini 54.437,00 TL’ye yükseltmiştir.
+Davalı vekili, davacıya ödeme yapıldığını, sorumluluğu bulunmadığını belirterek başvurunun reddine karar verilmesini talep etmiştir.
+Uyuşmazlık Hakem Heyetince; başvurunun kabulü ile 54.437,00 TL’nin 02.08.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak başvuru sahibine verilmesine karar verilmiş; karara karşı davalı vekili tarafından yapılan itiraz üzerine İtiraz Hakem Heyetince; itirazın reddine karar verilmiş, itiraz hakem heyeti kararı davalı vekili tarafından maluliyet raporunun uygun olmadığı ve davacının müterafik kusuru bulunduğu iddiasıyla temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerekçeye, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda dökümü yazılı 2.734,60 TL kalan onama harcının temyiz eden davalıdan alınmasına 01/02/2022 gününde oybirliğiyle karar verildi.
