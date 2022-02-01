@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/7467 E. , 2022/1324 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazası nedeniyle maddi tazminat davası üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun usulden reddine dair verilen karara davacı vekili tarafından yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davacı tarafın itirazının kabulü ile başvurunun kabulüne dair verilen kararın süresi içinde davacı vekili ile davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+K A R A R
+Davacı vekili; 10/09/2018 tarihinde davalıya sigortalı araç ile seyir halindeyken direksiyon hakimiyetini kaybetmesi sonucu gerçekleşen tek taraflı kazada yolcu olan davacının yaralanarak malul kaldığını belirterek; fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.100,00 TL sürekli iş göremezlik tazminatını temerrüt tarihinden itibaren avans faizi ile davalıdan tahsiline karar verilmesini talep etmiş, dava değerini 70.464.00 TL'ye yükseltmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun dava şartı yokluğundan usulden reddine karar verilmiş, davacı vekilinin karara itirazı üzerine İtiraz Hakem Heyetince itirazın kabulü ile kararın kaldırılmasına, başvurunun kabulü ile 70.464.00 TL sürekli iş göremezlik tazminatının 19/03/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden alınarak başvuru sahibine ödenmesine dair verilen karara karşı davacı vekili ile davalı vekili tarafından temyiz yoluna başvurulmuştur.
+Dosya içerisindeki bilgi ve belgelere, Sigorta Hakem Heyetinin kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekili ile davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 26,30 TL kalan onama harcının temyiz eden davacıdan ve 3.654,44 TL kalan onama harcının temyiz eden davalıdan alınmasına, 01/02/2022 gününde oy birliğiyle karar verildi.
