@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2021/1173 E. , 2022/435 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki asıl ve birleşen davada tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı asıl ve birleşen davanın kısmen kabulüne yönelik verilen hüküm asıl davada davalı-birleşen davada davacı S.S. ... Konut Yapı Kooperatif vekilince duruşmalı, diğer davalılar ... ve diğerleri vekilince duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde asıl davada davalı-birleşen davada davacı vekili Avukat ... geldi. Tebligata rağmen karşı taraftan gelen olmadığından onların yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince inceleme yapılarak hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozmanın şümulü dışında kalarak kesinleşen cihetlere ait temyiz itirazlarının incelenmesinin artık mümkün olmamasına göre tarafların yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden davalı-birleşen davada davacı S.S. ... Konut Yapı Koop. ile birleşen davada davalılar ... ve diğerlerinden alınmasına, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine, 01.02.2022 gününde oy birliğiyle karar verildi.
