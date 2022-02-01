@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/7469 E. , 2022/1331 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazası nedeniyle maddi tazminat davası üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun kabulüne dair verilen karara davalı vekili tarafından yapılan itiraz incelemesinde; İtiraz Hakem Heyetinin itirazın reddine dair kararının süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+K A R A R
+Davacı vekili; 04/03/2017 tarihinde müvekkilinin sevk ve idaresindeki araçla davalının trafik sigortacısı olduğu aracın karıştığı kazada davacının yaralanarak malul kaldığını belirterek; fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL sürekli iş göremezlik, 50,00 TL geçici iş göremezlik ve 50,00 TL bakıcı gideri olmak üzere toplam 5.100,00 TL tazminatın kaza tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, dava değerini 221.328,10 TL'ye yükseltmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kabulü ile 214.307,80 TL maluliyet tazminatı, 5.626,24 TL geçici iş göremezlik ve 1.404,06 geçici bakıcı gideri olmak üzere 221.328,10 TL'nin 27/11/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden alınarak başvuru sahibine ödenmesine karar verilmiş, davalı vekilinin karara itirazı üzerine İtiraz Hakem Heyetince itirazın reddine dair verilen karara karşı davalı vekili tarafından temyiz yoluna başvurulmuştur.
+Dosya içerisindeki bilgi ve belgelere, Sigorta Hakem Heyetinin kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 11.383,59 TL kalan onama harcının temyiz eden davalıdan alınmasına 01/02/2022 gününde oybirliğiyle karar verildi.
