@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/10271 E. , 2022/1009 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 2. Asliye Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi ve Antalya 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, ... Asliye Ceza Mahkemesi ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 10. Asliye Ceza Mahkemesinin 19/01/2021 gün ve 2020/132 E. 2021/1 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/02/2022 tarihinde oy birliğiyle karar verildi.
