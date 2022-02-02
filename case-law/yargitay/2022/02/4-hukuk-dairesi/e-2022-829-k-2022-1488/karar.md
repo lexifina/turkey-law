@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2022/829 E. , 2022/1488 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+Dosyanın incelenmesinde; Dairemizin 26/10/2021 tarih ve 2021/5933 Esas ile 2021/7491 Karar sayılı ilamında, İtiraz Hakem Heyetince verilen itiraz hakem kararının, davacı vekili tarafından sunulan ıslah dilekçesiyle ıslah harcının yatırıldığına dair makbuzun ve davalı vekili tarafından sunulan 21/01/2020 tarihli bilirkişi raporuna itiraz dilekçesinin dosya içerisinde ve UYAP’ta kayıtlı olmadığı anlaşılmış olup anılan belgelerin temin edilerek dosyaya eklenmesi için dosyanın geri çevrilmesine karar verilmiştir. Ancak geri çevirme kararının gereği tam olarak yerine getirilmemiştir.
+Şöyle ki; geri çevirme kararı üzerine İstanbul Anadolu 2. Asliye Ticaret Mahkemesi tarafından temyiz dilekçesinde 05/05/2020 tarihli, 2020/İHK-9899 sayılı başvuranın ..., karşı tarafın ... Sigorta A.Ş. olduğu İtiraz Hakem Heyeti kararının ve davalı vekili tarafından sunulan 21/01/2020 tarihli bilirkişi raporuna itiraz dilekçesinin gönderilmediği anlaşılmaktadır. Bu durumda, İtiraz Hakem Heyeti kararının ve davalı vekili tarafından sunulan 21/01/2020 tarihli bilirkişi raporuna itiraz dilekçesinin dosya arasına alınması için dosyanın ikinci kez geri çevrilmesi gerekmektedir.
+Geri çevirme kararının gereklerinin tereddüt oluşturmayacak şekilde ve eksiksiz olarak yerine getirildiğinin yetkili hâkim tarafından denetlenmesi, yargılamanın uzamasına neden olabilecek bu gibi durumların sorumluluğu gerektirdiğinin göz önünde bulundurulması ve temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın İstanbul Anadolu 2. Asliye Ticaret Mahkemesine ikinci kez GERİ ÇEVRİLMESİNE, 02/02/2022 gününde oybirliğiyle karar verildi.
