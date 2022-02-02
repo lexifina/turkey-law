@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/16519 E. , 2022/1416 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı ...Sağlık Hiz. Ltd. Şti. vekilince istenmiş olmakla duruşma için tayin edilen 02/02/2022 Çarşamba günü davalılardan (İflas İdaresi Memurları) asiller ... ve ... geldi, diğer asil ... gelmedi, davalı ... İnşaat Akaryakıt San. ve Tic. Ltd. Şti. vekili Avukat ... geldi, davacı adına gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davalılardan (İflas İdaresi Memurları) asiller ... ve ... ile davalı Selni İnş. Akaryakıt San. ve Tic. Ltd. Şti. dinlendikten sonra dosya incelendi gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 17. Hukuk Dairesi’nin 30/12/2019 gün, 2019/2975 E- 2019/ 12612 K sayılı ilamında; “ ... davacı asıl ...’in 17/12/2019 havale tarihli dilekçe ile davadan feragat ettiğini bildirdiği, vaki feragat nedeniyle bir karar verilmek üzere hükmün bozulması gerektiği ...” gerekçesi ile kararın BOZULMASINA karar verilmiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama neticesinde davanın feragat nedeni ile reddine karar verilmiş hüküm davalı ... Sağlık Hizm. Ltd. Şti İflas İdaresi Memurları tarafından temyiz edilmiştir.
+Mahkemece uyulan bozma kararı gereğince yargılama yapılmış olmasına dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere delillerin takdirinde bir isabetsizlik bulunmamasına, davalı ... Sağlık Hizm. Ltd. Şti İflas İdaresi Memurları tarafından davacıya İİK 245 e göre iş bu davayı açma ve bu davayı takip etme yetkisinin verilmiş olmasına göre davalı ... Sağlık Hizm. Ltd. Şti İflas İdaresi Memurlarının yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, duruşmada vekille temsil olunmayan davacı yararına vekalet ücreti takdirine yer olmadığına ve aşağıda dökümü yazılı 80,70 TL kalan onama harcının temyiz eden davalı ... Sağlık Hizmetleri Ltd. Şti.'den alınmasına 02/02/2022 gününde oybirliğiyle karar verildi.
