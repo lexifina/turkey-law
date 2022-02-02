@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2021/19832 E. , 2022/1115 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesinin 25/10/2018 tarihli kararında, sanık ... hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükümlere yönelik istinaf başvurusunun esastan reddine kesin olarak karar verildiği, anılan istinaf mahkemesince tutulan 15/11/2018 tarihli tutanakta, hükümlerde yer alan ceza sürelerine nazaran hırsızlık suçundan kurulan hükme yönelik olarak 15 günlük yasal süre içerisinde kararın temyiz edilebileceğine ilişkin düzeltme yapıldığı, istinaf mahkemesinin 25/10/2018 tarihli kararı ve 15/11/2018 tarihli tutanağının sanık ... müdafiine 30/11/2018 tarihinde tebliği üzerine, sanık müdafiinin 10/12/2018 tarihinde UYAP’tan gönderdiği temyiz dilekçesinde, kararı sadece mala zarar verme suçu yönünden temyiz ettiğini belirttiği belirlenerek; ayrıca, sanık müdafiinin temyizi üzerine dosyanın Yargıtay’a gönderilmesinden sonra hakkında hırsızlık ve mala zarar verme suçlarından mahkumiyet kararları verilen sanık ...’in 02/11/2021 tarihli ilk derece mahkemesine hitaben yazdığı yargılamanın yenilenmesi talepli dilekçesi değerlendirilmek üzere Yargıtay’a gönderilmiş ise de, sanığın yargılamanın yenilenmesi talebi ile ilgili olarak mahallince işlem yapılması olanaklı görüldüğü kabul edilerek yapılan incelemede;
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca istem gibi REDDİNE, 02/02/2022 gününde oy birliğiyle karar verildi.
