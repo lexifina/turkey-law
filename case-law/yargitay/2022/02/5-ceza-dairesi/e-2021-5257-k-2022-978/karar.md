@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/5257 E. , 2022/978 K.
+
+"İçtihat Metni"Edimin ifasına fesat karıştırma suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; ... 3. Asliye Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve ... 1. Asliye Ceza Mahkemesinin 2014/523 Esas sayılı dosyasında 03/09/2021 tarihinde karar verilmiş olmasına göre, şu aşamada fiilen birleştirme imkanı bulunmadığından ... 3. Asliye Ceza Mahkemesinin 18/03/2021 gün ve 2021/23 E. 2021/168 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/02/2022 tarihinde oy birliğiyle karar verildi.
