@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/10454 E. , 2022/961 K.
+
+"İçtihat Metni"
+Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama, başkalarına ait banka hesaplarıyla ilişkilendirilerek sahte banka veya kredi kartı üretme ve kişisel verileri hukuka aykırı olarak ele geçirmek veya yaymak suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Karakoçan Asliye Ceza Mahkemesiyle Antalya 26. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nin 18/2. maddesi hükmüne ve Antalya 26. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karakoçan Asliye Ceza Mahkemesinin 11/07/2019 gün ve 2018/16 E. 2019/104 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/02/2022 tarihinde oy birliğiyle karar verildi.
