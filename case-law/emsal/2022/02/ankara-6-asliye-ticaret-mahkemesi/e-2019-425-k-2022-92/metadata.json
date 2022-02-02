@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 6. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 6. Asliye Ticaret Mahkemesi",
+  "esas_no": "2019/425",
+  "karar_no": "2022/92",
+  "decision_date": "2022-02-02",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=729929800",
+  "source_id": "729929800",
+  "source_sha256": "a175fb69566acf74b7d2694f5d1d894faf36cb12bc7cf39aa0685fb4f6e27ccf",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:729929800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
