@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11285 E. , 2022/1271 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 1. Ağır Ceza Mahkemesiyle ... 31. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 31. Ağır Ceza Mahkemesinin 30/03/2021 gün ve 2021/116 E. 2021/159 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/02/2022 tarihinde oy birliğiyle karar verildi.
