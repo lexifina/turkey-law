@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/26221 E. , 2022/1584 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasından dolayı yerel mahkemece verilen, gün ve sayısı yukarıda yazılı kararın; Yargıtay (Kapatılan) 17. Hukuk Dairesi’nin 27/10/2020 gün ve 2019/459-2020/6271 sayılı kararı ile temyiz dilekçesinin kesinlikten reddine-onanmasına karar verilmiş olup, davacılar vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R
+6100 sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2020 tarihinden itibaren 24.120 TL olarak belirlenmiştir.
+Davacılar ... ve ... için ayrı ayrı 15.000,00’er TL maddi, 5.000,00’er TL manevi, diğer davacılar için ayrı ayrı 2.000,00’er TL maddi, 2.000,00’er TL manevi tazminat talep edilmiş, mahkemece davanın kısmen kabulüne dair verilen ilk hükmü davalı gerçek kişilerin temyiz etmesi üzerine verilen bozma kararı sonrası mahkemece davanın reddine hükmedilmiştir. Davanın reddi kararını davacılar temyiz etmiş, Yargıtay (Kapatılan) 17. Hukuk Dairesi’nin 27/10/2020 gün ve 2019/459-2020/6271 sayılı kararı ile temyiz dilekçesinin kesinlikten reddine-onanmasına karar verilmiştir. Yargıtay (Kapatılan) 17. Hukuk Dairesi’nin temyiz dilekçesinin kesinlikten reddi-onama ilam tarihi dikkate alındığında, davacılar vekilinin karar düzeltme dilekçesinin her bir davacı için ayrı ayrı miktar itibariyle REDDİNE, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine, 03/02/2022 gününde oybirliğiyle karar verildi.
