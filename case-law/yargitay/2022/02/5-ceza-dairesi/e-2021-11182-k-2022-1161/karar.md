@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11182 E. , 2022/1161 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 24. Ağır Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi ve ... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 1. Ağır Ceza Mahkemesi tarafından ... Ağır Ceza Mahkemesine, ... 24. Ağır Ceza Mahkemesi tarafından ise ... Nöbetçi Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği ancak dosyanın ilgili mahkemeye gönderilmeden Dairemize gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/02/2022 tarihinde oy birliğiyle karar verildi.
