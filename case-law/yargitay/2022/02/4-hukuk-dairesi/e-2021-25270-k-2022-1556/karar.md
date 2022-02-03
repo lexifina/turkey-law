@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/25270 E. , 2022/1556 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti'nce davanın kabulüne dair karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 29/09/2021 tarih, 2021/İHK-32178 sayılı itirazın kısmen kabulü ile itiraza konu kararın kaldırılmasına yeniden hüküm kurulmasına davanın kısmen kabulüne, dair verilen kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+5684 sayılı Sigortacılık Yasasının 30/12.maddesi gereği sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1/6/1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir. Uyuşmazlık Hakem Heyetince başvurunun kabulü ile davacı için ıslahla talep edilen 40.176,88 TL maddi tazminatın 04/11/2020 tarihinden itibaren yasal faizi ile tahsiline dair verilen karara davalı vekilinin itirazı üzerine itiraz hakem heyetince verilen itirazın kabulü ile 32.141,50 TL maddi tazminatın 04/11/2020 tarihinden itibaren yasal faizi ile tahsiline dair karar, davacı taraf için reddedilen miktar yönünden kesin niteliktedir. Bu nedenle, davacı vekilinin temyiz isteminin miktar yönünden reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz dilekçesinin İtiraz Hakem Heyeti kararının kesin olması nedeniyle REDDİNE, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 03/02/2022 gününde oybirliğiyle karar verildi.
