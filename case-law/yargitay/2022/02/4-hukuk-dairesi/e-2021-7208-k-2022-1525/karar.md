@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/7208 E. , 2022/1525 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda; Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince verilen 28/10/2019 - 2019/İHK-15221 sayılı kararın süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+KARAR
+Davacı vekili, 03/11/2018 tarihinde meydana gelen ve davalı ... AŞ'ye zorunlu trafik sigortalı ... plakalı aracın karıştığı trafik kazası neticesinde yaya konumunda olan davacı ...’ün en az %28 oranında sakat kaldığını, sigorta şirketinin 8 iş günlük yasal sürede gereken ödemeyi yapmayarak temerrüde düştüğünü belirtilerek fazlaya ait alacakları ile munzam zarar ve manevi tazminattan kaynaklanan alacakları saklı kalmak kaydıyla, şimdilik 5.000,00TL sürekli iş göremezlik tazminatının davalı ... şirketinin temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte ödenmesine karar verilmesini talep etmiş, bilirkişi raporunun tebliğini müteakip talebini bedel arttırım dilekçesiyle 179.400,00TL’ye yükseltmiştir.
+Davalı vekili; davanın reddi gerektiğini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından; başvurunun kabulü ile 179.400 TL sürekli iş göremezlik tazminatının, 28/06/2019 tarihinden itibaren işletilecek yasal faizi ile birlikte davalıdan tahsili ile başvurana ödenmesine karar verilmiş; karara karşı davalı vekili tarafından itiraz edilmesi üzerine, İtiraz Hakem Heyetince; davalı vekilinin avukatlık ücretine ilişkin itirazının kabulüne, sair itirazlarının reddine karar verilmiş, karar, taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerekçeye, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün taraflar yönünden ONANMASINA ve aşağıda dökümü yazılı 36,30 TL kalan onama harcının temyiz eden davacıdan alınmasına, aşağıda dökümü yazılı 9.235,51 TL kalan onama harcının da davalıdan alınmasına 03/02/2022 gününde oybirliğiyle karar verildi.
