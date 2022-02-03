@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/10574 E. , 2022/1141 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 52. Asliye Ceza Mahkemesiyle ... 12. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 12. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 52. Asliye Ceza Mahkemesinin 06/12/2020 gün ve 2020/572 E. 2020/663 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/02/2022 tarihinde oy birliğiyle karar verildi.
