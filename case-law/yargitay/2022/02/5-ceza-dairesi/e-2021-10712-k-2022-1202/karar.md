@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/10712 E. , 2022/1202 K.
+
+"İçtihat Metni"
+Devletin birliğini ve ülke bütünlüğünü bozmaya teşebbüs suçundan sanık ... hakkında yapılan yargılama sırasında; Hakkari 1. Ağır Ceza Mahkemesiyle Ankara 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayların anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Hakkari 1. Ağır Ceza Mahkemesinin 2014/168 Esas sayılı davası ile Ankara 2. Ağır Ceza Mahkemesinin 2016/146 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Ankara 2. Ağır Ceza Mahkemesinin 2016/146 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/02/2022 tarihinde oy birliğiyle karar verildi.
