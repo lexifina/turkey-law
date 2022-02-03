@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2018/11580 E. , 2022/1138 K.
+
+"İçtihat Metni"İNCELENEN KARARIN;
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇTAN ZARAR GÖRENLER : Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, Hazine
+SUÇ : Zimmet
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+CMK'nin 260/1. maddesine göre iddianame yerine geçen görevsizlik kararı ile zimmet suçundan açılan kamu davasında katılan sıfatını alabilecek surette zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükümlerin vekili tarafından temyiz edilmesi karşısında, 3628 sayılı Kanun'un 18. maddesindeki "...Hazine avukatının yazılı başvuruda bulunması halinde Maliye Bakanlığı, başvuru tarihinde müdahil sıfatını kazanır" düzenlemesinin verdiği yetkiye ve CMK'nin 237/2. maddesine dayanılarak Hazinenin sanıklar hakkında zimmet suçundan açılan kamu davasına katılan olarak KABULÜNE, suçtan doğrudan zarar görmeyen ...'nun kamu davasına katılma hakkının bulunmadığı, usulsüz olarak verilen katılma kararının da hükümleri temyiz hakkı vermeyeceği anlaşıldığından, temyiz isteminin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 317. maddesi uyarınca REDDİNE, incelemenin katılan Hazine ve suçtan zarar gören Çevre, Şehircilik ve İklim Değişikliği Bakanlığı vekillerinin sanıklar haklarındaki beraat hükümlerine yönelik temyiz itirazlarıyla sınırlı yapılmasına karar verildikten sonra gereği düşünüldü:
+CMK'nin 260/1. maddesi gereğince S.S. ... Konut Yapı Kooperatifine kamu davasının mahkemece ihbarı mümkün görülmüştür.
+1163 sayılı Kooperatifler Kanunu'nun Ek 2/son maddesi gereğince Çevre, Şehircilik ve İklim Değişikliği Bakanlığının suç tarihlerinde S.S. ... Konut Yapı Kooperatifi yönetim kurulu başkan ve üyeleri olarak görev yapan sanıklar hakkında zimmet suçundan açılan kamu davasına katılma hakkı olduğu, bu sıfatının gereği olarak CMK'nin 233 ve 234. maddeleri gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için duruşmadan haberdar edilmesi gerektiği halde, usulen dava ve duruşmalar bildirilmeden, davaya katılma ve Ceza Muhakemesi Kanunu'nun mağdur ve katılanlar için öngördüğü haklardan yararlanma olanağı sağlanmadan yargılamaya devam edilerek yazılı şekilde hükümler kurulması,
+Kanuna aykırı, katılan Hazine ile suçtan zarar gören Çevre, Şehircilik ve İklim Değişikliği Bakanlığı vekillerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321. maddesi uyarınca BOZULMASINA 03/02/2022 tarihinde oy birliğiyle karar verildi.
