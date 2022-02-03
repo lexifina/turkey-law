@@ -1,0 +1,86 @@
+T.C.
+İSTANBUL
+14. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2020/301 ESAS
+KARAR NO : 2022/41
+
+DAVA : İtrazın İptali
+DAVA TARİHİ : 02/07/2020
+KARAR TARİHİ : 03/02/2022
+
+Mahkememizde görülmekte olan İtirazın İptali davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ... Şubesi ile dava dışı kredi lehtarı ...A.Ş. arasında Çerçeve Kredi Sözleşmesi akdedildiğini, işbu bu sözleşmeyi davalı kefillerinde müşterek borçlu ve müteselsil kefil sıfatıyla imzalamış olduklarını, anılan sözleşme kapsamında davalıya kredi kullandırıldığını, kredi borcun ödenmemesi üzerine ... 17. Noterliğinin ... tarih ve ... yevmiye numaralı ihtarı ile kredi hesaplarının kesilip kat edildiğini, ihtarname davalıların gösterdiği tüm adreslere gönderildiğini ve 7.703.218,59TL borcun ödenmediğini, akabinde ... 19. İcra Müd. ... Esas sayılı dosyası ile alacağın tahsili için ilamsız icra takibine geçildiğini, davalı/borçlular takibe ve tüm ferilerine itiraz ettikleri ve takibin durduğunu, talep edilen faizin sözleşmenin 4.2 m. göre %57 oranında olduğu, sözleşmenin 5.1 m. göre müvekkil bankanın defter ve kayıtlarının yeğane delil olacağının taahhüt edildiği belirtilerek 11.932.740,59-TL alacak üzerinden itirazın iptalini, takibin devamını, %20'den az olmamak üzere icra inkar tazminatına hükmedilmesi talep etmiştir.
+Davalılara usulüne uygun dava dilekçesinin tebliğ edildiği, davaya cevap verilmediği görüldü.
+Mahkememizin 11/02/2021 ve 24/06/2021 tarihli celse ara kararları gereğince, dosyamızda bilirkişi incelemesi yaptırılmasına karar verildiği, bilirkişinin 03/10/2021 tarihli raporunda özetle;
+''SONUÇ ve KANAAT:
+Yukarıda yapılan inceleme ve değerlendirmeler sonucunda, tüm delillerin takdiri tamamen sayın mahkemeye ait olmak üzere;
+1-Davacı/alacaklı banka ile dava DIŞI kredi lehtarı ... A.ş. arasında Genel Kredi Sözleşmeleri akdedildiği, bahse konu sözleşmeyi davalı/kefillerinde müteselsil kefil sıfatıyla imzalamış oldukları, anılan sözleşme kapsamında kullandırılan kredilerin kararlaştırılan süre içerisinde ödenmemiş olduğu nazara alındığında, kullandırılan kredilere ait delil mahiyetindeki bilgi ve belgeler de dosyada mevcut olduğundan, davacı bankanın davalılar aleyhinde takip ve dava hakkının bulunduğu kanaati edinildiği,
+2-Davalı/Kefillerin Sorumluluğu: Davalı kefilleri, kefalet sözleşmelerinde gösterilen kefalet limitleri toplamının 10.000.000,00TL olduğu, temerrüt tarihi itibariyle hesaplanan asıl borç toplamının 7.746.353,53 TL olduğu, dolayısıyla hesaplanan asıl borcun kefalet limitinden daha düşük seviyede olması nedeniyle, davalı kefillerin hem kendi ve hem de dava DIŞI kredi lehtarı şirketin temerrüdü ve bunun hukuki sonuçlarından sorumlu oldukları nazara alınârak,- borcun tamamından müteselsilen sorumlu olduklarının düşünülebilineceği (Lütfen bkz: TBK 589 m. Mülga B.K 490.m'nın sayın yargı makamınca değerlendirilebilineceği)
+3-DAVACI BANKANIN TAKİP TARİHİ İTİBARİYLE ALACAKLARI
+a)Sözleşme koşullarına göre tespit edilen temerrüt faiz oranına göre;
+Alacak kalemleri Talep Edilen Hesap edilen Talep edilmesi gereken
+Asıl alacak (anapara) 7.772.13707 7.746.353,53 7.746.353,53
+İşlemiş Faiz 3.962.479,54 3.949.348,97 3.949.348,97
+BSMV 198.123,98 197.467,46 197.447,46
+Sayın Mahkemece raporun benimsenmesi halinde; fazlaya ilişkin 39.570,63TL (11.932.740,59-11.893.169,96=) reddi durumunda, TAKİP TARİHİNDEN itibaren asıl alacak tutarı 7.746.353,53TL tamamen ödeninceye kadar, tahsilde tekerrür etmemek kaydıyla sözleşmesel olarak yıllık %57 oranında temerrüt faizi ve bu faiz üzerinden %5 gider vergisi (BSMV) ile birlikte istenilebileceği,
+b)EMSAL HGK İçtihadına göre tespit edilen temerrüt faiz oranına göre;
+Alacak kalemleri Talep Edilen Hesap edilen Talep edilmesi gereken
+Asıl alacak (anapara) 7.772.137,07 7.746.353,53 7.746.353,53
+İşlemiş faz. 3.962.479,50 2.594.098,87 2.594.098.87
+BSMV 198.123.98 129.704,94 129.704.94
+Sayın Mahkemece raporun benimsenmesi halinde; fazlaya ilişkin 1,462,583,25TL (11.932.740,59-10.470.157,34=) reddi durumunda, TAKİP TARİHİNDEN itibaren asıl alacak tutarı 7.746.353,53TL tamamen ödeninceye kadar, tahsilde tekerrür etmemek kaydıyla sözleşmesel olarak yılık %37,44 oranında temerrüt faizi ve bu faiz üzerinden %5 gider vergisi (BSMV) ile birlikte istenilebileceği sonuç ve kanaatine varılmıştır.
+Keyfiyeti, 6100 sayılı HMK 282 hükmü de gözetilmek kaydıyla ve HUMK 266/c.2 uyarınca bilcümle hukuki tavsif ve takdir tamamıyla ve münhasıran sayın yargı makamına ait olarak, yüce Mahkemenin değerlendirmesine saygıyla arz ederim.'' denilmiştir.
+Dava, genel kredi sözleşmesine dayalı olarak kullandırılan kredilerin kat'ı sonrası açılan icra takibine itirazın iptali davasıdır.
+GKS, ihtar, ihtarın tebliğine ilişkin evraklar, ticari defterler, ticaret sicil kaydı ve tüm dosya içeriği ile bilirkişi raporu hep birlikte değerlendirildiğine;
+Davacı banka defterleri usulüne uygun tutulmuş olup, sahibinin lehine delil olarak kullanılabilecek niteliği taşımaktadır.
+03.10.2017 tarihli Genel Kredi Sözleşmesi ile ... Gıda A.Ş şirketinin imzaladığı GKS'le davalıların 10.000.000 TL kefalet limiti ile müteselsil kefil oldukları anlaşılmıştır.
+Davaya konu alacağın dayanağı taksitli kredidir.
+Kefalet sözleşmesi 6098 sayılı yeni TBK’nu yürürlüğe girdikten sonra tanzim edilmiştir. Davalı kefil açısından kefalet limitlerinin sözleşmede açıkça gösterilmiş olduğu ve TBK.’nun 582. 583. ve 584 m. öngörülen kefalet sözleşmesinin yazılı yapılması, kefaletin türü, sorumlu olunacak azami kefalet limiti, kefaletin tarihi ve yasada şartların bizzat kefillerin kendi el yazıları ile yazılmış olduğu kefalette bulunduğu, tüm bunlara göre geçerli bir kefalet akdinin kurulmuş olduğu, TBK'nun 598/3. maddesindeki 10 yıllık sürenin henüz dolmadığı anlaşılmıştır.
+Taraflar arasında akdedilen sözleşmeler yasal değişiklik tarihi 28.03.2013'den sonra akdedilmiş olması nedeniyle, davalı/kefilin şirket yöneticisi oldukları anlaşıldığından, eş muvafakati belgesine gerek olmadığı kanısına varılmıştır.
+TBK’nun 589 ve 590. maddesine göre; “Kefil her durumda, kefalet sözleşmesinde belirtilen azami miktara kadar sorumludur.
+Kefilin/lerin sözleşmede gösterilen azami kefalet limiti aşılmamak üzere, temerrüt tarihine kadar işlemiş olan akdi faiz ve ferilerinden dolayı da ayrıca sorumludurlar.
+26 Kasım 2013 tarihinde yürürlükte bulunan, 6102 sayılı TTK'nun 7. maddesinin 1. fıkrasının 2. cümlesinde: “Ancak, kefil ve kefillere, tahahhüt veya ödemenin yapılmadığı veya yerine getirilmediği ihbar edilmeden temerrüt faizi yürütülemez. hükmüne yer verilmiştir.
+TTK yasa tasarısının 7. maddesinin 1. fıkrasına eklenen 2. cümle ilgili olarak kanunlaşma sürecinde verilen önerge ve kanunun gerekçesinde kefile alacağın ve borcun yerine getirilmediğinin ihbarı gerektiği, ihbar edilmeden asıl borçlunun temerrüdü yönünden kefillerden temerrüt faizi istenemeyeceği belirtilmiştir. Eklenen bu fıkra 6762 sayılı Eski TTK'nunda bulunmayan yeni bir hükümdür.
+6102 sayılı TTK'nun yürürlükte olduğu dönem içerisindeki kefillere yönelik alacağın tahsili yönündeki hukuki işlemlerde bu hükmün uygulanması gerekir. Buna göre asıl borçlunun borcunu ödemediği müteselsil kefile ihbar edilmedikçe asıl borçlunun temerrüdü nedeniyle oluşan temerrüt faizinden müteselsil kefil sorumlu tutulamaz.
+Kefiller kendi temerrüdünün sonuçlarından ;kefalet limiti ile sınırlı olarak asıl borçlunun temerrüdünün sonuçlarından sorumludur. Başka bir anlatımla kefiller kefalet limitini aşmamak kaydıyla en fazla asıl borçlunun borcu kadar sorumlu olacaklardır.
+GKS gereğince düzenlenen hesap kat ihtarı 12.12.2018 tarihi itibariyle 3. Kişi kredi lihdarına ve kefil davalılara tebliğ edilmiş olup, verilen 1 günlük sürenin sonu olan 14.12.2018 tarihi itibariyle davalılar temerrüde düşmüştür.
+TBK'nun 586. maddesi "Kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir. Ancak, bunun için borçlunun, ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerekir." şeklinde olup borçlunun ifada gecikmesi tek başına yeterli olmayıp ifada gecikmiş olan borçluya ihtar gönderilmesi ve bunun da sonuçsuz kalması gerekmektedir. Ancak borçlunun ödeme güçsüzlüğü içinde bulunması halinde diğer şartların aranmasına gerek yoktur. Ayrıca kanunda müteselsil kefile ihtar çekilmesi şartı aranmamaktadır. Müteselsil kefile ihtar çekilmesi, sadece onun takipten önce temerrüde düşürülmesi ile ilgili bir sorundur. Başka bir anlatımla, müteselsil kefil hakkında icra takibine girişilebilmesi için diğer koşulların yanında ayrıca müteselsil kefile de ihtar gönderilmesi gibi bir koşul yasada yer almamaktadır. Bu itibarla, hem asıl borçluya, hem de müteselsil kefile aynı anda ihtar gönderilip borçluya gönderilen ihtarın tebliğine rağmen verilen süre içinde borcun ödenmemesi üzerine yasada belirtilen koşullar gerçekleşmiş olacağından bu durumda müteselsil kefil aleyhine takibe girişilebileceği ve aynı anda gönderilen ihtarnamelerin tebliğ tarihleri gözetildiğinde müteselsil kefile yapılan tebligatın asıl borçluya yapılan tebligattan sonra olması durumunda, TBK'nın 586/1 maddesindeki "borçluya gönderilen ihtarın sonuçsuz kalması" şartı gerçekleşmiş olacağından, müteselsil kefil yönünden temerrüt tarihinin kefile gönderilen ihtarnamenin tebliği ya da ihtarda belirtilen ödeme süresinin sonundan başlayacağı, ancak müteselsil kefile yapılan tebligatın borçlununkinden önceki bir tarihte olması halinde, TBK'nın 586/1 maddesindeki koşul gerçekleşmeden kefile ihtarname tebliğ edilmiş olacağından ve şart gerçekleşmeden gönderilen ihtarname sonuç doğurmayacağından müteselsil kefilin temerrüdünün böyle bir durumda takiple başlayacağının kabulü gerekir.
+Genel kredi sözleşmelerinde temerrüt faizi oranın belirleme yetkisinin bankanın keyfine bırakılmasında doktrinde eskiden beri çok kuvvetli bir şekilde ileri sürülen görüşleri "Ticari Kredilerde Temerrüt Faizi oranının Sözleşme Eliyle Bankaların inisiyatifine Bırakılması Sorunu" ( Barış Bahçeci - http://tbbdergisi.barobirlik.org.tr/m2017-128-1632) isimli makaleden aynen aktarmak gerekir ise:
+"Öğretide özellikle ekonomik özgürlükleri sınırlandıran sözleşmelerin sözleşme ile taahhütte bulunan kişinin ekonomik özgürlüğünü yok etmesi veya ağır şekilde kısıtlaması halinde ahlaka aykırı kabul edildiği dikkat çekmektedir.
+Konumuzla ilgisi nedeniyle ...’in genel kredi sözleşmelerinde yer verilen kurallarla, bankalara faiz oranlarını tek taraflı artırma yetkisi hakkındaki görüşlerini burada özellikle zikretmek gerekmektedir. Yazara göre bu hükümler, bankaya tek yanlı olarak, diledikleri kadar artırma yetkisi vererek, banka müşterisi sanayici ve tüccarın iktisadi varlığının yok olması tehlikesi yaratacak biçimde mutlak surette bankaların keyfine bağlı tutmakta, tüccar ve sanayicileri bankaların vesayetine sokmakta ve iktisadi faaliyet hürriyetinin kullanılmasını felce uğratan bir nitelik taşımaktadır. Bu hükümler, BK md 19 ve 20 gereğince hem kişilik haklarına hem de ahlaka aykırı olduğundan batıldır.
+Eren daha dar bir çerçevede, sözleşmenin taraflarından birinin hukuki veya fiili tekel durumunda bulunması halinde, güçlü ve üstün durumunu kullanarak edimler arasında büyük oransızlığa sebep olmasının gabin dışında bir olgu sayılarak ahlaka aykırı olarak nitelendirilmesi gerektiği görüşündedir.62 Kocayusufaşaoğlu, ise “Türk hukukunda banka kredi sözleşmelerinde bankalara sözleşmede yer alan faiz oranlarını sonradan herhangi bir sınıra bağlı olmaksızın tek taraflı olarak istedikleri kadar artırma” yetkilerinin tanınmasının ahlaka aykırı olduğu BK md 19 ve 20 gereğince hükümsüz sayılması gerektiğini belirtmektedir.
+Ticari kredi ilişkisinin doğumunda öncelikle bir temel ve çerçeve sözleşmesi olan genel kredi sözleşmesi (GKS) yapılmaktadır. GKS ile kredi kuruluşu kredi limiti çerçevesinde belirli bir miktara kadar nakdi veya gayrı bir nakdi bir kredi sağlama borcu altına girmektedir. GKS Borçlar Kanunu md 306 vd’da düzenlenen karz sözleşmesi niteliği taşır (Canaris, Bankvertragsrecht, Rn. 1206). Yüksek Yargıtay kararlarında da bu görüş savunulmaktadır."
+GKS'de her ne kadar TCMB'na bildirilen en yüksek faiz temerrüt faizinin belirlenmesinde ölçü olarak alınmış ise de; Yargıtay Hukuk Genel Kurulunun 2017/19-1650 esas, 2019/507 karar sayılı ilamındaki "Ne var ki Yargıtay uygulamasında bankaların Türkiye Cumhuriyeti Merkez Bankası’na bildirdikleri ancak müşterilerine uygulamadıkları akdi faizlerin temerrüt faizinin tespitinde esas alınmayacağı kabul edilmekte olup sözleşmede ayrıca bir temerrüt faiz oranı da belirlenmemiştir.
+O hâlde, davacı bankanın kayıtları üzerinde konusunda uzman bilirkişi aracılığıyla inceleme yapılarak hesabın kapatıldığı tarih itibariyle davalının kullandığı ticari krediye uygulanan akdi faiz belirlendikten sonra temerrüt tarihine kadar bulunan alacağa akdi faiz işletilip, temerrüt tarihinden icra takip tarihine kadar sözleşmenin 45. maddesindeki anlaşma uyarınca akdi faizin %50 fazlası temerrüt faizi olarak uygulanıp takip tarihi itibariyle alacak tespit edilmeli ve takipten sonra da belirlenen temerrüt faizinin asıl alacağa uygulanmasını sağlayacak şekilde takibin devamına imkân sağlanması gerekmektedir. " şeklindeki gerekçe mahkememizce de kabul edilmekle taşıt kredisi ve taksitli kredi temerrüt faizinin tespitinde fiilen uygulanan akdi faiz baz alınarak bu faiz oranlarının % 100'ü hesaplanarak bulunan faiz, temerrüt faizi olarak kabul edilmiştir .
+Teknik ayrıntısı yukarıda özetlenmeye çalışıldığı ve bilirkişi raporunda tam detayı olduğu üzere bilirkişi tarafından hesap kat tarihinde, takip tarihinde ve hukuki menfaatin tespiti açısından dava tarihinde asıl alacak ve temerrüt tarihi ve temerrüt faiz oranına göre fer'ileri hesaplanmıştır. Kefiller kendi temerrüdünün sonuçlarından ;kefalet limiti ile sınırlı olarak asıl borçlunun temerrüdünün sonuçlarından sorumludur. Başka bir anlatımla kefiller kefalet limitini aşmamak kaydıyla en fazla asıl borçlunun borcu kadar sorumlu olacaklarından kefalet limiti dikkate alınarak karar verilmiştir.
+İcra inkar tazminatı yönünden;dava konusu alacağının önceden belirlenebilirlik, bilinebilirlik, hesap edilebilirlik vasfı ve dolayısıyla likit alacak niteliği taşıdığı, bu haliyle İİK'nın 67. maddesindeki koşullar gerçekleştiği görülmekle, davacının icra inkar tazminatı kabulü ile, alacağın % 20'si oranında icra inkar tazminatın davalıdan alınarak davacıya verilmesine karar verilmiştir.
+Tüm bu nedenlerle, teknik hesaplama ayrıntısı bilirkişi raporunda anlaşıldığı üzere sonuçta aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM:Yukarıda gerekçesi ve ayrıntısı açıklanan nedenlerle;
+1-Davanın kısmen kabulü ile davalıların ... 19. İcra Dairesinin ...sayılı takip dosyasındaki itirazlarının;
+7.746.353,53 TL asıl alacak,
+2.253.646,47 TL işlemiş temerrüt faizi ve BSMV olmak üzere
+toplamda 10.000.000 TL üzerinden itirazın iptaline,
+İşleyecek faiz oranına itirazın iptali talebinin reddine
+Takibin bu şekilde ödeme emrindeki kayıt ve şartlarda devamına,
+2-10.000.000 TL'nin % 20'si olan 2.000.000 TL tazminatın davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine,
+3-Fazlaya ilişkin istemin reddine,
+4-Hüküm altına alınan miktar üzerinden hesaplanan 683.100,00-TL ilam harcından peşin alınan 144.117,68-TL'nin mahsubu ile eksik kalan 538.982,32-TL harcın davalılardan müştereken ve müteselsilen tahsili ile hazineye irad kaydına,
+5-Davacı tarafından yatırılan 54,40-TL başvuru harcı, 144.117,68-TL peşin harç olmak üzere toplam 144.172,08-TL harcın davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine,
+6-Davacı kendisini vekille temsil ettirdiğinden, karar tarihinde yürürlükte bulunan A.A.Ü.T. göre hesaplanan 188.625,00-TL vekalet ücretinin davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine,
+7-Davalı ..., kendisini vekille temsil ettirmiş olmakla, karar tarihinde yürürlükte bulunan A.A.Ü.T. göre hesaplanan 98.614,33-TL ücreti vekaletin davacıdan tahsili ile davalı ...'a verilmesine,
+8-Tarafların zorunlu arabuluculuk sürecinde anlaşmamaları nedeniyle 6325 sayılı Kanunun 18/A-13 maddesi uyarınca zorunlu arabuluculuk gideri olan 1.320,00-TL'nin Kabul-red oranına göre 1.106,20-TL'nin davalılardan müştereken ve müteselsilen tahsil edilerek, 213,80-TL'nin davacıdan tahsil edilerek hazineye gelir kaydına,
+9-Davacı tarafından yapılan 1.504,60-TL yargılama giderinin red ve kabul durumuna göre takdiren oranlayarak 1.260,90-TL'nin davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine; arda kalan bakiye kısmın davacı üzerinde bırakılmasına,
+10-Davacı tarafça yatırılan ve kullanılmayan gider avansının karar kesinleştiğinde resen davacıya iadesine,
+Dair, gerekçeli kararın tebliğinden itibaren iki haftalık yasal süresi içerisinde Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu kabil olmak üzere verilen karar alenen okunup usulen anlatıldı.03/02/2022
+
+BAŞKAN
+
+ÜYE
+
+ÜYE
+
+KATİP
+
+Bu belge elektronik imza ile imzalanmış olup ayrıca ıslak imza uygulanmayacaktır.“5070 sayılı Yasanın 5. ve 22. maddeleri gereğince elektronik imza ile oluşturulan belgeler elle atılan ıslak imza ile aynı hukuki sonucu doğurur.”
