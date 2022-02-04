@@ -1,0 +1,14 @@
+{
+  "court": "Bakırköy 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bakırköy 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/73",
+  "karar_no": "2022/76",
+  "decision_date": "2022-02-04",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=748270100",
+  "source_id": "748270100",
+  "source_sha256": "30b29330fb417d6a439913f5cdf1cedd5bf6687057d874b4fb17afe6158cd074",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:748270100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
