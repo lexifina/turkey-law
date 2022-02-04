@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 11. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 11. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/599",
+  "karar_no": "2022/51",
+  "decision_date": "2022-02-04",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=742356800",
+  "source_id": "742356800",
+  "source_sha256": "654e28e431fa51c92fef7d14a262968c8bae4cd2305744e952e6475506abee81",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:742356800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
