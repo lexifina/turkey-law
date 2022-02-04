@@ -1,0 +1,14 @@
+{
+  "court": "Bursa 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bursa 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/941",
+  "karar_no": "2022/114",
+  "decision_date": "2022-02-04",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=753586800",
+  "source_id": "753586800",
+  "source_sha256": "c5bb5349176270784109b4c1424df8c603ffdb8bb05053c82a0a2d75bf42d5ee",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:753586800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
