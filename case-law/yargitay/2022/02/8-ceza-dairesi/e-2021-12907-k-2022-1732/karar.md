@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2021/12907 E. , 2022/1732 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen hüküm, temyiz edilmekle dosya incelenerek gereği görüşülüp düşünüldü:
+Sanıklar hakkında düzenlenen iddianamede kişiyi hürriyetinden yoksun kılma suçuna ilişkin olarak sevk maddelerinin, 5237 sayılı TCK'nın 109/1, 109/2, 109/3-b madde ve fıkraları olarak belirtildiği, 5271 sayılı CMK'nın 286/2-g maddesinde, on yıl veya daha az hapis cezasını veya adlî para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararları ile ilgili olarak istinaf başvurusunun esastan reddine dair kararlarının temyiz edilemeyeceğine ilişkin düzenleme kapsamında, sanıklar hakkında belirlenen sevk maddelerine göre yaptırımın on yıldan fazla hapis cezasını gerektirdiği belirlenerek yapılan incelemede;
+Mahkemece kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle verilen beraat kararı usul ve yasaya uygun bulunduğundan katılan ... vekilinin, atılı suçun oluştuğuna yönelik yerinde görülmeyen temyiz itirazının reddiyle, 5271 sayılı CMK.nın 302/1. maddesi uyarınca TEMYİZ İSTEMİNİN ESASTAN REDDİNE ve hükmün ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/2. maddesi uyarınca dosyanın ... 13. Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için ... Bölge Adliye Mahkemesi 17. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 07.02.2022 gününde oybirliğiyle karar verildi.
