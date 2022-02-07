@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2021/19932 E. , 2022/1032 K.
+
+"İçtihat Metni"Mahkeme : DENİZLİ 9. Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1- Sanığın adli sicil kaydından ve UYAP üzerinden yapılan araştırmaya göre; sanığın 09.01.2012 tarihinde işlediği kullanmak için uyuşturucu madde bulundurma suçundan dolayı Denizli 6. Sulh Ceza Mahkemesince 01/10/2012 tarihinde 2012/301 esas ve 2012/903 karar sayı ile tedavi ve denetimli serbestlik tedbiri uygulanmasına karar verildiği ve bu kararın 06/11/2012 tarihinde kesinleştiği anlaşılmakla belirtilen dosyanın getirtilip incelenerek gerektiğinde Cumhuriyet Başsavcılığından ve Denetimli Serbestlik Müdürlüğünden suç tarihinde sanığın infazda olan başka bir tedavi ve denetimli serbestlik tedbiri kararının bulunup bulunmadığı sorulup belirlendikten sonra, sanığın bu suçu başka bir davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediğinin ve önceki dava sonucunun araştırılması, işlemiş ise 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, CMK'nın 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine” ve tedavi ve/veya denetimli serbestlik tedbiri uygulanmasına ilişkin kararı veren ilgili mahkemeye ihbarda bulunulmasına karar verilmesi; aksi halde 6545 sayılı Kanun'un 85. maddesi ile 5320 sayılı Kanun'a eklenen geçici 7. maddesinin 3. fıkrası uyarınca, yargılamaya devam olunarak, hüküm kurulması gerektiği gözetilmeden, eksik araştırma ile hüküm kurulması,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA, 07/02/2022 tarihinde oy birliği ile karar verildi.
