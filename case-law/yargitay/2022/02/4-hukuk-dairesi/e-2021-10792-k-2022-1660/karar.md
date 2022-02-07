@@ -1,0 +1,19 @@
+4. Hukuk Dairesi 2021/10792 E. , 2022/1660 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında İtiraz Hakem Heyetince verilen 28/10/2020 tarih, 2020/İHK-17173 sayılı kararın, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı vekili; davalı ... şirketi nezdinde ... poliçesi ile sigortalı bulunan aracın, yaya olan davacıya çarpması sonucu 28/04/2019 tarihinde meydana gelen trafik kazası sonucunda, müvekkilinin yaralandığını ve malul kaldığını, sigorta şirketine tazminat talebiyle yapmış oldukları başvurunun sonuçsuz kaldığını, beyanla fazlaya ilişkin haklarını saklı tutarak şimdilik 100,00 TL sürekli iş göremezlik tazminatının davalıdan tahsiline karar verilmesini talep etmiş,bilirkişi raporu doğrultusunda talebini, 78.774,23 TL'ye yükseltmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; başvuru sahibinin bedel artırım dilekçesi ile yükseltilen talebinin talebin kabulü ile 78.774,23 TL sürekli iş göremezlik maddi tazminatın 05.08.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak başvuru sahibine verilmesine, karar verilmiş; karara karşı davalı vekili tarafından yapılan itiraz üzerine İtiraz Hakem Heyetince; sigorta şirketi vekilinin yaptığı itirazın reddine, dair verilen itiraz hakem heyeti kararı davalı vekili tarafından süresi içerisinde temyiz edilmiştir.
+1-Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir.
+Sigorta Tahkim Komisyonunca; davacı tarafından verilen talep artırım dilekçesi, davalı tarafa tebliğ edilmemiştir.
+İtiraz Hakem Heyetince; her ne kadar sigorta şirketi vekili itirazlarında, ıslah dilekçesinin tarafına tebliğ edilmeden hüküm verilmesinin savunma hakkını ihlal teşkil ettiğinden bahisle, verilen hükmün hukuka aykırı olduğunu beyan etmişse de bu hususun, Sigorta Hakem Heyeti Kararını kaldıracak mahiyette olmadığı, İtiraz Hakem Heyetince, dosyada bulunan ıslah dilekçesinin incelenmiş ve usulüne uygun olup olmadığının değerlendirilmiş olduğu gerekçesiyle davalı vekilinin bu yöndeki itirazlarının reddine karar verilmiştir.
+5684 sayılı Sigortacılık Kanunu'nun 30. maddesinin 22. fıkrasında, bu kanunda hüküm bulunmayan hallerde Hukuk Usulü Muhakemeleri Kanunu'nun (HMK) hükümlerinin sigortacılıktaki tahkim hakkında da kıyasen uygulanacağı belirtilmiştir. HMK‘nın 27.
+maddesi ise davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahip olduğunu, bu hakkın; yargılama ile ilgili olarak bilgi sahibi olunmasını, açıklama ve ispat hakkını, mahkemenin, açıklamaları dikkate alarak değerlendirmesini ve kararların somut ve açık olarak gerekçelendirilmesini içerdiği belirtilmektedir.
+Bu durumda hükme esas alınan 03/06/2020 tarihli aktüer bilirkişi raporu ile davacı vekilinin talep artırım dilekçesinin yukarıda anlatıldığı üzere tebligat yasasına uygun olarak davalı vekiline tebliği ile sonucuna göre karar verilmesi gerekirken, Anayasa'nın 36. maddesinde ve Avrupa İnsan Hakları Sözleşmesi'nin 6. maddesinde düzenlenen adil yargılanma hakkının en önemli unsuru olan hukuki dinlenilme hakkının ihlali ile karar verilmesi isabetli olmayıp bozmayı gerektirmiştir.
+2-Bozma sebep ve şekline göre davalı vekilinin diğer temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile İtiraz hakem Heyeti kararının BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 07/02/2022 gününde oybirliğiyle karar verildi.
