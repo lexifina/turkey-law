@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/5210 E. , 2022/821 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı İstanbul 5. Asliye Ticaret Mahkemesi’nce verilen 08.10.2019 gün ve 2015/1084 E. - 2019/940 K. sayılı hükmün duruşmalı olarak Yargıtayca incelenmesi davalılar vekili tarafından istenilmiş, UYAP sistemi üzerinden 21.01.2022 tarihinde davalılar vekili tarafından verilen temyizden feragat dilekçesi de dikkate alınarak, dosyanın incelemesinin evrak üzerinde yapılmasına karar verildikten sonra dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemece verilen karar, davalılar vekilince temyiz edilmiş ise de, davalılar vekili tarafından ibraz edilen 21.01.2022 tarihli dilekçe ile temyiz isteminden feragat edilmiştir. Temyiz eden davalılar vekili tarafından ibraz edilen dosyada mevcut vekaletname örnekleri incelendiğinde vekile temyizden feragat etme yetkisinin tanınmış olduğu görülmüştür. HMK’nın 307. maddesine göre feragat, iki taraftan birinin netice-i talebinden vazgeçmesidir. Bu itibarla, davalılar vekilinin temyiz isteminin usulüne uygun bulunan feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalılar vekilinin temyiz isteminin feragat nedeniyle REDDİNE, dava dosyasının mahal mahkemesine gönderilmesine, ödediği peşin temyiz harcının isteği halinde temyiz eden davalılara iadesine, 07/02/2022 tarihinde oybirliğiyle karar verildi.
