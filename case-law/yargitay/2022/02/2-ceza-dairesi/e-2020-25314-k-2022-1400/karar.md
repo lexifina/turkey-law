@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2020/25314 E. , 2022/1400 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Hükümlünün yakarak mala zarar verme suçundan dolayı 25/01/2011 tarihinde TCK'nın 152/1-a, 152/2-a ve 62. maddeleri gereğince 1 yıl 10 ay 15 gün hapis cezası ile cezalandırılmasına karar verildiği, bu kararın temyizi üzerine Yargıtay 15. Ceza Dairesi’nin 25/02/2014 tarih ve 2013/14492 E. - 2014/3406 K. sayılı ilamıyla onanarak kesinleştiği, infaz aşamasında sanık tarafından 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı yasa uyarınca lehe yasa değişikliği nedeniyle verilen dilekçe üzerine mahkemece dosyanın ele alınıp duruşma açılarak 07/04/2015 tarih ve 2014/472 E. - 2015/260 K. sayılı karar ile uyarlama yapılmak suretiyle bu kez 5237 Sayılı TCK’nın TCK 152/1-a, 152/2-a ve 62. maddeleri gereğince 1 yıl 3 ay 18 gün hapis cezasına hükmedildiği, hükümlü hakkında kurulan 07/04/2015 tarihli hükmün hükümlü müdafi tarafından temyiz edildiği belirlenmekle yapılan incelemede;
+Yargıtay Ceza Genel Kurulu'nun 17/05/2011 gün, 66-96 sayılı kararında da açıklandığı gibi, 01/06/2005 tarihinden sonra gerçekleştirilen yasa değişiklikleri nedeniyle uyarlama yargılamasının tabi olacağı ilkelerin 5252 sayılı Kanun’un 9. maddesine göre değil, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 98 ilâ 101. maddelerine göre belirlenmesi gerektiği, uyarlama yargılaması sonucunda verilen kararlara karşı başvurulabilecek yasa yolunun ise 5275 sayılı Kanun’un 101/3. maddesi uyarınca itiraz yasa yolu olduğu, bu kararların temyizi mümkün olmadığından, CMK'nın 264. maddesine göre de, kanun yolunun ve merciinin belirlenmesinde yanılma, başvuranın hakkını ortadan kaldırmayacağından, hükümlü müdafiinin dilekçesi itiraz niteliğinde kabul edilerek itirazın merciince incelenmesi için dosyanın incelenmeksizin mahalline İADESİNE, 07/02/2022 gününde oy birliğiyle karar verildi.
