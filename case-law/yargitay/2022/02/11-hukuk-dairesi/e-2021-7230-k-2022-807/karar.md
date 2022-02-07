@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2021/7230 E. , 2022/807 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 14. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada İstanbul 13. Asliye Ticaret Mahkemesince verilen 12.09.2019 tarih ve 2017/1043 E- 2019/709 K. sayılı kararın davalı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin kısmen kabulüne dair İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nce verilen 15.04.2021 tarih ve 2020/412 E- 2021/489 K. sayılı kararın Yargıtay'ca incelenmesi davalı vekili tarafından istenmiş, taraf vekilleri tarafından verilen sulh beyanları dikkate alınarak dosyanın incelemesinin evrak üzerinde yapılmasına karar verildikten sonra dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Uyuşmazlık tarafların üzerinde serbestçe tasarruf edebilecekleri niteliktedir. Davacı ve davalı vekillerinin 01/02/2022 tarihli dilekçelerinde davaya konu uyuşmazlığın sulh ile sonuçlandırıldığını belirtmişlerdir.
+6100 sayılı HMK'nın 314/1. maddesi uyarınca sulh, hüküm kesinleşinceye kadar her zaman yapılabilir. Aynı maddenin 3. bendi uyarınca da sulh, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı sulh hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir. Bu durumda, dava dosyasının HMK'nın 314/3. maddesi uyarınca sulh hakkında ek karar verilmek üzere Bölge Adliye Mahkemesine tetkiksiz iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının sulhe ilişkin ek karar verilmek üzere HMK’nın 314/3. maddesi uyarınca Bölge Adliye Mahkemesine TETKİKSİZ İADESİNE, 07/02/2022 tarihinde oybirliğiyle karar verildi.
