@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2020/7916 E. , 2022/866 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Antalya 3. Asliye Hukuk Mahkemesi’nce verilen 14.07.2020 gün ve 2016/130 E. - 2020/385 K. sayılı hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Davanın Antalya 3. Asliye Ticaret Mahkemesi’nde açıldığı, anılan mahkemece verilen 04/12/2012 tarih, 2012/200 E. - 2012/464 K. sayılı görevsizlik kararının taraflarca temyiz edilmeksizin kesinleşmesi üzerine dosyanın görevli Antalya 3. Asliye Hukuk Mahkemesi’ne gönderildiği, bu mahkemece 18/02/2014 tarihli karar ile karşı görevsizlik kararı verildiği ve dosyanın yargı yerinin belirlenmesi için gönderildiği Yargıtay 20. Hukuk Dairesince Antalya 35. Asliye Hukuk Mahkemesi’nin yargı yeri olarak belirlendiği, mahkemece yapılan yargılama sonucunda da nihai kararın 14.07.2020 tarihinde verildiği anlaşılmıştır.
+5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkındaki Kanun'un 25 ve geçici 2'nci maddeleri uyarınca kurulan ve yargı çevreleri belirlenen Bölge Adliye Mahkemeleri, 20.07.2016 tarihinde göreve başlamış olup, İlk Derece Mahkemesince verilen nihai nitelikteki kararın, Bölge Adliye Mahkemelerinin faaliyete geçtiği tarihten sonra verildiği açıktır. Yargıtay 20. Hukuk Dairesi'nce verilen merci tayini kararı, kanun yolu incelemesi bakımından herhangi bir etkiye sahip değildir.
+Bu nedenle, mahkemece verilen kararın kanun yolu incelemesi Bölge Adliye Mahkemesine ait olup, yasa gereğinin takdir ve ifası bakımından dava dosyasının mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın mahkemesine TETKİKSİZ İADESİNE, 07.02.2022 tarihinde oybirliğiyle karar verildi.
