@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11060 E. , 2022/1349 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma suçundan sanık ... hakkında yapılan yargılama sırasında; ... 8. Asliye Ceza Mahkemesiyle ... 3. Asliye Ceza Mahkemesi ve ... 13. Asliye Ceza mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen ... 13. Asliye Ceza Mahkemesinin 04/12/2020 gün ve 2020/1129 E. 2020/906 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/02/2022 tarihinde oy birliğiyle karar verildi.
