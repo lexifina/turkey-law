@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2022/626 E. , 2022/829 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 11. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Antalya 1. Asliye Ticaret Mahkemesi’nce verilen 12.03.2020 tarih ve 2018/854 E. - 2020/208 K. sayılı kararın davalı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesi'nce verilen 25.10.2021 tarih ve 2020/1198 E. - 2021/1824 K. sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Bölge Adliye Mahkemesince verilen hüküm davalı İflas İdare Memurluğu'na 08.12.2021 tarihinde tebliğ edilmiş, davalı iflas idare memuru 24.12.2021 tarihinde hükmü temyiz etmiştir. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 tarihli ve 1989/3 E. - 1990/4 K. sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da karar verilebileceğinden, davalı iflas idare memurluğunun temyiz süresi geçtikten sonra yapılan temyiz isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı İflas İdare Memurluğu'nun temyiz isteminin süreden REDDİNE, işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, ödediği peşin temyiz harcının isteği halinde temyiz eden davalıya iadesine, 07/02/2022 tarihinde kesin olarak oybirliğiyle karar verildi.
