@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/28214 E. , 2022/1878 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna muhalefet
+HÜKÜM : Kamu davasının suç tarihinde yürürlükte olan 5237 sayılı TCK'nın 66/1-e,67/3-4 ve CMK'nın 223/8 maddeleri gereğince Düşmesine, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+4926 sayılı Yasanın 31/son maddesinde ölüm, af, ön ödeme veya zamanaşımı sebebiyle ceza soruşturma veya kovuşturmasının devamına olanak kalmayan hallerde, suç konusu olduğu belirlenen eşyanın zoralımına, suç konusu olmayan eşyanın iadesine karar verileceği öngörülmüş olup olay tarihinde sanığa ait, onun sevk ve idaresindeki ... plaka sayılı nakil vasıtasının bizatihi kaçak olmadığı ve zamanaşımı nedeniyle davanın düşürülmesine karar verilmesi halinde nakil aracının müsaderesine olanak verecek bir yasal düzenlemenin de 4926 sayılı Yasada yer almadığı gözetilmeden, anılan nakil aracının iadesi yerine yazılı şekilde müsaderesine karar verilmesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'nun 321. maddesi gereğince bozulmasına, ancak bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 322. maddesi uyarınca, hükmün nakil aracının müsaderesine ilişkin 3. bendi hükümden çıkartılarak yerine “ ... plaka sayılı nakil aracının MÜSADERESİNE YER OLMADIĞINA, aracın kayden maliki olan sanığa İADESİNE, araç üzerindeki tedbir şerhinin kaldırılmasına'' ibaresinin eklenmesi ve sair hususların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 07/02/2022 tarihinde oy birliğiyle karar verildi.
