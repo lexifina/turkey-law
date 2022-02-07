@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2021/14167 E. , 2022/1755 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Bozma kararı sonrasında yapılan yargılamada verilecek hükmün yine Yargıtay temyiz incelemesine tabi olacağı ve temyiz süresinin 7 gün olmasına karşın mahkemenin bozma sonrası verdiği hükme yönelik olarak temyiz süresini 15 gün olarak belirlemesi, sonuca etkili görülmemiştir.
+Sanıklara yüklenen resmi belgede sahtecilik suçunun yasa maddesinde öngörülen cezanın türü ve üst sınırı itibariyle tabi olduğu 5237 sayılı TCK.nın 66/1-e maddesinde belirlenen 8 yıllık olağan dava zamanaşımı süresinin, zamanaşımını kesen son işlem olan sanıklar ..., ..., ... ve ...’in 13.12.2012; sanık ...’ın 19.04.2013 günlü sorgu tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan kurum vekilinin temyiz itirazı bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322.maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkında açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nın 66/1-e ve 5271 sayılı CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 07.02.2022 gününde oybirliğiyle karar verildi.
