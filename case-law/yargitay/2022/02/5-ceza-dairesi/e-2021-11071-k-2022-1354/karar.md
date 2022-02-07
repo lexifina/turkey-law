@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11071 E. , 2022/1354 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma ve 2911 sayılı Kanun'a aykırılık suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 4. Ağır Ceza Mahkemesiyle ... 35. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 35. Ağır Ceza Mahkemesinin 01/06/2021 gün ve 2021/182 E. 2021/245 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/02/2022 tarihinde oy birliğiyle karar verildi.
