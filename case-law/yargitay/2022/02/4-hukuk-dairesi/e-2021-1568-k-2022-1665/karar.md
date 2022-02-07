@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2021/1568 E. , 2022/1665 K.
+
+"İçtihat Metni"MAHKEMESİ :İstanbul Anadolu 10.Asliye Hukuk Mahkemesi
+
+K A R A R
+6100 sayılı HMK'nın 343. ve devamı maddeleri gereğince, temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamının ödeneceği, eksik ödenmesi ya da hiç ödenmemesi halinde verilecek 1 haftalık kesin süre içinde tamamlanacağı, eksikliğin giderilmemesi halinde kararın temyiz edilmemiş sayılmasına karar verileceği hükme bağlanmıştır.
+Bölge Adliye Mahkemesince; nispi temyiz harcının yatırılması için davalı ...’e yönelik olarak 13/12/2019 tarihli muhtıra düzenlenmiş ancak; davalı ...’in adresine yapılan muhtıra tebliğinin iade geldiği anlaşılmış, daha sonra mernis adresinde TK 21/2’ye göre tebliğ yapılıp yapılmadığı ve muhtıraya göre harcın tamamlanıp tamamlanmadığı dosya kapsamından ve UYAP kayıtlarından anlaşılamamıştır. Bu durumda muhtıra davalı ...’in mernis adresine TK 21/2’ye göre yapılarak, nispi temyiz harcının verilen kesin süre içinde tamamlanmadığı anlaşılırsa, mahkemece, davalı ...’in temyiz dilekçesi hakkında 6100 sayılı HMK'nun 344 vd.. maddeleri gereğince ek karar verilmek ve bu ek karar davalı ...’e tebliğ edilerek temyiz süresi beklenmek üzere, süresinde yatırıldığının anlaşılması halinde ise temyiz incelemesi yapılmak üzere Dairemiz’e gönderilmesi için dosyanın Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE 07/02/2022 gününde oybirliğiyle karar verildi.
