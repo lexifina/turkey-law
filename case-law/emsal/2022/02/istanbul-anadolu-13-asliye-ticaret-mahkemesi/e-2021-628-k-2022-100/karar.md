@@ -1,0 +1,31 @@
+T.C. İstanbul Anadolu 13. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2021/628 Esas
+KARAR NO : 2022/100
+
+DAVA : İtirazın İptali
+DAVA TARİHİ : 13/04/2021
+KARAR TARİHİ : 07/02/2022
+
+Mahkememizde görülmekte olan İtirazın İptali davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA:Davacı vekili dava dilekçesinde özetle; İşletme hakkı müvekkil şirkette bulunan-----davalının, ---- plakalı aracı ile---arasında ücret ödemeksizin,--- ihalli geçişler gerçekleştirdiğini, ücret ödemeksizin yapılan ihlalli geçiş sebebiyle, 15 gün içerisinde ilgili geçiş ücreti de ödenmediğinden, açık kanun hükmü uyarınca 4 katı tutarındaki cezayı da ödemek durumunda kaldığını, davalı tarafın ödeme olgusunu ispat etmesi gerektiğini, ihlalli geçişlere binaen, işletmeci şirketlere yüklenmiş olan bir bildirim yükümlülüğünün olmadığını ,araç sahiplerine ayrıca bir bildirim - ihtar - uyarı yükümlülüğünün bulunmadığını, geçiş ücretleri ve cezalardan araç maliklerinin sorumlu olduğunu, davalının ödeme yapmadığını----dosyasında icra takibi başlatıldığını, davalının icra takibine itiraz ettiğini, davanın kabulü ile , fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla; teminatsız olarak, ihtiyati haciz kararı verilmesini--- Esas sayılı dosyasında davalının icra takibine vaki itirazının iptaline,takibin devamına karar verilmesini ,davalı borçlu tarafından icra takibine haksız bir şekilde itiraz edildiğinden icra takibine konu alacağın %20sinden aşağı olmamak üzere belirlenecek icra inkâr tazminatının davalıdan tahsili ile müvekkiline ödenmesini, yargılama giderleri ve vekâlet ücretinin davalı üzerinde bırakılmasına, peşin olarak ödenen yargılama giderleri ve harçlarla tespit edilecek avukatlık vekâlet ücretinin davalı borçludan tahsili ile müvekkiline verilmesine karar verilmesini talep ve dava etmiştir.
+CEVAP: Davaya cevap verilmemiştir.
+DELİLLER: Dava ve cevap dilekçesi, dosyadaki diğer bilgi ve belgeler.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava İtirazın İptali davasıdır.
+Dosyanın ---esas sayılı ---sayılı kesinleşen görevsizlik kararı üzerine davacı vekilinin talebiyle mahkememize tevzi olduğu anlaşılmıştır.
+HMK’nun 115/1.maddesi uyarınca dava şartlarının bulunup bulunmadığı davanın her aşamasında resen araştırılır. HMK’nun 114/1-c maddesi uyarınca mahkemenin görevli olması dava şartı olarak düzenlenmiştir.
+6102 Sayılı TTK’nun 4. maddesine göre, bir davanın ticari dava sayılması için uyuşmazlık konusu işin taraflarının her ikisinin birden ticari işletmesiyle ilgili olması ya da tarafların tacir olup olmadıklarına veya işin tarafların ticari işletmesiyle ilgili olup olmamasına bakılmaksızın TTK veya diğer kanunlarda o davaya Asliye Ticaret Mahkemesi'nin bakacağı yönünde düzenleme bulunması gerekir.
+6502 sayılı TKHK'nın 73. maddesi uyarınca tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğacak uyuşmazlıklara ilişkin davalarda tüketici mahkemesinin görevli olduğu hüküm altına alınmıştır. Yine kanunun 83. maddesinde de taraflardan birini tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenlenme olmasının, bu işlemin tüketici işlemi sayılmasını ve bu Kanunun görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemeyeceği belirtilmiştir.
+6502 sayılı Tüketicinin Korunması Hakkında Kanun'un 3. maddesinin 1/L bendinde Tüketici İşlemi "Mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlem" şeklinde tanımlanmıştır.
+Somut olayda; davacı vekili, müvekkilinin işlettiği ---- arasında ücret ödemeksizin ihlalli geçişler yapması nedeniyle başlatılan icra takibine davalının yapmış olduğu itirazın iptali davası olduğu, her ne kadar ---- esas sayılı dosyasında davalının ----- kaydı incelendiğinde vergi kaydının bulunduğu ve araç bilgileri sorgulandığında aracın kullanım şeklinin ticari olduğu, bu durumda davalının tüketici olmadığı gerekçesiyle görevsizlik kararı verilmiş ise de, yapılan incelemede davalının gerçek kişi ve---- işletme kaydının bulunmadığı, dava konusu aracın davalı gerçek kişiye ait olduğu, aracın ------ incelendiğinde kullanım şeklinin -------- nedenle davalının tacir değil, tüketici olduğu anlaşılmıştır. Bu durumda uyuşmazlığın 6502 sayılı yasa hükümleri uyarınca çözümlenecek olduğu ve davaya bakma görevi Tüketici Mahkemelerine ait olduğu anlaşılmakla Mahkememizin görevsiz olduğu anlaşılmakla görevsizlik kararı vermek gerekmiştir.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın 6100 sayılı HMK 114/1-c ve 115/2 maddeleri gereği görev yönünden usulden REDDİNE,
+2-Mahkememizin GÖREVSİZLİĞİNE,
+3-Görevli Mahkemenin---- Mahkemesi OLDUĞUNA,
+4-Dava hakkında daha önceden ---- tarafından görevsizlik kararı verildiğinden; mahkememizce verilen karar İstinaf yasa yoluna başvurulmaksızın kesinleştiği takdirde, olumsuz görev uyuşmazlığının çözümü için merci tayini (Yargı yeri belirlenmesi) açısından re'sen dosyanın ---- Dairesi'ne GÖNDERİLMESİNE,
+5-Dava hakkında daha önceden ---tarafından görevsizlik kararı verildiğinden; Mahkememizin görevsizliğine dair kararın İstinaf yasa yolundan geçmek suretiyle kesinleşmesi durumunda, kararın kesinleştiği tarihten itibaren 2 haftalık yasal süre içerisinde (HMK 20. maddesi) Mahkememize başvurması halinde ve talep halinde dosyanın görevli --- GÖNDERİLMESİNE,
+6-Süresinde müracaat edilmemesi halinde HMK 20/5 maddesi gereğince davanın açılmamış sayılmasına karar verileceğinin ihtarına, bu usuli kararın verilmesi ve bu kararla birlikte harç hususunun re'sen karara bağlanması hususlarının re'sen gözetilmesine; re'sen gözetilmesi gereken hususlar dışında kalan yönlerden ise gerekirse talebe bağlı olarak değerlendirme yapılmasına,
+7-Süresinde başvuruda bulunulması halinde HMK' nın 331/2 maddesi gereğince harç, yargılama gideri ve vekalet ücretinin yetkili ve görevli mahkeme tarafından değerlendirilmesine,
+Dair, davacı vekilinin yüzüne karşı, gerekçeli kararın tebliğinden itibaren iki hafta içerisinde İstanbul Bölge Adliye Mahkemesi İlgili Hukuk Dairesi nezdinde İstinaf yasa yolu açık olmak üzere karar verildi.
