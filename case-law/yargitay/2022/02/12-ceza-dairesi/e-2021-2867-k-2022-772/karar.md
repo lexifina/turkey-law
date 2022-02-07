@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2021/2867 E. , 2022/772 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının davasının kısmen kabulüyle; 8.007,29 TL maddi; 350.000,00 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+UYAP kayıt sistemi üzerinden çıkartılan nüfus kayıt örneğine göre, davacı asılın dava tarihinden sonra 30.09.2019 tarihinde öldüğü anlaşılmış olup, asıl hak sahibinin ölümü ile ölen lehine doğmuş hak ve alacakları talep etme hakkının TMK'nın 599. maddesi gereğince yasal mirasçılarına geçeceği, bu kapsamda davacının (murisin) sağlığında haksız tutuklama nedenine dayalı olarak uğradığı kayıpların giderilmesine ilişkin açmış olduğu tazminat hakkını (davasını) da kapsayacağı ve bu hakkın yasal mirasçılarına geçeceğinin anlaşılması karşısında, ölenin yasal mirasçılarının vekilleri aracılığıyla dosyaya sunmuş oldukları usulüne uygun vekaletnamenin dosya içerisinde ve UYAP’ta yapılan kontrollerde bulunmadığı; ayrıca davalı vekilinin yokluğunda verilen kararın, davalı vekiline tebliğ edildiğine ilişkin belgeye dosya içerisinde rastlanılmadığı anlaşıldığından, gerekçeli kararın davalı vekiline tebliğ edilmiş ise tebligat parçasının ve davacı asılın yasal mirasçıları ile davacı asılın vekili arasında vekalet ilişkisinin varlığı halinde vekaletnamenin aslının veya onaylı suretinin dosyaya eklenmesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.02.2022 tarihinde oy birliğiyle karar verildi.
