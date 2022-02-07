@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/10099 E. , 2022/1433 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 51. Asliye Ceza Mahkemesiyle Adana 23. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 51. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 23. Asliye Ceza Mahkemesinin 23/11/2020 gün ve 2020/390 E. 2020/339 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/02/2022 tarihinde oy birliğiyle karar verildi.
