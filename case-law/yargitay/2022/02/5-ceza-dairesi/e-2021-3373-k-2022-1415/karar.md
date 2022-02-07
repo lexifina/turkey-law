@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/3373 E. , 2022/1415 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ... hakkında yapılan yargılama sırasında; Çeşme 1. Asliye Ceza Mahkemesiyle Bafra 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çeşme 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bafra 2. Asliye Ceza Mahkemesinin 30/12/2020 gün ve 2020/850 E. 2020/952 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/02/2022 tarihinde oy birliğiyle karar verildi.
