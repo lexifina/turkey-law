@@ -1,0 +1,53 @@
+Danıştay 6. Daire Başkanlığı 2018/9344 E. , 2022/1115 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2018/9344
+Karar No : 2022/1115
+
+TEMYİZ EDEN (DAVACILAR) : 1- …
+VEKİLİ : Av. …
+2- …
+3- …
+
+KARŞI TARAF (DAVALI) : … Belediye Başkanlığı – …
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ:
+Dava konusu istem: İstanbul İli, Bağcılar İlçesi, … Köyü, … Mevkii, eski … pafta, … parsel (yeni … ada … parsel ve … ada, … parsel) sayılı taşınmazı da kapsayan alanda 3194 sayılı Kanun'un 18. maddesi ile 2981 sayılı Kanun'un Ek 1. maddesi uyarınca parselasyon yapılmasına ilişkin … tarihli, … sayılı belediye encümeni kararının iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: Temyize konu kararda; Danıştay Altıncı Dairesinin 04/05/2017 tarihli, E:2014/9338, K:2017/3102 sayılı bozma kararına uyularak, dosyadaki bilgi ve belgeler ile yerin yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporun birlikte değerlendirilmesinden, dava konusu parselasyon işleminin, şehircilik ve planlama ilkelerine, dağıtım esaslarına, kamu yararına ve hukuka uygun olduğu sonucuna varılmıştır.
+Belirtilen gerekçelerle dava konusu işlem hukuka uygun bulunarak davanın reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Kadastral parsellerinin bulunduğu yerde veya en yakın yerde oluşturulan imar parselinden hisse tahsis edilmesi gerekirken, uzak yerden hisselendirilmelerinin imar mevzuatına aykırı olduğu, ayrıca kendilerine tahsis edilen imar parsellerinde üçüncü kişilere ait yapılar bulunduğundan, söz konusu taşınmazlarda yapılaşma imkanlarının kısıtlandığı ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Temyiz edilen kararda bozma nedenlerinden hiçbirisi bulunmadığından, usul ve kanuna uygun olan kararın onanması gerektiği savunulmaktadır.
+
+DANIŞTAY TETKİK HAKİMİ …'ÜN DÜŞÜNCESİ : Temyiz isteminin kabulü ile mahkeme kararının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY :
+İstanbul İli, Bağcılar İlçesi, … Köyü, … Mevkii, eski … pafta, … parsel (yeni … ada … parsel ve … ada, … parsel) sayılı taşınmazı da kapsayan alanda 3194 sayılı Kanun'un 18. maddesi ile 2981 sayılı Kanun'un Ek 1. maddesi uyarınca parselasyon yapılmasına ilişkin … tarihli, … sayılı belediye encümeni kararının iptali istemiyle bakılan dava açılmıştır.
+
+İLGİLİ MEVZUAT:
+İşlem tarihinde yürürlükte olduğu şekliyle 3194 sayılı İmar Kanununun "Tanımlar" başlıklı 5.maddesinde, "Uygulama imar planı; tasdikli halihazır haritalar üzerine varsa kadastral durumu işlenmiş olarak nazım imar planı esaslarına göre çizilen ve çeşitli bölgelerin yapı adalarını, bunların yoğunluk ve düzenini, yolları ve uygulama için gerekli imar uygulama programlarına esas olacak uygulama etaplarını ve diğer bilgileri ayrıntıları ile gösteren plan" olarak tanımlanmıştır.
+3194 sayılı İmar Kanununun 18. maddesinde, imar hududu içinde bulunan binalı veya binasız arsa ve arazileri malikleri veya diğer hak sahiplerinin muvafakati aranmaksızın, birbirleri ile yol fazlaları ile kamu kurumlarına veya belediyelere ait bulunan yerlerle birleştirmeye, bunları yeniden imar planına uygun ada veya parsellere ayırmaya, müstakil, hisseli veya kat mülkiyeti esaslarına göre hak sahiplerine dağıtmaya ve re'sen tescil işlemlerini yaptırmaya belediyelerin yetkili olduğu, düzenlemeye tabi tutulan arazi ve arsaların dağılımı sırasında bunların yüzölçümlerinin yüzde kırkını geçmemek üzere düzenleme ortaklık payı olarak düşülebileceği, düzenleme ortaklık paylarının düzenlemeye tabi tutulan yerlerin ihtiyacı olan umumi hizmetlerden ve bu hizmetlerce ilgili tesislerden başka maksatlarla kullanılamayacağı, herhangi bir parselden bir defadan fazla düzenleme ortaklık payı alınamayacağı, ancak bu hükmün o parselde imar planı ile yeniden bir düzenleme yapılmasına mani teşkil etmeyeceği, üzerinde bina bulunan hisseli parsellerin şuyulandırmanın sadece zemine ait olup, suyunun giderilmesinde bina bedelinin ayrıca dikkate alınacağı düzenleme sırasında plan ve mevzuata göre muhafazasında mahzur bulunmayan bir yapının ancak bir imar parseli içinde bırakılabileceği, bu maddede belirtilen kamu hizmetlerine ayrılan yerlere rastlayan yapıların kamulaştırılmadıkça yıktırılamayacağı, düzenlenmiş arsalarda bulunan yapılara, ilgili parsel sahiplerinin muvafakatları olmadığı veya plan ve mevzuat hükümlerine göre mahzur bulunduğu takdirde, küçük ölçüdeki zaruri tamirler dışında ilave, değişiklik ve esaslı tamir izni verilemeyeceği, düzenlemeye tabi tutulması gerektiği halde, bu madde hükümlerinin tatbiki mümkün olmayan hallerde imar planı ve yönetmelik hükümlerine göre müstakil inşaata elverişli olan kadastral parsellere plana göre inşaat ruhsatı verilebileceği, bu maddenin tatbikinde belediye veya valilik, ödeyecekleri kamulaştırma bedeli yerine ilgililerin muvafakati halinde kamulaştırılması gereken yerlerine karşılık, plan ve mevzuat hükümlerine göre yapı yapılması mümkün olan belediye veya valiliğe ait sahalardan yer verebileceği, veraset yolu ile intikal eden, bu Kanun hükümlerine göre şüyulandırılan Kat Mülkiyeti Kanunu uygulaması, tarım ve hayvancılık, turizm, sanayi ve depolama amacı için yapılan hisselendirmeler ile cebri icra yolu ile satılanlar hariç imar planı olmayan yerlerde her türlü yapılaşma amacıyla arsa ve parselleri hisselere ayıracak özel parselasyon planları, satış vaadi sözleşmeleri yapılamayacağı hükmüne yer verilmiştir.
+İşlem tarihinde yürürlükte olan İmar Kanununun 18. maddesi Uyarınca Yapılacak Arazi ve Arsa Düzenlemesi ile ilgili Esaslar Hakkında Yönetmeliğin "Tanımlar" başlıklı 4. maddesinin 1. fıkrasının (a) bendinde, düzenleme sahasının, sınırı tespit edilerek düzenlenmesine karar verilen saha olduğu, (b) bendinde, düzenleme sınırının, düzenlenecek imar adalarının imar planına göre yol, meydan, park, genel otopark, yeşil saha gibi umumi hizmetlere ayrılan ve tescile tabi olmayan alanlar ile cami ve karakol yerlerini çevreleyen sınır olduğu belirtilmiş, aynı Yönetmeliğin "Düzenleme sahalarının tespiti esasları" başlıklı 5. maddesinde, "Belediye ve mücavir alan sınırı içinde belediyeler, belediye encümeni kararı ile; dışında valilikler, il idare kurulu kararı ile; 5 yıllık imar programlarında öncelik tanımak ve beldenin inkişaf ve ihtiyaç durumuna göre, yeterli miktarda arsayı, konut yapımına hazır bulunduracak şekilde düzenleme sahalarını tespit etmek ve uygulamasını yapmak mecburiyetindedir. Konut yapımına hazır arsa sayısının, bir önceki yıl verilen inşaat ruhsatından az olmamasına dikkat edilir. Belirlenen düzenleme sahası bir müstakil imar adasından daha küçük olamaz. Ancak, imar adasının büyük bir kısmının imar mevzuatına uygun bir şekilde teşekkül etmiş olması nedeniyle, yeniden düzenlemesine ihtiyaç bulunmaması ve diğer kısmında birkaç taşınmaz malın tevhid ve ifraz yoluyla imar planı ve imar mevzuatına uygun imar parsellerinin elde edilmesinin mümkün olduğu hallerde, adanın geri kalan kadastro parselleri müstakil bir imar düzenlemesine konu teşkil edebilir." kuralına; "Düzenleme sınırının geçirilmesi" başlığını taşıyan 6. maddesinde ise, "Düzenleme Sınırı; a) İskan sahasının bittiği yerlerde iskan sınırından, b) İskan sahası içindeki yollarda yol ekseninden, c) İbadet yeri ve karakol yerlerinin dış sınırından, yeşil alan ve genel otopark alanlarının düzenleme ortaklık payı oranı ve uygulamaya alınan parsel sınırına göre uygun görülecek yerinden geçirilir. Ancak, imar planlarında gösterilmiş düzenleme sınırları varsa bu durum dikkate alınır. Düzenleme sınırının herhangi bir parseli iki veya daha fazla parçaya bölmesi halinde; sınır, bu parçalardan düzenleme sahası dışında kalan başka bir imar adasına girmeyenleri varsa bunları da içine alacak şekilde geçirilir. Parsel büyük ise, ifraz yapılarak ifraz sınırından geçirilir." kuralına yer verilmiştir.
+
+HUKUKİ DEĞERLENDİRME:
+Parselasyon işleminin amacı; imar planı, plan raporu ve ilgili yönetmelik hükümlerine göre, imar adasının biçim ve boyutu, yapı düzeni, inşaat yaklaşma sınırı ve bahçe mesafeleri, yapı yüksekliği ve derinliği, yerleşme yoğunluğu, taban alanı ve kat alanı katsayısı, arazinin kullanılma şekli, mülk sınırları, mevcut yapıların durumu göz önüne alınmak suretiyle üzerinde yapı yapmaya elverişli imar parseli oluşturmaktır. Düzenleme sınırı içerisinde bulunan yol, yeşil alan gibi kamusal alanların bedelsiz olarak kamuya kazandırılması için imar parsellerinde oluşacak değer artışı karşılığında düzenleme ortaklık payı alınması mümkün olmakla birlikte, asıl amaç plana uygun yapı yapmaya elverişli imar parselleri oluşturmaktır.
+Parselasyon yapılan bir alanda imar planı değişikliği yapılması sonucunda yeniden parselasyon yapılarak imar parseli oluşturulması mümkün ise de, işlem tarihi itibariyle parselden ikinci kez düzenleme ortaklık payı kesilmesi mümkün değildir.
+Uyuşmazlıkta, yapılan incelemede dava konusu işlemle aynı işlemin … İdare Mahkemesinin … tarihli, E:…, K:… sayılı kararıyla " davacının 1990 tarihi itibariyle 149 metrekare arsası bulunduğu ve aynı tarihte yapılan uygulama ile düzenleme ortaklık payı alındığı, buna karşın 1994 yılında yapılan yeni imar uygulaması ile yeniden düzenleme ortaklık payı alınmasının 3194 sayılı Kanun'un 18. maddesine aykırı olduğu" gerekçesine yer verilecek iptaline karar verildiği, anılan kararın temyiz edilmesi üzerine Danıştay Altıncı Dairesince verilen 18/12/2017 tarih ve E:2013/5709, K:2017/10947 sayılı kararla onanığı, kararın düzeltilmesi isteminin de 07/02/2022 tarihli, E:2018/2384, K:2022/1114 sayılı kararla reddedildiği görülmüştür.
+Bu durumda, dava konusu parselasyonun tümünü ilgilendiren ve genel iptal sebebi niteliğinde olan düzenleme düzenleme ortaklık payı oranına ilişkin aykırılığın davacı parselleri bakımından da etkileri olacağı gözetildiğinde dava konusu işlemin iptaline karar verilmesi gerektiği sonucuna ulaşıldığından, davanın reddi yolundaki İdare Mahkemesi kararında uyarlık bulunmamaktadır.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1.2577 sayılı Kanunun 49. maddesine uygun bulunan davacıların temyiz isteminin kabulüne,
+2.Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA,
+3. Dosyanın anılan Mahkemeye gönderilmesine,
+4. 2577 sayılı Kanunun (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen 15 gün içerisinde kararın düzeltilmesi yolu açık olmak üzere 07/02/2022 tarihinde oybirliğiyle karar verildi.
