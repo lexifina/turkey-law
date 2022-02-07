@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2022/1071 E. , 2022/1411 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Nüfus kaydının düzeltilmesine ilişkin olarak açılan davada Ankara 3. Asliye Hukuk ile Bursa 5. Asliye Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar bölge adliye mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı bölge adliye mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-KARAR-
+Dava, nüfus kaydının düzeltilmesi istemine ilişkindir.
+Ankara 3. Asliye Hukuk Mahkemesince, davacıya ait Uyap sisteminden çıkarılan nüfus kayıt örneğinde yerleşim yeri adresinin "Dumlupınar Mahallesi, Ataköy Caddesi No:18B/21 Nilüfer/BURSA" olduğunun görüldüğü gerekçesiyle yetkisizlik kararı verilmiştir.
+Bursa 5. Asliye Hukuk Mahkemesince ise, Uyap sisteminden çıkarılan nüfus kayıt örneğinde davacının 10/09/2021 tarihinde yerleşim yerini Ankara olarak değiştirdiği ve yeni yerleşim yeri adresinin "Bostancık Mahallesi, Çatak Cad. Kapı No:44/2 Mamak/ANKARA" gerekçesiyle yetkisizlik kararı verilmiştir.
+Somut olayda, davacı dava dilekçesi ile kimliğinde isminin Kiraz olarak yazıldığını ancak kendisinin, arkadaş ve aile arasında Almina olarak tanındığını ve bu şekilde çağrıldığını, ayrıca isminin meyve ismi olması nedeniyle de sürekli olarak arkadaş çevresinde dalga geçildiğini belirterek nüfus üzerinde Kiraz olan isminin Almina olarak değiştirilmesine karar verilmesini talep ve dava etmiştir.
+5490 sayılı Nüfus Hizmetleri Kanununun 36. maddesinin 1/a bendine göre nüfus kayıtlarına ilişkin düzeltme davaları, düzeltmeyi isteyen şahıslar ile ilgili resmî dairenin göstereceği lüzum üzerine Cumhuriyet savcıları tarafından yerleşim yeri adresinin bulunduğu yerdeki görevli asliye hukuk mahkemesinde açılması gerekir. Bu yer mahkemesinin yetkisi itiraza tabi olmayıp kamu düzenine ilişkin kesin yetkidir. Dolayısıyla mahkemece itiraz olup olmadığına bakılmaksızın bu husus mahkemece resen gözetilir.
+Dosya kapsamından, nüfus kaydının düzeltilmesi istenilenin yerleşim yeri adresinin “Mamak/ANKARA” olduğu anlaşılmaktadır. Bu nedenle davanın Ankara 3. Asliye Hukuk Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddesi gereğince Ankara 3. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 07/02/2022 gününde oybirliğiyle karar verildi.
