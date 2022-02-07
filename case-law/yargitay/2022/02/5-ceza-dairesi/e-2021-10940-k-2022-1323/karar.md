@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/10940 E. , 2022/1323 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; ... 39. Asliye Ceza Mahkemesiyle ... 33. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 33. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 39. Asliye Ceza Mahkemesinin 23/12/2020 gün ve 2020/1328 E. 2020/1169 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/02/2022 tarihinde oy birliğiyle karar verildi.
