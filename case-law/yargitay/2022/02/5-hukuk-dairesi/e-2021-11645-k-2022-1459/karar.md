@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2021/11645 E. , 2022/1459 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, davalılar vekilinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi'nin istinaf isteminin kısmen kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, bir kısım davalılar vekili tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi'nce kısmen kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca ödemeye ilişkin bent yönünden düzeltilerek yeniden esas hakkında hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.
+İlk derece mahkemesi kararını istinaf etmeyen tarafın, aleyhine bir durum oluşmadıkça kararı temyiz etme hakkı bulunmamaktadır. Bu nedenle davacı idare vekili yönünden temyiz dilekçesinin reddine karar verildikten sonra; bir kısım davalılar vekilinin temyizi yönünden yapılan incelemede;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki İstanbul İli, Çatalca İlçesi, İzzettin Mahallesi 189 ada 24 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanunu'nun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve tespit edilen bedelin bloke ettirilerek davalı tarafa ödenmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kısmen kabulü ile hükmün ödemeye ilişkin bendi düzeltilmek suretiyle HMK'nın 353/1-b-2 maddesi gereğince yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+İlk derece mahkemesince üçer aylık vadeli hesapta nemalandırılarak kararın kesinleşmesi ile ödenmesine hükmedilen kısmın İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesinin 07.04.2021 tarihli kararı ile davalılara ödenmesine karar verildiğinden, bu kısma bölge adliye mahkemesinin karar tarihine kadar yasal faiz işletilmesi gerekirken, ilk derece mahkemesi karar tarihine kadar yasal faiz işletilmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesinin 2021/475E - 2021/767K sayılı ilamının hüküm fıkrasının;
+5 numaralı bendinde yer alan (İlk Derece Mahkemesi karar tarihi olan 07/10/2020) ibaresinin çıkartılarak yerine (07.04.2021) tarihinin yazılmasına,
+Hükmün böylece HMK'nın 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi'ne GÖNDERİLMESİNE, davacı idare harçtan muaf olduğundan harç alınmasına yer olmadığına, davalılardan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 07/02/2022 gününde oybirliğiyle karar verildi.
