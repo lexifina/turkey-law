@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2021/14323 E. , 2022/1728 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen hüküm, temyiz edilmekle dosya incelenerek gereği görüşülüp düşünüldü:
+5271 sayılı CMK.nın 286/1. maddesi uyarınca, Bölge Adliye Mahkemesi Ceza Dairelerinin bozma dışında kalan hükümlerin temyiz edilebileceği, hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az süreli hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, temyiz başvurusunun bu gerekçe ile reddine dair ek karar usul ve yasaya uygun bulunduğu, ayrıca 286/2-b maddesi uyarınca 7188 sayılı Yasa ile değişik CMK'nın 286/3. maddesi kapsamında bulunmadığından sanık ... müdafinin temyiz isteminin 5271 sayılı CMK.nın 298. maddesi uyarınca REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK.nın 304/1. maddesi uyarınca dosyanın Bursa 12. Asliye Ceza Mahkemesine, kararın bir örneğinin ise bilgi için Bursa Bölge Adliye Mahkemesi 7. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 07.02.2022 gününde oybirliğiyle karar verildi.
