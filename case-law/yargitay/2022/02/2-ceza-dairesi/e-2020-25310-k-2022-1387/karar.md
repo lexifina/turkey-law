@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2020/25310 E. , 2022/1387 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, kasten yaralama, görevi yaptırmamak için direnme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Suç tarihinde sanığın müşteki ... ile tartışıp kavga etmesi ve silah sayılan makas ile müşteki ...'ı basit bir tıbbi müdahale ile giderilebilecek ölçüde yaralaması, olayın ihbar edilmesi üzerine olay yerine gelen ekip otosunda bulunan müşteki polis memurlarının olaya müdahale ettikleri sırada müşteki ...'ın da hafif şekilde yaralanması, sanığın diğer müşteki ....'a kafa atması, diğer polis memuru ....'ye yumruk ile vurması, sanığın ayrıca müşteki polis memurlarınca ekip otosuna bindirilirken tekmeyle vurarak aracın sağ arka sürgülü kapısına zarar vermesi şeklindeki eylemlerine uyan ve sanığın üzerine atılı kamu malına zarar verme, kasten yaralama ve görevi yaptırmamak için direnme suçlarından eylemine uyan 5237 sayılı TCK'nın 152/1-a; 86/2, 3-e; 265/1 ve 43. maddelerinde tanımlanan suçlar için öngörülen cezaların üst sınırına göre, aynı Yasa'nın 66/1-e ve 67/4. maddelerine göre hesaplanan 12 yıllık zamanaşımı süresinin 01/02/2008 olan suç tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında kamu malına zarar verme, kasten yaralama ve görevi yaptırmamak için direnme suçlarından açılan kamu davasının 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 07/02/2022 gününde oy birliğiyle karar verildi.
