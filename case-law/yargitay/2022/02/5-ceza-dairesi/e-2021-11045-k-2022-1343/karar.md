@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11045 E. , 2022/1343 K.
+
+"İçtihat Metni"Tehdit ve sesli, yazılı veya görüntülü bir ileti ile hakaret suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 5. Asliye Ceza Mahkemesiyle ... 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 8. Asliye Ceza Mahkemesinin 23/11/2020 gün ve 2020/852 E. 2020/817 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/02/2022 tarihinde oy birliğiyle karar verildi.
