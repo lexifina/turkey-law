@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/10347 E. , 2022/1405 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 18. Asliye Ceza Mahkemesi, ... 39. Asliye Ceza Mahkemesi ve Büyükçekmece 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 18. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 39. Asliye Ceza Mahkemesinin 02/10/2020 gün ve 2020/286 E. 2020/161 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/02/2022 tarihinde oy birliğiyle karar verildi.
