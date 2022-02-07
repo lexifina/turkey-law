@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2021/14615 E. , 2022/1780 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen hüküm, temyiz edilmekle dosya incelenerek gereği görüşülüp düşünüldü:
+Hükmolunan cezanın türü ve karar tarihi gözetildiğinde, 28.02.2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun ile yeniden düzenlenen 5271 sayılı CMK'nın 286/2-d maddesi uyarınca, ilk defa bölge adliye mahkemesince verilen ve 272. maddenin üçüncü fıkrası kapsamı dışında kalan mahkumiyet kararları hariç olmak üzere, ilk derece mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dahil) hapis cezasını gerektiren suçlar ve bunlara bağlı adli para cezalarına ilişkin her türlü bölge adliye mahkemesi kararlarının temyizi mümkün olmadığı, temyiz başvurusunun bu gerekçe ile reddine dair ek karar usul ve yasaya uygun bulunduğundan, sanık ...’nın temyiz isteminin 5271 sayılı CMK.nın 298. maddesi uyarınca REDDİNE, CMK.nın 304/1. maddesi uyarınca dosyanın Antalya 18. Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için Antalya Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.02.2022 gününde oybirliğiyle karar verildi.
