@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2021/5396 E. , 2022/788 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 6. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Konya Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nce bozmaya uyularak davanın kabulüne dair verilen 02.03.2021 tarih ve 2021/292 E. - 2021/267 K. sayılı kararın Yargıtay'ca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı şirketin yurt dışında birçok ülkede yatırılan paraların istenildiği her an geri çekilebileceği ve karşılığında yüksek oranda faiz verileceği garantisi ile müvekkilinin davalı tarafa para verdiğini, ancak ödenen paranın bir türlü geri alınamadığını ileri sürerek, taraflar arasında geçerli bir ortaklık ilişkisi bulunmadığının tespitine ve ödenen paranın davalıdan tahsiline karar verilmesini istemiştir.
+Davalı şirket vekili, davanın reddine karar verilmesini istemiştir.
+Konya Bölge Adliye Mahkemesi 6. Hukuk Dairesi’nce, Dairemiz bozma ilamına uyularak yapılan yargılama sonucunda, davalılar Bera Holding A.Ş. ve ... yönünden davanın 7194 sayılı Kanunun 41. maddesi kapsamında olduğu gerekçesiyle dava hakkında karar verilmesine yer olmadığına, davalı ... hakkında İlk Derece Mahkemesi kararı kesinleşiğinden bu davalı ile ilgili karar verilmesine yer olmadığına karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, Bölge Adliye Mahkemesince uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı bakiye 21,40 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 07/02/2022 tarihinde kesin olarak oybirliğiyle karar verildi.
