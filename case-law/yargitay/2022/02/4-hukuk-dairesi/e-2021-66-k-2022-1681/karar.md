@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2021/66 E. , 2022/1681 K.
+
+"İçtihat Metni"MAHKEMESİ : Bakırköy 4. Asliye Hukuk Mahkemesi
+
+K A R A R
+Dosyanın incelenmesinde; dava dosyasının temyiz incelemesi yapılmak üzere Dairemize gönderilmesinin ardından; üç klasör dosya ekinin başka dosya içinde kaldığı gerekçesiyle Dairemize ayrıca gönderildiği, Bölge Adliye Mahkemesi üst yazısında da "...Dairemize gönderilen Bakırköy 4. Asliye Hukuk Mahkemesi'nin 2018/136 sayı, 03/08/2021 tarihli yazısı ile 3 adet klasör halinde gönderilen İstanbul Ticaret Sicili Memurluğunun 26/09/2006 tarih, 331596 sayılı dosyası (siyah klasör halinde), Bakırköy 4. Asliye Hukuk Mahkemesi'nin 2008/149 Esas sayılı dosyası (kırmızı klasör halinde), Bakırköy 11. Ağır Ceza Mahkemesi'nin 2016/351 Esas sayılı dosyaları dava dosyası ile birleştirilmek üzere yazımız ekinde gönderilmiş..." şeklinde açıklama yapıldığı ancak, dosya içinde olduğu belirtilen Bakırköy 11. Ağır Ceza Mahkemesi'nin 2016/351 Esas sayılı dosyasının dosya içinde bulunmadığı sadece bir kısım suret belgenin bulunduğu anlaşılmıştır. Bakırköy 11. Ceza Mahkemesinin 2016/351 esas sayılı dosyası aslı (bozma öncesi Bakırköy 11. Ağır Ceza Mahkemesinin 2008/361 esas) dosya içine alındıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE, 07/02/2022 gününde oybirliğiyle karar verildi.
