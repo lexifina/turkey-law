@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/17070 E. , 2022/1559 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Şirket veya kooperatif hakkında yanlış bilgi
+HÜKÜM : Mahkumiyet
+
+Şirket veya kooperatif hakkında yanlış bilgi vermek suçunun konusunu kamuya yapılan yalan beyanlar ile ilgilileri zarara uğratacak şekilde genel kurula sunulan raporların oluşturduğu; bu kapsamda, kamuya yapılan beyanların basın ve yayın yoluyla veya postayla prospektüsler gönderilerek, belirli olmayan kişilere hitap edilmesi şeklinde işlenmiş olabileceği gibi bu tür gerçeğe aykırı önemli bilgilerin genel kurula sunulan raporlarda ya da önerilerde “Gerçeğe uymayan bilançolar yapılması, gerçeğe aykırı karlardan bahsedilmesi" biçiminde de işlenmiş olabileceği, ancak bütün bunların, yapılan açıklamanın sunulan raporların veya önerilerin gerçeğe aykırı olduğu bilinerek aldatma kastıyla doğruymuş gibi gösterilmesi ve buna dayalı olarak şirket ya da kooperatifle ilgili bir başkasının iktisadi menfaatinin zarara uğramış veya en azından zarara uğrama tehlikesiyle karşı karşıya kalmış olması zorunludur.Sanık ...'ın Keçiborlu İcra Müdürlüğü'ne hitaben ".. şirket ortaklarından ...'ın şirket müdürü olarak görev yaptığı, şirketten her hangi bir maaş almadığı, bu sebeple maaşına haciz konulamadığı " şeklinde müzekkere yazmaktan ibaret eyleminde şirket veya kooperatif hakkında yanlış bilgi verme suçunun yasal unsurlarının oluşmadığı gözetilmeden, sanığın atılı suçtan beraati yerine mahkumiyetine hükmolunması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 07.02.2022 tarihinde oy birliğiyle karar verildi.
