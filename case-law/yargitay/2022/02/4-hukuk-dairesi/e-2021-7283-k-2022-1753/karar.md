@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/7283 E. , 2022/1753 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince başvurunun kabulüne dair karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 15/07/2019 tarih 2019/İHK-8573 sayılı itirazın kabulüne dair verilen kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Davacı vekili; 26/02/2013 tarihinde davalıca zorunlu mali mesuliyet sigortası ile sigortalı araçta davacının yolcu olduğunu, sigortalı aracın karıştığı tek taraflı trafik kazası sonucu davacının yaralandığını belirterek fazlaya ilişkin haklarını saklı tutarak 4.800,00 TL sürekli iş göremezlik tazminatı, 100,00 TL geçici iş göremezlik tazminatı ve 100,00 TL geçici bakıcı gideri tazminatının davalıdan temerrüt tarihinden itibaren yasal faizle birlikte tahsiline karar verilmesini talep etmiş; ıslahla toplam talebini 107.957,65 TL olarak belirlemiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Uyuşmazlık Hakem Heyetince; başvuranın talebinin kabulüne, 107.957,65 TL’nin 18.12.2018 tarihinden itibaren işleyecek yasal faiz ile başvurana ödenmesine karar verilmiş; karara karşı davalı vekili tarafından yapılan itiraz üzerine İtiraz Hakem Heyetince; itirazın kabulüne karar verilerek Uyuşmazlık Hakem Heyeti kararının kaldırılmasına ve başvurunun reddine karar verilmiş; İtiraz Hakem Heyeti kararı davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine, 08/02/2022 gününde oybirliğiyle karar verildi.
