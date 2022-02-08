@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2021/16419 E. , 2022/1956 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Duruşmadan usulüne uygun haberdar edilmeyen ve gerekçeli karar tebliğ edilmeyen müşteki Maliye Hazinesi'nin öğrenme üzerine hükmü temyiz ettiği anlaşıldığından, şikayetçi Kurumun 5271 sayılı CMK.nın 260/1. maddesi uyarınca davaya katılma ve hükmü temyiz etme hakkı bulunduğu görülmekle, CMK’nın 237/2 maddesi uyarınca davaya katılan olarak kabulüne karar verilerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanunu'nun 7, 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri karşısında; sanığa yüklenen suçun yasa maddesinde öngörülen cezanın türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nın 102/4. ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık dava zamanaşımının hüküm tarihinden inceleme tarihine kadar gerçekleştiği anlaşılmış olduğundan; şikayetçi Hazine vekilinin temyiz itirazı bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK.nın 102/4, 104/2. ve CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 08.02.2022 gününde oybirliğiyle karar verildi.
