@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2020/4006 E. , 2022/867 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre, olay günü, gündüz vakti, görüşün açık olduğu, azami hız limitinin 104 km/s olduğu meskun mahal dışında, sanığın sevk ve idaresindeki kamyon ile bölünmüş üç şeritli eğimli otoyolda sağ şeritte seyir halindeyken emniyet şeridine girerek aracının sağ ön kısmıyla, seyir istikametine göre sağ tarafta emniyet şeridinde arka arkaya park halinde olan çekici ve ona bağlı yarı römorklardan önce arkadaki yarı römorkun sol arka ve sol yan kısımlarına çarptığı, devamında önde park halinde olan çekiciden inerek arkadaki çekiciye doğru emniyet şeridi içerisinde yürüyen yayaya çarparak römorkun sol yan kısmına sıkıştırması neticesinde yayanın ölmesi ile sonuçlanan olayda, sanığın tamamen kusurlu olduğunun kabulü ile mahkumiyet kararı verilmesi bakımından mahkemenin takdirinde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, süre tutum dilekçesi vererek kararı temyiz eden sanık müdafinin eksik inceleme yapıldığına yönelik temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 08.02.2022 tarihinde oybirliğiyle karar verildi.
