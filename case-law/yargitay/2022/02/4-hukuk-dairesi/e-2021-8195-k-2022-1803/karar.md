@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2021/8195 E. , 2022/1803 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti'nce başvurunun kabulüne dair karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince itirazın reddine dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Davacılar vekili, 15/03/2014 tarihinde meydana gelen trafik kazasında davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 5000 TL tazminatın tahsilini talep ve dava etmiş; talebini 186.608,50 TL’ye yükseltmiştir.
+Davalı vekili, davanın reddi gerektiğini savunmuştur.
+Sigorta Tahkim Komisyonu tarafından, başvurunun kabulüne 186.608,50 TL’nin 22/10/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak başvuru sahibine verilmesine karar verilmiş; hükme karşı davalı vekili itiraz yoluna başvurmuştur. İtiraz Hakem Heyetince itirazın reddine dair verilen karara karşı davalı vekili temyiz yoluna başvurmuştur.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre, davalı vekilinin davalı vekilinin aşağıdaki bent kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Dava, trafik kazası sonucu cismani zarar nedeniyle maddi tazminat istemine ilişkindir.
+Davaya konu kaza ve dava tarihi itibariyle yürürlükte olan 5510 sayılı Kanun'un 21. maddesinin 4. fıkrasında "iş kazası, meslek hastalığı ve hastalık, üçüncü bir kişinin kusuru nedeniyle meydana gelmişse, sigortalıya ve hak sahiplerine yapılan veya ileride yapılması gereken ödemeler ile bağlanan gelirin başladığı tarihteki ilk peşin sermaye değerinin yarısı, zarara sebep olan üçüncü kişilere ve şayet kusuru varsa bunları çalıştıranlara rücu edilir" düzenlemesine yer verilmiştir.
+Dosya kapsamından, davacının servis aracıyla işe giderken meydana gelen kaza sonucu yaralandığı anlaşılmaktadır. Bu durumda Sigorta Tahkim Komisyonu'nca; SGK Başkanlığınca rücuya tabi ödeme yapılıp yapılmadığı araştırılarak ödeme yapılmışsa rücuya tabi ilk peşin sermaye değerinin 5510 sayılı Kanun'un 21. maddesi hükmü gereği tazminattan düşülmesi suretiyle davacı tarafın talep edebileceği tazminat miktarının belirlenmesi gerekirken eksik incelemeye dayalı yazılı şekilde karar verilmesi isabetli olmamıştır. Kararın bu nedenle bozulması gerekir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine, 08/02/2022 gününde oybirliğiyle karar verildi.
