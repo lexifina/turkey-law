@@ -1,0 +1,45 @@
+T.C.
+İSTANBUL
+18. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2021/329 Esas
+KARAR NO : 2022/86
+
+DAVA : İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 29/11/2018
+KARAR TARİHİ : 08/02/2022
+
+Taraflar arasında görülen davanın mahkememizde yapılan açık yargılaması sonunda:
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; davalı tarafından, 25/12/2017 tarihinde ... Mah. ...Sok. N:.. Önü Esenyurt/İstanbul adresinde davalı ...Genel Müdürlüğü tarafından yapılan alt yapı çalışması sırasında müvekkili şirkete ait tesislere hasar verildiğini, müvekkili şirket personelince arızanın giderilmesi ve enerji verilmesine müteakip hasara maruz kalan tesislerin onarımı için kullanılan malzeme ve işçilik gibi bedelleri kapsayan hasar bedeli olan 1.161,56TL hasar veren aleyhine tahakkuk ettirildiğini, davalı borçlu tarafından hasar bedellerinin ödenmemesi üzerine borçlu aleyhine 1.277,73TL hasar bedeli, 61,75TL işlemiş faiz olmak üzere toplam 1.339,48TL nin tahsili amacıyla İstanbul ... İcra Müdürlüğünün ...esas sayılı takip dosyası ile ilamsız takip yapıldığı ve borçluya ödeme emri gönderildiğini, davalının ... Genel Müdürlüğü ödeme emrini tebellüğ ettikten sonra borca ve icra takibine itiraz ettiğini, borçlunun itirazının haksız ve dayanaksız olduğunu, bu nedenlerle davalının İstanbul ... İcra Müdürlüğü'nün dosyasına yapmış olduğu itirazının iptali ile takibin devamına, davalı aleyhine hükmolunacak meblağın %20 sinden az olmamak kaydıyla icra inkar tazminatı ödemeye mahkum edilmesine, yargılama giderleri ile vekalet ücretinin davalıya yükletilmesine karar verilmesini talep etmiştir.
+Davalı...Genel Müdürlüğü vekili cevap dilekçesinde özetle; dava konusu yerde, müvekkil idare elamanlarınca çalışma yapılmadığını, yüklenici firma tarafından çalışma yapıldığını, mahkemenin görevsiz olduğunu, alacağın hak düşürücü süreye ve zamanaşımına uğradığını, esastan incelemeye gidirlemesi halinde yersiz ve mesnetsiz davanın esastan reddine, mahkeme giderleri ile vekalet ücretinin davacı tarafa tahmiline karar verilmesini talep etmiştir.
+Tüm dosya kapsamı birlikte değerlendirildiğinde, taraflar arasındaki dava, davalının iş sahibi olarak yaptırdığı kazı çalışmaları sırasında davacıya ait tesislere zarar verildiğinden dolayı talep edilen maddi tazminat istemli itirazın iptali davasıdır.
+Mahkememizce İstanbul ... İcra Dairesine müzekkere yazılarak ...Esas sayılı takip dosyası celp edilmiş, dosyanın incelenmesi sonucunda, davacının davalı aleyhine takip başlattığı, davalıların yasal süresi içerisinde ödeme emrine itiraz ederek takibin durduğu görülmüştür.
+Mahkememizce, tarafların iddia ve savunmaları, dosyaya sunulan ve celp edilen evraklar doğrultusunda dosyanın bir elektrik elektronik mühendisine tevdi ile takdiri mahkemeye ait olmak üzere davalının iddia olunan eylemleri sonucu dava konusu olayın meydana gelip gelmeyeceği, meydana gelmiş ise davacı tarafça oluşturulan hasar tutağının meydana gelen olay ile bağlantılı olup olmadığı, oluştuğu iddia olunan zararın miktarının tespiti ve meydana gelen olaya uygun olup olmadığı hususunda rapor alınmasına karar verilmiştir.
+Alınan bilirkişi raporunda özetle; dava dışı yüklenicinin, kazı ruhsatı almadan kazı yaptığı ve davacının tesislerine zarar verdiği, ...'nin kazı ruhsatı ekindeki yer altı tesisi projelerini yüklenicisine vermediği için kusurlu olduğunu, davacı kurumun hasar tespit raporundaki bedellerin, davalının hasar bedeli (malzemem, montaj, araç ve eleman bedeli) toplamı olan 1.022,19TL ve bu hasar bedeline takip tarihine kadar işlemiş yasal faiz bedeli 49,40TL olmak üzere toplam 1.071,59TL olduğu ifade edilmiştir.
+Eser sözleşmelerinde kural olarak, iş sahibi ile yüklenici arasında bağımlılık ilişkisi bulunmamakta, yüklenici iş sahibinden bağımsız olarak üstlendiği işi sözleşme koşullarına uygun olarak tamamlayıp teslim etmeyi üstlenmektedir. Bu özellik dikkate alındığında bağımlılık ilişkisi, bir başka deyişle iş sahibinin adam çalıştıran sıfatı bulunmadığından eser sözleşmelerinin yerine getirilmesi ve işin yapımı sırasında yüklenicinin üçüncü kişilere zarar vermesi halinde iş sahibinin zarardan sorumlu tutulamayacağı kabul edilmektedir. Ancak bu kesin bir kural değildir. İş sahibi ile yüklenici arasındaki sözleşmede iş sahibine yükleniciye emir ve talimat verme, yapılan işi kontrol ve denetleme yetkisinin tanınmış olması halinde, iş sahibi ile yüklenici arasında bağımlılık ilişkisi kurulmuş olacağından iş sahibinin Borçlar Kanunu’nun 66. maddesi gereğince “adam çalıştıran” sıfatıyla zarardan sorumlu tutulması gerektiği ve sorumluluk türünün de aynı Kanunun 61.maddesi hükmü uyarınca müteselsil (zincirleme) sorumluluk olacağı kuşkusuzdur. Davalı ... ile ihbar olunan arasında imzalanan sözleşmelerin ilgili madde hükmünde ise iş sahibi olan davalı ... Genel Müdürlüğü’ne sözleşme süresi içinde, sözleşme konusuna giren işleri kontrol, denetleme ve yükleniciye talimat verme yetkisi tanınmıştır. Bu olgu dikkate alındığında davalı iş sahibinin işin yapımı sırasında yüklenici ve alt yüklenicileri tarafından üçüncü kişilere verilen zararlardan dolayı zincirleme (müteselsil) olarak sorumlu olduğunun kabul edilmesi gerekir. Sözleşmenin bunun aksine hükümleri sözleşmenin tarafları arasındaki iç ilişkiyi ve işin yapımı sırasında verilecek zararları en son kimin üstleneceğini düzenlemektedir. İç ilişkiyi düzenleyen bu hükümlerin zarar gören üçüncü kişilere karşı öne sürülmesi mümkün değildir (benzer yönde Yargıtay 7.Hukuk Dairesi'nin 19.09.2012 tarih ve 2012/1181-6161 sayılı içtihadı). Bu nedenlerle davalı... zarardan sorumludur.
+Ayrıca davacı, zararın giderilmesi için hizmet alımı yaptığını beyan etmiş ve buna ilişkin belgeleri dosyaya sunmuştur.
+Öte yandan zararın kapsamının belirlenmesi amacıyla bilirkişi incelemesi yaptırılmıştır. Somut olayda davacı, davalıdan kesinti bedeli, etüt koordinasyon bedeli ve dağıtılmayan enerji bedeli talep etmiştir. Ancak hasar sonucunda meydana gelen zarar ile bağlantısı olmadığından ve davacının ancak gerçek zararı giderilmesini talep edebileceği göz önünde bulundurularak davacının dağıtılmayan enerji bedeli, eşik kesinti süresi aşınma bedeli ve etüt koordinasyon bedeli talep etmesi mümkün olmadığından bu bedel hesaplamada mahkememiz tarafından dikkate alınmamıştır. Bu nedenlerle davacı hasarın giderilmesi için de hizmet alımı yaptığı da göz önünde bulundurularak, kullandığı malzemelerin gerçek değeri üzerinden hesaplama yapılmış, asıl alacağın 1.022,19TL(malzeme bedeli, montaj bedeli, personelin ücreti, araç ücreti ve %18 KDV) olduğu, bunun işlemiş faizinin ise 49,40TL, olup toplamı 1.071,59 TL olduğu anlaşılmış ve bu hesaplama doğrultusunda davanın kısmen kabulüne karar verilerek, kabul edilen asıl alacak miktarına, takip tarihinden itibaren, takip talebi doğrultusunda yasal faiz uygulanmasına karar verilmiş ve aşağıdaki gibi hüküm kurulmuştur.
+Davacı icra inkar tazminatı da talep etmişse de zararın miktarının ancak yargılama ile ortaya çıkacağından ve takip tarihinde zarar miktarı belirlenebilir yani likit olmadığından davacının buna yönelik talebinin de şartları oluşmadığından reddine karar vermek gerekmiştir
+HÜKÜM :Gerekçesi Yukarıda Açıklandığı Üzere;
+1-Davacının Davasının KISMEN KABULÜ İLE
+Davalının istanbul ... İcra müdürlüğünün ...Esas sayılı takip dosyasına yapmış olduğu itirazın kısmen iptali ile, takibin 1.022,19TL asıl alacak, 49,40TL işlemiş faiz olmak üzere toplam 1.071,59TL üzerinden devamına,
+Asıl alacak miktarı tamamen ödeninceye kadar asıl alacağa takip tarihinden itibaren yasal faiz uygulanmasına,
+Davacının icra inkar tazminatı talebinin alacak likit olmadığından reddine,
+Fazlaya ilişkin talebin reddine,
+2-Alınması gerekli olan 80,70-TL karar ilam harcından, peşin olarak alınan 35,90-TL harçtan mahsubu ile eksik kalan 44,80- TL bakiye ilam harcının davalıdan alınarak hazineye gelir kaydına,
+3- Davacıdan peşin alınan 35,90TL harcın davalıdan alınarak davacıya verilmesine,
+4- Davacı tarafından yapılan dava açılış gideri: 41,10- TL, bilirkişi ücreti: 700,00-TL, posta ücreti: 293,00-TL olmak üzere toplam: 1.034,10-TL. yargılama giderinin %80 kabul oranını üzerinden hesaplanan 827,28TL nin davalıdan alınarak davacıya verilmesine, kalanın davacı üzerine bırakılmasına,
+5-Davalı tarafından sarf edilen 100,00TL yargılama giderinin %20 red oranını üzerinden hesaplanan 20,00TL nin davacıdan alınarak davalıya verilmesine, kalanın davalı üzerine bırakılmasına
+6- Davacı kendisini vekil ile temsil ettirdiğinden AAÜT 13/2 uyarınca hesap ve takdir olunan 1.071,59-TL vekalet ücretinin davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine
+7-Davalı kendisini vekil ile temsil ettirdiğinden reddedilen miktar üzerinden AAÜT 13/2 uyarınca hesap ve takdir olunan 267,89-TL vekalet ücretinin davacıdan alınarak, davalıya verilmesine
+8- Taraflarca yatırılan gider avansından bakiye kalan kısmın karar kesinleştiğinde ilgilisine iadesine
+Dair davacı vekilinin yüzüne karşı kesin olmak üzere verilen karar açıkça okunup usulen anlatıldı, 08/02/2022
+
+Katip
+¸e-imzalıdır
+
+Hakim
+¸e-imzalıdır
+
+¸e-imzalıdır ¸e-imzalıdır
