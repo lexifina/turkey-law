@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2021/10890 E. , 2022/855 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hükümler :TCK'nın 89/1, 2-e, 62/1, CMK’nın 251/3, TCK'nın 52/2-4, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+CMK’nın 252. maddesindeki “251 inci madde uyarınca verilen hükümlere karşı itiraz edilebilir. Süresi içinde itiraz edilmeyen hükümler kesinleşir. İtiraz üzerine hükmü veren mahkemece duruşma açılır ve genel hükümlere göre yargılamaya devam olunur. Taraflar gelmese bile duruşma yapılır ve yokluklarında 223 üncü madde uyarınca hüküm verilebilir. Taraflara gönderilecek davetiyede bu husus yazılır. Duruşmadan önce itirazdan vazgeçilmesi hâlinde duruşma yapılmaz ve itiraz edilmemiş sayılır.” şeklindeki düzenleme karşısında bozma ilamı sonrası sanık hakkında CMK’nın 251. madde hükmü uygulanarak verilen mahkumiyet hükmünün itiraz kanun yoluna tabi bulunduğu, aynı Kanunun 264. maddesi uyarınca kabul edilebilir bir başvuruda mercide yanılmanın başvuranın hakkını ortadan kaldırmayacağı, mahkemece verilen kararın temyize değil, itiraza tabi olduğu nazara alınarak, sanık müdafiinin ve katlan vekilinin temyiz istemlerinin, itiraz mahiyetinde olduğu değerlendirilerek CMK'nın 264/2. maddesi uyarınca dosyanın merciine gönderilmesi gerektiği, bu aşamada dairemizce incelenecek bir hüküm bulunmadığı anlaşılarak dosyanın isteme uygun olarak incelenmeksizin mahalline iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 08.02.2022 tarihinde oybirliği ile karar verildi.
