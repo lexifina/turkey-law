@@ -1,0 +1,16 @@
+4. Ceza Dairesi 2021/30499 E. , 2022/3902 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, mala zarar verme, 6136 sayılı Yasaya muhalefet
+HÜKÜMLER : Mahkumiyet
+
+K A R A R
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre sanık ...'in tekerrüre esas alınan ilamında TCK'nın 58. maddesinin uygulandığı anlaşılmakla, sanığın ikinci kez mükerrir olduğunun tespiti ile cezasının ikinci kez mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi gerektiği düşünülmemiş ise de aleyhe temyiz bulunmadığından bu hususun bozma sebebi yapılamayacağı ve sanık ...'in tekerrüre esas alınan ilamında birden fazla mahkumiyet hükmü bulunduğundan, 5275 sayılı Kanun'un 108/2. maddesi gereği yalnızca en ağır cezayı içeren 6136 sayılı Yasaya muhalefet suçundan verilen mahkumiyet hükmünden dolayı sanık hakkında tekerrür hükümlerinin uygulanması gerektiği gözetilmemiş ise de, bu hususun infaz aşamasında gözetilebileceği belirlenerek yapılan incelemede;
+A)Tüm sanıklar hakkında tehdit ve sanık ... hakkında 6136 sayılı Yasaya muhalefet suçlarından kurulan mahkumiyet hükümlerinin temyizinde;
+Sanıklara yükletilen tehdit ve 6136 sayılı Yasaya muhalefet eylemleriyle ulaşılan çözümü haklı kılıcı zorunlu ögelerinin ve bu eylemlerin sanıklar tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanunlarda öngörülen suç tiplerine uyduğu,
+Anlaşıldığından, sanık ... müdafisi ile sanıklar ... ve ...'nın ileri sürdüğü nedenler yerinde görülmemiş olmakla, tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA,
+B)Sanıklar hakkında mala zarar verme suçundan kurulan mahkumiyet hükümlerinin temyizinde;
+Sanıkların, mağdurun iş yerine tabanca ve av tüfekleriyle ateş etmesi şeklinde gerçekleşen eylemde; TCK'nın 152/2-a maddesinde “Yakarak, yakıcı veya patlayıcı madde kullanarak” şeklinde belirtilen nitelikli hallerin bulunmaması, eylemlerin TCK'nın 151/1. maddesinde tanımlanan ve takibi şikayete tabi olan mala zarar verme suçunu oluşturacağı ve mağdurun 01/05/2015 tarihinde hazırlık aşamasındaki beyanında şikayetinden vazgeçtiğini belirtmiş olması karşısında; sanıklar hakkındaki kamu davalarının TCK'nın 73/4, CMK'nın 223/8. madde ve fıkraları uyarınca düşürülmesi gerektiğinden, sanık ... müdafisi ile sanıklar ... ve ...'nın temyiz nedenleri yerinde görüldüğünden tebliğnameye uygun olarak HÜKÜMLERİN BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Kanun'un 8/1. madde ve fıkrası aracılığıyla 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanarak TCK'nın 73/4 ve CMK'nın 223/8. maddeleri uyarınca sanıklar hakkında mala zarar verme suçundan açılan kamu davalarının DÜŞMESİNE, 08/02/2022 tarihinde oy birliğiyle karar verildi.
