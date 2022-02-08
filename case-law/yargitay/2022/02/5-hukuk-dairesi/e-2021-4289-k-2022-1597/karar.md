@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2021/4289 E. , 2022/1597 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı, davalı vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte ... 2. Asliye Hukuk Mahkemesinin 2018/248 E. - 2019/25 K. sayılı kararın Yargıtay'ca incelenmesi davalı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı vekilince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davalı vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra ... 2. Asliye Hukuk Mahkemesinin 2018/248 E- 2019/25 K. sayılı kararının incelenmesinde,
+Tarım arazisi niteliğindeki ... İli, Merkez ...köyü 149 ada 114 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanunu'nun 11/1-f maddesi uyarınca olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tespit edilmesinde yöntem itibariyle bir isabetsizlik görülmemiştir. Ancak;
+1- Dava konusu taşınmazın konumu ve bilirkişi kurulu raporunda belirtilen özellikleri ile uygulama imar planına 300 metre mesafede oluşu da dikkare alınarak, tespit edilen metrekare birim fiyatına ilave edilecek objektif değer artırıcı unsurun 19.01.2018 havale tarihli raporda kabul edildiği gibi % 150 oranında olacağı gözetilmeden, daha düşük objektif değer artış oranı kabul eden bilirkişi raporuna göre eksik bedel tespiti,
+2- Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alınarak davacı idare lehine vekalet ücretine hükmedilmemesi gerektiğinden,
+Doğru görülmemiştir.
+Davalı vekilinin temyiz itirazları yerinde olduğundan ... 2. Asliye Hukuk Mahkemesinin 2018/248 Esas - 2019/25 Karar sayılı hükmünün açıklanan nedenlerle HMK'nın 371. maddesi uyarınca BOZULMASINA, HMK’nın 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'ne GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 08/02/2022 gününde oybirliğiyle karar verildi.
