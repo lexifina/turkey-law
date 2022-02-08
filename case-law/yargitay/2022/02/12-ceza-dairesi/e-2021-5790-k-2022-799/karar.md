@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2021/5790 E. , 2022/799 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 89/2-b, 62/1. maddeleri gereğince 3 ay 15 gün
+hapis cezası ile cezalandırılmasına ilişkin ilk derece mahkemesi
+hükmünün CMK’nın 280/2. maddesi uyarınca kaldırılarak,
+sanığın TCK’nın 89/1, 89/2-b. maddeleri uyarınca 15 ay hapis cezası ile mahkumiyetine dair
+
+Gaziantep Bölge Adliye Mahkemesi 16. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda, Andırın Asliye Ceza Mahkemesinin 07.12.2017 tarih 2016/214 Esas 2017/360 sayılı kararı ile sanık hakkında taksirle yaralama suçundan tayin edilen hükmün ortadan kaldırılmasına karar verilerek taksirle yaralama suçundan sanığın mahkumiyetine ilişkin kurulan hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonucunda, ilk derece mahkemesince, sanığın taksirle yaralama suçundan eylemine uyan TCK'nın 89/1, 89/2-b, 62/1. maddeleri gereğince 3 ay 15 gün hapis cezası ile cezalandırılmasına karar verildiği, mahalli Cumhuriyet savcısı, sanık ve katılanın istinaf talebi üzerine sanık hakkındaki Andırın Ceza Mahkemesinin 07.12.2017 gün ve 2016/214 Esas ve 2017/360 Karar sayılı kararının kaldırılmasına ve TCK'nın 89/1, 89/2-b 7 maddeleri gereğince neticeden 15 ay hapis cezası ile cezalandırılmasına karar verildiği, CMK'nın 286/2-d maddesi uyarınca ilk defa bölge adliye mahkemesince verilen ve 272'nci maddenin üçüncü fıkrası kapsamı dışında kalan mahkûmiyet kararları hariç olmak üzere, ilk derece mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dâhil) hapis cezasını gerektiren suçlar ve bunlara bağlı adlî para cezalarına ilişkin her türlü bölge adliye mahkemesi kararlarının temyizinin mümkün olmaması karşısında, hükmedilen cezanın miktarı itibariyle istinaf başvurusu sonucu verilen kararın kesin olması nedeniyle, sanığın temyiz isteminin REDDİNE, 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 302/1. maddesi uyarınca, dosyanın gereği için, Andırın Ceza Mahkemesine, kararın bir örneğinin de Gaziantep Bölge Adliye Mahkemesi 16. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 08.02.2022 tarihinde oybirliğiyle karar verildi.
