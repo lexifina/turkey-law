@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2022/1262 E. , 2022/1348 K.
+
+"İçtihat Metni"
+
+Beyandan sonra mal ve kazançta artışı bildirmemek suçundan sanık ...’ın, 2004 sayılı İcra ve İflas Kanunu’nun 339/1. maddesi uyarınca 10 gün disiplin hapsi ile cezalandırılmasına dair ... İcra Ceza Mahkemesinin 12/10/2020 tarihli ve 2020/81 esas, 2020/307 sayılı kararına karşı yapılan itirazın kabulüne ilişkin ... 1. Asliye Ceza Mahkemesinin 11/12/2020 tarihli ve 2020/141 değişik ... sayılı kararı aleyhine ... Bakanlığı'nın 18/11/2021 gün ve 94660652-105-48-10610-2021-Kyb sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 05/01/2022 gün ve KYB- 2021/145534 sayılı ihbarnamesi ile Dairemize gönderilmekle okundu.
+Anılan ihbarnamede;
+Anılan mahkemenin yerinde görülen ve kabul edilen itiraz hakkında bir karar verilmesi talebi üzerine itirazın kabulüne, kararın kaldırılmasına ve sanığın beraatine dair ... 1. Asliye Ceza Mahkemesinin 24/02/2021 tarihli ve 2021/14 değişik ... sayılı kararının hukuken yok hükmünde olduğu değerlendirilerek yapılan incelemede;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 271/2. maddesinde yer alan "(2) İtiraz yerinde görülürse merci, aynı zamanda itiraz konusu hakkında da karar verir." şeklindeki düzenleme uyarınca, mercii mahkemesince, hakimlik kararının kaldırılması ile itiraz konusu hakkında bir karar verilmesi gerekirken, itirazın kabulü ile yetinilmesinde isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Kanun yararına bozma istemi yönünden yapılan incelemede;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, ... 1. Asliye Ceza Mahkemesinin 11/12/2020 tarihli ve 2020/141 değişik ... sayılı kararının, CMK’nın 309/4. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına, 08/02/2022 tarihinde oybirliğiyle karar verildi.
