@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/15740 E. , 2022/1864 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkındaki Sigorta Tahkim Komisyonu Hakem Heyetinin 2020/İHK-24260 Karar sayılı ve 06/11/2020 tarihli kararının davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili Sigorta Tahkim Komisyonuna başvurusunda; 29/08/2012 tarihinde meydana gelen çift taraflı kazada yolcu konumunda bulunan davacı ...’ın yaralandığını ve malul kaldığını, bu nedenle fazlaya ilişkin hakları saklı kalmak kaydı ile 1.400,00 TL bakıcı gideri, 300,00 TL geçici iş göremezlik zararı, 3.000,00 TL sürekli iş göremezlik zararının temerrüt tarihinden itibaren yasal faizi ile tahsilini talep etmiş, ıslahla talebini toplam 112.673,00TL olarak belirlemiştir.
+Davalı vekili; davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince iddia, savunma, toplanan deliller ve tüm dosya kapsamına göre başvurunun usulden reddine karar verilmiş, davacı vekilinin itirazlarının İtiraz Hakem Heyetince kabulü ile, kazaya karışan aracın olay tarihinde geçerli bir zorunlu karayolu yolcu taşımacılığı mali mesuliyet sigortası olmadığı için, 112.673,00 TL tazminatın (4.505,00 TL geçici iş göremezlik, 106.757,00 TL sürekli iş göremezlik, 1.411,00 TL bakıcı gideri) 19.12.2019 tarihinden itibaren yasal faizi ile tahsiline, dair karar davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, davacının içinde yolcu olarak bulunduğu aracın zorunlu karayolu yolcu taşımacılığı mali mesuliyet sigortası bulunmadığından, kaza tarihi dikkate alındığında davalı ... Hesabının sorumlu olmasına göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile, usul ve yasaya uygun olan İtiraz Hakem Heyeti kararının ONANMASINA, aşağıda dökümü yazılı 6.996,29 TL kalan onama harcının temyiz eden davalıdan alınmasına, 08.02.2022 tarihinde oybirliği ile karar verildi.
