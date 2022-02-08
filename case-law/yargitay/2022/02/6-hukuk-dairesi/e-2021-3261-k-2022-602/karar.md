@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2021/3261 E. , 2022/602 K.
+
+"İçtihat Metni"MAHKEMESİ : Kütahya 1. Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Dosya temyiz incelemesi yapılmak üzere dairemize gönderilmiş ise de;
+1-7201 sayılı Tebligat Kanunu’nun 35/4. maddesi uyarınca daha önce tebligat yapılmamış olsa bile, tüzel kişiler bakımından resmi kayıtlardaki adresleri esas alınır ve bu madde hükümleri uygulanabilir ise de, sözü edilen adrese öncelikle tebligat çıkarılıp tebliğ evrakı tebliğ edilemeden geri döndüğü takdirde Tebligat Kanunu'nun 35. maddesine göre tebliğ işleminin yapılması gerekir. Somut olayda; davalı ... İnşaat Taahhüt Gıda Mobilya Tarım Hayvancılık ve Tic. Ltd. Şti.'nin Kütahya Ticaret Sicil Müdürlüğü tarafından bildirilen adresine usulüne uygun olarak çıkarılıp bila tebliğ dönen bir tebligat bulunmadığı halde, istinaf mahkemesi kararının Tebligat Kanunu’nun 35. maddesinde usule aykırı olarak davacının beyan ettiği adrese tebliğinin yapılması doğru olmadığından adı geçen davalıya istinaf mahkemesi kararının usulüne uygun olarak tebliği ile tebligatın bila tebliğ dönmesi halinde ticaret sicilindeki adrese Tebligat Kanunu'nun 35. maddesine göre tebliği ile bu konudaki usuli işlemlerin tamamlanmasından sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmek üzere dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.02.2022 gününde oy birliğiyle karar verildi.
