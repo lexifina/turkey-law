@@ -1,0 +1,20 @@
+5. Hukuk Dairesi 2021/12173 E. , 2022/1661 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davacı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 08/02/2022 günü temyiz eden davalı vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davacı vekilinin yokluğunda duruşmaya başlanarak davalı vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Asıl ve birleştirilen dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+Mahkemece, bozma ilamına uyularak asıl ve birleştirilen davanın kabulune karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Mahkemece bozma ilamına uyulmuş ise de bozma gerekleri tam olarak yerine gelmemiştir. Şöyle ki;
+1)20. Hukuk Dairesinin 28.11.2018 gün, 2016/13226 E.-2018/7641 K. sayılı bozma ilamında taşınmazın 6292 sayılı Kanun gereğince idareden iadesinin talep edilip edilmediği araştırılarak, iade başvurusu varsa sonucunun beklenmesi, 7/4. maddeye göre iade edilmeyecek yerlerden ise bedelinin ödeneceğinin gözönünde bulundurularak, bu da olmadığı takdirde TMK'nın 1007. maddesine dayalı tazminat isteminin esası hakkında karar verilmesi gerektiğinden bahisle mahkeme kararı bozulmuş ise de mahkemece bu hususta bir araştırma yapılmadan eksik inceleme ile karar verilmesi
+Doğru olmadığı gibi,
+2)Kabule göre de;
+Dava konusu taşınmaz mal arsa niteliğinde olup, arsaların bedelinin değerlendirme gününden önceki özel amacı olmayan emsal satışlara göre hesaplanması zorunludur.
+Bu itibarla, emsal satışların değerlendirme tarihi olan dava tarihindeki karşılıklarının fiyat artış endekslerinin uygulanması suretiyle tespiti, bundan sonra emsal ile dava konusu taşınmazın eksik ve üstün yönlerinin neler olduğu ve oranları açıklanmak suretiyle değer biçilmesi gerekir.
+Bilirkişi raporunda bu yönteme uyulmayarak dosya arasında bulunan ve Dairemiz denetiminden geçmeyen metrekare fiyatının değerlendirme tarihine TEFE-YÜFE ile endekslenerek belirlenen m2 birim fiyatı inandırıcı bulunmamıştır.
+Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazı yerinde görüldüğünden hükmün açıklanan nedenlerle HUMK'un 428.maddesi gereğince BOZULMASINA, davalı Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, temyiz eden davalı Hazine yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 3.815,00-TL vekalet ücretinin karşı tarafa yükletilmesine, 08/02/2022 gününde oybirliğiyle karar verildi.
