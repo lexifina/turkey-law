@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2021/6133 E. , 2022/1654 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtay’ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş, davalı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 08/02/2022 günü temyiz eden davalı vekilinin yüzüne karşı usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davacı vekilinin yokluğunda duruşmaya başlanarak davalı vekilinin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.
+Dosyadaki bilgi ve belgelere göre; bozma ilamına uyularak yapılan inceleme sonucunda davanın kabulüne karar verilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle davacı idare vekili ile davalı vekilinin sair temyiz itirazları yerinde değildir. Şöyle ki:
+1)Davacı idare vekilince temyiz dilekçesinde Dairemizin bozma ilamı gereğince dava konusu taşınmazın kamulaştırmadan arta kalan ve tüm bedeline hükmedilerek tapusu iptal edilen 506,99 m2'lik kısmının 3. şahsa satıldığı bildirildiğinden, bu husus araştırılarak sonucuna göre karar verilmesi gerektiği gibi,
+2)Anayasa Mahkemesi'nin 27/11/2020 gün ve 31317 sayılı Resmi Gazete'de yayımlanan 16/07/2020 tarih, 2018/104 Esas 2020/39 Karar sayılı kararı ile 7139 sayılı Kanunla Değişik Kamulaştırma Kanunu'nun 10/8. fıkrasının dördüncü cümlesi; “idarenin kıymet takdir komisyonunca tespit edilen bedelden az olması durumunda
+hâkim tarafından tespit edilen bedel, fazla olması durumunda idarenin kıymet takdir komisyonunca tespit ettiği bedel, peşin ve nakit olarak hak sahibi adına, kalanı ise bedele ilişkin kararın kesinleşmesine kadar üçer aylık vadeli hesapta nemalandırılmak ve kesinleşen karara göre hak sahibine verilmek üzere” bölümü ile yedinci cümlesinde yer alan “idarenin kıymet takdir komisyonunca tespit ettiği bedelden fazla olması halinde fazla olan tutarın bloke edildiğine” ibaresinin Anayasa’ya aykırı olduğu ve iptal edildiği ve Mahkemece de iptal kararı gözönüne alınarak 14.12.2020 tarihli ek karar ile mahkemece tespit edilen kamulastırma bedelinin nemalarıyla birlikte davalıya ödenmesine karar verildiğinden faizede bu tarihe kadar hükmedilmesi gerektiğinden,
+Taraf vekillerinin temyiz itirazı yerinde görüldüğünden hükmün açıklanan nedenlerle HUMK'un 428. maddesi uyarınca BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, temyiz eden davalı yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 3.815,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 08/02/2022 gününde oybirliğiyle karar verildi.
