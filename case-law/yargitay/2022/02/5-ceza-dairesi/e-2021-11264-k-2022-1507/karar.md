@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11264 E. , 2022/1507 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Konya Bölge Adliye Mahkemesi 5. Ceza Dairesiyle Ankara Bölge Adliye Mahkemesi 10. Ceza Dairesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Konya Bölge Adliye Mahkemesi 5. Ceza Dairesince verilen yetkisizlik kararı ile dosyanın Ankara Bölge Adliye Mahkemesi 10. Ceza Dairesi yerine Dairemize gönderildiği, Ankara Bölge Adliye Mahkemesi 10. Ceza Dairesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 08/02/2022 tarihinde oy birliğiyle karar verildi.
