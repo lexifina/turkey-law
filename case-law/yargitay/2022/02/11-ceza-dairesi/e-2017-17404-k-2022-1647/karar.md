@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2017/17404 E. , 2022/1647 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanunu'na aykırılık
+HÜKÜM : Mahkumiyet
+
+1)5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; Kocaeli Cumhuriyet Başsavcılığının 30.09.2014 tarihli iddianamesi ile 213 sayılı VUK’nin 367. maddesine göre dava şartı olan mütalaa ve vergi suçu raporuna uygun olarak sanık hakkında, "Sahte Fatura Kullanma" suçundan kamu davası açıldığı, “Sahte Fatura Düzenleme” suçundan açılmış bir dava bulunmadığı gibi birbirinden ayrı ve bağımsız suçlar olan "Sahte Fatura Düzenleme" ve “Sahte Fatura Kullanma” suçlarının birbirine dönüşemeyeceği gözetilmeden, “Sahte Fatura Düzenleme” suçundan mahkumiyet hükmü kurulması,
+2) Kabule göre de sanık hakkında “2010 takvim yılında sahte fatura kullanma” suçundan açılan kamu davasında; sanığın savunmasında, suça konu faturaların gerçek bir ticari ilişkiye dayandığını beyan etmesi karşısında; Maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+a)Faturaları düzenleyen mükellef hakkında tanzim edilen vergi inceleme raporlarının ilgili vergi dairesinden getirtilmesi,
+b)Aynı mükellefler hakkında ilgili takvim yılında sahte fatura düzenleme suçundan dava açılıp açılmadığının araştırılması; dava açılmış ise dosyaların getirtilerek incelenmesi ve ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+c)Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için; faturaları düzenleyen mükellefe ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgeler ile faturaları düzenleyen mükellefin yeterli mal girişi veya üretimi olup olmadığına ilişkin belgelerin getirtilmesi, faturaları düzenleyen mükellef ile kullanan mükellefin ticari defter ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükmü kurulması,
+d) 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 08.02.2022 tarihinde oy birliğiyle karar verildi.
