@@ -1,0 +1,13 @@
+10. Ceza Dairesi 2020/14297 E. , 2022/1086 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL Bölge Adliye Mahkemesi 4. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Mahkûmiyet; İstanbul 9. Ağır Ceza Mahkemesinin, 18.12.2019 tarihli, 2019/324 esas ve 2019/484 sayılı kararı
+2- Düzeltilerek istinaf isteminin esastan reddi; İstanbul Bölge Adliye Mahkemesi 4. Ceza Dairesinin 03/03/2020 tarihli, 2020/777 esas ve 2020/582 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm sanık müdafii tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınıp, sanık müdafiinin dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Dosya kapsamından, suç tarihinde çarşı ve mahalle bekçileri tarafından hakkında kullanmak için uyuşturucu madde bulundurma suçundan ayrı soruşturma yürütülen tanık ...’dan uyuşturucu madde ele geçirilmesi üzerine çarşı ve mahalle bekçilerinin gözetiminde sanık ile tanık ...’ın buluşmalarının sağlandığı, sanığın görevlileri görmesi üzerine elinde bulunan uyuşturucu maddeyi yere döktüğü ve yerden görevlilerce ele geçirildiği somut olayda; 772 sayılı Çarşı ve Mahalle Bekçileri Kanununa aykırı şekilde adli soruşturma yapma görev ve yetkisi bulunmayan çarşı ve mahalle bekçileri tarafından gerekli muhafaza tedbirleri alınarak olayın derhal en yakın adli soruşturma yapmaya yetkili adli mercilere haber verilmesi gerekirken adli soruşturma yapılarak hukuka aykırı şekilde ele geçirilen uyuşturucu maddelerin, “suçun maddi konusu” ve “suç delili” olarak hükme esas alınamayacağı gözetilmeden, sanığın beraati yerine, yazılı şekilde mahkûmiyetine karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, İstanbul Bölge Adliye Mahkemesi 4. Ceza Dairesinin 03.03.2020 tarihli, 2020/777 esas ve 2020/582 sayılı hükmü hukuka aykırı bulunduğundan, 5271 sayılı CMK’nın 302/2. maddesi uyarınca hükmün BOZULMASINA, bozma sebebine göre sanığın TAHLİYESİNE; başka suçtan hükümlü ya da tutuklu bulunmadığı takdirde salıverilmesinin sağlanması için ilgili Cumhuriyet Başsavcılığına yazı yazılmasına,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın İstanbul 9. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmesine, 08/02/2022 tarihinde oy birliği ile karar verildi.
