@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2021/11655 E. , 2022/2122 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Sanığa gerekçeli kararın, önce son olarak bildirdiği adrese tebliğe çıkarılması, bu tebligatın iade edilmesi halinde Tebligat Kanunu'nun 21/2. maddesi gereği MERNİS adresine tebligat yapılması gerektiği gözetilmeden en son adresine 7201 sayılı Kanunun 35. maddesine göre yapılan tebligat usulsüz olduğu kabul edilip temyiz isteminin reddine dair 10.06.2014 tarihli ek karar kaldırılarak yapılan incelemede;
+Sanığa yüklenen suçun yasa maddesinde öngörülen cezanın türü ve üst sınırı itibariyle tabi olduğu, 5237 sayılı TCK.nın 66/1-e maddesinde belirlenen 8 yıllık olağan dava zamanaşımı süresinin, zamanaşımını kesen en son işlem olan 02.03.2011 günlü mahkumiyet karar tarihinden itibaren temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla, sanığın temyiz itirazı bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nın 66/1-e ve CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, adli emanetin 2009/5435 sırasında kayıtlı suç eşyalarının TCK.nın 54. maddesi gereğince müsaderesine, 08.02.2022 gününde oybirliğiyle karar verildi.
