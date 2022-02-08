@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2019/8255 E. , 2022/1777 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1) Katılanın, sanıktan kiraladığı araçla kaza yapması sonucu meydana gelen hasarın tazmini amacıyla, bu olay nedeni ile katılanın yargılandığı Edirne 3. Asliye Ceza Mahkemesinin 2012/ 278 Esas sayılı davada kazanın oluşumuna ilişkin olarak hazırlanan Adli Tıp Kurumu Başkanlığı Trafik İhtisas Dairesinin 30.09.2013 tarihli raporuna göre "sanık sürücüye kazanın oluşumundan dolayı kusur izafesinin uygun olmadığı, olayın tamamen teknik arıza sonucu meydana geldiğinin" tespit edildiği halde kiralama işlemi yapılırken katılan tarafından teminat olarak açığa imzalanarak verilen boş senedin sanık tarafından doldurulup icraya konulduğu iddia ve kabul edilen olayda; Yargıtay İçtihadı Birleştirme Genel Kurulunun 24.03.1989 tarih ve 1988/1-1989/2 sayılı ilamında da açıklandığı üzere Hukuk Muhakemeleri Usulü Kanunu'nun (Hukuk Muhakemeleri Kanunu) cevaz verdiği haller dışında ancak yazılı delille ispat edilebileceği de gözetilerek, sanığın eyleminin TCK'nun 209/1. maddesinde düzenlenen açığa atılan imzanın kötüye kullanılması suçunu oluşturup oluşturmayacağı tartışılarak tüm kanıtlar birlikte değerlendirilmek suretiyle sonucuna göre sanığın hukuki durumlarının tayin ve takdirin gerektiği gözetilmeden yetersiz gerekçeyle resmi belgede sahtecilik suçundan mahkumiyet hükmü kurulması,
+2) Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanık müdafisinin ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 08.02.2022 tarihinde oy birliğiyle karar verildi.
