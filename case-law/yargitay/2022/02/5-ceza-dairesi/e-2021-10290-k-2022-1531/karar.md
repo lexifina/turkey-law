@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/10290 E. , 2022/1531 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 6. Ağır Ceza Mahkemesiyle Denizli 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Paranın gönderildiği yer olan Ankara Batı Ağır Ceza Mahkemesinin uyuşmazlığın tarafı olmadığı gözetilerek yapılan incelemede; incelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 7. Ağır Ceza Mahkemesinin 15/02/2021 gün ve 2021/83 E. 2021/86 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/02/2022 tarihinde oy birliğiyle karar verildi.
