@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2021/7394 E. , 2022/1607 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemi ile tescil harici alanda bulunan yapı bedelinin tespiti davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı, taraf vekillerinin istinaf başvurusu üzerine ...Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte ...3. Asliye Hukuk Mahkemesi'nce 2017/519 E. - 2019/55 K. sayılı kararın Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemi ile tescil harici alanda bulunan yapı bedelinin tespiti istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun ...Bölge Adliye Mahkemesi 8.Hukuk Dairesi'nce esastan reddine karar verilmiş olup; hüküm, davacı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan nedenlerle ...Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nin esastan reddine ilişkin kararının kaldırılmasına karar verildikten sonra ...3. Asliye Hukuk Mahkemesi'nin 2017/519 Esas - 2019/55 Karar sayılı ilamının incelenmesinde;
+Arsa niteliğindeki ...İli, ... İlçesi, ... Mahallesi, 2402 ada, 96 parsel sayılı taşınmazın zeminine 2942 sayılı Kamulaştırma Kanunu'nun 11/1-g maddesi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak; üzerindeki yapılara aynı Kanunun 11/1-h maddesi uyarınca resmi birim fiyatları esas alınıp yıpranma payı düşülerek, ağaçlara ise yaş, cins ve verim durumu dikkate alınmak suretiyle değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Dava konusu taşınmazın tapu kaydında yer alan takyidatların hüküm altına alınan bedele yansıtılması gerektiğinin düşünülmemesi,Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+...3. Asliye Hukuk Mahkemesi'nin 2017/519-2019/55 E/K sayılı gerekçeli kararının hüküm fıkrasına ayrı bir bent olarak (Tapu kaydında yer alan takyidatların hüküm altına alınan bedele yansıtılmasına) cümlesinin eklenmesine,
+Hükmün böylece HMK'nın 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin ...Bölge Adliye Mahkemesi 8. Hukuk Dairesi'ne GÖNDERİLMESİNE, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 08/02/2022 gününde oybirliğiyle karar verildi.
