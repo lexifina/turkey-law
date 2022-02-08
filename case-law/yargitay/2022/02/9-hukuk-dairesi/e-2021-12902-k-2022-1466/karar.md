@@ -1,0 +1,13 @@
+9. Hukuk Dairesi 2021/12902 E. , 2022/1466 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+AVUKAT ...
+DAVALILAR : 1-... ADINA VEKİLİ AVUKAT ...
+...
+...
+DAVA TÜRÜ : ALACAK
+
+Y A R G I T A Y K A R A R I
+
+Dairemizin 2021/12902 esasına kaydedilen mahkeme dosyası UYAP sistemi üzerinden elektronik dosya olarak gönderilmiş ise de, temyiz incelemesi sırasında incelenmesinde gereklilik bulunduğundan fiziki dosyanın (CD, işveren kayıtları vb gibi) tüm ekleri ile birlikte eklendikten sonra, dosyanın tekrar Dairemize gönderilmesi için mahkemesine GERİ ÇEVRİLMESİNE, 08.02.2022 oybirliğiyle karar verildi.
