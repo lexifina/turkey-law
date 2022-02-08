@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11221 E. , 2022/1489 K.
+
+"İçtihat Metni"Şantaj suçundan sanık ... hakkında yapılan yargılama sırasında; Kırıkkale 4. Asliye Ceza Mahkemesiyle Akçaabat 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Akçaabat 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırıkkale 4. Asliye Ceza Mahkemesinin 18/03/2019 gün ve 2019/371 E. 2019/413 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/02/2022 tarihinde oy birliğiyle karar verildi.
