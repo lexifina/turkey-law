@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11314 E. , 2022/1480 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve verileri hukuka aykırı olarak verme veya ele geçirme suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Kocaeli 3. Ağır Ceza Mahkemesi ve ... 1. Ağır Ceza Mahkemesiyle Kırıkhan Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 3. Ağır Ceza Mahkemesi ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırıkhan Ağır Ceza Mahkemesinin 22/02/2021 gün ve 2020/361 E. 2021/33 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/02/2022 tarihinde oy birliğiyle karar verildi.
