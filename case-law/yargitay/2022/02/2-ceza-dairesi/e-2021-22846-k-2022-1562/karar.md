@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2021/22846 E. , 2022/1562 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın verdiği 13/09/2021 tarihli temyiz ve eski hale getirme istemli dilekçesi üzerine mahkemece verilen 17/09/2021 tarihli ve 2010/531 E., 2012/216 K. sayılı ek kararın eski hale getirme isteği hakkındaki karar verme yetkisinin, 5271 sayılı CMK'nın 42/1. maddesi uyarınca Yargıtay'ın ilgili dairesine ait olması sebebiyle, geçersiz olup kaldırılmasına karar verilerek yapılan incelemede;
+7201 sayılı Tebligat Kanunu'nun 10/2. maddesine göre bilinen en son adreste tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde yer alan adresi araştırılarak buraya tebligat yapılması, bunun da bulunmaması halinde, kendisine daha önce kanuni usullere göre tebligat yapılmış olması şartı ile aynı adrese anılan Kanun'un 35. maddesine göre tebligat yapılması, daha önce kendisine tebligat yapılan adresin de olmaması halinde ise, adres araştırması ile yeni adres tespitine çalışılıp, bulunamaması halinde ilanen tebligat yapılması gerektiği;
+Somut olayda, sanığın bilinen son adresi olan “... Mah. ... Sk. No:24 İç Kapı No:B-1 .../ İSTANBUL” adresine çıkartılan tebligat parçasının tanınmadığından bahisle 07/06/2012 tarihinde iade edildiği, dosya içerisinde yer alan kolluk görevlilerince düzenlenen araştırma tutanağı içeriğine göre sanığa daha önce iddianamenin tebliğ edildiği ... Mah. ... Sk. No:24 İç Kapı No:B-1 .../ İSTANBUL adresinden nakil almaksızın taşındığının tespit olunduğu ve bu haliyle sanığın MERNİS adresinin bulunamadığı, daha önce kanuni usullere göre tebligat yapılan adrese Tebligat Kanunu'nun 35. maddesi uyarınca gerekçeli karar tebliğ edilerek hükmün kesinleştirildiğinin anlaşılması karşısında; hükümlünün eski hale getirme ile yasal süreden sonraki temyiz istemlerinin, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 317. maddesi gereğince REDDİNE, 08/02/2022 tarihinde oybirliğiyle karar verildi.
