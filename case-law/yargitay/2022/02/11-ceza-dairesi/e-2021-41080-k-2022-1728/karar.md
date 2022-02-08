@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/41080 E. , 2022/1728 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanık ...'ün, suç tarihinden önce asker kaçağı olduğu için kardeşi suçtan zarar gören ...'ün kimlik bilgilerinin bulunduğu sahte düzenlenmiş nüfus cüzdanı talep belgesiyle 23.07.2009 tarihinde ilgili nüfus müdürlüğüne başvurarak içeriği itibariyle sahte nüfus cüzdanı çıkarttığı, suçtan zarar gören ...'ün 18.04.2016 tarihinde kendi nüfus cüzdanını değiştirmek için nüfus müdürlüğüne müracaat ettiğinde durumun ortaya çıktığı anlaşılan somut olayda; söz konusu nüfus cüzdanının ele geçmemesi ve 23.07.2009 tarihinden sonraki bir tarihte kullanıldığına dair dosya kapsamı itibariyle bir delil de bulunmadığının anlaşılması karşısında, suç tarihinin 23.07.2009 olarak belirlenmek suretiyle yapılan incelemede:
+Sanığa yüklenen "Resmi Belgede Sahtecilik" suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 23.07.2009 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5271 sayılı CMK'nin 302/2. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun‘un 303/1-a maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi gereğince DÜŞMESİNE, dosyanın ilk derece mahkemesine, karardan bir örneğin Gaziantep Bölge Adliye Mahkemesi 15. Ceza Dairesine gönderilmesine, 08.02.2022 tarihinde oy birliğiyle karar verildi.
