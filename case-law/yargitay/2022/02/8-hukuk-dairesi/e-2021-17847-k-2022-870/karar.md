@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2021/17847 E. , 2022/870 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVA TÜRÜ : Kadastro Tespitine İtiraz
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonucunda Mahkemece verilen davanın kabulüne dair kararın davalılar ..., ... ve ... vekili tarafından temyiz edilmesi üzerine ... (Kapatılan) 16. Hukuk Dairesinin 09.07.2020 tarihli ve 2016/13217 Esas, 2020/2832 Karar sayılı ilamı ile onanmasına karar verilmiştir. Davalı ... Coşkunlu vekili tarafından kararın düzeltilmesi istenmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+... (Kapatılan) 16. Hukuk Dairesinin 09.07.2020 tarihli ve 2016/13217 Esas, 2020/2832 Karar sayılı onama ilamı, karar düzeltme isteminde bulunan davalı ... vekili Av. ...’a 11.08.2020 tarihinde elektronik olarak tebliğ edilmiş; adı geçen vekil tarafından 04.09.2020 harç ve UYAP sisteminden gönderme tarihli dilekçe ile karar düzeltme isteminde bulunulmuştur. 3402 sayılı Kadastro Kanunu'nun 29/son maddesi hükmü uyarınca Kadastro Mahkemeleri adli tatile tabi değildir. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi hükmüne göre 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun temyiz ve karar düzeltmeye ilişkin hükümleri yürürlükte olup Hukuk Usulü Muhakemeleri Kanunu'nun 440/1. maddesi uyarınca karar düzeltme süresi 15 gündür. Onama ilamının tebliğ tarihi ile karar düzeltme isteminde bulunma tarihi arasında 15 günlük karar düzeltme süresi geçmiştir. Bu nedenlerle davacı vekilinin karar düzeltme isteminin süre yönünden REDDİNE, peşin harcın istek halinde karar düzeltme talep eden davalı ... Coşkunlu'ya iadesine 08.02.2022 tarihinde oy birliğiyle karar verildi.
