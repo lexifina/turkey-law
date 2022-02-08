@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11271 E. , 2022/1513 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek isteyerek yardım etme suçundan sanık ... hakkında yapılan yargılama sırasında; Şanlıurfa 6. Ağır Ceza Mahkemesi ve Ankara 27. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 27. Ağır Ceza Mahkemesinin 24.03.2021 gün ve 2021/54 E. 2021/72 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08.02.2022 tarihinde oy birliğiyle karar verildi.
