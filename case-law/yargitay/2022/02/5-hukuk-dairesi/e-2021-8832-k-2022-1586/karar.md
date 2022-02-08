@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2021/8832 E. , 2022/1586 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazların davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, davacı idare vekilinin istinaf başvurusu üzerine Kayseri Bölge Adliye Mahkemesi 3. Hukuk Dairesi'nin istinaf isteminin esastan reddi ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı kaldırılmak suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazların davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun esastan reddi ile Kayseri Bölge Adliye Mahkemesi 3. Hukuk Dairesi'nce re’sen bedelin ödenmesine ilişkin olarak HMK’nın 353/1-b-2. maddesi gereğince ilk derece mahkemesi kararı kaldırılarak yeniden esas hakkında karar verilmiş olup; hüküm, davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ...İlçesi, ...Mahallesi 2945 ada 52 ve 53 parsel sayılı taşınmazlara 2942 sayılı Kamulaştırma Kanunu'nun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ilişkin ilk derece mahkemesince verilen karara karşı davacı idare vekilince yapılan istinaf başvurusunun esastan reddi ile Anayasa Mahkemesi'nin 16.07.2020 tarih ve 2018/104, 2020/39 sayılı iptal kararına istinaden, re’sen ilk derece mahkemesince üçer aylık vadeli hesaba yatırtılmış olan bedelin derhal ödenmesi yönünde 6100 sayılı HMK’nın 353-1-b-2 maddesi gereğince hükmün düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Davalılar her bir taşınmazda toplam 228/343 oranında paydaş olup, bu payları karşılığı bedele hükmedildiği halde tescile ilişkin olarak yazılı şekilde hüküm kurulması,
+Doğru değil ise; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Kayseri Bölge Adliye Mahkemesi 3.Hukuk Dairesi'nin 2020/1553 - 2021/637 E/K sayılı gerekçeli kararın hüküm fıkrasının B-1 nolu bendinde yeralan (114) rakamlarının çıkartılmasına, yerine (228) rakamlarının yazılmasına,
+Hükmün böylece HMK'nın 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin Kayseri Bölge Adliye Mahkemesi 3. Hukuk Dairesi'ne GÖNDERİLMESİNE, davacı idareden peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 08/02/2022 gününde oybirliğiyle karar verildi.
