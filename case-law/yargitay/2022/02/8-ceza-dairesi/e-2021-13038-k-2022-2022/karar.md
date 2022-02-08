@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2021/13038 E. , 2022/2022 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek gereği görüşülüp düşünüldü:
+Sanık hakkında tayin olunan cezanın miktarı, 5271 sayılı CMK.nın 286/1. maddesi uyarınca, Bölge Adliye Mahkemesi Ceza Dairelerinin bozma dışında kalan hükümlerinin temyiz edilebileceği, CMK.nın 286/2-a maddesinde ise ''İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına karşı istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının temyiz edilemeyeceğinin düzenlenmiş olması karşısında, hükmün niteliği itibari ile temyiz edilemez olması nedeniyle Gaziantep Bölge Adliye Mahkemesi 7. Ceza Dairesi’nin sanığın temyiz isteminin CMK.nın 296/1. maddesine göre reddine dair ek kararın usul ve yasaya uygun olduğu anlaşıldığından, ek karara yönelik temyiz isteminin CMK.nın 298. maddesine göre REDDİNE, 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Diyarbakır 5. Ağır Ceza Mahkemesi'ne, kararın bir örneğinin bilgi için Gaziantep Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.02.2022 gününde oybirliğiyle karar verildi.
