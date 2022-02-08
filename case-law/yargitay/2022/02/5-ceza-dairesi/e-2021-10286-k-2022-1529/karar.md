@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/10286 E. , 2022/1529 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Kayseri 8. Asliye Ceza Mahkemesiyle Bozova Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bozova Asliye Ceza Mahkemesinin 13/01/2020 gün ve 2020/25 E. 2020/16 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/02/2022 tarihinde oy birliğiyle karar verildi.
