@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2020/2229 E. , 2022/2083 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya göre, İzmir Kriminal Polis Laboratuvarı Müdürlüğü'ne ait raporda 9 mm çapındaki ses ve gaz fişeklerini istimal etmek üzere imal edilmiş olduğu ancak namlusu içerisinde bulunan gaz ayırıcı parçasının daire şeklinde delikli bir yapıda olduğu, ayrıca namlu emniyet piminin bulunmadığı bu haliyle de özel şekil ve nitelikteki fişeklerin ucunda bulunan katı cisimlerin geçebileceği kadar bir boşluk bulunduğu, fişek yatağına el yardımı ile tek tek yerleştirilen uç kısımlarında katı cisim bulunan özel nitelikte yapılmış ateşli silah fişekleri ile laboratuvardaki mevcut atış tankında yapılan deneme atışlarında bu fişeklerin patladığı yani katı cisim atabildiğinin tespit edilmesi, buna karşın sanıkta özel yapım mermi de ele geçirilememiş olması ve sanığın suça konu silahın kuru sıkı tabanca olduğuna ilişkin savunması karşısında sanığın savunmasının aksine, ele geçen tabancanın vasıflarını bilerek bulundurduğuna dair her türlü şüpheden uzak kesin ve inandırıcı delil bulunmadığı halde bizatihi suç teşkil eden tabancanın müsaderesi ve sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, Cumhuriyet Savcısı ve sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 53230 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 08.02.2022 gününde oybirliğiyle karar verildi.
