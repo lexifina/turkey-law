@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2021/21211 E. , 2022/1714 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Siverek 1. Asliye Ceza Mahkemesi'nin 11/10/2012 gün ve 2011/736 Esas 2012/491 Karar sayılı kararı ile sanık hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından hükmün açıklanmasının geri bırakılması kararı verildiği, kararın 21.11.2012 tarihinde kesinleşmesinin ardından denetim süresi içinde 28.03.2013 tarihinde "Kullanmak için uyuşturucu veya uyarıcı madde bulundurma” suçunu işlediği ve bu suçtan yapılan kovuşturma sonucunda Kelkit Asliye Ceza Mahkemesince TCK'nın 191/1, 62. maddeleri gereğince 10 ay hapis cezası ile cezalandırılmasına karar verilerek, hükmün açıklanmasının geri bırakılmasına dair kararın açıklanması için ihbarda bulunulması nedeniyle önceki hükmün açıklandığı anlaşılmakta ise de; hükmün açıklanmasına esas alınan mahkumiyetin uyuşturucu madde bulundurmak suçuna ilişkin olup, sanığın güncel adli sicil kaydında denetim süresi içerisinde başkaca kasıtlı suçtan mahkumiyeti bulunmadığından 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı kanun ile değişik 5237 sayılı TCK'nın 191. maddesi ile 5320 sayılı Kanun'a eklenen geçici 7/2 maddesi uyarınca koşulları oluştuğu takdirde "Davanın düşmesi" ve "Hükmün açıklanmasının geri bırakılması" seçeneklerine de yer verilmesi nedeniyle, öncelikle hükmün açıklanmasına esas alınan bu ilam sebebiyle uyarlama yargılaması yapılıp yapılmadığı araştırılarak sonucuna göre sanık hakkındaki hükmün açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı BOZULMASINA, 09.02.2022 gününde oybirliğiyle karar verildi.
