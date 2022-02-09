@@ -1,0 +1,21 @@
+11. Ceza Dairesi 2019/7561 E. , 2022/1808 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜMLER : Mahkumiyet
+
+1-2008 ve 2009 takvim yıllarında sahte fatura düzenleme suçlarından verilen mahkumiyet hükümlerine yönelik katılan vekili ve sanığın temyizinin incelenmesinde;
+Sanığa yüklenen “2008 ve 2009 takvim yıllarında sahte fatur düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabulle 31.12.2008 ve 31.12.2009 olan suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekili ile sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+2-2010 takvim yılında sahte fatura düzenleme suçundan verilen mahkumiyet hükmüne yönelik sanık ... katılan vekilinin temyizlerinin incelenmesinde;
+Sanık hakkında “2010 takvim yıllarında sahte fatura düzenleme“ suçundan açılan kamu davasında; sanığın savunmasında, 2008 yılında iflas ettiğini ve iş yerini olduğu gibi bırakıp Polatlı'dan ayrıldığını, muhasebe işlerine.... isimli şahsın baktığını, sahte fatura düzenlemediğini beyan etmesi, 2009 yılı Temmuz ayından 2010 Şubat ayına kadar mükellefin beyannamelerini vermiş görünen ...'nın sanığı tanımadığını, bu firmanın muhasebecisi olmadığını, adı kullanılarak ...'ın telefon hattına bağlı internet üzerinden beyannamelerin verildiğini öğrendiğini bu durumu vergi dairesine bildirdiğini beyan etmesi karşısında, maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+1)Suça konu fatura asıllarından temin edilip sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını söylemesi halinde; ... ve ... isimli kişilerin açık kimlik ve adres bilgilerinin tespiti ile tanık olarak çağrılması, duruşmada çekinme hakları hatırlatıldıktan sonra faturalar gösterilerek yazı ve imzaların kendilerine ait olup olmadığının sorulması,
+2) Tanıklar da faturalardaki yazı ve imzaların kendilerine ait olmadığını söylemeleri halinde sanık ... tanıklardan temin edilecek yazı ve imza örnekleri ile faturalardaki yazı ve imzaların kime ait olduğu hususunda bilirkişi incelemesi yaptırılması,
+3)Faturalardaki yazı ve imzaların sanığa ya da tanıklara ait olmadığının anlaşılması halinde ise;
+a)Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorulması, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+b)Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması, dava açılmış ise dosyalarının getirtilip incelenerek ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+c)Faturaları kullanan şirket yetkilileri veya kişilerin tanık sıfatıyla duruşmaya çağrılarak CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatıldıktan sonra sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıkları, sanığı tanıyıp tanımadıkları ve faturaların düzenlenmesi konusunda sanığın bir iştiraki bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükmü kurulması,
+4)Kabule göre de;
+a)Aynı takvim yılı içinde birden fazla sahte fatura düzenlenmesi halinde TCK’nin 43/1. maddesi uyarınca zincirleme suç hükümlerinin uygulanması gerektiğinin gözetilmemesi yasaya aykırı,
+b)5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 09.02.2022 tarihinde oy birliğiyle karar verildi.
