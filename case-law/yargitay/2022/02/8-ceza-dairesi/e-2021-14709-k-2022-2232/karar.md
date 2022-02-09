@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2021/14709 E. , 2022/2232 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Sanığa yüklenen suçun yasa maddesinde öngörülen cezasının türü ve üst sınırı itibariyle tabi olduğu 5237 sayılı TCK'nın 66/1-e maddesinde belirlenen 8 yıllık olağan dava zamanaşımı süresinin, hükmün açıklanmasının geri bırakılması kararının kesinleşme tarihi ile adli sicil kaydına göre denetim süresinde işlemiş olduğu kasten yaralama suçunun tarihine kadar geçen 2 yıl 10 ay 16 günlük durma süresi de nazara alındığında, zaman aşımını son kesen sebep olarak mahkumiyet kararının verildiği 08.10.2008 tarihinden itibaren, hükmün açıklanmasına ilişkin karar tarihine kadar gerçekleştiği anlaşılmış olup, sanık müdafinin temyiz itirazı bu nedenle yerinde görülmekle hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK'nın 66/1-e CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 09.02.2022 gününde oybirliğiyle karar verildi.
