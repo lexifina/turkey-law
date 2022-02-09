@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2019/8700 E. , 2022/1783 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın yokluğunda verilen hükmün, aynı zamanda bilinen en son adresi olan MERNİS adresine öncelikle Tebligat Kanunu’nun 21/1. maddesine göre tebliği gerekirken, doğrudan Tebligat Kanunu'nun 21/2. maddesi gereğince yapılan 25/02/2016 tarihli tebliğ işlemi usulsüz olduğundan; sanığın öğrenme üzerine hükmü yasal süresinde temyiz ettiği kabul edilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1)Yargıtay İçtihadı Birleştirme Kurulunun 14.12.1992 tarih ve 1/5 ve Ceza Genel Kurulunun 24.03.1998 tarih ve 51/106 sayılı kararlarında açıklandığı üzere; kambiyo senetlerinde yapılan sahteciliğin resmi belgede yapılmış sayılabilmesi için, ilgili kambiyo senedinin Türk Ticaret Kanunu'nda öngörülen bütün unsurları taşıması gerekir. Aksi takdirde yasal unsurları taşımayan bir kambiyo senedinde sahtecilik yapılması halinde fiil, özel belgede sahtecilik suçunu oluşturacaktır. 6102 sayılı Kanun'un 776. maddesi uyarınca senet metninde bulunması gerekli zorunlu unsurlardan olan "keşide yeri" bulunmaması halinde senedin özel belge niteliğinde olacağı nazara alındığında, dosya içerisinde fotokopisi bulunan suça konu çek aslı üzerinde heyetimizce yapılan gözlemde; keşide yerinin olmadığı, çek vasfında bulunmadığı anlaşıldığından, sanığın eyleminin TCK'nin 207. maddesi uyarınca özel belgede sahtecilik suçunu oluşturacağı gözetilmeden, yazılı şekilde resmi belgede sahtecilik suçundan mahkumiyet hükmü kurulması yasaya aykırı,
+2)5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 09.02.2022 tarihinde oy birliğiyle karar verildi.
