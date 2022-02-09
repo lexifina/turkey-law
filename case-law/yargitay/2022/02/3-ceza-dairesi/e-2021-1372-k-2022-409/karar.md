@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2021/1372 E. , 2022/409 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Sinop Ağır Ceza Mahkemesinin 26.04.2019 tarih ve 2018/209 - 2019/1125 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2 ve 3713 sayılı Kanunun 5. maddesi ile TCK'nın 62, 53/1, 3, 58/9, 63 maddeleri uyarınca mahkumiyet kararına yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanık ... müdafinin duruşmalı inceleme durumunun, 01.02.2018 tarihli ve 7079 sayılı Kanunun 94. maddesi ile değişik CMK’nın 299/1. maddesi uyarınca takdiren REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan inceleme sonunda;
+1- Dairemizce de benimsenen Ceza Genel Kurulunun 15.05.2012 tarih ve 2011/1-872 esas 2012/198 karar sayılı kararında da ayrıntıları belirtildiği üzere; sanıklardan birisinin savunulmasının diğer sanık yönünden savunmada zafiyet yarattığı durumlarda menfaat uyuşmazlığı bulunduğunun kabulü gerektiği, sanıkların karı koca oldukları, sanık ... adına olan BankAsya hesabı ile diğer sanık ...’ın ilgilendiği, ayrıca yine ... adına kayıtlı bulunan ve bylock yüklü olduğu anlaşılan cep telefonunun ... tarafından kullanıldığının beyan edildiği anlaşılmakla; aynı müdafii tarafından temsil edilen sanıklar arasında savunmalarına zafiyet yaratacak düzeyde zarar verebilecek menfaat çatışması oluştuğundan ayrı müdafilerce temsil edilmelerine imkan sağlanması gerekirken CMK'nın 152/1. maddesine aykırı şekilde yargılamaya devam edilerek hüküm kurulmak suretiyle sanıkların savunma haklarının kısıtlanması,
+2-Temyiz aşamasında dosyaya geldiği anlaşılan ByLock Tespit Değerlendirme Tutanağı, etkin pişmanlık kapsamında ifade veren şüphelilerin beyanlarının CMK’ nın 217. maddesi uyarınca duruşmada sanıklar ve müdafilerine okunup diyecekleri sorulduktan sonra yargılamaya devamla bir hüküm kurulması gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+3- Tayin edilen temel cezadan 3713 sayılı Terörle Mücadele Kanununun 5. maddesi uyarınca artırım yapılırken 3713 sayılı Kanunun 5. maddesinin 1. fıkrası uyarınca artırım yapıldığının belirtilmesi gerektiği gözetilmeden uygulama maddesinin yalnızca 3713 sayılı Kanunun 5. maddesi olarak gösterilmesiyle yetinilmesi;
+4- TCK'nın 53. maddesinde düzenlenen hak yoksunluklarının uygulanması bakımından, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı doğrultusunda 53/1, 2, 3 maddelerinin uygulanması gerekirken 53/1-3'ün uygulanması;
+Kanuna aykırı, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin bu nedenlerle BOZULMASINA, sanık ...’ın tutuklulukta geçirdiği süre, bozma nedenleri, atılı suç için kanun maddelerinde öngörülen ceza miktarı ve mevcut delil durumu gözetilerek tahliye talebinin reddi ile tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın Sinop Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.02.2022 tarihinde oybirliğiyle karar verildi.
