@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2021/10552 E. , 2022/2172 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Sanığa yüklenen genel güvenliğin kasten tehlikeye sokulması süçu için yasa maddesinde öngörülen cezanın türü ve üst sınırı itibariyle tabi olduğu 765 sayılı TCK.nın 102/4 ve 104/2 maddelerinde belirlenen 7 yıl 6 aylık olağanüstü dava zamanaşımının, hükmün açıklanmasının geri bırakılması nedeniyle duran süre de zamanaşımının, hükmün açıklanmasının geri bırakılması nedeniyle duran süre de nazara alındığında, suç tarihi olan 23.04.2005 tarihinden, zamanaşımı nedeniyle düşme kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz itirazı bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321 maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322 maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle, TCK.nın 102/4, 104/2 ve CMK.nın 223 maddeleri gözetilerek DÜŞÜRÜLMESİNE, emanetin 2005/132 sırasında kayıtlı 9 mm çaplı 55738 sei numaralı Browning marka tabanca ve eklerinin 765 sayılı TCK.nın 35 maddesi uyarınca müsaderesine 09.02.2022 gününde oybirliğiyle karar verildi.
