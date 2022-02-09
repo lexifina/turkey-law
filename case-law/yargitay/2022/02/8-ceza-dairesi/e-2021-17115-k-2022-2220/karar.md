@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2021/17115 E. , 2022/2220 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Gereği görüşülüp düşünüldü:
+7226 sayılı Kanunun geçici 1-a fıkrası uyarınca, 5271 sayılı CMK'de belirlenen sürelerin 13/03/2020-30/04/2020 tarihleri arasında duracağı, 30/04/2020 tarihinde 31114 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 29/04/2020 tarihli 2480 sayılı Cumhurbaşkanlığı Kararıyla ise durma süresinin 15/06/2020 tarihine kadar uzatıldığı, bu itibarla 13/03/2020-15/06/2020 tarihleri arasında temyiz süresinin işlemeyeceği ve sürenin bitiminden itibaren 15 günlük yasal süre dolmadan katılan vekili tarafından 29.06.2020 tarihinde verilen temyiz dilekçesinin süresinde olduğu anlaşılmakla, tebliğnamede belirtilen, temyiz talebinin süresinde olmadığından bahisle reddi gerektiği yönündeki düşünceye iştirak edilmeksizin dosya incelendi gereği görüşülüp düşünüldü;
+Sanık hakkında yerel mahkemece kurulan mahkumiyet hükmüne karşı yapılan istinaf başvurusu üzerine Bölge Adliye Mahkemesince mahkumiyet hükmü kaldırılarak, kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle verilen beraat kararı usul ve yasaya uygun bulunduğundan, katılan vekilinin, atılı suçu işlediği sabit olan sanığın cezalandırılması gerektiğine dair yerinde görülmeyen temyiz itirazının reddiyle, 5271 sayılı CMK’nin 302/1. maddesi uyarınca TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik CMK’nin 304/1. maddesi uyarınca Fethiye 5. Asliye Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.02.2022 gününde oybirliğiyle karar verildi.
