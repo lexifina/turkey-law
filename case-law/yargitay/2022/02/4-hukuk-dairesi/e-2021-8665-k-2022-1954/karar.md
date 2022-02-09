@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/8665 E. , 2022/1954 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkındaki Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Başvuran vekili; davalı şirket tarafından sigortalı bulunan davacının yolcu olarak bulunduğu aracın karıştığı çift taraflı kazada davacının yaralandığını, Elazığ Eğitim ve Araştırma Hastanesinin 6 ay süreli raporuyla davacının maluliyetinin %31 olarak belirlendiğini bu raporla davalı tarafa yapılan başvuru sonucu davalı şirketin maluliyeti %23 olarak kabul ettiği ödemeyi pilot dava ile yapacaklarını bildirdiği bu sebeple davacı tarafça Elazığ 1. Asliye Hukuk Mahkemesinde dava açıldığı ve davalı şirket tarafından 182.500 TL ödeme yapıldığı, Ankara Üniversitesi Tıp Fakültesi tarafından düzenlenen rapora göre davacının sürekli maluliyetinin %27 olarak belirlendiğini belirterek fazlaya dair hakları saklı kalmak kaydıyla 50000 TL sürekli iş göremezlik tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakemince; başvurunun usulden reddine karar verilmiş; karara davacı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince; itirazın reddine karar verilmiş; itiraz hakem heyeti kararı, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan İtiraz Hakem Heyeti kararının ONANMASINA, aşağıda dökümü yazılı 773,17 TL fazla alınan temyiz peşin harcının istek halinde davacıya geri verilmesine, 09.02.2022 tarihinde oybirliğiyle karar verildi.
