@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/10980 E. , 2022/1595 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Hatay 5. Ağır Ceza Mahkemesiyle Bursa Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Hatay 7. Asliye Ceza Mahkemesinin görevsizlik kararı üzerine dosyayı ele alan Hatay 5. Ağır Ceza Mahkemesince Bursa Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verilmesine rağmen dosyanın bu mahkeme yerine Dairemize gönderildiği, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 09/02/2022 tarihinde oy birliğiyle karar verildi.
