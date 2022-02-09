@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2021/10933 E. , 2022/2164 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Sanığa yüklenen 6136 sayılı Yasaya muhalefet ve silahla kasten yaralama suçları yasa maddesinde öngörülen cezanın türü ve üst sınırı itibariyle tabi olduğu 765 sayılı TCK.nın 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık olağanüstü dava zamanaşımının hükmün açıklanmasının geri bırakılması nedeniyle duran süre de nazara alındığında, suç tarihi olan 11.02.2004 tarihinden, 17.03.2016 tarihli son mahkumiyet kararına kadar gerçekleştiği gözetilmeden, zamanaşımı nedeniyle düşme kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz itirazı bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle, TCK.nın 102/4, 104/2 ve CMK 223. maddeleri gözetilerek DÜŞÜRÜLMESİNE, emanetin 2004/151 sırasında kayıtlı 9mm çaplı 855963 numaralı tabanca ve eklerinin 765 sayılı TCK.nın 36. maddesi uyarınca müsaderesine 09.02.2022 gününde oybirliğiyle karar verildi.
