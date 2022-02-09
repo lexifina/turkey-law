@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2021/1795 E. , 2022/946 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 4. Fikri ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 06.11.2019 gün ve 2019/271 - 2019/400 sayılı kararı onayan Daire'nin 09.11.2020 gün ve 2020/496 - 2020/4827 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davacının TPMK nezdinde tescilli 2006/00490-1, 2006/00491-1, 2009/1921/6, 2009/01921-7, 2010/03645/2, 2010/03647/1, 6896/1, 6896/2 ve 8364/2 sıra nolu tasarımlarına dayanarak, davalının 2012/04727 nolu çoklu tasarım tescil başvurusuna itiraz ettiğini, ancak itirazlarının MDB ve YİDK tarafından reddedildiğini, davalının 2012/04727-4, 5, 6, 7, 8, 9, 10, 12 ve 13 nolu tasarımlarının, müvekkili adına tescilli PAY KEK markalı ürün görseli ve kalıp ve gıda ürünü tasarımları ile aynılık gösterdiğini ileri sürerek 2013/T-606 sayılı TPMK YİDK kararının ve davalı adına tescilli 2012/04727-2012/04727-4, 5, 6, 7, 8, 9, 10, 12 ve 13 nolutasarımların tescilinin iptalini talep ve dava etmiştir.
+Davalı TPMK vekili ile davalı şirket vekili, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda, davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 44,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 709,50 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 09/02/2022 tarihinde oybirliğiyle karar verildi.
