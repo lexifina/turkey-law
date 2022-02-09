@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2020/9021 E. , 2022/1761 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptali nedeniyle uğranılan zararın TMK'nun 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, taraf vekillerinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesi'nin istinaf isteminin davalı Hazine vekili yönünden esastan reddine, davacı vekili yönünden ise kısmen kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, tapu kaydının mahkeme kararı ile iptali nedeniyle uğranılan zararın TMK'nun 1007. maddesi uyarınca tazmini   istemine ilişkindir.
+İlk derece mahkemesince davanın  kabulüne ilişkin olarak verilen karara karşı, taraf vekillerince yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesi'nce davalı Hazine vekili yönünden esastan reddine, davacı vekili yönünden ise kısmen kabulü ile gerekçeli kararın faize ilişkin bendinin düzeltilerek HMK'nın 353/1-b-2 maddesi uyarınca yeniden esas hakkında karar verilmiş olup; hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Dosyada bulunan bilgi ve belgelere, kararın dayandığı gerekçelere göre; dava konusu Sakarya İli, Kaynarca İlçesi, Birlik Mahallesi, 1144, 1145, 1146, 1147, 1162 ve 1163 parsel sayılı taşınmazlar davacı adına kayıtlı iken Hazine tarafından açılan dava sonucu Kaynarca Asliye Hukuk Mahkemesi'nin 2012/90 E. - 2012/135 K. sayılı ilâmı ile kıyı kenar çizgisi içerisinde kaldığından bahisle tapu kayıtlarının tamamının iptaline karar verildiği, kararın Yargıtay denetiminden geçerek 05.05.2014 tarihinde kesinleştiği, eldeki davanın 11.08.2016 tarihinde 10 yıllık zamanaşımı süresi içerisinde açıldığı anlaşılmaktadır.
+Dava konusu taşınmazlara net gelir metodu esas alınarak değer biçilmesinde ve taşınmazların gerçek  bedelinin TMK'nın 1007. maddesi gereğince davalı Hazine'den tahsiline karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı davalı Hazine vekilince yapılan istinaf başvurusunun esastan reddine, davacı vekilince yapılan istinaf başvurusunun ise kısmen kabulü ile gerekçeli kararın faize ilişkin bendinin düzeltilerek HMK'nın 353/1-b-2 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, 09/02/2022 gününde oybirliğiyle karar verildi.
