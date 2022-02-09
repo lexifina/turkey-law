@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2021/15682 E. , 2022/2160 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Gereği görüşülüp düşünüldü:
+Ankara Bölge Adliye Mahkemesi 9. Ceza Dairesince verilen hüküm temyiz edilmekle, dosya incelenerek gereği görüşülüp düşünüldü:
+5271 sayılı CMK.nın 280/1-a maddesinde ''İlk derece mahkemesinin kararında usule veya esasa ilişkin herhangi bir hukuka aykırılığın bulunmadığını, delillerde veya işlemlerde herhangi bir eksiklik olmadığını, ispat bakımından değerlendirmenin yerinde olduğunu saptadığında istinaf başvurusunun esastan reddine, 303 üncü maddenin birinci fıkrasının (a), (c), (d), (e), (f), (g) ve (h) bentlerinde yer alan ihlallerin varlığı hâlinde hukuka aykırılığın düzeltilerek istinaf başvurusunun esastan reddine'' duruşma açılmasına gerek olmadan karar verilebileceğinin düzenlenmiş olması ve aynı yasanın 303/1-a bendinde ''Olayın daha ziyade aydınlanması gerekmeden beraate veya davanın düşmesine ya da alt ve üst sınırı olmayan sabit bir cezaya hükmolunması gerekirse''şeklinde yer alan düzenleme birlikte değerlendirildiğinde istinaf mahkemesince dosya üzerinden verilen beraat kararında usul ve yasaya aykırılık bulunmadığından tebliğnamedeki görüşe iştirak edilmemiştir.
+Mahkemece, kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle verilen beraat kararı usul ve yasaya uygun bulunduğundan, katılan vekilinin suçun sabit olduğuna yönelik temyiz itirazları yerinde görülmediğinden 5271 sayılı CMK.nın 302/1. maddesi uyarınca TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE hükmün ONANMASINA, 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın Ankara Batı 3. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge
+Adliye Mahkemesi 9. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.02.2022 gününde oybirliğiyle karar verildi.
