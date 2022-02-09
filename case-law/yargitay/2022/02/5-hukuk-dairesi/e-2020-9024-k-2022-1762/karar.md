@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2020/9024 E. , 2022/1762 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+
+Taraflar arasındaki mülkiyeti davacılara ait taşınmazın kesinleşen orman tahdidi içinde bırakılması nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 3. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte ... 1. Asliye Hukuk Mahkemesi'nin 2017/103 E. - 2018/496 K. sayılı kararın Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, mülkiyeti davacılara ait taşınmazın kesinleşen orman tahdidi içinde bırakılması nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+İlk derece mahkemesinde davanın kabulüne dair verilen karara karşı taraf vekillerince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 3. Hukuk Dairesi'nce HMK'nın 353/1-b-1.maddesi uyarınca esastan reddine karar verilmiş; hüküm taraf vekillerince temyiz edilmiştir.
+Dosyanın incelenmesinden, dava konusu ... İli, Adapazarı İlçesi, Korucuk Mahallesi, ... ada , ... parsel sayılı taşınmazın tapu kaydına 07.12.2006 tarihinde orman sınırları içerisinde kaldığına dair şerh konulduğu ve taşınmazın fiilen orman sınırları içerisinde kaldığı anlaşılmıştır.
+Dosya içindeki bilgi ve belgelere, kararın dayandığı gerekçeye göre; dava konusu taşınmaz kesinleşen orman kadastrosu içinde kaldığından, arsa niteliğindeki taşınmaza emsal karşılaştırması yapılarak değer biçilmesine ve bedelinin TMK'nın 1007. maddesi gereğince davalı Hazine'den tahsili ile taşınmazın orman vasfı nedeniyle tapusunun iptali ile Hazine adına tesciline ilişkin ilk derece mahkemesinden verilen karara karşı yapılan başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmamasına, davacıdan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 09/02/2022 gününde oybirliğiyle karar verildi.
