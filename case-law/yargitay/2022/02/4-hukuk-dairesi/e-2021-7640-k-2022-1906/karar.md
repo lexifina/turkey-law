@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/7640 E. , 2022/1906 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim yargılaması sonucunda Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen başvurunun kabulüne dair verilen karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince verilen 14/01/2018 tarih 2018/İHK-255 karar sayılı itirazın kabulü ile başvurunun reddine dair verilen kararın davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacılar vekili sigorta tahkim komisyonu başvurusunda, 22/09/2016 tarihinde davacı ...'ün eşi diğer davacıların babası ... sevk ve idaresindeki davalıya trafik sigortalı aracın karıştığı tek taraflı trafik kazasında vefat ettiğini, davacıların üçüncü kişi olarak kusurlarının bulunmadığını beyanla belirsiz alacak olarak davacılar için 250'şer TL destekten yoksun kalma tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, talebin teminat dışı kaldığını beyanla davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince tüm dosya kapsamına göre; başvuru sahiplerinin talebinin kabulü ile ... için 223.422,00 TL, ... için 34.933,00 TL, ... için 24.344,00 TL, ... için 24.344,00 TL'nin davalıdan 26/04/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince; davalı vekilinin itirazının kabulü ile başvurunun reddine karar verilmiş; itiraz hakem heyeti kararı, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, hakem kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 44,80 TL kalan onama harcının temyiz eden davacılardan alınmasına 09/02/2022 gününde oybirliğiyle karar verildi.
