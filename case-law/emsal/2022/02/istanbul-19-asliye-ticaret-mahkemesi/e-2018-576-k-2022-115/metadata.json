@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 19. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 19. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/576",
+  "karar_no": "2022/115",
+  "decision_date": "2022-02-09",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=724786500",
+  "source_id": "724786500",
+  "source_sha256": "4ae343bd965f835954f99112202b8e3daf882ac3f273800d021407b0e84ff5de",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:724786500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
