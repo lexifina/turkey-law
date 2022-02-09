@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2021/11284 E. , 2022/2317 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Sanığa yüklenen suçun Yasa maddesinde öngörülen cezanın türü ve üst sınırı itibariyle tabi olduğu 5237 sayılı TCK.nın 66/1-e ve 67/4. maddelerinde belirlenen 12 yıllık olağanüstü dava zamanaşımı süresinin, hükmün açıklanmasının geri bırakılmasına karar verilen dönemdeki durma süresi de belirtilen olağanüstü zamanaşımı süresine eklendikten sonra suç tarihinden, temyiz inceleme tarihine kadar gerçekleştiği yönündeki tebliğnamedeki onama düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair itirazlarının reddine, ancak;
+09.09.2009 tarihli hükmün açıklanmasının geri bırakılması kararında suçta kullanılan tabanca ve fişeklerin müsaderesine karar verilmiş ise de; müsadere kararı güvenlik tedbiri olmakla birlikte hükmün bir parçası niteliğinde olup, hükmün açıklanmasının geri bırakılması kararı ile birlikte verilen müsadere kararı da bu hükme bağlı olduğundan askıda bir karardır ve hüküm açıklanıncaya kadar hukuki sonuç doğurma yeteneği bulunmamaktadır. Açıklanan nedenle suça konu silah ve fişeklerin TCK.nın 54/4. maddesi uyarınca müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen olağanüstü dava
+zamanaşımı nedeniyle 5237 sayılı TCK.nın 66/1-e, 67/4. ve CMK.nın 223. maddeleri gözetilerek DÜŞÜRÜLMESİNE, Adli emanetin 2006/189 sırasında kayıtlı silah ve eklentilerinin TCK'nın 54/4. maddesi uyarınca müsaderesine, 09.02.2022 gününde oybirliğiyle karar verildi.
