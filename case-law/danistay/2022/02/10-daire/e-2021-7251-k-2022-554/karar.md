@@ -1,0 +1,28 @@
+Danıştay 10. Daire Başkanlığı 2021/7251 E. , 2022/554 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2021/7251
+Karar No : 2022/554
+
+DAVACI : …
+
+DAVALI : … Bakanlığı / ANKARA
+
+DAVANIN_ÖZETİ : 11/09/2021 tarih ve 31595 sayılı Resmi Gazete'de yayımlanan Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik'in 8. maddesi ile ana Yönetmelik'in 16. maddesinin 1. fıkrasına eklenen (n) bendi ile 18. maddesi ile ana Yönetmelik'in 85. maddesine eklenen 4. fıkranın iptali ve yürütülmesinin durdurulması istenilmektedir.
+
+DANIŞTAY TETKİK HAKİMİ : …
+DÜŞÜNCESİ : 2577 sayılı Kanun'un 3. maddesine uygun bulunmayan dava dilekçesinin reddi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onuncu Dairesince, 2577 sayılı İdari Yargılama Usulü Kanununun 14. maddesi uyarınca hazırlanan Tetkik Hakiminin raporu ve sözlü açıklamaları dinlenildikten sonra gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 3. maddesinde, idari davaların, Danıştay, idare mahkemesi ve vergi mahkemesi başkanlıklarına hitaben yazılmış imzalı dilekçelerle açılacağı; dilekçelerde; tarafların ve varsa vekillerinin veya temsilcilerinin ad ve soyadları veya unvanları ve adreslerinin, davanın konusu ve sebepleri ile dayandığı delillerin, davaya konu olan idari işlemin yazılı bildirim tarihinin gösterileceği; ayrıca dava konusu kararın ve belgelerin asılları veya örneklerinin dava dilekçesine ekleneceği, dilekçeler ile bunlara ekli evrakın örneklerinin karşı taraf sayısından bir fazla olacağı hükmü yer almış; Kanun'un 14. maddesinde, dilekçelerin 3. ve 5. maddelere uygun olup olmadıkları hususu ilk inceleme konuları arasında sayılmış, 15. maddesinde de, dilekçelerin, 3. ve 5. maddelere uygun olmaması halinde, otuz gün içerisinde uygun şekilde yeniden düzenlenmek veya noksanlıkları tamamlanmak üzere reddine karar verileceği kuralı getirilmiştir.
+İptal davalarında iptali istenilen işlem ya da işlemlerin sayı, tarih, tebliğ tarihi belirtilmek ve menfaat bağı kurulmak suretiyle işlemin tamamının mı, yoksa belli kısımlarının mı iptalinin istenildiğinin hukuka aykırılık sebepleriyle birlikte açıkça gösterilmesi gerekmektedir.
+Bir düzenleyici işleme karşı açılan iptal davasında düzenleyici işlemin belirli maddelerinin ve maddelerin belirli kısımlarının iptalinin istenebilmesi mümkün olup, dava dilekçesinde iptali istenilen maddelerin veya kısımların açıkça belirtilmesi ve bu düzenlemelerin davacının menfaatini nasıl etkilediği konusunun ortaya konulması gerekmektedir.
+Dava dilekçesinin incelenmesinden; dava dilekçesinin "konu" ile "sonuç ve istem" kısımlarında 11/09/2021 tarih ve 31595 sayılı Resmi Gazete'de yayımlanan Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik'in 8. maddesi ile ana Yönetmelik'in 16. maddesinin 1. fıkrasına eklenen (n) bendinin ve 18. maddesi ile ana Yönetmelik'in 85. maddesine eklenen 4. fıkranın iptaline karar verilmesi istemine yer verildiği görülmektedir.
+Uyuşmazlığa konu edilen 01/06/1991 tarih ve 20888 sayılı Resmî Gazete'de yayımlanan Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Yönetmelik'in "Silah ruhsatı verilmesini engelleyen haller" başlıklı 16. maddesinin 1. fıkrasının (n) bendinin Yönetmelik'in ilk hâlinde yer almadığı,11/09/2021 tarih ve 31595 sayılı Resmi Gazete'de yayımlanan Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik'in 8. maddesi ile ana Yönetmelik'in 16. maddesinin 1. fıkrasına eklendiği ve aynı maddenin 2. fıkrasında da aynı tarihte değişiklik yapıldığı; dava dilekçesi içeriğinde ise Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik'in 8. maddesi ile değişik ana Yönetmelik'in 16. maddesinin 2. fıkrası ve 18. maddesi ile ana Yönetmelik'in 85. maddesine eklenen 4. fıkraya yönelik hukuka aykırılık iddialarına yer verildiği, ana Yönetmelik'in 16. maddesinin 1. fıkrasının (n) bendine yönelik hukuka aykırılık iddialarından bahsedilmediği, bu nedenle ana Yönetmelikte yapılan düzenlemelerden hangisinin iptalinin istenildiğinin tereddüde yer bırakmayacak şekilde açıklanmadığı anlaşılmaktadır.
+Bu haliyle, dava dilekçesinin 2577 sayılı Kanun'un 3. maddesine uygun biçimde düzenlenmediği sonucuna varılmaktadır.
+Bu durumda, davacı tarafından, dava konusu Yönetmelik ile yapılan değişiklik sonucu ana Yönetmelik'in hangi maddesinin, fıkrasının, bendinin veya ibaresinin iptalinin istenildiğinin açıkça ifade edilmesi, iptali istenilen hükümler yönünden tek tek hukuka aykırılık sebeplerinin belirtilmesi ve menfaatinin ne şekilde etkilendiğinin açıklanması, davanın belirtilen eksiklikler giderilmek suretiyle 2577 sayılı Kanun'un 3. maddesine uygun olarak yenilenen, Danıştay Başkanlığına hitaben yazılmış açık ve anlaşılabilir bir dilekçeyle açılması gerekmektedir.
+
+Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 15. maddesinin 1. fıkrasının (d) bendi uyarınca, bu kararın tebliğinden itibaren 30 (otuz) gün içinde, yukarıda belirtilen hususlar netleştirilmek suretiyle imzalı iki nüsha dilekçe ile dava açmakta serbest olmak üzere DAVA DİLEKÇESİNİN REDDİNE, aynı Kanun'un 15. maddesinin 5. fıkrasına göre dilekçenin reddi üzerine yeniden verilecek dilekçede de aynı yanlışlıkların yapılması halinde davanın reddedileceğinin davacıya duyurulmasına, davanın yenilenmesi hâlinde yeniden harç alınmamasına, davanın yenilenmemesi durumunda ise yargılama giderlerinin davacı üzerinde bırakılmasına ve kullanılmayan … TL yürütmenin durdurulması harcı ile posta gideri avansından artan miktarın istemi halinde davacıya iadesine, 09/02/2022 tarihinde oy birliğiyle kesin olarak karar verildi.
