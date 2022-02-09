@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2020/5308 E. , 2022/1831 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkûmiyet
+
+Dosya arasında bulunan belge aslı üzerinde Heyetimizce yapılan gözlemde, belgenin ilk bakışta ve kolaylıkla sahteliğinin anlaşılmadığı ve aldatıcılık niteliğinin bulunduğu anlaşıldığından tebliğnamedeki bozma düşüncesine iştirak edilmemiş, 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz talepleri yerinde görülmemiştir, ancak;
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 18.06.2013 tarihli, 2013/8-151/304 sayılı kararında açıklandığı üzere, birden fazla tekerrüre esas alınabilecek hükümlülüğün bulunması halinde bunlardan en ağırının esas alınması gerektiği; sanığın sabıka kaydında yer alan en ağır cezayı içeren Manisa Ağır Ceza Mahkemesinin 2007/115 Esas ve 2007/457 Karar sayılı ilamının tekerrüre esas alınması gerekirken, hangi ilamın tekerrüre esas alındığının belirtilmemesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından TCK'nin 58. maddesinin uygulanmasına ilişkin bölüm tamamen çıkartılarak, yerine ''Sanığın Manisa Ağır Ceza Mahkemesinin 2007/115 Esas ve 2007/457 Karar sayılı ilamı ile hükmedilen mahkûmiyet hükmü tekerrür oluşturduğundan, TCK’nin 58/6-7. maddeleri uyarınca verilen cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" ibaresinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.02.2022 tarihinde oy birliğiyle karar verildi.
