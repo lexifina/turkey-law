@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2021/1811 E. , 2022/928 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Fatsa 1. Asliye Hukuk Mahkemesi'nce verilen 07.11.2019 gün ve 2018/725 - 2019/579 sayılı kararı onayan Daire'nin 16.11.2020 gün ve 2020/779 - 2020/5091 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin maliki olduğu iş makinelerinin davalıların maliki, sürücüsü ve sigortacısı oldukları araçla Fatsa-Aybastı arasında taşınması sırasında aracın şarampole yuvarlanıp devrilmesi sonucu meydana gelen kazada iş makinelerinin kullanılamaz hale geldiğini, davalıların bu olay nedeniyle zarara uğrayan müvekkiline ödemede bulunmadıklarını ileri sürerek, fazlaya ilişkin haklar saklı tutularak açılan davada istenen 7.000,00 TL yargılama sırasında 07.12.2011 tarihinde yapılan ıslah ile 223.385,80 TL’ye yükseltilmiş olup, bu miktarın faiziyle birlikte davalılardan tahsilini talep ve dava etmiştir.
+Davalı ... şirketi vekili, davanın reddini istemiştir.
+Davalılar ...ve ... vekili, davanın reddini istemiş; ıslah talebine karşı da zamanaşımı def’inde bulunmuştur.
+Mahkemece, Hukuk Genel Kurulu ile Dairemizin bozma ilamı ve tüm dosya kapsamına göre; davanın kısmen kabulü ile 7.000,00 TL’nin olay tarihinden (15.10.2008) itibaren, yasal faiziyle davalılar ... ve ...'dan müştereken ve müteselsilen alınarak davacıya verilmesine, davacının fazlaya ilişkin isteminin-talebinin reddine, davalı ...Ş yönünden karar verilmesine yer olmadığına dair verilen karar davacı vekilinin temyiz istemi üzerine Dairemizce onanmıştır.
+Davacı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 44,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 709,50 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 09/02/2022 tarihinde oybirliğiyle karar verildi.
