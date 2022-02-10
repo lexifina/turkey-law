@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/25958 E. , 2022/2318 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 6831 sayılı Kanuna muhalefet
+HÜKÜM : İlk derece mahkemesi kararında sanığın mahkumiyetine ilişkin kısmının hükümden çıkarılarak sanığın beraatine şeklinde düzeltilmesiyle istinaf başvurusunun esastan reddine
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Orman bilirkişi raporunda dava konusu yerin kesinleşmiş orman kadastro sınırları içinde olduğu, ancak ... köyünde maki ve orman müşterek sınırlarının maki tefrik komisyonunca tefrik edildiği, dava konusu yerin tamamının toprak muhafaza karakteri taşımayan maki tefrik sahası içinde kaldığı, amenajman planı meşçere haritasına göre de ziraat alanında kaldığının belirtilmesi sebebiyle, oluşan çelişkinin giderilmesi, suça konu alanın hukuki durumunun kesin olarak belirlenebilmesi bakımından, dava konusu yerde orman, fen ve harita tekniğinden anlayan 3 kişilik bilirkişi kurulu marifetiyle yeniden keşif yapılarak, yerin kesinleşmiş orman sınırlarında mı, maki tefrik komisyonunca orman dışına çıkarılan saha içinde mi kaldığı hususunun kuşkuya yer vermeyecek şekilde tespit edilerek, sonucuna göre sanığın hukuki durumunun tayini gerektiğinin gözetilmeden eksik inceleme sonucu yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5271 sayılı CMK'nun 302/2. maddesi gereğince BOZULMASINA, 28/02/2019 tarihinde yürürlüğü giren 20/02/2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın ... Bölge Adliye Mahkemesi 10. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10/02/2022 tarihinde oy birliğiyle karar verildi.
