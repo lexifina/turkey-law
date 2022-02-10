@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2021/8603 E. , 2022/2196 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasında itiraz hakem heyetince verilen kararın davalı vekili tarafından süresi içinde temyizi istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Davacılar vekili, davalıya trafik sigortalı araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada davacıların desteğinin öldüğünü açıklayıp toplam 210.260,90 TL maddi tazminatın tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, iddia, savunma ve toplanan kanıtlara göre; talebin kabulü ile davacı ... için 113.554,75 TL, davacı ... için 96.706,15 TL maddi tazminatın tahsiline karar verilmiş, anılan karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince davalı vekilinin itirazının kabulü ile hakem heyeti kararının kaldırılarak davanın kısmen kabulü ile davacı ... için 113.554,75 TL’nin tahsiline, davacı ...’in talebinin reddine karar verilmiş, karar, davalı vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
+Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından davacı ...’in başvurusunun kabulü ile kendisini vekille temsil ettiren davacı ... yararına 14.737,70 TL vekalet ücretine karar verilmiştir. Varılan sonuç dosya kapsamına uygun değildir.
+İtiraz Hakem Heyetince başvuru sahibi lehine vekalet ücretine karar verilirken Sigortacılık Kanununun 30. maddesinin 17. fıkrası ve 19/01/2016 tarihli, 29598 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16. maddesinin 13. fıkrasının uygulanması gerektiği gözönüne alınarak AAÜT'nin 13. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine(maktu ücretin altında kalmamak kaydı ile) karar verilmesi gerekirken yazılı şekilde tam nisbi vekalet ücretine karar verilmesi doğru değil bozma sebebi ise de, bu yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden kararın Hukuk Muhakemeleri Kanununun (HMK) 370.maddesinin 2.fıkrası uyarınca düzeltilerek onanmasına karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenle davalı vekilinin temyiz itirazının kabulü ile hakem heyeti kararının başvuru sahibi ... yararına vekalet ücretine ilişkin bendindeki "... 14.737,70 TL..." ibaresinin çıkarılarak yerine " ...3.400,00 TL..." ibaresinin yazılmasına ve kararın bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine, 10/02/2022 gününde oybirliğiyle karar verildi.
