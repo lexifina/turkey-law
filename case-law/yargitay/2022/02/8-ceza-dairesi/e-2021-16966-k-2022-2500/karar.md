@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2021/16966 E. , 2022/2500 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen temyiz isteminin reddine dair karar temyiz edilmekle dosya incelenerek, gereği görüşülüp düşünüldü:
+24.10.2019 tarihinde yayımlanarak yürürlüğe giren 7188 sayılı Yasanın 29. maddesiyle değişik CMK.nın 286. maddesinin 3. fıkrası ve aynı Yasanın geçici 5. maddesinin (f) fıkrası gereğince, 3. fıkrada yapılan düzenlemenin, bu maddenin yayımlandığı tarihten itibaren 15 gün içerisinde talep edilmesi koşuluyla belirlenen suçlarla ilgili olarak Bölge Adliye Mahkemelerince verilmiş kesin nitelikteki kararlar hakkında uygulanacağının belirtilmesi ve sanığın öngörülen on beş günlük yasal süreden sonra temyiz ettiğinin anlaşılması karşısında, temyiz isteminin reddine dair 18.06.2020 günlü ek kararda bir isabetsizlik görülmediğinden, temyiz isteminin reddine dair ek karara yönelik temyiz itirazının REDDİNE, 5271 sayılı CMK.nın 304/1. maddesi uyarınca dosyanın Kayseri 9. Asliye Ceza Mahkemesi'ne, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 16. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 10.02.2022 gününde oybirliğiyle karar verildi.
