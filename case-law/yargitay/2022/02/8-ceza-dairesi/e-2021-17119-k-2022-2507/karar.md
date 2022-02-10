@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2021/17119 E. , 2022/2507 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen temyiz isteminin reddine dair karar temyiz edilmekle dosya incelenerek, gereği görüşülüp düşünüldü:
+Sanık hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan mahkumiyet hükmü ile sınırlı olarak yapılan incelemede;
+Sanık hakkında tayin olunan cezanın miktarı, 5271 sayılı CMK.nın 286/1. maddesi uyarınca, Bölge Adliye Mahkemesi Ceza Dairelerinin bozma dışında kalan hükümlerinin temyiz edilebileceği, CMK.nın 286/2-a maddesinde ise ''İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına karşı istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları''nın temyiz edilemeyeceğinin düzenlenmiş olması karşısında; hükmün niteliği itibari ile temyiz edilemez olması nedeniyle İzmir Bölge Adliye Mahkemesi 9. Ceza Dairesi'nin sanık müdafinin temyiz isteminin CMK.nın 296/1. maddesine göre reddine dair ek kararının usul ve yasaya uygun olduğu anlaşıldığından, ek karara yönelik temyiz isteminin CMK.nın 298. maddesine göre REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 1165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın İzmir 29. Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için İzmir Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 10.02.2022 gününde oybirliğiyle karar verildi.
