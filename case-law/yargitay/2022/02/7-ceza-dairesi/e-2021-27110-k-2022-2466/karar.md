@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2021/27110 E. , 2022/2466 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere, erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı CMK'nun 260/1. maddesi gereğince katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan Gümrük İdaresi vekilinin 15.10.2020 havale tarihli katılma talepli dilekçesi gözetilip katılmasına karar verilerek yapılan incelemede;
+1-Sanık hakkında takdiri indirim uygulama maddesinin 5237 sayılı TCK.nun 62/1. madde ve fıkrası yerine TCK'nun 62. maddesinin yazılması suretiyle CMK.nun 232/6. maddesine aykırı davranılması,
+2-Sanık hakkındaki gün adli para cezası neticeten "40,00 TL" olarak belirlendiği halde hükmün 9. fıkrasında "20,00 TL" olarak ifade edilmesi,
+3-5237 sayılı TCK'nun 51/3. maddesi uyarınca "Cezası ertelenen hükümlü hakkında bir yıldan az, üç yıldan fazla olmamak üzere bir denetim süresi belirlenir. Bu sürenin alt sınırı mahkum olunan cezadan az olamaz" hükmüne aykırı olarak sanık hakkında hapis cezası ertelendiği halde denetim süresinin 1 yıl 3 ay yerine, 1 yıl olarak belirlenmesi,
+4-Sanığın kasten işlediği suç dolayısıyla uzun süreli hapis cezasına hükmedilmesinin kanuni sonucu olarak TCK'nun 53. maddesi uyarınca hak yoksunluklarına hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, katılan ... İdaresi vekili ve sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden hükmün BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca,
+Hükmün 6. fıkrasında bulunan "TCK'nın 62" ibaresi çıkartılıp yerine "TCK'nin 62/1" ibaresinin eklenmesine, 9. fıkrasında bulunan "20,00" ibaresi çıkartılıp yerine "40,00" ibaresinin eklenmesine, 13. fıkrasında bulunan "1 YIL" ibaresi çıkarılıp yerine "1 YIL 3 AY" ibaresinin eklenmesine, hükmün 17. fıkrası çıkartılarak yerine "Sanık hakkında verilen hapis cezasının kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 K. sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nun 53. maddesinin sanık hakkında uygulanmasına, TCK'nun 53/3. maddesi uyarınca uzun süreli hapis cezası ertelenen sanık hakkında TCK'nun 53/1-c bendinde yer alan hak yoksunluklarının kendi altsoyu bakımından uygulanmasına yer olmadığına, kendi altsoyu dışında kalan kişiler bakımından ise bu hak ve yetkilerden hükmolunan cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına" ibaresinin eklenmesine ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 10/02/2022 tarihinde oy birliğiyle karar verildi.
