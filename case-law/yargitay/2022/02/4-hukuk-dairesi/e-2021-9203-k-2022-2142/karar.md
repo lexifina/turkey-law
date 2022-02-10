@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/9203 E. , 2022/2142 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen 06/05/2019 tarih, 2019/İHK-4993 sayılı kararın, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+K A R A R
+5684 sayılı Sigortacılık Yasası'nın 30/12. maddesi gereği Sigorta Tahkim Komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1/6/1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince 79.446,94 TL tutarındaki sürekli iş göremezlik tazminatı talebinin kabulü ile 79.446,94 TL maddi tazminatın 10.09.2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... AŞ den tahsili ile başvurana ödenmesine karar verilmiş, karara karşı davalı vekilince itiraz yoluna başvurulmuştur. İtiraz Hakem Heyetince davalı vekilinin itiraz talebinin kısmen kabulü ile 23.686,00 TL sürekli iş göremezlik tazminatına karar verilmiş hüküm davalı vekili tarfından temyiz edilmiştir. İtiraz Hakem Heyetince başvuranın talebinin kısmen kabulüne karar verilmiş olup kabul edilen miktar yönünden karar davalı için kesin niteliktedir. Kesin olan kararlar aleyhine temyiz yoluna gidilemez. Bu nedenle davalı vekilinin temyiz dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz dilekçesinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının kesin olması nedeniyle REDDİNE, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 10/02/2022 gününde oybirliğiyle karar verildi.
