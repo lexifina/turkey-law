@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/23400 E. , 2022/2408 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında ... Fikri ve Sınai Haklar Ceza Mahkemesi'nin 03.12.2014 tarihli, 2014/65 Esas ve 2014/214 sayılı kararı ile 5846 sayılı Kanunun 81/4. maddesi uyarınca 5 ay süreyle kamuya yararlı bir işte çalıştırılma seçenek tedbiri ile 80 TL. adli para cezasına hükmedildiği ve kararın sanık müdafiinin temyizi üzerine Yargıtay (Kapatılan) 19. Ceza Dairesinin 16.04.2018 tarih ve 2018/4538 karar sayılı ilamı ile onanmasına karar verildiği, Ankara Cumhuriyet Başsavcılığı Denetimli Serbestlik Müdürlüğü'nün 06.06.2018 tarih ve 2018/2335 sayılı yazısı ile, ... Nolu L Tipi Kapalı Ceza İnfaz Kurumunda bulunması nedeniyle cezanın infazına başlanılamadığı belirtilerek Denetimli Serbestlik Hizmetleri Yönetmeliğinin 45. maddesinin 1. fıkrasının c bendi uyarınca, hakkındaki seçenek tedbirin hükümlünün elinde olmayan nedenlerle yerine getirilemediğinden bahisle hükmü veren mahkemeden tedbirin değiştirilmesi talebinde bulunulması üzerine dosya yeniden ele alınarak sanık hakkında ... Fikri Sınai Haklar Ceza Mahkemesince verilen 17.07.2018 tarihli kararın infaza ilişkin olduğu ve 5275 sayılı CGİK'nun 98. ve 101/3. maddeleri gereğince anılan karara karşı itiraz yolu açık olduğundan, sanık müdafiinin dilekçesi hakkında itiraz merciince bir karar verilmek üzere dosyanın incelenmeksizin iadesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 10.02.2022 tarihinde oy birliğiyle karar verildi.
