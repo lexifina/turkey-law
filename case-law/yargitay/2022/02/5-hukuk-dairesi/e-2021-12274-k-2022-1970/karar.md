@@ -1,0 +1,5 @@
+5. Hukuk Dairesi 2021/12274 E. , 2022/1970 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava, 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi Ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi İle Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun’dan kaynaklanmaktadır. Bu nitelikteki davanın temyiz incelemesini yapma görevi Yargıtay Birinci Başkanlık Kurulu'nun 26.01.2022 tarih ve 2022/1 sayılı kararı uyarınca Yargıtay 8. Hukuk Dairesi'ne ait bulunduğundan, dosyanın, Yargıtay 8. Hukuk Dairesi'ne GÖNDERİLMESİNE, 10/02/2021 gününde oybirliğiyle karar verildi.
