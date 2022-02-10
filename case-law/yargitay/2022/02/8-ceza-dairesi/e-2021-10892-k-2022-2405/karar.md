@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2021/10892 E. , 2022/2405 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek gereği görüşülüp düşünüldü:
+Sanık hakkında tayin olunan cezaların miktarı, 5271 sayılı CMK.nın 286/1. maddesi uyarınca, Bölge Adliye Mahkemesi Ceza Dairelerinin bozma dışında kalan hükümlerinin temyiz edilebileceği, CMK.nın 286/2-a maddesinde ise ''İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına karşı istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları''nın temyiz edilemeyeceğinin düzenlenmiş olması karşısında; hükmün niteliği itibari ile temyiz edilemez olması nedeniyle Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesi’nin sanık müdafinin temyiz isteminin CMK.nın 296/1. maddesine göre reddine dair ek kararının usul ve yasaya uygun olduğu anlaşıldığından, ek karara yönelik temyiz isteminin CMK.nın 298. maddesine göre REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanun'un 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın Iğdır Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.02.2022 gününde oybirliğiyle karar verildi.
