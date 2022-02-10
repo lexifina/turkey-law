@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2021/6078 E. , 2022/1920 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte ... 10. Asliye Hukuk Mahkemesi'nin 2018/5 Esas - 2020/203 Karar sayılı kararın Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekilince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nce HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş olup, hüküm, davalı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin 2020/1106 Esas ve 2021/248 Karar sayılı esastan ret kararının kaldırılarak ... 10. Asliye Hukuk Mahkemesi'nin 2018/5 Esas ve 2020/203 Karar sayılı ilamının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... İli, ... İlçesi, ... Mahallesi 12537 ada 3 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanunu'nun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesinde ve tespit edilen bedelin davalı idareden tahsiline karar verilmesinde bir isabetsizlik görülmemiştir. Ancak,
+Dava konusu taşınmazın tapu kaydında bulunan 59 parsel lehine mürur hakkı şerhinin dayanağı olan kesinleşmiş mahkeme kararları dahil her türlü belgeler Tapu Müdürlüğünden getirtilip, bu geçit hakkının taşınmazda meydana getireceği değer düşüklüğü yönünden bilirkişi kurulundan ek rapor alınıp sonucuna göre hüküm kurulması gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde karar verilmesi,
+Doğru görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olduğundan ... 10. Asliye Hukuk Mahkemesi'nin 2018/5 - 2020/203 E/K sayılı hükmünün açıklanan nedenlerle HMK'nun 371. maddesi uyarınca BOZULMASINA, HMK’nın 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi'ne GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 10/02/2022 gününde oybirliğiyle karar verildi.
