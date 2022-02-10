@@ -1,0 +1,16 @@
+4. Ceza Dairesi 2021/66 E. , 2022/4372 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, tehdit, mala zarar verme, kasten yaralama
+HÜKÜMLER : Düşürülmesi, mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+1-Takibi şikayete bağlı hakaret ve mala zarar verme suçlarına ilişkin olarak, mağdurların hükümden önce duruşmada şikayetten vazgeçtiğini beyan etmesi karşısında, TCK'nın 73/6. maddesi uyarınca sanığa, şikayetten vazgeçmeyi kabul edip etmediği sorularak sonucuna göre TCK’nın 73/4 ve CMK’nın 223/8. maddeleri uyarınca kamu davasının düşmesine karar verilip verilmeyeceğinin değerlendirilmesi zorunluluğu,
+2- Hakaret ve mala zarar verme suçları yönünden TCK'nın 73/4 ve CMK'nın 223/8. maddeleri uyarınca kamu davalarının “DÜŞMESİNE” yerine “DÜŞÜRÜLMESİNE” karar verilmesi,
+3- Hükümden sonra 24/10/2019 tarihinde yürürlüğe giren, 7188 sayılı Kanun'un 26. maddesi ile değişik CMK'nın 253. maddesi uyarınca, uzlaştırma kapsamına giren bir suçun, bu kapsama girmeyen bir başka suçla birlikte ve aynı mağdura karşı işlenmiş olması halinde uzlaşma hükümlerinin uygulanamayacağı, sanık hakkında TCK'nın 106/1-1. cümlesi uyarınca açılan davanın mağdurlarının ..., ..., ... olduğu, somut olayda birlikte işlenen silahla üstsoya karşı kasten yaralama suçunun mağdurunun ise sadece ... olması nedeniyle anılan Kanun hükümleri ile değişik CMK'nın 253/3. maddesinin artık uygulama alanı bulmayacağı ve mağdurlar ... ve ... yönelik tehdit suçundan CMK'nın 253 ve 254. maddeleri uyarınca uzlaştırma işlemleri yapılması gerekliliğinin ortaya çıkması karşısında; anılan Kanun'un 35. maddesiyle değişik CMK'nın 254. maddesi gereğince uzlaşma işlemleri yaptırılması ve sonucuna göre sanık hakkında TCK'nın 43/2. maddesinin uygulanıp uygulanmayacağı ve buna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+4- 17/10/2019 gün ve 7188 sayılı Kanun'un 24. maddesiyle değişik CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK'ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin Anayasa Mahkemesi’nin 14/01/2021 tarihli ve 2020/81 Esas, 2021/4 Karar sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK'nın 251/1. maddesi kapsamına giren tehdit ve kasten yaralama suçları yönünden; Anayasa'nın 38. maddesi ile 5237 sayılı TCK'nın 7 ve 5271 sayılı CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirdiğinden, sanık ...’in temyiz nedenleri yerinde görülmekle, tebliğnamedeki isteme kısmen uygun olarak, sair hususlar incelenmeksizin, HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 10/02/2022 tarihinde oy birliğiyle karar verildi.
