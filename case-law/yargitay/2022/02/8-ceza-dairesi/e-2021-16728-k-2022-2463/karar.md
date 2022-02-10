@@ -1,0 +1,22 @@
+8. Ceza Dairesi 2021/16728 E. , 2022/2463 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+1- Sanıklar ..., ..., ... ve ... hakkında kurulan hükümlerin temyiz incelemesinde;
+Mahkemece kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle verilen beraat kararları usul ve yasaya uygun bulunduğundan katılan Hazine vekilinin suçun sabit olduğuna yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2-Sanık ... hakkında kurulan hükmün temyiz incelemesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suç kastına yönelik ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+3-Sanık ... hakkında kurulan hükmün yapılan temyiz incelemesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre, yerinde görülmeyen diğer temyiz itirazlarının reddi, ancak;
+Oluşa ve dava dosyası kapsamına göre sanığın atılı suçu işlemediği sabit olduğundan ulgulama maddesi olarak CMK.nın 223/2-b. maddesi yerine CMK.nın 223/2-c maddesinin yazılı şekilde gösterilmesi;
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün E.bendinde yer alan “223/2-c” ibaresinin çıkartılarak yerine “223/2-b” ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+4-Sanıklar ... ve ... haklarında kurulan hükümlerin temyiz incelemesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre, yerinde görülmeyen diğer temyiz itirazlarının reddi, ancak;
+Kendisini vekil ile temsil ettiren katılan hazine lehine karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesinin 14. maddesi uyarınca maktu vekalet ücretine hükmolunması gerektiğinin gözetilmemesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "sanık kendisine vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin II. Kısmının II. Bölümü gereğince 1.800.00 Türk Lirası maktu vekalet ücretinin sanıklardan alınarak katılana verilmesine" ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+5- Sanıklar ..., ..., ... ve ...’in haklarında kurulan hükmün temyiz incelemesinde;
+Sanıklara yüklenen suçun yasa maddesinde öngörülen cezanın türü ve üst sınırı itibariyle tabi olduğu 5237 sayılı TCK’nın 66/1-e. maddesinde belirlenen 8 yıllık olağan dava zamanaşımının, zamanaşımını kesen son işlem olan ilk savunma tarihleri 29.05.2013, 10.05.2013 ve 30.10.2013 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan kurum vekilinin temyiz itirazları bu nedenle yerinde görülmekle hükümlerin 5320 sayılı Yasa’nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321.maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasa’nın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkında açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK’nın 66/1-e ve CMK’nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE,
+6-Sanık ... hakkında kurulan hükmün yapılan temyiz incelemesinde;
+UYAP ortamından alınan nüfus kayıt örneğine göre sanığın hükümden sonra 22.11.2020 tarihinde vefat ettiğinin belirtilmesi karşısında; bu husus araştırılarak, 5237 sayılı TCK'nın 64. ve 5271 sayı CMK'nın 223/8. maddeleri gereğince ölüm nedeniyle düşürülmesi hususunun mahallince değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 10.02.2022 tarihinde oybirliğiyle karar verildi.
