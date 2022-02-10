@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2020/26612 E. , 2022/1914 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15/04/2020 gün ve 31100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun'un 10.maddesi ile TCK'nın 53.maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür. Ancak;
+1)Sanığın tüm aşamalardaki savunmasında katılana ait elektrikli bisikleti çalmadığını, görüntüdeki şahsın kendisi olmadığını, olay tarihinde akşam evden çıkmadığını beyan ettiği anlaşıldığından, atılı suçun sanık tarafından gerçekleştirilip gerçekleştirilmediğinin tespiti amacıyla sanığın muhtelif mesafe ve açılardan yüksek çözünürlükte fotoğrafları temin edilerek, olaya ilişkin kamera görüntüleri ile birlikte Emniyet Genel Müdürlüğü veya Jandarma Komutanlığı Kriminal Dairesi Başkanlığına ya da Adli Tıp Kurumu Fizik İhtisas Dairesi Başkanlığına gönderilip, kamera görüntülerinin olanaklı ise görüntü iyileştirmesi de yapılmak suretiyle, bu görüntüler ile sanığın fotoğrafları arasında karşılaştırma yapılmasının sağlanıp bahse konu görüntülerdeki kişinin sanık olup olmadığına ilişkin rapor alınarak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik inceleme ve araştırma sonucunda yazılı şekilde mahkumiyet kararı verilmesi,
+2)Sanığın olay tarihi itibarıyla tespit olunan tüm cep telefonu numaralarına ilişkin olarak suç tarihi ile bir gün öncesi ve bir gün sonrasını kapsar şekilde aranan, arayan numaralar ile baz istasyonlarını gösterir ayrıntılı HTS kayıtlarının ilgili GSM operatörlerinden temin edilerek ve sanığa ait cep telefonlarının suç anında olay mahallinde sinyal verip vermediğinin tespit edilmesi ile sonucuna göre sanığın hukuki durumunun taktir ve tayin edilmesi gerektiği halde, eksik kovuşturma ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, 10/02/2022 tarihinde oy birliğiyle karar verildi.
