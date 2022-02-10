@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2021/1426 E. , 2022/976 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Bakırköy 4. Asliye Ticaret Mahkemesi'nce verilen 20.09.2018 gün ve 2016/40 - 2018/900 sayılı kararı bozan Daire'nin 04.11.2020 gün ve 2020/3279 - 2020/4723 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili; müvekkili ile davalı arasında akdedilen 05.11.2009 tarihli DPL çok Maksatlı Yer Tespit ve Takip Sistemi Taksitli Satış Sözleşmesi ile 06.01.2010 tarihli DPL Çok Maksatlı Yer Tespit ve Takip Sistemi Kiralama Sözleşmesi uyarınca fazlaya ilişkin hakları saklı kalmak üzere müvekkilinin şimdilik 10.000.-TL alacağının davalıdan tahsiline karar verilmesini talep ve dava etmiş, 22.04.2013 tarihli ıslah dilekçesi ile toplam 91.000-TL davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili; davanın reddini savunmuştur.
+Mahkemece, yapılan yargılama, toplanan deliller ve benimsenen 21.05.2018 tarihli bilirkişi raporuna göre, davacının davalıya kiralamış olduğu araç yer tespit ve takip sisteminin harita üzerinde aracın yerinin net olarak tespit edilememesi sebebiyle ayıplı olduğundan davacı şirketin %100 kusurlu bulunduğu, bu nedenle alacak hakkı doğmayacağı gerekçesiyle davanın reddine dair verilen karar, davacı vekili tarafından temyiz edilmesi üzerine Dairemizce bozulmuştur.
+Davalı vekili bu kez karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 44,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 709,50 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 10/02/2022 tarihinde oybirliğiyle karar verildi.
