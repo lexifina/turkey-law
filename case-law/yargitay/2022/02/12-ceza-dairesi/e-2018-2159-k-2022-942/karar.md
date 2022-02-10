@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2018/2159 E. , 2022/942 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Ceza Mahkemesi
+Suç 2863 sayılı Kanuna aykırılık
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+... I Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulunun 06/08/1992 gün ve 3895 sayılı kararı ile korunması gerekli taşınmaz kültür varlığı olarak tescil edilip, aynı Kurulun 05/07/1996 gün ve 6121 sayılı kararı ile tescilli 3. derece arkeolojik sit alanında yer alan taşınmazda mevcut binanın üst kat ve yan cephe pencerelerinin özgün yapısına uygun olmadığının tespit edilmesi üzerine sanık hakkında dava açıldığı, sanığın savunmasında atılı suçlamayı kabul etmediği, mahkemece yapılan keşif sonrası dosyaya sunulan bilirkişi raporları incelendiğinde, ahşap doğrama pencerelerin özgün yapıya uygun olmadıklarının ancak uygulamalar ve detay eksikliklerinin yapının mimari strüktürüne zarar verecek ya da değiştirecek büyüklükte esaslı onarım, inşaat vb. nitelikte inşai ve fiziki müdahaleler niteliğinde olmayıp basit onarım mahiyetinde olduklarının tespit edilmesi karşısında, sanığın sübut bulan eylemi nedeniyle 2863 sayılı Kanunun 65/4. maddesi uyarınca mahkumiyetine dair hüküm tesis edilmesi gerektiği gözetilmeksizin, atılı suçun yasal unsurları itibariyle oluşmadığı ve suç kastının olmadığı yönündeki gerekçe ile beraatine karar verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükmün isteme aykırı olarak BOZULMASINA, 10/02/2022 tarihinde oybirliğiyle karar verildi.
