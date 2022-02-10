@@ -1,0 +1,16 @@
+4. Hukuk Dairesi 2021/8252 E. , 2022/2175 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı itirazın reddine dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, 31/07/2018 tarihinde davalının trafik sigortacısı olduğu araç ile müvekkilinin sevk ve idaresindeki aracın karıştığı trafik kazası neticesinde yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 50.000,00 TL sürekli iş göremezlik tazminatı tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, başvurunun reddini savunmuştur.
+Sigorta Hakem Heyeti tarafından, iddia, savunma, yapılan yargılama ve toplanan delillere göre;talebin kabulü ile 50.000,00 TL tazminatın 29/05/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; karara davalı vekili tarafından itiraz edilmiştir.
+Sigorta İtiraz Hakem Heyeti tarafından itirazın reddine dair karar, davalı vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir.
+Çalışma gücü kaybı zararının hesabında yaralanan veya malul olanın gelirinin belirlenmesi tazminatın doğru tespitinde önemli bir yer tutmaktadır. Zarar görenin kaza tarihi itibariyle mesleği ve geliri tespit edilmelidir. Kişinin herhangi bir işi yoksa, zarar görenin geliri asgari ücret kabul edilerek, raporun hazırlandığı tarihteki net asgari ücret üzerinden hesaplama yapılacaktır.
+Davacı vekili, davacının, ... Entegre Ağaç Sanayi ve Ticaret Limited şirketinin ortağı,... adlı şahıs şirketinin de sahibi olduğunu beyan etmiş ve belirttiği şirketlerin 2019,2018,2017 yılları vergi beyannamesini ve ticaret sicil gazetelerini sunmuş ancak Hakem Heyetince gerçek gelir durumu araştırması yapılmadan asgari ücretten yapılan hesaba göre karar verilmiş ise de yapılan araştırma ve inceleme hüküm vermeye yeterli değildir.
+Davacı vekili müvekkilinin şirket ortağı,başka şirketin ise sahibi olduğunu ve kazancının asgari ücretten fazla olduğunu iddia ettiğine göre davacının kazadan önce ne kadar gelir elde ettiğinin tespiti için İtiraz Hakem Heyetince ilgili Ticaret Odalarına yazı yazılması, davacının sahibi ve ortağı olduğunu iddia ettiği şirketlerin ticaret sicil kayıtlarının getirtilerek şirket ortağı ise elde edebileceği gelirin sorulması, SGK ve çalıştığı işyerinden gelire ve ödemelere ilişkin belgelerin getirtilmesi, kendi hesabına çalışıyorsa ilgili kuruluşlardan gerekli belgelerin sorulması, gelirin kazadan önce geriye doğru tespitinin
+yapılması, limited şirket ortağı olduğunun belirlenmesi halinde davacının, kişisel yetenek ve emeğinin şirket gelirine katkısı belirlenerek yapılacak değerlendirme ile davacının gerçek geliri belirlenerek, gerçek gelirin asgari ücretin üzerinde olması halinde; yeniden aktüer raporu alınması ve sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA; peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 10/02/2022 gününde oybirliğiyle karar verildi.
