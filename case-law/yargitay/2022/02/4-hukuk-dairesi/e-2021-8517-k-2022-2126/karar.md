@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/8517 E. , 2022/2126 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen 17/10/2019 tarih, 2019/İHK-13894 sayılı itirazın reddine dair kararın, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+K A R A R
+5684 sayılı Sigortacılık Yasasının 30/12.maddesi gereği sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1/6/1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir. Uyuşmazlık Hakem Heyetince başvurunun kabulü ile davacılar için ıslahla talep edilen başvurunun kabulü ile ... için 12.269,68 TL, ... için 38.738,26 TL, ... için 17.155,32 TL ... için 5.165,58 TL, ... için 9.580,42 TL ve ... için 12.092,75 TL maddi tazminatın 20/12/2018 tarihinden yasal faizi ile tahsiline dair verilen karara davalı vekilinin itirazı üzerine itiraz hakem heyetince verilen itirazın reddine karar verilmiştir. Her bir davacı dikkate alındığında davalı aleyhine hükmedilen miktar bakımından İHH kararı kesin niteliktedir. Bu nedenle, davalı vekilinin temyiz isteminin miktar yönünden reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz dilekçesinin İtiraz Hakem Heyeti kararının kesin olması nedeniyle REDDİNE, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 10/02/2022 gününde oybirliğiyle karar verildi.
