@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2021/7958 E. , 2022/1955 K.
+
+"İçtihat Metni"MAHKEMESİ :Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte ... 5. Asliye Hukuk Mahkemesi'nin 2019/243 E. - 2019/337 K. sayılı kararın Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nce 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş olup, hüküm davalı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra ... 5. Asliye Hukuk Mahkemesi'nin 2019/243 Esas-2019/337 Karar sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... İli, ...İlçesi, ... Mahallesi 3199 ada 1 parsel sayılı taşınmaz hakkında taraflar arasında görülüp kesinleşen ... 4. Asliye Hukuk Mahkemesi'nin 2016/135 Esas-2016/914 Karar sayılı davada tespit edilen bedel esas alınmak suretiyle davanın kabulüne karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Davada vekille temsil olunan davacı lehine asıl ve ek davada hükmedilen miktar üzerinden karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesinin 12/2. maddesi gereğince hesaplanacak nispi vekalet ücretinin, asıl davada takdir edilen vekalet ücretinden mahsup edilerek bakiyeye karar verilmesi gerekirken fazla vekalet ücreti takdir edilmesi,Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+... 5. Asliye Hukuk Mahkemesi'nin 2019/243 Esas-2019/337 Karar sayılı kararının hüküm fıkrasının 6. bendinde yer alan (15.521,60) rakamlarının hükümden çıkartılmasına, yerine (14.328,70) rakamlarının yazılmasına,
+Hükmün böylece HMK'nın 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi'ne GÖNDERİLMESİNE, 10/02/2022 gününde oybirliğiyle karar verildi.
