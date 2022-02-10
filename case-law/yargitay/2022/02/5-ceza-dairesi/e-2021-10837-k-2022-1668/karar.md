@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/10837 E. , 2022/1668 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma suçundan sanık ... hakkında yapılan yargılama sırasında; Mudanya 3. Asliye Ceza Mahkemesiyle Bulanık Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mudanya 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bulanık Asliye Ceza Mahkemesinin 29/07/2020 gün ve 2020/237 E. 2020/337 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/02/2022 tarihinde oy birliğiyle karar verildi.
