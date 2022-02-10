@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2019/11484 E. , 2022/2006 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Resmi belgede sahtecilik, başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜMLER : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık ve Cumhuriyet Savcısının diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1) Her iki suç yönünden; suç tarihi itibarıyla sanığın adli sicil kaydında sadece hükmün açıklanmasının geri bırakılmasına ilişkin karar mevcut olup, ayrıntıları Yargıtay Ceza Genel Kurulunun 19.02.2008 tarihli, 346-25 Esas ve Karar sayılı kararında vurgulandığı üzere, kurulan mahkûmiyet hükmünün hukuki bir sonuç doğurmamasını ifade eden ve doğurduğu sonuçlar itibarıyla karma bir özelliğe sahip bulunan hükmün açıklanmasının geri bırakılması kurumu, davayı sonuçlandıran ve uyuşmazlığı çözen bir hüküm niteliğinde olmadığı, dolayısıyla suç tarihi itibarıyla sanığın kasten işlediği suçtan dolayı kesinleşmiş mahkûmiyet hükmünün bulunmadığı, 5271 sayılı CMK'nin 231. maddesinin 8. fıkrasına eklenen 2. cümle hükmünün suç tarihinden sonra 28.06.2014 tarihinde yürürlüğe girdiği gözetilmeden; alt sınırdan ceza tayin edilen ve bir daha suç işlemeyeceği kanaati oluşması nedeniyle cezası ertelenen sanık hakkında daha önceden hükmün açıklanmasının geri bırakılmasına karar verildiği gerekçesi ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi yasaya aykırı,
+2) Resmi belgede sahtecilik suçu yönünden; TCK'nin 51/3. maddesine göre cezası ertelenen sanık hakkında denetim süresinin alt sınırının, hükmolunan ceza miktarından az olamayacağı gözetilmeden, ceza miktarından daha az denetim süresi belirlenmesi,
+Yasaya aykırı, sanık ve Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 10.02.2022 tarihinde oy birliğiyle karar verildi.
