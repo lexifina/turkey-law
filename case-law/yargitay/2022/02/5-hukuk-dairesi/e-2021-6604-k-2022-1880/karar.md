@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2021/6604 E. , 2022/1880 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi 2. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 2. Hukuk Dairesi'nin istinaf isteminin kabulü ile, faiz hükmü yönünden HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı kaldırılarak esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekilince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 2. Hukuk Dairesi'nce kabulü ile, faiz hükmü yönünden HMK’nın 353/1-b-2 nci maddesi gereğince ilk derece mahkemesi kararı kaldırılarak yeniden esas hakkında karar verilmiş olup; hüküm, davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... ili, ... ilçesi, Başar Mahallesi 111 ada 5 parsel sayılı taşınmazın zeminine 2942 sayılı Kamulaştırma Kanunu'nun 11/1-g maddesi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak; üzerindeki yapıya aynı kanunun 11/1-h maddesi uyarınca resmi birim fiyatları esas alınıp yıpranma payı düşülerek, ağaçlara ise yaş, cins ve verim durumu dikkate alınmak suretiyle değer biçilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kabulü ile idarenin kıymet takdir komisyonunca belirlenen bedele ilişkin hükmü yönünden HMK’nın 353/1-b-2 nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+İlk derece mahkemesince 181.158,58 TL fark bedelin davalıya derhal ödenmesine karar verildiği halde faize ilişkin olarak yazılı şekilde hüküm kurulması,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+... Bölge Adliye Mahkemesi 2. Hukuk Dairesi'nin 2021/327 - 2021/400 E/K sayılı gerekçeli kararın hüküm fıkrasının 6 nolu bendinde yer alan (Dairemiz kararı ile ödenecek hale gelmesi nedeniyle Dairemiz karar tarihi olan 24/03/2021) ibaresinin çıkartılmasına yerine (son karar tarihi olan 04/12/2020) ibaresinin eklenmesine,
+Hükmün böylece HMK'nın 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 2. Hukuk Dairesi'ne GÖNDERİLMESİNE, 10/02/2022 gününde oybirliğiyle karar verildi.
