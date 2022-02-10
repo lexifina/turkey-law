@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2018/1314 E. , 2022/1973 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+HÜKÜM : Mahkumiyet
+
+Sanığın duruşmalı inceleme isteminin, hükmolunan cezanın süresine göre koşulları bulunmadığından, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 318. maddesi uyarınca reddine oy birliğiyle karar verildikten sonra gereği görüşüldü;
+Mükellef şirket yetkilisi olan sanıktan, Daire Başkanlığımızca temin edilen isteme yazısına istinaden 2009 yılına ilişkin defter ve belgelerin ibrazının istenildiği, sanığın savunmalarında; defter ve belgelerin teslimi için 19.02.2014 tarihinde kendisine tebliğ yapıldığını, bunun üzerine şirketi devraldığı .... ve muhasebecisi ile defterleri teslim etmeleri için görüştüğünü, fakat teslim etmediklerini belirtmesi karşısında, CMK'nin 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendiren mahkemenin takdir ve uygulamasında bir isabetsizlik görülmediğinden tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiş; gerekçeli karar başlığına “26.03.2014 ” şeklinde yanlış yazılan suç tarihinin, defter ve belge istem yazısının tebliğ edildiği tarihten 15 gün sonrası olan "07.03.2014" olarak mahallinde düzeltilmesi; 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 10.02.2022 tarihinde oy birliğiyle karar verildi.
