@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2021/6230 E. , 2022/1087 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi . Hukuk Dairesi
+MAHKEMESİ : ... .... Asliye Hukuk Mahkemesi
+
+Taraflar arasında ... . Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hükme karşı davacı ve asli müdahil-davalı Hazine vekili tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi . Hukuk Dairesince tarafların istinaf başvurusunun reddi ile bu kez asli müdahil-davalı Hazinenin Bölge Adliye Mahkemesi kararını temyizi üzerine Dairece dosya incelendi, gereği düşünüldü
+K A R A R
+Kullanım kadastrosu sırasında ... İli ... İlçesi ... Mahallesi çalışma alanında bulunan 13275 ada 1 parsel sayılı 1515 m2 yüzölçümlü taşınmaz beyanlar hanesine 6831 sayılı Kanun'un 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı şerhi verilerek çalılık niteliği ile Hazine adına tespit edilmiştir. Davacı ..., çekişmeli taşınmazı kendisinin kullandığını belirterek kendi adına kullanıcı şerhi verilmesi isteğiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne karar verilmiş, davacı ve asli müdahil-davalı Hazinenin istinaf başvurusunda bulunması üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun reddine karar verilmiş; hüküm, asli müdahil-davalı Hazine vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 10.02.2022 tarihinde oy birliğiyle karar verildi.
