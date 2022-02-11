@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2021/4166 E. , 2022/740 K.
+
+"İçtihat Metni": Konya 2. İcra Hukuk Mahkemesi
+K A R A R
+1- Bölge adliye mahkemesinini istinaf başvurusunun kabulü ile yeniden esas hakkında karar verilerek davanın kabulüne dair karar, şikyaet olunan vekilince temyiz edildikten sonra şikayetçi vekili Av. ..., Uyap sisteminde güvenli elektronik olarak imzalı 09.02.2022 tarihli dilekçe ile şikayetinden feragat etmiştir. Davadan feragat, 6100 sayılı HMK'nın 311 nci madde hükmü uyarınca, kesin hüküm sonuçlarını doğurduğu gibi, aynı Kanun'un 309/2 nci maddesi uyarınca karşı tarafın kabulüne de bağlı bulunmamaktadır. Öte yandan, aynı Kanun'un 310'ncu maddesi uyarınca davadan feragat, karar kesinleşinceye kadar her aşamada mümkündür.
+28.07.2020 tarihinde yürürlüğe giren 7251 sayılı Kanun’un 29’ncu maddesi ile HMK’nın 310'ncu maddesine eklenen 3'üncü fıkraya göre, ‘‘Feragat veya kabul, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir'' hükmünü içermektedir.
+Bu itibarla, davadan feragatin az yukarıda açıklanan etkisi de gözetilerek şikayetçi vekilinin davadan feragat iradesine öncelik tanınıp, bu doğrultuda gerekli araştırma yapılarak ek karar verilebilmesi için dosyanın yerel mahkemesine gönderilmesine karar verilmiştir.
+2-Şikayet olunan vekilinin temyiz istemleri hakkında şimdilik karar verilmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1 no.lu bentte açıklanan nedenlerle, dava dosyasının yerel mahkemesine GÖNDERİLMESİNE, 2 no.lu bentte açıklanan nedenlerle şikayet olunan vekilinin temyiz istemi konusunda şimdilik karar verilmesine yer olmadığına dosyanın yeniden esas hakkında karar veren Konya Bölge Adliye Mahkemesi 7. Hukuk Dairesi'ne gönderilmesine, kararın bir örneğinin ilk derece mahkemesine bildirilmesine, 11.02.2022 gününde oy birliğiyle karar verildi.
