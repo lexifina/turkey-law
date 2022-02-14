@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2021/21190 E. , 2022/2524 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5846 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5237 sayılı TCK'nun 44. maddesinde “işlediği bir fiil ile birden fazla farklı suçun oluşmasına sebebiyet veren kişi, bunlardan en ağır cezayı gerektiren suçtan cezalandırılır” hükmüne yer verilmesi, bir fiilden kastedilenin sanığın hareket veya hareketlerinin bir sonucu elde etmeye (bir suçu işlemeye) yönelik olması, bu nedenle de fiilde birden fazla hareketin bulunabilmesi karşısında; suç tarihinde yapılan aramada 3 adet bandrolsüz, 5 adet başka esere ait bandrol taşıyan kitap ile 52 adet sahte bandrollü kitap ele geçirildiği nazara alındığında, sanığın eylemlerinin TCK'nun 44. maddesi aracılığıyla 5846 sayılı Kanunun 81/9. maddesine uyduğu gözetilmeden, aynı Kanunun 71/1. maddesi uyarınca hüküm kurulması,
+Kabule göre ise;
+Yargıtay Ceza Genel Kurulu'nun Dairemizin de benimsediği 08/04/2014 tarih 2013/7-591 Esas 2014/171 karar sayılı kararında açıklandığı üzere, bandrol yükümlülüğüne aykırılık suçlarında suçun mağdurunun doğrudan eser sahipleri olmayıp toplumu oluşturan bireyler olduğu, 5237 sayılı TCK’nun hazırlanmasında esas alınan suç teorisine göre bu durumda yani suçun mağdurunun toplumu oluşturan bireyler olması halinde tüzel kişiler suçtan zarar gören olmalarına rağmen suçun mağduru sayılmayacağından meslek birliklerinin şikayetçi olması halinde de durumun değişmeyeceği cihetle; UYAP ortamında yapılan araştırmada benzer eylemler nedeniyle, sanık hakkında,
+- ... Asliye Ceza Mahkemesi'nin 10/09/2021 tarih ve 2021/577 Esas, 2021/684 Karar sayılı kararıyla verilip Yargıtay ... Ceza Dairesinin 2022/1301 Esasında kayıtlı bulunan dava dosyasının da mevcut bulunduğunun anlaşılması karşısında;
+Anılan dosyalar incelenerek, mümkün olması halinde birleştirilerek, suç ve iddianame tarihleri dikkate alınıp hukuki kesintinin iddianamenin düzenlenmesiyle gerçekleşeceği gözetilmek suretiyle, sanığın bir suç işleme kararının icrası kapsamında, değişik zamanlarda aynı mağdura karşı aynı suçu birden fazla işleyip işlemediğinin ve hakkında TCK'nun 43/1. maddesinin uygulanması gerekip gerekmediğinin tartışılması zorunluluğu,
+Kanuna aykırı ve sanık ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca, isteme kısmen uygun olarak, BOZULMASINA, yeniden yapılacak yargılamada CMUK’nun 326/son maddesinin gözetilmesine, 14.02.2022 tarihinde oy birliğiyle karar verildi.
