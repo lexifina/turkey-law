@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2021/10262 E. , 2022/2032 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın ... yönünden usulden reddine, ... yönünden kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, davalı ... vekilinin istinaf başvurusu üzerine Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nin istinaf isteminin kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı ... vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davalı ... yönünden davanın pasif husumet yokluğundan usulden reddine, davalı ... yönünden kabulüne ilişkin olarak verilen karara karşı, davalı ... vekili tarafından yapılan istinaf başvurusunun kabulü ile yeniden esas hakkında karar verilmesine ilişkin Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nce verilen hüküm, davalı ... vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki Ankara İli, Sincan İlçesi, Temelli/Çokören Mahallesi, 168 ada, 6 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanunu'nun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesine ve alınan rapor uyarınca bedelinin davalı ...'ndan tahsiline ilişkin ilk derece mahkemesinden verilen karara karşı davalı ... vekilince yapılan istinaf başvurusunun kabulü ile tesciline hükmedilen kısımlar yönünden hükmün düzeltilerek 6100 sayılı HMK'nın 353/1-b-2 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı ... temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davalı ...'ndan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 14/02/2022 gününde oybirliğiyle karar verildi.
