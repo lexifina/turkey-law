@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11392 E. , 2022/1720 K.
+
+"İçtihat Metni"Sesli yazılı veya görüntülü bir ileti ile hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 56. Asliye Ceza Mahkemesiyle Ankara 42. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 42. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 56. Asliye Ceza Mahkemesinin 25/08/2020 gün ve 2020/895 E. 2020/438 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/02/2022 tarihinde oy birliğiyle karar verildi.
