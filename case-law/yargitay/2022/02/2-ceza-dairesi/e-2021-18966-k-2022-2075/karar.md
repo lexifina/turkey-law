@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/18966 E. , 2022/2075 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : İstinaf başvurusunun esastan reddi, temyiz isteminin reddi
+
+Dosya incelenerek gereği düşünüldü:
+1- Sanık ...’ın temyiz isteminin incelenmesinde;
+Sanığın yokluğunda verilen ve 27.04.2017 tarihinde usulüne uygun şekilde tebliğ edilen Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesinin 31.03.2017 tarihli ve 2017/628 Esas - 2017/596 Karar sayılı hükmünü, 5271 sayılı CMK’nın 291/1. maddesinde öngörülen 15 günlük yasal süreden sonra 19/02/2021 tarihinde temyiz eden sanığın temyiz isteminin süresinde olmamasının yanında hırsızlık, konut dokunulmalığının ihlali ve mala zarar suçlarından hükmolunan cezaların miktar ve türü gözetildiğinde, 5271 sayılı CMK’nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi de mümkün olmadığından, sanığın temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE,
+2- Sanık ...’in temyiz isteminin incelenmesinde;
+Sanığın yokluğunda verilen ve 27.04.2017 tarihinde usulüne uygun şekilde tebliğ edilen Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesinin 31.03.2017 tarihli ve 2017/628 Esas - 2017/596 Karar sayılı hükmünü, 5271 sayılı CMK’nın 291/1. maddesinde öngörülen 15 günlük yasal süreden sonra 28/12/2020 tarihinde temyiz eden sanığın temyiz isteminin süresinde olmamasının yanında hırsızlık, konut dokunulmalığının ihlali ve mala zarar suçlarından hükmolunan cezaların miktar ve türü gözetildiğinde, 5271 sayılı CMK’nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizinin de mümkün olmaması karşısında; temyiz isteminin reddine dair, 25.02.2021 tarihli ve 2017/628 Esas - 2017/596 Karar sayılı ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik temyiz itirazlarının reddiyle, temyiz isteminin reddine dair ek kararın ONANMASINA, 14/02/2022 gününde oybirliğiyle karar verildi.
