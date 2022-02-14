@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/3766 E. , 2022/1741 K.
+
+"İçtihat Metni"Parada sahtecilik suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Çankırı Ağır Ceza Mahkemesiyle Bolu 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bolu 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çankırı Ağır Ceza Mahkemesinin 26/08/2020 gün ve 2020/165 E. 2020/97 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/02/2022 tarihinde oy birliğiyle karar verildi.
