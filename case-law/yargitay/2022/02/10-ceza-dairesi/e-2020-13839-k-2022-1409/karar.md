@@ -1,0 +1,20 @@
+10. Ceza Dairesi 2020/13839 E. , 2022/1409 K.
+
+"İçtihat Metni"Mahkeme : ANTALYA Bölge Adliye Mahkemesi 12. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1) Mahkûmiyet; Isparta 1. Ağır Ceza Mahkemesinin 19/02/2019 tarihli 2018/179 esas ve 2019/66 sayılı kararı
+2) İstinaf başvurularının esastan reddi; Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesinin 03/10/2019 tarihli2019/890 esas ve 2019/102 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm sanık ve müdafii tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+CMK'nın 288 ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ve müdafiinin dilekçelerinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanun'la yapılan değişikliklerin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanık hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükme ilişkin yapılan istinaf başvurularının esastan reddine dair Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesinin kararı hukuka uygun bulunduğundan, sanık ve müdafiinin yerinde görülmeyen temyiz istemlerinin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki tahliye talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik CMK'nın 304/1. maddesi uyarınca dosyanın Isparta 1. Ağır Ceza Mahkemesine; kararın bir örneğinin Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesine gönderilmesine, 14.02.2022 tarihinde Başkan Vekili ...'ün ve Üye ...’in ek savunma ... verilmeden tekerrür hükümlerinin uygulanamayacağına ilişkin karşı oyları ve oy çokluğu ile karar verildi.
+KARŞI OY GEREKÇESİ
+5271 sayılı CMK’nın 226. maddesine göre; suçun hukukî niteliği değiştiğinde ya da cezanın artırılması veya cezaya ek olarak güvenlik tedbiri uygulanması gerektiğinde, durum sanığa veya varsa müdafiine bildirilerek ek savunma ... tanınmadan, sanık hakkında iddianamede gösterilen dışında bir kanun hükmü uygulanamaz.
+Sanık hakkında tekerrür hükümlerinin uygulanmasını gerektirecek durumunun, ilk defa duruşma sırasında ortaya çıkmadığı, dava açıldığında da mevcut olduğu ileri sürülerek, bu konuda ek savunma hakkına gerek bulunmadığına ilişkin görüş kabul edilemez. CMK'nın 226. maddesinin 2. fıkrasında yer alan "cezanın artırılmasını veya cezaya ek olarak güvenlik tedbirlerinin uygulanmasını gerektirecek hâller, ilk defa duruşma sırasında ortaya çıktığında aynı hüküm uygulanır" ifadesi, "iddianamede gösterilmeyen bir kanun hükmü gereğince, sanığın cezasının artırılması veya sanık hakkında güvenlik tedbiri uygulanması gerektiğinde de birinci fıkrada olduğu gibi durum sanığa veya varsa müdafiine bildirilerek ek savunma ... tanınması gerekir" anlamındadır.
+Adli sicil kayıtlarında birden fazla hüküm bulunduğunda, bu hükümlerden hangisinin tekerrüre esas olduğu konusunda mahkemelerin bile zaman zaman yanıldığı, tekerrüre esas olmayan hükmün tekerrüre esas alındığı dikkate alındığında, hakim ve Cumhuriyet savcılarının bile uygulamada yanıldıkları bir konuda sanıklardan adli sicil kayıtlarındaki hükümlerden hangisinin tekerrüre esas olduğunu bilmesini beklemenin doğru olmayacağı kanaatindeyim.
+Adlî sicil kaydı, CMK’nın 209. maddesi gereğince duruşmada okunması zorunlu belgelerdendir. Tekerrür oluşturan mahkûmiyet hükmünün yer aldığı adlî sicil kaydının duruşmada okunması üzerine sanığın okunan kaydın kendisine ait olduğunu veya bu belgeye karşı bir diyeceğinin bulunmadığını söylemesinin ek savunma yerine geçmesi mümkün değildir.
+Emredici nitelikte olan CMK’nın 226. maddesi gözardı edilerek, sanığa ek savunma ... verilmeden, TCK’nın 58. maddesinin uygulanması yasaya aykırıdır.
+Açıklanan nedenlerle, sanık hakkındaki hükmün bozulması gerektiği kanısını taşıdığımızdan çoğunluğun onama görüşüne katılmıyoruz. 14.02.2022
