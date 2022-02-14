@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2020/11149 E. , 2022/1012 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 4.082,05 TL maddi, 10.000,00 TL manevi tazminatın tutuklama tarihi olan 10/03/2013 tarihinden işletilecek yasal faizi ile davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan İzmir 7. Ağır Ceza Mahkemesinin 2013/110 Esas – 2015/105 Karar sayılı ceza dosyası kapsamında, davacının gece vakti silahla yağma suçundan 10.03.2013-14.08.2013 tarihleri arasında 157 gün tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 24.04.2015 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu,
+Davacının 10.000,00 TL maddi, 20.000,00 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 4.082,05 TL maddi, 10.000,00 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+1-CMK'nın 144/1-a maddesinin yürürlükten kaldırılması nedeniyle mahsup durumu tazminata engel oluşturmayacak ise de, haklarında mahsup işlemi yapılmayan kişilerle tutukluluğu başka mahkumiyetinden mahsup edilenler arasındaki dengenin, hak ve nesafetin sağlanması gerektiği göz önünde bulundurularak, davacının tutuklulukta geçirdiği sürelerin tamamının İzmir 15. Asliye Ceza Mahkemesinin 08.03.2019 tarih 2016/619 Esas 2016/704 Karar numaralı ek kararıyla mahsup edildiği anlaşılmakla davacı lehine makul bir miktar maddi ve manevi tazminata hükmolunması gerektiğinin gözetilmemesi,
+2-Gerekçeli karar başlığında, ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün ''Koruma tedbirleri sebebiyle maddi-manevi tazminat davası'', olarak yazılması,
+Bozmayı gerektirmiş olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 14.02.2022 tarihinde oybirliğiyle karar verildi.
