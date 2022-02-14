@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11304 E. , 2022/1762 K.
+
+"İçtihat Metni"Askeri Ceza Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Pervari Asliye Ceza Mahkemesiyle İskenderun 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İskenderun 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Pervari Asliye Ceza Mahkemesinin 21/10/2020 gün ve 2019/204 E. 2020/225 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİNE 14/02/2022 tarihinde oybirliğiyle karar verildi.
