@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2020/11063 E. , 2022/1008 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 1.534,00 TL maddi, 2.500,00 TL manevi tazminatın tutuklama tarihi olan 20/11/2009 tarihinden işletilecek yasal faizi ile davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında, ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün ''Kanun dışı yakalanan veya tutuklanan kişilere tazminat verilmesi'' olarak yazılması mahallinde düzeltilebilir yazım yanlışı olarak kabul edilmiştir.
+Tazminat talebinin dayanağı olan Adana 3. Ağır Ceza Mahkemesinin 2009/532 Esas – 2010/53 Karar sayılı ceza dosyası kapsamında, davacının uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan 19.11.2009 – 18.02.2010 tarihleri arasında 91 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 18.01.2016 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 15.000,00 TL maddi, 20.000,00 TL manevi tazminatın tutuklama tarihinden işleyecek faiz talebine ilişkin söz konusu davada, yerel mahkemece 1.534,00 TL maddi, 2.500,00 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmesinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, davanın reddi gerektiğine, usul ve yasaya aykırı karar verildiğine ve sair tüm temyiz itirazlarına, davacı vekilinin, tazminat miktarlarının eksik olduğuna, usul ve yasaya aykırı karar verildiğine ve sair tüm temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 14.02.2022 tarihinde oybirliğiyle karar verildi.
