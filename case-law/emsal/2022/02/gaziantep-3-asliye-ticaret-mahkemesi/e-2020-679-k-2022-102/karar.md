@@ -1,0 +1,56 @@
+T.C.
+GAZİANTEP
+3. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO : ...
+KARAR NO ....
+
+HAKİM : ...
+KATİP : ........
+
+DAVACI : ........
+VEKİLİ : .........
+.....
+....
+DAVALI : ......
+VEKİLİ : ...
+DAVALI : .....
+VEKİLİ : .....
+
+DAVA : ....
+DAVA TARİHİ : ......
+KARAR TARİHİ : ........
+YAZIM TARİHİ : ..................
+
+Mahkememizde görülmekte olan Tazminat (Haksız Fiilden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekilinin ............Uyap tarihli dava dilekçesinde özetle; .......... tarihinde ......... sevk ve idaresindeki ............ plakalı aracın aynı istikamette seyir halinde olan ....... plakalı araca arkadan çarpması neticesinde ........... plakalı aracın müvekkiline ait iş yerine ait darabasını kırarak işyeri içine girdiğini ve iş yerinde maddi hasar oluştuğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile 100,00 TL'nin davalı sigorta şirketlerinden kusurları oranında tahsilini dava etmiştir.
+Davalı............ vekili ......... Uyap tarihli cevap dilekçesinde özetle; müvekkili sigorta şirketine eksik evrakla usulüne aykırı şekilde başvuru yapıldığını, müvekkili sigorta şirketi tarafından davalıya ait iş yerindeki zararın 12.000,00 TL olarak tespit edildiğini, ancak davacı tarafından vergi levhası gönderilmediğinden ödeme yapılamadığını belirterek davanın reddini savunmuştur.
+Davalı .............vekili ............ Uyap tarihli cevap dilekçesinde özetle; mahkememizin yetkisiz olduğunu yetkili mahkemenin ............lduğunu belirterek davanın reddini savunmuştur.
+Dava konusu edilen tazminat alacağı hakkında.......... tarihinde arabuluculuk sürecinin başladığı, ........... tarihinde görüşme sonunda anlaşamama ile sürecin sonuçlandığı görülmüştür.
+Davalı sigorta şirketlerinden hasar dosyalarının celbedildiği, hasar dosyaları içeriğinde sigorta şirketlerine usulüne uygun başvuru yapıldığı görülmüştür.
+................ sayılı soruşturma dosyasının celbedildiği görülmüştür.
+Mahkememizce keşfen alınan kusur bilirkişisinin ......arihli raporunda davalılardan ............. nezdinde ZMMS kapsamında sigortalı ...............plakalı araç sürücüsünün kazaya etken bir davranışının olmadığını, .......plakalı araç sürücüsünün 2918 sayılı kanunun 84/d maddesine aykırı davranarak kazaya sebebiyet verdiği mütalaa edilmiştir.
+Elektrik Elektronik Mühendisi bilirkişi ve İnşaat Mühendisi bilirkişiden oluşan bilirkişi heyetinin .........arihli raporunda zarar gören daraba, otomatik kepenk, vitrin ve camekan, cep telefonu teşhir panosu, ahşap para kasası, ara bölme kontraplakı, enkaz kaldırma ve temizlik bedeli olmak üzere davacıya ait iş yerinde 17.400,00 TL zarar olduğu, elektronik ürünler yönünden ise ürünlerin faturaları olmadığı, çalışıp çalışmadığının bilinmediği, bu hususta mahkemece yapılmış bir tespit veya ekspertiz raporu bulunmaması sebebiyle hesaplama yapılamayacağı mütalaa edilmiştir.
+Sigorta konusunda uzman bilirkişinin .............tarihli raporunda bilirkişi heyetince belirlenen ......... bedelin poliçe teminatı kapsamında kaldığı mütalaa edilmiştir.
+Davacı vekilinin 13/01/2022 tarihli dilekçe ile dava değerini 17.400,00 TL'ye artırdığı görülmüştür.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE;
+Uyuşmazlık hasar tazmini istemine ilişkindir.
+Her ne kadar davalılardan ................ekilince mahkememizin yetkisine itiraz edilmiş ise de uyuşmazlık haksız fiil sebebiyle tazminat istemine ilişkin olmakla birlikte haksız fiil sebebiyle tazminat davalarında haksız fiilin gerçekleştiği yer mahkemeleri de yetkili olduğundan mahkememizin yetkisine ilişkin itiraz açıkça hukuki dayanaktan yoksundur.
+Dava konusu edilen iş yerindeki zararın Karayolları Trafik Kanununun 84/d maddesinin davalılardan............ nezdinde sigortalı .............plakalı aracın kusuru ile meydana geldiği anlaşılmıştır.
+İş yerindeki elektronik ürünlere ilişkin faturaların ya da zarar gören ürünlere ilişkin ekspertiz raporu yahut mahkemece yapılmış bir tespit bulunmadığı anlaşıldığından .... tarihli rapor hükme esas alınmıştır.
+1.......tarihli raporda belirlenen ........ bedel poliçe teminatı kapsamında olmakla birlikte sigorta şirketi işletenin verdiği zarar üzerine ZMMS kapsamında üstlendiği sorumluluğu yerine getirmemiştir.
+Tüm bu açıklamalar bir arada değerlendirildiğinde davalılardan .......... nezdinde sigortalı araç sürücüsünün kazada kusuru bulunmadığından ..............yönünden davanın reddine, ............yönünden ise davanın kabulüne dair aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklanan nedenlerle;
+1-Davanın davalılardan .......... yönünden reddine,
+2-Davanın Davalılardan ..............yönünden kabulüne,
+........'nin ...........tarihinden itibaren yasal faiziyle birlikte davalılardan ...............den alınarak davacıya verilmesine,
+3-Alınması gereken ..........L karar ve ilam harcından peşin harç ve ıslah harcının toplamı olan 351,55-TL harcın mahsubu ile bakiye 837,04-TL harcın davalı ......... alınarak hazineye irat kaydına
+4-Davacının yaptığı toplam....... yargılama giderinin ve ..........L toplam yatırılan harcın davalı ..............den alınarak davacıya verilmesine,
+5-Hazine tarafından karşılanan zorunlu arabuluculuk gideri olan .............TL'nin davalı ........'den alınarak hazineye irat kaydına,
+6-Davalıların yapmış olduğu yargılama gideri bulunmadığından bu konuda karar verilmesine yer olmadığına,
+7-Davacı kendisini vekille temsil ettirdiğinden .........'ne göre hesaplanan..........TL vekalet ücretinin davalı ................'den alınarak davacıya verilmesine,
+8-Davalı ...........endisini vekille temsil ettirdiğinden................e reddedilen kısma göre hesaplanan 100,00-TL vekalet ücretinin davacıdan alınarak davalı ............e verilmesine,
+9-Karar kesinleştiğinde bakiye avansın yatırana iadesine,
+Dair davacı vekilinin yüzüne karşı davalı tarafın yokluğunda gerekçeli kararın tebliğinden itibaren 2 hafta içerisinde ......................... kanun yolu açık olmak üzere karar verildi. ...........
