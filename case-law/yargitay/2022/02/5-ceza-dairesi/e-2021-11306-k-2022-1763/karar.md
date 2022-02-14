@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11306 E. , 2022/1763 K.
+
+"İçtihat Metni"Taksirle bir kişinin yaralanmasına neden olma suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 21. Asliye Ceza Mahkemesiyle Tatvan 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 21. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tatvan 2. Asliye Ceza Mahkemesinin 24/05/2021 gün ve 2021/407 E. 2021/297 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİNE 14/02/2022 tarihinde oybirliğiyle karar verildi.
