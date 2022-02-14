@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/10981 E. , 2022/1704 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Manavgat 2. Ağır Ceza Mahkemesiyle Amasya 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Manavgat 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Amasya 2. Ağır Ceza Mahkemesinin 03/05/2021 gün ve 2021/111 E. 2021/94 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/02/2022 tarihinde oy birliğiyle karar verildi.
