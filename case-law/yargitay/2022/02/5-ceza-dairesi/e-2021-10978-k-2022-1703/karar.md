@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/10978 E. , 2022/1703 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Adana 30. Asliye Ceza Mahkemesiyle Akçakale 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 30. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akçakale 1. Asliye Ceza Mahkemesinin 17/03/2021 gün ve 2020/614 E. 2021/445 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/02/2022 tarihinde oy birliğiyle karar verildi.
