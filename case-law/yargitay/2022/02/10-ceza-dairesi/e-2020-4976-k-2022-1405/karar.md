@@ -1,0 +1,22 @@
+10. Ceza Dairesi 2020/4976 E. , 2022/1405 K.
+
+"İçtihat Metni"Mahkeme : BURSA Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1) Mahkûmiyet; Bursa 12. Ağır Ceza Mahkemesinin 23/01/2020 - 2019/176 esas ve 2020/35 sayılı kararı
+2) İstinaf başvurusunun esastan reddi (eleştirili); Bursa Bölge Adliye Mahkemesi 3. Ceza Dairesinin 10/06/20202020/1132 esas ve 2020/776 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hükümler sanıklar müdafileri tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvurularının süresi, kararların niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A- Sanık ... hakkında verilen hükmün incelenmesinde:
+CMK'nın 288 ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanunla yapılan değişikliklerin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanık hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükme ilişkin yapılan istinaf başvurusunun eleştirili esastan reddine dair Bursa Bölge Adliye Mahkemesi 3. Ceza Dairesinin kararı hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz isteminin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki tahliye talebinin reddine,
+B- Sanıklar ... ve ... hakkında verilen hükümlerin incelenmesinde:
+Sanık ... müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteminin, 08/03/2018 tarihli Resmi Gazete'de yayınlanarak yürürlüğe giren 7079 sayılı Kanun'un 94. maddesi ile 5271 sayılı Kanun'un 299/1-1. cümlesine getirilen değişiklik uyarınca; takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+CMK'nın 288 ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanıklar müdafilerinin dilekçelerinde belirttikleri temyiz sebeplerinin hükümlerin hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlere uyan suç tipi ile aşağıda belirtilenler dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-) 14.05.2019 tarihli Google Earth uygulamasından çıkartılan basit krokide uyuşturucu madde ticareti yapma suçunun meydana geldiği yerin ... ... İlköğretim Okulu'na 172,51 metre mesafede olduğunun belirtilmesi karşısında; suçun işlendiği yerin, belirtilen yerlere mutad ulaşım yolları ile (yaya yürüme ya da araçla tespit edilecek) mesafesinin iki yüz metreden yakın olup olmadığı hususunda mümkünse 09.04.2019 tarihli fiziki takip ve olay tutanaklarını düzenleyen kolluk görevlilerinin de hazır bulundurularak keşif yapılmak suretiyle mesafe kesin olarak belirlendikten sonra, TCK'nın 188/4-b maddesinin uygulanıp uygulanmayacağının değerlendirilmesi gerektiği gözetilmeden, harita çıktısına dayanılarak eksik araştırma ile hüküm kurulması,
+2-) TCK'nın 53. maddesinin uygulanması ile ilgili olarak, 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanıkların durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz itirazı bu nedenlerle yerinde görülmüş olduğundan, Bursa Bölge Adliye Mahkemesi 3. Ceza Dairesinin istinaf başvurusunun eleştirili esastan reddine dair kararı hukuka aykırı bulunduğundan, hükümlerin 5271 sayılı CMK'nın 302/2. maddesi uyarınca, BOZULMASINA, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık ... hakkındaki tahliye talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik CMK'nın 304/1. maddesi uyarınca dosyanın Bursa 12. Ağır Ceza Mahkemesine; kararın bir örneğinin Bursa Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine,
+14.02.2022 tarihinde oy birliği ile karar verildi.
