@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/2273 E. , 2022/2329 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının reddine dair verilen kararın davacı vekili tarafından süresi içinde temyizi istenilmekle, temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü:
+K A R A R
+Dava, kasko sigorta poliçesi nedeniyle tazminat istemine ilişkindir.
+Mahkemece hükmüne uyulan Dairemizin 01/10/2018 tarih, 2015/12021 Esas ve 2018/8367 Karar sayılı ilamında özetle; kaza tespit tutanağındaki tespitler de dikkate alınıp tutanak mümzilerinin dinlenilmesi; daha sonra, tutanaktaki tespitler ve olaya müdahale eden iki tanığın olaydan hemen sonraki beyanları, davacı ile araçtaki diğer kişinin yaralanmalarının mahiyetine göre araçtaki muhtemel oturma yerlerinin belirlenmesi konularında, uzman bilirkişi heyetinden alınacak rapor ile araç sürücüsünün kim olduğunun net biçimde saptanması, yapılacak tespit dahilinde zararın kasko sigorta teminatı kapsamında olup olmadığının değerlendirilmesi gereğine değinilmiştir.
+Mahkemece, bozmaya uyularak yapılan yargılamada toplanan delillere göre; davaya konu edilen kaza anında aracın dava dışı ... tarafından kullanıldığının kaza tespit tutanağı, tanık anlatımları ve alınan bilirkişi raporlarıyla sabit olduğu; kaskolu araç ehliyetsiz sürücü idaresinde gerçekleşen kazada hasar gördüğünden, zararın teminat dışı olduğu gerekçesiyle, davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına; konusunda uzman bilirkişi heyeti tarafından, teknik açıklamaları da yapılarak düzenlenen raporla, araç sürücüsünün ehliyetsiz dava dışı kişi olduğunun saptanmış ve bu raporun hükme esas alınmış olmasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 26,30 TL kalan onama harcının temyiz eden davacıdan alınmasına 14/02/2022 gününde oybirliğiyle karar verildi.
