@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2021/12919 E. , 2022/2557 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+İstanbul Bölge Adliye Mahkemesi 14. Ceza Dairesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği görüşülüp düşünüldü:
+Sanık hakkında tayin olunan cezanın miktarı, 5271 sayılı CMK'nın 286/1. maddesi uyarınca, Bölge Adliye Mahkemesi Ceza Dairelerinin bozma dışında kalan hükümlerinin temyiz edilebileceği, CMK'nın 286/2-a maddesinde ise, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına karşı istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyiz edilemeyeceğinin düzenlenmiş olması karşısında; hükmün niteliği itibari ile temyiz edilemez olması nedeniyle İstanbul Bölge Adliye Mahkemesi 14.Ceza Dairesinin sanık müdafinin temyiz isteminin CMK'nın 296/1. maddesine göre reddine dair ek kararın usul ve yasaya uygun olduğu anlaşıldığından, ek karara yönelik temyiz isteminin CMK'nın 298. maddesine göre REDDİNE, 5271 sayılı CMUK.nın 304/1 maddesi uyarınca dosyanın İstanbul 18. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İstanbul Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.02.2022 gününde oybirliğiyle karar verildi.
