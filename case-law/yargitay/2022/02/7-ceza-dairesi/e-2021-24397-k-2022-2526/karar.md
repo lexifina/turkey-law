@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2021/24397 E. , 2022/2526 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya muhalefet
+HÜKÜM : Sanık ... hakkında hükümlülük, erteleme, müsadere; sanıklar ... ve ... beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı CMK'nun 260/1. maddesi gereğince katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan ... Bakanlığı'nın hükmü temyize hakkı bulunduğu gözetilerek;
+I- ... Bakanlığı vekilinin sanıklar ... ve ... hakkındaki beraat hükümlerine ilişkin temyiz taleplerinin incelenmesinde;
+Suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nun 66. maddesinin 1. fıkrasının (e) bendine göre yargılama konusu suçlar için asli dava zamanaşımı süresinin 8 yıl olduğu, zamanaşımını kesen en son işlem olan sanıkların savunmasının alındığı 08.02.2011 tarihinden itibaren 8 yıllık asli dava zamanaşımının temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla ... Bakanlığı vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanıklar hakkındaki davaların zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre ayrı ayrı DÜŞÜRÜLMESİNE,
+II- ... Bakanlığı vekilinin sanık ... hakkındaki mahkumiyet hükmüne ilişkin temyiz talebinin incelenmesinde;
+Suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nun 66. maddesinin 1. fıkrasının (e) bendine göre asli dava zamanaşımı süresinin 8 yıl olduğu, zamanaşımını kesen en son işlem olan sanığın mahkumiyetine ilişkin 30.03.2011 karar tarihi itibarıyla öngörülen 8 yıllık asli dava zamanaşımının temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve ... Bakanlığı vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 5271 sayılı CMK’nun 223/8. maddeleri uyarınca anılan sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜRÜŞÜLMESİNE, kaçak olduğu anlaşılan dava konusu eşyanın 5607 sayılı Yasanın 13/1. maddesi yollaması ile 5237 sayılı TCK’nun 54/4. maddesi uyarınca MÜSADERESİNE, suçta kullanılan ... plakalı nakil vasıtasının sahibine iadesine ve üzerindeki şerhin kaldırılmasına, 14.02.2022 tarihinde oy birliğiyle karar verildi.
