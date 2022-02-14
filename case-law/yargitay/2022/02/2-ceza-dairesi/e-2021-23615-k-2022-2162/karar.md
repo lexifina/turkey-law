@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2021/23615 E. , 2022/2162 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Tekirdağ 3. Asliye Ceza Mahkemesinin 15/03/2016 tarih, 2013/415 Esas ve 2016/142 Karar sayılı ilamıyla sanıklar hakkında kamu malına zarar verme suçundan beraatlerine, kasten yaralama suçundan mahkumiyetlerine karar verildiği, kararın kamu malına zarar verme suçunun suçtan zarar göreni Adalet Bakanlığı'na tebliğ edilmemesi nedeniyle Yargıtay Cumhuriyet Başsavcılığı'nın 21/02/2020 tarih 3-2016/202701 sayılı yazısı ile kararın suçtan zarar gören kuruma tebliğinin istendiği, mahallinde yapılan tebliğ işlemi üzerine temyiz isteminde bulunmadığı, Yargıtay Cumhuriyet Başsavcılığı'nın 19/06/2020 tarih, 3-2020/47299 sayılı tebliğnamesi ile sanıklar müdafilerinin temyiz isteminin kamu malına zarar verme suçundan verilen beraat kararlarına yönelik olmadığı, kasten yaralama suçlarına yönelik temyiz istemlerininde yerinde görülmediğinden kasten yaralama suçuna ilişkin mahkumiyet kararlarının onanmasının talep edildiği ve Yargıtay 1. Ceza Dairesi'nin 01/03/2021 tarih, 2021/2149 esas, 2021/2629 karar sayılı ilamı ile dosya onanarak mahalline gönderildiği halde, yerel mahkemece düzenlenen 06/05/2021 tarihli dosya gönderme formu ile dosyanın Yargıtay Cumhuriyet Başsavcılığı'na gönderilmesi karşısında; sanıklar hakkında kasten yaralama suçu yönünden kurulan mahkumiyet hükümlerinin onanmak suretiyle kesinleştiği, kamu malına zarar verme suçu yönünden de temyiz istemi bulunmadığından dosyanın incelenmeksizin İADESİNE, 14/02/2022 gününde oy birliğiyle karar verildi.
