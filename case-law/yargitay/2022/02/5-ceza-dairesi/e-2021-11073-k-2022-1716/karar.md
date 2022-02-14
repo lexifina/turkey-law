@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11073 E. , 2022/1716 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma, terör örgütü propagandası yapmak, kanuna aykırı toplantı ve gösteri yürüyüşü düzenlemek ve bunlara katılmak suçlarından sanık ... hakkında yapılan yargılama sırasında; Bursa 8. Ağır Ceza Mahkemesiyle İzmir 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Bursa 8. Ağır Ceza Mahkemesinin 18/06/2021 tarihli tensip zaptı ile uyuşmazlığın çözümü için dosya Yargıtay'a gönderilmiş ise de; mahkemece usulüne uygun verilmiş bir birleştirme kararı bulunmadığı, bu itibarla henüz birleştirme ihtilafı oluşmadığı anlaşılmakla incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE, 14/02/2022 tarihinde oy birliğiyle karar verildi.
