@@ -1,0 +1,13 @@
+10. Ceza Dairesi 2021/16017 E. , 2022/1361 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz incelemesi sonucu bozularak, CMK'nın 304. maddesi uyarınca dosyanın ilk derece mahkemesine gönderilmesi üzerine, ilk derece mahkemesinin bozmaya uyarak verdiği hüküm, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin dilekçesindeki sebeplerin CMK'nın 294/2. maddesi kapsamında ve hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere yönelik olarak yapılan incelemede;
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilen dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+Sanığa verilen adli para cezasının TCK’nın 52/4. maddesi uyarınca birer ay ara ile takdiren 24 eşit taksit ile tahsiline, taksitlerden birinin zamanında ödenmemesi halinde tamamının tahsil edileceğine karar verildikten sonra kararda “ödenmeyen adli para cezasının hapse çevrileceği” belirtilmeyerek TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+Yasaya aykırı, sanık müdafiinin temyiz istemi bu nedenle yerinde olduğundan, CMK'nın 302. maddesi gereğince hükmün BOZULMASINA, ancak bu durumun yeniden duruşma yapılmaksızın aynı Kanun'un 303. maddesi gereğince düzeltilmesi mümkün bulunduğundan, İlk Derece Mahkemesi hükmünün; hüküm fıkrasının, sanığa verilen adli para cezasının taksitlendirilmesine ilişkin paragrafına “... tamamının tahsil edileceğinin” ibaresinden sonra gelmek üzere “ ve ödenmeyen adli para cezasının hapse çevrileceğinin” ibaresinin eklenmesi suretiyle, hukuka aykırılığın DÜZELTİLEREK, diğer yönleri usul ve kanuna uygun olan İlk Derece Mahkemesi hükmüne yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİNE,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Malatya 4. Ağır Ceza Mahkemesine, kararın bir örneğinin Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 14/02/2022 tarihinde oy birliği ile karar verildi.
