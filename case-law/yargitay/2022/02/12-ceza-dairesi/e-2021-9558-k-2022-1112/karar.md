@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2021/9558 E. , 2022/1112 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 62, 51, 53/6 ve CMK’nın 251/3 maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK’nın 17/10/2019 tarihli ve 7188 sayılı Kanunun 24. maddesinde yeniden düzenlenmiş olan ‘’Basit Yargılama Usulü’’ başlıklı 251. maddenin 1. fıkrasında yer alan ‘’Asliye Ceza Mahkemesince iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı 2 yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir.’’ şeklindeki düzenlemeye göre basit yargılama usulünün uygulanıp uygulanmama takdirinin mahkemeye bırakıldığı ve bozma ilamına uyularak yapılan yargılamada basit yargılama usulüne göre verilen karara katılan vekili tarafından itiraz edilmesi üzerine karar kaldırılarak genel hükümlere göre yargılama yapılıp karar verildiği anlaşılmakla yapılan incelemede;
+Sanığın idaresindeki otomobille gündüzün şehir içindeki iki yönlü sokakta seyri sırasında kaza mahalli olan dört yönlü kontrolsüz kavşağa geldiğinden kavşağa kendisi gibi başka bir sokaktan sağından giren katılan idaresindeki aracın sol yan kısmına çarpması sonucu sağ tarafı üzerine devrilen araç içerisinnde bulunan katılanın basit tıbbi müdahale ile giderilemeyecek şekilde yaralandığı, birbirine göre üstünlüğü bulunmayan yollardaki kontrolsüz kavşaklarda sağdan gelene geçiş önceliği vermeyen sanığın asli kusurlu olduğunun kabul ve tespit edildiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın, kusurlu olmadığına yönelik yerinde görülmeyen sair temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 15/02/2022 tarihinde oybirliğiyle karar verildi.
