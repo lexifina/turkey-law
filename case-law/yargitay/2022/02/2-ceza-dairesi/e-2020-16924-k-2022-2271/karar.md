@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2020/16924 E. , 2022/2271 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK’nın 53. maddesinde öngörülen hak yoksunlukları uygulanırken, 15.04.2020 gün ve 31100 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+1- Müşteki, olay günü saat 21.00’de evden çıktığını, saat 23.30 sıralarında eve geldiğinde olayı gördüğünü, tanık ...’da olayın oluş anını görmediğini beyan etmeleri, dosya içerisinde olay saatine ilişkin başka bir tespitinde bulunmadığı olayda, UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre, yaz saati uygulamasıda dikkate alınarak suç tarihinde gece vaktinin saat 21.29’da başladığının anlaşılması karşısında; şüpheden sanık yararlanır ilkesi gereği hırsızlık ve konut dokunulmazlığının ihlali suçunun sanık lehine gündüz sayılan zaman dilimi içerisinde işlendiğinin kabul edilmesi gerektiği gözetilmeden, hırsızlık ve konut dokunulmazlığının ihlali suçlarının gece vakti işlendiğine ilişkin kanıtlar denetime olanak verecek biçimde karar yerinde gösterilip tartışılmadan, hırsızlık ve konut dokunulmazlığının ihlali suçlarından kurulan hükümlerde 5237 sayılı TCK'nın 143/1 ve 116/4. maddeleri uygulanarak sanığa fazla ceza tayin edilmesi,
+2-Sanığın adli sicil kaydında yer alan ilamlardan en ağırı olan ve 11/11/2011 tarihinde kesinleşen, Mersin 2. Asliye Ceza Mahkemesinin 25/04/2002 tarihli, 2002/195 E., 2002/349 K. sayılı ilama konu, hırsızlık suçundan verilmiş 3 yıl 6 aylık hapis cezasının tekerrüre esas alınması gerektiği gözetilmeden, sanık hakkında İstanbul 8. Asliye Ceza Mahkemesi 2021/816 esas, 24.05.2012 karar tarihli ilamının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı BOZULMASINA, bozma sonrası kurulacak hükümde tekerrür hükümleri yönünden 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, 15/02/2021 gününde oybirliğiyle karar verildi.
