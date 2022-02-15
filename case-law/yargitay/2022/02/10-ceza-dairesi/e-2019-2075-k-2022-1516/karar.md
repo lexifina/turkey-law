@@ -1,0 +1,17 @@
+10. Ceza Dairesi 2019/2075 E. , 2022/1516 K.
+
+"İçtihat Metni"Mahkeme : HATAY 2. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A- Sanık ... hakkında kurulan hükmün incelenmesinde:
+TCK'nın 53. maddesinin uygulanması ile ilgili olarak Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı iptal kararı ile aynı maddede 7242 sayılı Kanunla yapılan değişikliklerin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanık ve müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+B- Sanık ... hakkında kurulan hükmün inceelenmesinde:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile aşağıda belirtilenin dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1- UYAP sistemi üzerinden yapılan incelemede sanığın; İskenderun 2. Ağır Ceza Mahkemesinin 07.10.2013 tarih, 2013/181 esas ve 2013/194 karar sayılı dosyasında, suç tarihi 23.03.2013 ve iddianame tarihi 06.08.2013 olan uyuşturucu madde ticareti yapma suçu nedeniyle, yargılamasının yapılarak cezalandırılmasına karar verildiği ve bu kararın Dairemizin 04.12.2014 tarih, 2014/9676 esas ve 2014/13315 karar sayısı ile onanarak kesinleştiği, temyize konu dosyada ise sanık hakkında 17.03.2013 tarihli eylemi nedeniyle 20.12.2013 tarihli iddianame ile kamu davası açıldığı, suç tarihleri ve iddianame tarihlerine göre hukuki kesintinin bulunmadığı anlaşılmakla, belirtilen dosyanın aslı veya onaylı örneği de bu dosya içine konularak her iki dosyadaki tüm deliller birlikte incelenip, eylemlerin tek suç, iki ayrı suç ya da zincirleme suç oluşturup oluşturmadığı tartışılıp değerlendirildikten sonra, zincirleme suç oluşturduğunun kabul edilmesi durumunda; ağır sonuç doğuran suç esas alınarak belirlenecek cezanın, zincirleme suç nedeniyle 5237 sayılı TCK'nın 43. maddesi gereğine artırılması ve böylece bulunacak sonuç cezanın, kesinleşen hükümdeki sonuç cezadan “fazla olması halinde” aradaki fark kadar “ek cezaya hükmolunması", aksi halde “ek ceza verilmesine yer olmadığına" karar verilmesi gerektiği gözetilmeden, eksik araştırma ile hüküm kurulması,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili olarak Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı iptal kararı ve 7242 sayılı Kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA,
+15.02.2022 tarihinde oy birliği ile karar verildi.
