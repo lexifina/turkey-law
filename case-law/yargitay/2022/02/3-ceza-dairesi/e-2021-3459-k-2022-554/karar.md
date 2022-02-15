@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2021/3459 E. , 2022/554 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi :Hatay 3.Ağır Ceza Mahkemesinin05.03.2020 tarih ve 2020/2 - 2020/105 sayılı kararı
+Suç : Devletin birligini ve ülke bütünlüğü bozma
+Hüküm : TCK'nın 302/1, 3713 sayılı Kanunun 5/1, TCK'nın 53/1-2-3, 58/9, 63. maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Dosya kapsamı ve delil durumuna göre sanık hakkında, "Kişinin Yerine Getirdiği Kamu Görevi Nedeniyle Kasten Öldürme" suçundan iki kez cezalandırılması istemiyle zamanaşımı içerisinde kamu davası açılması mümkün görülmüştür.
+Yargılama sonunda toplanan deliller karar yerinde incelenip sanığın üyesi bulunduğu silahlı terör örgütünün Devletin birliğini bozma ve ülke topraklarından bir kısmını Devlet idaresinden ayırma amacına yönelik olarak vahamet arz eden olayı gerçekleştirdiği, sübutu kabul olunan eyleminin amaç suçun işlenmesi doğrultusundaki örgütsel bağlılık ve ülke genelindeki organik bütünlüğüne göre amacı gerçekleştirme tehlikesi yaratabilecek nitelikte olduğu belirlenip kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosya kapsamına göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık ve müdafiinin temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden sanık ve müdafiinin sair temyiz itirazlarının reddine, ancak;
+TCK'nın 62/2. maddesinde takdiri indirim nedeni olarak; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failinin geleceği üzerindeki olası etkileri gibi hususların göz önünde bulundurulması gerektiği nazara alınarak, bilahere suçun subutu ve vasfının tayini açısından ikrarı dışında delil ikame olunamayan sanık hakkında istikrar kazanmış uygulamalar ve hakkaniyet gereği olarak TCK’nın 62. maddesinin uygulanması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, sanığın tutuklulukta geçirdiği süre, bozma nedeni, atılı suç için kanun maddelerinde öngörülen ceza miktarı ve mevcut delil durumu gözetilerek tahliye talebinin reddi ile tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Hatay 3. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Adana Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.02.2022 tarihinde oybirliğiyle karar verildi.
