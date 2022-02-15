@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/11476 E. , 2022/1786 K.
+
+"İçtihat Metni"İftira suçundan sanık ... hakkında yapılan yargılama sırasında; Fethiye Ağır Ceza Mahkemesiyle Ankara 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki ve görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Mahkemeler arasındaki ihtilafın görevsizlik mahiyetinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine göre; sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nin 18/2. maddesi hükmüne, Fethiye Ağır Ceza Mahkemesi kararındaki gerekçeye ve 2802 sayılı Kanunun 76/son maddesinin uygulanma yerinin bulunmamasına göre, yerinde görülmeyen Ankara 2. Asliye Ceza Mahkemesinin 11/11/2020 gün ve 2018/505 E. 2020/496 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 15/02/2022 tarihinde oy birliğiyle karar verildi.
