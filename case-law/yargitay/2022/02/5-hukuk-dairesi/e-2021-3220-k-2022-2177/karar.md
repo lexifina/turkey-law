@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2021/3220 E. , 2022/2177 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 39. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın ... Büyükşehir Belediyesi yönünden husumetten reddine, ... yönünden ise kabulüne ilişkin ilk derece mahkemesinin kararına karşı, davalı ... vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 39. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte ... 27. Asliye Hukuk Mahkemesi'nin 2016/38 E. - 2018/250 K. sayılı kararının Yargıtay'ca incelenmesi davalı ... vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davalılardan ... hakkında açılan davanın husumet nedeni ile reddine, davalı ... aleyhine açılan davanın ise kabulüne ilişkin olarak verilen karara karşı, davalı ... tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 39. Hukuk Dairesi'nce 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş olup; hüküm, davalı ... vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... İli, Maltepe İlçesi, Gülsuyu Mahallesi ... ada ... parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve alınan rapor uyarınca bedelinin davalı ...'ndan tahsiline ilişkin ilk derece mahkemesi kararına karşı yapılan istinaf başvurusunun HMK'nın 353/1-b-1 maddesi gereğince esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde görülmediğinden usul ve yasaya uygun olan Hükmün HMKnın 370.maddesi uyarınca ONANMASINA, aşağıda yazılı kalan harcın davalı ...'ndan alınmasına ve temyize başvurma harcının Hazineye irad kaydedilmesine, 15/02/2022 gününde oybirliğiyle karar verildi.
