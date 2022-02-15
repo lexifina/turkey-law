@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2019/5910 E. , 2022/2753 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+1-Sanık ... ve müdafinin temyiz istemlerine yönelik yapılan incelemede;
+Temyiz süresinin geçmesinden doğan sonuçları ortadan kaldırmak üzere başvurulan eski hale getirme talebiyle ilgili olarak değerlendirme yapma ve karar verme yetkisinin CMK'nın 42/1. maddesi uyarınca Yargıtay'a ait bulunmasına rağmen yerel mahkemece bu istemle ilgili olarak verilen kararın hukuken geçersiz ve yok hükmünde bulunduğu belirlenip, 31.12.2014 tarihli ek kararın eski hale getirme talebinin reddine ilişkin bölümünün hukuki değerden yoksun olduğu kabul edilerek yapılan incelemede;
+Yokluğunda verilen ve usulüne uygun olarak 04.11.2014 tarihinde tebliğ edilen hükmü, CMUK.nın 310. maddesinde belirtilen bir haftalık yasal süreden sonra 23.12.2014 tarihinde sanığın temyiz ettiğinin anlaşılması karşısında; mahkemece süresinden sonra yapılan temyiz isteminin reddine karar verilmesinde bir isabetsizlik görülmediğinden, sanık ve müdafinin eski hale getirme ve temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan temyiz isteminin reddine ilişkin 31.12.2014 tarihli ek kararın ONANMASINA,
+2-Sanıklar ... ve ...'ın temyiz istemlerine yönelik yapılan incelemede;
+Sanıkların, mağdureler ...'in içinde bulunduğu araca binmek suretiyle birlikte kaçırıp alıkoydukları sabit olduğu halde sanıklar hakkında TCK.nın 43. maddesi uyarınca artırım yapılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanık ...'ın, sübuta, mahkumiyete yeterli delil bulunmadığına, müştekilerin soyut ve çelişkili ifadeleri nazara alınarak karar verildiğine, nitelikli halden ceza tayin edilemeyeceğine, kararın bozulması gerektiğine, sanık ...'ın, haksız yere ceza tayin edildiğine yönelik temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 15.02.2022 gününde oybirliğiyle karar verildi.
