@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2021/24879 E. , 2022/2583 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : İlk derece mahkemesi kararının kaldırılarak sanık hakkında hükümlülük, müsadere
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dosyada mevcut 12/03/2018 tarihli bilirkişi raporunda bu konuda inceleme yapılmadığı da dikkate alınarak; dava konusu elektronik sigara likitlerinin hammadde olarak tamamen veya kısmen tütün mamülü niteliğinde olup olmadığı konusunda uzman bilirkişi raporu alınarak tütün mamülü niteliğinde olmaları halinde sanığın eyleminin suç tarihinde yürürlükte bulunan 6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18-son maddesi yollamasıyla 3/1, 3/10. maddeleri kapsamında olacağı gözetilmeden yazılı şekilde eksik araştırmayla hüküm tesisi,
+Kabule göre de;
+1-Suç tarihinde yürürlükte olan 6545 sayılı Yasa ile değişik 5607 sayılı Yasa yerine suç tarihinde yürürlükte bulunmayan 6455 sayılı Yasa ile değişik 5607 sayılı Yasa uyarınca uygulama yapılması,
+2-Dava konusu eşyanın miktarı gözetildiğinde, cezanın hakça oranda alt sınırdan uzaklaşılarak tayini gerekirken, sanık hakkında asgari hadden hüküm kurulması,
+3-Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen Geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5271 sayılı CMK'nun 302/2. maddesi gereğince BOZULMASINA, CMK'nun 307/5. maddesi uyarınca sanığın cezada kazanılmış hakkının saklı tutulmasına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Yasanın 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın ... Bölge Adliye Mahkemesi 10. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 15/02/2022 tarihinde oybirliğiyle karar verildi.
