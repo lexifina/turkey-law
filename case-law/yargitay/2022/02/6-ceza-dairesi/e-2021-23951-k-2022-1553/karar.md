@@ -1,0 +1,17 @@
+6. Ceza Dairesi 2021/23951 E. , 2022/1553 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli yağma, kasten yaralama
+HÜKÜMLER : İstinaf başvurularının esastan reddi
+TEMYİZ EDENLER : Sanıklar ..., ..., ..., ... müdafiileri ile sanık ...
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I- Sanıklar ... ve ... hakkında kasten yaralama suçundan kurulan hükümlerin incelenmesinde;
+Hükmolunan cezaların miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık ... müdafii ile sanık ... ve müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+II- Sanıklar ..., ..., ..., ... hakkında nitelikli yağma suçundan, sanıklar ... ve ... hakkında ise ayrıca kasten yaralama suçlarından kurulan hükümlerin incelenmesinde;
+Mağdurun banka kartının kullanılması suretiyle para çekilmesi eylemi yönünden sanıklar hakkında banka veya kredi kartının kötüye kullanılması suçundan zamanaşımı süresi içerisinde işlem yapılması olanaklı kabul edilmiştir.
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık ... müdafii, sanık ... müdafii, sanık ... müdafii ile sanık ... ve müdafiince ileri sürülen temyiz istemlerine yönelik yaplan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdiri ile Bölge Adliye Mahkemesinin kararına göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Birlikte suç işleyen sanıklar hakkında ortak yapılan yargılama giderlerinin, payları oranında alınmasına karar verilmesi gerekirken, yazılı şekilde sanıklardan tahsiline karar verilmesi suretiyle 5271 sayılı CMK'nın 326/2. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ... müdafii, sanık ... müdafii, sanık ... müdafii ile sanık ... ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, ... Anadolu 13. Ağır Ceza Mahkemesi’nin 11.02.2021 tarihli hükümlerin fıkrasından yargılama giderlerine ilişkin bölüm çıkartılarak, "Yargılama giderlerinin sanıklardan payları oranında ayrı ayrı alınarak hazineye gelir kaydına" cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 15/02/2022 tarihinde oy birliği ile karar verildi.
