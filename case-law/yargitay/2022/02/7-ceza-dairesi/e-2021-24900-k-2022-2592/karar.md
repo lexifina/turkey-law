@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/24900 E. , 2022/2592 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : İlk derece mahkemesi hükmünün kaldırılmasına, sanık hakkında hükümlülük, müsadere, nargile kömürü ve pipo cinsi eşyaların sahibine iadesine
+
+Bölge Adliye mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Ceza Genel Kurulu'nun 28/04/2021 tarihli ve 2019/514 E. - 2021/181 K. sayılı kararı doğrultusunda; gerekçeli temyiz dilekçesi katılan ... İdaresi vekilince CMK'nun 295. maddesindeki 7 günlük yasal süreden sonra verilmiş ise de, katılan vekiline gerekçeli kararın tebliğine ilişkin tebligat parçasında; süre tutum dilekçesinde temyiz nedeni bildirmediğinden CMK'nun 295. maddesi uyarınca gerekçeli kararın tebliğinden itibaren 7 günlük süre içinde yasal düzenlemeye uygun temyiz sebebi bildirmemesi hâlinde temyiz sebebi yokluğundan dolayı temyiz talebinin reddedileceği hususu ihtar edilmediğinden katılan ... İdaresi vekilinin gerekçeli temyiz lahiyasının süresinde olduğu ve katılan ... İdaresi vekilinin temyizinin nargile kömürü ve pipo cinsi eşyaların da müsadere edilmesi gerektiği ile sınırlı olduğu gözetilerek yapılan incelemede;
+İadesine karar verilen eşyanın değerine ve karar tarihinde yürürlükte olan 6100 sayılı HMK'nun 362. maddesine göre, hüküm kesin nitelikte olup, temyizi olanaklı bulunmadığından, katılan ... İdaresi vekilinin temyiz inceleme isteğinin 5271 sayılı CMK'nun 298. maddesi uyarınca REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Yasanın 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın gereği için ... Asliye Ceza Mahkemesi'ne, kararın bir örneğinin bilgi için ... Bölge Adliye Mahkemesi ... Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15/02/2022 tarihinde oybirliğiyle karar verildi.
