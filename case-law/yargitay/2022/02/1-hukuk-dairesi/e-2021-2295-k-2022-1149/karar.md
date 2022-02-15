@@ -1,0 +1,10 @@
+1. Hukuk Dairesi 2021/2295 E. , 2022/1149 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL - ECRİMİSİL
+
+Taraflar arasında görülen tapu iptali ve tescil - ecrimisil davası davacı tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 15/02/2022 Salı günü için yapılan tebligat üzerine temyiz eden davacı vekili Avukat Beril Çetinkaya ile temyiz edilen davalı ... vekili Avukat ... geldiler, davetiye tebliğine rağmen dahili davalı ... gelmedi. Yokluğunda duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Dosya incelenerek gereği görüşülüp düşünüldü:
+Miktar veya değeri kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362. maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366. maddesi atfıyla aynı Kanun’un 352. maddesinin birinci fıkrasının (b) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+Dosya içeriğine göre, dava ve temyiz konusu edilen 12 nolu dairenin 3/4 payı ile 13 nolu dükkanın 1/4 payının toplam 280.488,75 TL değeri üzerinden davacının talep ettiği 3/24′er pay karşılığı toplam 35.061,09 TL ve ecrimisil miktarı 259,00 TL olup, Bölge Adliye Mahkemesinin karar tarihi itibari ile kesinlik sınırı olan 78.630,00 TL’nin altında kalmaktadır.
+SONUÇ:
+Yukarıda açıklanan nedenle, davacının temyiz dilekçesinin REDDİNE; Avukatlık Asgari Ücret Tarifesi uyarınca gelen temyiz edilen davalı vekili için 3.815,00 TL duruşma vekâlet ücretinin temyiz eden davacıdan tahsiline; peşin alınan temyiz harcının istek halinde ilgiliye iadesine; dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de kararı veren Bölge Adliye Mahkemesine gönderilmesine, 15/02/2022 tarihinde kesin olmak üzere oybirliğiyle karar verildi.
