@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2021/4584 E. , 2022/2275 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmazlar bedelinin tahsili isteme ilişkin dava ve birleştirilen davalardan dolayı yapılan yargılama sonunda:Asıl ve birleştirilen davaların kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, davalı idare vekilinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi'nce istinaf isteminin kısmen kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava ve birleştirilen davalar kamulaştırmasız el atılan taşınmazlar bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince asıl ve birleştirilen davaların kabulüne ilişkin olarak verilen karara karşı, davalı idare vekilince yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi'nce kısmen kabulü ile 6100 sayılı HMK’nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında hüküm kurulmasına dair verilen karar davalı idare vekilince temyiz edilmiştir.
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 14/3. maddesi uyarınca kamulaştırma davalarında paydaşlar arasında zorunlu dava arkadaşlığı yoktur.
+Karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362/1-a maddesi gereğince, miktar veya değeri her paydaş için 78.630.00-TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamaz.
+Bu nedenle; davacılar ..., ..., ..., ..., ..., ..., ... dışındaki davalılar yönünden davalı idare vekilinin temyiz isteminin reddine karar verildikten sonra adı geçen davacılar yönünden davalı idare vekilinin temyiz itirazlarının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçeye göre arsa niteliğindeki İstanbul İli, Şişli İlçesi, Meşrutiyet Mahallesi, 978 ada, 8 parsel sayılı taşınmaza Kamulaştırma Kanunu'nun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve alınan rapor uyarınca bedelinin tahsiline ilişkin ilk derece mahkemesinden verilen karara karşı davalı idare vekilince yapılan istinaf başvurusunun kabulü ile karar başlığında adı gösterilmeyen davacıların adları karar başlığına yazılarak, takyidatlar bedele yansıtılmak suretiyle ve hükmün vekalet ücretine ilişkin bendi düzeltilerek HMK’nın 353/1-b-2 maddesi uyarınca yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davalı idareden peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 15/02/2022 gününde oybirliğiyle karar verildi.
