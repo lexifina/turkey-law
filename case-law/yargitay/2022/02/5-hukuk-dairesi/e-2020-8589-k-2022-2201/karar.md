@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2020/8589 E. , 2022/2201 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+ASIL VE BİRLEŞTİRİLEN 2017/7 VE 2016/456 SAYILI DAVADA
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkin asıl ve birleştirilen davalardan dolayı yapılan yargılama sonunda; davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı, davalı Hazine vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte ... 4. Asliye Hukuk Mahkemesi'nin 2018/415 E. - 2018/633 K. sayılı kararının Yargıtay'ca incelenmesi davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Asıl ve birleştirilen davalar, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+İlk derece mahkemesince asıl ve birleştirilen davaların kabulüne ilişkin olarak verilen karara karşı, davalı Hazine vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nce esastan reddine karar verilmiş olup, hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Dosya içindeki bilgi ve belgelere, kararın dayandığı gerekçelere göre; dava konusu ... İli, Tekkeköy İlçesi, Tekkeköy Mahallesi, 441 parsel sayılı taşınmazın Orman Genel Müdürlüğü tarafından açılan dava sonucunda ... 3. Asliye Hukuk Mahkemesi'nin 2021/429- 2016/143 E/K sayılı kararı ile 26.555,91 m2’lik kısmının orman olduğu gerekçesiyle tapusunun iptaline ve orman vasfı ile Hazine adına tesciline karar verildiği, kararın temyiz edilmeksizin 04.10.2016 tarihinde kesinleştiği, eldeki davanın 07.12.2016, birleştirilen davaların ise 18.10.2016 ve 09.01.2017 tarihlerinde 10 yıllık zamanaşımı süresi içerisinde açıldığı anlaşılmaktadır.
+Arsa niteliğindeki dava konusu taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve TMK'nın 1007. maddesi gereğince açılan davada davacıların zararının oluştuğunun kabulü ile taşınmazın gerçek bedelinin davalı Hazine’den tahsiline ilişkin ilk derece mahkemesince verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, 15/02/2022 gününde oybirliğiyle karar verildi.
