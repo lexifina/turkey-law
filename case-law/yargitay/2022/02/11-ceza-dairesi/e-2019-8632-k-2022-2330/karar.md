@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2019/8632 E. , 2022/2330 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür Bozma
+HÜKÜM : Beraat
+
+Boğazlıyan Asliye Ceza Mahkemesinin 23.12.2011 tarihli 2011/269 E. ve 2011/321 K. sayılı kararı ile sanığın 5237 sayılı TCK’nin 203/1, 62, 52/2-4. maddeleri gereğince doğrudan hükmedilen 3.000 TL adli para cezası ile cezalandırılmasına karar verildiği, Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü’nün 30.10.2014 tarihli ve 2014-18947/64528 sayılı kanun yararına bozma istemine atfen Dairemizce yapılan incelemede; 09.03.2015 tarihli 2014/21557 E. ve 2015/23187 K. sayılı ilam ile Boğazlıyan Asliye Ceza Mahkemesinin 23.12.2011 tarihli 2011/269 E. 2011/321 K. sayılı kararının CMK’nin 309. maddesi uyarınca bozulmasına ve bozma nedenine göre aynı maddenin 4. fıkrasının (d) bendi uyarınca karar verilmesi mümkün görüldüğünden, yüklenen suçun unsurları itibariyle oluşmaması sebebiyle sanığın beraatine karar verildiği, Dairemizce sanık hakkında beraat hükmü kurulduğu halde Boğazlıyan Asliye Ceza Mahkemesi tarafından 10.06.2015 tarihli 2015/266 E. 2015/327 K. sayılı karar ile tensiben sanık hakkında mühür bozma suçundan yeniden kurulan beraat hükmünün hukuki değerden yoksun, infaz edilen paranın iadesi kararının da infaza ilişkin olduğu ve temyizinin mümkün bulunmadığı anlaşıldığından, dosyanın incelenmeksizin mahalline İADESİNE, 15.02.2022 tarihinde oy birliğiyle karar verildi.
