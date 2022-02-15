@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2022/1947 E. , 2022/2296 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Esastan ret
+
+Katılan ...’ın kendilerini emniyet amiri olarak tanıtan şahıslarca aranıp FETÖ terör örgütü mensuplarınca borçlandırıldığını, konu ile ilgili operasyon yapacaklarını, bankada bulunan 18 bin TL parasını çekip kendilerine teslim etmesi gerektiğini söyledikleri buna inanan katılanın 18 bin TL' yi .... parkında sanık ...'ya teslim ettiği, sanık ...’in parayı sanık ....’un talimatı ile sanık .....’e verdiği iddia olunan olayda; sanık ... hakkında tefrik kararı verilmesi, diğer sanık ..... hakkında ise beraat kararı verilmiş olması ile olay günü katılanı arayan telefon hattının kime ait olduğu, neredeki baz istasyonundan katılanın arandığının araştırılmamış olması karşısında; eylemin üç veya daha fazla kişi tarafından gerçekleştirilip gerçekleştirilmediğinin tespiti bakımından sanık .....hakkında tefrik edilen dosyanın akıbetinin araştırılması, olanağı var ise bu dosya ile birleştirilmesi, katılanı arayan numaranın baz istasyonu ve HTS kayıtlarının araştırılmasının ardından eylemi üç veya daha fazla kişinin gerçekleştirip gerçekleştirmediğinin ve neticede TCK'nin 158/3. maddenin uygulanıp uygulanmayacağının tayin ve takdiri gerekirken eksik inceleme ve araştırma ile hüküm kurulması,
+Yasaya aykırı, sanık müdafilerinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5271 sayılı CMK'nin 302. maddesi uyarınca hükmün BOZULMASINA, dosyanın Ankara Bölge Adliye Mahkemesi 10. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 15.02.2022 tarihinde oy birliğiyle karar verildi.
