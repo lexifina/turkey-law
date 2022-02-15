@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/7881 E. , 2022/2494 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetince verilen 11/09/2018 tarih ve 2019/İHK-7578 sayılı davacının itirazın reddine dair verilen karara karşı süresi içinde davacı vekili tarafından temyiz yoluna başvurulmakla, dosya incelendi, gereği düşünüldü;
+K A R A R
+Davacı vekili, 26/03/2013 tarihinde davalıya sigortalı aracın davacının kullandığı motorlu bisiklet ile çarpışması sonucu gerçekleşen trafik kazasında davacının yaralandığını belirterek fazlaya ilişkin hakkı saklı kalmak üzere şimdilik 5.000,00 TL sürekli iş göremezlik tazminatının davalıdan alınmasını talep ve dava etmiştir. Bilirkişi raporu doğrultusunda dava değerini 71.617,61.- TL'ye yükseltmiştir.
+Davalı vekili, Savcılık Kovuşturma dosyasında Uzlaştırma ile takipsizlik kararı verildiğinden davanın reddini savunmuştur.
+Sigorta Tahkim Komiyonu Uyuşmazlık Hakem Heyetince başvuru sahibinin maddi tazminat talebinin 5237 sayılı TCK'nun 73/7 maddesi uyarınca reddine karar verilmiş hükme karşı davalı vekili itiraz yoluna başvurmuştır. İtiraz Hakem Heyetince davacının itirazının reddine, davalının itirazının kabulüne,vekalet ücretinin davalı lehine düzeltilmesine, karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, uzlaşma raporu ilam mahiyetinde olduğundan ve uzlaşmanın sağlanması halinde, soruşturma konusu suç nedeniyle tazminat davası açılamayacağı uzlaşma tutanağına göre uzlaşılan miktarın alınmış olduğunun anlaşılmasına göre açılan davanın reddinde isabetsizlik bulunmamasına göre, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA, aşağıda dökümü yazılı 1.143,30 TL kalan onama harcının temyiz eden davacıdan alınmasına, 15/02/2022 gününde oybirliği karar verildi.
