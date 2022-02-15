@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2022/296 E. , 2022/1930 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, iş kazasından kaynaklanan maddi ve manevi tazminat istemlerine ilişkindir.
+Mahkemece, bozmaya uyularak ilamda belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacılar ve davalı ... Genel Müdürlüğü tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosya kapsamından ilk derece mahkemesince 10/06/2021 tarihinde karar verildikten sonra ... 11. Asliye Ticaret Mahkemesinin 17/06/2021 tarih ve 2018/1196 Esas sayılı kararı ile davalılarımızdan ... Kömür İşletmeleri A.Ş. nin iflasına karar verildiği, keyfiyetin Ticaret Sicil Gazetesi’nin 28/06/2021 tarih ve 10358 sayılı nüshasında ilan edildiği, Mahkeme gerekçeli kararının ve davacılar tarafından ibraz edilen gerekçeli temyiz dilekçesinin iflas müdürlüğüne tebliğ edildiği, UYAP’da mevcut ...’nin (2021/12 İflas) 01/11/2021 tarihli yazısına göre tasfiyenin adi tasfiye usulüne göre yapıldığı ve fakat birinci alacaklılar toplantısı henüz yapılmadığından iflas idare memurlarının da atanmadığı anlaşılmaktadır.
+...’nden (2021/12 İflas) birinci alacaklılar toplantısı yapılıp iflas idare memurlarının belirlenip belirlenmediği sorularak, belirlenmiş ise gerekçeli karar ve temyiz dilekçesinin iflas idare memurlarına tebliğ edilmesi, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 366.maddesindeki düzenleme gereği, uygulanma imkanı bulunan 346.maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 15/02/2022 gününde oybirliğiyle karar verildi.
