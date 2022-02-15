@@ -1,0 +1,24 @@
+7. Ceza Dairesi 2021/9879 E. , 2022/2847 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında hükümlülük, tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1) Katılan kurum vekilinin temyizinin sanık ... hakkında verilen beraat hükmüne yönelik olduğu gözetilerek yapılan sınırlı incelemede;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan kurum vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2) Sanık ...'ın temyizi üzerine yapılan incelemede ise;
+I- Suç tarihi ve ele geçen eşyanın niteliğine göre sanığın eyleminin 11/04/2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. maddesi kapsamında kaldığı, ancak suç tarihinden sonra ise 28/06/2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan Yasanın 3/5, 3/10 madde ve fıkraları kapsamında bulunduğu,
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine 7242 sayılı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla,
+Suç tarihinde yürürlükte olan 6455 sayılı yasa ile değişik 5607 sayılı Yasanın 3/18. maddesi ile 6545 ve 7242 sayılı Yasalar ile değiştirilen 5607 sayılı Yasanın 3/18. maddesinin yollamasıyla 3/5, 3/10, 3/22, 5/2. maddeleri somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanığın hukuki durumunun tayin ve takdiri ile 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+II- 24.11.2015 günlü 29542 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nun 53.maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Kabule göre;
+1- Dairemizce de kabul gören Yargıtay Ceza Genel Kurulu'nun 08.04.2014 tarihli ve 2013/7-591 Esas, 2014/171 Karar ve 16.05.2017 tarih ve 2015/398 Esas, 2017/272 Karar sayılı ilamlarında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip, sanığın eylemlerini bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve hakkında TCK.nun 43. maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+İncelemeye konu bu dosyaya ilişkin suç tarihinin 07.10.2013, iddianame tarihinin 05.11.2013 olduğu ,
+UYAP kayıtlarında yapılan incelemeye göre; sanık hakkında,
+- ... Asliye Ceza Mahkemesi’nin 2020/459 Esas sayılı derdest dosyasında suç tarihinin 12.09.2013 iddianame tarihinin 10.10.2013 olduğu
+- ... Asliye Ceza Mahkemesi’nin 2016/291 Esas sayılı derdest dosyasında suç tarihinin 09.09.2013 iddianame tarihinin 20.06.2016 olduğu
+- ... Asliye Ceza Mahkemesi’nin 2021/144 Esas sayılı derdest dosyasında suç tarihinin 28.09.2013 iddianame tarihinin 19.12.2013 olduğu gözetilerek ,
+Sanığın bu dosyalardaki eylemlerin benzer suç vasfına yönelik olduğu gözetilerek suç tarihine ve işlenen suçun niteliğine göre adı geçen sanığın eylemlerinin TCK'nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından dosyaların incelenmesi, gerektiğinde birleştirilmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+2- Dava konusu sigaraların 5607 sayılı Yasanın 13/1. maddesi delaletiyle TCK.nun 54/4. maddesi gereği müsaderesi yerine imha suretiyle tasfiyesine karar verilmesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 15.02.2022 tarihinde oy birliğiyle karar verildi.
