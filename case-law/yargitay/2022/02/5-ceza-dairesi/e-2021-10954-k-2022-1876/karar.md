@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/10954 E. , 2022/1876 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve bilişim sistemindeki verileri bozma, yok etme, değiştirme veya erişilmez kılma suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 10. Ağır Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 10. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 24/06/2021 gün ve 2021/235 E. 2021/190 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/02/2022 tarihinde oy birliğiyle karar verildi.
