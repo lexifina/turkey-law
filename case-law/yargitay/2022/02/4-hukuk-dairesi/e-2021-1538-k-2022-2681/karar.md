@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/1538 E. , 2022/2681 K.
+
+"İçtihat Metni"MAHKEMESİ : Bakırköy 3. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 6183 sayılı yasanın 24 ve devamı maddelerine dayalı tasarrufun iptali davasının yapılan yargılaması sonunda, yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün tüm davalılar vekili tarafından verilen dilekçe ile istinaf edilmesi üzerine istinaf talebinin esastan reddine dair verilen kararın temyizi tüm davalılar vekili tarafından istenilmekle, dosyadaki kağıtlar okundu gereği düşünüldü:
+K A R A R
+Davacı vekili; davalı ... ’den vergi borcundan kaynaklı alacaklı olduğunu, davalı borçlu aleyhine takip yapıldığını, davalının mal kaçırma kasdı ile adına kayıtlı gayrımenkulü kızı olan diğer davalı ...’ya devrettiğinin tespit edildiğini beyan ederek, davalılar arasındaki tasarrufun iptalini talep ve dava etmiştir.
+Davalılar davanın reddini talep etmiştir.
+Mahkemece toplanan deliller ve tüm dosya kapsamına göre davanın kabulüne hükmedilmiş, hüküm tüm davalılar vekili tarafından istinaf edilmiş, İstanbul Bölge Adliye Mahkemesi 9. Hukuk Dairesince istinaf başvurusunun reddine karar verilmiş, karar tüm davalılar vekili tarafından temyiz edilmiştir.
+İlk Derece Mahkemesince verilen karara yönelik olarak tüm davalılar vekilinin istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesince esastan verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi, HMK'nın 371. maddesinin uygulanmasını gerektirici nedenlerin de bulunmamasına, davalı ...’nın davalı borçlu ... ’ün kızı olduğunun anlaşılmasına İİK 280/1 hükmü gereğince davalı ...’nin davalı borçlunun durumunu bilen ve bilmesi gereken kişilerden olduğunun anlaşılmış olmasına göre tüm davalılar vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, Dairemiz karar
+örneğinin ise Bölge Adliye Mahkemesine gönderilmesine ve aşağıda dökümü yazılı 5.203,90 TL kalan onama harcının temyiz eden davalılardan alınmasına 16/02/2022 gününde oybirliğiyle karar verildi.
