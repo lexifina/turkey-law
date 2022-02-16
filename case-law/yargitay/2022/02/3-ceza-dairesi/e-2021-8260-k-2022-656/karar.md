@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2021/8260 E. , 2022/656 K.
+
+"İçtihat Metni"İlk Derece Mahkemesi : Samsun 3. Ağır Ceza Mahkemesinin 04.04.2018 tarih ve 2017/515 - 2018/165 sayılı kararı
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüte yardım etmek
+Hüküm : 5271 sayılı CMK’nın 223/2-e maddesi uyarınca verilen beraat kararına ilişkin istinaf başvurusunun düzeltilerek esastan reddi
+
+Bölge Adliye Mahkemesince verilen ek karar temyiz edilmekle;
+Temyiz edenin sıfatı, başvurusunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+İlk Derece Mahkemesi tarafından 04.04.2018 tarihinde sanık hakkında beraat hükmü kurulduğu, söz konusu kararın İlk Derece Mahkemesi Cumhuriyet savcısı tarafından istinafa konu edildiği, Samsun Bölge Adliye Mahkemesi 8. Ceza Dairesince 29.11.2018 tarihinde bu hüküm yönünden düzeltilerek esastan ret kararı verildiği, kararın verildiği tarih itibariyle düzeltilerek esastan ret kararının, CMK’nın 286/2-g maddesi uyarınca kesin nitelikte ve temyizi kabil olmayan kararlardan olduğu, ayrıca 24.10.2019 tarihinde yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun kapsamında yapılan değişiklik ile daha önceden kesin olarak verilen bu hükmün sanık lehine olmak üzere sanık ve müdafii açısından temyizi kabil hale getirildiği; ancak, Bölge Adliye Mahkemesi Cumhuriyet savcısının aleyhe temyiz hakkı bulunmadığı anlaşılmakla, kararı temyiz eden Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz talebinin CMK'nın 298/1 maddesi gereğince REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Samsun 3. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Samsun Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.02.2022 tarihinde oybirliğiyle karar verildi.
