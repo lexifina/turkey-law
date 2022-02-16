@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2021/22483 E. , 2022/1777 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli yağma
+HÜKÜMLER : Mahkumiyet
+TEMYİZ EDENLER : Sanıklar müdafiileri
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+04/10/2011 tarihli duruşmada katılan ile sanık ...’nin yüzyüze geldiği, elini cebine atıp parasını alan ve kendisini tehdit eden kişinin huzurda bulunan sanık ... olduğuna dair beyanda bulunduğu, 27/02/2014 tarihli duruşmada katılan ile sanık ...’nin yüzyüze geldiği, evinde seramik tamiri yaptıracağım diyerek aracına binen ve olay yerine götüren kişinin huzurda bulunan sanık ... olduğuna dair beyanda bulunduğu anlaşılmakla, esasen çelişki bulunmadığından tebliğnamedeki katılanın beyanları arasındaki çelişkinin giderilmesine dair bozma düşüncesine iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimler kurulunun takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede, usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Mahkemece 5271 sayılı Yasa’nın 150/3. maddesi uyarınca, sanıkların savunmasını yapmak üzere zorunlu savunmanların görevlendirilmesi nedeniyle, savunmanlara ödenen avukatlık ücretinin Avrupa İnsan Hakları Sözleşmesi’nin 6/3-c maddesindeki düzenlemeye açıkça aykırı şekilde, yeterli ödeme güçleri bulunmayan sanıklara yargılama gideri olarak yükletilmesine karar verilmesi ve lehe bozma sonrası yapılan yargılama giderlerinin sanıklara yükletilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin ve sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye gerekçe yönünden aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasından yargılama gideri ile ilgili hüküm fıkrası çıkarılarak yerine “Bozma öncesi yargılama gideri olarak hesaplanan 40,00-TL'den her bir sanıktan tahsil edilecek eşit miktarın, 6352 sayılı yasanın 100. maddesi ile CMK'nın 324. maddesinin dördüncü fıkrasına eklenen cümle gereğince, sanıklara yüklenen yargılama giderinin 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutardan az olması nedeniyle Devlet Hazinesi üzerinde bırakılması” cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 16/02/2022 gününde oy birliğiyle karar verildi.
