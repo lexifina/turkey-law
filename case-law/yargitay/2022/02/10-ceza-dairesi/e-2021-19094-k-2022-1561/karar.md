@@ -1,0 +1,15 @@
+10. Ceza Dairesi 2021/19094 E. , 2022/1561 K.
+
+"İçtihat Metni"Mahkeme : ZONGULDAK 2. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanığın kendisinde ele geçirilen uyuşturucu maddeleri satın aldığını beyan ettiği ... hakkında, İstanbul Anadolu Cumhuriyet Başsavcılığının 08/12/2014 tarihli iddianamesi ile uyuşturucu madde ticareti yapma suçundan dava açıldığı, İstanbul Anadolu 5. Ağır Ceza Mahkemesince yapılan yargılama sonucu 08/09/2015 tarih, 2014/549 esas ve 2015/323 sayılı karar ile üzerine atılı suçu işlediğine dair mahkûmiyetine yeter delil bulunmadığı gerekçesiyle değişen suç vasfına göre kullanmak için uyuşturucu madde bulundurma suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği ve kararın 20/10/2015 tarihinde kesinleştiği anlaşıldığından; şartları oluşmadığı halde sanık hakkında TCK'nın 192/3. maddesi uygulanarak eksik ceza tayin edilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların eleştiri ve aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+2- Ankara Kriminal Polis Laboratuvarı Müdürlüğünce suça konu uyuşturucu maddeden alınan şahit numunenin müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazı bu nedenlerle yerinde görülmüş olduğundan, CMUK’un 321. maddesi uyarınca hükmün BOZULMASINA; ancak bu aykırılıkların yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi uyarınca giderilmesi mümkün bulunduğundan;
+1- TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine "Sanık hakkında, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayınlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarih 2014/140 esas ve 2015/85 sayılı kararı ile TCK’nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanun'la yapılan değişiklikler gözetilerek, oluşan duruma göre, TCK'nın 53. maddesinin 1. ve 2. fıkraları ile 3. fıkrasının 1. cümlesinin uygulanmasına" ibaresinin yazılması,
+2- Hüküm fıkrasının müsadereye ilişkin bölümüne "uyuşturucu maddenin" ibaresinden sonra gelmek üzere "ve Ankara Kriminal Polis Laboratuvarı Müdürlüğünce suça konu uyuşturucu maddeden alınan şahit numunenin" ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 16.02.2022 tarihinde oy birliği ile karar verildi.
