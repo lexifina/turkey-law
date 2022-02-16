@@ -1,0 +1,23 @@
+3. Ceza Dairesi 2021/1638 E. , 2022/622 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Antalya 8. Ağır Ceza Mahkemesinin 15.05.2019 tarih ve 2018/141 - 2019/166 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Sanıklar hakkında TCK’nın 314/2, 3713 sayılı Kanunun 5, TCK'nın 62/1, 58/9, 53/1-2-3, 63. maddeleri uyarınca verilen mahkumiyet hükümlerine yönelik istinaf başvurularının esastan reddine dair kararlar
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararların niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Hükmedilen cezanın süresin koşulları bulunmadığından sanık ...'ın duruşmalı inceleme isteminin CMK’nın 299. maddesi gereğince REDDİNE,
+I- Sanık ... hakkında "Silahlı terör örgütüne üye olma" suçundan verilen mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla sair temyiz itirazlarının reddine, ancak;
+1- Sanık hakkında belirlenen temel cezanın, suçun niteliği gereği artırılırken artırım oranı doğru yapıldığı halde uygulama maddesinin 3713 sayılı Kanunun 5/1 maddesi yerine 3713 sayılı Kanunun 5. maddesi olarak gösterilmesi suretiyle CMK'nın 232/6. maddesine muhalefet edilmesi,
+2- Duruşmada SEGBİS vasıtasıyla kaydedilen savunmalarına ilişkin SEGBİS çözüm tutanağı düzenleyen bilirkişiye ödenen ücretin yargılama gideri olarak sanığa yükletilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş olup, sanık ... ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların CMK’nın 303/1-c. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanık hakkındaki hükmün 1. Fıkrasının 2. bendinden “3713 sayılı yasanın 5.maddesi” ibarelerinin çıkarılarak yerine “3713 sayılı yasanın 5/1. maddesi” ibaresinin yazılması, hükmün yargılama giderlerine ilişkin 3. fıkrasından "692,00-TL" ibaresinin çıkartılması ve yerine "192,00-TL" ibaresinin eklenmesi suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II- Sanık ... hakkında "Silahlı terör örgütüne üye olma" suçundan verilen mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+1- Örgütün hiyerarşik yapısına organik bağ ile dahil oduğuna ilişkin ilişkin yeterli ve kesin delil bulunmayan sanık ...'ın, UYAP sisteminde bulunan örgütlü suçlar bilgi havuzunun kontrol edilip sanık hakkında bilgi veya beyan olup olmadığı araştırılması, var ise ilgili beyan ve delillerin aslının veya onaylı suretlerinin dosya içerisine getirtilmesi, 5271 sayılı CMK’nın 217. maddesi uyarınca duruşmada sanık ve müdafiine okunup diyeceklerinin sorulması,
+lüzum görülmesi halinde beyanda bulunan şahısların da tanık olarak dinlenmelerinin sağlanması sonucunda hukuki durumunun takdir ve tayininin gerektiği gözetilmeden eksik araştırma ve hukuki olmayan gerekçe ile yazılı şekilde hüküm kurulması,
+2- Sanık hakkında belirlenen temel cezanın, suçun niteliği gereği artırılırken artırım oranı doğru yapıldığı halde uygulama maddesinin 3713 sayılı Kanunun 5/1 maddesi yerine 3713 sayılı Kanunun 5. maddesi olarak gösterilmesi suretiyle CMK'nın 232/6. maddesine muhalefet edilmesi,
+3- Duruşmada SEGBİS vasıtasıyla kaydedilen savunmalarına ilişkin SEGBİS çözüm tutanağı düzenleyen bilirkişiye ödenen ücretin yargılama gideri olarak sanığa yükletilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş olup, sanık ... ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Antalya 8. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.02.2022 tarihinde oybirliğiyle karar verildi.
