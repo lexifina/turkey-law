@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2021/23749 E. , 2022/2394 K.
+
+"İçtihat Metni"T.C. Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 09/03/2021 gün ve 94660652-105-64-110-2021-Kyb sayılı yazılı ihbarlarına dayanılarak Yargıtay Cumhuriyet Başsavcılığımız tarafından düzenlenen 15/04/2021 tarihli 2021/42149 sayılı tebliğname ile Uşak 1. Asliye Ceza Mahkemesinin 10/12/2015 tarih ve 2013/299 esas, 2015/1471 karar sayılı kararı yönünden kanun yararına bozma yoluna başvurulduğu,
+Yargıtay 2. Ceza Dairesinin 06/10/2021 tarihli, 2021/14771 esas ve 2021/16054 karar sayılı ilâmının son paragrafında, bozulmasına karar verilen mahkeme karar numarasının 2015/1471 yerine 2015/471 olarak yanlış yazılması nedeniyle Yargıtay Cumhuriyet Başsavcılığının 23.12.2021 gün ve KD-2021/42149 sayılı yazısı ile maddi hatanın düzeltilmesi istemiyle dosya dairemize gönderilmekle yapılan inceleme sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Dairemizin 06/10/2021 tarihli, 2021/14771 esas ve 2021/16054 karar sayılı ilamında son paragrafta bozulmasına karar verilen mahkeme karar numarasının 2015/1471 yerine 2015/471 olarak yanlış yazılması nedeniyle, 5560 sayılı Yasa'nın 29. maddesi ile değişik 5320 sayılı Yasa'nın 8/1. maddesi uyarınca;
+İlamın son paragrafında bozulmasına karar verilen mahkeme karar numarası olarak belirtilen “2015/471” kısmının çıkartılarak yerine “2015/1471" numarasının yazılması şeklinde DÜZELTİLMESİNE, hükmün diğer yönlerinin aynen korunmasına, 16/02/2022 tarihinde oybirliğiyle karar verildi.
