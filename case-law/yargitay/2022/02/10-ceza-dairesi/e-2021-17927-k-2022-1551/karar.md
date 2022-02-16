@@ -1,0 +1,19 @@
+10. Ceza Dairesi 2021/17927 E. , 2022/1551 K.
+
+"İçtihat Metni"Mahkeme : MERSİN 4. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Adana Bölge Adliye Mahkemesi 5. Ceza Dairesinin sanıkların cezalandırılmasına yönelik ağır ceza mahkemesi kararının istinaf edilmesi üzerine istinaf isteminin esastan ve düzeltilerek esastan reddine dair ilamının dairemizce bozulmasından sonra yeniden yapılan yargılama sonucu ağır ceza mahkemesince verilen mahkûmiyet hükmünün temyiz edilmesi üzerine dosya doğrudan dairemize gelmekle, temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1- Sanık ... hakkında verilen hükmün incelenmesinde:
+Sanık müdafii tarafından 14.01.2021 tarihinde hüküm temyiz edilmiş ise de; sanığın ceza infaz kurumundan gönderdiği 30.12.2021 tarihli dilekçesinde “temyiz hakkımdan feragat ediyorum” şeklindeki talebinin temyizden vazgeçme niteliğinde olması nedeniyle; hükmün İNCELENMESİNE YER OLMADIĞINA,
+2- Sanık ... hakkında verilen hükmün incelenmesinde:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin temyiz dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+2) Sanığa verilen adli para cezasının TCK’nın 52/4. maddesi uyarınca “24 eşit taksitle sanıktan tahsiline, taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceğinin sanığa ihtarına” karar verildikten sonra, kararda "ödenmeyen adli para cezasının hapse çevrileceğine" yer verilmeyerek TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5271 sayılı CMK'nın 302/2-4. maddesi gereğince BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanun'un 303. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan,
+1) TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesinin 08.10.2015 tarihli iptal kararı ile 7242 sayılı Kanun'la yapılan değişiklikler sonrası oluşan durumuna göre, sanık hakkında TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin eklenmesi,
+2) Hüküm fıkrasının adli para cezasının taksitlendirilmesine ilişkin bölümünde “…taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceğinin” ibaresinden sonra gelmek üzere “ve ödenmeyen adli para cezasının hapse çevrileceğinin” ibaresinin eklenmesi, suretiyle diğer yönleri usul ve kanuna uygun olan hükme yönelik TEMYİZ İSTEMİNİN DÜZELTİLEREK ESASTAN REDDİNE,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Mersin 4. Ağır Ceza Mahkemesine kararın bir örneğinin Adana Bölge Adliye Mahkemesi 5. Ceza Dairesine, gönderilmesine, 16.02.2022 tarihinde oy birliği ile karar verildi.
