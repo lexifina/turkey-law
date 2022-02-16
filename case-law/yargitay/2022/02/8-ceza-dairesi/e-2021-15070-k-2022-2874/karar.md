@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2021/15070 E. , 2022/2874 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Bölge Adliye Mahkemesi'nce verilen hüküm temyiz edilmekle dosya incelenerek gereği görüşülüp düşünüldü:
+5271 sayılı CMK'nın 286/1. maddesi uyarınca, Bölge Adliye Mahkemesi Ceza Dairelerinin bozma dışında kalan hükümlerinin temyiz edilebileceği, CMK'nın 286/2-a maddesinde ise, ''İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına karşı istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının,'' temyiz edilemeyeceğinin düzenlenmiş olması karşısında; hükümlerin niteliği itibari ile temyiz edilemez olması nedeniyle Bölge Adliye Mahkemesinin, sanığın temyiz isteminin CMK'nın 296/1. maddesine göre reddine dair ek kararının usul ve yasaya uygun olduğu anlaşıldığından, sanığın ek karara yönelik temyiz isteminin CMK'nın 298. maddesi uyarınca REDDİ İLE EK KARARIN ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın Antalya 29. Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için Antalya Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.02.2022 gününde oybirliğiyle karar verildi.
