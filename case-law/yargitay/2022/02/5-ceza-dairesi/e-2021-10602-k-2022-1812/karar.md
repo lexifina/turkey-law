@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/10602 E. , 2022/1812 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 29. Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 29. Asliye Ceza Mahkemesinin görevsizlik kararı üzerine ... Ağır Ceza Mahkemesine gönderilmesi yerine Dairemize gönderildiği, ... Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı görevsizlik kararı bulunmadığı, bu itibarla henüz görev ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 16/02/2022 tarihinde oy birliğiyle karar verildi.
