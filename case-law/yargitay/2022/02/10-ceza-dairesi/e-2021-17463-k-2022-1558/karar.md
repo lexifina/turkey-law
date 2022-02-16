@@ -1,0 +1,24 @@
+10. Ceza Dairesi 2021/17463 E. , 2022/1558 K.
+
+"İçtihat Metni"Mahkeme : ANTALYA Bölge Adliye Mahkemesi 12. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Mahkûmiyet: Antalya 7. Ağır Ceza Mahkemesinin 18/05/2018 tarih, 2018/5 esas ve 2018/213 karar
+2- İstinaf başvurusunun esastan reddi: Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesinin 12/09/2019 tarih, 2019/105 esas ve 2019/18 karar (sanıklar ... ve ... hakkında)
+3- İstinaf başvurusunun düzeltilerek esastan reddi: Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesinin 12/09/2019 tarih 2019/105 esas ve 2019/18 karar (sanık ... hakkında)
+4- İstinaf hükmünün kaldırılması:Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesinin 24/09/2019 tarih, 2019/105 esas ve 2019/18 sayılı ek karar (sanık ... hakkında)
+5- Dairemizin 18.11.2020 tarih, 2020/1418 esas ve 2020/7847 kararı üzerine bozmaya uyularak yapılan yeniden yargılama sonucunda mahkûmiyet:Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesinin 22/06/2021 tarih, 2021/222 esas ve 2021/970 karar
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Antalya 7. Ağır Ceza Mahkemesinin 18/05/2018 tarihli, 2018/5 esas ve 2018/213 sayılı gerekçeli kararının, süre tutum dilekçesi vererek istinaf yoluna başvuran Cumhuriyet savcısına tebliği yerine, 5271 sayılı CMK’nın 275/2. maddesine aykırı olacak şekilde, başka bir Cumhuriyet savcısına UYAP sistemi üzerinden görüldü yapılmak üzere gönderildiğinin, Cumhuriyet savcısının süre tutum dilekçesi ile ilgili olarak Mahkemesince, itiraz yoluna konu olabilecek şekilde CMK’nın 276. maddesi gereğince istinaf isteminin reddi yönünde de bir karar verilmediği gibi Cumhuriyet savcısının süre tutum dilekçesi fark edilmeden ve dikkate alınmadan, sadece sanıklar ve müdafilerin istinaf başvuruları değerlendirilerek Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesince, 12/09/2019 tarihli hükmün kurulduğunun, istinaf yoluna başvuran Cumhuriyet savcısının gerekçeli istinaf dilekçesini, sözkonusu gerekçeli kararın Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesince tebliğinden hemen sonra 25/09/2019 tarihinde hazırladığının anlaşılması karşısında, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+A) Sanıklar ... ve ... hakkında “uyuşturucu madde ticareti yapma” suçundan kurulan hükümlerin incelenmesinde:
+Bölge Adliye Mahkemesince verilen hükmün temyiz incelemesi sonucu bozulması üzerine, Bölge Adliye Mahkemesinin bozmaya uyarak verdiği hüküm sanıkların müdafileri ile sanık ... tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+Bozmaya uyulduğu, 5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanıkların müdafileri ile sanık ...’un dilekçelerinde belirttikleri temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Sanıklar hakkında uyuşturucu madde ticareti yapma suçundan Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesi tarafından kurulan hüküm hukuka uygun bulunduğundan, sanıkların müdafileri ile sanık ...’un yerinde görülmeyen temyiz istemlerinin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE,
+B) Sanık ... hakkında “uyuşturucu madde ticareti yapma” suçundan kurulan hükmün incelenmesinde:
+Bölge Adliye Mahkemesince verilen hükmün temyiz incelemesi sonucu bozulması üzerine, Bölge Adliye Mahkemesinin bozmaya uyarak verdiği hüküm Cumhuriyet savcısı ile sanık ve müdafii tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlere uyan suç tipi ile aşağıda belirtilenin dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanığın tekerrüre esas alınan Antalya 16. Asliye Ceza Mahkemesinin 19.01.2016 tarih, 2014/897 esas ve 2016/38 karar sayılı ilamı uyarınca 2. kez mükerrir olduğunun gözetilmemesi,
+Yasaya aykırı, Cumhuriyet savcısı ile sanık ve müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Antalya 7. Ağır Ceza Mahkemesine, kararın bir örneğinin Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesine gönderilmesine,
+16/02/2022 tarihinde oy birliği ile karar verildi.
