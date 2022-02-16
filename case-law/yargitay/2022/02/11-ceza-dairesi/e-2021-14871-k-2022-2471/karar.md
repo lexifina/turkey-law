@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2021/14871 E. , 2022/2471 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık ve müdafisinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1)Sanığın, katılana kendisini kamu görevlisi olarak tanıtarak haksız menfaat temin ettiği iddia ve kabul olunan olayda; 5237 sayılı TCK'nın 43/1. maddesi kapsamında zincirleme suç hükümlerinin uygulanabilmesi için, aynı suç işleme kararıyla kanunun aynı hükmünün değişik zamanlarda birden fazla kez ihlal edilerek haksız menfaat temin edilmiş olması gerektiği nazara alındığında; katılan anlatımları ile kendisini kamu görevlisi olarak tanıtarak haksız menfaat temin eden sanığın, katılan ile telefon görüşmesi yaparken, görüşme boyunca telefonun açık kalmasını, katılanı kesintisiz bir şekilde hileli hareketlere maruz bırakarak iradesinin sakatlanmasını, görüşme boyunca katılanı bankalara veya sokak gibi çeşitli yerlere göndererek değişik miktarlarda altın ve para temin etmelerini sağladığının anlaşılması karşısında, söz konusu eylemlerde araya zaman aralığı girmediği ve fiillerin kesintiye uğramadan devam ettirildiği, aynı zaman dilimi içerisinde sayılacak eylemler nedeniyle zincirleme suç hükümlerinin uygulanma yerinin bulunmadığı gözetilmeden, TCK’nın 43. maddesinin tatbiki suretiyle sanık hakkında fazla ceza tayini,
+2) Adli sicil kaydına göre tekerrüre esas mahkumiyeti bulunan sanık ... hakkında 5237 sayılı TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmemesi,
+Yasaya aykırı, sanık ve müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, aleyhe temyiz bulunmadığından, sanığın kazanılmış haklarının saklı tutulmasına, 16.02.2022 tarihinde oy birliğiyle karar verildi.
