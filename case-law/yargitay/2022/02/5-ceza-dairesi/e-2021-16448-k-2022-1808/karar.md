@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16448 E. , 2022/1808 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 16. Ağır Ceza Mahkemesiyle İstanbul Anadolu 68. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; İstanbul Bölge Adliye Mahkemesi 12. Ceza Dairesinin vaki itirazın kararı veren mahkemece incelenmesi yönünde verdiği kararın ve İstanbul Anadolu 16. Ağır Ceza Mahkemesi kararının kesin nitelikte olduğu ve mahkemelerce usulüne uygun verilmiş bir görevsizlik kararı bulunmadığı, bu itibarla henüz görev ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 16/02/2022 tarihinde oy birliğiyle karar verildi.
