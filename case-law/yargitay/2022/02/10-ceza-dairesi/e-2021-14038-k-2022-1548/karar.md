@@ -1,0 +1,13 @@
+10. Ceza Dairesi 2021/14038 E. , 2022/1548 K.
+
+"İçtihat Metni"Mahkeme : SAKARYA Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : a) Mahkûmiyet; Gebze 3. Ağır Ceza Mahkemesinin 24.11.2020 tarihli 2020/41 esas ve 2020/77 sayılı kararı
+b) İstinaf isteminin düzeltilerek esastan reddi kararı; Sakarya Bölge Adliye Mahkemesi 3. Ceza Dairesinin 31/03/2021-2021/481 esas ve 2021/864 karar
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Dosya kapsamına göre; temyiz incelemesinin duruşmalı olarak yapılmasını gerektirir bir neden görülmediğinden sanık ... müdafiinin duruşmalı inceleme isteğinin CMK'nın 299. maddesi uyarınca takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanıklar müdafilerinin temyiz dilekçesindeki sebeplerin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek yapılan incelemede,
+CMK'nın 280/1-a maddesinde, bölge adliye mahkemesinin "İlk derece mahkemesinin kararında usule veya esasa ilişkin herhangi bir hukuka aykırılığın bulunmadığını, delillerde veya işlemlerde herhangi bir eksiklik olmadığını, ispat bakımından değerlendirmenin yerinde olduğunu saptadığında istinaf başvurusunun esastan reddine, 303 üncü maddenin birinci fıkrasının (a), (c), (d), (e), (f), (g) ve (h) bentlerinde yer alan ihlallerin varlığı hâlinde hukuka aykırılığın düzeltilerek istinaf başvurusunun esastan reddine" karar verebileceği düzenlenmiş olup, bölge adliye mahkemesince, "TCK'nın 188/4-b. maddesinin uygulanma koşullarının bulunmadığına," karar verilebilmesi için, CMK'nın 280/1-c maddesi uyarınca duruşma açılarak, delil değerlendirilmesi yapıldıktan sonra hüküm kurulması gerektiği gözetilmeyerek, CMK'nın 280/1-a maddesi kapsamına girmediği halde, duruşma açılmadan istinaf başvurusunun düzeltilerek esastan reddine karar verilmesi,
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde görülmüş olup, Sakarya Bölge Adliye Mahkemesi hükmü hukuka aykırı bulunduğundan, 5271 sayılı CMK'nın 302/2. maddesi uyarınca diğer yönleri incelenmeksizin hükmün BOZULMASINA, tutuklama şartlarında değişiklik bulunmaması ve bozma sebebine göre sanıklar hakkındaki salıverilme talebinin reddine, CMK'nın 304/2 (b) maddesi uyarınca dosyanın Sakarya Bölge Adliye Mahkemesi 3. Ceza Dairesine; kararın bir örneğinin Gebze 3. Ağır Ceza Mahkemesine gönderilmesine, 16/02/2022 tarihinde oy birliği ile karar verildi.
