@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/27396 E. , 2022/2720 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+Dosyanın incelenmesinde; Dairemizin 12/10/2021 tarih ve 2021/5710 Esas ile 2021/6602 Karar sayılı ilamında; İtiraz Hakem Heyeti tarafından hükme esas alındığı belirtilen Sakarya Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığınca hazırlanan 23/10/2019 tarihli maluliyete ilişkin rapor ile rapor tebliğ belgelerinin ve varsa tarafların rapora itiraz dilekçelerinin temin edilerek dosyaya eklenmesi için dosyanın geri çevrilmesine karar verilmiştir. Ancak geri çevirme kararının gereği yerine getirilmemiştir.
+Şöyle ki; geri çevirme kararı üzerine İstanbul Anadolu 6. Asliye Ticaret Mahkemesi tarafından Sakarya Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığınca hazırlanan 23/05/2019 tarihli maluliyete ilişkin raporun gönderildiği anlaşılmıştır. Bu durumda, İtiraz Hakem Heyeti tarafından hükme esas alındığı belirtilen Sakarya Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığınca hazırlanan 23/10/2019 tarihli maluliyete ilişkin raporun dosya arasına alınması için dosyanın ikinci kez geri çevrilmesi gerekmektedir.
+Geri çevirme kararının gereklerinin tereddüt oluşturmayacak şekilde ve eksiksiz olarak yerine getirildiğinin yetkili hâkim tarafından denetlenmesi, yargılamanın uzamasına neden olabilecek bu gibi durumların sorumluluğu gerektirdiğinin göz önünde bulundurulması ve temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın İstanbul Anadolu 6. Asliye Ticaret Mahkemesine ikinci kez GERİ ÇEVRİLMESİNE, 16/02/2022 gününde oybirliğiyle karar verildi.
