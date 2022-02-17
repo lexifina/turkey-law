@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/26344 E. , 2022/2921 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 04.02.2006 suç tarihli 4926 sayılı Kanuna aykırılık eylemiyle ilgili olarak mahkemece verilen hükmün açıklanmasının geri bırakılmasına dair kararın 18.12.2010 tarihinde kesinleştiği, sanığın denetim süresi içinde 25.07.2012 tarihinde işlediği başka kasıtlı suçtan kurulan hükmün kesinleşmesi ve ihbarı üzerine hükmün açıklandığı, CMK'nun 231/8-c maddesi uyarınca hükmün açıklanmasının geri bırakılması kararının kesinleştiği tarih ile sanığın denetim süresi içinde yeni suç işlediği tarih arasında zamanaşımının durduğu kabul edilerek yapılan inceleme de;
+Suç tarihi itibarıyla sanığa isnat edilen suçun gerektirdiği cezanın türü ve üst sınırına göre davanın suç tarihi itibarıyla sanığın lehine olan 765 sayılı TCK'nun 102/4. ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık olağanüstü ve 5 yıllık olağan zamanaşıma tabi bulunması, zamanaşımını kesen en son işlem olan 7. Ceza Dairesinin bozma kararından önceki mahkumiyet hükmünün kurulduğu 31.01.2007 tarihinden hüküm tarihine kadar 5 yıllık olağan zamanaşımı süresinin gerçekleşmiş bulunduğu anlaşılmakla sanık ile katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK’nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, dava konusu eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince MÜSADERESİNE, 17/02/2022 tarihinde oy birliğiyle karar verildi.
