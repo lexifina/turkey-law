@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2021/8542 E. , 2022/2489 K.
+
+"İçtihat Metni"MAHKEMESİ : Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı, davalı idare vekilinin istinaf başvurusu üzerine Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nce istinaf isteminin esastan reddine dair kararının davalı vekilince temyizi üzerine istemin reddine ilişkin yukarıda gün ve sayıları yazılı ek kararının Yargıtay'ca incelenmesi davalı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nce 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine dair verilen karar; davalı vekilince temyiz edilmiş, Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nce temyiz isteminin süresinde olmadığından reddine karar verilmiş olup; bu ek karar, davalı vekilince süresi içerisinde temyiz edilmiştir.
+6100 sayılı HMK'nın 361/1. maddesi gereğince Bölge Adliye Mahkemesi Hukuk Dairelerinden verilen temyizi kabil nihai kararlara karşı tebliğden itibaren iki hafta içinde temyiz yoluna başvurulabilir.
+Dosyada bulanan kanıt ve belgelere, kararın dayandığı gerekçelere göre, temyiz talebinin yasada belirtilen süre geçtikten sonra yapıldığı anlaşıldığında temyiz talebinin reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itarazları yerinde olmadığından usul ve yasaya uygun olan ek kararın ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 17/02/2022 gününde oybirliğiyle karar verildi.
