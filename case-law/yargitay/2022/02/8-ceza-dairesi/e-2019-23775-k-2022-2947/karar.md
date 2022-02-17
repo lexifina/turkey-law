@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2019/23775 E. , 2022/2947 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Hükmün açıklanmasına sebebiyet veren ihbara konu ilamda, sanık suç tarihinde uzlaşmaya tabi olmayan TCK'nın 106/1. maddesinde düzenlenen basit tehdit suçundan mahkum olmuş ise de hükümden sonra, 02.12.2016 tarih ve Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren, 6763 sayılı Kanunun 34.maddesiyle değişik, 5271 sayılı CMK’nın 253.maddesi ve maddeye, eklenen fıkraya göre, söz konusu tehdit suçunun uzlaştırma kapsamına alınması nedeni ile ihbara konu suça ilişkin mahkemesince uyarlama yargılaması yapılıp yapılmadığının araştırılarak sonucuna göre açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunması,
+Kabule göre de;
+Temel ceza belirlenirken uygulama maddesinin 6136 sayılı Kanun’un 15/1.maddesi yerine 6136 sayılı Kanunun 14/l.maddesi olarak gösterilmesi suretiyle 5271 sayılı CMK'nın 232/6.maddesine aykırı davranılması,
+Yukarıdaki kabule göre de;
+Dairemizin 2020/2463 Esas sayılı dosyasında 01.10.2020 tarihli kararla, somut norm denetimi yoluyla iptal istemli başvuru üzerine Anayasa Mahkemesinin 14.01.2021 gün ve 2020/81 Esas, 2021/4 sayılı Karan ile 5271 sayılı Ceza Muhakemesi Kanununa 17.10.2019 tarih ve 7188 sayılı Kanunun 31. maddesiyle eklenen geçici 5. maddesinin "01.01.2020 tarihi itibariyle hükme bağlanmış ve kesinleşmiş dosyalarda .... basit yargılama usulü uygulanmaz" bölümündeki “hükme bağlanmış" ibaresinin Anayasamn 38. maddesine aykırı olduğuna ve iptaline karar verilmiştir.
+2709 sayılı Türkiye Cumhuriyeti Anayasasının 38. maddesinde suçun kanuniliği ve cezanın kanuniliği güvence altına alınmıştır. Avrupa İnsan Haklan Sözleşmesinin 7/1. maddesinde de aynı güvencelere yer verilerek "lehe kanunun uygulanması ilkesi" benimsenmiştir.
+Maddi ceza hukukuna ilişkin hükümler içeren basit yargılama usulünün "hükme bağlanmış dosyalarda" uygulanmasını engelleyen 5271 sayılı CMK'nın geçici 5. maddesinin (d) bendindeki "hükme bağlanmış" ibaresinin basit yargılama usulü yönünden Anayasa Mahkemesi tarafından iptal edilmesi nedeniyle temyiz davasına konu dosyalarda lehe hükümler içeren CMK'nın 251/3. maddesinin uygulanması imkanının doğması ve bu konuda mahkemesince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, 17.02.2022 gününde oybirliğiyle karar verildi.
