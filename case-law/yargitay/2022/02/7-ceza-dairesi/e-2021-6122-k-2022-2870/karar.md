@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/6122 E. , 2022/2870 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Yasaya muhalefet
+HÜKÜM : Beraat, müsadere, nakil aracının müsadere talebinin reddine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıklar ..., ..., ... ve ... hakkında kurulan beraat hükmü ile birlikte temyiz incelemesi haricinde bulunan sanıklar ... ve ... hakkında hükmün açıklanmasının geri bırakılması kararı verildiği nazara alınarak 5271 sayılı CMK'nun 231/12. madde ve fıkrası uyarınca, hükmün açıklanmasının geri bırakılması kararları nakil aracının veya suça konu kaçak eşyanın müsaderesi ya da iadesi kararlarını da kapsaması sebebiyle katılan ... İdaresi vekili tarafından temyize konu edilen aracın iadesi hükmü inceleme dışı bırakılmıştır.
+Sanıklar hakkında isnat edilen eylem için öngörülen cezanın türü ve miktarı açısından 5237 sayılı TCK'nun 66/1-e maddesi gereğince eylemin 8 yıllık asli dava zamanaşımı süresine tabi bulunduğu, zamanaşımını kesen en son işlemin temyize konu sanıklarla iştirak halinde suç işlediği iddia olunan inceleme dışı sanık ...'ın savunmasının alındığı 18.06.2008 tarihi itibarıyla öngörülen 8 yıllık asli dava zamanaşımının temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, anılan maddeler ve 5271 sayılı CMK'nun 223/8. maddesi gereğince sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nun 66/1-e ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 17/02/2022 tarihinde oy birliğiyle karar verildi.
