@@ -1,0 +1,14 @@
+{
+  "court": "Kayseri Bölge Adliye Mahkemesi 6. Hukuk Dairesi",
+  "chamber_as_listed": "Kayseri Bölge Adliye Mahkemesi 6. Hukuk Dairesi",
+  "esas_no": "2022/289",
+  "karar_no": "2022/338",
+  "decision_date": "2022-02-17",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=730253600",
+  "source_id": "730253600",
+  "source_sha256": "c4180d9fdd63f2f3c0aa97a059d0d0dd94b1d536c38add67720f2af69b78e206",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:730253600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
