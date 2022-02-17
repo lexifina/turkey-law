@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11436 E. , 2022/1933 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; ... 1. Asliye Ceza Mahkemesi ile ... 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 10. Asliye Ceza Mahkemesi tarafından ... Nöbetçi Asliye Ceza Mahkemesine, ... 1. Asliye Ceza Mahkemesi tarafından ise ... Nöbetçi Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği ancak dosyanın ilgili mahkemeye gönderilmeden Dairemize gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 17/02/2022 tarihinde oy birliğiyle karar verildi.
