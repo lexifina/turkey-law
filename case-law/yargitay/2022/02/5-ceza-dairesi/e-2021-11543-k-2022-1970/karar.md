@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11543 E. , 2022/1970 K.
+
+"İçtihat Metni"Kişisel verileri hukuka aykırı olarak ele geçirmek veya yaymak suçundan sanık ... hakkında yapılan yargılama sırasında; ... 7. Asliye Ceza Mahkemesiyle ... 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Asliye Ceza Mahkemesinin 26/04/2021 gün ve 2021/298 E. 2021/267 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 17/02/2022 tarihinde oy birliğiyle karar verildi.
