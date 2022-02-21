@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/10685 E. , 2022/2103 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık Abdülkadir Kalender ve diğer sanıklar hakkında yapılan yargılama sırasında; Ankara 35. Ağır Ceza Mahkemesi, Muğla 1. Ağır Ceza Mahkemesi ve Bodrum Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 35. Ağır Ceza Mahkemesi ile Muğla 1. Ağır Ceza Mahkemesi kararlarındaki gerekçelere göre, yerinde görülmeyen Bodrum Ağır Ceza Mahkemesinin 09/06/2021 gün ve 2021/245 E. 2021/221 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/02/2022 tarihinde oybirliğiyle karar verildi.
