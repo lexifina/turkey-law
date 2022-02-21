@@ -1,0 +1,12 @@
+10. Ceza Dairesi 2020/12524 E. , 2022/1720 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Mahkûmiyet; Konya 4. Ağır Ceza Mahkemesinin 07/11/2018 - 07/11/2018 tarih, 2018/247 esas ve 2018/360 sayılı kararı
+2- İstinaf başvurusunun düzeltilerek esastan reddi; Konya Bölge Adliye Mahkemesi 3. Ceza Dairesinin 12/04/2019 tarih 2019/456 esas ve 2019/977 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenin sıfatı, başvurunun süresi, kararların niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin temyiz dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Tüm olaylar açısından fiziki takiplerde alışveriş yapıldığına ilişkin belirleme bulunmadığı, 21/07/2017 tarihli olayda ise sanıktan uyuşturucu madde aldığı iddia olunan tanıklar ... ve ...'ün tüm aşamalarda sanıktan uyuşturucu madde almadıklarını beyan ettikleri anlaşılmakla, kendisinde herhangi bir uyuşturucu veya uyarıcı madde ele geçirilemeyen sanığın savunmasının aksine, tanıklar ... ve ...'e uyuşturucu madde sattığına ilişkin tanıklar ... ve ...'ın sonradan döndükleri müdafisiz kolluk beyanları ve teşhis tutanakları ile içeriğine değişik anlamlar yüklenebilecek soyut telefon görüşmeleri dışında, kuşku sınırlarını aşan mahkûmiyete yeterli kesin delil bulunmadığı gözetilmeden, sanığın atılı suçtan beraati yerine mahkûmiyetine karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olup, Konya Bölge Adliye Mahkemesi 3. Ceza Dairesinin 12/04/2019 tarih, 2019/406 esas ve 2019/977 karar sayılı hükmü hukuka aykırı bulunduğundan, 5271 sayılı CMK'nın 302/2. maddesi uyarınca hükmün BOZULMASINA, bozmanın niteliğine göre sanığın SALIVERİLMESİNE, başka bir suçtan hükümlü ya da tutuklu bulunmadığı takdirde salıverilmesinin sağlanması için ilgili Cumhuriyet Başsavcılığına yazı yazılmasına,28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Konya 4. Ağır Ceza Mahkemesine, kararın bir örneğinin Konya Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine, 21/02/2022 tarihinde oy birliği ile karar verildi.
