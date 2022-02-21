@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/10789 E. , 2022/2112 K.
+
+"İçtihat Metni"Uyarlama kararına itiraz üzerine yapılan inceleme sırasında; Fethiye Ağır Ceza Mahkemesiyle İzmir Bölge Adliye Mahkemesi 24. Ceza Dairesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, 5275 sayılı Yasanın 101/3 hükmüne ve İzmir Bölge Adliye Mahkemesi 24. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen Fethiye Ağır Ceza Mahkemesinin 10/03/2021 gün ve 2021/349 Değişik İş sayılı görevsizlik olarak değerlendirilen karar verilmesine yer olmadığına kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/02/2022 tarihinde oy birliğiyle karar verildi.
