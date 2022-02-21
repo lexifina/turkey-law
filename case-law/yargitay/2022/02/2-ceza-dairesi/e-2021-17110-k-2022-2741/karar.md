@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2021/17110 E. , 2022/2741 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK’nın 53. maddesinde öngörülen hak yoksunlukları uygulanırken, 15/04/2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüş, bozma üzerine yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+Dairemizin 09/09/2019 tarihli bozma ilamından önce verilen ve yalnızca sanık müdafii tarafından temyiz edilen 25/09/2018 tarihli kararda sanık hakkında hırsızlık suçundan 5237 sayılı TCK’nın 142/2-e, 43/1, 168/2 ve 62. maddeleri uyarınca hükmolunan erteli 1 yıl 8 ay hapis cezasının, 1412 sayılı CMUK’nın 326/son maddesi uyarınca sanık lehine infaz bakımından kazanılmış hak teşkil ettiği gözetilmeden, bozma üzerine 5237 sayılı TCK’nın 142/2-e, 143, 43/1, 168/2 ve 62. maddeleri uyarınca verilen 2 yıl 1 ay hapis cezasının, erteli 1 yıl 8 ay hapis cezası üzerinden infazı yerine, sanığın 1 yıl 8 ay hapis cezası ile cezalandırılmasına ve sonrasında bu cezanın ertelenmesine karar verilmesi suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, ancak bu aykırılığın 1412 sayılı CMUK’nın 322. maddesine göre düzeltilmesi mümkün olduğundan “Sanık hakkında hırsızlık suçundan 5237 sayılı TCK’nın 142/2-e, 143, 43/1, 168/2 ve 62. maddeleri uyarınca hükmolunan 2 yıl 1 ay hapis cezasının, 1412 sayılı CMUK’nın 326/son maddesi uyarınca kazanılmış hak gözetilerek, infazının erteli 1 yıl 8 ay hapis cezası üzerinden yapılmasına” karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21/02/2022 gününde oybirliğiyle karar verildi.
