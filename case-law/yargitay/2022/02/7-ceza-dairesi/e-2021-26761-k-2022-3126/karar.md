@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/26761 E. , 2022/3126 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5809 sayılı Yasaya muhalefet
+HÜKÜM : ... Asliye Ceza Mahkemesi'nin 30/10/2018 tarihli ve 2015/453 E., 2018/591 K. sayılı ilamının A,1,2,3,4,5,6,7,8. maddeleri çıkarılarak sanık hakkında beraat, Beraat kararı nedeniyle hükmün "C" maddesinde yazılı "Dosyada delil olarak saklanmasına" ibaresi çıkarılarak yerine " karar kesinleştiğinde sanığa iadesine" ibaresinin eklenmesine, hükmün yargılama giderleri ile ilgili "D" maddesi çıkartılarak yerine "verilen beraat kararı nedeniyle yapılan yargılama giderlerinin hazine üzerine bırakılmasına" ibaresi eklenerek düzeltilmesine; diğer yönleri ile usul ve yasaya uygun olan hükme yönelik İstinaf Başvurusunun Esastan Reddine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Ceza Muhakemesi Kanununun 298. maddesinde düzenlenen, "Yargıtay, süresi içinde temyiz başvurusunda bulunulmadığını, hükmün temyiz edilemez olduğunu, temyiz edenin buna hakkı olmadığını ya da temyiz dilekçesinin temyiz sebeplerini içermediğini saptarsa, temyiz istemini reddeder" hükmü karşısında;
+Dava ve duruşmalardan haberdar edildiği halde, kamu davasına usulen müracaatla katılan sıfatı kazanmayan suçtan zarar gören ... Kurumu’nun temyiz hakkı bulunmadığı anlaşılmakla, suçtan zarar gören kurum vekilinin temyiz isteminin CMK'nun 298. maddesi gereğince isteme aykırı olarak REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın ... Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için ... Bölge Adliye Mahkemesi ... Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21/02/2022 tarihinde oy birliğiyle karar verildi.
