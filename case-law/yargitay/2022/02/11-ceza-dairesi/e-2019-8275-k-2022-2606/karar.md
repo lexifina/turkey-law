@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2019/8275 E. , 2022/2606 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Sanığın KDZ. Ereğli 1. Asliye Ceza Mahkemesinin 26.09.2013 tarihli, 2013/229 Esas ve 2013/288 Karar sayılı ilamı ile mühür bozma suçundan TCK'nin 203/1, 62, 52/2, 52/4. maddeleri uyarınca 3000 TL adli para cezası ile cezalandırılmasına müteakip Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 30.04.2014 tarih ve 2014/29698 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 10.11.2014 tarih ve KYB-2014/172846 sayılı ihbarnamesi üzerine 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca kanun yararına bozma isteminde bulunulduğu, Yargıtay 11. Ceza Dairesinin 10.11.2014 tarih ve 2014/3018-18741 sayılı kararıyla "...Karadeniz Ereğli 1. Asliye Ceza Mahkemesinin 26.09.2013 gün ve 2013/229 Esas, 2013/288 sayılı kararının CMK'nin 309. maddesi uyarınca BOZULMASINA, bozma nedenine göre aynı maddenin 4. fıkrasının (d) bendi uyarınca karar verilmesi mümkün görüldüğünden, yüklenen suç unsurları itibariyle oluşmadığından sanığın beraatine, cezanın çektirilmemesine..." karar verildiği ve Yargıtay Cumhuriyet Başsavcılığınca itiraz edilmeksizin kesinleştiği halde mahkeme tarafından yeniden duruşma açılıp 07.04.2015 tarih ve 2015/25-205 sayılı karar ile verilen hükmün hukuken geçersiz olduğu ve temyizen incelenecek hüküm bulunmadığından, dosyanın incelenmeksizin mahalline İADESİNE, 21.02.2022 tarihinde oy birliği ile karar verildi.
