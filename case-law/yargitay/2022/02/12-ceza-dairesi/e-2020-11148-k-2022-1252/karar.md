@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2020/11148 E. , 2022/1252 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan İzmir 10. Ağır Ceza Mahkemesinin 2007/299 Esas – 2010/171 Karar sayılı ceza dosyası kapsamında, davacının uyuşturucu veya uyarıcı madde ticareti yapma ve sağlama ve suç işlemek amacıyla örgüt kurma suçlarından 09.01.2007 – 16.10.2007 tarihleri arasında 280 gün gözaltı ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 13.10.2015 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 14.000,00 TL maddi, 100.000,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece davacı hakkında İzmir 1. Ağır Ceza Mahkemesinin 09.07.2014 tarih, 2010/345 Esas 2011/10 Karar sayılı ek kararı ile başka suçlarından dolayı mahsup yapıldığından bahisle davanın reddine hükmedildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin, sair temyiz itirazlarının reddine, ancak;
+1- Davacının tutuklu kaldığı sürelerin İzmir 1. Ağır Ceza Mahkemesinin 09.07.2014 tarih, 2010/345 Esas 2011/10 Karar sayılı ek kararı ile mahsubuna karar verildiği dikkate alınarak, CMK'nın 144/1-a maddesinin yürürlükten kaldırılması nedeniyle mahsup tazminata engel oluşturmayacak ise de, haklarında mahsup işlemi yapılmayan kişilerle tutukluluğu başka mahkumiyetinden mahsup edilenler arasındaki dengenin, hak ve nesafetin sağlanması gerektiği göz önünde bulundurularak davacı lehine makul bir miktarda tazminata hükmedilmesi gerekirken, hatalı değerlendirme ile yazılı şekilde davanın reddine karar verilmesi,
+2- Gerekçeli karar başlığında dava türünün "Koruma tedbirleri nedeniyle yazminat" yerine "Haksız Tutuklama Nedeniyle Tazminat" olarak gösterilmesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı sair yönleri incelenmeksizin 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 21.02.2022 tarihinde oybirliğiyle karar verildi.
