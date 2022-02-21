@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2022/1548 E. , 2022/2631 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Nüfus kaydının düzeltilmesine ilişkin olarak açılan davada Kuşadası 3. Asliye Hukuk ile Ankara 14. Asliye Hukuk Mahkemeleri’nce ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar Bölge Adliye Mahkemeleri’nin faaliyete geçmesinden sonra verilmiş ise de iki farklı Bölge Adliye Mahkemesi’nin yargı çevresinde kalan Mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanun'un 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan Adlî Yargı İlk Derece Hukuk Mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava, nüfus kaydının düzeltilmesi istemine ilişkindir.
+Kuşadası 3. Asliye Hukuk Mahkemesi’nce, davalı ... nun nüfus kaydında anne ve baba adının düzeltilmesi talep edildiği, bu haliyle yetkili mahkemeyi nüfus kaydında düzeltme istenen davalının yerleşim yeri adresine göre belirlemek gerektiği, adres araştırma formuna göre de, davalı ... 'nun yerleşim yeri adresi "Büyükesat Mahallesi, Uğur Mumcu Caddesi, Kapı No:95/11 Çankaya/Ankara" olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+Ankara 14. Asliye Hukuk Mahkemesi’nce, davacı ...'in 5490 sayılı Nüfus Hizmetleri Kanunu'nun 36/1-a maddesi gereğince düzeltmeyi isteyen şahıs olduğu ve yerleşim yerinin Kuşadası olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+Somut olayda, davacının anne ve babasının davalının anne ve babası olmaması nedeniyle davalının nüfus kaydında anne ve baba adının tashihine karar verilmesi talep edilmiştir.
+5490 sayılı Nüfus Hizmetleri Kanunu'nun 36. maddesinin 1/a bendine göre nüfus kayıtlarına ilişkin düzeltme davaları, düzeltmeyi isteyen şahıslar ile ilgili resmî dairenin göstereceği lüzum üzerine Cumhuriyet Savcıları tarafından yerleşim yeri adresinin bulunduğu yerdeki görevli Asliye Hukuk Mahkemesi’nde açılması gerekir. Bu yer mahkemesinin yetkisi itiraza tabi olmayıp kamu düzenine ilişkin kesin yetkidir. Dolayısıyla mahkemece itiraz olup olmadığına bakılmaksızın bu husus mahkemece resen gözetilir.
+Dosya kapsamından, nüfus kaydının düzeltilmesi istenilen ...'nun yerleşim yeri adresinin “Çankaya/Ankara ” olduğu anlaşılmaktadır. Bu nedenle davanın Ankara 14. Asliye Hukuk Mahkemesi’nde görülüp, sonuçlandırılması gerekmektedir.
+Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddesi ve 5235 sayılı Kanun'un 36/3. maddesi gereğince Ankara 14. Asliye Hukuk Mahkemesi'nin YARGI YERİ OLARAK BELİRLENMESİNE, 21/02/2022 gününde oybirliğiyle karar verildi.
