@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2021/7768 E. , 2022/2949 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen 16/04/2019 tarih ve 2019/İHK-4077 sayılı kararın , süresi içinde davacı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili;davalı ... nezdinde genişletilmiş kasko poliçesi ile sigortalı bulunan aracın,davacının içerisinde yolcu olarak bulunduğu araçla çarpışması nedeniyle 26/11/2016 meydana gelen trafik kazası neticesinde davacının yaralandığını ve çok büyük sıkıntılar yaşadığını, manevi tazminat ödenmesi talebiyle sigorta şirketine yapmış oldukları başvurunun sonuçsuz kaldığını, beyanla fazlaya ilişkin haklarını saklı tutarak 125.000,00 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili;başvurunun reddini talep etmiştir.
+Uyuşmazlık Hakem Heyetince; başvurunun kısmen kabulüne, 50.000,00 TL manevi tazminatın 13.07.2018 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan alınarak davacıya ödenmesine, fazlaya ilişkin istemin reddine,karar verilmiş, karara karşı davalı vekili tarafından yapılan itiraz üzerine İtiraz Hakem Heyetince;davalı vekilinin itirazının kısmen kabulüne;Uyuşmazlık Hakem Heyeti kararının kaldırılmasına, Başvurunun kısmen kabulü ile 30.000,00 TL manevi tazminatın 13.07.2018 tarihinden itibaren işleyecek avans faiziyle birlikte davalı tarafından başvuru sahibine ödenmesine, fazlaya ilişkin istemin reddin karar verilmiş, itiraz hakem heyeti kararı davacı vekili tarafından süresi içerisinde temyiz edilmiştir.
+5684 sayılı Sigortacılık Yasasının 30/12.maddesi gereği sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1/6/1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir.
+40.000,00 TL'lik kesinlik sınırı, davacı yönünden reddedilen miktara göre belirlenecektir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince başvurunun kısmen kabulü ile 50.000,00 TL manevi tazminata hükmedildiğine, davalı vekilinin itirazı üzerine İtiraz Hakem Heyetince davalı itirazlarının kısmen kabulü ile uyuşmazlık hakem kararının kaldırılarak, başvurunun kısmen kabulü ile 30.000,00 TL manevi tazminata hükmedildiğine karar verildiğine,Uyuşmazlık Hakem Heyeti tarafından verilen karara karşı davacı tarafın itiraz etmemiş olmasına göre, itiraz hakem heyeti kararı ile davacı aleyhine reddedilen kısım miktar itibariyle kesin niteliktedir.
+Bu nedenle, davacı tarafın temyiz isteminin miktar yönünden reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz dilekçesinin, kararın kesin olması nedeniyle REDDİNE, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 21/02/2022 gününde oybirliğiyle karar verildi.
