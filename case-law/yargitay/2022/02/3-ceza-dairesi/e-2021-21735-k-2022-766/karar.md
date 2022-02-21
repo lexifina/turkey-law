@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2021/21735 E. , 2022/766 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Basit yaralama
+Hüküm : TCK'nın 86/2-3-e, 35, 58. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Mahkeme kararındaki nitelendirmeye, 2797 sayılı Yargıtay Kanununa 6572 sayılı Kanunun 27. maddesi ile eklenen geçici 14. maddesi hükmüne ve 28.01.2022 tarih ve 31733 sayılı Resmi Gazete'de yayımlanan Yargıtay Büyük Genel Kurulunun 26.01.2022 tarih ve 2022/1 sayılı kararındaki iş bölümüne göre ve Yargıtay Birinci Başkanlık Kurulunun 08.01.2022 tarihli kararına göre işin incelenmesi Yargıtay Yüksek 1. Ceza Dairesine ait olmakla; Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 21.02.2022 tarihinde oybirliğiyle karar verildi.
