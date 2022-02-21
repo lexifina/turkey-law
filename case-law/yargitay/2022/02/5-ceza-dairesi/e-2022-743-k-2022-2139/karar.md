@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/743 E. , 2022/2139 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma, göçmen kaçakçılığı ve resmi belgede sahtecilik suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Yalova 2. Ağır Ceza Mahkemesiyle İstanbul 32. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 32. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yalova 2. Ağır Ceza Mahkemesinin 16/07/2021 gün ve 2021/184 E. 2021/249 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/02/2022 tarihinde oy birliğiyle karar verildi.
