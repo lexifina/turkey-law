@@ -1,0 +1,6 @@
+5. Hukuk Dairesi 2022/1722 E. , 2022/2654 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Her ne kadar dosya yargı yeri belirlenmesi istemine ilişkin olarak Dairemize gönderilmiş ise de dosyanın incelenmesi neticesinde;
+Yargı yeri belirlenmesini gerektiren sebeplerden; 6100 sayılı HMK'nın 21/c maddesi gereğince iki mahkeme de görevsizlik kararı verir ve bu kararlar kanun yoluna başvurulmaksızın kesinleşirse, düzenlemesi dikkate alındığında Aydın Asliye Ticaret Mahkemesi 21.12.2021 tarih, 2021/577 E. 2021/222 K. sayılı kararıyla görevsizlik kararı verildiği, anılan kararın davalılar vekili tarafından 30.12.2021 tarihli dilekçe ile temyiz edildiği anlaşılmaktadır. Hal böyle olunca yargı yeri belirlenmesi şartlarının mevcut olmadığı anlaşılmakla ilgili mahkeme kararının temyiz edildiği dikkate alındığında dosya içeriğine ve temyizin kapsamına göre, uyuşmazlığın hizmet alım sözleşmesinden kaynaklanan alacak istemine ilişkin olup, bu nitelikteki davayı temyizen inceleme görevi Yargıtay Birinci Başkanlık Kurulu'nun 26.01.2022 tarih ve 2022/1 sayılı kararı uyarınca Yargıtay 6. Hukuk Dairesi'ne ait bulunduğundan, dosyanın, anılan Daire Başkanlığı’na GÖNDERİLMESİNE, 21/02/2022 gününde oybirliğiyle karar verildi.
