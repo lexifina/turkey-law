@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/10800 E. , 2022/2118 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve resmi belgenin düzenlenmesinde yalan beyan suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 9. Asliye Ceza Mahkemesiyle Ankara 42. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 42. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 9. Asliye Ceza Mahkemesinin 01/02/2019 gün ve 2019/47 E. 2019/43 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/02/2022 tarihinde oybirliğiyle karar verildi.
