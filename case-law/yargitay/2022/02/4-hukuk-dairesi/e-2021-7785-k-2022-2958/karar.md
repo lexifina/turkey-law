@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/7785 E. , 2022/2958 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında İtiraz Hakem Heyetince verilen 30/01/2020 tarih, 2020/İHK-2162 sayılı kararın , süresi içinde davacı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili;davalı ... nezdinde ... poliçesi ile sigortalı bulunan,davacının içerisinde yolcu olarak bulunduğu araçla,dava dışı aracın çarpışması neticesinde 18/07/2009 tarihinde meydana gelen trafik kazasında, müvekkilinin yaralandığını ve malul kaldığını, maluliyeti nedeniyle tazminat ödenmesi talebiyle yapmış oldukları başvurunun sonuçsuz kaldığını, beyanla fazlaya ilişkin haklarını saklı tutarak şimdilik 41.000 TL sürekli iş göremezlik ve geçici iş göremezlik tazminatının davalıdan tahsiline karar verilmesini talep etmiş, 27/08/2019 tarihli dilekçesiyle talebini 82.934 TL’ye yükseltmiştir.
+Davalı vekil;davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kabulü ile 80.748,00TL sürekli iş göremezlik ve 2.186,00TL geçici iş göremezlik olmak üzere toplam 82.934,00TL tazminatın 21/05/2019 tarihinden itibaren işleyecek yasal faiziyle birlikte, sigorta şirketinden alınarak başvuru sahibine verilmesine,,karar verilmiş, bu karara karşı davalı vekili tarafından İtiraz Hakem Heyeti nezdinde itiraz etmiştir.
+Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince, dava tarihi itibariyle 8 yıllık uzatılmış ceza zamanaşımı süresinin dolmuş olduğu gerekçesiyle, davalı ... vekilinin itirazının kabulüne, Uyuşmazlık Hakem Heyeti kararının kaldırılmasına,başvurunun zamanaşımı sebebiyle esastan reddine, karar verilmiş, itiraz hakem heyeti kararı davacı vekili tarafından süresi içerisinde temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan İtiraz Hakem Heyeti kararının ONANMASINA ve aşağıda dökümü yazılı 26,30 TL kalan onama harcının temyiz eden davacıdan alınmasına 21/02/2022 gününde oybirliğiyle karar verildi.
