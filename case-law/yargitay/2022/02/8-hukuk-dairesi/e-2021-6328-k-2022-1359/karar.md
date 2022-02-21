@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/6328 E. , 2022/1359 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi .... Hukuk Dairesi
+
+Taraflar arasında ... 2. Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hükme karşı davacı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi .... Hukuk Dairesince istinaf başvurusunun kabulüne, İlk Derece Mahkemesi kararının kaldırılarak davanın usulden reddine karar verilmiş olup, bu kez davacı tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Kullanım kadastrosu sonucunda, ... İlçesi ... Mahallesi çalışma alanında bulunan 1471 ada 6 parsel sayılı 353,31 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmazın bahçe olarak 25 yıldan beri ...’in kullanımında olduğu şerhi yazılarak Hazine adına tespit ve tescil edildikten sonra, yargılama sırasında 6292 sayılı Kanun uyarınca 26.05.2016 tarihinde ... Belediye Başkanlığına satılarak tapuda kayden intikal ettirilmiştir.
+Davacı ..., çekişmeli taşınmazın kendi fiili kullanımında olduğunu ileri sürerek, adına kullanıcı şerhi verilmesi istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın kesin hüküm nedeniyle reddine karar verilmiş; hükmün, davacı tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince istinaf başvurusunun kabulüne, İlk Derece Mahkemesi kararının kaldırılarak davanın usulden reddine karar verilmiş ve iş bu karar, davacı tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 35,90 TL peşin harcın onama harcına mahsubu ile kalan 44,80 TL'nin temyiz eden davacı ...'dan alınmasına 21.02.2022 tarihinde oy birliğiyle karar verildi.
