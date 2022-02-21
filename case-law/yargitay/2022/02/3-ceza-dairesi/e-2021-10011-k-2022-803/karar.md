@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2021/10011 E. , 2022/803 K.
+
+"İçtihat Metni"İlk Derece Mahkemesi : Adana 13. Ağır Ceza Mahkemesinin 11.06.2018 tarih ve 2017/15 - 2018/171 sayılı kararı
+Suç : Silahlı terör örgütüne yardım etme 16/12/2014 sanık ... yönünden
+Hüküm : TCK'nın 314/3 ve 220/7. maddeleri delaletiyle 314/2, 220/7-2. cümle, 3713 sayılı Kanunun 5/1. TCK'nın 62, 53 (sanık ... yönünden), 63. maddeleri uyarınca mahkumiyet kararlarına yönelik istinaf başvurularının düzeltilerek esastan reddi
+
+Bölge Adliye Mahkemesince kesin olarak verilen hükümler, 24.10.2019 tarihinde Resmî Gazetede yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK’nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen geçici 5. maddesinin 1/f bendinde belirtilen süre içerisinde temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararların niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan inceleme sonunda;
+Yargılama sürecindeki usuli işlemlerin Kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık ... ile sanık ... müdafiinin temyiz dilekçelerinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davalarının esastan reddiyle hükümlerin ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Adana 13. Ağır Ceza Mahkemesi'ne, kararın bir örneğinin bilgi için Adana Bölge Adliye Mahkemesi 2. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 21.02.2022 tarihinde oybirliğiyle karar verildi.
