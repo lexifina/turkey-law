@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/3370 E. , 2022/1401 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Mükerrer Kadastro
+K A R A R
+Temyiz incelemesine esas olmak üzere;
+1.Davacıya (Kadastro Müdürlüğü tarafından mükerrer kadastro olduğunun tespiti ve yapılacak düzeltme işlemi için verilen süre), kendisine ait ... Köyü 242 ada 16 parsel (eski 127 ada 1 parsel) sayılı taşınmazın, ... Köyü 146 ada 1 parsel (eski 4978) sayılı taşınmaz ile mükerrer olduğunun bildirildiğinin belirtildiği ancak bu bildirime ilişkin belgelerin dosya içerisinde bulunmadığı anlaşılmakla, belirtilen mükerrer kadastro nedeniyle iptal işlemine ilişkin tüm bilgi ve belgenin (teknik rapor, raporun eki olan krokiler vs.) onaylı örnekleri ile bu işlemin taraflara tebliğine ilişkin tebliğ – tebellüğ belgelerinin getirtilerek dosya arasına konulması,
+2.Dosya kapsamından dava konusu taşınmazların bulunduğu bölgede yapılan uygulama kadastrosu sırasında çekişmeli taşınmazların da uygulama kadastrosuna konu edildiği anlaşıldığından, ... Köyü 242 ada 16 parsel (eski 127 ada 1 parsel) sayılı taşınmazın, ... Köyü 146 ada 1 parsel (eski 4978) sayılı taşınmazlara ait uygulama kadastro tutanaklarının onaylı örnekleri ile taşınmazlara ait uygulama kadastro paftasının, ölçü krokilerinin, ölçü cetvelinin ve diğer tüm eklerinin getirtilerek dosya içerisine konulması,
+3.Çekişmeli taşınmazların kadastro tespit tutanaklarının onaylı örnekleri (eksiksiz olarak) ile taşınmazların kadastro sonucu oluşan tapu kayıtlarının tesislerinden itibaren tüm tedavüllerinin (tüm tedavülleri takip edilebilecek şekilde tapu kütük sayfalarının) onaylı örneklerinin, hükmen kesinleşmeler varsa mahkeme ilamları ile ... ilamlarının onaylı örneklerinin ilgili yerlerden getirtilerek dosyasına konulması,
+4.Çekişmeli taşınmazlara ait tesis kadastrosu paftalarının (ayrı ayrı), bu taşınmazların tesis kadastrosu sırasında tanzim edilen orijinal ölçü krokilerinin okunaklı ve büyütülmüş örneği ile ölçü çizelgesi örneğinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 21.02.2022 tarihinde oy birliğiyle karar verildi.
