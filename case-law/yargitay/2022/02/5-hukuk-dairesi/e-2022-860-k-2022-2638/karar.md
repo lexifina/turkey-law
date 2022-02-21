@@ -1,0 +1,6 @@
+5. Hukuk Dairesi 2022/860 E. , 2022/2638 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dosyanın incelenmesi ile taraflar arasında görülen dava sırasında davacı tarafından reddi hakim talebine ilişkin merci tarafından verilen karara karşı davacı tarafından istinaf başvurusunda bulunulması üzerine İstanbul Bölge Adliye Mahkeme 37. Hukuk Dairesi’nin, 05/10/2021 tarihli, 2021/1973 E., 2021/1451 K. sayılı kararı ile HMK’nın 353/1-b-2 maddesi uyarınca; Bakırköy 3. Asliye Hukuk Mahkemesi’nin 2021/19 Değişik İş Esas ve 2021/21 Değişik İş Karar sayılı kararının kaldırılmasına, davacının reddi hakim talebinin reddine, HMK’nın 42/4 maddesinde öngörülen koşullar mevcut olmadığından davacı hakkında disiplin para cezası tayinine yer olmadığına kesin olmak üzere karar verilmiş, davacı tarafından temyiz yoluna başvurulması üzerine ise İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesi’nce temyiz başvurusunun değerlendirilmesi gerekirken Bakırköy 3. Asliye Hukuk Mahkemesi 29/11/2021 tarihli temyiz başvurusu değerlendirme kararıyla temyiz talebinin reddine karar verildiği anlaşılmakla davacı tarafın temyiz başvurusunun İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesi’nce değerlendirilmek üzere dosyanın MAHALLİNE İADESİNE, 21/02/2022 gününde oybirliğiyle karar verildi.
