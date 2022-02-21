@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2022/1760 E. , 2022/2689 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+Taraflar arasındaki davada ... 1. Asliye Hukuk (Asliye Ticaret Mahkemesi Sıfatıyla) ve ... Asliye Ticaret Mahkemeleri'nce ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belli edilmesi için gönderilen dosya içindeki tüm belgeler incelendi gereği düşünüldü:
+- K A R A R -
+Dava, davacının kullanmış olduğu ticari krediler nedeniyle çeşitli adlar altında yapılan kesintilerin istirdadı istemine ilişkindir.
+... 1. Asliye Hukuk (Asliye Ticaret Mahkemesi Sıfatıyla) Mahkemesi'nce, Hakimler ve Savcılar Genel Kurulu’nun 07/07/2021 tarihli ve 608 sayılı kararı ile 01/09/2021 tarihi itibariyle ... Asliye Ticaret Mahkemesi’nin faaliyete geçirildiği gerekçesiyle görevsizlik kararı verilmiştir.
+... Asliye Ticaret Mahkemesi'nce ise, Hakimler ve Savcılar Genel Kurulu’nun 07/07/2021 tarihli ve 608 sayılı kararında halihazırda açılmış davaların yeni kurulan mahkemeye devredileceğine ilişkin bir düzenlemenin mevcut olmadığı gerekçesiyle yetkisizlik kararı verilmiş, dosya yargı yerinin belirlenmesi için Dairemize gönderilmiştir. Hakimler ve Savcılar Genel Kurulu’nun 07/07/2021 tarihli ve 608 sayılı kararıyla 01/09/2021 tarihi itibariyle ... Asliye Ticaret Mahkemesi’nin faaliyete geçirildiği, davanın 08/02/2016 tarihinde açıldığı, 07/07/2021 tarihli ve 608 sayılı kararda derdest dosyaların devredileceği yönünde bir ibare bulunmadığı anlaşıldığından, dosyanın ... 1. Asliye Hukuk Mahkemesi’nce Asliye Ticaret Mahkemesi sıfatıyla görülerek sonuçlandırılması gerekmektedir.
+Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... 1. Asliye Hukuk (Asliye Ticaret Mahkemesi Sıfatıyla) Mahkemesi’nin YARGI YERİ OLARAK BELİRLENMESİNE, 21/02/2022 gününde oybirliğiyle karar verildi.
