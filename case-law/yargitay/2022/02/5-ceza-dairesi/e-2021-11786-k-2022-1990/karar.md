@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11786 E. , 2022/1990 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; ... 12. Ağır Ceza Mahkemesiyle ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nin 18/2. maddesi hükmüne göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 13/04/2021 gün ve 2021/85 E. 2021/92 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/02/2022 tarihinde oy birliğiyle karar verildi.
