@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/3962 E. , 2022/1371 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi . Hukuk Dairesi
+
+Taraflar arasında ... .... Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hüküm davalı Hazine vekili tarafından istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi .... Hukuk Dairesince, istinaf başvurusu esastan reddedilmiş olup, bu kez davalı Hazine vekilince Bölge Adliye Mahkemesi kararı temyiz edilmekle; dosya incelendi, gereği düşünüldü:
+K A R A R
+Kullanım kadastrosu sırasında, ... ilçesi ... Mahallesi çalışma alanında bulunan 839 parsel sayılı 1.714 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve 1985 yılından beri ...’in kullanımında olduğu şerhi verilerek, tarla niteliği ile Hazine adına tespit edilmiştir.
+Davacı ..., taşınmazın kullanıcısının kendisi olduğunu öne sürerek, adına kullanıcı şerhi verilmesi istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne, 839 numaralı parselde ... adına kayıtlı olan zilyetlik şerhinin iptali ile davacı ... adına zilyetlik şerhi düşülmesine, davacının muhdesat aidiyeti talebinin atiye bırakılması nedeni ile muhdesatın aidiyeti konusunda karar verilmesine yer olmadığına karar verilmiş, hükme karşı davalı Hazine vekili tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine karar verilmiş ve ... bu karar, davalı Hazine vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirilmesine göre yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, harçtan muaf olduğundan Hazineden harç alınmasına yer olmadığına, 21.02.2022 tarihinde oy birliğiyle karar verildi.
