@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2021/7921 E. , 2022/1344 K.
+
+"İçtihat Metni"MAHKEMESİ : ERZURUM BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı Erzurum Bölge Adliye Mahkemesi 1. Hukuk Dairesinden verilen 20/04/2021 tarihli ve 2019/439 Esas, 2021/663 Karar sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+-KARAR-
+Miktar veya değeri kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362. maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366 . maddesi atfıyla aynı Kanun’un 352. maddesinin birinci fıkrasının (b) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+Hemen belirtilmelidir ki, pay oranında açılan muris muvazaası hukuksal nedenine dayalı tapu iptali-tescil davalarında davacılar arasında zorunlu dava arkadaşlığı bulunmayıp ihtiyari dava arkadaşlığı bulunduğundan, dava değerinin davayı açan mirasçı veya mirasçıların her birinin payına isabet eden değer olacağı kuşkusuzdur.
+Dosya içeriğine göre, dava konusu taşınmazın keşfen saptanan toplam 144.578,59 TL değeri üzerinden davacının 9/96 miras payına karşılık gelen değer 13.554,24 TL olmakla, temyize konu edilen bu miktar Bölge Adliye Mahkemesinin karar tarihi itibariyle kesinlik sınırı olan 78.630,00 TL'nin altında kalmaktadır.
+SONUÇ: Yukarıda açıklanan nedenle, davacı vekilinin temyiz dilekçesinin REDDİNE, peşin alınan temyiz harcının istek halinde yatırana iadesine, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de kararı veren Bölge Adliye Mahkemesine gönderilmesine, 21/02/2022 tarihinde kesin olmak üzere oy birliğiyle karar verildi.
