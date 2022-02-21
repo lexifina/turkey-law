@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2021/7620 E. , 2022/1238 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 17/10/2019 tarihli ve 7188 sayılı Kanunun 24. maddesi yeniden düzenlenmiş olan “Basit Yargılama Usulü” başlıklı 251. maddenin 1. fıkrasında yer alan “Asliye Ceza Mahkemesince iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı 2 yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir." şeklindeki düzenlemeye göre basit yargılama usulünün uygulanıp uygulanmama takdirinin mahkemeye bırakıldığı, bozma ilamına uyularak yapılan yargılamada basit yargılama usulünün uygulanmamasına karar verildiği anlaşılmakla yapılan incelemede;
+5275 sayılı Kanunun 108/3. maddesi hükmü uyarınca ikinci kez tekerrür hükümlerinin uygulanması durumunda hükümlünün koşullu salıvermeden yararlanamayacağı göz önüne alınarak, trafik güvenliğini tehlikeye sokma suçundan kurulan hükümde, sanığa ait tekerrüre esas alınan ... 5. Sulh Ceza Mahkemesinin 13.07.2010 tarih ve 2009/568 esas, 2010/903 karar sayılı 10 ay hapis cezası ile mahkumiyetine ilişkin ilamında TCK'nın 58. maddesinin uygulandığı anlaşılmakla, ikinci kez mükerrir olan sanık hakkında hükmedilen cezanın, ikinci kez mükerrir olduğu belirtilmeksizin mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi ile yetinilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Sanığın sevk ve idaresindeki araçla seyir halindeyken kolluk tarafından yapılan alkol kontrolünde 1.84 promil alkollü olduğunun tespit edildiği olayda,
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kararın usul ve yasaya aykırı olduğuna dair temyiz itirazının reddi ile hükmün isteme uygun olarak ONANMASINA, 21/02/2022 tarihinde oybirliği ile karar verildi.
