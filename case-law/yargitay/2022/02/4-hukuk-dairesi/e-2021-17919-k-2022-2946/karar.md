@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/17919 E. , 2022/2946 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen 2021/İHK-3103 sayılı kararın, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+KARAR
+6100 sayılı HMK m. 314/2 “(Ek:22/7/2020-7251/30 md.) Sulh, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve İlk Derece Mahkemesi veya bölge adliye mahkemesince sulh doğrultusunda ek karar verilir. (3) (Ek:22/7/2020-7251/30 md.) Sulh, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı sulh hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir.” düzenlemesini içermektedir.
+Dosyanın incelenmesinde; davacı (başvuran) vekili Av....’ün 28/10/2021 tarihli dilekçesi ile talebe konu ihtilafa ilişkin olarak, davalı ...Ş. aleyhine ikame dilen davada karşı tarafla sulh olunduğunu bildirdiği, davalı (karşı taraf) vekilinin de 01/11/2021 tarihli dilekçesiyle davacı taraf ile yürütülen sulh görüşmeleri sonucunda, uyuşmazlık konusu tazminat tutarı ve bunun fer’ileri üzerinde anlaşma sağlandığını ve hesaplanan tazminatın davacı vekili hesabına ödendiğini bildirdiği ancak, sulhe dair belgelerin taraflarca beyan dilekçelerine eklenmediği anlaşılmıştır.
+Açıklanan nedenlerle, davalı taraf temyizinin bu aşamada incelenmesine yer olmadığına, İtiraz Hakem Heyetince tarafların sulh beyanına ilişkin olarak gerekli belgeler dosya içine alınarak, bu hususta ek karar verilebilmesi için dosyanın İtiraz Hakem Heyeti kararının saklanması kararını veren İstanbul Anadolu 9. Asliye Ticaret Mahkemesine İŞLEMSİZ İADESİNE 21/02/2022 gününde oybirliğiyle karar verildi.
