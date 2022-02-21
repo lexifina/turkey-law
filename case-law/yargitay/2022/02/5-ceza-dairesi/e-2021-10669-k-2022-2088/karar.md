@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/10669 E. , 2022/2088 K.
+
+"İçtihat Metni"Mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 113/A maddesine muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Alanya 6. Asliye Ceza Mahkemesiyle Alanya 2. Asliye Hukuk Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Alanya 2. Asliye Hukuk Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen Alanya 6. Asliye Ceza Mahkemesinin 12/01/2015 gün ve 2014/891 E. 2015/27 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/02/2022 tarihinde oybirliğiyle karar verildi.
