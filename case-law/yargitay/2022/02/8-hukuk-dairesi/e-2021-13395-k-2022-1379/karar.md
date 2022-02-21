@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2021/13395 E. , 2022/1379 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVA TÜRÜ : Kadastro Tespitine İtiraz
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kısmen kabul kısmen reddine karar verilmiş olup hükmün davalı Hazine vekili tarafından temyiz edilmesi üzerine; dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... ili ... ilçesi ... Köyü çalışma alanında bulunan 3653 parsel sayılı taşınmaz davalı ...; 3654 parsel sayıl taşınmaz davalı ... ...; 3655 parsel sayılı taşınmaz davalı İhsan ...; 7572 parsel sayılı taşınmaz davalılar ... ve ... Onay; 7573 parsel sayıl taşınmaz ...; 7574 parsel ... Onay ve müşterekleri adlarına, 2067 ve 3200 parseller ise malik haneleri boş bırakılarak tespit edilmişlerdir.
+Kadastro tespitinden önce Asliye Hukuk Mahkemesinde açılan tescil davası, dava konusu edilen tüm parseller yönünden haklarında kadastro tutanağı düzenlendiği gerekçesiyle görevsizlik kararı verilerek Kadastro Mahkemesine devredilmiştir.
+Kadastro Mahkemesince, çekişme konusu parsellere davalıdır şerhi işlenmek suretiyle yapılan yargılama sonunda, dava konusu 3200, 3653, 3654, 3655, 2067 parsel sayılı taşınmazların, 01.07.1874 doğumlu ...'ın mirasının toplamda 1920 pay kabul edilerek mirasçıları olan ... ve ...'nin çocukları olan ..., ... ....kızı ...'a 35 hisse, ... ve ... çocukları ..., ... (Onay) ve ...'a 35'er hisse olmak üzere tapuya kayıt ve tesciline, malik hanelerinin bu şekilde doldurulmasına; dava konusu 7572, 7573 ve 7574 parsel sayılı taşınmazların ise mera olarak sınırlandırılmasına ve mera özel siciline kaydına, malik hanelerinin bu şekilde doldurulmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre yerinde olmayan temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince ... ilamının tebliğinden itibaren 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, harçtan muaf olduğundan Hazineden harç alınmasına yer olmadığına, 21.02.2022 tarihinde oy birliğiyle karar verildi.
