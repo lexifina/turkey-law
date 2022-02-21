@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2021/28957 E. , 2022/3020 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1.15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği gözetilerek, talimat mahkemesince sanığa suça konu eşyanın gümrüklenmiş değerinin iki katı tutarı olan 4.003,46 TL'yi ödeyip ödemeyeceği ihtar edildikten sonra sanığın belirtilen miktarı ödeyeceğini bildirerek anılan miktarı hükümden önce 13.11.2020 tarihinde yatırdığına ilişkin makbuzu dosyaya ibraz etmesi karşısında, suç tarihinde kaçakçılık suçundan mükerrir olmayan sanık hakkında, soruşturma aşamasında etkin pişmanlıktan yaralanmak isteyip istemediği hususunda ihtar yapılmadığı da nazara alınarak, 5607 sayılı Yasanın 5/2. maddesi uyarınca cezasında 1/2 oranında etkin pişmanlık indiriminin yapılması gerekirken, yasal koşulları oluşmadığından bahisle etkin pişmanlık düzenlemesinin uygulanmasına yer olmadığına karar verilmesi,
+2. Hükmün açıklanmasının geri bırakılmasına karar verilmesini talep ettiğini beyan eden, adli sicil kaydı bulunmayan ve Gümrük İdaresince hesaplanan kaçak eşyanın gümrüklenmiş değerinin iki katı olan miktarı da kamu veznesine ödediği anlaşılan sanık hakkında, giderilmesi gereken kamu zararının gözetilerek, yazılı şekilde zararın giderilmediği gerekçesiyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 21.02.2022 tarihinde oy birliğiyle karar verildi.
