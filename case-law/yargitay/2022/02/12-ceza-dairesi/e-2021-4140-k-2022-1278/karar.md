@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2021/4140 E. , 2022/1278 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 223/2-c maddesi gereği beraat (Her iki sanık hakkında)
+
+Taksirle yaralama suçundan sanıkların beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosyada mevcut cd görüntüleri, taraf anlatımları, olayın oluş şekli, bilirkişi raporu birlikte değerlendirildiğinde mahkemenin verdiği kararda bir isabetsizlik görülmediğinden yeniden rapor alınması gerektiğinden bahisle bozma öneren tebliğnamedeki görüşe iştirak edilmemiştir.
+Sanık ... idaresindeki otomobille, gündüz vakti, meskun mahalde, bölünmüş asfalt kaplama caddede orta şeritte seyrederken, üç yönlü ışık kontrollü kavşağa geldiğinde, ışıkların yeşil yanmasından dolayı durmaksızın geçiş yaptığı esnada, aracının sağ ön kısmıyla, dosyada mevcut cd görüntülerinden kendisine hitap eden kırmızı ışığa rağmen sola u dönüşü yapacak olan araçlara yanan kırmızı ışığa aldanarak babasının elinden hızla kurtulan ve sanığın gidiş yönüne göre soldan sağa doğru koşarak geçmeye çalıştığı görülen 2005 doğumlu Samir'e çarptığı, çarpmanın etkisiyle sağa doğru savrulan yayaya, sağ şeritte seyretmekte olan sanık ... idaresindeki otomobilin ön kısmıyla çarpması sonucu Samir'in hayati tehlike geçirecek şekilde yaralandığı olayda, keşif üzerine alınan trafik bilirkişi raporunda da bildirildiği üzere hız ihlali yaptıklarına dair tespit yapılamayan ve başka bir trafik kuralına da aykırılıkları bulunmayan yeşil ışıkta geçmekte olan sanıklar hakkında mahkemece kusurları bulunmadığından bahisle beraat kararı verilmesinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre katılan vekilinin sanıklar hakkında mahkumiyet kararı verilmesi gerektiğine dair temyiz itirazlarının reddi ile hükmün isteme aykırı olarak ONANMASINA, 22/02/2022 tarihinde oy birliğiyle karar verildi.
