@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11899 E. , 2022/2157 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık, nitelikli yağma ve kişiyi hürriyetinden yoksun bırakma suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Edirne 1. Ağır Ceza Mahkemesiyle Çanakkale 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Edirne 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çanakkale 1. Ağır Ceza Mahkemesinin 12/07/2021 gün ve 2021/399 E. 2021/403 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/02/2022 tarihinde oy birliğiyle karar verildi.
