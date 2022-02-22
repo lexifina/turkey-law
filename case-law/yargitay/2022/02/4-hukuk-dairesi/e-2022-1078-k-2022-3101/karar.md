@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2022/1078 E. , 2022/3101 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazasından kaynaklanan yaralanma nedeniyle maddi tazminat istenmesi üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; davacının davasının kısmen kabulüne dair verilen kararın davalı vekilinin başvurusu üzerine yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davalı vekilinin itirazının kısmen kabulüne dair verilen 24/09/2021 günlü kararın Yargıtay’ca incelenmesi davacı ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Hakem kesinlik sınırı 5684 sayılı Sigortacılık Kanunu'nun 30. maddesinin 12. fıkrası gereği Sigorta Tahkim Komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1/6/1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir. Davalı vekilinin Uyuşmazlık Hakem Heyeti kararına itirazı üzerine İtiraz Hakem Heyeti, başvurunun 5.133,60 TL kısmen kabulüne, 38.598,01 TL kısmının reddine karar verdiğine göre 40.000,00 TL'lik kesinlik sınırı olduğundan, davacı lehine kabul edilen tazminat miktarı ile red edilen miktar itibariyle karar kesin niteliktedir. Davacı ve davalı yönünden temyiz isteminin miktar yönünden reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekili ve davalı vekilinin temyiz dilekçesinin İtiraz Hakem Heyeti kararının kesin olması nedeniyle REDDİNE, peşin alınan harcın istek halinde temyiz eden davacı ve davalıya geri verilmesine 22/02/2022 gününde oybirliğiyle karar verildi.
