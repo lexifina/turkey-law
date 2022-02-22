@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2020/16287 E. , 2022/2900 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali, genel güvenliğin kasten tehlikeye sokulması
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Katılan sıfatını alabilecek surette hırsızlık ve konut dokunulmazlığının ihlali suçlarından zarar gördüğü anlaşılan şikayetçi ...’ın kollukta 12.02.2015 tarihinde alınan beyanında bildirdiği bilinen en son adresinin “... Mahallesi ... Caddesi, ... Sokak, ... No:3/9 .../Kayseri” olduğu halde duruşma gününü bildiren davetiyenin, şikayetçi MERNİS adresi olan “.. Mahallesi ... Sokak No:15 İçkapı No:1 .../Kayseri” adresine 19.11.2015 tarihinde Tebligat Kanunu’nun 21/2. maddesine göre tebliğ edildiği; böylece duruşma gününü bildiren davetiyenin şikayetçi ...’a usulüne uygun olarak tebliğ edilmediği bu nedenle şikayetçinin 5271 sayılı CMK’nın 234/2-b.1 maddesine aykırı şekilde sanık hakkında açılan davalardan usulünce haberdar edilmediği ve davaya katılabilmesi için olanak tanınmadığı, fiziki dosyada ve UYAP’ta yapılan incelemede ise, gerekçeli kararın şikayetçi ...’a hiç tebliğe çıkarılmadığı anlaşılmakla, öncelikle şikayetçi ...’ın bildirdiği ve bilinen son adresine gerekçeli kararın tebliğe çıkarılması, bu adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde ise şikayetçinin adres kayıt sisteminde bulunan yerleşim yeri adresi (MERNİS adresi) belirlenerek gerekçeli kararın bu adrese tebliği ile buna ilişkin tebliğ evrakı ile birlikte, verilmesi halinde temyiz dilekçesi de eklenerek dosyanın temyiz incelemesi için Dairemize gönderilmesi amacıyla, mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 22/02/2022 tarihinde oy birliğiyle karar verildi.
