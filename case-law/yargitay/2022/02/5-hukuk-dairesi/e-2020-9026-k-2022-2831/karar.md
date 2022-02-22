@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2020/9026 E. , 2022/2831 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasındaki kıyı kenar çizgisi içinde kalan taşınmazların tapu kayıtlarının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı, davalı Hazine vekilinin istinaf başvurusu üzerine Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte Karacabey 2. Asliye Hukuk Mahkemesi'nin 2016/166 E. - 2018/88 K. sayılı kararının Yargıtay'ca incelenmesi davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kıyı kenar çizgisi içinde kalan taşınmazların tapu kayıtlarının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı Hazine vekili tarafından yapılan istinaf başvurusunun Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nce esastan reddine karar verilmiş olup; hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; dava konusu Bursa İli, Karacabey İlçesi, Boğazköy Mahallesi, 258 ve 936 parsel sayılı taşınmazların Hazine tarafından açılan davalar sonucunda Karacabey 2. Asliye Hukuk Mahkemesi'nin 2014/252 E. - 2015/161 K. sayılı ve 2014/340 E. - 2015/169 K. sayılı ilamları ile kıyı kenar çizgisi içerisinde kalan kısımlarının tapusunun iptali ile tescil harici bırakılmasına karar verildiği, kararların taraflarca temyiz edilmeyerek 22.02.2016 tarihlerinde kesinleştiği, eldeki davanın 26/04/2016 tarihinde 10 yıllık zamanaşımı süresi içerisinde açıldığı anlaşılmıştır.
+Dava konusu taşınmazlara gelir metodu esas alınarak değer biçilmesine ve taşınmazların gerçek bedelinin TMK'nın 1007. maddesi gereğince davalı Hazineden tahsiline ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, 22/02/2022 gününde oybirliğiyle karar verildi.
