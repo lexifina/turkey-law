@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2020/1501 E. , 2022/2349 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozmaya uyularak yapılan yargılama neticesinde ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalılardan ... (... Oto Kurtarma) vekilleri tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+İş kazası sonucu sigortalıya bağlanan gelirin ilk peşin sermaye değeri, sigortalının yaşı, gelirin kesilme olasılığı ve iskonto oranı gözetilerek belirlenen tutarı ifade etmektedir. 506 sayılı Yasa'nın 92. maddesi ise, "Malullük, yaşlılık ve ölüm sigortaları ile iş kazalarıyla meslek hastalıkları sigortasından hak kazanılan aylık ve gelirler birleşirse, sigortalıya veya hak sahibine bu aylık ve gelirlerden yüksek olanın tümü, eksik olanın da yarısı bağlanır. Bu aylık ve gelirler eşitse, iş kazalarıyla meslek hastalıkları sigortasından bağlanan gelirin tümü, malullük, yaşlılık ve ölüm sigortalarından bağlanan aylığın da yarısı verilir." düzenlemesini içermektedir.
+Dava dosyası içerisindeki peşin değerli gelir tablosunda sigortalının hak sahiplerine bağlanan gelirlerde 506 sayılı Yasa'nın 92. maddesi uygulaması yapıldığının anlaşılması nedeniyle, gelir başlangıç tarihi olan 12.01.2003 tarihi itibari ile hak sahibi eşi İlknur ve oğlu Muhammed’e (92. madde uygulanmış hali ile) gelir bağlanması halinde ilk peşin değerli tutarın ne miktarda olması gerekeceği ile gelirin yarıya indiği 01.09.2008 tarihine kadar yapılan fiili ödeme tutarlarının miktarlarının davacı kurumdan sorularak alınacak açıklayıcı cevabi yazının iş bu dava dosyasına eklenmesinden sonra gönderilmek üzere, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 22.02.2022 gününde oybirliğiyle karar verildi.
