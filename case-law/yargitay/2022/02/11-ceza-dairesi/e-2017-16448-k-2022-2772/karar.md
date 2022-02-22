@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/16448 E. , 2022/2772 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlenme
+HÜKÜMLER : Beraat
+
+Ümraniye Cumhuriyet Başsavcılığının 29.07.2010 tarihli, 2010/7906 Esas ve 2010/2438 sayılı iddianamesi ile mütalaaya uygun olarak sanık hakkında 2008 ve 2009 takvim yıllarında sahte fatura düzenleme suçundan kamu davası açıldığı ancak; sanık hakkında verilen hükmün gerekçesinde 2009 ve 2010 takvim yıllarında sahte fatura kullanma suçundan bahsedilerek, hüküm kısmında da 213 sayılı yasanın 359/b-1 maddeleri gereğince cezalandırılması istemiyle dava açıldığı belirtilerek hükmün karıştırılması yasaya aykırı ise de zamanaşımının olumsuz bir muhakeme şartı olarak kovuşturmaya engel olduğunun anlaşılması karşısında;
+Sanığa yüklenen “2008 ve 2009 takvim yıllarında sahte fatura düzenleme” suçlarının Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanığın sorgusunun yapıldığı 20.10.2011 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 22.02.2022 tarihinde oy birliğiyle karar verildi.
