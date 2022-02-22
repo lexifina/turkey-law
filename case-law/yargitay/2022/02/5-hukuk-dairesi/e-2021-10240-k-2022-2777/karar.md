@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2021/10240 E. , 2022/2777 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın husumet yokluğundan reddine ilişkin verilen ilk derece mahkemesinin kararına karşı, davacı vekilinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin istinaf isteminin kabulü ile HMK'nın 353/1-b-3 maddesi uyarınca ilk derece mahkemesi kararı kaldırılmak suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın husumet yokluğu nedeniyle reddine ilişkin olarak verilen karara karşı, davacı vekili tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nce kabulü ile husumetin davalı idareye yöneltilmesi doğru bulunarak, davalı idare yönünden davanın kabul edilmesi gerektiğinden bahisle 6100 sayılı HMK'nın 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmiş olup; hüküm, davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; ilk derece mahkemesinden verilen davanın husumet yokluğu nedeniyle reddine ilişkin kararın ortadan kaldırılarak; arsa niteliğindeki Esenler İlçesi, Atışalanı Mahallesi, 1044 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesine ve alınan rapor uyarınca bedelinin davalı idareden tahsiline ilişkin 6100 sayılı HMK'nın 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 22/02/2022 gününde oybirliğiyle karar verildi.
