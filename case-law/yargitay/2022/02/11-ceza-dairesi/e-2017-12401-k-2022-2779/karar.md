@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2017/12401 E. , 2022/2779 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Sahte fatura düzenleme, sahte fatura kullanma
+HÜKÜMLER : Mahkumiyet
+
+1)Sanıklar hakkında 2010, 2011, 2012 takvim yıllarında sahte fatura düzenleme suçlarından verilen hükümlerin temyiz incelemesinde
+CMK'nin 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri yasal ve yeterli gerekçe ile değerlendiren Mahkemenin takdir ve kabulünde bir isabetsizlik görülmediğinden, tebliğnamedeki bozma isteyen görüşe iştirak edilmemiş, 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmalarda ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiillerin sanıklar tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanıkların temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA,
+2) Sanıklar hakkında 2010 takvim yılında sahte fatura kullanma suçundan verilen hükümlerin temyiz incelemesinde;
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; Antalya Cumhuriyet Başsavcılığının 14.01.2013 tarih, 2013/851 Esas ve 2013/358 sayılı iddianamesi ile 213 sayılı VUK’nin 367. maddesine göre dava şartı olan mütalaa ve vergi suçu raporuna uygun olarak sanık hakkında, "Sahte Fatura Düzenleme" suçundan kamu davası açıldığı, “Sahte Fatura Kullanma” suçundan açılmış bir dava bulunmadığı gözetilmeden, “Sahte Fatura Kullanma” suçundan mahkumiyet hükmü kurulması, Yasaya aykırı, sanıkların temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 22.02.2022 tarihinde oy birliğiyle karar verildi.
