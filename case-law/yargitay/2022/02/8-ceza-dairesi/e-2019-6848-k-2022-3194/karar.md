@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/6848 E. , 2022/3194 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+5271 sayılı CMK.nın 231/11. maddesine göre denetim süresi içinde kasten yeni bir suç işleyen sanıklar hakkında açıklanması geri bırakılan hükümlerin aynen açıklanması ile yetinilmesi gerekirken, hapis cezalarının 5237 sayılı TCK.nın 50/1-a maddesi uyarınca adli para cezasına çevrilmesine karar verilmesi; sanıkların kişiyi hürriyetinden yoksun kılma suçunu silahla işlemesine karşın sanıklar hakkında TCK'nın 109/3-a maddesinin uygulanması gerektiğinin gözetilmemesi; sanıkların kişiyi hürriyetinden yoksun kılma suçunu birden fazla kişiyle birlikte, silahla ve çocuğa karşı işlemesi karşısında, TCK'nın 3 ve 61. maddeleri gereğince temel ceza belirlenirken, aynı Kanunun 109/3-a,b,f maddesindeki birden fazla nitelikli halin gerçekleştiği gözetilerek, temel hapis cezalarının alt sınırdan uzaklaşmak suretiyle tayin edilmesi gerektiğinin gözetilmemesi; aleyhe temyiz bulunmadığından bozma nedenleri yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanıkların, kararın hatalı olduğuna, cezayı hakketmediklerine yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükümlerin ONANMASINA, 22.02.2022 gününde oybirliğiyle karar verildi.
