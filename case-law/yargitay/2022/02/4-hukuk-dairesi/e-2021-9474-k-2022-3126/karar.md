@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/9474 E. , 2022/3126 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkındaki Sigorta Tahkim Komisyonu Hakem Heyetinin 2018/İHK-5226 Karar sayılı ve 25/06/2018 tarihli kararının davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili Sigorta Tahkim Komisyonuna başvurusunda; 15/06/2017 tarihinde meydana gelen tek taraflı kazada yolcu konumunda bulunan davacı ...’ün yaralandığını ve malul kaldığını, bu nedenle fazlaya ilişkin hakları saklı kalmak kaydı ile 5.000,00 TL sürekli iş göremezlik zararı ile 354,00 TL rapor ücretinin temerrüt tarihinden itibaren yasal faizi ile tahsilini talep etmiş, ıslahla talebini toplam 70.690,11 TL’ye yükseltmiştir.
+Davalı vekili; davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince iddia, savunma, toplanan deliller ve tüm dosya kapsamına göre başvurunun kabulüne, ıslahla talep edilen 70.336,11 TL sürekli iş göremezlik zararının 27/07/2017 tarihinden itibaren işleyecek yasal faizi ile davacıya ödenmesine karar verilmiş, İtiraz Hakem Heyeti’nce Uyuşmazlık Hakem Heyeti kararına karşı davalı vekilinin itirazlarının kısmen kabulüne, yeniden alınan 01/06/2018 tarihli Özürlülük Ölçütü Yönetmeliği hükümlerine göre düzenlenen maluliyet raporu esas alınarak hesaplanan tazminattan %20 oranında hatır taşıması indirimi uygulanarak 48.790,75 TL’nin 27/07/2017 tarihinden itibaren işleyecek yasal faizi ile davacıya ödenmesine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile, usul ve yasaya uygun olan İtiraz Hakem Heyeti kararının ONANMASINA ve aşağıda dökümü yazılı 36,30 TL kalan onama harcının temyiz eden davacıdan alınmasına 22/02/2022 gününde oybirliğiyle karar verildi.
