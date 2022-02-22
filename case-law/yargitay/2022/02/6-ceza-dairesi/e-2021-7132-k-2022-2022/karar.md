@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2021/7132 E. , 2022/2022 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya içerisinde bulunan, sanığın ikametinin depo kısmında yaklaşık 80 adet boş kovan içerisinde müşteki tarafından kendisine ait olduğu tespit edilen 5 adet kovandan 2 tanesinin numarasız, 3 tanesinin kırmızı yağlıboya ile 2-7-8 sayıları ile numaralanmış olduğuna ilişkin 16.08.2015 tarihli tutanak içeriği; müştekiye ait arılıkta yapılan tespitte halen 11 adet kovan bulunduğu 2 tanesinin numarasız olduğu diğerlerinin kırmızı renkli yağlıboya ile elle yazılmış 1-3-4-5-6-9-10-11-12 numaralarla numaralanmış olduğuna ilişkin 22.10.2015 tarihli tutanak içeriği; müştekinin kovuşturmaya yer olmadığı kararına itiraz ettiği sırada dosyaya ibraz etmiş olduğu sanığın deposunda yapılan tespit sırasında çekilmiş olan resimler ile müştekinin arılığında çekilmiş olan kovan resimleri; kovuşturmaya yer olmadığı kararına itiraz üzerine yapılan araştırma sırasında sanıktan daha önce kendisine yeddiemin olarak bırakılmış olan bahsi geçen kovanların Cumhuriyet Savcılığına tesliminin istenmesi üzerine tutulan 22.12.2015 tarihli tutanak içeriği; bir arada değerlendirildiğinde, tebliğnamedeki bozma istemli görüşe iştirak edilmemiş, kurulan hükümde uygulanan kanun maddesinin TCK'nın 142/1-e maddesi yerine, 141/1-e maddesi olarak yazılması mahallinde düzeltilmesi mümkün maddi hata olarak görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; sanığın temyiz itirazı yerinde görülmemiş olduğundan reddiyle, usûl ve kanuna uygun bulunan hükmün tebliğnameye aykırı olarak ONANMASINA, 22/02/2022 gününde oy birliğiyle karar verildi.
