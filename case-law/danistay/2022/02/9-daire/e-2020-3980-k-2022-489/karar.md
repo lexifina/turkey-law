@@ -1,0 +1,48 @@
+Danıştay 9. Daire Başkanlığı 2020/3980 E. , 2022/489 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+DOKUZUNCU DAİRE
+Esas No : 2020/3980
+Karar No : 2022/489
+
+TEMYİZ EDEN (DAVALI) : … Vergi Dairesi Başkanlığı
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVACI) : … Otomotiv Nakliye Ticaret Sanayi Limited Şirketi
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi …. Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ:
+Dava konusu istem: Davacı şirket adına, sahte fatura kullandığından bahisle takdir komisyonu kararına dayanılarak, 2011/Ağustos dönemi için re'sen tarh edilen katma değer vergisi ile kesilen bir kat vergi ziyaı cezasının kaldırılması istemine ilişkindir.
+İlk Derece Mahkemesi kararının özeti: …. Vergi Mahkemesinin .... tarih ve E:…, K:… sayılı kararıyla; olayda, beş yıllık zaman aşımı süresinin dolmasına az bir süre kala vergi idaresince davacı takdir komisyonuna sevk edilmişse de re'sen tarh sebebi olarak gösterilen "muhteviyatı itibariyle sahte belge kullanılması" durumunun … tarih … sayılı görüş ve öneri raporu ile tespit edildiği göz önüne alındığında, mükellefin takdir komisyonuna sevk edildiği 24/12/2016 tarihi itibariyle ortada re'sen tarh sebebinin bulunmadığı, dava konusu tarhiyatın dayanağının takdir komisyonu kararı olmadığı, aslında tarhiyatın dayanağının vergi inceleme raporu olduğu, zira matrah farkının inceleme raporuyla belirlendiği, ancak re'sen tarh sebebinin bulunduğu durumlarda takdir komisyonuna sevk işleminin zamanaşımı süresini durduracağı, başka bir ifadeyle re'sen tarh sebebi bulunmadan takdir komisyonuna sevk işleminin zamanaşımı süresini durdurmasının mümkün olmadığı, dolayısıyla 31/12/2016 tarihine kadar tarh ve tebliğ edilmesi gereken 2011 yılına ilişkin vergi ve cezaların, beş yıllık süre geçtikten sonra tebliğ edilmiş olması dolayısıyla zamanaşımına uğradığından dava konusu cezalı tarhiyatta hukuka uyarlık bulunmadığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusuna konu Vergi Mahkemesi kararının hukuka ve usule uygun olduğu ve davalı idare tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek 2577 sayılı İdari Yargılama Usulü Kanun'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI: Davacının, hakkında sahte fatura düzenleme sebebiyle vergi tekniği raporu bulunan bir mükellef ile ticari bir ilişki içinde bulunmasının re'sen tarh sebebi olduğu, bu durumda 213 sayılı Kanun'un idareye
+Beş yıllık sürenin son gününe kadar idareye takdire sevk müessesesi ile zamanaşımını durdurma hakkını verdiğini, tesis edilen işlemlerin zamanaşımı süreleri dikkate alınarak yerine getirildiği iddialarıyla kararın bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI: Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ …'ÜN DÜŞÜNCESİ: Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dokuzuncu Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY: Davacı şirket adına, sahte fatura kullandığından bahisle takdir komisyonu kararına dayanılarak, 2011/Ağustos dönemi için re'sen tarh edilen katma değer vergisi ile kesilen bir kat vergi ziyaı cezasının kaldırılması istenilmektedir.
+İLGİLİ MEVZUAT:
+213 sayılı Vergi Usul Kanunu'nun "Re'sen vergi tarhı" başlıklı 30. maddesinin 1. fıkrasında, re'sen vergi tarhı, vergi matrahının tamamen veya kısmen defter, kayıt ve belgelere veya kanuni ölçülere dayanılarak tespitine imkân bulunmayan hâllerde, takdir komisyonları tarafından takdir edilen veya vergi incelemesi yapmaya yetkili olanlarca düzenlenmiş vergi inceleme raporlarında belirtilen matrah veya matrah kısmı üzerinden vergi tarh olunması şeklinde tanımlanmış ve maddenin 2. fıkrasının 3. bendinde; tutulması zorunlu olan defterlerin hepsi veya bir kısmının tutulmaması veya tasdik ettirilmemesi veya vergi incelemesi yapmaya yetkili olanlara herhangi bir sebeple ibraz edilmemesi hâli, 6. bendinde de; tutulması zorunlu olan defterlerin veya verilen beyannamelerin gerçek durumu yansıtmadığına dair delil bulunması hâli re'sen tarh nedeni olarak sayılmıştır.
+Aynı Kanun'un "Takdir kararı" başlıklı 31. maddesinde, takdir komisyonunca belli edilen matrah veya matrah kısmının takdir kararına bağlanacağı belirtilmiş, "Komisyonların görevleri" başlıklı 74. maddesinin (a) fıkrasının 1. bendinde, yetkili makamlar tarafından istenilen matrah ve servet takdirlerini yapmak; 2. bendinde de vergi kanunlarında yazılı fiyat, ücret veya sair matrah ve kıymetleri takdir etmek, komisyonun görevleri olarak belirlenmiştir. Kanun'un "Maksat" başlıklı 134. maddesinde; vergi incelemesinden maksadın, ödenmesi gereken vergilerin doğruluğunu araştırmak, tespit etmek ve sağlamak olduğu düzenlenmiştir.
+3065 sayılı Katma Değer Vergisi Kanunu'nun 29. maddesinde de katma değer vergisi indirim mekanizması düzenlenmiş, anılan maddenin (a) bendinde; mükelleflerin, yaptıkları vergiye tabi işlemler üzerinden hesaplanan katma değer vergisinden kendilerine yapılan teslim ve hizmetler dolayısıyla hesaplanarak düzenlenen fatura ve benzeri vesikalarda gösterilen katma değer vergisini indirebilecekleri belirtilmiştir.
+HUKUKİ DEĞERLENDİRME:
+Yukarıdaki kanun hükümlerinin değerlendirilmesinden, mükelleflerin kendilerine yapılan teslim ve hizmetler dolayısıyla düzenlenen fatura ve benzeri vesikaların gerçeği yansıtmadığı ve sahte olduğu hususunun ortaya konulmuş olması durumunda, 3065 sayılı Kanun ile getirilen ve katma değer vergisine özgü bir mekanizma olan indirim mekanizmasından yararlanamayacakları, ancak davacının sahte fatura kullandığı hususunun, Vergi Usul Kanunu'nun 134. maddesi uyarınca usulüne uygun yapılacak vergi incelemesi sonucunda düzenlenecek vergi inceleme raporu ile tespit edilebilecek bir durum olduğu, zira, burada tespit edilecek hususun, matrahın beyan edilmemesi veya eksik beyan edilmesi değil, mükellefin yasal defterlerine kaydetmek suretiyle indirim konusu yaptığı fatura ve belgelerin gerçek durumu yansıtıp yansıtmaması olduğu, söz konusu fatura ve belgelerin gerçek durumu yansıtmaması durumunda ise vergi dairesince, mükellefin katma değer vergisi indirimlerinin reddi suretiyle hakkında tarhiyat yapılabileceği anlaşılmaktadır.
+Dosyanın incelenmesinden, davacı şirketin 2011 yılına ilişkin olarak katma değer vergi matrahlarının belirlenmesi amacıyla 24/12/2016 tarihinde takdir komisyonuna sevk edildiği, 27/09/2017 tarihli takdir komisyonu kararıyla … tarih …. sayılı görüş ve öneri raporu esas alınarak ilgili dönemde davacı şirketin sahte fatura kullandığından bahisle tespit edilen matrah üzerinden tarh edilen bir kat vergi ziyaı cezalı katma değer vergisinin davacıya tebliğ edilmesi üzerine bakılan davanın açıldığı anlaşılmıştır.
+Takdir komisyonlarının görevi; Vergi Usul Kanunu uyarınca, yetkili makamlar tarafından istenilen matrah ve servet takdirlerini yapmak ile vergi kanunlarında yazılı fiyat, ücret veya sair matrah ve kıymetleri takdir etmektir. 3065 sayılı Yasa'da öngörülen indirim mekanizması ise vergilendirme tekniği açısından, matrah takdirinden farklı bir müessese olup mükelleflerin; gerek sahte fatura kullanmaları, gerek defter ve belgelerini ibraz etmemeleri durumlarında, matrah takdirini gerektiren bir husus bulunmaması nedeniyle, bu tür fiillerin, Katma Değer Vergisi Kanunu'nun 29 ve 34. maddelerinde düzenlenen, indirim mekanizması içinde değerlendirilmesi suretiyle, katma değer vergisi indirimleri yönünden yapılacak vergi incelemesi ile bir sonuca bağlanması gerekmektedir. Bu nedenle, bu gibi hâllerde, mükelleflerin matrah takdiri için takdir komisyonlarına sevk edilmesi ve kendisine matrah, servet ve kıymet takdiri görevi verilmiş olup katma değer vergisi indirim reddi yetkisi bulunmayan takdir komisyonlarınca takdir edilen matrah üzerinden mükellefler adına cezalı tarhiyat yapılması mümkün değildir.
+İdari işlem ve tasarruflarla kişilerin hukukunda haricen değişiklik yapma yetki ve imtiyazına sahip olan idarenin, bu yetkisini kullanırken öncelikle yetkinin kullanılmasına ilişkin şekil ve koşullarının belirlendiği usul kanunlarının kendi üzerine yüklediği görevler çerçevesinde hareket etmesi gerekir. Zira Anayasa'da yer alan hukuk devleti ilkesinin doğal bir sonucu da idarenin işlem ve eylemlerini, hukuk kuralları çerçevesinde ve yine bu kuralların yüklediği görev ve yetki kapsamında yürütmesidir. Bu nedenle, yukarıda belirtilen mevzuat uyarınca, davacının sahte fatura kullandığından bahisle takdir komisyonuna sevk edilmesi üzerine, katma değer vergisi indirim reddi yetkisi bulunmayan takdir komisyonunca alınan karara istinaden davacı adına yapılan dava konusu cezalı tarhiyatta hukuka uyarlık bulunmadığı sonucuna varıldığından, davanın kabulü yolunda verilen Vergi Mahkemesi kararına yönelik istinaf başvurusunu reddeden Bölge İdare Mahkemesi kararında sonucu itibarıyla usule ve yasaya aykırılık görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davalı idarenin temyiz isteminin reddine,
+2. … Bölge İdare Mahkemesi …. Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda yazılı gerekçeyle ONANMASINA,
+3. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, onama kararının taraflara tebliğini ve bir örneğinin de … Bölge İdare Mahkemesi …. Vergi Dava Dairesine gönderilmesini teminen dosyanın …. Vergi Mahkemesine gönderilmesine, 22/02/2022 tarihinde kesin olarak oybirliğiyle karar verildi.
