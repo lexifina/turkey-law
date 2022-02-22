@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/10062 E. , 2022/2189 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; İstanbul Anadolu 15. Ağır Ceza Mahkemesiyle Balıkesir 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK 18/2. maddesi hükmüne ve İstanbul Anadolu 15. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Balıkesir 1. Ağır Ceza Mahkemesinin 17/02/2021 gün ve 2021/82 E. 2021/126 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 22/02/2022 tarihinde oybirliğiyle karar verildi.
