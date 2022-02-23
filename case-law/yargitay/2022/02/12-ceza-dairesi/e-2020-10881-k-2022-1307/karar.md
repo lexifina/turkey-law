@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/10881 E. , 2022/1307 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan ... 1. Ağır Ceza Mahkemesinin 2013/279 esas 2014/56 karar sayılı ceza dosyası incelediğinde, davacının uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan 23.09.2013-08.10.2013 tarihleri arasında 15 gün tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 09.04.2015 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu,
+Davacının 1.500,00 TL maddi, 3.000,00 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 430,26 TL maddi, 500,00 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedildiği anlaşılmakla;
+Davacının, Ceza Muhakemesi Kanununun 141/1-e. maddesinde düzenlenen Kanuna uygun olarak yakalandıktan veya tutuklandıktan sonra haklarında kovuşturmaya yer olmadığına veya beraatlerine karar verilen, hükmüne dayanarak tazminat talebinde bulunduğu, davanın makul sürede sonuçlanmadığına ilişkin tazminat talebinde bulunmadığı gibi yargılamanın Yargıtay evresi dahil yaklaşık 2 yıl sürdüğü de dikkate alındığında tebliğnamedeki manevi tazminatın az olduğuna ilişkin bozma isteyen görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin, hükmedilen tazminat miktarının az olduğuna ilişkin tüm temyiz itirazlarının reddiyle hükmün, isteme aykırı olarak ONANMASINA, 23.02.2022 tarihinde oybirliğiyle karar verildi.
