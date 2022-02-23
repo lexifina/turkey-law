@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2021/8552 E. , 2022/892 K.
+
+"İçtihat Metni"İlk Derece Mahkemesi : Trabzon 2. Ağır Ceza Mahkemesinin 27.10.2017 tarih ve 2017/49 - 2017/132 sayılı kararı
+Suç : Silahlı terör örgütüne bilerek isteyerek yardım etme
+Hüküm : TCK'nın 314/2, 220/7 delaletiyle 314/2, 220/7, 62, 53, 3713 sayılı Kanunun 5 maddeleri gereğince kurulan mahkumiyet hükmünün 5271 sayılı CMK'nın 303/1-a ve 5271 sayılı CMK'nın 280/1-a maddelerince kaldırılarak 5271 sayılı CMK'nın 223/2-e maddesi gereğince Beraat kararı
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+I. Ayrıntıları Dairemizin 09.04.2018 tarih ve 2018/125 Esas 2018/1049 Karar sayılı kararında belirtildiği üzere;
+CMK'nın 188/1. maddesinde; "Duruşmada, hükme katılacak hakimler ve cumhuriyet savcısı ile zabıt katibinin ve kanunun zorunlu müdafiiliği kabul ettiği hallerde müdafiinin hazır bulanması şarttır." şeklinde duruşmada hazır bulunması gerekenler gösterilirken "zorunlu müdafiiyi" mahkeme heyetinden saymıştır.
+CMK'nın 289. maddesinin 1-a-e bendlerinde, kanuna kesin aykırılık halleri içinde, "mahkemenin kanuna uygun olarak teşekkül etmemiş olması ile Cumhuriyet savcısı veya duruşmada kanunen mutlaka hazır bulunması gereken kişilerin yokluğunda duruşma yapılması" gösterilmiştir. Temyiz denetiminde bu madde kapsamındaki hukuka aykırılıklar temyiz kapsamında gösterilmiş olmasa da resen incelenecektir. (CMK 289/1)
+Bu açıklamalar doğrultusunda, somut olayda;
+Silahlı terör örgütü üyeliği suçundan yargılanan sanığın, yargılama aşamasında kendisinin seçtiği bir müdafii bulunmadığı gibi CMK'nın 156. maddesi gereğince re’sen müdafii görevlendirilmeyerek bulunduğu hal nedeniyle, delillere erişme ve savunma hazırlama imkanları itibariyle çelişmeli yargılamanın gereği olan “silahların eşitliği” ilkesinin ve Anayasanın 36, Avrupa İnsan Hakları Sözleşmesinin 6. maddeleri ile teminat altına alınan adil yargılama hakkının ihlali sonucunu doğuracak biçimde, adaletin selameti açısından gerekli olan müdafiinin hukuki yardımından yararlandırılmadan yargılama yapılıp sorgusu tespit edilmek ve hüküm kurulmak suretiyle savunma hakkının kısıtlanması yukarıda izah edilen mevzuat ile CMK'nın 188/1. ve 289/1-a-e maddelerine muhalefet edilmesi,
+II. Bölge Adliye Mahkemesi Ceza Dairesinin, 5271 sayılı CMK'nın 280/1-e maddesi gereğince duruşma açıp sonucuna göre aynı kanun maddesinin 2. fıkrası gereğince İlk Derece Mahkemesi hükmünü kaldırarak yeniden hüküm kurması gerekirken, kanun maddesine yanlış anlam yüklenerek duruşma açılmaksızın evrak üzerinde yapılan inceleme ile sanığın beraatine karar verilemeyeceğinin gözetilmemesi,
+Kanuna aykırı, Bölge Adliye Mahkemesi Cumhuriyet Savcısının temyiz talebi bu itibarla yerinde görülmüş olduğundan,bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.02.2022 tarihinde oybirliğiyle karar verildi.
