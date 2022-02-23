@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2021/12415 E. , 2022/2221 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere ve özellikle davacı borçlunun ''..Takibe yetkili icra dairelerinin ... ve Görele İcra Dairelerinin yetkili olduğunu...'' iddia ederek yaptığı yetki itirazının HMK.nın 19/2. maddesinin son cümlesi karşısında dikkate alınamayacağının anlaşılmasına göre davacı/borçlunun yetkiye ve diğer itirazlarına yönelik yerinde görülmeyen tüm temyiz itirazlarının reddiyle, kanuna uygun ve sonucu itibarı ile doğru olan mahkeme kararının İİK'366. ve HMK'nun 370. maddeleri uyarınca ONANMASINA, alınması gereken 80,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23/02/2022 gününde oy birliğiyle karar verildi.
