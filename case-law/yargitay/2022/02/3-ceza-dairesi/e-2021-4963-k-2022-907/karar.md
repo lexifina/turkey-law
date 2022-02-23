@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2021/4963 E. , 2022/907 K.
+
+"İçtihat Metni"İlk Derece Mahkemesi : Mardin 4. Ağır Ceza Mahkemesinin 25.06.2020 tarih ve 2020/45-2020/118 sayılı kararı
+Suç: Devletin birliğini ve ülke bütünlüğü bozma, tasarlayarak ve kişiyi yerine getirdiği kamu görevi nedeniyle kasten öldürmeye teşebbüs etme, kamu malına zarar verme
+Hüküm: 1-Devletin birliğini ve ülke bütünlüğü bozma suçundan; TCK'nın 302/1, 3713 sayılı Kanunun 3-5/1, TCK'nın 53, 58/9, 63/1 maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi,
+2-Tasarlayarak ve kişiyi yerine getirdiği kamu görevi nedeniyle kasten öldürmeye teşebbüs etme suçundan; TCK'nın 82/1-a-g, 3713 sayılı Kanunun 4-5/1, TCK'nın 35/2, 53/1-2-3, 58/9 maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi,
+3-Kamu malına zarar verme suçundan; TCK'nın 152/1-a, 3713 sayılı Kanunun 4-5/1, TCK'nın 53/1-2-3, 58/9 maddeleri uyarınca mahkumiyet kararının kaldırılarak CMK’nın 223/2-e maddesi gereğince beraat kararı
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, yapılan incelemede;
+I- Sanık hakkında Devletin birliğini ve ülke bütünlüğü bozma, tasarlayarak ve kişiyi yerine getirdiği kamu görevi nedeniyle kasten öldürmeye teşebbüs etme suçlarından kurulan hükümlerin temyiz incelemesinde,
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçelerinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA,
+II-Sanık hakkında kamu malına zarar verme suçlarında kurulan hükmün temyiz incelemesinde,
+CMK'nın 280, 303/1-a, 193/2, 216 ve 217. maddeleri uyarınca; istinaf mahkemelerinin, İlk Derece Mahkemesince toplanan delilleri takdir ederek dosya üzerinde yapacakları incelemeler neticesinde beraat kararı veremeyecekleri nazara alındığında, anılan kanun maddelerine de yanlış anlamlar yüklenerek Bölge Adliye Mahkemesi Ceza Dairesinin 5271 sayılı Kanunun 280/2 maddesine aykırılık oluşturacak şekilde duruşma açmaksızın evrak üzerinde İlk Derece Mahkemesince belirlenen hapis cezasını kaldırarak CMK'nın 223/2-e maddesi gereğince sanığın beraatine yönelik karar vermesi,
+Kanuna aykırı olup, Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Diyarbakır Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.02.2022 tarihinde oybirliğiyle karar verildi.
