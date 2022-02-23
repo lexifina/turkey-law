@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11980 E. , 2022/2229 K.
+
+"İçtihat Metni"Özel hayata ilişkin görüntü ve sesleri ifşa etmek, tehdit ve hakaret suçlarından sanık ... hakkında yapılan yargılama sırasında; Ankara 28. Asliye Ceza Mahkemesiyle İstanbul 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 28. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 2. Asliye Ceza Mahkemesinin 03/06/2021 gün ve 2021/287 E. 2021/260 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/02/2022 tarihinde oy birliğiyle karar verildi.
