@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/9247 E. , 2022/3262 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazası nedeniyle maddi tazminat davası üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun kabulüne dair verilen karara davalı vekili tarafından yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davalı tarafın itirazının kabulüne dair verilen kararın süresi içinde davacı tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü
+K A R A R
+Davacı vekili; 02/06/2013 tarihinde davalı ... nezdinde ... poliçesi ile sigortalı olan araç ile davacının sevk ve idaresindeki motorun çarpışmasına bağlı gerçekleşen trafik kazasında müvekkilinin yaralandığını ve malul kaldığını, her ne kadar bir kısım ödeme alarak davadan feragat yoluna gidilmişse de maluliyet oranının artması nedeni ile yeniden hesaplama yapılması gerektiğini iddia ederek, fazlaya ilişkin haklarını saklı tutarak 1.000,00 TL maddi tazminatın temerrüt tarihinden temerrüt faizi ile beraber davalıdan tahsiline karar verilmesini talep etmiş; ıslah ile sürekli iş göremezlik tazminat talebini 110.519,86 TL’ye yükseltmiştir.
+Davalı vekili davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, davanın kabulü ile sürekli iş göremezlik için 110.519,86 TL, maddi tazminatın 09/09/2017 tarihinden itibaren kanuni faizi ile birlikte davalı ... şirketinden tahsiline karar verilmiş; Uyuşmazlık Hakem Heyeti kararına karşı davalı vekilince itiraz edilmesi üzerine itirazın kabulüne karar verilmiş; İtiraz Hakem Heyeti kararı, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan davalı vekilinin temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda dökümü yazılı 44,80 TL kalan onama harcının temyiz eden davacıdan alınmasına 23/02/2022 gününde oybirliğiyle karar verildi.
