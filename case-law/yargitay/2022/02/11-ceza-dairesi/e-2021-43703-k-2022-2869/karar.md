@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/43703 E. , 2022/2869 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Sahte fatura düzenleme, defter, kayıt ve belgeleri gizleme
+HÜKÜMLER : Beraat, düşme
+
+1) 2006, 2007, 2008 ve 2009 takvim yıllarında sahte fatura düzenleme suçlarından verilen düşme hükümlerine yönelik temyiz incelemesinde;
+Bozmaya uyularak yapılan yargılamada, sanıklara yüklenen “sahte fatura düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 2006, 2007 ve 2008 takvim yılları yönünden, suç tarihlerinden; 2009 takvim yılı yönünden ise 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanık ...'ın sorgusunun yapıldığı 01.05.2012 tarihinden hüküm tarihine kadar gerçekleştiği, sanıklar hakkındaki kamu davalarının düşmesine karar verilmesi gerektiği Mahkemece gerekçeleri gösterilerek kabul ve takdir kılınmış olmakla, katılan vekilinin temyiz nedenleri yerinde görülmediğinden sonucu itibarıyla doğru bulunan hükümlerin ONANMASINA,
+2) Sanık ... hakkında defter, kayıt ve belgeleri gizleme suçundan verilen beraat hükmüne yönelik temyiz incelemesinde;
+Bozmaya uyularak yapılan yargılamada, sanığa yüklenen “defter, kayıt ve belgeleri gizleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanık hakkında mahkûmiyet hükmünün kurulduğu 12.06.2012 tarihinden hüküm tarihine kadar gerçekleştiği ve kamu davasının düşmesine karar verilmesi gerektiği gözetilmeden, yargılamaya devamla beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanmakta olan 1412 sayılı CMUK’nin 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 23.02.2022 tarihinde oy birliğiyle karar verildi.
