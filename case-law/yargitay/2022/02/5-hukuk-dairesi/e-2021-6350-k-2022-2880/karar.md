@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2021/6350 E. , 2022/2880 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı ve pilon yeri bedelinin tespiti ve bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, taraf vekillerinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi'nce istinaf isteminin reddi ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı kaldırılmak suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı ve pilon yeri bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin verilen karara karşı taraf vekillerince yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi'nce esastan reddi ile kamu düzeni gereği re'sen bedelin derhal ödenmesi hükümleri yönünden HMK’nın 353/1-b-2 maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmiş olup; hüküm, davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki Tekirdağ İli Saray İlçesi, Karabürçek Mahallesi, 1070 ve 942 parsel sayılı taşınmazlara 2942 sayılı Kamulaştırma Kanunu'nun 11/1-f maddesi uyarınca net geliri esas alınarak değer biçilmesine ve aynı Kanun'un 11/son maddesi uyarınca taşınmaz malın niteliği, tamamının yüz ölçümü, geometrik durumu ve enerji nakil hattı güzergahı dikkate alınarak değer düşüklüğü oranı belirtilmek suretiyle irtifak hakkı karşılığının tespit edilmesine ve tespit edilen bedelin davalı tarafa ödenmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kabulü ile, 6100 sayılı HMK’nın 353-1-b-2 maddesi gereğince bedelin derhal ödenmesine yönelik hükümler yönünden düzeltilerek yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 23/02/2022 gününde oybirliğiyle karar verildi.
