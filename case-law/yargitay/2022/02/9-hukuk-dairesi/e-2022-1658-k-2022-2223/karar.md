@@ -1,0 +1,17 @@
+9. Hukuk Dairesi 2022/1658 E. , 2022/2223 K.
+
+"İçtihat Metni"
+
+BÖLGE ADLİYE
+MAHKEMESİ : ... 9. Hukuk Dairesi
+DAVA TÜRÜ : ALACAK
+
+İLK DERECE
+MAHKEMESİ : ... 1. Asliye Hukuk (İş) Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davacı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Uyulan bozma kararı gereğince tesis edilmiş Bölge Adliye Mahkemesi kararında hukuk kurallarının somut olaya uygulanmasında bir isabetsizlik olmamasına, bozma ile kesinleşen ve karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin ise yeniden incelenmesine hukukça imkan bulunmamasına göre ve özellikle başka bir işkolundan gelen ve Türkiye Yol-İş Sendikasına üye olan davacının, İkinci Dönem Toplu İş Sözleşmesi kapsamına girdiği 05.11.2010 tarihinden önceki kıdeminin "Kademe İlerlemesi (TİS/Madde:98)" ve "Derece Terfii (TİS/Madde:99)" maddelerinden istifade etmesine dayanak teşkil edecek bir düzenleme yer almadığından, davalı Kurumca II. Dönem Toplu İş Sözleşmesi hükümleri bağlamında yapılan yevmiye uygulamasının doğru olduğu, davacıya almakta olduğu yevmiyenin altında bir belirleme yapılmadığı, Üçüncü Dönem Toplu İş Sözleşmesinin "İşe Yeni Giren İşçinin İntibakı" başlıklı 17. maddesinin 4. fıkrasında "Başka kamu kuruluşlarından kanunla devredilen işçiler ile işyerinde 17 nolu büro işkolunda çalışmakta iken Çalışma ve Sosyal Güvenlik Bakanlığınca inşaat işkolunda olduğu tespit edilen işçiler almakta oldukları gündelikler ile pozisyonlarının başlangıç derecelerinin 1. kademesinden itibaren gündeliği aranarak, bulunacak en yakın lehte dereceye ve kademeye intibakı yapılır. Bu işçilerin almakta oldukları gündelikleri, pozisyonlarının başlangıç derecesinin 1. kademesinden düşükse, doğrudan 1. kademeye intibak ettirilir." hükmü ve geçici 4. maddesinde "Başka Kamu kurumlarından kanunla devredilen işçilerin bu sözleşmeden doğan her türlü hak ve menfaatlerinin hesaplanmasında devredildiği işyerinde geçen çalışma süresi bu işyerinde geçmiş gibi dikkate alınır (yıllık ücretli izin hakkı, kıdem ve ihbar tazminatının hesaplanmasında dikkate alınan çalışma süresi, pozisyon değişikliği sınavında aranan çalışma süreleri v.b.) ancak bu maddeye dayanılarak başka işverenin veya aynı işveren olmakla birlikte Yol-İş Sendikası üyeliğinden önce başka işkolunda çalışılan çalışma süreleri için derece kademe ilerlemesi talebinde bulunamaz." hükmünün düzenlendiği anlaşılmaktadır. Bu açık düzenlemeden de anlaşılacağı üzere, davacının iş kolu değişikliği öncesi çalışmalarının derece ve kademe hesaplamasında dikkate alınmaması gerekmektedir.
+Her ne kadar Dairemiz incelemesinden geçen bazı dosyalarda farklı sonuca gidilmişse de konunun yeniden yapılan değerlendirilmesinde davalı idarede Türkiye Yol-İş Sendikası üyeliğinden önce başka işkolunda çalışan davacının Türkiye Yol-İş Sendikası üyeliğinden önceki dönemde geçen hizmet sürelerinin de ücret tespitinde dikkate alınarak Toplu İş Sözleşmesi Ek/l’e göre ücretinin belirlenmesi talebinin ve buna bağlı fark ücret alacak taleplerinin yukarıda açıklanan Toplu İş Sözleşmesinin geçici 4. maddesinde yer alan düzenleme gereğince yerinde olmadığı anlaşılmakla yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 23/02/2022 tarihinde oy birliğiyle karar verildi.
