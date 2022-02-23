@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11568 E. , 2022/2217 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Bilecik Ağır Ceza Mahkemesiyle Eskişehir 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bilecik Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 4. Ağır Ceza Mahkemesinin 16/07/2021 gün ve 2021/326 E. 2021/298 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/02/2022 tarihinde oy birliğiyle karar verildi.
