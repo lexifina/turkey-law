@@ -1,0 +1,30 @@
+10. Hukuk Dairesi 2021/11202 E. , 2022/2357 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+İlk Derece
+Mahkemesi :... 1. İş Mahkemesi
+
+Dava, hizmet tespiti ve prime esas kazanç tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabul, kısmen reddine dair verilen karara karşı davalı ... Etiket San. Tic. Ltd. Şti. vekili ve fer’i müdahil Kurum vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10 . Hukuk Dairesince istinaf başvurularının esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın, davalı ve fer’i müdahik kurum vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+I-İSTEM:
+Davacı, davalı işveren nezdinde 10.09.1994 ile 12.08.2009 tarihleri arasında kesintisiz olarak, aylık brüt 693,00 TL ücretle çalıştığından bahilse, hizmetlerinin ve prime esas kazancının tespitine karar verilmesini istemiştir.
+II-CEVAP:
+Davalı; haksız ve hukuka aykırı olarak açılan davanın reddini, talep etmiştir.
+Feri müdahil Kurum vekili, davacının iddiasını yazılı belgeler bağlamında somut ve inandırıcı delillerle kanıtlaması gerektiğini beyan ederek; davanın reddini talep etmiştir.
+III-MAHKEME KARARI:
+A-İLK DERECE MAHKEME KARARI
+İlk Derece Mahkemesince, davacının davasının kabulü ile, ... T.C.kimlik ve ... s.s. numaralı davacı ...’in, davalı işveren ... Etiket San.Tic.Ltd.Şti.ne ait ... sicil sayılı işyerinde; 10.09.1994 – 03.10.1995 ve 15.03.1998 – 29.01.2009 (dahil) tarihleri arasında hizmet akdine dayalı olarak asgari ücretle 4300 gün çalıştığı, 1346 günlük çalışmasının SGK’na bildirildiği, 2954 günlük çalışmasının bildirilmediğinin tespitine , fazlaya ilişkin istemin reddine dair hüküm tesis edilmiştir.
+B-BÖLGE ADLİYE MAHKEMESİ KARARI
+Bölge Adliye Mahkemesince, davalı ve feri müdahil vekillerinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince esastan reddine karar verilmiştir.
+IV-TEMYİZ KANUN YOLUNA BAŞVURU VE NEDENLERİ:
+Davalı ve fer’i müdahil Kurum vekilleri, davanın reddine dair karar verilmesi gerektiğinden bahisle; temyiz kanun yoluna başvurmuştur.
+V-İLGİLİ HUKUK KURALLARI VE İNCELEME:
+Davanın yasal dayanağı 506 sayılı Kanunun 79/10. maddesi olup anayasal haklar arasında yer alan sosyal güvenliğin yaşama geçirilmesindeki etkisi gözetildiğinde, sigortalı konumunda geçen çalışma sürelerinin saptanmasına ilişkin bu tür davalar kamu düzeni ile ilgili olduğundan özel bir duyarlılıkla ve özenle yürütülmeleri zorunludur. Bu bağlamda, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, tarafların gösterdiği kanıtlarla yetinilmeyip gerek görüldüğünde kendiliğinden araştırma yapılarak delil toplanabileceği açıktır.
+Hizmet tespiti davalarının amacı, hizmetlerin karşılığı olan sosyal güvenlik haklarının korunmasıdır. Hizmet akdine dayalı çalışma olgusunun ispatında delil sınırlandırması yoksa da davacının Kurum sicil dosyası, işyeri özlük dosyası temin edilip işyerinin Kanunun kapsamında veya kapsama alınacak nitelikte bulunup bulunmadığı eksiksiz bir şekilde belirlendikten sonra iddia edilen çalışmanın başlangıç ve bitiş tarihleri, hangi işyerinde ne iş yapıldığı, işyerinin kapsam, kapasite ve niteliği, prime esas kazanca tabi ücretin ne olduğu, çalışmanın sürekli, kesintili, mevsimlik olup olmadığı eksiksiz bir şekilde açıklığa kavuşturulmalıdır.
+Taraf tanıklarının sözleri değerlendirilirken bunların inandırıcılığı üzerinde durulmalı, verdikleri bilgilere nasıl vakıf oldukları, işveren ve işçiyle, işyeriyle ilişkileri, bazen uzun yılları kapsayan bilgilerin insan hafızasında yıllarca eksiksiz nasıl taşınabileceği düşünülmeli ve tanıklar buna göre dinlenilmeli, re’sen araştırma kapsamında sadece taraf tanıkları ile yetinilmeyip mümkün oldukça işyerinin müdür, amir, şef, ustabaşı ve postabaşı gibi görevlileri ve o işyerinde çalışan öteki kişiler ile o işyerine komşu ve yakın işyerlerinde bu yeri bilen ve tanıyanlar dahi dinlenerek tanık beyanlarının sağlığı denetlenmeli ve çalışma olgusu böylece hiç bir kuşku ve duraksamaya yer bırakmayacak biçimde belirlenmelidir.
+Mahkemece yapılması gereken iş; yukarıda izah edilen hususlar kapsamında;iddia edilen dönemi kapsayacak şekilde bordro tanıkları re’sen tespit edilerek; bu kapsamda beyanlarda işveren olduğu belirtilen ... ve ... da dahil olmak üzere ,kendi çalışma dönemleri de ortaya konularak , davacının çalışması kapsamında bilgi ve görgülerine başvurulmalı; bu beyanlar yeterli gelmediği taktirde, davacıya çalıştığını iddia ettiği dönemde kimlerle çalıştığı sorulmalı, beraber çalıştığını belirttiği kişiler re’sen davet edilerek, beyanları alınmalı; öte yandan çalıştığı iddia edilen dönem kapsamında komşu işyerleri belirlenmek suretiyle, belirlenen işyerlerinin işverenleri ve çalışanlarının da bilgi ve görgülerine de başvurulmak suretiyle; hizmetin tereddütsüz ortaya konulması gerekmektedir.
+Mahkemece bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme sonucu,yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, kararı temyiz eden davalı ve fer’i müdahil Kurum vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve ... Bölge Adliye Mahkemesi 10. Hukuk Dairesinin istinaf başvurusunun esastan reddine ilişkin kararı kaldırılarak; İlk Derece Mahkemesince verilen hüküm bozulmalıdır.
+SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi kararının HMK'nın 373/1. maddesi gereğince kaldırılarak temyiz edilen ilk derece mahkemesi hükmünün yukarıda açıklanan nedenlerle BOZULMASINA, dosyanın kararı veren İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, temyiz harcının istek halinde temyiz eden ilgiliye iadesine, 23.02.2022 gününde oybirliğiyle karar verildi.
