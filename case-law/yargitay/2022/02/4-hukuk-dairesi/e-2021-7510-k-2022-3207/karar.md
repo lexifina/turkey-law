@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/7510 E. , 2022/3207 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazası nedeniyle maddi tazminat davası üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun kısmen kabulüne dair verilen karara taraflarca yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davalı tarafın itirazının reddine, davacının itirazının kısmen kabulü ile Uyuşmazlık Hakem Heyeti kararının kaldırılmasına, talebin kısmen kabulüne dair verilen kararın süresi içinde davacı tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili; müvekkilinin desteklerinin, davalı ... şirketi nezdinde ... poliçesi ile sigortalı bulunan aracın çarpmasına bağlı gerçekleşen trafik kazasında vefat ettiklerini belirterek, fazlaya ilişkin haklarını saklı tutarak destek ... yönünden 60.000,00 TL, destek ... yönünden 70.000,00 TL destek tazminatının kaza tarihinden yasal faizi ile beraber davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, davacının talebinin kısmen kabulü ile 10.520,45 TL maddi tazminatın 15/11/2018 tarihinden yasal faizi ile birlikte davalı ... şirketinden tahsiline karar verilmiş; Uyuşmazlık Hakem Heyeti kararına karşı taraflarca itiraz edilmesi üzerine, davalının itirazının reddine, davacının itirazının kısmen kabulü ile Uyuşmazlık Hakem Heyeti kararının kaldırılmasına, davanın kısmen kabulü ile 18.963,38 TL destek tazminatının 15/11/2018 tarihinden yasal faizi ile birlikte davalı ... şirketinden tahsiline karar verilmiş; İtiraz Hakem Heyeti kararı, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan davacı vekilinin temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda dökümü yazılı 65,80 TL fazla alınan temyiz peşin harcının temyiz eden davacıya geri verilmesine 23/02/2022 gününde oybirliğiyle karar verildi.
