@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/11560 E. , 2022/2209 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Sakarya 12. Asliye Ceza Mahkemesiyle Turgutlu Ağır Ceza Mahkemesi arasında oluşan olumsuz görev ve yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Sakarya 12. Asliye Ceza Mahkemesi tarafından Turgutlu Ağır Ceza Mahkemesine yetkisizlik ve görevsizlik kararı verildiği, ancak Sakarya 12. Asliye Ceza Mahkemesi ile Turgutlu Ağır Ceza Mahkemesi arasında görev uyuşmazlığı çıkmayacağı gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Turgutlu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sakarya 12. Asliye Ağır Ceza Mahkemesinin 04/11/2020 gün ve 2020/140 E. 2020/3 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/02/2022 tarihinde oy birliğiyle karar verildi.
