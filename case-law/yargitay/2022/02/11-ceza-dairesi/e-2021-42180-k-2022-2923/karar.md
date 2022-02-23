@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/42180 E. , 2022/2923 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜMLER : Mahkumiyet
+
+Sanığın yokluğunda verilen hükmün, dosyada bilinen en son adresi olan sorguda beyan ettiği adresine çıkartılan ve iade edilen tebligattan sonra MERNİS adresine Tebligat Kanunu'nun 21/2. maddesi uyarınca tebliğ yapılması, bunun mümkün olmaması halinde ilanen tebligat yapılması yerine daha önce adli mercilerce bu adrese usulüne uygun tebligat yapılmamış olmasına rağmen 7201 sayılı Tebligat Kanunu'nun 35. maddesine göre yapılan tebliğin usulsüz olduğu anlaşılmakla, sanığın öğrenme üzerine verdiği temyiz dilekçesinin süresinde olduğu kabul edilerek yapılan incelemede;
+5237 sayılı TCK’nin 7 ve 5252 sayılı TCK’nin Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9. maddeleri karşısında; sanığa yüklenen 2001,2002 ve 2003 takvim yıllarında sahte fatura düzenleme suçlarının Kanundaki cezasının türü ve üst sınırına göre, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nin 102/4. ve 104/2. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 23.02.2022 tarihinde oy birliğiyle karar verildi.
