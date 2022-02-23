@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11578 E. , 2022/2226 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Yalova 1. Ağır Ceza Mahkemesi, Bakırköy 6. Ağır Ceza Mahkemesi ve Bursa 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 14. Ağır Ceza Mahkemesinin 06/07/2021 gün ve 2021/204 E. 2021/237 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/02/2022 tarihinde oy birliğiyle karar verildi.
