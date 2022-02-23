@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2021/6718 E. , 2022/2936 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Erzurum Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, davalı idare vekilinin istinaf başvurusu üzerine Erzurum Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nin istinaf isteminin kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.
+İlk derece mahkemesince davanın kısmen kabulüne ilişkin olarak verilen karara karşı, davalı idare vekilince yapılan istinaf başvurusunun kabulü ile Erzurum Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nce 6100 sayılı HMK'nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında hüküm kurulmasına dair verilen karar, davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki Van İli, Edremit İlçesi, Yeni Mahalle Mahallesi, 240 ada 3 parsel (eski Yeniköy Mahallesi, 337 parsel) sayılı taşınmaza 2942 sayılı Kamulaştırma Kanunu'nun 11/1-g maddesi uyarınca emsal kıyaslaması yapılarak dava tarihindeki değerinin biçilmesine ve alınan rapor uyarınca bedelinin tahsiline, ecrimisil istemi yönünden ise davanın reddine dair karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kabulü ile dava konusu taşınmazın tapu kaydındaki haciz şerhlerinin bedele yansıtılmasına karar verilmek suretiyle 6100 sayılı HMK'nın 353/1-b-2 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Dava konusu taşınmazın 3402 sayılı Kadastro Kanunu'nun 22/a maddesi uyarınca yapılan yenileme çalışmaları sonucunda Yeni Mahalle Mahallesi 240 ada 3 parsel olarak tapuda kayıt gördüğü anlaşıldığından hüküm fıkrasında eski mahalle adı ile ada ve parsel numarasının belirtilmesi doğru olmadığı gibi, hükme esas alınan fen bilirkişi raporunda (D) harfi ile gösterilen ve bedeline hükmedilen kısım 1.017,87 m² olduğu halde bu kısmın maddi hata sonucu hüküm fıkrasında 1.017,82 m² olarak belirtilmesi,
+Doğru değil ise de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Erzurum Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nin: 2020/829-2021/501 E/K sayılı ilamın hüküm fıkrasının II-1 numaralı bendindeki (337 parsel) ibaresinden sonra gelmek üzere (yenileme sonrası Yeni Mahalle Mahallesi, 240 ada 3 parsel) ibaresinin yazılmasına, aynı bentteki (1017,82) sayısının çıkartılmasına, yerine (1.017,87) sayısının yazılmasına,
+Hükmün böylece HMK'nın 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin Erzurum Bölge Adliye Mahkemesi 4. Hukuk Dairesi'ne GÖNDERİLMESİNE, 23/02/2022 gününde oybirliğiyle karar verildi.
