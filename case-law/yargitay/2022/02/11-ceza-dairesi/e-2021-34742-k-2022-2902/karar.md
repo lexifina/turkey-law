@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/34742 E. , 2022/2902 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasi parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+A) Nitelikli dolandırıcılık suçundan verilen istinaf başvurusunun esastan reddi kararına yönelik temyiz incelemesinde;
+5271 sayılı CMK'nin 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine ilişkin bölge adliye mahkemesi kararlarının temyizi mümkün olmadığı ve bu itibarla Antalya Bölge Adliye Mahkemesi 9. Ceza Dairesinin 30.10.2019 tarihli temyiz isteminin reddine ilişkin ek kararında hukuka aykırılık bulunmadığından, sanığın temyiz isteminin CMK’nin 296/2 ve 298. maddeleri gereğince REDDİNE,
+B)Resmi belgede sahtecilik suçundan verilen istinaf başvurusunun esastan reddi kararına yönelik temyiz incelemesinde;
+Sanığın tekerrüre esas alınan Sultanbeyli 2. Asliye Ceza Mahkemesince verilen 2005/110 Esas ve 2008/491 Karar sayılı ilamına konu suçun 765 sayılı TCK'nin 491/1. (5237 sayılı TCK’nın 141/1) maddesinde düzenlenen hırsızlık suçuna ilişkin olduğu, anılan suçun 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. maddesine göre uzlaşma kapsamına alındığı anlaşılmakla; bu suç yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılıp tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden, 5271 sayılı CMK'nin 302/1.maddesi uyarınca temyiz isteminin ESASTAN REDDİNE, dosyanın ilk derece mahkemesine, karardan bir örneğin Antalya Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmesine, 23.02.2022 tarihinde oy birliğiyle karar verildi.
