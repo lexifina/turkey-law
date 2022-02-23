@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2021/22165 E. , 2022/2937 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+05.08.2017 tarihli ve 30145 Mükerrer sayılı Resmi Gazete’de yayımlanan 7035 sayılı Bölge Adliye ve Bölge İdare Mahkemelerinin İşleyişinde Ortaya Çıkan Sorunların Giderilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 21. maddesiyle; 5271 sayılı Ceza Muhakemesi Kanunu 291. maddesinde düzenlenen 7 günlük temyiz süresi, 15 güne çıkarılmıştır. Dolayısıyla; 5271 sayılı CMK’nın temyiz hükümlerine tabi olan kararların temyiz süresi 15 gün olup, 05.08.2017 tarihli yasal değişikliğin yapıldığı tarihte ve sonrasında verilecek kararlar hakkında uygulanacaktır. Fakat 20 Temmuz 2016 tarihinden önce verilen kararlar ve bu kararlarla ilgili Yargıtay’ın bozma kararları sonrasında yapılan yargılamaya göre verilecek yeni kararlar, 1412 sayılı mülga CMUK’da yer alan temyiz hükümlerine tabidir. 20 Temmuz 2016 tarihinden önce yerel mahkeme tarafından karar verilip de Yargıtay’ca yapılan temyiz incelemesinde bozulan bir karar sonrasında verilen yeni karara karşı da eski kanun yolu usulü ve süresi olan 7 gün tatbik edilecektir. Mahkemece kısa karar ve gerekçeli kararda temyiz süresinin 15 gün olarak belirtilerek sanık ve müdafi yanıltıldığından temyizin süresinde olduğu kabul edilmekle yapılan incelemede;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, uyulan bozmaya, hakimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükmün isteme uygun olarak ONANMASINA, 23/02/2022 tarihinde oybirliğiyle karar verildi.
