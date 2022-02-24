@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11819 E. , 2022/2294 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Elbistan Ağır Ceza Mahkemesiyle ... 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Düzce mahkemelerinin uyuşmazlığının tarafı olmamasına göre, yerinde görülmeyen ... 5. Ağır Ceza Mahkemesinin 11/02/2021 gün ve 2021/66 E. 2021/100 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 24/02/2022 tarihinde oy birliğiyle karar verildi.
