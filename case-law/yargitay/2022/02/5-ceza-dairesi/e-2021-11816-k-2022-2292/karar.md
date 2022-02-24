@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11816 E. , 2022/2292 K.
+
+"İçtihat Metni"Koruma tedbirleri nedeniyle tazminat talebi üzerine yapılan inceleme sırasında; Şanlıurfa 4. Ağır Ceza Mahkemesiyle ... 23. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 23. Ağır Ceza Mahkemesi tarafından Şanlıurfa Nöbetçi Ağır Ceza Mahkemesine, Şanlıurfa 4. Ağır Ceza Mahkemesi tarafından ise İstanbul 23. Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği ancak dosyanın ilgili mahkemeye gönderilmeden Dairemize gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 24/02/2022 tarihinde oy birliğiyle karar verildi.
