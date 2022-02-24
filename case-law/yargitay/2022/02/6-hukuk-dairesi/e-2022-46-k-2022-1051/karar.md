@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2022/46 E. , 2022/1051 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+K A R A R
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 373/4 maddesinde Yargıtayın bozma kararı üzerine ilk derece mahkemesince bozmaya uygun olarak karar verildiği takdirde, bu karara karşı temyiz yoluna başvurulabileceği hüküm altına alınmıştır.
+HMK'da istinaf kanun yolundan sonra, dava değerine göre temyiz yasa yolu düzenlenmiş, ancak karar düzeltme aşamasına yer verilmemiştir. Bunun sonucu olarak, HMK hükümlerine göre temyiz neticesinde Yargıtayca verilen karara karşı karar düzeltme yoluna başvurulması mümkün değil ise de; uygulama ve Yargıtay İçtihatlarında kesin olan Yargıtay kararlarında maddi hata bulunması halinde bunun düzeltilebileceği kabul edilmektedir.
+Yargıtay ilamında maddi hata bulunması halinde bunun düzeltilmesinin talep edilmesi mümkün ise de; Yargıtay 6. Hukuk Dairesinin 20.10.2021 gün ve 2021/1005 Esas, 2021/1011 Karar sayılı onama ilamında herhangi bir maddi hatanın bulunmadığı ve davacı ... İnş. San. ve Tic. Ltd. Şti vekilinin talebinin karar düzeltme istemi niteliğinde olduğu, onama ilamında karar düzeltme yolunun açık olduğunun belirtilmesinin dahi sonucu değiştirmeyeceği anlaşıldığından, davacı vekilinin karar düzeltme istemli dilekçesinin REDDİNE, 6100 sayılı HMK 373. madde hükümleri gözetilerek dosyanın ilk derece mahkemesine, karardan bir örneğinin ise Bölge Adliye Mahkemesi Hukuk Dairesine gönderilmesine, davacıdan peşin alınan karar düzeltme harcının istek halinde iadesine, 24.02.2022 gününde oy birliğiyle karar verildi.
