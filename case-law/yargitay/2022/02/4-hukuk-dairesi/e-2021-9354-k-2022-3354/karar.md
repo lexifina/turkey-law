@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/9354 E. , 2022/3354 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda; Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince verilen 09.10.2020 - 2020/İHK-14481sayılı kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Uyuşmazlık Hakem Heyetince, davanın kabulü ile 61.549,82 TL kalıcı işgöremezlik tazminatının 28.11.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte aleyhine başvurulan sigorta şirketinden alınarak başvuru sahibi zarar görene ödenmesine dair verilen karara karşı, davalı vekilince itiraz edilmesi üzerine, İtiraz Hakem Heyetince; itirazların reddine karar verilmiş, itiraz hakem Heyetinin kararı temyiz eden davalı vekiline 12.10.2021 tarihinde komisyon müdürünün tebliği usulüne göre tebliğ edilmiş ve 7035 sayılı Tebligat Kanunu'nun geçici 1. maddesi gereğince karar tarihine göre uygulanması gereken değişiklik sonrası Hukuk Muhakemeleri Kanunu'nun 361/1. maddesi hükmüne göre temyiz süresi 2 hafta olduğu halde, davalı vekili tarafından temyiz süresi geçtikten sonra 02.11.2021 tarihinde temyiz dilekçesi verilmiş, 03.11.2021 tarihinde de temyiz harcı yatırılmıştır. Hükmü temyiz eden tarafa kararın tebliğ edildiği tarih ile temyiz dilekçesinin verildiği tarih arasında yasada öngörülen temyiz süresi geçmiştir. Bu nedenle davalı vekilinin temyiz dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin REDDİNE, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine, 24/02/2022 gününde oybirliğiyle karar verildi.
