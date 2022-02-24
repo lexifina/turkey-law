@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11935 E. , 2022/2257 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Karşıyaka 1. Asliye Ceza Mahkemesiyle Kahramanmaraş 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Karşıyaka 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kahramanmaraş 9. Asliye Ceza Mahkemesinin 25/03/2021 gün ve 2020/223 E. 2021/175 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 24/02/2022 tarihinde oy birliğiyle karar verildi.
