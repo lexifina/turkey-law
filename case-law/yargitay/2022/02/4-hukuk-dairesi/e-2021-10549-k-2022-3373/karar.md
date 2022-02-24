@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/10549 E. , 2022/3373 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkındaki Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Başvuran vekili; davalı şirkette sigortalı aracın karıştığı kazada araçta yolcu olarak bulunan davacının yaralandığını, maluliyet oranının %21 olarak tespit edildiğini, yapılan başvuruya rağmen davalı tarafça ödeme yapılmadığını belirterek fazlaya dair hakları saklı kalmak kaydıyla geçici iş göremezlik tazminatı için 1000 TL, sürekli iş göremezlik tazminatı için 4000 TL olmak üzere toplam 5000 TL 'nin davalıdan tahsiline karar verilmesini talep etmiş, 06.04.2020 tarihli dilekçesi ile talebini 124.139.25 TL'ye yükseltmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakemince; başvurunun kabulüne 124.139.25 TL tazminatın 21.11.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davaldan tahsiline karar verilmiş; karara davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince; başvuran tarafça sigorta şirketine 09.11.2019 tarihinde ve STK'ye 17.02.2020 tarihinde 2 yıllık hak düşürücü süre geçtikten sonra başvurulduğundan, bakiye sürekli iş göremezlik tazminatı talebinin reddine karar verilmiş; itiraz hakem heyeti kararı, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan İtiraz Hakem Heyeti kararının ONANMASINA, aşağıda dökümü yazılı 26,30 TL kalan onama harcının temyiz eden davacıdan alınmasına, 24/02/2022 tarihinde oybirliğiyle karar verildi.
