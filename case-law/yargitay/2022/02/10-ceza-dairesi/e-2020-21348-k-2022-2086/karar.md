@@ -1,0 +1,16 @@
+10. Ceza Dairesi 2020/21348 E. , 2022/2086 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Mahkûmiyet: Silivri Ağır Ceza Mahkemesinin 16/01/2020 tarih ve 2019/204 esas ve 2020/16 sayılı kararı
+2- İstinaf başvurusunun eleştirilerek ve düzeltilerek esastan reddi: İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesinin 06/10/2020 tarih ve 2020/1008 esas 2020/2286 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hükümler sanıklar müdafileri tarafından temyiz edilmekle; temyiz edenlerin sıfatı, başvurularının süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanıklar müdafilerinin dilekçelerinde belirttikleri temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Sanıklar hakkında hükmedilen temel adli para cezasının alt sınırdan uzaklaşılarak tayini yerinde ise de; TCK'nın 3. ve 61. maddelerinde öngörülen orantılılık ilkesi gereğince ele geçen suç konusu net 507800 gram esrarın miktarı, önem ve değeri ile oluşturduğu tehlikenin ağırlığı dikkate alınarak temel adli para cezasının alt sınırdan daha fazla uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların eleştiri ve aşağıda belirtilen dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Bölge Adliye Mahkemesince ilk derece mahkemesi hükmünde TCK'nın 62. maddesinin indirim oranının düzeltilmesi sırasında gerekçeli kararda indirim oranının "1/6" oranında yazılması gerekirken "176" şeklinde yazılması,Yasaya aykırı, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde olduğundan İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesinin 06/10/2020 – 2020/1008 esas ve 2020/2286 karar sayılı hükmünün 5271 sayılı CMK'nın 302/2-4. maddesi gereğince BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanun'un 303. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan,
+Bölge Adliye Mahkemesi hükmünden "176" ibaresinin çıkartılarak yerine "1/6" ibaresinin eklenmesi,
+Suretiyle diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükmünün DÜZELTİLEREK TEMYİZ İSTEMİNİN ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık ... hakkındaki tahliye talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Silivri Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 24/02/2022 tarihinde oy birliği ile karar verildi.
