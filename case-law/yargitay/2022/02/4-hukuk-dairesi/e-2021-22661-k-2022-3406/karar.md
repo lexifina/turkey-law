@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/22661 E. , 2022/3406 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabul, kısmen reddine dair verilen hükme karşı davalı vekilinin istinaf başvurusunun reddine dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Davacılar vekili, davacıların desteğinin kaza tarihinde geçerli bir trafik sigortası bulunmayan aracın sürücüsü iken gerçekleşen tek taraflı kazada öldüğünü açıklayıp ayrı ayrı 100,00 TL maddi tazminatın tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile talebini artırmıştır.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, toplanan delillere benimsenen bilirkişi raporuna göre davanın kabulü ile davacı ... için 40.038,88 TL destekten yoksun kalma tazminatının, davacı ... için 159.961,12 TL destekten yoksun kalma tazminatının tahsiline dair karar verilmiş, anılan karara karşı davalı vekilince istinaf yoluna başvurulması üzerine bölge adliye mahkemesince davalı vekilinin istinaf başvurusunun kabulü ile açılan davanın reddine karar verilmiş, anılan kararın temyizi üzerine Yargıtay 17. Hukuk Dairesinin 04/03/2021 gün ve 2020/1799 esas, 2021/2253 karar sayılı ilamı ile bozulmasına karar verilmiş, bölge adliye mahkemesince bozma ilamına uyularak yapılan yargılama sonunda, davalının istinaf başvurusunun reddine karar verilmiş, hüküm, davalı vekili tarafından süresi içerisinde temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davalı vekilinin yerinde olmayan tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 7.570,75 TL kalan onama harcının temyiz eden davalıdan alınmasına 24/02/2022 gününde oybirliğiyle karar verildi.
