@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/7302 E. , 2022/1260 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+İstanbul Anadolu 13. Asliye Ticaret Mahkemesi’nin 06.07.2020 gün ve 2020/2820-2020/230 sayılı kararı ile saklanmasına karar verilen Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti'nin 25.06.2020 gün THK-SB-2020.100351 ve 30.06.2020 tarihli ek kararların Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava tarım sigortasından kaynaklanan alacağın tahsili istemine ilişkindir. Davacı hakem heyetine başvuru dilekçesinde 61.170,21 kg mandalina ürününün zarar gördüğünü ve ürünün kilogram satış bedelinin 2,00 TL olduğunu belirterek şimdilik 1.000,00 TL istemle kısmi dava açmıştır. Kısmi davada davanın değerinin belirlenmesi bakımından dilekçenin tüm içeriği dikkate alınarak dilekçedeki miktar tespit edilmelidir. O halde somut olaya gelindiğinde işbu davada davacının davasının değerinin 122.340,42 TL olarak kabulü gerekip, davacının hakem heyeti kararına karşı itiraz hakem heyetine başvuru yolu açıktır. Bu durumda temyiz incelemesi yapılabilmesi için itiraz hakem heyetinden karar alınmak üzere dosyanın mahalline iadesinin gerektiği anlaşılmakta olup anılan eksiklik giderildikten sonra Dairemize gönderilmesi için dosyanın saklama mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, anılan eksikliğin ikmali için dosyanın saklama mahkemesine GERİ ÇEVRİLMESİNE, 24/02/2022 tarihinde oybirliğiyle karar verildi.
