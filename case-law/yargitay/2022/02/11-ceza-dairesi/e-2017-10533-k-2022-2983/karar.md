@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2017/10533 E. , 2022/2983 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜMLER : Beraat, mahkumiyet
+
+Sanık ...’ın duruşmalı inceleme isteminin hükmolunan cezanın süresine göre koşulları bulunmadığından, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 318. maddesi uyarınca reddine oy birliğiyle karar verildikten sonra gereği görüşüldü;
+1)Sanıklar hakkında 2010 takvim yılında sahte fatura kullanma suçundan açılan kamu davasında; sanıklar ... ve ...’ın savunmalarında, temsilcisi oldukları şirketlerin kurmuş olduğu .....Güvenlik Adi İş Ortaklığı’nın iş ve işlemleri ile diğer sanık ...’in ilgilendiğini, suça konu faturalar ile ilgilerinin bulunmadığını savunmaları, sanık ...’in...... Güvenlik Adi İş Ortaklığı’nın hizmet verdiği kurumlarla yapılan sözleşmelerde atılı imzaların kendisine ait olduğunu kabul edip, adi ortaklığın sözleşme, ihale, hak ediş ve personel ödemeleriyle bizzat ilgilendiğini beyan etmesi karşısında; cezanın şahsiliği ilkesine bağlı olarak sorumluluğun, temsil yetkisinin bölüşümündeki ağırlık ve sınırlara göre, suçun şeklî sorumlusuna değil, ayrıntısını bilen ve oluşumunda rolü olan kişiye ait olduğu dikkate alınarak, maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından;
+a) Faturaları düzenleyen şirket yetkilileri veya kişilerin tanık sıfatıyla duruşmaya çağrılarak CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatıldıktan sonra sözü edilen faturaları hangi hukuki ilişkiye dayanarak kime verdikleri, sanıkları tanıyıp tanımadıkları ve faturaların düzenlenmesi konusunda sanıkların bir iştirakleri bulunup bulunmadığının sorulması,
+b) ..... Güvenlik Adi İş Ortaklığı adına KDV beyannamelerinin kimin tarafından verildiğinin araştırılması, muhasebeci tarafından verildiğinin anlaşılması halinde açık kimlik ve adres bilgileri tespit edilip duruşmaya çağrılarak CMK’nin 46 ve 48. maddeleri gereğince çekinme hakkı hatırlatıldıktan sonra sanıkları tanıyıp tanımadığı, suça konu faturaların kim tarafından getirildiğinin sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanıkların hukuki durumlarının belirlenmesi gerekirken, eksik araştırma ve inceleme ile hükümler kurulması,
+2) Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekili, sanık ... müdafisi ve sanık ...’ın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 24.02.2022 tarihinde oy birliğiyle karar verildi.
