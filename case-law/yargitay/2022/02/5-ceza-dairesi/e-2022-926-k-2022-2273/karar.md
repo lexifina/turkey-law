@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/926 E. , 2022/2273 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde imal ve ticareti suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Burdur Ağır Ceza Mahkemesiyle Kütahya 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Burdur Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kütahya 3. Ağır Ceza Mahkemesinin 29/09/2021 gün ve 2021/388 E. 2021/363 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 24/02/2022 tarihinde oy birliğiyle karar verildi.
