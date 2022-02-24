@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2021/8609 E. , 2022/2960 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atma nedeniyle tazminat davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne ilişkin ilk derece mahkemesinin kararına karşı, davalı idare vekilinin istinaf başvurusu üzerine İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte Manisa 2. Asliye Hukuk Mahkemesi'nin 2017/350 Esas - 2019/614 Karar sayılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+1- Dava konusu Kuşlubahçe Mahallesi 912 ada 101 parsel sayılı taşınmazın değerlendirme tarihi olan 16.10.2017, hükme esas alınan bilirkişi raporunda somut emsal kabul edilen İshakçelebi Mahallesi, 62 ada, 17 parsel sayılı taşınmazın bilirkişilerce değerlendirmeye esas alınan satış tarihi olan 02.11.2016 tarihi itibariyle fiili imar uygulaması sonucu oluşan imar parseli mi, yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parseli mi olduğu ilgili Belediye İmar Müdürlüğü ile Tapu Müdürlüğünden ayrı ayrı sorulduktan,
+2- Değerlendirme tarihi olan 2017 yılında, dava konusu taşınmaz ile emsal kabul edilen taşınmazın, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından resen belirlenen emlak vergisine esas olan m² değerleri, İlgili Belediye Başkanlığı Emlak Vergi Dairesinden istenildikten,
+3- Bilirkişi kurullarınca incelenen ve değer biçmeye esas alınan emsal taşınmazın, bilirkişi raporlarında belirtilen tarihteki satışına ilişkin alıcı, satıcı, satış tarihi, satış bedeli ve yüzölçümünü gösterir şekilde tapu kaydı Tapu Müdürlüğü’nden getirtildikten,
+4- Dava konusu taşınmaz ile somut emsalin şehir halihazır haritasında konumları, birbirlerine olan uzaklıkları ve Kaymakamlık, Belediye Binası, Adliye ve ticari nitelikte yerlere olan mesafeleri fen bilirkişisi tarafından işaretlettirildikten,
+Sonra, alınacak cevaplar mahkeme hakimince denetlenerek birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 24/02/2022 gününde oybirliğiyle karar verildi. 24/02/2022 gününde oybirliğiyle karar verildi.
