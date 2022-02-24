@@ -1,0 +1,14 @@
+Danıştay 9. Daire Başkanlığı 2022/587 E. , 2022/563 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+DOKUZUNCU DAİRE
+Esas No : 2022/587
+Karar No : 2022/563
+
+BAĞLANTI KARARI
+
+Davacı ... adına, ... Noteri olarak görev yaptığı dönemde tasdik etmiş olduğu ... tarih ve ... yevmiye numaralı "Düzenleme Şeklinde Gelir Paylaşımı Esasına Dayalı Arsa Payı Karşılığı İnşaat Yapımı Devir ve Gayrimunkul Satış Vaadi Sözleşmesi"ne ilişkin damga vergisinin alınmaması nedeniyle takdir komisyonu kararına dayanılarak 2015/Ocak dönemi için kesilen vergi ziyaı cezası ile 213 sayılı Vergi Usul Kanunu'nun 355/B maddesi uyarınca kesilen özel usulsüzlük cezasının kaldırılması istemiyle, ...Vergi Dairesi Başkanlığına karşı açılan davada; ... Vergi Mahkemesinin ... tarih ve E:... sayılı kararıyla, Mahkemelerinde açılan bu dava ile davacının tasdik etmiş olduğu sözleşmenin tarafı olan ... Gayrimenkul Yatırım Ortaklığı Anonim Şirketi adına, söz konusu sözleşmenin damga vergisinin ödenmediğinden bahisle 2015/Ocak dönemi için re'sen tarh edilen bir kat vergi ziyaı cezalı damga vergisinin kaldırılması istemiyle anılan şirket tarafından açılan ... Vergi Mahkemesinin E:... esasına kayıtlı dava arasında bağlantı bulunup bulunmadığının saptanması amacıyla, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 38. maddesinin 4. fıkrası uyarınca Danıştaya gönderilen dosya ile diğer dosya (UYAP üzerinden) birlikte incelendi:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 38. maddesinin 1. fıkrasında; aynı maddi veya hukuki sebepten doğan ya da biri hakkında verilecek hüküm, diğerini etkileyecek nitelikte olan davaların bağlantılı davalar olduğu, 2. fıkrasında, idare mahkemesi, vergi mahkemesi veya Danıştaya veya birden fazla idare veya vergi mahkemelerine açılmış bulunan davalarda bağlantının varlığına, taraflardan birinin isteği üzerine veya doğudan doğruya mahkemece karar verileceği, 4. fıkrasında, bağlantılı davaların değişik bölge idare mahkemesinin yargı çevrelerindeki mahkemelerde bulunduğu takdirde dosyaların Danıştaya gönderileceği düzenlenmiştir.
+Davacı adına; ... Vergi Dairesi Başkanlığı tarafından 2015/Ocak dönemi için kesilen vergi ziyaı cezası ve 213 sayılı Vergi Usul Kanunu'nun 355/B maddesi uyarınca kesilen özel usulsüzlük cezasının kaldırılması istemiyle ... Vergi Mahkemesinin E:... sayılı dosyasında açılan dava ile ... Gayrimenkul Yatırım Ortaklığı adına 2015/Ocak dönemi için re'sen tarh edilen bir kat vergi ziyaı cezalı damga vergisinin kaldırılması istemiyle ... Vergi Mahkemesinin ... sayılı dosyasında açılan davadaki istemlerin ayrı ayrı irdelenmesi gerektiği, dolayısıyla aralarında bağlantı bulunmadığına karar verilmiştir.
+Açıklanan nedenlerle, bağlantı isteminin reddine, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 39.maddesinin 2/c bendi uyarınca dosyanın ... Vergi Mahkemesine geri gönderilmesine, 24/02/2022 tarihinde oybirliğiyle karar verildi.
