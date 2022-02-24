@@ -1,0 +1,18 @@
+7. Ceza Dairesi 2021/27760 E. , 2022/4802 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Müşteki ... vekilinin temyiz talebinin incelenmesinde;
+Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen, davaya katılma ve hükmü temyize yetkisi bulunmayan ... vekilinin vaki temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince isteme uygun olarak REDDİNE,
+II- Katılan Gümrük İdaresi vekilinin temyiz talebinin incelenmesinde;
+Suç tarihinde yürürlükte olan 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. maddesi ile 6545 ve 7242 sayılı Yasalar ile değiştirilen 5607 sayılı Yasanın 3/18. maddesinin yollamasıyla 3/5, 3/10, 3/22, 5/2. maddeleri somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanığın hukuki durumunun tayin ve takdiri gerekirken karma uygulama yapılarak yazılı şekilde karar verilmesi,
+Kabule göre de;
+1-Suç tarihinde yürürlükte olan 5607 sayılı Yasanın 5/2. fıkrasının "Yedinci fıkrası hariç, 3 üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmalık göstererek, soruşturma evresi sona erinceye kadar suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hâzinesine ödediği takdirde, hakkında, bu kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında indirilir. Bu fıkra hükmü, mükerrirler hakkında veya suçun bir örgütün faaliyeti çerçevesinde işlenmesi halinde uygulanmaz" hükmünü içerdiği, 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında da etkin pişmalık uygulamasının olanaklı hale geldiği ve 5607 sayılı Yasanın 5/2-son cümlesi kapsamında "Soruşturma evresinde, ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır" düzenlemesinin getirildiği cihetle, soruşturma aşamasında kendisine etkin pişmanlık hususunda ihtarat yapılmayan sanık hakkında, mahkemece suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine ödediği takdirde cezada yapılacak indirimin 1/2 oranında olacağının bildirilmesi gerekirken, 1/3 oranında indirim yapılacağı belirtilmesi suretiyle sanığın yanıltıldığı gözetilmeden hüküm kurulması,
+2- CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine objektif koşullar yönünden engel hali bulunmayan ve KEMT varakası bulunmadığından kamu zararından haberdar olmayan sanığa hükmün açıklanmasının geri
+
+bırakılmasını isteyip istemediği hususu da sorulmak suretiyle davaya konu eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplamı olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9. fıkrası da gözetilerek bir karar verilmesi gerekirken kamu zararı giderilmediği gerekçesi ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+3-Kısa süreli hapis cezası ertelenen sanık hakkında TCK’nun 53. maddesinin uygulanmayacağı gözetilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı ve katılan Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 24.02.2022 tarihinde oy birliğiyle karar verildi.
