@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/11123 E. , 2022/2996 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte belge kullanma
+HÜKÜM : Mahkumiyet
+
+CMK'nin 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri yasal ve yeterli gerekçe ile değerlendiren Mahkemenin takdir ve kabulünde bir isabetsizlik görülmediğinden, tebliğnamedeki bozma isteyen görüşe iştirak edilmemiş, Yatağan Cumhuriyet Başsavcılığının 18.09.2012 tarih ve 2012/551 Esas sayılı iddianamesi ile sanık hakkında “2010 ve 2011 takvim yıllarında sahte fatura kullanma” suçlarından kamu davası açıldığı halde, her takvim yılında işlenen “sahte fatura kullanma” eylemlerinin ayrı ve bağımsız suçları oluşturduğu, her takvim yılı için ayrı ayrı hüküm kurulması gerektiği gözetilmeden tek hüküm kurulması ve suça konu faturaların farklı beyanname dönemlerinde kullanılması nedeniyle sanık hakkında TCK’nin 43. maddesinin uygulanması gerektiğinin gözetilmemesi suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamış, TCK'nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiillerin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden eleştiri dışında usul ve yasaya uygun bulunan hükmün ONANMASINA, 24.02.2022 tarihinde oy birliğiyle karar verildi.
