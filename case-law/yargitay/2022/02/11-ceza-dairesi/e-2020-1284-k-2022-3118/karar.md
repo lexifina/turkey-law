@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2020/1284 E. , 2022/3118 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Ret
+
+5271 sayılı CMK'nin 223/7. maddesi uyarınca sadece "aynı fiil nedeniyle aynı sanık için önceden verilmiş bir hüküm veya açılmış bir dava varsa davanın reddine" karar verilebileceği, farklı tarihlerde düzenlenen mühür bozma tutanaklarının, iddianame tarihlerine göre, zincirleme suç ya da ayrı suçları oluşturacağı, zincirleme suç ilişkisi içindeki eylemlerden bazılarının kesinleşmiş mahkumiyet hükmüne konu olmasının diğer eylemlerin dava konusu yapılmasına engel teşkil etmeyeceği gözetilerek; dosyadaki mevcut bilgi ve belgeler ışığında, Mahkemenin mükerrer dava nedeniyle ret kararına dayanak olan Antalya 18. Asliye Ceza Mahkemesinin 2014/47 Esas ve 2014/508 Karar sayılı kararındaki suç tarihleri ile, temyize konu dosyadaki suç tarihlerinin farklı olması nedeniyle mükerrer olmadığı gözetilerek, sanığın tüm fiilleri nedeniyle zincirleme suça ilişkin TCK'nin 43/1 maddesine göre artırma oranı belirlenerek tayin olunacak sonuç cezanın kesinleşen hükümle belirlenen cezadan daha fazla olması halinde hükmolunacak cezadan kesinleşmiş önceki hükümdeki cezanın mahsup edilmesi, aksi durumda sanığa ek ceza verilmesine yer olup olmadığına karar verilmesi gerekirken yanlış değerlendirme ile davanın reddine karar verilmesi,
+Yasaya aykırı, katılanlar vekillerinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 28.02.2022 tarihinde oy birliğiyle karar verildi.
