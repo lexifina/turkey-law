@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2021/10220 E. , 2022/3067 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davacı idarenin tavzih talebinin kabulüne ilişkin 14/04/2021 tarihli kararına karşı davacı idare vekilinin temyiz başvurusu üzerine Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nin hükmün miktar itibariyle kesin olduğundan bahisle temyiz isteminin reddine dair yukarıda gün ve sayıları yazılı bu ek kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nce, davacı idarenin tavzih talebinin kabulüne ilişkin 14/04/2021 tarihli kararının davacı idare tarafından temyiz edilmesi üzerine, Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nin 26/06/2021 tarihli ek kararı ile, hükmün miktar itibariyle kesin olduğundan bahisle temyiz isteminin reddine karar verilmiş olup; bu ek karar, davacı idare vekilince süresi içerisinde temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 362/1-a maddesi gereğince, miktarı veya her paydaş için değeri 78.630,00-TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamaz. Bu nedenle kesin bir kararın tavzihi hakkındaki karar da temyiz edilemeyeceğinden, davacı idarenin temyiz talebinin reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan ek kararın HMK'nun 370. maddesi gereğince ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmasına yer olmadığına, 28/02/2022 gününde oybirliğiyle karar verildi.
