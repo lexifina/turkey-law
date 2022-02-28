@@ -1,0 +1,36 @@
+1. Hukuk Dairesi 2021/4017 E. , 2022/1620 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında İlk Derece Mahkemesinde görülen kadastro öncesi nedene dayalı tapu iptali ve tescil davasında davanın kabulüne ilişkin verilen karar, süresi içinde davalı Hazine tarafından temyiz edilmekle; temyiz dilekçesinin kabulüne karar verildikten sonra, dosyadaki belgeler incelenip gereği düşünüldü:
+Kadastro sonucu Niğde ili, Merkez ilçesi, Bağlama Hürriyet köyü çalışma alanında bulunan 233 ada 39 parsel sayılı 9.834,71 metrekare yüzölçümündeki taşınmaz, Devletin hüküm ve tasarrufu altında bulunan ve ekonomik yarar sağlanması mümkün olan yerlerden olduğu belirtilerek tarla vasfında Hazine adına tespit ve tescil edilmiştir.
+I. DAVA
+Davacı ... Kozan, çekişmeli taşınmazın evvelinde babası İdris Kozan’a ait olduğunu ve bu hususta vergi kaydının olduğunu, babasının ölümünden sonra taşınmazın kendisine taksimen intikal ettiğini, bu taşınmaz üzerinde eklemeli olarak zilyetlikle iktisap koşullarının lehine gerçekleştiğini ileri sürerek taşınmazın tapu kaydının iptali ile adına tescilini istemiştir.
+II. CEVAP
+Davalı Hazine vekili cevap dilekçesinde; dava konusu taşınmazın Devletin hüküm ve tasarrufu altında olan yerlerden olduğunu ve bu tür yerlerin özel mülkiyete konu olamayacağını savunarak davanın reddine karar verilmesini talep etmiştir.
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin 02.10.2003 tarihli ve 2001/454 Esas, 2003/594 Karar sayılı kararıyla; çekişmeli parselin uzun yıllardır davacı ve ailesi tarafından kullanıldığı ve bu sebepten davacı lehine zilyetlik şartları oluştuğu gerekçesiyle davanın kabulüne, 233 ada 39 parsel sayılı taşınmazın Hazine adına olan tapu kaydının iptali ile davacı adına kayıt ve tesciline karar verilmiştir.
+IV. TEMYİZ
+1.Temyiz Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı Hazine vekili temyiz isteminde bulunmuştur.
+2. Temyiz Nedenleri
+Davalı Hazine vekili temyiz dilekçesinde özetle, delillerin takdiri ve olaya uygulamasında hataya düşüldüğünü, çekişmeli taşınmazın özel mülkiyete konu olamayacağını, kaldı ki zilyetlikle iktisap şartlarının da oluşmadığını belirterek, kararının bozulmasını talep etmiştir.
+3. Gerekçe
+3.1. Uyuşmazlık ve Hukuki Nitelendirme
+Dava, yörede yapılan kadastro sırasında davalı Hazine adına tespit ve tescil edilen çekişmeli taşınmaz hakkında tapu iptali ve tescil davasıdır.
+3.2. İlgili Hukuk
+3.2.1. 3402 sayılı Kadastro Kanunu’nun “Tapuda kayıtlı olmayan taşınmaz malların tespiti” başlıklı 14. maddesinde; “Tapuda kayıtlı olmayan ve aynı çalışma alanı içinde bulunan ve toplam yüzölçümü sulu toprakta 40, kuru toprakta 100 dönüme kadar olan (40 ve 100 dönüm dahil) bir veya birden fazla taşınmaz mal, çekişmesiz ve aralıksız en az yirmi yıldan beri malik sıfatıyla zilyetliğini belgelerle veya bilirkişi veyahut tanık beyanlarıyla ispat eden zilyedi adına tespit edilir.’’ Olağanüstü zamanaşımı yolu ile taşınmaz mülkiyetinin kazanılması ve taşınmazın zilyedi adına tespitine ilişkin temel koşulların 3402 sayılı Kadastro Kanunu'nun 14. maddesinde hüküm altına alınmıştır. Buna göre; tapuda kayıtlı olmayan bir taşınmaz, aralıksız ve nizasız yirmi yıllık süreyle malik sıfatı ile elinde bulunduran ve zilyedi olan kişi adına tespit ve tescil edilecektir.
+3.2.2 3402 sayılı Kadastro Kanunu’nun ve 17. maddesi, "– Orman sayılmayan Devletin hüküm ve tasarrufu altında bulunan ve kamu hizmetine tahsis edilmeyen araziden, masraf ve emek sarfı ile imar ve ihya edilerek tarıma elverişli hale getirilen taşınmaz mallar 14. maddedeki şartlar mevcut ise imar ve ihya edenler veya halefleri adına, aksi takdirde Hazine adına tespit edilir."
+3.2.3 Zilyetlik, 4721 sayılı Türk Medeni Kanunu'nun (TMK) 973. maddesinde, "Bir şey üzerinde fiilî hâkimiyeti bulunan kimse onun zilyedidir. Taşınmaz üzerindeki irtifak haklarında ve taşınmaz yüklerinde hakkın fiilen kullanılması zilyetlik sayılır" şeklinde tanımlanmıştır. Bir şeye malik olmayan kimsenin zilyetliği zamanla o şeyin mülkiyetinin kazanılmasını sağlayabilir. Mülkiyetin kazanılma sebeplerinden biri olan zilyetliğin konusu ancak maddi şeylerdir. Zilyetliğin tanımında da görüleceği gibi, zilyetlik olması için bir şeyin bulunması ve ayrıca o şey üzerinde fiili hâkimiyetin kurulması ve kullanılması gerekir (İçtihadı Birleştirme Büyük Genel Kurulunun 04.12.1998 tarihli ve 1996/4 E., 1998/3 K. sayılı kararı).
+3.2.4 Kadastro Kanunu'nun 14. maddesi gereğince zilyedi lehine taşınmazın tespiti koşullarına ilişkin yapılan açıklamaların yanında, 3402 sayılı Kanun'un "Hazine adına tespit" başlıklı 18. maddesinde;
+"Yukarıdaki maddelerin hükümleri dışında kalan ve tescile tabi bulunan taşınmaz mallar ile tarım alanına dönüştürülmesi veya ekonomik yarar sağlanması mümkün olan yerler Hazine adına tespit olunur.
+Orta malları, hizmet malları, ormanlar ve Devletin hüküm ve tasarrufu altında olup da bir kamu hizmetine tahsis edilen yerler ile kanunları uyarınca Devlete kalan taşınmaz mallar, tapuda kayıtlı olsun olmasın kazandırıcı zamanaşımı yolu ile iktisap edilemez" hükmüne yer verilmiştir.
+3.2.5 3402 sayılı Kanun'un 18. maddesinden önce gelen 13, 14 ve 17. maddelerinde mülkiyet hakkının tespitine ilişkin esaslar düzenlenmiştir. Kanun'un önceki maddelerinde özel veya tüzel kişiler adına taşınmaz malların tespit ve tescil şartlarına yer verilmişken, Kanun'un 18/1. fıkrası ile bunların dışında kalan ve tescile tabi olan malların Hazine adına tespit ve tescil edileceği, diğer bir deyişle özel ve tüzel kişiler lehine iktisap şartları oluşmayan malların Hazineye ait olması esası getirilmiştir. Maddenin ikinci fıkrasında ise kamunun yararlanmasına mahsus orta malları ile hizmet mallarının (3402 sayılı Kanun'un m.
+
+16/1), ormanların (6831 sayılı Orman Kanunu m. 1 vd), devletin hüküm ve tasarrufu altında olup da (TMK'nın m.715) kamu hizmetine tahsis edilmeyen yerler ile kanunlar uyarınca devlete kalan yerlerin olağanüstü zamanaşımı zilyetliği yolu ile kazanılamayacakları açıkça ifade edilmiştir.
+3.3. Değerlendirme
+3.3.1. Bilindiği üzere, vergi kaydı mülkiyet belgesi olmayıp zilyetlikle birleşmediği takdirde değer taşımayacaktır. Ancak somut olayda, Mahkemece, keşifte dinlenen yerel bilirkişi beyanlarına göre, davacı tarafın dayandığı 1936 tarih ve 696 sıra numaralı tahrir kaydının çekişmeli taşınmazı, mevki ve hudutları itibariyle kapsadığı ve öte yandan zilyetlikle iktisap şartlarının davacı lehine gerçekleştiği anlaşılmaktadır.
+3.3.2. Dosya içeriğine, toplanan delillere, kararın (IV/3.) numaralı bendinde yer verilen yerel Mahkeme kararının dayandığı yasal ve hukuksal gerekçeye göre, çekişmeli taşınmazların dayanak tahrir kaydı kapsamında kaldığının ve eklemeli zilyetlikle davacı lehine kazanım koşullarının gerçekleştiğinin anlaşılmasına göre, yazılı şekilde karar verilmesinde bir isabetsizlik bulunmamaktadır.
+V. SONUÇ:
+Açıklanan nedenlerle; davalı tarafın yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 492 sayılı Harçlar Kanunu'nun değişik 13. maddesinin j. bendi gereğince Hazineden harç alınmasına yer olmadığına, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 28/02/2022 tarihinde oybirliğiyle karar verildi.
