@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2020/9381 E. , 2022/3180 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı, taraf vekillerinin istinaf başvurusu üzerine Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte Akşehir 1. Asliye Hukuk Mahkemesi'nin 2019/251 E. - 2019/712 K. sayılı kararının Yargıtay'ca incelenmesi davalı ... vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulü ile 67.962,86-TL tazminatın 09.02.2007 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacılara verilmesine ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesi'nce esastan reddine karar verilmiş olup; hüküm, davalı ... vekilince temyiz edilmiştir.
+
+Dosyanın incelenmesinden, dava konusu Konya İli, Akşehir İlçesi, Sorkun Köyü, 420 parsel sayılı taşınmazın Hazine tarafından açılan tapu iptal ve tescil davası sonucunda Akşehir Asliye Hukuk Mahkemesi'nin 2005/937 esas, 2006/209 karar sayılı kararı ile tamamının tapusunun iptali ile kıyı olarak terkinine karar verildiği, kararın 09.02.2007 tarihinde kesinleştiği, eldeki davanın 25.11.2016 tarihinde açıldığı anlaşılmaktadır.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki Konya İli, Akşehir İlçesi, Sorkun Köyü, 420 parsel sayılı taşınmaza gelir metodu esas alınarak değer biçilmesine, dava konusu taşınmazın bölge adliye mahkemesinin kaldırma kararı öncesi tespit edilen 3,47-TL/M2 birim fiyatının davalı idare lehine usuli kazanılmış hak oluşturacağı da gözetilerek tespit edilen bedelin TMK'nın 1007. maddesi gereğince davalı ...'den tahsiline ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı ... vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davalı ... harçtan muaf olduğundan harç alınmamasına, 28/02/2022 gününde oybirliğiyle karar verildi.
