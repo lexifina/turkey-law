@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2021/10837 E. , 2022/3502 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+Hükmü katılma yoluyla temyiz eden davacı vekilinin temyiz dilekçesi temyiz defterine kaydedilmiş ise de, dosya içinde temyiz yoluna başvuru harcı ile temyiz harcının yatırıldığına ilişkin bir makbuza rastlanmamıştır. 21/05/1985 gün ve 1984/5 esas, 1985/1 sayılı Yargıtay İçtihadı Birleştirme Kararında, harca tabi olmasına rağmen hesap edilip ilgilisinden alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da 6100 sayılı HMK'nin 334. maddesinde öngörülen eksik harç ödenmesi ile ilgili işlemin kıyasen uygulanması ve bu durumda temyiz isteminin, temyiz defterine kaydedildiği tarihte yapılmış sayılması gerektiği açıklanmıştır.
+Bu itibarla; kayıtlar üzerinde inceleme yapılarak, davacı vekili tarafından temyiz yoluna başvurma harcı ile temyiz harcı yatırılıp yatırılmadığının araştırılması, temyiz harcı yaptırılmış ise makbuzun dosya içine konulması, şayet yatırılmamış ise HMK'nin 344. maddesi uyarınca, mehil verilmesi, süresi içinde harç ikmal edildiği takdirde dosyanın teyiz incelemesi yapılmak üzere geri gönderilmesi, süresi içinde harç yatırılmadığı takdirde davacı yönünden kararın temyiz edilmemiş sayılmasına karar verilmesi, bilahare davalı vekilinin temyiz itirazlarının incelenmesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 28/02/2022 gününde oybirliğiyle karar verildi.
