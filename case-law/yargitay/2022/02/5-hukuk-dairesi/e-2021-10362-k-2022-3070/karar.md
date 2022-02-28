@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2021/10362 E. , 2022/3070 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, taraf vekillerinin istinaf başvurusu üzerine Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nce istinaf isteminin davalı vekilinin istinaf başvurusunun reddine, davacı idare yönünden ise kısmen kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, 4650 sayılı Kanun'la değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı taraf vekillerince yapılan istinaf başvurusunun Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nce davalı yönünden esastan reddine, davacı idare yönünden kısmen kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesine ilişkin; hüküm, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki Bursa İli, Karacabey İlçesi, Runguçpaşa Mahallesi, 217 ada, 110 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanunu'nun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesine ve tespit edilen bedelin davalı tarafa ödenmesine, dava konusu taşınmazın davalı adına olan tapu kaydının iptali ile yol olarak terkinine karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı taraf vekillerince yapılan istinaf başvurusunun davalı yönünden esastan reddine, davacı idare yönünden kısmen kabulü ile faiz ve vekalet ücreti yönlerinden hükmün düzeltilerek 6100 sayılı HMK'nın 353/1-b-2 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1- Dava 4 ay içinde sonuçlandırılmadığından tespit edilen kamulaştırma bedelinden acele el koyma dosyasında ödenen bedel mahsup edildikten sonra kalan 30.768,96 TL bedele 23/06/2017 tarihinden ilk karar tarihi olan 09/01/2018 tarihine kadar faiz işletilmesi gerekirken yazılı şekilde karar verilmesi,
+2- Dava konusu taşınmaz üzerinde bulunan takyidatların hüküm altına alınan bedele yansıtılması gerekirken bu konuda hüküm kurulmamış olması,
+3- Fazla depo edilen 12.575,75 TL hakkında hüküm kurulmamış olması,
+Doğru değil ise de, bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;
+a- Hüküm fıkrasının (B) harfi ile gösterilen kısmının 3 numaralı bendinde bulunan (64.106,74 TL’ye) ibaresinin çıkarılarak yerine (30.768,96 TL’ye) ibaresinin yazılmasına,
+b- Hüküm fıkrasının (B) harfi ile gösterilen kısmının 2 numaralı bendinin sonuna (tapu kaydında takyidat varsa bedele yansıtılmasına) ibaresinin yazılmasına,
+c- Hüküm fıkrasının (B) harfi ile gösterilen bendine ayrı bir madde olarak (Davacı idare tarafından fazla depo edilen 12.575,75 TL bedelin davacıya iadesine,) cümlesinin yazılmasına,
+Hükmün böylece HMK'nın 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'ne GÖNDERİLMESİNE, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 28/02/2022 gününde oybirliğiyle karar verildi.
