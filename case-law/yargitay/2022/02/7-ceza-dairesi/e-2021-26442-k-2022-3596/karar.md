@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/26442 E. , 2022/3596 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : İlk derece mahkemesinin sanığın beraatine ilişkin kararı kaldırılarak sanık hakkında hükümlülük, müsadere
+
+Bölge Adliye mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tutanağı ve dosya kapsamına göre, kolluk görevlilerinin çalışmaları sırasında semt pazarının tren yolu tarafındaki giriş kısmında tezgah üzerinde satış yapan sanıktan 21 adet küçük şeffaf poşet içerisinde satışa hazır hale getirilmiş 420 adet tek dal sigara ele geçirilmesi şeklinde gerçekleşen olayda; sanığın eylemine uyan 5607 sayılı Yasanın 3/20. maddesinin, 30261 sayılı ve 05.12.2017 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7061 sayılı Kanun ile yeniden düzenlendiği, kaldı ki anılan maddenin yürürlük tarihinin 01.07.2020 tarihine ertelendiği, buna göre de suç tarihi itibarıyla bahse konu eylemin suç oluşturmadığı gözetilerek, 05.04.2018 tarihli bilirkişi raporunda suça konu makaronlar ve makaronlar içerisine doldurulan sarmalık kıyılmış tütünlerin yerli menşeli olduğunun belirtilmesi karşısında, eylemin idari yaptırımı gerektiren kabahati oluşturacağı anlaşılmakla, sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5271 sayılı CMK'nun 302/2. maddesi gereğince BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Yasanın 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın ... Bölge Adliye Mahkemesi 11. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 28/02/2022 tarihinde oy birliğiyle karar verildi.
