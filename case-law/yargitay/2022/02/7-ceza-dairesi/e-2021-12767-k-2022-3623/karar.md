@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2021/12767 E. , 2022/3623 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5187 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı CMK'nun 231/8-c maddesi uyarınca hükmün açıklanmasının geri bırakılması kararının kesinleştiği 02.12.2008 tarihinden itibaren denetim süresi içinde işlenen 01.03.2012 tarihli suça kadar ve yine 6352 sayılı Yasanın geçici 1. maddesinin 2 ve 4 . fıkraları uyarınca kovuşturmanın ertelenmesi kararının verildiği 12.03.2013 tarihi ile yeni suçun işlendiği 30.09.2105 tarihleri arasında zamanaşımı süresinin durduğu ve bu hali ile olağanüstü zamanaşımı süresinin inceleme tarihi itibarı ile dolmadığı anlaşılmakla, tebliğnamedeki düşünceye iştirak edilmemiştir.
+Anayasanın 141, CMK’nın 34 ve 230. maddeleri uyarınca mahkeme kararlarının sanıkları, mağdurları, Cumhuriyet Savcısını ve herkesi inandıracak ve Yargıtay denetimine imkan verecek biçimde olması gerekir. Yargıtay’ın gerekçelerde tutarlılık denetimini yapabilmesi için; kararın dayandığı tüm verilerin, bu veriler konusunda mahkemenin ulaştığı sonuçların, iddia, savunma ile mağdur ve tanık anlatımlarına ilişkin değerlendirmelerin, hangi anlatımın ne gerekçeyle diğerine üstün tutulduğunun açık olarak hükmün gerekçesine yansıtılması ve mahkemece ulaşılan vicdani kanı sonucunda sanığın hangi fiillerinin suç sayıldığı açıklandıktan sonra kabul edilen bu fiillerin hukuki nitelendirilmesinin yapılması, cezada artırım ve indirim gerektiren nedenlerin kanuni bağlamda tartışılması gerekirken, açıklanan bu hususlara uyulmayarak, hükmün açıklanmasının geri bırakılması kararı ile kovuşturmanın ertelenmesi kararlarına atıf yapılarak gerekçesiz hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 28.02.2022 tarihinde oy birliğiyle karar verildi.
