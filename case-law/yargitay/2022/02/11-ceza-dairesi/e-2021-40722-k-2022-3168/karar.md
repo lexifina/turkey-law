@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2021/40722 E. , 2022/3168 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeni ile güveni kötüye kullanma
+HÜKÜMLER : Mahkumiyet
+
+1) Sanık hakkında katılanlar ..., ..., ..., ..., ..., ..., ...,.... ve ...'a yönelik eylemi nedeniyle hizmet nedeni ile güveni kötüye kullanma suçundan verilen mahkumiyet hükümlerine yönelik sanık müdafisinin temyizinin incelenmesinde;
+Sanığa yüklenen ve 5237 sayılı TCK’nin 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçu nedeniyle, 24.10.2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+2) Sanık hakkında katılanlar ..., ...,....., ... ve ...'a yönelik eylemi nedeniyle hizmet nedeni ile güveni kötüye kullanma suçundan verilen mahkumiyet hükümlerine yönelik sanık müdafisinin temyizinin incelenmesinde;
+Kuyumcu olan sanığın kendisine emaneten muhafaza etmesi için müşterileri olan katılanlar tarafından teslim edilen altınları mal edindiği iddia olunan olayda, taraflar arasında hizmet ilişkisi bulunmadığından eylemin sübut halinde TCK’nın 155/1 maddesinde düzenlenen basit güveni kötüye kullanma suçunun oluşacağı dikkate alınarak;
+a) Sanığa yüklenen güveni kötüye kullanma suçu nedeniyle, hükümden önce 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34.maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri uyarınca uzlaşma hükümlerinin uygulanması gerektiği gözetilmeden, yargılamaya devamla hüküm kurulması yasaya aykırı;
+b) Sanığa isnat edilen ve üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren “güveni kötüye kullanma” suçundan dolayı kurulan hükümden sonra 16.03.2021 tarih ve 31425 sayılı Resmi Gazete’de yayımlanan Anayasa Mahkemesinin 14.01.2021 tarihli, 2020/81 Esas ve 2021/4 Karar sayılı kararı ile 5271 sayılı Ceza Muhakemesi Kanunu’na 17.10.2019 tarih ve 7188 sayılı Kanunun 31. maddesiyle eklenen geçici 5. maddesinin (d) bendinde yer alan “hükme bağlanmış” ibaresinin, aynı bentte yer alan “basit yargılama usulü” ibaresi bakımından Anayasa’ya aykırı bulunarak iptal edilmiş olması nedeniyle, sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 28.02.2022 tarihinde oy birliğiyle karar verildi.
