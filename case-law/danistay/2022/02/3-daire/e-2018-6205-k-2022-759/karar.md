@@ -1,0 +1,14 @@
+Danıştay 3. Daire Başkanlığı 2018/6205 E. , 2022/759 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ÜÇÜNCÜ DAİRE
+Esas No : 2018/6205
+Karar No : 2022/759
+
+G Ö N D E R M E K A R A R I
+Sarıgazi Vergi Dairesi Müdürlüğü vekili Av. ... tarafından, ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının bozulması istemiyle ... Demir Çelik Hırdavat Sanayi Ticaret Limited Şirketi'ne karşı yapılan temyiz başvurusuna ilişkin dosya incelendi:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 48.maddesinin 2. fıkrasında, temyiz dilekçelerinin 3. madde esaslarına göre düzenlenmesi gerektiği, aynı Kanunun 48. maddesinin 3.fıkrasında; temyiz dilekçelerinin, ilgisine göre kararı veren bölge idare mahkemesine, Danıştaya veya 4. maddede belirtilen mercilere vereceği ve kararı veren bölge idare mahkemesi veya Danıştayca karşı tarafa tebliğ edileceği, karşı tarafın tebliğ tarihini izleyen otuz gün içinde cevap verebileceği, 4. fıkrasında, kararı veren Danıştay veya bölge idare mahkemesi, cevap dilekçesi verildikten veya cevap süresi geçtikten sonra dosyayı dizi listesine bağlı olarak, Danıştaya veya Kurula göndereceği, aynı Kanun'un 60.maddesinde, Danıştay ile bölge idare, idare ve vergi mahkemelerine ait her türlü tebliğ işlerinin Tebligat Kanunu hükümlerine göre yapılacağı hüküm altına alınmış, 7201 sayılı Tebligat Kanunu'nun 35. maddesinin 1. fıkrasında kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimsenin, adresini değiştirmesi halinde yenisini hemen tebliğ yaptırmış olan kaza merciine bildirmeye mecbur olduğu, bu takdirde bundan sonraki tebliğlerin bildirilen yeni adrese yapılacağı kurala bağlanmıştır.
+Dosyada yer alan bilgi ve belgelerden, davacı şirket tarafından verilen ve 05/10/2018 tarihinde mahkeme kaydına giren dilekçeyle ''... Mah. ... Sitesi ... Blok D:... Maltepe/İstanbul" adresi yeni adres olarak bildirildiği halde ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararı ve bu karara karşı yapılan davalı idarenin temyiz başvurusuna ilişkin dilekçenin, bu adrese tebliğe çıkarılmaksızın ''... Mah. ... Sok. No:... Ümraniye/İstanbul" adresinde 7201 sayılı Kanun'un 35. maddesi uyarınca tebliğ edildiği anlaşılmıştır.
+Bu durumda, yukarıda sözü edilen Vergi Dava Dairesi kararı ile temyiz başvuru dilekçesinin 05/10/2018 tarihinde bildirilen yeni adrese tebliğ edilmesi gerekirken, dava dilekçesinde belirtilen adrese 7201 sayılı Kanunun 35. maddesi uyarınca yapılan tebligat nedeniyle dosyanın usulüne uygun şekilde tekemmül ettirilmediği görülmüştür.
+Bu nedenle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 48. maddesi uyarınca tekemmül ettirilmek üzere dosyanın ... Bölge İdare Mahkemesi ... Vergi Dava Dairesine gönderilmesine, 28/02/2022 tarihinde oybirliğiyle karar verildi.
