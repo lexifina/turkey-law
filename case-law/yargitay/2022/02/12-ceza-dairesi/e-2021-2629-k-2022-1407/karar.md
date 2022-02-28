@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2021/2629 E. , 2022/1407 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : İstinaf başvurusunun esastan reddi
+
+Davanın reddine ilişkin hükme yönelik, İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 20.04.2017 tarihli, 2017/1338 Esas, 2017/1359 Karar sayılı "istinaf başvurusunun esastan reddine" ilişkin karar davacı tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+5320 sayılı Kanunun 6/1. maddesine göre, davacının tazminat talebinin 5271 sayılı CMK'nın 141. - 144. maddeleri hükümlerine göre incelenip karara bağlanacağı gözetilerek, 5271 sayılı CMK'nın 142/5-7. maddeleri gereğince, dava dilekçesi davalıya tebliğ edilip, davacı ile davalı vekili duruşmadan haberdar edilerek, Cumhuriyet savcısının da katılımıyla duruşma yapılarak karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeksizin hükmün açıklanan nedenlerle isteme aykırı olarak, İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 20.04.2017 tarihli, 2017/1338 Esas, 2017/1359 Karar sayılı "istinaf başvurusunun esastan reddine" dair hükmünün 5271 sayılı CMK'nın 302/2. madde ve fıkrası uyarınca BOZULMASINA; bozma kararı doğrultusunda işlem yapılmak üzere 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/2. maddesi uyarınca, dosyanın gereği için Bakırköy 5. Ağır Ceza Mahkemesine; kararın bir örneğinin de İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE; 28.02.2022 tarihinde oybirliğiyle karar verildi.
