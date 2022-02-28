@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/6811 E. , 2022/3498 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Yargıtay(Kapatılan) 14. Ceza Dairesinin 25.09.2017 tarih, 2014/9377 Esas, 2017/4160 Karar sayılı bozma ilamı sonrasında Fethiye Ağır Ceza Mahkemesi’nin 2017/274 Esas, 2019/130 Karar sayılı dosyasında yapılan araştırmada mağdur ...’un resmi bir kurumda doğmadığı, bu nedenle ve suç tarihindeki gerçek yaşının araştırılması için Sağlık Bilimleri Üniversitesi Antalya Eğitim ve Araştırma Hastanesi’nden 19.12.2018 günlü rapor alındığı, anılan raporda mağdur ...’un kemik yaşının 22 olduğunun belirtildiği, bu rapor sonrası mağdurun doğum tarihinin hükümle birlikte 19.12.1996 olarak değiştirilip yaş tashihine karar verildiği ve kararın kesinleştiği anlaşılmakla, tespit edilen kemik yaşı itibariyle suç tarihinde on beş yaşından büyük olup, rızası geçerli olan mağdurenin kendi rızası ile sanığın yanına gittiğini kabul etmesi nedeni ile sanığın eyleminin suç oluşturmadığı gözetilerek sanığın atılı kişiyi hürriyetinden yoksun kılma suçundan beraatine karar verilmesi gerekirken yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı, Cumhuriyet savcısı ve sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 28.02.2022 gününde oy birliğiyle karar verildi.
