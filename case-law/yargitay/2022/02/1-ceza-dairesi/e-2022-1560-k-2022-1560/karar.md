@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2022/1560 E. , 2022/1560 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Kasten yaralama suçundan sanık ...'nın, 5237 sayılı Türk Ceza Kanunu'nun 86/2, 86/3-a ve 62/1. maddeleri gereğince 5 ay 22 gün hapis cezası ile cezalandırılmasına, cezasının anılan Kanunun'un 51. maddesi gereğince ertelenmesine dair Alaşehir Sulh Ceza Mahkemesinin 14.04.2011 tarihli ve 2011/42 Esas, 2011/374 Karar sayılı kararına karşı Adalet Bakanlığının 20.01.2022 tarihli ve 2021/25870 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığının 08.02.2022 tarihli ve 2022/13654 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, sanığın mahkûmiyetine esas kasten yaralama suçundan hüküm kurulurken 5237 sayılı Kanun’un 86/2 ve 86/3-a maddelerinin uygulanması neticesinde tayin olunan 6 ay hapis cezasından aynı Kanun'un 62/1. maddesi gereğince 1/6 oranında indirim yapıldığında 5 ay hapis cezasına hükmedilmesi gerekirken, 5 ay 22 gün hapis cezasına karar verilmek suretiyle fazla ceza tayin edilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+
+TÜRK MİLLETİ ADINA
+
+Sanık hakkında 5237 sayılı TCK’nin 86/2, 86/3-a maddelerine göre belirlenen 6 ay hapis cezasından TCK’nin 62. maddesine göre (1/6) oranında indirim yapılırken 5 ay yerine 5 ay 22 gün hapis cezasına hükmedilmesi suretiyle fazla ceza verilmesinde isabet görülmemiştir.
+Bu nedenle, Adalet Bakanlığının kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; sanık ... hakkındaki Alaşehir Sulh Ceza Mahkemesinin 14.04.2011 tarihli ve 2011/42 Esas, 2011/374 Karar sayılı kararının 5271 sayılı CMK'nin 309/4. maddesinin (d) bendi gereğince KANUN YARARINA BOZULMASINA, sanık ...’nın mağdur ...’yı kasten basit yaralama suçundan 5237 sayılı TCK’nin 86/2. maddesi gereğince 4 ay hapis cezası ile cezalandırılmasına, TCK'nin 86/3-a maddesi gereğince cezasında (1/2) oranında artırım yapılarak 6 ay hapis cezası ile cezalandırılmasına, TCK'nin 62. maddesi gereğince cezasında (1/6) oranında indirim yapılarak 5 ay hapis cezası ile cezalandırılmasına, hapis cezasının 5237 sayılı TCK’nin 51. maddesine göre ertelenmesine, 1 yıl denetim süresi belirlenmesine, 5237 sayılı TCK’nin 53. maddesinin uygulanmamasına, infazın bu şekilde yapılmasına, diğer kısımların aynen bırakılmasına, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.02.2022 gününde oy birliğiyle karar verildi.
