@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2021/4868 E. , 2022/1336 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 4. Fikri ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 26.12.2018 gün ve 2017/207 - 2018/495 sayılı kararı onayan Daire'nin 16.02.2021 gün ve 2019/2913 - 2021/1267 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin mali hak sahibi olduğu “Küçük Stajlar Review” adlı eserin müvekkilinden izin alınmaksızın birebir aynısının 5846 sayılı Kanun'a aykırı olarak davalı şirket tarafından çoğaltıldığını ileri sürerek, FSEK 68. madde gereğince 10.000.-TL tazminatın haksız fiil tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini istemiş, ıslah dilekçesiyle talep sonucunu 72.277.-TL’ye yükseltmiştir.
+Davalı vekili, dava konusu “Küçük Stajlar Ders Notları” isimli esere ilişkin müvekkili şirket ile Dr. ... arasında telif sözleşmesi imzalandığını, müvekkilinin bu sözleşme ile elde ettiği haklar çerçevesinde eseri çoğalttığını savunarak, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda davanın kısmen kabulüne dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizce onanmıştır.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 44,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 709,50 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 28/02/2022 tarihinde oybirliğiyle karar verildi.
