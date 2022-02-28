@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2022/1325 E. , 2022/1553 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Kasten yaralama suçundan sanık ...'in 5237 sayılı Türk Ceza Kanunu'nun 86/1, 86/3-e, 87/1-d, 87/1-d-son, 29/1 ve 62/1. maddeleri gereğince 3 yıl 1 ay 15 gün hapis cezası ile cezalandırılmasına dair ... Asliye Ceza Mahkemesinin 28.10.2020 tarihli ve 2019/152 Esas, 2020/432 Karar sayılı kararına karşı Adalet Bakanlığının 17.01.2022 tarihli ve 2021/17375 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığının 27.01.2022 tarihli ve 2022/10454 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Yargıtay Ceza Genel Kurulunun 25.04.2017 gün, 2015/1167 Esas ve 2017/247 sayılı kararında da belirtildiği üzere, sanığa ek savunma hakkı tanınmadan, iddianamede gösterilmeyen 5237 sayılı Türk Ceza Kanunu'nun 87/1-d-son maddesinin uygulanması suretiyle 5271 sayılı Ceza Muhakemeleri Kanunu'nun 226. maddesine aykırı davranılmasında isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+
+TÜRK MİLLETİ ADINA
+
+İncelenen dosyada; sanık ... hakkında ... ...i kasten yaralama suçundan ... Cumhuriyet Başsavcılığının 17.06.2019 tarihli ve 2018/1538, 2019/138 Esas ve 2019/137 Karar sayılı iddianamesi ile 5237 sayılı TCK’nin 86/1, 86/3.e, 87/1.d, 53, 54. maddeleri gereğince cezalandırılması istemiyle kamu davası açılmıştır.
+... Asliye Ceza Mahkemesinin 2019/152 Esas sayılı dosya üzerinden yürütülen yargılama sırasında; Yargıtay Ceza Genel Kurulunun 25.04.2017 tarihli, 2015/1167 Esas ve 2017/247 Karar sayılı kararında da belirtildiği üzere, sanığa ek savunma hakkı tanınmadan, iddianamede gösterilmeyen 5237 sayılı TCK'nin 87/1-son maddesinin uygulanması suretiyle, Avrupa İnsan Hakları Mahkemesinin (Pelissier ve Sassi/Fransa, No: 25444/94, P. 67, Sadak ve diğerleri/Türkiye No: 29900/96, 29901/96, 29902/96, 29903/96, 17.07.2001) kararlarında belirtildiği üzere, Avrupa İnsan Hakları Sözleşmesinin “Adil yargılanma hakkı” başlıklı 6. maddesine, Türkiye Cumhuriyeti Anayasası'nın “Hak arama hürriyeti” başlıklı 36. maddesine ve CMK'nin 226. maddesine aykırı davranılmasında isabet görülmemiştir.
+Bu nedenle, Adalet Bakanlığının kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; sanık ...’in katılan ... ...e karşı ... Asliye Ceza Mahkemesinin 28.10.2020 tarihli ve 2019/152 Esas, 2020/432 Karar sayılı kararının 5271 sayılı CMK'nin 309/4. maddesi gereğince KANUN YARARINA BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.02.2022 gününde oy birliğiyle karar verildi.
