@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2022/1411 E. , 2022/3255 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun 27/11/2010 gün 274-300; 06/12/2008 gün 144-234, 23/09/1974 gün 224-408 ve 16/04/1973 gün 213-345 sayılı kararlarında temyiz süresinin geçirilmesinden sonra eski hale getirme başvurularını değerlendirme yetkisinin Yargıtay'da olduğu belirtilmiştir. Anılan Ceza Genel Kurul Kararları ışığında ve 5271 sayılı CMK'nın 42. maddesi uyarınca eski hale getirme istemi konusunda karar verme görevinin, bu istemle birlikte temyiz itirazı da yapılmış bulunduğundan, Yargıtay’a ait olduğu, UYAP üzerinden sanığın cezaevi kayıtlarının incelenmesinde, sanığın tebliğ tarihi olan 29/07/2013 tarihinde cezaevinde olduğu anlaşılmakla sanığın ikamet adresine yapılan tebliğin geçersiz olduğu sonucuna varılmakla, sanığın temyiz dilekçesinin öğrenme üzerine verildiği ve süresinde olduğu kabul edilerek yapılan incelemede;
+Sanığın kullandığı ... plakalı aracın güvenlik görevlilerince şüphe üzerine durdurulduğu ve ehliyetsiz araç kullanımına ilişkin işlem yapılmak üzere ekip otosuna alındığı sırada sol orta sürgülü camını tekme atarak kırması şeklindeki eylemine uyan TCK'nın 152/1-a maddesinde belirtilen suç için öngörülen cezanın üst sınırına göre, TCK'nın 66/1-e, 66/2 ve 67/4. maddeleri uyarınca hesaplanan 12 yıllık zamanaşımı süresinin, 08/08/2008 olan suç tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ve müşteki vekilinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının, 5271 sayılı CMK'nın 223/8. maddesi gereğince istem gibi DÜŞÜRÜLMESİNE, 28.02.2022 gününde oy birliğiyle karar verildi.
