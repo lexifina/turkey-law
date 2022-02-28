@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2020/660 E. , 2022/6100 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece bozma üzerine verilen hüküm temyiz edilmekle, başvurunun süresi, kararın niteliği ile suç tarihine göre, dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre, yapılan incelemede;
+1-Tehdit suçunun oluşabilmesi için tehdit oluşturan sözlerin ya mağdura karşı söylenmesi ya da iletme kastı taşıyan fail tarafından mağdura iletmesi muhtemel bir kişiye karşı söylenmesi gerektiği, yargılama konusu olayda sanığın, mağdurun gıyabında anılan sözleri söylediğinin kabul edilmesi karşısında; bu sözlerin muhataba iletme kastı ile söylenip söylenmediği tartışılmadan, yetersiz gerekçeyle mahkumiyet kararı verilmesi,
+2-Bir yargı işlemi olan uzlaştırmada, CMK’nın 253/4. maddesi uyarınca taraflara gönderilecek uzlaştırma teklif formunu içerir açıklamalı davetiyenin, öncelikle muhatabın beyan ettiği en son adrese MERNİS şerhi olmadan yapılması, bu adresin tebligata elverişli olmaması veya tebligatın yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul ederek Tebligat Kanunu'nun 21/2. maddesine göre MERNİS şerhli tebligatın bu adrese yapılmasında zorunluluk bulunmasına karşın, bu düzenlemelere aykırı olarak mağdura gönderilen tebligatın adres yetersizliğinden dolayı iade edilmesi sonrasında başkaca bir işlem yapılmayarak, sanığa gönderilen davetiyenin ise doğrudan Tebligat Kanununun 35. maddesi uyarınca tebliği sağlanarak her iki tebliğ işleminin usulsüz bir şekilde yapılmış olması karşısında, dosyanın yeniden uzlaştırma bürosuna gönderilip, usulüne uygun olarak uzlaştırma işleminin yaptırılarak sonucuna göre sanığın hukuki durumunun belirlenmesinde zorunluluk bulunması,
+3-Bir önceki bentte belirtilen bozma nedeni uyarınca taraflar arasında uzlaştırma sağlanamaması halinde, 17/10/2019 gün ve 7188 sayılı Kanunun 24. maddesiyle değişik CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK'ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin ... tarihli ve ... Karar sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK’nın 251/1 maddesi kapsamına giren suç yönünden; Anayasa'nın 38. maddesi ile TCK'nın 7 ve CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanık ...’ın temyiz nedenleri yerinde görüldüğünden tebliğnameye aykırı olarak HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 28/02/2022 tarihinde oy birliğiyle karar verildi.
