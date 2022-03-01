@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2021/30000 E. , 2022/3955 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Gümrük İdaresi vekilinin temyiz istemi yönünden yapılan incelemede;
+Sanığın eyleminin suç tarihi ve ele geçen eşyanın niteliği itibariyle 5752 sayılı Yasa ile değişik 4733 sayılı Yasa kapsamında kaldığı cihetle, suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen, davaya katılma ve hükmü temyize yetkisi bulunmayan Gümrük İdaresi vekilinin vaki temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II-Sanık ... katılan ... Bakanlığı vekilinin temyiz istemleri yönünden yapılan incelemede;
+Sanık hakkında açılan kamu davasının yapılan yargılaması neticesinde, 28/05/2010 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği, suç tarihi ve suça konu eşyanın niteliği dikkate alınarak sanığa atılı eylemin 4733 sayılı Yasaya muhalefet suçunu oluşturduğu anlaşılmakla; 4733 sayılı Yasa uyarınca suçtan zarar gören ve katılma hakkı bulunan ...'nun aşamalardan haberdar olmadığı, ... vekiline tebliğ edilmeden 08/06/2010 tarihinde hükmün kesinleştirildiği, 28/05/2010 tarihli hükme yönelik ...'nun itiraz hakkı bulunduğundan anılan kuruma tebliğ edilmeyen hükmün henüz kesinleşmediği ve zamanaşımını durdurmadığı, mahkemece hükmün açıklanmasına dair 15/03/2016 ve 24/12/2020 tarihli kararların hukuki değerden yoksun olduğu, zamanaşımını kesen en son işlemin sanığın mahkemece savunmasının alındığı 28/05/2010 tarihi olduğu anlaşılmakla yapılan incelemede,
+Zamanaşımını kesen son işlem olan sanığın savunmasının alındığı 28/05/2010 tarihinden sonra zamanaşımını kesen başkaca bir işlem yapılmadığından 8 yıllık asli dava zamanaşımının hüküm tarihinden önce gerçekleştiği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık ... katılan ... Bakanlığı vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, dava konusu kaçak eşyanın 5607 sayılı Yasanın 13. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince MÜSADERESİNE, 01/03/2022 tarihinde oy birliğiyle karar verildi.
