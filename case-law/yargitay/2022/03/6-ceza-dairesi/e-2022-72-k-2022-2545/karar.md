@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2022/72 E. , 2022/2545 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli yağma
+HÜKÜMLER : İstinaf başvurularının düzeltilerek esastan reddi
+TEMYİZ EDENLER : Sanık ve müdafii
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin sanığın yağma suçunu işlemediğine, sanık hakkında 4 kez mahkumiyet kararı verilmesinin hukuka aykırı olduğuna, sanığın temyiz isteminin müştekiden sadece borç para aldığına, onu gasp etmediğine, iddianamede hakkında TCK’nın 43/1. maddesinin uygulanması talep edildiği halde anılan maddenin uygulanmamasının hukuka aykırı olduğuna, kardeşinin polis memurları ile kavga etmesi nedeniyle kolluk tarafından müştekiye baskı yapıldığına ve beraatine karar verilmesine yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Oluş ve dosya içeriğine göre, suç tarihlerinde ayrı ayrı olmak üzere 4’er kez işyerinde nitelikli yağma suçunu gerçekleştiren sanık hakkında nitelikli yağma suçunun unsurlarının oluştuğu, bu itibarla sanık hakkında nitelikli yağma suçundan kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.
+Ayrıca dosyada CMK'nın 289. maddesinde sayılan hukuka kesin aykırılık hallerinin herhangi birinin varlığı da tespit edilememiştir.
+Yapılan yargılamaya, dosya içeriğine göre, sanık ... hakkında nitelikli yağma suçundan kurulan hükümlerde ileri sürülen temyiz sebepleri yönünden bir isabetsizlik bulunmadığı anlaşılmakla, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, sanık ... ve müdafiinin yerinde görülmeyen TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKMÜN ONANMASINA, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na iadesine, 01.03.2022 gününde oy birliğiyle karar verildi.
