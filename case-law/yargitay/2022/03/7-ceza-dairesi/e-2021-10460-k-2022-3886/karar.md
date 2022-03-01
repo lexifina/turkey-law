@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/10460 E. , 2022/3886 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere, nakil aracının müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 223/7 maddesinde "Aynı fiil nedeniyle, aynı sanık için önceden verilmiş bir hüküm veya açılmış bir dava varsa davanın reddine karar verilir." hükmünün yer aldığı, UYAP kayıtlarında yapılan incelemede; ... Cumhuriyet Başsavcılığı'nın 25/03/2014 tarih ve 2014/8290 Esas sayılı iddianamesi ile sanık hakkında 5607 sayılı Yasaya muhalefet suçundan 17.03.2014 tarihli eylem nedeniyle dava açılmış olduğu, açılan dava sonucunda ... Asliye Ceza Mahkemesince 10/03/2015 tarih ve 2014/604 Esas, 2015/230 K sayılı karar ile sanık hakkında mahkumiyet karar verildiği ve kararın temyiz edilmesi nedeniyle, aynı gün incelenen Dairemizin 2021/7865 Esas sırasına kayıtlı olduğu, sanık hakkında yine aynı olay nedeniyle ... Cumhuriyet Başsavcılığı'nın 20/05/2014 tarih ve 2014/13115 Esas sayılı iddianamesi ile incelemeye konu bu kamu davasının açıldığı ve sanığın mahkumiyetine karar verildiği, bu nedenle sonraki tarihli (20.05.2014 tarihli) iddianame ile açılan davanın mükerrer dava olarak kabul edilmesi gerektiğinden cihetle 5271 sayılı Kanunun 223/7. maddesi gereğince davanın reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 01/03/2022 tarihinde oy birliğiyle karar verildi.
