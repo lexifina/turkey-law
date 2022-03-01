@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2020/2041 E. , 2022/6258 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜMLER : Mahkumiyet
+
+K A R A R
+
+Yerel Mahkemece bozma üzerine verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü;
+UYAP'tan alınan güncel nüfus kaydına göre katılan ...'in hüküm tarihinden önce... tarihinde öldüğü anlaşıldığından; 5271 sayılı CMK'nın 243. maddesi uyarınca katılanın ölmesi nedeniyle katılma hükümsüz kalmış olduğundan, mirasçıların katılanın yasal haklarını takip etmek üzere davaya katılma hakları olduğu dikkate alınarak, yasal mirasçıları belirlenip, katılanın haklarını takip etmek üzere davaya katılma haklarının bulunduğu hususunu içeren açıklamalı davetiye ile gerekçeli kararın yasal mirasçılara tebliğ edilmesi, temyiz dilekçesi vermeleri halinde de dilekçelerin dosyaya eklenmesi gerektiği,
+Anlaşıldığından, sanık ...'nun temyiz davası istemi hakkında KARAR VERMEYE YER OLMADIĞINA ve dosyanın, tebliğ işlemleri gerçekleştirildikten ve verilmesi halinde temyiz dilekçesi eklendikten gerekirse ek tebliğname düzenlendikten sonra Dairemize yollanılmak üzere, incelenmeksizin karar mahkemesine GERİ GÖNDERİLMESİNE, ... tarihinde oy birliğiyle karar verildi.
