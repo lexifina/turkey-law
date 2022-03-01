@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2022/974 E. , 2022/3200 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜMLER : Mahkumiyet
+
+Sanık ... müdafisinin 24.12.2020 tarihinde süre tutum dilekçesi verdiği, gerekçeli temyiz dilekçesini sunması için gerekçeli kararın 22/01/2021 tarihinde tebliğ edildiği, hükümde 5271 sayılı CMK’nin 295. maddesinin birinci fıkrası uyarınca temyiz nedenlerini bildirir ek dilekçenin tebliğden itibaren (7) gün içerisinde verilmesi gerektiğinin bildirilmediği gibi bu hususun meşruhatlı tebligat ile de bildirilmediği anlaşıldığından, Yargıtay Ceza Genel Kurulunun 22.06.2021 tarih, 2020/14-457 Esas ve 2021/301 karar sayılı ilamında da belirtildiği üzere sanık müdafisinin gerekçeli kararın tebliğinden itibaren yedi gün geçtikten sonra sunduğu 05.02.2021 tarihli temyiz nedenlerini bildirir ek dilekçenin süresinde olduğu kabul edilerek yapılan incelemede;
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmalarda ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanıklar tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık ... ile diğer sanıklar müdafilerinin temyiz nedenleri yerinde görülmediğinden, 5271 sayılı CMK'nin 302/1.maddesi uyarınca temyiz isteminin ESASTAN REDDİNE, dosyanın ilk derece mahkemesine, karardan bir örneğin İstanbul Bölge Adliye Mahkemesi 21. Ceza Dairesine gönderilmesine, 01.03.2022 tarihinde oy birliğiyle karar verildi.
