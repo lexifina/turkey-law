@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2021/5790 E. , 2022/1670 K.
+
+"İçtihat Metni"MAHKEMESİ :İSTANBUL BÖLGE ADLİYE MAHKEMESİ 19. HUKUK DAİRESİ
+
+Taraflar arasında ilk derece mahkemesinde karşılıklı olarak görülen itirazı iptali ve alacak davalarının kısmen kabulüne kısmen reddine dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; taraf vekillerinin istinaf başvurusunun esastan reddine yönelik olarak verilen karar, davacı-karşı davalı vekili tarafından duruşmasız, davalı-karşı davacı vekili tarafından duruşmalı olarak temyiz edilmekle; duruşma günü olarak belirlenen 01/03/2022 tarihinde davacı-karşı davalı vekili Av. ... ile davalı-karşı davacı vekili Av. ... geldiler. Açık duruşmaya başlandı ve hazır bulunan vekillerin sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat 14.00'e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, temyiz olunan bölge adliye mahkemesi kararında yazılı gerekçelere ve özellikle davacı-karşı davalı... Bankası Bolu Şubesinde bulunan 81620273 nolu hesabın şahsi hesabı olduğunu ve bu hesaptan 326.620,00 USD çekildiğini iddia etse de... Bankası Bolu Şubesinin 03/01/2014 tarihli yazı cevabından bu hesabın ortak hesap olduğunun anlaşılmasına göre yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan bölge adliye mahkemesi kararının 6100 sayılı HMK’nın 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA,3.815 TL Yargıtay duruşması vekalet ücretinin yekdiğerinden alınıp yekdiğerine verilmesine,
+12.476,90 TL bakiye temyiz harcının temyiz eden davacı-karşı davalıya, 39.637,90 TL bakiye temyiz harcının temyiz eden davalı-karşı davacıya yükletilmesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 01/03/2022 tarihinde oy birliği ile karar verildi.
