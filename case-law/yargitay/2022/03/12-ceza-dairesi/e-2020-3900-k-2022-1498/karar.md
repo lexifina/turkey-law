@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2020/3900 E. , 2022/1498 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık idaresindeki romörke bağlı çekiciyle, meskun mahal dışında, gündüz vakti, bölünmüş asfalt kaplama otoyolda sağ şeritte seyrederken, gidiş yönüne göre sağda bulunan dinlenme tesisi çıkışına yaklaşması sebebiyle yavaşladığı esnada, römorkun arka sol kısımlarına, çekicinin ise sol yan kısımlarına, arkasından aynı yönde seyreden ve sürücü ... idaresindeki romörke bağlı çekicinin çarpmayı engellemek için sola manevra yapmasına karşın takip mesafesini koruyamayarak, aracının sağ ön kısımlarıyla çarpmasıyla, sürücü ...'ın ölümüyle sonuçlanan olayda, Karayolları Genel Müdürlüğü Trafik Güvenliği Dairesi Başkanlığı ve ... Adli Tıp Kurumu Trafik İhtisas Dairesi Başkanlığından alınan raporlarda da bildirildiği üzere sanığın oluşa etken hatalı davranışı olmadığının anlaşılması karşısında mahkemece sanığın kusuru bulunmadığından bahisle hakkında beraat kararı verilmesinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre katılan vekilinin dosyadaki bilirkişi raporlarının hükme esas almaya elverişli olmadığına ve kusur durumuna ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 01/03/2022 tarihinde oybirliğiyle karar verildi.
