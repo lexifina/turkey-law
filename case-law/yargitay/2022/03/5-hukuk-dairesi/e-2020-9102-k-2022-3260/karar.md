@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2020/9102 E. , 2022/3260 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Sakarya Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+
+Taraflar arasındaki dava konusu taşınmazın kesinleşen orman tahdit sınırı içinde kalması nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazminine ilişkin dava yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, taraf vekillerinin istinaf başvurusu üzerine Sakarya Bölge Adliye Mahkemesi 3. Hukuk Dairesi'nin istinaf isteminin kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı kaldırılmak suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, taşınmazın kesinleşen orman tahdit sınırı içinde kalması nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun, Sakarya Bölge Adliye Mahkemesi 3. Hukuk Dairesi'nce kabulü ile 13.05.2018 tarihli bilirkişi raporunun hükme esas alınması gerektiğinden bahisle HMK'nın 353/1-b-2 maddesi uyarınca yeniden esas hakkında hüküm kurulmasına dair verilen karar,taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan delil ve belgelerden; dava konusu Serdivan İlçesi, Aşağıdere Köyü, 451 parsel sayılı taşınmazın 1986 tarihinde satış suretiyle davacılar murisi adına tapuya tescil edildiği, 29.08.2002 ve 06.01.2017 tarihinde, dava konusu taşınmazı kesinleşen orman kadastrosu sınırları içerisinde kalması nedeniyle tapu kaydına " devlet ormanıdır ve orman sınırları içerisinde kalmaktadır."şeklinde şerh konulduğu anlaşılmıştır.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre arazi niteliğindeki Serdivan İlçesi, Aşağıdere Köyü, 451 parsel sayılı taşınmaza net geliri esas alınarak değer biçilmesinde ve davacılar murisi adına kayıtlı bulunan taşınmazının tapu kaydındaki orman şerhi nedeniyle TMK'nın 1007. maddesi uyarınca bedelinin Hazine'den tahsiline ve taşınmazın orman vasfı ile Hazine adına tesciline ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kabulü ile 6100 sayılı HMK'nın 353/1-b-2 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazı yerinde görülmediğinden usul ve yasaya uygun olan hükmün HMK' nın 370.maddesi gereğince ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 01/03/2022 gününde oybirliğiyle karar verildi.
