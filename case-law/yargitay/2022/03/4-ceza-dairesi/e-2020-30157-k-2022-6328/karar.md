@@ -1,0 +1,17 @@
+4. Ceza Dairesi 2020/30157 E. , 2022/6328 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Temyiz kanun yoluna tabi olup, kesinleşmesi halinde infaza verilecek ilamın açıklanan yeni hüküm olduğu, bu nedenle iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçe ile hangi delillere üstünlük tanındığının yargılama sonucunda açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan, önceki karara yollama yapılmak suretiyle, Anayasanın 141. ve 5271 sayılı CMK'nın 34, 223 ve 230. maddelerine aykırı davranılması,
+2-Suç tarihinde uzlaştırma kapsamında olmayan TCK'nın 106/1. maddesinin 1. cümlesinde düzenlenen tehdit suçunun hükümden sonra 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik CMK’nın 253/1. madde hükmü uyarınca uzlaştırma kapsamına alınmış olması ve kovuşturma aşamasında sanıktan şikayetçi olup, davaya katılan ...’nin UYAP’tan alınan nüfus kayıt örneğine göre, hükümden sonra ... tarihinde öldüğünün anlaşılması karşısında, Ceza Muhakemesi Uzlaştırma Yönetmeliğinin 7/7. maddesinde yer alan, "Soruşturma evresinde mağdur veya suçtan zarar görenin ölümü halinde uzlaştırma işlemi sonlandırılır. Kovuşturma evresi için Kanunun 243’üncü maddesi saklıdır." şeklindeki ve 5271 sayılı Ceza Muhakemesi Kanunu’nun 243/1. maddesinde yer alan, "Katılan, vazgeçerse veya ölürse katılma hükümsüz kalır. Mirasçılar, katılanın haklarını takip etmek üzere davaya katılabilirler." şeklindeki düzenlemeler birlikte değerlendirildiğinde; katılanın ...’nin mirasçıları ve katılan ... ile sanık arasında uzlaştırma kapsamında kalan tehdit suçu açısından, 6763 sayılı Kanunun 35. maddesiyle değişik CMK'nın 254. maddesi uyarınca, aynı Kanunun 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri yerine getirilip, sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+
+3-...gün ve 7188 sayılı Kanunun 24. maddesiyle değişik CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK'ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin ... tarihli ve ... Karar sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK'nın 251/1. maddesi kapsamına giren suçlar yönünden; Anayasa'nın 38. maddesi ile 5237 sayılı TCK'nın 7 ve CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş, sanık ...’ın temyiz sebepleri yerinde görülmekle, tebliğnameye uygun olarak, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayıp sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, ... tarihinde oy birliğiyle karar verildi.
