@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2021/293 E. , 2022/3333 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini davasından dolayı yapılan yargılama sonunda; ilk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nce HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine dair hükmün Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davalı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 01/03/2022 günü temyiz eden davalı vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davacı idare vekilinin yokluğunda duruşmaya başlanarak gelen vekilin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu’nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekillerince yapılan istinaf başvurusunun Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nce 6100 sayılı HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş olup; hüküm, taraf vekillerince temyiz edilmiştir.
+Aşağıda açıklanan nedenlerle Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nin esastan reddine ilişkin kararının kaldırılmasına karar verildikten sonra ilk derece mahkemesi kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; kapama bağ niteliğindeki Mersin İli, Tarsus İlçesi, Kerimler Köyü, 491 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanunu’nun 11/1-f maddesi uyarınca net geliri esas alınarak değer biçilmesinde yöntem itibari ile bir isabetsizlik görülmemiştir. Ancak;
+1-Dava konusu taşınmazın konumu ve bilirkişi kurulu raporunda belirtilen özellikleri ile aynı bölgeden intikal eden ve Dairemizin 2021/9354 Esas sayılı ilamı ile denetimden geçen Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nin 2018/1557 Esas 2020/1037 Karar sayılı dava dosyasında aynı kamulaştırma kapsamında aynı mahallede bulunan ve dava konusu taşınmaza komşu olup benzer özellikteki 554 parsel sayılı taşınmaza %50 oranında objektif değer artışı uygulandığı dikkate alındığında, tespit edilen metrekare birim fiyatına ilave edilecek objektif değer artırıcı unsurun % 50 oranında olacağı gözetilmeden, daha düşük objektif değer artış oranı kabul eden bilirkişi raporuna göre eksik bedel tespiti,
+Kabule göre de;
+2-Tespit edilen bedel acele el koyma kararı ile belirlenen bedelin altında kalmakta olup,tespit edilen bedele faiz uygulanmaması gerektiğinin gözetilmemesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan, Tarsus 2. Asliye Hukuk Mahkemesi'nin 2018/377 E. - 2019/292 K. sayılı hükmünün açıklanan nedenlerle HMK'nın 371. maddesi uyarınca BOZULMASINA, HMK’nın 373/1. maddesi uyarınca kararın bir örneğinin Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesi'ne GÖNDERİLMESİNE, davacı idare harçtan muaf olduğundan harç alınmasına yer olmadığına, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, temyiz eden davalı yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 3.815,00-TL vekalet ücretinin karşı tarafa yükletilmesine, 01/03/2022 gününde oybirliğiyle karar verildi.
