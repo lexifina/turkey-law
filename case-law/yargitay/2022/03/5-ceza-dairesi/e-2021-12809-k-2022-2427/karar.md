@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/12809 E. , 2022/2427 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Eskişehir 4. Ağır Ceza Mahkemesiyle Çorlu 1. Ağır Ceza Mahkemesi ve ... 18. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çorlu 1. Ağır Ceza Mahkemesi ve ... 18. Ağır Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen Eskişehir 4. Ağır Ceza Mahkemesinin 10/03/2021 gün ve 2021/119 E. 2021/97 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/03/2022 tarihinde oy birliğiyle karar verildi.
