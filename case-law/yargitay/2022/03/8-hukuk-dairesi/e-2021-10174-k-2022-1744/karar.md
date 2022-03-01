@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2021/10174 E. , 2022/1744 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 13. Hukuk Dairesi
+
+Taraflar arasında ... Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hükme karşı davacı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 13. Hukuk Dairesince istinaf başvurusunun kısmen kabulüne karar verilmiş olup, bu kez davacı tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sonucu Karaman İli ... İlçesi ... Köyü çalışma alanında bulunan 113 ada 1 parsel sayılı 5.052.647,68 metrekare yüzölçümündeki taşınmaz orman vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacı ... satın alma, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır.
+Mahkemece yapılan yargılama sonunda davanın Hazine yönünden esastan reddine, Orman İdaresi yönünden pasif husumet yokluğu nedeniyle usulden reddine karar verilmiş, hükmün davacı tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun kısmen kabulüne, mahkeme kararının kaldırılmasına davacının davasının Hazine ve Orman İdaresi yönünden esastan reddine karar verilmiş ve bu karar davacı ... tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, ve 35,90 TL peşin harcın onama harcına mahsubu ile kalan 44,80 TL'nin temyiz edenden alınmasına 01.03.2022 tarihinde oy birliğiyle karar verildi.
