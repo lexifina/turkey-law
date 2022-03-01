@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/12247 E. , 2022/2385 K.
+
+"İçtihat Metni"İftira suçundan sanık ... hakkında yapılan yargılama sırasında; Ulus Asliye Ceza Mahkemesiyle İstanbul Anadolu 22. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 22. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ulus Asliye Ceza Mahkemesinin 17/03/2021 gün ve 2021/100 E. 2021/82 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/03/2022 tarihinde oy birliğiyle karar verildi.
