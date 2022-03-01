@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2022/1838 E. , 2022/2547 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklılardan ..., İstem Oda, ..., ....ıt tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçi tarafından sair hususlarla ihalenin feshinin talep edildiği, mahkemece, davanın dava şartı yokluğundan reddine karar verildiği, işbu karara karşı feri müdahale talebinde bulunulması üzerine mahkemece 21.10.2021 tarihli ek karar ile feri müdahale talebinin kabulü ile gerekçeli kararın talep doğrultusunda tebliğe çıkarılmasına karar verildiği, işbu ek karara ve asıl karara karşı bir kısım alacaklı yanca temyiz yasa yoluna başvurulduğu görülmektedir.
+Şikayet, ortaklığın giderilmesi suretiyle yapılan satışta ihalenin feshine ilişkindir. Yapılan bu yargılamada asli ya da feri müdahillik mümkün olmadığından Ayvalık Sulh Hukuk Mahkemesi’nin 21.10.2021 tarihli 2012/799 E., 2013/319 K. sayılı ilamı kapsamında müdahale talebinin kabulüne dair ek kararın kaldırılmasına oybirliğiyle karar verilerek, hükmün temyiz incelemesine geçildi;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK. 366. ve HUMK. 438. maddeleri uyarınca ONANMASINA, harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 01/03/2022 gününde oybirliğiyle karar verildi.
