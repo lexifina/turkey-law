@@ -1,0 +1,38 @@
+T.C.
+İSTANBUL
+12. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO:2020/406 Esas
+KARAR NO :2022/194
+
+DAVA:İtirazın İptali (Ticari Niteliktekinde Haksız Fiilden Kaynaklanan (2918 S.K.Hariç))
+DAVA TARİHİ:13/08/2020
+KARAR TARİHİ:01/03/2022
+
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Niteliktekinde Haksız Fiilden Kaynaklanan (2918 S.K.Hariç)) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekili dava dilekçesinde özetle; davalı tarafça müvekkilinin enerji dağıtım altyapısının bulunduğu alanda kazı alışması yapıldığını ve müvekkiline ait kablolara zarar verildiğini, hasar nedeniyle müvekkilinin 7.167,73-TL zarara uğradığını, alacağın tahsili için .... İcra Dairesinin ... Esas sayılı icra dosyasından davalı aleyhine icra takibi başlatıldığını, davalı tarafça takibe itiraz edildiğini ve takibin durduğunu, yapılan itirazın hukuka aykırı olduğunu belirterek davanın kabulü ile takibe yapılan itirazın iptaline, davalının %20'den az olmamak üzere icra inkar tazminatına mahkum edilmesine, yargılama giderleri ile vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
+CEVAP:Davalı vekili cevap dilekçesinde özetle; müvekkilinin davaya konu adreste çalışma faaliyetinde bulunmadığını ve zararın müvekkili tarafından verilmediğini, ayrıca zarara ilişkin rayiç değerin hesaplanmasının gerektiğini, davacı tarafça talep edilen kalemlere ilişkin kanıtlayıcı delillerin sunulması gerektiğini belirterek davanın reddine, yargılama giderleri ile vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: Dava, davalı idare tarafından altyapı çalışmaları sırasında, davacı şirkete ait tesislere verilen zararın tazmini amacıyla davalı aleyhine yapılan icra takibine vaki itirazın iptali istemine ilişkindir.
+Dava dilekçesi, cevap dilekçesi ve sair tüm evraklar hep birlikte incelenmiştir.
+Mahkememizde açılan dava: İİK.nun 67. maddesi gereğince itirazın iptali davasıdır.
+Dosyamıza getirtilen .... İcra Müdürlüğünün ... Esas sayılı takip dosyasının incelenmesinde; davacı tarafından davalı aleyhine toplam 7.464,65-TL üzerinden icra takibi yapıldığı, davalının itirazı üzerine takibin durduğu, itirazın süresinde ve usulüne uygun yapıldığı, buna göre davanın, İİK.67.maddesinde yazılı 1 yıllık hak düşürücü süre içerisinde açıldığı anlaşılmıştır.
+Mahkememizce iddia, savunma ve toplanan deliller kapsamında meydana gelen hasarda davalı tarafın kusur ya da sorumluluğun bulunup bulunmadığı, zararın miktarının tespiti hususunda dosya elektrik ve inşaat mühendislerinden oluşan bilirkişi heyetine tevdi edilmiş olup, sunulan raporda özetle; "
+• İstanbul ili genelinde yapılacak altyapı işleri için kazı ruhsatı ... (...) – ... (...) tarafından verilmektedir. Herhangi bir inşaat şirketininde kendi yapacakları çalışmalarda, örneğin ... hattına yapılacak bağlantı ve benzeri çalışmalar için ...’den kazı ruhsatı alınması zorunluluğu vardır. Kazı ruhsatının alınması çalışmanın güvenlikli yapılacağı anlamına gelmemektedir. Kazıdan önce mutlaka bölgede olan alt yapı tesislerinin varlığı öğrenilmelidir. Elektrik hatlarının güzergahı için ...’a müracat edilmelidir.
+• Her ne kadar 01.06.2018 tarihli Hasar tutanağında ... ismi yazılı ise de, olay tarihinde ... ve/veya yüklenicisinin olay yerinde kazı çalışması yaptığı tarafımızdan kesin olarak tespit edilememektedir. Esenyurt İstanbul’un en yoğun inşaat faaliyetlerinin olduğu bir ilçesidir. Olay yerinde ... Genel Müdürlüğü ve ...’den habersiz bir şekilde, kişi ya da şirket ölçeğinde küçük ya da büyük bir kazı çalışması yapılma olasılığı vardır. Neticede, verilen hasarın ... ya da yüklenicisi tarafından yapıldığı kesin olarak belirlenemediğinden ...’ye atfı kabil kusur verilemeyeceği" yönünde görüş bildirilmiştir.
+6098 sayılı TBK'nın 49. maddesine göre, hukuka aykırı kusurlu bir fiille başkasına zarar veren kimse bu zararı tazmine mecburdur. Böylece haksız fiilden sorumluluk, tazminat borcunun kaynağını oluşturmaktadır. Haksız fiil sorumluluğunda genel davranış kurallarına aykırılık söz konusu olmaktadır. Özel bir sorumluluk hükmüyle düzenlenmemiş olup bütün hallerde bir kimse için haksız fiil sorumluğunun söz konusu olması, 6098 sayılı TBK'nın 49' deki şartların gerçekleşmesine bağlıdır. Diğer bir deyişle, ayrık bir düzenleme bulunmadığı kusur sorumluluğu hallerinde 6098 sayılı TBK'nın 49. ve devamında yer alan esaslar uygulanır.
+Madde 49- Kusurlu ve hukuka aykırı bir fiille başkasına zarar veren, bu zararı gidermekle yükümlüdür.
+Zarar verici fiili yasaklayan bir hukuk kuralı bulunmasa bile, ahlaka aykırı bir fiille başkasına kasten zarar veren de, bu zararı gidermekle yükümlüdür. Düzenlemesi mevcuttur. Haksız fiil sorumluluğunun ortaya çıkabilmesi için gerekli olan ikinci koşul, zarara sebebiyet veren hukuka aykırı fiilin, fail tarafından kusurlu olarak yapılmış olmasıdır. Kusur, hukuk düzeninin kurallarının bilerek ve isteyerek yada ihmal sebebiyle ihlal edilmesi gerekecektir.Kusurun kanunlarımızda tanımı yapılmamıştır. Uygulama ve öğretide kabul görmüş tanıma göre; kusur, hukuk düzenince kınanabilen davranıştır. Kınamanın nedeni, başka türlü davranma olanağı varken ve zorunlu iken, bu şekilde davranılmayarak, bu tarzdan sapılmış olmasıdır. Kısacası; kusur, genel tanımıyla, hukuk düzeni tarafından bir davranış tarzının kınanması olup; bu kınama, o davranışın belirli koşullar altında bireylerden beklenen ortalama hareket tarzından sapmış olmasından kaynaklanır.
+Haksız fiil öğretide hukuka aykırı zarar verici fiil olarak tanımlanmakta ve unsurları; hukuka aykırı fiil, zarar, kusur ve illiyet bağı olarak belirlenmektedir. Buna göre haksız fiilden bahsedebilmek için hukuka aykırı bir fiil bulunmalı, bu fiil bir zararın doğması neden olmalı, zarara neden olan kişinin kusurlu bulunması ve zarar ile kusur arasında illiyet bağının olması gerekmektedir.
+Bu beş unsurun varlığı halinde zarar veren kişi fiilden dolayı zarara uğrayan kişi ya da kişilerin maddi zararlarını karşılamak durumundadır. Türk Medeni Kanunu’nun 6. maddesine göre haksız fiilin unsurlarını ispat etme yükü davacıdadır. Davacı zararın haksız fiili ile gerçekleştiğinin diğer söylemle zarar ile haksız fiil arasındaki illiyet bağını ispat etmek durumundadır.
+Yukarıda ayrıntılı olarak açıklanan yasal düzenlemeler ışığında somut olayımıza bakıldığında; dosya kapsamında davacı tarafından sunulan belgeler, hasar tutanağına göre dosya kapsamına uygun, ayrıntılı ve gerekçeli oluşa göre denetime elverişli olan bilirkişi raporu kapsamında haksız fiilin meydana geldiği bunun sonucunda oluşan hasar sebebiyle maddi zararın oluştuğu sabit ise de davalının haksız fiilden sorumlu olduğunun davacı tarafından ispat edilemediği kanaatine varılmakla davanın reddine dair aşağıdaki şekilde hüküm kurulmuştur.
+H ÜK Ü M : Gerekçesi yukarıda ayrıntılı olarak izah edildiği üzere;
+1-Davanın REDDİNE,
+2-Alınması gerekli 80,70-TL karar ve ilam harcının peşin yatırılan 90,16-TL peşin harçtan mahsubu ile geriye kalan 9,46-TL harcın karar kesinleştiğinde istek halinde davacı tarafa iadesine,
+3-Davacı tarafça yapılan yargılama giderinin üzerinde bırakılmasına,
+4-Davalı tarafça yapılan yargılama gideri bulunmadığından bu hususta karar verilmesine yer olmadığında,
+5-Kalan gider avansının karar kesinleştiğinde ilgili tarafa iadesine,
+6-Davalı taraf vekil ile temsil olunduğundan, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince hesap ve taktir olunan 5.100,00-TL vekalet ücretinin davacıdan alınıp davalı tarafa verilmesine,
+Dair, taraf vekillerinin yüzlerine karşı miktar itibariyle kesin olmak üzere verilen karar açıkça okunup usulen anlatıldı.01/03/2022
+
+Katip ... Hakim ...
