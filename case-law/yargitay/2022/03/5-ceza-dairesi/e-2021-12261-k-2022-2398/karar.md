@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/12261 E. , 2022/2398 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 22. Asliye Ceza Mahkemesiyle Kızıltepe 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 22. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kızıltepe 2. Asliye Ceza Mahkemesinin 17/02/2021 gün ve 2021/123 E. 2021/24 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/03/2022 tarihinde oy birliğiyle karar verildi.
