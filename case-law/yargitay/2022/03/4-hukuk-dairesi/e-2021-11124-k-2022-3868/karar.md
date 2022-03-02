@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/11124 E. , 2022/3868 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazası nedeniyle maddi tazminat davası üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun kabulüne dair verilen karara davalı vekili tarafından yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davalı tarafın itirazının vekalet ücretine yönelik kabulü ile sair itirazların reddine dair verilen kararın süresi içinde taraflarca temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü
+KARAR
+Davacı vekili; müvekkilinin, 25/05/2019 tarihinde dava dışı araçta yolcu olarak bulunduğunu, davalı tarafından ZMS ile sigortalanan araç ile gerçekleşen çift taraflı kazada yaralandığını ve malul olduğunu beyan ederek, fazlaya ilişkin hakları saklı kalmak üzere 15.000,00 TL sürekli iş göremezlik tazminatı ile 472 TL rapor ücretinin temerrüt tarihinden avans faizi ile beraber davalıdan tahsilini talep etmiş, ıslahla talebini 44.971,34 TL’ ye yükseltmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, davacının talebinin kabulü ile 44.499,34 TL sürekli maluliyete ilişkin maddi tazminatın 04/09/2019 tarihinden yasal faizi ile birlikte davalı ... şirketinden tahsiline karar verilmiş; Uyuşmazlık Hakem Heyeti kararına karşı davalı tarafından itiraz edilmesi üzerine, davalının vekalet ücretine yönelik itirazının kabulü ile sair itirazların reddine karar verilmiş; İtiraz Hakem Heyeti kararı, taraflarca temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan tarafların temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın taraflar yönünden ONANMASINA ve aşağıda dökümü yazılı 26,30 TL kalan onama harcının temyiz eden davacıdan alınmasına ve aşağıda dökümü yazılı 2.334,47 TL kalan onama harcının temyiz eden davalıdan alınmasına 02/03/2022 gününde oybirliğiyle karar verildi.
