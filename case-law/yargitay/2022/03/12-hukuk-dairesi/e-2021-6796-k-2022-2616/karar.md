@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2021/6796 E. , 2022/2616 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı ile davalılardan Işık Gıda ve Sanayı ve Ticaret Limited Şirketi tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre tarafların yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA, alınması gereken 80,70 TL temyiz harcından, evvelce alınan 54,40 TL harcın mahsubu ile eksik 26,30 TL harcın temyiz eden davacıdan tahsiline, 2.734,04 TL peşin harcın onama harcına mahsubu ile kalan 11.611,06 TL'nin temyiz eden davalılardan ...'nden tahsiline, 02/03/2022 gününde oy birliğiyle karar verildi.
