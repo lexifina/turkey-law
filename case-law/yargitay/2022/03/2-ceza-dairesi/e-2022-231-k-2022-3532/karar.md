@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2022/231 E. , 2022/3532 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın ihbar bildiriminden önceki kovuşturmada istinabe mahkemesinde 25/12/2013 tarihli duruşmada alınan ifadesinde, müdafi istemediğini belirttiği ve müdafii bulunmaksızın sorgusunun yapıldığı, 5271 sayılı CMK'nın 150. maddesinin 2. ve 3. fıkraları gereğince de sanığa zorunlu müdafi atanmasını gerektirecek bir durum da bulunmadığı halde, sanığa bozmadan önce ilk kovuşturmada barodan atanmış olan müdafii Av. ...’un yüzüne karşı tefhim edilen 28/01/2021 tarihli karar, müdafii tarafından temyiz edilmiş ise de, anılan müdafiinin sanık hakkında verilen kararı temyize yetkisinin bulunmadığı gözetilerek; yokluğunda verilen mahkumiyet hükmünün bizzat sanık ...’a tebliğinin gerektiği, ancak kararın sanığa tebliğ edildiğine dair dosyada bir belgeye rastlanmadığından, gerekçeli kararın ve Dairemizin iade kararının sanık ...'a usulüne uygun şekilde (Sanığın cezaevinde olması halinde cezaevinde bizzat kendisine okunup anlatılmak suretiyle tebliği, aksi halde sanığın 30/06/2014 tarihli dilekçesinde bildirdiği son bilinen adresi olan “... Mah. ... Sok. No:23/1 ... Konya” adresine kararın tebliği, bu adrese de tebliğ yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliğ edilerek, tebliğ belgesi ile birlikte verilmesi halinde temyiz dilekçesi de eklendikten sonra incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 02/03/2022 gününde oy birliğiyle karar verildi.
