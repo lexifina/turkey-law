@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2020/7326 E. , 2022/1423 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Bakırköy 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 18.06.2019 gün ve 2019/65 - 2019/219 sayılı kararı bozan Daire'nin 01.06.2020 gün ve 2019/4443 - 2020/2514 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkiline ait tanınmış "NEW BALANCE" markasının TPMK nezdinde tescilli olduğunu, bu ibarenin aynı zamanda müvekkilinin ticaret unvanı olarak kullanıldığını, davalının ise 09, 14. sınıflarda tescilli "NEW BALANCE" ibareli 2008/19959 nolu ve 09. sınıfta tescilli "NEW BALANCE" ibareli 2010/51697 nolu markalarının tescilinin kötü niyete dayandığını ileri sürerek, davalının markalarının 556 sayılı KHK'nın 7, 8, 35, 42. maddeleri M.K'nın 2.maddesi Paris Sözleşmesi'nin 1 mükerrer 6. maddesi ve 6102 sayılı TTK'nın 55 ve devamı maddesi uyarınca hükümsüzlüğüne ve sicilden terkinine karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece Dairemiz bozma ilamına uyularak, davanın kabulüne, davalı adına tescilli 2008/19959 ve 2010/51697 tescil nolu markaların hükümsüzlüğüne ve sicilden terkinine dair verilen kararın davalı vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Bu kez, davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 55,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 709,50 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 02/03/2022 tarihinde oybirliğiyle karar verildi.
