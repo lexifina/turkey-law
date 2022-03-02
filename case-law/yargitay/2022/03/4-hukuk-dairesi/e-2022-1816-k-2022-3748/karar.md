@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/1816 E. , 2022/3748 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen karara karşı davacı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetinin 09/04/2019 tarih ve 2019/İHK-4032 sayılı itirazın reddine dair verilen kararının süresi içinde davacı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+K A R A R
+Davacı vekili 23/02/2017 tarihinde davalı tarafından sigortalanan aracın davacının yaya eşine çarpması sonucu gerçekleşen kazada eşinin vefat ettiğini, daha önce aynı olaya ilişkin yapılan başvuru sırasında müvekkilin desteğinin %60 kusuruna göre ödeme yapıldığını ancak ceza mahkemesine sunulan kusur raporu ile kusur oranının değiştiğini, araç sürücüsünün kusur oranının %90’a çıktığını bu nedenle bakiye sürekli sakatlık tazminatı talebi ile eldeki başvurunun yapıldığını belirterek fazlaya ilişkin haklarını saklı tutarak 40.100,00 TL maddi tazminat isteminde bulunmuş, talebini 56.030,02 TL olarak artırmıştır.
+Davalı vekili; davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince kusur oranının değişmiş olmasının yeni bir olgu olarak kabulünün uygun görülmediği gerekçesi ile başvuran vekili tarafından daha önce hakkında verilen kesin bir hüküm bulunmasına rağmen tekrar aynı konu için dava yoluna başvurup bakiye tazminatı istemesinin haksız olduğunu gerekçesi ile başvurunun reddine karar verilmiş, hükme karşı davacı vekili itiraz yoluna başvurmuştur. İtiraz Hakem Heyetince itirazın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, Sigorta Hakem Heyetinin kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 36,30 TL kalan onama harcının temyiz eden davacıdan alınmasına 02/03/2022 gününde oybirliğiyle karar verildi.
