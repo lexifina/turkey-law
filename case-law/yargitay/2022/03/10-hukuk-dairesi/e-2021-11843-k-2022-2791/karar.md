@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2021/11843 E. , 2022/2791 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+İlk Derece
+Mahkemesi : ... 1. İş Mahkemesi
+
+Dava, davacının 15.04.1986 tarihinde bir gün çalıştığının tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı Kurum vekilince istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 8. Hukuk Dairesince başvurunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 8. Hukuk Dairesince verilen kararın temyizen incelenmesinin davalı Kurum vekili tarafından istenmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre fer'i müdahil Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+2-5510 sayılı Kanun'un Geçici 7. maddesi yollamasıyla uygulanan mülga 506 sayılı Kanun'un 60/G maddesinde "Bu maddenin uygulanmasında; 18 yaşından önce malullük, yaşlılık ve ölüm sigortalarına tabi olanların sigortalılık süresi, 18 yaşını doldurdukları tarihte başlamış kabul edilir. Ancak bu tarihten önceki süreler için ödenen malullük, yaşlılık ve ölüm sigortaları primleri prim ödeme gün sayılarının hesabına dahil edilir" hükmü öngörülmüştür. Maddedeki "malullük, yaşlılık ve ölüm sigortalarına tabi olanlar" sözcüklerinin, sigortalılar yararına bir yorumla, tabi olması gerekenleri de kapsadığının kabulü gerekir. Öte yandan, aynı kanunun Geçici 54. maddesi kapsamında 01.04.1981 tarihinden önce malullük, yaşlılık ve ölüm sigortalarına tescili bulunanlar için bu maddenin yani 18 yaş sınırının uygulanmayacağı belirtilmiştir.
+Buna göre; 17.01.1969 doğumlu olan davacı yönünden sigortalılık başlangıç tarihinin 18 yaşını doldurduğu, 17.01.1987 olarak kabulü, bu tarihten önceki hizmet sürelerinin ise, yalnızca prim ödeme gün sayısına dahil edilmesi gerekirken; yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun 370/2. maddesi gereğince verilen karar, düzeltilerek onanmalıdır.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve ... Bölge Adliye Mahkemesi 8. Hukuk Dairesinin istinaf başvurusunun esastan reddine ilişkin kararı kaldırılarak; İlk Derece Mahkemesince verilen hüküm düzeltilerek onanmalıdır.
+S O N U Ç : Hükmün 1 numaralı kısmının HMK’nın 373/1. maddesi gereği silinerek yerine “1-Davanın kabulü ile; davacının dava dışı ... sicil numaralı iş yerinde , 15.04.1986 tarihinde bir gün süre ile çalıştığının tespitine, 506 sayılı Yasanın 60/G maddesi uyarınca sigortalılık başlangıç tarihinin 18 yaşını doldurduğu 17.01.1987 tarihi olduğunun ve bu tarihten önce olan dava dışı iş yerinde çalışması yönünden sigorta prim ödeme gün sayısının hesabına dahil edilmesi gerektiğinin tespitine,” ibarelerinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, dosyanın kararı veren ilk derece mahkemesine gönderilmesine, 02.03.2022 gününde oybirliğiyle karar verildi.
