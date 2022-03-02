@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/12749 E. , 2022/2505 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Yalvaç Ağır Ceza Mahkemesiyle Silivri Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Silivri Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yalvaç Ağır Ceza Mahkemesinin 23/06/2021 gün ve 2021/85 E. 2021/84 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/03/2022 tarihinde oy birliğiyle karar verildi.
