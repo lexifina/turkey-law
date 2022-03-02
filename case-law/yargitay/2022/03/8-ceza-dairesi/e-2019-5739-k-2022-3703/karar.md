@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/5739 E. , 2022/3703 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Dosya içerisinde mevcut CD inceleme tutanağına göre; mağdurenin 17.03.2014 günü saat 16:21'de bulunduğu kafeden, sanık ... tarafından kolundan ve boynundan tutularak diğer sanık ...'ın taksisine zorla bindirilip götürüldüğü, yine dosyada mevcut tutanağa göre olayın Emniyet birimine saat 18:00'da ihbar edildiği, sanıkların ise 20:30'da mağdureyi arkadaşının evinin önüne bıraktıkları ve dolayısıyla sanıkların mağdureyi soruşturma başladıktan sonra serbest bıraktıklarının anlaşıldığı ayrıca sanıklara yönelik mağdureden kaynaklanan haksız bir eylem olmaması karşısında; TCK'nın 110. madde etkin pişmanlık ve TCK'nın 29. madde haksız tahrik hükümlerinin uygulama koşullarının oluşmadığı anlaşılmakla, mahkemenin kabul ve uygulamasında isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncelerine iştirak edilmemiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, suçların oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanık ...'ın suçun sübutuna, usul ve yasaya aykırı karar verildiğine yönelik, sanık ...'ın suçun yasal unsurlarının oluşmadığına yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 02.03.2022 gününde oybirliğiyle karar verildi.
