@@ -1,0 +1,39 @@
+T.C.
+İZMİR
+1. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO :2016/816
+KARAR NO : 2022/191
+
+DAVA : Alacak (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 15/06/2016
+KARAR TARİHİ : 02/03/2022
+
+Davacı tarafından davalı aleyhine açılan Alacak (Hizmet Sözleşmesinden Kaynaklanan) davasının mahkememizde yapılan açık yargılaması sonunda, tüm dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA:
+Davacı vekili dava dilekçesinde özetle; Davalı şirketlerin ...’da hizmet alımı yolu ile yapılan sayaç okuma ve açma kesme işinin ihalesini alan yükleniciler olduğu, davalı firmalarda işçi olarak sayaç okuma işinde çalışan ...’ın İdare aleyhine İzmir 5. İş Mahkemesinin .../... E. Sayılı dosyası ile açtığı davada kıdem, ihbar tazminatı, fazla çalışma ücreti, hafta tatilinde çalışma ücreti ve yıllık izin ücreti alacağını talep ettiği, İzmir 5. İş Mahkemesinin .../... K. sayılı ilamı ile 33.364,50.-TL. brüt kıdem tazminatının, fesih tarihinden itibaren, bankalarca uygulanan en yüksek mevduat faizi ile 15.108,60.-TL. brüt yıllık izin, 2.147,60.-TL. brüt ihbar tazminatının, dava tarihi ve ıslah tarihlerinden itibaren yasal faizi ile birlikte 24.610,12.-TL., brüt fazla çalışma ücretinin ve 6.465,81.-TL. brüt hafta tatili ücretinin, dava ve ıslah tarihlerinden itibaren bankalarca uygulanan en yüksek mevduat faizi ile birlikte İdareden alınarak davacıya verilmesine karar verdiği, kararın İdare tarafından temyiz edilmesi üzerine, Yargıtay 9. Hukuk Dairesi’nin .../... E., .../... K. sayılı ilamı ile idare lehine bozulduğu, bu aşamada davacının, İzmir 5. İş Mahkemesinin .../... E., .../... K. sayılı ilamını İzmir 11. İcra Müdürlüğünün .../... E. sayılı dosyası ile takibe koyduğu, İdarece, İzmir 11. İcra Müdürlüğünün .../... E. sayılı dosyasına 14.07.2015 tarihinde 103.100,94.-TL., 04.08.2015 tarihinde ise 992,72.-TL. Ödendiği, davalıların işçisi olan ...'ın kendi firmalarında çalıştığı dönemlerde 4857 sayılı İş Kanunu kapsamında doğacak alacaklarından sorumlu olduklarından işbu davanın açılmasına gerek duyulduğu belirtilerek, davanın kabulüne karar verilmesini talep etmiştir.
+CEVAP :
+Davalı ... ELK. .... TAAH. SAN. TİC. LTD. ŞTİ. vekili cevap dilekçesinde özetle; Dava dışı işçi davalı şirket bünyesinde davalı ile davacı ... Genel Müdürlüğü arasında imzalanan sözleşme uyarınca, ... Genel Müdürlüğü Hizmet alanında bulunan İzmir su sayaçlarını açma-kesme, sayaç okuma ve ihbar dağıtma işinde 31/10/2007-30/01/2008 tarihleri arasında 738,88TL ücret ile 3,5 ay çalışmış akabinde ihale konusu işin davalı firma bünyesinde kalmaması ve işin süresinin bitmesi üzerine dava dışı işçinin iş akdi ihbar sürelerine uyularak feshedildiğini, dava dışı işçinin kıdem süresi dolmadığından kıdem tazminatı hak etmediğini, dava konusu olayda da, davacı ile davalı arasında asıl işveren-alt işveren ilişkisi mevcut olup, davalı asıl işveren, alt işverenin işçilerine karşı o işyeri ile ilgili olarak İş Kanunu'ndan kaynaklanan yükümlülükler nedeniyle, alt işverenle birlikte müteselsilen sorumlu olduğunu, burada Kanundan kaynaklanan bir teselsül hali söz konusu olup, asıl ve alt işverenler, dış ilişki itibariyle (dava dışı işçiye karşı) müseselsilen sorumlu olduğunu, davalı kurumun yaptırdığın işlere ilişkin olarak işçiye ödenen haklardan dolayı iş hukuku gereğince alt işveren ile birlikte asıl işveren alt işveren sıfatları ile sorumlu olmaları , işçilik haklarının garanti altına alınmasına yönelik olup kurum ile müteahhit arasındaki hukuki ilişkinin ise kurulan sözleşme ile Borçlar Hukuku gereğince düzenlenmiş hükümlere göre çözümlenmesi gerektiğini beyan ederek davanın reddine karar verilmesini talep etmiştir.
+DELİLLER VE GEREKÇE :
+Mali Müşavir ...'ün 05/08/2019 Tarihli Raporunda; İzmir 11. İcra Dairesi’nin .../... esas sayılı dosyasına 14.07.2015 tarihinde ödenen 95.015,94.-Tl.’nin 245 gün ve yıllık % 9 yasal faiz oranı üzerinden, ödeme tarihinden dava tarihi olan 15.03.2016 tarihine kadar işleyecek faiz tutarının 5.740.-TL olarak tespit edilmiştir.
+Mali Müşavir ...'ün 01/09/2020 Tarihli Ek Raporunda; Davalı ... İnşaat Ltd. Şti.’nden 6.352,47.-Tl. asıl alacak + 527,86.-Tl. yasal temerrüt faizi, davalı ... Enerji A.Ş.’den 5.024,10.-Tl. asıl alacak + 417,48.-Tl. yasal temerrüt faizi, davalı ... Elektrik Ltd. Şti.’den 8.916,82.-Tl. asıl alacak + 740,95.-Tl. yasal temerrüt faizi, davalı ... Bilişim A.Ş.’den 15.383,44.-Tl. asıl alacak + 1.278,30.-Tl. yasal temerrüt faizi talep edebileceğine ilişkin tespit edilmiştir.
+Tüm dosya kapsamı incelendiğinde; davacının belirli dönemlerde hizmet ilişkisi çerçevesinde davalının işçilerini kendi bünyesinde çalıştırdığı, davacının asıl işveren, davalının alt işveren statüsünde bulunduğu, dava dışı işçilerden birinin işçilik alacaklarını elde etmek amacıyla mahkememiz dosyasında davacı olan şirkete karşı iş mahkemesinde alacak davası açtığı, davayı kazandığı, dosyamız davacısının dava dışı işçiye mahkeme kararıyla hüküm altına alının işçilik alacaklarını ödediği, karar kesinleşmekle beraber dosyamız davacısının asıl işveren sıfatıyla yaptığı ödemelerden kaynaklı olarak alt işverene karşı rücu davacı açtığı, davalı alt işveren şirketler ve davacı asıl işveren şirket arasındaki sözleşmeler ihaleler ve iş kanunu çerçevesinde davacının davalılara rücu edebileceği miktar bilirkişi incelemesiyle tespit ettirilmiş, yapılan tespitin yasa ve taraflar arasındaki sözleşmeye uygun olduğu anlaşılmakla davanın kısmen kabulüne dair aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle:
+-Davanın KISMEN KABULÜ İLE;
+1-Davalı ... İnşaat Ltd. Şti. İçin 6.352,47 TL asıl alacak, 527,86 TL temerrüt faizinin,
+-Davalı ... Enerji Tic. A.Ş. İçin 5.024,10 TL asıl alacak, 417,48 TL temerrüt faizinin,
+-Davalı ... Elektrik ... Tah. San. Ltd. Şti. İçin 8.916,82 TL asıl alacak, 740,95 TL temerrüt faizinin,
+-Davalı ... Bilişim Teknolojileri San. Tİc. A.Ş. 15.383,44 TL asıl alacak, 1.278,30 TL temerrüt faizinin dava tarihinden itibaren işleyecek ticari faizi ile birlikte davacıya VERİLMESİNE,
+2-Alınması gerekli toplam 2.639,59 TL karar ve ilam harcından davacıdan peşin alınan 1.622,64 TL nin mahsubu ile 1.016,95-TL harcın davalılardan alınarak HAZİNEYE GELİR KAYDINA, (bu cümleden olmak üzere davalılardan ... İnşaat Ltd. Şti.'nin 181,08 TL'den, Davalı ... Enerji Tic. A.Ş.'den 143,20 TL'den, Davalı ... Elektrik ... Tah. San. Ltd. Şti. 254,17TL'den, ... Bilişim Teknolojileri San. Tİc. A.Ş.'den 438,50 TL'den sorumlu)
+3-Davacı tarafından yatırılan 1.651,84-TL toplam harç, 350,00-TL bilirkişi ücreti, 661,20-TL müzekkere-tebligat giderinden oluşan toplam 2.663,04-TL yargılama giderinin kabul red oranına göre (38.641,42%95.015,94=0,40) 1.065,21 TL'nin davalılardan tahsili ile davacıya ÖDENMESİNE, bakiye kısmın davacı üzerinde BIRAKILMASINA, (bu cümleden olmak üzere davalılardan ... İnşaat Ltd. Şti.'nin 189,67 TL'den, Davalı ... Enerji Tic. A.Ş.'den 150,01 TL'den, Davalı ... Elektrik ... Tah. San. Ltd. Şti. 266,24 TL'den, ... Bilişim Teknolojileri San. Tİc. A.Ş.'den 459,31 TL'den sorumlu)
+4-Davacı taraf kendisini vekille temsil ettiğinden karar tarihi itibariyle yürürlükte olan Avukatlık Asgari Ücret Tarifesi madde 13/2 ye göre 5.796,21-TL vekalet ücretinin davalılardan alınarak davacıya VERİLMESİNE,
+5-Davalı ... ELK. .... TAAH. SAN. TİC. LTD. ŞTİ. - kendisini vekille temsil ettiğinden karar tarihi itibariyle yürürlükte olan Avukatlık Asgari Ücret Tarifesi madde 13/2 ye göre 8.128,69-TL vekalet ücretinin davacıdan alınarak Davalı ... ELK. .... TAAH. SAN. TİC. LTD. ŞTİ.'ne VERİLMESİNE,
+6-6100 sayılı HMK'nın 333. maddesi uyarınca taraflarca yatırılan ve kullanılmayan gider avansından bakiye miktarın kararın kesinleşmesinden sonra taraflara İADESİNE,
+Dair kararın tebliğinden itibaren 2 haftalık kesin süre içerisinde İstinaf yasa yolu açık olmak üzere verilen karar davalı tarafların yokluğunda davacı vekilinin yüzüne karşı açıkça okunup usulen anlatıldı.02/03/2022
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
