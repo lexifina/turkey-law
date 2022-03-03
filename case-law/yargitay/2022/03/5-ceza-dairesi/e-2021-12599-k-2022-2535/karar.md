@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/12599 E. , 2022/2535 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Mersin 1. Ağır Ceza Mahkemesiyle Ankara 37. Ağır Ceza Mahkemesi ve Bursa 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 5. Ağır Ceza Mahkemesinin 09/02/2021 gün ve 2020/298 E. 2021/89 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/03/2022 tarihinde oy birliğiyle karar verildi.
