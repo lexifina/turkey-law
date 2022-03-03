@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/10888 E. , 2022/2591 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 2. Asliye Ceza Mahkemesiyle Kuşadası 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kuşadası 1. Asliye Ceza Mahkemesinin 29/04/2021 gün ve 2021/307 E. 2021/323 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/03/2022 tarihinde oy birliğiyle karar verildi.
