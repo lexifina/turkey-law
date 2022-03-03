@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2020/9071 E. , 2022/3615 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesi
+
+Taraflar arasındaki mülkiyeti davacılara ait taşınmazın kesinleşen orman tahdit sınırları içinde kalması nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın Orman İdaresi yönünden reddine, davalı Hazine yönünden ise kısmen kabulüne ilişkin ilk derece mahkemesinin kararına karşı, davacılar ile davalı Hazine vekillerinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesi'nin istinaf isteminin esastan reddine dair kararı ile birlikte Sakarya 3. Asliye Hukuk Mahkemesi'nin 2018/260 E. - 2019/80 K. sayılı kararının Yargıtay'ca incelenmesi davacılar ile davalı Hazine vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, mülkiyeti davacılara ait taşınmazın kesinleşen orman tahdit sınırları içinde kalması nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+İlk derece mahkemesince, davanın davalı ... İdaresi yönünden pasif husumet yokluğundan reddine, davalı Maliye Hazinesi yönünden kısmen kabulüne ilişkin olarak verilen karara karşı, davacı ve davalı Hazine vekilleri tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesi'nce esastan reddine karar verilmiş olup; hüküm, davacılar ve davalı Hazine vekillerince temyiz edilmiştir.
+
+Dosyanın incelenmesinden, davacılar ve murisleri adına kayıtlı taşınmazların bulunduğu yörede 1992 yılında yapılan orman sınırlandırma çalışmalarında dava konusu taşınmazın orman sınırlarına alındığı ve orman tahdit sınırları kapsamında kalması nedeniyle 09.09.2016 gün ve 10335 yevmiye numaralı işlem ile "Parselin tamamı devlet ormanı sınırları içerisinde kalmaktadır." şerhinin işlendiği anlaşılmaktadır.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki Sakarya İli, Serdivan İlçesi, Aşağıdere Köyü, 419 parsel sayılı taşınmaza gelir metodu esas alınarak değer biçilmesine ve taşınmazın gerçek bedelinin TMK'nın 1007. maddesi gereğince davalı Hazineden tahsiline, davacılar adına olan tapu kaydının iptal edilerek orman vasfı ile Hazine adına tescil edilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacılar ve davalı Hazine vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK’nın 370. maddesi gereğince ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, davacılardan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 03/03/2022 gününde oybirliğiyle karar verildi.
