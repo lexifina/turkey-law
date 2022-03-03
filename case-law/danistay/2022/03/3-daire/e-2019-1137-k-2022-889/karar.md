@@ -1,0 +1,32 @@
+Danıştay 3. Daire Başkanlığı 2019/1137 E. , 2022/889 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ÜÇÜNCÜ DAİRE
+Esas No : 2019/1137
+Karar No : 2022/889
+
+TEMYİZ EDEN(DAVALI) : ...Vergi Dairesi Müdürlüğü/...
+VEKİLİ : Av. ...
+
+KARŞI TARAF(DAVACI) : ...
+
+İSTEMİN KONUSU : .... Vergi Mahkemesinin ...tarih ve E:..., K:...sayılı kararına yöneltilen istinaf başvurusuna ilişkin ...Bölge İdare Mahkemesi .... Vergi Dava Dairesinin ...tarih ve E:..., K:...sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı adına, ...Kimya ve Boya Sanayi Anonim Şirketi'nin sahte fatura düzenlemek ve kullanmak fiillerine iştirak ettiğinden bahisle ziyaa uğratılan katma değer vergisi üzerinden 2012 yılı için kesilen bir kat vergi ziyaı cezasının kaldırılması istemine ilişkindir.
+İlk Derece Mahkemesi kararının özeti: Davacının fiiline iştirak ettiği iddia edilen adı geçen firma adına yapılan ve uyuşmazlık konusu cezaya esas alınan tarhiyat, Mahkemelerinin ...tarih ve E:..., K:...sayılı kararıyla kaldırıldığından cezai sorumluluğuna gidilebilecek koşulların bulunmadığı gerekçesiyle dava konusu ceza kaldırılmıştır.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusunun, usul ve hukuka uygun olduğu sonucuna varılan Vergi Mahkemesi kararının kaldırılmasını sağlayacak nitelikte görülmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca reddine karar verilmiştir.
+TEMYİZ EDENİN İDDİALARI : ... Kimya ve Boya Sanayi Anonim Şirketi'nin muhteviyatı itibarıyla yanıltıcı belge düzenlemek ve sahte fatura kullanmak suretiyle haksız iadeye sebep olmak fiillerine iştirak ettiği somut olarak ortaya konulan davacı adına kesilen vergi ziyaı cezasında hukuka aykırılık bulunmadığı ileri sürülerek kararın bozulması istenilmektedir.
+KARŞI TARAFIN SAVUNMASI : Kesilen cezanın hukuka uygun olmadığı belirtilerek istemin reddi gerektiği savunulmaktadır.
+DANIŞTAY TETKİK HÂKİMİ ... DÜŞÜNCESİ : Temyiz isteminin kabulü gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Üçüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Dava konusu cezanın matrahı yönünden bağlı olduğu ... Kimya ve Boya Sanayi Anonim Şirketi adına yapılan katma değer vergisi tarhiyatını kaldıran .... Vergi Mahkemesinin ...tarih ve E:..., K:...sayılı kararına yöneltilen istinaf başvurusunun reddine ilişkin ...Bölge İdare Mahkemesi .... Vergi Dava Dairesinin ...tarih ve E:..., K:...sayılı kararı, Danıştay Üçüncü Dairesinin 06/05/2021 tarih ve E:2018/4396, K:2021/2523 sayılı kararıyla bozulduğundan ve bozma kararı uyarınca verilecek kararın sonucu dava konusu cezayı etkileyeceğinden, söz konusu bozma kararı üzerine verilecek karar sonucuna göre davacının söz konusu fiillere iştirak edip etmediği araştırılarak yeniden karar verilmek üzere yazılı gerekçeyle verilen Vergi Mahkemesi kararına yöneltilen istinaf başvurusunun reddi yolundaki kararın bozulması gerekmiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Temyiz isteminin kabulüne,
+2. Temyize konu Vergi Dava Dairesi kararının BOZULMASINA, 03/03/2022 tarihinde oybirliğiyle kesin olarak karar verildi.
