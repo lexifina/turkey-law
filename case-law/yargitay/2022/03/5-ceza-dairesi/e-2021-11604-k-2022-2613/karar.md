@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11604 E. , 2022/2613 K.
+
+"İçtihat Metni"Hükümlü hakkında verilmiş olan adli para cezasının hürriyeti bağlayıcı cezaya çevrilmesine ilişkin kararda değişiklik talep edilmesi üzerine yapılan inceleme sırasında; Van İnfaz Hakimliğiyle İstanbul Anadolu 2. İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve İstanbul Anadolu 2. İnfaz Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Van İnfaz Hakimliğinin 17/03/2021 gün ve 2021/1333 İnfaz Hakimliği Dosyası, 2021/1274 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/03/2022 tarihinde oy birliğiyle karar verildi.
