@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2021/10055 E. , 2022/1151 K.
+
+"İçtihat Metni"İlk Derece Mahkemesi : Afyonkarahisar 2. Ağır Ceza Mahkemesinin 14.02.2019 tarih ve 2018/592 - 2019/107 sayılı kararı
+Suç : Silahlı terör örgütüne yardım etme
+Hüküm : 3713 sayılı Kanunun 3/1 maddesi ile TCK'nın 314/3 ve 220/7 maddeleri yollamasıyla eylemine uyan TCK'nın 314/2, 220/7, 3713 sayılı Kanunun 3, 5/1, TCK'nın 62/1, 53/1-2-3, 63 maddeleri gereğince mahkumiyetine dair kararına yönelik istinaf başvurusunun düzeltilerek esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanığın, silahlı terör örgütü üyesi olmak suçundan müdafii yardımından faydalandırılmadan yargılanıp silahlı terör örgütüne yardım etme suçundan mahkumiyetine karar verildiği görüldüğünden, silahlı terör örgütü üyeliği suçundan yargılaması yapılan sanığın, yargılama aşamasında kendisinin seçtiği bir müdafii bulunmadığı gibi CMK’nın 156. maddesi gereğince re’sen bir müdafii görevlendirilmediği, sanığa isnat edilen “silahlı terör örgütü üyeliği” suçunun niteliği dikkate alındığında, CMK'nın 150. maddesinin 2 ve 3. fıkraları uyarınca hakkında müdafi görevlendirilmesinin zorunlu olduğunun anlaşılması karşısında, Anayasanın 36, Avrupa İnsan Hakları Sözleşmesinin 6. maddeleri ile teminat altına alınan adil yargılama hakkının ihlali sonucunu doğuracak biçimde, adaletin selameti açısından gerekli olan müdafiinin hukuki yardımından yararlandırılmadan yargılama yapılıp hüküm kurulmak suretiyle savunma hakkının kısıtlanması sonucunu doğuracak biçimde CMK 150/3, 188/1 ve 289/1-a-e maddelerine muhalefet edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün öncelikle bu sebepten dolayı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Afyonkarahisar 2. Ağır Ceza Mahkemesine, kararın bir örneğinin Konya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.03.2022 tarihinde oybirliğiyle karar verildi.
