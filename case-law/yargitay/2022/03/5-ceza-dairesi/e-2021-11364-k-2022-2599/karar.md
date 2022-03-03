@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11364 E. , 2022/2599 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve diğer sanıklar hakkında yapılan yargılama sırasında; ... 1. Asliye Ceza Mahkemesiyle Van 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 22/01/2021 gün ve 2021/72 E. 2021/52 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/03/2022 tarihinde oy birliğiyle karar verildi.
