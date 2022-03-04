@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2021/11261 E. , 2022/4007 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+Dosya kapsamından, İtiraz Hakem Heyeti'nce verilen kararın taraf vekillerine tebliğ edilmediği anlaşılmaktadır. 5684 sayılı Sigortacılık Kanunu'nun 30. maddesinin 23. fıkrasında, bu kanunda hüküm bulunmayan hallerde Hukuk Usulü Muhakemeleri Kanunu'nun hükümlerinin sigortacılıktaki tahkim hakkında da kıyasen uygulanacağı belirtilmiş, karar tarihinde yürürlükte bulunan 6100 sayılı HMK'nın tahkim usulüne ilişkin tebligatı düzenleyen 438. maddesinde de, taraflarca aksi kararlaştırılmadıkça tebligatın 11/02/1959 tarihli ve 7201 sayılı Tebligat Kanunu hükümlerine göre yapılacağı düzenlenmiştir. Bu itibarla Hakem kararı kendisine verilen mahkeme, Hakem Kararının kendisine verildiğini ve kararın neden ibaret olduğunu iki tarafa da yazılı olarak tebliğ etmelidir. Her iki taraf hakkında da temyiz süresi ancak bu tebliğ tarihinden itibaren işlemeye başlar. Mahkemece İtiraz Hakem Heyeti kararının taraf vekillerine usulüne uygun olarak tebliği ile temyiz süresinin beklenilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 04/03/2022 gününde oybirliğiyle karar verildi.
