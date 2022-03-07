@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2020/24627 E. , 2022/3691 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, kasten yaralama
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılmasına
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanık ... hakkında kasten yaralama suçundan verilen hükmün açıklanmasının geri bırakılmasına dair karara yönelik sanığın temyiz istemlerinin incelenmesinde;
+Sanık ... hakkında kasten yaralama suçundan verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararın, 5271 sayılı CMK'nın 231/12. maddesi uyarınca itiraza tabi olduğu, bu kararın temyizi mümkün olmadığından, 5271 sayılı CMK'nın 264. maddesine göre de, kanun yolunun ve merciinin belirlenmesinde yanılma, başvuranın hakkını ortadan kaldırmayacağından, sanığın dilekçesi itiraz niteliğinde kabul edilerek itirazın merciince incelenmesi için dosyanın incelenmeksizin istem gibi mahalline İADESİNE,
+3-Sanıklar ... ve ... hakkında mala zarar verme suçundan kurulan mahkumiyet hükümlerine yönelik sanıkların temyiz istemlerinin incelenmesinde;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık ... hakkında mağdur ...’e yönelik eyleminden dolayı TCK’nın 86/2, 3-e, 29 ve 62. maddeleri uyarınca hükmün açıklanmasının geri bırakılmasına karar verildiği, sanıklar ... ve ... hakkında katılan ... Yavuza’a yönelik mala zarar verme suçundan dolayı TCK’nın 151/1. ve 62. maddeleri uyarınca mahkumiyet hükümleri kurulduğu, hükümden sonra 02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik CMK’nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, CMK’nın 253/3. fıkrasında yer alan “Etkin pişmanlık hükümlerine yer verilen suçlar” ibaresi madde metninden çıkarılmakla TCK’nın 151. maddesinde düzenlenen mala zarar verme suçunun da uzlaşma kapsamına alındığı ve yine hüküm tarihinden sonra 24.10.2019 tarihinde 30928 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 26. maddesi ile değişik 5271 sayılı CMK’nın 253. maddesinin üçüncü fıkrasına ''Birlikte'' ibaresinden sonra gelmek üzere ''Aynı mağdura karşı'' ibaresinin eklenmesi de nazara alınarak, sanıklar hakkında katılan ...’a yönelik mala zarar verme suçundan uzlaştırma işlemi yapılıp sonucuna göre sanıkların hukuki durumlarının değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı BOZULMASINA, 07/03/2022 gününde oy birliğiyle karar verildi.
