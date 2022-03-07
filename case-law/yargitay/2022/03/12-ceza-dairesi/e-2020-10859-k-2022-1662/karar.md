@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2020/10859 E. , 2022/1662 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Diyarbakır 5. Ağır Ceza Mahkemesinin 2014/114 esas 2015/216 karar sayılı ceza dosyası kapsamında, davacının kasten öldürme suçundan 12.03.2013 tarihinde gözaltına alındığının iddia edildiği, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 04.09.2015 tarihinde kesinleştiği, gözaltına alınma tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu,
+Davacının 1.000,00 TL maddi, 15.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece davacı hakkında gözaltına alma tutanağının düzenlenmediği gerekçesiyle davanın reddine hükmedildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+5271 sayılı CMK’nın 141/1-e maddesinde kanuna uygun olarak yakalandıktan sonra haklarında kovuşturmaya yer olmadığına veya beraatlerine karar verilen kişilerin tazminat isteminde bulunabileceğinin belirtildiği ve davacı hakkında yapılan yargılama sonunda üzerine atılı kasten öldürme suçundan beraatine karar verildiği dikkate alınarak, tazminat talebinin dayanağı olan dava dosyası celp edilip, davacı hakkında düzenlenen yakalama, olay, gözaltı ve sevk - serbest bırakmaya ilişkin tutanak, müzekkere ve belgeler başta olmak üzere davacı ile ilgili olarak yapılan işlemlere ilişkin tüm tutanak, müzekkere, rapor ve belgelerin Yargıtay denetimine elverişli onaylı birer sureti de dosya içerisine alınıp, davacının yakalanıp yakalanmadığı veya gözaltına alınıp alınmadığı hususunun çelişkiye yer vermeyecek şekilde tespiti gerekirken, yazılı gerekçe ile davanın reddine karar verilmesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca, hükmün isteme aykırı olarak BOZULMASINA, 07.03.2022 tarihinde oybirliğiyle ile karar verildi.
