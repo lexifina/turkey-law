@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2021/10693 E. , 2022/3733 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına ilişkin verilen ilk derece mahkemesinin kararına karşı, taraf vekillerinin istinaf başvurusu üzerine Gaziantep Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin istinaf isteminin davalı idare yönünden esastan reddine, davacı yönünden kısmen kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına dair verilen karara karşı, taraf vekillerince yapılan istinaf başvurusunun Gaziantep Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nce davalı idare yönünden esastan reddine, davacı yönünden kısmen kabulü ile gerekçeli kararın hüküm fıkrasının vekalet ücretine ilişkin bendinin HMK'nın 353/1-b-2 maddesi uyarınca düzeltilmesine ilişkin hüküm; davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; yargılama devam ederken, dava konusu taşınmaz üzerinde bulunan alçak gerilim enerji nakil hatlarının, davalı kurum tarafından kapalı kablo yapılarak Alpek sistemine dönüştürüldüğü, son durum itibariyle herhangi bir fiili ve hukuki el atma olmadığı anlaşıldığından, davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına dair verilen karara karşı, taraf vekillerince yapılan istinaf başvurusunun davalı idare yönünden 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddi ile davacı yönünden kabulü ile hükmün vekalet ücretine ilişkin bendinin HMK'nın 353/1-b-2 maddesi uyarınca düzeltilerek karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 07/03/2022 gününde oybirliğiyle karar verildi.
