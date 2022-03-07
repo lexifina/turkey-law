@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2020/11016 E. , 2022/1663 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan İstanbul Cumhuriyet Başsavcılığının 2014/41637 sayılı soruşturma dosyasında davacının Devletin Gizli Kalması Gereken Bilgilerini Siyasal veya Askeri Casusluk Amacıyla Temin Etme ve Resmi Belgede Sahtecilik suçlarından 22.07.2014-26.07.2014 tarihleri arasında gözaltına alındığı, gözaltına alınma tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu,
+Davacının kanuni gözaltı süresini aşacak şekilde fazladan 4 gün gözaltında kaldığından bahisle 10.000,00 TL manevi tazminatın ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece CMK'nın 142/1. maddesi uyarınca tazminat isteyebilmek için karar veya hükümlerin kesinleşmesinin gerektiği, dava şartlarının oluşmadığı gerekçesiyle davanın reddine hükmedildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+1-5271 sayılı CMK’nın tazminat istemenin koşulları başlığını taşıyan 142. maddesinde; “Karar veya hükümlerin kesinleştiğinin ilgilisine tebliğinden itibaren üç ay ve her hâlde karar veya hükümlerin kesinleşme tarihini izleyen bir yıl içinde tazminat isteminde” bulunulabileceği hükme bağlanmıştır. Ancak asıl davanın sonucuna bağlı olmayan ve asıl davada verilecek kararları etkilemeyecek talepler yönünden mutlaka davanın esasıyla ilgili verilen karar veya hükmün kesinleşmesi zorunlu değildir. Davacının, kanuni gözaltı süresinin aşıldığı iddiasına ilişkin olarak asıl davada hüküm verilmesinin veya verilen hükmün kesinleşmesinin beklenmesine gerek bulunmadığı, zira bu hususa ilişkin tazminat taleplerinin asıl davanın sonucunu etkileyici veya asıl davanın sonucuna bağlı olmadığı; bu kapsamda davacının talebinin CMK'nın 141. maddesi kapsamında kalıp kalmadığı araştırılmadan yazılı gerekçe ile davanın reddine karar verilmesi,
+
+2-Gerekçeli karar başlığında "Koruma Tedbirleri Nedeniyle Tazminat" olan dava türünün "466 Sayılı Yasaya göre tazminat" olarak, "24.07.2015" olan dava tarihinin "04.08.2015" olarak yazılması,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 07.03.2022 tarihinde oybirliğiyle karar verildi.
