@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2021/12590 E. , 2022/3106 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+İlk Derece
+Mahkemesi : ... 27. İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı davalı Kurum avukatı tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın davalı Kurum avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+7201 sayılı Tebligat Kanunu'nun 12. maddesine göre; hükmi şahıslara tebligat salahiyetli mümessillerine, bunlar birden fazla ise yalnız birine yapılır. Aynı Kanun'un 13. maddesine göre de; tebliğ yapılacak bu kişiler, herhangi bir sebeple mutat iş saatlerinde iş yerinde bulunmadıkları veya o sırada evrakı bizzat alamayacak bir halde oldukları takdirde, tebliğ orada hazır bulunan memur ve müstahdemlerinden birine yapılır. Tebligat Yönetmeliği'nin 21. maddesinde de; tüzel kişi adına, tebligatı kabul edecek kişi herhangi bir sebeple mutat iş saatlerinde bulunmadığı veya o sırada evrakı bizzat alamayacak durumda olduğu takdirde tebliğin, orada hazır bulunan memur veya müstahdemlerinden birine yapılacağı, kendisine tebliğ yapılacak memur veya müstahdemin, tüzel kişinin o yerdeki teşkilatı veya personeli içinde vazife itibariyle tüzel kişinin yetkilisinden sonra gelen kimse veya evrak müdürü gibi esasen bu kabil işlerle vazifelendirilmiş biri olması lazım geldiği, bunların da bulunmadığı tebliğ mazbatasında tespit edilmek şartıyla, o yerdeki diğer memur veya müstahdemlerinden birine yapılacağı hüküm altına alınmıştır.
+Dosyanın incelenmesinde, davalı ... Kuaför Güzellik Kozmetik San. Ltd. Şti.'ne yapılan tebligatın iade olması üzerine davalı şirkete Tebligat Kanunu 35. maddeye göre tebligat yapıldığı görülmektedir.
+Davalı şirketin adresi ilgili Ticaret Sicil Müdürlüğünden sorulup şirkete Tebligat Kanunu’nun 12 ve 13. maddeleri kapsamında usûlüne uygun olarak tebligat yapılması, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi gereğince, Hukuk Usûlü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 07.03.2022 gününde oybirliğiyle karar verildi.
