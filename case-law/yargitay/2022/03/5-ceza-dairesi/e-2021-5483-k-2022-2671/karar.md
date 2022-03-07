@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2021/5483 E. , 2022/2671 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet suçunun işlenmesine kasten göz yummak suretiyle denetim görevinin ihmali
+HÜKÜM : Açıklanması geri bırakılan hükmün açıklanması suretiyle denetim görevini ihmal ederek zimmete neden olma suçundan mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık hakkında Kayseri 2. Ağır Ceza Mahkemesi tarafından verilen 21/02/2013 tarihli ve 2010/359 Esas, 2013/63 sayılı hükmün açıklanmasının geri bırakılmasına ilişkin Kararın mahallinde vaki itirazlar üzerine kesinleştiği ve diğer sanıklar hakkında zimmet ve denetim görevini ihmal ederek zimmete neden olma suçlarından verilen beraat ve mahkumiyet hükümlerinin temyiz edilmesi üzerine Dairemizce verilen 13/12/2018 tarihli ve 2014/11585 Esas, 2018/9669 sayılı bozma Kararı kapsamında da inceleme konusu yapılmadığı nazara alındığında;
+5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 25 ve geçici 2. maddeleri uyarınca kurulan Bölge Adliye Mahkemelerinin 07/11/2015 tarihli ve 29525 sayılı Resmi Gazete'de yayımlanan karar uyarınca tüm yurtta 20/07/2016 tarihinde göreve başladığı, bu itibarla sanık hakkında denetim görevini ihmal ederek zimmete neden olma suçundan 29/11/2018 tarihinde verilen mahkumiyet hükmünün CMK'nin 272. maddesi uyarınca istinaf kanun yoluna tabi olduğu anlaşıldığından, mercide yanılma nedeniyle CMK'nin 264. maddesi de gözetilerek sanık müdafin isteminin istinaf olarak kabulü ile Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın hüküm tarihi itibarıyla yetkili ve görevli Ankara Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesi için mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 07/03/2022 tarihinde oy birliğiyle karar verildi.
