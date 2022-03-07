@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2020/6541 E. , 2022/3617 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Dolandırıcılık, resmi belgede sahtecilik
+HÜKÜMLER : Mahkumiyet
+
+Sanığın, hükmün verildiği tarihte başka suçtan cezaevinde tutuklu olarak bulunması nedeniyle, Mahkemece hüküm tefhim edilirken hüküm fıkrasına "5271 sayılı CMK'nin 263/1. maddesi gereğince cezaevinde bulunan sanığın tutuklu bulunduğu ceza infaz kurumu ve tutukevi müdürüne beyanda bulunmak suretiyle veya bu hususta dilekçe vererek kanun yoluna başvurabileceğinin" de yazılması ve bu hususun da tefhim edilmesi gerektiği halde, bu hususun hüküm fıkrasına yazılmamış ve tefhim edilmemiş olması sebebiyle, 30.01.2020 tarihinde verdiği temyiz dilekçesi süresinde olduğundan tebliğnamedeki temyiz isteminin reddine karar verilmesi gerektiğine ilişkin görüşe iştirak edilmemiştir.
+1) Resmi belgede sahtecilik suçundan verilen hükme yönelik temyiz incelemesinde;
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+2) Dolandırıcılık suçundan verilen hükme yönelik temyiz incelemesinde;
+Sanığın, müşteki ...’ın yetkilisi olduğu Yurttaşlar Hurdacılık adlı iş yerinden; Balıkesir iline götürülmek üzere üzerinde kendi fotoğrafı bulunan sahte sürücü belgesi ve ele geçmeyen sahte motorlu araç trafik belgesi, sahte plaka ve nakliye işinde kullanılan sahte fatura belgesi ve belgeler ile aracına hurda yükü aldığı, almış oldukları hurda yükünü sözü edilen yere teslim etmediği olayda; Trafik Tescil Müdürlüğünün maddi varlıklarından olan sürücü belgesinin kullanılması karşısında eyleminin TCK'nin 158/1-d maddesinde düzenlenen kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık suçunu oluşturduğu gözetilmeksizin, suç vasfında yanılgıya düşülerek basit dolandırıcılık suçundan hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, aynı Kanun'un 326/son maddesi gereğince sanığın kazanılmış hakkının saklı tutulmasına, 07.03.2022 tarihinde oy birliğiyle karar verildi.
