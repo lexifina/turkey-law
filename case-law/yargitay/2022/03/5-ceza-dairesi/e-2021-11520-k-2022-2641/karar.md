@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11520 E. , 2022/2641 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Bismil 2. Asliye Ceza Mahkemesiyle Yalova 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Yalova 3. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen Bismil 2. Asliye Ceza Mahkemesinin 01/10/2020 gün ve 2020/287 E. 2020/104 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/03/2022 tarihinde oy birliğiyle karar verildi.
