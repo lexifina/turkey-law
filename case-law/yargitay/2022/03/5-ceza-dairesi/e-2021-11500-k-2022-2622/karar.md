@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11500 E. , 2022/2622 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek, bulundurmak ve kullanmak suçundan sanık ... hakkında yapılan yargılama sırasında; Van 7. Asliye Ceza Mahkemesiyle Siirt 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve Siirt 4. Asliye Ceza Mahkemesinin 2021/161 Esas sayılı dosyasında 27/10/2021 tarihinde karar verilmiş olmasına göre, bu aşamada fiilen birleştirme imkanı bulunmadığından BİRLEŞTİRMEYE YER OLMADIĞINA, Van 7. Asliye Ceza Mahkemesinin 25/06/2021 gün ve 2021/343 E. 2021/176 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/03/2022 tarihinde oy birliğiyle karar verildi.
