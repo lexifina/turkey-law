@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/12643 E. , 2022/2702 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Silifke Ağır Ceza Mahkemesiyle Denizli 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silifke Ağır Ceza Mahkemesinin 16/03/2021 gün ve 2021/191 E. 2021/167 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/03/2022 tarihinde oy birliğiyle karar verildi.
