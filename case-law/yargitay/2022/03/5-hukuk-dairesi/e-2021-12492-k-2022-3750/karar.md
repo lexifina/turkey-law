@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2021/12492 E. , 2022/3750 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece bozma ilamına uyularak tespit edilen bedelin ikinci kez verilen kesin süreye rağmen bloke edilmediğinden bahisle davanın reddine karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Mahkemece uyulan bozma kararı uyarınca inceleme ve işlem yapılarak dava konusu taşınmazın değerinin belirlendiği, bilirkişilerce tespit edilen kamulaştırma bedelinin depo edilmesi için davacı idareye ikinci kez verilen kesin süreye rağmen bloke edilmediğinden bahisle davanın reddine karar verilmiş ise de; davacı idare vekilinin temyiz dilekçesi ekinde sunduğu dekont örneğine göre 05/01/2021 tarihinde fark kamulaştırma bedelinin Ziraat Bankası Kemalpaşa Şubesi'ne depo edildiği anlaşıldığından, taraf vekillerinin bu hususta beyanları alınarak sonucuna göre karar verilmesi gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle taraf vekillerinin temyiz isteminin kabulü ile BOZULMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 07/03/2022 gününde oybirliğiyle karar verildi.
