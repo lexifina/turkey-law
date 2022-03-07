@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2020/11310 E. , 2022/3651 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasındaki çekişmeli taşınmazın kesinleşen orman tahdidi içinde kaldığından, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, davalı Hazine vekilinin istinaf başvurusu üzerine Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nin istinaf isteminin kısmen kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, çekişmeli taşınmazın kesinleşen orman tahdidi içinde kaldığından, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+İlk derece mahkemesince davanın kısmen kabulüne ilişkin olarak verilen karara karşı, davalı Hazine vekili tarafından yapılan istinaf başvurusunun kısmen kabulü ile yeniden esas hakkında karar verilmesine ilişkin Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi’nce verilen hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; dava konusu Yalova İli, Çınarcık İlçesi, Şenköy Köyü, 58 parsel sayılı 4.493,46 m² yüzölçümlü taşınmazın Orman Genel Müdürlüğü tarafından açılan dava sonucunda Yalova 1. Asliye Hukuk Mahkemesi’nin 2010/122 Esas – 2011/540 Karar sayılı ilamı ile tamamının orman tahdit sınırı içinde kaldığı gerekçesiyle tapu kaydının iptali ile orman vasfıyla Hazine adına tesciline karar verildiği, kararın temyiz incelemesinden geçerek 20.05.2013 tarihinde kesinleştiği, eldeki davanın 15.10.2015 tarihinde 10 yıllık zamanaşımı süresi içerisinde açıldığı anlaşılmaktadır.
+Dava konusu taşınmaza gelir metodu esas alınarak değer biçilmesine ve taşınmazın gerçek bedelinin TMK'nın 1007. maddesi gereğince davalı Hazine'den tahsiline karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı davalı Hazine vekilince yapılan istinaf başvurusunun kısmen kabulü ile yargılama giderlerinin kabul ve ret oranında taraflar arasında dağıtılması yönünden hükmün düzeltilerek 6100 sayılı HMK'nın 353/1-b-2 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK’nın 370. maddesi gereğince ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 07/03/2022 gününde oybirliğiyle karar verildi.
