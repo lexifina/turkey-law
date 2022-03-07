@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2021/27224 E. , 2022/4205 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, ... plakalı aracın sahibine iadesine, ... plakalı aracın müsadere talebinin reddine
+
+Yerel mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Gümrük İdaresi vekilinin 29/09/2014 havale tarihli dilekçesi ile temyiz talebinden vazgeçtiği gözetilerek, sanıklar ... ve ...'ın temyiz istemlerine göre yapılan incelemede;
+I.Nakil araçları yönünden yapılan incelemede;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre hükmün nakil araçlarının iadesine ve müsadere talebinin reddine ilişkin kısımlarının ONANMASINA,
+II.Sanıklar ... ve ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz istemleri yönünden yapılan incelemede;
+1.Sanıklar ... ve ...'ın eyleminin suç tarihi itibariyle ele geçirilen kaçak sigaralar yönünden 4733 sayılı Yasanın 8/4, kaçak çaylar yönünden ise 5607 sayılı Yasanın 3/5. maddelerinde düzenlenen suçları oluşturacağı ve ayrı ayrı hüküm kurulması gerektiği ancak; 11.04.2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6455 sayılı ve 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasalar ile değişik 5607 sayılı Yasa hükümleri ile 5237 sayılı TCK'nun 44. maddesinde düzenlenen "fikri içtima" hükümleri gereğince her iki eylemin tek suç kapsamında olacağı, buna göre eylemin kül halinde suç tarihinden sonra 11/04/2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. maddesi kapsamında olduğu ve halen yürürlükte bulunan 6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. maddesi ile de aynı düzenlemenin korunduğu cihetle,
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanıklar ... ve ... lehine hükümler içermesi, yine 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla,
+2.Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ... ve ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 07/03/2022 tarihinde oy birliğiyle karar verildi.
