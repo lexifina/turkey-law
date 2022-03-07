@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11501 E. , 2022/2623 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Yeşilhisar Asliye Ceza Mahkemesiyle Yalova 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Yeşilhisar Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yalova 7. Asliye Ceza Mahkemesinin 24/05/2021 gün ve 2021/206 E. 2021/276 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/03/2021 tarihinde oy birliğiyle karar verildi.
