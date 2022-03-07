@@ -1,0 +1,30 @@
+6. Ceza Dairesi 2021/23152 E. , 2022/2939 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli yağma, tefecilik
+HÜKÜMLER : İstinaf başvurularının esastan reddi
+TEMYİZ EDENLER : Sanıklar müdafiileri, o yer Cumhuriyet Savcısı
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıklar ..., ... ve ... müdafiileri duruşmalı inceleme isteminde bulunmuş iseler de; 01.02.2018 tarihli ve 7079 sayılı Kanunun 94. maddesi ile değişik 5271 sayılı Ceza Muhakemeleri Kanunun 299. maddesi gereğince takdiren duruşmasız olarak yapılan incelemede;
+I-... hakkında tefecilik suçundan kurulan hükmün incelenmesinde;
+Hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık ... müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE,
+II-Sanıklar ... ve ... hakkında mağdur ...’ya yönelik nitelikli yağma, sanıklar ... ve ... hakkında mağdur ...’ya yönelik nitelikli yağma, sanık ... hakkında mağdur ...’ya yönelik nitelikli yağma, sanıklar ... ve ... hakkında nitelikli yağmaya teşebbüs suçlarından kurulan hükümlerin incelenmesinde;
+Sanık ... hakkında, mağdur ...’ya yönelik eyleminden dolayı ilk derece mahkemesince etkin pişmanlık hükümlerinin uygulanmış olduğu anlaşılmakla, tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki
+yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız bozulmasını istediği temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir." ve aynı Kanunun 301. maddesinin "Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek, temyiz dilekçelerinde gösterilen hususlar ile re’sen incelenmesi gereken konular yönünden CMK'nın 288 ve 289. maddeleri kapsamında olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Oluş ve dosya içeriğine göre; sanıklar ..., ..., ... ve ... hakkında nitelikli yağma suçundan kurulan mahkumiyet hükümlerinde herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.
+Ayrıca dosyada CMK'nın 289. maddesinde sayılan hukuka kesin aykırılık hâllerinin herhangi birinin varlığı da tespit edilememiştir.
+Yapılan yargılamaya, dosya içeriğine göre; sanıklar ..., ..., ... ve ... hakkında nitelikli yağma suçundan kurulan mahkumiyet hükümlerinde ileri sürülen temyiz sebepleri yönünden bir isabetsizlik bulunmadığı anlaşılmakla, 5271 sayılı CMK'nın 302/l. maddesi uyarınca, sanıklar müdafiilerinin yerinde görülmeyen TEMYİZ İTİRAZLARININ ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKÜMLERİN ONANMASINA,
+III-Sanık ... hakkında mağdur ...’ya yönelik nitelikli yağma suçundan kurulan hükmün incelenmesinde;
+Dosyada CMK'nın 289. maddesinde sayılan hukuka kesin aykırılık hâllerinin herhangi birinin varlığı tespit edilememiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdiri ile Bölge Adliye Mahkemesinin kararına göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanık hakkında tekerrüre esas alınan Büyükçekmece 11. Asliye Ceza Mahkemesinin 2014/1875 Esas, 2015/505 Karar sayılı hükmünün, kasten yaralama suçundan hükmedilen doğrudan 3.000,00 TL adli para cezasına ilişkin ve kesin nitelikte olması nedeniyle tekerrüre esas alınamayacağı, sanığın adli sicil kaydında tekerrüre esas alınabilecek başkaca ilamın da bulunmadığı gözetilmeden, koşulları bulunmadığı halde tekerrür hükümlerinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık ... müdafii ve o yer Cumhuriyet Savcısının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, ... Bölge Adliye Mahkemesi 9. Ceza Dairesinin istinaf başvurusunun reddine dair kararın açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5271 sayılı CMK'nın 303/1-h maddesinin verdiği yetkiye dayanılarak, ... 5. Ağır Ceza Mahkemesinin nitelikli yağma suçundan kurulan hüküm fıkrasından TCK'nın 58. maddesinin uygulanmasına ilişkin bölüm çıkartılmak suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+IV-Sanıklar ... ve ... hakkında mağdur ...’ya yönelik nitelikli yağma, sanık ... hakkında mağdur ...’ya yönelik nitelikli yağmaya teşebbüs, sanıklar ... ve ... hakkında mağdur ...’e yönelik nitelikli yağmaya teşebbüs ve sanık ... hakkında mağdur ...’ya yönelik nitelikli yağmaya teşebbüs suçlarından kurulan hükümlerin incelenmesine gelince;
+Olayların tek tanıkları olan ... ve ...’nın kovuşturma aşamasında beyanları alınmayarak soruşturma aşamasındaki beyanlarıyla yetinerek, olaylar hakkındaki bilgi ve görgüleri sorulmadan CMK’nın 210/1. maddesine aykırı davranılması suretiyle eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanıklar ..., ..., ... ve ... müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye kısmen uygun olarak BOZULMASINA, 5271 sayılı CMK'nın 304/2-a maddesi uyarınca yeniden incelenmek ve hüküm verilmek üzere dosyanın ... 5. Ağır Ceza Mahkemesine, kararın bir örneğinin ... Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmesine, 07.03.2022 tarihinde oy birliğiyle karar verildi.
