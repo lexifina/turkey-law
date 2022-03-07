@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "8. Ceza Dairesi",
+  "chamber_as_listed": "8. Ceza Dairesi",
+  "esas_no": "2019/7008",
+  "karar_no": "2022/3845",
+  "decision_date": "2022-03-07",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=738483200",
+  "source_id": "738483200",
+  "source_sha256": "988e5ea1f7f7c50552afa5806a96f9207d756ddfb81143b7feb7644ce5aac101",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:738483200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
