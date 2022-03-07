@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2021/12468 E. , 2022/3658 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı, taraf vekillerinin istinaf başvurusu üzerine Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nin istinaf isteminin reddi ile HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı düzeltilmek suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı taraf vekillerince yapılan istinaf başvurusunun Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nce esastan reddi ile HMK'nın 355. maddesi gereğince re'sen HMK'nın 353/1-b-2 maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmesine ilişkin hüküm, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki Bursa İli, Karacabey İlçesi, Runguçpaşa Mahallesi, 222 ada 109 ve 110 parsel sayılı taşınmazlara 2942 sayılı Kamulaştırma Kanunu’nun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesine ve tespit edilen bedelin davalı tarafa ödenmesine, dava konusu taşınmazların davalı adına olan tapu kaydının iptali ile yol olarak terkinine karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı taraf vekillerince yapılan istinaf başvurusunun reddi ile HMK'nın 355. maddesi gereğince re'sen derhal ödeme yönünden hükmün düzeltilerek 6100 sayılı HMK'nın 353/1-b-2 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Fazla depo edilen kamulaştırma bedelinin iadesine ilişkin hüküm kurulmaması,
+Doğru değil ise de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;
+Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nin 2021/218 Esas - 2021/1135Karar sayılı ilamının hüküm fıkrasının (C) harfi ile gösterilen bendine ayrı bir madde olarak (Davacı idare tarafından fazla depo edilen 36.629,62 TL bedelin varsa bankadan çekilmesine kadar işlemin neması ile davacıya iadesine,) cümlesinin yazılmasına,
+Hükmün böylece HMK'nın 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'ne GÖNDERİLMESİNE, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 07/03/2022 gününde oybirliğiyle karar verildi.
