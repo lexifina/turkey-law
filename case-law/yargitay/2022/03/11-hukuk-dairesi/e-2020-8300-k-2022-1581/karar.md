@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2020/8300 E. , 2022/1581 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce bozmaya uyularak verilen 11.02.2020 tarih ve 2019/338 E. - 2020/34 K. sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin adına daha önce de tescilli olan aynı zamanda kullanımla ayırt edicilik kazanan ve tanınmış markası olan 2012/27683 no’lu, “BROWNİ” ibaresinin tescili için yaptığı başvurunun kısmen reddedilerek 556 sayılı KHK’nın 7/1-a ve 7/1-c maddeleri uyarınca başvuru kapsamından “Pastacılık ve fırıncılık mamülleri, ekmekler, tatlılar, şekerlemeler, çikolatalar, bisküviler, pastalar, krakerler, gofretler, kekler, tartlar” ürünlerinin çıkartıldığını oysa, müvekkilinin “BROWNİ”, “BROWNİ GOLD” ve “ETİ BROWNİ” markalarını uzun yıllardır, nizasız ve fasılasız kullandığını, tanınmış marka haline getirdiğini, müktesep hakkı bulunduğunu, ayırt edicilik vasfının yüksek seviyeye ulaştırıldığını, markayı kendisine bağladığını ve kendisini onunla tanıttığını ileri sürerek, TPMK YDİK’in 19/12/2013 tarih ve 2013-M-8014 sayılı kararının iptalini talep ve dava etmiştir.
+Davalı TPMK vekili, YDİK kararının usul ve yasaya uygun olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece bozmaya uyularak yapılan yargılamada, dava konusu başvurunun “kek” emtiası bakımından 556 sayılı KHK’nın 7/1- (c) bendine göre cins belirttiği bu nedenle aynı maddenin (a) bendi uyarınca da marka olarak tescil edilemeyeceği gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 26,30 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 07/03/2022 tarihinde oybirliğiyle karar verildi.
