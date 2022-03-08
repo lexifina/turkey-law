@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2021/13600 E. , 2022/3928 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Banka veya kredi kartlarının kötüye kullanılması, özel belgede sahtecilik
+HÜKÜMLER : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Sanığın hükmolunan cezanın süresi itibariyle kabulünde yasal olanak bulunmayan ve kanuni süreden sonra yapmış olduğu duruşma talebinin CMUK.nın 318.maddesi uyarınca reddi ile dosya üzerinden yapılan incelemede;
+1-Katılan ...'a yönelik ...Kullanmak Suretiyle Yarar Sağlama suçundan kurulan hükme ilişkin temyiz incelemesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, ceza miktarına, zararı giderdiğine ilişkin ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Özel Belgede Sahtecilik suçundan kurulan hükme ilişkin temyiz incelenmesinde;
+Oluşa ve tüm dosya kapsamına göre; sanığın, ... ... ve ... ile telefon şirketlerine sahte oluşturulan nüfus cüzdanı fotokopisinin de ibrazı ile ve sahte isimle sözleşmeleri imzalayarak birden fazla özel belge düzenlediği kabul edilerek özel belgede sahtecilik suçundan kurulan hükümde; sanık hakkında sahte telefon hatları çıkarması eylemi nedeni ile 27.03.2018 tarihli hükümde 5809 sayılı Yasaya aykırılık suçundan mahkumiyet kararı verildiği temyiz incelemesi üzerine onanmasına karar verilerek kesinleştiği, ayrıca sanık hakkında 27.03.2018 tarihli hükümde, ... ... ve ...'a karşı eyleminden dolayı verilen mahkumiyet hükümlerine ilişkin temyiz incelemesinde; sanığın, mağdura ait kimlik bilgilerini kullanmak suretiyle oluşturulan sahte belgelerle müracaatla kredi kartı çıkartmak ve bu kredi kartını kullanmaktan ibaret eyleminin TCK.nın 245/2, ve 245/3. maddelerine uyan suçları oluşturduğu gözetilmeden tek suç kabulüyle TCK.nın 245/3 maddesinden hüküm kurulması aleyhe temyiz olmadığından bozma nedeni yapılmadığı belirtilmesi karşısında; sanık hakkında ... ... ve ... ile telefon şirketlerine sahte oluşturulan nüfus cüzdanı fotokopisinin de ibrazı ile ve sahte isimle sözleşmeleri imzalama eylemleri nedeniyle mahkemece değerlendirme yapılarak 27.03.2018 tarihli hüküm kurulduğu gözetilmeden bu eylemlerden dolayı yazılı şekilde mükerrer hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. ve 326. maddeleri uyarınca ceza miktarı açısından kazanılmış hakkı saklı kalmak kaydıyla BOZULMASINA, 08.03.2022 gününde oybirliğiyle karar verildi.
