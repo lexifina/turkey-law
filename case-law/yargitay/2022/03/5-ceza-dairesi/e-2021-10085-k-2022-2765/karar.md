@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/10085 E. , 2022/2765 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ardahan Ağır Ceza Mahkemesiyle Batman 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ardahan Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Batman 1. Ağır Ceza Mahkemesinin 14/02/2021 gün ve 2021/136 E. 2021/126 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/03/2022 tarihinde oy birliğiyle karar verildi.
