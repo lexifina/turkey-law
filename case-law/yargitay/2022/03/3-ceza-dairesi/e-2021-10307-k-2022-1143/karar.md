@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2021/10307 E. , 2022/1143 K.
+
+"İçtihat Metni"İlk Derece Mahkemesi : Afyonkarahisar 2. Ağır Ceza Mahkemesinin 04.12.2018 tarih ve 2018/520 - 2018/625 sayılı kararı
+Suç : Silahlı terör örgütüne bilerek ve isteyerek yardım etmek
+Hüküm : Sanık hakkında TCK’nın 314/3 ve 220/7 maddesi delaletiyle 314/2, 220/7, 3713 sayılı Kanunun 5/1. maddesi, TCK’nın 62/1, 53/1-2-3. maddeleri gereğince mahkumiyetine dair istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince sanık hakkında silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme suçuna ilişkin kesin olarak verilen hükmün, 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK'nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen geçici 5. maddenin 1/f bendinde belirtilen süre içinde temyiz edilmekle, sanık hakkındaki suça ilişkin olarak;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Duruşma istemi içermeyen temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme suçunda suç tarihinin yardım teşkil eden eylem ve faaliyetin son olarak gerçekleştiği tarih olduğu kabul edildiğinden, Bölge Adliye Mahkemesi’nin gerekçeli karar başlığında, suç tarihinin "25.09.2014" yerine “22.01.2018” olarak gösterilmesi mahallinde düzeltilmesi mümkün maddi hata olarak kabul edilmiştir.
+1-Oluşa ve tüm dosya kapsamına göre sanık hakkında temel ceza tayin edilirken; Anayasanın 138/1. maddesi hükmü, TCK'nın 61. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle TCK’nın 3/1. maddesinde düzenlenen orantılılık ilkesi çerçevesinde, suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, suç konusunun önem ve değeri, meydana gelen tehlike ile sanığın kasta dayalı kusurunun ağırlığı, güttüğü amaç ve saik de göz önünde bulundurularak makul bir cezaya hükmedilmesi gerekirken dosya kapsamı ile uyuşmayan gerekçe ile fazla ceza tayini,
+2-Kabul ve uygulamaya göre;
+a-) Sanığın gözaltında kaldığı süre TCK'nın 63. maddesi uyarınca cezasından mahsup edilmemesi,
+b-) Silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme suçunda suç tarihinin yardım teşkil eden eylem ve faaliyetin son olarak gerçekleştiği tarih olduğu kabul edildiğinden, gerekçeli karar başlığında, suç tarihinin "25.09.2014" yerine “22.01.2018” olarak gösterilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Afyonkarahisar 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Konya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.03.2022 tarihinde oybirliğiyle karar verildi.
