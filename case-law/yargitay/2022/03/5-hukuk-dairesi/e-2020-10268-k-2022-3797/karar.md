@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2020/10268 E. , 2022/3797 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine Bölge Adliye Mahkemesi’nin yukarıda gün ve sayıları yazılı hükmünün Yargıtay’ca incelenmesi davalı Hazine vekilince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+İlk derece mahkemesince davanın   kabulüne ilişkin olarak verilen karara karşı, davalı Hazine vekili tarafından yapılan istinaf başvurusunun Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nce esastan reddine karar verilmiş olup; hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Dosyada bulunan bilgi ve belgelere, kararın dayandığı gerekçelere göre; dava konusu Yalova İli, Merkez İlçesi, Sugören Köyü, 127 ada 19 ve 18 parsel sayılı taşınmazların arazi kadastrosu sonucu sırasıyla 15/01/1968 ve 27/07/1969 yıllarında muris Muharrem Karakaş adına tescil edildiği, taşınmazların mirasçılara intikali sonrası, mirasçılar arasında yapılan satış işlemleri sonucu davacının taşınmazlarda 26/02/1986 yılında tamamen malik olduğu, Orman Genel Müdürlüğü tarafından açılan dava sonucunda Yalova 2. Asliye Hukuk Mahkemesi'nin 2016/612 Esas, 2017/222 Karar sayılı ilamı ile taşınmazlardan 19 parselin 5783,63 m2'lik, 18 parselin ise 2635,73 m2'lik kısımlarının tapusunun iptali ile orman vasfı ile Hazine adına tesciline karar verildiği, kararın 08/09/2017 tarihinde kesinleştiği, eldeki davanın 03/11/2017 tarihinde 10 yıllık zamanaşımı süresi içerisinde açıldığı anlaşılmıştır.
+Dava konusu taşınmaza net geliri esas alınarak değer biçilmesinde ve taşınmazın    gerçek bedelinin TMK'nın 1007. maddesi gereğince davalı Hazine'den tahsiline karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 08/03/2022 gününde oybirliğiyle karar verildi.
