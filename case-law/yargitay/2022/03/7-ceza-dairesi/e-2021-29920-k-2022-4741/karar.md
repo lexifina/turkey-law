@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/29920 E. , 2022/4741 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Suç tarihinde sanığın uhdesinde 103 karton kaçak sigaranın ele geçirildiği olayda; mahkemece 6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18-son maddesinin yollamasıyla 3/5. madde uyarınca temel ceza belirlendikten ve aynı yasanın 3/10. maddesi uyarınca cezada takdiren yarı oranında artırım yapıldıktan sonra hüküm tarihinde yürürlükte bulunan 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Yukarıdaki fıkralarda tanımlanan suçların konusunu oluşturan eşyanın değerinin fahiş olması halinde verilecek cezalar yarısından bir katına kadar artırılır. Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir" şeklindeki düzenleme uyarınca 2/3 ila 1/3 olarak belirlenen indirim oranlarının ele geçen eşyanın miktarına göre değerlendirilmesi gerektiği gözetilerek, dosya kapsamına göre yakalanan kaçak sigaraların gümrüklenmiş değerinin pek hafif olması karşısında, sanık hakkında yukarıda belirtildiği gibi cezada 2/3'üne kadar indirim yapılması gerekirken yazılı şekilde 1/3 oranında indirim yapılmak suretiyle fazla ceza tayini,
+2- Sanık hakkında takdiri indirim uygulanırken uygulama maddesi olarak TCK.nun 62/1. madde ve fıkrası yerine TCK.nun 62. maddesinin gösterilmesi suretiyle CMUK.nun 232/6. maddesine muhalefet edilmesi,
+3- 5237 sayılı TCK.nun 53/4. maddesinde yer alan "Kısa süreli hapis cezası ertelenmiş veya fiili işlediği sırada onsekiz yaşını doldurmamış olan kişiler hakkında birinci fıkra hükmü uygulanmaz" hükmüne aykırı olarak, sanık hakkında erteli 1 yıl 8 ay hapis cezasına hükmolunduğu halde TCK.nun 53/1. maddesi gereğince hak yoksunluklarına hükmedilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 08/03/2022 tarihinde oy birliğiyle karar verildi.
