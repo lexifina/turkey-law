@@ -1,0 +1,14 @@
+{
+  "court": "Bursa Bölge Adliye Mahkemesi 7. Hukuk Dairesi",
+  "chamber_as_listed": "Bursa Bölge Adliye Mahkemesi 7. Hukuk Dairesi",
+  "esas_no": "2020/312",
+  "karar_no": "2022/395",
+  "decision_date": "2022-03-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=809920700",
+  "source_id": "809920700",
+  "source_sha256": "bfdfdd489f5a58db70b1c32d44004ffe48f9d46ad9eeda045d0658b61699a6c6",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:809920700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
