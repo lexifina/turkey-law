@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/12688 E. , 2022/2719 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma ve nitelikli dolandırıcılık suçlarından sanık ... hakkında yapılan yargılama sırasında; Mersin 2. Ağır Ceza Mahkemesiyle Şırnak 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şırnak 2. Ağır Ceza Mahkemesinin 22/06/2021 gün ve 2021/129 E. 2021/142 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/03/2022 tarihinde oy birliğiyle karar verildi.
