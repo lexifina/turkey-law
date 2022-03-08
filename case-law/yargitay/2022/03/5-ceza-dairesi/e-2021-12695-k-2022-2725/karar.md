@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/12695 E. , 2022/2725 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 18. Ağır Ceza Mahkemesiyle Ankara 18. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 18. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 18. Ağır Ceza Mahkemesinin 08/06/2021 gün ve 2021/322 E. 2021/289 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/03/2022 tarihinde oy birliğiyle karar verildi.
