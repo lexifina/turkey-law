@@ -1,0 +1,15 @@
+4. Hukuk Dairesi 2021/11076 E. , 2022/4190 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti'nce başvurunun usulden reddine dair karara karşı davacı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 19/10/2020 tarih 2020/İHK-21163 sayılı itirazın reddine dair verilen kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Davacı vekili, müvekkilinin davalıya sigortalı aracın karıştığı trafik kazası sonucu maluliyeti bulunduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 40.001,00 TL tazminatın tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddi gerektiğini savunmuştur.
+Sigorta Tahkim Komisyonu tarafından başvurunun usulden reddine karar verilmiş; hükme karşı davacı vekili itiraz yoluna başvurmuştur. İtiraz Hakem Heyetince itirazın reddine dair karara karşı davacı vekili temyiz yoluna başvurmuştur.
+Dava, trafik kazası sonucu yaralanma nedeniyle maddi tazminat istemine ilişkindir.
+Somut olayda; kaza neticesinde davacının maruz kaldığı yaralanmaya ilişkin olarak Katip Çelebi Üniversitesi tarafından düzenlenen 02/04/2019 tarihli raporda, davacının kaza nedeniyle oluşan maluliyeti % 18 olarak belirlenmiştir. Anılan bu raporun tanziminde Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre belirleme yapıldığı belirtilmiş olup raporun kaza tarihi 27/12/2013 itibariyle yürürlükte olan yönetmeliğe uygun olduğu açıktır.
+Dava şartları, davanın esası hakkındaki yargılamanın devamı için gerekli olan şartlar olup, davanın açılabilmesi için değil mahkemenin davanın esasına girebilmesi için aranan kamu düzeni ile ilgili zorunlu koşullardır. Bu nitelikleri gereği de eksiklik bulunması halinde tamamlanabilir olup olmadıklarına göre ve HMK'nın 114 ile 115. maddelerindeki düzenlemeler kapsamında ele alınmaları gerekir. Davanın esasına girilmesine engel olacak nitelikteki dava şartı eksiğinin giderilmesinin her zaman mümkün olduğu durumlarda, HMK'nın 115/2. maddesi gereği eksikliğin giderilmesi için kesin süre verilip sonucuna göre karar verilmelidir.
+Davacı tarafından başvuruda ibraz edilen 02/04/2019 tarihli maluliyet raporunun kaza tarihinde yürürlükte olan yönetmelik hükümleri ile ekindeki cetvellere uygun biçimde düzenlendiği ve davacının artan maluliyet iddiasında bulunduğu gözetilmek suretiyle davalı
+tarafından davacıya yapılan ödemenin yeterli olup olmadığı konusunda bilirkişi raporu alınıp sonucuna göre karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucu başvurunun usulden reddine karar verilmiş olması doğru değildir. Kararın bu nedenle bozulması gerekir.
+SONUÇ: Temyiz edilen İtiraz Hakem Heyeti kararının yukarıda açıklanan nedenlerle BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 08/03/2022 gününde oybirliğiyle karar verildi.
