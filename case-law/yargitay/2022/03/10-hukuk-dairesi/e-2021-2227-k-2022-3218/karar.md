@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2021/2227 E. , 2022/3218 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 33. Hukuk Dairesi
+İlk Derece
+Mahkemesi : ... 22. İş Mahkemesi
+
+09.07.2014 tarihinde meydana gelen iş kazasında vefat eden sigortalının hak sahiplerine bağlanan gelirler ve yapılan diğer sosyal yardımlar nedeniyle oluşan Kurum zararının davalılardan rücuan tazmini istemi davasının yapılan yargılaması sonunda; ilk derece mahkemesince ilâmda yazılı nedenlerle davanın kabulüne dair verilen karara karşı taraflar vekilleri tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 33. Hukuk Dairesince tarafların istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 33. Hukuk Dairesince verilen kararın, taraflar vekilleri tarafından temyiz edilmesi ve davalılar tarafından duruşmalı talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 08.03.2022 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü duruşmalı temyiz eden davalılar adına Av. ... ile davacı Kurum adına Av. ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlanarak, hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek incelemenin aynı gün Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Eldeki davada, davaya konu olay ile ilgili olarak, açılan ve derdest olduğu anlaşılan bir ceza davasının varlığının anlaşılması karşısında, ... 14. Asliye Ceza Mahkemesinin 2015/25 Esas sayılı dosyasının kesinleşmesi halinde dosya aslının, henüz kesinleşmemesi veyahut karara çıkıp da fiziken Bölge Adliye Mahkemesi ilgili Ceza Dairesinde olması halinde ilgili Bölge Adliye Mahkemesi Ceza Dairesi ile yazışma yapılarak, dosyanın onaylı ve okunaklı bir suretinin dosya arasına celbinden sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, tarafların temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 08.03.2022 gününde oybirliğiyle karar verildi.
