@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2021/12024 E. , 2022/1126 K.
+
+"İçtihat Metni"İlk Derece Mahkemesi : Şanlıurfa 6. Ağır Ceza Mahkemesinin 25.04.2018 tarih ve 2017/276 - 2018/325 sayılı kararı
+Suç : Silahlı terör örgütüne üye olmamakla birlikte bilerek ve isteyerek yardım etme
+Hüküm: Sanık hakkında TCK'nın 314/2, 220/7, 3713 sayılı Kanunun 5/1, TCK'nın 62/1 ve 53. maddeleri uyarınca mahkumiyet kararına yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme suçuna ilişkin sanık hakkında kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmî Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK'nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine, anılan Kanuna eklenen 5. maddenin 1/f bendinde belirlenen süre içerisinde temyiz edilmekle incelendi;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+BDDK’nın 29.05.2015 tarihli kararı ile temettü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen ve 22 Temmuz 2016 tarihli kararı ile de 5411 sayılı Bankacılık Kanunun 107. maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, FETÖ/PDY silahlı terör örgütü ile iltisaklı Asya Katılım Bankası AŞ'de gerçekleştirilen rutin hesap hareketlerinin örgütsel faaliyet ya da örgüte yardım etmek kapsamında değerlendirilemeyeceğinin gözetilmemesi neticesinde, silahlı terör örgütüne üye olmamakla birlikte bilerek isteyerek yardım etme suçunu işlediği sabit olmayan sanığın CMK'nın 223/2-e maddesi gereğince beraatine karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebepten dolayı hükmün BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Şanlıurfa 6. Ağır Ceza Mahkemesine, kararın bir örneğinin Gaziantep Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.03.2022 tarihinde oybirliğiyle karar verildi.
