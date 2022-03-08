@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2022/3466 E. , 2022/1112 K.
+
+"İçtihat Metni"İlk Derece Mahkemesi : Elazığ 3. Ağır Ceza Mahkemesinin 27.09.2018 tarih ve 2017/45 - 2018/208 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : 5237 sayılı TCK'nın 314/2 ile 3713 sayılı Kanunun 5/1 maddelerinden 5271 sayılı CMK'nın 223/2-e maddesi uyarınca beraatine dair kararın kaldırılarak Bölge Adliye Mahkemesi tarafından TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9, 63 maddeleri gereğince mahkumiyetine
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurusunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından, işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Dosyada mevcut diğer delillerin atılı suçun sübutu için yeterli olduğu görülmekle, temyiz aşamasında dosyaya geldiği anlaşılan, sanık hakkında beyanları bulunan Ali Yılmaz'ın Elazığ İl Emniyet TEM Şube Müdürlüğünde 12.10.2021 tarihinde şüpheli sıfatıyla verdiği ifadesi ve fotoğraftan teşhis tutanağı ile Muhammed Fatih Diker'in Ankara İl Emniyet TEM Şube Müdürlüğünde 14.06.2021 tarihinde şüpheli sıfatıyla verdiği ifadesi ve fotoğraftan teşhis tutanağı sonuca etkili görülmemiştir.
+Sanığın örgütteki konumu ve faaliyetleri nazara alınarak alt sınırdan daha fazla uzaklaşılması gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından, bozma nedeni yapılmamıştır.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden, CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Elazığ 3. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Gaziantep Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.03.2022 tarihinde oybirliğiyle karar verildi.
