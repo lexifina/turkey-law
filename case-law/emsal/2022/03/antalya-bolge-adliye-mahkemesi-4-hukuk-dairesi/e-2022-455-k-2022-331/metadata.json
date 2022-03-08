@@ -1,0 +1,14 @@
+{
+  "court": "Antalya Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "Antalya Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2022/455",
+  "karar_no": "2022/331",
+  "decision_date": "2022-03-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=740609800",
+  "source_id": "740609800",
+  "source_sha256": "019b7cc4cd82088e9c9571030cf82c5906274cd7e688a56fc6abca7911022e87",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:740609800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
