@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2021/25229 E. , 2022/4286 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Sanıkta ele geçen eşyanın gümrüklenmiş değeri 36.839,60-TL olup suç tarihi itibariyle normal değerde bulunmasına rağmen, 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile değişik 5607 sayılı Yasanın 3/22. maddesi uyarınca eşyanın gümrüklenmiş değerinin hafif kabul edilerek eksik ceza tayini,
+2- TCK’nun 61. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurlarının dikkate alınması gerekmekte olup, sanığın benzer olaylarla karşılaştırıldığında fiili ile orantılı olarak asgari hadden hakça oranda uzaklaşılarak ceza tayini gerekirken, hakkaniyet ölçüleri ile bağdaşmayacak biçimde teşdit uygulaması yapılarak ceza tayini,
+3- 5237 sayılı TCK’nun 51. maddesinin 1. fıkrasının (a) bendinde; sanığın daha önce üç aydan fazla hapis cezası ile cezalandırılmamış olması koşulu ve (b) bendinde; suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işleyemeyeceği konusunda mahkemede bir kanaatin oluşması hükmü getirilmiş olmakla, adli sicil kaydı bulunmayan sanık hakkında suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği konusunda mahkemede bir kanaatin oluşup oluşmamasına göre hapis cezasının ertelenmesine karar verilip verilmeyeceğinin tartışılması gerektiği gözetilmeden “Dosya kapsamı, elde edilen deliller göz önüne alınarak, sanık hakkında yukarıdaki kanun maddelerinden başka takdiren lehe ve aleyhe kanun maddesinin uygulanmasına yer olmadığına” şeklinde gerekçe ile yazılı şekilde hüküm tesisi,
+4-. Kendisini vekil ile temsil ettiren Gümrük İdaresi adına Avukatlık Asgari Ücret Tarifesi uyarınca maktu vekalet ücreti yerine dilekçe yazım ücretine hükmolunması,
+5-Dava konusu tüm kaçak sigaraların 5607 sayılı Yasanın 13/1.maddesi yollamasıyla TCK’nun 54/4. maddesi uyarınca müsaderesi yerine yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekili ile sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 08.03.2022 tarihinde oy birliğiyle karar verildi.
