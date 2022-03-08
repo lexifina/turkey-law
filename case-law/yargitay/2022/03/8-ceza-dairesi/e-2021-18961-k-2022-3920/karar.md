@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2021/18961 E. , 2022/3920 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+1- Oluşa ve tüm dosya kapsamına göre; başkasına ait banka hesabıyla ilişkilendirilerek sahte banka veya kredi kartı üretilmesi, satılması, devredilmesi, satın alınması veya kabul edilmesi 5237 sayılı TCK.nın 245/2. maddesinde, sahte banka veya kredi kartını kullanarak kendisine veya bir başkasına yarar sağlanması ise anılan maddenin 3. fıkrasındaki birbirinden bağımsız ve ayrı ayrı suçları oluşturduğu cihetle; sanığın kendisine ait kredi kartına bağlı olarak mağdur adına ek kredi kartı talebinde bulunarak mağdur adına ek kart çıkarması ve bu ek kredi kartını teslim alıp kullanması şeklinde gerçekleşen eyleminin TCK.nın 245/2. ve 245/3. maddelerinde düzenlenen suçlar yönünden başkasına ait banka hesabıyla ilişkilendirilmesi unsuru gerçekleşmediği gözetilmeden unsuru itibariyle oluşmayan suçundan beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+2- Kabule göre de;
+a- 5271 sayılı CMK.nın 225/1. maddesinde öngörülen düzenlemeye göre, hükmün ancak iddianamede unsurları gösterilen suça ilişkin fiil ve fail hakkında verilebileceği; iddianamedeki anlatım ve nitelendirmeye göre, sanık hakkında; sahte kredi kartı üretmek suçundan kamu davası açıldığı, ''sahte olarak üretilen kredi kartının kullanılmasına'' ilişkin banka ve kredi kartlarının kötüye kullanılmasını düzenleyen TCK.nın 245/3’deki suçtan 5271 sayılı CMK.nın 170. maddesine uygun olarak açılmış bir dava bulunmadığı, hükmün konusunun iddianamede gösterilen eylemlerle sınırlı olduğu dikkate alınmadan, sanık hakkında yargılamaya devamla yazılı şekilde hüküm kurulması,
+b- TCK.nın 207/1. maddesi gereğince cezalandırılması istemiyle dava açılan sanığa ek savunma hakkı verilmeden, TCK.nın 245/3. maddesi uyarınca ceza verilmesi suretiyle CMK.nın 226. maddesine aykırı davranılması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 08.03.2022 gününde oybirliğiyle karar verildi.
