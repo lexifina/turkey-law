@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/12709 E. , 2022/2738 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Samsun 1. Ağır Ceza Mahkemesiyle Ankara Batı 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Samsun 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara Batı 3. Ağır Ceza Mahkemesinin 20/05/2021 gün ve 2021/223 E. 2021/176 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/03/2022 tarihinde oy birliğiyle karar verildi.
