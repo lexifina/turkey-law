@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/12128 E. , 2022/4373 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazasından kaynaklanan ölüm nedeniyle maddi tazminat davası üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; davacıların davasının reddine dair verilen kararın davacılar vekilinin başvurusu üzerine yapılan itiraz incelemesinde; İtiraz Hakem Heyetince, davacılar vekilinin itirazının reddine dair verilen 15/11/2020 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Davacılar vekili Sigorta Tahkim Komisyonuna başvurusunda; 19.10.2013 tarihinde davalının sigortacısı olduğu aracın karıştığı kazada yaya konumunda olan davacıların oğlu Hasan Yol’un vefat ettiğini belirterek fazlaya ilişkin haklar saklı kalmak kaydıyla şimdilik 10.000,00 TL destekten yoksun kalma tazminatının 20.10.2013 tarihinden itibaren temerrüt faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili; başvurunun reddini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, davacılara yapılan ödeme tarihi 26.06.2014 tarihinden itibaren (2) yıl geçtikten sonra 09.03.2020 tarihinde tahkime başvuruda bulunulduğu ve hak düşürücü sürenin dolduğu gerekçesiyle davanın reddine karar verilmiş; Uyuşmazlık Hakem Heyeti kararına karşı davacılar vekilince itiraz edilmesi üzerine davacılar vekilinin itirazın reddine karar verilmiş; İtiraz Hakem Heyeti kararı, davacılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacılar vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA, aşağıda dökümü yazılı 26,30 TL kalan onama harcının temyiz eden davacıdan alınmasına, 09/03/2022 gününde oybirliğiyle karar verildi.
