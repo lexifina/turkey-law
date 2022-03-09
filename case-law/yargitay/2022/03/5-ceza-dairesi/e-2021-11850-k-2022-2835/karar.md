@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11850 E. , 2022/2835 K.
+
+"İçtihat Metni"Hakaret ve halkın bir kesiminin benimsediği dini değerleri alenen aşağılama suçlarından sanık ... hakkında yapılan yargılama sırasında; Ankara 11. Asliye Ceza Mahkemesiyle Suluova Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Suluova Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 11. Asliye Ceza Mahkemesinin 16/07/2021 gün ve 2021/964 E. 2021/757 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 09/03/2022 tarihinde oy birliğiyle karar verildi.
