@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/4037 E. , 2022/2162 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi .... Hukuk Dairesi
+
+Taraflar arasında ... ... 1. Kadastro Mahkemesinde görülen dava sonucunda verilen hükme karşı davalı vekili tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi .... Hukuk Dairesince, istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davalı vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+... ilçesinde 3402 sayılı Kanun'un Geçici 8. maddesi uyarınca yapılan kadastro çalışmaları sonucunda, ... Köyü çalışma alanında bulunan 159 ada 6 ve 160 ada 6 parsel sayılı sırasıyla 708,27 ve 534,21 metrekare yüzölçümündeki taşınmazlar, tarla niteliği ile davalı ... adına tespit edilmiştir.
+Davacı Hazine, taşınmazlarda davalı lehine zilyetlik yoluyla kazanım koşullarının oluşmadığını ileri sürerek, kadastro tespitinin iptali ile taşınmazların adına tescili istemiyle her bir parsel için ayrı dava açmıştır.
+Mahkemece, dava dosyalarının birleştirilmesi suretiyle yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazların kadastro tespitinin iptali ile Hazine adına tesciline karar verilmiş, hükmün davalı vekili tarafından istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi .... Hukuk Dairesince, istinaf başvurusunun 6100 sayılı HMK'nin 353/(1)-b.1 maddesi gereğince esastan reddine karar verilmiş ve ... bu karar davalı vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirilmesine göre yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 3402 sayılı Kanun'un 36/A maddesi gereğince harç alınmasına mahal olmadığına, 09.03.2022 tarihinde oy birliğiyle karar verildi.
