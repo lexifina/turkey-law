@@ -1,0 +1,33 @@
+9. Hukuk Dairesi 2022/2061 E. , 2022/3027 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili dava dilekçesinde özetle; müvekkilinin ... Termik Santralinde çalışmakta iken 22.06.2015 tarihinde hizmet sözleşmesinin feshedilmesi sonucu işinden ayrıldığını, müvekkilinin davalı Kurumun asli ve sürekli işlerinde, ana üretim merkezinde davalı Kurum tarafından temin edilen malzemeler ile davalı Kurumun personeli ile birlikte davalı Kurum yetkililerinin emir ve talimatı altında çalıştığını, taşeronların değişmesine rağmen müvekkilinin ve arkadaşlarının değişmediğini, hizmet alım sözleşmelerinin muvazaa nedeniyle geçersiz olduğunu ve ucuz işçi teminine yönelik olduğunu iddia ederek bir kısım işçilik alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, zamanaşımı def'i ve husumet itirazında bulunmuş, davacının muhatabının müteahhit firma olduğunu, davacıya tüm ödemelerin mevzuat çerçevesinde yapıldığını ve herhangi bir alacağı bulunmadığını, talebin İş Kanunu’nun 2. maddesi ile çeliştiğini ve hukuki bir temele dayanmadığını, çalışanlarla ilgili bütün kanuni ve hukuki yükümlülüklerin yüklenici firmanın sorumluluğunda olduğunu, davacı ile aralarında iş akdi bulunmadığını, iş akdinin müvekkili kurum tarafından feshedilmediğini, davaya konu işin asli ve sürekli iş olmadığını, yardımcı iş niteliğinde olduğunu, müvekkili kurumun davacının asıl işvereni olmayıp ihale makamı konumunda bulunduğunu, davacının yanında çalıştığı müteahhit firmaların net olarak tespit edilmesi gerektiğini savunarak davanın reddine karar verilmesi talep etmiştir.
+İlk Derece Mahkemesi Kararının Özeti:
+İlk Derece Mahkemesince, yapılan yargılama sonucunda toplanan deliller ve bilirkişi raporuna dayanılarak, davalı ile dava dışı şirketler arasında muvazaalı ilişki bulunduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+İstinaf Başvurusu:
+İlk Derece Mahkemesinin kararına karşı, davalı vekilince istinaf başvurusunda bulunulmuştur.
+Bölge Adliye Mahkemesi Kararının Özeti :
+Bölge Adliye Mahkemesi, İlk Derece Mahkemesi kararının usul ve yasaya uygun olduğu gerekçesiyle davalı vekilinin istinaf başvurusunun esastan reddine karar vermiştir.
+Bozma Kararının Özeti:
+Bölge Adliye Mahkemesi kararının davalı vekili tarafından temyizi üzerine; Dairemizin 22.02.2021 tarih 2019/4948 esas ve 2021/4538 karar sayılı kararı ile Bölge Adliye Mahkemesinin esastan redde yönelik kararı özetle, İlk Derece Mahkemesince ve Bölge Adliye Mahkemesince davacının ... 1. Asliye Hukuk (İş) Mahkemesinde açtığı davada muvazaa tespiti yapıldığı ve kesinleştiği gerekçesiyle muvazaa olduğu kabul edilmiş ise de, işbu davaya konu işçilik alacakları daha sonraki döneme ait olup belli bir dönem için muvazaa tespit edilmiş olması tüm çalışma süresi için muvazaa varlığına delil olarak değerlendirilemeyeceğinden ... 1. Asliye (İş) Hukuk Mahkemesi'nce muvazaa tespiti yapılan ve Yargıtay (Kapatılan) 22. Hukuk Dairesi ilamı ile yapılan muvazaa tespitinin onanarak kesinleştiği ihale dönemi hariç tutulmak suretiyle asıl işveren-alt işveren ilişkisinin kanuna uygun kurulup kurulmadığı ve muvazaaya dayanıp dayanmadığı hususlarının araştırılması gerektiği gerekçesiyle bozularak ortadan kaldırılmış ve dosya incelenmek üzere İlk Derece Mahkemesine gönderilmiştir.
+Bozma Sonrası İlk Derece Mahkemesi Kararının Özeti:
+İlk Derece Mahkemesince; Dairemizin bozma kararına uyularak yapılan araştırma ve aldırılan bilirkişi raporu sonucunda ... Üretim A.Ş.'nin alt işverenlere ihale ile verdiği işlerin asıl işin bir bölümü olduğu, ancak alt işverenlere verilen bu asıl işin işletmenin ve işin gereği ile teknolojik nedenlerle uzmanlık gerektiren iş niteliğinde olmadığı, alt işverenlerin yeterli ekipmana ve iş makinelerine sahip olmadığı, makinelerin ... Üretim A.Ş.'ye ait olduğu, tüm sözleşme ve teknik şartnamaler birlikte incelendiğinde işletmenin yüklenici firma üzerindeki etkisinin açık olduğu, her ihale döneminde yapılan sözleşmelerin önceki sözleşmelerle farklılık arz etmediği, işin tanımı ve çalışma şeklinin her ihale döneminde aynı olduğu, işçilerin ihale sözleşmesi kapsamında olmayan yerlerde de çalıştırıldıkları, davacının en başından itibaren davalının işçisi olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Temyiz Başvurusu:
+Kararı; davalı vekili temyiz etmiştir.
+Gerekçe:
+Mahkeme kararlarında nelerin yazılacağı Hukuk Muhakemeleri Kanunu'nun (HMK) 297. maddesinde belirtilmiştir. Buna göre, hüküm sonucu kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin isteklerin her biri hakkında verilen hükümle taraflara yüklenen borç ve tanınan hakların mümkünse sıra numarası altında birer birer açık şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerekir.
+Kararın asli unsurlarından olan gerekçenin de hüküm fıkrasına uygun biçimde kararda yer alması gerekir. (Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 1991/7 esas; ve 1992/4 karar sayılı ve 10.04.1992 günlü kararı)
+Bu biçim yargıda açıklık ve netlik prensibinin gereğidir. Aksi hal, yeni tereddüt ve ihtilaflar yaratır. Hatta giderek denebilir ki, dava içinden davalar doğar ve hükmün hedefine ulaşması engellenir. Kamu düzeni ve barışı oluşturulamaz.
+Davanın reddine veya kabulüne dair karar tefhim edildikten sonra bundan dönülerek yeni ve bundan farklı bir hüküm kurulamayacağı gibi, gerekçeli kararın kısa karara uygun yazılması ve kısa kararla çelişik olmaması da gerekir. Aksinin kabulü mahkemelere güveni sarsacağı gibi Anayasa ve kanunlarda yer alan açık kurallara aykırılık oluşturur.
+Somut olayda mahkeme, gerekçesine kısa karar ile kurulan hükümden farklı bir hüküm yazmak suretiyle davacıya ait kısa kararın gerekçede yazıldığı şekilde olması gerektiğini belirtilmiş olup bu durumda kararın açıklanan gerekçesi ile kurulan hüküm sonucu arasında çelişki bulunduğu belirgindir. Hal böyle olunca, Mahkemece Hukuk Muhakemeleri Kanunu'nun 297 ve 298’inci maddelerinin açık hükmü gözetilmeksizin yazılı biçimde karar verilmesi doğru değildir. Karar bu nedenle bozulmalıdır.
+SONUÇ:
+Hükmün yukarıda gösterilen nedenlerden dolayı BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde ilgililere iadesine, 09.03.2022 gününde oybirliği ile karar verildi.
