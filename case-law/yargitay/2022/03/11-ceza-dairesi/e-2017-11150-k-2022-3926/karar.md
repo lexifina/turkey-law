@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/11150 E. , 2022/3926 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+HÜKÜM : Beraat
+
+Sanığın, defter ve belge isteme yazısının kendilerine tebliğ olunmadığını, tebliğ belgesindeki imzanın eşine ait olmadığını savunması karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından; 213 sayılı Kanun'un 139. maddesinde yazılı istisnalardan birinin bulunmaması halinde vergi incelemesinin mükellefin iş yerinde yapılması gerektiği, sanığa vergi denetmeni tarafından defter ve belgelerini ibraz etmesi için çıkarılan tebligat tarihinde iş yerinin faaliyetine devam edip etmediğine dair herhangi bir tespitin dosya içerisinde bulunmadığı anlaşılmakla, hesapların dairede incelenmesine imkan veren 213 sayılı Kanun'un 139/2. maddesindeki istisnalardan birinin varlığının önceden belirlenip belirlenmediğinin incelemeyi yapan vergi denetmeninden sorulması, iş yeri dışında inceleme yapılmasına ilişkin bir tespiti varsa belgesinin dosyaya ibrazı istenilerek sanığın savunmasının doğruluğunun araştırılması; gerekirse imza incelemesi yaptırılması iş yeri dışında inceleme yapılmasına ilişkin bir tespitin bulunmadığı durumda ise tebligatın hukuki geçerliliği bulunmadığı gözetilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ile beraatine hükmedilmesi,
+Yasaya aykırı, katılan vekili ve Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 09.03.2022 tarihinde oy birliğiyle karar verildi.
