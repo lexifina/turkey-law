@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/12074 E. , 2022/4384 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+7201 sayılı Tebligat Kanunu’nun Elektronik Tebligat başlıklı 7/a maddesinin birinci fıkrasında elektronik yolla tebligatların yapılmasının zorunlu olduğu gerçek ve tüzel kişiler belirlenmiş ve maddede sayılanlara yönelik elektronik tebligat yapılması zorunluluğu 01/01/2019 tarihinde yürürlüğe girmiştir. Bahsi geçen yasal düzenlemenin birinci fıkrasının dokuzuncu bendinde baro levhasına kayıtlı avukatlara yapılacak tebligatların, elektronik tebligat şeklinde yapılması öngörülmüş ve aynı maddenin üçüncü fıkrasında ise elektronik tebligatla tebligatın yapılamaması halinde kanunda belirtilen diğer usullerle tebliğin yapılması gerektiği düzenlenmiştir.
+Davalı vekili nispi temyiz karar harcını ve temyiz yoluna başvurma harcını yatırmaksızın temyiz isteminde bulunmuş olmakla, bu eksikliğin giderilmesi yönünde mahkemece davalı vekili Av....’a çıkartılan 14/09/2020 tarihli muhtıranın tebliğ usulü, elektronik tebligat yolu ile yapılmadığından usulüne uygun olmamakla yapılan ihtarat da geçerli değildir.
+Şu halde, mahkemece davalı vekilinin kayıtlı olduğu barodan elektronik adresinin öğrenilmek suretiyle muhtıranın (davalının eksik harcı ikmal etmesi için 6100 sayılı HMK'nın 344 ve devamı maddelerine göre süre verilmesi) yukarıda açıklandığı üzere Tebligat Kanunu 7/a maddesi çerçevesince tebliğ edilmesi ve süresi içerisinde harç yatırılmadığı takdirde yasal düzenlemeler gereğince işlem yapılması, süresi içerisinde harç yatırıldığı takdirde temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın saklayan mahkemesine geri çevirme kararı verilmesi gerekmiştir.
+SONUÇ: Dosyanın yukarıda gösterilen nedenlerle ve bildirilen şekilde işlem yapılmak üzere mahal mahkemesine GERİ ÇEVRİLMESİNE 09/03/2022 gününde oy birliğiyle karar verildi.
