@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2021/32183 E. , 2022/4564 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Müşteki Gümrük İdaresi vekilinin temyiz istemine yönelik yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen ve katılan sıfatı alması mümkün olmayan Gümrük İdaresi'nin, hükmü temyiz etme hakkı da bulunmadığından, müşteki Gümrük İdaresi vekilinin temyiz inceleme isteğinin 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK'nun 317. maddesi uyarınca REDDİNE,
+II- Sanık ... müdafiinin temyiz talebinin incelenmesinde;
+Sanık hakkında açılan kamu davasının yapılan yargılaması neticesinde, 02.06.2009 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği, suç tarihi ve suça konu eşyanın niteliği dikkate alınarak sanığa atılı eylemin 4733 sayılı Kanuna muhalefet suçunu oluşturduğu anlaşılmakla; 4733 sayılı Kanun uyarınca suçtan zarar gören ve katılma hakkı bulunan ...'nun aşamalardan haberdar olmadığı, ... vekiline tebliğ edilmeden hükmün kesinleştirildiği, 02.06.2009 tarihli hükme yönelik ...'nun itiraz hakkı bulunduğundan anılan kuruma tebliğ edilmeyen hükmün henüz kesinleşmediği ve infaz yönüyle zamanaşımını durdurmadığı, mahkemece hükmün açıklanmasına dair 30.10.2014 tarihli kararın hukuki değerden yoksun olduğu, zamanaşımını kesen en son işlemin sanığın mahkemece savunmasının alındığı 02.06.2009 tarihi olduğu anlaşılmakla yapılan incelemede,
+Zamanaşımını kesen son işlem olan sanığın savunmasının alındığı 02.06.2009 tarihinden sonra zamanaşımını kesen başkaca bir işlem yapılmadığından temyiz inceleme gününde 5237 sayılı TCK’nun 66/1-e maddesinde öngörülen 8 yıllık asli zamanaşımı süresi tamamlanmış olmakla sanık müdafiinin temyiz itirazları yerinde görülerek hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, anılan maddeler ve 5271 sayılı CMK’nun 223/8. maddesi uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, dava konusu eşyanın 5607 sayılı Kanunun 13/1. maddesi yollamasıyla TCK’nun 54/4. maddesi uyarınca MÜSADERESİNE, 09.03.2022 tarihinde oy birliğiyle karar verildi.
