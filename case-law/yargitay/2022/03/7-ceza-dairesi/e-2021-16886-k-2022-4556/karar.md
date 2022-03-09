@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/16886 E. , 2022/4556 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6831 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında isnat edilen eylem için öngörülen cezanın türü ve miktarı açısından 5237 sayılı TCK'nun 66/1-e ve 67/4. maddeleri gereğince eylemin 12 yıllık olağanüstü zamanaşımı süresine tabi bulunduğu, sanık hakkında 30.09.2010 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği, hükmün açıklanmasının geri bırakılması kararının 10.02.2011 tarihinde kesinleştiği, denetim süresi içerisinde sanığın 08.04.2013 tarihinde suç işlemesi üzerine hükmün açıklandığı, buna göre hükmün açıklanmasının geri bırakılması kararının kesinleştiği 10.02.2011 tarihi ile denetim süresi içerisinde işlenen suç tarihi olan 08.04.2013 tarihine kadar zamanaşımının durduğu süre düşüldükten sonra, suç tarihi olan 27.02.2006 tarihi itibariyle olağanüstü zamanaşımı süresi temyiz inceleme gününde tamamlanmış bulunduğundan, sanık müdafii ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi gereğince hükmün BOZULMASINA, anılan maddeler ve CMK'nun 223/8. maddesi uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, dava konusu kaçak emvalin 5237 sayılı TCK'nun 54/4. maddesi uyarınca MÜSADERESİNE, ... plakalı nakil aracının sahibine iadesine, araç üzerindeki tedbirin kaldırılmasına, 09/03/2022 tarihinde oy birliğiyle karar verildi.
