@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2021/2313 E. , 2022/1206 K.
+
+"İçtihat Metni"İlk Derece Mahkemesi :İstanbul 37. Ağır Ceza Mahkemesinin 17.12.2019 tarih ve 2018/264 - 2019/489 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK’nın 314/2, 53, 58/9, 63, 3713 sayılı Kanunun 5/1. maddeleri uyarınca kurulan mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafinin duruşmalı inceleme talebinin İlk Derece Mahkemesinde silahların eşitliği ve çelişmeli yargılama ilkesi doğrultusunda, savunmaya yeterli imkanın sağlanması ve bu hakkın etkin şekilde kullandırılmış olması, istinaf ve temyiz denetiminde sınırsız şekilde yazılı savunma imkanının kullanılabilme olanağının bulunması karşısında savunma hakkının kısıtlanması söz konusu olmadığından 01.02.2018 tarihli ve 7079 sayılı Kanunun 94. maddesi ile değişik CMK’nın 299/1. maddesi uyarınca takdiren REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yapılan UYAP sorgulamasına göre sanık hakkında, Gaziantep 2. Ağır Ceza Mahkemesinin 2016/99 Esas sayılı dosyasında, terör örgütü propagandası yapmak ve silahlı terör örgütüne üye olma suçlarından görülmekte olan ceza yargılamasının bulunması karşısında, sanığa yüklenen silahlı terör örgütüne üye olma suçunun temadi eden suçlardan olduğu ve temadinin yakalanma ile kesildiği de nazara alındığında; suç, iddianame ve yakalanma tarihleri de göz önünde bulundurularak olaylar arasında hukuki veya fiili kesinti bulunup bulunmadığının tespiti ve mükerrer yargılama ve cezalandırılmanın önlenmesi bakımından mümkünse dosyaların birleştirilmesi, mümkün olmadığı takdirde anılan dosyanın onaylı bir suretinin iş bu dosya içerisine alınıp incelendikten sonra sonucuna göre sanığın hukuki durumunun takdir ve tayininde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle BOZULMASINA, mevcut delil durumu, atılı suçun vasıf ve mahiyeti ile sanığın tutuklulukta geçirdiği süre gözetilerek tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın İstanbul 37. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.03.2022 tarihinde oybirliğiyle karar verildi.
