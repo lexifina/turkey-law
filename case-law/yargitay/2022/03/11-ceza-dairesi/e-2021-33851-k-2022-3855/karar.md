@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/33851 E. , 2022/3855 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık, özel belgede sahtecilik
+HÜKÜMLER : Mahkumiyet
+
+Sanıklar müdafisinin duruşmalı inceleme isteminin, hükmolunan cezaların süresine göre koşulları bulunmadığından, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 318. maddesi uyarınca reddine oy birliğiyle karar verildikten sonra gereği görüşüldü;
+1) Sanıklar hakkında özel belgede sahtecilik suçundan verilen mahkumiyet hükümlerine yönelik temyiz incelemesinde;
+Sanıklara yüklenen “Özel belgede sahtecilik” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 27.12.2008 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanıklar müdafisinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+2) Sanıklar hakkında kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan verilen mahkumiyet hükümlerine yönelik temyiz incelemesinde;
+Sanıkların üzerine atılı kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık suçunun, katılan ... aleyhine haciz işlemi tatbik edilmesiyle tamamlandığı cihetle, teşebbüs hükümleri uygulanamayacağının gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmalarda ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanıklar tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanıklar müdafisinin temyiz nedenleri yerinde görülmediğinden eleştiri dışında usul ve yasaya uygun bulunan hükümlerin ONANMASINA, 09.03.2022 tarihinde oy birliğiyle karar verildi.
