@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2021/13084 E. , 2022/3221 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+İlk Derece
+Mahkemesi : ... 1. İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı davalılardan Kurum vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 6. Hukuk Dairesince verilen kararın, davalılardan Kurum vekili ile davalılar ... ve ... tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Bazı maddeleri dışında 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun 3. maddesi ile değişik 7201 sayılı Tebligat Kanunu’nun 10/2. maddesine göre “bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.”; Yine, 6099 sayılı Kanunun 5. maddesi ile 7201 sayılı Kanunun 21. maddesine eklenen ikinci fıkrasına göre,“gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.”
+Davalı ...’a çıkartılan tebligatın, adres bırakmadan gitmesi nedeni ile iade olunduğu; sonrasında herhangi bir işlem yapılmadığı anlaşılmakla; ilgili kişiye yukarıda işaret edildiği çerçevede usulüne uygun tebligat yapılmasına takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun ilgili maddesindeki prosedür işletildikten sonra gönderilmek üzere;
+2- Eldeki davada, apartman yönetim kurulu karar defterinin celp edilerek; öte yandan bina yönetim planının ne zaman oluşturulduğu ilgili Belediye’den sorularak, buna ilişkin bilgi ve belgeler de dosyaya eklendikten sonra gönderilmek üzere, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 09.03.2022 gününde oybirliğiyle karar verildi.
