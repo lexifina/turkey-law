@@ -1,0 +1,14 @@
+6. Ceza Dairesi 2021/8629 E. , 2022/3071 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Nitelikli hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : Mahkumiyet , hükmün açıklanmasının geri bırakılmasına
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın yüzüne karşı verilen karara yönelik temyiz dilekçesini 16/06/2014 tarihinde ... 5 nolu L tipi Kapalı Ceza İnfaz Kurumu Müdürlüğüne verdiği, ancak ... 5 nolu L tipi Kapalı Ceza İnfaz Kurumu Müdürlüğünce temyiz dilekçesinin infaz dosyasında tutulmak suretiyle Mahkemesine gönderilmediğinin anlaşılması karşısında, eski hale getirme talebi yerinde görüldüğünden, temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+1-)Sanık hakkında konut dokunulmazlığının ihlali suçundan kurulan hükme yönelik incelemede:
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararın, 5271 sayılı CMK'nın 231/12. maddesi uyarınca itiraza tabi olduğu, bu kararın temyizi mümkün olmadığından, 5271 sayılı CMK'nın 264. maddesine göre de, kanun yolunun ve merciinin belirlenmesinde yanılma başvuranın hakkını ortadan kaldırmayacağından, sanık ...’nun talebi itiraz niteliğinde kabul edilerek itirazın merciince incelenmesi için dosyanın incelenmeksizin mahalline tebliğnameye uygun olarak İADESİNE,
+2-)Sanık hakkında nitelikli hırsızlık ve mala zarar verme suçlarından kurulan hükümlere yönelik incelemede:
+5237 sayılı TCK’nın 66/5. madde ve fıkrasındaki “Aynı fiilden dolayı tekrar yargılamayı gerektiren hallerde, mahkemece bu husustaki talebin kabul edildiği tarihten itibaren fiile ilişkin zamanaşımı süresi yeni baştan işlemeye başlar.” hükmü gereğince mala zarar verme suçunun zamanaşımına uğramadığı dikkate alınarak yapılan incelemede:
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ve 15.04.2020 gün ve 31100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesiyle 5237 sayılı TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi olanaklı görülmüş; sanığın tekerrüre esas sabıka kaydının bulunduğunun anlaşılması karşısında, 5237 sayılı TCK'nın 58/6-7. maddesi uyarınca mükerrirlere özgü infaz sisteminin ve denetimli serbestlik tedbirinin uygulanmaması, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; sanık ...’nun temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usûl ve kanuna uygun bulunan hükümlerin tebliğnameye kısmen uygun kısmen aykırı olarak ONANMASINA, 09.03.2022 gününde oy birliğiyle karar verildi.
