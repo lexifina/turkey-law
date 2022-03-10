@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/41480 E. , 2022/3943 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Defter, kayıt ve belgeleri gizleme, sahte fatura düzenleme
+HÜKÜMLER : Beraat, mahkumiyet
+
+Katılan vekilinin temyiz talebinin sanık ... hakkında “defter, kayıt ve belgeleri gizleme” suçundan kurulan beraat hükmüne yönelik olduğu, dosya kapsamına göre, sanık ... hakkında kurulan mahkumiyet hükümlerine yönelik herhangi bir temyiz talebinin bulunmadığı gözetilerek yapılan incelemede:
+I. Katılan vekilinin temyizinin incelenmesinde:
+Sanık ...’a yüklenen “defter, kayıt ve belgeleri gizleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanığın sorgusunun yapıldığı 14.11.2011 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükmün BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi gereğince DÜŞMESİNE,
+II. Sanık ... müdafisinin temyizinin incelenmesinde:
+Sanık ...’a yüklenen “2006 ve 2007 takvim yıllarında sahte fatura düzenleme” suçlarının Kanundaki cezalarının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabulle 31.12.2006 ile 31.12.2007 olan suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık müdafisinin temyiz nedenleri yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükümlerin BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi gereğince DÜŞMESİNE, 10.03.2022 tarihinde oy birliğiyle karar verildi.
