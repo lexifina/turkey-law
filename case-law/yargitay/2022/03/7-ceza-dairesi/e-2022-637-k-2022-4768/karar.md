@@ -1,0 +1,6 @@
+7. Ceza Dairesi 2022/637 E. , 2022/4768 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Bölge Adliye mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Ceza Muhakemesi Kanununun 298. maddesinde düzenlenen, "Yargıtay, süresi içinde temyiz başvurusunda bulunulmadığını, hükmün temyiz edilemez olduğunu, temyiz edenin buna hakkı olmadığını ya da temyiz dilekçesinin temyiz sebeplerini içermediğini saptarsa, temyiz istemini reddeder" hükmü karşısında; açılan kamu davasının niteliğine göre 5846 sayılı Kanuna aykırılık suçundan doğrudan zarar görmeyen ve ilgili kanunlarda da açılan kamu davasına katılması hususunda özel bir hüküm bulunmayan dolayısıyla hükmü temyiz etme hakkı bulunmayan şikayetçi ... vekilinin temyiz isteminin CMK'nun 298. maddesi gereğince REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın Alaşehir 1. Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için İzmir Bölge Adliye Mahkemesi 11. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 10.03.2022 tarihinde oy birliğiyle karar verildi.
