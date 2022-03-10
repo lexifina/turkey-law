@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2021/3290 E. , 2022/1323 K.
+
+"İçtihat Metni"İstanbul Anadolu 2. Asliye Ticaret Mahkemesi
+KARAR
+Bölge Adliye Mahkemesi kararı, davacı şirket yetkilisi... tarafından temyiz edildikten sonra yine davacı şirket yetkilisi ... 05.03.2022 tarihli Uyap sisteminde güvenli elektronik imza ile imzalı dilekçesi ile davadan feragat etmiştir. Feragat, 6100 sayılı HMK'nun 311 nci madde hükmü uyarınca, kesin hüküm sonuçlarını doğurduğu gibi, aynı Kanun'un 309/2 nci maddesi uyarınca karşı tarafın kabulüne de bağlı bulunmamaktadır. Öte yandan, aynı Kanun'un 310 ncu maddesi uyarınca davadan feragat, karar kesinleşinceye kadar her aşamada mümkündür.
+28.07.2020 tarihinde yürürlüğe giren 7251 sayılı Kanun’un 29’uncu maddesi ile HMK’nın 310’uncu maddesine eklenen 3’üncü fıkraya göre, ‘‘Feragat veya kabul, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir'' hükmünü içermektedir.
+Bu itibarla, davacı şirket yetkilisinin davadan feragatin az yukarıda açıklanan etkisi de gözetilerek davadan feragat iradesi doğrultusunda gerekli araştırma yapılarak bu husus ile ilgili ek karar verilebilmesi için dosyanın uyuşmazlıkla ilgili yeniden esas hakkında karar veren bölge adliye mahkemesine gönderilmesine karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesi'ne GÖNDERİLMESİNE, kararın bir örneğinin ilk derece mahkemesine bildirilmesine, 10.03.2022 tarihinde oy birliğiyle karar verildi.
