@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/12098 E. , 2022/2855 K.
+
+"İçtihat Metni"Şantaj ve iftira suçlarından sanık ... hakkında yapılan yargılama sırasında; Antalya 26. Asliye Ceza Mahkemesiyle ... 18. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 18. Asliye Ceza Mahkemesi tarafından Antalya Nöbetçi Asliye Ceza Mahkemesine, Antalya 18. Asliye Ceza Mahkemesi tarafından ise İstanbul Nöbetçi Asliye Ceza Mahkemesine yönelik yetkisizlik kararı verildiği ancak dosyanın ilgili mahkemeye gönderilmeden Dairemize gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/03/2022 tarihinde oy birliğiyle karar verildi.
