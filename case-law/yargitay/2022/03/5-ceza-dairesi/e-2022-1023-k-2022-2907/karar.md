@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1023 E. , 2022/2907 K.
+
+"İçtihat Metni"Devletin birliğini ve ülke bütünlüğünü bozma, öldürmeye teşebbüs, tehlikeli maddelerin izinsiz olarak bulundurulması veya el değiştirmesi suçlarından sanık ... hakkında yapılan yargılama sırasında; Bitlis 2. Ağır Ceza Mahkemesiyle Diyarbakır 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bitlis 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 4. Ağır Ceza Mahkemesinin 14/12/2021 gün ve 2021/353 E. 2021/397 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/03/2022 tarihinde oy birliğiyle karar verildi.
