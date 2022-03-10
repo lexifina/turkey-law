@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/12018 E. , 2022/3972 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+HÜKÜMLER : Ret
+
+Kamu davası hakkında mükerrerlik nedeniyle ret kararı verilebilmesinin 5271 sayılı CMK'nin 223/7. maddesi uyarınca mümkün olduğu ve anılan maddeye göre sadece "aynı fiil nedeniyle aynı sanık için önceden verilmiş bir hüküm veya açılmış bir dava varsa davanın reddine" karar verilebileceği gözetildiğinde; dosyadaki mevcut bilgi ve belgelerden, Mahkemenin mükerrer dava nedeniyle ret kararına dayanak olan İstanbul Anadolu 14. Asliye Ceza Mahkemesinin 2010/1835 Esas ve 2013/311 Karar sayılı dosyası ile iş bu dava dosyası arasında mükerrerlik olup olmadığının anlaşılamadığı, dosya içerisinde 05.05.2010 tarihli ve 23997 sayılı isteme yazısının bulunmadığı, ret kararına dayanak davada hangi yıllara ilişkin defter, kayıt ve belgelerin istendiğinin dosya içeriğinden ve UYAP kayıtlarından tespit edilemediği anlaşılmakla, isteme yazısının ilgili vergi dairesinden getirtilmesi, İstanbul Anadolu 14. Asliye Ceza Mahkemesinin belirtilen dosyasının getirtilerek, sanıkların yetkilisi olduğu .... İnşaat Temizlik... Ltd. Şti.ne ait hangi yıla ilişkin defter, kayıt ve belgelerin hangi tarih ve sayılı yazı ile istendiğinin tespitinden sonra davalar arasında mükerrerlik olup olmadığının belirlenmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 10.03.2022 tarihinde oy birliğiyle karar verildi.
