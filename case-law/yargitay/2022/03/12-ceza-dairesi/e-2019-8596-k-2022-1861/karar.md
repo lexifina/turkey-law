@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2019/8596 E. , 2022/1861 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+“14/03/2014” olan suç tarihinin gerekçeli karar başlığında yanlış yazılması, mahallinde düzeltilmesi mümkün görülmekle bozma nedeni yapılmamıştır.
+Kentsel sit alanı içerisindeki taşınmazda basit onarım yapmak üzere ... Kültür Varlıklarını Koruma Bölge Kurulu Müdürlüğünden izin talep edildiği, kurul tarafından talep edilen uygulamalara yönelik olarak basit onarım izni verildiği, kurul uzmanları tarafından 14.03.2014 tarihinde yerinde yapılan incelemede basit onarım iznini aşan uygulamalar yapıldığının tespiti üzerine sanık hakkında açılan kamu davası kapsamında, ... Kültür Varlıklarını Koruma Bölge Kurulu Müdürlüğünün 02/09/2014 tarih, 1227 nolu kararı ile dava konusu taşınmaza ilişkin rölöve ve restorasyon projelerinin uygun olduğuna karar verildiği, mahkemece mahallinde icra edilen keşif neticesinde alınan arkeolog - sanat tarihçi ve mimar bilirkişi ortak raporunda, dava konusu eylemlerin alınan basit onarım iznini aşan uygulamalar olmadığının tespit edildiği anlaşılmakla,
+Yapılan yargılama sonunda, yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, kararın usul ve yasaya aykırı olduğuna, eksik inceleme ile hüküm kurulduğuna ilişkin temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme uygun olarak ONANMASINA, 10/03/2022 tarihinde oybirliğiyle karar verildi.
