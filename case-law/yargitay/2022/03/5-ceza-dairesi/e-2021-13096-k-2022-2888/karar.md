@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13096 E. , 2022/2888 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Adana 7. Ağır Ceza Mahkemesiyle Tokat 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tokat 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 7. Ağır Ceza Mahkemesinin 06/08/2021 gün ve 2021/260 E. 2021/281 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/03/2022 tarihinde oy birliğiyle karar verildi.
