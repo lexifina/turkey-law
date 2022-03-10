@@ -1,0 +1,12 @@
+9. Hukuk Dairesi 2022/3228 E. , 2022/3150 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Y A R G I T A Y K A R A R I
+
+Dava, bir kısım işçilik alacaklarının tahsili istemine ilişkin olup, Mahkemece talebin kısmen kabulüne karar verilmiştir.
+31.03.2011 gününde kabul edilip 14.04.2011 günlü Resmi Gazete'de yayınlanarak yürürlüğe giren Yargı Hizmetlerinin Hızlandırılması Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 30. maddesi gereğince 6100 sayılı Kanuna eklenen geçici 3. maddenin 1. fıkrası ile “Bölge Adliye Mahkemelerinin, 26/9/2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2. maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur.” hükmü düzenlenmiştir.
+07.11.2015 tarihli Resmi Gazete’de ilan edildiği üzere 5235 sayılı Kanunun 24 ve 2. maddeleri uyarınca kurulan bölge adliye mahkemelerinin, 20.07.2016 tarihi itibari ile tüm yurtta göreve başlaması nedeniyle bu tarih ve sonrasında verilen İlk Derece Mahkemesi kararları hakkında 1086 sayılı Kanunun temyize ilişkin hükümlerinin uygulanması olanağı kalmamıştır.
+Her ne kadar İlk Derece Mahkemesince temyiz yolu açık olmak üzere verildiği belirtilen kısmen kabul kararı hakkında davalı vekili tarafından temyiz dilekçesi verilmiş ve incelenmek üzere dosya Dairemize gönderilmişse de davanın ilk açıldığı Küçükçekmece 5. Asliye Hukuk Mahkemesi 2016/82 esas, 2016/38 numaralı kararı ile iş mahkemesine görevsizlik kararı vermiş, bu karar davacı tarafça temyiz edilmiş ise de 19.3.2018 tarihli dilekçe ile temyiz talebinden feragat ettiğini bildirmiş olması nedeniyle, Yargıtay 13 Hukuk Dairesinin 19.04.2018 tarih ve 2016/9839 esas 2018/4784 sayılı ilamı ile temyiz dilekçesinin reddine karar verildiği ve temyiz incelemesi yapılmadığı dikkate alındığında bölge adliye mahkemelerinin göreve başladığı tarihten sonra verilen ilk derece mahkemesi kararının yukarıda değinilen kanun hükmü ışığında Dairemizce incelenemeyeceği anlaşılmakla; istinaf kanun yolu incelemesi için Bölge Adliye Mahkemesine gönderilmek üzere dosyanın mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan sebeple, dava dosyasının Bölge Adliye Mahkemesine gönderilmek üzere MAHKEMESİNE İADESİNE, 10.03.2022 tarihinde oybirliğiyle karar verildi.
