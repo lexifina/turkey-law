@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2021/11110 E. , 2022/3374 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+İlk Derece
+Mahkemesi :... 17. İş Mahkemesi
+
+Dava, aksine işlemin iptali ile yaşlılık aylığının kesildiği tarihten itibaren yeniden bağlanarak ödenmeyen aylıkların faiziyle ödenmesi, birleşen dava itirazın iptali ve icra inkar tazminatına hükmedilmesi istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın reddine birleşen davanın kısmen kabulüne dair verilen karara karşı davacı birleşen davada davalı ve davalı birleşen dava davacısı Kurum vekilince istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurularının esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın temyizen incelenmesi davalı birleşen dava davacısı Kurum vekili tarafından istenmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+İnceleme konusu davada; davalı hakkında yersiz ödenen yaşlılık aylıklarının tahsili istemli başlatılan icra takibine yapılan itiraz sonucunda eldeki davanın açıldığı, itirazın iptaline karar verilmesine rağmen, icra inkar tazminatı isteminin reddine karar verildiği anlaşılmıştır.
+İcra İflas Kanunu’nun 67. maddesinin 2. fıkrası hükmüne göre icra inkar tazminatına hükmedilebilmesi için, borçlunun takip sırasında ödeme emrine itiraz etmesi ve alacaklının alacağını mahkemede dava ederek haklı çıkması yasal koşullardandır. İcra inkar tazminatı, aleyhinde yapılan icra takibine itiraz eden borçluya karşı konulmuş bir yaptırımdır.
+Öte yandan alacağın likit ve belirli olması gerekir. Başka bir ifade ile borçlu tarafından alacağın gerçek miktarı belli, sabit veya belirlenmek için bütün unsurlar bilinmekte veya bilinmesi gerekmekte, böylece borçlu tarafından tahkik ve tayin edilmesi mümkün nitelikte olması yeterlidir. Borçlu ne kadar borçlu olduğunu tespit edebilir durumda ise alacağın likit ve muayyen olduğunun kabulü gerekir.
+Davanın yasal dayanaklarından olan 2004 sayılı İcra ve İflas Kanununun 67. maddesinin ikinci fıkrasında, borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminata karar verileceği öngörülmüştür.
+Belirtilen açıklamalar ışığında somut olay irdelendiğinde; takip konusu asıl alacağın likit, yani belirgin olması karşısında, borçlunun, hükmedilen asıl alacak üzerinden hesaplanacak takip tarihi itibariyle asgari % 20 icra inkar tazminatı ile sorumlu tutulmasına karar verilmesi gerekirken; talebin reddine karar vermesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle, ilk derece mahkemesi hükmünün 1. bendindeki “İcra inkar tazminatı talebinin reddine” ibaresinin silinerek yerine “Hükmolunan alacak üzerinden hesaplanacak %20 icra inkar tazminatının davalıdan alınarak davacı Kuruma verilmesine” sözcüklerinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, 10.03.2022 gününde oybirliği ile karar verildi.
