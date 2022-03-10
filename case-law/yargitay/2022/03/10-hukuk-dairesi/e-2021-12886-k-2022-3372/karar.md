@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2021/12886 E. , 2022/3372 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+Mahkemesi : ... 1. Asliye Hukuk (İş) Mahkemesi
+
+Dava, işkazası sonucu maluliyet oranının tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı Kurum vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 7. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 7. Hukuk Dairesince verilen kararın, davacı ...-UN A.Ş ve davalı Kurum vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 366.maddesi gereği bu kanunun istinaf yolu ile ilgili 343 ila 349 ve 352. maddeleri hükümlerinin temyizde de kıyas yolu ile uygulanacağı belirtildiğinden ve aynı kanunun harç ve giderlerin yatırılması başlıklı 344 ve devamı maddeleri ile 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin ödenmemiş veya eksik ödenmiş olduğunun sonradan anlaşılması durumunda, karar veren hâkim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde ödenmesi veya eksikliğin tamamlanması, aksi hâlde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak, temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği hâlde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.
+Eldeki dava dosyasında, kararı temyiz eden davacı ...-UN AŞ için temyiz başvuru harcı yatırılmadığı anlaşılmaktadır. Hukuk Muhakemeleri Kanunu' nun anılan maddesinde öngörülen prosedür işletildikten ve eksik harcın ikmal edilmemesi hâlinde, adına temyiz harcı yatırılmayan davacı yönünden temyiz dilekçesinin reddi yönüne gidilirse ilgili ek karar davacıya tebliğ edilerek temyiz süresi geçtikten sonra iade edilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 10.3.2022 gününde oybirliğiyle karar verildi.
