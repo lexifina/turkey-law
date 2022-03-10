@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/8511 E. , 2022/4471 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının yapılan yargılaması sonunda; Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince verilen 09/10/2017-2017/İHK-3932 sayılı kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili; müvekkiline ait ... plaka sayılı aracın ... Sigorta A.Ş.’ ye kasko sigorta poliçesi ile sigortalandığını, 28/01/2017 tarihinde ... plakalı aracın maddi hasarlı trafik kazasına karışması sonucu hasara uğradığını, Ankara 5. Sulh Hukuk Mahkemesi 2017/21 D.İş sayılı tespit dosyasından alınan bilirkişi raporunda aracın tamir kabul edebilecek durumda bulunduğu ve onarım maliyetinin KDV dahil 59.065,72TL olduğunun tespit edildiğini belirterek tespit dosyası için yapılan masrafların ve fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik KDV dahil 59.065,72 TL araç onarım bedelinin temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; başvurunun kısmen kabulüyle 45.500,00TL tazminatının 03/04/2017 tarihinden itibaren işleyecek avans faizi ile birlikte sigorta şirketinden alınarak başvuran tarafa verilmesine karar verilmiş; karara karşı davalı vekili tarafından yapılan itiraz üzerine İtiraz Hakem Heyetince, itirazın reddine karar verilmiş, İtiraz Hakem Heyeti kararı, davalı vekili tarafından süresi içerisinde temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan İtiraz Hakem Heyeti kararının ONANMASINA ve aşağıda dökümü yazılı 2.362,48 TL kalan onama harcının temyiz eden davalıdan alınmasına 10/03/2022 gününde oybirliğiyle karar verildi.
