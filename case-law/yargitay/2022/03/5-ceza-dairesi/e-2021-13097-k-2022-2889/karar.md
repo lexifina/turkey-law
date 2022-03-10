@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13097 E. , 2022/2889 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Adana 23. Asliye Ceza Mahkemesiyle Ankara 39. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 39. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 23. Asliye Ceza Mahkemesinin 15/01/2021 gün ve 2020/545 E. 2021/32 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/03/2022 tarihinde oy birliğiyle karar verildi.
