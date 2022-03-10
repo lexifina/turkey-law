@@ -1,0 +1,18 @@
+6. Ceza Dairesi 2021/25462 E. , 2022/3218 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN;
+MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+TEMYİZ EDENLER : Sanıklar müdafiileri
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık ... hakkında nitelikli yağma suçundan kurulan hükme yönelik temyiz itirazının incelenmesinde;
+Hükmün temyiz edilmesinden sonra, sanığın ... 7 No’lu L Tipi Kapalı Ceza İnfaz Kurumu Müdürlüğünden gönderdiği 08.02.2022 tarihli "Temyiz hakkımdan vazgeçerek onanmasını rica ederim.” şeklindeki talebinin temyiz isteğinden vazgeçme niteliğinde olduğu anlaşıldığından, temyizden vazgeçme nedeniyle dosyanın inceleme yapılmaksızın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+II-Sanıklar ... ve ... hakkında nitelikli yağma suçundan kurulan hükümlere yönelik temyiz itirazlarının incelenmesine gelince;
+Somut olayda sanıklar müdafiilerinin temyiz isteminde bulunduktan sonra sanıklar ... ve ...’un cezaevi kanalı ile göndermiş oldukları “Cezamın onaylanmasını istiyorum.”, “Dosyamın onaylanmasını istiyorum.” şeklindeki dilekçelerde asıl iradelerinin temyizden vazgeçmek değil de açık ceza infaz kurumuna geçiş yapmak, daha fazla kapalı ceza infaz kurumunda kalmamak için dosyanın bir an önce sonuçlanmasına/öncelikle incelenmesine yönelik olduğu anlaşılarak yapılan incelemede;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanıklar müdafiinin temyiz isteminin somut delil bulunmadığı, suçun unsurlarının oluşmadığı ve katılan beyanı haricinde delil olmadığı hususlarına yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Oluş ve dosya içeriğine göre, olay tarihinde gece vakti 20:30 sıralarında müştekinin ikametinde bulunduğu sırada sanıkların kapıyı çalarak içeri girmek istedikleri ve müştekiden 4.000 TL para istedikleri, müştekinin param yok diyerek kapıyı kapatmaya çalıştığı sırada sanıkların kapıyı zorlayarak içeri girdikleri ve müştekiyi yere düşürdükleri, boğazını sıkarak ayaklarını bağladıklarını, sanık ...'in elindeki bıçakla müştekiyi tehdit ettiği, diğer iki sanığın evi dağıttıkları, sanıkların evden ayrılırken evde bulunan müştekiye ait 500 TL'yi, müştekiye ait kimliği 2 adet altın bileziği, altın yüzüğü ve çeşitli takıları çaldıkları olayda sanıklar hakkında nitelikli yağma suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.
+Ayrıca dosyada CMK'nın 289. maddesinde sayılan hukuka kesin aykırılık hâllerinin herhangi birinin varlığı da tespit edilememiştir.
+Yapılan yargılamaya, dosya içeriğine göre, sanıklar hakkında nitelikli yağma suçundan kurulan hükümlerde ileri sürülen temyiz sebepleri yönünden bir isabetsizlik bulunmadığı anlaşılmakla, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, sanıklar ... ve ... müdafiilerinin yerinde görülmeyen TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKÜMLERİN ONANMASINA, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 10.03.2022 tarihinde oybirliği ile karar verildi.
