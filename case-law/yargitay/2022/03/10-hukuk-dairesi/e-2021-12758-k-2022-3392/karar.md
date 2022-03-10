@@ -1,0 +1,31 @@
+10. Hukuk Dairesi 2021/12758 E. , 2022/3392 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 11. Hukuk Dairesi
+No : 2021/25-2021/1300
+
+İlk Derece
+Mahkemesi : Karacabey 1. Asliye Hukuk (İş) Mahkemesi
+No : 2019/319-2020/374
+
+Dava, rücuan tazminat istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın reddine dair verilen karara karşı davacı kurum vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 11. Hukuk Dairesince başvurunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 11. Hukuk Dairesince verilen kararın, davacı kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra gereği düşünüldü ve aşağıdaki karar tespit edildi.
+I-İSTEM
+Dava rücuan tazminat istemine ilişkindir.
+II-CEVAP
+Davalı davanın reddine karar verilmesini talep etmiştir.
+III-MAHKEME KARARI
+A-İLK DERECE MAHKEME KARARI
+Mahkemece davanın reddine karar verilmiştir.
+B-BÖLGE ADLİYE MAHKEMESİ KARARI:
+İlk derece mahkemesi tarafından verilen hükmün hukuka uygun olduğu gerekçesiyle davacı Kurum vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+IV-TEMYİZ KANUN YOLUNA BAŞVURU VE NEDENLERİ:
+Davacı Kurum vekili kararın bozulmasını istemiştir.
+V-İLGİLİ HUKUK KURALLARI VE İNCELEME:
+Kusur raporlarının, 5510 sayılı Kanun'un 21. maddesi, iş kazası tarihinde yürürlükte bulunan 6331 sayılı İş Sağlığı ve Güvenliği Kanununa uygun olarak düzenlenmesi gerekir. Anılan kanunlarda; İşverenler işyerlerinde iş sağlığı ve güvenliğinin sağlanması için gerekli her türlü önlemi almak, araç ve gereçleri noksansız bulundurmak, işçiler de iş sağlığı ve güvenliği konusunda alınan her türlü önleme uymakla yükümlüdürler. İşverenler, işyerinde alınan iş sağlığı ve güvenliği önlemlerine uyulup uyulmadığını denetlemek, işçileri karşı karşıya bulundukları mesleki riskler, alınması gerekli tedbirler, yasal hak ve sorumlulukları konusunda bilgilendirmek ve gerekli iş sağlığı ve güvenliği eğitimini vermek zorundadırlar, denilmekte, böylece, işçiyi gözetim ödevi ve insan yaşamının üstün değer olarak korunması gereğinden hareketle; salt mevzuatta öngörülen önlemlerle yetinilmeyip, bilimsel ve teknolojik gelişimin ulaştığı aşama uyarınca alınması gereken önlemlerin de işveren tarafından alınmasını zorunlu kılmaktadır;
+6331 sayılı Kanunun "Risklerden korunma ilkeleri" başlıklı 5. maddesinde, İşverenin yükümlülüklerinin yerine getirilmesinde; "a)Risklerden kaçınmak. b)Kaçınılması mümkün olmayan riskleri analiz etmek. c)Risklerle kaynağında mücadele etmek. ç)İşin kişilere uygun hale getirilmesi için işyerlerinin tasarımı ile iş ekipmanı, çalışma şekli ve üretim metotlarının seçiminde özen göstermek, özellikle tekdüze çalışma ve üretim temposunun sağlık ve güvenliğe olumsuz etkilerini önlemek, önlenemiyor ise en aza indirmek. d)Teknik gelişmelere uyum sağlamak. e)Tehlikeli olanı, tehlikesiz veya daha az tehlikeli olanla değiştirmek. f)Teknoloji, iş organizasyonu, çalışma şartları, sosyal ilişkiler ve çalışma ortamı ile ilgili faktörlerin etkilerini kapsayan tutarlı ve genel bir önleme politikası geliştirmek. g)Toplu korunma tedbirlerine, kişisel korunma tedbirlerine göre öncelik vermek. ğ)Çalışanlara uygun talimatlar vermek." ilkelerinin göz önünde bulundurulması gerektiği belirtilirken,
+Anılan Kanunun "Çalışanların yükümlülükleri" başlıklı 19. maddesinde, "Çalışanların, iş sağlığı ve güvenliği ile ilgili aldıkları eğitim ve işverenin bu konudaki talimatları doğrultusunda, kendilerinin ve hareketlerinden veya yaptıkları işten etkilenen diğer çalışanların sağlık ve güvenliklerini tehlikeye düşürmemekle yükümlü oldukları ve çalışanların işveren tarafından verilen eğitim ve talimatlar doğrultusunda; a)İşyerindeki makine, cihaz, araç, gereç, tehlikeli madde, taşıma ekipmanı ve diğer üretim araçlarını kurallara uygun şekilde kullanmak, bunların güvenlik donanımlarını doğru olarak kullanmak, keyfi olarak çıkarmamak ve değiştirmemek. b)Kendilerine sağlanan kişisel koruyucu donanımı doğru kullanmak ve korumak. c)İşyerindeki makine, cihaz, araç, gereç, tesis ve binalarda sağlık ve güvenlik yönünden ciddi ve yakın bir tehlike ile karşılaştıklarında ve koruma tedbirlerinde bir eksiklik gördüklerinde, işverene veya çalışan temsilcisine derhal haber vermek. ç)Teftişe yetkili makam tarafından işyerinde tespit edilen noksanlık ve mevzuata aykırılıkların giderilmesi konusunda, işveren ve çalışan temsilcisi ile iş birliği yapmak. d)Kendi görev alanında, iş sağlığı ve güvenliğinin sağlanması için işveren ve çalışan temsilcisi ile iş birliği yapmak" yükümlülüğü bulunduğu belirtilmiştir.
+Eldeki dava dosyası incelendiğinde; Mahkemece hükme esas alınan bilirkişi raporları oluşa uygun değildir. Buna göre hükme esas bilirkişi raporlarında davaya konu olayın tamamen trafik kuralları çerçevesinde 2918 sayılı Yasa uyarınca irdelendiği, sigortalının çalıştığı işverenliğin olaya etki eden herhangi bir kusurunun bulunup bulunmadığı hususunda hiçbir araştırma veyahut tespitin bulunmadığı, dolayısıyla anılan raporların eksiklikler taşıdığı ve kazaya konu olayın tüm özelliklerini yansıtmadığı anlaşılmaktadır. Bu sebeple maddi olayın özellikleri dikkate alınarak, ihlal edilen mevzuat hükümleri ve varsa işverenliğin kusurunun da ayrıntılı olarak irdelenip, kusur aidiyet ve oranları gerekçeleriyle ortaya konularak olayın gerçekleştiği iş kolunda iş güvenliği bakımından uzman kişilerden oluşan bilirkişi heyetinden bu çerçevede yeniden uygun bir kusur raporu alınmalı ve varılacak sonuca göre karar verilmelidir.
+O hâlde, davacı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilerek, ... Bölge Adliye Mahkemesi 11. Hukuk Dairesinin istinaf başvurusunun esastan reddine ilişkin kararı kaldırılarak, İlk Derece Mahkemesince verilen hüküm bozulmalıdır.
+SONUÇ : ... Bölge Adliye Mahkemesi 11. Hukuk Dairesi kararının, HMK'nın 373/1. maddesi gereğince kaldırılarak, temyiz edilen ilk derece mahkemesi hükmünün yukarıda açıklanan nedenlerle BOZULMASINA, dosyanın kararı veren İlk Derece Mahkemesine ve kararın bir örneğinin ilgili Bölge Adliye Mahkemesine gönderilmesine, 10.03.2022 gününde oybirliğiyle karar verildi.
