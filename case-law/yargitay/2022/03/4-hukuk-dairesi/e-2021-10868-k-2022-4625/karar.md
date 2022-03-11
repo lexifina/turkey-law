@@ -1,0 +1,16 @@
+4. Hukuk Dairesi 2021/10868 E. , 2022/4625 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen 09/1/2018 tarih ve 2017/İHK-4771 sayılı kararın, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+KARAR
+Davacı vekili, 6/10/2015 tarihinde meydana gelen tek taraflı trafik kazasında müvekkilinin yaya konumundayken yararlandığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik toplam 15.501 TL geçici ve sürekli iş göremezlik tazminatı talep etmiş ve ıslahla talebini 114.647,51 TL ye yükseltmiştir
+Davalı vekili, davanın reddi gerektiğini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kabulüne karar verilmiş, anılan karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince davalı vekilinin itirazının reddine karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bentlerin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazası sonucu oluşan bedensel zarar nedeniyle maddi tazminat istemine ilişkindir.
+Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının doğru biçimde belirlenmesi gereklidir. Sözkonusu belirlemenin ise, haksız fiilin gerçekleştiği tarihte yürürlükte olan yönetmelik hükümleri dikkate alınarak yapılması gerekmektedir.
+Somut olayda; kaza neticesinde davacının maruz kaldığı yaralanmaya ilişkin olarak Karadeniz Teknik Üniversitesi Adli Bilimler Enstitüsü Adli Tıp Anabilim Dalı Başkanlığı tarafından düzenlenen 10/04/2017 tarihli raporda, davacının kaza nedeniyle oluşan maluliyeti % 45 olarak belirlenmiştir. Anılan bu raporun tanziminde Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri ile ekindeki cetvellere göre belirleme yapıldığı görülmekte olup, raporun kaza tarihi itibariyle yürürlükte olan yönetmeliğe uygun olmadığı açıktır.
+Açıklanan hukuki ve maddi vakıalar karşısında; davacının kaza nedeniyle kalıcı maluliyeti oluşup oluşmadığı ve varsa maluliyet oranının, kaza tarihi itibariyle yürürlükte
+olan 30/03/2013 tarihli Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümleri ile ekindeki cetvellere göre belirlenmesi için, en yakın üniversite hastanesinin adli tıp ana bilim dalı başkanlığından rapor alınıp oluşacak sonuca göre (davalı lehine oluşan usuli kazanılmış haklar dikkate alınarak) karar verilmesi gerekirken, hatalı yönetmelik hükümlerine göre belirleme yapan rapora göre karar verilmesi bozmayı gerektirmiştir.
+SONUÇ: Yukarıda (1) numaralı bentlerde açıklanan nedenlerle, davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentlerde açıklanan nedenlerle İtiraz Hakem Heyeti kararının re’sen BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 11/03/2022 gününde oybirliğiyle karar verildi.
