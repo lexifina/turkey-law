@@ -1,0 +1,21 @@
+T. C.
+K A Y S E R İ
+BÖLGE ADLİYE MAHKEMESİ
+3. HUKUK DAİRESİ
+DOSYA NO: 2022/364
+KARAR NO: 2022/480
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 15/12/2021
+NUMARASI: 2020/11 Esas 2021/1118 Karar
+DAVA:Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat)
+DAVA TARİHİ: 06/01/2020
+İSTİNAF KARARININ VERİLDİĞİ TARİH:11/03/2022
+YAZILDIĞI TARİH: 11/03/2022
+Kayseri 2. Asliye Ticaret Mahkemesi'nin 2020/11 Esas 2021/1118 Karar sayılı ilamı davalı sigorta şirketi vekili ile davalı ... vekili tarafından istinaf incelemesi için Dairemize gönderilmekle ön inceleme aşamasında dosyadaki tüm bilgi ve belgeler incelendi.
+GEREĞİ DÜŞÜNÜLÜP GÖRÜŞÜLDÜ: İlk derece mahkemesince verilen karara karşı davalı sigorta şirketi vekili ile davalı ... vekili istinaf isteminde bulunmuştur.Davalı ... vekilinin ilk derece mahkemesine verdiği 26/01/2022 tarihli dilekçe ile adli yardım talebinde bulunarak istinaf harcından muaf tutulmasını istemiş, bu nedenle de istinaf dilekçesini verirken gerekli harç ve giderleri yatırmamıştır. Dairemizin 16/02/2022 tarih ve 2022/364 Esas sayılı ara kararı ile "Davalı vekili tarafından istinaf dilekçesi ile birlikte adli yardım talebinde bulunulmuş ise de 6100 sayılı HMK'nın 336/2. Maddesi uyarınca yargılama giderlerini karşılayacak durumda olmadığını gösteren mali durumuna ilişkin hiçbir belge sunulmadığı bu şekilde davacının kendisinin ve ailesinin geçimini önemli ölçüde zor duruma düşürmeksizin gereken yargılama giderlerini, kısmen veya tamamen ödeme gücünden yoksun olduğu yönünde kanaat oluşmadığı dolayısıyla 6100 sayılı HMK'nın 334. maddesi uyarınca adli yardım şartlarının oluşmadığı görülmekle adli yardım talebinin reddine dair karara 6100 sayılı HMK'nın 337/2. maddesine göre tebliğinden itibaren bir hafta içinde dilekçe vermek suretiyle itiraz etmesi halinde, dosyanın Kayseri Bölge Adliye Mahkemesi 4. Hukuk Dairesi'ne GÖNDERİLMESİNE, davacı tarafından adli yardım talebinin reddine dair kararın kesinleşmesi halinde, istinaf kanun yoluna başvuru harcı, istinaf karar harcı ve tebliğ giderlerinin HMK'nın 344. maddesine göre ikmali için dosyanın ilk derece mahkemesine GERİ ÇEVRİLMESİNE" dair karar verilmiştir.İtiraz üzerine Kayseri Bölge Adliye Mahkemesi 4. Hukuk Dairesinin 09/03/2022 tarih ve 2021/5 D.iş sayılı kararı ile "davalı ... vekilinin adli yardım talebinin ve Kayseri Bölge Adliye Mahkemesi 3. Hukuk Dairesi'nin 16/02/2022 tarih ve 2022/364 Esas sayılı ara kararına yönelik itirazının reddine" kesin olarak karar verildiği görülmüştür.Adli yardım talebi nedeniyle başvuru sırasında alınmayan istinaf yoluna başvurma harcı, istinaf karar ve ilam harcı ile istinaf giderinin davacıdan tahsili gerekmektedir.6100 sayılı HMK’nun 344. maddesinin hükmüne göre istinaf dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların hiç ödenmediği veya eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren mahkeme tarafından verilecek bir haftalı kesin süre içinde tamamlanması aksi halde başvurudan vazgeçilmiş sayılacağı hususu başvurana yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde mahkeme başvurunun yapılmamış sayılmasına karar verir.Bu durumda, davacının adli yardım isteğinin reddi nedeniyle önceden alınmayan 220,70-TL istinaf kanun yoluna başvurma harcı, 80,70-TL istinaf karar harcı ile 200,00-TL istinaf giderinin tahsili için 6100 sayılı HMK md. 344 uyarınca işlem yapılarak harç eksikliğinin tamamlanması halinde dosyanın istinaf incelenmesi için yeniden Dairemize gönderilmesi, kesin süre içinde eksiklik giderilmez ise istinaf başvurusunun yapılmamış sayılması kararı verilmesi için dosyanın mahkemesine iadesine karar verilmesi gerektiği görülmüştür.İstinaf başvuru şartlarından olan ve yukarıda ayrıntılı olarak açıklanan eksik istinaf harçlarının tamamlanması için dosyanın ilk derece mahkemesine geri çevrilmesine dair aşağıdaki şekilde karar verilmiştir.
+K A R A R : (Gerekçesi yukarıda açıklandığı üzere)
+Yukarıda belirtilen eksikliğin 6100 sayılı HMK md. 344 uyarınca giderilmesinden sonra dosyanın Dairemize yeniden gönderilmesi gerektiği anlaşıldığından, 6100 sayılı HMK'nın 352/1- ç maddesi uyarınca dosyanın mahkemesine GERİ ÇEVRİLMESİNE,
+Dair, dosya üzerinde yapılan ön inceleme sonucunda oy birliği ile KESİN olarak karar verildi. 11/03/2022
