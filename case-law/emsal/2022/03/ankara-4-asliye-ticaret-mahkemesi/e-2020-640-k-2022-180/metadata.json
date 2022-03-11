@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 4. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 4. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/640",
+  "karar_no": "2022/180",
+  "decision_date": "2022-03-11",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=795663900",
+  "source_id": "795663900",
+  "source_sha256": "7b8298c39756c6ea35bae9fecba4dee7d5a5217b7b48d70f552e7fa329781ea6",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:795663900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
