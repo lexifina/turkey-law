@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/12816 E. , 2022/3016 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Balıkesir 1. Ağır Ceza Mahkemesiyle Uşak 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nin 18/2. maddesi hükmüne göre, yerinde görülmeyen Balıkesir 1. Ağır Ceza Mahkemesinin 29/01/2021 gün ve 2021/65 E. 2021/69 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/03/2022 tarihinde oy birliğiyle karar verildi.
