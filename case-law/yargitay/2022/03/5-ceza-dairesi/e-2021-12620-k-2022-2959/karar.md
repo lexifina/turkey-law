@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/12620 E. , 2022/2959 K.
+
+"İçtihat Metni"Alacaklıyı zarara uğratmak için mevcudu eksiltme suçundan sanık ... hakkında yapılan yargılama sırasında; Balıkesir 1. İcra Ceza Mahkemesiyle İzmir 6. İcra Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Balıkesir 1. İcra Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 6. İcra Ceza Mahkemesinin 16/07/2021 gün ve 2021/156 E. 2021/355 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/03/2022 tarihinde oy birliğiyle karar verildi.
