@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2021/21789 E. , 2022/4384 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hakaret, mala zarar verme
+HÜKÜM : Beraat kararı kaldırılarak ceza verilmesine yer olmadığına (Katılan sanık ... hakkında hakaret suçu yönünden), mahkumiyet (Katılan sanık ... hakkında mala zarar verme suçu yönünden)
+
+Dosya incelenerek gereği düşünüldü:
+İlk derece mahkemesince katılan sanık ... hakkında hakaret suçundan beraat kararının verildiği, katılan sanık ... müdafiinin ve o yer Cumhuriyet savcısının istinaf talebi üzerine Gaziantep Bölge Adliye Mahkemesi 8. Ceza Dairesinin 04/11/2019 tarih ve 2019/2696 E. – 2019/1877 K. sayılı ilamı ile kaldırılarak katılan sanık ... hakkında atılı hakaret suçundan ceza verilmesine yer olmadığına dair karar verildiği belirlenmekle; katılan sanık ... hakkında hakaret suçundan, verilen kararın türü gözetildiğinde, 28.02.2019 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 7165 sayılı Kanun ile yeniden düzenlenen 5271 sayılı CMK'nın 286/2-d maddesi uyarınca, ilk defa bölge adliye mahkemesince verilen ve aynı Kanun’un 272/3. maddesi kapsamı dışında kalan mahkumiyet kararları hariç olmak üzere, ilk derece mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dahil) hapis cezasını gerektiren suçlar ve bunlara bağlı adli para cezalarına ilişkin her türlü Bölge Adliye Mahkemesi kararlarının temyizi mümkün olmadığından,
+Katılan sanık ... hakkında mala zarar verme suçundan hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-b maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, katılan sanık ... müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE, 14/03/2022 tarihinde oy birliğiyle karar verildi.
