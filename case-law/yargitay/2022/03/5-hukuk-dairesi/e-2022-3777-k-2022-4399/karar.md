@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2022/3777 E. , 2022/4399 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davada İstanbul 6. Tüketici ile Yalova 4. Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar bölge adliye mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı bölge adliye mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanun'un 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adli yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+-KARAR-
+
+Dava, devremülk sözleşmesinden cayma nedeniyle sözleşmenin feshi, verilenlerin iadesi istemine ilişkindir.
+İstanbul 6. Tüketici Mahkemesi'nce, davanın kabulüne karar verilmiş, karar davalı vekilince istinaf edilmesi üzerine İstanbul Bölge Adliye Mahkemesi 19. Hukuk Dairesi'nin 22/11/2021 tarih 2019/778 E. 2021/2099 K. sayılı kararı ile “devremülk satış sözleşmesinin feshinin koşullarının oluştuğunun anlaşılması halinde davacı üzerinde yer alan tapunun sözleşmenin feshinin doğal sonucu olarak davalıya iadesi gerekeceğinden, iadesi gereken taşınmazın Yalova ilinde yer alması nedeniyle taşınmazın aynına ilişkin davalarda taşınmazın bulunduğu yer mahkemeleri HMK'nın 12/1 maddesi gereğince kesin yetkili olduğu” gerekçesiyle ilk derece mahkemesinin kararının kaldırılmasına dosyanın yeniden yargılama yapılmak üzere ilk derece mahkemesine iadesine karar verilmiştir.
+Yeniden yapılan yargılama neticesinde İstanbul 6. Tüketici Mahkemesi'nce, davanın taşınmazın aynına yönelik olduğu, taşınmazın bulunduğu Yalova Tüketici Mahkemelerinin yetkili olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+Yalova 4. Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) Mahkemesi'nce ise, dava dilekçesi ve dosya kapsamından taşınmazın aynına ilişkin bir dava olmadığı, bu sebeple kesin yetkinin de söz konusu olmayacağı, davanın ilk açıldığı yer mahkemelerinin yetkili olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+Devremülk hakkı Kat Mülkiyeti Kanunu'nda düzenlenen taşınmazın müşterek mülkiyet payına bağlı bir haktır. Mevcut uyuşmazlığın tüketici mahkemelerinde görülmesi için davaya konu sözleşmenin resmi şekilde düzenlenmesi gerekli olmayıp, şekil şartına uyulup uyulmadığı hususunun tüketici mahkemesince tartışılarak bir karara varılması gerektiğinden, 6502 sayılı Kanun kapsamındaki uyuşmazlığın tüketici mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+28/05/2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanun'un 73/5. maddesinde tüketici davalarının tüketicinin yerleşim yerinin bağlı bulunduğu mahkemelerde de açılabileceği hükmü düzenlenmiştir.
+Somut olayda, dava taraflar arasındaki devremülk sözleşmesinin cayma hakkı kullanıldığından bahisle sözleşmenin feshi ve verilenin iadesi istemine ilişkin olup, dava dilekçesi ve dosya kapsamından taşınmazın aynına ilişkin bir dava olmadığı anlaşılmaktadır. Bu durumda uyuşmazlığın, davanın ilk açıldığı yer mahkemesi olan İstanbul 6. Tüketici Mahkemesi'nde görülüp sonuçlandırılması gerekmektedir.
+Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri ile 5235 sayılı Kanun'un 36/3. maddesi gereğince İstanbul 6. Tüketici Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 14/03/2022 gününde oybirliğiyle karar verildi.
