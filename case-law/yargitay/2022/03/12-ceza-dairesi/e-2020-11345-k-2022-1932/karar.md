@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2020/11345 E. , 2022/1932 K.
+
+"İçtihat Metni"
+Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddine
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında, ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün ''Yakalama veya Tutuklama Sonrası KYO veya Beraat Kararı Verilmesi Halinde Tazminat'' olarak yazılması mahallinde düzeltilebilir yazım yanlışlığı olarak kabul edilmiştir.
+Tazminat talebinin dayanağı olan Bursa 4. Ağır Ceza Mahkemesinin 2009/399 Esas – 2009/379 Karar sayılı ceza dosyası kapsamında, davacının uyuşturucu veya uyarıcı madde ticareti yapma suçundan 03.10.2009 – 11.12.2009 tarihleri arasında 2 ay 8 gün tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 21.12.2009 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142/2. maddesinde belirlenen yetkili ve görevli mahkemeye davanın açıldığı;
+Yerel mahkemece; 5271 sayılı Ceza Muhakemesi Kanununun 142/1. maddesine göre, koruma tedbirleri nedeniyle tazminat taleplerinin kararın kesinleştiğinin ilgilisine tebliğinden itibaren üç ay ve her halde karar veya hükümlerin kesinleşme tarihini izleyen bir yıl içinde dava konusu edilebileceği, bu kapsamda dava dosyası incelendiğinde, tazminat talebinin dayanağı olan Bursa 4. Ağır Ceza Mahkemesinin 2009/399 Esas – 2009/379 Karar sayılı ceza dava dosyasında verilen beraat hükmünün 21.12.2009 tarihinde kesinleştiği, buna karşın tazminat davasının bir yıllık hak düşürücü süreden sonra 29.12.2015 tarihinde açılmış olduğunun anlaşılması karşısında, süresinde açılmayan davanın reddine hükmedildiği anlaşılmakla,
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre;
+Davanın tümüyle reddedilmesi karşısında, yargılama sırasında kendisini vekil ile temsil ettiren davalı kurum lehine, yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücreti takdir edilmesi gerekirken, dilekçe yazım ücretine hükmedilmesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün 2. paragrafının “Yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 3.600,00 TL vekalet ücretinin davacıdan alınarak, davalı hazineye verilmesine” şeklinde değistirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün; DÜZELTİLEREK ONANMASINA, 14.03.2022 tarihinde oybirliğiyle karar verildi.
