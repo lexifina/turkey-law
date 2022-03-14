@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2021/14444 E. , 2022/4332 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtay’ca incelenmesi davalı idare vekilince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 2942 sayılı Kamulaştırma Kanunu'nun 31/b maddesi gereğince taşınmazın tapu kaydına konulan şerhin terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun davalı idare yönünden esastan reddine, davacı yönünden kabulü ile vekalet ücreti bakımından hükmün düzeltilerek yeniden esas hakkında karar verilmesine ilişkin Gaziantep Bölge Adliye Mahkemesi 6. Hukuk Dairesi’nce verilen hüküm, davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; davanın kabulüne karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1- Tapu kaydından terkin edilmesine hükmedilen şerhin yevmiye numarasının hatalı gösterilmiş olması,
+2- Dairemize aynı bölgeden intikal eden ve eldeki dava dosyası ile aynı nitelikte olduğu anlaşılan dosyalar birlikte gözetildiğinde karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 22. maddesi uyarınca uyuşmazlığın seri dava niteliğinde olduğu kabul edilerek davacı lehine hükmedilen vekalet ücreti hakkında bu kapsamda değerlendirme yapılması gerekirken yazılı şekilde vekalet ücretine hükmedilmesi,
+Doğru görülmemiştir.
+Davalı idare vekilinin temyiz itirazları doğrultusunda Gaziantep Bölge Adliye Mahkemesi 6. Hukuk Dairesi hükmünün açıklanan nedenlerle HMK’nın 371. maddesi gereğince BOZULMASINA, 14/03/2022 gününde oybirliğiyle karar verildi.
