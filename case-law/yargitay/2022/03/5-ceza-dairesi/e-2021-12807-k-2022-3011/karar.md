@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/12807 E. , 2022/3011 K.
+
+"İçtihat Metni"Kişilerin huzur ve sükununu bozma suçundan sanık ... hakkında yapılan yargılama sırasında; Nevşehir 1. Asliye Ceza Mahkemesiyle Konya 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nevşehir 1. Asliye Ceza Mahkemesinin 02/07/2021 gün ve 2021/542 E. 2021/726 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/03/2022 tarihinde oy birliğiyle karar verildi.
