@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2017/12142 E. , 2022/4123 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanunu'na aykırılık
+HÜKÜMLER : Mahkumiyet
+
+1) 2010, 2011 ve 2012 takvim yıllarında sahte fatura düzenleme suçlarından kurulan hükümlere yönelik temyiz incelemesinde;
+5237 sayılı TCK'nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun inanç ve takdiri ile incelenen dosya içeriğine göre, sanık müdafisinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Sincan Cumhuriyet Başsavcılığının 04.10.2013 tarihli iddianamesi ile mütalaa ve vergi suçu raporuna uygun olarak sanık hakkında, “2010, 2011 ve 2012 takvim yılında sahte fatura düzenleme” suçundan kamu davası açıldığı, temyize konu kararın gerekçesinde de sanığın sahte fatura düzenlediği ve bu şekilde vergi usul kanununa muhalefet suçunu işlediği kabul edilmesine karşın, hüküm bölümünde "...sahte belge düzenlemek ve kullanmak…." denilmesi,
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanmakta olan 1412 sayılı CMUK’nin 321. maddesi uyarınca hükümlerin BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 5, 9 ve 13 numaralı fıkralarındaki “...sahte belge düzenlemek ve kullanmak...” ibaresinde yer alan “ve kullanmak” ibaresinin çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+2) 2009 takvim yılında sahte fatura düzenleme suçundan kurulan hükme yönelik temyiz incelemesinde;
+Sanığa yüklenen “ 2009 takvim yılında sahte fatura düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık müdafisinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 14.03.2022 tarihinde oy birliğiyle karar verildi.
