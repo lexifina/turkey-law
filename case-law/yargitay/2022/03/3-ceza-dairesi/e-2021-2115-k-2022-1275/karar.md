@@ -1,0 +1,31 @@
+3. Ceza Dairesi 2021/2115 E. , 2022/1275 K.
+
+"İçtihat Metni"İlk Derece Mahkemesi : Kırıkkale 1. Ağır Ceza Mahkemesinin 13.02.2018 tarih ve 2017/263 - 2018/40 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma, silahlı terör örgütüne bilerek ve isteyerek yardım etme ... yönünden 26.07.2016, Sanık ... yönünden 23.09.2016, Sanık ... tönünden 03.11.2014
+Hüküm : 1- Sanıklar ..., ..., ... hakkında ayrı ayrı; 5237 sayılı Kanunun 314/2, 53,
+62/1, 58/7-9, 63, 3713 sayılı Kanunun 5/1. maddeleri
+uyarınca hükmedilen hapis cezalarına ilişkin İstinaf
+başvurularının esastan reddi
+2- Sanık ... hakkında; TCK'nın 220/7 ve
+314/3 maddesi delaletiyle TCK'nın 314/2, 220/7, 53,
+62/1, 63, 3713 sayılı Kanunun 5. maddeleri uyarınca
+hükmedilen hapis cezasına ilişkin istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanaatin oluştuğu, duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+I- Sanık ... hakkında kurulan silahlı terör örgütüne üye olma suçundan verilen mahkumiyet hükmüne yönelik yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık ... ve müdafiinin temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA,
+II- Sanık ... hakkında kurulan silahlı terör örgütüne bilerek ve isteyerek yardım etme suçundan verilen mahkumiyet hükmüne yönelik yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+1- Sanık hakkında belirlenen temel cezanın, suçun niteliği gereği artırılırken artırım oranı doğru yapıldığı halde uygulama maddesinin 3713 sayılı Kanunun 5/1 maddesi yerine 3713 sayılı Kanunun 5. maddesi olarak gösterilmesi suretiyle CMK'nın 232/6. maddesine muhalefet edilmesi,
+2- Silahlı terör örgütüne yardım etme suçundan hüküm kurulan suç tarihinin yardım niteliğindeki en son eylem tarihi olan 03.11.2014 olarak yazılmaması,
+3- Sanık hakkında silahlı terör örgütüne bilerek ve isteyerek yardım etme suçundan mahkumiyet hükmü kurulmasına rağmen ilk derece mahkemesi gerekçeli kararında suçun silahlı terör örgütüne üye olma ve anayasal düzeni ortadan kaldırmaya teşebbüs etme olarak gösterilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların CMK’nın 303/1-c. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hükmün üçüncü maddesindeki “3713 sayılı TMK’nun 5. maddesi” ibaresinin çıkarılarak yerine “3713 sayılı TMK’nun 5/1. maddesi” ibaresinin yazılması, suç tarihinin ilk derece mahkemesi ve bölge adliye mahkemesi gerekçeli karar başlığında “03.11.2014” olarak yazılması ve ilk derece mahkemesi gerekçeli karar başlığında bulunan suçlara “silahlı terör örgütüne bilerek ve isteyerek yardım etme” suçunun eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+III- Sanıklar ... ve ... hakkında kurulan silahlı terör örgütüne üye olma suçundan verilen mahkumiyet hükümlerine yönelik yapılan incelemede;
+1- Sanık ... yönünden;
+İstinaf aşamasında dosyaya geldiği anlaşılan Ankara Cumhuriyet Başsavcılığı Anayasal Düzene Karşı İşlenen Suçlar Soruşturma Bürosunun 18.04.2017 tarih ve 2017/68532 sayılı soruşturması kapsamında ele geçirilen FETÖ/PDY emniyet mahrem yapılanmasına ilişkin dijital verilerin incelenmesi sonucunda düzenlenen veri inceleme raporunun ve istinaf aşamasından sonra dosya içerisine geldiği ve sanık hakkında beyanda bulunduğu anlaşılan Osman Hoşaf isimli şahsın beyanlarının CMK'nın 217. maddesi gereğince duruşmada sanık ve müdafiine okunup diyeceklerinin sorulması, gerekirse Osman Hoşaf’ın duruşmada tanık olarak dinlenmesinin sağlanması ve ayrıca UYAP'ta bulunan Örgütlü Suçlar Bilgi havuzunun da kontrol edilip sanık hakkında bilgi veya beyan olup olmadığı araştırılması, var ise istenerek duruşmada 5271 sayılı CMK'nın 217. maddesi gereğince okunmasından sonra sonucuna göre hukuki durumunun tayin ve takdir edilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+2- Sanık ... yönünden;
+Sanığın hükümden sonra temyiz aşamasında 21.05.2021 tarihinde vefat ettiğine ilişkin UYAP ortamından alınan nüfus kaydı araştırılarak sonucuna göre bir karar verilmesinde zorunluluk bulunması,
+Kanuna aykırı, sanıklar ... ve ... müdafiilerinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan CMK'nın 302/2. maddesi uyarınca hükümlerin BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Kırıkkale 1. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.03.2022 tarihinde oybirliğiyle karar verildi.
