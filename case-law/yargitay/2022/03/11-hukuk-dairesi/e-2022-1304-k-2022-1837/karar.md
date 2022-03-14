@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2022/1304 E. , 2022/1837 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 20. HUKUK DAİRESİ
+
+TÜRK MİLLETİ ADINA
+Taraflar arasında görülen davada Ankara 2. Fikri ve Sınaî Haklar Hukuk Mahkemesince verilen 27.11.2019 tarih ve 2017/457 E- 2019/512 K. sayılı kararın davalı ... Genel Müdürlüğü vekili tarafından istinaf edilmesi üzerine, istinaf isteminin kabulüne dair Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nce verilen 04.11.2021 tarih ve 2020/310 E- 2021/1395 K. sayılı kararın Yargıtay'ca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava, FSEK kapsamında 73.800,00 TL telif tazminatının davalılardan tahsili talebine ilişkindir. Bölge Adliye Mahkemesi karar tarihi olan 04.11.2021 itibariyle Bölge Adliye Mahkemesi temyiz kesinlik sınırı 78.630,00 TL olup bu meblağın altında kalan hükümlerin 6100 sayılı HMK'nın 362/1-a. bendi uyarınca kesin nitelikte olduğu, mahkemece davanın kısmen kabülü ile 13.500,00 TL tazminatın davalılardan tahsiline karar verildiği, davacı taraf için reddedilen 60.300,00 TL’nin temyiz sınırı altında kaldığı anlaşılmaktadır. 6100 sayılı HMK'nın 366. maddesi delaletiyle kıyasen uygulanması gereken aynı Kanunun 346/2. maddesi hükmü uyarınca, kesin olan kararların temyiz istemleri hakkında Bölge Adliye Mahkemesince bir karar verilmesi gerekmekle birlikte, Yargıtay tarafından da bu yolda karar verilebileceğinden, davacı vekilinin temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin miktar yönünden REDDİNE, işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine gönderilmesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, ödediği peşin temyiz harcının isteği halinde temyiz eden davacıya iadesine, 14/03/2022 tarihinde oybirliğiyle karar verildi.
