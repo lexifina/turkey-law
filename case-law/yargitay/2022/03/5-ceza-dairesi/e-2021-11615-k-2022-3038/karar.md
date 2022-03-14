@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11615 E. , 2022/3038 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 42. Asliye Ceza Mahkemesi, Dereli Asliye Ceza Mahkemesi ve İstanbul 33. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 42. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Dereli Asliye Ceza Mahkemesinin 05/03/2020 gün ve 2020/39 E. 2020/92 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/03/2022 tarihinde oy birliğiyle karar verildi.
