@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/12785 E. , 2022/3007 K.
+
+"İçtihat Metni"Kaybolmuş veya hata sonucu ele geçmiş eşya üzerinde tasarruf suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 2. Asliye Ceza Mahkemesiyle Şanlıurfa 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 2. Asliye Ceza Mahkemesinin 08/04/2021 gün ve 2021/476 E. 2021/579 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/03/2022 tarihinde oy birliğiyle karar verildi.
