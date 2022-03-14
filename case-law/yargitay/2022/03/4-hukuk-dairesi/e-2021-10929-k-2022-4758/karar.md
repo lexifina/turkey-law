@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/10929 E. , 2022/4758 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti'nce başvurunun kısmen kabulüne dair verilen karara karşı davacı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 23/04/2018 tarih 2018/İHK-3039 sayılı itirazın kabulü ile başvurunun kabulüne dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Davacı vekili, davacının yolcu olarak bulunduğu ve davalı nezdinde zorunlu mali mesuliyet sigorta poliçesi olan aracın yaptığı tek taraflı kazada davacının yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.001 TL sürekli işgöremezlik tazminatının temerrüt tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile talebini 150.000 TL’ye yükseltmiştir.
+Davalı vekili, talebin reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, iddia, savunma ve toplanan kanıtlara göre; başvurunun kabulü ile 83.310,00 TL sürekli işgöremezlik tazminatının 14/07/2017 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiş, anılan karara karşı davacı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince davacının itirazının kabulüne, kararın kaldırılmasına, başvurunun kabulü ile 150.000 TL sürekli işgöremezlik tazminatının 14/07/2017 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiştir. Karar, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan kararın ONANMASINA ve aşağıda dökümü yazılı 7.685,38 TL kalan onama harcının temyiz eden davalıdan alınmasına 14/03/2022 gününde oybirliğiyle karar verildi.
