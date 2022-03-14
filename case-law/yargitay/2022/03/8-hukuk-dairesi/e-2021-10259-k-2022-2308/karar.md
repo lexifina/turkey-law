@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/10259 E. , 2022/2308 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi . Hukuk Dairesi
+DAVA TÜRÜ: Tapu İptali Ve Tescil
+
+Taraflar arasında ... . Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hükme karşı davalı Hazine vekili tarafından istinaf kanun yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi .... Hukuk Dairesince, istinaf başvurusunun esastan reddine karar verilmiş, bu kez davalı Hazine vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... İdaresi vekili 23.05.2017 havale tarihli dava dilekçesiyle; ... ili Merkez ilçesi ... Köyü çalışma alanında bulunan 127 ada 21 parsel sayılı 1.969,76 metrekare yüzölçümündeki taşınmazın tarla vasfıyla davalılar adına tapuda kayıtlı olduğunu, taşınmazın kesinleşen orman kadastrosu, öncesi ve eylemli durumu itibariyle orman sayılan yerlerden olduğunu ileri sürerek, tapu kaydının iptali ile orman vasfıyla Hazine adına tesciline, beyanlar hanesindeki şerhlerin terkinine karar verilmesi istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın kabulüne, çekişmeli taşınmazın tamamının tapu kaydının iptali ile orman vasfıyla Hazine adına tesciline, tapu kaydında yer alan takyidatların karar kesinleştiğinde kaldırılmasına karar verilmiş, hüküm davalı Hazine vekili tarafından istinaf edilmekle Adliye Mahkemesince, istinaf talebinin esastan reddine karar verilmiş ve ... bu karar, davalı Hazine vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirilmesine göre yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, harçtan muaf olduğundan Hazineden harç alınmasına yer olmadığına, 14.03.2022 tarihinde oy birliğiyle karar verildi.
