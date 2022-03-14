@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2020/11658 E. , 2022/1883 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Davalı vekilinin temyiz isteminin incelenmesinde;
+Karar tarihi itibariyle temyiz kesinlik sınırının 2.190,00 TL olduğu ve 2911 sayılı Kanuna muhalefet suçundan 15.03.2015 tarihinde 1 gün gözaltında kalan davacı lehine hükmedilen tazminat miktarının 150,00 TL olması nedeniyle hükmün davalı açısından kesin olduğu görülmekle;
+Davalı vekilinin temyizinin katılma yolu ile yapılmadığı dikkate alınarak, 6100 sayılı HMK’nın geçici 3. maddesi uyarınca halen uygulanmakta olan ve 21.07.2004 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 2. maddesi ile değişik HUMK’un 427. ve ek 4. maddelerindeki temyiz sınırı ve hükmolunan tazminat miktarına göre hükmün kesin olması nedeniyle davalı vekilinin temyiz isteminin 1086 sayılı HUMK’un 432. maddesi gereğince isteme uygun olarak REDDİNE,
+2- Davacı vekilinin temyiz isteminin incelenmesine gelince;
+Tazminat talebinin dayanağı olan ... 4. Çocuk Mahkemesinin 2015239/288 Esas – 2015/642 Karar sayılı ceza dosyası kapsamında, davacının 2911 sayılı Kanuna muhalefet suçundan 15.03.2015 tarihleri arasında 1 gün gözaltında kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 07.12.2015 tarihinde kesinleştiği, gözaltı tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 5.000,00 TL manevi tazminatın gözaltı tarihinden işleyecek yasal faiz talebine ilişkin söz konusu davada, yerel mahkemece 150,00 TL manevi tazminatın gözaltı tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmesinde herhangi bir isabetsizlik görülmemiştir.
+Gerekçeli karar başlığında dava türü olarak “koruma tedbirleri nedeniyle tazminat” yerine “Haksız gözaltı nedeniyle tazminat” olarak yazılması ve “21.04.2016” olan karar tarihinin “22.04.2016” olarak yazılması mahallinde düzeltilebilir yazım hatası olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin usul ve yasaya aykırı karar verildiğine ve sair tüm temyiz itirazlarına, davalı vekilinin verilen tazminat miktarının fahiş olduğuna, usul ve yasaya aykırı karar verildiğine ve sair tüm temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 14.03.2022 tarihinde oybirliğiyle karar verildi.
