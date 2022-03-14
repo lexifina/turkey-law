@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11369 E. , 2022/3034 K.
+
+"İçtihat Metni"Kişisel verileri hukuka aykırı olarak verme veya ele geçirme ve hakaret suçlarından sanık ... hakkında yapılan yargılama sırasında; Trabzon 3. Asliye Ceza Mahkemesiyle Erzincan 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Erzincan 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Trabzon 3. Asliye Ceza Mahkemesinin 26/02/2021 gün ve 2021/119 E. 2021/187 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/03/2022 tarihinde oy birliğiyle karar verildi.
