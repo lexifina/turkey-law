@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/6219 E. , 2022/2019 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar Tarihi : 01/03/2016
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 223/2-e. maddesi uyarınca beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık sürücü ...'nin, olay günü trafik ekiplerince durdurulması üzerine yapılan rutin alkol kontrolünde alkolmetre ile yapılan ölçümde 1.09 promil alkollü bulunduğuna dair alkol tespit tutanağı dosya içerisinde mevcut bulunmakla kolluk ekiplerince yapılan ölçüm saatinden yaklaşık yetmiş dakika kadar sonra Beykoz Devlet Hastanesinde üroloji uzmanı hekim tarafından yapılan muayenesi üzerine doktor raporu ile alkolmetreyle yapılan ölçüm sonucu 0.80 promil alkollü olduğunun tespit edilmesi ve Adli Tıp Kurumu Beşinci Adli Tıp İhtisas Kurulunun 14/12/2015 tarihli raporu ile hastanede yapılan ölçüm temel alındığında kontrol anında yaklaşık 0.97 promil alkollü olacağının belirtilmesi karşısında, 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Kanunun 19. maddesi ile değişik 2918 sayılı Karayolları Trafik Kanununun “1.00 promilin üzerinde alkollü olduğu tespit edilen sürücüler hakkında ayrıca Türk Ceza Kanununun 179. maddesinin üçüncü fıkrası hükümleri uygulanır.” şeklindeki 48/6. maddesine göre 100 promilin üzerinde alkol veya uyuşturucu madde alınması sonrası araç kullanılmasının atılı suçun oluşması için yeterli olduğu anlaşılmakla; kontrol anında 100 promilin altında alkollü bulunan sanık hakkında atılı suçun yasal unsurlarının oluşmadığı göz önüne alınarak,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet savcısının, sanık üzerine atılı suçun unsurlarının oluştuğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 15/03/2022 tarihinde oybirliğiyle karar verildi.
