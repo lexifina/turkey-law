@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/26940 E. , 2022/5031 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : İlk derece hükmünün kaldırılarak sanık hakkında beraat
+
+Bölge Adliye mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında iş yerinde ele geçirilen 7200 dal doldurulmuş makaron, 74 kutu boş makaron, 1 kg lık paketler halinde toplam 20 kg bandrollü kıyılmış tütün, 125'er gr ağırlığında 168 adet ... ibareli bandrolsüz nargile tütünü nedeniyle 5607 sayılı Yasaya muhalefet suçundan kamu davası açılmış olup, ilk derece mahkemesi tarafından alınan 12/12/2018 tarihli bilirkişi raporunda; doldurulmuş makaronlarda kullanılan makaron ve kıyılmış tütünlerin yerli olduğu, ... ibareli paketlerdeki ürünün nargile tütünü değil de bitkisel nargile melası olup yerli olduğu belirtilmekle birlikte dava konusu 74 kutu boş makaron ve 20 kg bandrollü kıyılmış tütüne ilişkin görüş içermediği gözetilerek, dava konusu 74 kutu boş makaron ve 20 kg bandrollü kıyılmış tütün yönüyle eşyaların menşei ve bandrollerin sahte olup olmadığı hususunda ek bilirkişi raporu alınarak sonucuna göre sanığın hukuki durumunun tespiti gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5271 sayılı CMK'nun 302/2. maddesi gereğince BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın ... Bölge Adliye Mahkemesi 10. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 15/03/2022 tarihinde oy birliğiyle karar verildi.
