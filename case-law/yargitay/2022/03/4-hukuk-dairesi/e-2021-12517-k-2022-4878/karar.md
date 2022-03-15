@@ -1,0 +1,15 @@
+4. Hukuk Dairesi 2021/12517 E. , 2022/4878 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasında itiraz hakem heyetince verilen kararın davacı vekili tarafından süresi içinde temyizi istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Davacı vekili; 25/11/2019 tarihinde, karşı tarafa (davalıya) trafik sigortalı araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada davacının yaralandığını ve malul kaldığını açıklayıp maddi tazminatın tahsiline karar verilmesini talep etmiştir.
+Karşı taraf(davalı) vekili, başvurunun reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kabulüne karar verilmiş, anılan karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince davalı vekilinin itirazının kısmen kabulü, başvurunun usulden reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan bedensel zarara dayalı işgöremezlik tazminatı istemine ilişkindir.
+Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının usulüne uygun şekilde belirlenmesi gerekmektedir.
+Somut olayda; kaza neticesinde davacının maruz kaldığı yaralanmaya ilişkin olarak Karadeniz Teknik Üniversitesi Adli Tıp Ana Bilim Dalı Başkanlığı'nın 08/05/2020 tarihli raporunda davacının kaza nedeniyle oluşan maluliyeti % 8 olarak belirlenmiştir. Anılan bu raporun tanziminde Erişkinler İçin Engellik Değerlendirmesi Hakkında Yönetmelik'e göre belirleme yapıldığı görülmekte olup, raporun kaza tarihi itibariyle yürürlükte olan yönetmelik'e uygun olduğu açıktır.
+İtiraz Hakem Heyeti tarafından; davacının davalıya başvuru sırasında 10/01/2020 tarihli maluliyet raporunun, kazayla illiyet bağı kurularak düzenlendiğini, kaza tarihinden 40 gün sonra alınan raporda, davacının boyunda düzleşme, baş ve boyun bölgesindeki şikayetler dikkate alındığı,boyunda düzleşme günlük yaşam koşullarında her insanda olabileceği, mutlaka travmaya bağlı olmadığı bilinen gerçek olduğu, bu nedenle maluliyetin kaza ile illiyet bağı kurulmadığından ve genel şartlara göre ibrazı zorunlu belgelerle başvuru yapılmadığı gerekçesiyle başvurunun usulden reddine karar verilmiştir.
+Açıklanan maddi vakıalar karşısında; 08/05/2020 tarihli maluliyet raporunun kaza tarihinde yürürlükte olan yönetmelik hükümleri ile ekindeki cetvellere uygun biçimde, konusunda uzman doktor bilirkişi heyeti tarafından ve kazadaki yaralanma ile maluliyet arasındaki illiyet bağı da kurularak düzenlendiği, karara esas alınabilir bir rapor olduğu gözetilmek suretiyle inceleme yapılması gerekirken, yanılgılı değerlendirmeyle, davanın usulden reddine karar verilmesi bozmayı gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 15.03.2022 gününde oybirliğiyle karar verildi.
