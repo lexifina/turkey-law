@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2021/1827 E. , 2022/1323 K.
+
+"İçtihat Metni"İlk Derece Mahkemesi : Cizre 2. Ağır Ceza Mahkemesinin14.06.2019 tarih ve 2018/201 - 2019/198 sayılı kararı
+Suç : Devletin birliğini ve ülke bütünlüğünü bozma, Kişiyi hürriyetinden yoksun kılma, kişinin yerine getirdiği kamu görevi nedeniyle kasten öldürmeye teşebbüs
+Hüküm: 1-Sanığın TCK'nın 302/1, 3713 sayılı Kanunun 5/1, TCK'nın 53, 58/9, 63 maddeleri gereğince mahkumiyetine dair istinaf başvurusunun esastan reddi
+2-Sanığın, TCK'nın 109/2, 109/3-a,c, 3713 sayılı Kanunun 5/1, TCK'nın 53, 58/9 maddeleri gereğince mahkumiyetine dair istinaf başvurusunun esastan reddi
+3-Sanığın, TCK'nın 82/1-g, 3713 sayılı Kanunun 5/1, TCK'nın 53, 58/9 maddeleri gereğince mahkumiyetine dair istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+I-Sanık hakkında devletin birliğini ve ülke bütünlüğünü bozma suçundan kurulan hükmün incelenmesinde;
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın üyesi bulunduğu silahlı terör örgütünün Devletin birliğini bozma ve ülke topraklarından bir kısmını Devlet idaresinden ayırma amacına yönelik olarak vahamet arz eden olayı gerçekleştirdiği, sübutu kabul olunan eyleminin amaç suçun işlenilmesi doğrultusundaki örgütsel bağlılık ile ülke genelindeki organik bütünlüğüne göre amacı gerçekleştirme tehlikesi yaratabilecek nitelikte olduğu belirlenip kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş; yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle devletin birliğini ve ülke bütünlüğünü bozma suçuna ilişkin verilen hükmün ONANMASINA,
+II-Sanık hakkında kişiyi hürriyetinden yoksun kılma ve kasten öldürmeye teşebbüs suçlarından kurulan hükümlerin incelenmesinde;
+Anılan bölgede bizzat silahlı çatışmaya katıldığı ya da somut olarak hangi kişi ya da kişileri hürriyetinden yoksun kıldığı kanıtlanamayan sanığın, müsnet suçlardan beraatine karar verilmesi gerekirken yetersiz gerekçeyle yazılı şekilde mahkumiyetine hükmolunması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan bu sebepten dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Cizre 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Gaziantep Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE 15.03.2022 tarihinde oybirliğiyle karar verildi.
