@@ -1,0 +1,26 @@
+Danıştay 5. Daire Başkanlığı 2020/2368 E. , 2022/1043 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2020/2368
+Karar No : 2022/1043
+
+Temyiz Eden (Davacı) : …adına vasisi …
+Vekili : Av. …
+Karşı Taraf (Davalı) : …Bakanlığı / …
+Vekili : Av. …
+İstemin Özeti : Davalı idare bünyesinde öğretmen olarak görev yapmakta iken 672 sayılı Kanun Hükmünde Kararname eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacının, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine dair …tarih ve …sayılı işlemin iptali ile bu işlem nedeniyle yoksun kaldığı tüm özlük haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan davanın reddine ilişkin …İdare Mahkemesinin …tarih ve E:…, K:…sayılı kararına karşı davacı tarafından yapılan istinaf başvurusunun reddi; davalı idare tarafından vekalet ücreti yönünden yapılan istinaf başvurusunun açıklamalı olarak reddi yolunda verilen …Bölge İdare Mahkemesi …İdare Dava Dairesinin …tarih ve E:…, K:…sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Hiçbir terör örgütüyle bağlantısının bulunmadığı, masumiyet karinesinin ihlal edildiği, hakkında terör örgütleriyle iltisak ve irtibatını ortaya koyan hiçbir somut delil bulunmadığı, 672 sayılı Kanun Hükmünde Kararname'nin Anayasa'ya aykırı olduğu ve bu nedenle itiraz yoluyla Anayasa Mahkemesine başvuruda bulunulması gerektiği, Bölge İdare Mahkemesi kararının usul ve yasaya aykırı olduğu iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Bölge İdare Mahkemesi kararının usul ve yasaya uygun olduğu, davacının temyiz iddialarının 2577 sayılı Kanun'un 49. maddesinde sayılan sebeplerden hiçbirisine uymadığı belirtilerek temyiz isteminin reddi ile Bölge İdare Mahkemesi kararının onanması gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : …
+Düşüncesi : İdare Dava Dairesi kararının gerekçe eklenmek suretiyle onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, davacının Anayasa'ya aykırılık iddiası ciddi görülmeyerek gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin varlığı halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirisine uymamaktadır.
+Bununla birlikte, davacı hakkında yürütülen ceza yargılaması neticesinde verilen ve …Ceza Dairesinin …tarih ve E:…, K:…sayılı kararıyla onanmak suretiyle kesinleşen …Bölge Adliye Mahkemesi …Ceza Dairesinin …tarih ve E:…, K:…sayılı kararında yer alan; "...Sanığın adına kayıtlı ve kullanımında olan …nolu GSM hattı ile …ID numarası, "…" kullanıcı adı, "…." şifresi ile ByLock sunucuları/sistemlerine dahil olduğu, ByLock kullanım detay kayıtlarına ait kullanım istatistiklerine göre …ID nolu kullanıcı olan sanık …'nin mesaj alma ve gönderme, mail alma ile sesli arama gibi aktif kullanımları bulunduğu, roster kayıtlarına göre kullanıcı bilgileri belirlenen Ç.D., Z.Y., Z.E., K.Ş., İ.K. ve ID numaraları belirlenip kimlikleri belirlenemeyen bir çok şahıs ile ByLock programı içerisinden irtibatlı olduğu, …ID numarasının kişilerinde ekli olan kullanıcılardan tespiti yapılan üç kişinin de sanık gibi …İli …İlçe Milli Eğitim Müdürlüğünde öğretmen olarak görevli oldukları, …ID numarasını diğer kullanıcıların …, …, …, …şeklinde rehberlerine kaydettikleri, anılan tespitlere ilişkin kayıtlar üzerinde adli bilişim uzmanı tarafından hazırlanan 29/06/2017 tarihli bilirkişi raporunda da, Bylock sunucuları ile yapılan bağlantıların belirtilen telefon numarasıyla, gerçekleştirilen iletişimin ve hattın kullanıcısının sanık olduğunun ayrıntılı biçimde açıklandığı, sanığın ByLock uygulamasına gizliliği sağlamak için haberleşme amacıyla kullandığı gerek Emniyet Genel Müdürlüğü KOM Dairesi Başkanlığı tarafından ve gerekse Bilgi Teknolojileri ve İletişim Kurumu Başkanlığı tarafından yapılan tespitlerle şüpheden uzak ve kesin kanaata ulaştıracak biçimde belirlendiği, sanığın kullanımında olduğunu ikrar ettiği …numaralı GSM hattının sanık dışında bir başkası tarafından kullanılma olanağının da bulunmadığı..." tespitleri, bakılmakta olan dava dosyasında yer alan diğer tespitler ile birlikte değerlendirildiğinde, davacının FETÖ/PDY ile iltisak ve irtibatının bulunduğu sonucuna varılmıştır.
+Açıklanan nedenlerle, …Bölge İdare Mahkemesi …İdare Dava Dairesinin yukarıda belirtilen kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 15/03/2022 tarihinde oybirliğiyle kesin olarak karar verildi.
