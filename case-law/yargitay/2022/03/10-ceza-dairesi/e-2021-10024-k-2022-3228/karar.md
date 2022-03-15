@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2021/10024 E. , 2022/3228 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+7201 sayılı Tebligat Kanunu'nun 10/2. maddesinde; “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” düzenlemesi ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsendiği dikkate alındığında; somut olayda kamu davasının açılmasının ertelenmesi kararının öncelikle bilinen en son adrese, MERNİS adresi olduğu belirtilmeksizin, Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanunun 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından tebligata Tebligat Kanunu'nun 23/1-8 ve Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, Tebligat Kanunu'nun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği, somut olayda, kamu davasının açılmasının ertelenmesi kararının şüphelinin MERNİS adresine doğrudan Tebligat Kanunu’nun 21/2. maddesine göre tebliğ edilmesi nedeniyle tebligatın usule aykırı şekilde yapılmış olduğu, kararın usulüne uygun olarak tebliğ edilmemesi nedeniyle kesinleşmediğinden beş yıllık erteleme süresinin işlemeye başlamayacağı ve denetimli serbestlik tedbirinin ihlal edildiğinden bahisle sanık hakkında kamu davası açılamayacağı, bu nedenle sanık hakkında açılan kamu davasında kovuşturma şartı bulunmadığından durma kararı verilmesi gerektiği gözetilmesi gerekirken eksik araştırma ile hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, 15/03/2022 tarihinde oy birliği ile karar verildi.
