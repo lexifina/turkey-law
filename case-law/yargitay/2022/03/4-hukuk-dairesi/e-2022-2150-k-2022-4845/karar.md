@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2022/2150 E. , 2022/4845 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+1-Davalı ... Sigorta A.Ş. vekili tarafından temyiz dilekçesi yasal sürede verildiği halde, temyiz karar harcının eksik yatırıldığı ve temyiz dilekçesinin temyiz defterine kaydedildiği; davalı vekiline eksik harcın bir haftalık kesin sürede yatırılması, aksi halde temyiz isteminden vazgeçilmiş sayılacağı ihtarını içeren muhtıranın tebliğ edildiği; davalı vekilinin muhtıra ile verilen kesin sürede eksik harcı tamamlamadığı görülmektedir.
+6100 sayılı HMK'nın 344. maddesinde öngörülen eksik harç ödenmesi ile ilgili işlemin uygulanmasına rağmen, davalı vekilinin bir haftalık kesin sürede eksik temyiz karar harcını yatırmamış olması karşısında; davalı vekilinin temyiz isteminin reddi yönünde mahkemece bir karar verilebileceği gibi 01/06/1990 gün ve 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca, Yargıtayca da bu yolda karar verilebileceğinden, davalı vekilinin, kesin sürede eksik temyiz karar harcını ikmal etmemiş olması nedeniyle temyiz isteminin reddi gerekmiştir.
+2-5684 sayılı Sigortacılık Yasasının 30/12. maddesi gereği sigorta tahkim komisyonlarının 40.000 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01/06/1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir. Hakem Heyetince 12.017,00 TL'nin davalı ...Ş.'den tahsiline karar vermiştir. Bu sebeple karar kesin niteliktedir. Davalı ...Ş. vekilinin temyiz isteminin miktar yönünden reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... Sigorta A.Ş.'nin, (2) numaralı bentte açıklanan nedenlerle davalı ...Ş. vekilinin temyiz isteminin REDDİNE, peşin alınan harcın istek halinde temyiz eden davalılara geri verilmesine 15/03/2022 gününde oybirliğiyle karar verildi.
