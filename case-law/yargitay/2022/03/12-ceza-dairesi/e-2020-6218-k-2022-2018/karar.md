@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/6218 E. , 2022/2018 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Her ne dosya içeriğinde mevcut bulunan kaza tespit tutanağında olay tarihi 22/07/2015 olarak gösterilmişse de olay günü kolluk tarafından alınan ifade tarihinin ve sanığın muayenesi için hastaneye sevki üzerine düzenlenen doktor raporunun tarihinin 23/07/2015 olduğu dikkate alındığında, olay tarihinin 23/07/2015 tarihi yerine sehven 22/07/2015 şeklinde yazılması yerinde düzeltilebilir maddi yazım hatası olarak kabul edilerek yapılan inceleme;
+Sanık sürücünün olay tarihinde gerçekleştirdiği tek taraflı trafik kazası sonrası kolluk ekibi tarafından muayenesi için hastaneye sevki üzerine düzenlenen Karasu Devlet Hastanesinin 23/07/2022 tarihli doktor raporunda 0.89 promil alkollü olduğu tespit edilen kişinin adına rapor düzenlenen 01/08/1962 doğumlu İbrahim Şekeroğlu olduğu, kolluk tarafından alınan olay tarihli ifadenin de 01/08/1962 doğumlu İbrahim Şekeroğlu'na ait olduğu ancak iddianamenin sehven 06/04/1987 doğumlu ... hakkında düzenlendiği ve davanın asıl muhatabı haricinde yanılgı sonucu 1987 doğumlu sanık ... hakkında açıldığı, esas mahkemesinin sanık üzerine atılı suçun sanık tarafından işlenmediğinin sabit olması nedeni ile sanık hakkında beraat kararı verdiği ve 01/08/1962 doğumlu atılı suçun faili olan İbrahim Şekeroğlu hakkında suç duyurusunda bulunduğu anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet savcısının açılacak kamu davasının sanık hakkındaki kamu davası ile birleştirilerek sanıkların hukuki durumlarının birlikte takdir edilmesi gerektiğine ilişkin temyiz itirazının reddi ile hükmün isteme uygun olarak ONANMASINA,15/03/2022 tarihinde oybirliğiyle karar verildi.
+
+..
