@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2021/5799 E. , 2022/2313 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL BÖLGE ADLİYE MAHKEMESİ 19. HUKUK DAİRESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen alacak ve birleşen itirazın iptali davasında asıl davanın reddi ile birleşen davanın kabulüne dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davacı, birleşen dosya davalısı ...'ın istinaf talebinin kısmen kabulü ile ilk derece mahkemesi kararının kaldırılarak esas hakkında yeniden hüküm kurulmasına yönelik olarak verilen karar, asıl davada davacı vekili tarafından duruşmalı, asıl davada davalı vekili tarafından duruşmasız olarak temyiz edilmekle; duruşma günü olarak belirlenen 15/03/2022 tarihinde davacı/karşı davalı ... vekili Av. ... ... ile asıl davada davalı vekili Av. ... geldiler. Başka gelen olmadı. Açık duruşmaya başlandı ve hazır bulunan vekillerin sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat 14.00'e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle temyiz olunan bölge adliye mahkemesi kararında yazılı gerekçelere göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan bölge adliye mahkemesi kararının 6100 sayılı HMK’nın 370/1. maddesi uyarınca ONANMASINA, 3.815 TL Yargıtay duruşması vekalet ücretinin yekdiğerinden alınıp yekdiğerine verilmesine, 21,40 TL bakiye temyiz harcının temyiz eden davacıya, 2.527,50 TL bakiye temyiz harcının temyiz eden davalıya yükletilmesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 15/03/2022 tarihinde oy birliği ile karar verildi.
