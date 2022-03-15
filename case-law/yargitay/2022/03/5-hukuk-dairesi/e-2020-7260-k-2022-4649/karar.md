@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2020/7260 E. , 2022/4649 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın Yargıtay’ca incelenmesi taraf vekillerince istenilmiş, davalı ... vd. vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 15/03/20222 günü temyiz eden davacı idare vekili ile davalı ... vd. vekilinin yüzlerine karşı, usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden bir kısım davalılar vekillerinin ve davalı asillerin yokluklarında duruşmaya başlanarak gelen vekillerin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+
+Dava, 6830 sayılı Kanunu'nun 17. maddesi uyarınca tescil istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak davanın kabulüne karar verilmiş; hüküm, davacı idare ve bir kısım davalılar vekillerince temyiz edilmiştir.
+Davacı idare vekilinin tüm, bir kısım davalılar vekillerinin aşağıdaki bent kapsamı dışında kalan sair temyiz itirazları yerinde değildir. Şöyle ki;
+Kamulaştırılan taşınmazın 17. maddeye göre kamulaştırmayı yapan idare adına tesciline karar verilebilmesi için kamulaştırma işleminin usulüne uygun olarak tebliğ edilmesi ile birlikte, takdir edilen kamulaştırma bedelinin ve varsa arttırılan bedelin tamamının bankaya yatırılmış olması ve malikin bankaya müracaatında hiç bir kısıtlamaya tabi olmadan çekilebilmesi gerekir.
+Dosyada bulunan bilgi ve belgelere göre Denizli İli, Merkezefendi İlçesi, Değirmenönü Mahallesi, 321 ada, 23 parsel sayılı taşınmazın Denizli İl İdare Kurulu'nun 23.08.1973 tarih ve 1973/1448 sayılı kamu yararı kararı uyarınca kamulaştırılmasına karar verildiği, kamulaştırma tarihinde hissedar olan muris ...’ye, kamulaştırma işleminin 30.01.1974 tarihinde bizzat kendisine tebliğ edilmiş ise de, dosyada mevcut 58. Er Eğitim Tümen Saymanlığı'nın yazısında dava konusu taşınmaza ilişkin tapu maliki muris adına kamulaştırma bedelinin şartlı olarak ikinci bir işâre kadar ödeme yapılmamak kaydı ile bankaya yatırılmış olduğu anlaşıldığından, kesinleşmiş bir kamulaştırma işleminin varlığından söz edilemeyeceğinden davanın reddine karar verilmesi gerekirken, eksik inceleme ile davanın kabulüne karar verilmesi,
+Doğru görülmemiştir.
+Bir kısım davalılar vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle HUMK’un 428. maddesi gereğince BOZULMASINA, davacı idare harçtan muaf olduğundan harç alınmasına yer olmadığına, bir kısım davalılardan peşin alınan temyiz harcının istenildiğinde iadesine, temyiz eden davalı ... vd. yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 3.815,00-TL vekalet ücretinin karşı tarafa yükletilmesine, 15/03/2022 gününde oybirliğiyle karar verildi.
