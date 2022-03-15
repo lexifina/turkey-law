@@ -1,0 +1,46 @@
+T.C. ADANA 3. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: 2022/191 Esas - 2022/241
+T Ü R K M İ L L E T İ A D I N A
+
+T.C.
+ADANA
+3. ASLİYE TİCARET MAHKEMESİ
+
+K A R A R
+
+ESAS NO : 2022/191 Esas
+KARAR NO : 2022/241
+BAŞKAN : ...
+ÜYE : ...
+ÜYE : ...
+KATİP : ...
+DAVACI : ... Anonim Şirketi - ...
+VEKİLİ : ... - ...
+DAVALILAR : 1- ... - ...
+2- ... - ...
+3- ... Limited Şirketi - ...
+DAVA : İtirazın İptali (Kefalet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 14/03/2022
+KARAR TARİHİ: 15/03/2022
+KARAR YAZIM
+TARİHİ : ...
+I- DAVA
+Davacı vekili 14/03/2022 tarihli dilekçe ile davalı taraf aleyhine icra takibine yapılan itirazın iptali talebiyle dava açmıştır. Dilekçeye göre; davacı banka ile ... Limited Şirketi arasında; 21/07/2017 tarihli 1.000.000,00-TL tutarlı ve 06/02/2017 tarihli 1.800.000,00-TL tutarlı, Genel Kredi Sözleşmesi imzalanmıştır. Davalı borçlu ... ve ... bu sözleşmeleri müşterek borçlu müteselsil kefil sıfatı ile imzalamıştır. İmzalanan bu sözleşmeler ile borçlu şirkete krediler kullandırılmıştır.
+Borçlu şirkete kullandırılan kredilerin geri ödenmemesi üzerine alacaklı banka tarafından borçlulara Adana 1.Noterliğinin 08/01/2019 tarih ve ... yevmiye numaralı hesap kat ihtarnamesi keşide edilerek davalı borçlulara borcun ödemesi ihtar edilmiştir ancak borç ödenmemiştir. İhtarnameye konu borcun ödenmemesi üzerine Adana 9. İcra Müdürlüğü’nün 2019/... E. sayılı dosyasından icra takibi başlatılmış ve borçluya ödeme emri gönderilmiştir. Takip dosyasından gönderilen ödeme emrine davalı borçlular tarafından itiraz edilmiş ve itiraz üzerine davalı borçlular açısından takip durdurulmuştur.
+Bu nedenlerle davalı ... Limited Şirketi'nin yaptığı itirazın, Adana 9. İcra Müdürlüğü’nün 2019/... Esas Sayılı icra takibine konu 160.707,34 TL takip çıkış tutarına banka alacağının ihtar tarihinden itibaren işleyecek, Adana 9.İcra Müdürlüğünün 2019/... Esas sayılı dosyasında belirtilen temerrüt faizleri ile fazlaya dair hakları saklı kalmak kaydı ile iptaline,
+Davalı ... ve ...'in yaptığı itirazın, Adana 9. İcra Müdürlüğü’nün 2019/... Esas Sayılı icra takibine konu 810.707,34 TL takip çıkış tutarına banka alacağının ihtar tarihinden itibaren işleyecek, Adana 9.İcra Müdürlüğünün 2019/... Esas sayılı dosyasında belirtilen temerrüt faizleri ile fazlaya dair hakları saklı kalmak kaydı ile iptaline,
+Davalıların %20'den aşağı olmamak üzere icra inkar tazminatı ödemesine İtirazın haksız olduğu ileri sürülerek itirazın iptaline, takibin devamına ve %20 icra inkâr tazminatına karar verilmesi talep edilmiştir.
+II-DELİLLER VE GEREKÇE
+Hâkimler ve Savcılar Kurulu Birinci Dairesinin, ihtisas mahkemelerinin belirlenmesine ilişkin 25.11.2021 tarih ve ... sayılı kararı 15.12.2021 tarihinden itibaren uygulanmaya başlandığından dosyanın ihtisas mahkemesi olarak görevli Adana 2.Asliye Ticaret Mahkemesine gönderilmesi gerektiği kanaatine varılmıştır.
+
+H Ü K Ü M
+
+Dosyanın ihtisas mahkemesi olarak görevli olan Adana 2.Asliye Ticaret Mahkemesine gönderilmesine;
+Dosya üzerinde yapılan inceleme sonucunda oybirliğiyle karar verildi.
+
+Başkan ...
+
+Üye ...
+
+Üye ...
+
+Katip ...
