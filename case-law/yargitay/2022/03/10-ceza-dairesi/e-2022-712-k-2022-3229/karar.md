@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2022/712 E. , 2022/3229 K.
+
+"İçtihat Metni"Mahkeme : BAKIRKÖY 38. Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Tedavi ve denetimli serbestlik tedbirine uyulmaması üzerine mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Yargıtay 10. Ceza Dairesinin 17.12.2020 tarihli bozma ilamının ikinci paragrafında "Hükümden önce 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesi ve aynı Kanun'un 85. maddesi ile eklenen 5320 sayılı Kanun'un geçici 7. maddesi sanık lehine hükümler içermekte olup, öncelikle; 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrası ve aynı Kanun'un 85. maddesi ile eklenen 5320 sayılı Kanun'un geçici 7. maddesinin olaya tatbik kabiliyeti bulunup bulunmadığının tesbiti açısından, sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan dolayı bu suç tarihinden önce açılmış başka dava olup olmadığının, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediğinin ve önceki dava sonucunun araştırılması, gerektiğinde Denetimli Serbestlik Müdürlüğünden suç tarihinde sanığın infazda olan başka bir tedavi ve denetimli serbestlik tedbiri kararının bulunup bulunmadığı" hususunda araştırma yapılması gerektiğinin belirtilmesine rağmen, Yerel Mahkemece bu konuda sadece Denetimli Serbestlik Müdürlüğüne yazı yazılması suretiyle eksik araştırma yapıldığı gibi, inceleme konusu suç tarihinin "30.12.2012" olmasına rağmen, Denetimli Serbestlik Müdürlüğüne suç tarihi hatalı belirtilerek "suç tarihi 19.03.2021 tarihinde verilmiş herhangi bir tedavi ve denetimli serbestlik kararı olup olmadığı" hususunda bilgi sorulup bu yazıya cevaben alınan bilgiye istinaden hüküm kurulması,
+Kanuna aykırı olup sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün BOZULMASINA, 15/03/2022 tarihinde oy birliği ile karar verildi.
