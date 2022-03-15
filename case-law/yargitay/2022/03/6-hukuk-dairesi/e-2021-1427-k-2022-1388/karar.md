@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2021/1427 E. , 2022/1388 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik verilen hüküm davacı vekilince duruşmalı ve katılma yoluyla davalı vekilince duruşmasız temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. 15.03.2022 günde davacı vekili Avukat ... ile davalı vekili Avukat ...'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkemece uyulan bozma ilamı gereğince inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, ve özellikle bilirkişi heyetince yapılan tespitlere davacı itirazları kabul edilse idi dahi davalı kooperatifin ödemiş olduğu miktar nazara alındığında, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşmasında vekille temsil olunan taraflar yararına takdir olunan 3.815,00 TL duruşma vekalet ücretinin karşılıklı olmak üzere bir diğerinden alınarak bir diğerine verilmesine, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 15.03.2022 gününde oybirliğiyle karar verildi.
