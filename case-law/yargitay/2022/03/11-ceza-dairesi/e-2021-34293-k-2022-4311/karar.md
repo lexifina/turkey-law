@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/34293 E. , 2022/4311 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Resmi belgede sahtecilik, banka veya kredi kurumlarınca tahsis edilmemesi gereken bir kedinin açılmasını sağlamak maksadıyla dolandırıcılık
+HÜKÜMLER : Mahkumiyet
+
+Yargıtay Ceza Genel Kurulunun 22.06.2010 tarih, 2010/1-119 Esas ve 2010/155 Karar sayılı ilamında da belirtildiği üzere; 5271 sayılı CMK'nin 39/2. maddesinde; “süre hafta olarak belirlenmişse, tebligatın yapıldığı günün son haftada isim itibarıyla karşılığı olan günün mesai bitiminde sona erer”, aynı maddenin 4. fıkrasında ise; “son günün tatile rastlaması durumunda sürenin, tatilin ertesi günü sona ereceği” hükme bağlanmıştır. Ulusal Bayram ve Genel Tatiller Hakkındaki 2429 sayılı Kanun'un 2/B-1. maddesi; “Ramazan Bayramı; Arefe günü saat 13.00'ten itibaren 3,5 gündür” şeklindedir.
+Bu bilgiler ışığında somut olay değerlendirildiğinde; 01.07.2016 tarihli hükmün sanığın yüzüne karşı verildiği, temyiz süresinin son gününün 08.07.2016 Cuma günü olduğu, bu günün Başbakanlığın Genelgesi uyarınca hizmetlerin aksamaması açısından gerekli tedbirin alınması ve asgari seviyede personelin bulundurulması kaydıyla tam gün idari izin günü olarak belirlendiği anlaşılmış ise de, idari izin günlerinin resmi tatil olmaması nedeniyle süreler ve bu bağlamda temyiz süresi işlemeye devam ettiğinden, sanık tarafından 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 310. maddesinde öngörülen bir haftalık yasal süreden sonra 11.07.2016 tarihli dilekçe ile temyiz edildiği anlaşıldığından; temyiz isteminin 1412 sayılı CMUK’nin 317. maddesi uyarınca REDDİNE, 15.03.2022 tarihinde oy birliğiyle karar verildi.
