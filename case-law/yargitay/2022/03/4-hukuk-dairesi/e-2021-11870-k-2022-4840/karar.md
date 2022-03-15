@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/11870 E. , 2022/4840 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının Uyuşmazlık Hakem Heyetince yapılan yargılaması sonunda başvurunun kabulüne dair verilen kararın davalı vekilinin başvurusu üzerine yapılan itiraz incelemesinde İtiraz Hakem Heyetince itirazının reddine dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, 05/01/2013 tarihinde meydana gelen trafik kazasında davacının yaralandığını belirterek şimdilik 10.000,00 TL sürekli iş göremezlik ve bakıcı gideri tazminatının tahsilini talep etmiş, yargılama sırasında talebini 482.557,30 TL'ye arttırmıştır.
+Davalı vekili, talebin reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kabulü ile tazminatı 482.557,30 TL'nin tahsilde tekerrür olmamak kaydıyla davalıdan tahsiline karar verilmiş; Uyuşmazlık Hakem Heyeti kararına davalı vekilince itiraz edilmiştir. İtiraz Hakem Heyetince davalı vekilinin itirazının reddine karar verilmiştir.Karar davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, Sigorta Hakem Heyetinin kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 33.096,65 TL kalan onama harcının temyiz eden davalıdan alınmasına 15/03/2022 gününde oybirliğiyle karar verildi.
