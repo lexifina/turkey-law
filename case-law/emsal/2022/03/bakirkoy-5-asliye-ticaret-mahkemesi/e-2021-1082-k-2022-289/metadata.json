@@ -1,0 +1,14 @@
+{
+  "court": "Bakırköy 5. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bakırköy 5. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/1082",
+  "karar_no": "2022/289",
+  "decision_date": "2022-03-15",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=773262200",
+  "source_id": "773262200",
+  "source_sha256": "fb5cd8b00c05d524566d878046982189e1fef6084bab54335fca99d1d304ef5b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:773262200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
