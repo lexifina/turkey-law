@@ -1,0 +1,13 @@
+9. Hukuk Dairesi 2022/668 E. , 2022/3471 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davacı vekili ile davalı ... Merkezi vekili tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalı ... Merkezi vekilinin tüm, davacının aşağıdaki bendin kapsamı dışındaki tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 7/2. maddesinde “Davanın dinlenebilmesi için kanunlarda öngörülen ön şartın yerine getirilmemiş olması ve husumet sebebiyle davanın reddine karar verilmesinde, davanın görüldüğü mahkemeye göre Tarifenin ikinci kısmının ikinci bölümünde yazılı miktarları geçmemek üzere üçüncü kısımda yazılı avukatlık ücretine hükmolunur” şeklinde düzenlenmiştir.
+Mahkemece davalı ... Özel Sağlık Ürünleri Özel Eğitim İnşaat Taahhüt A.Ş. şirketi yönünden husumet yokluğu nedeniyle davanın reddine hükmedildiği halde karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 7/2. maddesine uyarınca 4.080,00 TL maktu vekalet ücretine karar verilmesi gerekirken 4.184,31 TL nispi vekalet ücretine hükmedilmesi hatalı olup, bozma sebebi ise de, bu yanlışlıkların düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432/6, 438/7. maddeleri uyarınca kararın düzeltilerek onanmasına karar verilmiştir.
+SONUÇ: Temyiz konusu kararın hüküm fıkrasından “Davalı ... kendisini vekil ile temsil ettirdiğinden, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca, reddedilen 27.895,46 TL üzerinden takdir edilen 4.184,31 TL vekâlet ücretinin davacıdan alınarak davalıya verilmesine,” rakam ve sözcüklerinin çıkarılarak yerine “Davalı ... kendisini vekil ile temsil ettirdiğinden, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca, 4.080,00 TL vekâlet ücretinin davacıdan alınarak davalıya verilmesine,” rakam ve sözcüklerinin yazılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan temyiz karar harcının istek halinde davacı tarafa iadesine, aşağıda yazılı temyiz giderinin temyiz eden davalı ... Merkez'ne yükletilmesine 15.03.2022 gününde oybirliğiyle karar verildi.
