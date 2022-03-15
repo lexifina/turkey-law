@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11174 E. , 2022/3111 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Kemer 1. Asliye Ceza Mahkemesi, Antalya 30. Asliye Ceza Mahkemesi ve Bursa 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine CMK'nin 18/2. maddesi hükmüne Kemer 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 10. Asliye Ceza Mahkemesinin 08/10/2020 gün ve 2020/226 E. 2020/479 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 15/03/2022 tarihinde oy birliğiyle karar verildi.
