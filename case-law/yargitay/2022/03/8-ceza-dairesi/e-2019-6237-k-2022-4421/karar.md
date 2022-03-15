@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/6237 E. , 2022/4421 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Üvey annesi ile aralarında çıkan tartışma üzerine 15 yaşından büyük mağdurenin evden ayrılarak sanık ... ile birlikte sanık ...'nın evine gittikleri ve burada 2 gece kaldıkları olayda, sanıkların, kanuni temsilcisinin bilgisi ve rızası dışında hareket eden mağdureyi yanlarında alıkoyması şeklinde gerçekleştirdikleri eylemlerinin, 5237 sayılı TCK'nın 234/3. maddesinde düzenlenen çocuğun kaçırılması ve alıkonulması suçunu oluşturduğu anlaşılmakla,
+Sanıklara yüklenen suçun yasa maddesinde öngörülen cezanın türü ve üst sınırı itibariyle tabi olduğu 5237 sayılı TCK.nun 66/1-e maddesinde belirlenen 8 yıllık olağan dava zamanaşımının, zamanaşımını kesen son işlem olan 11.02.2014 tarihindeki ilk sorgu işleminden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkında açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e ve CMK.nun 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 15.03.2022 gününde oybirliğiyle karar verildi.
