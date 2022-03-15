@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "1. Ceza Dairesi",
+  "chamber_as_listed": "1. Ceza Dairesi",
+  "esas_no": "2022/851",
+  "karar_no": "2022/2006",
+  "decision_date": "2022-03-15",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=742791600",
+  "source_id": "742791600",
+  "source_sha256": "7ef935e8eb60e44af7a717e528ad66369b52bd0990ba79b3e14c445c03a1dc6b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:742791600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
