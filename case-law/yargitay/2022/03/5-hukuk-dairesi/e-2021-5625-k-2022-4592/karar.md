@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2021/5625 E. , 2022/4592 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu’nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tapuya tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu’nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tapuya tescili istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, karar taraf vekillerince temyiz edilmiştir.
+Arsa niteliğindeki Uşak İli, Merkez İlçesi, Sarayaltı Mahallesi, 315 ada, 542 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanunu’nun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak zeminine; resmi birim fiyatları esas alınıp, yıpranma payı da düşülerek yapılara değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1- Mahkemece verilen ilk kararda hükmedilen bedelden, acele el koyma kararı ile belirenen bedelin mahsubu sonrası kalan bedele dava tarihinden dört ay sonrasından ilk karar tarihine kadar faiz uygulanmasına karar verilmesi gerektiğinin gözetilmemesi,
+2-Anayasa Mahkemesi'nin 27/11/2020 gün 31317 sayılı Resmi Gazete'de yayımlanan 16/07/2020 tarih, 2018/104 Esas - 2020/39 Karar sayılı kararı ile 7139 sayılı Kanunla Değişik Kamulaştırma Kanunu'nun 10/8. fıkrasının dördüncü cümlesinin; “idarenin kıymet takdir komisyonunca tespit edilen bedelden az olması durumunda hâkim tarafından tespit edilen bedel, fazla olması durumunda idarenin kıymet takdir komisyonunca tespit ettiği bedel, peşin ve nakit olarak hak sahibi adına, kalanı ise bedele ilişkin kararın kesinleşmesine kadar üçer aylık vadeli hesapta nemalandırılmak ve kesinleşen karara göre hak sahibine verilmek üzere” bölümü ile yedinci cümlesinde yer alan “idarenin kıymet takdir komisyonunca tespit ettiği bedelden fazla olması halinde fazla olan tutarın bloke edildiğine” ibaresinin Anayasa’ya aykırı olduğu ve iptal edildiği nazara alınarak bozma ilamı sonrası artan fark kamulaştırma bedelinin 11.02.2021 tarihli ek karar ile derhal ödenmesine karar verildiği anlaşıldığından bu bedele dava tarihinden 4 ay sonrasından başlayarak ek karar tarihine kadar yasal faiz işletilmesi gerektiğinin düşünülmemesi,
+Doğru değil ise de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının;
+a)2 numaralı bendinde (tespitine) kelimesinden sonra (Mahkemece verilen ilk kararda hükmedilen 338.428,38 TL bedelden acele el koyma kararı ile hükmedilen 308.438,61 TL bedelin mahsubu sonrası kalan 29.944,77 TL bedele 16.11.2014 tarihinden ilk karar tarihi 25.11.2015 tarihine kadar faiz uygulanmasına) cümlesinin yazılmasına,
+b) 5 numaralı bendinden (üçer aylık vadeli hesapta nemalandırılarak karar kesinleştiğinde davalıya ödenmesine, karar kesinleştiğinde gereği için bankaya yazı yazılmasına,) cümlesinin çıkartılmasına, yerine (üçer aylık vadeli hesaba yatırılan kısmın biriken neması ile birlikte davalıya derhal ödenmesine,) cümlesinin yazılmasına,
+c) 6 nolu bendinin hükümden çıkartılmasına, yerine (Bozma ilamı sonrası tespit edilen bedelden ilk kararla tespit edilen bedelin mahsubu sonrası kalan 83.491,53 TL bedele 16.11.2014 tarihinden Uşak 1. Asliye Hukuk Mahkemesi’nin 2018/650 - 2019/595 E/K. sayılı 11.02.2021 tarihli ek karar tarihine kadar yasal faiz yürütülmesine,) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, taraflardan peşin alınan temyiz harcının istenildiğinde iadesine, 15/03/2022 gününde oybirliğiyle karar verildi.
