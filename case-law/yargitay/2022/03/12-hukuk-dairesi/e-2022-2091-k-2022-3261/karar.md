@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2022/2091 E. , 2022/3261 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Somut olayda, davacının icra mahkemesine başvurduğu, ... İcra Hukuk Mahkemesinin 08/09/2021 tarihli ve 2021/153 E.- 2021/270 K. sayılı kararı ile talebin kabulüne karar verildiği, davalı tarafından, talebin kabulüne dair ilk derece mahkemesi kararına karşı istinaf yoluna başvurulduğu, ... İcra Hukuk Mahkemesinin 09/11/2021 tarihli ve 2021/153 E.- 2021/270 K. sayılı ek kararı ile istinaf başvurusunun İİK’nin 365/1. maddesi gereği reddine karar verildiği, bu red kararına karşı davalı tarafından süresi içinde istinaf yoluna başvurulduğu anlaşılmaktadır.
+2.3.2005 tarih ve 5311 sayılı Kanunun 24. maddesi ile değişik 2004 sayılı İcra ve İflas Kanunu'nun 363/1. maddesine göre istinaf yoluna başvuru süresi tefhim veya tebliğden itibaren on gündür.
+Somut olayda, İcra Mahkemesi kararı istinaf edene 08/09/2021 tarihinde tebliğ edildiği halde, istinaf dilekçesi belirli süre geçirildikten sonra, 05/11/2021 tarihinde verilip kaydettirilmiştir.
+Davalının istinaf yoluna başvurusu süresinde olmadığından, İİK’nin 365/1. maddesi gereğince İcra Mahkemesinin istinaf isteminin reddi kararı doğru olup, Bölge Adliye Mahkemesi kararının onanması gerekmiştir.
+SONUÇ : Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca (ONANMASINA), harç alınmasına yer olmadığına, 15/03/2022 gününde oy birliğiyle karar verildi.
