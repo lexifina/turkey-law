@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2021/8791 E. , 2022/3480 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kamu malına zarar verme, görevi yaptırmamak için direnme ve kamu görevlisine karşı görevinden dolayı hakaret
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün, 2014/140 esas ve 2015/85 sayılı kararı da nazara alınarak anılan maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanığın, adli sicil kaydından tekerrüre esas olacak şekilde daha ağır hükümlülüğü bulunduğu anlaşılmasına rağmen, daha az ceza içeren ilamın 5237 sayılı TCK'nın 58. maddesinin uygulanmasında esas alınması aleyhe temyiz bulunmadığından; 5275 sayılı Kanun’un 108/2. maddesinde tekerrür nedeniyle koşullu salıverme süresine eklenecek miktarın tekerrüre esas alınan cezanın en ağırından fazla olamayacağının belirtilmiş olması karşısında, tekerrüre esas alınan ilamdaki kamu malına zarar verme, görevi yaptırmamak için direnme ve kamu görevlisine karşı görevinden dolayı hakaret suçlarının ceza miktarları itibariyle eşit oldukları ve anılan bu suçlardan sadece birinin tekerrüre esas alınması gerektiği halde, tekerrür hükümlerinin hangi suç yönünden uygulanmasına karar verildiği hükümde belirtilmemiş ise de, hangi suçun tekerrüre esas alınacağının infaz aşamasında belirlenebilecek olması nedeniyle, anılan bu hususlar bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Avrupa İnsan Hakları Sözleşmesi’nin 6/3-c maddesindeki düzenleme gözetilerek, soruşturma aşamasında sanığa savunmasını yapması için görevlendirilen müdafii ücretinin yargılama gideri olarak sanığa yükletilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanık ...’in temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Kanun’un 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “yargılama giderlerine ilişkin bölümün” çıkartılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 15.03.2022 gününde oy birliğiyle karar verildi.
