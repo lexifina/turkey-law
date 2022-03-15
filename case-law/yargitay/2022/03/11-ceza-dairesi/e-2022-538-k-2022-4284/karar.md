@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2022/538 E. , 2022/4284 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hüviyet cüzdanı , pasaport gibi belgelerde sahtecilik
+HÜKÜM : Mahkumiyet
+
+7201 sayılı Tebligat Kanunu'nun 11. maddesi uyarınca vekille takip edilen işlerde tebligatın vekile yapılması gerektiği, yoklukta verilen kararın sanık müdafisine tebliğ edilmediği ve sanığa yapılan tebligatında usulsüz olduğu anlaşılmakla, sanık müdafisinin öğrenme üzerine verdiği 10.10.2019 tarihli temyiz dilekçesinin süresinde olduğu kabul edilerek yapılan incelemede;
+5237 sayılı TCK’nin 7 ve 5252 sayılı TCK’nin Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9. maddeleri karşısında; sanığa yüklenen 765 sayılı TCK’nin 350/1 (5237 sayılı TCK’nin 204/1) maddelerinde düzenlenen "hüviyet cüzdanı, pasaport gibi belgelerde sahtecilik" suçunun Kanundaki cezasının miktarı ve üst sınırına göre, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nin 102/4 ve 104/2. maddelerinde öngörülen olağanüstü dava zamanaşımının, 01.05.2001 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık müdafisinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 15.03.2022 tarihinde oy birliğiyle karar verildi.
