@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2021/12578 E. , 2022/4794 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtay’ca incelenmesi davacı idare ile davalılardan ... vd. ve davalı ... vd. vekillerince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare ile davalılardan ... vd. vekili ve davalılardan ... vd. vekilince yapılan istinaf başvurusunun kabulü ile Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nce HMK’nın 356. maddesi uyarınca duruşma yapılarak ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden esas hakkında hüküm kurulmuş; karar, davacı idare ile davalılardan ... vd. vekili ve davalı ... vd. vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; ilk derece mahkemesince verilen karara karşı yapılan istinaf başvurusunun kabulü ile Ankara Batı 1. Asliye Hukuk Mahkemesi'nin 2018/21- 2019/106 E/K. sayılı kararının kaldırılıp duruşma yapılarak, arsa niteliğindeki Ankara İli, Etimesgut İlçesi, Etiler Mahallesi, 45041 ada 6 parsel sayılı taşınmazın zeminine 2942 sayılı Kamulaştırma Kanunu'nun 11/1-g maddesi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak; üzerindeki yapıya aynı Kanun'un 11/1-h maddesi resmi birim fiyatları esas alınıp yıpranma payı düşülerek değer biçilmesine ve tespit edilen bedelin bloke ettirilerek davalıya ödenmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kabulü ile Kat Mülkiyeti Kanunu'nun 46. maddesinin son fıkrasına uygun olarak yapı bedelinin yeniden hesaplanması suretiyle kamulaştırma bedelinin tespiti ile ödeme yönünden yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir. Ancak,
+Avrupa İnsan Hakları Mahkemesi’nin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesi'nin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alınarak, davanın niteliği gereği davacı idare lehine vekalet ücretine hükmedilmemesi gerektiğinin düşünülmemesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nin 28.04.2021 tarih ve 2019/1466 Esas-2021/961 Karar sayılı ilamının hüküm fıkrasının; vekalet ücretine ilişkin (B-8) numaralı bendinin hükümden çıkartılmasına,
+Bent sıralarının buna göre teselsül ettirilmesine,
+Hükmün böylece HMK'nın 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi'ne GÖNDERİLMESİNE, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine, 16/03/2022 gününde oybirliğiyle karar verildi.
