@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2022/1008 E. , 2022/2053 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 74/1, 74/1-2. cümle, TCK’nın 62/1, 58/6-7, 53/1-3. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+04/05/2010 tarihinde Akkoyunlu köyü, Eğercili mevkiinde kazı yapıldığı ihbarı üzerine kolluk ekipleri tarafından olay yerine intikal edildiği, yol kenarındaki yıkık metruk binanın etrafından kazma seslerinin geldiği, yapılan kontrolde metruk binanın sınırında yaklaşık 3 metre derinliğinde, 2 metre genişliğinde kazı çukurunun ve etrafında çukurdan çıkarılmış çamurların olduğunun tespit edildiği, binanın etrafında yapılan kontrolde sanık ... ve temyiz dışı sanıklar...’nın otların ve ağaçların arasında saklanır halde yakalandıkları, sanık ...’nin ayağında askeri tip brandalı bot olduğu ve botun tamamen çamurlu olduğu, yakalanan diğer sanıkların çizmelerinin çamurlu olduğunun tespit edildiği, kazılan yerin etrafında kazı yapmaya yarar kazma, kürek, kova, el feneri gibi malzemelerin ele geçirildiği, sanık ...’nin kollukta müdafii huzurunda verdiği ifadesinde suçu ikrar ettiği anlaşılan dosya kapsamında; sanığın eyleminin 2863 sayılı Kanunun 74/1-2. maddesindeki 2863 sayılı Kanun kapsamında kalmayan alanda kültür varlığı bulmak amacıyla izinsiz kazı yapma suçunu oluşturduğu anlaşılmakla,
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, atılı suçu işlediğine dair delil bulunmadığına, suçun maddi ve manevi unsurlarının oluşmadığına, beraatine karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 16/03/2022 tarihinde oybirliği ile karar verildi.
