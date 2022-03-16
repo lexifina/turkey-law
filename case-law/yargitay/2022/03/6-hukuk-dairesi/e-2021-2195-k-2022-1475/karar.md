@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2021/2195 E. , 2022/1475 K.
+
+"İçtihat Metni"alova İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı olan bölge adliye mahkemesi hukuk dairesince verilen kararın temyizen tetkiki birleşen 2015/268 E. sayılı dosyada şikayetçi ... Tarım Sebze ve Meyve Kom. Soğuk Hava Deposu Pet. Ür. İnş. Kuyumc. San. ve Tic. Ltd. Şti. ile birleşen 2015/267 E. sayılı dosyada şikayetçi ... Sebze ve Meyva Tarım Turizm İnş. San. ve Tic. Ltd. Şti. vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu, gereği konuşulup düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddedeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden birleşen dosyada şikayetçi ... Tarım Sebze ve Meyve Kom. Soğuk Hava Deposu Pet. Ür. İnş. Kuyumc. San. ve Tic. Ltd. Şti. ile birleşen dosyada şikayetçi ... Tarım Turizm İnş. San. ve Tic. Ltd. Şti.'den alınmasına, 6100 sayılı HMK 373. madde hükümleri gözetilerek dosyanın ilk derece mahkemesine, karardan bir örneğin ise bölge adliye mahkemesi hukuk dairesine gönderilmesine, 16.03.2022 gününde oy birliğiyle karar verildi
