@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2020/4025 E. , 2022/2085 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 07.20 sıralarında yerleşim yerinde temyiz dışı sanık sürücü ... idaresindeki kamyonet ile bölünmüş yolda sol şeritte seyir halindeyken üç yönlü sokak kavşağına geldiğinde, seyir yönüne göre sol taraftaki sokak yönünden kontrolsüzce ana yola çıkan sanık ...’in idaresindeki otomobile çarpmamak için sağa manevra yaptığı esnada yolun sağ kısmında yol dışı düşük banket ve toprak bölümde yürümekte olan yayaya çarpması sonucu yayanın öldüğü olayda; kazaya asli kusurlu olarak sebebiyet veren sanık hakkında, kusur durumu, meydana gelen zararın ağırlığı dikkate alınarak, iki sınır arasında temel ceza belirlenirken suçun işleniş biçimi, failin taksire dayalı kusurunun yoğunluğu, maddede öngörülen cezanın üst sınırı nazara alınmak suretiyle, ... ve hakkaniyet kurallarına uygun şekilde asgari hadden uzaklaşmak suretiyle ceza tayini gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 16.03.2022 tarihinde oybirliğiyle karar verildi.
