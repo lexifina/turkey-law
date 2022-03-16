@@ -1,0 +1,19 @@
+9. Hukuk Dairesi 2022/2099 E. , 2022/3536 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : İŞE İADE
+
+Dava, feshin geçersizliğinin tespiti ile işe iadeye karar verilmesi istemine ilişkindir.
+Mahkemece yapılan yargılama sonucunda 03.05.2015 tarih 2015/116 Esas, 2016/288 Karar sayı ile davanın kabulüne, feshin geçersizliğine, davacının işe iadesine ve sonuçlarına karar verilmiştir.
+Karara karşı temyiz yoluna başvurulması üzerine Yargıtay (Kapatılan) 22.Hukuk Dairesinin 13.10.2016 tarih 2016/18579 Esas, 2016/23300 Karar sayılı ilamı ile İlk Derece Mahkemesi kararının bozularak ortadan kaldırılmasına ve davanın reddine karar verilmiştir.
+Davacı tarafın Anayasa Mahkemesine yaptığı bireysel başvuru sonrasında, Anayasa Mahkemesinin 30.09.2020 tarih ve 2017/14907 sayılı kararı ile; Anayasa'nın 20. maddesinde güvence altına alınan özel hayata saygı hakkının ihlal edildiğine, kararın bir örneğinin özel hayata saygı hakkına yönelik ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ... 1. İş Mahkemesine (E.2015/116, K.2016/288) gönderilmesine karar verilmiştir.
+Anayasa Mahkemesinin kararı üzerine ... 1. İş Mahkemesince yeniden yargılama yapılmak suretiyle 02.12.2021 tarih, 2020/432 Esas, 2021/701 Karar sayı ile davanın kabulüne, feshin geçersizliğine, davacının işe iadesine ve sonuçlarına karar verilmiştir.
+Bu karara karşı davalı vekili temyiz yoluna başvurmuştur.
+Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+31.03.2011 gününde kabul edilip 14.04.2011 günlü Resmi Gazete'de yayınlanarak yürürlüğe giren Yargı Hizmetlerinin Hızlandırılması Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 30. maddesi gereğince 6100 sayılı Kanuna eklenen geçici 3. maddenin 1. fıkrası ile “Bölge Adliye Mahkemelerinin, 26/9/2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2. maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur.” hükmü düzenlenmiştir.
+07.11.2015 tarihli Resmi Gazete’de ilan edildiği üzere 5235 sayılı Kanunun 24 ve 2. maddeleri uyarınca kurulan Bölge Adliye Mahkemelerinin, 20.07.2016 tarihi itibari ile tüm yurtta göreve başlaması nedeniyle bu tarih ve sonrasında verilen İlk Derece Mahkemesi kararları hakkında 1086 sayılı Kanunun temyize ilişkin hükümlerinin uygulanması olanağı kalmamıştır.
+Somut olayda, Anayasa Mahkemesi kararından önceki yargılama sürecinde İlk Derece Mahkemesi kararı sonrasında Yargıtay (Kapatılan) 22.Hukuk Dairesince İlk Derece Mahkemesi kararı bozularak ortadan kaldırılarak davanın reddine karar verildiği, Anayasa Mahkemesince, özel hayata saygı hakkının ihlaline ilişkin sonuçların ortadan kaldırılması ve “yeniden yargılama yapılması” için dosyanın İlk Derece Mahkemesine gönderildiği, İlk Derece Mahkemesince yeniden yargılama yapılmak suretiyle 02.12.2021 tarihinde karar verildiği açıktır. Bu halde İlk Derece Mahkemesi kararına karşı istinaf kanun yoluna başvurulmalıdır. Her ne kadar Mahkemece 02.12.2021 tarihinde temyiz yolu açık olmak üzere verilen karara karşı davalı tarafından temyiz dilekçesi sunularak dosya temyiz incelemesi yapılmak üzere Dairemize gönderilmişse de Bölge Adliye Mahkemelerinin göreve başladığı tarihten sonra verilen İlk Derece Mahkemesi kararının yukarıda değinilen kanun hükmü ışığında Dairemizce incelenemeyeceği anlaşılmakla; istinaf kanun yolu incelemesi için Bölge Adliye Mahkemesine gönderilmek üzere dosyanın mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan sebeple, dava dosyasının Bölge Adliye Mahkemesine gönderilmek üzere MAHKEMESİNE İADESİNE, 16.03.2022 tarihinde oybirliğiyle karar verildi.
