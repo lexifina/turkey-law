@@ -1,0 +1,27 @@
+Danıştay 5. Daire Başkanlığı 2021/1015 E. , 2022/1044 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2021/1015
+Karar No : 2022/1044
+
+Temyiz İsteminde Bulunan (Davacı): ...
+Vekili : Av. ...
+
+Karşı Taraf (Davalı) : ...Bakanlığı / ...
+Vekili : Hukuk Müşaviri ...
+
+İstemin Özeti : Davalı idare bünyesinde öğretmen olarak görev yapmakta iken, 672 sayılı Kanun Hükmünde Kararname eki listesinde ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin ...ve ...sayılı işlemin iptaline karar verilmesi istemiyle açılan davanın reddi yolunda verilen .... İdare Mahkemesinin ...tarih ve E:..., K:...sayılı kararına karşı yapılan istinaf başvurusunun vekalet ücreti ve yargılama gideri yönünden düzeltilerek reddine ilişkin ...Bölge İdare Mahkemesi .... İdare Dava Dairesinin ...tarih ve E:..., K:...sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: FETÖ/PDY örgütü ile herhangi bir ilişkisinin olmadığı, geçerli bir sebebe ve somut delile dayanmayan ve savunma alınmaksızın tesis edilen dava konusu işlemin Anayasaya ve İnsan Hakları Avrupa Sözleşmesine aykırı olduğu, ihracına ilişkin Kanun Hükmünde Kararnamenin hukuka aykırı olduğu, hakkında kesinleşmiş bir mahkumiyet kararı bulunmadığı, ByLock programını kullanmadığı, Milli İstihbarat Teşkilatı tarafından elde edilen istihbari nitelikteki bilgilerin delil olarak kullanılamayacağı, masumiyet karinesinin ve Anayasada düzenlenen haklarının ihlal edildiği, kanunsuz suç ve ceza olmaz ilkesine aykırı hareket edildiği, Bank Asya hesabındaki işlemlerinin olağan bankacılık faaliyeti olduğu, talimat doğrultusunda bakiye artışı gerçekleştirmediği, yasaya uygun bir şekilde kurulmuş sendika, okul ve basın kuruluşuna ilişkin tespitlerin hukuka aykırı olduğu, hakkında kesinleşmiş mahkumiyet kararı bulunmadığı, OHAL kapsamında alınan tedbirlerin ölçülü olmadığı, çekirdek haklara müdahale edildiği, Olağanüstü Hal Komisyonunun etkili bir iç hukuk yolu olmadığı iddia edilmektedir.
+Davalı İdarenin Savunmasının Özeti: Bölge İdare Mahkemesi kararında usul ve esas bakımından hukuka aykırılık bulunmadığı, davacının temyiz iddialarının 2577 sayılı Kanun'un 49. maddesinde sayılan sebeplerden hiçbirisine uymadığı belirtilerek temyiz isteminin reddi gerektiği savunulmaktadır.
+Danıştay Tetkik Hakimi : ...
+Düşüncesi : Temyiz isteminin reddi ile usul ve yasaya uygun olan İdare Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. maddesi uyarınca adli yardım talebi .... İdare Mahkemesinin ...tarih ve E:...sayılı kararıyla kabul edilmiş olan davacının, aynı Kanun'un 335. maddesinin 3. fıkrasında yer alan "adli yardım, hükmün kesinleşmesine kadar devam eder." düzenlemesi gereğince temyiz aşamasındaki adli yardım talebi hakkında karar verilmesine yer olmadığına karar verilerek gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin varlığı halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirisine uymamaktadır.
+Bununla birlikte dava dosyasında yer alan davacı hakkındaki tespitler ile davacı hakkında yürütülen ceza yargılaması neticesinde, ...Ağır Ceza Mahkemesinin ...tarih ve E:..., K:...sayılı kararında yer alan;
+"...Sanık Cevdet Tepe'ye ait bylock içeriklerinin incelenmesinde; sanığın ID kullanıcı adının "..." şifresinin "..." olduğu, bylock ID listesinde Bartın ilinin eğitim sorumlusu olan kaçak T.S., yine kaçak fetö şüphelisi L.E. ile mahkememizde Fetö/Pdy kapsamında yargılaması devam eden T.S., E.M. ve S.C.'in kayıtlı olduğu, yine duruşma aşamasında dinlenen Fetö/Pdy sanıkları olan S.E.Ö. ve S.A.'ün de ID listesinde kayıtlı olduğu, sanığın kullanmış olduğu bylock programından yapmış olduğu yazışma içeriklerinin tespit edildiği, bu kapsamda içerikleri incelendiğinde bir çok örgütsel talimat ve motivasyona yönelik yazılar olduğu görülmüş,
+Sanığa ait yine bylock IP'lerine ilişkin yapılan çalışmada ...numaralı IP'ye 176 adet erişim kaydının olduğu, ilk bağlantı tarihinin 23/04/2015 tarihi olduğu yapılan araştırmadan anlaşılmış..." tespitleri dikkate alındığında davacının örgütün gizli haberleşme programı olan Bylock programını kullandığı ve FETÖ/PDY silahlı terör örgütü ile iltisak ve irtibatının bulunduğu sonucuna varılmıştır.
+...Bölge İdare Mahkemesi .... İdare Dava Dairesinin yukarıda belirtilen kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 16/03/2022 tarihinde oybirliğiyle kesin olarak karar verildi.
