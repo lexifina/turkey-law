@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/12657 E. , 2022/3176 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapma, suçu ve suçluyu övme ve suç işlemeye alenen tahrik etme suçlarından sanık ... hakkında yapılan yargılama sırasında; Erzincan 2. Ağır Ceza Mahkemesiyle Diyarbakır 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erzincan 2. Ağır Ceza Mahkemesinin 11/06/2021 gün ve 2021/112 E. 2021/105 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/03/2022 tarihinde oy birliğiyle karar verildi.
