@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13310 E. , 2022/3201 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık, resmi belgede sahtecilik ve 6114 sayılı Yasaya muhalefet suçlarından sanık ... hakkında yapılan yargılama sırasında; Ankara 17. Ağır Ceza Mahkemesiyle Edirne 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 17. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Edirne 2. Ağır Ceza Mahkemesinin 02/07/2021 gün ve 2021/353 E. 2021/383 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/03/2022 tarihinde oy birliğiyle karar verildi.
