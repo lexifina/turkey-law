@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2020/4453 E. , 2022/4405 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Beraat
+
+1) Yargıtay Ceza Genel Kurulunun 20.10.2009 tarihli, 2009/89 Esas ve 243 Karar sayılı kararı ile uyum gösteren Genel Kurul ve Daire kararlarında açıklandığı üzere, ceza yargılanmasında sanığın sorgusu yapılmadan hüküm kurulabileceğine ilişkin kuralın, fiilin suç oluşturmaması veya yeni bir yasal düzenleme ile suç olmaktan çıkarılması gibi herhangi bir araştırmayı gerektirmeyen bir durumun varlığı hâlinde, başka bir deyişle derhal beraat hükmü verilmesi ile sınırlı olarak uygulanabileceği, delillerin takdir ve tayini gereken durumlarda ise sanığın savunması alınmadan hüküm kurulamayacağı gözetilmeden, 5271 sayılı CMK'nin 193/2. maddesine yanlış anlam verilerek sanığın sorgusu yapılmadan hüküm kurulması yasaya aykırı,
+2) Sanığa isnat edilen ve üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren ''resmi belgenin düzenlenmesinde yalan beyan'' suçundan dolayı kurulan hükümden sonra, 16.03.2021 tarih ve 31425 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 14.01.2021 tarihli 2020/81 Esas ve 2021/4 Karar sayılı kararı ile 5271 sayılı Ceza Muhakemesi Kanunu’na 17.10.2019 tarih ve 7188 sayılı Kanun’un 31. maddesiyle eklenen geçici 5. maddesinin (d) bendinde yer alan “hükme bağlanmış” ibaresinin basit yargılama usulü yönünden Anayasa’ya aykırı bulunarak iptal edilmiş olması karşısında, sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 16.03.2022 tarihinde oy birliğiyle karar verildi.
