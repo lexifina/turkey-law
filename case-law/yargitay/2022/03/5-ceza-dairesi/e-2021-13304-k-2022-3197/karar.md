@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13304 E. , 2022/3197 K.
+
+"İçtihat Metni"Şantaj suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Muğla 4. Asliye Ceza Mahkemesiyle Sivas 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Muğla 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sivas 6. Asliye Ceza Mahkemesinin 01/06/2021 gün ve 2021/273 E. 2021/372 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/03/2022 tarihinde oy birliğiyle karar verildi.
