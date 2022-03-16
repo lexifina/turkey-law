@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13308 E. , 2022/3199 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapma suçundan sanık ... hakkında yapılan yargılama sırasında; Diyarbakır 10. Ağır Ceza Mahkemesiyle İstanbul 29. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 29. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 10. Ağır Ceza Mahkemesinin 26/11/2020 gün ve 2020/287 E. 2020/319 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/03/2022 tarihinde oy birliğiyle karar verildi.
