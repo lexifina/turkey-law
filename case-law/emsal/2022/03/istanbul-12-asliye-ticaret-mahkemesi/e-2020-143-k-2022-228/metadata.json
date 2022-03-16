@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 12. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 12. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/143",
+  "karar_no": "2022/228",
+  "decision_date": "2022-03-16",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=772812400",
+  "source_id": "772812400",
+  "source_sha256": "2f22c0ecc6b59f6478fca6a81147acf02b2e8b16f237e28ea7639c78c425c893",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:772812400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
