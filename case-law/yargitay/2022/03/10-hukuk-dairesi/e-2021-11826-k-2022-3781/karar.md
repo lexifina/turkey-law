@@ -1,0 +1,30 @@
+10. Hukuk Dairesi 2021/11826 E. , 2022/3781 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+İlk Derece
+Mahkemesi : ... Asliye Hukuk (İş) Mahkemesi
+
+Dava, iş kazasına dayalı maddi ve manevi tazminat istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın açılmamış sayılmasına dair verilen karara karşı davacı vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince istinaf isteminin reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 6. Hukuk Dairesince verilen kararın temyizen incelenmesi davacı vekili tarafından istenmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+I-İSTEM:
+Davacı vekili; müvekkilinin davalı işyerinde taş kırma işinde çalışırken 04.08.2012 tarihinde geçirdiği iş kazası sonrası gözünde görme kaybı yaşadığını SGK tarafından %7 oranında maluliyet tespiti yapıldığını belirterek iş güvenliği önlemlerini almayan kusurlu davalı işverenden maddi ve manevi zararının tazminini talep ve dava etmiştir.
+II-CEVAP:
+Davalı vekili, davacının işçileri olmadığını, götürü usul bir çalışan olduğunu, davanın reddi gerektiğini savunmuştur.
+III-MAHKEME KARARI:
+A-İLK DERECE MAHKEME KARARI
+Davanın açılmamış sayılmasına dair karar verilmiştir.
+B-BÖLGE ADLİYE MAHKEMESİ KARARI
+Mahkeme kararında hukuka aykırılık bulunmadığından bahisle, istinaf isteminin reddine karar verilmiştir.
+IV-TEMYİZ KANUN YOLUNA BAŞVURU VE NEDENLERİ:
+Davacı vekili, davalının avukatının beyanının esas olduğunu, mazereti delillendirmesine gerek olmadığını, davanı yazılı yargılama usulüne tabi olduğunu, çekişmesiz yargının söz konusu olmadığını belirterek kararın bozulmasını talep etmiştir.
+V-İLGİLİ HUKUK KURALLARI VE İNCELEME:
+Dosya kapsamı incelendiğinde, 31.05.2018 tarihli celsede davacının mazeretinin kabul edilip, duruşma gününün uyap sistemi üzerinden öğrenilmesine karar verildiği, bir sonraki celse olan 18.10.2018 tarihli celsede dosyanın işlemden kaldırıldığı, yenileme sonrası ilk celseye gelen olmadığı, davalı mazereti kabul edilerek, davalı için duruşma gününün uyap sistemi üzerinden öğrenilmesine karar verildiği, sonraki duruşmaya gelen olmayınca, davalı mazereti red edilip ikinci kez işlemden kaldırma ve sonrasında HMK’nın 320/4. maddesi gereğince davanın açılmamış sayılmasına karar verildiği anlaşılmıştır.
+01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 320/4 bendi; "Basit yargılama usulüne tabi davalarda, işlemden kaldırılmasına karar verilmiş olan dosya, yenilenmesinden sonra takipsiz bırakılırsa, dava açılmamış sayılır" hükmü içermektedir.
+Hukuk Muhakemeleri Kanununun “hukuki dinlenilme” başlıklı 27’nci maddesi, T.C. Anayasası’nın hak arama hürriyetini düzenleyen 36’ncı maddesi, Avrupa İnsan Hakları Sözleşmesinin adil yargılanma hakkına ilişkin 6’ncı maddesi nazara alındığında davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahiptirler. Yargılama ile ilgili bilgi sahibi olunmasını, açıklama ve ispat hakkını mahkemenin açıklamaları dikkate alarak değerlendirmesini içeren bu hakkın ve yargılamanın aleniliği ilkelerinin gerçekleşmesinin en önemli aracı duruşma yapılmasıdır. Duruşma günü celseye katılma imkanı olmayan taraf buna ilişkin mazeretini bildirip, belgeleyerek, bildirim giderlerini de yatırarak duruşmanın ertelenmesini isteme olanağına sahiptir. O halde, HMK’nun 150. maddesi kapsamında duruşma tayin edilerek, usulüne uygun şekilde davet edilmiş olan taraflardan yalnız biri duruşmaya katılırsa gelmeyen tarafın geçerli mazeret gönderip göndermediği, gerekli masrafın karşılanıp karşılanmadığı incelenerek; gelen tarafın bu mazeret dilekçesine karşı beyanına göre, dosyanın işlemden kaldırılmasına ya da kaldırılmamasına karar verilecektir. Ne var ki, anılan hususların uygulanabilmesi için, her şeyden önce tarafların usulüne uygun davet edilmiş olmaları gerekmektedir.
+6100 sayılı HMK'nın uygulama alanını, adli yargı ilk derece hukuk mahkemeleri ve bölge adliye mahkemeleri hukuk dairelerinde tutulacak kayıtlar ile yazı işleri hizmetlerinin yürütülmesi ve bu işlemlerde UYAP'ın kullanılmasına dair usul ve esasları düzenlemek amacıyla çıkartılan Hukuk Muhakemeleri Kanunu Yönetmeliğinin 52. maddesi gereğince tebligat işlemleri 7201 sayılı Tebligat Kanunu ile Tebligat Kanunu uyarınca çıkarılan yönetmeliklere göre fiziki ya da elektronik ortamda yapılacaktır. Elektronik tebligat usulünün düzenlendiği Tebligat Kanunu'nun 7/A maddesindeki düzenleme ve Elektronik Tebligat Yönetmeliği hükümleri de dâhil olmak üzere, Tebligat Kanunu ve çıkarılan Tebligat yönetmeliği hükümleri incelendiğinde; duruşma gününün UYAP'tan öğrenilmesi usulünün uygulanabileceğine yönelik bir düzenlemeye yer verilmediği görülmektedir.
+Belirtilen açıklamalar ışığında somut olaya dönüldüğünde, davanın işlemden kaldırılması kararından önce tarafların duruşma gününü uyap üzerinden öğrenmelerine dair karar verilmesi hususu, usulüne uygun bir tebliğ mahiyetinde olmadığı için işlemden kaldırma kararı isabetsiz bulunmuş, ikinci kez davanın takip edilmemesi nedeniyle davanın açılmamış sayılmasına karar verilmesi, bu anlamda yerinde görülmemiştir.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve ... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin istinaf başvurusunun esastan reddine ilişkin kararının kaldırılarak, İlk Derece Mahkemesince verilen hüküm bozulmalıdır.
+SONUÇ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi kararının, HMK'nın 373/1 maddesi gereğince kaldırılarak temyiz edilen ilk derece mahkemesi hükmünün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, dosyanın kararı veren İlk Derece Mahkemesine ve kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine oy birliğiyle, 16/03/2022 gününde karar verildi.
