@@ -1,0 +1,48 @@
+Danıştay 9. Daire Başkanlığı 2019/5801 E. , 2022/877 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+DOKUZUNCU DAİRE
+Esas No : 2019/5801
+Karar No : 2022/877
+
+TEMYİZ EDEN (DAVALI) : … Vergi Dairesi Başkanlığı-…
+(… Vergi Dairesi Müdürlüğü)
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVACI) : …
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ:
+Dava konusu istem: Serbest Muhasebeci Mali Müşavir olan davacı adına, … Taşımacılık Petrol Ürünleri Turizm Gıda İnşaat San. ve Tic. Ltd. Şti'nin vergi borçlarının tahsili amacıyla, müteselsil sorumlu sıfatıyla düzenlenen … tarih ve …-… sayılı ödeme emirlerinin iptali istemine ilişkindir.
+İlk Derece Mahkemesi kararının özeti: … Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; asıl borçlu şirket adına yapılacak tebligatın, şirketin kanuni temsilcisinin ikâmet adresinde bizzat ilgilisine yapılması gerektiği, davacının bir dönem muhasebeciliğini yaptığı … Taşımacılık Pertol Ürünleri Turizm Gıda İnşaat Sanayi ve Ticaret Limited Şirketi hakkında düzenlenen … tarih ve … sayılı vergi tekniği raporu ile 2014/Mart döneminden itibaren düzenlenen tüm faturaların sahte olduğunun tespit edildiğinden bahisle şirket adına yapılan cezalı tarhiyatlara ilişkin ihbarnamelerin 10/05/2018 tarihinde şirket müdürü …'ın eşine tebliğ edildiği, ihbarnamelere konu borcun dava konusu edilmemesi üzerine de … tarih ve … sayılı görüş ve öneri raporu ile 213 sayılı Kanun'un mükerrer 227. maddesi uyarınca, anılan şirketin vergi borçlarından sorumlu olduğu sonucuna varılan davacı adına müteselsil sorumlu sıfatıyla dava konusu ödeme emirleri düzenlenmiş ise de, şirketin kanuni temsilcisinin ikamet adresinde şirket adına yapılacak tebliğin, bizzat ilgilisine yapılması gerektiği, böyle bir tebliğ o adreste bulunanı değil şirketi ilgilendirir nitelikte olduğundan, şirket adına yapılacak tebliğ işlemlerinde, ilgilisinin o anda adreste bulunamaması halinde tebligatın şirketle ilgisi olmayan kişilere yapılamayacağı, olayda, şirketi ilgilendirir nitelikte bulunan ihbarnamelerin kanuni temsilcinin ikamet adresinde bulunan eşine tebliğ edilmiş olması nedeniyle amme alacağının şirket nezdinde usulüne uygun bir biçimde kesinleştirildiğinden bahsedilmesi mümkün bulunmadığından, asıl borçlu şirkete usulüne uygun olarak tebliğ edilerek kesinleştirilmediği anlaşılan amme alacakları için düzenlenen dava konusu ödeme emirlerinde hukuka uyarlık görülmediği gerekçesiyle davanın kabulüne, ödeme emirlerinin iptaline karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusuna konu Vergi Mahkemesi Kararının hukuka ve usule uygun olduğu ve davalı idare tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI:Beyannameleri imzalayan meslek mensuplarının, imzaladıkları beyannamelerde yer alan bilgilerin defter kayıtlarına ve bu kayıtların dayanağını teşkil eden belgelere uygun olmaması nedeniyle ortaya çıkan vergi ziyaına bağlı olarak salınacak vergi, ceza ve gecikme faizlerinden, mükellefle birlikte müştereken ve müteselsilen sorumlu oldukları gibi beyannamelere eklenen mali tablolarda yer alan dönem karı veya zararının doğruluğundan da sorumlu oldukları, davacı adına düzenlenen ödeme emirlerinde hukuka aykırılık bulunmadığı iddialarıyla kararın bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI: Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ …'IN DÜŞÜNCESİ: Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dokuzuncu Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY:
+Serbest Muhasebeci Mali Müşavir olan davacı adına, … Taşımacılık Petrol Ürünleri Turizm Gıda İnşaat San. ve Tic. Ltd. Şti'nin vergi borçlarının tahsili amacıyla, müteselsil sorumlu sıfatıyla düzenlenen … tarih ve …-… sayılı ödeme emirlerinin iptali istemine ilişkindir.
+İLGİLİ MEVZUAT:
+213 saylı Vergi Usul Kanunu'nun "Tebliğ esasları" başlıklı 93. maddesinde, "Tahakkuk fişinden gayri, vergilendirme ile ilgili olup, hüküm ifade eden bilümum vesikalar ve yazılar adresleri bilinen gerçek ve tüzel kişilere posta vasıtasiyle ilmühaberli taahhütlü olarak, adresleri bilinmiyenlere ilan yolu ile tebliğ edilir.Şu kadar ki, ilgilinin kabul etmesi şartiyle, tebliğin daire veya komisyonda yapılması caizdir." düzenlemesine, "Tebliğ yapılacak kimseler" başlıklı 94. maddesinde, "Tebliğ mükelleflere, bunların kanuni temsilcilerine, umumi vekillerine veya vergi cezası kesilenlere yapılır. Tüzel kişilere yapılacak tebliğ, bunların başkan, müdür veya kanuni temsilcilerine, vakıflar ve cemaatler gibi tüzel kişiliği olmıyan teşekküllerde bunları idare edenlere veya temsilcilerine yapılır. Tüzel kişilerin mütaaddit müdür veya temsilcisi varsa tebliğin bunlardan birine yapılması kafidir. Tebliğ, kendisine tebligat yapılacak kimsenin bulunmaması halinde ikametgah adresinde bulunanlardan veya işyerlerinde memur ya da müsdahdemlerinden birine yapılır. (Muhatap yerine bu şekilde kendisine tebliğ yapılacak kimsenin görüşüne nazaran 18 yaşından aşağı olmaması ve bariz bir surette ehliyetsiz bulunmaması gerekir.)" kuralına, "Bilinen adresler" başlıklı 101. maddesinin olay tarihinde yürürlükte olan hâlinde ise; bu Kanun'a göre bilinen adreslerin; mükellef tarafından işe başlamada bildirilen adresler, adres değişikliğinde bildirilen adresler, işi bırakmada bildirilen adresler, vergi beyannamelerinde bildirilen adresler, yoklama fişinde tespit edilen adresler, vergi mahkemesinde dava dilekçelerinde ve cevaplarında gösterilen adresler, yetkili memurlarca tutanakla tespit edilen adresler (İlgilinin tutanakta imzası bulunmak şartıyla) ve bina ve arazi vergilerinde komisyonlarca tahrir vesikalarında tespit edilen adresler olduğu düzenlenmesine yer verilmiştir.
+6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun’un 54. maddesinde, müddeti içinde ödenmeyen amme alacağının tahsil dairesince cebren tahsil edileceği, 55. maddesinde, amme alacağını vadesinde ödemeyenlere 15 gün içinde borçlarını ödemeleri veya mal bildiriminde bulunmaları lüzumunun bir ödeme emri ile tebliğ olunacağı, 58. maddesinde de kendisine ödeme emri tebliğ olunan şahsın, böyle bir borcu olmadığı veya kısmen ödediği veya zamanaşımına uğradığı hakkında tebliğ tarihinden itibaren 15 gün içinde vergi mahkemesi nezdinde dava açabileceği belirtilmiştir.
+3568 sayılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu'nun 1. maddesinde kanunun amacı, işletmelerde faaliyetlerin ve işlemlerin sağlıklı ve güvenilir bir şekilde işleyişini sağlamak, faaliyet sonuçlarını ilgili mevzuat çerçevesinde denetlemeye, değerlendirmeye tabi tutarak gerçek durumu ilgililerin ve resmi mercilerin istifadesine tarafsız bir şekilde sunmak olarak belirlenmiştir.
+Serbest Muhasebeci Mali Müşavir ve Yeminli Mali Müşavirlerin sorumluluklarını belirleyen 213 sayılı Vergi Usul Kanunu'nun mükerrer 227. maddesinde ise, meslek mensuplarının, imzaladıkları beyannamelerde veya düzenledikleri tasdik raporlarında yer alan bilgilerin defter kayıtlarına ve bu kayıtların dayanağını teşkil eden belgelere uygun olmamasından dolayı ortaya çıkan vergi ziyaına bağlı olarak salınacak vergi, ceza, gecikme faizlerinden mükellefle birlikte müştereken ve müteselsilen sorumlu tutulacağı düzenlenmiştir.
+HUKUKİ DEĞERLENDİRME:
+Yukarıda yer verilen yasal düzenlemelere göre, bir tebligatın geçerli sayılabilmesi için, öncelikle muhatabın bilinen adreslerinde, muhataba veya Kanun'da sayılan bazı özel durumlar için muhatap yerine tebligatı kabule yetkili kimselere yapılmış olması gerekir. Kanun, muhatap yerine tebligatı kabule yetkili kimselere yapılacak tebliğin, muhataba yapılmış sayılacağını öngörmüştür. Ayrı bir tüzel kişiliği olan şirket adına yapılacak tebligatın da kural olarak öncelikle şirketin bilinen adresinde tebliği yoluna gidilerek ilgilinin adreste bulunamaması veya adresin boş ve kapalı olduğu hususlarının usulüne uygun şekilde tespit edilmesi durumunda, kanuni temsilcisinin ikâmet adresinde bulunanlardan birine yapılabileceği açıktır. İkâmet adresinde yapılacak tebligatlarda da tebliğ yapılabilecek kişiler bakımından, görünüşüne nazaran 18 yaşından aşağı olmama ve bariz bir surette ehliyetsiz bulunmama şartları dışında herhangi bir sınırlama getirilmemiştir.
+Dolayısıyla, tüzel kişilere bilinen adreslerinde ulaşılamaması hâlinde, tebligatın, kanuni temsilcinin ikâmet adresinde yapılmasının denenmesi yönünde kanuni bir zorunluluk bulunmamakla birlikte, tebliğ edilecek evrakın kanuni temsilciye ya da ikâmet adresinde bulunanlardan birine tebliğ edilmiş olması, tebligatı hukuka aykırı kılan bir neden olarak görülemez.
+Olayda; şirket adına düzenlenen ihbarnamelerin, kanuni temsilcisinin ikâmet adresinde, kanuni temsilci dışında birine tebliğ edilmesinde hukuka aykırılık bulunmadığından, Serbest Muhasebeci Mali Müşavir olan davacı adına müteselsil sorumlu sıfatıyla düzenlenen ödeme emirlerine karşı açılan davada, davacının, 213 sayılı Kanun'un mükerrer 227. Maddesi kapsamında sorumluluğunun olup olmadığına yönelik yapılacak incelemeye göre yeniden karar verilmesi gerekmektedir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Davalının temyiz isteminin kabulüne,
+2. … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın … Bölge İdare Mahkemesi ... Vergi Dava Dairesine gönderilmesine, 16/03/2022 tarihinde kesin olarak oybirliğiyle karar verildi.
