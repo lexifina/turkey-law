@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/31453 E. , 2022/5140 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Mahkemece sanığın adli sicil kaydında bulunan ...Asliye Ceza Mahkemesi'nin 2012/1227 Esas, 2013/390 Karar sayılı ilamı ile 4733 sayılı Yasaya muhalefet suçundan verilen erteli 1 yıl 8 ay hapis cezasının tekerrüre esas teşkil ettiği hususu da gerekçe gösterilerek 7242 sayılı Yasa ile değişik 5607 sayılı Yasanın 5/2. maddesinin uygulanmamasına karar verilmiş ise de; 5607 sayılı Yasanın 5/2. Maddesi gereğince ödeme yapılmadığından sonuca etkili görülmemiştir.
+1-Sanığın tekerrüre esas alınan adli sicil kaydının 4733 sayılı Yasaya muhalefet suçundan verilen mahkumiyet hükmüne ilişkin olduğu anlaşılmış olup, hükümden sonra 15.04.2020 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, sanık hakkında tekerrüre esas alınan ilamla ilgili öncelikle uyarlama yargılaması yapılıp yapılmadığı mahkemesinden araştırılarak, neticesine göre söz konusu ilamın tekerrüre esas alınıp alınmayacağının değerlendirilmesi gerekmesi,
+2-Sanık hakkında hem adli para cezası, hem de hapis cezası verildiği ve adli para cezaları için TCK'nun 58. maddesine göre tekerrür hükümleri uygulanamayacağı halde tekerrür hükümleri uygulanmasına karar verilirken hiçbir ayrım yapmaksızın sanığın cezasının TCK'nun 58. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Yasaya aykırı, katılan vekili ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 16.03.2022 tarihinde oy birliğiyle karar verildi.
