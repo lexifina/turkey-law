@@ -1,0 +1,20 @@
+7. Ceza Dairesi 2021/28216 E. , 2022/5146 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I)Müşteki ... vekilinin temyiz isteminin incelenmesinde;
+Suç tarihi ve ele geçen eşyanın niteliği itibarıyla suçtan doğrudan zarar görmeyen ...'nın davaya katılma ve hükmü temyize yetkisi bulunmadığı gözetilerek, ... vekilinin vaki temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II)Sanık müdafiinin temyiz isteminin incelenmesinde;
+Sanığa gümrüklenmiş değerinin iki katını bildirir ödeme ihtaratı meşruhatlı davetiye çıkarılarak usulüne uygun tebliğ edilmeden ve sanık usulüne uygun olarak duruşmaya çağrılmadan yokluğunda yazılı şekilde karar verilmek suretiyle savunma hakkının kısıtlanması,
+Kabule göre de;
+1-Mahkemece sanığın adli sicil kaydında bulunan ... Asliye Ceza Mahkemesi'nin 2013/189 Esas, 2013/298 Karar sayılı ilamı ile 4733 sayılı Yasaya muhalefet suçundan verilen erteli 1 yıl 8 ay hapis cezasının tekerrüre esas teşkil ettiği gerekçesiyle 7242 sayılı Yasa ile değişik 5607 sayılı Yasanın 5/2. maddesinin uygulanmamasına karar verilmiş ise de; 5607 sayılı Yasanın 5/2. maddesindeki;
+“(2) Yedinci fıkrası hariç, 3 üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine;
+a) Soruşturma evresi sona erinceye kadar ödediği takdirde, hakkında bu Kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında,
+b) Kovuşturma evresinde hüküm verilinceye kadar ödediği takdirde, hakkında bu Kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza üçte bir oranında indirilir. Bu husus, soruşturma evresinde Cumhuriyet savcısı tarafından şüpheliye ihtar edilir. Soruşturma evresinde ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır
+(3) İkinci fıkra hükmü, mükerrirler hakkında veya suçun bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde uygulanmaz.” şeklindeki düzenlemede belirtildiği üzere, etkin pişmanlık hükümlerinden istifade şartı olarak failin kaçakçılık suçundan mükerrir olmaması gerektiği, sanığın tekerrüre esas ilamının 4733 sayılı Yasaya muhalefet suçu olduğu, kaçakçılık suçu olmadığı gözetilmeksizin yazılı şekilde hüküm tesisi,
+2-Sanığın tekerrüre esas alınan adli sicil kaydının 4733 sayılı Yasaya muhalefet suçundan verilen mahkumiyet hükmüne ilişkin olduğu anlaşılmış olup, hükümden sonra 15.04.2020 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, sanık hakkında tekerrüre esas alınan ilamla ilgili öncelikle uyarlama yargılaması yapılıp yapılmadığı mahkemesinden araştırılarak, neticesine göre söz konusu ilamın tekerrüre esas alınıp alınmayacağının değerlendirilmesi gerekmesi,
+3-Sanık hakkında hem adli para cezası hem de hapis cezası verildiği ve adli para cezaları için TCK'nun 58. maddesine göre tekerrür hükümleri uygulanamayacağı halde tekerrür hükümleri uygulanmasına karar verilirken hiçbir ayrım yapmaksızın sanığın cezasının TCK'nun 58. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Yasaya aykırı ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 16.03.2022 tarihinde oy birliğiyle karar verildi.
