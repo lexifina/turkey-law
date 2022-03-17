@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2019/5766 E. , 2022/4592 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçların oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanıklar müdafinin sanıkların savunmaları dikkate alınmadan, mağdurların ifadelerine dayalı olarak karar verildiğine, mağdur ...'un şikayetinden vazgeçtiğine, teşdiden ceza tayininin hukuka aykırı olduğuna, takdiri indirim nedenlerinin uygulanması gerektiğine, kişiyi hürriyetinden yoksun kılma suçundan verilen cezaların yerinde olmadığına, olayda TCK'nın 109/3-a-b maddelerinin uygulama yeri bulunmadığına, işyeri sahibi olan mağdur ...'ın şikayetinden vazgeçmesi nedeniyle konut dokunulmazlığının ihlali suçundan düşme kararı verilmesi gerektiğine, mağdure Kevser'in zorlama olmaksızın sanıklarla geldiğine, etkin pişmanlık hükümlerinin uyuglanması gerektiğine, sanıklar hakkında beraat kararı verilmesini talep ettiğine dair temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 17.03.2022 gününde oybirliğiyle karar verildi.
