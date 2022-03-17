@@ -1,0 +1,40 @@
+Danıştay 8. Daire Başkanlığı 2018/3095 E. , 2022/1801 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2018/3095
+Karar No : 2022/1801
+
+TEMYİZ EDENLER : 1- (DAVALI) ...Büyükşehir Belediye Başkanlığı
+VEKİLİ : Av. ...
+2- (DAVACI) ...
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ...Bölge İdare Mahkemesi .... İdari Dava Dairesinin ...tarih ve E:..., K:...sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı tarafından; ...tarih ve ...sayılı Balıkesir Büyükşehir Belediye Başkanlığı Ulaşım Koordinasyon Merkezi kararının (1) nolu bendinde yer alan "Çekme plaka olarak adlandırılan Ek-1 belgeli olup araç üzerine kaydı bulunmayan "S" plakaların en geç 01/08/2015 tarihine kadar model yaşı en fazla 10 olan araçlara tescilinin yapılması, aksi takdirde plakaların kullanım hakkının Büyükşehir Belediyesine bırakılmasına" ilişkin düzenleme ile davacının ...plakalı aracını servis taşımacılığı faaliyetinde kullanmak için yaptığı başvurunun reddine ilişkin 31/12/2015 tarihli Ulaşım Koordinasyon Şube Müdürlüğü işleminin iptali istenilmektedir.
+İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesinin ...tarih ve E:..., K:...sayılı kararıyla; idarece ticari yolcu taşımacılığında kullanılacak servis araçlarının yaşının, kamu yararı ve hizmet gerekleri gözetilmek suretiyle belirlendiği, dava konusu UKOME kararında hukuka aykırılık bulunmadığı gerekçesiyle bu kısım yönünden davanın reddine; dava konusu Ulaşım Koordinasyon Şube Müdürlüğü işlemi yönünden ise, davacı talebinin Ulaşım Koordinasyon Merkezi tarafından incelenip karara bağlanması gerekirken, bu konuda yetkisi bulunmayan Ulaşım Koordinasyon Şube Müdürlüğü tarafından tesis edilen dava konusu işlemde yetki yönünden hukuka ve mevzuata uyarlık bulunmadığı gerekçesiyle UKOME Şube Müdürlüğü işleminin iptaline karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: ...Bölge İdare Mahkemesi .... İdari Dava Dairesince; tarafların istinaf başvurusuna konu Mahkeme kararının hukuka ve usule uygun olduğu ve taraflarca ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurularının reddine karar verilmiştir.
+
+TEMYİZ EDEN DAVALININ İDDİALARI : Davalı idare tarafından; usule yönelik olarak, davanın süre aşımı nedeniyle reddi gerektiği, bildirim niteliği taşıyan 31/12/2015 tarihli işleminin kesin ve yürütülebilir bir işlem olmadığı; esasa yönelik olarak ise, tahditli ticari plakanın 6 aydan uzun süre trafikten çekilmesinin bir kamu hizmeti olan toplu taşıma faaliyetini yapmama iradesinin göstergesi olduğu, bu anlamda davacının da boşa çıkardığı plaka ile ticari faaliyette bulunma hakkını kaybettiği, toplu taşıma hizmetinin düzenlenmesi ve planlanmasını sağlayabilmek için kamu yararı gözetilerek alınan 2014/160 sayılı UKOME kararına dayanan Şube Müdürlüğü işleminde hukuka aykırılık bulunmadığı belirtilerek Balıkesir İdare Mahkemesince verilen iptal kararına yönelik istinaf başvurusunu reddeden İzmir Bölge İdare Mahkemesi kararının bozulması gerektiği ileri sürülmektedir.
+
+TEMYİZ EDEN DAVACININ İDDİALARI : Davacı tarafından; temyize konu kararın davacının istinaf başvurusunun reddine yönelik kısmının bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Davacı tarafından davalı idarenin temyiz isteminin reddi gerektiği savunulmakta olup davalı idarece savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ ...DÜŞÜNCESİ : Tarafların temyiz istemine konu Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Sekizinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçelerde ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle,
+1. Tarafların temyiz isteminin reddine,
+2. ...Bölge İdare Mahkemesi .... İdari Dava Dairesinin ...tarih ve E:..., K:...sayılı kararının ONANMASINA,
+3. Kesin olarak, 17/03/2022 tarihinde oybirliği ile karar verildi.
