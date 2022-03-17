@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/11913 E. , 2022/5175 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim yargılaması sonucunda Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen başvurunun kabulüne dair verilen karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince verilen 25/11/2020 tarih 2020/İHK-26306 karar sayılı itirazın kısmen kabulüne dair verilen kararın davacı ve davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, 11/02/2019 tarihinde, yolcu olduğu araç ile davalının trafik sigortacısı olduğu aracın karıştığı çift taraflı trafik kazası neticesinde yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 15.000 TL sürekli iş göremezlik tazminatı, 472 TL rapor ücretinin davalıdan tahsiline karar verilmesini talep etmiş, talebini 64.006,90 TL’ye yükseltmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kabulü ile 63.534,90 TL sürekli iş göremezlik tazminatı, 472 TL rapor ücretnin 30/10/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden alınarak başvuru sahibine ödenmesine karar verilmiş, davalı vekilinin karara itirazı üzerine İtiraz Hakem Heyetince davacı yararına verilen vekalet ücreti yönünden itirazın kabulüne davalının diğer itirazlarının ise reddine dair verilen karara karşı davacı ve davalı vekili tarafından temyiz yoluna başvurulmuştur.
+Dosya içerisindeki bilgi ve belgelere, Sigorta Hakem Heyetinin kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı ve davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 26,30 TL kalan onama harcının temyiz eden davacıdan alınmasına, aşağıda dökümü yazılı 4.315,60 TL kalan onama harcının temyiz eden davalıdan alınmasına 17/03/2022 gününde oybirliğiyle karar verildi.
