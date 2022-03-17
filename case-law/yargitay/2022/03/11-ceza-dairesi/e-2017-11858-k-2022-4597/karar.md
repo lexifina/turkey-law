@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2017/11858 E. , 2022/4597 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+1) 2009 takvim yılında sahte fatura düzenleme suçundan verilen mahkumiyet hükmüne yönelik temyiz incelemesinde:
+Sanık hakkında VUK’nin 367. maddesi gereğince dava şartı olan mütalaa alınmadan yargılamaya devamla mahkumiyet hükmü kurulması yasaya aykırı ise de, zamanaşımının olumsuz muhakeme şartı olduğu gözetilerek yapılan incelemede;
+Sanığa yüklenen “2009 takvim yılında sahte fatura düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık müdafisinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+2) 2010 ve 2011 takvim yıllarında sahte fatura düzenleme suçlarından verilen mahkumiyet hükümlerine yönelik temyiz incelemesine gelince;
+Konya Cumhuriyet Başsavcılığının 16.07.2013 tarih ve 2013/11878 Esas sayılı iddianamesi ile sanık hakkında 2010 ve 2011 takvim yıllarında sahte fatura düzenleme suçundan kamu davası açılmış ise de; 213 sayılı VUK'nin 367. maddesi uyarınca kovuşturma şartı olan mütalaanın 2010 ve 2011 takvim yıllarında sahte fatura kullanma suçlarına ilişkin olduğu, atılı suçlar yönünden sanık hakkında verilmiş bir mütalaa bulunmadığı anlaşılmakla, mahkeme tarafından öncelikle 213 sayılı VUK'nin 367. maddesi gereğince dava şartı olan mütalaanın verilip verilmeyeceğinin Vergi Dairesi Başkanlığından sorulması, verilmeyeceğinin anlaşılması durumunda dava şartı yokluğu nedeni ile davanın düşmesine karar verilmesi gerekeceği gözetilmeden, yargılamaya devamla mahkumiyet hükümleri kurulması,
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükümlerin BOZULMASINA, 17.03.2022 tarihinde oy birliğiyle karar verildi.
