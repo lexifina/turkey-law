@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2020/14394 E. , 2022/4611 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMUK.nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK.nın 106/1-1. cümle maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamına alındığı ancak denetim süresi içerisinde işlenen bu suçtan beraat kararı verildiği, tehdit suçu ile beraber işlenen TCK.'un 125 ve 86/1. maddeleri kapsamındaki suçların ise yeni düzenleme ile uzlaşma kapsamına alınan suçlardan olmayıp değişiklik öncesinde de uzlaşma kapsamında kaldığı anlaşılmakla tebliğnamedeki bozma düşüncesine iştirak edilmemiş, 5271 sayılı CMK.nın 231/11. maddesine göre denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanması geri bırakılan kararın aynen açıklanması ile yetinilmesi gerekirken, kısa süreli hapis cezasının adli para cezasına çevrilmiş olması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın silahı taşımadığına ilişkin temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 17.03.2022 gününde oybirliğiyle karar verildi.
