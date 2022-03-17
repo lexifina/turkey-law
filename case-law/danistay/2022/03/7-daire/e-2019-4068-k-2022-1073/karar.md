@@ -1,0 +1,35 @@
+Danıştay 7. Daire Başkanlığı 2019/4068 E. , 2022/1073 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+YEDİNCİ DAİRE
+Esas No : 2019/4068
+Karar No : 2022/1073
+
+TEMYİZ EDEN (DAVALI) : … Vergi Dairesi Başkanlığı
+(… Vergi Dairesi Müdürlüğü)
+VEKİLİ : Av. …
+KARŞI TARAF (DAVACI) : … Anonim Şirketi
+VEKİLİ : Av. …
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi … Vergi Dava Dairesinin … tarih ve E:… , K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+YARGILAMA SÜRECİ :
+Dava konusu istem: Traktör imalatı işiyle iştigal eden davacı tarafından traktör imalatında ilk dolum girdisi olarak kullanılmak üzere 4760 sayılı Özel Tüketim Vergisi Kanunu'nun 8. maddesinin 1. fıkrası kapsamında satın alınan madeni yağlar için ödenen 2017 yılının Temmuz ilâ Aralık dönemlerine ilişkin özel tüketim vergilerinin, 25 seri nolu Özel Tüketim Vergisi Genel Tebliği hükümlerine göre nakden iadesi istemiyle yapılan başvurunun reddine dair işlemin iptali ile yasal faize hükmedilmesi istemiyle dava açılmıştır.
+İlk Derece Mahkemesi kararının özeti: … Vergi Mahkemesinin … tarih ve E:… , K:… sayılı kararıyla, davacı şirketin, traktör imal, montaj ve pazarlaması işi ile iştigal ettiği, bakım ve temizlik gibi asli bir faaliyetinin olmadığı, anılan taşıtların kullanıma ve satışa hazır hale gelebilmesi için denemelerinin gerekli yağlar konulmak suretiyle yapıldığı, yani ürünün nihai halini alabilmesi için anılan madeni yağların motor, şanzıman, direksiyon gibi aksamlara konulmasının zorunlu olduğu ve bu hususun nihai üretimin bir parçası olarak değerlendirilmesi gerektiği, dolayısıyla belirtilen yağların üretim aşamasında kullanılan bir ürün olduğu, bu durumda, davalı idarenin, (I) sayılı listenin B cetvelinde yer alan yağın traktörün imalatında kullanılmadığı, sarf malzemesi olarak kullanıldığı yönündeki iddiası yerinde bulunmadığından, davacı tarafından söz konusu yağlar için ödenen özel tüketim vergisinin iadesi isteminin reddine ilişkin işlemde hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptali ile yoksun kalınan tutarın ödeme tarihinden itibaren hesaplanacak yasal faiziyle davacıya iadesine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusuna konu kararın hukuka ve usule uygun olduğu ve davalı idare tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+TEMYİZ EDENİN İDDİALARI : Traktörün motor ve şanzıman üretim sürecinde ürünün maliyetine dahil edilen madeni yağların ilk madde ve malzeme niteliği taşımadığı, sarf malzemesi veya yardımcı madde sayılan bu yağların Özel Tüketim Vergisi Kanunu'nun 8. maddesinin 1. fıkrasında yer alan tecil terkin uygulaması kapsamında değerlendirilemeyeceği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ … 'IN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan kararın onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Yedinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1.Temyiz isteminin reddine,
+2.… Bölge İdare Mahkemesi … Vergi Dava Dairesinin … tarih ve E:… , K:… sayılı kararının ONANMASINA,
+3. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu kararın taraflara tebliği ve bir örneğinin de Bölge İdare Mahkemesine gönderilmesini teminen dosyanın ilk derece Mahkemesine gönderilmesine, 17/03/2022 tarihinde kesin olarak oybirliğiyle karar verildi.
