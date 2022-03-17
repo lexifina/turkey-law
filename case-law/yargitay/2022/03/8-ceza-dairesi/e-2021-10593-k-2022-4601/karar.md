@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2021/10593 E. , 2022/4601 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+1- Sanıklar hakkında şantaj suçundan kurulan hükümlerin temyiz incelemesinde,
+Sanıklara yüklenen suçun yasa maddesinde öngörülen cezanın türü ve üst sınırı itibariyle tabi olduğu 5237 sayılı TCK'nın 66/1-e maddesinde belirlenen 8 yıllık olağan dava zamanaşımı süresinin, zamanaşımını kesen son işlem olan 05.09.2012 ve 31.10.2012 günlü sorgu tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazı bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK2nın 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkında açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK'nın 66/1-e ve 5271 sayılı CMK'nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE,
+2- Sanıklar hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükümlerin temyiz incelemesine gelince,
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, mahkemenin soruşturma sonucunda oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar ve müdafilerinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanıklar hakkında hüküm kurulurken 5237 sayılı TCK'nın 109/2, 109/3-b, 29 maddeleri uygulanarak tespit edilen 3 yıl 9 ay hapis cezası üzerinden aynı Yasanın 62/1 maddesi gereğince 1/6 oranında indirim yapıldığı sırada sonuç hapis cezasının 3 yıl 1 ay 15 gün yerine hatalı bir biçimde 2 yıl 13 ay 15 gün olarak eksik belirlenmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün D bölümünün 5. paragrafında yer alan "2 yıl 13 ay 15 gün" ibaresinin yerine ''3 yıl 1 ay 15 gün'' ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 17.03.2022 gününde oy birliğiyle karar verildi.
