@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2020/32676 E. , 2022/4912 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhafaza görevini kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Katılan ile kredi talebinde bulunan arasında yapılan rehin sözleşmesi nedeniyle yapılan teslimin, 5237 sayılı Türk Ceza Kanunu'nun 289.maddesinde belirtilen “resmen teslim olunan mal" kapsamında kalmadığı, bu nedenle muhafaza görevini kötüye kullanma suçunun oluşmayacağı ancak; katılan tarafından başlatılan icra takibi neticesi suça konu aracın sanık tarafından teslim edilmediği ve ele geçirilemediği, böylelikle araç üzerinde teslim amacı dışında tasarrufta bulunulduğu iddia olunan eylemin, 2004 sayılı icra ve iflas Kanunu'nun 331. maddesinde düzenlenen alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçunu oluşturabileceği, bu suçla ilgili davaya bakmanın ve delilleri değerlendirmenin aynı Kanun'un 346. maddesi uyarınca İcra Mahkemesinin görevi kapsamında olduğu gözetilerek görevsizlik kararı verilmesi gerekirken davaya devam edilerek yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, 17.03.2022 gününde oybirliğiyle karar verildi.
