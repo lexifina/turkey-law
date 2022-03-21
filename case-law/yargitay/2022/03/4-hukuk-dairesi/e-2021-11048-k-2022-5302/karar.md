@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2021/11048 E. , 2022/5302 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+Dairemize, taraf vekillerinin temyiz istemi üzerine gönderilen dosyada, mahkeme tarafından saklanmasına karar verilen Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 06/10/2020 gün ve KIT/2020-354 sayılı kararının davacı vekiline tebliğine ilişkin tebligat evrakının dosya arasında bulunmadığı görülmüştür. Bu nedenle; Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 06/10/2020 gün ve KIT/2020-354 sayılı kararının davacı vekiline tebliğine ilişkin tebliğ evrakının İtiraz Hakem Heyetinden getirtilip dosya arasına konulması, ayrıca İtiraz Hakem Heyeti kararına dayanak oluşturan İzmir Dokuz Eylül Üniversitesi Tıp Fakültesi Adli Tıp Ana bilim Dalı’ndan alınan maluliyet raporu ve bu rapora dayanılarak alınan aktüer bilirkişi raporu dosyanın fiziken ve UYAP sisteminde yapılan incelemesinde tespit edilememiş olup belirtilen tebligat evrakı ve bilirkişi raporları dosya içine alınarak, ardından Dairemize gönderilmek üzere dosyanın Sigorta Tahkim komisyonuna iletilmek üzere hakem kararı saklama kararını veren İstanbul Anadolu 2. Asliye Ticaret Mahkemesine GERİ ÇEVRİLMESİNE 21/03/2022 tarihinde oybirliğiyle karar verildi.
