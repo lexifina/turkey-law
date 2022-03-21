@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2021/7505 E. , 2022/3977 K.
+
+"İçtihat Metni"Mahkemesi : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+İlk DereceMahkemesi: Eskişehir 1. İş Mahkemesi
+
+Dava, eksik asgari işçilik bildirildiği gerekçesi ile tahakkuk ettirilen prim ve gecikme zammının iptali, yapılan ödemenin istirdatı istemine ilişkindir.
+İlk Derece Mahkemesince, davanın reddine dair verilen karara karşı, davacı vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 10. Hukuk Dairesi kararının davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava dosyasından, 5510 sayılı Yasanın 85. maddesinde yer alan eksik işçilik borç tahakkuk işlemine karşı belirlenen prosedür çerçevesinde, davalı Kurumca belirlenen eksik işçilik tutarı üzerinden tahakkuk ettirilen prim borcuna karşı davacı şirketin itirazı, itiraz üzerine Kurumca alınan Komisyon kararının olup olmadığı, var ise onaylı ve okunaklı birer suretleri ile özellikle Kurumca yapılan işlemlerin davacı şikrete tebliğ tarihlerini gösterir belgelerin arkalı ve önlü suretleri, davacının 16.12.2015 tarihli itirazı üzerine eksik işçilik tutarı üzerinden tahakkuk ettirilen prim borcu ile ilgili Kurumca verilen karar, kararın davacıya tebellüğ belgelerinin celbi ile inceleme raporunda belirtilen Asgari İşçilik Tespit Komisyonunun 06.07.2015 tarih 1998 sayılı asgari işçilik oranının %9,15 olarak belirlenmesine ilişkin kararı temin edildikten ve işbu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 21.03.2022 gününde oy birliğiyle karar verildi.
