@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2018/869 E. , 2022/4755 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Sahte fatura düzenleme, defter, kayıt ve belgeleri gizleme
+HÜKÜMLER : Mahkumiyet
+
+Suç tarihlerinin 2009 ve 2010 takvim yıllarında sahte fatura düzenleme suçları için en aleyhe kabulle "31.12.2009" ve "31.09.2010"; defter, kayıt ve belgeleri gizleme suçu için ise sanığa ibraz için verilen 15 günlük sürenin bitimini izleyen tarih olan 30.05.2014 olduğu belirlenerek yapılan incelemede;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 08.11.2018 tarihli, 2018/427 Esas ve 2018/517 Karar sayılı ilamı ile sahte fatura düzenleme ve kullanma suçlarında suça konu faturaların, 213 sayılı VUK‘nin 230. maddesine göre yalnızca unsurlarının tespiti amacıyla incelenmesinde zorunluluk bulunmadığının anlaşılması ve CMK'nin 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendiren Mahkemenin takdir ve uygulamasında bir isabetsizlik görülmediğinden, tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+1)2010 takvim yılında sahte fatura düzenleme ile defter, kayıt ve belgeleri gizleme suçlarından verilen mahkumiyet hükümlerinin temyiz incelenmesinde;
+5237 sayılı TCK'nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiillerin sanık tarafından işlendiğinin tespit edildiği, suç vasıflarının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA,
+2)2009 takvim yılında sahte fatura düzenleme suçundan verilen mahkumiyet hükmünün temyiz incelemesinde;
+Sanığa yüklenen “2009 takvim yılında sahte fatura düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 21.03.2022 tarihinde oy birliğiyle karar verildi.
