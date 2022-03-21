@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2022/2587 E. , 2022/3580 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki ihale alıcısı ... tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Antalya 4. İcra Hukuk Mahkemesi'nin 22/02/2021 tarih ve 2020/496 E. 2021/211 K. sayılı kararına karşı davacı-borçlu vekili tarafından istinaf yoluna başvurulduğu, Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesi'nin 01/12/2021 tarih ve 2021/1277 E. 2021/2778 K. sayılı istinaf başvurusunun kabulüne, ilk derece mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı davalı ihale alıcısı vekili tarafından temyiz yoluna başvurulduktan sonra, davacı-borçlu... Pet. İnş. Kuy. Tur. San. Ve Tic. Ltd. Şti yetkilisi... ve ... tarafından 09/03/2022 tarihli davadan feragat dilekçesi sunulmuştur. Davacı şirket yetkililerinin davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Davacı şirket yetkililerinin davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 21/03/2022 gününde oybirliğiyle karar verildi.
