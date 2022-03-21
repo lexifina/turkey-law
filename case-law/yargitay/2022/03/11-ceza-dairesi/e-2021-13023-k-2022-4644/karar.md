@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/13023 E. , 2022/4644 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜMLER : Mahkumiyet, beraat
+
+1- Sanıklar hakkında nitelikli dolandırıcılık suçundan kurulan beraat hükümlerine yönelik katılan vekilinin temyiz taleplerinin incelenmesinde;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçun yasal unsurları itibarıyla oluşmadığı Mahkemece kabul ve takdir kılınmış olmakla, katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA,
+2- Sanık ... hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik Cumhuriyet savcısı ve sanığın, sanık ... hakkında resmi belgede sahtecilik suçundan kurulan beraat hükmüne yönelik katılan vekilinin temyiz taleplerinin incelenmesinde;
+Suç tarihinin en aleyhe kabulle takip talebinin düzenlendiği 07.01.2010 tarihi olduğu belirlenerek yapılan incelemede;
+Sanık ...’a yüklenen “resmi belgede sahtecilik” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 07.01.2010 olan suç tarihinden temyiz inceleme tarihine kadar; sanık ...’e yüklenen “resmi belgede sahtecilik” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanığın sorgusunun yapıldığı 11.12.2013 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık ..., Cumhuriyet savcısı ve katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 21.03.2022 tarihinde oy birliğiyle karar verildi.
