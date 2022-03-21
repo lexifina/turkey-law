@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/12302 E. , 2022/4731 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜMLER : Beraat
+
+İlk derece mahkemesi tarafından “2010, 2011, 2012, 2013 ve 2014 takvim yıllarında sahte fatura düzenleme” suçlarından kurulan mahkûmiyet hükümlerine yönelik istinaf başvurusu üzerine, Bölge Adliye Mahkemesince mahkûmiyet hükümlerinin kaldırılarak duruşma açılmaksızın 5271 sayılı CMK'nin 280/1-a maddesi delaletiyle aynı Kanun’un 303/1-a maddesi gereğince beraat kararları verilmiş ise de; bu hükmün delil değerlendirilmesi yapılmaksızın derhal beraat kararı verilebilecek hallerde uygulanabileceği gibi, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 08.11.2018 tarihli, 2018/427 Esas ve 2018/517 Karar sayılı ilamında belirtildiği üzere, sahte fatura düzenleme ve kullanma suçlarında, suça konu faturaların 213 sayılı VUK'nin 230. maddesine göre yalnızca unsurlarının tespiti amacıyla incelenmesinde zorunluluk bulunmadığı da gözetilerek; CMK'nin 280/1-g maddesi uyarınca duruşma açılması ve taraflar da çağrılarak delillerin değerlendirilmesi sonucunda anılan Kanun maddesinin 2. fıkrasına göre yeniden hüküm kurulması gerektiği gözetilmeden, duruşma açılmaksızın dosya üzerinden yapılan inceleme sonucunda sanığın beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5271 sayılı CMK'nin 302/2. maddesi uyarınca BOZULMASINA, dosyanın Ankara Bölge Adliye Mahkemesi 10. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 21.03.2022 tarihinde oy birliğiyle karar verildi.
