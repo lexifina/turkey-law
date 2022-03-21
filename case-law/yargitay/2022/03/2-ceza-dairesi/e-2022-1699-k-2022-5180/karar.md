@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2022/1699 E. , 2022/5180 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hileli iflas
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+06/12/2021 tarihli 2021/13933 Esas, 2021/20692 Karar sayılı ilamımızla, İcra İflas Kanunu'nun 226. maddesine göre iflas masasının kanuni temsilcisi olup menfaatlerini gözetmek ve tasfiyeyi yapmakla mükellef olan iflas idaresinin, CMK'nın 260. maddesine göre, davaya katılma, kurulan hükmü temyize hak ve yetkisinin bulunması karşısında; iflas idaresi oluşturulup oluşturulmadığı dosya içeriğinden anlaşılmadığından bu husus araştırılıp iflas idaresi oluşturulmuşsa yasa yollarına başvurma hakkı bulunan, duruşma günü bildirilmeyen ve yokluğunda hüküm kurulan suçtan zarar gören iflas idaresine, gerekçeli kararın da tebliğ edilmesi gerektiğine karar verilmesine rağmen mahkeme tarafından iflas müdürlüğüne tebligat yapıldığı anlaşıldığından, iflas idaresine gerekçeli karar tebliğ edilerek, temyiz etmesi halinde temyiz dilekçesi de eklenmesi, İflas kararı objektif bir cezalandırılabilme şartı olup, sanığın hileli iflas suçundan cezalandırılabilmesi için mutlaka kesinleşmiş iflas kararının bulunması ve denetime imkan verecek şekilde kesinleşme şerhi içeren onaylı suretinin dosya içerisine alınması gerekmekte olup kesinleşme şerhli iflas kararının denetime imkan verecek şekilde dosya içerisine alınması ve dosya içerisindeki evrakların aslı veya onaylı suretlerinin getirtilip, denetime olanak sağlayacak şekilde dosyaya eklendikten sonra incelenmek üzere ek tebliğname düzenlenmesi sağlanarak iadesi, sonra temyizlere hasren inceleme yapılmak üzere dosyanın geri gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 21/03/2022 gününde oy birliğiyle karar verildi
