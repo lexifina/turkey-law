@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2021/19776 E. , 2022/5186 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : Düşme
+
+Dosya incelenerek gereği düşünüldü:
+Sanık ...’in suç ortakları olduğu belirtilen... ve ... hakkında İzmir 9. Asliye Ceza Mahkemesinin 31/12/2013 tarihli ve 2013/514 Esas - 2013/1041 Karar sayılı kararıyla verilen mahkumiyet hükümlerinin temyizi üzerine Yargıtay 13. Ceza Dairesinin 18/02/2016 tarihli ve 2015/986 Esas - 2016/2577 Karar sayılı ilamı ile incelenerek düzeltilerek onanmasına karar verildiği, bu şekilde ilk derece mahkemesi kararı kesinleştikten sonra ilk aşamada abisi ....’in kimlik bilgilerini kullanarak ... hakkında dava açılmasına neden olduğu ve bu şekilde olayın asıl faillerinden olduğu anlaşılan sanık ... hakkında suç duyurusunda bulunulduğu ve neticesinde sanık ... hakkında açılan kamu davasında İzmir 19. Asliye Ceza Mahkemesinin 04/10/2017 tarihli ve 2017/708 Esas - 2017/687 Karar sayılı kararıyla hırsızlık suçundan kurulan mahkumiyet hükmünün istinafı üzerine İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesinin 05/06/2018 tarihli ve 2018/1744 Esas - 2018/850 Karar sayılı kararıyla zamanaşımının dolması nedeniyle hırsızlık suçundan açılan kamu davasının düşmesine karar verildiği anlaşılmakla, sanık hakkında atılı suçtan kurulan hükümlere yönelik temyiz talebinin de aynı Daire tarafından incelenmesi uygun görüldüğünden ve Yargıtay Birinci Başkanlık Kurulu’nun 03/11/2020 tarihli 2020/245 sayılı kararı uyarınca, Yargıtay 13. Ceza Dairesine verilen ve bu dairenin arşivinde bulunan işlerin 01/12/2020 tarihi itibariyle Yargıtay 6. Ceza Dairesine devredildiğinden, dosyanın Yüksek 6. Ceza Dairesine GÖNDERİLMESİNE, 21/03/2022 gününde oybirliğiyle karar verildi.
