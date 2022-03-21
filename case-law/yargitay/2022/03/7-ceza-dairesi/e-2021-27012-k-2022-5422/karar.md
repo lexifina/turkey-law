@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2021/27012 E. , 2022/5422 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Bölge Adliye mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-... A.Ş. vekilinin temyiz isteminin incelenmesinde;
+15.10.2019 tarihinde usulüne uygun olarak tefhim edilen hükmü CMK'nun 291/1. maddesinde öngörülen 15 günlük yasal süresinden sonra 30.01.2020 tarihinde temyiz eden katılan banka vekilinin temyiz inceleme isteğinin 5271 sayılı CMK'nun 298/1. maddesi gereğince REDDİNE,
+II- 5271 sayılı CMK'nun 288. ve 294. maddelerinde yer alan düzenlemeler nazara alınıp aynı Kanunun 289. maddesinde sayılan kesin hukuka aykırılık halleri ile sanık ... müdafiinin temyiz dilekçesinde belirttiği nedenler de gözetilerek yapılan değerlendirmede; Bölge Adliye Mahkemesi tarafından gerçekleştirilen inceleme neticesinde ilk derece mahkemesinin sanık ... hakkında nitelikli banka zimmeti suçundan kurduğu mahkumiyet hükmünün kaldırılarak anılan sanığın basit zimmet suçundan mahkumiyetine dair kurulan hükmün sanık müdafii tarafından temyizi üzerine duruşmalı inceleme talebi uygun görülmediğinden, 5271 sayılı CMK'nun 299/1. maddesi gereğince reddine karar verilerek yapılan incelemede;
+Sanık hakkında takdiri indirim uygulama maddesinin 5237 sayılı TCK'nun 62/1. maddesi yerine fıkra numarası gösterilmeksizin TCK'nun 62. maddesinin yazılması suretiyle CMK'nun 232/6. maddesine aykırı davranılması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görüldüğünden hükmün BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMK'nun 303/1. maddesinin verdiği yetkiye dayanılarak;
+Hüküm fıkrasının takdiri indirim uygulanan bendinde yer alan "TCK'nun 62." ibaresinin çıkartılarak yerine "TCK'nun 62/1." ibaresi yazılarak ve diğer kısımları aynen bırakılarak HUKUKA AYKIRILIĞIN DÜZELTİLMESİ SURETİYLE TEMYİZ İSTEMİNİN ESASTAN REDDİNE, tazminine hükmedilen miktar üzerinden hesaplanan 63.942,25 TL nispi temyiz onama harcının sanıktan alınmasına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca
+dosyanın İstanbul 8. Ağır Ceza Mahkemesine, kararın bir örneğinin ise bilgi için İstanbul Bölge Adliye Mahkemesi 15. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.03.2022 tarihinde oy birliğiyle karar verildi.
