@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2021/18582 E. , 2022/4688 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Sanığa yüklenen suçun yasa maddesinde öngörülen cezanın türü ve üst sınırı itibariyle tabi olduğu 5237 sayılı TCK.nın 66/1-e ve 67/4. maddelerinde belirlenen 12 yıllık olağanüstü dava zamanaşımı süresinin, hükmün açıklanmasının geri bırakılmasına karar verilen dönemdeki durma süresi de belirtilen olağanüstü zamanaşımı süresine eklendikten sonra suç tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış sanık müdafinin temyiz itirazları bu nedenle yerinde görülmekle hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nın 66/1-e, 67/4 ve CMUK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, Adli emanetin 2009/474 sırasında kayıtlı tabanca ve eklerinin TCK.nın 54/4. maddesi uyarınca müsaderesine, aynı emanette kayıtlı suç teşkil etmeyen 5 adet dolu av fişeğinin sahibi olan sanığa iadesine, 21.03.2022 gününde oybirliğiyle karar verildi.
