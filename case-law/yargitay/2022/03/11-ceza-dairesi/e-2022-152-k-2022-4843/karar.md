@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2022/152 E. , 2022/4843 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli dolandırıcılık, Özel belgede sahtecilik
+HÜKÜM : İstinaf başvurusunun reddi
+
+Sanığın hakkında nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından yüze karşı verilen mahkumiyet hükümlerine yönelik yaptığı istinaf başvurusunun, Ankara Bölge Adliye Mahkemesi 10. Ceza Dairesince kanuni süre geçtikten sonra kanun yoluna başvurulduğu gerekçesiyle istinaf başvurusunun süre yönünden reddine karar verildiği, sanığın itirazı üzerine Ankara Bölge Adliye Mahkemesi 11. Ceza Dairesi tarafından sanığın itirazının kesin olarak reddine karar verildiği, bu kararın sanık tarafından yine itirazı üzerine Ankara Bölge Adliye Mahkemesi 10. Ceza Dairesi tarafından 08.02.2021 tarihli ek karar ile talebin reddine karar verildiği, sanığın 06.04.2021 tarihli dilekçesi ile dosyanın dairemize gönderildiği anlaşılmakla, CMK’nin 278. maddesi uyarınca verilen ret kararı, kesin nitelikte olup temyizi mümkün olmadığı, Ankara Bölge Adliye Mahkemesi 10. Ceza Dairesinin 08.02.2021 tarihli temyiz isteminin reddine ilişkin ek kararında hukuka aykırılık bulunmadığından, sanığın temyiz isteminin CMK’nin 296/2 ve 298. maddeleri gereğince REDDİNE, dosyanın ilk derece mahkemesine, karardan bir örneğin Ankara Bölge Adliye Mahkemesi 10. Ceza Dairesine gönderilmesine 22.03.2022 tarihinde oy birliğiyle karar verildi.
