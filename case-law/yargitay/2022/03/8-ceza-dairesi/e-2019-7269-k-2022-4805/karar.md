@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/7269 E. , 2022/4805 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Tüm dosya kapsamına göre; mağdur ... ile sanık ...'nin gayri resmi birlikte yaşamaktayken aralarındaki problemler nedeniyle mağdurun birlikte yaşadıkları evden ayrıldığı, sanık ... ile ...'ın kardeş oldukları ve suç tarihinde araçla giderken mağduru yolda gördükleri, sanıkların mağdurun yanına gittikleri sanık ...'ın sopa ile mağduru darp ettiği ve basit tıbbi müdahaleyle giderilebilir nitelikte yaraladığı ve sanıkların birlikte mağduru zorla araca bindirdikleri, araç içerisinde de tehdit içeren söylemde bulundukları, ihbar üzerine polis memurları tarafından yakalandıkları somut olayda sanıkların eyleminin kül halinde TCK.nın 109/3-a,b maddesinde düzenlenen cebir uygulamak suretiyle kişiyi hürriyetinden yoksun kılma suçunu oluşturduğu, tehdit ve kasten yaralama eyleminin kişiyi hürriyetinden yoksun kılma suçunun unsuru olduğu ayrı suç olarak değerlendirilemeyeceği gözetilmeksizin yazılı şekilde iddianameye konu eylemin bölünerek kasten yaralama, tehdit ve kişiyi hürriyetinden yoksun kılma suçlarından ayrı ayrı mahkumiyet hükümleri kurulması,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 22.03.2022 gününde oybirliğiyle karar verildi.
