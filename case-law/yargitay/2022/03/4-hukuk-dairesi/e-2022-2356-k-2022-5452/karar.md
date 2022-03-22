@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/2356 E. , 2022/5452 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince başvurunun usulden reddine dair karara karşı davacı tarafından itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 28/08/2020 tarih 2020/İHK-14108 sayılı davacının itirazlarının kabulüne dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Davacı vekili; 20/06/2018 tarihinde davalıca Zorunlu Mali Mesuliyet Sigortası ile sigortalı aracın kasasında bulunan kağıt ruloların araçtan çıkarak yokuş aşağı yuvarlanması sonucu yaya olan davacıya çarparak davacının yaralanmasına neden olduğunu belirterek fazlaya ilişkin haklarını saklı tutarak 5.000,00 TL sürekli iş göremezlik tazminatının davalıdan temerrüt tarihinden itibaren yasal faizle birlikte tahsiline karar verilmesini talep etmiş; ıslahla toplam talebini 195.842,40 TL olarak belirlemiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Uyuşmazlık Hakem Heyetince; başvuranın talebinin usulden reddine karar verilmiş; karara karşı davacı vekili tarafından yapılan itiraz üzerine İtiraz Hakem Heyetince; itirazın kabulüne karar verilerek Uyuşmazlık Hakem Heyeti kararının kaldırılmasına ve başvurunun kabulüne, 195.842,40 TL sürekli iş göremezlik tazminatının 22/10/2019 tarihinden itibaren işleyecek yasal faizle birlikte davalıdan alınarak davacıya ödenmesine karar verilmiş; İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda dökümü yazılı 10.087,89 TL kalan onama harcının temyiz eden davalıdan alınmasına 22/03/2022 gününde oybirliğiyle karar verildi.
