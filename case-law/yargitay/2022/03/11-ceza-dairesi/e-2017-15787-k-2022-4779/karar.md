@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/15787 E. , 2022/4779 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanunu'na aykırılık
+HÜKÜM : Beraat
+
+213 sayılı VUK'nin 367. maddesine göre dava şartı olan Adana Grup Başkanlığı Rapor Değerlendirme Komisyonunun 25.10.2013 tarihli mütalaası ile dayanağı olan 28.08.2013 tarih ve 2013-A-1354/25 sayılı vergi suçu raporunun sanık ... hakkında “2011 takvim yılında sahte belge kullanma ” suçuna ilişkin olduğu, Adana Cumhuriyet Başsavcılığının 16.01.2014 tarih, 2014/604 Esas ve 2014/745 sayılı iddianamesi ile mütalaaya aykırı olarak sanık hakkında ''2011 takvim yılında sahte belge düzenleme'' suçundan kamu davası açıldığı; ancak sanık hakkında ''2011 takvim yılında sahte belge düzenleme'' suçuna ilişkin olarak 213 sayılı VUK'nin 367. maddesi gereğince dava şartı olan mütalaanın bulunmadığı dikkate alınarak; iddianameye konu olan ''2011 takvim yılında sahte belge düzenleme'' suçu yönünden 213 sayılı VUK'nin 367. maddesi gereğince dava şartı olan mütalaanın verilip verilmeyeceğinin Vergi Dairesi Başkanlığından sorulması, verilmeyeceğinin anlaşılması halinde sanık hakkında ''2011 takvim yılında sahte belge düzenleme" suçundan açılan kamu davası hakkında düşme kararı verilmesi gerektiği gözetilmeden, eksik inceleme ve araştırma ile beraat hükmü verilmesi,
+Yasaya aykırı, katılan kurum vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 22.03.2022 tarihinde oy birliğiyle karar verildi.
