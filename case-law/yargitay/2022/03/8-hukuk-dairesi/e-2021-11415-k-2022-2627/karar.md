@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2021/11415 E. , 2022/2627 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVA TÜRÜ : Kadastro
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece davanın reddine karar verilmiş olup, hükmün davacı Hazine vekili ve davalı ... ve arkadaşları tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü.
+K A R A R
+... İlçesinde 2613 sayılı Kanun uyarınca yapılan kadastro sırasında, ... Mahallesi çalışma alanında bulunan 449 ada 5 parsel sayılı 110,00 metrekare yüzölçümündeki taşınmaz, çifte tapu kaydı nedeniyle malik hanesi açık bırakılmak suretiyle tespit edildikten sonra, 1987 yılında yapılan imar uygulaması sonucunda 122,00 metrekare yüzölçümü ile 1900 ada 5 parsel numarası verilerek ... Belediyesi adına tescil edilmiştir.
+Davacı Hazine, kadastro tespiti sırasında çekişmeli taşınmazın malik hanesinin açık bırakıldığını, bilahare encümen kararı ile ... Belediyesi adına tescil edildiğini, buna karşın encümen kararının İdare Mahkemesince iptal edilerek bu kararın kesinleştiğini, dolayısı ile tescilin yolsuz hale geldiğini ve çekişmeli taşınmazın Hazine adına kayıtlı tapu kaydının kapsamında kaldığını ileri sürerek, malik hanesinin Hazine adına doldurulması istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın malik hanesinin ... mirasçıları adına hüküm yerinde gösterilen payları oranında doldurulmasına ve taşınmazın bu şekilde tespit ve tesciline, taşınmaz üzerindeki binanın ölü ... tarafından inşa edildiğinin beyanlar hanesine yazılmasına karar verilmiş; hüküm, davacı Hazine vekili ve davalı ... ve arkadaşları tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre yerinde olmayan temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince ... ilamının tebliğinden itibaren 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 44,40 TL peşin harcın onama harcına mahsubu ile kalan 36,30 TL'nin temyiz eden ...'dan alınmasına, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 22.03.2022 tarihinde oy birliğiyle karar verildi.
