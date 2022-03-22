@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2021/1204 E. , 2022/1574 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki asıl ve birleşen davada alacak davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik verilen hüküm asıl davada davalı-birleşen davada davacı ... vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. 22.03.2022 gününde asıl davada davalı-birleşen davada davacı vekili Avukat ... ile asıl davada davacı-birleşen davada davalı vekili Avukat ... gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkemece uyulan bozma ilamı gereğince inceleme yapılıp hüküm verilmiş olmasına delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA,Yargıtay duruşmasında vekille temsil olunan davacı-birleşen dosya davalısı yararına takdir olunan 3.815,00 TL duruşma vekalet ücretinin davalı-birleşen dosya davacısından alınarak davacı-birleşen dosya davalısı'na verilmesine, aşağıda yazılı onama harcının temyiz eden asıl davada davalı-birleşen davada davacı ...'dan alınmasına, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine, 22.03.2022 gününde oy birliğiyle karar verildi.
