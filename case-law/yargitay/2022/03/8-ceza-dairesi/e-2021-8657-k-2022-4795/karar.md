@@ -1,0 +1,15 @@
+8. Ceza Dairesi 2021/8657 E. , 2022/4795 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Yargıtay Ceza Genel Kurulunun 02.12.2021 tarih, 2021/69-606 Esas ve Karar sayılı ilamında belirtildiği üzere, 1072 sayılı Rulet, Tilt ve Benzeri Oyun Aletleri ve Makineleri Hakkında Kanun kapsamına giren alet ve makinelerle kumar oynatılması halinde hem TCK'nın 228. maddesinde düzenlenen kumar oynanması için yer ve imkan hazırlama suçu hemde 1072 sayılı Yasaya aykırılık suçlarının birlikte oluşacağı 06.04.2016 tarihli tutanak içeriğine göre sanığın tombala makinesiyle kumar oynattığının tespit edildiği gözetilerek sanık hakkında dava zamanaşımı süresi içinde 1072 sayılı yasaya aykırılık suçundan karar verilmesi mümkün görülmüş ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 251/8. madde ve fıkrasına göre basit yargılama usulünün uygulanamayacağı anlaşıldığından tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Sanık hakkında tekerrüre esas alınan mahkumiyetin, hükümden sonra 02.12.2016 tarih ve Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesinde yapılan lehe değişiklik ile uzlaşmaya tabi hale getirilmiş ise de, bu hususun infaz aşamasında gözetilmesi mümkün görüldüğünden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçların oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun,
+yasal ve yeterli olarak açıklanan gerekçeye göre, sanığın suç işlemediğine yönelik temyiz itirazının reddiyle hükmün ONANMASINA, 22.03.2022 gününde oyçokluğuyla karar verildi.
+
+(K.D)
+
+KARŞI OY
+
+1072 sayılı Rulet, Tilt ve Benzeri Oyun Aletleri ve Makineleri hakkında Kanunun 1. maddesinde rulet, tilt, langırt ve benzeri baht ve talihe bağlı veya maharet isteyen otomatik, yarı otomatik, el veya ayakla kullanılan oyun makineleri ve benzerlerini bulundurmak veya "çalıştırmak" veya yurda sokmak yahut imal etmeyi yasakladığı ve madde kapsamında bu aletlerle kumar oynatılması halinde ayrıca kumar oynanması için yer ve imkan sağlama suçundan da ceza verileceğine ilişkin bir hüküm bulunmadığı, 1072 sayılı Kanun kapsamındaki tombala makinesi "çalıştırmak" suretiyle tombala oynatılması eyleminde 5237 sayılı TCK.nın 44/1. maddesinde yer alan "işlediği bir fiil ile birden fazla farklı suçun oluşmasına sebebiyet veren kişi, bunlardan en ağır cezayı gerektiren suçtan dolayı cezalandırılır" hükmü karşısında iddianamede tombala makinesi çalıştırılmak suretiyle kumar oynanması için yer sağlandığının iddia edilmesi de dikkate alınarak sanığın özel norm niteliğinde olan 1072 sayılı Kanunun 1. ve 2. maddesi uyarınca cezalandırılması gerekirken, suç vasfında yanılgıya düşülerek yazılı şekilde kumar oynanması için yer ve imkan sağlama suçundan hüküm kurulması bozmayı gerektirdiğinden sayın çoğunluğun kararına iştirak edilmemiştir. 22.03.2022
