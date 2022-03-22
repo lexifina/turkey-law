@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/11243 E. , 2022/5458 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince başvurunun kabulüne dair karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 08/08/2019 tarih 2019/İHK-9753 sayılı itirazın kısmen kabulüne dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+KARAR
+Davacı vekili; 01/06/2017 tarihinde davalıca zorunlu mali mesuliyet sigortası ile sigortalı araç ile davacının sürücüsü olduğu motosikletin karıştığı çift taraflı trafik kazası sonucu davacının yaralandığını belirterek fazlaya ilişkin haklarını saklı tutarak 50,00 TL bakiye sürekli iş göremezlik tazminatı ile 50,00 TL geçici iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek yasal faizle birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslahla talebini 33.721,70 TL sürekli iş göremezlik tazminatı ile 6.739,49 TL geçici iş göremezlik tazminatı olmak üzere 40.461,19 TL olarak belirlemiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Uyuşmazlık Hakem Heyetince; başvuranın talebinin kabulüne, 40.461,19 TL tazminatın 25/09/2018 tarihinden itibaren işleyecek yasal faizle birlikte davalıdan alınarak davacıya ödenmesine karar verilmiş; karara karşı davalı vekili tarafından yapılan itiraz üzerine İtiraz Hakem Heyetince; davacı lehine hükmedilen nisbi vekalet ücreti yönünden itirazın kısmen kabulüne karar verilmiş; İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda dökümü yazılı 2.117,33 TL kalan onama harcının temyiz eden davalıdan alınmasına 22/03/2022 gününde oybirliğiyle karar verildi
