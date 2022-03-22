@@ -1,0 +1,20 @@
+8. Ceza Dairesi 2020/19906 E. , 2022/4876 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+1- Sanık hakkında kumar oynanması için yer ve imkan sağlama suçundan kurulan hükme yönelik temyiz talebinin incelenmesinde;
+Yargıtay Ceza Genel Kurulu’nun. 02.12.2021 tarih, 2021/69-606 Esas ve Karar sayılı ilamında belirtildiği üzere; 1072 Sayılı Rulet, Tilt ve Benzeri Oyun Aletleri ve Makineleri Hakkında Kanun kapsamına giren alet ve makinelerle kumar oynatılması halinde hem TCK.nın 228. maddesinde düzenlenen kumar oynanması için yer ve imkan sağlama suçu hem de 1072 Sayılı Kanuna aykırılık suçlarının birlikte oluşacağı ve sanık hakkında 1072 Sayılı Kanuna aykırılık nedeni ile dava açılmadığı anlaşılmakta ise de; 1072 sayılı Kanuna aykırılık suçundan zamanaşımı süresi içinde işlem yapılması mümkün görülmüş ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 251/1. maddesinde düzenlenen basit yargılama usulüne tabi olan kumar oynanması için yer ve imkan sağlama suçu, bu usule tabi olmayan 1072 sayılı Yasaya aykırılık suçu ile birlikte işlendiği, aynı Kanun'un 251/8. maddesinde düzenlenen "Basit yargılama usulü, bu kapsama giren bir suçun, kapsama girmeyen başka bir suçla birlikte işlenmiş olması halinde uygulanmaz." hükmü uyarınca, kumar oynaması için yer ve imkan sağlama suçu yönünden basit yargılama usulü uygulanamayacağından, Tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+TCK.nın 228/1. madde ve fıkrası uyarınca hapis cezası yanında adli para cezasına da hükmolunması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun,
+yasal ve yeterli olarak açıklanan gerekçeye göre, sanığın kararın haksız ve hukuka aykırı olduğuna ilişkin ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün oyçokluğuyla ONANMASINA,
+2- Sanık hakkında mühür bozma suçundan kurulan hükme yönelik temyiz talebinin incelenmesinde
+Mühür bozma suçunun oluşması için usulünce icra edilmiş bir mühürleme işleminin varlığı gerekmekte olup, tutanakta belirtilen işyerinin suç tarihinden önce mühürlenip mühürlenmediği ilgili kurumdan sorulup varsa mühürleme tutanağı getirtilerek denetime olanak verecek şekilde dosyaya konulduktan sonra mührün bozulduğunun ve sanığında bundan haberdar olduğu tespit edilerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırmayla yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 22.03.2022 gününde oyçokluğuyla karar verildi.
+
+(K.D)
+
+KARŞI OY
+
+1072 sayılı Rulet, Tilt ve Benzeri Oyun Aletleri ve Makineleri hakkında Kanunun 1. maddesinde rulet, tilt, langırt ve benzeri baht ve talihe bağlı veya maharet isteyen otomatik, yarı otomatik, el veya ayakla kullanılan oyun makineleri ve benzerlerini bulundurmak veya "çalıştırmak" veya yurda sokmak yahut imal etmeyi yasakladığı ve madde kapsamında bu aletlerle kumar oynatılması halinde ayrıca kumar oynanması için yer ve imkan sağlama suçundan da ceza verileceğine ilişkin bir hüküm bulunmadığı, 1072 sayılı Kanun kapsamındaki tombala makinesi "çalıştırmak" suretiyle tombala oynatılması eyleminde 5237 sayılı TCK.nın 44/1. maddesinde yer alan "işlediği bir fiil ile birden fazla farklı suçun oluşmasına sebebiyet veren kişi, bunlardan en ağır cezayı gerektiren suçtan dolayı cezalandırılır" hükmü karşısında iddianamede tombala makinesi çalıştırılmak suretiyle kumar oynanması için yer sağlandığının iddia edilmesi de dikkate alınarak sanığın özel norm niteliğinde olan 1072 sayılı Kanunun 1. ve 2. maddesi uyarınca cezalandırılması gerekirken, suç vasfında yanılgıya düşülerek yazılı şekilde kumar
+oynanması için yer ve imkan sağlama suçundan hüküm kurulması bozmayı gerektirdiğinden sayın çoğunluğun onama kararına iştirak edilmemiştir. 22.03.2022
