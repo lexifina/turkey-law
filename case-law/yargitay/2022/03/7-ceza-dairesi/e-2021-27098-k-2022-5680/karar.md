@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/27098 E. , 2022/5680 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : İlk derece mahkemesinin hükmü kaldırılarak sanık hakkında beraat, müsadere
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında iş yerinde Sulh Ceza Hakimliğinden alınan adli arama kararı ile yapılan aramada ele geçen 2000 dal doldurulmuş makaron, üzerinde ... ... ... ibareleri bulunan sarı poşet içerisinde açıkta 1260 gr kıyılmış pipo tütünü, 1660 gr kıyılmış tütün ve 90 kutu boş makaron nedeniyle 5607 sayılı Yasaya muhalefet suçundan kamu davası açılmış olup, Bölge Adliye Mahkemesince yapılan yargılama sırasında alınan 18/03/2019 tarihli ek bilirkişi raporunun yalnızca dava konusu eşyalardan doldurulmuş makaronlara ilişkin olup eşyanın yerli menşeili olduğu görüşünü içerdiği, Bölge Adliye Mahkemesince de anılan ek rapora dayanılarak ilk derece mahkemesinin mahkumiyet kararının kaldırılarak sanığın beraatine hükmedildiğinin anlaşılması karşısında; davaya konu üzerinde ... ... ... ibareleri bulunan sarı poşet içerisinde açıkta 1260 gr kıyılmış pipo tütünü, 1660 gr kıyılmış tütün ve 90 kutu boş makaronlarla ilgili olarak eşyaların menşei, banrole tabi olup olmadıkları, üzerlerinde bandrol bulunmakta ise sahte olup olmadığı konusunda alanında uzman bilirkişiden usulünce rapor alınarak sonucuna göre sanığın hukuki durumunun tespiti gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi,
+Kabule göre de;
+Yerli doldurulmuş makaronlar yönüyle eylemin suç değil kabahat teşkil ettiği kabul edildiği cihetle, mülkiyetin kamuya geçirilmesi yerine müsadere kararı verilmesi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5271 sayılı CMK'nun 302/2. maddesi gereğince BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın gereği için ... Bölge Adliye Mahkemesi 14. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 22/03/2022 tarihinde oy birliğiyle karar verildi.
