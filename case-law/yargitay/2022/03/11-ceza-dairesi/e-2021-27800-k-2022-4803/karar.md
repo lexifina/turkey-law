@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/27800 E. , 2022/4803 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Kamu kurum ve kuruluşları, vb.tüzel kişiliklerin araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜMLER : Mahkumiyet
+
+1- Sanık ...'in "Kamu kurum ve kuruluşları, vb.tüzel kişiliklerin araç olarak kullanılması suretiyle dolandırıcılık ve resmi belgede sahtecilik" suçlarından mahkumiyetine ilişkin temyiz incelemesinde;
+Bozmaya uyularak yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suçların vasfının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık ... müdafisinin temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA,
+2- Sanık ...'un "Kamu kurum ve kuruluşları, vb.tüzel kişiliklerin araç olarak kullanılması suretiyle dolandırıcılık ve resmi belgede sahtecilik" suçlarından mahkumiyetine ilişkin temyiz incelemesinde;
+Bozmaya uyularak yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık ...'un diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Sanık .....'un tekerrüre esas alınan Aksaray 2. Sulh Ceza Mahkemesinin 13.11.2008 tarihli, 2008/175 Esas ve 2008/442 Karar sayılı kararında sanık hakkında kurulan hükmün gün adlî para cezasından çevrilen 2.000 Türk lirası adlî para cezası olması ve ilâmın karar tarihi itibarıyla kesin nitelikte olup tekkerrüre esas alınamayacağı gözetilmeden, sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Yasaya aykırı, sanık ...'un temyiz nedenleri bu itibarla yerinde görüldüğünden hükümlerin bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarındaki hüküm fıkrasından sanık .... hakkında tekerrür hükümlerinin uygulanmasına ilişkin bölümün tamamen çıkartılması suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 22.03.2022 tarihinde oy birliğiyle karar verildi.
