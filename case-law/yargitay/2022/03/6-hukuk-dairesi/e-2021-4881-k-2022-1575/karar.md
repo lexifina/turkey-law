@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2021/4881 E. , 2022/1575 K.
+
+"İçtihat Metni" Kahramanmaraş 1. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın davacı yönünden istinaf başvurusunun reddine, davalı yönünden kısmen kabulüne yönelik verilen hüküm asıl ve birleşen davada davacı vekilince duruşmasız, asıl ve birleşen davada davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde asıl ve birleşen davada davalı vekili Avukat ... ile asıl ve birleşen davada davacı vekili Avukat ...'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince inceleme yapılarak hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozmanın şümulü dışında kalarak kesinleşen cihetlere ait temyiz itirazlarının incelenmesi artık mümkün olmamasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 3.815,00 TL duruşma vekalet ücretinin taraflardan karşılıklı alınarak Yargıtaydaki duruşmada vekille temsil olunan taraflara verilmesine,
+aşağıda yazılı onama harcının temyiz eden davacı-birleşen davada davacı ile davalı-birleşen davada davalıdan alınmasına, 6100 sayılı HMK 373. madde hükümleri gözetilerek dosyanın ilk derece mahkemesine gönderilmesine, 22.03.2022 gününde oy birliğiyle karar verildi.
