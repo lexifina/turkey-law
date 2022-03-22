@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2020/6884 E. , 2022/4076 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+İlk Derece
+Mahkemesi : ... 1. Asliye Hukuk (İş) Mahkemesi
+
+Dava, meslek hastalığından kaynaklanan maddi ve manevi tazminat istemlerine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı davacı vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 3. Hukuk Dairesince istinaf başvurusunun kabulüne, ilk derece mahkemesi kararının kaldırılmasına, davanın kısmen kabulüne karar verilmiştir.
+... Bölge Adliye Mahkemesi 3. Hukuk Dairesince verilen kararın, davalı vekilince temyiz edilmesi üzerine temyiz isteminin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6100 sayılı HMK’nın davadan feragat ve davayı kabulün zamanını düzenleyen 310. maddesinde feragat ve kabulün hüküm kesinleşinceye kadar her zaman yapılabileceği, feragat veya kabulün hükmün verilmesinden sonra yapılması halinde taraflarca kanun yoluna başvurulmuş olsa dahi, dosyanın kanun yolu incelemesine gönderilmeyeceği ve ilk derece mahkemesi veya bölge adliye mahkemesince feragat veya kabul doğrultusunda ek karar verileceği, feragat veya kabulün dosyanın temyiz incelemesine gönderilmesinden sonra yapılması halinde ise Yargıtay'ın temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye göndereceği düzenlenmiştir.
+Somut olayda, dosyanın temyiz incelemesi yapılmak üzere Dairemiz’e gelmesinden sonra vekaletnamesinde davadan feragat yetkisi de bulunan davacı vekilinin 11/08/2021 tarihli dilekçesi ile “ Davacı Müvekkilimin mevcut durumdaki %20,2 meslek hastalığı maluliyet oranı nedeniyle görülmekte olan maddi ve manevi tazminat davamızdan; ileride %20,2 meslek hastalığı maluliyet oranının artması durumunda maddi - manevi tazminat ve her türlü dava açma hakkımız saklı kalmak üzere müvekkilimin %20,2 Meslek Hastalığı Maluliyet Oranına dair maddi ve manevi tazminat ödemesi yapılması nedeniyle müvekkilimin %20,2 meslek hastalığı maluliyet oranı nedeniyle görülmekte olan davamızdan feragat ediyoruz.” şeklinde davadan feragat beyanında bulunduğu anlaşılmakla dosyanın 6100 sayılı HMK’nın 310/3. maddesi gereğince değerlendirme yapılmak üzere ... Bölge Adliye Mahkemesi 3. Hukuk Dairesi’ne İADESİNE, 22/03/2022 gününde oybirliğiyle karar verildi.
