@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 13. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 13. Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/961",
+  "karar_no": "2022/210",
+  "decision_date": "2022-03-22",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=741525700",
+  "source_id": "741525700",
+  "source_sha256": "92eaee1bcacf53445c8d08d1eb65012bc88b7dd065dc86557a50c8f6cadb7daf",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:741525700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
