@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2021/23456 E. , 2022/5387 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, görevi yaptırmamak için direnme, kasten yaralama, hakaret
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+A-Sanık hakkında kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+14/04/2011 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 31/03/2011 tarih ve 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3000 TL. dahil adli para cezasına mahkumiyet hükümlerinin temyizi mümkün olmadığından sanığın temyiz isteminin 1412 sayılı CMUK'nın 317. maddesi gereğince REDDİNE,
+B-Müşteki vekilinin görevi yaptırmamak için direnme ve hakaret suçları yönünden temyiz istemine ilişkin yapılan incelemede;
+Sanık hakkında görevi yaptırmamak için direnme ve hakaret suçları yönünden, İçişleri Bakanlığının doğrudan zarar görmediği, katılan sıfatını kazanmadığı ve temyiz hakkı bulunmadığından, CMK’ın 298. maddesi uyarınca müşteki vekilinin temyiz isteminin REDDİNE,
+C-Sanık hakkında kamu malına zarar verme, görevi yaptırmamak için direnme ve hakaret suçundan kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesinde;
+1- Sanık hakkında kamu malına zarar verme suçundan kurulan hükme ilişkin, katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan ve 5271 sayılı CMK'nın 260/1. maddesi uyarınca hükmü temyiz hakkı bulunduğu belirlenen müşteki İçişleri Bakanlığının, duruşmadan usulüne uygun haberdar edilmediği, yapılan iade işlemi üzerine müşteki ... vekilinin 20/11/2020 tarihli dilekçesi ile hükmü temyiz ettiği anlaşılmakla, müşteki kurumun 5271 sayılı CMK'nın 260/1. madde ve fıkrası uyarınca yasa yollarına başvurma hakkı bulunduğu belirlenerek yapılan incelemede;
+Suçtan zarar gören kurumun duruşmadan haberdar edilip iddia ve delillerini sunma ve davaya katılma olanağı sağlanarak, sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, iddia hakkı kısıtlanmak suretiyle CMK’nın 233 ve 234. maddelerine aykırı davranılması,
+2-Sanık hakkında kamu malına zarar verme, görevi yaptırmamak için direnme ve hakaret suçundan kurulan hükümlere ilişkin, Anayasa'nın 141 ve 5271 sayılı CMK'nın 34, 230 ve 289 maddeleri uyarınca mahkeme kararlarının denetimine imkan verecek şekilde açık ve gerekçeli olması, gerekçe bölümünde mevcut delillerin tartışılması, değerlendirilmesi, reddedilen veya kanıtlama yönünden üstün tutulan delillerin neler olduğu ve nedenlerinin gösterilmesi, delillerle sonuç arasında bağ kurulması, bir başka deyişle eldeki delillerle neden bu sonuca varıldığının anlatılması gerektiği, tüm bunların ışığında ulaşılan kanaat, sanığın suç oluşturduğu kabul edilen eylemi, bunun yasal unsurları ve nitelendirmesi, uygulanacak kanun maddesi ve CMK’nın 230 maddesinde belirtilen diğer unsurların bulunması gerektiği gözetilmeden, yukarıda anlatılan ilkelere uyulmadan gerekçeden yoksun olarak hüküm kurulması,
+Bozmayı gerektirmiş, sanık ve müşteki ... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı kısmen istem gibi BOZULMASINA, 22.03.2022 gününde oy birliğiyle karar verildi.
