@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2021/4785 E. , 2022/2251 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK’nın 89/4, 22/3, 53/6. maddeleri gereğince mahkumiyet
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre, olay günü, gündüz vakti, yağmurlu havada, azami hız limitinin 70 km/s olduğu meskun mahalde, 223 promil alkollü olan sanığın sevk ve idaresindeki otomobil ile bölünmüş üç şeritli eğimli il yolunda seyir halindeyken olay mahalli Kartal Alt Geçit Köprüsü alt geçidine geldiğinde yağmur nedeniyle su birikmesi ve trafik sıkışıklığından dolayı şerit üzerinde duraklayan ...’nın idaresindeki otomobiline arkadan çarptığı, çarpmanın etkisi ile ...’nın da aracı ile önünde duraklayan ...’nin idaresindeki araca çarpması şeklinde gerçekleşen olayda, sanığın tamamen kusurlu olarak üç kişinin basit tıbbi müdahale ile giderilebilecek şekilde, bir kişinin hayat fonksiyonlarını ağır (6.) derece etkileyecek nitelikte kemik kırığı ve duyularından ya da organlarından birinin sürekli işlevini yitirecek şekilde yaralanmasına neden olduğu olayda,
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, açıklanan gerekçeye göre, katılanlar vekilinin sanığın olası kast ile hareket ettiğine, ceza miktarına ilişkin, sanık müdafinin kusur durumuna, ehliyetin geri alınmasına, ceza miktarına ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 23.03.2022 tarihinde oy birliğiyle karar verildi.
