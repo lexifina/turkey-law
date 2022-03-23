@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2021/12819 E. , 2022/1502 K.
+
+"İçtihat Metni"İlk Derece Mahkemesi : Kocaeli 2. Ağır Ceza Mahkemesinin 04.07.2017 tarih ve 2017/266 - 2017/277 sayılı kararı
+Suç : Silahlı terör örgütü içindeki hiyerarşik yapıya dahil olmamakla birlikte terör örgütüne bilerek ve isteyerek yardım etmek
+Hüküm : 5237 sayılı Kanunun 314/2, 220/7, 53, 62/1, 63, 3713 sayılı Kanunun 5. maddeleri uyarınca hükmedilen hapis cezasına ilişkin istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK’nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen 5. maddenin 1/f bendinde belirtilen süre içinde temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sair temyiz itirazlarının reddi ile;
+Anayasanın 138/1. maddesi hükmü, 6352 sayılı Kanunun amaç, kapsam ve gerekçesi, TCK'nın 61. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle, 3/1. maddesinde düzenlenen orantılılık ilkesi çerçevesinde, suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, konusunun önem ve değeri, meydana getirdiği zarar ve tehlikenin ağırlığı sanığın kasta dayalı kusuru, güttüğü amaç ve saik ile sübutu kabul edilen silahlı terör örgütüne yapılan yardımın derecesi ve niteliği de göz önünde bulundurularak; sanık hakkında silahlı terör örgütüne yardım etme suçundan kurulan mahkumiyet hükmü açısından; dosyada mevcut delillere göre, mahkeme kabulünde isabetsizlik olmayıp, yardımın niteliğine göre TCK'nın 220. maddesinin 7. fıkrasının 2. cümlesinde yer alan düzenleme uyarınca hukuka, vicdana, dosya kapsamına uygun ve gösterilen indirim miktarı ile orantılı makul oranda indirim yapılması gerektiği gözetilmeden yasal gerekçe de gösterilmeksizin yazılı şekilde uygulama yapılmak suretiyle fazla ceza tayini,
+Kabul ve uygulamaya göre;
+1- Hükmün birinci maddesindeki temel cezanın “5237 sayılı TCK’nın 314/3. ve 220/7. maddeleri delaletiyle TCK’nın 314/2. maddesi” olarak tayin edilmesi gerektiği gözetilmeden uygulama maddesinin yalnızca “TCK’nın 314/2. maddesi” olarak gösterilmesi,
+2- Sanık hakkında belirlenen temel cezanın, suçun niteliği gereği artırılırken artırım oranı doğru yapıldığı halde uygulama maddesinin 3713 sayılı Kanunun 5/1 maddesi yerine 3713 sayılı Kanunun 5. maddesi olarak gösterilmesi suretiyle CMK'nın 232/6. maddesine muhalefet edilmesi,
+3- Sanık hakkında “Silahlı terör örgütü içindeki hiyerarşik yapıya dahil olmamakla birlikte terör örgütüne bilerek ve isteyerek yardım etmek” suçundan hüküm kurulmasına rağmen gerekçeli karar başlığında suçun adının “Silahlı terör örgütüne üye olma” olarak yazılması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Kocaeli 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İstanbul Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE 23.03.2022 tarihinde oybirliğiyle karar verildi.
