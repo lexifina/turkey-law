@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/12847 E. , 2022/3370 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Ankara Batı 6. Asliye Ceza Mahkemesiyle Bingöl 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bingöl 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara Batı 6. Asliye Ceza Mahkemesinin 02/08/2021 gün ve 2021/557 E. 2021/601 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/03/2022 tarihinde oy birliğiyle karar verildi.
