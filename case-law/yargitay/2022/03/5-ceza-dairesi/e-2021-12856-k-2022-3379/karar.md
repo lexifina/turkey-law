@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/12856 E. , 2022/3379 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 14. Ağır Ceza Mahkemesiyle Bursa 12. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, Adana 14. Ağır Ceza Mahkemesi kararındaki gerekçeye ve CMK'nin 18/2. maddesi hükmüne göre yerinde görülmeyen Bursa 12. Ağır Ceza Mahkemesinin 22/03/2021 gün ve 2021/94 E. 2021/148 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/03/2022 tarihinde oy birliğiyle karar verildi.
