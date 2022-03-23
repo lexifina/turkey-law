@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2021/9865 E. , 2022/2277 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 22/3, 62, 50/1-a, 52/1-2-3-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre; 22/12/2014 günü saat 08:20 sıralarında sanığın sevk ve idaresindeki kamyonet ile meskun mahal içinde, 70 km hız sınırının bulunduğu, bölünmüş, yedi metre genişliğinde, eğimsiz ve düz yolda seyir halindeyken, kaza mahalli olan kontrollü kavşağa geldiğinde kırmızı ışık ihlali yaparak, seyir istikametine göre sağ tarafındaki yoldan gelip kavşak içerisinde yeşil ışıkta geçiş yapmakta olan katılan ...'un sevk ve idaresindeki otomobile çarpması akabinde otomobilin savrularak, katılan ...'ın idaresindeki otomobile çarpması şeklinde meydana gelen ve üç kişinin basit tıbbi müdahale ile iyileşebilecek şekilde yaralandıkları olayda; Adli Tıp İstanbul Trafik İhtisas Dairesi tarafından tanzim edilen 26/08/2015 tarihli raporda: sanığın, olay mahalli ışık kontrollü kavşakta kendisine hitaben yanmakta olan kırmızı ışığı dikkate alarak durup ilk geçiş hakkını katılan sürücülere vermemesi sebebiyle asli kusurlu olduğu, katılan sürücülerin ise kendilerine hitaben yeşil ışık yanmakta iken geçiş yaptıklarından dolayı kusursuz oldukları belirtildiği, hükme esas alınan bu raporun oluş ve dosya kapsamına uygun olduğu anlaşılmakla, mahkemenin kabul ve takdirinde bir isabetsizlik bulunmamıştır.
+Bozma ilamına uyularak, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın eksik incelemeye, hakkında lehe hükümlerin uygulanmamasına ve sair nedenlere ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 23/03/2022 tarihinde oybirliğiyle karar verildi.
