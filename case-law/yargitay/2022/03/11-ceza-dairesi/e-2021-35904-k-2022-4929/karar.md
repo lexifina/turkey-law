@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/35904 E. , 2022/4929 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Düşme
+
+Bozmaya uyularak yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, katılan vekilinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Sanık ...'un 8580208696 vergi kimlik numaralı mükellefiyeti kapsamında düzenlediği 01.07.2007 tarih ve 29856 sıra numaralı faturayı sahte olarak düzenlediği iddiasıyla Aksaray Cumhuriyet Başsavcılığının 27.09.2008 tarih ve 2008/3205 Esas numaralı iddianamesi ile Aksaray 2. Asliye Ceza Mahkemesine sanık hakkında 2007 takvim yılında sahte fatura düzenleme suçundan dava açıldığı, Mahkemenin 2015/534 Esas ve 2016/276 Karar sayılı kararı ile sanığın mahkumiyetine hükmedildiği, sanık müdafisinin temyizi üzerine Dairemizin 27.12.2021 tarih, 2021/7145 Esas ve 2021/13578 Karar sayılı ilamıyla davanın olağanüstü zamanaşımı nedeniyle düşmesine, karar verildiği anlaşılmakla, sanık hakkında aynı fiil nedeniyle açılan işbu davanın mükerrer olduğu gözetilerek 5271 sayılı CMK'nin 223/7. maddesi uyarınca davanın reddi yerine zamanaşımı nedeniyle düşme hükmü verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun, aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 1. fıkrasından "kamu davasının" ibaresinden sonraki kısım çıkartılıp yerine "5271 sayılı CMK'nin 223/7. maddesi uyarınca REDDİNE" yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23.03.2022 tarihinde oy birliğiyle karar verildi.
