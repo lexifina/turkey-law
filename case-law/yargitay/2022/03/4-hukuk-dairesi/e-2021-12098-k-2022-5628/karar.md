@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/12098 E. , 2022/5628 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazasından kaynaklanan yaralanma nedeniyle maddi tazminat davası üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; davacının davasının kabulüne dair verilen kararın davalı vekilinin başvurusu üzerine yapılan itiraz incelemesinde; İtiraz Hakem Heyetince, davalı vekilinin itirazının kısmen kabulüne dair verilen 28/01/2020 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+KARAR
+Davacı vekili 24/06/2019 tarihli Sigorta Tahkim Komisyonuna başvurusunda; 04/03/2016 tarihinde davacının yolcu olarak bulunduğu davalının sigortacısı olduğu aracın karıştığı kazada davacının malul kalacak şekilde yaralandığını belirterek fazlaya ilişkin haklar saklı kalmak kaydıyla şimdilik 5.100,00 TL sürekli işgöremezlik tazminatının temerrüt tarihinden itibaren faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, dava değerini 44.251,00 TL olarak ıslah etmiştir.
+Davalı vekili; başvurunun reddini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, davanın kabulü ile 44.251,00 TL maddi tazminatın 13/06/2019 tarihinden itibaren hesaplanacak yasal faizi ile davalıdan tahsiline karar verilmiş; Uyuşmazlık Hakem Heyeti kararına karşı davalı vekilince itiraz edilmesi üzerine davalı vekilinin itirazının vekalet ücreti yönünden kısmen kabulü ile davacı lehine 1/5 vekalet ücretine hükmedilmek suretiyle kararın düzeltilmesine karar verilmiş; İtiraz Hakem Heyeti kararı, davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan davalı vekilinin temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda dökümü yazılı 2.266,79 TL kalan onama harcının temyiz eden davalıdan alınmasına 23/03/2022 gününde oybirliğiyle karar verildi.
