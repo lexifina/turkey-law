@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/21704 E. , 2022/4940 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Kamu görevlisinin resmi belgede sahteciliği, nitelikli dolandırıcılık, görevi ihmal suretiyle kötüye kullanma
+HÜKÜMLER : Beraat
+
+A) Sanıklar ..., ... ve ... hakkında kamu görevlisinin resmi belgede sahteciliği ve nitelikli dolandırıcılık suçlarından verilen beraat hükümlerine yönelik temyiz incelemesinde:
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçların sanıklar tarafından işlendiğinin sabit olmadığı Mahkemece kabul ve takdir kılınmış olmakla, Cumhuriyet savcısının temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA,
+B) Sanıklar ..., ..., ... ve ... hakkında görevi ihmal suretiyle kötüye kullanma suçundan verilen beraat hükümlerine yönelik temyiz incelemesinde:
+Sanıklara yüklenen suçun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 20.07.2006 ve 11.03.2006 olan suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla Cumhuriyet savcısının temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+C) Sanık ... hakkında kamu görevlisinin resmi belgede sahteciliği ve nitelikli dolandırıcılık suçlarından verilen beraat hükümlerine yönelik temyiz incelemesinde:Sanığın UYAP aracılığıyla MERNİS üzerinden ulaşılan nüfus kaydına göre hükümden sonra 03.06.2019 tarihinde öldüğü belirlendiğinden, bu durumun kesin olarak tespiti halinde 5237 sayılı TCK’nin 64/1 ve 5271 sayılı CMK’nin 223/8. maddeleri uyarınca kamu davasının düşmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 23.03.2022 tarihinde oy birliğiyle karar verildi.
