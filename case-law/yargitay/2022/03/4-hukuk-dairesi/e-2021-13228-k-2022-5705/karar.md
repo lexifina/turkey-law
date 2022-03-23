@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/13228 E. , 2022/5705 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı itirazın kısmen kabul kısmen reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Davacı vekili; 30/03/2019 tarihinde müvekkilinin yolcu olarak bulunduğu araçla davalının trafik sigortacısı olduğu aracın karıştığı kazada davacının yaralanarak malul kaldığını, davalı tarafından ödeme yapılmış ise de eksik ve yetersiz olduğunu belirterek; fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 40.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek temerrüt faizi ile birlikte davalı taraftan tahsiline karar verilmesini talep etmiş, dava değerini 227.391,27 TL'ye yükseltmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kabulü ile 227.391,27 TL sürekli iş göremezlik tazminatının 14/11/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden alınarak başvuru sahibine ödenmesine karar verilmiş, davalı vekilinin karara itirazı üzerine İtiraz Hakem Heyetince davalı tarafın vekalet ücretine yönelik itirazının kabulüne sair itirazlarının reddine dair verilen karara karşı davacı vekili tarafından vekalet ücretine hasren temyiz yoluna başvurulmuştur.
+Dosya içerisindeki bilgi ve belgelere, Sigorta Hakem Heyetinin kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, davacı lehine tam vekalet ücretine hükmedilmemesinde bir isabetsizlik görülmemesine göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacıdan alınmasına 23/03/2022 gününde oybirliğiyle karar verildi.
