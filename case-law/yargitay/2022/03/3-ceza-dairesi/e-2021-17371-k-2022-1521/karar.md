@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2021/17371 E. , 2022/1521 K.
+
+"İçtihat Metni"İlk Derece Mahkemesi : İzmir 15. Ağır Ceza Mahkemesinin 06.09.2018 tarih ve 2018/231 - 2018/489 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm: TCK'nın 314/2, 3713 sayılı Kanun'un 5/1, TCK'nın 62, 53, 58/9 ve 63. maddeleri uyarınca mahkumiyet hükmünün CMK'nın 280/2. maddesi gereğince kaldırılarak TCK'nın 220/7. maddesi delaletiyle TCK'nın 314/2, 220/7, 3713 s. Kanunun 5/1, TCK'nın 62, 53 ve 63. maddeleri uyarınca mahkumiyet
+
+Bölge Adliye Mahkemesince verilen karar yasal süre içerisinde temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+İlk Derece Mahkemesince sanık hakkında yapılan yargılama neticesinde örgüt üyeliği suçundan cezalandırılmasına karar verildiği, verilen kararın sanık müdafii tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, İlk Derece Mahkemesi kararının kaldırılarak sanık hakkında silahlı terör örgütüne bilerek ve isteyerek yardım etme suçundan cezalandırılmasına karar verildiği,bu kararın verildiği tarih itibariyle temyiz edilebilir nitelikte olduğu, söz konusu kararın sanık ve müdafiine yüzüne tefhim edildiği ancak temyiz başvurusunda bulunulmaması nedeniyle 04.04.2019 tarihinde kesinleştiği, daha sonradan yürürlüğe giren 7188 sayılı Kanunun ise daha önce temyiz edilemez nitelikteki bir kısım kararlara ilişkin temyiz başvurusunun yolunu açtığı, verildiği tarih itibariyle temyize tabi olup temyiz edilmediği için kesinleşmiş kararlar hakkında yeni bir düzenleme getirilmediğinin anlaşılması karşısında, anılan Kanunun sanığa yönelik yeni bir temyiz hakkı vermeyeceği nazara alınarak; sanık müdafiinin temyiz talebinin reddine, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın İzmir 15. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.03.2022 tarihinde oy birliğiyle karar verildi.
