@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2021/4546 E. , 2022/5509 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün duruşmalı olarak Yargıtay’ca incelenmesi davacılar vekilince istenilmiş olmakla, duruşma için belirlenen 24/03/2022 günü temyiz eden davacılar vekili ve aleyhine temyiz olunan davalı idare vekilinin yüzlerine karşı duruşmaya başlanarak gelen vekillerin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın reddine ilişkin olarak verilen karara karşı, davacılar vekili tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi'nce esastan reddine karar verilmiş olup; hüküm davacılar vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; dava konusu taşınmazın evveliyatı olan Üsküdar İlçesi, Bulgurlu Mahallesi, 87 ada, 2 parsel sayılı taşınmazın kadastro tespiti çalışmaları sonucunda 26.11.1961 tarihinde davacıların murisi adına tescil edildiği, İstanbul Sular İdaresi Genel Müdürlüğü tarafından Üsküdar 2. Asliye Hukuk Mahkemesi'nin 1973/653 Esas-1974/214 Karar sayılı dosyası ile hasımsız olarak açılan dava sonucunda taşınmazın 467 m2 bölümünün (ifrazen oluşan 87 ada 18 parsel) 221 sayılı Kanun hükümleri uyarınca idare adına tescil edildiği anlaşılmıştır.
+Dava konusu taşınmazın 221 sayılı Kanun uyarınca hükmen davalı idare adına tesciline ilişkin dava hasımsız yürütüldüğünden, Üsküdar 2. Asliye Mahkemesi'nin 1973/653 Esas-1974/214 Karar sayılı hükmü idare adına yolsuz tescil niteliğinde olsa da; dava konusu taşınmazın 26.11.1961 tarihinde kadastro tespiti sonucu o tarihteki malikleri adına tescil edildiği ve dava açma hakkının da bu tarihte elde edildiği, dava konusu taşınmaza 09/10/1956 tarihinden çok önce Atik Valide Suyu Memba Sahası ve isale hattı olarak el atıldığı, 221 sayılı Kanun'un 4. maddesinde yer alan 2 yıl içerisinde (13/01/1963 tarihine kadar) taşınmaz maliklerince dava açılmadığından davanın reddine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacılar vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, davacılardan peşin alınan temyiz harçlarının Hazineye irad kaydedilmesine, aleyhine temyiz olunan davacı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 3.815,00-TL vekalet ücretinin karşı tarafa yükletilmesine, 24/03/2022 gününde oybirliğiyle karar verildi.
