@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2021/3569 E. , 2022/1537 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olma, terörizmin finansmanı, silahlı terör örgütüne yardım etme
+Hüküm : Sanıklar ..., ..., ..., ... oğlu ..., Hüsnü oğlu ..., ..., ..., ..., ..., ...'ın; CMK'nın 223/2-e maddesine göre beraatleri,
+Sanıklar ..., ..., ...'ın; 6415 sayılı Kanunun 4/1, TCK'nın 62/1 maddelerine göre sonuç olarak 5 yıl hapis cezası ile cezalandırılmaları, CMUK'un 326/son maddesine göre ceza miktarı itibariyle kazanılmış hakkı dikkate alınarak ...'ın cezasının 3 yıl 1 ay 15 gün hapis cezası üzerinden infazı, TCK'nın 58/9 ve TCK'nın 53. maddelerinin uygulanması,
+Sanıklar ..., ..., ..., ..., ...'in; 6415 sayılı Kanunun 4/1, TCK'nın 62/1 maddelerine göre sonuç olarak 4 yıl 2 ay hapis cezası ile cezalandırılmaları, CMUK'un 326/son maddesine göre ceza miktarı itibariyle kazanılmış hakkı dikkate alınarak ..., ..., ..., ..., ...'in cezalarının 3 yıl 1 ay 15 gün hapis cezası üzerinden infazı,TCK'nın 58/9 ve TCK'nın 53. maddelerinin uygulanması,
+Sanık ...'ın; TCK'nın 314/3 ve 220/7 maddesi yollamasıyla 314/2, 220/7-2c., 3713 sayılı Kanunun 5/1, 62/1 maddelerine göre 3 yıl 1 ay 15 gün hapis cezası ile cezalandırılması, TCK'nın 58/9 ve TCK'nın 53. maddelerinin uygulanması
+
+Dosya incelendi, gereği düşünüldü;
+Sanıklar ..., ..., ..., ... oğlu ..., ... oğlu ..., ..., ..., ..., ..., ... haklarındaki hükümlerin temyiz edilmediği belirlenerek yapılan incelemede;
+1-Sanıklar hakkında kurulan hükümlerde TCK'nın 53. maddesinde düzenlenen hak yoksunluklarının uygulanması bakımından, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararının gözetilmesi lüzumu,
+2-Silahlı terör örgütüne yardım suçundan mahkumiyetine hükmolunan sanık ... hakkında, sadece örgüt mensubu suçlular hakkında uygulama imkanı bulunan TCK'nın 58/9. maddesinin örgüt mensubu olmayan sanık bakımından tatbikine karar verilmesi,
+3-Yardım suçunun nitelikli hali olan 6415 sayılı Kanunun 4. maddesinde düzenlenen terörizmin finansmanı suçunu işleyen örgüt mensubu olmayan sanıklar hakkında 5237 sayılı TCK'nın 58. maddesinin 9. fıkrası uyarınca tekerrür hükümlerinin uygulanamayacağının gözetilmemesi sebebiyle usul ve kanuna aykırı bulunan hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASI,
+Ancak yeniden yargılama yapılması gerektirmeyen bu hususların aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümlerdeki TCK'nın 53. maddesinin uygulanmasına ilişkin kısımlarının bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas, 2015/85 Karar sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53/1. maddesinin sanık hakkında uygulanmasına" ibaresinin eklenmesi ve TCK'nın 58/9. maddesinin uygulanmasına ilişkin kısımlarının bütünüyle çıkarılması suretiyle usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASI, 24.03.2022 tarihinde oybirliğiyle karar verildi.
