@@ -1,0 +1,20 @@
+3. Hukuk Dairesi 2021/5630 E. , 2022/2698 K.
+
+"İçtihat Metni"MAHKEMESİ : KONYA BÖLGE ADLİYE MAHKEMESİ 5. HUKUK DAİRESİ
+İLK DERECE
+MAHKEMESİ : KONYA 4. ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen kurum işleminin iptali davasının kabulüne dair verilen karar hakkında bölge adliye mahkemesince yapılan istinaf incelemesi sonucunda; davalı tarafın istinaf başvurusunun reddine yönelik olarak verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Davacı; ... Eczanesi’nin sahibi olduğunu, Kuruma fatura ettiği bir kısım reçetelerde 430 adet sahte ilaç kupürü bulunduğu gerekçesiyle sözleşmesinin 3 yıl süre ile feshedildiğini ve ilaç tutarlarının 10 katı ceza kesileceğinin bildirildiğini, davalı kurum tarafından sahte olduğu iddia edilen ilaçların Türkiye'nin en büyük ve kurumsal ecza depolarından alındığını, kurum incelemeleri ve ödemeleri yapılmış reçete kupürlerinin aylar sonra sahte olduğu iddiasının hayatın olağan akışına aykırı olduğunu, bu nedenlerle davalı Kurum tarafından uygulanan 26/03/2008 tarihli B13.2.SSK.4.42.02.00/XVII-03175 sayılı haksız fesih kararının iptalini istemiştir.
+Davalı; davanın reddine karar verilmesini dilemiştir.
+Mahkemece; davacının Konya 1. Ağır Ceza Mahkemesi’nin 2015/179 esas sayılı dosyası ile sahtecilik suçundan dolayı yargılandığı ve yapılan yargılama neticesinde beraat ettiği, sahtecilik işlemine dahli ve kastı olduğuna dair dosya içeriğinde herhangi bir bilgi, belge ve ifadeye rastlanamadığı anlaşıldığından davacının davasının kabulüne; ... Konya Sağlık İşleri İl Müdürlüğü'nün 26.03.2008 tarih ve B.13.2.SSK.4.42.02.00/XVII/03175 sayılı Kurum işleminin iptaline karar verilmiştir.
+İlk derece mahkemesinin kararına karşı, davalı tarafından istinaf kanun yoluna başvurulmuştur.
+Bölge Adliye Mahkemesince; davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiş ve hüküm, davalı tarafça temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle temyiz olunan bölge adliye mahkemesi kararında yazılı gerekçelere göre davalının aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddi gerekir.
+2-Dava, davacı tarafından kuruma faturalandırılan reçetelerde sahte ilaç kupürü bulunması nedeniyle Kurum tarafından davacı hakkında uygulanan cezai işlemlerden 3 yıl süreyle sözleşmenin feshi işleminin iptaline ilişkindir.
+HMK 26.maddesi (HUMK’nun 74. maddesi) hükmüne göre, mahkeme tarafların iddia, savunma ve talepleri ile bağlıdır. Kural olarak mahkemenin talepten fazlasına veya başka bir şeye hükmetmesi olanak dışıdır. Duruma göre, talep sonucundan daha azına karar verebilir.
+Somut uyuşmazlıkta davacı tarafından dava dilekçesinde; Kurumun 26.03.2008 tarih ve B.13.2.SSK.4.42.02.00/XVII/03175 sayılı yazı ile hakkında 19.237,41 TL reçete bedeli iadesi, 192.374,10 TL cezai şart tahsili ve sözleşmesinin 3 yıl süreyle feshi işlemi uyguladığını belirterek bu işlemlerden sadece sözleşmenin feshi işleminin iptalini istemiş ve dava açılışında da maktu harç yatırmıştır. Ancak mahkemece tüm cezai işlemin iptaline karar verilerek HMK'nın 26’ncı maddesinde belirtilen taleple bağlılık ilkesine aykırı davranılmıştır.
+O halde; mahkemece, taleple bağlılık kuralı gereğince Kurum tarafından 26.03.2008 tarih ve B.13.2.SSK.4.42.02.00/XVII/03175 sayılı yazı ile uygulanan 3 yıl süreyle sözleşmenin feshi işleminin iptaline dair hüküm kurulması gerekirken taleple bağlılık kuralına aykırı şekilde hüküm kurulması doğru görülmemiş, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle 6100 sayılı HMK'nın 373/1 maddesi uyarınca temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA, aynı Kanunun 371. maddesi uyarınca ilk derece mahkemesi kararının davalı yararına BOZULMASINA, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 24/03/2022 tarihinde oy birliğiyle karar verildi.
