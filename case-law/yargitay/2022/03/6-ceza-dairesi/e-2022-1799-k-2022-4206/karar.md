@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2022/1799 E. , 2022/4206 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜMLER : İstinaf isteminin esastan reddi
+TEMYİZ EDENLER : Sanıklar müdafiileri
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin "Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık ... müdafiinin talebinin;“..tam olarak gerekçelendirilmeden hüküm kurulduğu asli fail olmadığı yardım eden olduğu halde indirim yapılmamasının usul ve yasaya aykırı” sanık ... müdafiinin talebinin ise “.. mahkumiyetini gerektirir yeterli delil bulunmadığı şüpheden sanığın yararlanması gerektiği.. yağma kastının bulunmadığı ve teşeebbüs hükümlerinin uygulanması gerektiğine” dair olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+15.04.2020 gün ve 31100 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile 5237 sayılı TCK.nın 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Oluş ve dosya içeriğine göre, sanıklar hakkında nitelikli yağma suçundan kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla sanıkların müdafiilerinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nin 302/1. maddesi uyarınca, usul ve yasaya uygun olan ... Bölge Adliye Mahkemesi 18. Ceza Dairesinin 22/12/2021 tarih, 2021/1322 E. 2021/1188 K. sayılı “İstinaf Başvurusunun Esastan Reddi” kararına yönelik TEMYİZ İTİRAZLARININ ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKÜMLERİN ONANMASINA, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 24.03.2022 tarihinde oy birliği ile karar verildi.
