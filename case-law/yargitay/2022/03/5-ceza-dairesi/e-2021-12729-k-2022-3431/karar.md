@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/12729 E. , 2022/3431 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma ve nitelikli dolandırıcılık suçlarından sanık ... hakkında yapılan yargılama sırasında; Elazığ 2. Ağır Ceza Mahkemesiyle Kahramanmaraş 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... mahkemelerinin uyuşmazlığın tarafı olmamasına göre, yerinde görülmeyen Kahramanmaraş 3. Ağır Ceza Mahkemesinin 24/05/2021 gün ve 2021/197 E. 2021/150 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 24/03/2022 tarihinde oy birliğiyle karar verildi.
