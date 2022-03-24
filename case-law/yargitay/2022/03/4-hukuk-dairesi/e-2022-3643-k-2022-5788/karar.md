@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/3643 E. , 2022/5788 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkındaki Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Başvuran vekili; 21/04/2020/21/04/2021 vadeli ... sayılı .../Trafik sigorta poliçesi ile Sigorta şirketine sigortalı ... plakalı aracın 22/05/2020 tarihinde yaya halde iken çarparak yaralanmasına sebebiyet verdiğini belirterek Fazlaya ait hakları saklı kalmak kaydıyla davalıdan tahsilini talep etmiş , talebini 252.708,45 TL'ye yükseltilmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakemince; Başvurunun kabulü ile 252.708,45 TL sürekli iş göremezlik zararının ve buna 26/07/2021 tarihinden itibaren işletilecek avans faizinin, 3.800,00 TL ek başvuru ücreti, 750,00 TL bilirkişi ücreti olmak üzere 4,550,00 TL yargılama giderinin, hesaplanan 26.139,59 TL vekalet ücreti ile birlikte sigorta şirketinden alınarak başvuru sahibine verilmesine karar vermiştir. karar verilmiş; karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetince; 30/11/2021 tarih ve K-2021/172413 sayılı Uyuşmazlık Hakem Heyeti Kararı hakkındaki Sigorta Şirketi vekiline ait itirazın, vekalet ücreti dışında reddine, Uyuşmazlık Hakem Heyeti kararının karaR 4. Maddesinde yer alan Başvuran lehine hükmedilmiş 26.139,59 TL vekalet ücretinin, 5.227,92 TL olarak düzeltilmesine, karar verilmiş; itiraz hakem heyeti kararı, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan İtiraz Hakem Heyeti kararının ONANMASINA aşağıda dökümü yazılı 80,70 TL peşin harcın onama harcına mahsubuna 24/03/2022 gününde oybirliğiyle karar verildi.
