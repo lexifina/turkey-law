@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2020/14535 E. , 2022/5053 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Somut olayda, olay yerinden sadece bir adet patlamamış nitelikte mermi bulunduğu, 19.04.2015 tarihli ön ekspertiz raporunda; bir adet fişeğin 6136 sayılı Kanun kapsamında olduğu ayrıca kovan kısmı incelendiğinde tabanca tetik mekanizmasına bağlı ateşleme iğne izi olduğu, görünüş itibariyle herhangi bir silahta kullanıldığı ancak fişek içindeki ateşleme sistemi çalışmadığından merminin kovandan ayrılmadığı belirlenmiş ve sanığın da atılı suçu işlemediğini savunması karşısında, sanığın elindeki başka şekilde bulaşma ihtimali de bulunan antimon haricinde üzerine atılı korku kaygı ve panik yaratacak şekilde silahla ateş etme suçunu işlediğine dair cezalandırılmasına yeterli her türlü şüpheden uzak delil elde edilemediği gibi olayda ateşli silah ele geçirilememesi ve maddi delil olan söz konusu merminin de patlamamış olması karşısında 6136 sayılı Kanun kapsamında olan bir ateşli silahın varlığının başkaca bir delille ispatlanmadığı anlaşılmakla, sanığın atılı suçlardan beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 24.03.2022 gününde oybirliğiyle karar verildi.
