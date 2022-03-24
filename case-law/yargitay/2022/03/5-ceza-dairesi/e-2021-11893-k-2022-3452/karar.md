@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11893 E. , 2022/3452 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Balıkesir 2. Asliye Ceza Mahkemesiyle Dinar Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Paranın gönderildiği yer olan Aydın Asliye Ceza Mahkemelerinin uyuşmazlığın tarafı olmadığı anlaşılmakla; incelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Balıkesir 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Dinar Asliye Ceza Mahkemesinin 16/02/2021 gün ve 2021/191 E. 2021/122 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 24/03/2022 tarihinde oy birliğiyle karar verildi.
