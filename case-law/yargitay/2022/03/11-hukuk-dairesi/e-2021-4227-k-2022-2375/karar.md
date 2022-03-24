@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2021/4227 E. , 2022/2375 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Bafra 1. Asliye Hukuk Mahkemesi'nce verilen 11.07.2016 gün ve 2014/651 - 2016/631 sayılı kararı bozan Daire'nin 23.02.2021 gün ve 2020/2829 - 2021/1583 sayılı kararı aleyhinde taraf vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davalı tarafından davacı ve dava dışı ... aleyhine kambiyo senetlerine özgü takip yoluyla 40.000,00 TL bedelli bonoya dayalı olarak icra takibi yapıldığını davalının böyle bir borcunun bulunmadığını, söz konusu senedin zorla imzalatıldığını, taraflar arasında hiçbir alışverişin olmadığını beyanla, davalıya borcu olmadığına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, senede karşı ileri sürülen her türlü iddianın ancak aynı kuvvette bir delille kanıtlanmasının gerektiğini, takibe dayanak olan bononun bedelsiz olduğunu iddia eden davacının bu yöndeki iddiasını aynı nitelikte yazılı bir belge ile kanıtlamasının zorunlu olduğunu, senedin bedelsizliği iddiasının hamilin açık muvafakati dışında tanıkla ispatının caiz olmadığını bildirerek, haksız ve hukuki dayanaktan yoksun davanın reddine karar verilmesini istemiştir.
+Mahkemece, yapılan yargılamaya göre; davanın reddine dair verilen karar, davacı vekilince temyiz edilmesi üzerine Dairemizce bozulmuştur
+Taraf vekilleri, bu kez karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, taraf vekillerinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 44,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 709,50 TL para cezasının karar düzeltilmesini isteyen taraflardan ayrı ayrı alınarak Hazine'ye gelir kaydedilmesine, 24/03/2022 tarihinde oybirliğiyle karar verildi.
