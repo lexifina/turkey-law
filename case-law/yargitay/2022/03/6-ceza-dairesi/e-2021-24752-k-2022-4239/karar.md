@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2021/24752 E. , 2022/4239 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLÜ : ...
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : Uyarlama talebinin reddine ve hükümlü hakkında mahkemenin 2000/949 esas, 2001/99 karar sayılı ilamı ile verilen mahkumiyet kararının aynen infazına
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hükümlü ... hakkında 20.10.2000 tarihinde işlediği iddia edilen nitelikli hırsızlık suçundan verilen 05.02.2001 tarihli hükmün hükümlü ... yönünden temyiz edilmeksizin kesinleştiği ve uyarlama talebi üzerine hükümlü hakkında 05.11.2018 tarihinde yazılı şekilde uyarlama talebinin reddine, 2000/949 Esas, 2001/99 Karar sayılı ilamı ile verilen mahkumiyet kararının aynen infazına karar verildiği, bu kararın hükümlü tarafından istinaf edildiği, ... Bölge Adliye Mahkemesi 7. Ceza Dairesinin 04/01/2019 tarih ve 2018/2913 Esas sayılı kararıyla "istinaf kanun yoluna gidilen hükmün, daha önce Yargıtay denetiminden geçtiği, Yargıtay 6. Ceza Dairesinin 14/10/2002 tarih 2002/8866 esas 2002/11494 karar sayılı ilamı ile dosya hakkında inceleme yapıldığı" gerekçesiyle dosyanın mahalline iadesine karar verildiği ancak, Yargıtay kararının aynı suça iştirak eden diğer hükümlü ... Örün’e ilişkin olması ve hükümlü ... yönünden istinaf mahkemeleri faaliyete geçmeden Yargıtay denetiminden geçmiş bir mahkumiyet kararı bulunmadığı gibi hükümlü yönünden Bölge Adliye Mahkemeleri'nin göreve başladığı 20.07.2016 tarihinden sonra uyarlama talebi üzerine verilen karar tarihi itibariyle de bu hükmün istinaf kanun yoluna tâbi olduğu anlaşılmakla, dosyanın incelenmeksizin mahalline İADESİNE, 5271 sayılı CMK'nın 264/1-2. maddesi hükümleri uyarınca kanun yolunda yanılmanın başvuranın haklarını ortadan kaldırmayacağından gerekli inceleme yapılmak üzere dosyanın yetkili ve görevli ... Bölge Adliye Mahkemesi Ceza Dairesi Başkanlığına gönderilmesine, 24.03.2022 tarihinde oy birliğiyle karar verildi.
