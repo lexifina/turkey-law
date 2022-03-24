@@ -1,0 +1,46 @@
+Danıştay 9. Daire Başkanlığı 2019/6954 E. , 2022/1015 K.
+
+"İçtihat Metni"
+T.C.
+D A N I Ş T A Y
+DOKUZUNCU DAİRE
+Esas No : 2019/6954
+Karar No : 2022/1015
+
+TEMYİZ EDEN (DAVACI) : ...
+VEKİLİ : Av. ....
+KARŞI TARAF (DAVALI) : .... Başkanlığı
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi .... Vergi Dava Dairesinin ....tarih ve E:...., K:... sayılı kararının, temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ:
+Dava konusu istem: ... Müteahhitlik Madencilik Akaryakıt Gıda Otomotiv Ticareti Sanayi ve Ticaret Limited Şirketi'nin vergi borçlarının tahsili amacıyla kanuni temsilci sıfatıyla davacının taşınmazı üzerine uygulanan haciz işleminin iptali istemiyle yapılan düzeltme-şikayet başvurusunun zımmen reddine ilişkin işlemin iptali istemine ilişkindir.
+İlk Derece Mahkemesi kararının özeti: ... Vergi Mahkemesinin .. tarih ve E:..., K:.... sayılı kararıyla; şirketin vergi borçlarının tahsili amacıyla kanuni temsilci sıfatıyla davacı adına düzenlenen ödeme emirlerinin iptali istemiyle açılan davanın reddine karar verildiği, kararın Danıştayca onanarak kesinleşmesi üzerine davacı adına kayıtlı taşınmaz üzerine uygulanan haczin kaldırılması istemiyle 03/10/2018 tarihinde yapılan düzeltme başvurusunun reddedilmesi üzerine Gelir İdaresi Başkanlığı'na 15/11/2018 tarihinde yapılan şikayet başvurusunun zımnen reddi akabinde bakılmakta olan davanın açıldığı, üst yargı denetiminden geçerek kesinleşen mahkeme kararı gereğince uygulanan haciz işleminin 213 sayılı Kanun'un 116. ve 117. maddesinde sayılan vergi hataları kapsamında bulunmadığı, Kanunda öngörülen sürede yapılmış bir başvuruya ve herhangi bir kuşku ya da hukuki tartışmaya meydan bırakmayacak şekilde nitelendirilebilecek açık bir vergi hatasına dayanmayan davada, davacı iddialarının vergi hatası kapsamında değerlendirilerek işin esasının incelenmesinin mümkün bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusuna konu Vergi Mahkemesi kararının hukuka ve usule uygun olduğu ve davalı idare tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI: Şirketin diğer ortağı ve kanuni temsilcisi olan babası ... tarafından düzenlenen sahte faturalar nedeniyle davacının taşınmazına uygulanan haczin hukuka aykırı olduğu, hissesi oranında ödeme yaptığı ve kendisine başka bir sorumluluğu kalmadığının bildirildiği, olayda vergi hatası bulunmasına rağmen aksi yöndeki mahkeme kararında hukuka uyarlık bulunmadığı iddialarıyla kararın bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI: Yasal dayanaktan yoksun olan temyiz isteminin reddi gerektiği yolundadır.
+
+DANIŞTAY TETKİK HÂKİMİ ...'IN DÜŞÜNCESİ: Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dokuzuncu Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+İNCELEME VE GEREKÇE :
+MADDİ OLAY:
+... Mahrukatçılık Müteahhitlik Madencilik Akaryakıt Gıda Otomotiv Ticareti Sanayi ve Ticaret Limited Şirketi'nin vergi borçlarının tahsili amacıyla kanuni temsilci ve ortak sıfatıyla davacı adına düzenlenen ödeme emirlerinin ve taşınmazı üzerine uygulanan haczin iptali istemiyle yapılan düzeltme-şikayet başvurusunun zımmen reddine ilişkin işlemin iptali istenilmektedir.
+İLGİLİ MEVZUAT VE HUKUKİ DEĞERLENDİRME:
+Vergi Usul Kanunu'nun "Vergi Hatalarını Düzeltme" başlığını taşıyan 6. kısmının 3.bölümünün 116. maddesinde, vergi hatası; vergiye ilişkin hesaplarda veya vergilendirmede yapılan hatalar yüzünden haksız yere fazla veya eksik vergi istenmesi veya alınması olarak tanımlanmış, 117. maddesinde hesap hataları, 118. maddesinde ise vergilendirme hataları tek tek sayılarak belirlenmiştir. 118. maddenin 2 no'lu bendine göre, mükellefiyette hata; açık olarak vergiye tabi olmayan veya vergiden muaf bulunan kimselerden vergi istenmesi veya alınması, 3 no'lu bendine göre, mevzuda hata ise; açık olarak vergi mevzuuna girmeyen veya vergiden müstesna bulunan gelir, servet, madde, evrak ve işlemler üzerinden vergi istenmesi veya alınmasıdır. Vergi Usul Yasası’nın 116 ve takip eden maddelerinde tarifi yapılan, kapsamı gösterilen vergi hataları nedeniyle, mükelleflerin 5 yıllık zamanaşımı süresi içinde idareye başvurup haklarında yapılan vergi hatalarının düzeltilmesini ve hata nedeniyle haksız ödenen vergilerin iadesini isteyebilecekleri öngörülmüştür. Bu başvuruların reddi üzerine, ilgililer Gelir İdaresi Başkanlığı'na şikayet yoluna başvurabilecekler ve bu istemlerin reddi yolundaki Başkanlık işlemini idari davaya konu edebileceklerdir. Bu davalar 2576 ve 2577 sayılı Yasalarda "vergi tarhı" üzerine Vergi Mahkemelerinde açılacağı belirtilen "vergi davası"ndan konusu itibariyle ayrılmakta olup, vergi davasının konusu, tarh ve buna bağlı tahakkuk işlemini teşkil ettiği halde, vergi hatası iddiasıyla açılan davanın konusunu hata iddiasının reddi yolundaki idari işlem teşkil etmektedir. Olağan vergi dava açma süresi içerisinde dava açma hakkını kullanmayan mükelleflerin düzeltme ve şikayet yolunu izleyerek uyuşmazlığın özünü bir hukuki uyuşmazlık boyutuyla yargı önüne getirmeleri olanaklı olmadığından, vergileme işleminde hata bulunduğu iddiasıyla yapılan düzeltme şikayet istemlerinin reddi üzerine açılan davalarda yasada tarifi ve kapsamı belirtilen vergi hatalarının bulunup bulunmadığının incelenmesi gerekmektedir.
+Genel bütçeye, il özel idarelerine, belediyelere ve köylere ait vergi, resim, harç ve benzeri yükümlerin tarh, tahakkuk, tahsil işlemlerinden ve bunlarla ilgili zam ve cezalardan doğan uyuşmazlıkların çözümünde genel ilke; 2577 sayılı Kanuna uygun olarak vergi mahkemesi nezdinde dava açılmasıdır. Vergilendirme işleminden doğan anlaşmazlık, bir hukuki ihtilaftan değil de, bir maddi hatadan ibaret bulunmakta ise, yasa koyucu pahalı ve uzun olan bu dava yolundan ayrı olarak Vergi Usul Kanununun 116. ila 126. maddelerinde vergi literatüründe "Düzeltme ve Şikayet Müessesesi" denilen bir idari başvuru yolu düzenlenmiştir. Bu müessesenin işleyebilmesi, başka bir deyişle, bu yola başvurulabilmesi için ortada bir hukuki ihtilaftan ziyade, Vergi Usul Kanununun sözü geçen maddelerinde yazılı olan "vergi hatası"nın bulunması gerekmektedir.
+Yukarıda anılan hükümlerin değerlendirilmesinden, vergi, resim ve harçların tarh, tahakkuk ve ödeme emri ile haciz işlemlerini de içeren tahsilat aşamalarında yapılan vergi hataları hakkında mükelleflerin 30 günlük (ödeme emrine itirazda 7 günlük) dava açma süresi içinde vergi mahkemesinde dava açmak suretiyle uyuşmazlığı yargı mercii önüne getirmek hakları bulunduğu gibi, önce düzeltme yoluna başvurmak suretiyle vergi hatasının giderilmesini yetkili makamlardan istemek, reddi halinde, dava açma sürelerine bağlı kalarak yargı yerlerine başvurmak hakları da bulunmaktadır. Ancak bu yolun sadece vergi hataları yönünden incelemeye tabi olacağı açıktır.
+Dosyanın incelenmesinden, asıl borçlu şirketin vergi borçlarının tahsili amacıyla kanuni temsilci sıfatıyla davacı adına düzenlenen ödeme emirlerinin iptali istemiyle açılan davanın ... Vergi Mahkemesinin ... tarih ve E:..., K:.. sayılı kararıyla reddedildiği, kararın Danıştayca onanarak kesinleşmesi üzerine davacının taşınmazı üzerine uygulanan haczin kaldırılması istemiyle 03/10/2018 tarihinde yapılan düzeltme başvurusunun reddi üzerine Maliye Bakanlığı'na 15/11/2018 tarihinde yapılan şikayet başvurusunun ise zımnen reddedilmesi üzerine bakılmakta olan davanın açıldığı anlaşılmaktadır.
+Haciz işleminin, kamu alacağı niteliğini kazanmış vergi ve cezaların tahsili amacıyla vergi idarelerinin tahsilat aşamasında düzenlediği işlemlerden olduğundan, davacının şirketteki hissesi oranında ödeme yaptığı, sorumluluğu kalmayacağının belirtildiği iddiası bu aşamada incelenemeyeceğinden kamu alacağının cebren tahsili için düzenlenen haciz işlemine karşı düzeltme ve şikayet yolu izlenmesine olanak bulunmaması nedeniyle davacının taşınmazı üzerine uygulanan haczin iptali için yapılan düzeltme şikayet başvurusunun zımnen reddine ilişkin işlemin iptali talebinin reddine karar veren Vergi Mahkemesi kararına yönelik istinaf başvurusunu yukarıda yazılı gerekçeyle reddeden Bölge İdare Mahkemesi kararında sonucu itibarıyla isabetsizlik görülmemiştir.
+Öte yandan, haciz işleminin, davacı nezdinde sürekli bir ihlal oluşturup süregelen işlem etkisi bulunduğundan tasarruf hakkı kısıtlanan davacının herhangi bir süreye bağlı olmaksızın haciz işleminin kaldırılması talebiyle dava açılabileceği açıktır.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1.Davacının temyiz isteminin reddine,
+2.... Bölge İdare Mahkemesi .... Vergi Dava Dairesinin ... tarih ve E..., K:... sayılı kararının yukarıda belirtilen gerekçeyle ONANMASINA,
+3.Temyiz isteminde bulunandan ...-TL maktu harç alınmasına,
+4.2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, onama kararının taraflara tebliğini ve bir örneğinin de ... Bölge İdare Mahkemesi .... Vergi Dava Dairesine gönderilmesini teminen dosyanın ... Vergi Mahkemesine gönderilmesine, 24/03/2022 tarihinde kesin olarak oybirliğiyle karar verildi.
