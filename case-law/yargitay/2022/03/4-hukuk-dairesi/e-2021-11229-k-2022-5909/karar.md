@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2021/11229 E. , 2022/5909 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazası nedeniyle açılan tazminat davası üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun kısmen kabulüne dair verilen karara karşı taraf vekilleri tarafından yapılan itiraz incelemesinde; İtiraz Hakem heyetince davalı vekilinin itirazının kısmen kabulüne, davacının itirazının reddine dair verilen kararın süresi içinde taraf vekilleri tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, 28/12/2016 tarihinde meydana gelen tek taraflı trafik kazasında müvekkilinin yolcu konumundayken yaralandığını ve malul kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik toplam 42.690,00 TL geçici ve sürekli maluliyet tazminatı talep etmiştir.
+Davalı vekili, davanın reddi gerektiğini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvuru talebinin kısmen kabulüne karar verilmiş, anılan karara karşı taraf vekillerince itiraz edilmesi üzerine İtiraz Hakem Heyetince davacı vekilinin itirazının reddine, davalı vekilinin itirazının kısmen kabulüne karar verilmiş, karar taraf vekilleri tarafından temyiz edilmiştir.
+1-5684 sayılı Sigortacılık Yasasının 30/12. maddesi gereği sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir.
+İtiraz Hakem Heyeti; davacı aleyhine reddedilen tazminat miktarı 40.000,00 TL'lik kesinlik sınırının altında olduğundan karar kesin niteliktedir. Bu sebeple davacı vekilinin temyiz dilekçesinin reddine karar vermek gerekmiştir.
+2-Davalının temyiz itirazlarına gelince; dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazlarının reddi ile itiraz hakem heyeti kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle, davacı vekilinin temyiz dilekçesininİtiraz Hakem Heyeti kararının kesin olması nedeniyle REDDİNE, (2) no’lu bentte açıklanan nedenlerden dolayı, davalı vekilinin tüm temyiz itirazlarının reddi ile itiraz hakem heyeti kararının ONANMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine, aşağıda dökümü yazılı 2.072,25 TL kalan onama harcının temyiz eden davalıdan alınmasına, 25/03/2022 gününde oybirliğiyle karar verildi.
