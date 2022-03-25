@@ -1,0 +1,29 @@
+T.C. BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/293 Esas
+KARAR NO : 2022/290
+
+DAVA : Konkordatonun Feshi
+DAVA TARİHİ : 24/03/2022
+KARAR TARİHİ : 25/03/2022
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 25/03/2022
+
+DAVA: Davacı vekili dava dilekçesinde özetle; Bakırköy ... Asliye Ticaret Mahkemesi'nin ... esas, ... karar sayılı ilamı ile davalı şirket hakkında verilmiş olan konkordato kararının müvekkil lehine kaldırılmasına verilmesini dava ve talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Talep İİK'nun 308/f maddesi gereğince konkordatonun feshi istemine ilişkin olup, davacı yan, konkordato tasdik projesi gereğince müvekkiline ödemelerin yapılmadığından bahisle konkordatonun müvekkili açısından feshine karar verilmesini istemiş olmakla, dava mahiyeti itibariyle İİK'nun 308/e maddesinde düzenlenmiş olan konkordatonun kısmen feshi istemine ilişkindir.
+İİK'nun 308/e maddesi "Kendisine karşı konkordato projesi uyarınca ifada bulunulmayan her alacaklı konkordato uyarınca kazanmış olduğu yeni hakları muhafaza etmekle birlikte konkordatoyu tasdik eden mahkemeye başvurarak kendisi hakkında konkordatoyu feshettirebilir" şeklinde düzenlenmiş olup, konkordatonun kısmen feshi bakımından görevli mahkeme konkordatoyu tasdik eden mahkemedir.
+Davalı şirketler hakkındaki konkordato tasdik kararının Bakırköy .... Asliye Ticaret Mahkemesi tarafından verildiği ve konkordatonun kısmen feshi bakımından görevli mahkemenin Bakırköy .... Asliye Ticaret Mahkemesi olduğu anlaşılmakla mahkememiz esası kapatılarak dosyanın Bakırköy .... Asliye Ticaret Mahkemesi'ne gönderilmesine karar verilmiş ve aşağıda yazılı olduğu biçimde hüküm kurulmuştur.
+HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;
+1- İİK'nun 308/e maddesi gereğine dosyanın Bakırköy .... Asliye Ticaret Mahkemesine gönderilmesine,
+2- Mahkememiz esasının kapatılmasına,
+Dosya üzerinden yapılan inceleme sonucunda oy birliği ile karar verildi.25/03/2022
+
+Başkan ....
+¸e-imzalıdır
+Üye ...
+¸e-imzalıdır
+Üye ...
+¸e-imzalıdır
+Katip ...
+¸e-imzalıdır
