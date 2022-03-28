@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2021/22796 E. , 2022/6016 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen direnme kararının süresi içinde davacı vekili tarafından temyiz edilmesi istenilmekle 6763 sayılı Kanunun 45. maddesi ile 6100 sayılı HMK’na eklenen geçici 4/1. maddesi gereği temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+KARAR
+Dosyanın incelenmesinde; yerel mahkemece Dairemiz bozma ilamına karşı direnme kararı verildiği anlaşılmakta ise de mahkemece hükmün gerekçesi yazılırken ilk gerekçede açıkça yer verilmeyen tanık ...’in beyanlarına dayanıldığı anlaşılmıştır. Mahkemece, yeni bir bilgi, belge ve delile dayanarak veya bozmadan esinlenip gerekçesini değiştirerek veya daha önce üzerinde durmadığı bir hususu bozmada işaret olunan şekilde değerlendirerek, dolayısıyla da ilk kararının gerekçesinde dayandığı hukukî olguyu değiştirerek karar vermiş olması hâlinde direnme kararının varlığından söz edilemeyeği yönündeki Hukuk Genel Kurulu kararları da gözetildiğinde; hükmün direnme mi yeni hüküm niteliğinde mi olduğu konusunun değerlendirilmesi için 6763 sayılı Kanunun 45. maddesi ile 6100 sayılı HMK'ya eklenen geçici 4/4 madde ve fıkrası gereğince dosyanın temyiz incelemesi yapılmak üzere YARGITAY HUKUK GENEL KURULUNA GÖNDERİLMESİNE. 28/03/2022 gününde oybirliğiyle karar verildi.
