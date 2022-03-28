@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2020/12397 E. , 2022/2366 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 3.107,56 TL maddi, 4.500,00 TL manevi tazminatın dava tarihi olan 16/12/2015 tarihinden işletilecek yasal faizi ile davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Şanlıurfa 1. Ağır Ceza Mahkemesinin 2014/121 Esas – 2015/396 Karar sayılı ceza dosyası kapsamında, davacının silahlı terör örgütüne üye olma suçundan 30.07.2013 – 25.11.2013 tarihleri arasında 118 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, hükmün 03.12.2015 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 10.000,00 TL maddi, 20.000,00 TL manevi tazminatın dava tarihinden işleyecek yasal faiz talebine ilişkin söz konusu davada, yerel mahkemece 3.107,56 TL maddi, 4.500,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmesinde;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin davanın reddi gerektiğine, tazminat miktarlarının fazla olduğuna ve sair tüm temyiz itirazlarına, davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+1-Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun, makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda eksik manevi tazminata hükmolunması,
+2-Gerekçeli karar başlığında "koruma tedbirleri nedeniyle tazminat" yerine "yakalama veya tutuklama sonrası KYO veya beraat kararı verilmesi halinde tazminat" ibaresine yer verilmesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 28.03.2022 tarihinde oybirliğiyle karar verildi.
