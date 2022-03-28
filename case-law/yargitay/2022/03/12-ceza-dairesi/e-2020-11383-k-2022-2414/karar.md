@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2020/11383 E. , 2022/2414 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının davasının kısmen kabulüyle 4.058,67 TL maddi; 5.000,00 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında "Koruma tedbirleri nedeniyle tazminat" olan dava türünün, "Haksız tutuklama nedeniyle tazminat talebi" olarak yazılması mahallinde düzeltilebilir yazım yanlışı olarak kabul edilmiştir.
+Tazminat talebinin dayanağı olan İzmir 9. Ağır Ceza Mahkemesinin 2014/68 Esas - 2015/96 Karar sayılı ceza dosyası kapsamında, davacının kasten öldürmeye teşebbbüs suçundan 10.10.2013 – 06.03.2014 tarihleri arasında 147 gün tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 28.04.2015 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar davacının elde edeceği parasal değer dikkate alınıp, hak ve nasafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, davacı lehine belirlenen ölçütlere uymayacak miktarda az manevi tazminata hükmolunması, aleyhe temyiz olmadığından bozma sebebi yapılamamıştır.
+Davacının 20.000 TL maddi, 20.000 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 4.058,67 TL maddi; 5.000,00 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedildiği anlaşılmakla, mahkemenin kabul ve takdirinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin verilen kararın usul ve yasaya aykırı olduğuna ilişkin tüm temyiz itirazlarının reddiyle hükmün isteme uygun olarak; ONANMASINA, 28.03.2022 tarihinde oybirliğiyle karar verildi.
