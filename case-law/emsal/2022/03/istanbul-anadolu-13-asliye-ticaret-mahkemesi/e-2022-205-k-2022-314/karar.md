@@ -1,0 +1,29 @@
+T.C. İstanbul Anadolu 13. ASLİYE TİCARET MAHKEMESİ
+
+GEREKÇELİ KARAR
+ESAS NO : 2022/205 Esas
+KARAR NO : 2022/314
+
+DAVA : Kıymetli Evrak İptali (Zayi Nedeniyle Bono İptali)
+DAVA TARİHİ : 24/03/2022
+KARAR TARİHİ : 28/03/2022
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Zayi Nedeniyle Bono İptali) davasında dosya tensiben incelendi.
+GEREĞİ DÜŞÜNÜLDÜ /
+DAVA/TALEP ;
+Davacı vekili dava dilekçesinde özetle; Keşide tarihi----- borçlusu---bedelli senet ile --- olan,---- müvekkili olan banka iken işbu senetlerin zayi olduğunu, senetler müvekkili olan bankanın --- --- zayi olduğunu, tüm aramalara rağmen ilgili senetlere ulaşılamadığını belirterek telafisi mümkün olmayan zararlar meydana gelmesini önlemek amacı ile TIK. Madde 563 vd. maddeleri gereğince öncelikle --,--- bedelli senet ile Keşide tarihi---- borçlusu---bedelli senetlerin zayi nedeniyle iptaline karar verilmesini talep ve dava etmiştir.
+CEVAP /TALEP : Dava HMK'nın 382(2)-e.6 madde gereğince çekişmesizdir.
+DELİLLER : Bono Fotokopileri, Dosya kapsamındaki sair tüm bilgi ve belgeler.
+DEĞERLENDİRME VE SONUÇ :
+Dava, 6102 Sayılı TTK'nın 778/1-ı maddesi delaletiyle, aynı Kanunun 757/765 maddeleri uyarınca zayi nedeniyle bono iptali istemine ilişkindir.
+Dava/Talep HMK'nın 382(2)-e.6 maddesi gereği çekişmesiz yargı işi olup, aynı yasanın 385. maddesine göre 316-322 maddeleri kapsamında basit yargılama usulüne tabidir. Bu nedenle davanın çekişmesiz yargıya tabi olması da gözetilerek HMK'nın 320/1 maddesi gereğince dosya üzerinden yapılan incelemeye göre aşağıdaki hüküm sonucuna ulaşılmıştır.
+Anayasa'nın 37. maddesine göre "Hiç kimse kanunen tabi olduğu mahkemeden başka bir merci önüne çıkarılamaz". 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 1. maddesine göre, "Mahkemelerin görevi, ancak kanunla düzenlenir. Göreve ilişkin kurallar, kamu düzenindendir." 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 114/(1)-c maddesine göre, mahkemenin görevli olması dava şartıdır. 115. maddesine göre, "Mahkeme, dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırır. Taraflar da dava şartı noksanlığını her zaman ileri sürebilirler. Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir." Bu yasal çerçevede mahkemelerce görev konusu her aşamada resen gözetilmesi gerekmektedir. Görevle ilgili hususlarda kazanılmış hak da söz konusu değildir. Bu kapsamda öncelikle dosyanın usul ekonomisi ilkesi de gözetilerek görev yönünden incelenmesi ve sonuçlandırılması gerekmiştir.
+6102 sayılı TTK'nın 4/1-f maddesinde '---- ve ödünç para verme işlerine ilişkin düzenlemelerden doğan hukuk davaları ve ticari nitelikteki çekişmesiz yargı işleri ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılır. hükmü bulunmaktadır. -- sayılı kararının 1.maddesinde bu ----- ticaret mahkemesinin görev alanına giren ticari davalara ve ticari nitelikteki çekişmesiz yargı kapsamında gelecek işlere "...d) On veya daha fazla asliye ticaret mahkemesi bulunan yerlerde--- numaralı asliye ticaret mahkemelerinin bakmasına, bu kapsamda görülmekte olan dava ve işlerin iş bölümüne dayanılarak mezkur mahkemelere gönderilmemesine, --- tarihinden itibaren gelecek yeni dava ve işlerin ise anılan ihtisas mahkemelerine tevzi edilmesine, karar verilmiş olmakla ---yargı çevresi bakımından bankanın açtığı işbu çekişmesiz yargıya tabi zayi nedeniyle --- görevlendirilen --- Mahkemeleri ---- mahkemesi olarak görevli hale gelmiştir. Somut olayda banka bir ---- olup ticari nitelikteki çekişmesiz yargıya tabi zayi nedeniyle iptal talebi dava açılış tarihi itibariyle--- mahkemelerinin görev alanına tabidir.
+Yukarıda açıklanan hususlar muvacehesinde; 6100 sayılı HMK'nın 114/1-c maddesi uyarınca mahkememizin görevli olmaması nedeniyle ; davanın, 6100 sayılı HMK'nın 115/1-2 maddesi uyarınca dava şartı yokluğundan usulden reddine karar verilerek, aşağıdaki şekilde hüküm ihdas edilmiştir.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere ;
+1-) Davanın, 6100 sayılı HMK'nın 114/1-c maddesi uyarınca mahkememizin görevli olmaması nedeniyle;6100 sayılı HMK'nın 115/1-2 maddesi uyarınca dava şartı yokluğundan USULDEN REDDİNE,
+2-)6100 sayılı HMK'nın 1, 114/1-c ve 6102 Sayılı TTK'nın 4/1.f maddeleri uyarınca görevli ---- OLDUĞUNUN TESPİTİNE,
+3-)6100 Sayılı HMK'nın 20/1 maddesi uyarınca taraflardan birininin, süresi içinde Kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten; veya Kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliği tarihinden itibaren iki hafta içinde mahkememize başvurarak talepte bulunması halinde dava dosyasının GÖREVLİ ------ EDİLMEK ÜZERE GÖNDERİLMESİNE,
+4-)Yargılama giderlerinin 6100 Sayılı HMK'nın 331/2 maddesi uyarınca görevli ve yetkili mahkemece değerlendirilmesine, görevsizlik kararından sonra davaya bir başka mahkemede devam edilmezse talep halinde dosya üzerinden davacının yargılama giderlerini ödemeye mahkum edilmesine,
+5-)6100 Sayılı HMK'nın 20/1 maddesi uyarınca taraflardan birininin,süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliği tarihinden itibaren iki hafta içinde mahkememize başvurarak dava dosyasının görevli mahkemeye gönderilmesini talep etmemesi halinde mahkememiz tarafından davanın açılmamış sayılmasına karar verilerek 6100 Sayılı HMK'nın 331/3 maddesi uyarınca yargılama giderlerinin davacıya yükletilmesine,
+Dair, davacı/ilgili vekilinin yokluğunda, dosya üzerinden yapılan inceleme sonucunda ;6100 sayılı HMK'nın 341/1, 342, 343, 344 ve 345/1 maddeleri gereğince gerekçeli kararın tebliğinden itibaren iki hafta içinde mahkememize veya başka bir yer mahkemesine verilecek dilekçeyle; istinaf harç ve giderleri yatırılmak suretiyle İstanbul Bölge Adliye Mahkemesinde İstinaf Kanun yolu açık olmak üzere karar verildi.
