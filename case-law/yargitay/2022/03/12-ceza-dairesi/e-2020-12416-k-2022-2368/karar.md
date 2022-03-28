@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2020/12416 E. , 2022/2368 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 64,55 TL maddi, 200,00 TL manevi tazminatın gözaltı tarihi olan 06/10/2015 tarihinden işletilecek yasal faizi ile davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Adana Cumhuriyet Başsavcılığının 2015/5131 Soruşturma sayılı dosyası kapsamında, davacının izinsiz olarak ateşli silah ve mermileri ülkeye sokma, imal etme, nakletme, satma suçundan 06.10.2015 – 07.10.2015 tarihleri arasında 2 gün gözaltında kaldığı, yapılan soruşturma sonunda kovuşturmaya yer olmadığına karar verildiği, kararın 24.12.2015 tarihinde kesinleştiği, gözaltı tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 1.500 TL maddi, 3.500 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 64,55 TL maddi, 200,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmiş olup,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin, manevi tazminat miktarına ve sair temyiz itirazlarının reddine, ancak;
+Tazminat talebinin dayanağı olan soruşturma sırasında davacının baro tarafından atanan bir müdafii ile mi yoksa iradi bir vekil ile mi temsil edildiği araştırılarak, davacının iradi bir vekil ile temsil edildiğinin tespit edilmesi halinde kovuşturmaya yer olmadığına dair kararın verildiği tarihte yürürlükte olan Avukatlık Asgari Ücret Tarifesinde ceza soruşturması evresinde takip edilen işler için belirlenen vekalet ücreti miktarının maddi tazminat kapsamında davacıya ödenmesine karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 28.03.2022 tarihinde oybirliğiyle karar verildi.
