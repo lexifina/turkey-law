@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/36435 E. , 2022/5145 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜMLER : Mahkumiyet
+
+5271 sayılı CMK'nin 253/6 maddesinde yer alan "Resmî mercilere beyan edilmiş olup da soruşturma dosyasında yer alan adreste bulunmama veya yurt dışında olma ya da başka bir nedenle mağdura, suçtan zarar görene, şüpheliye veya bunların kanunî temsilcisine ulaşılamaması halinde, uzlaştırma yoluna gidilmeksizin soruşturma sonuçlandırılır." ve Ceza Muhakemesinde Uzlaştırma Yönetmeliği'nin 7/12 maddesinde yer alan "Resmî mercilere beyan edilmiş olup da soruşturma veya kovuşturma dosyasında yer alan adreste bulunmama veya yurt dışında olma ya da başka bir nedenle mağdura, suçtan zarar görene, şüpheliye, sanığa veya kanunî temsilcisine ulaşılamaması hâlinde soruşturma veya kovuşturma konusu suçla ilgili uzlaştırma yoluna gidilmez." şeklindeki düzenlemeler karşısında; suçtan zarar gören ...'in yurt dışında yaşadığı anlaşılmakla, sanıklara yüklenen dolandırıcılık suçu nedeniyle, 6763 sayılı Kanun'un 34.maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaştırma işlemlerinin yapılması yönünden bozma isteyen tebliğname görüşüne iştirak edilmeyerek yapılan incelemede;
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmalarda ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanıklar tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanıklar müdafilerinin temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA, 28.03.2022 tarihinde oy birliğiyle karar verildi.
