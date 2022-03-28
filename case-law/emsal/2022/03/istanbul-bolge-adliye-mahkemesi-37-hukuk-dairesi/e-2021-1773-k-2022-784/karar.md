@@ -1,0 +1,18 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+37. HUKUK DAİRESİ
+DOSYA NO: 2021/1773
+KARAR NO: 2022/784
+KARAR TARİHİ: 28/03/2022
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: BAKIRKÖY 1. FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+TARİHİ: 14/10/2020
+NUMARASI: 2020/175 2020/265
+DAVA:Haksız rekabetin önlenmesi ve bundan kaynaklanan tazminat
+Taraflar arasındaki davada Bakırköy 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi ile Bakırköy 4. Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R Dava, haksız rekabetin önlenmesi ve bundan kaynaklanan tazminat talebine ilişkindir. Bakırköy 4. Asliye Ticaret Mahkemesince, "...Haksız rekabete yönelik iddianın davacıya ait tescilli olduğu anlaşılan ... markası ile ilgili olduğu, yapılan yargılama sonucu dosya mahkememizce kül olarak değerlendirildiğinde; davanın haksız rekabetin önlenmesi, maddi ve manevi tazminat davası olduğu, davacıya ait davaya konu markanın Türk Patent Enstitüsünde tescilli olduğu,ve bu ürünlerin bayilik anlaşması olmaksızın satışa arzının haksız rekabet oluşturup oluşturmayacağı hususunun davaya bakmakla görevli Fikri ve Sinai Haklar Hukuk Mahkemesi tarafından değerlendirilmesi gerektiği, HMK 114/1-c ve HMK 115/2 maddesi gereği görevsizlik nedeniyle davanın usulden reddine karar vermek gerektiği soniç ve kanaatine varılarak aşağıdaki hüküm kurulmuştur...." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi ise, "... Somut olayda da davacılar vekili tarafından marka hakkına dayalı bir iddia ileri sürülmemiştir. Açıkça ve yalnızca marka hakkına dayanılmaksızın şirket hizmetlerinin kötülenmesi haksız rekabet davasına dayanak iddia olarak yer almıştır. Bu durumda mahkememizce karşı görevsizlik kararı vermek gerekmiş ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur. Dava tarihinde geçerli olan 6102 sayılı TTK’nın 54 ve devamı maddelerinde haksız rekabete ilişkin hükümler düzenlenmiştir. TTK’nın 54/2. maddesine göre "Rakipler arasında veya tedarik edenlerle müşteriler arasındaki ilişkileri etkileyen aldatıcı veya dürüstlük kuralına diğer şekillerdeki aykırı davranışlar ile ticari uygulamalar haksız ve hukuka aykırıdır." Bu madde ile hakime, çevreye, zamana ve günün ekonomik koşullarına uyan, uyarlanabilen geniş ve değişik bir kıstas verilmiştir. Kanunun amacı, ekonomik alanda doğruluk ve dürüstlük esaslarının ihlalini önlemek olup, 55. maddede de sınırlayıcı olmamak kaydıyla dürüstlük kuralına aykırı davranışlar ve ticari uygulamalar gösterilmiştir. Haksız rekabet hükümleri, sadece rakiplerin ekonomik çıkarlarını değil, rekabete dayalı ekonomik düzenin de korunmasını amaçlar. Somut olayda; davacı taraf, davalıya ait internet sitesinde haksız, gerçeğe aykırı ve davacının faaliyetini kötüleyen yorumlara yer veresinden dolayı zarara uğradığını, bunun önlenmesini ve tazminat talep etmiştir. 5846 sayılı FSEK'den kaynaklanan hakların mevcudiyeti ve ihlaline yönelik bir iddia ileri sürülmediği ve tescilli tasarım veya marka hakkına dayalı herhangi bir istem de söz konusu olmadığına göre, davada 5846 sayılı FSEK hükümlerinin uygulanması söz konusu olamayacaktır. Bu durumda, 6102 sayılı TTK’nın 54 vd. maddelerinde düzenlenen haksız rekabet hükümlerine ilişkin olan uyuşmazlığın asliye ticaret mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince Bakırköy 4. Asliye Ticaret Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 28/03/2022 gününde oy birliğiyle karar verildi.
+KANUN YOLU: Kesin olmak üzere
