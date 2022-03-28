@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2020/11311 E. , 2022/2412 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının davasının kısmen kabulüyle 2.124,40 TL maddi; 4.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat talebinin dayanağı olan Konya 4. Ağır Ceza Mahkemesinin 2014/176 Esas – 2015/525 Karar sayılı ceza dosyası kapsamında, silahlı terör örgütüne üye olmak suçundan 27.02.2006 – 11.08.2006 tarihleri arasında 165 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 03.11.2015 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 20.000 TL maddi, 20.000 TL manevi tazminatın gözaltı tarihinden itibaren işleyecek 2.124,40 TL maddi ve 4.000 TL manevi tazminatın gözaltı tarihinden itibaren işleyecek faizi ile davalıdan alınarak davacıya ödenmesine karar verildiği anlaşılmakla;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre;
+1-Davacı hakkında düzenlenen tutuklamaya sevk, sorgu, tutuklama ve tahliyeye ilişkin tüm tutanak, müzekkere ve belgelerin Yargıtay denetimine olanak verecek şekilde onaylı birer sureti temin edilip dosya içine alınarak, davacının hangi suç ya da suçlardan tutuklandığı belirlenip, tutuklama müzekkeresinin infaz edilip edilmediği, infaz edilmiş olması halinde, infaz tarihleri ceza infaz kurumundan sorularak infaz edilen tutukluluk süresinin tereddüde mahal vermeyecek şekilde tespit edilmesi gerektiğinin gözetilmemesi,
+2-Gerekçeli karar başlığında, "Koruma tedbirleri nedeniyle tazminat'' olan dava türünün "Maddi ve Manevi Tazminat" şeklinde yazılması,
+Kabule göre de;
+a-Nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar davacının elde edeceği parasal değer dikkate alınıp, hak ve nasafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, davacı lehine belirlenen ölçütlere uymayacak miktarda az manevi tazminata hükmolunması,
+b-Maddi tazminatın, davacının gözaltında ve tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanan "2.052,19" TL yerine, hatalı bilirkişi raporuna dayanılarak bu miktarın altında kalacak şekilde "2.124,40" TL olarak tayin edilmesi suretiyle, davacı lehine eksik maddi tazminata hükmolunması,
+Kanuna aykırı olup, davacı vekilinin ve davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, isteme aykırı olarak; BOZULMASINA, 28.03.2022 tarihinde oybirliğiyle karar verildi.
