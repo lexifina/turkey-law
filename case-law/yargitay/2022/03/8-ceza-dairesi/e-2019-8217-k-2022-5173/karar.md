@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2019/8217 E. , 2022/5173 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin çelişkili beyanlara itibar edildiğine, suçun işlenmediğine ve şüphenin sanık lehine yorumlanmadığına dair yerinde görülmeyen temyiz itirazının reddiyle hükmün ONANMASINA, 28.03.2022 gününde oybirliğiyle karar verildi.
