@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/18207 E. , 2022/5144 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜMLER : Mahkumiyet, beraat
+
+A) Sanık ... hakkında verilen beraat hükmüne yönelik katılan vekilinin temyizinin incelenmesinde;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı Mahkemece kabul ve takdir kılınmış olmakla, katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+B) Sanık ... hakkında verilen beraat hükmüne yönelik katılan vekili ile sanıklar ... ve ... hakkında verilen mahkumiyet hükümlerine yönelik katılan vekili ve sanıklar müdafilerinin temyizlerinin incelenmesinde;
+1-Sanıklardan ... yönünden; dosya kapsamındaki beyanlardan, sanıklardan ...'nin sanık ...'tan alacaklı olduğunu, sanık ... aracılığıyla aldığı katılana ait altınları satarak alacağından mahsup ettiğini belirttiği anlaşılmakla; sanık ...'un 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaşma kapsamına alınan dolandırıcılık suçundan mahkumiyeti yerine delillerin takdirinde hataya düşülerek beraatine hükmedilmesi yasaya aykırı,
+2-Sanıklardan ... yönünden; sanığın UYAP aracılığıyla MERNİS üzerinden ulaşılan nüfus kaydına göre hükümden sonra 24.07.2017 tarihinde öldüğü belirlendiğinden, bu durumun kesin olarak tespiti halinde 5237 sayılı TCK’nin 64/1 ve 5271 sayılı CMK’nin 223/8. maddeleri uyarınca kamu davasının düşmesine karar verilmesinde zorunluluk bulunması,
+3-Sanıklardan ... yönünden; sanığa yüklenen dolandırıcılık suçu nedeniyle, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun tayin ve takdiri zorunluluğu,Bozmayı gerektirmiş, katılan vekili ile sanıklar müdafilerinin temyiz nedenleri bu itibarla yerinde görüldüğünden, sanıklar ... ve ... yönünden diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 28.03.2022 tarihinde oy birliğiyle karar verildi.
