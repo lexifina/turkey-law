@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 16. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 16. Asliye Ticaret Mahkemesi",
+  "esas_no": "2019/490",
+  "karar_no": "2022/241",
+  "decision_date": "2022-03-29",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=766804300",
+  "source_id": "766804300",
+  "source_sha256": "ceedb69624ea4f63d428e4352d2322cc8a664647505e86d51e9ba39876bf18de",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:766804300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
