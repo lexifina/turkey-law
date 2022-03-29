@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2021/13192 E. , 2022/2366 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Nitelikli kasten öldürme, ruhsatsız silah taşıma,
+HÜKÜM :...1.Ağır Ceza Mahkemesinin 07.08.2018 tarihli ve 2018/1402 değişik iş sayılı; hükümlünün 01.06.2005 tarihinden önce işlediği yaşı küçük kızı maktule Çiğdem’i öldürme suçundan verilen müebbet hapis cezası ile yaşı küçük kızı maktule...yı öldürme suçundan verilen 15 yıl hapis cezası ile ruhsatsız silah taşıma suçundan verilen 10 ay hapis cezasının 765 sayılı TCK’nin 73/2. maddesi uyarınca içtima edilerek müebbet hapis cezasının 7 ay 25 gün geceli gündüzlü bir hücrede tecrit edilmek suretiyle infazına dair kararı,
+TEMYİZ EDENLER : Hükümlü ve müdafii, ceza miktarı itibariyle re’sen
+
+TÜRK MİLLETİ ADINA
+
+Mahalli mahkemece verilen hüküm, hükümlü ve müdafii tarafından temyiz edilmekle ve ceza miktarı itibariyle hüküm re’sen de temyize tabi olmakla evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Hükümlü ... hakkında 01.06.2005 tarihinden önce işlemiş olduğu yaşı küçük kızı maktule Çiğdem’i tasarlayarak öldürme suçundan TCK’nin 82/1-(a), (d), (e), 62. maddeleri uyarınca verilen müebbet hapis, yaşı küçük kızı maktule...yı tasarlayarak öldürme suçundan TCK’nin 82/1-(a), (d), (e), 29, 62. maddeleri uyarınca verilen 15 yıl hapis, ruhsatsız silah taşıma suçundan 6136 sayılı Kanun'un 13/1, 5237 sayılı TCK’nin 62. maddeleri uyarınca verilen 10 ay hapis cezalarının infazı sırasında, infaz savcılığınca hükümlü hakkında kesinleşen cezaların toplanmasına karar verilmesinin istenmesi üzerine bozmaya uyularak duruşmalı yapılan yargılama sonucu 765 sayılı TCK’nin 73/2. maddesi uyarınca nitelikli öldürme suçundan verilen müebbet hapis cezası esas alınarak, diğer nitelikli öldürme suçundan ve ruhsatsız silah taşıma suçundan verilen süreli her bir hapis cezası için ayrı ayrı hücre süresi belirlenmek suretiyle 765 sayılı TCK'nin 73/2. maddesi uyarınca 7 ay 25 gün geceli gündüzlü hücrede tecrit edilmek suretiyle cezanın infazına dair kurulan hükümde isabetsizlik görülmediğinden, hükümlü ve müdafinin kararın usul ve yasaya aykırı olduğuna, lehe hükümlerin uygulanmadığına, hükümlünün daha önce ceza infaz kurumunda hücrede geçirdiği sürenin dikkate alınmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle ceza miktarı itibariyle re’sen de temyize tabi olan hükmün tebliğnamedeki düşünce gibi ONANMASINA, 29/03/2022 gününde oy birliğiyle karar verildi.
