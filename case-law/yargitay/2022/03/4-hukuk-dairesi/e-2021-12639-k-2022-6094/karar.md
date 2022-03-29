@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2021/12639 E. , 2022/6094 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+Nisbi harca tabi davalarda, hükmü temyiz eden davalının temyiz ilam harcının 1/4'nü peşin olarak yatırması gerekir (10.5.1965 gün ve 1/1 sayılı İçtihadı Birleştirme Kararı). Kararı temyiz eden davalı ... AŞ vekilince nispi karar harcının maktu olarak yatırıldığı anlaşılmaktadır. Davalı ... AŞ vekiline eksik nispi karar harcını ikmal etmesi için HMK'nın 344. maddesi uyarınca mehil verilmesi, süresi içinde harç yatırılmadığı takdirde kararın davalı ... AŞ tarafından kararın temyiz edilmemiş sayılmasına karar verilmesi , karar diğer davalı ve davacı vekilince de temyiz edildiğinden herhalukarda dairemize temyiz incelemesi yapılmak üzere gönderilmesi, ayrıca evrakların dosya içerisine takılmadan dağınık şekilde konulduğu anlaşılmakla, gerekli özen gösterilerek dizi pusulası düzenlenerek Kalem Yönetmeliği ve ilgili mevzuata uygun olarak ve temyiz denetimine elverişli olacak şekilde tarafları ayrıştırılarak belirtilen eksiklikler tamamlanarak dosyanın yeniden düzenlenmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın saklayan mahkemesine GERİ ÇEVRİLMESİNE, 29/03/2022 gününde oybirliğiyle karar verildi.
