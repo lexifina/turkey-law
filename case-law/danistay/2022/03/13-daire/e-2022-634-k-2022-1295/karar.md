@@ -1,0 +1,51 @@
+Danıştay 13. Daire Başkanlığı 2022/634 E. , 2022/1295 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONÜÇÜNCÜ DAİRE
+Esas No:2022/634
+Karar No:2022/1295
+
+TEMYİZ EDEN (DAVALI) : ... Bakanlığı
+VEKİLİ : Av....
+KARŞI TARAF (DAVACI) : ... A.O.
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı şirket tarafından, ... Çelik Konstrüksiyon Galvaniz İş Makinaları İnşaat Taahhüt ve Sanayi A.Ş. İle ... A.Ş. arasında imzalanan 22/11/2010 tarih ve ... referanslı sözleşme kapsamında yapılması öngörülen "380 kV'luk İsdemir 380 TM-Hatay 380 TM Elektirik İletim Hattının Yapım İşi"nde, sözleşmeye aykırı davranıldığından bahisle ... Çelik Konstrüksiyon Galvaniz İş Makinaları İnşaat Taahhüt ve Sanayi A.Ş. ile bu şirketin %50'den fazla hissesine sahip ortağı ... Enerji Taahhüt ve Ticaret Sanayi A.Ş.'nin yasaklanması nedeniyle ... Enerji Taahhüt ve Ticaret Sanayi A.Ş'nin davacı şirketin hisselerinin %50'den fazlasına sahip olması nedeniyle davacı şirketin de bir yıl süre ile bütün kamu kurum ve kuruluşlarının ihalelerine katılmaktan yasaklanmasına ilişkin 14/09/2013 tarih ve 28765 sayılı Resmî Gazete'de yayımlanan işlemin iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nce verilen kararda; 4735 sayılı Kanun'un 26. maddenin ikinci fıkrasının ilk cümlesinde, Kanun'un 26. maddesinin birinci fıkrası uyarınca yasaklanan tüzel kişilerin ortaklarının hangi durumda yasaklanacağı düzenlenirken; ikinci cümlesinde ise, birinci fıkra uyarınca yasaklanan gerçek ve tüzel kişilerin ortak oldukları tüzel kişilerin hangi durumda yasaklanacağının düzenlendiği,26. maddenin ikinci fıkrasının ikinci cümlesi uyarınca yasaklanacak şirket yönünden esas alınacak şirket, yasak fiil ve davranışlarda bulunarak yasaklanan, yani diğer şirketler hakkında yasaklama işleminin başlamasına sebebiyet veren şirket olduğu, bu nedenle, 4735 sayılı Kanun'un 26. maddesinin ikinci fıkrasının ikinci cümlesi yönünden, sadece Kanun'un birinci fıkrasına göre yasaklanan şirketin esas alınacağı, bu şekilde yasaklama zincirinin sınırsız bir şekilde uzamasının önlendiği, yasak fiil ve davranışlarda bulunarak yasaklanan tüzel kişi ve ortakları yanında, bu gerçek ve tüzel kişinin kendisinin ortak olduğu diğer tüzel kişiler aracılığıyla dolaylı olarak ihalelere katılmasının engelleneceği; dosyanın incelenmesinden, ... A.Ş. ile ... Çelik Konstrüksiyon Galvaniz İş Makinaları İnşaat Taahhüt ve Sanayi A.Ş. arasında enerji iletim hattı yapım işi ihalesine ilişkin olarak 22/10/2010 tarihinde sözleşme imzalandığı, ... Çelik Konstrüksiyon Galvaniz İş Makinaları İnşaat Taahhüt ve Sanayi A.Ş. tarafından taahhüdün sözleşme hükümlerine uygun olarak yerine getirilmediğinden bahisle, anılan şirketle, bu şirketin hisselerinin yarısından fazlasına sahip olan ... Enerji A.Ş. ve ... Enerji A.Ş.'nin hisselerinin yarısından fazlasına sahip davacı şirketin yasaklandığı, bu durumda, davacı şirketin, ... Enerji A.Ş.'nin %50'den fazla hissesine sahip olduğundan bahisle tüm kamu kurum ve kuruluşlarının ihalelerine katılmaktan yasaklanmasına ilişkin işlemde hukuka uygunluk bulunmadığı sonucuna varılmıştır.
+Belirtilen gerekçelerle dava konusu işlem hukuka aykırı bulunarak dava konusu işlemin iptaline karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davalı idare tarafından, davacı şirketin bir yıl süre ile kamu ihalelerine katılmaktan yasaklanmasına ilişkin dava konusu işlemin hukuka uygun olduğu, 4735 sayılı Kanun' un 26. Maddesinin 2.fıkrasının dar yorumlanmaması gerektiği, kanun koyucunun yasaklı gerçek veya tüzel kişilerin dolaylı olarak ihalelere teklif vermesinin önüne geçmeyi amaçladığı ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ ...'IN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onüçüncü Dairesi'nce, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, dosya tekemmül ettiğinden yürütmenin durdurulması istemi hakkında ayrıca bir karar verilmeksizin gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME :
+İdare ve Vergi mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davalının temyiz isteminin reddine,
+2. Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki ... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından anılan Mahkeme kararının ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına,
+4. Dosyanın anılan Mahkeme'ye gönderilmesine,
+5. 2577 sayılı Kanun'un Geçici 8. maddesi uyarınca, bu kararın tebliğ tarihini izleyen 15 (on beş) gün içerisinde kararın düzeltilmesi yolu açık olmak üzere, 29/03/2022 tarihinde esasta oybirliğiyle gerekçede oyçokluğuyla karar verildi.
+
+(X) KARŞI OY :
+4735 sayılı Kanun'un 26. maddenin birinci fıkrasında, 25. maddede belirtilen yasak fiil veya davranışlarda bulundukları tespit edilenler hakkında fiil veya davranışlarının özelliğine göre, bir yıldan az olmamak üzere iki yıla kadar yasaklama kararı verileceği belirtilmiş; 26. maddesinin ikinci fıkrasında ise, tüzel kişiler hakkında verilen yasaklama kararlarının şirket ortakları hakkında da yasaklama kararı verilmesini gerektirdiği hâller ile gerçek kişiler hakkında verilen yasaklama kararlarının bu kişilerin ortağı oldukları şirketler hakkında yasaklama kararı verilmesini gerektiren hâller kurala bağlanmıştır.
+26. maddenin ikinci fıkrasının birinci cümlesi uyarınca, birinci fıkraya göre hakkında yasaklama kararı verilenin tüzel kişi olması durumunda, bu tüzel kişinin şahıs şirketi olması hâlinde şirket ortaklarının tamamı hakkında, sermaye şirketi olması hâlinde ise sermayesinin yarısından fazlasına sahip olan gerçek veya tüzel kişi ortaklar hakkında yasaklama kararı verileceği; 26. maddenin ikinci fıkrasının ikinci cümlesi uyarınca ise, haklarında yasaklama kararı verilenin başka bir şirkette ortak olması durumunda, bir şahıs şirketinde ortak olması hâlinde bu şahıs şirketi hakkında da, sermaye şirketinde ortak olması hâlinde ise sermayesinin yarısından fazlasına sahip olması kaydıyla bu sermaye şirketi hakkında da aynı şekilde yasaklama kararı verileceği; cümlenin başında yer alan "Haklarında yasaklama karar verilenlerin" ibaresinden, sadece birinci fıkra uyarınca hakkında yasaklama kararı verilenin değil, birinci fıkra uyarınca hakkında yasaklama kararı verilenle birlikte ikinci fıkranın birinci cümlesi uyarınca yasaklananın da anlaşılacağı sonucuna varılmaktadır.
+Bu suretle kanun koyucu, yasaklananların başka bir yöntem izleyerek "dolaylı olarak" kamu ihalelerine teklif vermesini önlemeyi amaçlamıştır.
+Başka bir anlatımla, 4735 sayılı Kamu İhale Kanunu'nun 25. maddesiyle yasaklanan fiil ve davranışlarda bulunduğu için haklarında yasaklama kararı verilen tüzel kişinin sermaye şirketi olması hâlinde, bu sermaye şirketi ile birlikte sermayesinin yarısından fazlasına sahip olan gerçek veya tüzel kişi ortaklar hakkında "doğrudan" yasaklama kararı verilmektedir. Haklarında doğrudan yasaklama kararı verilen sermaye şirketi ile sermayesinin yarısından fazlasına sahip gerçek veya tüzel kişi ortakların, "dolaylı olarak" kamu ihalelerine teklif vermesini önlemek için ise, bunların sermayesinin yarısından fazlasına sahip oldukları sermaye şirketi hakkında da yasaklama kararı verilmesi gerekmektedir.
+Böylelikle kanun koyucu, yasak fiil ve davranışta bulunduğu için yasaklanan sermaye şirketi ile birlikte hâkim durumdaki ortağının, sermayesinin yarısından fazlasına sahip olduğu başka bir sermaye şirketi aracılığıyla kamu ihalelerine teklif vermesini önlemeyi amaçlamıştır. Özellikle, yasak fiil ve davranışta bulunan sermaye şirketinin sermayesinin yarısından fazlasına sahip olduğu için yasaklanan hâkim ortak açısından aksi bir uygulamanın kabulü, yasaklı olduğu hâlde hâkim durumda olduğu diğer şirketler üzerinden kamu ihalelerine katılmaya devam etmesi sonucunu doğuracaktır. Hâkim ortak ister gerçek kişi olsun isterse tüzel kişi sermaye şirketi olsun bu sonuç değişmeyecektir.
+Oysa hâkim ortak, sermayesinin yarısından fazlasına sahip olduğu, temsil ve yönetiminden sorumlu bulunduğu sermaye şirketinin yasak fiil ve davranışından esasen sorumlu kabul edildiği için yasaklanmaktadır. Yasaklı hâkim ortağın, sermayesinin yarısından fazla hissesine sahip olduğu, temsil ve yönetiminden sorumlu olduğu diğer şirketler üzerinden kamu ihalelerine katılmaya devam etmesi, hâkim ortak hakkında alınan yasaklama kararının etkisiz hâle gelmesine sebep olacağından bu durumun kanunun amacıyla bağdaşmayacağı açıktır.
+Dolayısıyla, 4735 sayılı Kamu İhale Kanunu'nun 26. maddesinin ikinci fıkrasına göre haklarında yasaklama kararı verilecek olanları, yasak fiil ve davranışta bulunan sermaye şirketi açısından bu şirketin yarısından fazla hissesine sahip olduğu başka sermaye şirketi varsa bu sermaye şirketi ile sınırlı tutmak; yasak fiil ve davranışta bulunan sermaye şirketinin sermayesinin yarısından fazlasına sahip bulunan hâkim ortak yönünden ise sadece hâkim ortağın yasaklanması ile yetinmek; buna karşılık yasaklı hâkim ortağın, hâkim durumda bulunduğu diğer şirketler üzerinden kamu ihalelerine katılmaya devam edebileceğinin kabulü Kanunun amacına uygun değildir.
+Bu itibarla, yasak fiil ve davranışta bulunduğu için yasaklanan ... Çelik Konstrüksiyon Galvaniz İş Makinaları İnşaat Taahhüt ve Sanayi A.Ş.'nin sermayesinin yarısından fazlasına sahip bulunan ... Enerji A.Ş.'nin "dolaylı olarak" kamu ihalelerine katılmasını önlemek amacıyla, sermayesinin yarısından fazlasına sahip olduğu, temsil ve yönetiminden sorumlu bulunduğu davacı şirketin yasaklanmasına ilişkin dava konusu işlemde hukuka aykırılık bulunmamaktadır.
+Açıklanan nedenlerle, dava konusu işlemin iptaline dair İdare Mahkemesi kararının bozulması gerektiği oyu ile karara katılmıyorum.
