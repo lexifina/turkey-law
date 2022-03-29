@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/19178 E. , 2022/6064 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6831 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Tüm dosya kapsamından, dava konusu yerin kesinleşmiş orman kadastrosu içinde kaldığının anlaşılması karşısında; sanık hakkında ceza tayin edilirken ek savunması alınarak, 6831 sayılı Yasanın 93/2. maddesi uyarınca artırım yapılması gerektiğinin gözetilmemesi,
+Kabule göre de;
+Yargılama giderleri ile ilgili olarak, 5271 sayılı CMK'nun 324. maddesinin 2. fıkrasında "Hüküm ve kararda yargılama giderlerinin kimlere yükletileceği gösterilir.” şeklindeki açık hükmü ile Yargıtay İçtihadı Birleştirme Genel Kurulu'nun 26/05/1935 gün ve 111/7 sayılı "yargılama giderleri hükmün tamamlayıcı parçası olduğundan ilamlarda açıklanmalı, kime yükletileceği belirtilmedir" ve yine Yargıtay İçtihadı Birleştirme Genel Kurulu'nun 02/05/1966 gün ve 4/3 sayılı "tefhim edilmekle hükmün esasını oluşturan kısa kararda yargılama giderinin miktarı ve kime ne miktada yükleteceği belirtilerek, sanığın yükümlülüğü öğrenmesinin sağlanması ve bu sayede sanığın yargılama giderlerine karşı temyiz davası açıp açmama hususunda karar verme olanağı tanınması gerektiğini” belirten kararları karşısında, hükmün esasını oluşturan kısa kararda, sanığın yükümlülüğünü öğrenmesi ve buna göre yargılama giderleri yönünden temyiz yoluna başvurup başvurmayacağı hususunda karar vermesine imkan tanımak için, yargılama giderlerinin kime yükleneceğinin ve bu yükümlülüğün ne miktar olacağının belirtilmesi gerektiği, ancak mahkemece kısa kararda yargılama gideri kısmı boş bırakılarak yargılama giderleri ile ilgili miktar açıklanmadan usul ve yasaya aykırı hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, CMUK'nun 326/son maddesi uyarınca sonuç cezada sanığın kazanılmış hakkının saklı tutulmasına, 29.03.2022 tarihinde oy birliğiyle karar verildi.
