@@ -1,0 +1,38 @@
+Danıştay 7. Daire Başkanlığı 2021/4552 E. , 2022/1365 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+YEDİNCİ DAİRE
+Esas No : 2021/4552
+Karar No : 2022/1365
+
+TEMYİZ EDEN (DAVALI) : ...Bakanlığı adına ...Gümrük Müdürlüğü
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVACI) : ...Sanayi ve Ticaret Türk Anonim Şirketi
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ...Bölge İdare Mahkemesi .... Vergi Dava Dairesinin ...tarih ve E:..., K:...sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı şirket adına tescilli ...tarih ve ..., ...tarih ve ...sayılı serbest dolaşıma giriş beyannameleri muhteviyatı eşyaların özel tüketim vergisine tabi olmasına rağmen muafiyet kodu girilerek ithal edildiğinden bahisle ek olarak tahakkuk ettirilen özel tüketim ve katma değer vergileri ile bu vergiler üzerinden hesaplanarak karara bağlanan para cezalarına vaki itirazın süresinde yapılmadığından bahisle usulden reddine dair işlemin iptali istemiyle dava açılmıştır.
+İlk Derece Mahkemesi kararının özeti: .... Vergi Mahkemesinin ...tarih ve E:..., K:...sayılı kararıyla, olayda, davacı şirket adına alınan ek tahakkuk ve para cezası kararlarına karşı süresi içinde uzlaşma talebinde bulunulduğu, ilk uzlaşma tarihinde alınan kararla uzlaşmanın 13/03/2019 tarihine ertelendiği, bu tarihte yapılan toplantıda uzlaşmanın vaki olmaması üzerine bir gün sonra ve süresi içinde İstanbul Gümrük ve Ticaret Bölge Müdürlüğüne hitaben yazılan dilekçe ile itirazda bulunulduğu anlaşıldığından, itiraz başvurusunun süresinde yapılmadığından bahisle reddine dair işlemde hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusuna konu kararın hukuka ve usule uygun olduğu ve davalı idare tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Uzlaşma tutanağının 13/02/2019 tarihinde imzalandığı, davacının itirazının ise 14/03/2019 tarihli olduğundan işlemde hukuka aykırılık bulunmadığı ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ ...DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan kararın onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Yedinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1.Temyiz isteminin reddine,
+2....Bölge İdare Mahkemesi .... Vergi Dava Dairesinin ...tarih ve E:..., K:...sayılı kararının ONANMASINA,
+3. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu kararın taraflara tebliği ve bir örneğinin de Bölge İdare Mahkemesine gönderilmesini teminen dosyanın ilk derece Mahkemesine gönderilmesine, 29/03/2022 tarihinde kesin olarak oybirliğiyle karar verildi.
