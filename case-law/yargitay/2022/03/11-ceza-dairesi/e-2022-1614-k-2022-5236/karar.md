@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2022/1614 E. , 2022/5236 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+HÜKÜMLER : Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+1) Sanık ... hakkında bedelsiz senedi kullanma suçundan verilen hükmün açıklanmasının geri bırakılması kararına yönelik temyiz incelemesinde;
+5271 sayılı CMK'nin 231. maddesine göre verilen ve davayı sonuçlandırıcı nitelikte olmayan "hükmün açıklanmasının geri bırakılmasına" ilişkin karara karşı aynı Kanun'un 231/12. maddesine göre itiraz yolu açık olup temyiz olanağı bulunmadığı, hükmün açıklanmasının geri bırakılması kararlarına karşı yapılan itirazın mercisince incelenerek karar verilmiş olduğu anlaşılmakla; dosyanın incelenmeksizin mahalline İADESİNE,
+2) Sanık ... hakkında bedelsiz senedi kullanma suçundan verilen mahkumiyet hükmüne yönelik temyiz incelemesinde;
+Sanığın üzerine atılı bedelsiz senedi kullanma suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı belirlenerek ve CMK'nin 253/21 maddesi gereğince "şüpheli, mağdur veya suçtan zarar görenden birine ilk uzlaşma teklifinde bulunulduğu" tarih ile uzlaştırma raporunun uzlaştırma bürosuna verildiği tarihe kadar zamanaşımı süresinin durduğu gözetilerek yapılan incelemede;
+Sanığa yüklenen “Bedelsiz senedi kullanma” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 16.02.2010 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık müdafisi ile katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 29.03.2022 tarihinde oy birliğiyle karar verildi.
