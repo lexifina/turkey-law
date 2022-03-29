@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2022/2645 E. , 2022/4465 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No : 2018/358-2021/353
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozma sonrası ilâmında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum vekili ve davalı MSM Tahmil Tah. İnş. Taah. Org. San. Tic. Ltd. Şti. (Tasfiye Memuru ...) tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyanın incelenmesinde, davalı MSM Tahmil Tah. İnş. Taah. Org. San. Tic. Ltd. Şti. tasfiye memuru ... tarafından temyiz başvurusunda bulunulduğunda nisbi harç yerine maktu harç yatırılmak suretiyle, harcın eksik yatırıldığı anlaşılmaktadır.
+Hukuk Usulü Muhakemeleri Kanununun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı “Temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.” hükümlerini içermektedir.
+Davada ise, yukarıda sözü edilen yasa ve İçtihadı Birleştirme Kararına aykırı olarak davalı MSM Tahmil Tah. İnş. Taah. Org. San. Tic. Ltd. Şti. adına kararı temyiz eden tasfiye memuru ... tarafından, temyiz dilekçesinin verildiği sırada ve yasal temyiz süresi içerisinde gerekli harç ve giderlerin tamamı ödenmemiş bulunmaktadır. Böyle olunca da, Hukuk Usulü Muhakemeleri Kanununun anılan maddesinde öngörülen prosedür de işletildikten, şayet temyiz dilekçesinin reddi yönüne gidilirse davalı MSM Tahmil Tah. İnş. Taah. Org. San. Tic. Ltd. Şti. Tasfiye Memuru ...’ye tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde ise doğrudan iade edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 29.03.2022 gününde oybirliğiyle karar verildi.
