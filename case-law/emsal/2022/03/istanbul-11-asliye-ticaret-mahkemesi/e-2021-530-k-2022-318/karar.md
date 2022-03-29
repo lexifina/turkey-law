@@ -1,0 +1,51 @@
+T.C.
+İSTANBUL
+11. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2021/530 Esas
+KARAR NO : 2022/318
+
+DAVA : İtirazın İptali (Taşıma Sözleşmesi Kaynaklı)
+DAVA TARİHİ : 11/08/2021
+KARAR TARİHİ : 29/03/2022
+
+Mahkememizde görülmekte olan İtirazın İptali (Taşıma Sözleşmesi Kaynaklı) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA DİLEKÇESİ:
+Davacı vekili dava dilekçesinde; müvekkili şirketin davalı şirketin talepleri üzerine verilen kargo hizmeti neticesinde müvekkili şirketin davalıdan 374,40 TL tutarında alacağının bulunduğunu, müvekkili şirket davalıya ait taşıma işlemlerini gerçekleştirdiğini, bu taşıma ilişkisi sonucu karşı tarafın ödemesi gereken hizmet bedeli borcu doğduğunu, ancak davalı tarafın borcunu ödemediğini, alacağın tahsili için davalı tarafa yazılı ve sözlü olarak defalarca kez müracaat edilmiş ise de, herhangi bir olumlu netice elde edilememiş ve bunun üzerine davalı tarafa karşı ... 20. İcra Müdürlüğünün ... Esas Sayılı dosyası üzerinden icra takibi başlatılması zorunluluğu hasıl olduğunu ancak davalının haksız ve hukuka aykırı itirazı üzerine söz konusu takibin durduğunu, davalı taraf kendisine tebliğ edilen ödeme emrine rağmen borcunu ödemediğini, arabuluculuk toplantısına icabet etmediğini, borca, masrafa, faize ve tüm fer’ilerine itiraz ettiğini, ancak davalı yan tarafından ileri sürülen itirazlar aşağıda izah edilecek nedenlerle haksız ve dayanaksız olduğunu, açıklanan tüm bu nedenlerle ve fazlaya ilişkin tüm dava ve talep hakları saklı kalmak kaydı ile davalının haksız ve kötüniyetli borca,masrafa, faize ve tüm ferilerine itirazlarının iptaline, davalı aleyhine %20 ’sinden az olmamak üzere icra inkar tazminatına hükmedilmesine, yargılama giderleri ve vekalet ücretinin davalıya yükletilmesine karar verilmesini talep ve dava etmiştir.
+CEVAP DİLEKÇESİ:
+Davalı tarafa, dava dilekçesi usulüne uygun olarak tebliğ edilmesine rağmen davalı taraf herhangi bir cevap dilekçesi sunmadığı gibi duruşmalara da katılmamıştır.
+DELİLLER:
+Dava, İİK'nun 67. maddesi gereğince açılmış itirazın iptali davasıdır.
+Mahkememizce davaya konu edilen ... 20. İcra Müdürlüğünün ... Es. Sayılı dosyasının UYAP sureti celp edilip incelenmiştir.
+Taraflar arasındaki ihtilafın; davacının davalıdan takip tarihi itibariyle varsa ferileri ile birlikte borç miktarı, alacağın likit olup olmadığı noktalarında toplandığı görülmüştür.
+Mahkememizin 30/11/2021 tarihli celse üç nolu ara karar gereğince, iddia, savunma, toplanan deliller ve tarafların ilişki dönemine ait taraf ticari defter ve kayıtları üzerinde bilirkişi incelemesi yaptırılmasına karar verilmiş, bilirkişi olarak konusunda uzman SMMM ... seçilmiş, adı geçen bilirkişice sunulan 11/02/2022 tarihli bilirkişi raporunun dosya içerisinde olduğu görülmüştür.
+Bilirkişi raporunun tetkikinde, davacı şirketin 2019-2020-2021 yıllarına ait ibraz ettiği ticari defterlerinin açılış tasdiklerinin zamanında ve usulüne uygun olarak yaptırılmış olduğu, defterlerin birbirini teyit eder şekilde tutulduğu, kayıtların düzenli ve yasalara uygun tutulduğu, ticari defterlerin HMK 222 maddesi uyarınca sahibi lehine delil vasfına haiz olduğu, davacı şirketin sahibi lehine delil niteliğine haiz ticari defterlerine göre davalı şirketten 374,40 TL alacaklı olduğu, davalı şirketin bilirkişi incelemesinde yasal defterlerini ibraz etmemiş ve yerinde inceleme talebinde bulunmadığı, dosya kapsamında sunulan evraklar neticesinde davacı ... ile davalı ...arasında sözleşme akdedildiği, bu sözleşmede davacı ve davalı adına kaşe-imza bilgisinin mevcut olduğunun görüldüğü, tarafların imza sirküleri sureti de dosya kapsamında bulunduğu, dosya kapsamında bulunan evraklarda davacı ...şirketinin davalı ... aleyhinde ... 20. İcra Müdürlüğü ... Esas sayılı dosyasında 27.09.2019 tarihinde açık hesaptan kaynaklanan alacak açıklaması ile 374,40 TL tutarında ilamsız takipte ödeme emri başlattığının görüldüğü, davalı şirkete 21.10.2019 tarihinde tebliğ edilen bu ödeme emrine davalı vekilinin 22.10.2019 tarihli dilekçe ile itiraz ettiği ve takibin durdurulduğunun tespit edildiği, davalı şirkete defter incelemesi yapılacağı yönünde kararın olduğu 30.11.2021 tarihli duruşma zaptı 09.12.2021 tarihinde şirketin daimi çalışanına tebliğ edildiği, ancak davalı şirketin tebligata dönüş sağlamadığı, davalı şirketin ticari defterlerinin incelenmesi hususunda mahkemeye başvurmadığının görüldüğü, açıklanan tüm bu nedenlerle davacı şirketin incelenen 2019-2020-2021 yılları ticari defterlerinde Davalı ...Anonim Şirket' den 374,40 TL alacaklı olduğu, alacaklara dayanak konşimento suretlerinde ödemenin gönderici tarafından yapılacağı hususunda gönderici abone numarasının yazılı olduğu, davacı şirketin davalıdan 374,40 TL tutarında alacak talebinde bulunabileceği kanaatiyle rapor alınmıştır.
+HUKUKİ NİTELENDİRME DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava, davalı tarafından ... 20. İcra Müdürlüğünün...Esas sayılı takip dosyasına yapılan itirazın iptali istemine ilişkindir.
+2004 sayılı İİK ' nun 67. maddesinde takip talebine itiraz edilen alacaklının, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebileceği düzenlenmiştir.
+Somut olayda davacı tarafından davalı aleyhine... 20. İcra Müdürlüğünün... Esas sayılı takip dosyası ile 374,40 TL ana para alacağı için ilamsız icra takibine başlandığı örnek 7 ödeme emrinin 21.10.2020 tarihinde borçluya tebliğ edildiği, borçlu tarafından sunulan 22.10.2020 tarihli dilekçe ile takibe süresinde itiraz edildiği, itirazın davacı alacaklıya tebliğ edilmeksizin 11.08.2021 tarihinde toplam 374,40 TL alacak için eldeki itirazın iptali davasının açıldığı anlaşılmıştır.
+4721 sayılı Türk Medeni Kanununun (TMK) 6. maddesi uyarınca kural olarak, aksi kanunca belirlenmedikçe iki taraftan her biri iddiasını ispata mecburdur.
+İspat yükünü düzenleyen 6100 sayılı Hukuk Muhakemeleri Kanununun 190. maddesi de “(1) İspat yükü, kanunda özel bir düzenleme bulunmadıkça, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir.
+(2) Kanuni bir karineye dayanan taraf, sadece karinenin temelini oluşturan vakıaya ilişkin ispat yükü altındadır. Kanunda öngörülen istisnalar dışında, karşı taraf, kanuni karinenin aksini ispat edebilir.” hükmünü içermektedir.
+Yukarıda anılan düzenleme gereği davacı davalıdan talep ettiği tutar miktarı ile alacaklı olduğunu ispat yükü altındadır.
+Davacı alacağının tespiti için taraf ticari defterleri üzerinde bilirkişi incelemesi yaptırılmış, davacı tarafından defterleri incelme için ibraz edilmiş davalı taraf defterlerini inceleme için ibraz etmemiştir.
+Bilirkişi tarafından sunulan 11.02.2022 tarihli rapor ile kendi ticari defterlerine göre davacının takip tarihi itibariyle davalıdan 374,40 TL alacaklı olduğu tespit edilmiştir.
+6100 sayılı HMK'nun ticari defterlerin ibrazı ve delil olması başlıklı 222. Maddesinin 3. fıkrasında " İkinci fıkrada belirtilen şartlara uygun olarak tutulan ticari defter kayıtlarının sahibi ve halefleri lehine delil olarak kabul edilebilmesi için, diğer tarafın aynı şartlara uygun olarak tutulmuş ticari defterlerindeki kayıtların bunlara aykırı olmaması veya diğer tarafın ticari defterlerini ibraz etmemesi yahut defter kayıtlarının aksinin senet veya diğer kesin delillerle ispatlanmamış olması gerekir. (Ek cümle:22/7/2020-7251/23 md.)..." düzenlemesine yer verilmiştir.
+Davalı şirketin tüzel kişi tacir olarak defter tutmakla yükümlü olmasına rağmen defterlerini ibraz etmemesi, yukarıda anılan kanun maddesi ile davacı yan ticari defterleri dikkate alınarak davacı yanın davalı şirketten 374,40 TL alacaklı olduğu anlaşılmış, davalı tarafından yapılan itirazın iptaline takibin devamına karar verilmiştir.
+2004 sayılı İcra ve İflas Kanunu'nun 67. maddesinin 2. fıkrası hükmünce, icra inkar tazminatına hükmedilebilmesi için, borçlunun takip sırasında ödeme emrine itiraz etmesi ve alacaklının alacağını mahkemede dava ederek haklı çıkması , borçlunun itirazında haksız olması yasal koşullardandır. Bunlardan başka, alacağın likit ve belli olması da gerekir. Alacağın gerçek miktarı belli, sabit veya borçlu tarafından belirlenebilmesi için bütün unsurlar bilinmekte ya da bilinmesi gerekmekte, böylece borçlu tarafından borcun tutarının tahkik ve tayini mümkün ise; başka bir ifadeyle borçlu yalnız başına ne kadar borçlu olduğunu tespit edebilir durumda ise alacağın likit ve muayyen olduğunun kabulü zorunludur (Y.3HD'nin 09/10/2019tarih 2019/4054E-2019/7659K sayılı ilamı). Davacının talebinin cari hesap nedeni ile alacak istemine ilişkin olduğu alacağın likit olduğu anlaşıldığından davacı yanın icra inkar tazminatı talebinin kabulüne karar verilerek uyuşmazlığın bütünü hakkında aşağıdaki şekilde hüküm kurulmuştur.
+KARAR : Gerekçede açıklandığı üzere;
+1-Davanın KABULÜ İLE, davalı tarafından ... 20. İcra Müdürlüğünün ... Esas sayılı takip dosyasına yapılan İTİRAZIN İPTALİNE, TAKİBİN TALEPNAMEDEKİ ŞARTLARLA DEVAMINA,
+2-İtirazın iptaline karar verilen alacağın %20 ' si oranında hesaplanan 74,88 TL icra inkar tazminatının davalıdan alınarak davacıya ödenmesine,
+3-Alınması gerekli 80,70 TL karar ve ilam harcının, 59,30-TL peşin harcın mahsubu ile geriye kalan 21,40-TL eksik harcın davalıdan alınarak maliyeye gelir kaydına,
+4-Davacı tarafça başlangıçta yapılan 127,10-TL yargılama gideri ile yargılama aşamasında yapılan 1.115,75 TL olmak üzere toplam 1.242,85-TL yargılama giderinin davalıdan alınıp davacıya verilmesine,
+5-Davacı taraf vekille temsil olunduğundan Avukatlık Asgari Ücret Tarifesi uyarınca hesap olunan 374,40-TL vekalet ücretinin davalıdan alınıp davacıya verilmesine,
+6-Gider avansının harcanmayan kısmının karar kesinleştiğinde ilgili tarafa iadesine,
+7-6325 Sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu ve Arabuluculuk Kanunu Yönetmeliği gereğince Adalet Bakanlığı bütçesinden ödenen 1.320,00 TL arabulucu ücretinin davalıdan alınarak maliyeye gelir kaydına,
+Dair, HMK'nun 6723 sayılı Kanunla değişik Geçici 3. ve 341/2 vd. maddeleri uyarınca ve miktar itibarıyla kesin olmak üzere verilen karar davacı vekilinin yüzüne karşı davalı tarafın yokluğunda karşı açıkça okunup, usulen anlatıldı. 29/03/2022
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
