@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2021/10283 E. , 2022/3019 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+DAVA TÜRÜ : Tapu İptali Ve Tescil
+MAHKEMESİ : ... 2. Asliye Hukuk Mahkemesi
+
+Taraflar arasında ... 2. Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hükme karşı davalı ... tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davalı ... tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sonucu ... İli ... İlçesi ... Köyü çalışma alanında bulunan 146 ada 42 parsel sayılı 5.480,66 metrekare yüzölçümündeki taşınmaz tarla vasfıyla davalılar adına tespit ve tescil edilmiş olup üzerinde ''3083 sayılı Yasaya göre toplulaştırma alanına alınmıştır'' şerhi mevcuttur.
+Davacı ... İdaresi, çekişmeli taşınmazın 3116 sayılı Kanuna göre yapılan orman kadastrosunda orman sınırları içinde olduğu halde 2012 yılında 40 numaralı Orman Kadastro Komisyonu tarafından yapılan orman kadastro çalışması sonucunda özel orman sayılarak orman sınırı dışında bırakıldığını, ancak eylemli orman niteliğinde olduğunu belirterek, taşınmazın orman sınırı içine alınmasına, davalı adına olan tapu kaydının iptali ve elatmanın önlenmesine, 3. kişiler lehine olan şerhlerin silinmesine karar verilmesi istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda, davacının davasının kabulüne çekişmeli 146 ada 42 parsel sayılı taşınmazın davalılar adına olan tapu kaydının iptaline orman vasfı ile Hazine adına tapuya kayıt ve tesciline, müdahalenin men'i davasının reddine, taşınmaz üzerinde bulunan şerhlerin terkinine karar verilmiş; hükmün, davalı ... tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusu esastan reddedilmiş ve davalı ... tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 35,90 TL peşin harcın onama harcına mahsubu ile kalan 44,80 TL'nin temyiz eden davalıdan alınmasına 29.03.2022 tarihinde oy birliğiyle karar verildi.
