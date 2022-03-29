@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2021/27099 E. , 2022/6202 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM :Asıl kararla ilk derece mahkemesi kararının sanıklar ... ve ...'in mahkumiyetine ilişkin hükmünün kaldırılmasına, sanıklar hakkında beraat; ek kararla çayların iadesine yönelik talebin reddine
+
+Bölge Adliye mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık ... müdafiinin temyiz isteminin dava konusu eşyanın iadesinin gerektiğine ilişkin olup 13/09/2019 tarihli ek karara yönelik olduğu gözetilerek, katılan ... İdaresi vekilinin asıl karara yönelik temyizi ile sanık ... müdafiinin ek karara yönelik temyiz istemlerinin incelenmesinde;
+5271 sayılı CMK'nun 288 ve 294. maddelerinde yer alan düzenlemeler nazara alınıp aynı Yasanın 289. maddesinde sayılan kesin hukuka aykırılık halleri ile katılan ... İdaresi vekili ve sanık ... müdafiinin temyiz dilekçelerinde belirttikleri nedenler de gözetilerek yapılan değerlendirmede, Bölge Adliye Mahkemesi tarafından gerçekleştirilen inceleme neticesinde vaki istinaf başvurusunun kabulü ile hükmün kaldırılarak sanıklar ... ve ...'in müsnet suçtan beraatleri ile dava konusu eşya ile ilgili yargılaması devam eden sanık ... hakkındaki karar ile birlikte hüküm tesis edilebileceğine, bu nedenle iade talebinin reddine dair ek karara yönelik temyiz sebepleri yerinde görülmediğinden, katılan ... İdaresi vekili ve sanık ... müdafiinin temyiz istemlerinin 5271 sayılı CMK'nun 302/1. madde ve fıkrası gereğince ESASTAN REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Yasanın 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın gereği için Bursa 1.Asliye Ceza Mahkemesi'ne, kararın bir örneğinin bilgi için İstanbul Bölge Adliye Mahkemesi 15. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+29/03/2022 tarihinde oy birliğiyle karar verildi.
