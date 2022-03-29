@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2022/1282 E. , 2022/3990 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanığın hükmün kurulduğu 21.09.2021 tarihli oturumunda, başka suçtan hükümlü olarak bulunduğu ceza infaz kurumundan SEGBİS yöntemi ile katılmış olması nedeniyle, mahkemece hüküm tefhim edilirken hüküm fıkrasına 5271 sayılı CMK’nın 263/1 maddesi gereğince cezaevinde bulunan sanığın hükümlü bulunduğu ceza infaz kurumu ve tutukevi müdürüne beyanda bulunmak suretiyle veya bu hususta dilekçe vererek kanun yoluna başvurabileceğinin de yazılması ve bu hususun da tefhim edilmesi gerektiği halde, bu hususun hüküm fıkrasına yazılmamış ve tefhim edilmemiş olması sebebiyle, yasa yolu bildirimi usulüne uygun olmadığından sanığın 07.10.2021 tarihli temyiz dilekçesinin yasal süre içerisinde olduğu kabul edilmekle, tebliğnamedeki temyiz isteminin reddine dair görüşe iştirak edilmemiştir.
+Olay tarihinde usulüne uygun şekilde alınan karara istinaden yapılan aramada; sanığın üzerinden 1 adet içerisinde esrar sarmada kullanılan kağıt bulunan OCB yazılı kağıt kutu ile pantolon cebinden 2 adet ... jelatine sarılı vaziyette esrar ele geçirildiği, ikamette yapılan aramada da yatak odasında komodinin çekmecesinde siyah poşet içerisinde ve çocuk odasında 2 adet cam kavanoz içerisinde esrar bulunduğu, aynı şekilde araç içerisinde yapılan aramada ise 1 adet jelatin kağıdına sarılı vaziyette esrar ele geçirildiğinin anlaşılması karşısında, suç konusu uyuşturucu maddelerin paket sayısı, miktarı, çeşitliliği, olay yeri, savunması ve ele geçiriliş biçimine göre, sanığın eyleminin ticaret amacıyla uyuşturucu madde bulundurma suçunu oluşturup oluşturmadığına ilişkin delilleri tartışma ve değerlendirme görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilip, görevsizlik kararı verilmesi gerekirken, yargılamaya devamla hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, diğer yönleri incelenmeksizin hükmün BOZULMASINA, 5320 sayılı Kanun'un 8/1 ve 1412 sayılı CMUK’un 326/son maddeleri uyarınca sonuç ceza yönünden sanığın kazanılmış hakkının saklı tutulmasına, 29/03/2022 tarihinde oy birliği ile karar verildi.
