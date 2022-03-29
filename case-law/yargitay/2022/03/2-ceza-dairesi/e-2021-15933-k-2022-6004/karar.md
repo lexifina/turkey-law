@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/15933 E. , 2022/6004 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 53. maddesinin 1. fıkrasındaki hak yoksunluklarının uygulanması hususunda bir karar verilmemiş ise de, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15/04/2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun'un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş; sanığın eyleminin herkesin girebileceği bir yerde bırakılmakla birlikte kilitlenmek suretiyle ya da bina veya eklentileri içinde muhafaza altına alınmış olan eşya hakkında hırsızlık suçunu oluşturduğu kabul edildiği halde karar başlağında kamu kurum ve kuruluşlarında veya ibadete ayrılmış yerlerde bulunan ya da kamu yararına veya hizmetine tahsis edilen eşya hakkında hırsızlık olarak belirtilmesi mahallinde düzeltilmesi mümkün yazım hatası olarak görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Dairemizin 07/07/2020 tarihli 2020/1532 - 2020/7814 esas sayılı ilamından önce verilen mahkumiyet kararında suçun icra hareketlerinin büyük bir kısmının gerçekleşmiş olması gerekçesiyle eylemin teşebbüs aşamasında kaldığı kabul edilerek TCK’nın 35. maddesi uyarınca 1/2 oranında indirim yapıldığı halde, temyize konu hükümde Yargıtay denetimine olanak verecek biçimde açık herhangi bir gerekçe belirtilmeksizin sanık hakkında TCK’nın 35. maddesi uyarınca 3/4 oranında indirim yapılması,
+2- Sanığın cezalandırılmasına karar verilmiş olması karşısında, kendisini vekil ile temsil ettiren katılan kurum lehine hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 14/1. maddesi uyarınca, maktu vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 29/03/2022 tarihinde oybirliğiyle karar verildi.
