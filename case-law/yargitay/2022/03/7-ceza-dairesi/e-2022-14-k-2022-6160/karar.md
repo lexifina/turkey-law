@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2022/14 E. , 2022/6160 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5411 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I.... vekilinin temyiz talebinin incelenmesinde;
+5411 sayılı Kanunun 159/1. maddesinde düzenlenen sırların açıklanması suçunda doğrudan zarar görenin banka olduğu, açılan kamu davasının niteliğine göre suçtan doğrudan zarar görmeyen müşteki ...’ın davaya katılmasına karar verilmesi hukuken geçersiz olup, hükmü temyize hak vermeyeceğinden, müşteki vekilinin temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK'nun 317. maddesi uyarınca REDDİNE,
+II.Sanık ... müdafiinin temyiz talebinin incelenmesinde;
+Sanık ... hakkında 5411 sayılı Kanunun 159/1. maddesi uyarınca mahkumiyet kararı verilen olayda; temyiz aşamasında ... Düzenleme ve Denetleme Kurumu’nun 03.02.2022 tarihinde Cumhuriyet Başsavcılığına yazılı başvuruda bulunması üzerine 5411 sayılı Bankacılık Kanununun 162/1. maddesi uyarınca muhakeme şartının gerçekleştiği cihetle;
+01/11/2005 gün ve 25983 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5411 sayılı Bankacılık Kanununun 164. maddesinin, "Bu Kanunda tanımlanan düzeltici, iyileştirici ve kısıtlayıcı önlemleri almamak, işlemlerin kayıt dışı bırakılması ve gerçeğe aykırı muhasebeleştirme ve zimmet suçları ile sistemi engelleme, bozma, verileri yok etme veya değiştirme, bankacılık ve müşteri sırlarının açıklanması, bankacılık faaliyeti çerçevesinde işlenen nitelikli dolandırıcılık, bu suçların işlenmesi amacına yönelik olarak örgüt kurmak, yönetmek veya örgüte üye olmak veya bu suçlarla bağlantılı olup da ağır ceza mahkemesinin görev alanına giren suçlara ait davalar, fiilin işlendiği yerin bağlı olduğu ilin adıyla anılan (1) numaralı ağır ceza mahkemelerinde görülür. Gerekli görülen yerlerde Adalet Bakanlığının teklifi üzerine Hâkimler ve Savcılar Yüksek Kurulunca bu tür suçlara bakmak üzere o yerlerdeki diğer ağır ceza mahkemeleri de görevlendirilebilir veya yeni ağır ceza mahkemesi de kurulabilir." şeklindeki amir hükmü, aynı Kanunun 159. maddesinde düzenlenen sırların açıklanması suçuna ilişkin özel yetki kuralı getirdiğinden, görevsizlik kararı verilerek dosyanın ilgili Ağır Ceza Mahkemesine gönderilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 29.03.2022 tarihinde oy birliğiyle karar verildi.
