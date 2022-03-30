@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/24972 E. , 2022/6212 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında TCK’nın 152/1-a maddesi gereğince hükmedilen 1 yıl hapis cezası üzerinden aynı Kanun’un 152/2-a. maddesi ile 1/4 arttırım yapılarak sonuç cezanın 1 yıl 3 ay hapis olarak belirlenmesi gerekirken, 1 yıl 4 ay hapis cezasına, aynı Kanun’un 43/1 maddesi ile 1/4 arttırım yapılarak sonuç cezanın 1 yıl 6 ay 22 gün hapis olarak belirlenmesi gerekirken, 1 yıl 8 ay hapis cezasına, yine aynı Kanun'un 62. maddesi gereğince 1/6 indirim yapılarak sonuç cezanın 1 yıl 3 ay 18 gün olarak belirlenmesi gerekirken 1 yıl 4 ay 20 gün hapis cezasına hükmolunarak fazla ceza tayini,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK'nın 321.maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322.maddesine göre düzeltilmesi mümkün bulunduğundan TCK'nın 152/1-a maddesi uyarınca belirlenen 1 yıl hapis cezasından aynı Kanun’un 152/2-a maddesi ile 1/4 arttırım yapılarak 1 yıl 3 ay hapis cezasına, aynı Kanun'un 43/1 maddesi ile 1/4 arttırım yapılarak 1 yıl 6 ay 22 gün hapis cezasına, yine aynı Kanunun 62. maddesi gereğince 1/6 indirim yapılarak sonuç cezanın 1 yıl 3 ay 18 güne indirilmesine karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 30/03/2022 gününde oybirliğiyle karar verildi.
