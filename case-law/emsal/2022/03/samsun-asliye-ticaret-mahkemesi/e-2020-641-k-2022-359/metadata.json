@@ -1,0 +1,14 @@
+{
+  "court": "Samsun Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Samsun Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/641",
+  "karar_no": "2022/359",
+  "decision_date": "2022-03-30",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=890983600",
+  "source_id": "890983600",
+  "source_sha256": "a18a8576a596920ac63013f51378d8dd8ae91bcb4e4a892a1414ca4fe6c8a132",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:890983600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
