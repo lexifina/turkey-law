@@ -1,0 +1,42 @@
+T.C. ANKARA 3. ASLİYE TİCARET MAHKEMESİ
+T.C.
+ANKARA
+3. ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+ESAS NO : 2020/108
+KARAR NO : 2022/239
+
+DAVA : İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle)
+DAVA TARİHİ : 19/02/2020
+KARAR TARİHİ : 30/03/2022
+K.YAZIM TARİHİ : 01/04/2022
+
+Mahkememizde görülmekte olan İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle) davasının yapılan açık yargılaması sonunda,
+DAVA: Davacı vekili dava dilekçesinde özetle; müvekkili şirketin 3996 sayılı "bazı yatırım ve hizmetlerin yap-işlet-devret modeli çerçevesinde yaptırılması hakkında kanun ve bu kanunun uygulama esaslarına ilişkin bakanlar kurulu kararı çerçevesinde özel yetkili bir anonim şirketi kurulduğu, bu kapsamda "Gebze-Orhangazi-İzmir(İzmit körfez geçişi ve bağlantı yolları dahil otoyolu) projesi"nin işletmesinin müvekkilince üstlendiği, davalı yanın müvekkili tarafından işletilen köprü/otoyolu kullanması ile iki taraf arasında sözleşmenin oluştuğu, bu kapsamda otoyoldan borçluya ait ... plakalı araç ile 22/02/2019 tarihinde bir kez geçiş ücretini ödemediği, ihlalli geçişler yapıldığı, 6001 sayılı Karayolları Genel Müdürlüğünün Teşkilat ve Görevleri hakkında kanun uyarınca geçiş tarihinden itibaren 15 gün içerisinde geçiş ücretini cezasız ödeyebilecekken ödemediği, aynı yasanın 30/5 mdsi gereği süresi içerisinde bedeli ödenmediğinden 25/05/2018 tarihinde yürürlüğe giren 7144 Sayılı Kanunun 18. Maddesi ile yapılan değişiklikle 4 katı tutarında ceza tutarının müvekkilinin genel hükümlere göre müvekkiline tahsil etme hak ve yetkisi verildiği, geçiş ücreti ve 4 kat tutarındaki ceza tutarındaki ihlalli geçiş ücretinin tahsili için Ankara ...İcra Müdürlüğünün ... Esas sayılı dosyasına yaptığı itirazın iptaline takibin devamına ve davalı aleyhine %20 den az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
+CEVAP: Davalı yanın cevap vermemiş ve duruşmalara katılmamıştır.
+DELİLLER:
+Dava; ... geçiş ücretinin tahsili için yapılan icra takibine vaki itirazın iptali talebidir.
+Taraf delilleri toplanmış; icra takip dosyası dosyaya sureti getirtilmiş, otoyoldan araç geçişine ilişkin fotoğraf ve belgeler dosyaya kazandırılmış, araç malikinin kim olduğu araştırılmış, bilirkişi raporu alınmıştır.
+Ankara ...İcra Müdürlüğünün ... esas sayılı dosyasında alacaklı ... Yatırım ve İşlt. A.Ş.. aleyhine 824,25 TL asıl alacak üzerinden ilamsız takip yaptığı, borçlu vekilince İcra dairesinin yetkisine ve borca itiraz ettiği, itirazın yasal 7 günlük sürede yapılmakla, takibin durduğu, İİK 67.maddesi gereği 1 yıllık hak düşürücü sürede bu davanın açıldığı görülmüştür.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+7144 sayılı Kanun m. 18 ile (R.G: 25.5.208; 30431) değişik 6001 sayılı Karayolları Genel Müdürlüğü’nün Teşiklat ve Görevleri Hakkında Kanunun 30/5. maddesinde; 4046, 3465 ve 3996 sayılı kanunlar çerçevesinde işletme hakkı verilen veya devredilen otoyollar veya erişme kontrolünün uygulandığı karayollarından geçiş ücretlerini ödemeden geçiş yapan araç sahiplerinden, işletici şirket tarafından geçiş ücreti ödemeden giriş çıkış yaptığı mesafeye ait geçiş ücreti ile birlikte, bu ücretin on katı tutarında ceza ( 7144 s.K m.18 ile dört kat olarak değiştirildi), genel hükümlere göre tahsil edilir. Ücretin on katı fazlası olarak tahsil edilen ceza tutarının yüzde altmışı, tahsilini izleyen ayın yedinci günü mesai bitimine kadar, işletici şirket tarafından Hazine payı olarak yıllık kurumlar vergisi yönünden bağlı olduğu vergi dairesine şekli ve içeriği Maliye Bakanlığınca belirlenen bir bildirimle ödenir..." düzenlemesine yer verilmiştir.
+6102 s. TTK m. 850'de; (1) Taşıyıcı, taşıma sözleşmesiyle eşya veya yolcu taşıma işini veya ikisini birlikte üstlenen kişidir. Eşya her türlü yükü de kapsar. (2) Taşıyıcı, taşıma sözleşmesiyle eşyayı varma yerine götürmeyi ve orada gönderilene teslim etmeyi veya yolcuyu varma yerine ulaştırmayı; buna karşılık, eşya taşımada gönderen ve yolcu taşımada yolcu, taşıyıcıya, taşıma ücretini ödemeyi borçlanır. (3) Taşıma işleri ticari işletme faaliyetidir. " Yardımcıların Kusuru” başlıklı TTKm. 879'de; “(1) Taşıyıcı; a) Kendi adamlarının, b) Taşımanın yerine getirilmesi için yararlandığı kişilerin, görevlerini yerine getirmeleri sırasındaki fiil ve ihmallerinden, kendi fiil ve ihmali gibi sorumludur. ”
+Türk Hukukunda kural olarak her dava, dava tarihindeki durum ve koşullara göre karara bağlanır. Ancak itirazın iptali davaları icra takibine sıkı sıkıya bağlı davalardan olduğundan tarafların alacak borç durumu ve haklılık durumu takip tarihi itibariyle tespit edilir (11 HD. 26.03.2018, 2016/16381 E, 2018/1499 K,).
+Ücretli köprü ve otoyollarda geçiş ücreti araçlardan otomatik ödeme cihazları veya etiketleri marifetiyle HGS/OGS hesaplarından alınmaktadır. Otomatik veya nakit ödeme yapılmadan tüm gişelerde bulunan otomatik bariyerlerin hiçbir şekilde açılmadığı dosya kapsamı ile sabittir. Bu durumda "ödemesiz" veya ihlalli geçiş" ibareleriyle geçiş bildirimi numarası yer alan yazarkasa fişi ve ihlalli geçiş bildirimi teslim edilerek bariyerin açıldığı anlaşılmaktadır. Buna göre araç sürücüsüne gerekli bildirim usulüne uygun şekilde yapılmış olup yapılan bu işlem taşıyıcıyı veya araç sahibini bağlar.
+Toplanan delillerden; Davalı şirketin işlettiği ... plakalı aracı ile davacı şirketin işlettiği "Gebze-Orhangazi-İzmir(İzmit körfez geçişi ve bağlantı yolları dahil otoyolu) projesi" 22/02/2019 tarihinde bir kez geçiş ücretini ödemeden, ihlalli geçiş yapıldığı, otoyoldan geçmekle taraflar arasında akdi ilişkinin kurulduğu, 6001 sayılı Karayolları Genel Müdürlüğünün teşkilat ve görevleri kanunun 30/5 md. 25/05/2018 tarihinde yürürlüğe giren 16/05/2018 tarihli 7144 sayılı kanunun 18.md ile değiştirilip 19.md ile eklenen geçici 3.md ile; otoyolu işleten şirkete geçiş tutarının 4 katı tutarında ceza tutarının tahsil etme hak ve yetkisinin verildiği, ceza bölümüne ilişkin itirazında da belirtilen nedenle haksız olmakla, düzenlemeye uygun olarak 4 kat ceza üzerinden talep edebileceği ve davalı araçlarının ihlalli geçiş yaptığı anlaşılmakla, Ankara ...İcra Müdürlüğünün ... esas sayılı dosyasında davalı aleyhine 164,85 TL geçiş ücreti ve 659,40 TL ceza tutarı olmak üzere toplam 824,25 TL asıl alacak üzerinden ilamsız takip yaptığı, borçlu vekilince İcra dairesinin yetkisine ve borca itiraz ettiği, itirazın yasal 7 günlük sürede yapılmakla, takibin durduğu, İİK 67.maddesi gereği 1 yıllık hak düşürücü sürede bu davanın açıldığı ve toplam 164,85 TL geçiş ücreti ve 4 katı ceza bedeli 659,40 TL olmak üzere toplam 824,25 TL yönünden borçlu itirazının iptaline, takibin devamına, alacak likit olmakla kabul edilen miktar üzerinden davalı aleyhine %20 oranında icra inkar tazminatına hükmetmek gerekmiş, HMK 341 mdsi gereği miktar itibari ile her iki taraf yönünden kesin olarak aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM:Yukarıda açıklanan gerekçelerle,
+Davanın KABULÜ ile,
+Ankara ...İcra Dairesinin ... Esas sayılı dosyasında davalı/borçlunun 164,85 TL asıl alacak, 659,40TL geçiş ücretinin dört katı tutarında ceza, olmak üzere toplam 824,25 TL alacak yönünden itirazının iptaline ve takip tarihinden itibaren asıl alacağa işleyecek avans faizi ile birlikte icra takibinin devamına,
+İptaline karar verilen 824,25TL asıl alacağın yüzde yirmisi oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine,
+Alınması gereken 56,30 TL harçtan peşin alınan 54,40TL'nin düşümü ile eksik 1,90 TL harcın davalıdan alınıp hazineye gelir kaydına,
+6102 sayılı TTK 5/A maddesi ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu 18/A-11, 13, 14.md ve Arabuluculuk Kanunu Yönetmeliği Tarife Hükümleri Uyarınca Hesaplanan Adalet Bakanlığı bütçesinden ödenen 1.320,00 TL'nin davalıdan alınarak Hazineye gelir kaydına,
+Davacı taraf vekil ile temsil edildiğinden Karar Tarihindeki Avukatlık Asgari Ücret Tarifesi Uyarınca kabul edilen miktar üzerinden Hesaplanan ve takdir olanan 824,25 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+Davacı tarafından yapılan bilirkişi ücreti: 350,00 TL, Davetiye Tebligat ve Müzekkere gideri:64,50 TL olmak üzere toplam 414,50 TL yargılama giderinin davalıdan alınarak davacıya verilmesine,
+Kullanılmayan gider avansının karar kesinleştiğinde yatırına iadesine,
+
+Dair, davacı vekilinin yüzüne karşı davalı tarafın yokluğunda HMK'nun 341. maddesi gereği miktar itibariyle kesin olarak verilen karar açıkça okunup usulen anlatıldı. 30/03/2022
+Katip ...
+¸[e-imzalıdır]
+
+Hakim ...
+¸[e-imzalıdır]
