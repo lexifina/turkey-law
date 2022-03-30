@@ -1,0 +1,17 @@
+3. Hukuk Dairesi 2021/9030 E. , 2022/2929 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 4. HUKUK DAİRE
+İLK DERECE
+MAHKEMESİ : ANKARA 6. ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen alacak davasının ilk derece mahkemesinde yapılan yargılamasında davanın kısmen kabulüne dair verilen hüküm hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davalı vekilinin istinaf başvurusunun esastan reddine dair verilen hükme yönelik, davalının temyiz isteminin yapılmamış sayılmasına dair verilen ek karar ve asıl kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+YARGITAY KARARI
+
+Yargıtay Hukuk Genel Kurulu’nun 2010/19-286 Esas - 2010/330 Karar sayılı kararında, bir muhtıranın geçerli olması için gereken özellikler belirtilmiştir. Buna göre; temyiz harç ve giderlerinin eksik ödendiğinin anlaşılması halinde muhtıra gönderilerek kararı veren Hâkim veya Mahkeme Başkanı tarafından yedi günlük kesin süre içinde harç ve giderin tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme kararın temyiz edilmemiş sayılmasına karar verir. Bu kararın da temyiz edilmesi halinde 432. maddenin son fıkrası hükmü kıyasen uygulanır.
+Hâkim veya Mahkeme Başkanı tarafından “temyiz harç ve giderlerinin tamamlanması için yedi günlük kesin süre” verilmesi ve ayrıca yazılı olarak “aksi halde temyizden vazgeçmiş sayılacağı hususu”nun bildirilmesi gerekmektedir.
+Bu nedenle muhtırada Hâkim veya Mahkeme Başkanı’nın sicili ve imzası bulunmalıdır. Muhtıra, Hâkim veya Mahkeme Başkanı tarafından imzalanmadan verilmişse, dolayısıyla da Hâkim tarafından usulünce düzenlenmiş muhtıra yoksa geçerli bir bildirimin yapıldığından söz etmeye de olanak yoktur.
+Mahkeme Yazı İşleri Müdürü’nün veya Kalem personelinin temyiz harcı veya giderinin tamamlanması için temyiz edene süre vermesi veya tebligat zarfı üzerine ihtar/uyarı şeklinde yazılan ve Hâkim imzası taşımayan muhtıra usule aykırıdır, Mahkeme Yazı İşleri Müdürü’nün veya Kalem personelinin vermiş olduğu süre ya da tebligat zarfı üzerine ihtar/uyarı şeklinde
+yazılan ve Hâkim imzası taşımayan muhtıra üzerine temyiz harcını veya giderini ödememiş olan taraf, temyiz talebinden vazgeçmiş sayılamaz.
+Somut olayda, bölge adliye mahkemesince davalı vekiline gönderilen tebliğ mazbatası üzerine, temyiz harç ve giderinin dosyaya yatırılması gerektiğinin yazıldığı ve böylelikle gönderilen muhtıranın usulüne uygun olmadığı, anlaşılmaktadır.
+Hal böyle olunca; Temyiz başvurusunun yapılmamış sayılmasına ilişkin verilen 11/11/2021 tarihli ek karar kaldırılarak, davalı vekilinin temyiz talebi, esasa yönelik olarak incelenmiştir.
+Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle temyiz olunan bölge adliye mahkemesi kararında yazılı gerekçelere göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan bölge adliye mahkemesi kararının 6100 sayılı HMK’nın 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA, 4.818,50 TL bakiye temyiz harcının temyiz edene yükletilmesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine GÖNDERİLMESİNE, 30/03/2020 tarihinde tarihinde oy birliği ile karar verildi.
