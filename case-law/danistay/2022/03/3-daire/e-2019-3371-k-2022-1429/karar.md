@@ -1,0 +1,41 @@
+Danıştay 3. Daire Başkanlığı 2019/3371 E. , 2022/1429 K.
+
+"İçtihat Metni"
+T.C.
+D A N I Ş T A Y
+ÜÇÜNCÜ DAİRE
+Esas No : 2019/3371
+Karar No : 2022/1429
+
+TEMYİZ EDEN (DAVALI) : … Vergi Dairesi Müdürlüğü
+VEKİLİ : Av. …
+KARŞI TARAF (DAVACI) : ….
+İSTEMİN KONUSU : ... Vergi Mahkemesinin … tarih ve E:…, K:…sayılı kararına yöneltilen istinaf başvurularına ilişkin … Bölge İdare Mahkemesi …. Vergi Dava Dairesinin … tarih ve E:.., K:… sayılı kararının aleyhe olan hüküm fıkrasının temyizen incelenerek bozulması istenilmektedir.
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı adına, 6102 sayılı Türk Ticaret Kanunu'nun geçici 7. maddesi uyarınca 24/02/2015 tarihinde ticaret sicilinden kaydı re'sen silinen Temizel … İhtiyaç Maddeleri ve Dış Ticaret Limited Şirketi'nin alımlarının bir kısmının sahte faturalarla belgelendirdiğinden bahisle sözü edilen faturalara konu indirimlerin reddi suretiyle yeniden oluşturulan beyan tablosu uyarınca kanuni temsilci sıfatıyla Ocak ila Eylül 2013 dönemleri için salınan bir kat vergi ziyaı cezalı katma değer vergisi ile 213 sayılı Vergi Usul Kanunu'nun 353. maddesinin 1. bendi gereğince kesilen özel usulsüzlük cezasının kaldırılması istemine ilişkindir.
+İlk Derece Mahkemesi kararının özeti: Davacının faturalarını kayıtlarına aldığı … ile … Plastik Medikal Temizlik Gıda Sanayi ve Ticaret Limited Şirketi hakkındaki saptamalardan düzenledikleri faturaların gerçeği yansıtmadığı sonucuna varıldığından yapılan tarhiyatta hukuka aykırılık bulunmadığı, somut bir tespit olmaksızın kesilen özel usulsüzlük cezasında hukuka uyarlık görülmediği gerekçesiyle bir kat vergi ziyaı cezalı katma değer vergisi yönünden dava reddedilmiş, özel usulsüzlük cezası ise kaldırılmıştır.
+Bölge İdare Mahkemesi kararının özeti:
+Vergi Mahkemesi kararının, tarhiyatın, …'den alınan faturalardan kaynaklanan kısmı yönünden davanın reddi ile 213 sayılı Kanun'un 353. maddesinin 1. bendi uyarınca kesilen özel usulsüzlük cezasının kaldırılmasına ilişkin hüküm fıkralarına yöneltilen istinaf başvuruları sözü edilen hüküm fıkralarının kaldırılmasını sağlayacak nitelikte görülmediği gerekçesiyle reddedilmiştir.
+Davacının faturalarını kayıtlarına aldığı … Plastik Medikal Temizlik Gıda Sanayi ve Ticaret Limited Şirketi hakkındaki hakkındaki saptamalar düzenlediği faturaların sahte olduğunu kanıtlayıcı mahiyette olmadığından, tarhiyatın söz konusu faturalardan kaynaklanan kısmının hukuka aykırı düştüğü gerekçesiyle Vergi Mahkemesi kararının değinilen hüküm fıkrasına davacı tarafından yöneltilen istinaf başvurusu kabul edilerek sözü edilen hüküm fıkrası kaldırıldıktan sonra tarhiyatın değinilen kısmı kaldırılmıştır.
+TEMYİZ EDENİN İDDİALARI : Usul ve hukuka aykırı olduğu ileri sürülerek kararın aleyhe olan hüküm fıkrasının bozulması istenilmektedir.
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+DANIŞTAY TETKİK HÂKİMİ …'IN DÜŞÜNCESİ : Temyiz isteminin reddi gerektiği düşünülmektedir.
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Üçüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+İNCELEME VE GEREKÇE:
+MADDİ OLAY :
+Davacının, 6102 sayılı Türk Ticaret Kanunu'nun geçici 7. maddesi uyarınca 24/02/2015 tarihinde ticaret sicilinden kaydı re'sen silinen … İhtiyaç Maddeleri ve Dış Ticaret Limited Şirketi'nin alımlarının bir kısmının sahte faturalarla belgelendirildiği yolunda saptamalar içeren vergi inceleme raporuna dayanılarak adına kanuni temsilci sıfatıyla Ocak ila Eylül 2013 dönemleri için bir kat vergi ziyaı cezalı katma değer vergisi salınmış, 213 sayılı Vergi Usul Kanunu'nun 353. maddesinin 1. bendi uyarınca özel usulsüzlük cezası kesilmiştir.
+İLGİLİ MEVZUAT:
+5520 sayılı Kurumlar Vergisi Kanunu'nun, "Tasfiye" başlıklı 17. maddesine 5904 sayılı Kanun'un 6. maddesiyle eklenen ve 03/07/2009 tarihinde yürürlüğe giren 9. fıkrasında, tasfiye edilerek tüzel kişiliği ticaret sicilinden silinmiş olan mükelleflerin tasfiye öncesi ve tasfiye dönemlerine ilişkin olarak salınacak her türlü vergi tarhiyatı ve kesilecek cezaların, müteselsilen sorumlu olmak üzere; tasfiye öncesi dönemler için kanuni temsilcilerden, tasfiye dönemi için ise tasfiye memurlarından herhangi biri adına yapılacağı kurala bağlanmıştır.
+HUKUKİ DEĞERLENDİRME:
+Bir şirketin borçlu kılınabilmesi ancak tüzel kişilik kazandığı tarih ile bu kişiliğin sona erdiği tarih arasındaki zaman diliminde olanaklıdır. Türk Ticaret Kanunu hükümlerine göre şirketlerin tüzel kişilikleri ticaret sicilinden silinmesiyle sona ermektedir. Ticaret sicilinden kaydı silinen ve hukuksal varlığı sona eren bir kurumun bu tarihten sonra haklara sahip olması, borçlu kılınması, temsili, yargı yerlerinden koruma istemesi mümkün değildir. Bu nedenle tasfiye edilerek tüzel kişilikleri sona eren kurumlar vergisi mükellefleri adına, tasfiyeye giriş tarihinden önceki dönemlerle ilgili olsa dahi vergilendirme yapılması mümkün bulunmamaktadır. Tüzel kişiliği sona eren ve bu nedenle borçlandırılmasına hukuken imkan bulunmayan kurumların hukuksal varlığının devam ettiği dönemlere ait olup, ikmalen veya re'sen tarhı gereken vergi ve kesilecek cezalardan sorumlu tutulacaklar konusundaki hukuki boşluk, 5520 sayılı Kanun'un 17. maddesine eklenen ve yukarıda kuralına yer verilen 9. fıkra ile giderilmiştir.
+Buna göre; tüzel kişi kanuni temsilcisinin tasfiyesi tamamlanmış ve ticaret sicilinden kaydı silinmiş tüzel kişiler adına 03/07/2009 tarihinden itibaren yapılacak tasfiyeye giriş tarihinden önceki dönemlere ilişkin tarhiyatların muhatabı olabileceği, başka bir ifadeyle söz konusu tarhiyatların müteselsilen sorumlu olmak üzere kanuni temsilcilerden biri adına yapılabileceği açıktır.
+Yukarıda yer verilen yasal düzenlemeler uyarınca, tarhiyatın doğrudan kanuni temsilciler adına yapılabilmesi, asıl mükellefin tasfiye edilmesi ve tüzel kişiliğinin ticaret sicilinden silinmiş olması koşuluna bağlanmış olup tasfiye ve iflas hallerinde ticaret şirketlerinin mükellefiyetlerinin sona erdirilmesinde süreç; Türk Ticaret Kanunu ve Kurumlar Vergisi Kanunu'ndaki işlemler yerine getirilerek, tasfiye edilme veya iflasın kapanması tescil ve ilan edildikten sonra, tüzel kişiliğin ticaret sicili kayıtlarından terkin edilmesiyle gerçekleşmektedir.
+Ancak davacının kanuni temsilcisi olduğu ... İhtiyaç Maddeleri ve Dış Ticaret Limited Şirketi'nin 6102 sayılı Türk Ticaret Kanunu'nun geçici 7.maddesi uyarınca yapılan ihtar ve Türkiye Ticaret Sicili Gazetesi'nde yayımlanan ilana rağmen süresi içerisinde bildirimde bulunulmadığından, 24/02/2015 tarihinde ticaret sicilinden re'sen silindiği, yani 5520 sayılı Kurumlar Vergisi Kanunu'nun 17. maddesinin 9. fıkrasında yer verilen tasfiye süreci takip edilerek tasfiyesinin sonlandırılmadığı görülmektedir.
+Bu durumda, tasfiyeye girmeksizin 6102 sayılı Türk Ticaret Kanunu'nun geçici 7.maddesi uyarınca re'sen kaydı silinen şirketin kanuni temsilcisi hakkında 5520 sayılı Kanun'un 17. maddesinin 9. fıkrasında öngörülen tasfiye koşulu gerçekleşmediğinden, tarhiyatın, … Plastik Medikal Temizlik Gıda Sanayi ve Ticaret Limited Şirketi tarafından düzenlenen faturalardan kaynaklanan kısmı ile özel usulsüzlük cezasının hukuka uygun düşmediği dikkate alındığında, Vergi Dava Dairesi kararının değinilen vergi ve cezalara ilişkin hüküm fıkrasında sonucu itibarıyla hukuka aykırılık bulunmamıştır.
+Nitekim Yasa Koyucu tarafından, 5520 sayılı Kanun'un 17. maddesinin 9. fıkrası kapsamına girmeyen tüzel kişilerin tüzel kişiliklerinin veya tüzel kişiliği olmayan teşekküllerin sona ermesi halinde, sona erme tarihinden önceki dönemlere ilişkin her türlü, vergi tarhiyatı ve ceza kesme işleminde uygulanacak düzenleme eksikliği, 213 sayılı Vergi Usul Kanunu'nun 10. maddesine 7103 sayılı Kanun'un 9. maddesi ile eklenen 21/03/2018 tarihinde yürürlüğe giren fıkra ile giderilmiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1.Vergi Dava Dairesi kararının; tarhiyatın, … Plastik Medikal Temizlik Gıda Sanayi ve Ticaret Limited Şirketi tarafından düzenlenen faturalardan kaynaklanan kısmı ile özel usulsüzlük cezasına ilişkin hüküm fıkrasına yöneltilen TEMYİZ İSTEMİNİN REDDİNE,
+2.2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, kararın taraflara tebliğini ve bir örneğinin de ilgili Vergi Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece mahkemesine gönderilmesine, 30/03/2022 tarihinde oybirliğiyle kesin olarak karar verildi.
