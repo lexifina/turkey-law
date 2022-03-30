@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/9694 E. , 2022/5302 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Oluş ve tüm dosya kapsamına göre, sanığın aşamalarda değişmeyen atılı parada sahtecilik suçunu işlemediğine, suçun işlendiği tarihler ve saatlerde ... Merkez Mahallesinde ... isimli işyerinde bulunduğuna ve suçun işlendiği Küçükçekmece'ye gitmediğine ilişkin savunmaları ve 25.02.2013 tarihli bilirkişi raporuna göre, sanığın suç tarih ve saatinde işyerinde bulunduğunun tespit edildiği ancak kayıt tarih ve saat bilgileriyle oynanmasının mümkün olduğunun belirtildiği ayrıca 18.12.2013 tarihli bilirkişi raporuna göre de sanığın suçun işlendiği ATM önünde eylemi gerçekleştiren şahısla benzerlik arz etmediğinin belirtildiği; müştekiler ve katılanların soruşturma aşamasında sanığı kesin olarak teşhis ettikleri ancak kovuşturma aşamasında teşhis edemediklerinin anlaşılması karşısında; gerçeğin tereddüte mahal vermeyecek şekilde tespiti için sanığın olay tarihinde kullandığı cep telefonu numarasına ait baz istasyonu bilgilerini de içeren HTS kayıtları da getirtilerek suç tarihleri ve saatlerinde suçun işlendiği yerde bulunup bulunmadığı belirlendikten sonra, hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 23.03.2022 gününde oybirliğiyle karar verildi.
