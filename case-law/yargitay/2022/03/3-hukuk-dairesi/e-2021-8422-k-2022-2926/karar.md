@@ -1,0 +1,11 @@
+3. Hukuk Dairesi 2021/8422 E. , 2022/2926 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 15. HUKUK DAİRESİ
+İLK DERECE MAHKEMESİ : KARABÜK SULH HUKUK MAHKEMESİ
+
+Taraflar arasında ilk derece mahkemesinde birleştirilerek görülen itirazın iptali davalarına dair verilen hüküm hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davalı vekilinin istinaf başvurusunun kabulü ile yargılama gideri yönünden yeniden kurulan hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+YARGITAY KARARI
+Hükmü temyiz eden davalı vekili tarafından yasal süresi içerisinde verilen temyiz dilekçesinde adli yardım talebinde bulunulmuş, bu nedenle bölge adliye mahkemesince temyiz harçları alınmadan dosya Dairemize gönderilmiştir.
+Davalının adli yardım talebi, Dairece verilen 13/10/2021 tarihli ve 2021/5387 Esas 2021/9979 Karar sayılı kararla reddedilmiş, davalı tarafından bu karara karşı süresinde itiraz edilmekle, Yargıtay 4. Hukuk Dairesinin 04/03/2022 tarihli kararıyla; davalının temyiz aşamasındaki adli yardım talebinin reddine ilişkin Dairemizin 13/10/2021 günlü kararının kaldırılmasını gerektirecek bir husus bulunmadığından, bu karara yönelik davalının yerinde bulunmayan itirazının reddine, kesin olarak karar verilmiştir.
+Davalının adli yardım talebi kesin olarak reddedildiğine göre, HMK’nın 366. maddesi atfıyla aynı kanunun 344. maddesi uyarınca, temyiz harçları ile posta giderlerinin bir haftalık kesin süre içinde tamamlanması, aksi halde başvurudan vazgeçmiş sayılacağı hususunun temyiz edene yazılı olarak bildirilmesine, verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde bölge adliye mahkemesince temyiz başvurusunun yapılmamış sayılmasına karar verilmesine, bu kararın temyiz edene tebliğ edilmesine,
+Temyiz eden tarafından, verilen kesin süre içinde temyiz harçları ile posta giderlerinin tamamlanması veya temyiz başvurusunun yapılmamış sayılmasına dair verilen kararın tebliğinden itibaren bir hafta içinde temyiz edilerek gerekli giderlerin yatırılması halinde, temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Ankara Bölge Adliye Mahkemesi 15. Hukuk Dairesi'ne GERİ ÇEVRİLMESİNE, 30/03/2022 tarihinde oy birliği ile karar verildi.
