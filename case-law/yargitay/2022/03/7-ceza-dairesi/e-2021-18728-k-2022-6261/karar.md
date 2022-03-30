@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2021/18728 E. , 2022/6261 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6831 sayılı Yasaya muhalefet
+HÜKÜM : Sanık hakkında ağaç kesme suçundan beraat, işgal ve faydalanma suçundan hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Sanık hakkında ağaç kesme suçundan kurulan beraat hükmüne yönelik incelemede;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre, katılan ... İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II- Sanık hakkında işgal ve faydalanma suçundan kurulan mahkumiyet hükmüne yönelik incelemede;
+1-İşgal ve faydalanma suçuna konu alanın miktarına göre temel cezada TCK'nun 3/1. ve 61. maddesi uyarınca hakça oranda teşdit uygulanarak alt sınırdan uzaklaşılması suretiyle hüküm kurulması gerekirken yazılı şekilde eksik ceza tayini,
+2-Suç tarihinden sonra 28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile 5271 sayılı CMK'nun 231/8. fıkrasına eklenen cümle gereği her ne kadar denetim süresi içinde kasıtlı suç işlenmesi hâlinde bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez ise de, CMK'nun 231. maddesinde düzenlenen hükmün maddi hukuka yönelik sonuçları olacağı gözetilip 5237 sayılı TCK'nun 7/2. maddesi uyarınca suç tarihinde sanığın lehine olan hükmün uygulanacağı cihetle, CMK'nun 231 .maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine objektif koşullar yönünden engel hali bulunmayan, savunmasında hükmün açıklanmasının geri bırakılmasını talep eden sanık hakkında kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak yeniden suç işleyip işlemeyeceği hususunda oluşan kanaate göre hakkındaki hükmün açıklanmasının geri bırakılmasına karar verilip verilmeyeceğinin değerlendirilmesi gerekirken, 6831 sayılı Kanunun 114. maddesi uyarınca hesaplanan ve doğrudan zarar niteliğinde bulunmayan ağaçlandırma masraflarından ibaret zararı gidermediği ve 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 72. maddesi ile değişik ve suç tarihi itibariyle uygulanması mümkün olmayan CMK' nun 231/8. maddesindeki gerekçesi ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanık müdafiinin ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca isteme aykırı olarak, BOZULMASINA, 30/03/2022 tarihinde oy birliğiyle karar verildi.
