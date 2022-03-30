@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2021/1540 E. , 2022/6271 K.
+
+"İçtihat Metni"MAHKEMESİ : Eskişehir 1. Asliye Hukuk Mahkemesi
+
+K A R A R
+Dava İİK 277 ve devamı maddelerine göre açılmış tasarrufun iptali davasıdır.
+İncelenmesine ihtiyaç duyulan ve davanın dayanağı olan Samsun 9. İcra Müdürlüğü’nün 2016/ 60732 sayılı icra dosya aslının ve/veya eksiksiz onaylı örneğinin (icra dairesinde mevcut gölge dosyası var ise gölge dosyalarının da) dosya arasına alındıktan sonra temyiz incelemesi yapılmak üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE 30/03/2022 tarihinde oybirliğiyle karar verildi.
