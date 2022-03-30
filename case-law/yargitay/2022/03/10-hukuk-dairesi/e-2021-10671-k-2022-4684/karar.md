@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2021/10671 E. , 2022/4684 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+İlk Derece
+Mahkemesi : ... 1. İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın konusuz kalması nedeniyle, karar verilmesine yer olmadığına dair verilen karara karşı davacı Kurum vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurusunun kabulü ile konusuz kalan dava hakkında karar verilmesine yer olmadığına dair karar verilmiştir.
+... Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın, davacı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle, söz konusu yapılandırma kanunu çerçevesinde borcun taksitlendirilmiş olması, yapılandırmanın karşılıklı anlaşmayı içermesi, davacı Kurumun yapılandırmayı kabul ederek alacağın tamamını belirlemesi, 7143 sayılı Yasa’nın ortak hükümler başlıklı 9. Maddesinin 13/a fıkrasının son kısmındaki “Borçlularca, Kanun hükümlerinden yararlanılmak üzere davadan vazgeçilmesi hâlinde idarece de ihtilaflar sürdürülmez.” ibaresi karşısında, Kurumun ihtilafı sürdürememesi ile aynı maddenin 13/ç fıkrasının “Bu Kanun hükümlerinden yararlanılmak üzere vazgeçilen davalarda verilen kararlar ile hükmedilen yargılama gideri, avukatlık ücreti ve fer’ileri talep edilmez ve bu alacaklar için icra takibi yapılamaz. Vazgeçme tarihinden önce ödenmiş olan yargılama giderleri ve avukatlık ücretleri geri alınmaz.” hükmüne göre, taraflar lehine vekalet ücretine hükmedilmemesi gerekmesi ile temyiz edenin sıfatına göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın kararı veren İlk Derece Mahkemesine, kararın bir örneğinin de ilgili Bölge Adliye Mahkemesine gönderilmesine 30.03.2022 gününde oybirliğiyle karar verildi.
