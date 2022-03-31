@@ -1,0 +1,14 @@
+{
+  "court": "İzmir Bölge Adliye Mahkemesi 17. Hukuk Dairesi",
+  "chamber_as_listed": "İzmir Bölge Adliye Mahkemesi 17. Hukuk Dairesi",
+  "esas_no": "2019/969",
+  "karar_no": "2022/568",
+  "decision_date": "2022-03-31",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=750820700",
+  "source_id": "750820700",
+  "source_sha256": "d43d19d1b3ccafad9e13aeb548b7647db03c3538295c5b89c4ba3d1b3f86e477",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:750820700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
