@@ -1,0 +1,18 @@
+10. Hukuk Dairesi 2021/10260 E. , 2022/4723 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+İlk Derece
+Mahkemesi : ... 1. İş Mahkemesi
+No : 2018/82-2020/165
+
+Dava, Kurum işleminin iptali istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın reddine dair verilen karara karşı davacı vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 7. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 7. Hukuk Dairesince verilen kararın, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden ilgiliden alınmasına, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, Üye ...'ın muhalefetine karşı, Başkan V. ..., Üyeler ..., ... ve ...'ün oyları ve oyçokluğuyla 24/03/2022 gününde karar verildi.
+KARŞI OY GEREKÇESİ
+Somut uyuşmazlıkta, davalı Kurumca davalı sigortalıya fiili çalışmaya dayanmaması nedeni ile 07/03/2011-14/07/2011 devresi ile 01/08/2011-30/08/2011 devresinde bildirilen hizmetlerin ve karşılığı primlerin iptaline karar verildiğini, iptal edilen dönemler için ise yersiz sağlık giderlerinden faydalanılan dönemlere karşılık borç tahakkuk ettirilmiştir.
+Dairemizin 2021/7554 Esas, 2021/12160 Karar sayılı kararın karşı oy gerekçelerinde belirtildiği üzere, tedavi giderleri istenemez. Zira;
+9.01.2013 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 6385 sayılı Kanunun 12. maddesi ile 5510 sayılı Kanuna eklenen Geçici 45. maddede, “Bu Kanuna göre genel sağlık sigortalısı ya da bakmakla yükümlü olunan kişi kapsamına girmekle birlikte, asli olarak hak etmediği bir kapsamda sağlık hizmeti alanlara 31/01/2012 tarihine kadar verilen sağlık hizmetlerine ilişkin Kurumca tahakkuk ettirilmiş veya ettirilecek borçlar, varsa ilgililerin bu nedenle açtıkları davadan vazgeçmeleri halinde tahsil edilmez. Bu borçlara ilişkin açılmış olan dava ve icra takiplerinden Kurumca vazgeçilir.” hükmüne yer verilmiştir. Anılan hükmün gerekçesinde ise, 5510 sayılı Kanuna göre, vatandaşların genel sağlık sigortası kapsamına alınmasına ilişkin işlemlerin 2012 yılı Ocak ayı itibarıyla tamamlanması nedeni ile bu tarihe kadar yaşanan geçiş sürecinde, tabi olduğu genel sağlık sigortası statüsünün aradığı şartlarla sağlık yardımı alması gerekirken, Kanunun diğer statülerine göre ya da bakmakla yükümlü olunan kişi statüsünde hak etmediği halde sağlık yardımı yapılanlara ilişkin sağlık giderlerinin ilgililerden tahsil edilmemesi ve bu suretle oluşacak mağduriyetlerin önlenmesinin amaçlandığı belirtilmiştir.
+31.01.2012 tarihinden sonra yapılan sağlık giderlerinden dolayı 5510 sayılı Kanunun 60. maddesinin ilgili bentleri gereğince genel sağlık sigortalısı sayıldığından ve 67. madde kapsamında gelir testine tabi tutulmasıyla oluşacak ihtilafa konu dönemdeki prim borçlarının Kurum tarafından tahsilinin mümkün olduğu göz önüne alındığında, belirtilen giderler genel sağlık sigortalısı sayılan sigortalıdan talep edilemeyecektir.
+Açıklanan bu gerekçelerle mahkeme kararının bu gerekçelerle bozulması gerekirken, onanması görüşüne katılınmamıştır.
