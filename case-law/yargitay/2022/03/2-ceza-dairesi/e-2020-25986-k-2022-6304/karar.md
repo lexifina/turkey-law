@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2020/25986 E. , 2022/6304 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kaybolmuş veya hata sonucu ele geçmiş eşya üzerinde tasarruf
+HÜKÜM : Düşme
+
+Dosya incelenerek gereği düşünüldü:
+Kaybolmuş veya hata sonucu ele geçmiş eşya üzerinde tasarruf etme suçunun 5237 sayılı TCK'nın 160. maddesinde "Kaybedilmiş olması nedeniyle malikinin zilyetliğinden çıkmış olan ya da hata sonucu ele geçirilen eşya üzerinde, iade etmeksizin veya yetkili mercileri durumdan haberdar etmeksizin, malik gibi tasarrufta bulunan kişi, şikâyet üzerine, bir yıla kadar hapis veya adlî para cezası ile cezalandırılır." şeklinde düzenlendiği, Yargıtay Ceza Genel Kurulunun 10.06.1997 gün ve 132/151 sayılı kararında da açıklandığı üzere; "öngörülen suçun oluşabilmesi için mal sahibinin, malın nerede olduğunu bilmemesi, o şeyin mal sahibinin tasarruf alanı dışına çıkmış yani tasarruf imkanının kalmamış bulunması, en önemli unsur ise suç işleyenin mal edindiği şeyin yitirilmiş mallardan olduğu inancını taşıması gerektiği ve sahibi bilinen malın kaybolmuş mallardan sayılamayacağının..." belirtilmesi ve somut olayda;mağdur ...'in kendisine ait 07 NS 867 plakalı motosikletini arızalı olduğu için Hacet Mahallesinde bulunan Reklam Alanya adresindeki işyerinin yanına koyduğu motosikletinin sanık tarafından düz kontak yaparak çaldığının anlaşılması karşısında;sanığın eyleminin hırsızlık suçunu oluşturduğu gözetilmeden, suç vasfında yanılgı sonucunda aynı Kanun'un 160. maddesinde düzenlenen kaybolmuş veya hata sonucu ele geçmiş eşya üzerinde tasarruf suçu olarak nitelendirilmesi suretiyle yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş,o yer Cumhuriyet savcısı’nın temyiz itirazı bu itibarla yerinde görülmüş olduğundan,hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA,31.03.2022 tarihinde oybirliğiyle karar verildi.
