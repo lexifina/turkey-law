@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2021/11973 E. , 2022/6562 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+Dairemize temyiz incelemesi için gönderilen dosyada davalı vekili kararı temyiz etmiştir. Mahkeme tarafından 29/12/2020 tarihinde eksik temyiz harç ve giderlerini yatırması için bir haftalık kesin süre verildiğine ilişkin muhtıra Av. ...’ya tebliğ edilmiştir. Ancak dosya arasında bulunan azilnamede ilgili avukatın 14/01/2020 tarihinde vekillikten azledildiği ve 22/01/2020 tarihinde davalının vekaletname ibraz ettiği anlaşılmaktadır. İbraz edilen 22/01/2020 tarihli vekaletname ile vekil tayin edilen davalı vekiline muhtıranın tebliği ile temyiz harç ve masraflarının tamamlanması, aksi hâlde başvurudan vazgeçmiş sayılacağı hususunun başvurana yazılı olarak bildirilmesi, verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde, mahkemece başvurunun yapılmamış sayılmasına karar verilmesi gerekir. Davalı vekiline temyiz harç ve giderlerini yatırması yönünde usulüne uygun şekilde tebliğ yapılarak verilen kesin süre beklenildikten sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için dosyanın geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay'a yeniden gönderilmesi için dosyanın mahkemesine (İtiraz Hakem Heyeti'ne iletilmek üzere, İtiraz Hakem Heyeti kararının saklanması kararını veren İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'ne) GERİ ÇEVRİLMESİNE 31/03/2022 tarihinde oybirliğiyle karar verildi.
