@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2022/5938 E. , 2022/1618 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Terör örgütüne üye olmamakla birlikte örgüt adına suç işleme
+Hüküm : 5237 sayılı Kanunun 220/6. maddesi yollamasıyla TCK'nın 314/2, 220/6, 3713 sayılı Kanunun 5/1., TCK'nın 62/1, 53, 6/5-j, 58/6-7-9, 63 maddeleri uyarınca mahkumiyet kararı
+
+Bozma üzerine İlk Derece Mahkemesince verilen hüküm temyiz edilmekle;
+Sanık hakkında tüm dosya kapsamı ve mahkemenin kabul, uygulama ve gerekçesi yerinde görüldüğünden tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Bozmaya uyularak yapılan yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımın kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık ve müdafinin temyiz dilekçelerinde ileri sürdüğü sair nedenler yerinde görülmediğinden temyiz davasının esastan reddine, ancak;
+Sanık hakkında verilen cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak karar yerinde sadece TCK’nın 58/9 maddesinin gösterilmesi gerekirken, anılan maddenin atıf maddesi olarak kabulü ile uygulama yeri bulunmayan TCK’nın 58/6 maddesi gereğince tekerrür uygulanmasına karar verilmesi,
+Kanuna aykırı, bu sebeplerden dolayı hükmün 5320 sayılı Kanunun 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu hususların yeniden yargılama yapılmaksızın CMUK'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, sanık hakkında terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan kurulan hükümde tekerrüre ilişkin bendindeki "göndermesi gereği TCK'nın 58/6-7 maddesi” ibarelerinin çıkarılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 31.03.2022 tarihinde oybirliğiyle karar verildi.
