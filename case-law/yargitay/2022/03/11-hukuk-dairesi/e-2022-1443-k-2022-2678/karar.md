@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2022/1443 E. , 2022/2678 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Gebze 4. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 09.10.2019 gün ve 2017/63 E. - 2019/218 K. sayılı hükmün Yargıtayca incelenmesi davalı ...Ş. vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın yapılan incelemesinde mahkemece davanın kabulüne karar verilmiş, hükme karşı davalı ...Ş. vekili temyiz yoluna başvurmuştur. Davacı vekili 24.12.2021 tarihli beyan dilekçesi ile işbu dosyadaki mahkeme ilamının Gebze 4. İcra Müdürlüğünün 2020/1699 E. sayılı dosyasına konu edildiğini, davalılardan Aygaz A.Ş. tarafından ödendiğini, temyiz eden davalı ...Ş. vekilinin de bu dosyada dosya borcunun kapanması nedeniyle teminat mektubunun iadesine ilişkin beyanı olduğunu belirtmiştir. Ancak davacı vekili beyan dilekçesinde tahsilat makbuzu ile Allianz Sigorta A.Ş. vekilinin beyanını dilekçesine ek olarak göstermişse de dosyada ve UYAP’ta ek olarak belirtilen belgelere ulaşılamamıştır. Bu durumda anılan dilekçede ek olarak belirtilen tahsilat makbuzu, davalı ...Ş. vekilinin beyanı ve Gebze 4. İcra Müdürlüğünün 2020/1699 E. sayılı dosyası temin edilerek davalı ... vekilinin temyiz itirazlarının incelenmesi için iade edilmek üzere dosyanın yerel mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının yerel mahkemeye GERİ ÇEVRİLMESİNE, 31/03/2022 tarihinde oybirliğiyle karar verildi.
