@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2021/3618 E. , 2022/3116 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVA TÜRÜ : Uygulama Kadastrosu
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacı Hazine vekili ve müdahil DSİ vekili tarafından temyiz edilmesi üzerine; dosya incelendi, gereği düşünüldü:
+K A R A R
+Uygulama kadastrosu sırasında ... İlçesi ... Mahallesi çalışma alanında bulunan ve tapuda ... adına kayıtlı bulunan eski 321 parsel sayılı 168 metrekare yüzölçümündeki taşınmaz, 131 ada 33 parsel numarasıyla 274.43 metrekare yüzölçümlü olarak tespit edilmiştir.
+Davacı Hazine vekili, uygulama kadastrosu sırasında kanal ve kanal yolunun davalıya ait 131 ada 33 parsel sayılı taşınmaza dahil edildiği iddiasına dayanarak dava açmıştır.
+Yargılama sırasında DSİ vekili, uygulama kadastrosu sırasında davalı taşınmaz sınırının hatalı belirlenerek kamulaştırma şeridinin ihlal edildiği iddiasına dayanarak davaya katılmıştır.
+Mahkemece "davaya müdahil olan ...’nün karar başlığında taraf olarak gösterilmemiş olması" isabetsizliğine değinen Yargıtay bozma ilamına uyularak yapılan yargılama sonunda; davacı Hazine ve müdahil DSİ tarafından açılan davanın reddine, çekişmeli 131 ada 33 parsel sayılı taşınmazın uygulama tespiti gibi tesciline karar verilmiş; hüküm, davacı Hazine vekili ve müdahil DSİ vekili tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre davacı Hazine vekili ve müdahil DSİ vekilinin sair temyiz itirazları yerinde değildir. Ancak; karar tarihinde yürürlükte olan 7139 sayılı Kanun’un 6. maddesi gereğince harçtan muaf olan DSİ aleyhine harca hükmedilmiş olması isabetsiz olup, bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK'un 438/7. maddesi uyarınca kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda açıklanan nedenlerle müdahil DSİ vekilinin temyiz itirazlarının kabulü ile hükmün 4. paragrafında yer alan “Alınması gereken 44,40 TL. harçtan peşin alınan 27,70 TL. harç mahsup edildikten sonra bakiye 16,70 TL. harcın asli müdahil DSİ'den alınarak, Hazineye gelir kaydına” ifadesinin çıkartılarak yerine “DSİ harçtan muaf olduğundan harç alınmasına yer olmadığına” ifadesinin eklenmesine, 6100 sayılı HMK'nin Geçici 3. maddesi yollaması ile 1086 sayılı HUMK'un 438/7. maddesi gereğince hükmün bu şekilde DÜZELTİLEREK ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay ilamının tebliğinden itibaren 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 31.03.2022 tarihinde oy birliğiyle karar verildi.
