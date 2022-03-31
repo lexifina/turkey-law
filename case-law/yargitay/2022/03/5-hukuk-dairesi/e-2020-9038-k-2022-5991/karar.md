@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2020/9038 E. , 2022/5991 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : Kuşadası 3. Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtay’ca incelenmesi davalı Hazine vekilince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4721 sayılı TMK'nın 1007. maddesi uyarınca tazminat istemine ilişkindir.
+İlk derece mahkemesince; tarafların sıfatı gereği aralarındaki uyuşmazlığın tahkim usulüne göre çözümlenmesi gerektiğinden bahisle verilen görevsizlik kararına karşı davalı Hazine vekili tarafından yapılan istinaf başvurusunun İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nce esastan reddine karar verilmiş olup; hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Dosyadaki bilgi ve belgelerden; 3533 sayılı "Umumi, Mülhak ve Hususi Bütçelerle idare edilen Daireler ve Belediyelerle sermayesi Devlete veya Belediyeye veya Hususi İdarelere Ait Daire ve Müesseseler Arasındaki İhtilafların Tahkim Yolu ile Halli Hakkında Kanun'un" 2570 sayılı Kanun'la değiştirilen 4. maddesinde “katma bütçe ile idare edilen daireler, belediyeler, özel bütçe ile idare olunan veya sermayesinin tamamı devlet, belediye veya özel idarelere ait olan daire ve müesseselerin veya bu daire veya müesseselerden biri ile 2. maddede yazılı dairelerden birisi arasında çıkan uyuşmazlıklarda, bulunduğu yerin ve uyuşmazlık taşınmaza ilişkin ise o taşınmazın bulunduğu yerin ve taraflar değişik yerlerde bulunuyorlarsa davalı durumda olan daire veya müessesenin veya birden çok oldukları takdirde bunlardan birinin bulunduğu yerin yüksek dereceli hukuk mahkemesi başkanı veya hâkimi tarafından hakem sıfatıyla çözülür” denilmektedir. Tarafların anılan kanun hükmüne tâbi kurumlar oldukları açıktır. Görev sorunu ise yargılamanın her safhasında re’sen gözetileceğinden, bu durumda, davaya yüksek dereceli hukuk mahkemesi başkanı veya hakimi tarafından hakem sıfatıyla bakılması gerektiğinden görevsizlik kararı verilerek vekalet ücreti yönünden 6100 sayılı HMK'nın 331/2. maddesinde "Görevsizlik, yetkisizlik veya gönderme kararından sonra, davaya bir başka mahkemede devam edilmesi halinde, yargılama giderlerine o mahkeme hükmeder. Görevsizlik, yetkisizlik veya gönderme kararından sonra, davaya bir başka mahkemede devam edilmemiş ise talep üzerine davanın açıldığı mahkeme dosya üzerinden bu durumu tespit ile davacıyı yargılama giderlerini ödemeye mahkum eder" hükmü dikkate alındığında ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, 31/03/2022 gününde oybirliğiyle karar verildi.
