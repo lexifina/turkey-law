@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2021/27988 E. , 2022/6593 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında hükmolunan adli para cezasının 5237 sayılı TCK'nun 52/4, 5275 sayılı Yasanın 109. ve bu maddeye dayanılarak çıkarılan Ceza Güvenlik Tedbirlerinin İnfazı Hakkındaki Tüzüğün 51. maddelerine aykırı olarak infaz yetkisini kısıtlar şekilde "...,iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verileceğinin, günlük çalışma süresinin, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirleneceğinin, hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günlerin hapis cezasından mahsup edilerek kalan kısmın tamamının açık ceza infaz kurumunda yerine getirileceğinin sanığa İHTARINA, (ihtarat yapıldı )" karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün bozulmasına ancak bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca;
+Hüküm fıkrasının 9 nolu bendinde yer alan “iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verileceğinin, günlük çalışma süresinin, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirleneceğinin, hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günlerin hapis cezasından mahsup edilerek kalan kısmın tamamının açık ceza infaz kurumunda yerine getirileceğinin sanığa İHTARINA, "çevrilerek" ifadesinden sonra gelmek üzere "çevrileceğinin ihtarına" ifadesinin eklenmesi suretiyle diğer kısımları aynen bırakılan hükmün DÜZELTİLEREK ONANMASINA, 04.04.2022 tarihinde oy birliğiyle karar verildi.
