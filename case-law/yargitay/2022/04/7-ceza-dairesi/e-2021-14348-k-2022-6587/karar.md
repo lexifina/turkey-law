@@ -1,0 +1,17 @@
+7. Ceza Dairesi 2021/14348 E. , 2022/6587 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : 24/02/2015 tarihli karar ile sanık hakkında hükümlülük, nakil aracının müsaderesine yer olmadığına; 01/04/2015 tarihli ek karar ile temyiz talebinin reddine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Müşteki Gümrük İdaresi vekilinin 01.04.2015 tarihli ek karara yönelik temyiz isteminin incelenmesinde;
+Duruşmadan haberdar olduğu halde, usulüne uygun olarak düzenlenmiş dilekçe ile veya duruşmada sözlü beyanda bulunarak 5271 sayılı CMK'nun 237. ve 238. maddelerine göre katılan sıfatını almayan Gümrük İdaresi vekilinin temyiz talebinin reddine dair ... Asliye Ceza Mahkemesinin 01/04/2015 tarih, 2014/664 Esas, 2015/311 Karar sayılı ek kararı usul ve yasaya uygun bulunduğundan, Gümrük İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle temyiz isteminin reddine dair ek kararın ONANMASINA,
+II- Nakil aracının iadesi kararına yönelik yapılan incelemede;
+Suçta kullanılan nakil vasıtasının üçüncü kişiye ait oluşu ve yakalanan kaçak akaryakıt miktarı dikkate alınarak 5607 sayılı Yasanın 13/1 ve 5237 sayılı TCK'nun 54. maddelerine göre aracın iadesine ilişkin yerel mahkeme kararı usul ve yasaya uygun bulunduğundan iade kararının ONANMASINA,
+III- Sanığın temyiz isteminin incelenmesinde ise;
+1. Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği ve anılan madde uyarınca suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı tutarındaki miktarın hüküm verilinceye kadar Devlet Hazinesine ödenmesi halinde cezada indirim uygulanacağının hüküm altına alındığı gözetilerek,
+Suç tarihinde yürürlükte olan 6455 sayılı Yasa ile değişik 5607 sayılı Yasa'nın 3/10 maddesi ile 6545 ve 7242 sayılı Yasalar ile değiştirilen 5607 sayılı Yasanın 3/1, 3/10, 3/22 ve 5/2. maddeleri somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanığın hukuki durumunun tayin ve takdiri ile 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası nazara alınarak sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2. 24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle anılan maddenin değerlendirilmesinde zorunluluk bulunması,
+3- 5237 sayılı TCK'nun 52/4. maddesi gereğince adli para cezasının 10 eşit taksitle ödenmesine karar verilirken, infazda duraksamaya yol açacak şekilde taksit aralığının belirtilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 04.04.2022 tarihinde oy birliğiyle karar verildi.
