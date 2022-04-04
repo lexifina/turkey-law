@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2022/1090 E. , 2022/6584 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : Ret
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında hırsızlık suçundan İstanbul 55.Asliye Ceza Mahkemesinin 16/11/2017 tarih ve 2017/23 Esas, 2017/414 Karar sayılı hükmü ile mahkumiyet kararı verildiği, istinaf incelemesi sonucu kararın kaldırılıp İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesinin 24/12/2018 tarih ve 2018/2604 Esas, 2018/2973 Kararı ile sanığın hırsızlık suçundan TCK'nın 142/2-d,h,143/1,62/1.maddesi gereği 8 yıl 9 ay hapis cezasına hükmolunduğu ayrıca belirtilen kamu davasında sadece hırsızlık suçundan kamu davası açılıp, işyeri dokunulmazlığının ihlali ve mala zarar verme suçlarından kamu davası açılmadığından bu suçlardan suç duyurusunda bulunulmasına karar verildiği ancak İstanbul 52. Asliye Ceza Mahkemesi 10/10/2018 tarih 2017/27 Esas, 2018/508 Karar sayılı hükmü ile hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından hüküm kurulduğu bu sebeple hırsızlık suçundan mükerrer olarak karar verildiği, İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesi tarafından hırsızlık suçu bakımından davanın reddine karar verildiği, sanığın temyiz dilekçesinde hırsızlık suçundan mahkumiyetinin bulunmadığı talebinin İstanbul 55.Asliye Ceza Mahkemesince verilen karara ilişkin olması karşısında sanığın İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesi kararına ilişkin temyiz isteminde hukuki yararının bulunmadığı anlaşıldığından sanığın temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca istem gibi REDDİNE, 04/04/2022 tarihinde oy birliği ile karar verildi.
