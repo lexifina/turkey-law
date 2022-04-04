@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2021/6400 E. , 2022/3171 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 2. Hukuk Dairesi
+DAVA TÜRÜ : Kadastro Tespitine İtiraz
+MAHKEMESİ : Sinop Kadastro Mahkemesi
+
+K A R A R
+
+1. Dava konusu 101 ada 25, 43, 45, 102 ada 26, 30, 47, 110 ada 3, 38, 87, 90, 113 ada 21, 22, 23, 24, 117 ada 2, 119 ada 5, 120 ada 4, 195 ada 2, 213 ada 1 parsel sayılı taşınmazları dıştan çevreleyen komşu parselleri (ada ve parsel numaralarını da gösterir şekilde) bir arada gösterir geniş çaplı kroki getirtilerek komşu parsellerin tespit edilmesi suretiyle, komşu taşınmazların kadastro tespit tutanaklarının onaylı suretleri ile varsa dayanaklarını oluşturan kayıt ve belgelerin tesisinden itibaren tüm tedavüllerinin (ilk tesisinden itibaren tüm tedavüllerini gösterir şekilde ayrıntılı kayıtlar eksiksiz ve tedavülleri birbiriyle bağlantılı olacak ve bilgisayar ya da daktilo ile yazılı şekilde) kadasto tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının ve tapu kütük sayfalarının, hükmen kesinleşenlere ait mahkeme karar örnekleri ile komşu parsel tutanak örneklerinin getirtilerek, dosya içerisine konulması,
+2. Bir kısım dava konusu taşınmaza revizyon gören 13.10.1976 tarihli ve 3, 7, 8 sıra, 07.02.1986 tarihli ve 1, 25.08.2008 tarihli ve 1 sıra, 02.03.1988 tarihli ve 104, 122 sıra numaralı tapu kayıtlarının tesisinden itibaren tüm tedavüllerini gösterir şekilde ayrıntılı kayıtlar (köy, mahalle, mevki, cins, sınırlar, yüzölçümü, oluşum nedeni, malik, hisse, geldi, gitti ve revizyona ilişkin tüm bilgileri içerir ve okunaklı şekilde) ile varsa haritasının Mahalli Tapu Müdürlüğünden (Eski yazı tapu kayıtları varsa Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından) ayrı ayrı sorulup getirtilmesi,
+3. Davacı ... ve tarafların ortak murisi ... adına tespit gören taşınmazların kadastro tespit tutanaklarının onaylı örneklerinin (edinme sebeplerini de açıkça gösterir şekilde), mevcut ise tespite dayanak belgelerin (tapu kaydı, vergi kaydı vb.) ve kadastro sonucunda oluşan tapu kayıtlarının onaylı suretlerinin getirtilerek dosyasına konulması bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE, 04/04/2022 tarihinde oy birliğiyle karar verildi.
