@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2021/41959 E. , 2022/5598 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜMLER : Mahkumiyet
+
+Sanıkların üzerine atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği, ilk uzlaştırma teklifinin yapıldığı 05.04.2017 tarihinden uzlaşmanın sağlanamadığına ilişkin raporunun uzlaştırma bürosuna verildiği 20.04.2017 tarihine kadar Ceza Muhakemesi Uzlaştırma Yönetmeliği'nin 34. maddesi uyarınca dava zamanaşımının durduğu gözetilerek yapılan temyiz incelemesinde;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanıkların diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Yargıtay Ceza Genel Kurulunun 19.06.2007 tarihli, 2007/10-108 Esas ve 2007/152 Karar sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenmesi,
+Yasaya aykırı, sanıkların temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükümlerin BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkralarından adli para cezasına ilişkin sırasıyla "300 gün", "250 gün", "5.000,00 TL" ve "5.000 TL adli para cezası" terimlerinin çıkartılarak yerlerine, sırasıyla "5 gün", "4 gün" ve "80 TL adli para cezası" ibarelerinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 04.04.2022 tarihinde oy birliğiyle karar verildi.
