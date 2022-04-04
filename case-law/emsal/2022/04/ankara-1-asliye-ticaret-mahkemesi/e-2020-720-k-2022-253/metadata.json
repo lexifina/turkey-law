@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/720",
+  "karar_no": "2022/253",
+  "decision_date": "2022-04-04",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=756204500",
+  "source_id": "756204500",
+  "source_sha256": "0a57ec6a6966da9856b1eb0790f0b484e8023717bd753ed93700203891d43ce5",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:756204500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
