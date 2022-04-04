@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2021/29394 E. , 2022/6582 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 5607 sayılı yasaya muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği ve anılan madde uyarınca suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı tutarındaki miktarın hüküm verilinceye kadar Devlet Hazinesine ödenmesi halinde verilecek cezada indirim uygulanacağının hüküm altına alındığı gözetilerek, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2.fıkrası kapsamında ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Kabule göre ise;
+1.5237 sayılı TCK'nun 7/2. maddesinin, aynı maddenin 1. fıkrası ile birlikte değerlendirilmesi sonucunda, sonradan yürürlüğe giren Kanunun lehe hükümler içermesi halinde uygulanacağı, lehe hüküm içermemesi halinde ise suç tarihinde yürürlükte bulunan Kanunun uygulanması gerektiği gözetilerek, sanığın suç tarihinde yürürlükte bulunan 5607 sayılı Yasanın 3/14. maddesi gereğince cezalandırılması gerekirken suç tarihinden sonra yürürlüğe giren ve lehe hükümler içermeyen 6455 ve 6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/9. maddesi gereğince uygulama yapılması ve sanığa bu hususta ek savunma hakkı da verilmemek suretiyle yazılı şekilde hüküm tesisi,
+2.5237 sayılı TCK'nun 52/4. maddesi gereğince adli para cezasının 24 eşit taksitle ödenmesine karar verilirken, infazda duraksamaya yol açacak şekilde taksit aralığının belirtilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 04.04.2022 tarihinde oy birliğiyle karar verildi.
