@@ -1,0 +1,21 @@
+3. Ceza Dairesi 2021/18014 E. , 2022/1635 K.
+
+"İçtihat Metni"İlk Derece Mahkemesi : Sakarya 4. Ağır Ceza Mahkemesinin 22.11.2018 tarih ve 2018/111 - 2018/191 sayılı kararı
+Suç : Silahlı terör örgütüne bilerek ve isteyerek yardım etmek
+Hüküm : Sanık hakkında TCK’nın 314/3 ve 220/7 maddeleri
+
+delaletiyle 314/2, 220/7, 3713 sayılı Kanunun 3, 5/1.
+maddeleri, TCK’nın 62, 53/1-2-3, 63. maddeleri
+gereğince mahkumiyetine dair istinaf başvurusunun
+düzeltilerek esastan reddi
+Bölge Adliye Mahkemesince sanık hakkında silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme suçuna ilişkin kesin olarak verilen hükmün, 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK'nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen geçici 5. maddenin 1/f bendinde belirtilen süre içinde temyiz edilmekle, sanık hakkındaki suça ilişkin olarak;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Duruşma istemi içermeyen temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme suçunda suç tarihinin yardım teşkil eden eylem ve faaliyetin son olarak gerçekleştiği tarih olduğu kabul edildiğinden, Bölge Adliye Mahkemesi’nin gerekçeli karar başlığında, suç tarihinin "04.02.2014" yerine “29.07.2016” olarak gösterilmesi mahallinde düzeltilmesi mümkün maddi hata olarak kabul edilmiştir.
+1-Tüm dosya kapsamına göre; sanığın hesap açılış tarihinin 06.05.2013 olduğu, 06.08.2013 tarihinde 47.600 TL yatırdığı, aynı gün 142.500 TL konut kredisi çekilerek aynı hesaba bu miktar aktarıldığı, Eylül, Ekim, Kasım, Aralık 2013'de kredi ödemesi için her ay 1.900'er TL yatırıldığı, Aralık 2013 itibariyle hesabında kalan tutar 2.004,21 TL olduğu, 2014 yılı içerisinde her ay 1.900 TL konut kredisi ödemesi yapmak için bu miktarı hesabına yatırdığı, 04/02/2014 tarihinde 26.000 TL yatırarak 34 günlük katılım hesabı açtığı, bu miktarın 4.000 TL'sini 30 gün sonra, 15.623 TL'sini 4,5 ay sonra çektiği, kalan tutarın ise konut kredisi ödemelerinde kullanıldığı, 19/10/2014 tarihinde yatırılan 132.322,43 TL'nin kullanılan konut kredisi devir işleminde yatırılıp aynı tarihte çekildiği, 2015-2016 yılı içerisinde konut kredisi ve okul taksit ödemeleri için her ay düzenli para yatırıldığı, sanığın örgütle iltisaklı Ufuk Sağlık Sen isimli sendikaya üye olduğu ve darbe girişimine kadar üyeliğinin devam ettiği anlaşılmıştır.
+Buna göre; sanığın savunmasında belirttiği daire satışı ve hesabına para yatırıldığı gibi hususların araştırılmasından sonra örgüt liderinin talimatı üzerine katılım hesabı açma ve mevduat artışı gibi mutad dışına çıkan hesap hareketi bulunup bulunmadığı, sanığın sözkonusu mevduat artışının örgütsel faaliyet kapsamında olup olmadığının araştırılması gerektiğinin düşünülmeyerek gerektiğinde yeniden uzman bilirkişi incelemesi ile tespit ettirilip tüm deliller birlikte değerlendirilerek sanığın hukuki durumunun takdir ve tayini gerekirken, eksik araştırma ve yetersiz gerekçe ile yazılı şekilde hüküm kurulması,
+2-Kabul ve uygulamaya göre:
+Silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme suçunda suç tarihinin yardım teşkil eden eylem ve faaliyetin son olarak gerçekleştiği tarih olduğu kabul edildiğinden, gerekçeli karar başlığında, suç tarihinin "04.02.2014" yerine “29.07.2016” olarak gösterilmesi mahallinde düzeltilmesi mümkün maddi hata olarak kabul edilmiştir.
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı kanunun 304. maddesi uyarınca dosyanın Sakarya 4. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Sakarya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay
+Cumhuriyet Başsavcılığına TEVDİİNE, 04.04.2022 tarihinde oybirliğiyle karar verildi.
