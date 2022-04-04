@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2022/63 E. , 2022/2528 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+TÜRK MİLLETİ ADINA
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanığın yargılama konusu eylemi, 5237 sayılı TCK’nin 86/2. maddesi kapsamında yer alan “Basit Kasten Yaralama” suçuna ilişkin ise de 17.10.2019 tarih ve 7188 sayılı
+Kanun’un 24. maddesi ile yeniden düzenlenen 5271 sayılı CMK’nin 251/1. maddesine göre, “Asliye ceza mahkemesince, iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir.” şeklindeki hüküm uyarınca, basit yargılama usulünde görevli mahkemenin Asliye Ceza Mahkemeleri olarak belirlenmiş olması nedeniyle olayımızda da Ağır Ceza Mahkemesince karar verilmiş olması ve 14.07.2021 tarih, 31541 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7331 sayılı Kanun'un 23. maddesi ile değişik 5271 sayılı CMK'nin 251. maddesine eklenen “175'inci maddenin ikinci fıkrası uyarınca duruşma günü belirlendikten sonra basit yargılama usulü uygulanmaz.” şeklindeki düzenleme göz önünde bulundurulduğunda sanık hakkında basit yargılama usulünün uygulanamayacağı, bu hususta mahkemece değerlendirme de yapıldığı, 5271 sayılı CMK'nin 231/11. maddesinde sadece kendisine yüklenen yükümlülükleri yerine getiremeyen sanık hakkında cezanın ertelenmesine ya da seçenek yaptırımlara çevrilmesine karar verilebileceğinin belirtilmesi karşısında, denetim süresi içerisinde kasten yeni bir suç işleyen sanık hakkındaki önceki hükmün açıklanmasına karar verildiği anlaşıldığından tebliğnamedeki bozma düşüncelerine iştirak edilmemiştir.
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin edilmiş, cezayı azaltıcı indirim sebeplerinin nitelik ve derecesi takdir kılınmış, sanığın savunması inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin; fazla cezaya, tedbire çevrilmesi gerektiğine ve sair hususlara yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle, hükmün tebliğnamedeki düşünceye aykırı olarak ONANMASINA, 04.04.2022 gününde oy birliğiyle karar verildi.
