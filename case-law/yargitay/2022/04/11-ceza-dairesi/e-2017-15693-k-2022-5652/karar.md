@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/15693 E. , 2022/5652 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+HÜKÜM : Beraat
+
+Defter, kayıt ve belgeleri gizleme suçunun, varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunan defter ve belgelerin vergi incelemesine yetkili kimselere ibraz edilmemesi ile oluştuğu, 2008 takvim yılına ait defter ve belgelerin istenilmesine ilişkin 21.08.2013 tarihli yazının, mükellefe 23.08.2013 tarihinde ikametgah adresinde tebliğ edilmesine rağmen, yasal defter, kayıt ve belgelerin süresinde ibraz edilmediği somut olayda; sanığın savunmasında; defter ve belgelerinin iş yerinde olduğunu, iş yerine yapılan haciz işleminde defter ve belgelerin götürüldüğünü, bu sebeple ibraz edemediğini beyan etmesi, Vergi Dairesinin defter ve belgeleri ilk olarak İcra Müdürlüğü’nden istediği ancak İcra Müdürlüğü’nün defter ve belgelerin kendilerinde bulunmadığını, defter ve belgelere haciz işlemi yapılmadığını bildirmesi, sanığın savunmasının 213 sayılı VUK'nin 13. maddesinde belirtilen mücbir sebeplere veya kastı kaldıran diğer nedenlerden birine dayanmadığının, defter ve belgeleri saklama ve ibraz etme zorunluluğunun ortadan kalkmadığının anlaşılması karşısında, yüklenen suçun unsurları itibarıyla oluştuğu gözetilmeden sanığın mahkumiyeti yerine beraatine hükmolunması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 04.04.2022 tarihinde oy birliğiyle karar verildi.
