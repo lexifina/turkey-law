@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/13830 E. , 2022/5683 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Kırıkkale 1. Ağır Ceza Mahkemesinin 29.03.2018 tarihli 2017/55 Esas ve 2018/95 Karar sayılı kararı ile sanık hakkında, 08.07.2011 tarihli eylemi nedeniyle; TCK’nin 157/1, 168/2, 62/1, 52/2, 53, 63. maddeleri gereğince 5 ay hapis ve 500 TL adli para cezası ile cezalandırılmasına ilişkin, 03.09.2011 tarihli eylemi nedeniyle de; TCK’nin 157/1, 35/2, 62/1, 52/2, 53, 63. maddeleri gereğince 2 ay 15 gün hapis ve 20 TL adli para cezası ile cezalandırılmasına ilişkin iki farklı mahkumiyet hükmü kurulduğu, sanığın 18.05.2018 tarihli temyiz dilekçesi ile her iki mahkumiyet hükmünü de temyiz ettiği ancak tebliğnamede TCK’nin 157/1, 35/2, 62/1, 52/2, 53, 63. maddeleri gereğince 2 ay 15 gün hapis ve 20 TL adli para cezasına ilişkin hükmün temyizine yönelik görüş bulunduğu halde, TCK’nin 157/1, 168/2, 62/1, 52/2, 53, 63. maddeleri gereğince 5 ay hapis ve 500 TL adli para cezasına ilişkin hükmün temyizine yönelik görüş bulunmadığından, bu hususta ek tebliğname düzenlendikten sonra iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.04.2022 tarihinde oy birliğiyle karar verildi.
