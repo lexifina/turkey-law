@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2021/4881 E. , 2022/2552 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+MAHKEMESİ : İstanbul 25. Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 23/08/2013 tarihinde verilen dilekçeyle elatmanın önlenmesi ve ecrimisil talep edilmesi üzerine Yargıtay 8. Hukuk Dairesinin bozma ilamına uyularak yapılan duruşma sonunda; davanın kısmen kabulüne dair verilen 19/01/2017 tarihli hükmün istinaf yoluyla incelenmesi davacı ve davalı ... vekili tarafından talep edilmiştir. İstanbul Bölge Adliye Mahkemesi 1. Hukuk Dairesinin istinaf talebinin esastan kabulü ile hükmün kaldırılmasına, davanın kısmen kabulüne dair verilen kararın Yargıtay 8. Hukuk Dairesince, bozulması üzerine, İstanbul Bölge Adliye Mahkemesi 1 Hukuk Dairesince davanın kısmen kabulüne dair verilen 23/03/2021 tarihli kararın Yargıtayca, duruşmalı olarak incelenmesi davalı ... vekili tarafından istenilmekle, tayin olunan 05/04/2022 günü için yapılan tebligat üzerine temyiz eden davalı ... vekili Av. ... ile karşı taraftan davacı vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlenildi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği görüşülüp düşünüldü:
+
+-K A R A R-
+Mahkemece, Yargıtay 8. Hukuk Dairesinin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 3.815,00TL Yargıtay duruşma vekalet ücretinin davalı ...'dan alınarak davacıya verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 05/04/2022 tarihinde oy birliği ile karar verildi.
