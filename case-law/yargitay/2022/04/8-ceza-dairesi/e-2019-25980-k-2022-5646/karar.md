@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2019/25980 E. , 2022/5646 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+...
+
+Gereği görüşülüp düşünüldü:
+Oluşa ve tüm dosya kapsamına göre; sanığın suçlamayı kabul etmeyerek www.gittigidiyor.com sitesine ait hesabının ele geçirildiğini beyan etmesi, www.gittigidiyor.com isimli firmanın 09.11.2013 tarihli yazı cevabında, sanığa ait kullanıcı hesabının 29.03.2013 tarihinde başka kişiler tarafından ele geçirildiğini güvenlik kontrollerinde tespit ettiklerini bildirmesi, müştekinin kartı ile ... Telemarketim ve ... iletişimden yapılan alışverişlere ilişkin bir araştırma yapılmaması, www.gittigidiyor.com sitesinde alış veriş sırasında bağlantı kurulan İP adresinin bağlı olduğu ... nolu GSM hattının adına olduğu tespit edilen ...'nın, söz konusu hattı kaybettiğini, 2012 yılı Mart ayından buyana kullanmadığını belirtmesi, müştekinin kredi kartı ile kontör yüklenen ... nolu GSM hattının adına olduğu tespit edilen ...’un kendisinin bu GSM hattının kullanmadığını beyan etmesi, www.gittigidiyor.com sitesinden yapılan alışverişin 3 D güvenli şifresi ile yapıldığının bildirilmesi karşısında; 3D şifresiyle yapıldığı belirtilen alışverişler için şifrelerin gönderildiği cep telefon numarasının tespiti, şikayetçinin telefon numarası dışında bir numaraya gönderilmişse iletişim bilgilerinde değişiklik olup olmadığının ilgili bankadan sorulması ve buna ilişkin belgelerin istenmesi, ... Telemarketim ve ... iletişimden yapılan alışverişlere ilişkin araştırma yapılarak alışverişlerin hangi İP numarası üzerinden, kime ait üyelik bilgileri ile yapıldığı, teslimatın hangi adreste kime yapıldığının sorulması, www.gittigidiyor.com isimli siteden alınan sanal ürünün teslimine
+./..
+
+S/2
+
+ilişkin onay kodu veya şifresinin alıcıya ne şekilde ulaştırıldığı ve alındığı iddia edilen sanal ürünün suç tarihi ve sonrası kimin kullanımında olduğunun saptanması,...,... nolu GSM hatlarının suç tarihleri olan 29.03.2013 ve 22.04.2013 tarihlerinde hangi İMEİ numaralı telefonlarda kullanıldığının araştırılması, suç tarihleri olan 29.03.2013 ve 22.04.2013 tarihlerinden 3 ay öncesi ve sonrasını kapsar şekilde arayan-aranan numara-mesaj bilgileri ve sinyal aldığı baz istasyonlarını gösterir iletişim tespit dökümlerinin BTK'dan istenilerek fiili kullanıcılarının belirlenmesi ve sanıkla irtibatının tespit edilmesi suretiyle tüm deliller birlikte değerlendirilip sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik araştırmayla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 05.04.2022 gününde oybirliğiyle karar verildi.
