@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2021/2468 E. , 2022/2589 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 62/1, 51/1-3-6-7-8.maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanık müdafinin sanığın kusuru bulunmadığına, hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+Sanığın idaresindeki kamyonet ile gündüz vakti, meskun mahalde, tek yönlü yolda seyir halinde iken, seyrine göre sol taraftan kaplamaya giren ölene, 15 metre fren izi ile tali kusurlu olarak çarptığı olayda; TCK'nın 50. maddesinin sanık hakkında uygulanıp uygulanmamasına karar verilirken, sanığın kişiliği, sosyal ve ekonomik durumu, suçun işlenmesindeki özellikler nazara alınarak, dosyaya yansıyan bilgi ve kanıtlar isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle takdir hakkının kullanılmasının gerektiği, dosya içeriğine göre; kovuşturma aşamasında sanığın lehe hükümlerin uygulanması talebinin bulunduğu, sanığın sabıkasının ve dosyaya yansıyan olumsuz bir davranışlarının bulunmadığı, iyi hali ve yargılama sürecindeki davranışları nedeniyle cezasında TCK'nın 62. maddesi gereğince indirim yapıldığı da dikkate alındığında; “TCK'nın 50/1-a maddesinin yasal koşulları oluşmadığından uygulanmamasına " şeklindeki yasal ve yeterli olmayan gerekçe ile TCK'nın 50/4. maddesinde belirtilen paraya çevirme hükümlerinin uygulanmamasına karar verilmesi,
+Kanuna aykırı olup olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeple 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca tebliğnamedeki isteme uygun olarak BOZULMASINA, 05.04.2022 tarihinde oybirliğiyle karar verildi.
