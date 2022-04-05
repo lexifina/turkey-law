@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2021/7634 E. , 2022/2544 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 15/12/2011 gününde verilen dilekçe ile satış vaadi sözleşmesine ve muvazaaya dayalı tapu iptali ve tescil veya tazminat talebi üzerine Yargıtay 14. Hukuk Dairesinin bozma ilamına uyularak yapılan muhakeme sonunda; asıl ve birleştirilen davada tapu iptali ve tescil talebinin reddine, tazminat talebinin kabulüne dair verilen 17/02/2021 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı ... vekili, duruşmasız incelenmesi ise davacı vekili tarafından istenilmekle, tayin olunan 05/04/2022 günü için yapılan tebligat üzerine temyiz eden davalı ... ve davacı vekilleri gelmedi. Karşı taraftan davalılar ... ve ... Yapı İnş. Ltd. Şti. vekili Av. ... ile birleştirilen davada davalılar ... ve ... Su Ltd. Şti. vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KA R A R
+Mahkemece, Yargıtay 14. Hukuk Dairesinin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, Yargıtay duruşma vekalet ücreti takdirine yer olmadığına, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere,
+05/04/2022 tarihinde oybirliği ile karar verildi.
