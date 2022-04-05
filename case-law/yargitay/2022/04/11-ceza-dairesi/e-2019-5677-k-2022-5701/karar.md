@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2019/5677 E. , 2022/5701 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesi'nin 08.10.2015 tarih 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafisinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+5237 sayılı TCK'nin 54. maddesi uyarınca iyi niyetli üçüncü kişilere ait olmamak koşuluyla, kasıtlı bir suçun işlenmesinde kullanılan veya suçun işlenmesine tahsis edilen ya da suçtan meydana gelen eşyanın müsadere edilebileceği, ... plaka sayılı aracın 2198 sayılı Karayolları Trafik Kanunu'nun 32. maddesinin 3. fıkrasındaki "Üzerinde teknik değişiklik yapılan araçlar, değişikliğin şartlara uygun olarak yapıldığı belgelenip bu durum ilgili tescil bürosunda tescil edilinceye ve tescil belgesine işleten tarafından yazdırılıncaya kadar trafikten men edilir." hükmü uyarınca, 2198 sayılı Karayolları Trafik Kanunu'nun 32. maddesinde belirtilen işlemler tamamlandıktan sonra hak sahibine iade edilmek üzere idareye teslimi yerine TCK’nin 54. maddesi uyarınca müsaderesine karar verilmesi,
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkrasındaki müsadereye ilişkin paragrafın çıkartılarak yerine “... plakalı suça konu aracın 2918 sayılı KTK’nin 32. maddesinde belirtilen işlemler tamamlandıktan sonra hak sahibine iade edilmek üzere idareye teslimine” ibaresinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05.04.2022 tarihinde oy birliğiyle karar verildi.
