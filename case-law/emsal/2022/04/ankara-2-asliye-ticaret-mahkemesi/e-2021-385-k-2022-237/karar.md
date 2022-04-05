@@ -1,0 +1,57 @@
+T.C. ... 2. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+YARGILAMA YETKİSİNİ KULLANAN
+
+T.C.
+...
+2. ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+ESAS NO : 2021/385 Esas
+KARAR NO : 2022/237
+
+HAKİM : ... ...
+KATİP : ... ...
+
+DAVACI : ... - ...
+VEKİLİ : Av. ... -...
+
+DAVALI : ... - ... ...
+
+DAVA : İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 09/06/2021
+KARAR TARİHİ : 05/04/2022
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 14/04/2022
+
+Mahkememizde görülmekte olan İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA:
+Davacı vekili dava dilekçesinde özetle; davacı şirket tarafından işletilen köprü ve otoyoldan, davalıya ait, dava dilekçesi ve delil listesi ekinde sunulan listede belirtilen ... plakalı araç ile gerçekleştirilen ihlalli geçişler nedeniyle doğan ve yasal süresi içerisinde ödenmeyen geçiş tutarı ve yasadan kaynaklı para cezasının tahsili amacıyla ... ... Müdürlüğü 2021/585 Esas Sayılı dosyasından başlatılan icra takibinden gönderilen ödeme emrinin, davalıya tebliğ edildiğini, borçlunun, “Gönderilen ödeme emrinde belirtildiği şekilde bir borç bulunmamaktadır. Takip dayanağına itiraz ediyoruz. Söz konusu borcu kabul etmiyoruz. Belirtilen nedenlerle, icra takibine konu edilen borca, borcun dayanağına, işlemiş faize ve borcun tüm fer'ilerine itiraz ediyoruz." gerekçesi ile davacı şirkete borcu olmadığını öne sürmek suretiyle borcun tamamına itiraz ettiğini, itiraz konusu alacak hakkında takibin devamı amacıyla işbu davanın ikame edildiğini, davacı şirket tarafından işletilen otoyolda yer alan tüm gişelerden nakit, kredi kartı/banka kartı tahsilatı yapılabilmesi mümkün olup ücret toplama sisteminin süresi içerisinde OGS için OGS bankasından/HGS için PTT'den provizyon alamaması ve bu nedenle OGS veya HGS'den geçiş ücreti tahsilatı yapılamaması halinde geçiş esnasında gişede yer alan bariyerler açılmamakta ve gişe memuru tarafından geçiş ücretinin gişede nakit kredi kartı/banka kartı ile ödenmesi talep edildiğini, nakit, kredi kartı/banka kartı ile de ödeme gerçekleşmez ise oluşan ihlalli geçiş kaydına ilişkin, geçiş ücretinin hangi surette nereye ödeneceğini, yasal ödeme süresinin ne kadar olduğunu, yasal sürenin bitiminde geçiş ücreti ile birlikte 4 (dört) katı cezanın ödenmek zorunda kalınacağını, ödemenin geciktirilmesi halinde tutara eklenecek diğer masrafların neler olduğunu belirtir ihlalli geçiş bildirimi (“İGB"). her ne kadar davacı şirket için yasal bir yükümlülük olmasa da sadece bilgilendirme amaçlı olarak düzenlenerek ihlalli geçiş anında, araç sürücüsüne teslim edildiğini, dava konusu geçişin gerçekleştirildiği tarihte söz konusu İGB' de: “Sayın Sürücü. Otoyoldan Geçiş Ücretini ödemeden çıkış yapmış bulunmaktasınız. 6001 Sayılı Kanun uyarınca geçiş tarihini izleyen 15 (on beş) gün içinde Geçiş Ücretini cezasız ödeyebilirsiniz. İşbu bildirim ekinde teslim alınan Ödeme Kaydedici Cihaz/Yazarkasa fişi üzerinde belirtilen tutardaki ödemeyi T.C. .... Bankası veya....Ş. şubeleri ile bu bankaların internet bankacılığı sistemlerinden, igs.otoyolas.com.tr internet adresinden ya da ...A.Ş. Mobil Uygulaması vasıtasıyla yapabilirsiniz. Tahsilata yönelik bakiye yüklemesini mesai saatleri içerisinde olmasına özen göstererek etiket hesaplarına da yapabilirsiniz. Ancak, sorun yaşamamak için son gün olan 15. gün yapılacak ödemelerin sadece belirtilen bankalar, igs.otoyolas.com.tr internet adresi ya da ...A.Ş. Mobil Uygulaması aracılığıyla yapılması gerekmektedir. Bakiye sorunu yaşamamak için; tüm HGS veya OGS etiket hesaplarının, ayrı bir mevduat hesabına veya kredili mevduat hesabına ya da limiti yeterli bir kredi kartına bağlanacak şekilde otomatik ödeme talimatı bulunması gerekmektedir. Gerekiyorsa mevcut talimatınızı yenileyiniz. Geçiş anında aracınızın plakasına tanımlı mevcut olan veya daha önce yoksa ihlalli (ödemesiz) geçişi takiben yeni açacağınız OGS/HGS hesabınızda geçiş ücretlerini karşılayacak tutarda para bulundurmanız durumunda size yardımcı olmak için geçiş tarihini izleyen 15 (on beş) gün içinde bu hesaplarınızdan otomatik tahsilat yapılmaya çalışılacaktır. Ancak, etiket hesaplarından tahsilat yapılamaması ya da geçiş tarihini izleyen 15 Gün içinde otomatik ödemenin alınamaması durumunda bunun takibi ve bu durumda ödemenin zamanında ...A.Ş hesabına yapılması yükümlülüğünün ...Yatırım ve İşletme A.Ş'ye atfedilemeyecek şekilde araç sahibine ait olduğunu hatırlattıklarını, belirterek yapılacak yargılama neticesinde davalının ... ... Müdürlüğü 2021/585 Esas sayılı dosyasına yaptığı itirazının iptali ile alacağın yasal faizi ve diğer tüm ferileri ile birlikte tahsili için takibin devamına ve borçlu aleyhine yüzde yirmiden az olmamak üzere icra inkâr tazminatına hükmedilmesine ve yargılama giderlerinin davalı üzerinde bırakılmasına ve vekâlet ücretine hükmedilmesine karar verilmesini talep ve dava etmiştir.
+CEVAP:
+Davalı taraf cevap dilekçesi sunmamıştır.
+DELİLLER:
+... ... Müdürlüğünün 2021/585 E. Sayılı dosyası, bilirkişi raporu ve tüm dosya kapsamı.
+GEREKÇE:
+Dava, ihlalli geçiş bedelinin tahsili için başlatılan icra takibine yönelik itirazın iptaline yöneliktir.
+Davacı vekili, dava dilekçesinde özetle; davacı şirket tarafından işletilen köprü ve otoyoldan davalıya ait ... plakalı araç ile gerçekleştirilen iki farklı ihlalli geçiş yapıldığını, yapılan ihlalli geçişlerden doğan ve yasal süresi içerisinde ödenmeyen geçiş tutarı ve yasadan kaynaklı 4 kat para cezasının tahsili amacıyla davaya konu icra takibinin başlatıldığını, davalı tarafın haksız itirazı üzerine takibin durmasına karar verildiğini belirterek, itirazın iptali ile takibin devamına ve alacağın % 20'sinden az olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
+Davalı taraf, cevap dilekçesi sunmamıştır.
+... ... Müdürlüğünün 2021/585 E. Sayılı dosyası incelendiğinde; davacı şirket tarafından davalı şirket aleyhine 38,35-TL asıl alacak ile bunun yasadan kaynaklanan para cezası olan 153,40-TL ile 117,90-TL asıl alacak ile bunun yasadan kaynaklanan para cezası olan 471,60-TL olmak üzere toplam 781,25-TL alacak için genel haciz yolu ile icra takibi başlatıldığı, buna ilişkin ödeme emrinin davalı tarafa tebliğ edildiği, davalı / borçlunun itirazı üzerine takibin durmasına karar verildiği, davacı tarafça işbu dava ile İİK 67. Maddesi hükümlerine göre 1 yıllık hak düşürücü süre içerisinde davanın açıldığı, dava bakımından yasal şartların mevcut olduğu anlaşılmaktadır.
+Bilindiği üzere, 6001 sayılı Kanunun “Geçiş ücretini ödememe ve güvenliğin ihlali” başlıklı 30.maddesinin 5.fıkrası “4046, 3465 ve 3996 sayılı kanunlar çerçevesinde işletme hakkı verilen veya devredilen otoyollar veya erişme kontrolünün uygulandığı karayollarından geçiş ücretlerini ödemeden geçiş yapan araç sahiplerinden, işletici şirket tarafından geçiş ücreti ödemeden giriş çıkış yaptığı mesafeye ait geçiş ücreti ile birlikte, bu ücretin dört katı tutarında ceza, genel hükümlere göre tahsil edilir. (Mülga ikinci ve üçüncü cümle: 16/5/2018-7144/18 md.) (…)”
+Aynı maddenin 7.fıkrası ise, “Geçiş ücretlerini ödemeden geçiş yapanlardan, ödemesiz geçiş tarihini izleyen on beş gün içinde yükümlü olduğu geçiş ücretini usulüne uygun olarak ödeyenlere, bu maddenin birinci fıkrası ile beşinci fıkrasında belirtilen cezalar uygulanmaz.(Ek cümle: 16/5/2018-7144/18 md.) Otoyollar ile erişme kontrolünün uygulandığı karayolları için belirlenen geçiş ücretlerini ödemeden geçiş yaptığı tespit edilen yabancı plakalı araçlara uygulanan idari para cezaları için bu fıkrada belirlenen on beş günlük süre beklenmez. (Ek cümle:23/7/2020-7252/9 md.) Ancak, ödemesiz geçiş tarihini izleyen on beş gün içinde geçiş ücretinin ödenmesi halinde idari para cezası tahsil edilmez.” şeklindedir.
+Mahkememizce belirlenen mali müşavir bilirkişi tarafından sunulan 01/03/2022 tarihli raporda özetle; davacı şirket vekili tarafından dava dosyasına kazandırılan eklerin incelenmesinde; toplam 2 adet kayıttan, ... plakalı aracın 02.09.2020 tarihinde toplam (156,25+625,00)= 781,25.-TL tutarında ihlalli geçiş yaptığı, ihlalli geçiş yapıldığı tespit edilen araca ilişkin, Kamera kayıtlarından alınan fotoğraf görüntülerinden araca ait giriş ve çıkışını gösteren, plakaların okunaklı ve net olduğu, ... plakalı aracın 02.09.2020 tarihinde 2 adet ihlalli geçiş yaptığı, ihlalli geçiş ücretinin 156,25.-TL olduğu, ihlalli geçiş tarihinden itibaren 15 günlük süre içerisinde geçiş bedelleri ödenmediğinden, borcuna 4 katı ceza olan 625,00.-TL eklenerek toplam 781,25.-TL geçiş ücreti oluştuğunun tespit edildiği bildirilmiştir.
+Buna göre, davacı tarafın işlettiği köprü ve otoyoldan davalıya ait olan ... plaka sayılı aracın 02/09/2020 tarihinde saat 17:16:04'de 1. defa ihlalli geçiş yapması nedeniyle 38,35-TL geçiş ücreti ve 153,40-TL ceza tutarı ile ayrıca 02/09/2020 tarihinde saat 17:49:14'de 2. defa ihlalli geçiş yapması nedeniyle 117,90 TL geçiş ücreti ve 471,60-TL ceza tutarı olmak üzere toplam 781,25-TL alacak için ... ... Müdürlüğünün 2021/585 E. Sayılı dosyası ile icra takibi başlatıldığı, davalının itirazı üzerine takibin durmasına karar verilmiş ise de; alınan bilirkişi raporu, davacı tarafça ihlalli geçişe ilişkin olarak sunulan fotoğraflar ve olaya ilişkin kayıt ve belgeler incelendiğinde, davalı tarafça söz konusu ihlalli geçişler yapılmış olmasına rağmen yasal süre içinde ödeme yapılmadığı, bu nedenle davalı tarafın itirazının yukarıda belirtilen Yasa hükümlerine göre haksız olduğu sonuç ve kanaatine varılarak, davanın kabulüne karar verilip, aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan gerekçeler uyarınca;
+1-Davanın KABULÜ ile; davaya konu ... ... Müdürlüğünün 2021/585 E. Sayılı dosyası ile başlatılan icra takibine yönelik davalı tarafın itirazının iptali ile takibin aynı koşullarda DEVAMINA,
+2-Alacağın (781,25-TL) % 20'si oranında icra inkar tazminatının davalıdan alınarak davacı tarafa VERİLMESİNE,
+3-Alınması gereken 80,70-TL harçtan dava açılırken peşin olarak alınan 59,30-TL'nin mahsubu ile bakiye 21,40-TL harcın davalıdan alınarak HAZİNEYE GELİR KAYDINA,
+4-Davacı taraf kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT hükümlerine göre belirlenen 781,25-TL vekalet ücretinin davalıdan alınarak davacıya VERİLMESİNE,
+5-Davacı tarafça yapılan 667,50-TL yargılama giderinin davalıdan alınarak davacıya VERİLMESİNE,
+6-Taraflarca yatırılan gider avansından arta kalan kısmının karar kesinleştiğinde HMK 333. Maddesine uygun şekilde İADESİNE,
+7-Arabuluculuk Son Tutanağı, iş bu davada verilen karar ve tüm dosya kapsamı birlikte değerlendirilmek suretiyle; 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 7 ve 18/A-13 maddeleri ile bu Kanuna göre hazırlanan ve 02/06/2018 tarih ve 30439 sayılı Resmi Gazete'de yayınlanarak yürürlüğe giren Yönetmeliğin 26. maddesi hükümlerine göre; Bakanlık bütçesinden karşılanan/karşılanması gereken ve iki taraf ve iki saat üzerinden yapılan hesaba göre belirlenen toplam 1.320,00-TL arabuluculuk ücretinin (yargılama giderinin) davanın KABULÜNE karar verilmiş olması nedeniyle DAVALIDAN 6183 sayılı AATUHK hükümlerine göre tahsili ile hazineye gelir kaydına, bu amaçla işbu karar eklenmek suretiyle ilgili vergi dairesine yazı yazılmasına,
+Dair, davacı vekilinin yüzüne karşı davalı tarafın yokluğunda, dava konusu miktar itibariyle kesin olarak verilen karar açıkça okunup, usulen anlatıldı. 05/04/2022
+
+Katip ...
+E-imzalıdır
+
+Hakim ...
+E-imzalıdır
