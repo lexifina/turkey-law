@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/11474 E. , 2022/6855 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince başvurunun kabulüne dair karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 21/10/2020 tarih 2020/İHK-22023 sayılı itirazın kısmen kabulüne dair verilen kararın süresi içinde davacı vekili ile davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Davacı vekili; 17/08/2019 tarihinde, davalıca zorunlu mali mesuliyet sigortası ile sigortalı araç ile desteğin yolcu olduğu aracın karıştığı çift taraflı kazası sonucunda davacının eşi olan desteğin hayatını kaybettiğini belirterek fazlaya ilişkin hakları saklı kalması kaydıyla 100,00 TL destekten yoksun kalma tazminatının davalıdan temerrüt tarihinden itibaren yasal faiziyle birlikte tahsiline karar verilmesini talep etmiş; ıslahla talebini 204.261,00 TL olarak belirlemiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Uyuşmazlık Hakem Heyetince; başvuranın talebinin kabulüne, 204.261,00 TL destekten yoksun kalma tazminatının 30/12/2019 tarihinden itibaren işleyecek yasal faizle birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; karara karşı davalı vekili tarafından yapılan itiraz üzerine İtiraz Hakem Heyetince itirazın davacı lehine hükmedilen vekalet ücreti yönünden kısmen kabulüne karar verilmiş; bu karar davacı vekili ile davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre taraf vekillerinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda dökümü yazılı 26,30 TL kalan onama harcının temyiz eden davacıdan alınmasına, aşağıda dökümü yazılı 10.464,79 TL kalan onama harcının temyiz eden davalıdan alınmasına 05/04/2022 gününde oybirliğiyle karar verildi.
