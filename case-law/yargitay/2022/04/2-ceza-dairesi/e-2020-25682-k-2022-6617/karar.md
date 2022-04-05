@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2020/25682 E. , 2022/6617 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığının ihlali, mala zarar verme, hakaret, tehdit
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Sanık hakkında 5237 sayılı TCK'nın 106/1-2. cümle, 125/1, 116/1-4 ve 151/1. maddeleri uyarınca tehdit, hakaret, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından hükümler kurulduğu, bu tarihte sanığın üzerine atılı mala zarar verme suçunun uzlaşma kapsamında olmaması nedeniyle konut dokunulmazlığının ihlali suçu bakımından da uzlaşma hükümlerinin uygulanamayacağı, ancak hükümden sonra 02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik CMK’nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, CMK’nın 253/3. fıkrasında yer alan “etkin pişmanlık hükümlerine yer verilen suçlar” ibaresi madde metninden çıkarılmakla TCK’nın 151. maddesinde düzenlenen mala zarar verme suçunun da uzlaşma kapsamına alınmış olması nedeniyle CMK’nın 253/3. maddesinin 2. cümlesinde yer alan engelin ortadan kaldırıldığının anlaşılması karşısında atılı tüm suçlar yönünden usulüne uygun uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Kabule göre de;
+2-Daha önce hapis cezasına mahkum edilmemiş, adli sicil kaydına göre sadece adli para cezasından mahkumiyeti bulunan sanık hakkında tehdit suçundan hükmolunan otuz gün ve daha az süreli hapis cezasının TCK’nın 50/3. maddesi uyarınca aynı maddenin 1. fıkrasında yazılı seçenek yaptırımlardan birine çevrilmesi zorunluluğunun gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı isteme aykırı olarak BOZULMASINA, 05.04.2022 gününde oy birliğiyle karar verildi.
