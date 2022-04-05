@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2022/3279 E. , 2022/4478 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalılardan ... ile T. ... Bankası A.Ş. tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... 1. İcra Hukuk Mahkemesi'nin 11/11/2021 tarih ve 2021/426 E. 2021/651 K. sayılı kararına karşı birleşen dosya davacısı tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin 27/01/2022 tarih ve 2022/190 E. 2022/197 K. sayılı istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına ve ihalenin feshine ilişkin şikayetin kabulü ile 11.08.2021 tarihli dava konusu taşınmaza ilişkin ihalenin feshine karar verildiği, karara karşı hem birleşen dosya davacısının vekili hem de alacaklı banka tarafından temyiz yoluna başvurulduktan sonra, birleşen dosya davacı vekilinin 28/03/2022 havale tarihli dilekçesi ile davadan feragat ettiği ve vekaletnamesinde davadan feragate dair yetkisi olduğu anlaşıldığından, davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ:
+Birleşen dosya davacı vekilinin davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 05/04/2022 gününde oybirliğiyle karar verildi.
