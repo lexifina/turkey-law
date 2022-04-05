@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2022/3159 E. , 2022/4925 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+No : 2021/98-2021/368
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalı ... Elek. Ür. Tic. A.Ş. vekilleri tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Davacı Kurum, 04.12.2004 tarihinde meydana gelen iş kazası sonucu yaralanan sigortalıya bağlanan gelir ve masrafların rücuan tahsilini talep etmiştir. Mahkemece, bozma ilamına uyulmasına karar verilmesine rağmen bozma gereklerinin yerine getirilmediği anlaşılmaktadır.
+Dosya kapsamına göre, sigortalıya 15.07.2010 tarihinden itibaren yaşlılık aylığı bağlandığı, sigortalıya bağlanan iş göremezlik gelirine 506 sayılı Yasanın 92. maddesi uygulanarak gelirin yarıya düştüğü, bozma ilamı sonrası Kurumca, sigortalıya bağlanan gelirlerin 15.07.2010 tarihinde geçerli olan ilk peşin sermaye değerli miktarının bildirildiği, bilirkişi raporunda Kurumca bildirilen bu miktarın esas alınarak hesaplama yapıldığı, Mahkemece, 26.12.2004 gelire giriş tarihinde geçerli ilk peşin sermaye değerli gelirin tamamına kusur uygulanarak sonuca gidildiği anlaşılmaktadır.
+Önceki bozma ilamında da açıklandığı üzere, Kurumdan 26.12.2004 gelire giriş tarihinde 506 sayılı Yasa'nın 92. maddesi uyarınca yarıya indirilmiş hâli üzerinden hesaplanan ilk peşin sermaye değerli gelir miktarı ve sosyal yardım zammı tutarı sorulmalı, bildirilmemesi halinde bu tutarın miktarının belirlenmesi için bilirkişi raporu alınarak yöntemince hesaplanmalı, 506 sayılı Yasa'nın 92. maddesi uyarınca yarıya indirilmiş hâli üzerinden hesaplanan ilk peşin sermaye değerli gelir ve sosyal yardım zammı miktarına, 26.12.2004-15.07.2010 tarihleri arasında yapılan fiili ödeme miktarının yarısı da eklenmesi suretiyle bulunan gelir miktarına, Kurumca talep edilen geçici iş göremezlik ödemesi ve tedavi masrafları da eklenerek toplam kurum zararı hesaplanmalıdır. Hesaplanan kurum zararına %80 kusur uygulanarak davalı ... Elek. Ür. Tic. A.Ş.’nin sorumlu olduğu miktar bulunmalı, talepte dikkate alınarak hasıl olacak sonuca göre bir karar verilmelidir.
+Mahkemece, yukarıda yapılan açıklamalar ışığında bir karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davacı Kurum ve davalı ... Elek. Ür. Tic. A.Ş. vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Yukarıda açıklanan nedenlerle hükmünün BOZULMASINA, temyiz harcının istek halinde ilgiliye iadesine, 05.04.2022 gününde oy birliğiyle karar verildi.
