@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2021/12538 E. , 2022/5815 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Sahte fatura düzenleme, Defter, kayıt ve belgeleri gizleme
+HÜKÜMLER : Düşme, beraat
+
+1) Sanık ... hakkında defter, kayıt ve belgeleri gizleme suçundan verilen beraat hükmüne yönelik temyiz incelemesinde;
+Sanığa yüklenen “defter, kayıt ve belgeleri gizleme” suçunun kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanığın sorgusunun yapıldığı 30.10.2012 tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden yargılamaya devamla beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+2) Sanıklar ..., ... ve ... hakkında sahte fatura düzenleme suçundan kurulan hükümlere yönelik temyiz nedenlerinin incelenmesine gelince;
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; İstanbul Cumhuriyet Başsavcılığının 13.04.2012 tarih ve 2012/25927 Esas sayılı iddianamesi ile 213 sayılı VUK’nin 367. maddesine göre dava şartı olan mütalaa ve vergi suçu raporuna atıf yapılarak sanık ... ve ... hakkında “2007, 2008 ve 2009 takvim yıllarında sahte fatura kullanma”, sanık ... hakkında ise sadece “ 2009 takvim yılında sahte fatura kullanma” suçundan kamu davası açıldığı, "sahte fatura düzenleme" suçundan açılmış bir dava bulunmadığı gibi birbirinden ayrı ve bağımsız suçlar olan "sahte fatura düzenleme" ve "sahte fatura kullanma" suçlarının birbirine dönüşmeyeceği ve ayrıca sanık ... hakkında “2007 ve 2008 takvim yıllarında sahte fatura düzenleme” suçundan da açılmış bir dava bulunmadığı gözetilmeden, iddianame dışına çıkılarak açılmayan davalardan hükümler kurulması,
+
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükümlerin BOZULMASINA, 06.04.2022 tarihinde oy birliğiyle karar verildi
