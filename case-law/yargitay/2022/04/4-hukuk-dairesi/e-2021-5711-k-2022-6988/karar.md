@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2021/5711 E. , 2022/6988 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince başvurunun kısmen kabulüne dair karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 04/10/2018 tarih 2018/İHK-8230 sayılı itirazın reddine dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+
+Davacı vekili; müvekkiline ait davalı ... şirketine kasko sigorta poliçesi ile sigortalı aracın tek taraflı trafik kazasında hasarlandığını belirterek fazlaya ilişkin hakları saklı kalmak üzere 90.000,00 TL tazminatın ödeme tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili; başvuruya konu aracın rayiç bedelinin hesaplandığını ve davacı tarafın kusuru nedeniyle % 25 indirim yapılarak davacıya ödeme teklif edildiğini, ancak davacı tarafça teklifin kabul edilmediği belirterek başvurunun reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; başvurunun kısmen kabulü ile 70.000,00 TL tazminatın 09/03/2018 tarihinden itibaren işleyecek avans faiziyle birlikte davalı ... şirketinden tahsiline karar verilmiştir. Davalı vekili; davacı taraf araç sürücüsünün ağır kusuru nedeniyle kazanın meydana geldiğini, bu nedenle hesaplanan miktar üzerinden kusur indirimi yapılması gerektiğini ileri sürerek Uyuşmazlık Hakem Heyeti kararına itiraz etmiştir.
+Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince, davalı tarafın itirazının reddine karar verilmiştir. Davalı vekili; kusur indirimi yapılmadan karar verilmesinin hatalı olduğunu ve müvekkili şirket tarafından belirlenen teklif reddedildiğinden davalı aleyhine faiz, yargılama gideri ve vekâlet ücretine hükmedilmesinin hatalı olduğunu belirterek İtiraz Hakem Heyeti kararına karşı temyiz yoluna başvurmuştur.
+Dosya içerisindeki bilgi ve belgelere, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan İtiraz Hakem Heyeti kararının ONANMASINA ve aşağıda dökümü yazılı 3.585,70 TL kalan onama harcının temyiz eden davalıdan alınmasına 06/04/2022 gününde oybirliğiyle karar verildi.
