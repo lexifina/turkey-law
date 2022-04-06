@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/12941 E. , 2022/6937 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetinin 12/12/2020 tarih ve 2020/İHK-27795 sayılı itirazın kısmen kabulüne dair verilen kararının süresi içinde davacı vekili ile davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+K A R A R
+Davacı vekili, 10/10/2018 tarihinde davalıya zorunlu trafik sigorta poliçesi ile sigortalı davacının yolcu olarak bulunduğu aracın yapmış olduğu trafik kazasında müvekkilinin yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak üzere 4.750,00 TL bakiye sürekli iş göremezlik, 250,00 TL bakıcı gideri olmak üzere toplam 5.000,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile tahsilini talep etmiş, ıslahla toplam talebini 173.967,78 TL’ye yükseltmiştir.
+Davalı vekili; davanın reddini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; başvurunun kabulü ile 165.019,13 TL sürekli iş göremezlik ve 8.948,65 geçici iş göremezlik olmak üzere toplam 173.967,78 TL tazminatının 31/12/2019 tarihinden itibaren yasal faiz ile birlikte davalıdan tahsiline karar verilmiş; karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetince davalı vekilinin vekalet ücreti yönünden itirazının kabulü ve diğer itirazlarının reddine karar verilmiştir. Karar davacı vekili ile davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre taraflar vekillerinin temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan İtiraz Hakem Heyeti kararının ONANMASINA, aşağıda dökümü yazılı 8.913,00 TL kalan onama harcının temyiz eden davalıdan alınmasına ve aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacıdan alınmasına 06/04/2022 gününde oybirliğiyle karar verildi.
