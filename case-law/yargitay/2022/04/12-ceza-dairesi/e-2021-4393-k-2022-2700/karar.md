@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2021/4393 E. , 2022/2700 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK’nın 179/3-2, 53, 58/6-7. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 17/10/2019 tarihli ve 7188 sayılı Kanunun 24. maddesi yeniden düzenlenmiş olan "Basit Yargılama Usulü" başlıklı 251. maddenin 1. fıkrasında yer alan "Asliye Ceza Mahkemesince iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı 2 yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir." şeklindeki düzenlemeye göre basit yargılama usulünün uygulanıp uygulanmama takdirinin mahkemeye bırakıldığı, bozma üzerine incelenen kararda mahkemece basit yargılama usulünün uygulanmasına yer olmadığına ve genel hükümlere göre yargılamaya devam edilmesine karar verildiği anlaşılmakla yapılan incelemede;
+Dosya içeriğine göre, olay günü, gündüz vakti, 1,97 promil alkollü olan sanığın sevk ve idaresindeki otomobil ile meskun mahalde iki yönlü caddede seyir halindeyken olay mahalline geldiğinde direksiyon hakimiyetini kaybederek seyrine göre yolun sağında park halinde olan araca çarptığı, ardından yol kenarında yürüyen yaya Fatih Koç’a çarparak basit tıbbi müdahale ile giderilebilecek şekilde yaralanmasına neden olduğu, mağdurun sanıktan şikayetçi olmadığı olayda,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kararın usul ve yasaya aykırı olduğuna, hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmamasına, lehe hükümlerin uygulanmamasına, tekerrür hükümleri uygulanmasına yönelik temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 06.04.2022 tarihinde oybirliğiyle karar verildi.
