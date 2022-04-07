@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2021/23532 E. , 2022/7081 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi
+
+Taraflar arasındaki sigorta tahkim davasında İtiraz Hakem Heyetince verilen kararın davalı vekili tarafından süresi içinde temyizi istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Davacı vekili, davacıların desteğinin kaza tarihinde geçerli bir trafik sigortası bulunmayan aracın sürücüsü iken gerçekleşen kazada öldüğünü açıklayıp fazlaya dair hakları saklı kalmak kaydı ile her bir davacı için 100,00 TL’nin tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile talebini artırmıştır.
+Davalı vekili, talebin reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakemince, iddia, savunma ve toplanan kanıtlara göre; talebin kabulü ile davacı .... için 70.246,00 TL, davacı ... için 68.002,00 TL'nin tahsiline karar verilmiş, anılan karara karşı itiraz edilmesi üzerine İtiraz Hakem Heyetince davalı vekilinin itirazlarının reddine karar verilmiş, karar, davalı vekili tarafından temyiz edilmiştir.
+1-Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 19/06/2020 tarih, 2019/4-2019/1 sayılı kararı ile 5684 Sayılı Sigortacılık Kanunu’nun 30. maddesi ile kurulan sigorta tahkim komisyonu itiraz hakem heyetinin bölge adliye mahkemelerinin faaliyete başladığı 20/07/2016 tarihinden sonra itiraz üzerine verilen kararlarının temyiz kanun yoluna tabi olduğu kararlaştırıldığından, İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesinin 17/12/2019 tarih, 2019/261 esas, 2019/731 karar sayılı kararının kaldırılarak davalı vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik temyiz isteminin incelenmesi gerekmiştir.
+2-Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, vekalet ücretinin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesinin 17.12.2019 tarih, 2019/261 esas, 2019/731 karar sayılı kararının KALDIRILMASINA, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının reddi ile İtiraz Hakem Heyeti kararının ONANMASINA ve aşağıda dökümü yazılı 9.412.60 TL kalan onama harcının temyiz eden davalıdan alınmasına 07/04/2022 gününde oybirliğiyle karar verildi.
