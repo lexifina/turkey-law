@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2021/11758 E. , 2022/6702 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasında görülen 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu’nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtay’ca incelenmesi taraf vekillerince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dairemizce dava konusu taşınmazın değerlendirme tarihi olan 23.12.2016 tarihi itibariyle imar planı içerisinde olup olmadığı, imar planı içerisinde ise tarihi, ölçeği ve türü (1/1000, 1/5000, 1/25000, Uygulama, nazım...) araştırılarak 1/1000 ölçekli imar planı içerisinde olmadığının tespiti durumunda belediye veya mücavir alan sınırları dahilinde bulunup bulunmadığı, belediye hizmetlerinden yararlanıp yararlanmadığı ve etrafının meskun olup olmadığı diğer ölçekli plan dahilinde ise plandaki konumu, plan kapsamında alınma amacı, yerleşim yerine uzaklığı, şehrin gelişme istikametinde olup olmadığı hususları ilgili Belediye Başkanlığından sorulması hususunda geri çevrilmiş ise de, geri çevirme kararının gereği bölge adliye mahkemesince hatalı olarak yerine getirilmiştir. Şöyle ki;
+Dava konusu olan taşınmaz ... parsel sayılı taşınmaz iken mahkemece ... parsel sayılı taşınmazın belediye yazı cevabı dosyaya alınmıştır.
+Bu durumda dava konusu ... parsel sayılı taşınmazın değerlendirme tarihi olan 23.12.2016 tarihi itibariyle imar planı içerisinde olup olmadığı, imar planı içerisinde ise tarihi, ölçeği ve türü (1/1000, 1/5000, 1/25000, Uygulama, nazım...) araştırılarak 1/1000 ölçekli imar planı içerisinde olmadığının tespiti durumunda belediye veya mücavir alan sınırları dahilinde bulunup bulunmadığı, belediye hizmetlerinden yararlanıp yararlanmadığı ve etrafının meskun olup olmadığı diğer ölçekli plan dahilinde ise plandaki konumu, plan kapsamında alınma amacı, yerleşim yerine uzaklığı, şehrin gelişme istikametinde olup olmadığı hususları ilgili Belediye Başkanlığından istendikten,
+Sonra, gereğinin yerine getirilip getirilmediği mahkeme hakimince de kontrol edilip, birlikte gönderilmek üzere dosyanın mahkemesine 2. KEZ GERİ ÇEVRİLMESİNE, 07/04/2022 gününde oybirliğiyle karar verildi.
