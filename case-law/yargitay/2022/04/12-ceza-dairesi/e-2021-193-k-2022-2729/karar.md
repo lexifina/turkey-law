@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2021/193 E. , 2022/2729 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddine
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında, ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün "Yakalama veya tutuklama sonrası kyo veya beraat kararı verilmesi halinde tazminat" şeklinde yazılması mahallinde düzeltilebilir yazım yanlışı olarak kabul edilmiştir.
+5271 sayılı CMK'nın 141 ve devamı maddelerinde koruma tedbirleri nedeni ile tazminat davasının açılma koşulları ve süresi düzenlenmiş olup, anılan Kanunun 142/1. maddesinde karar veya hükümlerin kesinleştiğinin ilgilisine tebliğinden itibaren üç ay ve her halde hükümlerin kesinleşme tarihini izleyen bir yıl içinde tazminat isteminde bulunulabileceğinin hüküm altına alındığı, tazminat talebinin dayanağı olan Adana 8. Ağır Ceza Mahkemesinin 2008/4 Esas – 2008/214 sayılı kararıyla davacı hakkında verilen beraat kararının 29.12.2008 tarihinde kesinleştiği, haksız gözaltı ve tutuklama durumunda hak sahibinin tazminat hakkını düzenleyen 5271 Sayılı CMK' nın sürelere ilişkin 142. maddesinin “Karar veya hükümlerin kesinleştiğinin ilgilisine tebliğinden itibaren üç ay ve herhâlde karar veya hükümlerin kesinleşme tarihini izleyen bir yıl içinde tazminat isteminde bulunulabilir.” hükmünün getirdiği husus nazara alınarak mezkur davanın kesinleşme tarihini izleyen 1 yıldan sonra 25.03.2016 tarihinde açıldığı, böylelikle davanın süresinde açılmadığı anlaşılmakla, mahkemenin kabul ve takdirinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin verilen kararın usul ve yasaya aykırı olduğuna ilişkin tüm temyiz itirazlarının reddiyle hükmün isteme uygun olarak; ONANMASINA, 07.04.2022 tarihinde oy birliğiyle karar verildi.
