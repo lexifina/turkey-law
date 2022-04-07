@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2021/28023 E. , 2022/7239 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık, kendisine tebliğ edilen hükmü, 5320 sayılı Yasanın 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nun 310/1. maddesinde öngörülen bir haftalık süre geçtikten sonra temyiz etmiş ise de, Mahkeme tarafından temyiz süresinin 15 gün olduğu belirtilerek sanığın yanıltıldığı, bu nedenle, sanığın bu yanıltmadan yararlanarak hükmü süresinde temyiz ettiği kabul edilerek yapılan incelemede;
+Sanık hakkında tekerrüre esas alınan ilamda 5237 sayılı TCK’nun 58. maddesinin uygulanmış olması nedeniyle sanığın ikinci kez mükerrir sayılması gerekirken, ilk kez mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmesi aleyhte temyiz bulunmadığından bozma nedeni yapılmamıştır.
+KEMT varakasına göre, suça konu eşyanın gümrüklenmiş değeri 91.824,98 TL olup, suç tarihi itibarıyla fahiş değerde bulunması karşısında suç tarihinde yürürlükte olan ve sonradan yürürlüğe giren Yasa maddeleri ayrı ayrı uygulanıp sonuç cezalar karşılaştırılmış ise de, suça konu eşyanın fahiş değerde bulunduğu göz önünde bulundurulmadan lehe yasanın belirlendiği anlaşılmakla suça konu eşyanın fahiş değerde bulunduğu da nazara alınıp, suç tarihinde yürürlükte olan 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. maddesi ile 6545 ve 7242 sayılı Yasalar ile değiştirilen 5607 sayılı Yasanın 3/18-son. maddesinin yollamasıyla 3/5, 3/10, 3/22, 5/2. maddeleri somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanığın hukuki durumunun tayin ve takdiri gerekirken yazılı şekilde hüküm tesisi,
+Kabule göre de;
+1-Sanık hakkında 187 gün adli para cezası belirlenmesine rağmen TCK'nun 52/2. madde ve fıkrası gereğince takdir edilecek en az yirmi ve en fazla yüz Türk Lirası olan bir gün karşılığı miktar üzerinden gün adli para cezasının TL olarak tespit edilmemesi,
+2-Sanık hakkında takdiri indirim uygulama maddesinin 5237 sayılı TCK.nun 62/1. madde ve fıkrası yerine TCK'nun 62. maddesinin yazılması suretiyle CMK.nun 232/6. maddesine aykırı davranılması,
+3-Sanık hakkında hem adli para cezası, hem de hapis cezası verildiği ve adli para cezaları için TCK'nun 58. maddesine göre tekerrür hükümleri uygulanamayacağı halde tekerrür hükümleri uygulanmasına karar verilirken hiçbir ayrım yapmaksızın sanığın cezasının TCK'nun 58. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, sanığın kazanılmış hakkının CMUK 326/Son maddesi uyarınca saklı tutulmasına, 07/04/2022 tarihinde oy birliğiyle karar verildi.
