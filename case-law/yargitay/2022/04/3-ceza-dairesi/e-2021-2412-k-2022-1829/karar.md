@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2021/2412 E. , 2022/1829 K.
+
+"İçtihat Metni"İlk Derece Mahkemesi : Mardin 2. Ağır Ceza Mahkemesinin 25.10.2019 tarih ve 2018/340 - 2019/457 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Sanıklar ... ve ... müdafilerinin duruşmalı inceleme taleplerinin İlk Derece Mahkemesinde, silahların eşitliği ve çelişmeli yargılama ilkesi doğrultusunda, savunmaya yeterli imkanın sağlanması ve bu hakkın etkin şekilde kullandırılmış olması, istinaf ve temyiz denetiminde sınırsız şekilde yazılı savunma imkanının kullanılabilme olanağının bulunması karşısında savunma hakkının kısıtlanması söz konusu olmadığından 01.02.2018 tarihli ve 7079 sayılı Kanunun 94. maddesi ile değişik CMK’nın 299/1. maddesi uyarınca takdiren REDDİNE,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+I- Sanıklar ..., ..., ..., ... hakkında kurulan mahkumiyet hükümleri yönünden:
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanıklar müdafiilerinin temyiz dilekçelerinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davalarının esastan reddiyle hükümlerin ONANMASINA,
+II- Sanık ... hakkında kurulan mahkumiyet hükmü yönünden:
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu anlaşılmakla yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Anayasanın 138/1. maddesi hükmü, TCK'nın 61. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle 3/1. maddesinde düzenlenen orantılılık ilkesi çerçevesinde; suçun işleniş biçimi bağlamında sanığın örgütteki konumu, kaldığı süre, faaliyetlerinin önem ve yoğunluğu, meydana getirdiği tehlike ile sanığın kasta dayalı kusurunun ağırlığı göz önünde bulundurularak dosya kapsamına ve hakkaniyete uygun adil bir cezaya hükmedilmesi gerekirken teşdidin derecesinde yanılgıya düşülerek yetersiz gerekçe ile fazla ceza tayin edilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle BOZULMASINA, müsnet suçun niteliğine, mevcut delil durumuna, ve tutuklulukta geçen süreye nazaran sanığın tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi
+uyarınca dosyanın Mardin 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Diyarbakır Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE 07.04.2022 tarihinde oybirliğiyle karar verildi.
