@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2020/24897 E. , 2022/6883 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanık ... hakkında kamu malına zarar verme suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+2-Sanık ... hakkında kamu malına zarar verme suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Sanık hakkında tekerrüre esas alınan Çardak Sulh Ceza Mahkemesi'nin 2012/63 esas, 2013/114 karar sayılı ilamı ile kısa süreli hapis cezasının TCK'nın 50/1-f maddesi uyarınca 6 ay süreyle kamuya yararlı işte çalışma seçenek yaptırımına çevrildiği, 5237 sayılı TCK'nın 58/2-a-b maddelerine göre sadece hapis veya adli para cezalarının tekerrüre esas alınabileceği ve TCK'nın 50/5. maddesi uyarınca da uygulamada asıl mahkumiyetin bu madde hükümlerine göre çevrilen adli para cezası veya tedbir olduğunun belirtildiği, bu itibarla söz konusu seçenek yaptırımdan ibaret mahkumiyet hükmünün tekerrüre esas alınamayacağının gözetilmemesi,
+
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenden 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak sanığın adli sicil kaydında başka tekerrüre esas mahkumiyet hükmü bulunduğu anlaşılmakla, bu husus yeniden yargılamayı gerektirmediğinden CMUK’un 322. maddesi gereğince, hükümden sanık hakkında TCK'nın 58. maddesinin uygulanmasına ilişkin paragrafların çıkartılarak yerine “Sanık hakkında Çanakkale 2. Asliye Ceza Mahkemesinin 2012/279 Esas - 2013/30 Karar sayılı ilamı ile verilen mahkumiyetinin tekerrüre esas alınmasına, sanık hakkında hükmolunan cezanın 5237 sayılı TCK'nın 58. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına” paragrafının eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, ancak koşullu salıvermeye eklenecek sürenin CMK'nın 326/son maddesi uyarınca aleyhe temyiz olmaması sebebiyle mahkemenin tekerürre esas aldığı Çardak Sulh Ceza Mahkemesi'nin 2012/63 esas, 2013/114 karar sayılı ilamındaki cezadan daha ağır olamayacağının gözetilmesine, 07/04/2022 gününde oybirliğiyle karar verildi.
