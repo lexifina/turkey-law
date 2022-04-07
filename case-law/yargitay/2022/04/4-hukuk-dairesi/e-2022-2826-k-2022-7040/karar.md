@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/2826 E. , 2022/7040 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının yapılan yargılaması sonunda; Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince verilen 31/12/2021- 2021/İHK-45547 sayılı kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+5684 sayılı Sigortacılık Kanunu'nun uyuşmazlık tarihinde yürürlükte bulunan 6456 sayılı Kanun'la değiştirilen 30. maddesinin 12. fıkrasında; 5.000,00 TL'nin altındaki uyuşmazlıklar hakkında verilen hakem kararlarının kesin olduğu; 5.000,00 TL ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı kararın Komisyonca ilgiliye bildiriminden itibaren on gün içinde bir defaya mahsus olmak üzere Komisyon nezdinde itiraz edilebileceği; 40.000,00 TL'nin üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebileceği belirtilmiştir.
+Somut olayda; davacı, ıslahla 22.751,00 TL tazminatın davalıdan tahsilini istemiş ve Uyuşmazlık Hakem Heyeti tarafından bu miktar hüküm altına alınmış; karara karşı davalı vekilinin yaptığı itiraz üzerine İtiraz Hakem Heyeti tarafından, itirazın kabulüyle; kararın kaldırılmasına 943,00 TL geçici ... göremezlik tazminatının kabulüne karar verilmiş; bu karara karşı davacı vekili temyiz yoluna başvurmuştur.
+Davacı lehine hükmedilen tazminata ilişkin karar, anılan yasanın yürürlüğünden sonra verildiğinden, miktar itibariyle davalı yönünden kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01/06/1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtayca da temyiz isteminin reddine karar verilebileceğinden, davacı vekilinin temyiz dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle, davacı vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına ilişkin temyiz dilekçesinin REDDİNE; dosyanın, hakem kararının saklanması kararını veren ... 8. Asliye Ticaret Mahkemesine GÖNDERİLMESİNE; 07/04/2022 gününde oybirliğiyle karar verildi.
