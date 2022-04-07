@@ -1,0 +1,19 @@
+11. Ceza Dairesi 2017/16351 E. , 2022/6089 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜMLER : Mahkumiyet
+
+Sanık hakkında “2011, 2012 ve 2013 takvim yıllarında sahte fatura düzenleme” suçlarından açılan kamu davasında; sanığın savunmasında, aradan uzun zaman geçmesi nedeniyle ismini hatırlayamadığı kişiye vekalet verdiğini, vermiş olduğu vekalet ile adına şirket kurulmuş olabileceğini, sahte fatura düzenlemediğini beyan etmesi karşısında, maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+1) Sahte olarak düzenlendiği iddia olunan faturaların, bu faturaları kullanan mükelleflerden veya bu mükellefler ile sanığın bağlı bulunduğu vergi dairelerinden sorulmak suretiyle, getirtilip sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını söylemesi hâlinde; temin edilecek yazı ve imza örnekleri ile faturalardaki yazı ve imzaların sanığa ait olup olmadığı hususunda bilirkişi incelemesi yaptırılması,
+2) Faturalardaki yazı ve imzaların sanığa ait olmadığının anlaşılması veya faturaların asıllarının temin edilememesi hâlinde ise;
+a) Mükellefiyetin tesisine ve işletmenin faaliyetine ilişkin vergi dairesi ve ilgili kurumlara sunulan tüm belge asılları ile düzenlenen yoklama fişleri, tebliğ alındı belgeleri, işletme adına basılan faturaların teslimine ilişkin bilgi formları asıllarının getirtilmesi; gerekirse belgelerdeki yazı ve imzaların sanığa aidiyetinin araştırılması,
+b) Mükellefiyetin tesisine ve işletmenin faaliyetine ilişkin vekaletname ile işlem yapılıp yapılmadığı, beyannamelerin kim tarafından verildiğinin araştırılması, vekaletname ile işlem yapıldığı ve beyannamelerin muhasebecı tarafından verildiğinin anlaşılması hâlinde; söz konusu kişilerin açık kimlik ve adres bilgilerinin tespiti ile duruşmaya tanık sıfatıyla çağrılarak CMK’nin 46 ve 48. maddeleri uyarınca çekinme hakları hatırlatıldıktan sonra sanığı tanıyıp tanımadıkları, kimin talimatı ile işlem yaptıklarının sorulması,
+c) Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorulması, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+d) Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması, dava açılmış ise dosyalarının getirtilip incelenerek ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+e) Faturaları kullanan şirket yetkilileri veya kişilerin tanık sıfatıyla duruşmaya çağrılarak CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatıldıktan sonra sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıkları, sanığı tanıyıp tanımadıkları ve faturaların düzenlenmesi konusunda sanığın bir iştiraki bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükümleri kurulması,
+3) Kabule göre de;
+a) 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+b) Tekerrüre esas alınan ilama konu TCK'nin 141/1 maddesindeki hırsızlık suçunun 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. maddesine göre uzlaşma kapsamına alındığı anlaşılmakla; bu suç yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılıp tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 07.04.2022 tarihinde Başkan Vekili ...’ın değişik gerekçesi ve oy birliğiyle karar verildi.
