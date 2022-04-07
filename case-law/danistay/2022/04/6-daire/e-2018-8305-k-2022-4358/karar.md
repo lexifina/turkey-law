@@ -1,0 +1,54 @@
+Danıştay 6. Daire Başkanlığı 2018/8305 E. , 2022/4358 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2018/8305
+Karar No : 2022/4358
+
+TEMYİZ EDEN (DAVALILAR) : 1- … Büyükşehir Belediye Başkanlığı
+VEKİLİ : Av. …
+2- … Belediye Başkanlığı
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVACI) : … Otom. San. Tic. Ltd. Şti.
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Konya İli, Selçuklu İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazı kapsayan alanda Konya Büyükşehir Meclisi'nin … tarih ve … sayılı kararı ile onaylanan 1/1000 ölçekli ugulama imar planı tadilatının iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; dava dosyasındaki mevcut bilgi ve belgeler ile mahallinde yaptırılan keşif ve bilirkişi incelemesi neticesinde hazırlanan bilirkişi raporunun birlikte değerlendirilmesinden, 1/1000 ölçekli uygulama imar planı tadilatı ile belediye hizmet alanı işlevine ayrılan dava konusu taşınmazda hangi kullanımların olacağının belirtilmemesi ve söz konusu alanın içeriğinin doldurulmaması nedeniyle dava konusu işlemin plan yapım yöntem ve tekniklerine uygun olmadığı sonucuna varılarak iptaline karar verilmiştir.
+Bölge İdare Mahkemesi İdari Dava Dairesi kararının özeti: Davacının feragat beyanıyla ilgili olarak, davaya konu işlemin imar planı işlemi olduğu, imar planına karşı açılan davaların objektif dava niteliğinin bulunduğu ve mahkemece yürütmeyi durdurma veya iptal kararı ile hukuka aykırılığı ortaya konulduktan sonra kamusal vasfı ağır basan imar planına yönelik iptal davalarında feragat isteminin kamu yararı ölçütü kullanılarak değerlendirilmesi gerektiği, Mahkemece iptal kararı verildikten sonra yapılan feragat isteminin yerinde görülmediği belirtilerek dava konusu işlemin iptali yolundaki ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENLERİN İDDİALARI :
+… Büyükşehir Belediye Başkanlığı tarafından, yasal şekle uygun olarak yapılan feragat isteminin kabul edilmemesinin hukuka aykırı olduğu öne sürülerek kararın bozulması gerektiği ileri sürülmektedir.
+Selçuklu Belediye Başkanlığı tarafından, yasal şekle uygun olarak yapılan feragat isteminin kabul edilmemesinin hukuka aykırı olduğu öne sürülerek kararın bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ …'IN DÜŞÜNCESİ : Temyiz isteminin reddi ile Bölge İdare Mahkemesi İdari Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY : Davacı tarafından, Konya İli, Selçuklu İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazı kapsayan alanda Konya Büyükşehir Meclisi'nin … tarih ve … sayılı kararı ile onaylanan 1/1000 ölçekli ugulama imar planı tadilatının iptali istenimiyle bakılan dava açılmıştır.
+
+İLGİLİ MEVZUAT:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 31. maddesinde, idari davalarda feragat istemleri üzerine Hukuk Usulü Muhakemeleri Kanunu hükümlerinin uygulanacağı hükme bağlamıştır. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 307. maddesinde; "(1) Feragat, davacının, talep sonucundan kısmen veya tamamen vazgeçmesidir.", 309. maddesinde; "(1) Feragat ve kabul, dilekçeyle veya yargılama sırasında sözlü olarak yapılır. (2) Feragat ve kabulün hüküm ifade etmesi, karşı tarafın ve mahkemenin muvafakatine bağlı değildir. (3) Kısmen feragat veya kabulde, feragat edilen veya kabul edilen kısmın, dilekçede yahut tutanakta açıkça gösterilmesi gerekir. (4) Feragat ve kabul, kayıtsız ve şartsız olmalıdır.", 310. maddesinde; "(1) Feragat ve kabul, hüküm kesinleşinceye kadar her zaman yapılabilir. (2) (Ek:22/7/2020-7251/29 md.) Feragat veya kabul, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesi veya bölge adliye mahkemesince feragat veya kabul doğrultusunda ek karar verilir. (3) (Ek:22/7/2020-7251/29 md.) Feragat veya kabul, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir.", 311. maddesinde; "(1) Feragat ve kabul, kesin hüküm gibi hukuki sonuç doğurur. İrade bozukluğu hâllerinde, feragat ve kabulün iptali istenebilir.", 312. maddesinde; (1) Feragat veya kabul beyanında bulunan taraf, davada aleyhine hüküm verilmiş gibi yargılama giderlerini ödemeye mahkûm edilir. Feragat ve kabul, talep sonucunun sadece bir kısmına ilişkin ise yargılama giderlerine mahkûmiyet, ona göre belirlenir." hükümlerine yer verilmiştir.
+
+HUKUKİ DEĞERLENDİRME:
+Dosyanın incelenmesinden, İdare Mahkemesi kararına karşı istinaf kanun yoluna başvurulmasından sonra davacının 14/06/2017 tarihinde Mahkeme kayıtlarına giren dilekçesinde davadan feragat beyanında bulunulduğu anlaşılmıştır.
+Uyuşmazlık, iptal davalarının objektif niteliği dikkate alındığında, bu davalarda 6100 sayılı Hukuk Muhakemeleri Kanunu'nun feragate ilişkin hükümlerinin nasıl yorumlanması gerektiği noktasında toplanmaktadır.
+Hak arama hürriyeti, dava açma hakkı nasıl evrensel temel hak ve hürriyetlerdense, bu hakkın kullanılması, kullanılmaması veya önce kullanıp sonra vazgeçilmesi de kişinin doğal temel haklarındandır. İptal davaları da tam yargı davaları gibi kişinin üzerinde serbestçe tasarruf edebileceği nitelikteki haklarındandır.
+Buna göre, bu hakkın kullanımı tek taraflı irade beyanı ile yapılıp tamamlandığına, ayrıca mahkemenin veya davalının kabulüne de gerek bulunmadığına göre, feragat beyanından sonra davaya bakmakta olan mahkemece bu beyanın sadece gerçekten feragat anlamında olduğu ve kanunen belirlenen şekilde yapılıp yapılmadığının saptanmasıyla yetinilmesi ve bu saptamadan sonra feragat nedeniyle uyuşmazlığın sona erdiğine ilişkin hüküm kurulması zorunludur.
+Nitekim, yukarıda metinlerine yer verilen hükümlerde, feragat ve kabulün karşı tarafın ve mahkemenin muvafakatine bağlı olmadığı, hüküm kesinleşinceye kadar her zaman yapılabileceği ve kesin hüküm gibi hukuki sonuç doğuracağı, hiçbir yoruma ihtiyaç bırakmayacak açıklıkta ifade edilmiştir.
+Öte yandan, iptal davalarının objektif dava türü olması, bir kişinin açtığı iptal davasından feragat etme hakkını ortadan kaldıran bir özellik değildir. Çünkü o işlemden etkilenen herkesin dava açabilmesi mümkün olup, başkalarının açmadığı davalar nedeniyle dava açan kişinin doğal ve yasal bir hakkının yorum yoluyla hukuken elinden alınma olanağı bulunmamaktadır. Aksi halde objektif nitelikteki iptal davası açıldıktan sonra feragat hakkının tanınmaması, mahkemelere adeta kamu savcılığı görevi verilmesi sonucunu doğurur. Oysaki Anayasa'da ve yasalarımızda mahkemelere böyle bir görev verilmemiştir.
+Nitekim, Danıştay İdari Dava Daireleri Kurulunun 19/02/2020 tarihli, E:2019/3471, K:2020/404 sayılı ve 27/02/2020 tarihli, E:2019/2396, K:2020/526 sayılı kararları da bu yöndedir.
+Bu durumda, davadan feragatin idari yargıda görülen bütün davalarda uygulanabilmesinin mümkün olması, bu hakkın yorum yoluyla kısıtlanma olanağının bulunmaması, davacının yasal şekle ve esasa uygun olarak davasından feragat etmiş olması karşısında, davacının davadan feragat isteminin reddi ile istinaf başvurusunun reddi yolundaki temyize konu Bölge İdare Mahkemesi İdari Dava Dairesi kararında isabet görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. 2577 sayılı Kanunun 49. maddesine uygun bulunan davalıların temyiz isteminin kabulüne,
+2. Temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın anılan Bölge İdare Mahkemesi İdari Dava Dairesine gönderilmesine, 07/04/2022 tarihinde, kesin olarak, oybirliğiyle karar verildi.
