@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2021/27859 E. , 2022/7238 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : 5271 sayılı CMK'nın 280/1-a maddesi uyarınca ... Asliye Ceza Mahkemesi'nin 2016/421 (E) ve 2018/583 (K) sayılı 12/07/2018 tarihli hükmünün kaldırılmasına, sanık hakkında beraat, müsadere kararı verilmek suretiyle Düzeltilerek İstinaf Başvurusunun Esastan Reddine
+
+Bölge Adliye mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı CMK'nun 288 ve 294. maddelerinde yer alan düzenlemeler nazara alınıp aynı Yasanın 289. maddesinde sayılan kesin hukuka aykırılık halleri ile katılan Gümrük İdaresi vekilinin temyiz dilekçesinde belirttiği nedenler de gözetilerek yapılan değerlendirmede, Bölge Adliye Mahkemesi tarafından gerçekleştirilen inceleme neticesinde vaki istinaf başvurusunun kabulü ile hükmün kaldırılarak sanığın müsnet suçtan beraatine dair kurulan hükmün katılan Gümrük İdaresi vekilinin temyizi üzerine yapılan incelemesinde;
+Sanığa ait ticari iş yerinde bulunan 32 şişeden ibaret kaçak içki her ne kadar usulüne uygun arama kararı olmadan ele geçirilmiş ise de, sanığın istikrarlı beyanlarına istinaden içkili restaurant niteliğinde olduğu anlaşılan ticari iş yerinde ele geçen kaçak içkilerin bizzat sanık tarafından satın alındığının ikrar edildiği ve ticari iş yerinde satışa da arz edildiği anlaşılmakla sanığın müsnet suçtan mahkumiyeti yerine yetersiz ve yasal olmayan gerekçeyle arama kararının usulsüzlüğüne dayanılarak yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5271 sayılı CMK'nun 302/2. maddesi gereğince BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın ... Bölge Adliye Mahkemesi 15. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 07/04/2022 tarihinde oy birliğiyle karar verildi.
