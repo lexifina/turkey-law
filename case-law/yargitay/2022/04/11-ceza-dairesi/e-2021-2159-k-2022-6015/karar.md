@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/2159 E. , 2022/6015 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Yasal defterlere kaydı gereken hesap ve işlemleri, vergi matrahının azalması sonucunu doğuracak şekilde tamamen veya kısmen başka defter, belge veya diğer kayıt ortamlarına kaydetmek
+
+1- Sanık ... hakkında kurulan hüküm yönünden yapılan temyiz incelemesinde;
+a) 213 sayılı Kanun'da 01.01.1999 tarihinde yürürlüğe giren 4369 sayılı Kanun ile yapılan değişiklikle 359. maddedeki suçlar yönünden genel olarak vergi ziyaı (kaybı) suçun unsuru olmaktan çıkarılmış, ancak anılan Kanun maddesinde (359/a-1) düzenlenen “defterlere kaydı gereken hesap ve işlemleri vergi matrahının azalması sonucunu doğuracak şekilde tamamen veya kısmen başka defter, belge veya diğer kayıt ortamlarına kaydetmek” suçu yönünden eylemin “vergi matrahının azalması sonucunu doğurması” şartı muhafaza edilmiştir. Suçun oluşması için, tutulması gereken yasal defter ve belgelerin varlığının, noter tasdik kayıtları veya başka şekilde sabit olması ile birlikte, hesap ve işlemlerin vergi matrahının azalması sonucunu doğuracak şekilde tamamen veya kısmen başka ortamlarda da tutulmasının gerektiği, bu kapsamda tutulması zorunlu olan yasal defter ve kayıtlar ile suça konu defter ve kayıtların, konusunda uzman bilirkişi heyetine incelettirilerek vergi matrahının azaltılmasına sebebiyet verilip verilmediğinin tespitinden sonra sanığın hukuki durumunun takdir ve tayini gerekirken, eksik araştırma, inceleme ve yetersiz gerekçe ile mahkumiyet kararı verilmesi yasaya aykırı,
+b)Kabule göre de ;5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+2- Sanık ... hakkında kurulan hüküm yönünden yapılan temyiz incelemesinde;
+Sanığın UYAP aracılığıyla MERNİS üzerinden ulaşılan nüfus kaydına göre hükümden sonra 06.09.2019 tarihinde öldüğü belirlendiğinden, bu durumun kesin olarak tespiti halinde 5237 sayılı TCK’nin 64/1 ve 5271 sayılı CMK’nin 223/8. maddeleri uyarınca kamu davasının düşmesine karar verilmesinde zorunluluk bulunması,
+
+Bozmayı gerektirmiş, sanıklar müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 07.04.2022 tarihinde oy birliği ile karar verildi.
