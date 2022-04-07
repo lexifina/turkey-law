@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2021/3326 E. , 2022/7134 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından süresi içinde temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacılar vekili; müvekkillerinin davalı banka nezdinde kredi müşterisi olan.....'ün yasal mirasçıları olduğunu, davalının miras bırakan ile konut kredisi sözleşmesinin yapıldığı, ayrıca banka tarafından yapılan teklif ile 18/01/2011 tarih 371021 başvuru numaralı ve 21/01/2011 tarihli azalan teminatlı hayat sigortası imza edildiği, ......'ün 15/11/2011 tarihinde vefat ettiğini belirterek davanın kabulü ile dava konusu edilen 45.000,00 TL vefat tazminatının vefatın meydana geldiği 15/11/2011 tarihinden itibaren işleyecek ticari faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı ... Emeklilik A.Ş. vekili; sigortalı murisin hayat sigortaları genel şartları uyarınca beyan yükümlülüğüne aykırı davrandığını, sözleşmeden kaynaklı bir yükümlülüğün sigortalı tarafından ihlali nedeniyle müvekkil şirketin tazminat ödeme yükümlülüğü ortadan kalktığını belirterek davanın reddini savunmuştur.
+Davalı ...Ş. vekili; acenteye karşı doğrudan dava açılamayacağını, ancak müvekkile izafeten dava açılabileceğini belirterek davanın reddini savunmuştur. Mahkemece bozmaya uyularak yapılan yargılama sonunda, Davalı ... Bank A.Ş nin acente sıfatıyla akdettiği sözleşmeden doğan uyuşmazlıklardan dolayı doğrudan husumet yöneltilemeyeceğinden ,bu davalı yönünden pasif husumet nedeni ile HMK 114/1-d mad uyarınca davanın usulden reddine, davalı ...yönünden, davacının beyan yükümlülüğüne aykırı davrandığının anlaşılması ve vefat nedeni ile hastalığı arasında illiyet bağı düzenlenmiş olduğu anlaşıldığından bu davalı yönünden davanın esastan reddine ,karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve kararda yazılan diğer gerekçelere göre davacı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA, aşağıda dökümü yazılı 26.30TL kalan Onama harcının temyiz eden davacıdan alınmasına 07.04.2022 gününde oybirliğiyle karar verildi.
