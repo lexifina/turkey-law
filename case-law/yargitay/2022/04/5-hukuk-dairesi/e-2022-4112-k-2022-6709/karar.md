@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2022/4112 E. , 2022/6709 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+- K A R A R -
+
+Dava, zayi belgesi verilmesi istemine ilişkindir.
+Rize 3. Asliye Hukuk Mahkemesi’nce zayi belgesi istemine ilişkin uyuşmazlık hakkında; 6100 sayılı Kanun’un 382/2-e maddesinde sayılmamakla birlikte, Kanun’un 382/1. maddesinde sayılan ölçütlere göre çekişmesiz yargı işi niteliğinde olup, 6100 sayılı HMK'nın 383. maddesi gereğince de fatura ve sair belgeler için zayi belgesi verilmesi hususunda hangi mahkemenin görevli olduğuna ilişkin özel bir düzenleme bulunmadığı, ancak HMK'nın 383. maddesinde çekişmesiz yargı işleri ile ilgili olarak aksine bir düzenleme bulunmadığı sürece Sulh Hukuk Mahkemelerinin görevli olacağının öngörüldüğü anlaşılmakla, uyuşmazlığın Sulh Hukuk Mahkemesi’nce görülüp sonuçlandırılması gerektiğinden davanın dava şartı noksanlığı nedeniyle usulden reddine, dosyanın talep halinde görevli mahkemeye tevdiine dair hüküm kurulmuştur.
+Rize 2. Sulh Hukuk Mahkemesi’nce ticari işletmenin faturaları, fatura koçanları, vergiye esas belgeleri, sipariş fişleri, yazar kasa, pos cihazı, irsaliyeler, tahsilat makbuzları, vs her türlü belge ve evraklarına ilişkin olarak zayi belgesi verilmesinin istendiği, TTK'nın 4 ve 5. maddelerine göre ticari nitelikteki çekişmesiz yargı işlerinde ticaret mahkemelerinin görevli olduğu, müstakil ticaret mahkemesi olmayan yerlerde ise Asliye Hukuk Mahkemesince Ticaret Mahkemesi sıfatıyla davaya bakılacağı, ticari dava ve ticaretteki yargı işlerinde asıl görevli mahkemenin Asliye Ticaret Mahkemesi ve/veya Asliye Hukuk Mahkemesi olduğu nazara alınarak davanın görevsizlik nedeniyle usulden reddine dair karar verilmiştir.
+HMK’nın 22/2. maddesinde “İki mahkemenin aynı dava hakkında göreve veya yetkiye ilişkin olarak verdikleri kararlar kanun yoluna başvurulmaksızın kesinleştiği takdirde, görevli veya yetkili mahkeme, ilgisine göre bölge adliye mahkemesince veya Yargıtayca belirlenir.” hükmüne yer verilmiştir.
+Rize 2. Sulh Hukuk Mahkemesi tarafından Dairemize gönderilen 07/04/2022 tarihli yazıda; dosyanın Trabzon Bölge Adliye Mahkemesi’ne gönderilmesi gerekirken sehven Dairemize gönderildiği anlaşıldığından, dosyasın işlemsiz olarak iadesi talep edilmiştir.
+Bu itibarla; uyuşmazlığın çözümü için dosyanın sehven Dairemize gönderildiği anlaşılmakla, dosyanın işlemsiz olarak MAHALLİNE İADESİNE, 08/04/2022 gününde oybirliğiyle karar verildi.
