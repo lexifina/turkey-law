@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2022/3496 E. , 2022/4687 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İstanbul 25. İcra Hukuk Mahkemesi'nin 17/10/2022 tarih ve 2020/734 E 2020/1050 K. sayılı kararına karşı davacı tarafından istinaf yoluna başvurulduğu, İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nin 29/12/ 2021 tarih ve 2021/1309 E. 2021/3639 K. sayılı istinaf başvurusunun reddine, resen yapılan inceleme sonunda HMK'nun 353/1-b.2 maddesi gereğince ilk derece mahkemesi kararının kaldırılmasına, yeniden esas hakkında aktif husumet ehliyeti (taraf sıfatı) bulunmayan şikayetçinin açtığı davanın dava şartı yokluğundan usulden reddine dair verilen karara karşı davacı tarafından temyiz yoluna başvurulduktan sonra, aynı vekilin 01/04/2022 tarihli dilekçesi ile davadan ve temyiz isteminden feragat ettiği tespit edilmiştir.
+HGK'nun 20/09/1995 tarih ve 1995/12-661 E.-1995/763 K. sayılı kararında da benimsendiği üzere davadan ve temyiz isteminden feragat edilen durumlarda öncelikle davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ: Davacı vekilinin davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 08/04/2022 gününde oybirliğiyle karar verildi.
