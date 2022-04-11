@@ -1,0 +1,19 @@
+12. Ceza Dairesi 2020/11951 E. , 2022/2797 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının davasının kısmen kabulüyle; 828,84 TL maddi, 1.000,00 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Davalı vekilinin temyiz isteminin incelenmesinde;
+Karar tarihi itibariyle temyiz kesinlik sınırının 2.190 TL olduğu ve tehdide azmettirme, iş ve çalışma hürriyetinin ihlaline azmettirme, tefecilik suçlarından 09.12.2006 - 09.02.2007 tarihleri arasında 62 gün gözaltında ve tutuklu kalan davacı lehine hükmedilen tazminat miktarının 1828,84 TL olması nedeniyle hükmün davalı açısından kesin olduğu görülmekle;
+Davalı vekilinin temyizinin katılma yolu ile yapılmadığı dikkate alınarak, 6100 sayılı HMK’nın geçici 3. maddesi uyarınca halen uygulanmakta olan ve 21.07.2004 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 2. maddesi ile değişik HUMK’un 427. ve ek 4. maddelerindeki temyiz sınırı ve hükmolunan tazminat miktarına göre hükmün kesin olması nedeniyle davalı vekilinin temyiz isteminin 1086 sayılı HUMK’un 432. maddesi gereğince isteme aykırı olarak REDDİNE,
+2- Davacı vekilinin temyiz isteminin incelenmesinde;
+Tazminat talebinin dayanağı olan Bafra 1. Asliye Ceza Mahkemesi'nin 2007/12 Esas - 2015/669 Karar sayılı ceza dosyası kapsamında, davacının tehdide azmettirme, iş ve çalışma hürriyetinin ihlaline azmettirme, tefecilik suçlarından 09.12.2006 - 09.02.2007 tarihleri arasında 62 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 01.12.2015 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 1.500,00 TL maddi, 40.000,00 TL manevi tazminatın gözaltı tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 828,84 TL maddi, 1.000,00 TL manevi tazminatın gözaltı tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedildiği görülmekle;
+
+Maddi tazminatın, davacının tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanan "800,46" TL yerine, bu miktarın üstünde kalacak şekilde "828,84" TL olarak tayin edilmesi suretiyle, davacı lehine fazla maddi tazminata hükmolunması aleyhe temyiz olmadığından bozma nedeni yapılmamış olup,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre;
+1-Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun, makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda eksik manevi tazminata hükmolunması,
+2- Yargılama sırasında kendisini vekil ile temsil ettiren davacı lehine Avukatlık Asgari Ücret Tarifesi uyarınca 3.600 TL maktu vekalet ücretine hükmedilmesi gerekirken, 2.600 TL vekalet ücretine hükmedilmesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 11.04.2022 tarihinde oybirliğiyle karar verildi.
