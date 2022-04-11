@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2020/12241 E. , 2022/2754 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 150,00 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan İstanbul Anadolu Cumhuriyet Başsavcılığının 2016/14807 sayılı soruşturma dosyası kapsamında, davacının 2911 Sayılı Yasaya aykırılık suçundan 28.01.2016 - 29.01.2016 tarihleri arasında 1 gün gözaltında kaldığı, yapılan soruşturma sonunda kovuşturmaya yer olmadığına karar verildiği, kararın 10.03.2016 tarihinde kesinleştiği, gözaltı tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 10.000,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 150,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+Davanın kısmen kabulüne karar verildiğinin anlaşılması karşısında, yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesinin 4. fıkrası uyarınca davacı lehine maktu vekalet ücreti takdir edilmesi gerektiği gözetilmeden, yazılı gerekçe ile dilekçe yazım ücretine hükmolunması,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılama yapmayı gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 2 numaralı bendinin tamamen çıkarılarak yerine “Yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 3.600,00 TL vekalet ücretinin davalıdan alınarak, davacıya verilmesine” eklenmesi suretiyle, sair yönleri usul ve kanuna uygun olan hükmün isteme aykırı olarak DÜZELTİLEREK ONANMASINA, 11.04.2022 tarihinde oybirliğiyle karar verildi
