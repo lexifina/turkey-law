@@ -1,0 +1,14 @@
+{
+  "court": "Kayseri Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "chamber_as_listed": "Kayseri Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "esas_no": "2021/1446",
+  "karar_no": "2022/672",
+  "decision_date": "2022-04-11",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=745020800",
+  "source_id": "745020800",
+  "source_sha256": "1b94873791a2768d051b4600ad6c6cae981cfec44b825bac332186c702850f4d",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:745020800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
