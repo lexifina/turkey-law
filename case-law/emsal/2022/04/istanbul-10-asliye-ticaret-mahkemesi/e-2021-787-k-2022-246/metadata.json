@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 10. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 10. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/787",
+  "karar_no": "2022/246",
+  "decision_date": "2022-04-11",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=750425100",
+  "source_id": "750425100",
+  "source_sha256": "9deb5796bd72361a041a7bb95a406e553debe505ae2fb4ba5e9d634c5cb2e65e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:750425100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
