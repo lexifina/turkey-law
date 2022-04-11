@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13543 E. , 2022/3545 K.
+
+"İçtihat Metni"Hakaret ve tehdit suçlarından sanık ... hakkında yapılan yargılama sırasında; İnegöl 6. Asliye Ceza Mahkemesiyle Eskişehir 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Eskişehir 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İnegöl 6. Asliye Ceza Mahkemesinin 31/12/2020 gün ve 2020/400 E. 2020/173 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/04/2022 tarihinde oy birliğiyle karar verildi.
