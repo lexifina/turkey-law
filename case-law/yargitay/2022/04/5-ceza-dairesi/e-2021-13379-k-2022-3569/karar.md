@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13379 E. , 2022/3569 K.
+
+"İçtihat Metni"Tehdit, hakaret, kişilerin huzur ve sükununu bozma suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Küçükçekmece 2. Asliye Ceza Mahkemesiyle Sakarya 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Küçükçekmece 2. Asliye Ceza Mahkemesinin 30/04/2021 gün ve 2021/316 E. 2021/329 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/04/2022 tarihinde oy birliğiyle karar verildi.
