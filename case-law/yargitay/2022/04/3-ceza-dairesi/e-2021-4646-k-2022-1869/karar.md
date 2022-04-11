@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2021/4646 E. , 2022/1869 K.
+
+"İçtihat Metni"İlk Derece Mahkemesi :Ankara 29. Ağır Ceza Mahkemesinin 14.02.2019 tarih ve 2018/228 - 2019/56 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma, Nitelikli dolandırıcılık, resmi belgede sahtecilik
+Hükümler : a-)Katılan ... vekilinin silahlı terör örgütüne üye olma ve resmi belgede sahtecilik, katılan ÖSYM Başkanlığı vekilinin silahlı terör örgütüne üye olma ve nitelikli dolandırıcılık suçlarına yönelik verilen istinaf başvurularının reddine dair karar
+b-) Katılan ... vekilinin nitelikli dolandırıcılık, katılan ÖSYM Başkanlığı vekilinin ise resmi belgede sahtecilik suçlarından verilen beraat kararlarına yönelik istinaf başvurularının esastan reddine
+Temyiz Edenler : Katılan ÖSYM Başkanlığı ile Hazine vekillleri
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle;
+1-)Silahlı terör örgütüne üye olma ve resmi belgede sahtecilik suçları yönünden katılan ... Vekilinin silahlı terör örgütüne üye olma ve nitelikli dolandırıcılık suçlarından katılan ÖSYM Başkanlığı vekilinin temyiz itirazlarının incelenmesinde;
+Bölge Adliye Mahkemesince verilen istinaf başvurularının reddi kararı itiraz kanun yoluna tabi olup bu suretle temyizi mümkün olmadığından, gereğine itiraz merciince tevessül edildiğinden dosyanın incelenmeksizin mahalline İADESİNE,
+2-)Katılanlar Hazine vekilinin nitelikli dolandırıcılık, ÖSYM Başkanlığı vekilinin ise resmi belgede sahtecilik suçları yönünden temyiz itirazlarının incelenmesinde;
+Katılan ... vekilinin nitelikli dolandırıcılık suçuna ilişkin temyiz talebinin, 5271 sayılı CMK'nın 286/2-g maddesi uyarınca 10 yıl veya daha az hapis cezasını veya adli para cezasını gerektiren suçlarla ilgili İlk Derece Mahkemesince verilen beraat kararlarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararları kesin olup, temyizi mümkün bulunmadığından; katılan ÖSYM Başkanlığının ise resmi belgede sahtecilik suçu yönünden atılı suçun niteliği gereği doğrudan zarar gören sıfatları ve doğrudan davaya katılma hakları bulunmadığı ve ayrıca kurumların anılan suçlar yönünden katılmalarına ilişkin verilen karar hukuki değerden yoksun olup hükmü temyiz yetkisi vermeyeceğinden temyiz taleplerinin CMK'nın 298. maddesi uyarınca REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Ankara 29. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 19. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.04.2022 tarihinde oybirliğiyle karar verildi.
