@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2021/5712 E. , 2022/1857 K.
+
+"İçtihat Metni"İlk Derece Mahkemesi : Adana 25. Asliye Ceza Mahkemesinin 27.11.2018 tarih ve 2018/237 -2018/584 sayılı kararı
+Suç : Türk Milletini, Türkiye Cumhuriyeti Devletini, Türkiye Büyük Millet Meclisini, Türkiye Cumhuriyeti Hükümetini ve Devletin yargı organlarını alenen aşağılama
+Hüküm : 5237 sayılı TCK'nın 301/2. maddesi yollamasıyla TCK'nın 301/1, 62/1, 51/1-3-7. maddeleri gereğince erteli hapis cezası ile mahkûmiyetine dair yapılan istinaf başvurusunun esastan reddi
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Sanık hakkında 08.04.2017 tarihinde yapmış olduğu konuşmasında; "Türk Milletini, Türkiye Cumhuriyeti Devletini, Türkiye Büyük Millet Meclisini, Türkiye Cumhuriyeti Hükümetini ve Devletin yargı organlarını alenen aşağılama" suçunu işlediğinden bahisle açılan kamu davasında mahkumiyet hükmü kurulmuş ise de;
+Mahkeme kararlarının Yargıtay denetimine olanak verecek biçimde, sanıkları, mağdurları, Cumhuriyet savcısı ve herkesi inandıracak şekilde olması, Yargıtayın
+tutarlılık denetimini yapabilmesi için kararın dayandığı tüm verilerin, bu verilere mahkeme tarafından ulaşılan sonuçların; iddia, savunma ve tanık anlatımlarına ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması, bu suretle dava konusu eylemin oluşup oluşmadığı, oluşmuş ise suç olarak tanımlanıp tanımlanmayacağı konusundaki mahkeme kabulünün duraksamaya yol açmayacak biçimde karar yerinde gösterilmesi gerekirken; ilk derece mahkemesinin gerekçeli kararında, anılan ilkelere uyulmayarak sanığın yaptığı basın açıklamasında hangi sözleriyle hangi suç ya da suçların işlendiği de açıklanmadan “iddianame metninin aynen karara aktarılması” suretiyle soyut kabul ile Avrupa İnsan Hakları Sözleşmesinin 6/1, T.C. Anayasasının 141/2, CMK'nın 34/1 ve 230/1-c maddelerine de aykırılık oluşturacak biçimde gerekçesiz hüküm kurması,
+2- Kısa süreli hapis cezası ertelenen sanık hakkında TCK'nın 51/8. maddesi gereğince "denetim süresi yükümlülüklere uygun veya iyi halli olarak geçirildiği takdirde, cezanın infaz edilmiş sayılacağının" karar yerinde gösterilmemesi suretiyle CMK'nın 232/6. maddesine muhalefet edilmesi,
+Kanuna aykırı, sanık müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Adana 25. Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için Adana Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.04.2022 tarihinde oy birliğiyle karar verildi.
