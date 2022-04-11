@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2021/16184 E. , 2022/1865 K.
+
+"İçtihat Metni"İlk Derece Mahkemesi : Samsun 2. Ağır Ceza Mahkemesinin 01.11.2018 tarih ve 2018/70 - 2018/412 sayılı kararı
+Suç : Silahlı terör örgütüne bilerek ve isteyerek yardım etme
+Hüküm : CMK’nın 223/2-e maddesi gereğince beraat hükmüne yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+BDDK'nın 29.05.2015 tarihli kararı ile temettü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen ve 22 Temmuz 2016 tarihli kararı ile de 5411 sayılı Bankacılık Kanununun 107. maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, FETÖ/PDY silahlı terör örgütü ile iltisaklı ... Katılım Bankası AŞ'de gerçekleştirilen rutin hesap hareketlerinin örgütsel faaliyet kapsamında değerlendirilemeyeceği gözetilerek, örgüt liderinin talimatı üzerine örgütün amacına hizmet eden ve bankanın yararına yapılan ödeme ve sair işlemlerin, örgüte üye olmak yahut yardım etme suçları bakımından örgütsel faaliyet olarak kabul edilebileceği nazara alındığında; FETÖ/PDY silahlı terör örgütü ile iltisaklı Samsun Girişimci Kadınlar Derneğine üye olan sanığın örgüt liderinin talimatı sonrası dönemde 26.03.2014 tarihinde 500 TL, 31.10.2014 tarihinde 56830 TL, 11.05.2015 tarihinde 2709.77 EURO (8143.86 TL), 11.05.2015 tarihinde 1663.96 TL tutarında katılım hesapları açtığı, bu şekilde örgüt liderinin talimatına uygun hareket ettiği anlaşılmakla; silahlı terör örgütüne yardım suçundan mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Kanuna aykırı olup, Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Samsun 2. Ağır Ceza Mahkemesine, kararın bir örneğinin Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.04.2022 tarihinde oybirliğiyle karar verildi.
