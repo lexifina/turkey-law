@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2021/203 E. , 2022/2785 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının davasının kısmen kabulüyle 2.301,15 TL maddi; 4.500 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında, ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün yazılmaması mahallinde düzeltilebilir yazım yanlışı olarak kabul edilmiştir.
+Davalı vekilinin temyiz dilekçesinin usulüne uygun olarak davacı vekiline tebliği neticesinde; davacı vekilinin 19.07.2016 havale tarihli dilekçesi ile davalı vekilinin temyiz taleplerine cevap verdiği, davacının tazminat talebi hakkında kurulan hükme yönelik herhangi bir temyiz talebinin olmadığı, hükmün onanması gerektiğine ilişkin talebi bulunduğu anlaşılmakla yapılan incelemede;
+Tazminat talebinin dayanağı olan Mardin 2. Asliye Ceza Mahkemesinin 2015/529 Esas - 2015/408 Karar sayılı ceza dosyası kapsamında, davacının silahlı terör örgütüne üye olmak suçundan 26.07.2015 – 02.10.2015 tarihleri arasında 68 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 10.10.2015 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 10.000 TL maddi, 10.000 TL manevi tazminatın gözaltı tarihinden itibaren işleyecek faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece duruşma açılıp, davanın kısmen kabulüne 2.301,15 TL maddi; 4.500 TL manevi tazminatın gözaltı tarihinden itibaren işleyecek faizi ile birlikte davalıdan alınarak davacıya verilmesine hükmedildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre;
+Maddi tazminatın, davacının tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanan "2.227" TL yerine, hatalı bilirkişi raporuna dayanılarak bu miktarın üstünde kalacak şekilde "2.301,15" TL olarak tayin edilmesi suretiyle, davacı lehine fazla maddi tazminata hükmolunması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılama yapmayı gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 1. bendinde davacı lehine hükmolunan maddi tazminat miktarının "2.227" TL'ye indirilmesi suretiyle, sair yönleri usul ve kanuna uygun olan hükmün; DÜZELTİLEREK ONANMASINA, 11.04.2022 tarihinde oybirliğiyle karar verildi.
