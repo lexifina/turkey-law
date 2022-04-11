@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13648 E. , 2022/3603 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 12. Ağır Ceza Mahkemesiyle Erzurum 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 12. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erzurum 1. Ağır Ceza Mahkemesinin 02/07/2021 gün ve 2021/330 E. 2021/266 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/04/2022 tarihinde oy birliğiyle karar verildi.
