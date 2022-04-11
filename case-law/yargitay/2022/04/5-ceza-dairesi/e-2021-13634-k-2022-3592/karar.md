@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13634 E. , 2022/3592 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Artvin Ağır Ceza Mahkemesiyle Edirne 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Edirne 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Artvin Ağır Ceza Mahkemesinin 18/06/2021 gün ve 2020/264 E. 2021/102 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/04/2022 tarihinde oy birliğiyle karar verildi.
