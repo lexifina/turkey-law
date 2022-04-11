@@ -1,0 +1,14 @@
+Danıştay 10. Daire Başkanlığı 2022/1979 E. , 2022/1972 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2022/1979
+Karar No : 2022/1972
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+Davacı … vekili Av. … tarafından, müvekkilinin Türk Silahlı Kuvvetleri bünyesinde yardımcı hizmetler sınıfında hizmetli kadrosunda 2. derecenin 6. kademesinde görev yapmakta iken 669 sayılı Kanun Hükmünde Kararname uyarınca askeri hastanelerin Sağlık Bakanlığına devri neticesinde kadro derecesinin 5. dereceye düşürülmesi nedeniyle hususi pasaportunun iptal edilmesi üzerine, gerekli kadro/derece düzenlemesi yapılarak tekrar tarafına hususi pasaport verilmesi talebiyle yaptığı başvurunun reddine ilişkin Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü'nün … sayılı işleminin iptali istemiyle … Bakanlığı'na karşı açılan davada, Kocaeli ... İdare Mahkemesi'nce verilen, uyuşmazlığın görüm ve çözümünde Ankara İdare Mahkemesinin yetkili olduğuna ilişkin … tarih ve E:…, K:… sayılı karar ile Ankara ... İdare Mahkemesi'nce verilen, uyuşmazlığın görüm ve çözümünde Kocaeli İdare Mahkemesinin yetkili olduğuna ilişkin … tarih ve E:…, K:… sayılı karar üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya, 2577 sayılı Kanun'un 43. maddesi, 1. fıkrası (b) bendi uyarınca incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 32. maddesi, 1. fıkrasında; göreve ilişkin hükümler saklı kalmak şartıyla bu Kanunda veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesinin, dava konusu idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesi olduğu kurala bağlanmıştır.
+Dava dosyasının incelenmesinden, davacı tarafından, Türk Silahlı Kuvvetleri Bünyesinde 2. derecenin 6. kademesinde hizmetli kadrosunda çalışmaktayken, 669 sayılı KHK uyarınca Askeri Hastanenin Sağlık Bakanlığına devri sonrasında kadro derecesinin 5. dereceye düşürülmesi ve bu nedenle hususi pasaportunun iptal edilmesi üzerine, sahip olması gereken yeşil pasaportunun gerekli kadro/derece düzenlemesi yapılarak tekrar tarafına iadesine karar verilmesi talebiyle yapmış olduğu başvurunun Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğünün … sayılı işlemiyle reddedildiği, bu işlemin iptali istemiyle de bakılan davanın açıldığı dikkate alındığında; uyuşmazlığın görüm ve çözümünde 2577 sayılı Kanun'un 32. maddesi 1. fıkrası, uyarınca dava konusu işlemi tesis eden Sağlık Bakanlığı'nın bağlı bulunduğu yer İdare Mahkemesi olan Ankara İdare Mahkemesinin yetkili olduğu sonucuna ulaşılmaktadır.
+Açıklanan nedenlerle, 2577 sayılı Kanun'un 43. maddesi, 1. fıkrası, (b) bendi uyarınca davanın görüm ve çözümünde Ankara İdare Mahkemesinin yetkili olduğuna, dosyanın Ankara 11. İdare Mahkemesine gönderilmesine, kararın Kocaeli 1. İdare Mahkemesine ve taraflara bildirilmesine, 11/04/2022 tarihinde oy birliğiyle kesin olarak karar verildi.
