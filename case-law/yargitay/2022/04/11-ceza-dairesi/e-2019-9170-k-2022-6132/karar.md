@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2019/9170 E. , 2022/6132 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+
+Serbest muhasebeci ve mali müşavir olan sanık ...'nün muhasebe hizmeti verdiği ... Tekstil Temizlik Pazarlama Turizm Gıda İnşaat Ticaret Ltd. Ştinin yetkilisinin gerçeğe aykırı proforma faturalar ve ekindeki maliyet satış tutarı tespit tutanaklarını düzenlediği, sanığın da bu sahte belgeleri görevinin gereği olarak onayladığı, sahte olduğu iddia olunan belgelerin kamu kurumlarına ihale için ibraz edildiği, bu suretle sanığın "özel belgede sahtecilik" suçunu işlediği iddiası ile açılan kamu davasının kapsam ve niteliğine göre; suçun konusunu oluşturan sahte proforma faturalar ve ekindeki maliyet satış tutarı tespit tutanaklarının şikayetçi kuruma karşı kullanılmaması nedeniyle, yüklenen özel belgede sahtecilik suçundan doğrudan zarar görmeyen şikayetçi kurumun kamu davasına katılma ve hükmü temyiz etme hakkının bulunmadığı; usulsüz olarak verilen katılma kararının hükmü temyiz etme yetkisi vermeyeceği anlaşılmakla şikâyetçi kurum adına vekilinin temyiz isteminin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 317. maddesi uyarınca REDDİNE, 11.04.2022 tarihinde oy birliğiyle karar verildi.
