@@ -1,0 +1,19 @@
+10. Ceza Dairesi 2019/8483 E. , 2022/4741 K.
+
+"İçtihat Metni"
+İNCELENEN KARARLA
+İLGİLİ BİLGİLER
+Mahkeme : ADANA 16. Asliye Ceza Mahkemesi
+Karar Tarihi - Numarası : 27/11/2015 - 2015/507 esas ve 2015/670 karar
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre diğer temyiz itirazlarının reddine, ancak;
+1) Sanık hakkında 12/04/2015 tarihli eylem nedeniyle, 6545 sayılı Kanun'un 68. maddesi ile değişik TCK'nın 191. maddesinin 2 ve 3. fıkraları uyarınca, kamu davasının açılmasının ertelenmesi kararı ile birlikte tedavi ve denetimli serbestlik tedbirine karar verildiği, bu 27/05/2015 tarihli kamu davasının açılmasının ertelenmesi kararının sanığa 08/07/2015 tarihinde tebliğ edildiği ancak;
+7201 sayılı Tebligat Kanunu'nun 10/2. madde ve fıkrasının, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, öncelikle bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, 7201 sayılı Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun'un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, mercii tarafından tebligata 7201 sayılı Tebligat Kanunu'nun 23/1-8 ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, Tebligat Kanunu'nun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği gözetilmeksizin, kamu davasının açılmasının ertelenmesi kararının, sanığın MERNİS adresinde doğrudan Tebligat Kanunu'nun 21/2. maddesi gereği tebliğ edildiğinin dolayısıyla tebligatın usulsüz olduğu anlaşıldığından, sanığın 26/07/2015 tarihli kullanmak için uyuşturucu madde bulundurma eyleminin sözü edilen 27/05/2015 tarihli kamu davasının açılmasının ertelenmesi kararı kesinleşmeden gerçekleştiği anlaşılmakla, kamu davasının açılmasının ertelenmesi kararı kesinleşmediği için, henüz erteleme süresi başlamadığından, sanık hakkında 6545 sayılı Yasa ile değişik TCK'nın 191/4. maddesindeki kamu davasının açılması şartlarının gerçekleşmesini beklemek üzere, kamu davasının durmasına ve gerekli tebligat işlemlerinin tamamlanarak, kararın infazına devam edilmesi için dosyanın Cumhuriyet Başsavcılığına gönderilmesine karar verilmesi gerektiğinin gözetilmemesi,
+2) Kabule göre de;
+a) Sanık hakkında tekerrür hükümleri uygulanırken tekerrüre esas en ağır ilam olan Adana 1. Asliye Ceza Mahkemesinin 2007/466 esas, 2007/878 karar sayılı ilamının esas alınması gerekirken Adana 5. Asliye Ceza Mahkemesinin 2014/292 esas, 2015/28 karar sayılı ilamının esas alınması,
+b) Hükümden önce 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı hükmü ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanun’un 10. maddesinde yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, 12/04/2022 tarihinde oy birliği ile karar verildi.
