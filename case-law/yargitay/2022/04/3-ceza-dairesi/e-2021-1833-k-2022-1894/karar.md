@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2021/1833 E. , 2022/1894 K.
+
+"İçtihat Metni"ilk Derece Mahkemesi : Şırnak 2. Ağır Ceza Mahkemesinin 08.04.2019 tarih ve 2017/431 - 2019/274 sayılı kararı
+Suç : Devletin birliğini ve ülke bütünlüğünü bozma
+Cebir, tehdit veya hile kullanarak kişiyi hürriyetinden yoksun bırakma
+Hüküm : 1-TCK'nın 302/1, 3713 sayılı Kanunun 5/1, TCK'nın 53, 58/9, 63 maddeleri gereğince mahkumiyetine dair istinaf başvurusunun esastan reddi
+2-TCK'nın 302/2 yollamasıyla 109/2, 109/3-a, b, 3713 sayılı Kanunun 5/1, TCK'nın 53, 58/9 maddeleri gereğince ayrı ayrı iki kez mahkumiyetine dair istinaf başvurusunun esastan reddi
+
+Dosya incelenerek gereği düşünüldü:
+Şırnak 2. Ağır Ceza Mahkemesinin 08.04.2019 tarih 2017/431 Esas sayılı dosyasında, sanık hakkında devletin birliğini ve ülke bütünlüğünü bozma ile mağdurlar ... ve ...'a yönelik eylemleri nedeniyle iki kez cebir, tehdit veya hile kullanarak kişiyi hürriyetinden yoksun bırakma suçlarından cezalandırılmasına karar verildiği, sanık müdafinin istinaf talebinde bulunduğu, ... Bölge Adliye Mahkemesi 18. Ceza Dairesinin 22.05.2019 tarih 2019/916 Esas sayılı dosyasında 2019/793 sayılı kararıyla devletin birliğini ve ülke bütünlüğünü bozma ile mağdur ...'a yönelik eylemi nedeniyle cebir, tehdit veya hile kullanarak kişiyi hürriyetinden yoksun bırakma suçlarından verilen hükümlere ilişkin yapılan istinaf başvurusunu esastan reddettiği, mağdur ...'a yönelik eylemi nedeniyle cebir, tehdit veya hile kullanarak kişiyi hürriyetinden yoksun bırakma suçundan verilen hükmü ise bozduğu görülmekle, Yargıtay Cumhuriyet Başsavcılığı tarafından tanzim edilen tebliğnamede sadece devletin birliğini ve ülke bütünlüğünü bozma suçuna ilişkin görüş bulunduğu, sanığın mağdur ...'a yönelik eylemi nedeniyle verilen hükme ilişkin bir görüş bulunmadığı görülmekle söz konusu eylem nedeniyle verilen hüküm hakkında da görüş belirtilecek şekilde ek tebliğname düzenlendikten sonra dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.04.2022 tarihinde oybirliğiyle karar verildi.
