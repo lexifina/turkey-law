@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2021/23707 E. , 2022/7287 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıkta ele geçirilen çayın yabancı menşeili olup olmadığının tespiti hususunda uzman bilirkişiden rapor alınarak sonucuna göre sanığın hukuki durumunun tespiti gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kabul ve uygulamaya göre;
+1- 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği ve sanığa soruşturma aşamasında etkin pişmanlık konusunda ihtarat yapılmadığı cihetle, dava konusu kaçak eşyaların gümrüklenmiş değerinin iki katındaki tutarın sanık tarafından kovuşturma evresinde ödendiği halde belirlenen ceza miktarında 5607 sayılı Yasanın 5/2. maddesi uyarınca 1/2 oranında indirim yapılması gerekirken yazılı şekilde 1/3 oranında indirim yapılmak suretiyle fazla ceza tayini,
+2- Sanığın sabıkasında görülen ilamın hükmün açıklanmasının geri bırakılmasına ilişkin olması, 6545 sayılı Yasanın 72. maddesiyle CMK'nun 231/8. maddesine değişiklik getiren ve hükmün açıklanmasının geri bırakılmasına bir kez karar verileceğine ilişkin düzenlemenin, suç tarihinden sonra 28/06/2014 tarihinde yürürlüğe girmesi dikkate alındığında; sanığın sabıkasında yer alan hükmün açıklanmasının geri bırakılmasına ilişkin kararın engel oluşturmaması karşısında hükmedilen hürriyeti bağlayıcı cezanın yeniden suç işlemeyeceği kanaati oluşması sebebiyle TCK'nun 51. maddesi gereğince ertelenmesine rağmen, CMK'nun 231/5. maddesinin uygulanmasını talep eden sanık hakkında; ertelemeden daha lehe olan hükmün açıklanmasının geri bırakılması kurumu tartışılırken yeterli olmayan gerekçeyle, anılan kanun maddesinin uygulanmamasına karar verilmesi,
+3- Kısa süreli hapis cezası ertelenen sanık hakkında, TCK 53/4. uyarınca 1. fıkradaki hak yoksunluklarının uygulanamayacağı gözetilmeden yazılı şekilde hüküm tesisi,
+4- Sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine ve denetim süresinin iyi halli olarak geçirilmesi halinde cezanın infaz edilmiş sayılmasına karar verilirken uygulama maddelerinin gösterilmemesi suretiyle 5271 sayılı CMK'nun 232/6. maddesine aykırı davranılması,
+5- Bozma öncesi mahkumiyet hükmünün sadece sanık tarafından temyiz edildiği ve Yargıtay bozma ilamının sanık lehine olduğu gözetilmeksizin, bozma sonrası yapılan yargılama giderlerinin sanıktan tahsiline karar verilmesi,
+Yasaya aykırı ve sanık ile katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 12.04.2022 tarihinde oy birliğiyle karar verildi.
