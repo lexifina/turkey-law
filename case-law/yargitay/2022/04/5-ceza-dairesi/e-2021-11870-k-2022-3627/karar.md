@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11870 E. , 2022/3627 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Kahramanmaraş 8. Asliye Ceza Mahkemesiyle İstanbul Anadolu 56. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmalığının gıiderilmesi ve yargı yerinin belirlenmesi istemiyle gödenderilen dosya Yargıtay C. Başsavcılığından tehbiğnane ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kahramanmaraş 8. Asliye Ceza Mahkemesi kararındaki gerekçeve görde, yerinde görülmeyen İstanbul Anadolu 56. Asliye Ceza Mahkemesinin 08/01/2021 gün ve 2021//21 Esas, 2021/18 Karar sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalinde gönderilmesi için Yargıtay C. Başsavcılığı TEVDİNE, 12/04/2022 tariğinde oy birliğiyle karar verildi.
