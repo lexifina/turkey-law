@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13094 E. , 2022/3665 K.
+
+"İçtihat Metni"Hakaret ve özel hayatın gizliliğini ihlal suçlarından sanık ... hakkında yapılan yargılama sırasında; Sakarya 9. Asliye Ceza Mahkemesiyle İstanbul Anadolu 55. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 55. Asliye Ceza Mahkemesinin 22/03/2021 gün ve 2021/452 E. 2021/516 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/04/2022 tarihinde oy birliğiyle karar verildi.
