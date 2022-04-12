@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13089 E. , 2022/3660 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Uşak 1. Ağır Ceza Mahkemesiyle İstanbul 18. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Paranın gönderildiği yer olan ... Ağır Ceza Mahkemesinin uyuşmazlığın tarafı olmadığı gözetilerek yapılan incelemede; İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 18. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Uşak 1. Ağır Ceza Mahkemesinin 10/06/2021 gün ve 2021/219 E. 2021/304 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/04/2022 tarihinde oy birliğiyle karar verildi.
