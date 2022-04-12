@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2020/5018 E. , 2022/7404 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Gerekçeli karar başlığında suç tarihi itibarıyla suçtan zarar gören ve davaya katılmasına karar verilen Gümrük Müdürlüğü'nün sıfatının ''müşteki'' olarak gösterilmesi,
+2- Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği ve anılan madde uyarınca suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı tutarındaki miktarın hüküm verilinceye kadar Devlet Hazinesine ödenmesi halinde verilecek cezada indirim uygulanacağının hüküm altına alındığı gözetilerek, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Kabule göre de;
+1-Sanığa ait iş yerinde 35 adet kaçak cep telefonu ve 1 adet box cihazı ele geçirildiği olayda; 5237 sayılı TCK'nun 61. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar ve tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurları dikkate alınması gerekmekte olup, dosya kapsamına göre benzer olaylarla karşılaştırıldığında fiilin kabul edilmesi gereken önemi sebebiyle hakça oranda teşdit uygulanmasının hakkaniyete uygun olacağı halde fazla miktarda teşdit uygulanarak sanığa fazla ceza tayini,
+2-Sanığa verilen gün adli para cezasının paraya çevrilmesi sırasında adli para cezasının bir gün karşılığı belirlenirken 5237 sayılı TCK'nun 52/2. maddesi yerine 52. maddesinin yazılması suretiyle CMK'nun 232/6. maddesine muhalefet edilmesi,
+3- İddianamede müsaderesi talep edilen 1 adet box cihazı hakkında karar verilmemesi,
+4- Suça konu eşyaların 5607 sayılı Yasanın 13/1. maddesi delaleti ile TCK'nun 54/4. maddesi uyarınca müsaderesi gerekirken yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA,12/04/2022 tarihinde oy birliğiyle karar verildi.
