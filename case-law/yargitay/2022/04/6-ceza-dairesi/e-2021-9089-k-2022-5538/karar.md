@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2021/9089 E. , 2022/5538 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Nitelikli hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hükümde kabul edilen eyleme, Yargıtay Kanununun 14. maddesi ile Yargıtay Birinci Başkanlık Kurulunun 07/07/2020 tarihli ve 173 sayılı, 08/07/2020 tarihinde 31179 Sayılı Resmî Gazete yayımlanarak yürürlüğe giren, “17.Ceza Dairesinin 26.09.2020 tarihinden geçerli olmak üzere kapatılmasına, 28.01.2020 tarih ve 31022 sayılı Resmi Gazete’de yayımlanan Yargıtay Büyük Genel Kurulunun 23.01.2020 tarih ve 2020/1 sayılı işbölümü kararı ile 17. Ceza Dairesine verilen ve bu dairenin arşivinde bulunan işlerin 26.09.2020 tarihi itibariyle 2. Ceza Dairesine UYAP bilişim sistemi üzerinden devrine,’’ şeklindeki kararına, yine Yargıtay Büyük Genel Kurulunun 28.01.2020 tarih ve 31022 sayılı yayımı izleyen ay başından itibaren yürürlüğe giren 23/01/2020 tarih ve 2020/1 sayılı iş bölümü kararının Yargıtay Ceza Daireleri İş Bölümü ortak hükümler kısmında yer alan "Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları mevcut hâlleriyle ilgili daireye/dairelere gönderilir. Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olan dosyaların, tekrar Yargıtay’a gelmesi halinde ya da olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/daireler tarafından yapılır." şeklindeki düzenlemeye göre, aynı olay sebebiyle ... 5. Asliye Ceza Mahkemesi'nin 24/12/2014 gün, 2014/706 (E) ve 2014/742 (K) sayılı dosyasında yargılanan ... hakkında anılan dava dosyasının sanık ... tarafından temyizi üzerine dosyanın Yargıtay 17. Ceza Dairesi'nin 06/12/2018 gün ve 2016/18043 Esas 2018/15816 Karar sayılı karar ile incelendiği anlaşılmakla; dosyalar arasındaki hukuki ve fiili bağlantı sebebiyle dosyamızda bulunan sanık ... hakkındaki temyiz itirazlarının da Yargıtay 2. Ceza Dairesi tarafından incelenmesi uygun görüldüğünden Dairemizin GÖREVSİZLİĞİNE, dosyanın adı geçen Daireye gönderilmesine, 12.04.2022 gününde oy birliğiyle karar verildi.
