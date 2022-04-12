@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2021/8131 E. , 2022/5455 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+No : 2017/448-2019/138
+
+Müteselsil sorumluluğun iç ilişkisinden kaynaklanan rücuan tazminat davasının yapılan yargılaması sonunda; Mahkemece, (kapatılan) 21. Hukuk Dairesi'nin bozma kararına uyularak ilamda yazılı nedenlerle davanın kabulüne ilişkin hükmün süresi içinde davalıların ortak vekili tarafından temyiz edilmesi ve de duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 30/03/2021 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü duruşmalı temyiz eden davalılar adına Av. ... ile davacı adına Av. ... geldiler. Duruşmaya başlanarak, hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek, dosyanın mahalline geri çevrilmesine karar verilmişti. Dosyanın tekrar Dairemiz'e gönderilmesi üzerine Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davalı .... Şti.‘nin (Ticaret Sicil No: ... Mersis No: ...) ticaret sicil kaydının halen devam edip etmediği, şirketin sicil kaydının terkin edilip edilmediğinin ... Ticaret Sicili Müdürlüğü’nden sorularak celp edilecek belgeler dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 12/04/2022 gününde oy birliği ile karar verildi.
