@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/13048 E. , 2022/3644 K.
+
+"İçtihat Metni"İhaleye fesat karıştırma suçundan sanık ... hakkında yapılan yargılama sırasında; Ayvacık Asliye Ceza Mahkemesiyle Çanakkale Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Çanakkale Ağır Ceza Mahkemesinin itiraz üzerine verdiği 06/05/2013 gün ve 2013/338 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ayvacık Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çanakkale Ağır Ceza Mahkemesinin 06/05/2013 gün ve 2013/338 Değişik İş sayılı zımni GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/04/2022 tarihinde oy birliğiyle karar verildi.
