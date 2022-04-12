@@ -1,0 +1,21 @@
+10. Ceza Dairesi 2020/21039 E. , 2022/4696 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL Bölge Adliye Mahkemesi 5. Ceza Dairesi
+
+Suç: Uyuşturucu madde ticareti yapma
+Hükümler: a- Mahkûmiyet; Bakırköy 5. Ağır Ceza Mahkemesinin 09/01/2020 tarihli 2018/365 esas ve 2020/19 sayılı kararı
+b- İstinaf başvurusunun esastan reddi; İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesinin 08/10/2020 tarih, 2020/1257 esas ve 2020/2312 sayılı kararı
+Bölge Adliye Mahkemesince verilen hüküm, sanık müdafii tarafından temyiz edilmekle temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık ... müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteminin, 08/03/2018 tarihli Resmi Gazete'de yayınlanarak yürürlüğe giren 7079 sayılı Kanun'un 94. maddesi ile 5271 sayılı Kanun'un 299/1-1. cümlesine getirilen değişiklik uyarınca; takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanık müdafiinin temyiz isteminin CMK'nın 294/2. maddesi kapsamında olduğu ve hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere yönelik olarak yapılan incelemede;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlere uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+1- Hükümden sonra 15/04/2020 tarihinde yürürlüğe giren 7242 sayılı Kanun'la TCK’nın 53/3. maddesinde yapılan değişikliğin, sanık hakkında TCK’nın 53. maddesi uyarınca hak yoksunluklarına karar verilirken gözetilmemesi,
+2- Sanığın tekerrüre esas alınan Küçükçekmece 8. Asliye Ceza Mahkemesinin 02/06/2017 tarih, 2016/560 esas ve 2017/302 karar sayılı ilamında sanık hakkında TCK’nın
+58. maddesi uyarınca tekerrür hükümlerinin uygulanmadığı ve sanığın adli sicil kaydında başkaca ikinci kez mükerrirliğe esas alınabilecek ilamın bulunmadığı anlaşılmakla; sanığın birinci kez mükerrirliğine karar verilmesi gerekirken yazılı şekilde ikinci defa mükerrirliğine karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesinin 08/10/2020 tarih, 2020/1257 esas ve 2020/2312 karar sayılı hükmünün 5271 sayılı CMK'nın 302/2-4. maddesi gereğince BOZULMASINA, ancak bu hususların yeniden duruşma yapılmaksızın aynı Kanun'un 303. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan,
+Bakırköy 5. Ağır Ceza Mahkemesinin 09/01/2020 tarihli 2018/365 esas ve 2020/19 karar sayılı hükümde;
+1- TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesi'nin 08/10/2015 tarihli iptal kararı ve 15/04/2020 tarihinde yürürlüğe giren 7242 sayılı Kanun'la yapılan değişiklikten sonra oluşan durumuna göre, sanık hakkında, TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması,
+2- Sanık hakkında tekerrür hükümlerinin uygulandığı “4-” ibareli hüküm fıkrasında yer alan “Sanığın tekerrüre esas alınan ilamından da anlaşılacağı üzere ikinci kez mükerrir olduğu anlaşıldığından 5275 sayılı Yasanın 108/3. maddesinin cezanın infazı aşamasında DİKKATE ALINMASINA” ibaresinin çıkarılması,
+Suretiyle diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükmüne yönelik TEMYİZ İSTEMİNİN DÜZELTİLEREK ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki salıverilme talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Bakırköy 5. Ağır Ceza Mahkemesine; kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 12/04/2022 tarihinde oy birliği ile karar verildi.
