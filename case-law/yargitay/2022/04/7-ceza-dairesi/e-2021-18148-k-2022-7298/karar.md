@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2021/18148 E. , 2022/7298 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6831 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Sanık hakkında suça konu eylemine yönelik iddianamede talep edilmeyen 6831 sayılı Yasanın 93/1. maddesinden ek savunma hakkı tanınmadan hüküm kurulması,
+2-Yargılama giderleri ile ilgili olarak, 5271 sayılı CMK'nun 324. maddesinin 2. fıkrasında "Hüküm ve kararda yargılama giderlerinin kimlere yükletileceği gösterilir.” şeklindeki açık hükmü ile Yargıtay İçtihadı Birleştirme Genel Kurulu'nun 26/05/1935 gün ve 111/7 sayılı "yargılama giderleri hükmün tamamlayıcı parçası olduğundan ilamlarda açıklanmalı, kime yükletileceği belirtilmedir" ve yine Yargıtay İçtihadı Birleştirme Genel Kurulu'nun 02/05/1966 gün ve 4/3 sayılı "tefhim edilmekle hükmün esasını oluşturan kısa kararda yargılama giderinin miktarı ve kime ne miktarda yükleteceği belirtilerek, sanığın yükümlülüğü öğrenmesinin sağlanması ve bu sayede sanığın yargılama giderlerine karşı temyiz davası açıp açmama hususunda karar verme olanağı tanınması gerektiğini” belirten kararları karşısında, hükmün esasını oluşturan kısa kararda, sanığın yükümlülüğünü öğrenmesi ve buna göre yargılama giderleri yönünden temyiz yoluna başvurup başvurmayacağı hususunda karar vermesine imkan tanımak için, yargılama giderlerinin kime yükleneceğinin ve bu yükümlülüğün ne miktar olacağının belirtilmesi gerektiği, ancak mahkemece kısa kararda yargılama gideri kısmı boş bırakılarak yargılama giderleri ile ilgili miktar açıklanmadan usul ve yasaya aykırı hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 12.04.2022 tarihinde oy birliğiyle karar verildi.
