@@ -1,0 +1,33 @@
+10. Hukuk Dairesi 2022/523 E. , 2022/5406 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+No : 2019/1523-2021/2012
+İlk Derece
+Mahkemesi : Salihli İş Mahkemesi
+
+Dava, ödeme emrinin iptali istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı, davalı ... vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince, istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın, davalı ... vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+I-İSTEM
+Davacı vekili, dava dışı ... Malları Koruma Başkanlığının 2016/5-10. aylar arası prim borçları nedeniyle 2018/12794 Es. sayılı takip dosyasından davacıya gönderilen ödeme emrinin iptali ile borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+II-CEVAP
+Davalı Kurum vekili cevap dilekçesinde özetle, takibin usul ve yasaya uygun olduğunu belirterek, davanın reddini istemiştir.
+III-MAHKEME KARARI
+A-İLK DERECE MAHKEME KARARI
+Mahkemece, yapılan yargılama sonucunda, davanın kabulü ile; 2018/012794 numaralı 185.041,95 TL bedelli ödeme emrinin iptaline, davacının ödeme emrinde yer alan miktar bakımından kuruma borçlu olmadığının tespitine, karar verilmiştir.
+B-BÖLGE ADLİYE MAHKEMESİ KARARI
+Salihli İş Mahkemesi'nin 19.06.2019 tarih, 2018/70 Esas ve 2019/171 Karar sayılı kararına yönelik, davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+IV-TEMYİZ KANUN YOLUNA BAŞVURU VE NEDENLERİ
+Davalı ... vekili, hatalı, çelişkili ve eksik incelemeye dayalı hazırlanan bilirkişi raporunun hükme esas alındığını belirterek, temyizen bozulmasını istemiştir.
+V-İLGİLİ HUKUK KURALLARI VE İNCELEME
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davalı ... vekilinin aşağıdaki bendin dışındaki sair temyiz itirazlarının reddi gerekir.
+2- İnceleme konusu eldeki davada, davacı, davaya konu ödeme emrinin iptali ile borçlu olmadığının tespitini istemiş, mahkemece, davanın kabulü ile; ödeme emrinin davacı yönünden iptaline ve ödeme emrinde yer alan miktar bakımından kuruma borçlu olmadığının tespitine karar verilmiş ise de, hüküm eksik inceleme ve araştırmaya dayalıdır.
+Tüzel kişi işverenlerin ortak ve yetkililerinin kamu alacaklarından sorumluluğu, 6183 sayılı Kanunun 35, mükerrer 35, mülga 506 sayılı Kanunun 80. ve 5510 sayılı Kanunun 88. maddesinde düzenlenmiştir.
+506 sayılı Kanunun 80/12 maddesi, “Sigorta primlerini haklı sebepleri olmaksızın, birinci fıkrada belirtilen süre içerisinde tahakkuk ve tediye etmeyen kamu kurum ve kuruluşların tahakkuk ve tediye ile görevli kamu görevlileri mesul muhasip, sayman ile tüzel kişiliği haiz diğer işverenlerin üst düzeydeki yönetici veya yetkilileri kuruma karşı, işverenleri ile birlikte müştereken ve müteselsilen sorumludur.” hükmünü öngörmüş, 01.07.2008 tarihinde yürürlüğe giren 5510 sayılı Kanunun 88/20 maddesi de bazı farklar dışında anılan maddeye paralel düzenleme getirmiş olup, “Kurumun sigorta primleri ve diğer alacakları haklı bir sebep olmaksızın bu Kanunda belirtilen sürelerde ödenmez ise kamu idarelerinin tahakkuk ve tediye ile görevli kamu görevlileri, tüzel kişiliği haiz diğer işverenlerin şirket yönetim kurulu üyeleri de dâhil olmak üzere üst düzeydeki yönetici veya yetkilileri ile kanuni temsilcileri Kuruma karşı işverenleri ile birlikte müştereken ve müteselsilen sorumludur.” hükmünü öngörmüştür.
+Diğer yandan, 506 sayılı Kanunun 2.maddesi, bir hizmet akdine dayanarak bir veya birkaç işveren tarafından çalıştırılanların bu kanuna göre sigortalı sayılacaklarını, 4081 sayılı Çiftçi Mallarının Korunması hakkındaki Kanuna göre çalıştırılan Koruma Bekçilerinin de bu kanuna tabi olacağını hükme bağlamıştır. Anılan Kanunun 4. maddesi ise; 2.'nci maddede belirtilen sigortalıları çalıştıran gerçek veya tüzel kişilerin "İşveren", işveren nam ve hesabına işin yönetimi görevini yapan kimselerin ise "İşveren vekili" olduğunu, bu kanunda geçen işveren deyiminin işveren vekilini de kapsayacağını ve işveren vekilinin bu Kanunda belirtilen yükümlülüklerinden dolayı aynen işveren gibi sorumlu olacağını, çiftçi mallarını koruma bekçileri hakkında, işverenlerin bu kanunda belirtilen yükümlerinin, bunları tayine yetkili makam tarafından yerine getirileceğini, hükme bağlamıştır. Söz konusu yetkili makam ise 4081 sayılı Çiftçi Mallarının Korunması Hakkındaki Kanunda düzenlenmiştir.
+4081 sayılı Kanunun 4. maddesi, Murakebe heyeti ve Koruma Meclisi üyeleğine seçilme koşullarını, 6. maddesi, kararların ne şekilde alınacağını, 7. maddesi, Koruma Meclisinin yetki ve görevlerini düzenlemiştir. Buna göre, köy ve kır bekçiliğine ehil gördüklerini seçerek tayinlerini vali ve kaymakamın tasdikine arzetmek, bekçilerin adetlerini, çalışma müddet ve şartlarını tespit etmek, vazife görecekleri mıntıkaları ayırmak, bunlara para veya mal olarak verilecek aylık veya yıllığı kararlaştırmak, vazifelerini iyi görmeleri için lüzumlu tedbirleri almak, hayvanlar için müşterek çoban tutmak Koruma Meclisinin görevleri arasındadır. Öte yandan, anılan Kanunun 15. madde hükmüne göre de, yıllık koruma tarifelerini belirlemek, koruma ücretlerini, Tahsili Emval Kanununa göre tahsil etmek, bekçilerin maaşının yıllık artış miktarını belirlemek vs. gibi görevleri vardır. 4081 sayılı Yasanın genel düzenlemesine bakıldığında, Koruma Meclisinin, Çiftçi Malları Koruma Başkanlığı'nın yetki görevlerini yerine getirebilmesini sağlayan yetkili icra organı olduğu, Koruma Meclisi üyelerinin, üst düzey yönetici sıfatının bulunduğu anlaşılmaktadır.
+Mahkemece, yukarıda belirtilen hükümler çerçevesinde araştırma yapılıp, sonucuna göre karar verilmesi gerekirken, yazılı şekilde karar verilmesi isabetsizdir.
+Açıklanan maddi ve hukuki olgular gözetilmeksizin eksik inceleme sonucu yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı ... vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve ... Bölge Adliye Mahkemesi 10. Hukuk Dairesinin istinaf başvurusunun esastan reddine ilişkin kararı kaldırılarak, İlk Derece Mahkemesince verilen hüküm bozulmalıdır.
+SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi kararının HMK’nın 373/1 maddesi gereği kaldırılarak, temyiz edilen ilk derece mahkemesi hükmünün yukarıda açıklanan nedenlerle BOZULMASINA, dosyanın kararı veren İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 12.04.2022 gününde oybirliğiyle karar verildi.
