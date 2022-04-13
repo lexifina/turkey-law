@@ -1,0 +1,31 @@
+T.C. BAKIRKÖY 7. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2021/986 Esas
+KARAR NO : 2022/392
+
+DAVA : Kıymetli Evrak İptali (Bono İptali)
+DAVA TARİHİ : 30/11/2021
+KARAR TARİHİ : 13/04/2022
+KARAR YAZILMA TARİHİ : 14/04/2022
+Mahkememizde görülmekte olan davanın yapılan açık yargılaması sonunda
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; müvekkilinin dilekçe içeriğinde bildirdiği bononun yasal hamili olduğunu, bononun kaybediğildiğini belirterek bononun üzerine ödeme yasağı konulması ile bononun iptaline karar verilmesini talep ve dava etmiştir.
+Dava TTK'nun 651. maddesi gereğince kıymetli evrakın zayi sebebi ile iptaline ilişkindir.
+Zayi edildiği bildirilen bono hakkında TTK. nun 760. maddesinde öngörülen şekilde ilanlar yapılmış; ilan Ticaret Sicil Gazetesinin ..... tarihli nüshaları dosya içerisine alınmıştır.
+Yasal 3 aylık bekleme süresi içerisinde bononun bulunduğuna dair herhangi bir bildirimde bulunulmadığı gibi Mahkememize de ibraz edilmemiştir.
+Tüm dosya kapsamı ve yapılan yargılama neticesinde TTK.818/s bendi ile TTK.757, 763. maddeleri uyarınca davaya konu bononun zayi nedeniyle iptaline karar vermek gerekmiş aşağıdaki hüküm tesis olunmuştur.
+HÜKÜM : yukarıda açıklanan nedenler uyarınca ;
+Davanın kabulüne,
+Dava konusu ; düzenlenme tarihi 25/11/2021, düzenlenme yeri İstanbul, ... adına düzenlenmiş 435.000,00 TL bedelli bononun zayi nedeni ile iptaline,
+İyiniyetli 3. şahışların hak ve menfaatlerinin saklı tutulmasına,
+Karar tarihinde yürürlükte bulunan harçlar tarifesi gereğince alınması gereken 80,70 TL harcın peşin alınan 59,30 TL harçtan mahsubu ile bakiye 21,40 TL harcın davacıdan alınarak hazineye irat kaydına,
+Davacının yaptığı yargılama giderlerinin kendi üzerinde bırakılmasına,
+HMK 392. maddesi gereğince kararın kesinleşmesinden itibaren bir ay içinde tazminat davasının açılmaması halinde teminatın davacıya iadesine,
+Kararın kesinleşmesine kadar yapılan yargılama giderlerinin davacı tarafça peşin olarak yatırılan yargılama gider avansından mahsubu ile bakiye kısmın karar kesinleştiğinde ve talep halinde davacıya iadesine,
+Dair, 6100 sayılı HMK'nun 342 ve 345.maddeleri gereğince karşı tarafın sayısı kadar örnek eklenmek suretiyle tebliğden itibaren 2 haftalık süre içerisinde mahkememize verilecek dilekçe ile ilgili İstinaf Dairesi nezdinde istinaf yolu açık olmak üzere davacının yokluğunda dosya üzerinden verilen karar açıkça okundu, usulen anlatıldı. 13/04/2022
+
+Katip ...
+¸(e-imzalıdır)
+
+Hakim ...
+¸(e-imzalıdır)
