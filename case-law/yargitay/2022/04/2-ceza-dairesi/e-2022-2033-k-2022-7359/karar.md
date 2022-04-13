@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2022/2033 E. , 2022/7359 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığa verilen cezanın miktarı itibarıyla müdafiinin duruşma talebinin 1412 sayılı CMUK'nın 318. gereğince reddine karar verilerek yapılan incelemede;
+5271 sayılı CMK’nın 231. maddesinin 8. fıkrasında, hükmün açıklanmasının geri bırakılması halinde, denetim süresi içinde dava zamanaşımının duracağı ve maddenin 11. fıkrasında, denetim süresi içinde kasten yeni bir suç işlenmesi halinde mahkemece hükmün açıklanacağı düzenlenmiş olup, duran zamanaşımının, denetim süresi içinde işlenen suçtan dolayı verilen hükümlülük kararının kesinleşmesi koşuluyla suçun işlendiği tarihte yeniden işlemeye başlayacağı, dosya kapsamına göre sanık bakımından hükmün açıklanmasının geri bırakılması kararının kesinleştiği 11/11/2016 tarihi itibariyle duran zamanaşımının kesinleşen sonraki mahkûmiyete konu suçun işlendiği 12/05/2017 günü yeniden işlemeye başladığı belirlenerek yapılan incelemede;
+5237 sayılı TCK'nın 53. maddesinde öngörülen hak yoksunlukları uygulanırken, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Mahkemenin 14/06/2011 tarihli kararıyla sanık hakkında 6000 TL adli para cezası verildiği, kararı sadece sanık müdafinin temyiz ettiği ve aleyhe temyiz bulunmadığının anlaşılması karşısında, ceza miktarı yönünden kazanılmış hak oluşturduğu gözetilmeden, sanık hakkında 10 ay hapis cezası ile cezalandırılmasına ve bu cezanın 6000 TL adli para cezası üzerinden infazına karar verilmesi gerekirken, yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan sebepten dolayı isteme uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasına "CMUK'nun 326/son maddesi uyarınca kazanılmış hak nedeniyle, sanık hakkında hükmolunan 10 ay hapis cezasının 6000 TL adli para cezası üzerinden infazına, ” cümlesinin yazılması suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA, 13/04/2022 tarihinde oybirliğiyle karar verildi.
