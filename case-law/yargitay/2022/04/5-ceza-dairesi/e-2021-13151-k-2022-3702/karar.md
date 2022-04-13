@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13151 E. , 2022/3702 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Sakarya Ağır Ceza Mahkemesiyle Fethiye Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Fethiye Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine Sakarya Ağır Ceza Mahkemesine gönderilmesi yerine Dairemize gönderildiği, Sakarya Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 13/04/2022 tarihinde oy birliğiyle karar verildi.
