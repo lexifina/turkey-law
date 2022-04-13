@@ -1,0 +1,19 @@
+4. Hukuk Dairesi 2021/11307 E. , 2022/7158 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti'nce başvurunun reddine dair verilen karara karşı davacı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 18/10/2019 tarih 2019/İHK-14271 sayılı itirazın reddine dair verilen kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+KARAR
+
+Davacı vekili; davalı sigorta şirketi nezdinde ... poliçesi ile sigortalı bulunan aracın çarptığı müvekkillerinin desteğinin 14/08/2017 tarihinde gerçekleşen tek taraflı trafik kazasında vefat ettiğini belirterek, fazlaya ilişkin haklarını saklı tutarak şimdilik 45 TL olmak üzere destekten yoksun kalma tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili talebin reddi gerektiğini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun reddine karar verilmiş, davacı vekilinin itirazı üzerine İtiraz Hakem Heyetince itirazın reddine karar verilmiş, İtiraz Hakem Heyeti kararı davacı vekili tarafından süresi içerisinde temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan cismani zarar nedeni ile maddi tazminat istemine ilişkindir.
+2918 sayılı Karayolları Trafik Kanunu (KTK)’nun 2. maddesinde bu Kanunun, karayollarında uygulanacağı belirtildikten sonra, bu kural biraz daha genişletilerek aynı maddenin (a) ve (b) fıkralarındaki durumlarda da uygulanabileceği öngörülmüş; karayolu tanımına girmediği halde genel trafiğin kullanımına açık olan yerler “karayolu gibi” kabul edilmiştir.
+Bu bağlamda, karayolu dışındaki alanlardan kamuya açık olanlar ile park, bahçe, park yeri, garaj, yolcu ve eşya terminali, servis ve akaryakıt istasyonlarında karayolu taşıt trafiği için faydalanılan yerler ile, erişme kontrollü karayolunda ve para ödenerek yararlanılan karayollarının kamuya açık kesimlerinde ve belirli bir karayolunun bağlantısını sağlayan deniz, göl ve akarsular üzerinde kamu hizmeti gören araçların, karayolu araçlarına ayrılan kısımlarında da, bu Kanun hükümlerinin uygulanacağı; bu haliyle, toplu trafiğin bulunduğu yerler ile karayoluyla bağlantısı olan yerlerin de bu kapsama alındığı belirtilmiştir.
+Anılan yasal düzenlemeler gereğince kamunun yararlandığı tüm yollar karayolu tanımı içindedir. Bu açıdan karayolunda taşıt trafiğine kamu yönetimince izin verilip verilmemesi önemli olmayıp fiilen bu amaçla kullanılması yeterlidir. Yine karayolu zemininin asfalt, beton, taş veya toprak olması arasında herhangi bir fark bulunmamaktadır. Bu açıdan köy, orman, dağ, tarla ve yayla yolları da karayoludur.
+Somut olayda; taş toplama makinesi bağlı traktörün sebep olduğu kaza sonucunda destek vefat etmiştir. Davacı, eşi olan müteveffanın desteğinden yoksun kaldığı gerekçesiyle destekten yoksun kalma tazminatının tahsilini talep etmiştir.
+Yukarıda da açıklandığı üzere; Karayolları Trafik Kanunu’nun uygulanması için kazanın mutlaka karayolunda meydana gelmesi gerekmeyip karayolu ile bağlantısı olan, bir alanda meydana gelmesi halinde de karayolunda meydana gelmiş gibi kabul edilmektedir. Davaya konu trafik kazasının meydana geldiği yerin (tarlanın) karayolu ile bağlantısı bulunmaktadır. 2918 sayılı KTK'nun 2. maddesi gereğince karayolu bağlantısı olduğundan meydana gelen zarar teminat kapsamındadır. Dairemizin yerleşmiş içtihatları da bu yöndedir.
+Bu durumda İtiraz Hakem Heyetince, zararın teminat kapsamında olduğu kabul edilerek sonucuna göre karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 13/04/2022 gününde oybirliğiyle karar verildi.
