@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13149 E. , 2022/3700 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Mardin 1. Ağır Ceza Mahkemesiyle Kocaeli 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mardin 1. Ağır Ceza Mahkemesinin 14/07/2021 gün ve 2021/221 E. 2021/251 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/04/2022 tarihinde oy birliğiyle karar verildi.
