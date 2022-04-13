@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2022/6749 E. , 2022/2018 K.
+
+"İçtihat Metni"İlk Derece Mahkemesi : Manisa 2. Ağır Ceza Mahkemesinin 14.01.2019 tarih ve 2017/502 - 2019/16 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9, 63 maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurusunun düzeltilerek esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle;
+Sanık hakkında tayin olunan cezanın süresi itibariyle yasal şartları oluşmadığından, sanık müdafiinin duruşma isteminin CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre yapılan temyiz incelemesi sonunda dosya incelenerek gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-BDDK’nın 29.05.2015 tarihli kararı ile temettü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen ve 22 Temmuz 2016 tarihli kararı ile de 5411 sayılı Bankacılık Kanunun 107. maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, FETÖ/PDY silahlı terör örgütü ile iltisaklı ... Katılım Bankası AŞ'de gerçekleştirilen mutad hesap hareketlerinin örgütsel faaliyet ya da örgüte yardım etmek kapsamında değerlendirilemeyeceği gözetilerek, örgüt liderinin talimatı üzerine
+örgütün amacına hizmet eden ve bankanın yararına yapılan ödeme ve sair işlemlerin, örgüte üye olmak suçu bakımından örgütsel faaliyet, tek başına ise örgüte yardım etmek olarak kabul edilebileceği nazara alındığında; sanığın 2013 öncesini de kapsar şekilde ilgili yerlerden Bank ... hesap hareketlerinin temin edilip incelenmek ve bu konuda bilirkişi raporu alınmak suretiyle örgüt liderinin talimatı üzerine örgütün amacına hizmet eden, bankanın yararına yapılan ödeme ve sair işlemlerin bulunup bulunmadığının kuşkuya yer bırakmayacak şekilde ortaya konmasından sonra sonucuna göre hukuki durumunun tayin ve takdiri gerekliliği,
+2-Tanık anlatımlarına, sanık savunmasına ve tüm dosya kapsamına göre, silahlı terör örgütü FETÖ/PDY'nin kamuoyunca da bilinen operasyonel eylemlerinden sonraki döneme ilişkin olarak, dosya kapsamında beyanda bulunan tanıkların duruşmada hazır edilerek, etraflıca beyanları alınması ile tüm dosya kapsamı birlikte değerlendirilerek ve sanık hakkında TCK'nın 30. maddesinde düzenlenen hata hükümlerinin uygulama alanı tartışılarak sonucuna göre suç kastının ve hukuki durumun tayin ve takdiri gerekirken delillerin değerlendirilmesinde yanılgıya düşülmesi sonucu yazılı şekilde hüküm kurulması,
+3-Kabul ve uygulamaya göre;
+Sanığın çocuğunu örgüt ile iltisaklı okula göndermesinin örgütsel bir faaliyet olarak değerlendirilemeyeceğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Manisa 2. Ağır Ceza Mahkemesine, kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.04.2022 tarihinde oybirliğiyle karar verildi.
