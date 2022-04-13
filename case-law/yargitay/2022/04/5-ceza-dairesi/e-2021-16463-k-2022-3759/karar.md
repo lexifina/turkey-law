@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16463 E. , 2022/3759 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 18. Ağır Ceza Mahkemesiyle Ağrı 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Ankara 18. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan Ağrı 2. Ağır Ceza Mahkemesince Hatay Nöbetçi Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, dosyanın bu mahkeme yerine Dairemize gönderildiği, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 13/04/2022 tarihinde oy birliğiyle karar verildi.
