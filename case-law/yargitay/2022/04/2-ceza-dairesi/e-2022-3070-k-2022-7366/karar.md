@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2022/3070 E. , 2022/7366 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+I- Sanık hakkında konut dokunulmazlığının ihlali suçundan kurulan hüküm ile ilgili temyiz isteminin incelenmesinde;
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanığın temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca istem gibi REDDİNE,
+II- Sanık hakkında hırsızlık suçundan kurulan hüküm ile ilgili temyiz isteminin incelenmesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanığın temyiz isteminin, kararın adli tatil döneminde verildiği, kendisini savunması adına hiçbir ek süre verilmeden ilk celsede karar verildiği, savunma hakkının kutsallığı ve eşitlik ilkeleri adına mahkemece usul ve yasaya aykırı olarak karar verildiği, talebinin bulunmasına rağmen avukat atanmadığı, kendisine müştekinin zararının karşılanması imkanının verilmediği ve sonrasında lehe indirim sebebi sayılacak hükümlerin uygulanmadığına ilişkin olduğu belirlenerek yapılan incelemede;
+İddianame ekli duruşma gününü bildirir davetiyenin sanığa tebliğ edilmemesi ve tutuklu sanığın cezaevi kanalıyla duruşmaya getirtilerek savunmasının alınması karşısında, ilk defa sorgusu sırasında okunan iddianame ile sorgu arasında en az bir hafta süre bulunması gerektiği yönündeki CMK'nın 176/4. maddesine aykırı davranıldığı gibi duruşmaya ara verilmesini isteme hakkı olduğunun da hatırlatılmaması suretiyle CMK'nın 176/4 ve 190/2. maddelerine aykırı davranılarak savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA, bozma kararı doğrultusunda işlem yapılmak üzere 5271 sayılı CMK'nın 304/2-a. maddesi uyarınca, dosyanın gereği için ilk derece mahkemesine, kararın bir örneğinin de Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesine GÖNDERİLMESİNE, 13/04/2022 gününde oy birliğiyle karar verildi.
