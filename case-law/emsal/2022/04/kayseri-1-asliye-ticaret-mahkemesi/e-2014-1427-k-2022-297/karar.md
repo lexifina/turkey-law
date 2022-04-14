@@ -1,0 +1,46 @@
+T.C. KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: ... Esas - ...
+T.C.
+KAYSERİ
+1. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO : ...
+KARAR NO : ...
+
+HAKİM : ...
+KATİP : ...
+
+DAVACI :...
+VEKİLİ : Av. ...
+DAVALI : ...
+İFLAS İDARE MEMURU : ...
+DAVA : Alacak
+DAVA TARİHİ : ...
+KARAR TARİHİ : ...
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 13/05/2022
+Mahkememizde görülmekte olan Alacak davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekili dava dilekçesinde özetle; Müvekkilinin davalı şirkete vermiş olduğu teminat mektubu kapsamında davalı şirket lehinde dava dışı Kayseri ... Müdürlüğü'ne ... tarihinde 3.436,18 TL gümrük vergisi ve 35.526,57 TL gecikme zammı olmak üzere toplam 38.762,75 TL ödeme yaptığını ileri sürerek; yapılan ödemeden kaynaklı banka alacağının iflas masasına kaydına, yargılama giderleri ve vekalet ücretinin davalı tarafa yükletilmesine karar verilmesini talep ve dava etmiştir.
+CEVAP: Davalı iflas idare memuru cevap dilekçesinde özetle; Davacının iflas masasına kaydını talep ettiği alacak kalemini oluşturan müflis şirkete ait vergi borçlarının ferileri ile birlikte dava dışı Kayseri ... Müdürlüğü'ne ödendiğini, bu nedenle mezkur ödemeden dolayı sorumluluğunun bulunmadığını, savunarak davanın reddine, yargılama giderleri ve vekalet ücretinin davacı tarafa yükletilmesine karar verilmesini talep etmiştir.
+DELİLLER: Mahkememizce taraf teşkili sağlanmış davanın taraflarına delillerini ibraz etme olanağı tanınmış uyuşmazlığın çözümü için gereken bütün deliller toplanmıştır.
+HMK’nun 266/1. maddesi gereği bilirkişi incelemesi yaptırılmasına dair ... tarihli celsede karar verilmiş, bilirkişi ... 'nin mahkememize sunmuş olduğu ... tarihli bilirkişi raporunda özetle; İflas Tarihi ... itibarı ile davacının sorumlu olduğu tutarın 3.436,18-TL asıl ve 1.429,07-TL işlemiş kanuni faiz olmak üzere toplam 4.865,25-TL hesap edildiğini, İflas Tarihi ... itibarı ile davacının sorumlu olduğu tutarın 3.436,18-TL asıl ve 16.385,87-TL işlemiş kanuni faiz olmak üzere toplam 19.822,05-TL hesap edildiğini, mahkememize bildirmiştir.
+DEĞERLENDİRME VE GEREKÇE:
+Davacı dava dilekçesi ile müflis ... gıda a.ş lehine ... tarihli teminat mektubu verdiğini teminat mektubunu gümrük idaresince kendilerince takip yapıldığını ve ... tarihinde 38.762,75 tl ödeme yaptığını bu nedenle alacağın iflas masasına kaydını dilemiştir. Olayla ilgili davacı banka tarafından gümrük idaresine karşı Kayseri ... mahkemesi nezdinde ... esas sayılı ve ... karar sayılı dosya kapsamında ilgili alacak kapsamında ... idaresi aleyhinde dava açıldı davanın sonuncunda davacı bankanın 3.436,18 TL gümrük vergisi ... tarihi ile ... arasındaki kanuni faizinden sorumlu olduğuna dair karar verildiği ve kararın kesinleştiği anlaşılmıştır. Mahkememiz ilgili dosyayı bekletici mesele yapmış ve sonucunu beklemiştir. Kararın kesinleşmesi sonrası davacı banka tarafından ödenen kısmın vergi mahkemesi kararı ile iade edilip edilmediği gümrük idaresinden sorulmuş herhangi bir iade olmadığı anlaşılmıştır. Mahkememizce vergi mahkemesinin kararı uyarınca davacının sorumlu olduğu kısmı hesap edilmiş ve davacının ... idaresine karşı 19.822,05 TL den sorumlu olduğu anlaşılmıştır. Davalı müflis şirketin ise ... tarihinde iflas ettiği anlaşılmıştır, İİK 195 ve devamı maddeleri uyarınca her ne kadar iflas açılana kadar faiz işleneceğine dair itirazlar bulunulmuş olsa da vergi mahkemesinin kararı ile davacının faiz miktardan da sorumlu olduğundan ve bu bedeli ödediğinden belirlenen alacağın iflas masasına kayıt ve kabulünün gerektiği anlaşılmakla davanın kısmen kabulüne karar verilmiştir.
+HÜKÜM: Yukarıda Açıklanan Nedenlerle:
+1-Davanın kısmen kabulü ile, müflis ... A.Ş.'nin Kayseri ... İcra Dairesi'nin ... iflas dosyası üzerinden oluşturulan iflas masasına davacının toplam 19.822,05 TL alacağının kayıt ve kabulüne, fazlaya ilişkin istemin reddine,
+2-492 sayılı Harçlar Kanunu'na ekli (1) sayılı tarife gereğince; alınması gereken 1.354,04 TL harçtan davacı tarafından peşin yatırılan 661,10 TL harcın mahsubu ile bakiye 692,94 TL harcın davalıdan alınarak HAZİNE'YE GELİR KAYDINA,
+3-Davacı tarafından peşin yatırılan 25,20 TL başvurma harcı ve 661,10 TL peşin harç olmak üzere toplam 686,30 TL harcın davalıdan alınarak davacı tarafa verilmesine,
+4-Davacı tarafından yapılan bilirkişi ücreti 500,00 TL, 8 tebligat gideri 98,00 TL, 2 elektronik tebligat gideri 13,00 TL, 2 müzekkere gideri 14,70 TL ve kep reddiyat gideri 0,60 TL olmak üzere toplam 626,30 TL yargılama giderinin davanın kabul ret oranına göre hesap edilen 320,22 TL'sinin davalıdan alınarak davacı tarafa verilmesine artan kısmın davacı taraf üzerinde bırakılmasına,
+5-Davalı tarafından yapılan 1 tebligat gideri 9,00 TL yargılama giderinin davanın kabul ret oranına göre hesap edilen 4,39 TL'sinin davacıdan alınarak davalı tarafa verilmesine, artan kısmın davalı taraf üzerinde bırakılmasına,
+6-HMK'nun 333/1. maddesi gereğince varsa artan gider avansından kullanılmayan kısmın karar kesinleşmesinden sonra yatıran ilgili tarafa iadesine,
+7-AAÜT'ye göre hesap edilen 5.100,00 TL vekalet ücretinin davalıdan alınarak davacı tarafa verilmesine,
+Dair, davacı vekili ve davalı iflas idare memurunun yüzüne karşı gerekçeli kararın tebliğ tarihinden itibaren 10 gün içinde Kayseri Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere oy birliği ile verilen karar açıkça okunup usulen anlatıldı....
+
+Katip ...
+¸e-imzalı
+
+Hakim ...
+¸e-imzalı
+
+*5070 sayılı Kanun hükümlerine uygun olarak elektronik imza ile imzalanmıştır.*
