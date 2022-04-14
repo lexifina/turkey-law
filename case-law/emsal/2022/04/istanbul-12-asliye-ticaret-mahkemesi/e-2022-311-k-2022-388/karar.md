@@ -1,0 +1,32 @@
+T.C.
+İSTANBUL
+12. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO:2022/311 Esas
+KARAR NO :2022/388
+
+DAVA:Tazminat (Haksız Fiilden Kaynaklanan)
+DAVA TARİHİ:09/04/2022
+KARAR TARİHİ:14/04/2022
+
+Mahkememizde görülmekte olan Tazminat (Haksız Fiilden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA : Davacı vekili dava dilekçesinde özetle; davalı sigorta şirketi nezdinde ... numaralı kara taşıtları kasko poliçesi bulanan ve müvekkillerimize miras olarak intikal eden ... plakalı aracın maddi hasarlı trafik kazası geçirdiğini, kazanın oluşumunda ... plakalı aracın sürücüsünün kusurlu bulunduğunu, müvekkillerinin meydana gelen kaza ile ilgili olarak hasar dosyası açtırarak gerekli işlemleri yaptıklarını, davalı sigorta şirketi eksperi tarafından eksper raporu tanzim edildiğini, sigorta şirketinin hasar için 72.000,00 TL ödemede bulunduğunu, ancak eksper raporunun afaki olduğunu, müvekkillerinin aracında ortaya çıkan gerçek hasarı yansıtmadığını, müvekkillerinin aracının hakkı ve layığı ile onarılmadığını, müvekkillerinin aracının kazadan bir gün önceki gibi olmadığını ve aracın adeta ayıplı bir şekilde onarıldığını, değişmesi gereken parçaların değiştirilmediğini belirterek davanın kabulüne, yargılama giderleri ve vekalet ücretinin davalılar üzerinde bırakılmasına karar verilmesini talep etmiştir.
+DELİLLER VE GEREKÇE :
+Dava dilekçesi ve sair tüm evraklar hep birlikte incelenmiştir.
+Mahkememizde açılan dava: davacının aracının zarar görmesi nedeniyle kasko sigortasından hasar ve değer kaybına ilişkin tazminat davasıdır.
+28.11.2013 tarihli Resmi Gazete'de yayımlanan ve 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı “Tüketicinin Korunması Hakkında Kanun”un (TKHK) 2. maddesinde Kanun'un kapsamı “bu Kanun, her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsar.” şeklinde açıklanmıştır. Kanun'un “tanımlar” başlıklı 3. maddesinin (l) bendinde ise tüketici işlemi, “Mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dahil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.” biçiminde tanımlanmıştır.
+6502 sayılı TKHK'nın 73. maddesi uyarınca tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğacak uyuşmazlıklara ilişkin davalarda tüketici mahkemesi görevli kılınmıştır. Bunun yanında Kanun'un 83.maddesinde de taraflardan birinin tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenleme olmasının, bu işlemin tüketici işlemi sayılmasını ve bu Kanunun görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemeyeceği belirtilmiştir.
+Bir hukuki işlemin 6502 sayılı kanun kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir.
+Somut olayda; Davacı ile davalı arasında genişletilmiş kasko sigortası sözleşmesi bulunmasına, davanın 6502 sayılı Kanun'un yürürlüğe girmesinden sonra açılmasına ve sigortalı aracın hususi araç olmasına göre davacının bu hukuki işlem içerisinde tüketici konumunda olduğu, taraflar arasındaki hukuki ilişkinin de tüketici işlemi olduğu anlaşılmakla, 6100 sayılı HMK 114/1-c maddesinde görev hususu dava şartları arasında sayılmış olup, "mahkemenin görevli olması" şartının iş bu dosya açısından mevcut olmadığı anlaşılmakla, 6100 sayılı HMK 4/1-a, 114/1-c ve 115 maddeleri gereğince Mahkememizin görevsizliği nedeniyle davanın usulden reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm tesis edilmiştir.
+HÜKÜM: Açıklanan nedenlerle;
+1-Davacının davasının HMK 114/1-c ve 115/2 maddesi gereğince görev dava şartı yokluğundan USULDEN REDDİNE,
+2-Görevli mahkemenin İSTANBUL TÜKETİCİ MAHKEMESİ olduğuna,
+3-HMK 'nun 331/2. maddesi gereğince yargılama gideri ve vekalet ücreti hususunda görevli mahkemece karar verilmesine,
+4-HMK 'nun 331/2. maddesi son cümlesi uyarınca dosya süresi içinde görevli mahkemeye gönderilmediği takdirde talep halinde yargılama gideri ve vekalet ücreti hususunda mahkememizce karar verilmesine,
+5-Karar kesinleştiğinde HMK'nun 20/1. maddesi uyarınca 2 haftalık kesin süre içinde başvurulması halinde dosyanın görevli mahkemesine gönderilmesine, belirlenen süre içinde başvurulmadığı takdirde mahkememizce davanın açılmamış sayılmasına karar verileceğinin ihtarına,
+Dosya üzerinde inceleme ile, gerekçeli kararın tebliğinden itibaren 2 hafta içinde İstanbul Bölge Adliye Mahkemesi nezdinde İSTİNAF yolu açık olmak üzere karar verildi. 14/04/2022
+
+Katip ...
+
+Hakim ...
