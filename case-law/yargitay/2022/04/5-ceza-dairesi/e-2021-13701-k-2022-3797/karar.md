@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13701 E. , 2022/3797 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Şanlıurfa 4. Ağır Ceza Mahkemesiyle Niğde 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Niğde 1. Ağır Ceza Mahkemesinin 07/07/2021 gün ve 2021/192 E. 2021/247 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/04/2022 tarihinde oy birliğiyle karar verildi.
