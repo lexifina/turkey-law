@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2251 E. , 2022/3820 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde imal ve ticareti suçundan sanık Fahami Soulmaz hakkında yapılan yargılama sırasında; Kayseri 3. Ağır Ceza Mahkemesiyle Kahramanmaraş 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kahramanmaraş 4. Ağır Ceza Mahkemesinin 21/01/2022 gün ve 2022/28 E. 2022/9 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/04/2022 tarihinde oy birliğiyle karar verildi.
