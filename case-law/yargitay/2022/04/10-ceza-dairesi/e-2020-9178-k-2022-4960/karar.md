@@ -1,0 +1,21 @@
+10. Ceza Dairesi 2020/9178 E. , 2022/4960 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+Temyiz Edenler : Sanıklar müdafileri ve sanık ...
+Tebliğnamedeki Düşünceler : Onama (İlker hakkında)
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A- Sanık ... hakkında kurulan hükmün incelenmesinde:
+TCK'nın 53. maddesinin uygulanması ile ilgili olarak Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 esas 2015/85 sayılı kararının ve 7242 sayılı Kanun ile yapılan değişikliklerin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile artırma ve indirme nedenleri tartışılarak yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+B- Sanık ... hakkında kurulan hükmün incelenmesinde:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile aşağıda belirtilenler dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Sanık hakkında, incelemeye konu 02/10/2014 tarihli eylemi nedeniyle 16/12/2014 tarihli iddianameyle uyuşturucu madde ticareti yapma suçundan dava açıldığı, 24/11/2014 tarihli başka bir eylemi nedeniyle de 25/06/2015 tarihli iddianame ile uyuşturucu madde ticareti yapma suçundan başka bir dava açıldığı ve yapılan yargılama neticesinde ... 4. Ağır Ceza Mahkemesinin 03/03/2016 tarih, 2015/297 esas, 2016/93 sayılı karar ile mahkûmiyet kararı verildiği, kararın Yargıtay (Kapatılan) 20. Ceza Dairesinin 04/07/2018 tarihli, 2018/3898 esas ve 2018/3097 sayılı ilamı ile onandığı ve kesinleştiği, iki suç arasında hukuki kesintinin bulunmadığı anlaşılmakla; ... 4. Ağır Ceza Mahkemesinin bahsi geçen ./..
+dosyasının aslı veya onaylı örneğinin getirtilip denetime imkan verecek şekilde incelenen dosya arasına konulması ve tüm deliller değerlendirilerek her iki suçun “bir suç işleme kararının icrası kapsamında” işlenip işlenmediğinin, sanık hakkında TCK’nın 43. maddesinde düzenlenen zincirleme suç hükümlerinin uygulanıp uygulanamayacağının belirlenmesi; zincirleme suç oluşturduğunun kabul edilmesi halinde, ağır sonuç doğuran suç esas alınarak belirlenecek cezanın, zincirleme suç nedeniyle TCK'nın 43. maddesi gereğince artırılması ve böylece bulunacak sonuç cezanın, kesinleşen hükümdeki sonuç cezadan “fazla olması halinde” aradaki fark kadar “ek cezaya hükmolunması”, aksi halde “ek ceza verilmesine yer olmadığına" karar verilmesi gerektiğinin gözetilmemesi,
+2- Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan hükümlülüğünün “kullanmak için uyuşturucu madde bulundurma” suçuna ilişkin olduğu, 6545 sayılı Kanun'la getirilen TCK'nın 191. maddesindeki değişiklikler ile koşullarının oluşması durumunda, "hükmün açıklanmasının geri bırakılması" ve “davanın düşmesi” seçeneklerine de yer verilmesi nedeniyle, tekerrüre esas alınan ilamla ilgili olarak yasal değişiklik sonrası bir uyarlama işlemi yapılıp yapılmadığının araştırılması ve sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağının belirlenmesi gerektiğinin gözetilmemesi,
+3- Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 esas 2015/85 sayılı kararının Resmi Gazetenin 24.11.2015 tarih ve 29542 sayılı sayısında yayımlanarak yürürlüğe girmiş olması ve 7242 sayılı Kanun ile yapılan değişiklikler nedeniyle TCK'nın 53. maddesiyle ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün BOZULMASINA,
+14/04/2022 tarihinde oy birliği ile karar verildi.
