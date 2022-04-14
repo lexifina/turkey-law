@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2170 E. , 2022/3818 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma, silahlı terör örgütü kurma veya yönetme suçlarından sanık ... Güvenç ve Soner Güvenç hakkında yapılan yargılama sırasında; Amasya 2. Ağır Ceza Mahkemesiyle İstanbul 32. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Amasya 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 32. Ağır Ceza Mahkemesinin 06/10/2021 gün ve 2018/114 E. 2021/315 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/04/2022 tarihinde oy birliğiyle karar verildi.
