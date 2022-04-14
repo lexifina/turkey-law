@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/12724 E. , 2022/3786 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu ve uyarıcı madde kabul etmek veya bulundurmak ve 6136 sayılı Yasa'ya muhalefet suçlarından verilen hükümlerin eski hale getirilmesi talebi üzerine yapılan inceleme sırasında; Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesiyle Konya Bölge Adliye Mahkemesi 3. Ceza Dairesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen Konya Bölge Adliye Mahkemesi 3. Ceza Dairesinin 01/07/2021 gün ve 2021/1443 E. 2021/1496 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/04/2022 tarihinde oy birliğiyle karar verildi.
