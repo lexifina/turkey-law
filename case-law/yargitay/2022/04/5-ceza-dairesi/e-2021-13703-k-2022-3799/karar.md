@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13703 E. , 2022/3799 K.
+
+"İçtihat Metni"Tehdit ve hakaret suçlarından sanık ... hakkında yapılan yargılama sırasında; İstanbul 43. Asliye Ceza Mahkemesiyle Sakarya 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nin 18/2. maddesi hükmüne ve İstanbul 43. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sakarya 9. Asliye Ceza Mahkemesinin 09/03/2020 gün ve 2019/1616 E. 2020/362 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/04/2022 tarihinde oy birliğiyle karar verildi.
