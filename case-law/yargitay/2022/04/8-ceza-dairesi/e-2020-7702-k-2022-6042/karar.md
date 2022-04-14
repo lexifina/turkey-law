@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2020/7702 E. , 2022/6042 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz
+...
+
+Gereği görüşülüp düşünüldü:
+CMK.nın 231/11. maddesine göre hükmün açıklanmasına yönelik kararda; Türkiye Cumhuriyeti Anayasa'sının 141/3, CMK.nun 34 ve 230. maddeleri ve Ceza Genel Kurulu'nun 18.11.2014 gün, 2013/8-830 Esas ve 2014/502 sayılı Kararı uyarınca hükmün gerekçesinde, iddia ve savunmada ileri sürülen görüşlerin yazılması, kanıtların tartışılarak değerlendirilmesi, hükme esas alınan ve reddedilen kanıtlar ile mahkemece ulaşılan kanaatin, sanığın suç oluşturduğu veya oluşturmadığı tesbit edilen fiilin belirtilmesi ve bu fiilin nitelendirilmesinin yapılması suretiyle infazı kabil bir hüküm kurulması gerekirken, gerekçesiz olarak açıklanması geri bırakılan karara atıf yapılmak suretiyle hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan sair hususlar incelenmeksizin hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 14.04.2022 tarihinde oybirliğiyle karar verildi.
