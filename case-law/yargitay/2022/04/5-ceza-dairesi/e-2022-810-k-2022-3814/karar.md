@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/810 E. , 2022/3814 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Denizli 6. Ağır Ceza Mahkemesiyle İstanbul 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nin 12/6. maddesi hükmüne göre, yerinde görülmeyen Denizli 6. Ağır Ceza Mahkemesinin 25/11/2021 gün ve 2021/576 E. 2021/585 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/04/2022 tarihinde oy birliğiyle karar verildi.
