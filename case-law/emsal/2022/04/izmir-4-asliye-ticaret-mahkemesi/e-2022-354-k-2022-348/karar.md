@@ -1,0 +1,32 @@
+T.C.
+İZMİR
+4. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/354 Esas
+KARAR NO : 2022/348
+
+DAVA : Konkordatonun Feshi
+DAVA TARİHİ : 13/04/2022
+KARAR TARİHİ : 14/04/2022
+
+Mahkememize tevzi edilen davanın dosya üzerinden yapılan incelemesi sonucunda;
+İDDİA ;
+Davacı vekili dava dilekçesi ile özetle; İzmir 2. Asliye Ticaret Mahkemesi'nin ... Esas ve ......Karar sayılı dava dosyasında 11/09/2019 tarihinde verilen karar ile konkordato projesi onaylanan davalı şirketin onaylanan proje gereği müvekkiline herhangi bir ödeme yapmadığını, bu hususun komiser tarafından sunulan raporla belirgin olduğunu belirterek, konkordato şartlarını ihlal eden davalının konkordato projesinin feshine karar verilmesini istemiştir.
+GEREKÇE ;
+Dava; konkordatonun feshi istemine ilişkindir.
+İzmir 2. Asliye Ticaret Mahkemesi'nin ... Esas ve .........Karar sayılı kararı ile davalı şirketin konkordatosunun onaylanmasına karar verilmiştir.
+2004 sayılı İcra İflas Kanunu'nun "Konkordatonun Kısmen Feshi" başlıklı 308/e maddesinde; “Kendisine karşı konkordato projesi uyarınca ifada bulunulmayan her alacaklı konkordato uyarınca kazanmış olduğu yeni hakları muhafaza etmekle birlikte konkordatoyu tasdik eden mahkemeye başvurarak kendisi hakkında konkordatoyu feshettirebilir." düzenlemesine yer verilmiştir.
+Bu düzenleme gereğince davaya, davalının konkordatosunu onaylayan İzmir 2. Asliye Ticaret Mahkemesi tarafından bakılması gerektiğinden, nitekim; dava dilekçesi de bu mahkemeye hitaben düzenlenmiş bulunduğundan, dava dosyasının İzmir 2. Asliye Ticaret Mahkemesi'ne tevzi edilmek üzere mahkemesine gönderilmesine, mahkememiz esasının bu şekilde kapatılmasına ilişkin aşağıdaki hüküm kurulmuştur.
+HÜKÜM ; Yukarıda yazılı bulunan gerekçeye göre;
+1-Dava dosyasının İzmir 2. Asliye Ticaret Mahkemesi'ne gönderilmesine,
+2-Mahkememiz esasının bu şekilde kapatılmasına,
+Dair; tarafların yokluklarında, dosya üzerinde yapılan inceleme sonucunda oy birliği ile karar verildi. 14/04/2022
+
+Başkan .....
+¸E-imza
+Üye ......
+¸E-imza
+Üye ........
+¸E-imza
+Katip ......
+¸E-imza
