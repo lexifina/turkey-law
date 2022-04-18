@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2020/26905 E. , 2022/7548 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının 15/04/2020 gün ve 31100 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-24.10.2019 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun'un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanığın katılan ...’ya yönelik eylemine uyan TCK'nın 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçunun uzlaşma kapsamına alındığı nazara alınarak, uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+2-Sanığın muavin olarak çalıştığı otobüsün içindeki mağdur ...’in çantasından 5 TL’yi, mağdur ...’nun çantasından 15 TL’yi, mağdur ...’ın çantasından 10 TL’yi, mağdur ...’ın çantasından 15 TL’yi, mağdur ...’nın çantasından 25 TL’yi ve mağdur ...’ın çantasından 20 TL’yi çaldığının anlaşılması karşısında; çalınan eşyaların suç tarihindeki değerleri itibariyle mağdurlar ..., ..., ..., ..., ... ve ...’a yönelik hırsızlık suçları bakımından sanık hakkında 5237 sayılı TCK'nın 145. maddesinin uygulanması gerektiği gözetilmeden;
+Ayrıca sanığın ...’den çalmış olduğu Samsung C-3310 ve Samsung Galaxy S4 mini marka cep telefonlarının suç tarihindeki piyasa değerine ilişkin dosya kapsamında bir tespit veya beyanın bulunmaması karşısında; suça konu telefonların suç tarihindeki toplam piyasa değerleri tespit edildikten sonra, sanık hakkında mağdur ...’e yönelik hırsızlık suçu bakımından 5237 sayılı TCK'nın 145. maddesinin uygulanması şartlarının oluşup oluşmadığı tartışılmadan yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle kısmen istem gibi BOZULMASINA, 18/04/2022 gününde oy birliğiyle karar verildi.
