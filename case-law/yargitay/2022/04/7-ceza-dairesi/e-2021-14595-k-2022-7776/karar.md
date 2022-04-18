@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/14595 E. , 2022/7776 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5809 sayılı Yasaya muhalefet
+HÜKÜM : Düşme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Ceza Genel Kurulunun 14/02/2012 tarih ve 2011/3-421 esas, 2012/34 karar, 31.01.2012 tarih, 2011/3-222 esas ve 2012/5 karar sayılı kararları başta olmak üzere birçok kararında da vurgulandığı üzere, ön ödeme sonucu verilen düşme kararları da 5271 sayılı CMK'nun 223. maddesinde sayılan hükümlerden olup, bu kararların temyiz edilebilirlik sınırı 5320 sayılı Kanunun 8. maddesi gereğince hüküm tarihi itibariyle halen uygulanma zorunluluğu bulunan 1412 sayılı CMUK’nun 305. maddesinin 2. fıkrasının 1. bendine göre saptanması gerektiğinden, ön ödemeye esas alınan miktarın temyiz edilebilirlik sınırını belirleyeceği, 14.04.2011 tarih ve 27905 sayılı Resmi Gazete'de yayımlanan 6217 sayılı Kanunun 26. maddesi ile değişik 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un geçici 2. maddesi uyarınca temyiz kesinlik sınırının 14.04.2011 tarihinden itibaren 3000 TL'ye çıkartılmış olması nedeniyle sanık hakkında 5809 sayılı yasaya muhalefet suçundan ön ödemeye esas alınan 1.000 TL'nin miktarı itibariyle belirtilen kesinlik sınırının altında kaldığı anlaşıldığından, katılan vekilinin temyiz talebinin, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca, isteme aykırı olarak REDDİNE, 18/04/2022 tarihinde oy birliğiyle karar verildi.
