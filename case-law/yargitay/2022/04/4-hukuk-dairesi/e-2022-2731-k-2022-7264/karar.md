@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2022/2731 E. , 2022/7264 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun reddine dair verilen kararın, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+5684 sayılı Sigortacılık Kanunu’nun 30/12 maddesinde “Beş bin Türk Lirasının altındaki uyuşmazlıklar hakkında verilen hakem kararları kesindir. Beş bin Türk Lirası ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı karara Komisyon nezdinde itiraz edilebilir. İtiraz talebi münhasıran bu talepleri incelemek üzere Komisyon tarafından teşkil edilen hakem heyetlerince incelenir.….” hükmü düzenlenmiştir.
+Somut olayda, davacının maliki bulunduğu aracın karıştığı kaza nedeniyle aracında meydana gelen değer kaybı zararının tazmini amacı ile hakem heyetine yapılan başvuruda, fazlaya ilişkin haklar saklı tutulmak suretiyle 10,00 TL talep edilerek belirsiz alacak davası olarak dava açılmış, Sigorta Tahkim Komisyonu Uyuşmazlık Hakemi tarafından başvuru sahibinin talebinin reddine karar verilmiş, davacı tarafından karara itiraz edilmiş, Sigorta Tahkim Komisyonu’nun komisyon müdürü ve itiraz yetkilisi imzalı belge ile uyuşmazlık tutarının 5.000,00 TL’nin altında olduğundan değerlendirmeye alınmayacağına karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+5684 sayılı Sigortacılık Kanunu’nun 30/12 maddesinde belirtildiği gibi hakem heyeti kararlarına karşı itiraz taleplerinin Komisyon tarafından teşkil edilen itiraz hakem heyetince incelenmesi gereklidir. Ancak, dosyada itiraz hakem heyeti kararı bulunmamaktadır. Dosyada mevcut, Sigorta Tahkim Komisyonu’nun komisyon müdürü ve itiraz yetkilisi imzalı “...itiraz başvurusuna konu uyuşmazlık miktarı işbu tutarın altında olduğundan itiraz başvurunuzun Komisyonumuz tarafından değerlendirmeye alınmayacağına karar verilmiştir ...” bilgisini içeren yazı da hakem kararı niteliğinde olmayıp, temyizi kabil değildir.
+Temyiz incelemesinin yapılabilmesi için yukarıda açıklanan nedenlerle kararın itiraza açık olması gözetilerek Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince bir karar verilmesi gerektiğinden, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince;Uyuşmazlık Hakem Heyeti kararına yönelik olarak, fazlaya ilişkin hakları saklı tutularak talepte bulunan davacı tarafın itirazı hakkında bir karar verilebilmesi için dosyanın yerel mahkemesine gönderilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının gösterilen şekilde işlem yapılmak üzere yerel mahkemesine İŞLEMSİZ İADESİNE, 18/04/2022 gününde oybirliğiyle karar verildi.
