@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2021/2880 E. , 2022/6790 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 13. Hukuk Dairesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtay’ca incelenmesi davalı Hazine vekilince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, mülkiyeti davacıya ait taşınmazın kesinleşen orman tahdit sınırları içinde kalması nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+İlk derece mahkemesince davanın reddine ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun davalı Hazine yönünden esastan reddine, davacı yönünden kabulü ile yeniden esas hakkında karar verilmesine ilişkin ... Bölge Adliye Mahkemesi 13. Hukuk Dairesi’nce verilen hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; dava konusu ... İli,... parsel sayılı 2.282,84 m² yüzölçümlü taşınmazın orman tahdit sınırı içinde kaldığı gerekçesiyle açılan davada, davacıya ait parselin orman parseli ile olan mükerrerliğinin yargılama sırasında düzeltilmesi sebebiyle davanın reddine ilişkin ilk derece mahkemesinden verilen karara karşı taraf vekilleri tarafından yapılan istinaf başvurusunun davalı Hazine yönünden esastan reddine, davacı yönünden kabulü ile yargılama sırasında davanın konusuz kaldığı gözetilerek karar verilmesine yer olmadığına karar verilmesi ve vekalet ücreti yönlerinden hükmün düzeltilerek 6100 sayılı HMK'nın 353/1-b-2 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK’nın 370. maddesi gereğince ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, 18/04/2022 gününde oybirliğiyle karar verildi.
