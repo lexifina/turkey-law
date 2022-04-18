@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14172 E. , 2022/3907 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Düzce 1. Ağır Ceza Mahkemesiyle Bursa 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Düzce 1. Ağır Ceza Mahkemesinin 24/03/2021 gün ve 2021/98 E. 2021/90 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/04/2022 tarihinde oy birliğiyle karar verildi.
