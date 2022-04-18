@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13744 E. , 2022/3950 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İzmir 9. Ağır Ceza Mahkemesiyle Kütahya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 9. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kütahya 1. Ağır Ceza Mahkemesinin 24/09/2021 gün ve 2021/235 E. 2021/260 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/04/2022 tarihinde oy birliğiyle karar verildi.
