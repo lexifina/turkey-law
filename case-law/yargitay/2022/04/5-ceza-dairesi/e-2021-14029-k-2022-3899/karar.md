@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14029 E. , 2022/3899 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve İbrahim Taş hakkında yapılan yargılama sırasında; Kozan Ağır Ceza Mahkemesiyle Afyonkarahisar 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nin 18/2. maddesi hükmüne ve Afyonkarahisar 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kozan Ağır Ceza Mahkemesinin 16/07/2021 gün ve 2021/136 E. 2021/146 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/04/2022 tarihinde oy birliğiyle karar verildi.
