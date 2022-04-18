@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13652 E. , 2022/3842 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul 16. Ağır Ceza Mahkemesiyle Ordu 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 16. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ordu 1. Ağır Ceza Mahkemesinin 09/04/2021 gün ve 2021/168 E. 2021/185 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/04/2022 tarihinde oy birliğiyle karar verildi.
