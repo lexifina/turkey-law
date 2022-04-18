@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2022/1166 E. , 2022/6732 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhteviyatı itibariyle yanıltıcı belge düzenleme
+HÜKÜMLER : Beraat, düşme
+
+1)Sanık ... hakkında 2007 ve 2008 takvim yıllarında muhteviyatı itibariyle yanıltıcı belge düzenleme suçundan verilen düşme hükümlerine yönelik temyiz incelemesinde;
+Sanığa yüklenen “2007 ve 2008 takvim yıllarında muhteviyatı itibariyle yanıltıcı belge düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden hüküm tarihine kadar gerçekleştiği ve sanık hakkındaki kamu davasının düşmesine karar verilmesi gerektiği Mahkemece gerekçeleri gösterilerek kabul ve takdir kılınmış olmakla; katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA,
+2)Sanık ... hakkında 2006 takvim yılında muhteviyatı itibariyle yanıltıcı belge düzenleme; sanıklar ..., ..., ... hakkında 2006, 2007 ve 2008 takvim yıllarında muhteviyatı itibariyle yanıltıcı belge düzenleme suçlarından verilen beraat hükümlerine yönelik temyiz incelemesinde;
+Sanık ...’ a yüklenen 2006 takvim yılında muhteviyatı itibariyle yanıltıcı belge düzenleme ve sanıklar ..., ..., ...’na yüklenen 2006 ve 2007 takvim yıllarında muhteviyatı itibariyle yanıltıcı belge düzenleme suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden; sanıklar ..., ..., ...’na yüklenen 2008 takvim yılında muhteviyatı itibariyle yanıltıcı belge düzenleme suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanıkların sorgusunun yapıldığı 14.12.2012 tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden yargılamaya devamla beraat hükümleri kurulması,
+
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükümlerin BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen dava zamanaşımları nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 18.04.2022 tarihinde oy birliğiyle karar verildi.
