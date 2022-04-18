@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13559 E. , 2022/3884 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... ve ... hakkında yapılan yargılama sırasında; İzmir 43. Asliye Ceza Mahkemesiyle İskenderun 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 43. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İskenderun 4. Asliye Ceza Mahkemesinin 01/03/2021 gün ve 2021/102 E. 2021/132 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/04/2022 tarihinde oy birliğiyle karar verildi.
