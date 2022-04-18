@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13428 E. , 2022/3926 K.
+
+"İçtihat Metni"2863 sayılı Kanuna muhalefet suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; ... 10. Asliye Ceza Mahkemesiyle Palu Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Palu Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 10. Asliye Ceza Mahkemesinin 17/03/2021 gün ve 2021/187 E. 2021/242 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/04/2022 tarihinde oy birliğiyle karar verildi.
