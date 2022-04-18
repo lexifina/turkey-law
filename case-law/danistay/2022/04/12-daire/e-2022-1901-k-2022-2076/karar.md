@@ -1,0 +1,13 @@
+Danıştay 12. Daire Başkanlığı 2022/1901 E. , 2022/2076 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ON İKİNCİ DAİRE
+Esas No : 2022/1901
+Karar No : 2022/2076
+
+DOSYA ESAS KAYDININ KAPATILMASI KARARI
+
+... İl Emniyet Müdürlüğünde 2. sınıf emniyet müdürü olarak görev yapan … tarafından, 3201 sayılı Emniyet Teşkilat Kanunu'nun 55. maddesinin ondokuzuncu fıkrası uyarınca re'sen emekliye sevk edilmesine ilişkin Emniyet Genel Müdürlüğü Yüksek Değerlendirme Kurulunun … tarih ve … sayılı kararının iptali ile anılan karar nedeniyle yoksun kalınan maaş farklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle İçişleri Bakanlığı ve Emniyet Genel Müdürlüğüne karşı açılan davada; dava konusu işlemin iptali, dava konusu işlem nedeniyle yoksun kaldığı parasal hakların hesaplanarak davanın açıldığı 04/06/2018 tarihinden itibaren işleyecek yasal faiziyle birlikte davacıya ödenmesi yolundaki İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun kabulü, İdare Mahkemesi kararının kaldırılması ve davanın reddine ilişkin Bölge İdare Mahkemesi kararına ilişkin temyiz isteminin, temyizi istenilen kararda hukuka aykırılık bulunmadığı gerekçesiyle Danıştay Onikinci Dairesince reddedildiği halde, davacı tarafından, temyiz isteminin reddine ilişkin kararın yeniden incelenmesi talebini içeren yeni bir dilekçe verilmesi üzerine Dairemiz esas kaydına alınan dosya incelenerek gereği görüşüldü;
+Dosyanın incelenmesinden; dava konusu işlemin iptali, davacının işlem nedeniyle yoksun kaldığı parasal haklarının davanın açıldığı 04/06/2018 tarihinden itibaren hesaplanacak yasal faiziyle birlikte davacıya ödenmesi yolunda verilen … İdare Mahkemesinin … tarih ve E:… , K:… sayılı kararına karşı yapılan istinaf başvurusunun … Bölge İdare Mahkemesi … . İdari Dava Dairesinin … tarih ve E:… , K:… sayılı kararı ile kabul edilerek İdare Mahkemesi kararının kaldırıldığı ve davanın reddine karar verildiği, bu kararın temyiz edilmesi üzerine, Danıştay Onikinci Dairesinin 23/06/2021 tarih ve E:2021/1482, K:2021/4172 sayılı kararıyla temyiz isteminin reddi ile kararın onanmasına kesin olarak karar verildiği, buna rağmen davacının, verdiği dilekçe ile sözü edilen kararın yeniden değerlendirilmesini ve dava konusu işlemin iptaline karar verilmesini istediği ve bu nedenle dosyanın Dairemize gönderildiği anlaşılmıştır.
+Bu durumda; davacı tarafından açılmış olan davada verilen kararın bütün yargılama aşamalarından geçerek kesinleştiği, davacı tarafından verilen dilekçenin sehven kayda alındığı ve yasal olarak yapılacak başka bir işlem bulunmadığı anlaşıldığından, dosya esas kaydının kapatılmasına ve bu kararın bir örneği davacıya tebliğ edilmek üzere dosyanın … İdare Mahkemesine gönderilmesine, 18/04/2022 tarihinde oybirliğiyle karar verildi.
