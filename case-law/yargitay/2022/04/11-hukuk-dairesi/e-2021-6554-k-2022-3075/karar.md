@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2021/6554 E. , 2022/3075 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 11. Asliye Ticaret Mahkemesi'nce verilen 17.09.2019 gün ve 2018/229 - 2019/618 sayılı kararı bozan Daire'nin 09.06.2021 gün ve 2019/4937 - 2021/4933 sayılı kararı aleyhinde davacı vekili ve davalı S. Sistem Lojistik Hiz. A.Ş. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu’nun 5219 sayılı Kanun ile değişik 440/III-1'inci maddesi uyarınca 01.01.2021 tarihinden itibaren karar düzeltme sınırı 26.310,00TL’ye yükseltilmiştir.
+Dava, 12.251,22 Euro’nun davalılardan tahsiline karar verilmesi istemine ilişkin olup, mahkemece, davalı ... bakımından karar verilmesine yer olmadığına, davalı Sistem Lojistik...A.Ş bakımından ise davanın kabulüne dair verilen karar, davalı Sistem Lojistik...A.Ş’nin temyizi üzerine Dairemizin 09.06.2021 tarihli kararı ile mümeyyiz davalı yararına bozulmuştur.
+Dairemiz bozma ilamına karşı davacı ve davalı Sistem Lojistik...A.Ş vekilleri tarafından karar düzeltme isteminde bulunulmuşsa da, somut olayda dava değeri, 12.251,22 Euro’nun dava tarihindeki kur karşılığı olan 21.883,12 TL olup, yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kalmaktadır. Bu itibarla, davacı ve davalı Sistem Lojistik...A.Ş vekillerinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı ve davalı Sistem Lojistik...A.Ş vekillerinin karar düzeltme dilekçesinin miktar yönünden REDDİNE, dosyanın ilk derece mahkemesine gönderilmesine, ödedikleri karar düzeltme harcının istekleri halinde karar düzeltme isteyenlere iadesine, 18/04/2022 tarihinde oybirliğiyle karar verildi.
