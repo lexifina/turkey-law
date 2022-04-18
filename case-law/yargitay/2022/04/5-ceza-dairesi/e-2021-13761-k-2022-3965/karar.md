@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13761 E. , 2022/3965 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve nitelikli hırsızlık suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; İskenderun 2. Ağır Ceza Mahkemesiyle Ankara Batı 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara Batı 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İskenderun 2. Ağır Ceza Mahkemesinin 18/03/2021 gün ve 2021/116 E. 2021/146 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/04/2022 tarihinde oy birliğiyle karar verildi.
