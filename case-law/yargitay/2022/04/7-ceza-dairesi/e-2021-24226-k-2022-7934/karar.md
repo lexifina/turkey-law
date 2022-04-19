@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2021/24226 E. , 2022/7934 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Müşteki ... vekilinin temyiz talebinin incelenmesinde;
+Suç tarihi ve ele geçen eşyanın niteliğine göre, suçtan doğrudan zarar görmeyen ...'nın davaya katılma ve hükmü temyize yetkisi bulunmadığından, ... vekilinin vaki temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II- Sanığın temyiz talebinin incelenmesinde:
+1-Suç tarihi ve ele geçen eşyanın niteliğine göre sanığın eyleminin 11/04/2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. maddesi kapsamında kaldığı, ancak suç tarihinden sonra ise 28/06/2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan Yasanın 3/5, 3/10. madde ve fıkraları kapsamında bulunduğu nazara alınarak suç tarihinde yürürlükte olan 6455 sayılı Yasa ile değişik 5607 sayılı Yasa ile 6545 ve 7242 sayılı Yasalar ile değiştirilen 5607 sayılı Yasanın 3/18-son. maddesinin yollamasıyla 3/5, 3/10, 3/22, 5/2. maddeleri somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanığın hukuki durumunun tayin ve takdiri gerekirken karma uygulama yapılarak yazılı şekilde hüküm tesisi,
+2-CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine objektif koşullar yönünden engel hali bulunmayan, savunmasında hükmün açıklanmasının geri bırakılmasını ve lehe olan hükümlerin uygulanmasını talep eden sanığa, 5271 sayılı CMK'nun 231/6-(b) bendinde düzenlenen sübjektif şarta ilişkin karar yerinde bir değerlendirme yapılmadığı da nazara alınarak, KEMT varakasındaki dava konusu eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre gerektiğinde 5271 sayılı CMK’nun 231/9. maddesi hükümleri gözetilerek bir karar verilmesi gerekirken, sanık hakkında 5271 sayılı CMK'nun 231. maddesinin uygulanıp uygulanmayacağının karar yerinde tartışılmaması,
+3-16.08.2013-17.08.2013 tarihleri arasında gözaltında geçen sürelerin TCK'nun 63. maddesi uyarınca sanığın cezasından mahsup edilmesine karar verilmemesi,
+Yasaya aykırı ve sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 19.04.2022 tarihinde oy birliğiyle karar verildi.
