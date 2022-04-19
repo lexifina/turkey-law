@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13479 E. , 2022/4011 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Kayseri 3. Asliye Ceza Mahkemesiyle Kırıkhan 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırıkhan 3. Asliye Ceza Mahkemesinin 04/03/2021 gün ve 2021/182 E. 2021/140 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 19/04/2022 tarihinde oy birliğiyle karar verildi.
