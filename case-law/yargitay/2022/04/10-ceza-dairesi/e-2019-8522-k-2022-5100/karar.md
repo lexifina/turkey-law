@@ -1,0 +1,13 @@
+10. Ceza Dairesi 2019/8522 E. , 2022/5100 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1) Suç tarihi 10/06/2014 olduğu halde gerekçeli karar başlığında TCK’nın 191/5. maddesi kapsamında denetim tedbirinin ihlali olarak kabul edilen eylem tarihi olan 26/04/2015 yazılması,
+2) Dosya içerisinde yer alan olay tutanakları, ifade tutanakları, ele geçen maddelere ilişkin ekspertiz raporları da dahil olmak üzere tüm soruşturma evrakının onaysız fotokopi olduğu anlaşılmakla, hükme esas alınan belgelerin aslı veya onaylı örneklerinin dosya içinde bulundurulmaması suretiyle CMK’nın 169. maddesine aykırı davranılması,
+3) Sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan dolayı başlatılan soruşturmada TCK'nın 191. maddesinin 2. fıkrası uyarınca verilen kamu davasının açılmasının ertelenmesi kararının sanığa usulüne uygun tebliğ edildiğine dair belgenin dosya içerisinde ve UYAP sisteminde denetime açık bir şekilde bulundurulması gerektiğinin gözetilmemesi,
+4) Şüpheli hakkında, 6545 sayılı Kanun'un 68. maddesi ile değişik TCK'nın 191. maddesinin 2 ve 3. fıkraları uyarınca, kamu davasının açılmasının ertelenmesi kararı ile birlikte verilen tedavi ve denetimli serbestlik tedbiri kararının içeriğinde, şüphelinin bu karara itiraz hakkı bulunduğuna ilişkin, itiraz süresi ve merciinin de gösterilmemesi suretiyle usulüne uygun bir yasa yolu bildirimi yapılmadığı için karar şüpheli tarafından öğrenilmiş olsa bile, 31/07/2014 tarihli kamu davasının açılmasının ertelenmesi kararının kesinleşmediği ve kovuşturma şartlarının oluşmadığı dikkate alınarak, şüpheliye kamu davasının açılmasının ertelenmesi kararına karşı 15 gün içinde Sulh Ceza Hakimliğine itiraz hakkı bulunduğu ihtarı ile birlikte kararın yeniden tebliğ edilmesi gerektiğinden, bu kapsamda inceleme konusu olayda sanığın 26/04/2015 tarihli eylemini, kamu davasının açılmasının ertelenmesi kararı kesinleşmeden gerçekleştirdiği anlaşılmakla, sanık hakkında kovuşturma şartlarının oluşmaması nedeniyle, 5271 sayılı CMK'nın 223/8. maddesi gereğince kovuşturma şartının gerçekleşmesini beklemek üzere, kamu davasının durmasına ve gerekli tebligat işlemlerinin tamamlanarak, kararın infazına devam edilmesi için dosyanın Cumhuriyet Başsavcılığına gönderilmesine karar verilmesi yerine yargılamaya devamla sanık hakkında mahkûmiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, diğer yönlerden incelenmeksizin hükmün BOZULMASINA, 19/04/2022 tarihinde oy birliği ile karar verildi.
