@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13509 E. , 2022/3977 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 3. Ağır Ceza Mahkemesiyle Trabzon 1. Ağır Ceza Mahkemesi ve Ağrı 1. Ağır Ceza Mahkemesiyle ... 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen Trabzon 1. Ağır Ceza Mahkemesinin 05/03/2021 gün ve 2021/84 E. 2021/159 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 19/04/2022 tarihinde oy birliğiyle karar verildi.
