@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2020/4237 E. , 2022/3102 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 223/2-c. maddesi gereğince beraat
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü sanık sürücü ... sevk ve idaresindeki otomobil ile meskun mahal içerisinde, azami hız limitinin 70 km/saat olduğu, bölünmüş, tek yönlü, asfalt kaplama, aydınlatmanın bulunduğu D-400 karayolu üzerinde gece vakti Alanya-Manavgat istikametinde seyri esnasında olay mahalli olan trafik ışıkları ile kontrol edilen dört yönlü kavşaktan, kendi istikametine yeşil ışık yanarken, geçisi sırasında, dosya içerisinde mevcut bulunan 13/08/2015 tarihli görüntü izleme tutanağı ile sabit olduğu üzere, ölen sürücü ...'un sevk ve idaresindeki kamyon ile kendi istikameti yönüne kırmızı ışık yanmasına rağmen kontrolsüz olarak kavşağa girişini sürdürmesiyle aracının sol yan kısımları ile sanığın aracının ön kısımlarının çarpışması sonucu ...'un asli ve tam kusuru ile kendi ölümüne sebebiyet verdiği olayda; kovuşturma aşamasında dosyanın tevdii ile düzenlenen Adli Tıp Kurumu Ankara Trafik İhtisas Dairesinin 07/10/2015 tarihli raporunda, sanık sürücünün seyir istikametine göre yeşil ışık yandığı esnada kavşağa girişini sürdürüp, kırmızı ışıkta geçiş yapan ...'un sevk ve idaresindeki araçla çarpıştığı olayda atfı kabil kusuru bulunmadığının belirtildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin oluşa, kusur durumuna, eksik incelemeye ve sair nedenlere ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 19/04/2022 tarihinde oybirliğiyle karar verildi.
