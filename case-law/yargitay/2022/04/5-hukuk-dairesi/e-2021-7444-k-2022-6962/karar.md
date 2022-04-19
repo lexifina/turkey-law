@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2021/7444 E. , 2022/6962 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün duruşmalı olarak Yargıtay’ca incelenmesi davalı idare vekilince istenilmiş olmakla, duruşma için belirlenen 19.04.2022 günü temyiz eden davalı idare vekilinin yüzüne karşı, usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden aleyhine temyiz olunan davacı vekilinin yokluğunda duruşmaya başlanarak gelen vekilin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+
+Dava imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekillerince yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nce esastan reddine karar verilmiş olup; hüküm, davalı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin esastan ret kararı kaldırıldıktan sonra, İstanbul Anadolu 12. Asliye Hukuk Mahkemesi'nin 2016/157 Esas – 2019/110 Karar sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; ... parsel sayılı taşınmaza uygulama tescil tarihi itibari ile değer biçilmesinde yöntem olarak bir isabetsizlik görülmemiştir. Ancak;
+1-Yapılan incelemede; dava konusu taşınmazın diğer paydaşları tarafından açılan ve Dairemizin 2018/10168 E.- 2019/7164 K. sayılı dosyası ile denetiminden geçerek onanmak suretiyle kesinleşen İstanbul Anadolu 17. Asliye Hukuk Mahkemesi'nin 2016/146 E. - 2017/205 K. sayılı dava dosyasında imar uygulamasının tapuda tescil edildiği tarih değerlendirme tarihi olarak esas alınmak suretiyle taşınmaza 55,00-TL m² değer biçildiği gözetildiğinde, bilirkişi kurulundan güçlü delil niteliğindeki bu bedelden ayrılma nedenleri konusunda ek rapor alınmadan, eksik inceleme ile yazılı şekilde karar verilmesi,
+Doğru görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olduğundan İstanbul Anadolu 12. Asliye Hukuk Mahkemesi'nin 2016/157 Esas – 2019/110 Karar sayılı hükmünün açıklanan nedenlerle HMK'nın 371. maddesi uyarınca BOZULMASINA, HMK’nın 373/1. maddesi uyarınca kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi'ne GÖNDERİLMESİNE, davalı idareden peşin alınan temyiz harcının istenildiğinde iadesine, temyiz eden davalı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 3.815,00-TL vekalet ücretinin karşı tarafa yükletilmesine, 19/04/2022 gününde oybirliğiyle karar verildi.
