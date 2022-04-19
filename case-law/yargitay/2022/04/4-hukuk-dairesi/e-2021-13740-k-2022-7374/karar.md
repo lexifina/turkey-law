@@ -1,0 +1,17 @@
+4. Hukuk Dairesi 2021/13740 E. , 2022/7374 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının Uyuşmazlık Hakem Heyetince yapılan yargılaması sonunda başvurunun kabulüne dair verilen kararın davalı vekilinin başvurusu üzerine yapılan itiraz incelemesinde İtiraz Hakem Heyetince itirazının reddine dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı vekili; 19/03/2012 tarihinde davalının sigortacısı olduğu aracın karıştığı çift taraflı kaza sonucu davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak üzere toplam 5000 TL tazminatın davalıdan tahsiline karar verilmesini talep etmiş, talep miktarını 41.903,66 TL olarak artırmıştır.
+Davalı vekili, talebin reddine karar verilmesini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, davacının talebinin kabulü ile 41.903,66 TL'nin 05/03/2020 tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmiş; Uyuşmazlık Hakem Heyeti kararına karşı davalı vekilince itiraz edilmesi üzerine itirazın reddine karar verilmiş; İtiraz Hakem Heyeti kararı, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, trafik kazası nedeni ile cismani zarara dayalı maddi tazminat istemine ilişkindir.
+Davacı beyanında çalışmış olduğu işyerine ait motosiklet ile petrole motosikletin lastiğini şişirmeye giderken kazanın meydana geldiğini belirtmiştir.
+Bu durumda, Sigorta Tahkim Komisyonu'nca olayın iş kazası kapsamında olma ihtimaline binaen davacıya 19/03/2012 tarihinde geçirmiş olduğu kaza nedeniyle, SGK Başkanlığı’nca rücuya tabi ödeme yapılıp yapılmadığı araştırılarak ödeme yapılmışsa rücuya tabi ilk peşin sermaye değerinin 5510 sayılı Kanun'un 21. maddesi hükmü gereği tazminattan düşülmesi suretiyle davacı tarafın talep edebileceği tazminat miktarının belirlenmesi gerekirken eksik incelemeye dayalı yazılı şekilde karar verilmesi doğru görülmemiştir.
+3- Sigortacılık Yasası 30/17 md. ve 19.01.2016 tarihli ve 29598 Resmi Gazetede yayımlanarak Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16. maddesinin 13. fıkrasına "(13) (Ek:RG-19/1/2016-29598) tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir." hükmü eklenmiştir.
+Uyuşmazlık Hakem Heyetince verilen kararda davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16/13 maddesinin uygulanması gerektiği gözönüne alınarak AAÜT'nin 17. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi ancak hesaplanan miktarın maktu ücretin altında kalması halinde maktu ücrete hükmedilmesi gerekirken yazılı şekilde vekalet ücretine hükmedilmesi doğru değildir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE, (2), (3) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile kararın BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine, 19/04/2022 gününde oybirliğiyle karar verildi.
