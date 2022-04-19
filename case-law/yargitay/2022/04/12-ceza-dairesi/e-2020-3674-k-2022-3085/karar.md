@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2020/3674 E. , 2022/3085 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/2, 62, 63, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre, olay günü, sanık ...’nın sevk ve idaresindeki kamyon ile gece vakti, aydınlatmanın bulunmadığı, meskun mahal dışında, bölünmüş iki şeritli karayolunda sol şeridi takiben seyir halindeyken olay mahalline geldiğinde, seyrettiği sol şeritten sağ şeride kontrolsüzce geçmek isterken aracının sağ ön kısımları ile sağ şeritte seyreden katılan sanık sürücü ...’ın idaresindeki otomobilin sol kapı ve yan kısımları ile sağ şeritte çarpışmaları sonucu ...’ın direksiyon hakimiyetini kaybederek aracın takla atıp orta refüjden karşı yol bölümüne girmesi sonucu karşı yönden gelen sanık sürücü ...’un idaresindeki kamyonetin ön kısmı ile otomobilin sağ yan kısmı ile çarpışmaları şeklinde meydana gelen ve ...’ın aracında yolcu olan ...’ın ölmesi, ...’ın hayat fonksiyonlarını ağır (4.) derece etkileyecek nitelikte kemik kırığı oluşacak şekilde, ...’ın hayati tehlike geçirecek şekilde, ...’ın basit tıbbi müdahale ile giderilebilecek şekilde, ...’ın hayati tehlike geçirmeyecek şekilde yaralanmalarıyla sonuçlanan olayda, sanığın asli kusurlu olduğunun kabulü ile mahkumiyet kararı verilmesi bakımından mahkemenin takdirinde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, süre tutum dilekçesi vererek kararı temyiz eden sanık müdafinin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 19.04.2022 tarihinde oy birliğiyle karar verildi.
