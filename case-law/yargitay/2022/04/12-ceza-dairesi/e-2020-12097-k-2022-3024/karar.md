@@ -1,0 +1,17 @@
+12. Ceza Dairesi 2020/12097 E. , 2022/3024 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 5.000 TL maddi, 4.800 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat talebinin dayanağı olan Ceyhan 2. Ağır Ceza Mahkemesinin 2015/108 Esas- 2015/108 Karar sayılı ceza dosyası kapsamında, davacının Uyuşturucu veya uyarıcı madde imal ve ticareti suçundan 10.06.2015-10.11.2015 tarihleri arasında 153 gün tutuklu kaldığı, yapılan yargılama sonunda davacının beraatine hükmedildiği, kararın 20.01.2016 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 7.600 TL maddi, 50.000 TL manevi tazminatın tutuklama tarihten itibaren işleyecek yasal faiziyle birlikte ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 5.000 TL maddi, 4.800 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine hükmedilmiş olup,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin tazminat miktarlarının fazla olduğuna, eksik araştırmaya ve sair nedenlere, davacı vekilinin ise; sair nedenlere yönelik temyiz itirazlarının reddine, ancak;
+1-Tazminat talebinin dayanağı olan tutuklama müzekkeresinin infaz edilip edilmediği, infaz edilmiş olması halinde, infaz tarihleri ceza infaz kurumundan sorularak infaz edilen tutukluluk süresinin tereddüde mahal vermeyecek şekilde tespit edilmesi gerektiğinin gözetilmemesi,
+2-CMK'nın 144/1-a. maddesinin yürürlükten kaldırılması nedeniyle mahsup durumu tazminata engel oluşturmamakla birlikte, haklarında mahsup işlemi yapılmayan kişilerle tutukluluğu başka mahkumiyetinden mahsup edilenler arasındaki dengenin, hak ve nesafetin sağlanması gerektiği dikkate alınarak, davacının tutuklu kaldığı sürenin başka mahkumiyetinden mahsup edilip edilmediğinin araştırılması gerektiğinin gözetilmemesi,
+
+Kabule göre de;
+a)Maddi tazminatın, davacının tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanan ‘’4.966,67’’ TL yerine, hatalı şekilde bu miktarın üstünde kalacak şekilde “5.000’’ TL olarak tayin edilmesi suretiyle, davacı lehine fazla maddi tazminata hükmolunması,
+b)Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar dikkate alınıp, hak ve nesafet ilkelerine uygun, makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda eksik manevi tazminata hükmolunması,
+Kanuna aykırı olup, davalı vekili ve davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 19/04/2022 tarihinde oybirliğiyle karar verildi.
