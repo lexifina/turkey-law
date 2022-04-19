@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13474 E. , 2022/4006 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 2. Ağır Ceza Mahkemesiyle Isparta 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Isparta 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 2. Ağır Ceza Mahkemesinin 27/09/2021 gün ve 2021/575 E. 2021/512 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 19/04/2022 tarihinde oy birliğiyle karar verildi.
