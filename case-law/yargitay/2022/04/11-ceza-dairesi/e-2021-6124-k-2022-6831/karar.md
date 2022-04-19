@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/6124 E. , 2022/6831 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜMLER : Beraat, mahkumiyet
+
+A) Sanıklar ... ile ... hakkında 2009 takvim yılında sahte fatura düzenleme suçundan verilen mahkumiyet hükümlerine yönelik sanık ... ve sanık ... müdafisinin; sanık ... hakkında 2007, 2008 ve 2009 takvim yıllarında sahte fatura düzenleme suçundan verilen beraat hükmüne yönelik katılan vekilinin temyizinin incelenmesi:
+Sanıklar ... ile ...'a yüklenen “2009 takvim yılında sahte fatura düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar; sanık ...'e yüklenen “2007, 2008 ve 2009 takvim yıllarında sahte fatura düzenleme” suçunun kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanığın sorgusunun yapıldığı 12.01.2012 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık ...'ın, sanık ... müdafisinin ve katılan vekilinin temyiz nedenleri yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükümlerin BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen dava zamanaşımları nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+B) Sanık ... hakkında 2009 takvim yılında sahte fatura düzenleme suçundan verilen mahkumiyet hükmüne yönelik sanığın temyizinin incelenmesi:
+Sanığın UYAP aracılığıyla MERNİS üzerinden ulaşılan nüfus kaydına göre hükümden sonra 12.02.2022 tarihinde öldüğü belirlendiğinden, bu durumun kesin olarak tespiti halinde 5237 sayılı TCK’nin 64/1. ve 5271 sayılı CMK’nin 223/8. maddeleri uyarınca kamu davasının düşmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 19.04.2022 tarihinde oy birliğiyle karar verildi.
