@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2020/26301 E. , 2022/7695 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığını ihlal etme, mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Katılan sıfatını alabilecek surette suçtan zarar gördüğü anlaşılan müşteki ...'in, 5271 sayılı CMK'nın 260/1. maddesi uyarınca yasa yollarına başvurma hakkının bulunduğu, müştekinin sanık hakkında açılan davadan usulüne uygun olarak haberdar edilmediği ve davaya katılabilmesi için olanak tanınmadığının anlaşılması karşısında; yokluğunda verilen karara ilişkin gerekçeli kararın, müştekinin ifadesinde bildirdiği son bilinen tebliğe çıkartılması, ancak bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilerek tebligatın bu adrese yapılması gerekirken, müştekiye, doğrudan adres kayıt sistemindeki adresinde 7201 sayılı Tebligat Kanunu'nun 21/2. maddesi uyarınca yapılan karar tebliği işleminin geçersiz olması karşısında; gerekçeli kararın ve temyiz dilekçesinin öncelikle müştekinin soruşturma aşamasında bildirdiği adresine usulüne uygun olarak tebliğinin yapılması, bu adresine tebliğ yapılamaması halinde müştekinin güncel mernis adresine yapılmak üzere usulüne uygun olarak tebliği ile, tebligat ilmühaberi ile birlikte verilmesi halinde temyiz dilekçesi de eklenerek incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 19/04/2022 tarihinde oybirliğiyle karar verildi.
