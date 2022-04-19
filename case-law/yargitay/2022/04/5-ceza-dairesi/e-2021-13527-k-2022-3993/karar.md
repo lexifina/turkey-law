@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13527 E. , 2022/3993 K.
+
+"İçtihat Metni"Bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 19. Asliye Ceza Mahkemesiyle Bursa 27. Asliye Ceza Mahkemesi ve Gaziosmanpaşa 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 19. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziosmanpaşa 2. Asliye Ceza Mahkemesinin 18/02/2021 gün ve 2021/43 E. 2021/136 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 19/04/2022 tarihinde oy birliğiyle karar verildi.
