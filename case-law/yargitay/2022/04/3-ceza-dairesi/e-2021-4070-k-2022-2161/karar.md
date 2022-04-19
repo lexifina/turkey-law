@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2021/4070 E. , 2022/2161 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütünü propagandası yapmak
+Hüküm : CMK'nın 223/2-a maddesi uyarınca beraatlerine dair karar
+
+Dosya incelenerek gereği düşünüldü:
+Oluş, iddia, ... İl Emniyet Müdürlüğü Siber Suçlarla Mücadele Şube Müdürlüğünce düzenlenen 23.08.2015 tarihli rapor ve tüm dosya kapsamına göre;
+a-) Sanık ...'ın herkesin erişimine açık şekildeki "..." kullanıcı isimli Facebook sosyal medya hesabı üzerinden; 06.06.2015 tarihindeki "Herşeyi aledeçeyiz slkndlyok" yazısı arkasında sözde PKK bayrağı ve terör örgütü mensubunun fotoğrafı ile altında KCK açıklaması bulunan, 07.06.2015 tarihindeki "Onlar Çağlayan ırmakları kıskandırırdı. Gözleri sevdaya, gülüşleri aşka çağırırdı. Kor gibi sıcak, bahar kadar taze, onlar türkülerinde sevgiler dağıtırlardı. Kavgada mevzi taşıydı onlar, namluda yağlı kurşun, eylemde sancılanan intikamdı onlar militanıydı yaşamanın..." yazısı ile terör örgütü elebaşı Abdullah Öcalan'ın ve terör örgütü kıyafeti giymiş ellerinde kaleşnikof olan terör örgütü mensuplarının fotoğrafı bulunan, 26.07.2015 tarihindeki "KCK: tek yol bir araya gelerek demokrasi mücadelesini yükseltmek" yazısı ile terör örgütü elebaşı Abdullah Öcalan'ın, terör örgütü sözde bayrağının, terör örgütü yönetici ve terör örgütü mensuplarının fotoğrafı bulunan paylaşımlarının zincirleme şekilde 3713 sayılı Kanunun 7/2-2.cümle maddesinde düzenlenen terör örgütü propagandası yapma suçunu oluşturacağı gözetilmeden delillerin değerlendirilmesinde yanılgıya düşülerek yazılı şekilde karar verilmesi,
+b-) Sanık ...'in herkese açık şekildeki "..." kullanıcı isimli Facebook sosyal medya hesabı üzerinden; 07.02.2015 tarihindeki terör örgütü PKK/KCK'nın sözde bayrağı önünde terör örgütü mensubunun olduğu fotoğraf bulunan paylaşımının 3713 sayılı Kanunun 7/2-2. cümle maddesinde düzenlenen terör örgütü propagandası yapma suçunu oluşturacağı gözetilmeden delillerin değerlendirilmesinde yanılgıya düşülerek yazılı şekilde karar verilmesi,
+Kanuna aykırı olup, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün BOZULMASINA, 19.04.2022 tarihinde oy birliğiyle karar verildi.
