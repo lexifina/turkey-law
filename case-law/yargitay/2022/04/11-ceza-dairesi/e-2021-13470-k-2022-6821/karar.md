@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2021/13470 E. , 2022/6821 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dini inanç ve duygularının istismarı suretiyle dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+7201 sayılı Tebligat Kanununun 11. maddesi uyarınca vekille takip edilen işlerde tebligatın vekile yapılması gerektiği, 27.02.2011 tarihli talimat duruşmasına katılıp sanığın müdafisi olduğunu bildiren Av....'ın yokluğunda verilen hüküm sanık müdafisine tebliğ edilmediği gibi sanığın sorgusunda beyan ettiği adrese gönderilen tebligatın da usulsüz olduğu anlaşılmakla, sanık müdafisinin temyizinin öğrenme üzerine ve süresinde olduğu kabul edilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafisinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenmesi,
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince halen uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "130 gün", ve "2.600 TL" adli para cezası ibarelerinin çıkartılarak yerlerine sırasıyla "5 gün" ve "100 TL" adli para cezası ibarelerinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19.04.2022 tarihinde oy birliğiyle karar verildi.
