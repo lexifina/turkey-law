@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2021/3841 E. , 2022/2207 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Terör örgütü propagandası yapmak
+Hüküm : Açıklanması geri bırakılan hükmün açıklanmasına, 3713 sayılı Kanunun 7/2, TCK’nın 62/1, 50/1-a, 52/2 maddeleri uyarınca mahkumiyet kararı
+
+Dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 231/11. maddesine göre denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanması geri bırakılan kararın aynen açıklanması ile yetinilmesi gerekirken, sanığa sonuç ceza olarak verilen hapis cezasının 5237 sayılı TCK'nın 50/1-a maddesi uyarınca adli para cezasına çevrilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımın kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü sair nedenler yerinde görülmediğinden temyiz davasının esastan reddine, ancak;
+1- Sanık hakkında kurulan hükümde hapisten çevrilen adli para cezasının taksitlendirilmesi sırasında uygulama maddesi olan TCK'nın 52/4. maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması
+2- Adli para cezalarının yerine getirilmemesi halinde 6545 sayılı Kanunla değişik 5275 sayılı Kanunun 106/3 maddesi uyarınca infaz aşamasında resen uygulama yapılabileceği nazara alındığında hüküm fıkrasının 7. maddesinde "ödenmeyen adli para cezasının hapse çevrileceğinin" şeklinde ihtar yapılması,
+Kanuna aykırı, bu sebeplerden dolayı hükmün 5320 sayılı Kanunun 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu hususların yeniden yargılama yapılmaksızın CMUK'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, sanık hakkında kurulan hükmün 7. maddesinin başına "TCK'nın 52/4. maddesi gereğince" yazılması, hükmün 7. maddesinden "ödenmeyen adli para cezasının hapse çevrileceğinin" ibaresinin çıkarılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 20.04.2022 tarihinde oy birliğiyle karar verildi.
