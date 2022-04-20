@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2021/3857 E. , 2022/3021 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+MAHKEMESİ : Samandağ 1. Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 26/06/2016 tarihinde verilen dilekçeyle elatmanın önlenmesi talep edilmesi üzerine yapılan duruşma sonunda; asıl davanın kabulü ile A-B-C harfleri ile gösterilen yapılara yönelik müdahalelerin men'ine; A ve C harfleri ile gösterilen yapıların kal'ine ve B harfi ile gösterilen yapı yönünden davanın reddine dair verilen 08/05/2018 tarihli hükmün istinaf yoluyla incelenmesi davacı ve davalılar vekili tarafından talep edilmiştir. Adana Bölge Adliye Mahkemesi 1. Hukuk Dairesince istinaf talebinin esastan reddine dair verilen kararın davacı- karşı davalı ve davalılar- karşı davacılar tarafından temyiz edilmesi üzerine süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içeriğindeki tüm kağıtlar incelenerek gereği düşünüldü.
+KARAR
+Yapılan yargılamaya, toplanan delillere, dosya içeriğine, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, Harçlar Kanununun 13/j maddesi gereğince Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazalı onama harcının temyiz eden davalılara yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 20/04/2022 tarihinde oy birliği ile karar verildi.
