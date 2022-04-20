@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2021/15005 E. , 2022/2176 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Manisa 3. Ağır Ceza Mahkemesinin 12.01.2018 tarih ve 2017/101 - 2018/33 sayılı kararı.
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etmek
+Hüküm : TCK'nın 314/3 ve 220/7 maddeleri yollamasıyla TCK’nın 314/2, 220/7, 53/1-2-3, 62, 63, 5275 sayılı Kanunun 107/4, 108, 3713 sayılı Kanunun 5. maddeleri uyarınca kurulan mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+
+Bölge adliye mahkemesince kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK’nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen geçici 5. maddenin 1/f bendinde belirtilen süre içinde temyiz edilmekle;
+Temyiz edenin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine ancak;
+I-Anayasanın 138/1. maddesi hükmü, 6352 sayılı Kanunun amaç, kapsam ve gerekçesi, TCK'nın 61. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle, 3/1. maddesinde düzenlenen orantılılık ilkesi çerçevesinde, suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, konusunun önem ve değeri, meydana getirdiği zarar ve tehlikenin ağırlığı sanığın kasta dayalı kusuru, güttüğü amaç ve saik ile sübutu kabul edilen silahlı terör örgütüne yapılan yardımın derecesi ve niteliği de göz önünde bulundurularak; sanık hakkında silahlı terör örgütüne yardım etme suçundan kurulan mahkumiyet hükmü açısından mahkeme kabulünde isabetsizlik olmayıp, yardımın niteliğine göre TCK'nın 220. maddesinin 7. fıkrasının 2. cümlesinde yer alan düzenleme uyarınca hukuka, vicdana, dosya kapsamına uygun ve gösterilen indirim miktarı ile orantılı makul oranda indirim yapılması gerektiği gözetilmeden yasal gerekçe de gösterilmeksizin yazılı şekilde uygulama yapılmak suretiyle fazla ceza tayini,
+II-Kabul ve uygulamaya göre ise;
+1- Sanık hakkında belirlenen temel cezanın, suçun niteliği gereği artırılırken artırım oranı doğru yapıldığı halde uygulama maddesinin 3713 sayılı Kanunun 5/1 maddesi yerine 3713 sayılı Kanunun 5. maddesi olarak gösterilmesi suretiyle CMK'nın 232/6. maddesine muhalefet edilmesi,
+2- Sanığın sarfına sebebiyet verdiği 12,50 TL değerindeki yargılama giderinin, 6352 sayılı Kanunun 100. maddesi ile 5271 sayılı CMK'nın 324. maddesinin dördüncü fıkrasına eklenen cümle gereğince, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olduğunun ve bu nedenle sanığa yargılama gideri olarak yükletilemeyeceğinin gözetilmemesi,
+3-Gerekçeli karar başlıklarında suç tarihinin yardım mahiyetindeki son eylem tarihi “12.09.2014” yerine "10.03.2017" olarak yazılması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Manisa 3. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.04.2022 tarihinde oy birliğiyle karar verildi.
