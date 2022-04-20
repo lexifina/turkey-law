@@ -1,0 +1,20 @@
+4. Hukuk Dairesi 2021/13171 E. , 2022/7609 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı itirazın reddine dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+K A R A R
+Davacı vekili; 02/09/2018 tarihinde tarihinde davalıya sigortalı araç ile seyir halindeyken direksiyon hakimiyetini kaybetmesi sonucu gerçekleşen tek taraflı kazada yolcu olan davacının desteği .....'nin vefat ettiğini, müvekilinin destekten yoksun kaldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla davacı için 5.000,00 TL destekten yoksun kalma tazminatının taraflarına ödenmesine karar verilmesini talep etmiştir.
+.Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kabulü ile 46.989,53 TL tazminatın davalı ... şirketinden alınarak başvuru sahibine ödenmesine karar verilmiş, davalı vekilinin karara itirazı üzerine İtiraz Hakem Heyetince itirazın reddine dair verilen karara karşı davalı vekili tarafından temyiz yoluna başvurulmuştur.
+Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminata istemine ilişkindir.
+İtiraz Hakem Heyetince işin esasına girilerek davalının itirazının reddine karar verilmiş ise de, dava şartı olan teminat hususu resen araştırılmadan karar verilmesi doğru olmamıştır.
+Türk Hukukunda kişilerin hak arama özgürlüklerini kullanmaları herhangi bir sınırlandırmaya tabi tutulmamıştır. Ancak bazı istisnai durumlarda dava açan veya takip hakkını kullananın önceden belirlenen bazı özel yükümlülükleri yerine getirmesi şart koşulabilir. Bu istisnai şartlardan biri de teminat gösterme yükümlülüğüdür.
+5718 sayılı MÖHUK madde 48/1'e göre; “Türk mahkemesinde dava açan, davaya katılan veya icra takibinde bulunan yabancı gerçek ve tüzel kişiler, yargılama ve takip giderleriyle karşı tarafın zarar ve ziyanını karşılamak üzere mahkemenin belirleyeceği teminatı göstermek zorundadır”. MÖHUK’ta teminat gösterme yükümlülüğü konusunda “yabancılık” ölçütü esas alınmıştır. Buna karşın davalının veya kendisine karşı takibe girişilen karşı tarafın vatandaşlığı, bu madde kapsamında da bir öneme sahip değildir. Bu maddeye göre hakim tarafından verilen kesin süre içinde teminat gösterilmezse, dava, dava şartı eksikliğinden HMK'nun 114/1-ğ maddesi uyarınca reddedilir.
+MÖHUK madde 48/2’de ise; “Mahkeme, dava açanı, davaya katılanı veya icra takibi yapanı karşılıklılık esasına göre teminattan muaf tutar” hükmü yer almaktadır.
+Davacı Irak uyruklu olup; Hakem Heyetince teminat muafiyetinin bulunup bulunmadığı hususunda, hükme dayanak oluşturacak nitelikte bir araştırma yapılmadığı anlaşılmaktadır.
+5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkındaki Kanun'un 48/2. maddesinde dava açanın karşılıklılık esasına göre, teminattan muaf tutulabileceği düzenlendiğinden öngörülen teminat hususu resen gözetilmelidir.
+Bu sebeple İtiraz Hakem Heyetince, öncelikle davacının teminattan muaf olup olmadığı hususunun Adalet Bakanlığı Dış İlişkiler ve Avrupa Birliği Genel Müdürlüğü'nden sorularak alınacak yazı cevabına göre, davacının teminat göstermesi gerektiği sonucuna varılırsa, teminatın yatırılması için davacıya kesin süre verilmesi, anılan sürede belirtilen teminatın yatırılmaması halinde istemin usulden reddine, yatırılması halinde ise, dava şartı eksikliği süresinde giderilmiş olacağından işin esasına girilerek sonucuna göre karar verilmesi gerekirken yazılı şekilde eksik inceleme ile karar verilmesi bozmayı gerektirmiştir.
+2-Bozma neden ve şekline göre davalı vekilinin temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan ve re’sen görülen nedenlerle İtiraz Hakem Heyeti kararının BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 20/04/2022 gününde oybirliğiyle karar verildi.
