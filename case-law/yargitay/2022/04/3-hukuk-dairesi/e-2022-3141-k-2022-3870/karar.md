@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2022/3141 E. , 2022/3870 K.
+
+"İçtihat Metni"BAŞVURUSU : ANTALYA BÖLGE ADLİYE MAHKEMESİ BAŞKANLAR KURULU
+
+Eldeki iş, Antalya Bölge Adliye Mahkemesi 3. Hukuk Dairesi ile İstanbul Bölge Adliye Mahkemesinin 8. 9. ve 40. Hukuk Dairelerinin manevi tazminat talepli davalarda ihtiyati haciz kararı verilip verilemeyeceğine ilişkin kesin nitelikteki kararları arasındaki uyuşmazlığın 5235 sayılı Kanunun m. 35/3 hükmü uyarınca Yargıtay tarafından giderilmesi istemine ilişkindir.
+Antalya Bölge Adliye Mahkemesi 3. Hukuk Dairesinin maddi tazminat taleplerinde alacağın belirgin olmaması nedeniyle ihtiyati haciz kararı verilemeyeceğine ilişkin kararına konu davada alışveriş merkezinde kafasına tente düşerek ölen kişinin mirasçıları tarafından maddi manevi tazminat isteminde bulunulmuş; İstanbul Bölge Adliye Mahkemesinin 8., 9. ve 40. Hukuk Dairelerinin manevi tazminat taleplerinde ihtiyati haciz kararı verilmesine ilişkin kararlarına konu davalarda ise trafik kazası sonucu uğranılan maddi manevi zararların tazmini talep edilmiştir.
+Antalya Bölge Adliye Mahkemesi 3. Hukuk Dairesi, belirtilen kararında davanın hukuki nitelendirmesini "sözleşme öncesi sorumluluk" olarak belirlemiş ve uyuşmazlığın giderilmesi talebinin bu dosya üzerinden yapılmış olması nedeniyle dosyanın dairemize gönderildiği anlaşılmakta ise de uyuşmazlığın temelinde haksız fiil sorumluluğunun bulunması ile uyuşmazlık çıkan diğer daire kararlarının konusunun trafik kazasından kaynaklanmasına göre 5235 sayılı Kanunun 35.maddesine göre inceleme görevi Yargıtay 4.Hukuk Dairesine aittir.
+Bu itibarla dosyanın gerekli incelemenin yapılması için Yüksek 4. Hukuk Dairesine gönderilmek üzere mahalline iadesine 20/04/2022 günü oy birliğiyle karar verildi.
