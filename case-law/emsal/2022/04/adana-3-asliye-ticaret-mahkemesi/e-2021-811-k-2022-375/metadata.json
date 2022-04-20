@@ -1,0 +1,14 @@
+{
+  "court": "Adana 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Adana 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/811",
+  "karar_no": "2022/375",
+  "decision_date": "2022-04-20",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1091757800",
+  "source_id": "1091757800",
+  "source_sha256": "5b2d6a25d5b85755f9d4a5d72af8638d8dac96fdaeff12e7c48745b6e6cf5caa",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1091757800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
