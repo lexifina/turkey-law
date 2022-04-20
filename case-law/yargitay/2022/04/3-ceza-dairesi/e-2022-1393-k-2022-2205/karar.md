@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2022/1393 E. , 2022/2205 K.
+
+"İçtihat Metni"İlk Derece Mahkemesi : Giresun 2. Ağır Ceza Mahkemesinin 09.03.2021 tarih ve 2019/281-2021/73 sayılı kararı
+Katılanlar : Hazine ve Maliye Bakanlığı, İçişleri Bakanlığı
+Suç : Silahlı terör örgütüne üye olma, kamu kurum ve kuruluşları zararına dolandırıcılık, resmi belgede sahtecilik resmi belgede sahtecilik ve kamu kurum ve kuruluşlarının zararına dolandırıcılık suçları yönünden; 5271 sayılı Kanunun 232/2-c maddesi gereğince verilen kararın niteliği dikkate alınarak yazılmamıştır
+Hüküm : Silahlı terör örgütüne üye olma suçundan; TCK'nın 314/2 ve 3713 sayılı Kanunun 3-5/1 maddesi ile TCK'nın 62/1, 53/1-2-3, 58/9, 63 maddeleri uyarınca mahkumiyet kararı, kamu kurum ve kuruluşlarının zararına dolandırıcılık suçundan; CMK'nın 223/2-e. maddesi uyarınca beraat kararı, resmi belgede sahtecilik suçundan; CMK'nın 223/2-a. maddesi uyarınca beraat kararı ve Maliye Bakanlığı vekili
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+I-Silahlı terör örgütüne üye olma suçundan kurulan mahkumiyet hükmüne yönelik katılanlar İçişleri Bakanlığı ... ve ... vekilinin vekalet ücreti yönünden temyiz taleplerinin incelenmesinde;
+Sanığa müsnet suçların niteliği itibarıyla suçtan doğrudan doğruya zarar görmeyen ve bu nedenle de davaya katılma hakkı bulunmayan İçişleri Bakanlığı Emniyet Genel Müdürlüğünün davaya katılmasına ilişkin verilen karar hukuki değerden yoksun olup, hükümleri temyiz yetkisi vermeyeceğinden Hazine ve Maliye Bakanlığının ise silahlı terör örgütüne üye olma suçlarından katılma hakkı bulunmadığından temyiz taleplerinin CMK'nın 298. maddesi uyarınca REDDİNE,
+II- Katılanlar İçişleri Bakanlığı ... ve Hazine ve Maliye Bakanlığının kamu kurum ve kuruluşlarının zararına dolandırıcılık ve resmi belgede sahtecilik suçları; sanık müdafiinin silahlı terör örgütüne üye olma suçu yönünden verilen hükümlere yönelik temyiz istemleri yönünden yapılan incelemede;
+1- Kamu kurum ve kuruluşlarının zararına dolandırıcılık ve resmi belgede sahtecilik suçları yönünden,
+Mahkemece verilen 09.03.2021 tarihli ve 2019/281 esas - 2021/73 karar sayılı kararının, bölge adliye mahkemelerinin faaliyete geçtiği 20.07.2016 tarihinden sonra verilmesi nedeniyle istinaf kanun yoluna tabi olduğu ve 6723 sayılı Kanunun 33. maddesi ile değiştirilen 5320 sayılı Kanunun 8/1. fıkrasının uygulanma koşullarının bulunmadığı anlaşıldığından, dosyanın mahkemesince yetkili ve görevli bölge adliye mahkemesine,
+2- Silahlı terör örgütüne üye olma suçu yönünden;
+Giresun 2. Ağır Ceza Mahkemesinin 09.03.2021 tarihli ve 2019/281 esas - 2021/73 karar sayılı kararı ile sanık hakkında silahlı terör örgütüne üye olmak suçundan mahkumiyet hükmü verildiği, söz konusu kararın yasal süresi içerisinde temyiz edildiği ancak sanığın 27.12.2021 tarihli dilekçesi ile temyiz talebinden feragat ettiğini bildirerek dosyanın yerel mahkemeye iadesini talep ettiği, sanığın dilekçesinin, temyizden vazgeçme iradesini taşıdığı kabul edildiğinden 5271 sayılı CMK’nın 266/1. maddesi uyarınca vazgeçme nedeniyle dosyanın inceleme yapılmaksızın mahkemesine, gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 20.04.2022 tarihinde oy birliğiyle karar verildi.
