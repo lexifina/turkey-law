@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/13079 E. , 2022/7524 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetinin 18.01.2021 tarih ve 2021/İHK-1762 sayılı itirazın kısmen kabulüne dair verilen kararının süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+K A R A R
+
+Davacı vekili; davalı ... nezdinde ... poliçesi ile sigortalı bulunan ve davacının içerisinde yolcu olarak bulunduğu aracın 29.04.2019 tarihinde karıştığı tek taraflı trafik kazası sonucunda, müvekkilinin yaralandığını ve malul kaldığını, tazminat ödemesi talebiyle yapmış oldukları başvurunun sonuçsuz kaldığını, belirterek fazlaya ilişkin haklarını saklı tutarak şimdilik 4,000,00 TL sürekli iş göremezlik, 500,00 TL geçici iş göremezlik, 500,00 TL geçici bakıcı gideri tazminatı olmak üzere toplam 5.000,00 TL'nin temerrüt tarihinden itibaren temerrüt faizi ile tahsilini talep etmiş, 01.10.2020 tarihli dilekçesi ile talebini 91.224,78 TL olarak ıslah etmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kabulü ile 77.279,94 TL sürekli iş göremezlik tazminatı, 10.974,12 TL geçici iş göremezlik ve 2.970,72 TL bakıcı gideri tazminatı olmak üzere toplam 91.224,78 TL tazminatın 14/05/2020 tarihinden itibaren işleyen yasal faizi ile birlikte davalı ... şirketinden alınarak başvuru sahibine ödenmesine karar verilmiş, davalı vekilinin karara itirazı üzerine İtiraz Hakem Heyetince davacı yararına verilen vekalet ücreti yönünden itirazın kabulüne davalının diğer itirazlarının ise reddine dair verilen karara karşı davalı vekili tarafından temyiz yoluna başvurulmuştur.
+Dosya içerisindeki bilgi ve belgelere, Sigorta Hakem Heyetinin kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 3.229,00 TL kalan onama harcının temyiz eden davalıdan alınmasına, 20/04/2022 gününde oy birliğiyle karar verildi.
