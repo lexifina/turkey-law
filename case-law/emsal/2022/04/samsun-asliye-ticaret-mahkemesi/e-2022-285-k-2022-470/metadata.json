@@ -1,0 +1,14 @@
+{
+  "court": "Samsun Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Samsun Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/285",
+  "karar_no": "2022/470",
+  "decision_date": "2022-04-20",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1063744200",
+  "source_id": "1063744200",
+  "source_sha256": "77693bdeca19f501c7fcb0cce3e2f7bd261ef53eb8b1f230e90995f785eb16b4",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1063744200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
