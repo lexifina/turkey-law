@@ -1,0 +1,4 @@
+11. Ceza Dairesi 2021/32021 E. , 2022/6930 K.
+
+"İçtihat Metni"
+Sanık ... hakkında Ankara 8. Ağır Ceza Mahkemesinin 12.07.2016 tarih, 2014/174 Esas ve 2016/279 Karar sayılı ilamıyla verilen mahkumiyet hükümlerinin Yargıtay 15. Ceza Dairesinin 12.03.2020 tarih, 2020/639 Esas ve 2020/3711 Karar sayılı ilamıyla düzeltilerek onanmasına karar verildiği, sanığın bahse konu ilama yönelik itiraz yoluna başvurulması talebinde bulunması üzerine, Yargıtay Cumhuriyet Başsavcılığı'nca Ankara Cumhuriyet Başsavcılığı'na hitaben bahse konu ilamda itirazı gerektirir maddi ve hukuki bir sebep bulunmadığı gerekçesiyle 09.04.2021 tarih ve KD-2021/43066 sayılı üst yazı düzenlendiği ve dosyanın sehven esasa kaydedildiği anlaşılmakla, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.04.2022 tarihinde oy birliğiyle karar verildi.
