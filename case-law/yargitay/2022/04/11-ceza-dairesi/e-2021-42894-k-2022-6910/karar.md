@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2021/42894 E. , 2022/6910 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemlerinin araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+7201 sayılı Tebligat Kanunu’nun 10. maddesine göre, tebligatın öncelikle muhatabın bilinen en son adresine çıkartılıp, tebliğ edilemeden iade edilmesi halinde, aynı Kanun'un 21/2. maddesi uyarınca MERNİS adresine yapılması gerektiği nazara alındığında; yokluğunda verilen hükmün aynı zamanda sanığın sorgu esnasında bildirdiği adresine doğrudan Tebligat Kanunu'nun 21/2. maddesi gereğince tebliği usulsüz olup, sanığın öğrenme üzerine hükmü yasal süresinde temyiz ettiği kabul edilerek ve Mahkemenin 2017/18 değişik iş sayılı ek kararı kaldırılarak yapılan incelemede;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Yargılama gideri olarak hesaplanan miktarın CMK'nin 324/4. maddesine 6352 sayılı Kanun’un 100. maddesiyle eklenen değişiklik doğrultusunda terkin edilecek miktar olan 20,00 TL'nin altında olması nedeniyle hazineye yükletilmesi yerine sanıktan tahsiline karar verilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan,yargılama giderlerine ilişkin bölüm hüküm fıkrasından çıkarılarak yerine “12,05 TL yargılama giderinin hüküm tarihi itibarıyla 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20,00 TL'den daha az olması nedeniyle, 5271 sayılı CMK'nin 324/4. maddesi gereğince hazineye yükletilmesine” ibaresinin yazılması suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 20.04.2022 tarihinde oy birliğiyle karar verildi.
