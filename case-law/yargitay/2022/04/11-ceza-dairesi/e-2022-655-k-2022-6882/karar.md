@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2022/655 E. , 2022/6882 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK'nin 231/8-son cümlesi uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 26.07.2011 tarihinden denetim süresi içinde ikinci suçun işlendiği 30.05.2015 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+Sanığın denetim süresi içerisinde kasıtlı bir suç işlediğinden bahisle ihbarda bulunulması üzerine, 5271 sayılı CMK'nin 231/11. maddesi gereğince hükmün açıklanmasına karar verilmiş ise de; ihbara konu Tarsus 5. Asliye Ceza Mahkemesinin 2015/457 Esas ve 2015/634 Karar sayılı ilamının 5237 sayılı TCK'nin 125/1. maddesinde düzenlenen "hakaret" suçuna ve TCK'nin 106/1-1. cümlesinde düzenlenen "tehdit" suçuna ilişkin olduğu; denetim süresi içerisinde işlendiği anlaşılan "tehdit" suçunun, 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. maddesine göre uzlaşma kapsamına alındığı, tehdit suçu ile birlikte işlenen hakaret suçu yönünden de 5271 sayılı CMK'nin 253/3. maddesinin uygulanma koşulları ortadan kalktığından uzlaşmanın mümkün hale geldiği anlaşılmakla; ihbara konu suçlara ilişkin uzlaştırma işlemlerinin yerine getirilip getirilmediğinin araştırılarak, uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkûm olup olmadığı tespit edilip sonucuna göre, açıklaması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 20.04.2022 tarihinde oy birliğiyle karar verildi.
