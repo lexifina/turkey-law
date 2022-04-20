@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2020/3838 E. , 2022/3151 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/1-a, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki kamyonu ile meskun mahalde gündüz vakti, hız limitinin 50 km/saat olduğu bölünmüş yolda seyri sırasında, istikametine göre sağdan yola giren ve yaya geçidi üzerinde karşıdan karşıya geçmeye çalışan yayaya aracının sağ ön kısımları ile çarpması neticesinde, yayanın öldüğü olayda, mahkemece hükme esas alınan İstanbul Trafik ihtisas Dairesinin 09.11.2015 tarihli raporunda “....idaresindeki kamyon ile meskun mahaldeki yolda mahal hız limitlerinin üzerinde bir hızla seyrettiği, ilerisinde bulunan yaya geçidini göz önüne alarak tedbir alabilecek düzey ve müteyakkız hızda seyretmediği, istikametine göre sağ taraftan kaplamaya giren yayaya karşı aracını durdurup, ilk geçiş hakkını yayaya vermesi gerektiği halde bahsedilen bu hususlara riayet etmediği, kaza mahalline kontrolsüz yanaşarak almış olduğu tedbirde gecikerek kazayı önleyemeyip, yayaya çarptığı anlaşılmış olup; dikkat ve özen yükümlülüklerine aykırı davranışları ile olayda asli derecede kusurlu” olduğunun belirtilmesi karşısında, sanığın, bir kişinin ölümüne asli kusurlu hareketi ile neden olduğu olayda, sanık hakkında alt sınırdan ceza tayin edilmek suretiyle eksik tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, mahkumiyet kararının Kanuna aykırı olduğuna ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 20.04.2022 tarihinde oybirliğiyle karar verildi.
