@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2019/5056 E. , 2022/6885 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi Usul Kanunu'na aykırılık
+HÜKÜMLER : Beraat, mahkumiyet
+
+1)Sanık ... hakkında Vergi Usul Kanunu'na aykırılık suçundan verilen mahkumiyet hükmüne yönelik sanığın temyizinin incelenmesinde;
+Sanığın yokluğunda verilip, usulüne uygun olarak 29.12.2014 tarihinde tebliğ olunan hükmün, sanık tarafından 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 310. maddesinde öngörülen bir haftalık yasal süreden sonra 06.01.2015 tarihli dilekçe ile temyiz edildiği anlaşıldığından; temyiz isteminin 1412 sayılı CMUK’nin 317. maddesi uyarınca REDDİNE,
+2)Sanıklar ... , ..., ... (1946 doğumlu ... ve ... oğlu), ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ...(1967 doğumlu, ... ve ... oğlu), ..., ..., ..., ..., ..., ..., ... hakkında 213 sayılı Kanun'a suçundan beraatlerine yönelik suçtan zarar gören ... vekilinin temyizinin incelenmesinde;
+Sanıklara yüklenen “2006 takvim yılında Vergi Usul Kanunu'na aykırılık” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabulle 31.12.2006 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla suçtan zarar gören ... vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+3)Sanık ... hakkında 2006 takvim yılında Vergi Usul Kanunu'na aykırılık suçundan verilen beraat hükmüne yönelik suçtan zarar gören ... vekilinin temyizinin incelenmesinde;
+Sanığın UYAP aracılığıyla MERNİS üzerinden ulaşılan nüfus kaydına göre hükümden önce 25.07.2014 tarihinde öldüğü belirlendiğinden, bu durumun kesin olarak tespiti halinde 5237 sayılı TCK’nin 64/1 ve 5271 sayılı CMK’nin 223/8. maddeleri uyarınca kamu davasının düşmesine karar verilmesi yerine yargılamaya devamla beraat hükmü kurulması,
+Yasaya aykırı, suçtan zarar gören ... vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 20.04.2022 tarihinde oy birliğiyle karar verildi.
