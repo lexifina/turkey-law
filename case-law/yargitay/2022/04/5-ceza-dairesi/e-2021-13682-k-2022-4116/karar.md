@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13682 E. , 2022/4116 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Bodrum Ağır Ceza Mahkemesiyle Ankara 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa mahkemelerinin uyuşmazlığın tarafı olmamasına göre, yerinde görülmeyen Ankara 9. Ağır Ceza Mahkemesinin 29/04/2021 gün ve 2021/194 E. 2021/248 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/04/2022 tarihinde oy birliğiyle karar verildi.
