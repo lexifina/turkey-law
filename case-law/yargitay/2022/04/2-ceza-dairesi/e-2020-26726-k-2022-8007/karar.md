@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2020/26726 E. , 2022/8007 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın yokluğunda verilen 24/11/2015 tarihli karara ilişkin tebligatın, bilinen en son adresi olan ve mahkemede beyan ettiği adresine öncelikle Tebligat Kanunu’nun 21/1. maddesine göre tebliği gerekirken, farklı bir adres olan MERNİS adresine yapılan tebligat usulsüz olduğundan;sanığın 04/01/2016 tarihli temyiz isteminin öğrenme üzerine süresinde olduğu kabul edilerek yapılan incelemede;
+Sanık hakkında işyeri dokunulmazlığının ihlali suçundan mahallinde zamanaşımı süresi içinde işlem yapılması mümkün görülmüştür.
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Sanık hakkında, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK'nın 231. maddesinde sayılan nesnel ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanığın adli sicil kaydına göre daha önce kasıtlı suçtan mahkumiyetinin bulunmadığı, adli sicil kaydındaki ilamların hükmün açıklanmasının geri bırakılmasına ilişkin olduğu ve atılı suçun 6545 sayılı Kanun'un 72. maddesi ile değişik 5271 sayılı CMK'nın 231/8. maddesinin yürürlüğe girmesinden önce işlendiği dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK'nın 231/6-a maddesinde gösterilen “kasıtlı suçtan mahkum olmama” nesnel koşulunun bulunduğu, hırsızlık suçunun teşebbüs aşamasında kalması nedeni ile de hükmün açıklanmasının geri bırakılmasına ilişkin nesnel koşullardan bir diğeri olan mağdurun maddi bir zararının olmadığı,sanık hakkında mahkemece "tekrar suç işlemeyeceği hususunda mahkemede kanaat hasıl olduğundan” cezasının ertelenmesine karar verilmesine karşın, gerekçede "sanığın sabıkalı oluşu,duruşmada gözlenen kişilik özellikleri, suç işleme yönündeki olumsuz tutumu gözetilerek ” biçimindeki yetersiz gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2-5237 sayılı TCK'nin 51/7. maddesinde, denetim süresi içinde kasıtlı bir suç işleyen hükümlünün, ertelenen cezasının kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin düzenlendiği gözetilmeden, infazı kısıtlar biçimde, “Hükümlünün denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen cezanın aynen çektirilmesine” şeklinde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA,21.04.2022 tarihinde oybirliğiyle karar verildi.
