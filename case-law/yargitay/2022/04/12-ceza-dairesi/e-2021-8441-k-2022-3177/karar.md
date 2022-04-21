@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2021/8441 E. , 2022/3177 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hüküm, katılan vekili ve sanık ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+6723 sayılı Kanunun 33. maddesi ile değiştirilen 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun temyiz ve karar düzeltme başlıklı 8. maddesinin 1. fıkrasında yer alan; “(1) Bölge adliye mahkemelerinin, 26/09/2004 tarihli ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2. maddesi uyarınca Resmî Gazete'de ilân edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanununun 322. maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326. maddeleri uygulanır. (Ek cümle: 1/7/2016-6723/33 md.) Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez. (Ek cümle: 6/12/2006-5560/29 md.).” biçimindeki hükmün uygulanma koşullarının bulunmadığı anlaşılmakla, Milas 1. Asliye Ceza Mahkemesinin 01/06/2021 tarihli, 2018/259 Esas, 2021/437 sayılı kararına karşı başvurulacak kanun yolunun, karar tarihinin Bölge Adliye Mahkemelerinin göreve başladığı 20/07/2016 tarihinden sonra olduğu dikkate alındığında istinaf olması nedeniyle esası incelenmeyen dosyanın mahkemesince yetkili ve görevli Bölge Adliye Mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21/04/2022 tarihinde oybirliğiyle karar verildi.
