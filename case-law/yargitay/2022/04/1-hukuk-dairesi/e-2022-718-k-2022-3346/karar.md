@@ -1,0 +1,14 @@
+1. Hukuk Dairesi 2022/718 E. , 2022/3346 K.
+
+"İçtihat Metni"MAHKEMESİ : ADANA BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+..........
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki tapu iptali ve tescil davasından dolayı yapılan yargılama sonunda, İlk Derece Mahkemesince davanın kabulüne ilişkin verilen kararın, davalı vekili tarafından istinaf edilmesi üzerine Adana Bölge Adliye Mahkemesi 1. Hukuk Dairesince istinaf başvurusunun kabulü ile 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.2. maddesi uyarınca hükmün ortadan kaldırılarak davanın reddine karar verilmiş, anılan karara yönelik davacılar vekilinin temyiz başvurusunun miktar itibariyle kesin olduğu gerekçesiyle reddine ilişkin verilen ek karar davacılar vekili tarafından temyiz edilmekle; temyiz dilekçesinin kabulüne karar verildikten sonra dosyadaki belgeler incelenerek gereği düşünüldü:
+-KARAR-
+Temyiz istemi, temyiz konusu miktar veya değerin kesinlik sınırının altında olduğu gerekçesiyle davacılar vekilinin temyiz dilekçesinin reddine yönelik Adana Bölge Adliye Mahkemesi 1. Hukuk Dairesinin 07/01/2022 tarihli ek kararına ilişkindir.
+Miktar veya değeri temyiz kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 362. maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması halinde anılan Kanun’un 366. maddesi atfıyla aynı Kanun’un 352. maddesinin birinci fıkrasının (b) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+Hemen belirtilmelidir ki, tereke ortaklarının birbirine karşı ehliyetsizlik hukuki nedenine dayalı olan pay oranında açtıkları davalarda ve muris muvazaası hukuki nedenine dayalı pay oranında açtıkları davalarda, davacılar arasında zorunlu dava arkadaşlığı bulunmayıp ihtiyari dava arkadaşlığı bulunduğundan, dava değerinin davayı açan tereke ortağı mirasçı veya mirasçıların her birinin payına isabet eden değer olacağı kuşkusuzdur.
+Dosya içeriğine göre, dava konu taşınmazda temlike konu payın dava tarihi itibariyle keşfen saptanan 177.240,54 TL değeri üzerinden, her bir davacının 1/5 miras payına isabet eden değer 35.448,10 TL olup, anılan miktar Bölge Adliye Mahkemesinin karar tarihi itibari ile kesinlik sınırı olan 78.630,00 TL’nin altında kalmaktadır.
+Temyiz dilekçesinin reddine ilişkin Adana Bölge Adliye Mahkemesi 1. Hukuk Dairesince verilen ek karar yukarıda anılan Kanun hükümlerine uygun olduğundan temyiz isteminin reddi ile söz konusu kararın onanması gerekir.
+SONUÇ: Yukarıda açıklanan nedenle, Adana Bölge Adliye Mahkemesi 1. Hukuk Dairesince verilen ek kararın ONANMASINA, onama harcı peşin yatırıldığından temyiz eden davacılardan harç alınmasına yer olmadığına, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de kararı veren Bölge Adliye Mahkemesine gönderilmesine, 21/04/2022 tarihinde oybirliğiyle kesin olarak karar verildi.
