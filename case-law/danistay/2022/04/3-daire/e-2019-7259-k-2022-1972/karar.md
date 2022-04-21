@@ -1,0 +1,47 @@
+Danıştay 3. Daire Başkanlığı 2019/7259 E. , 2022/1972 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ÜÇÜNCÜ DAİRE
+Esas No : 2019/7259
+Karar No : 2022/1972
+
+TEMYİZ EDEN (DAVACI) : ... Elektronik Dağıtım Pazarlama Limited Şirketi
+VEKİLİ : Av. ...
+KARŞI TARAF (DAVALI) : ... Vergi Dairesi Müdürlüğü
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU :... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararına yöneltilen istinaf başvurusunu, Danıştay Üçüncü Dairesinin bozma kararına uyarınca yeniden inceleyen ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı adına, bir kısım alımlarını sahte faturayla belgelendirdiğinden bahisle sözü edilen faturalara konu katma değer vergisi indirimlerinin reddi suretiyle yeniden oluşturulan beyan tablosu uyarınca 2010 yılının Ocak dönemi için re'sen salınan üç kat vergi ziyaı cezalı katma değer vergisinin kaldırılması istemine ilişkindir.
+İlk Derece Mahkemesi kararının özeti: Tarhiyatın dayanağı vergi inceleme raporunun atıfta bulunduğu vergi tekniği raporunun ihbarname ekinde tebliğ edilmemesinin esasa etkili bir şekil hatası olduğu ve davacının savunma hakkını kısıtladığı gerekçesiyle dava konusu cezalı vergi kaldırılmıştır.
+Bölge İdare Mahkemesi kararının özeti: Davacının faturalarını kayıtlarına aldığı Tasfiye Halinde ... Büro Makineleri Madencilik Bilişim Gıda Tekstil Sanayi ve Ticaret Limited Şirketi hakkındaki tespitler tanzim ettiği faturaların sahte olduğunu gösterdiğinden yapılan tarhiyatta hukuka aykırılık bulunmadığı gerekçesiyle istinaf başvurusu kabul edilerek Vergi Mahkemesi kararı kaldırıldıktan sonra dava reddedilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Alımların gerçek olduğu, fatura ve sevk irsaliyeleri düzenlenerek ödemelerin banka kanalı aracılığıyla yapıldığı, bazı malların ayıplı çıkması nedeniyle tüketicilerin açtıkları davaları kazandıklarından iade faturalarının alındığı ileri sürülerek kararın bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ ...'IN DÜŞÜNCESİ : Temyiz isteminin reddi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Üçüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Temyiz isteminin reddine,
+2. Temyize konu Vergi Dava Dairesinin kararının ONANMASINA,
+3. Davacıdan 492 sayılı Harçlar Kanununa bağlı (3) sayılı Tarife uyarınca nispi harç alınmasına,
+4. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, kararın taraflara tebliğini ve bir örneğinin de ilgili Vergi Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece mahkemesine gönderilmesine, 21/04/2022 tarihinde oyçokluğuyla kesin olarak karar verildi.
+
+(X)- KARŞI OY:
+2575 sayılı Danıştay Kanunu'nun 23. maddesinde, Danıştayın temyiz mercii olarak görevinin, bir hukuk kuralının uygulanmaması veya yanlış uygulanması şeklinde ortaya çıkan hukuka aykırılıkların denetimini yapmakla sınırlı olduğu kurala bağlanmıştır.
+İdari işlemlerin yargısal denetiminin hukuka uygunluk denetimi ile sınırlı olması karşısında bu denetimin maddi olayı da kapsadığının kabulü gerekir. Şöyle ki idari davaya konu işlemler, dayandığı, düzenlediği olaydan soyutlanmış olarak yargılamaya konu edilemez. Birçok idari uyuşmazlıkta maddi olanla hukuki olan arasında bir ayrım yapmak mümkün olmayabilir.
+İdari davalarda inceleme konusu olan hukuki işlem niteliğindeki bir idari işlemdir. Hukuki işlemin incelenmesi, işlemin dayanağı durumunda bulunan maddi olaydan bağımsız bir inceleme değildir.
+Adli yargıda maddi olay incelemesi yapılırken nasıl ki olayın subuta erip ermediği incelenerek bir sonuca ulaşılıyor ise idari yargıda da idarelerce tesis edilen işlemlerin dayanağını teşkil eden maddi olayın irdelenerek sonuca ulaşılması esastır.
+213 sayılı Vergi Usul Kanunu'nun 359. maddesinde, sahte belge "gerçek bir muamele veya durum olmadığı halde bunlar varmış gibi düzenlenen belge" olarak tanımlanmaktadır.
+Davacının bir kısım alımlarını sahte faturayla belgelendirdiği yolunda tespitler içeren vergi inceleme raporuna istinaden 2010 yılının Ocak dönemi için re'sen salınan üç kat vergi ziyaı cezalı katma değer vergisinin kaldırılması istemiyle açılan davayı sonuçlandıran Vergi Mahkemesi kararına yöneltilen istinaf başvurusuna ilişkin Vergi Dava Dairesi kararına yöneltilen temyiz istemi hakkında faturaların temin edildiği mükellef hakkında düzenlenen vergi tekniği raporundaki tespitler değerlendirilmek suretiyle karar verilmesi gerektiği oyuyla Daire Kararına katılmıyoruz.
