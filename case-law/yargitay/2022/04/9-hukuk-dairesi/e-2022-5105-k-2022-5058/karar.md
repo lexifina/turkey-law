@@ -1,0 +1,15 @@
+9. Hukuk Dairesi 2022/5105 E. , 2022/5058 K.
+
+"İçtihat Metni"
+
+BÖLGE ADLİYE
+MAHKEMESİ : ... 12. Hukuk Dairesi
+DAVA TÜRÜ : ALACAK
+
+İLK DERECE
+MAHKEMESİ : ... 3. İş Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Miktar veya değeri temyiz kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362/1-(a) maddesi uyarınca temyiz edilemez. Kesinlik sınırı kamu düzeni ile ilgilidir.
+Dosya içeriğine göre; dava, iş sözleşmesi sona eren işçinin açtığı alacak (eda) davası niteliğinde olup dava konusu uyuşmazlık hakkında verilen hükmün temyiz kesinlik sınırını aşacak mahiyette ileriye yönelik etkisinin bulunmadığı anlaşılmaktadır. Buna göre; davalı vekilinin temyiz istemine konu dava değeri Bölge Adliye Mahkemesinin karar tarihi itibari ile temyiz kesinlik sınırı olan 107.090,00 TL kapsamında kaldığından davalının temyiz isteminin, 6100 sayılı Kanun'un 362/1-(a), 366. ve 352. maddeleri uyarınca REDDİNE, kararın bir örneğinin kararı veren Bölge Adliye Mahkemesine gönderilmesine, peşin alınan karar harcının istek halinde ilgiliye iadesine, 21.04.2022 tarihinde oybirliği ile karar verildi.
