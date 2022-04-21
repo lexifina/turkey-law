@@ -1,0 +1,14 @@
+{
+  "court": "Bursa Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "Bursa Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2022/1102",
+  "karar_no": "2022/778",
+  "decision_date": "2022-04-21",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=764239700",
+  "source_id": "764239700",
+  "source_sha256": "e487b76b6d28409b2e4a0132105226907eb6c1249d0c1765a6c06ffe0a5a0576",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:764239700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
