@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2021/18206 E. , 2022/2246 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Tokat 2. Ağır Ceza Mahkemesinin 05.02.2019 tarih ve 2018/422- 2019/43 sayılı kararı
+Suç : Silahlı terör örgütüne üye olmamakla birlikte bilerek ve isteyerek yardım etmek
+Hüküm : Atılı suçun sanık tarafından işlendiğinin sabit olmaması nedeniyle sanığın CMK'nın 223/2-e maddesi gereğince beraatine yönelik istinaf başvurusunun esastan reddine dair karar
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+BDDK'nın 29.05.2015 tarihli kararı ile temüttü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen ve 22 Temmuz 2016 tarihli kararı ile de 5411 sayılı Bankacılık Kanununun 107. maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, FETÖ/PDY silahlı terör örgütü ile iltisaklı ... Bankası A.Ş'de gerçekleştirilen rutin hesap hareketlerinin örgütsel faaliyet ya da örgüte yardım etmek kapsamında değerlendirilemeyeceği gözetilerek, örgüt liderinin talimatı üzerine örgütün amacına hizmet eden ve bankanın yararına yapılan ödeme ve sair işlemlerin, örgüte üye olmak suçu bakımından örgütsel faaliyet, tek başına ise örgüte yardım etmek olarak kabul edilebileceği nazara alındığında; sanığın...hesap hareketlerine ilişkin dökümün ayrıntı içermemesi dikkate alınarak, hesap açılış tarihinden itibaren...hesap hareketleri dökümünün dosyaya getirtilip örgüt liderinin talimatı üzerine katılım hesabı açma ve mevduat artışı gibi mutad dışına çıkan hesap hareketi bulunup bulunmadığının bilirkişi incelemesi de yaptırıldıktan sonra sanığın hukuki durumunun tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kabule göre de,
+Gerekçe kısmında "sanığın üzerine atılı 3713 sayılı Kanunun 7/1 yollamasıyla 5237 sayılı TCK'nın 314/3, 220/7 maddesi göndermesiyle 314/2, 3713 sayılı Kanunun 5/1, 5237 sayılı TCK'nın 53, 58/9 ve CMK'nın 325/1 maddeleri uyarınca cezalandırılmasına, silahlı terör örgütüne yardım etme suçundan CMK'nın 223/2-e maddesi uyarınca beraatine karar verilerek aşağıdaki şekilde hüküm kurmak gerekmiştir." şeklinde ifadeler kullanılarak çelişkiye neden olunması
+Kanuna aykırı, bölge adliye mahkemesi Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan bu sebeplerden dolayı hükmün CMK'nın 302/2 maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Tokat 2. Ağır Ceza Mahkemesine bir örneğinin de Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.04.2022 tarihinde oybirliğiyle karar verildi.
