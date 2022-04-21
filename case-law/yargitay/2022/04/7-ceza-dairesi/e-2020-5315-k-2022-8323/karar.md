@@ -1,0 +1,19 @@
+7. Ceza Dairesi 2020/5315 E. , 2022/8323 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Sanık ... hakkında beraat, sanıklar ..., ... ve ... hakkında hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Katılan vekilinin sanık ... hakkındaki beraat kararına yönelik temyiz talebinin incelenmesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre, katılan ... İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II- Katılan vekilinin sanık ... hakkındaki mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Olay tutanağına göre kamyonetin kasasında 6000 litre ham petrol ele geçmesi şeklinde gerçekleşen olayda, sanık ...'nin aşamalarda değişmeyen savunmalarında olayla ilgisi olmadığını, suçlamaları kabul etmediğini beyan ettiği, tüm dosya kapsamına göre de sanığın diğer sanıklarla fikir ve eylem birliği içinde hareket ettiğine dair delil elde edilemediği gözetilerek beraatine karar verilmesi gerekirken yazılı şekilde mahkumiyetine hükmolunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA,
+III- Katılan vekilinin sanıklar ... ile ... hakkındaki mahkumiyet hükümlerine yönelik temyiz talebinin incelenmesinde;
+Olay tutanağına göre; kaçak akaryakıt satışı yapıldığı yönünde gelen ihbar üzerine gidilen yerde 6000 litre ham petrol olduğu değerlendirilen kaçak akaryakıt ele geçmesi şeklinde gerçekleşen olayda,... (...) 13/11/2014 tarihli Analiz Raporu ile de söz konusu numunenin ham petrol niteliğinde olduğunun tespit edildiği anlaşılmakla, sanıklar hakkında 6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/13. maddesi gereği hüküm kurulması gerektiğinin gözetilmemesi,
+Kabule göre de;
+1)Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanıklar lehine hükümler içermesi, yine aynı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği ve anılan madde uyarınca suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı tutarındaki miktarın hüküm verilinceye kadar Devlet Hazinesine ödenmesi halinde verilecek cezada indirim uygulanacağının hüküm altına alındığı gözetilerek, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen Geçici 12. maddenin 2. fıkrası kapsamında ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2)TCK'nun 53. maddesinin uygulanması açısından 24.11.2015 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı göz önünde bulundurularak hüküm kurulmasında zorunluluk bulunması,
+3)Suça konu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 21/04/2022 tarihinde oy birliğiyle karar verildi.
