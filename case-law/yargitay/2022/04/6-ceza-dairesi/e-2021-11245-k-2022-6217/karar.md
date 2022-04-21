@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2021/11245 E. , 2022/6217 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Konut dokunulmazlığının ihlali ve tehdit
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas olduğu kabul edilen ... 2. Sulh Ceza Mahkemesi'nin 2011/711 Esas ve 2012/386 Karar sayılı ilamıyla sanığın 5237 sayılı TCK'nın 106/1-1. cümle maddesi gereğince "tehdit" suçundan cezalandırılmasına karar verildiği ancak; 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi gereğince uzlaşma hükümleri yeniden düzenlenerek, tekerrüre esas alınan suçun da uzlaşma kapsamına alındığı; Uyap sisteminden yapılan kontrolde, bu suça ilişkin dosyanın uzlaştırma bürosuna gönderildiği ve tarafların uzlaşması nedeniyle, aynı mahkemenin 10.07.2017 tarihli ek kararı ile söz konusu kamu davasının uzlaşma nedeniyle düşmesine karar verildiği anlaşılmakla; bu hükmün tekerrüre esas alınamayacağı ve sanığın tekerrüre esas olabilecek başka ilamının da bulunmadığı gözetilmeksizin, mükerrir kabul edilerek, verilen hapis cezasının TCK'nın 58/6-7. maddeleri gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanık ...’ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkralarından “Tekerrür uygulamasına” ilişkin bölümlerin çıkartılması suretiyle, diğer yönleri usûl ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 21.04.2022 tarihinde oy birliğiyle karar verildi.
