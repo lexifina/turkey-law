@@ -1,0 +1,13 @@
+10. Ceza Dairesi 2020/11225 E. , 2022/5533 K.
+
+"İçtihat Metni"Mahkeme : BATMAN 1. Ağır Ceza Mahkemesi
+
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : Mahkûmiyet
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Gizli soruşturmacı görevlendirilmesine ilişkin kararın verildiği tarihte yürürlükte bulunan 5271 sayılı CMK'nın 139. maddesi uyarınca, gizli soruşturmacı örgütle ilgili her türlü araştırmada bulunmak ve bu örgütün faaliyetleri çerçevesinde işlenen suçlarla ilgili delilleri toplamak için görevlendirilebilir. Oysa mevcut olayda örgüt faaliyeti çerçevesinde işlenen uyuşturucu madde ticareti yapma suçu bulunmamaktadır ve suç tarihinde CMK'nın 139/4. maddesine göre örgüt faaliyeti çerçevesinde işlenmeyen suçlarda gizli soruşturmacı görevlendirilmesi mümkün değildir. 02/12/2016 tarihinde Resmi Gazetede yayımlanan 6763 sayılı Kanun'un 27. maddesiyle yapılan değişiklikle örgüt faaliyeti çerçevesinde işlenip işlenmediğine bakılmaksızın uyuşturucu madde ticareti yapma suçu CMK'nın 139. maddesindeki katalog suçlar arasında yer almıştır. Dosya içinde CMK'nın 140. maddesine uygun olarak teknik araçlarla izlemeye ilişkin bir karar da bulunmamaktadır. Buna rağmen teknik araçlarla izleme, görüntü ve ses kaydı alma işlemi yapıldığı anlaşılmış olup, mahkemece olayların sübutu gizli soruşturmacının faaliyetleri ile teknik izlemeye dayandırılmıştır.
+CMK’nın 217. maddesine göre; yüklenen suç, hukuka uygun bir şekilde elde edilmiş her türlü delille ispat edilebilir. Hukuka uygun olmayan delillere dayanılarak sübuta gidilmesi mümkün değildir.
+1) Suçun sübutunun tespiti için sanıklardan uyuşturucu madde alma - temin etme eylemlerini gerçekleştiren gizli soruşturmacılar kolluk görevlisi ise "suçu ve faili belirleme, suçla ilgili delilleri toplama" konusunda faaliyette bulunabileceklerinden, öncelikle gizli soruşturmacıların adli kolluk görevlisi olup olmadığının araştırılması, adli kolluk görevlisi ise, CMK'nın 139/3. maddesi hükmü de gözetilerek tanık olarak dinlenilip tutanak içeriği okunup diyecekleri sorulduktan sonra sonucuna göre sanıkların hukuki durumlarının belirlenmesi gerekirken, eksik araştırma ile hüküm kurulması,
+2) Dosya içerisinde CMK'nın 140. maddesi uyarınca teknik araçlarla izlemeye ilişkin bir karar bulunmadığı anlaşılmakla; sanıklar hakkında 5271 sayılı CMK'nın 140. maddesi uyarınca teknik araçlarla izlemeye ilişkin verilmiş bir kararın bulunup bulunmadığı, bulunuyor ise hukuki denetime olanak sağlayacak şekilde aslı veya onaylı örneğinin bu dosya içine konulması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, diğer yönleri incelenmeksizin hükümlerin BOZULMASINA, 25/04/2022 tarihinde oybirliğiyle karar verildi.
