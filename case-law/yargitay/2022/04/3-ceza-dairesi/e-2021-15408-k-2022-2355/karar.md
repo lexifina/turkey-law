@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2021/15408 E. , 2022/2355 K.
+
+"İçtihat Metni"İlk Derece Mahkemesi : Malatya 1. Ağır Ceza Mahkemesinin 05.06.2018 tarih ve 2017/593 - 2018/346 sayılı kararı
+Suç : Silahlı terör örgütüne üye olmamakla birlikte bilerek ve isteyerek yardım etme
+Hüküm : Sanığın, TCK'nın 220/7 maddesi yollamasıyla 314/2, 220/7, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53 ve 63maddeleri gereğince mahkumiyetine dair istinaf başvurusunun esastan reddi
+
+Bölge adliye mahkemesince sanık hakkında verilen kesin hükme ilişkin, 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK’nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen 5. maddenin 1/f bendinde belirtilen süre içinde temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Temyiz aşamasında dosyaya geldiği anlaşılan sanığın 11.04.2022 tarihli dilekçesinde özetle, etkin pişmanlık hükümlerinden yararlanmak istediğini belirterek hükme esas alınan örgütsel faaliyetlerine ilişkin beyanlarda bulunduğu görülmekle, sanığın duruşmada hazır edilerek etraflıca beyanları alınıp, verdiği bilgilerin örgüt içerisinde kaldığı süre, örgütsel faaliyet ve konumuna uygun faydalı bilgiler olup olmadığı, eldeki bilgilerle örtüşüp örtüşmediği değerlendirilerek sonucuna göre hakkında 5237 sayılı TCK'nın 221/4-2. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının tartışılmasında zorunluluk bulunması,
+2-Kabul ve uygulamaya göre;
+a-Sanık hakkında dosya kapsamında yer alan deliller birlikte değerlendirildiğinde; sanığın eylemlerinin, hiyerarşik yapısına dahil olmak suretiyle örgüte üye olma suçunu oluşturacağı, hukuki durumunun buna göre tayin ve takdiri gerekirken suç vasfında yanılgıya düşülerek silahlı terör örgütüne yardım etme suçundan yazılı şekilde hüküm kurulması,
+b-İlk derece mahkemesi gerekçeli karar başlığında suç adının "silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme" yerine "silahlı terör örgütüne üye olma" olarak yazılması,
+c-Silahlı terör örgütüne yardım etme suçundan hüküm kurulan sanık hakkında suç tarihi olarak sanığın en son yardım niteliğindeki eylem tarihi olan "09.11.2014" yerine ilk derece mahkemesi ve bölge adliye mahkemesi karar başlıklarında hatalı olarak "15.07.2016" yazılması,
+d-Sanık hakkında silahlı terör örgütüne bilerek ve isteyerek yardım etme suçundan hüküm kurulurken uygulama maddesinin "TCK'nın 220/7 ve 314/3 maddeleri yollamasıyla TCK'nın 314/2. maddesi" yerine, "TCK'nın 220/7 maddesi yollamasıyla TCK'nın 314/2" olarak gösterilmesi,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sanık hakkındaki hükmün bu nedenlerle BOZULMASINA, silahlı terör örgütüne üye olma suçuna ilişkin sanığın CMK'nın 307/4. maddesi uyarınca ceza miktarı yönünden kazanılmış hakkının saklı tutulmasına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Malatya 1. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için ... Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE 25.04.2022 tarihinde oy birliğiyle karar verildi.
