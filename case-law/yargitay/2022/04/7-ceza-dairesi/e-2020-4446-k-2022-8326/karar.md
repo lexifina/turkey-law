@@ -1,0 +1,18 @@
+7. Ceza Dairesi 2020/4446 E. , 2022/8326 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet, Resmi belgede sahtecilik
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I. Sanık hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafiinin temyiz isteminin incelenmesinde;
+Anayasa Mahkemesi'nin, TCK'nun 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II. Katılan ... İdaresi vekilinin temyizinin münhasıran ... plakalı dorsenin iadesine yönelik olduğu gözetilerek, katılan ... İdaresi vekili, ... plakalı çekicinin sahibi malen sorumlu ... Tic. Ltd. Şti. vekili ile sanık müdafiinin temyiz istemlerinin incelenmesinde;
+Sanık hakkında suç tarihinde yürürlükte bulunan ve 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 89. maddesiyle değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan Yasanın 3/5. maddesi uyarınca temel ceza belirlendikten sonra, aynı Yasanın 3/10. madde ve fıkrası gereğince uygulama yapılması gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+Kabule göre de;
+1. Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen Geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2. Gerekçeli karar başlığında suç tarihi olarak 18/05/2015 yerine, ayrıca 30/07/2015 tarihinin de gösterilmesi,
+3. Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+4. Dava konusu kaçak sigaraların miktarı itibariyle nakil aracıyla taşınmasının zorunlu olması, yine araç ve eşyanın değerine göre aracın müsaderesinin 5237 sayılı TCK'nun 54/3. maddesi gereğince işlenen suça nazaran daha ağır sonuçlar doğurmayacağı gibi hakkaniyete de aykırılık oluşturmayacağı anlaşılmakla; kaçak sigaraların taşınmasında kullanılan ... plakalı dorsenin iyi niyetli 3. kişiye ait olup olmadığı hususunun tespiti bakımından ruhsat sahibi olarak gözüken ... Uluslararası Nakliyat Ltd. Şti. isimli şirket yetkilisinin çağrılarak beyanın alınması ve sonucuna göre karar verilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekili, malen sorumlu ... Tic. Ltd. Şti. vekili ile sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 25/04/2022 tarihinde oy birliğiyle karar verildi.
