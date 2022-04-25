@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2021/7179 E. , 2022/7380 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtay’ca incelenmesi davalı Hazine vekilince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, tapuda sahte vekaletname ile işlem yapılması nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nce uyulan bozma kararı gereğince yapılan inceleme ve işlem sonucunda, taraf vekilleri tarafından yapılan istinaf başvurusunun davalı Hazine yönünden esastan reddine, davacılar yönünden kabulü ile HMK’nın 356. maddesi uyarınca duruşma yapılarak ilk derece mahkemesi kararı kaldırılmak suretiyle yeniden esas hakkında karar verilmesine ilişkin Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nce verilen hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; tapu kaydı mahkeme kararı ile iptal edilen arsa niteliğindeki ... parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve taşınmazın gerçek bedelinin TMK'nın 1007. maddesi gereğince davalı Hazine’den tahsiline karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı taraf vekilleri tarafından yapılan istinaf başvurusunun davalı Hazine yönünden esastan reddine, davacılar yönünden kabulü ile tazminat bedeli yönünden hükmün düzeltilerek 6100 sayılı HMK'nın 356. maddesi uyarınca duruşma yapılmak suretiyle yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK’nın 370. maddesi gereğince ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, 25/04/2022 gününde oybirliğiyle karar verildi.
