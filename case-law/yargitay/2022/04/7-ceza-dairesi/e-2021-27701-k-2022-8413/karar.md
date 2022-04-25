@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2021/27701 E. , 2022/8413 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Gümrük İdaresi'nin temyizine yönelik yapılan incelemede;
+Açılan kamu davasının niteliğine ve suç tarihine göre suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan Gümrük İdaresi'nin temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK'nun 317. maddesi uyarınca REDDİNE,
+Müşteki ... Bakanlığı davaya katılmamış ise de 5271 sayılı CMK'nun 260. maddesi gereğince, katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için yasa yollarının açık olduğu gözetilip şikayetçi kurumun suçtan zarar görme olasılığına göre sanık hakkında kurulan hükmü temyize hakkı bulunduğu belirlenmekle yapılan incelemede;
+Sanık hakkında açılan kamu davasının yapılan yargılaması neticesinde, 09/06/2009 tarihinde hagb kararı verildiği, suç tarihinin 23/01/2009 ve ele geçen eşyanın 14 karton kaçak sigara olduğu dikkate alınarak sanığa atılı eylemin 4733 sayılı Kanuna muhalefet suçunu oluşturduğu anlaşılmakla; 4733 sayılı Kanun uyarınca suçtan zarar gören ve katılma hakkı bulunan ve duruşma gününden haberdar edilmeyen ...’ye gerekçeli kararın tebliğ edilmediği, 09/06/2009 tarihli hükme yönelik ...’nin itiraz hakkı bulunduğundan anılan kuruma tebliğ edilmeyen hükmün henüz kesinleşmediği ve infaz yönüyle zamanaşımını durdurmadığı, zamanaşımını kesen en son işlemin 12/05/2009 tarihli mahkeme huzurunda savunma alma işlemi olduğu anlaşılmış olup;
+Zamanaşımını kesen son işlem olan sanığın savunmasının alındığı 12/05/2009 tarihinden sonra zamanaşımını kesen başkaca bir işlem yapılmadığından 15/10/2019 tarihli hüküm itibariyle sanık hakkında 5237 sayılı TCK’nun 66. ve 67. maddeleri uyarınca öngörülen 8 yıllık zamanaşımı gerçekleşmiş bulunduğundan 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK’nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, ele geçen 14 karton kaçak sigaranın 5607 sayılı Yasanın 13/1. maddesi delaletiyle 5237 sayılı TCK’nun 54/4. maddesi uyarınca MÜSADERESİNE, 25/04/2022 tarihinde oy birliğiyle karar verildi.
