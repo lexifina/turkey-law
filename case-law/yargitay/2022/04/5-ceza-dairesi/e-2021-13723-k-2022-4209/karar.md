@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13723 E. , 2022/4209 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Sivas 3. Ağır Ceza Mahkemesiyle Adana 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sivas 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 14. Ağır Ceza Mahkemesinin 29/06/2021 gün ve 2021/210 E. 2021/226 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 25/04/2022 tarihinde oy birliğiyle karar verildi.
