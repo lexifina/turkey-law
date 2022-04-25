@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/4434 E. , 2022/7276 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Sahte fatura düzenleme ve kullanma
+HÜKÜMLER : Beraat
+
+Yüklenen suçtan doğrudan doğruya zarar gören ve 24.04.2014 tarihli dilekçesi ile katılma talebinde bulunan, ancak katılma talebiyle ilgili herhangi bir karar verilmeyen şikayetçi vekilinin katılma talebinin CMK'nin 237/2. maddesi uyarınca kabulü ile şikayetçi kurumun katılan, vekilinin de katılan vekili olarak kabulüne karar verilerek; suç tarihlerinin en aleyhe kabulle, 2008 takvim yılında sahte fatura düzenleme suçu bakımından "31.12.2009"; 2008 takvim yılında sahte fatura kullanma suçu bakımından ise, suça konu faturaların KDV beyannamesinde kullanılmalarından dolayı "27.10.2008" olduğu belirlenerek yapılan incelemede;
+Sanığa yüklenen “2008 takvim yılında sahte fatura düzenleme ve kullanma” suçlarının Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 25.04.2022 tarihinde oy birliğiyle karar verildi.
