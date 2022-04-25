@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/11774 E. , 2022/4194 K.
+
+"İçtihat Metni"Hükmün infazında tekerrüre ilişkin tereddütün giderilmesi talebi üzerine yapılan inceleme sırasında; Antalya 1. İnfaz Hakimliğiyle Antalya Bölge Adliye Mahkemesi 6. Ceza Dairesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Antalya Bölge Adliye Mahkemesi 6. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 1. İnfaz Hakimliğinin 04/05/2021 gün ve 2021/4721 E. 2021/5449 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 25/04/2022 tarihinde oy birliğiyle karar verildi.
