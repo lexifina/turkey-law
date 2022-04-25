@@ -1,0 +1,12 @@
+3. Hukuk Dairesi 2022/2667 E. , 2022/4061 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki birleştirilerek görülen tazminat davalarının mahkemece yapılan yargılaması sonucunda, asıl davanın kabulüne, birleşen davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde taraf vekillerince temyiz edilmesi üzerine; temyiz dilekçelerinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dairemizin 10/02/2022 tarihli ve 2022/74 Esas, 2022/989 Karar sayılı kararıyla “1-Kararı temyiz eden davacılar vekili tarafından verilen temyiz dilekçesinin, karşı tarafa tebliğine dair belgeye rastlanılamamıştır. Temyiz dilekçesi, tebliğ edilmiş ise; tebliğ belgesinin eklenmesi, yok ise kayıtlara dayanılarak tebliğ tarihinin saptanması, karar tebliğ edilmemiş ise, tebliğ edilerek temyiz süresi beklendikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için; 2-...hükmü temyiz eden davacı taraftan Yargıtay temyiz karar harcı maktu alınmıştır. Bu durumda mahkemece, davacı tarafa HUMK'un 434.maddesi uyarınca mehil verilmesi, harç süresi içinde ikmal edildiği takdirde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi, süresi içinde harç yatırılmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi için” dosyanın mahalline geri çevrilmesine karar verilmiştir.
+Ancak, geri çevirme sonrasında dosyaya konulan bilgi ve belgelerin incelenmesinde; davacılar vekilinin temyiz dilekçesinin karşı tarafa tebliğine dair geri çevirme kararı gereğinin yerine getirilmediği belirlenmiştir.
+Yargılamanın gereksiz uzaması adil yargılanma hakkının ihlali niteliğinde olup, daha fazla uzamasına mahal vermemek ve gecikmede kusuru bulunan ilgililerin yasal sorumluluğunun da doğabileceği gözetilerek; ayrıntılı şekilde açıklanan yazının gereği, ivedilikle ve titizlikle yerine getirilerek kararı temyiz eden davacılar vekili tarafından verilen temyiz dilekçesi karşı tarafa tebliğ edilmiş ise; tebliğ belgesinin eklenmesi, yok ise kayıtlara dayanılarak tebliğ tarihinin saptanması, karar tebliğ edilmemiş ise, tebliğ edilerek temyiz süresi beklendikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın mahalline geri çevrilmesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 25/04/2022 tarihinde oy birliği ile karar verildi.
