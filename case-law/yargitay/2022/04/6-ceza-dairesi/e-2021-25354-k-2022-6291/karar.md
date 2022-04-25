@@ -1,0 +1,29 @@
+6. Ceza Dairesi 2021/25354 E. , 2022/6291 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli yağma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Mağdur ... vekilinin temyiz itirazının incelenmesinde,
+Suç tarihi itibariyle yaşı küçük mağdur ve babasının yargılamanın hiçbir aşamasında 5271 sayılı CMK’nin 237 ve devamı maddeleri uyarınca, dava dosyasında katılan sıfatını kazanmak amacıyla usulüne uygun herhangi bir talepte bulunulmadığı ve bu hususta mahkemece bir karar da verilmediğinden Dairemizin 23.12.2020 tarihli ilamında temyiz taleplerinin reddine karar verildiği, bozma sonrası 16.6.2012 tarihli duruşmada mağdur vekilinin katılma talebinin reddine karar verildiği dikkate alındığında, dava dosyasında katılan sıfatını kazanmayan mağdur ve babası olan müştekinin davaya katılma ve kurulan hükmü temyiz etme hakkının varlığından söz edilemeyeceği anlaşıldığından; mağdurlar vekilinin vaki temyiz isteminin, 5320 sayılı Yasanın 8/2. maddesi aracılığıyla 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE,
+2-Sanık ... hakkında mağdur ...’ye yönelik nitelikli yağma suçundan kurulan mahkumiyet hükmünün incelenmesinde ise,
+15.04.2020 gün ve 31100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile 5237 sayılı TCK.nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkündür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; suçun sanık tarafından işlendiğini kabulde, usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Oluş ve dosya içeriğine göre, suç tarihinde mağdur ... ve ...’ın yanına yaklaşan sanık ...’ın, mağdur ...’a ... atıp, bisikletini aldıktan sonra mağdur ...’den para talep edip, zorla 30 TL parasını alması şeklinde gerçekleşen olayda; TCK'nın 149/1-h maddesi kapsamında mahkûmiyet hükmü verilmiş, herhangi bir gerekçe gösterilmeksizin değer azlığı indirimi de uygulanmamıştır.
+TCK'nın “Daha az cezayı gerektiren hâl” başlıklı 150/2. maddesinde; “Yağma suçunun konusunu oluşturan malın değerinin azlığı nedeniyle, verilecek ceza üçte birden yarıya kadar indirilebilir.” denilmektedir.
+Maddenin gerekçesinde ise; “Maddenin ikinci fıkrasında, yağma suçunun konusunu oluşturan malın değerinin azlığı nedeniyle, verilecek cezada indirim yapılması gerektiği kabul edilmiştir.” açıklamasına yer verilmiştir.
+TCK’nın 145. maddesiyle daha az ceza verilmesini gerektiren bir nitelikli hâl olarak “Değer azlığı”, hırsızlık suçu bakımından da -suçun işleniş şekli ve özellikleri de göz önünde bulundurularak, ceza vermekten de vazgeçilebilir.” ibaresi ilâvesiyle- hüküm altına alınmış bir husustur.
+Y.C.G.K.'nın 21.12.2010 günlü, 6-225/268, yine 15.12.2009 günlü 6/242-291 esas ve karar sayılı içtihadında belirtildiği üzere, 5237 sayılı TCK'nın 145.(veya 150/2) maddelerinde veya gerekçelerinde “Daha çoğunu alabilme olanağı varken yalnızca gereksinimi kadar ve değer olarak az olan şeyi alma” koşulu yoktur. Elbette değerin az olmasına ilaveten, daha çoğunu alma olanağı varken daha azı alınmış ise; bu maddeler sanık lehine uygulanmalıdır. Ancak; her iki maddenin, yalnızca bu tanımlamayla sınırlandırılması da olanaklı değildir.
+TCK'nın 145 veya 150/2. maddeleri uyarınca faile verilen cezada indirim yapılabilmesi için malın değerinin az olması kural olarak yeterli olup, suç ve cezada kanunilik ilkesi ile aleyhe kıyas ve yorum yasağı gereği, kanunda bulunmayan başka bir koşul ihdas edilemez.
+Hâkim indirim oranını TCK'nın 3. maddesinde öngörüldüğü üzere “işlenilen fiilin ağırlığıyla orantılı” olacak şekilde saptamalıdır.
+TCK'nın 145 ve 150/2. maddelerinin uygulanmasında hâkime geniş bir takdir yetkisi tanınmış olup, TC Anayasası’nın 141/3, 5271 sayılı CMK'nın 34, 223, 230 ve 289. maddeleri uyarınca sözü edilen yetki kullanılırken, keyfiliğe kaçmadan, her somut olaya uygun, yasal ve yeterli gerekçe göstermek suretiyle açıklanmalı ve uygulama yapılmalıdır.
+Öte yandan hâkim, TCK.'nın 145 veya 150/2. maddeleriyle kendisine tanınan takdir yetkisini kullanırken, evrensel ceza hukuku prensiplerinden olan ve ceza kanunlarımızın hazırlanmasında esas alınan, kanunilik, belirlilik, orantılılık ve ölçülülük ilkeleri, kıyas ve aleyhe yorum yasağı ile mükerrer değerlendirme yasağına uygun bir değerlendirme yapmak zorundadır.
+Bu açıklamalardan değer az ise, verilecek cezadan mutlaka indirim yapılmalıdır gibi bir anlam da çıkartılmamalıdır. Diğer bir anlatımla indirim yapıp yapmama hususu her somut olayda özenle değerlendirilmelidir.
+Nitekim Yargıtay Ceza Genel Kurulu’nun Dairemizce benimsenen içtihatları uyarınca; rögar kapağı, plaka, sürücü belgesi, kimlik belgesi ve bankamatik kartı gibi eşyaların hırsızlık suçuna konu olması halinde, ortaya çıkan tehlike veya bunların yeniden çıkartılması için sarf edilecek emek ve mesai vb.’de gözetilerek değer azlığı indirimi yapılmamalıdır.
+Bu açıklamalardan sonra somut olay değerlendirildiğinde, suç tarihi olan 28.11.2015 itibariyle paranın satın alma gücü ve günün ekonomik koşulları ile birlikte değerlendirildiğinde, sanığa verilen cezada değer azlığı indiriminin yapılması gerekir.
+Açıklanan nedenlerle;
+Sanığa verilen cezadan değer azlığı nedeniyle 5237 sayılı TCK’nın 150/2. maddesiyle cezadan indirim yapılması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA,
+5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK’nın 326/son maddesi uyarınca sanığın ceza miktarı yönünden kazanılmış hakkının korunmasına, 25.04.2022 tarihinde oy birliğiyle karar verildi.
