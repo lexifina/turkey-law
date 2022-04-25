@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2021/227 E. , 2022/3294 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 4.608,37 TL maddi, 4.500,00 TL manevi tazminatın gözaltı tarihi olan 14.05.2012 tarihinden işleyecek yasal faizi ile davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Ceyhan 1. Ağır Ceza Mahkemesinin 2012/250 Esas – 2015/170 Karar sayılı ceza dosyası kapsamında, davacının uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan 14.05.2012 – 05.09.2012 tarihleri arasında 114 gün gözaltı ve tutuklu kaldığı, 35 BAR 85 plakalı aracına 15.05.2012 – 05.09.2012 tarihleri arasında 113 gün el konulduğu, yapılan yargılama sonunda beraatine hükmedildiği, hükmün 04.12.2015 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 18.000,00 TL maddi, 100.000,00 TL manevi tazminatın gözaltı tarihinden işleyecek yasal faiz talebine ilişkin söz konusu davada, yerel mahkemece 4.608,37 TL maddi, 4.500,00 TL manevi tazminatın gözaltı tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmesinde;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+1-Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun, makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda eksik manevi tazminatı hükmolunması,
+2-Gerekçeli karar başlığında dava türü olarak "Koruma tedbirleri nedeniyle tazminat" yerine "Kanun dışı yakalanan veya tutuklanan kişilere tazminat verilmesi" olarak yazılması, "23.12.2015" olan dava tarihinin yazılmaması,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 25.04.2022 tarihinde oybirliğiyle karar verildi.
