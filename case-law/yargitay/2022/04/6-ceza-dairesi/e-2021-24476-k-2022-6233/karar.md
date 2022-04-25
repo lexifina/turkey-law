@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2021/24476 E. , 2022/6233 K.
+
+"İçtihat Metni"İNCELENEN KARARIN;
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli yağma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre hükümlü vekilinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 25.04.2022 tarihinde oybirliği ile karar verildi.
