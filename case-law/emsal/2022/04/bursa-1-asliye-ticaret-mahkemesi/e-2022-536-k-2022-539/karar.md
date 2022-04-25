@@ -1,0 +1,39 @@
+....
+T.C.
+BURSA
+1. ASLİYE TİCARET MAHKEMESİ GEREKÇELİ KARAR
+ESAS NO : 2022/536 Esas
+KARAR NO : 2022/539
+
+BAŞKAN : ....
+ÜYE : ....
+ÜYE :....
+KATİP :....
+
+DAVACI : ....
+DAVALI : HASIMSIZ . -
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 09/02/2021
+KARAR TARİHİ : 25/04/2022
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 29/04/2022
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılamasında; ödeme günü hatırlanmayan, borçlusu ... ... ve .... ... olan 45.000 TL, ödeme günü 30.01.2021 tarihli, ödeme günü 07.10.2020 tarihli, borçlusu .... .... .... olan 35.000 TL, ödeme günü 25.01.2021 tarihli, .... OTOMOTİV işyeri sahibi ..... olan, alacaklısı .... .... olan, .... ....I'dan sonra .... .... ciroladıgı 4.500 TL, ödeme günü 25.01.2021 tarihli, ... OTOMOTİV işyeri sahibi ... ... ... olan , alacaklısı ... ... olan, ... ...'dan sonra ... .... ciroladığı 5000 TL, ödeme tarihi hatırlanmayan, borçlusu ... DIŞ CEPHE LTD.ŞTİ. Sahibi ... ... olan 23.000 TL, ödeme günü 20.02.2021 tarihli, borçlusu ... ... TEMİZLİK olan , sahibi ... ... olan, 7800 TL, ödeme günü 15.02.2021 tarihli, borçlusu ... ... TEMİZLİK olan , sahibi ... ... olan, 5000 TL, ödeme günü hatırlanmayan, borçlusu ... ... olan, ... ... ...'nun ciroladığı, 9000 TL, ödeme günü 20.01.2021 tarihli, borçlusu ... KOLTUK OTOMOTİV MOBİLYA SAN.TİC.LTD.ŞTİ., sahibi ... ..., alacaklısı şahsım ... ... olan, 3500 TL, 11.02.2020 tarihinde düzenlenen, ödeme günü 28.01.2020 olan , borçlusu .... İŞ MAKİN AL ... SAN.TİC.LTD.ŞTİ, sahibi ... ... olan, 55.000 TL, ödeme günü 23.11.2020 tarihli, borçlusu ... ... olan 25.000 TL, ödeme günü 30.12.2020 tarihli, borçlusu ... ... olan 35.000 TL, ödeme günü 30.05.2021 tarihli, borçlusu ... ... akabinde cirolayan ... ... olan, 25.000 TL, ödeme günü 30.06.2020 tarihli, borçlusu ... ... olan 25.000 TL, ödeme günü hatırlanmayan, borçlusu ... ... olan 12.000 TL, ödeme günü 29.02.2021 tarihli, borçlusu ... ELEKTRİK ELEKTRONİK SİSTEMLERİ LTD. olan 2500 TL, ödeme günü 30.04.2021 tarihli, borçlusu ... ELEKTRİK ELEKTRONİK SİSTEMLERİ LTD. olan 2500 TL, ödeme günü hatırlanmayan, borçlusu ... ... GIDA, işyeri sahibi ... ... olan 40.000 TL, ödeme günü hatırlanmayan, borçlu adı ... ... olan 11.000 TL değerindeki senet, ödeme günü 15.02.2021 olan, ... ... OTO TAMİRİ VE TOPTAN FİLTRE SATIŞI, işyeri sahibi ... ... olan 15.000 TL değerindeki bonoların iptali istenmiş olup, ilgili dava mahkememiz 2021/140 esas sırasına kaydı yapılmıştır.
+Dava devam ederken ilgili bonoların ibraz edildiği anlaşılmış olmakla mahkememiz 2021/140 esas sırasından tefrik edilerek yukarıda esas sırasına kaydı yapılmıştır.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE :
+Mahkememizin 2021/140 esas sayılı dosyasında zayi nedeniyle iptali talep edilen .... .... İş Ortaklığı olan 30/01/2021 vadeli 10.000,00 TL bedelli, yine aynı keşideci tarafından düzenlenen 28/02/2021 vadeli 10.000,00 TL bedelli senet ile cirantası ... ... olan 15/02/2020 vadeli 3.000,00 TL bedelli, yine cirantası ... ... olan 15/03/2020 vadeli 3.000,00 TL bedelli, keşidecisi ... Elektrik Ltd. Şti. Olan 30/03/2021 tarihli 2.500,00 TL bedelli senetler dışındaki davaya konu senetlerin eldeki davadan tefriki ile ayrı esasa kaydedilmesine karar verildiği anlaşılmaktadır.
+Eldeki alınan esasta davaya konu senetlerin borçlusu ... ... ve ... ... olan 45.000 TL, ödeme günü 30.01.2021 tarihli, ödeme günü 07.10.2020 tarihli, borçlusu ... ... ... olan 35.000 TL, ödeme günü 25.01.2021 tarihli, ... OTOMOTİV işyeri sahibi ... ... ... olan, alacaklısı ... ... olan, ... ...'dan sonra ... ... 'un ciroladıgı 4.500 TL, ödeme günü 25.01.2021 tarihli, ... OTOMOTİV işyeri sahibi ... ... ... olan , alacaklısı ... ... olan, ... ...'dan sonra ... KlJRT'un ciroladığı 5000 TL, ödeme tarihi hatırlanmayan, borçlusu ... DIŞ CEPHE LTD.ŞTİ. Sahibi ... ... olan 23.000 TL, ödeme günü 20.02.2021 tarihli, borçlusu ... ... TEMİZLİK olan , sahibi ... ... olan, 7800 TL, ödeme günü 15.02.2021 tarihli, borçlusu ... ... TEMİZLİK olan , sahibi ... ... olan, 5000 TL, ödeme günü hatırlanmayan, borçlusu ... ... olan, ... ... ... 'nun ciroladığı, 9000 TL, ödeme günü 20.01.2021 tarihli, borçlusu ... KOLTUK OTOMOTİV MOBİLYA SAN.TİC.LTD.ŞTİ., sahibi ... ..., alacaklısı şahsım ... ... olan, 3500 TL, 11.02.2020 tarihinde düzenlenen, ödeme günü 28.01.2020 olan , borçlusu .... İŞ MAKİN AL ... SAN.TİC.LTD.ŞTİ, sahibi ... ... olan, 55.000 TL, ödeme günü 23.11.2020 tarihli, borçlusu ... ... olan 25.000 TL, ödeme günü 30.12.2020 tarihli, borçlusu ... ... olan 35.000 TL, ödeme günü 30.05.2021 tarihli, borçlusu ... ... akabinde cirolayan ... ... olan, 25.000 TL, ödeme günü 30.06.2020 tarihli, borçlusu ... ... olan 25.000 TL, ödeme günü hatırlanmayan, borçlusu ... ... olan 12.000 TL, ödeme günü 30.03.2021 tarihli, borçlusu ... ELEKTRİK ELEKTRONİK SİSTEMLERİ LTD. olan 2500 TL, ödeme günü 30.04.2021 tarihli, borçlusu ... ELEKTRİK ELEKTRONİK SİSTEMLERİ LTD. olan 2500 TL, ödeme günü hatırlanmayan, borçlusu ... ... GIDA, işyeri sahibi ... ... olan 40.000 TL, ödeme günü hatırlanmayan, borçlu adı ... ... olan 11.000 TL değerindeki senet, ödeme günü 15.02.2021 olan, ... ... OTO TAMİRİ VE TOPTAN FİLTRE SATIŞI, işyeri sahibi ... ... olan 15.000 TL değerindeki bonoların davacı tarafa iade edildiği beyan edilmiş olmakla bu bonolara ilişkin iptal istemleri konusuz kalmıştır. Bu sebeple aşağıdaki şekilde karar verilmiştir.
+H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere ;
+1-borçlusu ... ... ve ... ... olan 45.000 TL, ödeme günü 30.01.2021 tarihli, ödeme günü 07.10.2020 tarihli, borçlusu ... ... ... olan 35.000 TL, ödeme günü 25.01.2021 tarihli, ... OTOMOTİV işyeri sahibi ... ... ... olan, alacaklısı ... ... olan, ... ...'dan sonra ... ...'un ciroladıgı 4.500 TL, ödeme günü 25.01.2021 tarihli, ... OTOMOTİV işyeri sahibi ... ... ... olan , alacaklısı ... ... olan, ... ...'dan sonra ... .... ciroladığı 5000 TL, ödeme tarihi hatırlanmayan, borçlusu ... DIŞ CEPHE LTD.ŞTİ. Sahibi ... ... olan 23.000 TL, ödeme günü 20.02.2021 tarihli, borçlusu ... ... TEMİZLİK olan , sahibi ... ... olan, 7800 TL, ödeme günü 15.02.2021 tarihli, borçlusu ... ... TEMİZLİK olan , sahibi ... ... olan, 5000 TL, ödeme günü hatırlanmayan, borçlusu ... ... olan, ... ... ...'nun ciroladığı, 9000 TL, ödeme günü 20.01.2021 tarihli, borçlusu ... KOLTUK OTOMOTİV MOBİLYA SAN.TİC.LTD.ŞTİ., sahibi ... ..., alacaklısı şahsım ... ... olan, 3500 TL, 11.02.2020 tarihinde düzenlenen, ödeme günü 28.01.2020 olan , borçlusu .... İŞ MAKİN AL ... SAN.TİC.LTD.ŞTİ, sahibi ... ... olan, 55.000 TL, ödeme günü 23.11.2020 tarihli, borçlusu ... ... olan 25.000 TL, ödeme günü 30.12.2020 tarihli, borçlusu ... ... olan 35.000 TL, ödeme günü 30.05.2021 tarihli, borçlusu ... ... akabinde cirolayan ... ... olan, 25.000 TL, ödeme günü 30.06.2020 tarihli, borçlusu ... ... olan 25.000 TL, ödeme günü hatırlanmayan, borçlusu ... ... olan 12.000 TL, ödeme günü 30.03.2021 tarihli, borçlusu ... ELEKTRİK ELEKTRONİK SİSTEMLERİ LTD. olan 2500 TL, ödeme günü 30.04.2021 tarihli, borçlusu ... ELEKTRİK ELEKTRONİK SİSTEMLERİ LTD. olan 2500 TL, ödeme günü hatırlanmayan, borçlusu ... ... GIDA, işyeri sahibi ... ... olan 40.000 TL, ödeme günü hatırlanmayan, borçlu adı ... ... olan 11.000 TL değerindeki senet, ödeme günü 15.02.2021 olan, ... ... OTO TAMİRİ VE TOPTAN FİLTRE SATIŞI, işyeri sahibi ... ... olan 15.000 TL değerindeki bonolar davacıya iade edildiğinden konusuz kalan dava hakkında KARAR VERİLMESİNE YER OLMADIĞINA,
+2-Davacı tarafından yapılan yargılama giderinin davacı üzerinde bırakılmasına,
+3-Tefrik edilen dosyada harç alındığından ayrıca bir harç alınmasına yer olmadığına,
+Dair taraf vekillerinin yokluğunda gerekçeli kararın tebliğinden itibaren 10 gün içerisinde Bursa Bölge Adliye Mahkemesinde istinaf yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.25/04/2022
+
+Başkan ....
+e-imzalıdır
+Üye ....
+e-imzalıdır
+Üye ....
+e-imzalıdır
+Katip ....
+e-imzalıdır
