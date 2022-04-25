@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14417 E. , 2022/4191 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Ceyhan 2. Ağır Ceza Mahkemesiyle Viranşehir Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ceyhan 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Viranşehir Ağır Ceza Mahkemesinin 01/07/2021 gün ve 2021/176 E. 2021/205 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 25/04/2022 tarihinde oy birliğiyle karar verildi.
