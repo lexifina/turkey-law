@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2021/27278 E. , 2022/8444 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5607 ve 5809 sayılı Yasalara muhalefet
+HÜKÜM : 5607 sayılı Yasaya muhalefet suçu hakkındaki istinaf başvurusunun esastan reddine, 5809 sayılı Yasaya muhalefet suçu hakkındaki ilk derece mahkemesi kararının ortadan kaldırılması ile ceza verilmesine yer olmadığına, bu hali ile düzeltilerek istinaf başvurusunun esastan reddine
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I. 5607 sayılı Yasaya muhalefet suçundan kurulan hükme yönelik sanığın temyiz talebinin incelenmesinde;
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nun 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının temyizi mümkün olmadığı gibi atılı suç 24/10/2019 tarih ve 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Yasanın 29. maddesiyle 5271 sayılı CMK'nun 286. maddesine eklenen 3. fıkrada düzenlenen suçlar arasında da yer almadığından sanığın temyiz isteminin 5271 sayılı CMK'nun 298. maddesi uyarınca REDDİNE,
+II. 5809 sayılı Yasaya muhalefet suçundan kurulan hükme yönelik Bilgi Teknolojileri ve İletişim Kurumu vekilinin temyiz talebinin incelenmesinde;
+5271 sayılı CMK'nun 260. maddesi gereğince, katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için yasa yollarının açık olduğu ve hükmü temyize hakkı bulunduğu belirlenerek;
+5271 sayılı CMK'nun 286/2-e maddesi uyarınca; sadece adlî para cezasını gerektiren suçlarda ilk derece mahkemelerinden verilen hükümlere ilişkin her türlü bölge adliye mahkemesi kararlarının temyiz edilemez olduğu anlaşıldığından, müşteki Bilgi Teknolojileri ve İletişim Kurumu vekilinin temyiz isteminin 5271 sayılı CMK'nun 298. maddesi uyarınca REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın gereği için ... Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için ... Bölge Adliye Mahkemesi 11. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.04.2022 tarihinde oy birliğiyle karar verildi.
