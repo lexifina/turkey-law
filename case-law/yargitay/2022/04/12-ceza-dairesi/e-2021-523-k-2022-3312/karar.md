@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2021/523 E. , 2022/3312 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 13.794,11 TL maddi, 28.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat talebinin dayanağı olan İstanbul 7. Ağır Ceza Mahkemesinin 2015/13 Esas- 2015/434 Karar sayılı ceza dosyası kapsamında, davacının suç işlemek amacıyla kurulan örgüte üye olmak ve uyuşturucu veya uyarıcı madde imal ve ticareti suçlarından 16.05.2010-21.05.2010 tarihlerinde 5 gün gözaltında, 21.05.2010-29.02.2012 tarihleri arasında 649 gün tutuklu kaldığı, yapılan yargılama sonunda davacının beraatine karar verildiği, kararın 21.10.2015 tarihinde kesinleştiği, gözaltına alınma ve tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının dava dilekçesiyle 200.000 TL maddi, 250.000 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesi talebine ilişkin söz konusu davada mahkemece 13.794,11 maddi, 28.000 TL manevi tazminatın gözaltına alınma tarihi olan 16.05.2010 tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmiş olup,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin fazla miktarda manevi tazminata hükmedildiğine ve nisbi yerine maktu vekalet ücreti verilmesi gerektiğine, davacı vekilinin ise maddi tazminat miktarının az olduğuna yönelik temyiz itirazlarının reddine, ancak;
+Davacının hangi suçtan gözaltında kaldığının tespiti amacıyla davacı hakkında düzenlenen yakalama, olay, gözaltı ve sevk – serbest bırakma evraklarının Yargıtay denetimine elverişli olacak şekilde aslının veya onaylı örneğinin dosya arasına alınması gerekirken eksik inceleme ile hüküm kurulması,
+
+Kabule göre de;
+1-Maddi tazminatın, davacının tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanan “13.580,42’’ TL yerine, hatalı bilirkişi raporuna itibarla bu miktarın üstünde kalacak şekilde “13.794,11’’ TL olarak tayin edilmesi suretiyle, davacı lehine fazla maddi tazminata hükmolunması,
+2-Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar dikkate alınıp, hak ve nesafet ilkelerine uygun, makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda eksik manevi tazminata hükmolunması,
+Kanuna aykırı olup, davalı vekili ve davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 26/04/2022 tarihinde oybirliğiyle karar verildi.
