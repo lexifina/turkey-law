@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/27391 E. , 2022/8482 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : İlk derece mahkemesi kararının kaldırılarak, sanık hakkında hükümlülük, müsadere
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında iş yerinde kaçak sigara ve kıyılmış tütün satışı yapıldığına dair alınan bilgi üzerine Sulh Ceza Hakimliğinden alınan adli arama kararı ile yapılan aramada ele geçen 4600 gr kıyılmış tütün ve 10 paket doldurulmuş makaron nedeniyle 5607 sayılı Yasaya muhalefet suçundan kamu davası açılmış olup, ele geçen kıyılmış tütün ve doldurulmuş makaronların yabancı menşeili olduklarının tespiti halinde sanığın eyleminin suç tarihi ve ele geçen eşyanın niteliğine göre 5607 sayılı Yasanın 3/5. maddesi kapsamında olacağı, yerli olduklarının tespiti halinde ise suç tarihinde yürürlükte bulunan 4733 sayılı Yasanın 8/5. maddesinde belirtilen ve idari yaptırımı gerektiren kabahati oluşturacağı, bölge adliye mahkemesince alınan 15/10/2019 tarihli bilirkişi raporunda dava konusu kıyılmış tütünlerin yerli olduğu, dava konusu eşyaların kaçak olmadıklarının belirtildiği olayda; sanığın atılı kaçakçılık suçundan beraati ile dava konusu eşyaların mülkiyetinin kamuya geçirilmesi gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5271 sayılı CMK'nun 302/2. maddesi gereğince BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın gereği için ... Bölge Adliye Mahkemesi 11. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/04/2022 tarihinde oy birliğiyle karar verildi.
