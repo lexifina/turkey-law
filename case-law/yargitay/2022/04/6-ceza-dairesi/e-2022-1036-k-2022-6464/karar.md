@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2022/1036 E. , 2022/6464 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : Mahkumiyet
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık müdafii duruşmalı inceleme isteminde bulunmuş ise de; 01.02.2018 tarihli ve 7079 sayılı Kanunun 94. maddesi ile değişik 5271 sayılı Ceza Muhakemeleri Kanunun 299. maddesi gereğince takdiren duruşmasız olarak yapılan incelemede;
+5271 sayılı CMK'nın 288. maddesinin ''temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır'', aynı Kanun’un 294. maddesinin ''temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir'' ve aynı Kanun’un 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar'' şeklinde düzenlendiği de gözetilerek temyiz dilekçesinde gösterilen hususlar ile re’sen incelenmesi gereken konular yönünden CMK'nın 288 ve 289. maddeleri kapsamında olduğu belirlenerek anılan sebebe yönelik yapılan incelemede;
+Sanık ... hakkında üzerine atılı 28.06.2014 tarihli 6545 sayılı Yasa ile değişik 5237 sayılı TCK'nın 142/2-h, 143. maddesinde öngörülen suçun gerektirdiği cezanın alt sınırı dikkate alınarak, sanığa atanan müdafiinin istifa etmesi üzerine, 5271 sayılı CMK’nın 150/3 ve 196/2. maddeleri uyarınca hükmün açıklandığı 17.06.2019 tarihli duruşmada, sanığa yeniden zorunlu müdafii atanması gerektiği gözetilmeden, sanığın müdafii olmaksızın mahkumiyetine karar verilerek, aynı Kanunun 188/1. ve 289/1-e maddelerine aykırı davranılması suretiyle savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün öncelikle bu nedenle CMK'nın 302/2. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, dosyanın gereğinin ifası için ... Bölge Adliye Mahkemesi 14. Ceza Dairesi’ne gönderilmesine, 26.04.2022 tarihinde oy birliğiyle karar verildi.
