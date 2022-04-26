@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2380 E. , 2022/4273 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Van 3. Ağır Ceza Mahkemesiyle İstanbul 15. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 15. Ağır Ceza Mahkemesinin 09/03/2022 gün ve 2022/78 E. 2022/63 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/04/2022 tarihinde oy birliğiyle karar verildi.
