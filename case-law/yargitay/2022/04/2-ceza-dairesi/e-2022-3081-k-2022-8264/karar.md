@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2022/3081 E. , 2022/8264 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığını ihlal etme, mala zarar verme
+HÜKÜM : İlk derece mahkemesinin mala zarar verme suçu yönünden verilen kararın kaldırılarak cezayı artırmayan mahkumiyet hükmü kurulması, istinaf başvurusunun esastan reddi
+
+Dosya incelenerek gereği düşünüldü:
+I- Sanık hakkında iş yeri dokunulmazlığını ihlal etme ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+Hükmolunan cezaların miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının ve aynı Kanun’un 286/2-b maddesi uyarınca ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, katılan vekilinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca istem gibi REDDİNE,
+II-Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanunun 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin sanığın üzerine atılı suçu işlemediği sabit olmasına rağmen mahkumiyet hükmünün kurulmasına yönelik olduğu, katılan vekilinin temyiz isteminin sanığa üst sınırdan ceza verilmesi gerektiğine yönelik olduğu belirlenerek anılan sebeple sınırlı olarak yapılan incelemede;
+Sanık hakkında hırsızlık suçundan kurulan mahkumiyet hükmünde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, sanık hakkında verilen karar hukuka uygun bulunduğundan, sanık müdafiinin ve katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Kayseri Bölge Adliye Mahkemesi 4. Ceza Dairesi'nin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, 26/04/2022 tarihinde oybirliğiyle karar verildi.
