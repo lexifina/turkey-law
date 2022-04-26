@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2022/2420 E. , 2022/7287 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 6706 sayılı Kanunun 18. maddesi uyarınca Almanya vatandaşı ... hakkındaki geri verme talebinin kabul edilebilir olduğu.
+
+İadesi talep edilen ...’in dolandırıcılık suçundan dolayı Almanya adli makamlarınca çıkartılan 22.06.2017 tarihli tutuklama kararına istinaden uluslararası seviyede aranan Alman uyruklu 01.12.1969 ... doğumlu, ... hakkında Almanya adli makamlarınca düzenlenen iade evrakı ile ekinde bulunan işlemiş olduğu suç ve bu suça ilişkin deliller ile Almanya Federal Cumhuriyeti Ceza Kanunu'nun ilgili maddelerinin incelenmesi neticesinde, iade talepnamesine konu suç 6706 sayılı Kanun'un 10. maddesi kapsamında kalan suçlardan olup 11. maddesindeki iadesi kabul edilemeyecek hallerin bulunmadığı anlaşılmakla ve iade talepnamesine ekli belgelerin kimlik ve suç bilgileri açısından yeterli olduğu ve yine rızaen iadenin kabul edilmediği görülmekle, Almanya Federal Cumhuriyeti devletinin yetkili makamlarının geri verilme talebinin kabul edilebilir olduğuna yönelik Bodrum Ağır Ceza Mahkemesinin 13.01.2022 tarihli ve 2022/21 Esas numaralı kararı incelenmekle,
+Suçluların İadesi Dosya kapsamına ve mevcut delil durumuna göre, Almanya vatandaşı ...’in Türk Ceza Kanunu'nda da suç olarak sayılan "dolandırıcılık" suçundan yargılanmak üzere Almanya Federal Cumhuriyetine geri verme talebinin 6706 sayılı Kanun'un 18. maddesi gereğince kabul edilebilir olduğuna dair kurulan hükümde isabetsizlik bulunmadığı anlaşılmakla; diğer temyiz nedenleri yerinde görülmediğinden, hükmün ONANMASINA 26.04.2022 tarihinde oy birliğiyle karar verildi.
