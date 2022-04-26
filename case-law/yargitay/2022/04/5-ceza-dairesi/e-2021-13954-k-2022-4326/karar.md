@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13954 E. , 2022/4326 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Afyonkarahisar 1. Ağır Ceza Mahkemesiyle İstanbul 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, İstanbul 7. Ağır Ceza Mahkemesi tarafından Afyonkarahisar Nöbetçi Ağır Ceza Mahkemesine, Afyonkarahisar 1. Ağır Ceza Mahkemesi tarafından ise ... Nöbetçi Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği ancak dosyanın ilgili mahkemeye gönderilmeden Dairemize gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/04/2022 tarihinde oy birliğiyle karar verildi.
