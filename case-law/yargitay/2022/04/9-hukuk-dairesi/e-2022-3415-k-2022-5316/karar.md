@@ -1,0 +1,71 @@
+9. Hukuk Dairesi 2022/3415 E. , 2022/5316 K.
+
+"İçtihat Metni"
+
+BÖLGE ADLİYE
+MAHKEMESİ : ... 6. Hukuk Dairesi
+DAVA TÜRÜ : ALACAK
+
+İLK DERECE
+MAHKEMESİ : ... 1. İş Mahkemesi
+
+Taraflar arasındaki işçilik alacağı davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+
+Kararın davalı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda temyiz dilekçesinin kabulüne karar verildikten sonra, dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde özetle; müvekkilinin ... Üniversitesi Rektörlüğüne bağlı Sağlık Araştırma ve Uygulama Hastanesinde alt işveren şirketlerde aralıksız olarak çalıştığını ve 02.04.2018 tarihinde 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) ile kadroya geçirildiğini, davacının Türkiye Sağlık İşçileri Sendikası üyesi olduğunu, mevcut ücret ve sosyal haklarının korunarak sürekli işçi kadrosuna geçirildiğini, davacı ile idare arasında 02.04.2018 tarihinde imzalanan belirsiz süreli iş sözleşmesinde atıf yapılan alt işveren şirket ile işveren arasında yapılan ek idari şartnamede davacıya asgari ücretin % fazlasının ödeneceğinin belirtildiğini, her asgari ücret arttığında belirtilen ücret üzerinden 2018-2019-2020 yıllarında altışar aylık dönemlerde davacıya toplu iş sözleşmesi hükümlerinde belirtilen % 4 oranında zammın uygulanması gerektiğini, her ayın 5 inci gününde ücret farkı alacağının, Ocak ve Temmuz aylarının son günlerinde ikramiye alacağının ve ilave tediye alacaklarının Resmi Gazetede belirtilen tarihlerde ödenmesinin gerektiğini, dava konusu yapılan 01.01.2019 tarihinden itibaren her altı aylık dönemlerde asgari ücretin % fazlasının üzerine % 4 artış uygulanması gerektiğini ileri sürerek, fark ücret, fark ikramiye ve fark ilave tediye alacağının tahsilini istemiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde özetle; davacının 375 sayılı Kanun Hükmünde Kararname'nin (375 sayılı KHK) geçici 23/1-ç maddesi gereği müvekkili nezdinde kadroya geçtiğini, idari şartnamadeki artırımlı oranların da ücrete yansıtıldığını, söz konusu ücrete toplu iş sözleşmesi gereği altışar aylık dönemlerde % 4 üzerinden zam yapıldığını, Yargıtay 9. Hukuk Dairesinin “işverenle işçi arasında imzalanan iş sözleşmesinde asgari ücretin belli bir oran seviyesinde ücret ödeneceği açıkça belirtilmemişse, bireysel iş sözleşmesindeki oranın her asgari ücret artışı döneminde uygulanamayacağı” şeklindeki içtihadı gereği ücretin belirlendiğini savunarak, davanın reddini istemiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davacının kadroya geçiş aşamasında işverenle imzalanan iş sözleşmesinde asgari ücretin belli bir oranda fazlasının ödeneceği kararlaştırılmışsa sözü edilen kuralın her asgari ücret artış dönemi için işvereni bağlayacağı ve fark işçilik alacaklarının talep edilebileceği gerekçesiyle davanın kabulüne karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı davalı vekili istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+Davalı vekili istinaf dilekçesinde özetle; kadroya geçirilen davacı ile yapılan 02.04.2018 tarihli sözleşmede asgari ücretin brüt yevmiye tutarı olan 67,65 TL olarak belirlendiğini ve geçişten önce alt işveren ile imzalanan idari şartnamedeki artırımlı oranların da ücrete yansıtıldığını, davacının asgari ücretle herhangi bir bağı kalmadığını ve istinaf dilekçesinde belirttiği diğer hususları ileri sürerek İlk Derece Mahkemesi kararının kaldırılmasını istemiştir.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davacının sürekli işçi kadrosuna geçtikten sonra düzenlenen iş sözleşmesinde belirli bir ücret ve zam oranı belirlendiğinden, bu hükme aykırı olarak ücretlerin eksik ödenmesi sebebiyle Mahkemece ücret, ikramiye ve ilave tediye farklarına hükmedilmesinin yerinde olduğu gerekçesiyle davalı vekilinin istinaf talebinin 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) 353/1-b-1 maddesi gereğince esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde özetle; kadroya geçirilen davacı ile yapılan 02.04.2018 tarihli sözleşmede asgari ücretin brüt yevmiye tutarı olan 67,65 TL olarak belirlendiğini ve geçişten önce alt işveren ile imzalanan idari şartnamedeki artırımlı oranların da ücrete yansıtıldığını, davacının asgari ücretle herhangi bir bağı kalmadığın ve temyiz dilekçesinde belirttiği diğer hususları ileri sürerek Bölge Adliye Mahkemesi kararının bozulmasını istemiştir.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Uyuşmazlık, davacının sürekli işçi kadrosuna geçtikten sonra fark işçilik alacaklarının bulunup bulunmadığı noktasında toplanmaktadır.
+
+2. İlgili Hukuk
+696 sayılı KHK ile 375 sayılı KHK' ya eklenen geçici 23 ve 24 ncü maddeler.
+
+3. Değerlendirme
+1.20.11.2017 tarih ve 696 sayılı KHK'nın (01.02.2018 tarih ve 7079 sayılı Kanun’un 118. maddesi aynen kabul edilen) 127 nci maddesi ile 375 sayılı KHK'ya eklenen geçici 23 ncü maddesinde maddede belirtilen kamu idareleri ve bunlara bağlı döner sermayeli kuruluşlar ile ve yine maddede belirtilen idarelerin merkez ve taşra teşkilatlarında, 4734 sayılı Kamu İhale Kanunu ve diğer mevzuattaki hükümler uyarınca personel çalıştırılmasına dayalı hizmet alım sözleşmeleri kapsamında yükleniciler tarafından 04.12.2017 tarihi itibariyle çalışmakta olanların, maddede öngörülen şartları taşımaları, yazılı olarak başvurmaları ve yapılacak sınavda başarılı olmaları kaydıyla sürekli işçi kadrolarına geçirilecekleri düzenlenmiştir.
+Aynı düzenlemeye göre, “sürekli işçi kadrolarına geçirileceklerin kadroları, başka bir işleme gerek kalmaksızın geçiş işleminin yapıldığı tarih itibariyle sürekli işçi unvanı ile ihdas edilmiş sayılır. Ihdas edilen kadrolar ilgili idarelerce adedi, bütçe ve teşkilatı ile birimi/yerleşim yeri belirtilmek suretiyle geçiş işlemlerinin yapıldığı tarihten itibaren iki ay içinde Devlet Personel Başkanlığı ve Maliye Bakanlığına bildirilir. Sözleşmeleri askıya alınanlar ile askerde bulunanların kadroları hariç olmak üzere bu şekilde ihdas edilen sürekli işçi kadroları, herhangi bir sebeple boşalması halinde hiçbir işleme gerek kalmaksızın iptal edilmiş sayılır” (375 sayılı KHK, geçici m. 23/4).
+2.696 sayılı KHK ile 375 sayılı KHK'ya eklenen geçici 23'ncü maddesinde yüklenici çalışanlarının sürekli işçi kadrolarına geçirilmelerinden dolayı kamu maliyesine ek bir yük getirilmemesi de göz önünde bulundurulmuştur. Buna göre, “sürekli işçi kadrolarına geçirilenlerden, geçiş işlemi yapılırken mevcut işyerinin girdiği işkolunda kurulu işyerinden bildirilenlerin ücreti ile diğer mali ve sosyal hakları, bu madde kapsamındaki idarelerde geçişten önce alt işveren işçilerini kapsayan, Yüksek Hakem Kurulu tarafından karara bağlanan ve süresi en son sona erecek toplu iş sözleşmesinin bitimine kadar bu toplu iş sözleşmesinin uygulanması suretiyle oluşan ücret ile diğer mali ve sosyal haklardan fazla olamaz. Sürekli işçi kadrolarına geçirilenlerden; geçişten önce toplu iş sözleşmesi bulunmadığından kadroya geçirildiği tarihte yürürlükte olan bireysel iş sözleşmesi hükümlerinin geçerli olduğu işçiler ile geçiş işleminden önce yapılan ve geçişten sonra yararlanmaya devam ettiği toplu iş sözleşmesi bulunmakla birlikte bu madde kapsamındaki idarelerde alt işveren işçilerini kapsayan, Yüksek Hakem Kurulu tarafından karara bağlanan ve süresi en son sona erecek toplu iş sözleşmesinin bitiminden önce toplu iş sözleşmesi sona eren işçilerin ücreti ile diğer mali ve sosyal hakları, bu madde kapsamındaki idarelerde geçisten önce alt işveren işçilerini kapsayan, Yüksek Hakem Kurulu tarafından karara bağlanan ve süresi en son sona erecek toplu iş sözleşmesine göre belirlenir. Bu madde kapsamındaki idarelerde; 6356 sayılı Kanunun geçici 7 inci maddesinde belirtilen mevcut işyerleri bakımından anılan Kanuna uygun olarak yetki başvurusunda bulunulabilir, ancak geçişi yapılan işçiler için yeni tescil edilen işyerlerinde, geçişten önce alt işveren işçilerini kapsayan, Yüksek Hakem Kurulu tarafından karara bağlanan ve süresi en son sona erecek toplu iş sözleşmesinin sona erme tarihinden sonra yetki başvurusunda bulunulabilir”.
+3.696 sayılı KHK ile 375 sayılı KHK'ya eklenen geçici 24 ncü maddesinde ise, il özel idareleri ve belediyeler ile bağlı kuruluşlarında ve bunların üyesi olduğu mahalli idare birliklerinde, birlikte veya ayrı ayrı sermayesinin yarısından fazlası il özel idareleri, belediyeler ve bağlı kuruluşlarına ait şirketlerde çalışanların mahalli idareler ve birlikleri tarafından kurulacak şirketlerde işçi statüsünde çalıştırılmaları öngörülmüş; şirketlerde çalıştırılacakların ücret ile diğer mali ve sosyal hakları konusunda 375 sayılı KHK'nın geçici 23 ncü maddesi hükümlerine paralel düzenlemelere yer verilmiştir.
+4.Hizmet alım sözleşmelerinde yüklenici tarafından istihdam edilen işçilerin ücretlerinin asgari ücretin katları ya da asgari ücretin belirli bir oran fazlası şeklinde belirlenmesi hizmet alım sözleşmesinin devam ettiği döneme ilişkin uygulamadır. 696 sayılı KHK ile 375 sayılı KHK'ya eklenen geçici 23 ve 24 ncü maddeleri uyarınca sürekli işçi kadrolarına geçirileceklerin istihdam edilmesine esas hizmet alım sözleşmeleri, geçiş işleminin yapıldığı tarih itibariyle feshedilmiş sayılır. Sürekli işçi kadrolarına geçirilmeyle ilgili söz konusu düzenlemenin hizmet alım sözleşmeleri kapsamında çalışanların daha önce ücret ile diğer mali ve sosyal haklarını asgari ücretle irtibatlandıran uygulamalara son verdiği açıktır. Yükleniciler tarafından istihdam edilip de sınavla sürekli işçi kadrolarına geçen işçilerin ücret ile diğer mali ve sosyal haklarının yeni süreçte Yüksek Hakem Kurulu tarafından karara bağlanan toplu iş sözleşmesinin uygulanması ile oluşan ücret ile diğer mali ve sosyal haklardan fazla olamayacağına ilişkin yukarıda belirtilen açık ve emredici yasal düzenleme karşısında, 4857 sayılı İş Kanunu’nun 22 nci ve 62 nci maddesi hükümlerinin ihlalinden söz edilemez. Belirtmek gerekir ki, sürekli kadroya geçirildikten sonra kamu kurum ve kuruluşlarınca bireysel iş sözleşmesinin yapılmamış olması da varılan bu sonuca etkili değildir.
+5.Diğer taraftan Aile, Çalışma ve Sosyal Hizmetler Bakanlığı Çalışma Genel Müdürlüğü tarafından 98425987-045.02. esas 282980 sayılı 01.02.2019 tarihli görüş bildirildiği,"... Toplu İş Sözleşmesinin ücret zammı maddesinde 01.01.2019 tarihindeki ücretlerine % 4 oranında zam yapılacağı belirtildiğinden, günlük çıplak ücretleri günlük 85,28-TL'nin altında kalan işçilerin ücretlerinin asgari ücret seviyesine yükseltilmesi ve miktarın üzerine Bakanlığımızca ilan edilen toplu iş sözleşmeleri gereğince 01.01.2019 tarihinden geçerli olmak üzere % 4 oranında zam yapılması ..." şeklinde belirtildiği anlaşılmaktadır.
+6.Somut uyuşmazlıkta, davacı işçinin kadroya geçiş aşamasında işverenle imzalanan iş sözleşmesinin 7 nci maddesinde “İşçinin günlük yevmiyesi BRÜT 67,65-TL’dir. Ayrıca işveren ile taşeron firma arasında yapılmış olan ve 01.04.2018 tarihine kadar geçerli olan sözleşmeye ek idari şartnamede belirlenen artırım oranı ile toplu sözleşmede belirlenen artış oranı brüt ücrete eklenir.” hükmü bulunmakta olup, hizmet alım sözleşmeleri ve şartnamede öngörülen asgari ücretin belli bir oranda fazlası dikkate alınarak belirlenen tutar davacının kadroya geçiş ücreti olarak belirlendikten sonra Yüksek Hakem Kurulu tarafından karara bağlanan Toplu İş Sözleşmesi zamları uygulanmıştır. Sözü edilen uygulama Aile, Çalışma ve Sosyal Hizmetler Bakanlığı Çalışma Genel Müdürlüğü’nün görüş yazısına uygun olup, hükme esas alınan bilirkişi raporunda 01.01.2019 tarihi itibariyle artan asgari ücretin belli bir oranı üzerinden ücret tespiti ile bu ücrete % 4 artış uygulanması isabetli değildir. Davacının ücreti 2018 yılı asgari ücretinin hizmet alım sözleşmelerinde yer alan oranına göre belirlenmiş, 2018 yılı birinci ve ikinci dönem ücret artışları Toplu İş Sözleşmesi gereği uygulanmış ve 01.01.2019 tarihindeki % 4 ücret artışı da 31.12.2018 tarihinde almakta olduğu ücrete tatbik edilerek belirlenmiştir.
+7.Dairemizce onama kararı verilen 19.10.2020 tarihli ve 2020/6669 Esas 2020/12373 Karar sayılı ilama konu uyuşmazlıkta davacı işçinin kadroya geçişi aşamasında işverenle imzalanan iş sözleşmesinde açıkça asgari ücretin % 25 fazlasının ödeneceğinin kararlaştırıldığı görülmektedir. Belirtmek gerekir ki; kadroya geçiş aşamasında işverenle imzalanan iş sözleşmesinde asgari ücretin belli bir oranda fazlasının ödeneceği kararlaştırılmışsa sözü edilen kural, her asgari ücret artış dönemi için işvereni bağlar. Bu nedenle Dairemizin sözü edilen onamaya dair kararında iş sözleşmesinin açık hükmü gereği ücret farkı ile diğer fark işçilik alacaklarının kabulüne dair sonuca gidilmiştir.
+8.Davaya konu uyuşmazlıkta davacı işçinin kadroya alınması ile birlikte işverenle imzalanan iş sözleşmesinde açıkça her dönem geçerli asgari ücretin belli bir oranı seviyesinde ücret ödeneceği öngörülmediğinden ve iş sözleşmesinin 7 nci maddesinde idari şartnamede öngörülen asgari ücretin belli bir oranda fazlası olarak belirlenen tutarın kadroya geçiş ücreti olarak belirlendiği nazara alındığında yukarıda belirtilen onama kararı somut uyuşmazlık bakımından emsal niteliğinde değildir.
+9.Yapılan açıklamalara göre, dava konusu ücret, ilave tediye, ikramiye fark taleplerinin reddi gerekirken yazılı şekilde kabulüne dair hüküm kurulması hatalı olup, bozmayı gerektirmiştir.
+
+VI. KARAR
+Açıklanan sebeplerle,
+Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA,
+
+İlk Derece Mahkemesi kararının BOZULMASINA,
+
+Dosyanın kararı veren İlk Derece Mahkemesine, bozma kararının bir örneğinin kararı veren Bölge Adliye Mahkemesine gönderilmesine,
+
+26.04.2022 tarihinde oy birliğiyle karar verildi.
