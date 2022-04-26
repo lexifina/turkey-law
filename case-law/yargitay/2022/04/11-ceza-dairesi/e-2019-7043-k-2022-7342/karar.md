@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2019/7043 E. , 2022/7342 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+1) Sanık hakkında mühür bozma suçunu işlediği iddiasıyla açılan kamu davasında; incelemeye konu dosyada suç tarihinin 06.01.2013 iddianame tarihinin 21.01.2013 olduğu , Bakırköy 16. Asliye Ceza Mahkemesininin 2013/78 esas sayılı dosyası Dairemizin 04.01.2020 tarih 2019/7186 Esas ve 2020/171 Karar sayılı ilamı ile incelenerek mahkeme hükmünün kesin nitelikte olması nedeniyle temyiz talebinin reddine karar verildiği, bu nedenle Bakırköy 16. Asliye Ceza Mahkemesinin 2013/78 Esas sayılı dosyası getirtilerek bu davayı ilgilendiren delillerin onaylı örnekleri dosya arasına alınarak suç ve iddianame tarihlerinin belirlenmesi, mükerrer dava olup olmadığı, zincirleme suç hükümlerinin uygulanıp uygulanmayacağı tartışılıp, Bakırköy 16. Asliye Ceza Mahkemesininin 2013/78 esas sayılı dosyasının kesinleştiği de dikkate alınarak ve zincirleme suça ilişkin hükümler de uygulanarak tayin olunacak cezadan kesinleşmiş önceki cezanın mahsup edilmesi gerektiği gözetilerek, sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik araştırma ve inceleme ile hüküm kurulması,
+2) Kabule göre de; 28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile değişik 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 106/3. maddesi uyarınca adli para cezalarının ödenmemesi halinde kamuya yararlı bir işte çalışma kararı verilebileceği gözetilmeden, infazı kısıtlayacak şekilde adli para cezasının ödenmemesi halinde hapse çevrilmesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 26.04.2022 tarihinde oy birliğiyle karar verildi.
