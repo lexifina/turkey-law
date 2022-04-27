@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13906 E. , 2022/4409 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... Özbey ve diğer sanıklar hakkında yapılan yargılama sırasında; Düzce 1. Asliye Ceza Mahkemesiyle İstanbul 46. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 46. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Düzce 1. Asliye Ceza Mahkemesinin 01/09/2021 gün ve 2021/473 E. 2021/471 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/04/2022 tarihinde oy birliğiyle karar verildi.
