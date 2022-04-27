@@ -1,0 +1,24 @@
+7. Ceza Dairesi 2019/9601 E. , 2022/8622 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya ayırılık
+HÜKÜM : Hükümlülük, müsadere, nakil aracının müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Katılan ... İdaresi vekilinin temyiz talebinin nakil aracının iadesi kararıyla sınırlı olduğu görülerek yapılan incelemede;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan ... İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II-Sanık ... hakkında kurulan hükme yönelik yapılan incelemede;
+UYAP'tan alınan güncellenmiş nüfus kayıt örneğinden sanığın hükümden sonra 03.05.2016 tarihinde öldüğü anlaşıldığından, 5237 sayılı TCK'nun 64. maddesi uyarınca kamu davasının düşürülmesi hususunun mahallince değerlendirilmesinin gerekmesi,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA,
+III-Sanıklar ... ve ... hakkındaki mahkumiyet kararlarının incelenmesinde ise;
+1)Tüm dosya kapsamı ve olay tutanağının incelenmesinde olay günü sanık ...’ın sürücülüğünü yaptığı araçta 600 karton sigara ele geçirildiğinin anlaşılmasına rağmen iddianame ile 600 paket sigara için dava açıldığı görülmekle, dava konusu yapılmayan sigaralara ilişkin ek iddianame düzenlettirilmeden eksik miktar üzerinden yargılamaya devamla yazılı şekilde hüküm kurulması,
+Kabule göre ise;
+2) Sanıkların kaçakçılık eylemine fikir ve eylem birliği içerisinde katıldıklarının anlaşılması karşısında; 5607 sayılı Yasanın 4/2. maddesinde düzenlenen suçun üç veya fazla kişi tarafından birlikte işlenmesi koşulunun gerçekleştiği ve sanıkların eyleminin toplu kaçakçılık suçunu oluşturduğu hususu gözetilmeden yazılı şekilde hüküm tesisi,
+3)Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanıklar lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+4)Sanıklar hakkında hükmedilen 7 gün adli para cezasında, TCK'nun 62/1. maddesi gereğince 1/6 oranında indirim yapılırken, hesap hatası sonucu 5 gün yerine 6 gün adli para cezasına hükmedilmesi suretiyle fazla ceza tayini,
+5)Dava konusu eşyanın müsaderesi sırasında uygulama maddesinin ilgili fıkrasının gösterilmemesi suretiyle CMK'nun 232/6. maddesine muhalefet edilmesi,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, cezada kazanılmış haklarının saklı tutulmasına, 27.04.2022 tarihinde I nolu karar yönünden oy çokluğuyla, II ve III nolu karar yönünden oy birliğiyle karar verildi.
+(K.D)
+KISMİ KARŞI DÜŞÜNCE
+Sanıklar hakkında, 5607 sayılı Yasaya aykırılık suçundan kurulan hükmün, sanıklar ve katılan ... İdaresi vekili tarafından temyizi üzerine, sayın çoğunluğun sanıkların da temyiz talebi olduğu halde nakil aracının iadesine ilişkin temyiz incelemesinin sadece katılan ... İdaresinin temyizine hasredilmesi yerinde değildir. Şöyle ki;
+Yargıtay Ceza Genel Kurulunun 26.11.2019 tarih ve 2016/10-543 E, 2019/668 K nolu ilamında da belirtildiği üzere, suçta kullanılan ancak müsadere edilmeksizin aracın iadesine dair hükmün, cezayı aleyhe değiştirmeme ilkesi kapsamında değerlendirilemeyeceği dikkate alındığında, işlenen suça bağlı ve suçtan ayrılmayan, sanıklar hakkında verilen mahkumiyet hükmünün sonucu doğrultusunda değerlendirilmesi gereken bir hüküm olduğu, bu nedenle de mahkumiyet hükmünün sanıklar tarafından temyiz edildiği durumlarda da temyiz incelemesine konu edilebileceği gözetildiğinde, sanıklar hakkındaki mahkumiyet hükmünün temyizi kapsamında aracın iadesine ilişkin hükmün de sanıkların temyizi kapsamında incelenmesi yerine, sadece katılan ... İdaresinin temyizine hasren nakil aracının iadesine ilişkin hükmün temyiz incelemesine konu edilmesi yönündeki çoğunluk görüşüne katılmıyorum. 27.04.2022
