@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2022/3575 E. , 2022/5693 K.
+
+"İçtihat Metni"Mahkeme : Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurmak
+Hüküm : Tedavi ve denetimli serbestlik tedbirine uyulmaması üzerine mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre diğer temyiz itirazlarının reddine, ancak;
+1) Tedavi ve denetimli serbestlik tedbirine uymadığı kabul edilerek yapılan yargılamada sanığın bu husustaki savunması alınmadan eksik araştırma ile hüküm kurulması,
+2) 7201 sayılı Tebligat Kanunu'nun 10/2. madde ve fıkrasının, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntemin benimsenmiş olması karşısında, öncelikle bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, 7201 sayılı Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun'un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından tebligata Tebligat Kanunu'nun 23/1-8 ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, Tebligat Kanunu'nun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ
+işlemlerinin tamamlanması gerektiği gözetilmeksizin, sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan dolayı hükmedilen tedavi ve denetimli serbestlik tedbirinin infazına ilişkin Denetimli Serbestlik Müdürlüğünün uyarı yazısının doğrudan sanığın Mernis adresine Tebligat Kanunu'nun 21/2. maddesine göre çıkarılarak usulsüz olarak tebliğ edildiği anlaşılmakla; tedavi ve denetimli serbestlik tedbiri kararının infazının devamına karar verilmesi gerektiği gözetilmeden, sanığın mahkûmiyetine hükmolunması,
+3) TCK'nın 53/1. maddesinin ancak hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanabileceği gözetilmeksizin sanık hakkında sonuç ceza olarak hükmedilen adli para cezası yanında TCK'nın 53. maddesinin de uygulanmasına hükmedilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, 27/04/2022 tarihinde oy birliği ile karar verildi.
