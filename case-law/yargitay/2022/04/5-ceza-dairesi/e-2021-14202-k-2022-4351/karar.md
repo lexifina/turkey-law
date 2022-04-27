@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14202 E. , 2022/4351 K.
+
+"İçtihat Metni"Bilişim sistemindeki verileri bozma, yok etme, değiştirme veya erişilmez kılma suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 40. Asliye Ceza Mahkemesiyle Ankara 21. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 21. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 40. Asliye Ceza Mahkemesinin 27/07/2020 gün ve 2020/323 E. 2020/336 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/04/2022 tarihinde oy birliğiyle karar verildi.
