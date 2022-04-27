@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2022/965 E. , 2022/4178 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+DAVA TÜRÜ : 6292 Sayılı Kanun Gereğince Yapılan Satış Sonucu Oluşan Tapu Kaydının İptali Ve Tescil
+İLK DERECE
+MAHKEMESİ : ... 1. Asliye Hukuk Mahkemesi
+
+Taraflar arasında ... 1. Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hükme karşı davacı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince istinaf başvurusunun kısmen kabul kısmen reddine karar verilmiş olup, bu kez davacı vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kullanım kadastrosu sırasında, ... İlçesi ... Mahallesi çalışma alanında bulunan 1740 ada 2 parsel sayılı 7203,48 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Kanun'un 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve taşınmazın bahçe, 2 katlı kargir ev, kargir ev ve üç adet temel olarak 10 yıldan beri ...'nin fiili kullanımında bulunduğu şerhi yazılarak Hazine adına tespit ve 02.08.2010 tarihinde tescil edildikten sonra 07.03.2017 tarihinde 6292 sayılı Kanun gereğince ... ve müştereklerine satılarak bu kişilerin adına tapuda kayden intikal ettirilmiştir.
+Davacı ..., 10.07.2018 tarihinde taşınmazın bir bölümünün 1975 yılından beri kendi fiili kullanımında bulunduğunu, üzerinde arı kovanları, bal sızdırma odası bulunduğunu, bir bölümünü ise yol olarak kullandığını ileri sürerek kullanımında olan kısmında tapu kaydının iptali ile adına tescilini, yol olarak kullandığı kısmın ise kendisine tahsis edilmesi istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın reddine karar verilmiş; hükmün davacı tarafından istinaf edilmesi üzerine, ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince istinaf başvurusunun kısmen kabulüne, ... 1. Asliye Hukuk Mahkemesinin 10.07.2018 tarihli ve 2018/279 Esas, 2018/609 Karar sayılı kararının HMK'nin 353/(1)-b.2 maddesi gereğince kaldırılmasına ve davanın esastan reddine karar verilmiş ve iş bu karar davacı vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine ve davalı adına tescile esas olan hukuki işlem 6292 sayılı Kanun uyarınca Hazinenin satışına dayanan idari işlem olup, Hazinenin satış işlemi ortadan kaldırılmadıkça, başka bir ifade ile idari işlem niteliğindeki Hazinenin satışı idarece geri alınmadıkça ya da idari yargıda iptal edilmedikçe davalı adına oluşan tapu kaydının yolsuz tescil olarak nitelendirilemeyecek olmasına göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 44,40 TL peşin harcın onama harcına mahsubu ile kalan 36,30 TL'nin temyiz eden davacıdan alınmasına, 27.04.2022 tarihinde oy birliğiyle karar verildi.
