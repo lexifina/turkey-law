@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13868 E. , 2022/4435 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Çanakkale 2. Ağır Ceza Mahkemesiyle İzmir 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çanakkale 2. Ağır Ceza Mahkemesinin 06/08/2021 gün ve 2021/199 E. 2021/442 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/04/2022 tarihinde oy birliğiyle karar verildi.
