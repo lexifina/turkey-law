@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13890 E. , 2022/4438 K.
+
+"İçtihat Metni"Başkasına ait banka ve kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Sorgun 2. Asliye Ceza Mahkemesiyle İstanbul Nöbetçi Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Sorgun 2. Asliye Ceza Mahkemesinin yetkisizlik kararı üzerine İstanbul Nöbetçi Asliye Ceza Mahkemesine gönderilmesi yerine Dairemize gönderildiği, İstanbul Nöbetçi Asliye Ceza Mahkemesince usulünce uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 27/04/2022 tarihinde oy birliğiyle karar verildi.
