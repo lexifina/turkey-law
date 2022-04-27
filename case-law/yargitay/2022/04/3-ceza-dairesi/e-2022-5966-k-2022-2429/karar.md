@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2022/5966 E. , 2022/2429 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm :Sanık hakkında TCK'nın 314/2, 3713 sayılı Kanunun 5/1,TCK'nın 221/4, 62, 53/1, 2, 3, 58/9, 63 maddeleri gereğince mahkumiyetine ilişkin
+
+7165 sayılı Kanunun 9. maddesiyle değişik 5271 sayılı Kanunun 307/3 maddesi uyarınca ilk derece mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Bozma üzerine yapılan yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü sair nedenler yerinde görülmediğinden CMK'nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+Silahlı terör örgütüne üye olduğu ve TCK’nın 221/4-2. cümlesinde öngörülen etkin pişmanlık şartlarını taşıdığı kabul edilen sanığın incelenen dosya kapsamı, deliller ve mahkeme kabulüne göre, yakalandıktan sonra soruşturma ve yargılama aşamasında örgütte kaldığı süre ve konumu itibarıyla, örgütün yapısı, faaliyetleri ve diğer örgüt mensupları ile ilgili verdiği bilgilerin niteliği, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ya da diğer örgüt mensuplarının tespiti ile ilgili olmak üzere faydalılık derecesi ve yargılama sürecinde etkin pişmanlıkta bulunulan aşama gözetildiğinde, uygulanan kanun maddesinin amaç ve gerekçesi ile orantılılık ilkesi çerçevesinde belirlenen ceza üzerinden dosya kapsamına ve hakkaniyete uygun oranda azami hadden indirim yapılması gerektiği gözetilmeksizin yazılı şekilde fazla ceza tayini,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Balıkesir 3. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.04.2022 tarihinde oybirliğiyle karar verildi.
