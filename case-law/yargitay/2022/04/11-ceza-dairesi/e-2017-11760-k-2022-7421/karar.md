@@ -1,0 +1,19 @@
+11. Ceza Dairesi 2017/11760 E. , 2022/7421 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma, defter, kayıt ve belgeleri gizleme
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında “2011 takvim yılında sahte fatura kullanma” ve “defter, kayıt ve belgeleri gizleme” suçundan kurulan mahkumiyet hükümlerine yönelik sanığın temyiz talebinin incelenmesinde;
+A) Sahte fatura kullanma suçu yönünden;
+1) Sanığın, şirketi kurduktan sonra işleri arkadaşı ...’in yönettiğini, ... Ofis ... Ltd. Şti. yi tanımadığını, bu şirketle herhangi bir ticaretinin olmadığını, sahte fatura kullanmadığını savunması karşısında; maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından;
+a) Suça konu olan faturaları düzenleyen ... Ofis ... Ltd. Şti. hakkında dava açılıp açılmadığının araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+b) ... Ofis ... Ltd. Şti. yetkililerinin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kime verdiklerinin, sanığı tanıyıp tanımadıklarının ve faturaların verilmesi konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+c) Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için;
+Faturayı düzenleyen mükellefe ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının, kasa mevcuduyla uyumlu geçerli belgelerin ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile faturaları düzenleyen mükellefin yeterli üretimi, mal girişi ya da stoku olup olmadığı araştırılıp faturaları düzenleyen mükellef ile kullanan mükellefin ticari defterleri ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması, sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile mahkumiyetine hükmedilmesi,
+
+2) Kabule göre;
+a) 213 sayılı Vergi Usul Kanunu’nun 359/b maddesi ile 5237 sayılı TCK’nin 43. maddesi uyarınca tayin olunan 3 yıl 9 ay hapis cezasından aynı Kanun’un 62/1. maddesi uyarınca 1/6 oranında indirim yapılması esnasında sonuç cezanın “3 yıl 1 ay 15 gün” yerine, “2 yıl 13 ay 15” gün olarak belirlenmesi suretiyle eksik ceza tayini, yasaya aykırı,
+B) Her iki suç yönünden ise;
+Hükümden sonra 15.04.2022 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren, 7394 sayılı Kanun’un 4 ve 5. maddeleriyle, 213 sayılı Kanun'un 359 ve 367. maddelerinde değişiklik yapılmış olup aynı Kanun'un 6. maddesiyle, 213 sayılı Vergi Usul Kanunu'na eklenen geçici 34. maddenin 3. fıkrasındaki "Bu maddeyi ihdas eden Kanun'un yayımı tarihinde 359. madde kapsamına giren suçlardan dolayı temyiz veya istinaf kanun yolu incelemesinde bulunan dosyalardan, 359. maddede bu maddeyi ihdas eden Kanunla yapılan düzenlemeler nedeniyle lehe değerlendirme yapılması gereken dosyalar hakkında bozma kararı verilir" hükmü uyarınca, 5237 sayılı TCK'nin 7/2. maddesi de gözetilerek öncelikle lehe Kanun’un tespit edilip uygulama yapılması ve her iki Kanunla ilgili uygulamanın gerekçeleriyle birlikte denetime olanak verecek şekilde ayrıntılı olarak kararda gösterilmesi suretiyle sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca ceza miktarı bakımından sanığın kazanılmış haklarının saklı tutulmasına, 27.04.2022 tarihinde oy birliğiyle karar verildi.
