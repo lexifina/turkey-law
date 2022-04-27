@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2022/2072 E. , 2022/3187 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 16. Hukuk Dairesi
+MAHKEMESİ : Lice Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 17/10/2016 tarihinde verilen dilekçeyle önalım hakkından kaynaklanan tapu iptali ve tescil talep edilmesi üzerine yapılan duruşma sonunda; davanın açılmamış sayılmasına dair verilen 24/06/2020 tarihli hükmün Gaziantep Bölge Adliye Mahkemesince istinaf yoluyla incelenmesi davacı vekili tarafından talep edilmiştir. Gaziantep Bölge Adliye Mahkemesi 16. Hukuk Dairesince davacı vekilinin istinaf talebinin kesin karar olması nedeniyle HMK.’nun 342/1, 346 ve 352. maddeleri gereğince reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine Gaziantep Bölge Adliye Mahkemesi 16. Hukuk Dairesi tarafından 02/02/2022 tarihli ek kararı ile temyiz talebinin reddine karar verilmiştir. Temyiz talebinin reddine dair ek kararın davacı vekili tarafından temyiz edilmesi üzerine dosya ve içeriğindeki tüm kağıtlar incelenerek gereği düşünüldü:
+KARAR
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, temyiz olunan kararda yazılı gerekçelere ve özellikle dava değeri ve hükme esas alınan miktar itibari ile geçerli olan (2021 yılı için 78.630,00TL’lik) temyiz sınırının altında kaldığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Gaziantep Bölge Adliye Mahkemesi 16. Hukuk Dairesinin ek kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 27/04/2022 tarihinde oybirliğiyle karar verildi.
