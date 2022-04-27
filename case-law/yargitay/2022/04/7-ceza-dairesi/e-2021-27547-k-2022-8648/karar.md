@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/27547 E. , 2022/8648 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Sanık ... hakkında İstinaf Başvurusunun Esastan Reddine, sanık ... hakkında İlk derece Mahkemesi kararı kaldırılarak beraatine, aracın müsadere talebinin reddine karar verilmek suretiyle Düzeltilerek İstinaf Başvurusunun Esastan Reddine
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan ... İdaresi vekilinin sanık ... hakkında verilen esastan red kararına yönelik temyiz isteminin incelenmesinde;
+Hükmolunan cezanın türü ve miktarı gözetildiğinde; 5271 sayılı CMK'nun 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından katılan vekilinin temyiz isteminin 5271 sayılı CMK'nun 298. maddesi uyarınca REDDİNE,
+II) Katılan ... İdaresi vekilinin sanık ... hakkında verilen beraat hükmüne ve aracın iadesine yönelik temyiz isteminin incelenmesinde;
+5271 sayılı CMK'nun 288. ve 294. maddelerinde yer alan düzenlemeler nazara alınıp aynı Yasanın 289. maddesinde sayılan kesin hukuka aykırılık halleri ile katılan ... İdaresi vekilinin temyiz dilekçesinde belirttiği nedenler de gözetilerek yapılan değerlendirmede, Bölge Adliye Mahkemesi tarafından gerçekleştirilen inceleme neticesinde vaki istinaf başvurusunun kabulü ile mahkumiyet hükmünün kaldırılarak sanığın müsnet suçtan beraatine dair kurulan hükme yönelik temyiz sebepleri yerinde görülmediğinden, katılan ... İdaresi vekilinin temyiz isteminin 5271 sayılı CMK'nun 302/1. madde ve fıkrası gereğince ESASTAN REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın ... Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için ... Bölge Adliye Mahkemesi 10. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27/04/2022 tarihinde oy birliğiyle karar verildi.
