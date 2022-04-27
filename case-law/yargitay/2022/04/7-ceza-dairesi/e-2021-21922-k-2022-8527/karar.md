@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/21922 E. , 2022/8527 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Askeri Ceza Kanununa Muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+05.08.2017 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7035 sayılı Kanunun 21. maddesi ile 5271 sayılı CMK'nun 291. maddesinin 1. fıkrasında düzenlenen ve bölge adliye mahkemelerinin kararlarına karşı yedi gün olarak öngörülen temyiz süresinin on beş gün olarak değiştirildiği; ancak bölge adliye mahkemelerinin faaliyete geçtiği 20.07.2016 tarihinden önce verilen ve Yargıtay'dan geçen dosyalar hakkında 5320 sayılı Yasanın 8. maddesi uyarınca hüküm kesinleşinceye kadar 1412 sayılı CMUK'nun 310. maddesi uyarınca da temyiz süresinin bir hafta olduğu gözetilmeden temyiz süresinin 15 gün olduğu belirtilmek suretiyle sanık müdafinin yanıltıldığı cihetle; sanık müdafinin temyiz talebinin süresinde olduğu kabul edilerek yapılan incelemede;
+10 günlük istirahat süresi 18.05.2011 günü bitiminde sona eren sanığın, ... ile ... illeri arasındaki bir günlük dönüş yol süresi sonunda 19.05.2011 günü saat 24.00’a kadar Birliğine katılabileceği gözetildiğinde suçun başlangıç tarihinin hükmün esasını oluşturan kısa karar ve hükümde "20.05.2011" yerine "19/05/2010-1" olarak gösterilmesi, yine suç tarihlerinin gerekçeli karar başlığında sanığın firarda kaldığı tarihleri kapsayacak şekilde "20.05.2011-31.05.2011" şeklinde gösterilmesi yerine "31.05.2011" şeklinde gösterilmesi mahallinde düzeltilmesi mümkün yazım hataları olarak kabul edilmiştir.
+5237 sayılı TCK’nın 53. maddesinde öngörülen hak yoksunlukları uygulanırken, 15.04.2020 tarih ve 31100 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nun 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre, sanık müdafinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.04.2022 tarihinde oy birliğiyle karar verildi.
