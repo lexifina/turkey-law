@@ -1,0 +1,14 @@
+{
+  "court": "Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2022/1878",
+  "karar_no": "2022/1440",
+  "decision_date": "2022-04-27",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=751736900",
+  "source_id": "751736900",
+  "source_sha256": "078ff407680b9337d64781089780729c0262aa6fb3358d7ba5c36993ebdbfdbf",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:751736900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
