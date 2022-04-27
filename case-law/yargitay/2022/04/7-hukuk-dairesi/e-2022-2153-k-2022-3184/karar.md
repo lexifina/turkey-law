@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2022/2153 E. , 2022/3184 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+MAHKEMESİ : Silivri 3. Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından davalılar aleyhine 08/05/2018 tarihinde verilen dilekçeyle geçit hakkı tesisi talep edilmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 08/04/2021 tarihli hükmün istinaf yoluyla incelenmesi davacı vekili tarafından talep edilmiştir. İstanbul Bölge Adliye Mahkemesi 7. Hukuk Dairesince istinaf talebinin miktar itibariyle kesinlik sınırı altında kaldığından usulden reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine İstanbul Bölge Adliye Mahkemesi 7. Hukuk Dairesince 27/12/2021 tarihli ek kararı ile kararın kesin olduğu gerekçesiyle HMK 366. madde yollamasıyla HMK 346. maddesi uyarınca davacı vekilinin temyiz talebinin reddine karar verilmiştir. Temyiz talebinin reddine dair ek kararın davacı vekili tarafından temyiz edilmesi üzerine dosya ve içeriği incelenerek gereği görüşülüp düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine, temyiz olunan bölge adliye mahkemesi kararında yazılı gerekçelere ve özellikle dava değeri ve hükme esas alınan miktar itibariyle ile geçerli olan 78.630 TL’lik temyiz sınırının altında kaldığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun İstanbul Bölge Adliye Mahkemesi 7. Hukuk Dairesinin ek kararının ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 27/04/2022 tarihinde oy birliği ile karar verildi.
