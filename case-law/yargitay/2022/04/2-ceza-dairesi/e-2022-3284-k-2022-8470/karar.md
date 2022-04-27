@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2022/3284 E. , 2022/8470 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+İlk derece mahkemesinin 28/07/2021 tarihli kararında, sanık hakkında hırsızlık suçundan 5 yıl 10 ay hapis, konut dokunulmazlığının ihlali suçundan 10 ay hapis cezaları verildiği, sanık müdafii ve katılanlar ... ve ...’in istinaf istemleri üzerine, Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesinin 30/11/2021 tarihli kararının “1. No’lu bendinde”, sanığın istinaf başvurusundan vazgeçmesi nedeniyle CMK’nın 266/1, 279/1-b. maddeleri uyarınca sanık müdafiinin istinaf başvurusunun reddine karar verildiği, kararın “2. No’lu bendinde” ise sanık hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından kurulan hükümlere yönelik olarak CMK’nın 280/1-a. maddesi uyarınca katılanların istinaf başvurularının esastan reddine karar verildiği; sanık müdafiilerinin temyiz istemlerinin, istinaf başvurusunun esastan reddine ilişkin karara yönelik olduğu, Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesinin 29/12/2021 tarihli ve 18/01/2022 tarihli ek kararlarıyla, konut dokunulmazlığının ihlali suçundan kurulan hükmün kesin nitelikte olması nedeniyle sanık müdafiilerinin temyiz istemlerinin reddine karar verildiği, ek kararların sanık müdafiilerine tebliğ edildiği ve ek kararların temyiz edilmediği belirlenerek yapılan incelemede;
+Sanık müdafiilerinin, sanık hakkında hırsızlık suçundan kurulan hükme yönelik olarak Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesinin katılanların istinaf başvurularının esastan reddine dair 30/11/2021 tarihli kararına yönelik temyiz istemleri hakkında tebliğnamede görüş belirtilmediği anlaşıldığından, sanık müdafiilerinin belirtilen husustaki temyiz istemleriyle ilgili olarak ek tebliğname düzenlenerek Dairemize gönderilmesi için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 27/04/2022 gününde oy birliğiyle karar verildi.
