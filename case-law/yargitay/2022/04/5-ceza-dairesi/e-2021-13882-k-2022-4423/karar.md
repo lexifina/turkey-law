@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13882 E. , 2022/4423 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Kayseri 5. Ağır Ceza Mahkemesiyle İstanbul Anadolu Nöbetçi Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Kayseri 5. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine İstanbul Anadolu Nöbetçi Ağır Ceza Mahkemesine gönderilmesi yerine Dairemize gönderildiği, İstanbul Anadolu Nöbetçi Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 27/04/2022 tarihinde oy birliğiyle karar verildi.
