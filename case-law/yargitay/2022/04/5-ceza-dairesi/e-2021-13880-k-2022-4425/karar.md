@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13880 E. , 2022/4425 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Afyonkarahisar 3. Asliye Ceza Mahkemesiyle Uşak 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Afyonkarahisar 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Uşak 7. Asliye Ceza Mahkemesinin 21/04/2021 gün ve 2020/568 E. 2021/290 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/04/2022 tarihinde oy birliğiyle karar verildi.
