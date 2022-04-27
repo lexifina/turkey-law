@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2020/22520 E. , 2022/11308 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇLAR : Tehdit, hakaret
+HÜKÜMLER : Mahkumiyet
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliğine göre dosya görüşüldü:
+UYAP ortamından alınan nüfus kayıt örneğine göre, hükümlerden sonra 20/06/2018 tarihinde sanığın vefat ettiğinin belirtilmesi karşısında, bu husus araştırılarak, 5237 sayılı TCK’nın 64. maddesi gereğince sanığın hukuki durumun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz istemleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Yasa’nın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca tebliğnameye uygun olarak başkaca yönleri incelenmeyen HÜKÜMLERİN BOZULMASINA, 27/04/2022 tarihinde oy birliğiyle karar verildi.
