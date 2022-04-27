@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13915 E. , 2022/4417 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Ordu 6. Asliye Ceza Mahkemesi, Fatsa 1. Asliye Ceza Mahkemesi ve Balıkesir 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Fatsa 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ordu 6. Asliye Ceza Mahkemesinin 13/07/2021 gün ve 2021/338 E. 2021/434 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/04/2022 tarihinde oy birliğiyle karar verildi.
