@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2021/13570 E. , 2022/7674 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtay’ca incelenmesi davalı Hazine vekilince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kesinleşmiş orman tahdit sınırları içerisinde bırakılan taşınmazlar nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne, davacılar adına kayıtlı olan taşınmazın tapu kaydının iptali ile orman niteliği ile Hazine adına tesciline, 122.699,83 TL maddi tazminatın yasal faiziyle birlikte davalıdan tahsiline ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun Sakarya Bölge Adliye Mahkemesi 3. Hukuk Dairesi'nce esastan reddine karar verilmiş olup; hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Dosyanın incelenmesinden davacının, dava konusu ... parsel ve 2512 ada, 7 parsel sayılı taşınmazları 20/02/1986 tarihinde satış suretiyle edindiği, taşınmazların tapu kaydına 27/07/2018 tarihinde tamamının orman sınırları içerisinde kaldığına dair şerh konulduğu ve taşınmazın fiilen orman sınırları içerisinde kaldığı anlaşılmıştır.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, arazi niteliğindeki ... parsel ve 2512 ada, 7 sayılı taşınmazlara, gelir metodu ile değer biçilmesinde ve taşınmazın gerçek bedelinin TMK'nın 1007. maddesi gereğince davalı Hazine'den tahsili ile taşınmazın tapusunun iptal edilerek orman vasfı ile Hazine adına tesciline, ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, 27/04/2022 gününde oybirliğiyle karar verildi.
