@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2021/14220 E. , 2022/2467 K.
+
+"İçtihat Metni"İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Malatya 2. Ağır Ceza Mahkemesinin 08.05.2018 tarih ve 2016/551 - 2018/382 sayılı kararı
+Suç : Silahlı terör örgütüne yardım etme
+Hüküm : Sanık hakkında TCK'nın 314/3 ve 220/7 maddesi yollamasıyla TCK'nın 314/2, 220/7, 3713 sayılı Kanunun 5/1, TCK'nın 62/1, 53/1-2-3, 63/1 maddeleri uyarınca verilen mahkumiyet hükmüne yönelik istinaf başvurusunun esastan reddi
+Temyiz edenler : Sanık ve müdafii
+
+Bölge adliye mahkemesince kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK'nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen geçici 5. maddenin 1/f bendinde belirtilen süre içinde temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararların niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Örgüt liderinin talimatı doğrultusunda Bank Asya hesapları üzerinde katılım hesapları açan ve hesaba yüklü miktarda para yatırarak bakiyesini attıran, örgütle iltisaklı olması nedeniyle kapatılan Sağlıkçılar Derneğine, Malatya Aile Hekimleri Derneğine ve ... Eğitim Sendikasına üye olan, ayrıca Sağlıkçılar Derneğinde
+24.12.2014 yılından sonra Yönetim Kurulu Asil Üyesi (...) olan, tanık beyanlarına göre, Sağlıkçılar Derneğinin mali işlerine bakan şahıslar arasında yer alan, 2014 yılının sonunda anılan derneğin başkanının değişmesi sürecinde etkin bulunan, dernekte yapılan örgütsel toplantılara 2016 yılının ilk aylarına kadar katılarak örgüte maddi destekte bulunan ve dernek tarafından düzenlenen organizasyonlar ile gezilere de aktif şekilde katıldığı anlaşılan sanığın, süreklilik, çeşitlilik ve yoğunluluk içeren eylem ve faaliyetlerinin niteliği itibariyle doğrudan örgüt üyeliği suçundan cezalandırılması gerektiğinin gözetilmemesi, TCK'nın 314/3. ve 220/7. maddelerinde yapılan atfın niteliği ve aleyhe temyiz bulunmaması sebebiyle bozma nedeni yapılmamıştır.
+Yapılan yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık ve müdafiinin temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden CMK'nın 302/1 maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Malatya 2. Ağır Ceza Mahkemesine, kararın bir örneğinin ... Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.04.2022 tarihinde oy birliğiyle karar verildi.
