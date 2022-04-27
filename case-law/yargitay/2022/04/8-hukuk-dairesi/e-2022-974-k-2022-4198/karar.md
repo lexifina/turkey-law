@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2022/974 E. , 2022/4198 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 37. Hukuk Dairesi
+DAVACILAR : ...
+
+Taraflar arasında Sakarya 3. Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hükme karşı davacılar vekili tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 37. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davacılar vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kullanım kadastrosu sırasında, Erenler İlçesi Kayalar Reşitbey Mahallesi çalışma alanında bulunan 133 ada 8, 11 ve 12 parsel sayılı 3.880,62; 1.321,10 ve 1.354,62 metrekare yüzölçümündeki taşınmazlar, kadastro tutanağının beyanlar hanesine, 6831 sayılı Kanun'un 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve üzerindeki fındık ağaçlarının ...'ın kullanımında olup bu kişiye ait olduğu şerhi yazılarak Hazine adına tespit ve 31.08.2010 tarihinde tescil edildikten sonra sırasıyla 31.12.2013, 13.01.2014, 13.01.2014 tarihlerinde 6292 sayılı Kanun gereğince satılarak 133 ada 8 parsel sayılı taşınmaz ..., 133 ada 11 ve 12 parsel sayılı taşınmazlar ise ... adına tapuda kayden intikal ettirilmiştir.
+Davacı ... ve müşterekleri, 03.08.2015 tarihinde taşınmazın kullanım hakkının müşterek muristen kaldığını ileri sürerek tapu iptali ve tescil istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın reddine karar verilmiş; hükmün davacılar vekili tarafından istinaf edilmesi üzerine, ... Bölge Adliye Mahkemesi 37. Hukuk Dairesince istinaf başvurusu esastan reddedilmiş ve iş bu karar davacılar vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine ve davalı adına tescile esas olan hukuki işlem 6292 sayılı Kanun uyarınca Hazinenin satışına dayanan idari işlem olup, Hazinenin satış işlemi ortadan kaldırılmadıkça, başka bir ifade ile idari işlem niteliğindeki Hazinenin satışı idarece geri alınmadıkça ya da idari yargıda iptal edilmedikçe davalı adına oluşan tapu kaydının yolsuz tescil olarak nitelendirilemeyecek olmasına göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 35,90 TL peşin harcın onama harcına mahsubu ile kalan 44,80 TL'nin temyiz eden davacılardan alınmasına, 27.04.2022 tarihinde oy birliğiyle karar verildi.
