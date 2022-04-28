@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2022/3091 E. , 2022/3658 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 32. HUKUK DAİRESİ
+DAVA TÜRÜ : ADLİ YARDIM TALEBİNİN REDDİ KARARINA İTİRAZ
+
+Taraflar arasındaki davadan dolayı ... Bölge Adliye Mahkemesi 32. Hukuk Dairesinden verilen 17/02/2021 tarihli ve 2020/928 Esas, 2021/390 Karar sayılı kararın Yargıtayca incelenmesi davalı tarafından istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+-KARAR-
+Yargıtay 12. Hukuk Dairesinin ″adli yardım talebinin reddine″ ilişkin 09.12.2021 tarihli ve 2021/5846 E.- 11256 K. sayılı kararına karşı itiraz edilmesi üzerine, 6100 sayılı HMK′nın 337/2. maddesi uyarınca dosya Dairemize gönderilmekle, evrak üzerinden yapılan inceleme sonucunda:
+Davalı ... aleyhine ... 12. İcra Hukuk Mahkemesinde açılan şikayet davasının reddine ilişkin 2018/338 Esas, 2019/23 sayılı karara karşı yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 32. Hukuk Dairesince kabul edilerek İlk Derece Mahkemesi kararının kaldırılmasına, davanın kabulüne ve ... 24. İcra Dairesi’nin 1999/5374 E. sayılı takip dosyasından şikayetçi 3. kişiye gönderilen 30.04.2018 tarihli müzekkerenin iptaline şeklinde hüküm kurulduğu, davalının bu karara karşı adli yardım talepli olarak temyiz isteğinde bulunduğu ve dilekçesine ödeme güçlüğüne ilişkin belgeler eklediği; ne var ki, Yargıtay 12. Hukuk Dairesince adli yardım talebinin reddine, harç ve masrafların yatırılması için işlem yapılmak üzere dosyanın mahalline geri çevrilmesine karar verildiği, iş bu kararın davalı tarafından itiraza konu edildiği görülmektedir.
+Bilindiği üzere, 6100 sayılı HMK′nın 336/2. maddesi ″Talepte bulunan kişi, iddiasının özeti ile birlikte, iddiasını dayandıracağı delilleri ve yargılama giderlerini karşılayabilecek durumda olmadığını gösteren mali durumuna ilişkin belgeleri mahkemeye sunmak zorundadır.″ hükmünü içermektedir.
+Somut olayda, Yargıtay 12. Hukuk Dairesince adli yardım talebinin reddine karar verilmiş ise de, davacının temyiz dilekçesine eklediği belgelerden ödeme güçlüğü içerisinde bulunduğu kanaatine varılmaktadır.
+Hâl böyle olunca, adli yardım talebinin reddine ilişkin Yargıtay 12. Hukuk Dairesinin 09.12.2021 tarihli ve 2021/5846 E., - 11256 K. sayılı kararına karşı davalı tarafından yapılan itirazın yerinde olduğu görülmekle, adli yardım talebinin KABULÜNE; dosyanın ilgisi bakımından anılan Daire Başkanlığına gönderilmesine 28.04.2022 tarihinde kesin olmak üzere oybirliğiyle karar verildi.
