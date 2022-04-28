@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2021/12561 E. , 2022/2499 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Kocaeli 2. Ağır Ceza Mahkemesinin 19.09.2018 tarih ve 2018/163 - 2018/358 sayılı kararı
+Suç :Silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme
+Hüküm : TCK'nın 220/7. maddesi delaletiyle TCK'nın 314/2, 220/7, 3713 sayılı TMK’nın 5, TCK’nın 62/1, 53. maddeleri gereğince verilen mahkumiyet kararına ilişkin istinaf başvurusunun düzeltilerek esastan reddi
+
+Bölge adliye mahkemesince kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK'nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen geçici 5. maddenin 1/f bendinde belirtilen süre içinde temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafisinin duruşmalı inceleme talebinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1 - BDDK'nın 29.05.2015 tarihli kararı ile temüttü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen ve 22 Temmuz 2016 tarihli kararı ile de 5411 sayılı Bankacılık Kanununun 107. maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, FETÖ/PDY silahlı terör örgütü ile iltisaklı Asya Katılım Bankası A.Ş'de gerçekleştirilen mutad hesap hareketlerinin müsnet suç yönünden delil ya da örgütsel faaliyet kapsamında değerlendirilemeyeceği, örgüt liderinin talimatı üzerine örgütün amacına hizmet eden ve bankanın yararına yapılan ödeme ve sair işlemlerin, örgüte üye olmak suçu bakımından örgütsel faaliyet, tek başına ise örgüte yardım etmek olarak kabul edilebileceği gözetilerek,
+Oluş, iddia, bank Asya hesap dökümleri ve tüm dosya kapsamı nazara alındığında;
+Sanığın örgütle iltisaklı olan Bank Asya'daki hesabını 16.11.2006 tarihinde açması, talimat öncesi ve Bank Asyanın TMSF'ye devir işlemi sonrası da hesabını aktif şekilde kullanmaya devam etmesi karşısında; Bank Asya'daki hesap hareketlerinin örgüt liderinin talimatı ile olmayıp, rutin bankacılık işlemleri şeklinde olduğu, sanığın sendika üyeliğine dair eyleminin ise sanığın konum ve kişisel özellikleri nazara alındığında sempati ve iltisak boyutunu aşan ve örgüte yardım etme kastıyla hareket ettiğini ispat eden faaliyetler kapsamında değerlendirilemeyeceği gözetilerek, örgüte yardım suçundan mahkumiyetini gerektirir her türlü şüpheden uzak delil bulunmayan sanığın atılı suçtan beraati yerine delillerin değerlendirilmesinde düşülen yanılgı sonucu yazılı şekilde mahkumiyetine karar verilmesi,
+2-Kabul ve uygulamaya göre;
+Silahlı terör örgütüne yardım etme suçundan ilk derece mahkemesince hüküm kurulan suç tarihinin yardım niteliğindeki en son eylem tarihi olan “06.03.2015” yerine bölge adliye mahkemesi karar başlıklarında “15.07.2016” olarak yazılması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Kocaeli 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Sakarya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.04.2022 tarihinde oy birliğiyle karar verildi.
