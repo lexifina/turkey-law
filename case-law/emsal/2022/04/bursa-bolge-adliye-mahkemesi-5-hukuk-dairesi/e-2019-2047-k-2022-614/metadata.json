@@ -1,0 +1,14 @@
+{
+  "court": "Bursa Bölge Adliye Mahkemesi 5. Hukuk Dairesi",
+  "chamber_as_listed": "Bursa Bölge Adliye Mahkemesi 5. Hukuk Dairesi",
+  "esas_no": "2019/2047",
+  "karar_no": "2022/614",
+  "decision_date": "2022-04-28",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=771600700",
+  "source_id": "771600700",
+  "source_sha256": "d134cea339f3d2aad93407d15f3afc3e01be5c4c3298d3aa6b8945e558b47c8c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:771600700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
