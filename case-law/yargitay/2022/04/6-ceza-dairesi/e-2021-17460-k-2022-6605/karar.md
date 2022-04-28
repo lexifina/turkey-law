@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/17460 E. , 2022/6605 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin suçun manevi unsuru olan failin kastı dikkate alınmadan hüküm kurulduğu hususuna yönelik olduğu belirlenerek anılan sebebe yönelik yapılan incelemede;
+Sanık ...’un katılanın işyerine girdiği ve müşteki ile eşiyle ilişkisi olup olmadığı konusunda tartıştıkları, müştekiyi darp etmek suretiyle Samsung S3 marka cep telefonunu aldığı iddia edilen olaydan bir gün sonra sanığın kız kardeşi ... adına kayıtlı hat ile kullanılmaya başlandığının tespit edilmesi karşısında; ...’ın tanık sıfatıyla yasal hakları hatırlatılarak, kullandığı hattın kime ait olduğu, telefonu kendisinin kullanıp kullanmadığı, kullanıyor ise telefonu kimin verdiği hususlarının sorularak sonucuna göre sanığın hukuki durumunun takdiri gerekirken eksik inceleme ile yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, CMK’nın 304/2-a maddesi gereğince dosyanın gereğinin ifası için ... 4. Ağır Ceza Mahkemesi’ne gönderilmesine, bir örneğinin ise ... Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmesine, 28.04.2022 gününde oy birliğiyle karar verildi.
