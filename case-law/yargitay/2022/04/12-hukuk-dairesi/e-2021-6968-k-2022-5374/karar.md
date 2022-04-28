@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2021/6968 E. , 2022/5374 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalılardan 3. Kişi tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İstinaf delikçesinde ileri sürülmeyen hususların, temyiz incelemesinde değerlendirilemeyeceğinin tabii bulunmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA, 4.440 TL peşin harcın onama harcına mahsubu ile kalan 11.021,16 TL'nin temyiz eden davalı 3. Kişi Park Makina Maden Petrol Turizm Nakliyat Ticaret Limited Şirketinden tahsiline, 28/04/2022 gününde oy birliğiyle karar verildi.
