@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14308 E. , 2022/4529 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Yalova 6. Asliye Ceza Mahkemesiyle Ankara 42. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Ankara 42. Asliye Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan Yalova 6. Asliye Ceza Mahkemesince Silivri Nöbetçi Asliye Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, dosyanın bu mahkeme yerine Dairemize gönderildiği, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 28/04/2022 tarihinde oy birliğiyle karar verildi.
