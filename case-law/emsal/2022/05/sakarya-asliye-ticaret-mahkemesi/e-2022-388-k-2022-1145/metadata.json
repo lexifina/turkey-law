@@ -1,0 +1,14 @@
+{
+  "court": "Sakarya Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Sakarya Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/388",
+  "karar_no": "2022/1145",
+  "decision_date": "2022-05-06",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=750867100",
+  "source_id": "750867100",
+  "source_sha256": "5771fc86bb123b5e433960784762bb8d55aadbfcb6e5347047be820b4809fa93",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:750867100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
