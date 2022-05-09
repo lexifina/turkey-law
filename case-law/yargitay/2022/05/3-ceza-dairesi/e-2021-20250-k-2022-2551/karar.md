@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2021/20250 E. , 2022/2551 K.
+
+"İçtihat Metni"İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Ankara 18. Ağır Ceza Mahkemesinin 18.10.2017 tarih ve 2017/125 - 2017/80 sayılı kararı
+Suç : Silahlı terör örgütüne üye olmak
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 53, 58/9, 62 ve 63. maddeleri gereğince, sanıkların mahkumiyetlerine yönelik istinaf başvurusunun esastan reddi
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme taleplerinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargıtay Ceza Genel Kurulunun 26.09.2017 tarih, 2017/16-956 esas ve 2017/970 sayılı kararı ile onanarak kesinleşen, Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.02.2017 tarih, 2015/3 esas, 2017/3 sayılı kararında; "ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bir suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren delil olacağı"nın kabul edildiği gözetildiğinde,
+ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, Bylock kullanıcısı olduğuna dair delilin atılı suçun vasfının tayini açısından belirleyici nitelikte olması karşısında, dosyaya hükümden sonra gelen 3 adet ayrıntılı Bylock tespit ve değerlendirme raporunun ve tanık Ferdi Aşçı’ya ait beyan ihbar ve teşhis tutanağının duruşmada CMK’nın 217. maddesi uyarınca sanık ve müdafiine okunarak diyeceklerinin sorulması ile tüm dosya kapsamının bir bütün halinde değerlendirilmesi suretiyle sanığın hukuki durumunun takdir ve tayini gerekirken sanığın ByLock kullanıcısı olduğuna dair yetersiz ByLock sorgu tutanaklarına dayanılarak eksik araştırma ile yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan bu sebepten dolayı hükmün BOZULMASINA, ceza miktarı mevcut delil durumu suç vasfı ve tutuklulukta geçen süre dikkate alınarak tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Ankara 18. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 19. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.05.2022 tarihinde oy birliğiyle karar verildi.
