@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14403 E. , 2022/4615 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapmak suçundan sanık ... hakkında yapılan yargılama sırasında; Elazığ 2. Ağır Ceza Mahkemesiyle Tunceli 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Elazığ 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tunceli 2. Ağır Ceza Mahkemesinin 11/08/2021 gün ve 2021/112 E. 2021/107 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 09/05/2022 tarihinde oy birliğiyle karar verildi.
