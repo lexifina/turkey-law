@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14004 E. , 2022/4574 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; İstanbul Anadolu 57. Asliye Ceza Mahkemesiyle Ankara Batı 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 57. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara Batı 11. Asliye Ceza Mahkemesinin 19/10/2020 gün ve 2020/326 E. 2020/360 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 09/05/2022 tarihinde oy birliğiyle karar verildi.
