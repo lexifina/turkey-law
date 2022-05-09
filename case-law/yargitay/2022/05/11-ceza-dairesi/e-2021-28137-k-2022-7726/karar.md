@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/28137 E. , 2022/7726 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜMLER : Beraat, mahkumiyet
+
+Sanığın üzerine atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı belirlenerek ve CMK'nin 253/21 ve Ceza Mahkemesinde Uzlaştırma Yönetmeliği'nin 34. maddeleri gereğince "şüpheli, mağdur veya suçtan zarar görenden birine ilk uzlaşma teklifinde bulunulduğu" tarih ile uzlaştırmanın sağlanmadığına ilişkin raporun uzlaştırma bürosuna verildiği tarihe kadar zamanaşımı süresinin durduğu gözetilerek yapılan incelemede;
+Sanığın üzerine atılı katılanlar ..., ..., ..., ..., ... ve ...'a yönelik işlediği iddia olunan dolandırıcılık suçu yönünden bozmaya uyularak yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiillerin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı; sanığın üzerine atılı katılan ... 'a yönelik işlediği iddia olunan dolandırıcılık suçu yönünden ise yüklenen suçun yasal unsurları itibarıyla oluşmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek Mahkemece kabul ve takdir kılınmış olmakla, katılan ... vekili ile sanık müdafisinin temyiz nedenleri yerinde görülmediğinden mahkûmiyet ve beraate ilişkin hükümlerin ONANMASINA, 09.05.2022 tarihinde oy birliğiyle karar verildi.
