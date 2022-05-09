@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2022/1296 E. , 2022/8789 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+İlk derece mahkemesince sanık hakkında dolandırıcılık suçundan 5237 sayılı TCK’nin 158/1-f maddesi gereğince 4 yıl hapis ve 2.400 TL adli para cezasına hükmedildiği, sanığın istinaf talebi üzerine Kayseri Bölge Adliye Mahkemesi 8. Ceza Dairesince davanın yeniden görülmesine karar verilerek, duruşma açılıp ilk derece mahkemesi kararı kaldırılarak, sanık hakkında TCK’nın 142/2-e, 143, 168/2 ve 62/1. maddeleri gereğince 3 yıl 1 ay 15 gün hapis cezasına hükmedildiği anlaşılmakla, suç vasfı değişikliği sebebiyle hükmün temyizi kabil olduğu belirlenerek yapılan incelemede;
+5271 sayılı CMK’nin 288. maddesinin “Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.” ve aynı Kanun’un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.” şeklinde düzenlendiği de gözetilerek, sanığın temyiz dilekçesinde üzerine atılı suçun gece vakti işlenmesi yönünde herhangi bir kanuni düzenleme bulunmaması, suça konu olduğu iddia edilen miktarın düşüklüğün tartışılmaması ve eksik inceleme ile hüküm kurulması nedenleriyle hükmün bozulmasını; sanık müdafiinin temyiz dilekçesinde suç nitelendirilmesi, zarar miktarının azlığı ve sanığın zararı karşılaması ile alt sınırdan ceza tayinine gidilmesi gerekliliğinin değerlendirilmemesi nedeniyle hükmün bozulmasını talep ettiği belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, sanık ve müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK’nin 302/1. maddesi uyarınca, usul ve yasaya uygun olan Kayseri Bölge Adliye Mahkemesi 8. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, 09/05/2022 tarihinde oy birliğiyle karar verildi.
