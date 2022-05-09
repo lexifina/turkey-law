@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15510 E. , 2022/4659 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Kocaeli 5. Ağır Ceza Mahkemesiyle ... 24. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Kocaeli 5. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan ... 24. Ağır Ceza Mahkemesince verilen yetkisizlik kararı ile dosyanın Adana Nöbetçi Ağır Ceza Mahkemesi yerine Dairemize gönderildiği, Adana Nöbetçi Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 09/05/2022 tarihinde oy birliğiyle karar verildi.
