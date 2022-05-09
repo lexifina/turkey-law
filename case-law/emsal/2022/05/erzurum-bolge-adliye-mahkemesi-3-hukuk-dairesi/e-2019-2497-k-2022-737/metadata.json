@@ -1,0 +1,14 @@
+{
+  "court": "Erzurum Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "chamber_as_listed": "Erzurum Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "esas_no": "2019/2497",
+  "karar_no": "2022/737",
+  "decision_date": "2022-05-09",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=756454900",
+  "source_id": "756454900",
+  "source_sha256": "475b9c3a8353aee7bafb6eac280112f8e5cb7cb651fc7c11bf7bf799f32f9e6b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:756454900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
