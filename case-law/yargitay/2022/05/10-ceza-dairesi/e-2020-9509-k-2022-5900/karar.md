@@ -1,0 +1,17 @@
+10. Ceza Dairesi 2020/9509 E. , 2022/5900 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Diyarbakır Cumhuriyet Başsavcılığı Adli Emanet Memurluğu’nun 2014/1413 sırasında kayıtlı emanet konusunda mahkemesince karar verilmesi mümkün görülmüştür.
+Sanık ... hakkında TCK'nın 58. maddesi uygulanırken, ikinci kez mükerrir olduğunun gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosyadaki bilgi ve belgelere göre; sanıkların diğer suç ortaklarını ortaya çıkarıp yakalanmalarına hizmet ve yardım ettiklerine dair bir tespitin yapılmamış olması karşısında, bu aşamada sanıklar hakkında TCK'nın 192/3. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanma şartları oluşmadığı halde, sanıklar hakkında etkin pişmanlık hükümlerinin uygulanması suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların eleştiri ve aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+1)Sanıklar hakkında hükmedilen adli para cezasının, ödenmemesi halinde TCK'nın 52/4. maddesi uyarınca ödenmeyen adli para cezasının hapse çevrileceğinin ihtarı yerine, “adli para cezasının ödenmemesi halinde ödenmeyen adli para cezasının hapse çevrilmesine” denilmek suretiyle infazı kısıtlar biçimde karar verilmesi,
+2)Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanıkların durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, CMUK’un 321. maddesi uyarınca hükümlerin BOZULMASINA; ancak bu aykırılıkların yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi uyarınca giderilmesi mümkün bulunduğundan;
+1)Hüküm fıkralarında adli para cezasının hapse çevrilmesine ilişkin kısımlarında yer alan “adli para cezasının ödenmemesi halinde ödenmeyen adli para cezasının hapse çevrilmesine, bu hususun" ibaresinin çıkartılması, yerlerine “ödenmeyen adli para cezasının hapse çevrileceğinin” ibaresinin yazılması,
+2) TCK'nın 53. maddesinin uygulanması ile ilgili bölümlerin hüküm fıkrasından çıkarılması ve yerlerine “24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 esas ve 2015/85 sayılı kararı ile TCK’nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve aynı maddede 7242 sayılı Kanun’la yapılan değişiklikler gözetilerek oluşan duruma göre, sanık hakkında TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması, suretiyle hükümlerin DÜZELTİLEREK ONANMASINA, 09.05.2022 tarihinde oy birliği ile karar verildi.
