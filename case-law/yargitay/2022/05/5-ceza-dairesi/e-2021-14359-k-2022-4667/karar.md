@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14359 E. , 2022/4667 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 7. Asliye Ceza Mahkemesiyle Gaziantep 18. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 18. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 7. Asliye Ceza Mahkemesinin 09/04/2021 gün ve 2021/236 E. 2021/204 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 09/05/2022 tarihinde oy birliğiyle karar verildi.
