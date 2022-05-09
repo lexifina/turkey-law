@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13999 E. , 2022/4569 K.
+
+"İçtihat Metni"Kişisel verileri hukuka aykırı olarak verme veya ele geçirme, hakaret ve tehdit suçlarından sanık ... hakkında yapılan yargılama sırasında; Van 4. Asliye Ceza Mahkemesiyle Büyükçekmece 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 4. Asliye Ceza Mahkemesinin 05/06/2021 gün ve 2021/647 E. 2021/703 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 09/05/2022 tarihinde oy birliğiyle karar verildi.
