@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15522 E. , 2022/4631 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Bursa 11. Asliye Ceza Mahkemesiyle Adana 33. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nin 12/6. maddesine göre, yerinde görülmeyen Bursa 11. Asliye Ceza Mahkemesinin 16/07/2021 gün ve 2021/680 E. 2021/665 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 09/05/2022 tarihinde oy birliğiyle karar verildi.
