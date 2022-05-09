@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15519 E. , 2022/4648 K.
+
+"İçtihat Metni"Hakaret ve şantaj suçlarından sanık ... hakkında yapılan yargılama sırasında; Kayseri 7. Asliye Ceza Mahkemesiyle Ankara 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 7. Asliye Ceza Mahkemesinin 23/02/2021 gün ve 2021/144 E. 2021/97 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 09/05/2022 tarihinde oy birliğiyle karar verildi.
