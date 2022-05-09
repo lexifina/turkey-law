@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2018/2968 E. , 2022/7771 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1)Suç tarihinin, zincirleme suçlarda son suçun işlendiği tarih olması nedeniyle "27.06.2013 " olduğu gözetilmeden, gerekçeli karar başlığına "20.05.2013" şeklinde hatalı yazılması,
+2) 5275 sayılı Kanun'un 108/2. maddesi uyarınca mükerrirlere özgü infaz rejiminin ancak hapis cezalarında uygulanabileceği gözetilmeden, hükmolunan adli para cezası hakkında tekerrür hükümlerinin uygulanmasına karar verilmesi,
+3)Sanık hakkında hükmolunan adli para cezasının ödenmemesi halinde uygulanacak olan 5275 sayılı Kanun’un 106/3. maddesinde, 28.06.2014 tarihli Resmi Gazete'de yayımlanan 6545 sayılı Kanun'un 81. maddesiyle yapılan değişiklik gözetilmeden, ödenmeyen adli para cezasının hapse çevrilmesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, gerekçeli karar başlığının suç tarihi kısmındaki “20.05.2013” ibaresinin çıkartılarak yerine “27.06.2013 ” yazılması, hüküm fıkrasından “taksitlerden birisi süresinde ödenmediği takdirde, geriye kalan taksitlerin tamamının bir defada tahsiline, infaz makamınca yapılan usulüne uygun tebliğe rağmen, belirtilen yasal süresi içerisinde ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına "şeklindeki bölümün çıkartılarak yerine “ödenmeyen adli para cezasının 5275 sayılı Kanun'un 6545 sayılı Kanunla değişik 106/3. maddesi gereğince infazına” cümlesinin eklenmesi ve hüküm fıkrasından tekerrür hükümlerinin uygulanmasına ilişkin paragrafın tamamen çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.05.2022 tarihinde oy birliğiyle karar verildi.
