@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2021/1325 E. , 2022/2563 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Katılanlar : 1-Gıda Tarım ve Hayvancılık Müdürlüğü
+Suç : Kamu malına zarar verme, terör örgütü propagandası yapmak
+Hüküm : 5271 sayılı CMK'nın 223/2-e maddesi uyarınca beraat
+
+1-Sanık hakkında terör örgütünün propagandasını yapma suçundan kurulan hükme yönelik yapılan incelemede;
+Terör örgütü propagandası yapmak suçunun niteliği itibariyle suçtan doğrudan doğruya zarar görmeyen ve bu nedenle de davaya katılma hakkı bulunmayan katılan Gıda Tarım ve Hayvancılık Müdürlüğü ve ... vekilinin hükmü temyiz etme yetkisi bulunmadığından CMK'nın 298/1. maddesi gereğince temyiz talebinin REDDİNE,
+2-Sanık hakkında Kamu malına zarar verme suçundan kurulan beraat hükmüne yönelik yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılanlar vekillerinin yerinde görülmeyen temyiz itirazlarının reddiyle beraate ilişkin hükmün ONANMASINA, 09.05.2022 tarihinde oy birliğiyle karar verildi.
