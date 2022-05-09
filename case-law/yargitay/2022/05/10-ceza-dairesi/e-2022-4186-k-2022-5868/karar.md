@@ -1,0 +1,15 @@
+10. Ceza Dairesi 2022/4186 E. , 2022/5868 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlere uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+1- Sanığa verilen adli para cezasının TCK’nın 52/4. maddesi uyarınca birer ay ara ile takdiren 24 eşit taksitle alınmasına karar verildikten sonra kararda “taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceği” ihtarı yerine “ Taksitlerden birisi zamanında ödenmediği takdirde 5275 Sayılı Yasa'nın 106. maddesi gereğince kalan kısmın tamamının 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'a göre sanıktan tahsil edileceğinin ihtarına” karar verilmek suretiyle TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8/1 ve 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak bu durumun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan,
+1- Hüküm fıkrasında adli para cezasının taksitlendirilmesine ilişkin bölümdeki “Taksitlerden birisi zamanında ödenmediği takdirde 5275 Sayılı Yasa'nın 106. maddesi gereğince kalan kısmın tamamının 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanuna göre sanıktan tahsil edileceğinin ihtarına” ibaresinin çıkartılması ve yerine “TCK'nın 52/4.c.son maddesi uyarınca taksitlerden birinin süresinde ödenmemesi halinde geri kalan miktarın tamamının bir seferde tahsil edileceğinin ve ödenmeyen para cezasının hapse çevrileceğinin ihtarına” ibaresinin eklenmesi,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 esas ve 2015/85 sayılı kararı ile TCK’nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve aynı maddede 7242 sayılı Kanun’la yapılan değişiklikler gözetilerek oluşan duruma göre, sanık hakkında TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması,
+Suretiyle hükmün DÜZELTİLEREK ONANMASINA, 09/05/2022 tarihinde oy birliği ile karar verildi.
