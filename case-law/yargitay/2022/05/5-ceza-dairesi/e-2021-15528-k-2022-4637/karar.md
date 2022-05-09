@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15528 E. , 2022/4637 K.
+
+"İçtihat Metni"7258 sayılı Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Kayseri 10. Asliye Ceza Mahkemesiyle Kırşehir 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırşehir 2. Asliye Ceza Mahkemesinin 21/10/2021 gün ve 2021/542 E. 2021/619 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 09/05/2022 tarihinde oy birliğiyle karar verildi.
