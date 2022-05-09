@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14411 E. , 2022/4611 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve bilişim sistemlerinin kullanılması suretiyle hırsızlık suçlarından sanık ... hakkında yapılan yargılama sırasında; Muğla 1. Ağır Ceza Mahkemesiyle Niğde 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen Niğde 1. Ağır Ceza Mahkemesinin 27/07/2021 gün ve 2021/209 E. 2021/256 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 09/05/2022 tarihinde oy birliğiyle karar verildi.
