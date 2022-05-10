@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/43447 E. , 2022/7804 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Sanıklar ..., ..., ... hakkında ilk derece mahkemesince verilen mahkumiyet hükümlerinin esastan reddine dair İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesinin 26.09.2017 tarihli kararının temyiz edilmesi üzerine 08.12.2017 tarihli ek karar ile talebin kesinlikten reddine karar verilmiş olması ve bu aşamadan sonra yeni bir temyiz dilekçesi verilmemiş olması karşısında, temyizin yalnızca ilk derece mahkemesince verilen mahkumiyet hükmü bölge adliye mahkemesi tarafından kaldırılıp beraat hükmü kurulan sanık ... ile sınırlı olduğu belirlenerek yapılan incelemede;
+Sanık hakkında İstanbul 49. Asliye Ceza Mahkemesince verilen mahkumiyet hükmünün istinaf edilmesi üzerine, İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesi 26.09.2017 tarihli kararı ile sanık hakkında kurulan mahkumiyet hükmünün duruşma açılmaksızın delil değerlendirilmesi yapılarak kaldırılması sureti ile 5271 sayılı CMK'nin 280/1-a maddesi ile aynı Kanun'un 303/1-a maddesi uyarınca beraatine karar verildiği, ancak; ilgili Kanun hükmünün delil değerlendirilmesi yapılmaksızın derhal beraat kararı verilebilecek hallerde uygulanabileceği; sanık hakkındaki mahkumiyet hükümleri yönünden CMK'nin 280/1-g maddesi uyarınca duruşma açılarak, taraf teşkili ile delillerin değerlendirilmesi sonucunda CMK anılan Kanun maddesinin 2. fıkrasına göre hüküm kurulması gerektiği gözetilmeden, duruşma açılmaksızın dosya üzerinden delillerin değerlendirilmesinin yapılması sureti ile sanığın beraatine hükmedilmesi,
+Yasaya aykırı, katılanlar vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5271 sayılı CMK'nin 302/2. maddesi uyarınca BOZULMASINA, dosyanın İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 10.05.2022 tarihinde oy birliğiyle karar verildi.
