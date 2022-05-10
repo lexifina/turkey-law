@@ -1,0 +1,22 @@
+1. Ceza Dairesi 2022/484 E. , 2022/3436 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜMLER : 1) Kayseri 1. Ağır Ceza Mahkemesinin 29/11/2017 tarih ve 2017/530 Esas, 2017/557 Karar sayılı kararı ile,
+Sanık ... hakkında,
+Katılan ...'a yönelik kasten öldürmeye teşebbüs suçundan TCK'nin 81, 35, 29, 62, 53. maddeleri uyarınca 7 yıl 6 ay hapis cezası,
+2)... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 21/09/2018 tarih ve 2018/33 Esas, 2018/1935 Karar sayılı kararı ile, İstinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle ,
+Sanık ... hakkında,
+Katılan ...'a yönelik kasten öldürmeye teşebbüs suçundan TCK'nin 81, 35, 29, 62, 53,58. maddeleri uyarınca 7 yıl 6 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 21/09/2018 tarih ve 2018/33 Esas, 2018/1935 Karar sayılı kararının sanık müdafi tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Sanık hakkında hükmedilen hapis cezasının 5 yılın üzerinde olması nedeniyle CMK'nin 286/2-a. maddesi gereğince, bölge adliye mahkemesince verilen kararın temyize tabi olduğu belirlenerek yapılan incelemede;
+Dosya incelendi.
+Gereği görüşülüp düşünüldü;
+Sanık ... hakkında;katılan ...'a yönelik kasten öldürmeye teşebbüs suçundan Kayseri 1. Ağır Ceza Mahkemesince kurulan mahkumiyet hükmüne karşı sanık müdafii ve katılan vekili tarafından süresinde istinaf kanun yoluna başvurulması üzerine istinaf başvurusunun kabulü ile sanığın katılan ...'a yönelik kasten öldürmeye teşebbüs suçundan TCK’nin 81, 35, 29, 62, 53, 58 maddeleri uyarınca 7 yıl 6 ay hapis cezası ile cezalandırılmasına ilişkin ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 21/09/2018 gün ve 2018/33 Esas, 2018/1935 Karar sayılı kararında bozma sebepleri dışında bir isabetsizlik görülmemiş olduğundan;
+1-Dosya kapsamına göre, sanığın sorgu zaptındaki beyanında şizofren hastası olduğunu ifade etmesi, itiraz dilekçesinde, "beş senedir anti sosyal kişisel bozukluk tedavisi görmekte olduğunu, bu kadar olayı yaşadıktan sonra tekrar hastalığının yükseldiğini, Kocasinan Askerlik şubesinde hastalığının kayıtlarının bulunduğunu" bildirdiği nazara alındığında; 5237 sayılı TCK'nin 32. maddesi uyarınca "işlediği fiilin hukuki anlam ve sonuçlarını algılayıp algılamayacağı veya bu fiille ilgili davaranışlarını yönlendirme yeteneğinin önemli derecede azalmış olup olmadığına dair rapor alınmak üzere adli tahkikat dosyasıyla birlikte Adli Tıp Kurumuna sevk edilerek Gözlem İhtisas Dairesinde müşahadeye tabi tutulup, buradan alınan raporla birlikte Adli Tıp 4.İhtisas Kuruluna gönderilerek rapor alınması, alınan raporlar arasında çelişki bulunması halinde ise Adli Tıp Genel Kurulundan rapor alınarak sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken yazılı şekilde eksik inceleme sonucu hüküm kurulması,
+2-Sanığın tekerüre esas ilamının TCK'nin 106/1-1. maddesi kapsamında tehdit suçuna ilişkin olduğu, 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nin 253. maddesi gereğince uzlaşma hükümleri yeniden düzenlenerek, tekerrüre esas olan suçun da uzlaşma kapsamına alındığı anlaşılmakla; 5237 sayılı TCK'nin 2. ve 7. maddeleri de gözetilerek, sanık hakkında tekerüre esas alınan hükme ilişkin uzlaştırma işlemi yapılıp yapılmadığı mahkemesinden sorularak, uzlaşmanın sağlanması halinde bu suçun tekerüre esas alınamayacağı, ancak sanığın adli sicil kaydında başka tekerüre esas hüküm olup olmadığı tespit edilip sonucuna göre, sanık hakkında TCK'nin 58. maddesinde düzenlenen tekerür hükümlerinin uygulanıp uygulanmayacağının belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirdiğinden, sanık müdafinin bu itibarla yerinde görülen temyiz sebeplerinin kabulü ile ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 21/09/2018 tarih ve 2018/33 Esas - 2018/1935 Karar sayılı “istinaf başvurusu kabul edilerek yeniden hüküm kurulması suretiyle sanığın mahkumiyetine dair” kararının CMK'nin 302/2. maddesi gereğince istem gibi BOZULMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/2-b maddesi gereğince “... Bölge Adliye Mahkemesi 1. Ceza Dairesine, Yargıtay ilamının bir suretinin Kayseri 1. Ağır Ceza Mahkemesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.05.2022 gününde oy birliğiyle karar verildi.
