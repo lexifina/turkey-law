@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2021/4372 E. , 2022/3607 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+üküm : TCK'nın 89/4, 22/3, 62/1, 51/1-3-6-7, 53/6. maddeleri
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık ...’ın olay günü saat 12:23 sıralarında sevk ve idaresindeki 34 plaka sayılı otomobili ile yerleşim yeri içerisinde bölünmüş yolda Kule istikametine seyri sırasında ışıklı kavşağa geldiğinde, kendisine kırmızı ışık yanmaktayken geçiş yaparak aracının ön kısmıyla, sol tarafından kendisine yeşil ışığın yanmasıyla harekete geçen sürücü ...’nun sevk ve idaresindeki otomobile çarptığı ve bu otomobilin savrularak ışıkta beklemekte olan başka bir araca çarpması neticesinde, Kadir’in otomobilinde bulunan ..., ... ve ...’in yaralanmalarına asli kusurlu olarak sebebiyet verdiğinin kabul edildiği olayda;
+Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusura, oluşa ve olayda bilinçli taksir unsurlarının bulunmadığı ile sair nedenlere ilişkin temyiz itirazlarının reddine, ancak;
+Hükmolunan 10 ay hapis cezası ertelenen sanık hakkında, 5237 sayılı TCK'nın 51/8. maddesi uyarınca, denetim süresini iyi halli olarak geçirildiği takdirde, cezanın infaz edilmiş sayılacağı hususunun hükümde gösterilmemesi,
+Kanuna aykırı olup, sanık müdafinin itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; sanık hakkındaki hükmün 11. parağrafından sonra gelmek üzere "TCK'nın 51/8. maddesi uyarınca, denetim süresi iyi halli olarak geçirildiği takdirde, cezanın infaz edilmiş sayılacağı hususlarının sanığa ihtarına" ibaresinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10/05/2022 tarihinde oybirliğiyle ile karar verildi.
