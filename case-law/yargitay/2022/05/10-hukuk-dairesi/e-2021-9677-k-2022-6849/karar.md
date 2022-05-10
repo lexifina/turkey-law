@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2021/9677 E. , 2022/6849 K.
+
+"İçtihat Metni"Mahkemesi : Eskişehir 1. İş Mahkemesi
+
+Dava, görev maluliyeti nedeniyle aylık almakta olan davacının 506 Sayılı Yasanın 3. Maddesinin II-c bendine göre tüm sigorta kollarına tabi olarak geçen çalışmalarının tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı davalılar vekilleri tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 11. Hukuk Dairesince davalıların istinaf başvurusunun kabulüne ilk derece mahkemesi kararının kaldırılmasına ve davanın kısmen kabulüne karar verilmiştir.
+... Bölge Adliye Mahkemesi 11. Hukuk Dairesince verilen karara karşı davacı ve davalılar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Eldeki davada; dosya arasından, uyuşmazlığı aydınlatmaya yeterli belgelerin bulunmadığı anlaşılmakla,
+Davacı hakkında, tahsis dosyasının tamamının onaylı ve okunaklı bir suretinin dosya arasında bulunmadığı anlaşılmakla, öncelikle tahsis dosyasının onaylı ve okunaklı bir suretinin celbi ile davalı Kurumca davacı hakkında yapılan 18 kodlu bildirim ile 24 kodlu bildirimlerin hangi anlamda ve ne suretle kullanıldığının ve bu kodların kullanımına ilişkin olarak yasal dayanaklarının sorulması ile 23.03.2006 tarihli davacının dilekçesi öncesinde davacı adına bildirilen veyahut alınan uzun vadeli sigorta kollarına ilişkin primlerin bulunup bulunmadığının sorulmasından sonra ayrıntılı ve cevabi belgelerin işbu dava dosyası arasına eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 10.05.2022 gününde oybirliğiyle karar verildi.
