@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2021/10679 E. , 2022/6846 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında, konut dokunulmazlığının ihlali suçu nedeniyle zamanaşımı içerisinde işlem yapılmasının mümkün olduğu görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanık hakkında tekerrüre esas alınan ... 18. Asliye Ceza Mahkemesinin 2012/1477 Esas ve 2013/9 Karar sayılı ilamına konu TCK'nın 141/1. maddesi kapsamındaki hırsızlık suçunun, 02/12/2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma kapsamına alındığının anlaşılması karşısında, bu aşamada 5237 sayılı TCK’nın 58. maddesi gereğince tekerrüre esas alınamayacağı, ancak adlî sicil kaydında yazılı olan mahkûmiyetleri içinde ... 3. Asliye Ceza Mahkemesinin 2012/537 Esas ve 2013/178 Karar sayılı ilamına konu hırsızlık suçundan TCK’nın 141/1, 143, 35, 62 uyarınca hükmedilen 2 ay 27 gün hapis cezasının tekerrüre esas oluşturacağı gözetilerek tekerrür uygulanması zorunluluğu,
+Bozmayı gerektirmiş, sanık ...’ın temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından sanık hakkında tekerrür uygulamasına ilişkin bölümler çıkartılıp, yerine "... 3. Asliye Ceza Mahkemesinin 2012/537 Esas ve 2013/178 Karar sayılı ilamına konu hırsızlık suçundan TCK’nın 141/1, 143, 35, 62 uyarınca hükmedilen 2 ay 27 gün hapis cezasının tekerrüre esas alınarak, 5237 sayılı TCK'nın 58/6-7. maddesi uyarınca, hükmolunan cezanın mükerirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına” tümcelerinin yazılması suretiyle, diğer yönleri usûl ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10.05.2022 gününde oy birliğiyle karar verildi.
