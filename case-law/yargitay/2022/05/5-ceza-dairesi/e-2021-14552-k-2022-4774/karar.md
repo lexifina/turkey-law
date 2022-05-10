@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14552 E. , 2022/4774 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Aşkale Asliye Ceza Mahkemesiyle İstanbul Anadolu 42. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 42. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Aşkale Asliye Ceza Mahkemesinin 18/05/2021 gün ve 2021/143 E. 2021/199 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/05/2022 tarihinde oy birliğiyle karar verildi.
