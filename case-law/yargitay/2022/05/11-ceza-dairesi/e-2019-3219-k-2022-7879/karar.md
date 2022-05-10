@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2019/3219 E. , 2022/7879 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK’nin 231/8-son cümlesi uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 31.07.2010 tarihinden, denetim süresi içinde ikinci suçun işlendiği 09.05.2014 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+Mühür bozma suçundan açılan kamu davasında, UYAP sistemi üzerinden yapılan sorgulamada, sanık hakkında aynı yerde muhtelif tarihlerde mühür bozma suçunu işlediği iddiasıyla Adana 13. Asliye Ceza Mahkemesinin 2015/238 Esas sayılı dosyasında yargılama yapılıp hüküm kurulduğu anlaşılmakla, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi, mükerrer yargılama yapılmaması ve zincirleme suç hükümlerinin değerlendirilmesi açısından; UYAP ve güncel adli sicil kayıtlarına göre araştırma yapılmak suretiyle, yukarıda anılan dava dosyası ile sanık hakkında aynı yerle ilgili mühür bozma suçundan açılmış tüm dava dosyaları getirtilip incelenerek, bağlantılı dosyaların mümkünse birleştirilmesi, birleştirme mümkün değilse bu davayı ilgilendiren delillerin onaylı örnekleri dosya arasına alınarak suç ve iddianame tarihlerinin belirlenmesi, mükerrer dava olup olmadığı, zincirleme suç hükümlerinin uygulanıp uygulanmayacağı tartışılıp, kesinleşen hükümler var ise dikkate alınarak, sonradan sübutu kabul edilen fiil nedeniyle zincirleme suç hükümleri de uygulanarak tayin olunacak cezadan kesinleşmiş önceki cezanın mahsup edilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 10.05.2022 tarihinde oy birliğiyle karar verildi.
