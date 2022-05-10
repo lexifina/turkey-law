@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2022/1614 E. , 2022/3565 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 12/04/2021 tarihli yazılı ihbarına dayanılarak Yargıtay Cumhuriyet Başsavcılığımız tarafından düzenlenen 09/06/2021 tarihli 2021/52395 sayılı tebliğnamede, Aydın 1. Ağır Ceza Mahkemesinin 10/02/2021 gün ve 2021/256 değişik iş sayılı kararı yönünden kanun yararına bozma yoluna başvurulduğu,
+Yargıtay 12. Ceza Dairesinin 05/10/2021 tarihli, 2021/4168 esas, 2021/6569 karar sayılı ilâmında, tebliğname konusu Aydın 1. Ağır Ceza Mahkemesinin 10/02/2021 gün ve 2021/256 değişik iş sayılı kararı yönünden kanun yararına bozma talebi incelenmesine ve karar başlığında anılan kararın mahkeme adı ile esas ve karar numaraları doğru yazılmasına rağmen, ilamın sonuç paragrafına sehven mahkeme adının yanlış yazıldığı anlaşılmakla, ilamın sonuç paragrafında bulunan "Aydın 1. Asliye Ceza Mahkemesinin" ibaresinin, "Aydın 1. Ağır Ceza Mahkemesinin" olarak değiştirilmesine yönelik talebi üzerine,
+Dosya incelenerek gereği düşünüldü:
+Yargıtay Cumhuriyet Başsavcılığının 23/02/2022 tarih ve 2021/52395 sayılı maddi hata düzeltme istemi yerinde görülmüş olduğundan, Dairemizin 05/10/2021 tarihli, 2021/4168 esas, 2021/6569 karar sayılı ilâmında sonuç paragrafında bulunan "Aydın 1. Asliye Ceza Mahkemesinin" ibaresinin, "Aydın 1. Ağır Ceza Mahkemesinin" olarak değiştirilmek suretiyle Dairemiz kararının DÜZELTİLMESİ ile karardaki diğer kısımların aynen bırakılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, gönderilmesine, 10/05/2022 tarihinde oybirliğiyle karar verildi.
