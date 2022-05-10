@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14563 E. , 2022/4767 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma ve nitelikli dolandırıcılık suçlarından sanık ... hakkında yapılan yargılama sırasında; İstanbul 29. Ağır Ceza Mahkemesiyle Ağrı 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ağrı 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 29. Ağır Ceza Mahkemesinin 08/10/2021 gün ve 2021/370 E. 2021/327 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/05/2022 tarihinde oy birliğiyle karar verildi.
