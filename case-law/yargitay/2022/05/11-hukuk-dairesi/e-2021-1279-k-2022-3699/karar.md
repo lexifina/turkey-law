@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2021/1279 E. , 2022/3699 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Nevşehir 2. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 30.01.2020 tarih ve 2019/516 E. - 2020/55 K. sayılı kararın Yargıtayca incelenmesi dahili davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı şirketin 13.11.1997 tarihinde kurulduğunu, hissedarlardan ...'ün yeğeni ...'u 2010 yılında kayyım tayin ettirdiğini ve 29.11.2012 tarihine kadar hiçbir işlem yapılmadığını, müvekkilinin adresi bilindiği halde genel kurul davetiyesi gönderilmeden şirketin tasfiyesi gündemiyle olağanüstü genel kurul yapıldığını, müvekkili vekalet vermediği halde vekalet verilmiş gibi hissedar ...'ün kendisini temsil ettiğini, tasfiye kararı alındığını ve şirkete ait gayrimenkulun değerinin altında ... isimli kişiye satışının yapıldığını, genel kurula çağrı usulüne uyulmadan yapılan genel kurulun usul ve yasalara aykırı olduğunu ileri sürerek, Kervan Eğitim Hizmetleri Tic. A.Ş.'nin 23.12.2012 tarihli olağanüstü genel kurul kararının iptalini istemiştir.
+Davalı, davaya cevap vermemiştir.
+Dahili davalı vekili, müvekkilinin davaya dahil edilmesinin hukuka aykırı olduğunu, müvekkilinin iyi niyetli üçüncü kişi olduğunu, tapuya güven ilkesi gereğince davalı şirketten gayrimenkul satın aldığını, davacının tapu iptaline dair talebinin bulunmadığını savunarak davanın reddine karar verilmesini istemiştir.
+Mahkemece, iddia, savunma, uyulan bozma ilamı ve tüm dosya kapsamına göre, davanın kabulü ile davalı Kervan Eğitim Hizmetleri Ticaret A.Ş’nin 23/12/2012 tarihinde yapılan Olağanüstü Genel kurul Kararının İptaline, fazlaya ilişkin isteğin reddine karar verilmiştir.
+Karar, dahili davalı ... vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, dahili davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, dahili davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 26,30 TL temyiz ilam harcının temyiz eden dahili davalıdan alınmasına, 10/05/2022 tarihinde oybirliğiyle karar verildi.
