@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2021/808 E. , 2022/3586 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Konya 1. Ağır Ceza Mahkemesinin 2015/323 Esas – 2015/371 Karar sayılı ceza dosyası kapsamında, davacının uyuşturucu veya uyarıcı madde imal ve ticareti suçundan 03.06.2015 - 19.11.2015 tarihleri arasında 169 gün tutuklu kaldığı, yapılan yargılama sonunda davacının eyleminin kullanmak için uyuşturucu madde bulundurmak suçu kapsamında kaldığı değerlendirilerek 1 yıl 8 ay hapis cezası ile cezalandırılmasına ilişkin mahkumiyetine dair hükmün CMK'nın 231/5 mddesi gereğince açıklanmasının geri bırakılmasına karar verildiği, kararın 07.12.2015 tarihinde kesinleştiği, tutuklama tarihi itibariyle davanın yürürlükte bulunan 5271 sayılı Ceza Muhakemeleri Kanununa tabi olduğu anlaşılmakla;
+Davacının 8.000,00 TL maddi, 5.000,00 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece, davacının yargılandığı suçtan beraat etmediği, suç vasfının değişmesi nedeniyle hakkında hükmün açıklanmasının geri bırakılmasına karar verildiği, tazminat isteme koşullarının ise 5 yıllık denetim süresi sonunda hükmün açıklanması halinde değerlendirilebileceği gözetilerek dava açma şartının oluşmadığı gerekçesi ile davanın reddine karar verilmiş olup,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+Davacı hakkında mahkemece belirlenen 5 yıllık denetim süresinin inceleme sırasında dolduğu da gözetildiğinde, denetim süresi sonucunda ne şekilde karar verildiği araştırılıp, davacı hakkında düşme kararı verildiğinin tespit edilmesi halinde, açıklanması geri bırakılan 1 yıl 8 aylık hapis cezasından fazla tutukluluğu söz konusu olmadığından açılan davanın reddine, davacının beraatine karar verildiğinin anlaşılması halinde ise tutuklu kaldığı süreye ilişkin maddi ve manevi tazminata hak kazanacağı gözetilmeden, eksik inceleme ve araştırmaya dayalı olarak yazılı şekilde hüküm tesisi,
+
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 10.05.2022 tarihinde oybirliğiyle karar verildi.
