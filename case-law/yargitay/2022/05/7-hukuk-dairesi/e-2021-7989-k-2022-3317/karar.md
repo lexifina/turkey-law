@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2021/7989 E. , 2022/3317 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 16. Hukuk Dairesi
+MAHKEMESİ : İzmir 13. Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 08/09/2016 tarihinde verilen dilekçeyle muhdesatın aidiyetinin tespiti talep edilmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 12/06/2018 tarihli hükmün istinaf yoluyla incelenmesi davacı vekili ve bir kısım davalılar vekili tarafından talep edilmiştir. İzmir Bölge Adliye Mahkemesi 16. Hukuk Dairesince davacı vekili ile davalılar ... ve ... vekilinin istinaf talebinin kabulü ile ilk derece mahkemesi kararının kaldırılmasına, davanın hukuki yarar ve dava şartı yokluğu nedeniyle reddine dair verilen kararın Yargıtayca duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 10/05/2022 günü için yapılan tebligat üzerine temyiz eden davacı ... vasisi ... geldi. Diğer taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenin sözlü açıklaması dinlendi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içeriğindeki tüm kağıtlar incelenerek gereği görüşülüp düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine, temyiz olunan bölge adliye mahkemesi kararında yazılı gerekçelere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 10/05/2022 tarihinde oy birliğiyle karar verildi.
