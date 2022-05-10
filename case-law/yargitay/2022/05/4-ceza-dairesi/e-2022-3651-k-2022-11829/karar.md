@@ -1,0 +1,6 @@
+4. Ceza Dairesi 2022/3651 E. , 2022/11829 K.
+
+"İçtihat Metni"KARAR
+Hakaret ve basit yaralama suçlarından şüpheli ... hakkında yapılan soruşturma sonunda ... Cumhuriyet Başsavcılığınca verilen 14/05/2019 tarihli ve 2019/8891 soruşturma sayılı ek kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın reddine ilişkin mercii ... 1. Sulh Ceza Hâkimliğinin 04/07/2019 tarihli ve 2019/2032 değişik ... sayılı kararının Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü tarafından kanun yararına bozulması talebi üzerine Yargıtay Cumhuriyet Başsavcılığı'nın 11/01/2022 tarih ve 2021/155130 sayılı istem yazıları ile dosya Dairemize gönderilmekle incelendi.
+Kanun yararına bozma talebi ile Dairemize gönderilen dosyanın fiziken ve Uyap sistemi üzerinden yapılan incelemesinde soruşturma evrakının fiziki olarak dosya içerisinde bulunmadığı ve UYAP sisteminde de kayıtlı olmadığı, kanun yolu denetimine imkan verecek biçimde soruşturma evrakının dosya arasında bulunması gerektiği,
+Anlaşıldığından,Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemi hakkında KARAR VERMEYE YER OLMADIĞINA, dosyanın belirtilen eksiklik giderildikten sonra Dairemize yollanılmak üzere Yargıtay Cumhuriyet Başsavcılığına GERİ GÖNDERİLMESİNE, 10/05/2022 tarihinde oy birliğiyle karar verildi.
