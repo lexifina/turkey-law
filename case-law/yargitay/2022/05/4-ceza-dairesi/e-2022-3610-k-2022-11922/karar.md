@@ -1,0 +1,18 @@
+4. Ceza Dairesi 2022/3610 E. , 2022/11922 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, kasten yaralama
+HÜKÜMLER : Beraat, düşme, mahkumiyet
+
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, hüküm sanık ...’nun SEGBİS’de yüzüne karşı verilmiş ise de, Anayasanın 40/2, CMK’nın 232/6 ve 34/2 ile 1412 sayılı CMUK’nın 310. maddeleri gereğince, kararda başvurulacak kanun yolu, süresi, mercii ve şeklinin kuşkuya yer vermeyecek şekilde açıkça gösterilmesi gerektiği halde, verilen hükümde sanığın hüküm tarihinde başka suçtan cezaevinde tutuklu bulunması sebebiyle, temyiz dilekçesini cezaevi idaresine başvuru aracılığıyla da gönderilebileceğinin belirtilmediği, bu nedenle öğrenme üzerine yapılan temyizinin süresinde olduğu, sanık ... hakkında mağdurlar ..., ... ve ...’ye yönelik hakaret suçundan, ... hakkında ...’e yönelik kasten yaralama suçundan zamanaşımı süresi içinde hüküm kurulabileceği anlaşılarak dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre sanık ...’ya gerekçeli karar tebliği usulsüz yapıldığından öğrenme üzerine yaptığı temyizinin süresinde olduğu anlaşıldığından tebliğnamedeki görüşe iştirak edilmeyerek yapılan incelemede,
+1- Sanıklar ... ve ... hakkında hakaret suçundan kurulan hükümlerin temyiz incelemesinde,
+Eylemlere ve yükletilen suça yönelik, O Yer Cumhuriyet Savcısının temyiz iddiaları yerinde görülmediğinden, tebliğnameye uygun olarak TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA,
+2- Sanıklar ... ile ... hakkında hakaret ve kasten yaralama suçlarından kurulan hükümlerin temyiz incelemesinde ise,
+Sanıklara atılı suçlara ilişkin yasa maddelerinde öngörülen cezalarının üst sınırı uyarınca, 5237 sayılı TCK'nın 66/1-e. ve 67/2. maddelerine göre, suçların tabi bulunduğu 8 yıllık olağan dava zamanaşımının dolduğu anlaşıldığından, O Yer Cumhuriyet Savcısının temyiz nedenleri yerinde görülmekle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, tebliğnameye uygun olarak, başkaca yönleri incelenmeksizin hükümlerin BOZULMASINA, ancak, yeniden yargılama yapılmasını gerektirmeyen bu hususta CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkında açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle, 5237 sayılı TCK'nın 66/1-e. ve CMK'nın 223/8. maddeleri gözetilerek DÜŞMESİNE,
+3- Sanık ... hakkında kasten yaralama suçundan kurulan hükümlerin temyiz incelemesinde ise başkaca nedenler yerinde görülmemiştir.
+Ancak,
+17/10/2019 gün ve 7188 sayılı Kanun'un 24. maddesiyle değişik CMK’nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK’ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin Anayasa Mahkemesinin 14/01/2021 tarihli ve 2020/81 esas, 2021/4 sayılı kararıyla “basit yargılama usulü” yönünden Anayasa’nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK’nın 251/1. maddesi kapsamına giren suç yönünden Anayasa’nın 38. maddesi ile 5237 sayılı TCK’nın 7 ve CMK’nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirdiğinden, sanık ...’nun temyiz nedenleri yerinde görülmekle, tebliğnameye aykırı olarak, HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 10/05/2022 tarihinde oy birliğiyle karar verildi.
