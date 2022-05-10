@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2021/1080 E. , 2022/3592 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının davasının kısmen kabulüyle; 18.920,46 TL maddi, 50.000,00 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Bakırköy 8. Ağır Ceza Mahkemesi'nin 2013/135 Esas - 2013/265 Karar sayılı ceza dosyası kapsamında, davacının kasten öldürme suçundan 14.08.2010 – 06.03.2013 tarihleri arasında 935 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 14.10.2015 tarihinde kesinleştiği, gözaltına alınma ve tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu;
+Davacının 250.000,00 TL maddi, 1.000.000,00 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 18.920,46 TL maddi, 50.000,00 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmiş olup,
+Nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer gözetilmek suretiyle, hak ve nesafet ilkelerine uygun, makul bir miktar olarak tayin ve tespit yapıldığından tebliğnamedeki bozma isteyen görüşe iştirak edilmemiştir.
+Maddi tazminatın, davacının tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanan "20.794,04" TL yerine, hatalı bilirkişi raporuna dayanılarak bu miktarın altında kalacak şekilde "18.920,46" TL olarak tayin edilmesi suretiyle, davacı lehine eksik maddi tazminata hükmolunması temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin davanın süresinde açılmadığına, davanın reddine karar verilmesi gerektiğine, davanın reddedilen kısmı için davalı lehine vekalet ücretine hükmedilmesi gerektiğine ve sair nedenlere ilişkin tüm temyiz itirazlarının reddiyle hükmün, isteme aykırı olarak ONANMASINA, 10.05.2022 tarihinde oybirliğiyle karar verildi.
