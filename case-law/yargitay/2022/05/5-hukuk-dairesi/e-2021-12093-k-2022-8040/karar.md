@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2021/12093 E. , 2022/8040 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 37. Hukuk Dairesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtay’ca incelenmesi taraf vekillerince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı Hazine vekili tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesi'nce taraf vekillerince esastan reddine,gerekçeli kararın hüküm fıkrasının harca ilişkin benidinin 6100 sayılı HMK'nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında hüküm kurulmasına dair verilen karar, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan bilgi ve belgelere, kararın dayandığı gerekçelere göre; dava konusu Yalova İli, Termal İlçesi, Akköy Köyü, 1386 parsel sayılı taşınmazın 1958 yılında yapılan kadastro çalışmılarında davacılar murisi adına tescil edildiği, Orman Genel Müdürlüğü tarafından açılan dava sonucunda Yalova 2. Asliye Hukuk Mahkemesi'nin 2012/274 Esas ve 2013/356 Karar sayılı ilamı ile taşınmazın tamamının tapusunun iptali ile orman vasfı ile Hazine adına tesciline karar verildiği, kararın temyiz edilmeksizin 27.11.2013 tarihinde kesinleştiği, eldeki davanın 20.06.2016 tarihinde 10 yıllık zamanaşımı süresi içerisinde açıldığı anlaşılmıştır.
+Dava konusu taşınmaza net gelir metodu esas alınarak değer biçilmesinde ve taşınmazın   gerçek   bedelinin TMK'nın 1007. maddesi gereğince davalı Hazine'den tahsiline ve mahkemece verilen ilk hükmün yalnızca davalı Hazine tarafından istinaf edilmesi nedeniyle davalı Hazine lehine oluşan usuli müktesep hak durumu da dikkate alınarak karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı taraf vekillerince yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, davacılardan peşin alınan temyiz harçlarının Hazineye irad kaydedilmesine, 10/05/2022 gününde oybirliğiyle karar verildi.
