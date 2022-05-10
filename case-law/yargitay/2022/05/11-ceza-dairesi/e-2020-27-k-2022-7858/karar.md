@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2020/27 E. , 2022/7858 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, görevi kötüye kullanma
+HÜKÜM : Beraat
+
+Sanıkların, ... adına sahte B sınıfı sürücü sertifikasını kullanarak sanık ... adına E sınıfı sürücü sertifikası düzenlenmesini sağladıkları ve bu şekilde atılı suçları işledikleri iddia olunan olayda; sanık ...’nin suç tarihinde ... - 2 Şubesi müdürü olarak görev yaptığının anlaşılması karşısında 14.02.2007 tarih ve 26434 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren, suç tarihi ve iddianamenin düzenlendiği tarihte yürürlükte bulunan 5580 sayılı Özel Öğretim Kurumları Kanunu'nun 9/son maddesindeki "Kurumlarda görev yapan yönetici, öğretmen, uzman öğretici ve usta öğreticiler, görevleri sırasında suç işlemeleri veya görevleri nedeniyle kendilerine karşı işlenen suçlardan dolayı 5237 sayılı Türk Ceza Kanununun uygulanması ve ceza kovuşturması bakımından kamu görevlisi sayılır.” hükmü kapsamında, 4483 sayılı kanun uyarınca izin alınması ve sübutu halinde sanıkların eylemlerinin 5237 sayılı TCK’nin 204/2. maddesinde düzenlenen “kamu görevlisinin resmi belgede sahteciliği” suçunu oluşturup oluşturmadığına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilmeden, yargılamaya devamla sanıkların beraatlerine hükmedilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükümlerin BOZULMASINA, 10.05.2022 tarihinde oy birliğiyle karar verildi.
