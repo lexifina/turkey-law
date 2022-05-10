@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 43. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 43. Hukuk Dairesi",
+  "esas_no": "2021/2228",
+  "karar_no": "2022/600",
+  "decision_date": "2022-05-10",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=763460000",
+  "source_id": "763460000",
+  "source_sha256": "79de48e273a82f70a829a70aaad1baf208d6ff5579ddc8e6b56c639983136d77",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:763460000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
