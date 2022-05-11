@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2020/3368 E. , 2022/9331 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihinin 20.07.2006 olduğu, sanığın eyleminin 4926 sayılı Kanunun 3/a-4 maddesi kapsamında kaldığı, 5271 sayılı CMK'nun 231/8-c maddesi uyarınca hükmün açıklanmasının geri bırakılması kararının kesinleştiği 20.11.2013 tarihinden sanığın yeni suç işlediği 21.08.2015 tarihine kadar zamanaşımı süresinin durduğu, 21.08.2015 tarihinden itibaren zamanaşımı süresinin işlemeye devam ettiği gözetildiğinde ,zamanaşımının durduğu süre de gözetilerek, 20.07.2006 olan suç tarihine göre temyiz inceleme gününde 5237 sayılı TCK'nun 66/1-e ve 67/4. maddelerine göre öngörülen 12 yıllık olağanüstü zamanaşımı süresinin tamamlanmış olduğu anlaşılmış ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olmakla; hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 5237 sayılı TCK'nun 66/1-e ve TCK 67/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, suça konu kaçak sigaraların 5607 sayılı Yasanın 13/1.maddesi delaletiyle TCK'nun 54/4. maddesi gereği MÜSADERESİNE, suçta kullanılan ... plakalı nakil aracı üzerindeki şerh kaldırılarak İADESİNE, 11/05/2022 tarihinde oy birliğiyle karar verildi.
