@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2021/6699 E. , 2022/3725 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 3. Asliye Ticaret Mahkemesi'nce verilen 09.09.2019 gün ve 2018/797 - 2019/610 sayılı kararı düzeltilerek onayan Daire'nin 08.02.2021 gün ve 2020/1136 - 2021/979 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, taraflar arasında sistem kullanma anlaşmalarının imzalandığını, bu sözleşmelerin 10. maddesinde davalının hangi hallerde cezai şart uygulayabileceğinin düzenlendiğini, davalı tarafından bu hükme dayanılarak müvekkiline ceza tahakkuk ettirildiğini ancak aynı maddede, müvekkilinin sözleşme hükümlerini ihlal etmesi ve ihlali davalının uyarısına rağmen sonlandırmaması halinde cezai şartın uygulanacağının hüküm altına alındığını, davalının böyle bir uyarıda bulunmadığı gibi esasen söz konusu ihlalin de gerçekleşmediğini ileri sürerek, davalıya ödenen 63.424,55 TL'nin ödenme tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan istirdadına karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, Dairemizin bozma ilamı ve tüm dosya kapsamına göre, davanın kısmen kabulü ile, 47.179,35 Türk lirasının dava tarihi olan 15/01/2014 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya ödenmesine dair verilen karar davalı vekilinin temyiz itirazı üzerine Dairemizce harç yönünden düzeltilerek onanmıştır.
+Bu kez davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 44,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 709,50 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 11/05/2022 tarihinde oybirliğiyle karar verildi.
