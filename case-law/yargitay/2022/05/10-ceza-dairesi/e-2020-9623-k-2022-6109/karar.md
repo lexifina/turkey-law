@@ -1,0 +1,29 @@
+10. Ceza Dairesi 2020/9623 E. , 2022/6109 K.
+
+"İçtihat Metni"Mahkeme : ANTALYA 3. Ağır Ceza Mahkemesi
+
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet (tüm sanıklar hakkında)
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+A) Sanıklar ... ve ... hakkında kurulan mahkûmiyet hükümlerinin incelenmesinde:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların, aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; diğer temyiz itirazlarının reddine, ancak;
+1) Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve aynı madde de 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından, sanıkların durumunun yeniden belirlenmesinde zorunluluk bulunması,
+2) Üretimi, bulundurulması, kullanılması, taşınması, alım ve satımı suç oluşturan, suça konu uyuşturucu maddenin TCK'nın 54/4. maddesi yerine, 54. maddesi uyarınca müsaderesine karar verilmesi, ayrıca Antalya Kriminal Polis Laboratuvarı Müdürlüğünce suça konu uyuşturucu maddelerden alınan tanık numunelerin de müsadere edilmesi gerektiğinin gözetilmemesi,
+3) Hükmedilen gün para cezasının, adli para cezasına çevrilmesine karar verilmesi sırasında TCK’nın 52/2. maddesi yerine sadece 52. maddesinin yazılması suretiyle CMK’nın 232/6. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan 5320 sayılı Kanun’un 8/1. ve 1412 sayılı CMUK'un 321. maddeleri gereğince hükmün BOZULMASINA; ancak bu aykırılıkların yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan;
+1) TCK'nın 53. maddesinin uygulanması ile ilgili bölümlerin hüküm fıkrasından çıkarılması ve yerlerine “24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih 2014/140 esas ve 2015/85 sayılı kararı ile TCK’nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve aynı maddede 7242 sayılı Kanun’la yapılan değişiklikler gözetilerek oluşan duruma göre, sanık hakkında TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibarelerinin eklenmesi,
+2) Uyuşturucu maddelerin müsaderesine ilişkin paragrafın hüküm fıkrasından çıkarılması ve yerine “Adli emanetin 2014/227 sırasında kayıtlı 3196 gram kenevir bitkisi parçasının ve Antalya Kriminal Polis Laboratuvarı Müdürlüğünce suça konu uyuşturucu maddelerden alınan tanık numunelerin TCK’nın 54/4. maddesi gereğince müsaderesine" ibaresinin eklenmesi,
+3) Hükmün gün adli para cezasının paraya çevrildiği bölümlerinde bulunan "TCK.nun 52. maddesi" ibarelerinin çıkarılması ve yerlerine "TCK'nın 52/2. maddesi" ibarelerinin eklenmesi,
+Suretiyle hükümlerin DÜZELTİLEREK ONANMASINA,
+B) Sanık ... hakkında kurulan mahkûmiyet hükmünün incelenmesinde:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların, aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından, diğer temyiz itirazlarının reddine, ancak;
+1) İş yerinde yapılan aramada ele geçirilen uyuşturucu maddelerin diğer sanıklar ... ve ...'e ait olduğunu beyan ederek aleyhlerinde delil bulunmadığı aşamada, sanıklar ... ve ...'in suçlarının ortaya çıkmasına hizmet ve yardım eden sanık ... hakkında TCK’nın 192. maddesinin 3. fıkrasında öngörülen etkin pişmanlık hükmünün uygulanması gerektiğinin gözetilmemesi,
+2) Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve aynı maddede 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+3) Üretimi, bulundurulması, kullanılması, taşınması, alım ve satımı suç oluşturan, suça konu uyuşturucu maddenin TCK'nın 54/4. maddesi yerine, 54. maddesi uyarınca müsaderesine karar verilmesi, ayrıca Antalya Kriminal Polis Laboratuvarı Müdürlüğünce suça konu uyuşturucu maddelerden alınan tanık numunelerin de müsadere edilmesi gerektiğinin gözetilmemesi,
+4) Hükmedilen gün para cezasının, adli para cezasına çevrilmesine karar verilmesi sırasında TCK’nın 52/2. maddesi yerine sadece 52. maddesinin yazılması suretiyle CMK’nın 232/6. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün BOZULMASINA,
+C) Sanık ... hakkında kurulan mahkûmiyet hükmünün incelenmesinde:
+Kendisinde herhangi bir uyuşturucu ya da uyarıcı madde ele geçmeyen ve olay yerine getirdiği hassas terazide de uyuşturucu madde kalıntısı bulunduğuna dair bir tespit yapılmayan sanığın savunmalarının aksine, diğer sanıkların eylemlerine iştirak ettiğine ya da ele geçen uyuşturucu maddelerle ilgisi olduğuna ilişkin her türlü şüpheden uzak, kesin ve yeterli delil bulunmadığı gözetilmeden, sanığın beraati yerine mahkûmiyetine karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA,
+11/05/2022 tarihinde oy birliği ile karar verildi.
