@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15549 E. , 2022/4894 K.
+
+"İçtihat Metni"Türkiye Cumhuriyeti Devletini ve Hükümetini alenen aşağılama suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 19. Asliye Ceza Mahkemesiyle İzmir 18. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 19. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 18. Asliye Ceza Mahkemesinin 18/06/2021 gün ve 2021/453 E. 2021/388 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/05/2022 tarihinde oy birliğiyle karar verildi.
