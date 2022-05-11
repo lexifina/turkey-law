@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2021/14950 E. , 2022/8159 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtay’ca incelenmesi davalı idareler vekillerince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idareler vekilleri tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nce esastan reddine karar verilmiş olup; hüküm, davalı idareler vekillerince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra ... 4. Asliye Hukuk Mahkemesi'nin 2014/171E.-2021/270K. sayılı kararının incelenmesinde;
+Davalı ... vekilince temyiz dilekçesinde; dava konusu ... İli, ... İlçesi, ... Köyü, ... ada 4 parsel sayılı taşınmazda 3194 sayılı Yasa'nın 18. maddesi uyarınca imar uygulaması yapıldığını bildirildiği ve Tapu ve Kadastro Müdürlüğü'nün parsel sorgulama uygulamasında yapılan sorgulama neticesinde dava konusu taşınmazın kaydının kapatıldığı anlaşıldığından, en son imar uygulamasına ait şuyulandırma cetvelleri ilgili Belediyeden istendikten, dava konusu taşınmazın imar uygulaması sonucu hangi parsellere gittiğini gösterir tüm gitti kayıtlarıyla birlikte tapu kayıtları ilgili Tapu Müdürlüğü'nden getirtildikten, imar uygulaması sonucu yeni oluşan parsellerin imar planındaki özgülenme amacı ilgili Belediye Başkanlığı'ndan sorulduktan ve şuyulandırma öncesi ve sonrası çaplı krokiler ilgili Kadastro Müdürlüğü'nden getirtilip, mahallinde yeniden keşif yapılarak, imar uygulaması sonucu oluşan yeni parsellerin tapu kaydı zemine uygulanıp, yeni oluşan parsellere davalı idarelerce fiilen el atılıp atılmadığı, fiilen el atılmasa bile, dava konusu taşınmazlarıın imar planındaki konumu, kamuya tahsisli alan olarak ayrılıp ayrılmadığı araştırılıp, kamuya özgülenme durumunun devam ettiği anlaşıldığı takdirde, fiili el atmanın gerçekleştiği kabul edilerek esas hakkında aksi halde konusu kalmayan dava hakkında karar verilmesine yer olmadığına dair hüküm kurulması gerektiğinden,
+Davalı idareler vekillerinin temyiz itirazları yerinde olduğundan ... 4. Asliye Hukuk Mahkemesi’nin 2014/171 Esas - 2021/270 Karar sayılı hükmünün HMK’nın 371. maddesi uyarınca BOZULMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi’ne GÖNDERİLMESİNE, davalı ...'ndan peşin alınan temyiz harcının istenildiğinde iadesine, 11/05/2022 gününde oybirliğiyle karar verildi.
