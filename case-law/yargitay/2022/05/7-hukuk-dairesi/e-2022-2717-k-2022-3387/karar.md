@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2022/2717 E. , 2022/3387 K.
+
+"İçtihat Metni"MAHKEMESİ : Konya Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+MAHKEMESİ : Aksaray 3. Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, 31/05/2019 tarihinde verilen dilekçeyle muhdesat aidiyetinin tespitinin talep edilmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 31/03/2021 tarihli hükmün Konya Bölge Adliye Mahkemesince istinaf yoluyla incelenmesi davalı Hazine vekili tarafından talep edilmiştir. Konya Bölge Adliye Mahkemesi 1. Hukuk Dairesince istinaf talebinin kabulü ile ilk derece mahkemesi kararının kaldırılarak davanın reddine dair verilen kararın davacılar vekili tarafından temyiz edilmesi üzerine Konya Bölge Adliye Mahkemesi 1. Hukuk Dairesi tarafından 06/04/2022 tarihli ek kararı ile temyiz talebinin reddine karar verilmiştir. Temyiz talebinin reddine dair ek kararın davacılar vekili tarafından temyiz edilmesi üzerine dosya ve içeriği incelenerek gereği görüşülüp düşünüldü:
+KARAR
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere ve özellikle dava değeri ve hükme esas alınan miktar itirabiri ile geçerli olan ( 2022 yılı için 107.090,00 TL'lik) temyiz sınırının altında kaldığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Konya Bölge Adliye Mahkemesi 1. Hukuk Dairesinin ek kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 11/05/2022 tarihinde oy birliği ile karar verildi.
