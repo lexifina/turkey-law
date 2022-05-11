@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/14820 E. , 2022/4864 K.
+
+"İçtihat Metni"Taksirle ölüme neden olma suçundan sanık ... hakkında yapılan yargılama sırasında; Şereflikoçhisar Asliye Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Şereflikoçhisar Asliye Ceza Mahkemesinin Ankara Bölge Adliye Mahkemesi, ... 1. Ağır Ceza Mahkemesinin Konya Bölge Adliye Mahkemesi yargı çevresinde yer aldığı gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine göre; Şereflikoçhisar Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen ... 1. Ağır Ceza Mahkemesinin 26/06/2020 gün ve 2020/623 Değişik iş sayılı kararı ile itirazı kabul ettiği, ... ilinde birden fazla Ağır Ceza Mahkemesi bulunduğu, bu nedenle kararın kesin nitelikte olduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/05/2022 tarihinde oy birliğiyle karar verildi.
