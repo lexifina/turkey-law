@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14464 E. , 2022/4839 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve kişisel verileri, hukuka aykırı olarak ele geçirme veya yayma suçlarından sanık ... hakkında yapılan yargılama sırasında; Ankara 6. Ağır Ceza Mahkemesiyle İstanbul 16. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 16. Ağır Ceza Mahkemesinin 22/10/2020 gün ve 2020/302 E. 2020/259 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/05/2022 tarihinde oy birliğiyle karar verildi.
