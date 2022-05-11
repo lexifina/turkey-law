@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2021/8817 E. , 2022/4436 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVA TÜRÜ : Kadastro Tespitine İtiraz
+
+K A R A R
+
+7201 sayılı Tebligat Kanunu’nun 39. maddesinde; “Bu kanun hükümlerine göre kendilerine tebliğ yapılması caiz olan kimselerin o davada hasım olarak alakaları varsa muhatap namına kendilerine tebliğ yapılamaz” hükmüne yer verilmiştir.
+Somut olayda davacı adına çıkarılan gerekçeli karar tebligatı, Tebligat Kanunu’nun 16. maddesi uyarınca aynı konutta sürekli oturduğu, ehil ve ... olduğu belirtilen annesine yapılmıştır. Ancak dosyada davacının dava konusu ettiği 5 adet parsele yönelik babasının bu parselleri davacıya vermediği, halen kendi kullanımında olduğunu beyan ettiği ve bu parsellere ilişkin olarak davanın reddedildiği dikkate alındığında davacı ile annesi arasında husumet oluştuğu ve bu sebeple annesine yapılan gerekçeli karar tebliğinin usulsüz olduğu açıktır.
+Bununla birlikte 7201 sayılı Tebligat Kanunu’nun 21/1. maddesinde; “Kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru, tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir ve memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirir. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır” hükmü yer almaktadır.
+Somut olayda, davacıya temyiz dilekçesinin Tebligat Kanunu’nun 21. maddesi uyarınca tebliğ edildiği ancak mazbatada davacının nerede olduğuna ilişkin kimden bilgi alındığının belirtilmediği gibi, kime haber verildiğinin de anlaşılamadığı zira isim ve imzadan imtina eden komşuya haber verildiğinin belirtildiği dolayısıyla yapılan tebliğin usulsüz olduğu ortadadır.
+Hal böyle olunca; davacıya gerekçeli karar ve temyiz dilekçesinin tebliğinin Tebligat Kanunu hükümlerine aykırı şekilde, usulsüz yapıldığı anlaşıldığından, gerekçeli karar ve temyiz dilekçesinin tebliğinin usulüne uygun olarak yapılması (davacının annesi, babası ve kardeşlerine tebliğ yapılmaması) bu noksanlığın yerine getirilmesi ve temyiz süresinin beklenmesi ondan sonra gönderilmesi için dosyanın Yerel Mahkemesine GERİ ÇEVRİLMESİNE, 11.05.2022 tarihinde oybirliğiyle karar verildi
