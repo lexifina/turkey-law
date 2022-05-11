@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14982 E. , 2022/4872 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve ... hakkında yapılan yargılama sırasında; Manavgat 1. Ağır Ceza Mahkemesiyle Sivas 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sivas 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Manavgat 1. Ağır Ceza Mahkemesinin 31/08/2021 gün ve 2021/309 E. 2021/305 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/05/2022 tarihinde oy birliğiyle karar verildi.
