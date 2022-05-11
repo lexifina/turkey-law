@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14229 E. , 2022/4850 K.
+
+"İçtihat Metni"Görevi kötüye kullanma ve kişisel verileri, hukuka aykırı olarak ele geçirmek veya yaymak suçlarından sanık ... hakkında yapılan yargılama sırasında; Küçükçekmece 18. Asliye Ceza Mahkemesiyle Ankara 51. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 51. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Küçükçekmece 18. Asliye Ceza Mahkemesinin 17/03/2021 gün ve 2021/191 E. 2021/223 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/05/2022 tarihinde oy birliğiyle karar verildi.
