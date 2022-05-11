@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14478 E. , 2022/4826 K.
+
+"İçtihat Metni"Uyarlama yargılaması hakkında yapılan inceleme sırasında; İzmir Bölge Adliye Mahkemesi 11. Ceza Dairesiyle Nazilli 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; İzmir Bölge Adliye Mahkemesi 11. Ceza Dairesinin görevsizlik kararı üzerine, Nazilli 1. Asliye Ceza Mahkemesince usulüne uygun verilmiş bir karşı görevsizlik kararı bulunmadığı, bu itibarla henüz görev uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 11/05/2022 tarihinde oy birliğiyle karar verildi.
