@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14489 E. , 2022/4819 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Nazilli 2. Ağır Ceza Mahkemesiyle Kütahya 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kütahya 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nazilli 2. Ağır Ceza Mahkemesinin 21/10/2021 gün ve 2021/315 E. 2021/185 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/05/2022 tarihinde oy birliğiyle karar verildi.
