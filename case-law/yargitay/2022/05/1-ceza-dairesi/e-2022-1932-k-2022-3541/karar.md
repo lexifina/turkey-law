@@ -1,0 +1,16 @@
+1. Ceza Dairesi 2022/1932 E. , 2022/3541 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten yaralama sonucu ölüme neden olma
+HÜKÜMLER :1)... 10. Ağır Ceza Mahkemesinin 20/03/2018 tarih ve 2017/86 Esas, 2018/127 sayılı kararı ile; sanık hakkında: maktule yönelik kasten yaralama sonucu ölüme neden olma suçundan TCK’nin 87/4-1. cümle, 29, 62, 53. maddeleri uyarınca 5 yıl hapis cezasıyla cezalandırılmasına dair karar.
+2)İstanbul Bölge Adliye Mahkemesi 1.Ceza Dairesinin 29/04/2019 tarih ve 2018/811 Esas, 2019/853 sayılı kararı ile hükmün CMK’nin 280/2. maddesi uyarınca kaldırılarak; sanık hakkında: maktule yönelik kasten yaralama sonucu ölüme neden olma suçundan TCK’nin 87/4-1. cümle, 29, 62, 53. maddeleri uyarınca 6 yıl 8 ay hapis cezasıyla cezalandırılmasına dair karar.
+TEMYİZ EDENLER : Sanık müdafii, katılan vekili
+
+TÜRK MİLLETİ ADINA
+
+İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesinin 29/04/2019 tarih ve 2018/811 Esas, 2019/853 sayılı kararının, sanık müdafii ile katılan vekili tarafından 5271 sayılı CMK'nin 291 ve 295. maddelerinde belirtilen süreler içinde, aynı Kanunun 294.maddesi uyarınca gerekçeli olarak temyiz edildiği anlaşılmıştır.
+Sanık müdafinin duruşmalı inceleme isteminin 7079 sayılı Kanun’un 94. maddesi ile değişik 5271 sayılı CMK’nin 299. maddesi uyarınca reddiyle, incelemenin dosya üzerinden yapılması uygun görülmekle;
+Gereği görüşülüp düşünüldü:
+Sanık hakkında kasten yaralama sonucu ölüme neden olma suçundan hükmolunan ceza miktarının 5 yıl hapis cezasının üzerinde olması nedeniyle bölge adliye mahkemesi kararının 5271 sayılı CMK'nin 286/2-a maddesi uyarınca temyize tabi olduğunun tespiti ile yapılan incelemede;
+Sanık ... hakkında maktul ...’a yönelik kasten yaralama sonucu ölüme neden olma suçundan TCK’nin 87/4-1. cümle, 29, 62, 53. maddeleri uyarınca 5 yıl hapis cezasıyla cezalandırılmasına dair ... 10. Ağır Ceza Mahkemesince kurulan hükme karşı sanık müdafii ve katılan vekili tarafından istinaf başvurularında bulunulması üzerine, istinaf başvurularının kabulü ile duruşma açılarak yeniden kurulan hükümle, sanık hakkında maktule yönelik kasten yaralama sonucu ölüme neden olma suçundan TCK’nin 87/4-1. cümle, 29, 62, 53. maddeleri uyarınca 6 yıl 8 ay hapis cezasıyla cezalandırılmasına ilişkin İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesinin 29/04/2019 tarih ve 2018/811 Esas, 2019/853 sayılı kararında isabetsizlik görülmemiş olduğundan, anılan karara karşı süresi içerisinde temyiz talebinde bulunan sanık müdafinin eksik incelemeye, gerekçeye, suç niteliğine, haksız tahrikin derecesine, alt hadden ceza tayin edilmesi gerektiğine, katılan vekilinin haksız tahrik indirim nedeni bulunmadığına yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle; 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/2-b maddesi gereğince “... 10. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.05.2022 gününde oy birliği ile karar verildi.
