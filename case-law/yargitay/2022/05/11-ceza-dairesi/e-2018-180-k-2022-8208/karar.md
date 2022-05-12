@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2018/180 E. , 2022/8208 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+1) Batman Cumhuriyet Başsavcılığının 18.04.2014 tarihli iddianamesi ile mütalaa ve ekindeki vergi suçu raporuna uygun olarak sanık hakkında “sahte fatura düzenleme” suçundan kamu davası açıldığı, “sahte fatura düzenleme” ve “sahte fatura kullanma” suçları birbirinden ayrı ve bağımsız suçlar olup biri diğerinin unsuru olmadığı gibi her iki suçun birbirine dönüşmeyeceği gözetilmeden, kararın gerekçe bölümünde sanığın sahte fatura düzenleyerek atılı suçu işlediği kabul edildiği hâlde sahte belge kullanma suçundan hüküm kurulması suretiyle hükmün karıştırılması,
+2) Kabule göre de;
+a) Sanık hakkında 2008, 2009, 2010, 2011, 2012 ve 2013 takvim yıllarında sahte fatura düzenleme suçlarından 213 sayılı Vergi Usul Kanunu'nun 359/b-1, TCK’nin 43. maddelerinin 1 kez uygulanması talep edilerek dava açıldığı halde, sanığa 5271 sayılı Ceza Muhakemesi Kanunu’nun 226. maddesi uyarınca ek savunma hakkı tanınmadan, her takvim yılı için ayrı ayrı mahkumiyet hükümleri kurulmak suretiyle savunma hakkının kısıtlanması, yasaya aykırı,
+b) Hükümden sonra 15.04.2022 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren, 7394 sayılı Kanun’un 4 ve 5. maddeleriyle, 213 sayılı Kanun'un 359 ve 367. maddelerinde değişiklik yapılmış olup aynı Kanun'un 6. maddesiyle, 213 sayılı Vergi Usul Kanunu'na eklenen geçici 34. maddenin 3. fıkrasındaki "Bu maddeyi ihdas eden Kanun'un yayımı tarihinde 359. madde kapsamına giren suçlardan dolayı temyiz veya istinaf kanun yolu incelemesinde bulunan dosyalardan, 359. maddede bu maddeyi ihdas eden Kanunla yapılan düzenlemeler nedeniyle lehe değerlendirme yapılması gereken dosyalar hakkında bozma kararı verilir" hükmü uyarınca, 5237 sayılı TCK'nin 7/2. maddesi de gözetilerek öncelikle lehe Kanun’un tespit edilip uygulama yapılması ve her iki Kanunla ilgili uygulamanın gerekçeleriyle birlikte denetime olanak verecek şekilde ayrıntılı olarak kararda gösterilmesi suretiyle sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi gereğince diğer yönleri incelenmeyen hükümlerin BOZULMASINA, 12.05.2022 tarihinde oy birliğiyle karar verildi.
