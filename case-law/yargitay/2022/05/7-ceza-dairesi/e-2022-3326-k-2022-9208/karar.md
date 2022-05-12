@@ -1,0 +1,21 @@
+7. Ceza Dairesi 2022/3326 E. , 2022/9208 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Gümrük İdaresi vekilinin temyiz talebinin incelenmesinde;
+Sanığın eyleminin suç tarihi ve ele geçen eşyaların niteliği itibariyle 5752 sayılı Yasa ile değişik 4733 sayılı Yasa kapsamında kaldığı cihetle, suçtan doğrudan zarar görmeyen Gümrük İdaresinin kamu davasına katılmasına karar verilmiş olması hükmü temyize hak vermeyeceğinden Gümrük İdaresi adına Hazine vekilinin temyiz isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+II) Üst Cumhuriyet Savcısının temyiz talebinin incelenmesinde;
+Suç tarihi ve suça konu eşyanın niteliğine göre, sanığa atılı eyleminin 4733 sayılı Kanunun 8/4. maddesinde öngörülen suçu oluşturacağı gözetilmeden, 5607 sayılı Kanuna muhalefet suçundan hüküm kurulması,
+Kabule göre de;
+1) Suç tarihi ve ele geçen eşyanın niteliğine göre sanıkların eyleminin 4733 sayılı Yasanın 8/4. maddesi kapsamında kaldığı, ancak suç tarihinden sonra 11/04/2013 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 6455 sayılı Yasa ile 4733 sayılı Yasanın 8/4. maddesinin yürürlükten kaldırılarak atılı suça ilişkin düzenlemenin 5607 sayılı Yasanın 3/18. maddesi kapsamı içine alındığı ve halen yürürlükte bulunan 6545 sayılı Yasa ile değişik 3/18. maddesi ile de aynı düzenlemenin korunduğu cihetle,
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanıklar lehine hükümler içermesi, yine 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği ve anılan madde uyarınca suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı tutarındaki miktarın hüküm verilinceye kadar Devlet Hazinesine ödenmesi halinde verilecek cezada indirim uygulanacağının hüküm altına alındığı gözetilerek,
+Suç tarihinde yürürlükte olan 4733 sayılı Yasa ile 6545 ve 7242 sayılı Yasalar ile değiştirilen 5607 sayılı Yasanın 3/18. maddesinin yollamasıyla 3/5, 3/10. maddeleri gereğince uygulama yapılması ve aynı Yasanın 3/22. ve 5/2. maddelerinin de uygulama şartlarının oluşup oluşmadığı değerlendirilip somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanıkların hukuki durumunun tayin ve takdiri ile 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2) Gün adli para cezasının paraya çevrilmesi sırasında uygulama maddesi olan 5237 sayılı TCK'nun 52/2. maddesi yerine 52/1. maddesinin gösterilmesi suretiyle CMK'nun 232/6. maddesine aykırı davranılması,
+3) 24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+4) Suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan Gümrük İdaresinin davaya katılan olarak kabul edilerek lehine vekalet ücretine hükmolunması,
+5) İddianamede müsaderesi talep edilen kaçak eşyalarla ilgili hüküm kurulmaması,
+6) Suç tarihi ve ele geçen eşyanın niteliğine göre, suçtan doğrudan zarar gören ...'nun 5271 sayılı Ceza Muhakemesi Yasası'nın 234/1-b/1. maddesi uyarınca davadan haberdar edilip duruşma günü bildirilmeden, yokluğunda yargılamaya devamla hüküm kurulması,
+Yasaya aykırı, üst Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 12/05/2022 tarihinde oy birliğiyle karar verildi.
