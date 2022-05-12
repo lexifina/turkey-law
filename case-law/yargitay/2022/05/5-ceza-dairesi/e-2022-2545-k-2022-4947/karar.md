@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2545 E. , 2022/4947 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma ve 6136 sayılı Yasaya muhalefet suçlarından sanık ... hakkında yapılan yargılama sırasında; Muş 2. Ağır Ceza Mahkemesiyle Ağrı 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ağrı 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muş 2. Ağır Ceza Mahkemesinin 25/02/2022 gün ve 2022/75 E. 2022/76 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/05/2022 tarihinde oy birliğiyle karar verildi.
