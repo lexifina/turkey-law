@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2022/338 E. , 2022/3672 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : CMK’nın 223/2-e maddesi uyarınca beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü sanığın karıştığı bir başka suç fiili nedeniyle olay yerine giden kolluk görevlileri tarafından sanığın üzerinde ele geçirilen 15 adet eserle ilgili olarak sanığın, dava konusu eserleri hafriyat çalışmasında bulduğuna dair savunmasının aksine delil mevcut olmadığından, 2863 sayılı Kanunun 70/1. maddesinde düzenlenen “kültür varlıklarını bulundurma” suçunun oluşmadığı, sanığın dava konusu eserleri, suç tarihinden 1-2 gün önce bulduğuna dair savunmasının aksine delil mevcut olmadığından, 2863 sayılı Kanunun 4. maddesinde belirtilen üç günlük bildirim süresi içerisinde eserlerin ele geçirilmesi nedeniyle 67/1. maddede düzenlenen “bildirim yükümlülüğüne aykırılık” suçunun kanuni unsurlarının da oluşmadığı, 2863 sayılı Kanunun 67/2. maddesinde düzenlenen “kültür varlığı ticaretine aykırılık” suçunun oluşması için de; gerekli, bildirimi yapılmamış kültür varlığının ticaret kastı ile “satışa arz edilmesi”, “satılması”, “verilmesi”, “satın alınması” ve “kabul edilmesi” eylemlerinden hiç birinin somut olayda gerçekleşmediği dikkate alınarak sanık hakkında beraat kararı verilmesinde isabetsizlik bulunmadığı anlaşılmakla;
+Bozma ilamına uyularak yapılan yargılama sonunda, atılı suçun sanık tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin kararın usul ve Yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA; 12/05/2022 tarihinde oybirliğiyle karar verildi.
