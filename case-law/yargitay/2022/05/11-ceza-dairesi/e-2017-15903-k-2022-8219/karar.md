@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/15903 E. , 2022/8219 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+Katılan kurum vekilinin 15.12.2014 havale tarihli dilekçesi ile temyizden vazgeçtiği anlaşılmakla, 2011 takvim yılında sahte fatura düzenleme suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafisinin temyizine hasren yapılan incelemede:
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 08.11.2018 tarihli, 2018/427 Esas ve 2018/517 Karar sayılı ilamında açıklandığı üzere, sahte fatura düzenleme ve kullanma suçlarında suça konu faturaların, 213 sayılı VUK'nin 230. maddesine göre yalnızca unsurlarının tespiti amacıyla incelenmesinde zorunluluk bulunmadığı anlaşıldığından, tebliğnamedeki yüklenen suçun unsurlarının oluşmadığına yönelik bozma isteyen düşünceye iştirak edilmemiştir.
+Hükümden sonra 15.04.2022 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren, 7394 sayılı Kanun’un 4 ve 5. maddeleriyle, 213 sayılı Kanun'un 359 ve 367. maddelerinde değişiklik yapılmış olup aynı Kanun'un 6. maddesiyle, 213 sayılı Vergi Usul Kanunu'na eklenen geçici 34. maddenin 3. fıkrasındaki "Bu maddeyi ihdas eden Kanun'un yayımı tarihinde 359. madde kapsamına giren suçlardan dolayı temyiz veya istinaf kanun yolu incelemesinde bulunan dosyalardan, 359. maddede bu maddeyi ihdas eden Kanunla yapılan düzenlemeler nedeniyle lehe değerlendirme yapılması gereken dosyalar hakkında bozma kararı verilir" hükmü uyarınca, 5237 sayılı TCK'nin 7/2. maddesi de gözetilerek öncelikle lehe Kanun’un tespit edilip uygulama yapılması ve her iki Kanunla ilgili uygulamanın gerekçeleriyle birlikte denetime olanak verecek şekilde ayrıntılı olarak kararda gösterilmesi suretiyle sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi gereğince diğer yönleri incelenmeyen hükmün BOZULMASINA, 12.05.2022 tarihinde oy birliğiyle karar verildi.
