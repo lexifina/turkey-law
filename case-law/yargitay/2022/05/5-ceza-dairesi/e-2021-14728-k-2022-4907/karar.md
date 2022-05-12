@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14728 E. , 2022/4907 K.
+
+"İçtihat Metni"Koruma tedbirleri nedeniyle tazminat talebi hakkında yapılan inceleme sırasında; Bolvadin Ağır Ceza Mahkemesiyle Antalya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Antalya 1. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan Bolvadin Ağır Ceza Mahkemesince Ankara Nöbetçi Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, dosyanın bu mahkeme yerine Dairemize gönderildiği, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 12/05/2022 tarihinde oy birliğiyle karar verildi.
