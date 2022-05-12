@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2022/4404 E. , 2022/5664 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 19. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Ankara Batı 1. İcra Hukuk Mahkemesi'nin 07/09/2021 tarih ve 2021/272 E. 2021/576 K. sayılı kararına karşı davacı vekili tarafından istinaf yoluna başvurulduğu, Ankara Bölge Adliye Mahkemesi 19. Hukuk Dairesinin 20/01/2022 tarih ve 2021/1765 Esas, 2022/34 K. sayılı istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1. maddesi uyarınca esastan reddi kararına karşı davacı vekili tarafından temyiz yoluna başvurulduktan sonra, aynı vekilin 11/05/2022 havale tarihli dilekçesi davadan ve temyizden feragat ettiği tespit edilmiştir.
+Davacı vekilinin 11/05/2022 tarihli davadan ve temyizden feragati dikkate alınarak, HGK'nun 20.09.1995 tarih ve 1995/12-661 E.-1995/763 K. sayılı kararında da benimsendiği üzere davadan ve temyiz isteminden feragat edilen durumlarda öncelikle davadan feragat hakkında ilk derece mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Davacının davadan feragatı hakkında ilk derece mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 12.05.2022 gününde oy birliğiyle karar verildi.
