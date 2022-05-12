@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14732 E. , 2022/4911 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Van 3. Asliye Ceza Mahkemesiyle Ağrı 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, Van 3. Asliye Ceza Mahkemesi kararındaki gerekçeye ve CMK'nin 18/2 hükmüne göre, yerinde görülmeyen Ağrı 3. Asliye Ceza Mahkemesinin 16/06/2021 gün ve 2019/501 E. 2021/761 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/05/2022 tarihinde oy birliğiyle karar verildi.
