@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2020/4799 E. , 2022/9678 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan ... İdaresi vekilinin sanık ... hakkındaki beraat hükmüne yönelik temyiz talebinin incelenmesinde;
+05.01.2015 tarihli olay tutanağı, suça konu cep telefonlarının ele geçiriliş şekli ve sanıkların savunmalarında sanık ... 'in lokantada garson olarak çalışıp diğer sanığa teslim ettiği yemek siparişinden dönerken sanık ...'in ricası üzerine gittigi suça konu cep telefonlarının ele geçirildiği depodan çıkarken elindeki poşette kaçak cep telefonları ile yakalandığını savunması karşısında, savunmanın doğruluğunun tespiti açısından, olay tarihinde sanık ...'ın hangi iş yerinde garson olarak çalıştığının sanıktan sorulması, tespit edilen iş yerine ilişkin kolluk araştırması ile sanık ile diğer sanık ... arasında iş ilişkisi bulunup bulunmadığı, sanığın diğer sanık ...'in yanında çalışıp çalışmadığı hususları da araştırılarak sonucuna göre sanıkların beyanları arasındaki çelişkilerde giderildikten sonra sanığın hukuki durumunun tayini gerekirken eksik kovuşturma ile yazılı şekilde hüküm tesisi,
+Yasaya aykırı katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA,
+II) Katılan ... İdaresi vekili ile sanık ... müdafiinin sanık hakkında kurulan mahkumiyet hükmüne yönelik temyiz taleplerinin incelenmesinde ise;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Kabule göre de,
+Ele geçirilen kaçak eşyanın miktarına göre, temel cezada TCK'nun 61. maddesi uyarınca teşdit uygulanarak alt sınırdan uzaklaşılması suretiyle hüküm kurulması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin ve sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 12/05/2022 tarihinde oy birliğiyle karar verildi.
