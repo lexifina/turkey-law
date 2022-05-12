@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14753 E. , 2022/4932 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Batman 1. Ağır Ceza Mahkemesiyle Kayseri 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Batman 1. Ağır Ceza Mahkemesinin 17/09/2021 gün ve 2021/600 E. 2021/621 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/05/2022 tarihinde oy birliğiyle karar verildi.
