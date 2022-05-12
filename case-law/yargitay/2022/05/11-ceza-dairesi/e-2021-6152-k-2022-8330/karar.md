@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/6152 E. , 2022/8330 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Düşme
+
+1)Ayrıntıları Yargıtay Ceza Genel Kurulu'nun 11.03.2014 tarih, 2012/11-1382 esas, 2014/124, 11.07.2014 tarih, 2012/11-1512 esas, 2014/366 sayılı kararlarında da belirtildiği üzere, CMK'nin 225/2. maddesi gereğince, mahkeme fiilin nitelendirmesini serbestçe yapabilecek olup, nitelendirmede mütalaa ve iddianame ile bağlı olmadığı, "sahte belge kullanma" ve "muhteviyatı itibarıyla yanıltıcı belge kullanma" suçlarının vasıflarının farklı olduğu, ancak mahkemenin bu suçlar yönünden vasıf değişikliğinde yeniden mütalaa alması gerekmediği, bu suçların birbirine dönüşebileceği gözetilerek, sanığa muhteviyatı itibariyle yanıltıcı belge kullanmak suçundan ek savunma hakkı tanınarak yargılamaya devam edilip sonucuna göre hüküm kurulması gerekirken, “muhteviyatı itibarıyla yanıltıcı belge kullanma suçuna ilişkin 213 sayılı VUK'nin 367. maddesi uyarınca dava şartı olan mütalaanın verilmediği” şeklindeki hatalı gerekçeyle sanık hakkındaki kamu davalarının CMK'nin 223/8. maddesine göre düşürülmesine karar verilmesi,
+2)Hükümden sonra 15.04.2022 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren, 7394 sayılı Kanun’un 4 ve 5. maddeleriyle değişik 213 sayılı Kanun’un 359. maddesinin 3, 4, 5 ve 6. fıkra hükümleri uyarınca 5237 sayılı TCK’nin 7/2. maddesi de gözetilerek sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi gereğince BOZULMASINA, 12.05.2022 tarihinde oy birliğiyle karar verildi.
