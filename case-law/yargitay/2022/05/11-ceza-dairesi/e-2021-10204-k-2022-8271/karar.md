@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/10204 E. , 2022/8271 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte ve muhteviyatı itibariyle yanıltıcı belge kullanma
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında VUK’nin 367. maddesi gereğince dava şartı olan mütalaa alınmadan 2009 takvim yılında sahte belge düzenleme suçundan kamu davası açıldığı, sahte fatura düzenleme ve kullanma suçlarının biri diğerine dönüşmeyen birbirinden ayrı ve bağımsız suçlar olduğu nazara alınmadan, sahte ve muhteviyatı itibariyle yanıltıcı belge kullanma suçundan mahkumiyet hükmü kurulması yasaya aykırı ise de; dava zamanaşımının olumsuz muhakeme şartı olduğu gözetilerek ve suç tarihinin iddianame anlatımına göre Mart ayı KDV beyanı verildiğinden en aleyhe kabulle 27.04.2009 olduğu tespit edilerek yapılan incelemede;
+İddianamede sanığa yüklenen "2009 takvim yılında sahte belge düzenleme" suçu ile Mahkemece kabul edilen “2009 takvim yılında sahte ve muhteviyatı itibariyle yanıltıcı belge kullanma” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık ile müdafisinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 12.05.2022 tarihinde oy birliğiyle karar verildi.
