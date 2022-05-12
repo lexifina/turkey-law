@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2021/17453 E. , 2022/7111 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli yağma ve kişi hürriyetinden yoksun kılma
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında kişi hürriyetinden yoksun kılma suçuna yönelik temyiz itirazının incelenmesinde;
+Hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE,
+II-Sanık hakkında nitelikli yağma suçuna yönelik temyiz itirazının incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık ... müdafiinin temyiz isteminin yeterli delil olmadığı, sanık hakkında indirim nedenlerinin ve seçenek yaptırımların uygulanmadığı hususlarına yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanıkların üzerine atılı eylemi silahla gerçekleştirdiği yönündeki katılanlardan ...’in “...bu sırada ... isimli şahıs belimde silah var elli yüz milyona gitmeyin dedi ve ... ile ... olay yerinden ayrıldılar...” şeklindeki beyanında sanıklardan ... da silah olduğunu bizzat görmediği, somut olayda silah kullanıldığına yönelik delil olmadığı halde TCK’nın 5237 sayılı 61. maddesine göre ceza şahsileştirilirken alt sınırdan başka nitelikli hallerle birlikte bu nedenle de daha fazla ceza tayin edilerek yazılı şekilde TCK’nın 149/1-a maddesiyle de hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, CMK’nın 304/2-a maddesi gereğince dosyanın gereğinin ifası için ... 1. Ağır Ceza Mahkemesi’ne gönderilmesine, bir örneğinin ise ... Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmesine, 12.05.2022 gününde oy birliğiyle karar verildi.
