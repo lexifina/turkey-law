@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2022/448 E. , 2022/7105 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+No : 2015/396-2021/310
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı ve davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Eldeki dosyada davacının 26.02.2000 - 23.04.2006 tarihleri arasında davalı işverene ait iş yerinde geçen ve Kuruma bildirilmeyen sigortalı çalışmalarının tespitini istediği, Mahkemece verilen kararın 18.5.2015 tarihli bozma ilamı ile “...Yapılacak iş, davacının çalışmalarının 26.02.2000 - 23.04.2006 tarihleri arasında olmasına göre hak düşürücü sürenin geçmeyeceğini kabul ederek davacının çalışmalarının mevsimlik olup olmadığını araştırmak, bu kapsamda yeniden tanık dinlemek, ilgili odadan ve aynı işi yapan işyerlerinden görüş almak, çalışmanın olmadığı iddia olunan dönemlerde bildirim olup olmadığını işyeri kayıtlarını ve vergi kayıtlarını inceleyerek tespit etmek ve gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde kanıtladıktan sonra sonucuna göre karar vermekten ibarettir...” gerekçesi ile bozulduğu, uyulan bozma ilamı doğrultusunda, özellikle dinlenen tüm bordro tanıklarının hizmet cetvellerinin, dinlenen komşu işyeri tanıklarının ise çalışansa hizmet cetvelinin işyeri sahibi ise vergi kayıtlarının dosya içine alınarak, davacının talep ettiği sürelerde mevsimlik mi çalıştığı yoksa köyünün fabrikaya yakın olması ve tanık ifadelerine göre fabrikada kışın da bazı üretim faaliyetlerinin yapılıyor olması nedeniyle aralıksız mı çalıştığına dair yeniden bir değerlendirme yapılarak ve talebin hak düşürücü süreye uğramadığı gözetilerek, kabule göre de kabul edilen sigortalık dönemlerini gösterir şekilde infaza elverişli bir karar verilmelidir.
+O hâlde, davacı ve davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 12.05.2022 gününde oybirliğiyle karar verildi.
