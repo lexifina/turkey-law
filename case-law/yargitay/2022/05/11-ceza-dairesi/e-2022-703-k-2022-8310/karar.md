@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2022/703 E. , 2022/8310 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Mahkumiyet
+
+1)Sürücüsü olduğu araç yol uygulaması sırasında polis ekiplerince durdurulduğunda 1.44 promil alkollü olduğu tespit edilen sanığın, kendisini mağdur ... olarak tanıtarak bu isimle idari para cezası tutanağı düzenlenmesini sağladığı şeklindeki somut olayda; bozma ilamına uyulmasına karar verildiği halde, bozma ilamının gerekleri tam olarak yerine getirilmeden karar verildiğinin anlaşılması karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi bakımından; mağdur hakkında TCK'nin 179. maddesi kapsamında trafik güvenliğini tehlikeye sokma suçundan herhangi bir soruşturma yapılıp yapılmadığının araştırılması ve sonucuna göre sanığın hukuki durumun takdiri gerekirken, eksik araştırma ile mahkumiyet hükmü kurulması,
+2)Kabule göre de; sanığa isnat edilen ve üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren “ Resmi belgenin düzenlenmesinde yalan beyan" suçundan dolayı kurulan hükümden sonra, 16.03.2021 tarih ve 31425 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 14.01.2021 tarihli 2020/81 Esas ve 2021/4 Karar sayılı kararı ile 5271 sayılı Ceza Muhakemesi Kanunu’na 17.10.2019 tarih ve 7188 sayılı Kanun’un 31. maddesiyle eklenen geçici 5. maddesinin (d) bendinde yer alan “hükme bağlanmış” ibaresinin, basit yargılama usulü yönünden Anayasa’ya aykırı bulunarak iptal edilmiş olması karşısında, sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 12.05.2022 tarihinde oy birliğiyle karar verildi.
