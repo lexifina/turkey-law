@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2021/12592 E. , 2022/7022 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama ve mala zarar verme
+HÜKÜMLER : Mahkumiyet ve beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Müştekî sanık ... hakkında, mağdurlar ... oğlu ... ve ...’a yönelik kasten yaralama suçundan TCK’nın 86/2, 86/3-e, 43/2 ve 52. maddeleri uyarınca 16.02.2016 günlü kısa kararla 6.740,00 TL adlî para cezasına hükmedildiği, bu hükümde teşebbüs hükümlerinin uygulanmasının mahkemenin kendi kabulüne göre unutulduğu, gerekçeli kararın 11.03.2016 günü yazıldığı, bu durumun açıklandığı, ancak tenakuza yol açılabileceği gözetilerek, anılan husustaki düzeltimin ek karara bırakıldığı, neticede 11.03.2016 tarihli ek kararla düzeltim yapılarak müştekî sanık ... hakkında 1/2 teşebbüs indirimi tatbik edilerek, bu defa 3.370,00 TL adlî para cezasına hükmedildiği, asıl karar ile ek kararın birlikte tebliğe çıkarıldığı, müştekî sanık ... cezaevinde olduğundan, usûlsüz bir şekilde adı geçen şahsın eşine tebligatın 25.02.2016 tarihinde yapıldığı, ancak müştekî sanık ...’ın öğrenme ile hem ek karar hem de asıl karar yönünden temyize başvurduğu, tebliğnamede 11.03.2016 tarihli ek karara ve bu ek kararla yapılan düzeltim sonucu müştekî sanık ... hakkında kasten yaralama suçundan kurulan 3.370,00 TL adlî para cezası hükmüne dair görüş bulunmadığı anlaşılmakla; 11.03.2016 günlü ek karar hakkında ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12/05/2022 tarihinde oy birliğiyle karar verildi.
