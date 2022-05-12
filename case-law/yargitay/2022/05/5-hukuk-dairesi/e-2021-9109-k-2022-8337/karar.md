@@ -1,0 +1,25 @@
+5. Hukuk Dairesi 2021/9109 E. , 2022/8337 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+İLK DERECE
+MAHKEMESİ : Antalya 12. Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtay’ca incelenmesi taraf vekillerince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, tapu kaydının mahkeme kararıyla iptal edilmesi nedeniyle uğranılan zararın TMK'nun 1007. maddesi uyarınca tazmini istemine ilişkindir..
+İlk derece mahkemesince davanın kısmen kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun Antalya Bölge Adliye Mahkemesi 8. Hukuk Dairesi’nce esastan reddine karar verilmiş olup; hüküm, taraf vekillerince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle Antalya Bölge Adliye Mahkemesi 8. Hukuk Dairesi’nin esastan ret kararı kaldırıldıktan sonra, Antalya 12. Asliye Hukuk Mahkemesi’nin 2018/121 Esas - 2020/112 Karar sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; dava konusu ... ada, 24 parsel sayılı 12.535,97 m² yüzölçümlü taşınmazın Orman Genel Müdürlüğü tarafından açılan dava sonucunda Antalya 1. Asliye Hukuk Mahkemesi’nin 2007/437 Esas – 2008/78 Karar sayılı ilamı ile tamamının tapu kaydının iptali ile orman vasfıyla Hazine adına tesciline karar verildiği, kararın temyiz incelemesinden geçerek 13.05.2009 tarihinde kesinleştiği, eldeki davanın 17.12.2018 tarihinde 10 yıllık zamanaşımı süresi içerisinde açıldığı anlaşılmaktadır.
+
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; TMK'nın 1007. maddesi koşulları oluştuğundan davanın kabulüne karar verilmesinde bir isabetsizlik görülmemiştir. Ancak, alınan rapor hüküm kurmaya yeterli değildir.Şöyle ki;
+Dava konusu taşınmazın değeri belirlenirken dava tarihine göre değerlendirme yapılması gerekirken, tapu kaydının iptali ile Hazine adına tesciline ilişkin kararın kesinleşme tarihi esas alınarak değer belirleyen bilirkişi raporuna göre hüküm kurulması doğru değildir.
+Bu durumda; dava konusu taşınmazın değerlendirme tarihi olan dava tarihi itibarıyla belediye imar planı içinde olup olmadığı, imar planı içerisinde ise tarihi, ölçeği ve türü (1/1000, 1/1500, 1/25000 uygulama, nazım ..) araştırılarak 1/1000 ölçekli imar planı içerisinde olmadığının tespiti durumunda belediye veya mücavir alan sınırları dahilinde bulunup bulunmadığı, belediye hizmetlerinden yararlanıp yararlanmadığı ve etrafının meskun olup olmadığı diğer ölçekli plan dahilinde ise plandaki konumu, plan kapsamında alınma amacı, yerleşim yerine uzaklığı, şehrin gelişme istikametinde olup olmadığı hususları ilgili Belediye Başkanlığından sorulduktan sonra;
+a)Dava konusu taşınmazın arsa niteliğinde olduğunun anlaşılması halinde; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, taşınmazın, değerlendirme tarihi itibarıyla, emsal alınacak taşınmazın ise satış tarihi itibarıyla imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğün'den sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre;
+b)Dava konusu taşınmazın arazi olduğunun anlaşılması halinde ise; yeniden oluşturulacak bilirkişi kurulu eşliğinde keşif yapılarak, dava konusu taşınmazda ekimi yapılan yörede yaygın mutad münavebe ürünlerinin hangileri olduğu ve bunların dekar başına ortalama verim miktarları ile hasat dönemindeki ortalama kilogram satış fiyatları ve üretim masrafları İlçe Tarım ve Orman Müdürlüğünden getirtilerek taşınmazın olduğu gibi kullanılması halinde getireceği net gelirine göre değer biçildikten sonra, bulunan bedele varsa taşınmazın değerine etki edecek objektif artış gerektiren unsurlar da eklenerek,
+Bedel belirlenerek, hüküm kurulması gerekirken, eksik inceleme ile yazılı şekilde karar verilmesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan Antalya 12. Asliye Hukuk Mahkemesi’nin 2018/121 Esas - 2020/112 Karar sayılı hükmünün HMK’nın 371. maddesi uyarınca BOZULMASINA, HMK’nın 373/1. maddesi uyarınca kararın bir örneğinin Antalya Bölge Adliye Mahkemesi 8. Hukuk Dairesi'ne GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine, 12/05/2022 gününde oybirliğiyle karar verildi.
