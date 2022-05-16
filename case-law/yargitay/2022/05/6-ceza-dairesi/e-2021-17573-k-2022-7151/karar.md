@@ -1,0 +1,14 @@
+6. Ceza Dairesi 2021/17573 E. , 2022/7151 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli yağma ve kişiyi hürriyetinden yoksun bırakma
+HÜKÜMLER : Beraat
+
+Bölge adliye mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanıklar hakkında kişiyi hürriyetinden yoksun bırakma suçundan kurulan beraat hükümlerine yönelik temyiz talebinin incelenmesinde;
+Hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-g maddesi uyarınca, on yıl veya daha az hapis cezasını veya adlî para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararları ile ilgili bölge adliye mahkemesi esastan red kararlarının temyizi mümkün olmadığından, bu suç bakımından kurulan hükümlere yönelik katılan vekilinin temyiz itirazının tebliğnameye aykırı olarak REDDİNE,
+II-Sanıklar hakkında nitelikli yağma suçundan kurulan beraat hükümlerine yönelik temyiz talebinin incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesi ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesi ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesi ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlenmiştir.
+5271 sayılı CMK'nın 288. maddesinde belirtildiği üzere, temyiz ancak hükmün hukuka aykırı olması nedenine dayanır. İstinaf kararı sonrasında temyiz incelemesi yapacak olan Yargıtay sadece hukuka aykırılıkları incelemekle yetkilidir. Yargıtay temyiz incelemesi esnasında ilme, fenne, akla ve mantığa aykırı bir kabul yoksa maddi vakıaların denetimini yapamaz.
+5271 sayılı CMK'nın 223. maddesinin 2. fıkrasında beş bend olarak hangi hallerde beraat kararı verilebileceği belirtilmiştir. Anılan maddede belirtilen bendler arasında yer alan ''yüklenen suçun sanık tarafından işlenmediğinin sabit olması'' ile ''yüklenen suçun sanık tarafından işlendiğinin sabit olmaması'' durumlarını içeren 5271 sayılı CMK'nın 223/2. fıkrasının ''b'' ve ''e'' bendlerinin maddi vakıa denetimini gerektirdiği anlaşılmaktadır.
+Katılan vekilinin temyiz isteminin suçun sübut bulduğuna yönelik olduğu belirlenmekle, katılan vekilinin temyiz isteminin maddi vakıa denetimi gerektiren bir sebebe dayandığının anlaşılması karşısında; sanığın temyiz itirazının 5271 sayılı CMK'nın 298. maddesi uyarınca tebliğnameye aykırı olarak REDDİNE, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 16/05/2022 tarihinde oy birliğiyle karar verildi.
