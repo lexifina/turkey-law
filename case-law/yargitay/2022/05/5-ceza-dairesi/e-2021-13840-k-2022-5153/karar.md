@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13840 E. , 2022/5153 K.
+
+"İçtihat Metni"Hükümlü hakkındaki koşullu salıverilme kararının geri alınması konusunda yapılan inceleme sırasında; Tarsus İnfaz Hakimliğiyle Silivri 2. İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Silivri 2. İnfaz Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Tarsus İnfaz Hakimliğinin 07/07/2021 gün ve 2021/3274 İnfaz Hakimliği Dosyası, 2021/3395 Karar sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/05/2022 tarihinde oy birliğiyle karar verildi.
