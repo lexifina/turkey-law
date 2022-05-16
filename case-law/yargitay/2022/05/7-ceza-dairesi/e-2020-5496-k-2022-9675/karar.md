@@ -1,0 +1,25 @@
+7. Ceza Dairesi 2020/5496 E. , 2022/9675 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : ... hakkında beraat, ... hakkında hükümlülük
+
+Yerel mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Gümrük İdaresi’nin sanık ... hakkında kurulan beraat hükmüne ilişkin temyiz isteminin incelenmesinde;
+Açılan kamu davasının niteliğine ve suç tarihine göre suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan Gümrük İdaresi'nin temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK'nun 317. maddesi uyarınca REDDİNE,
+II-O yer Cumhuriyet savcısının sanık ... hakkında kurulan hükme ilişkin temyiz isteminin incelenmesinde;
+O yer Cumhuriyet Savcısı, 1412 sayılı CMUK'nun 310/3. maddesinde öngörülen bir aylık süre geçtikten sonra hükmü temyiz ettiğinden, temyiz inceleme talebinin 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+III-Müşteki ...’nin sanık ... hakkında kurulan hükme ilişkin temyiz isteminin incelenmesinde;
+Müşteki ... davaya katılmamış ise de 5271 sayılı CMK'nun 260. maddesi gereğince, katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için yasa yollarının açık olduğu gözetilip şikayetçi kurumun suçtan zarar görme olasılığına göre sanık hakkında kurulan hükmü temyize hakkı bulunduğu belirlenerek inceleme yapılmış olup;
+Sanık hakkında diğer sanıkla birlikte iştirak halinde atılı suçu işlediğinden bahisle değerlendirme yapılarak dava açılmış olması karşısında, 5237 sayılı TCK’nun 67/2-d maddesi uyarınca zamanaşımının dolmadığının kabulü gerektiği cihetle;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre müşteki ... vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+IV-Müşteki ...’nin ve sanık ... müdafiinin, sanık ... hakkında kurulan hükme ilişkin temyiz istemlerinin incelenmesinde ise;
+Müşteki ... davaya katılmamış ise de 5271 sayılı CMK'nun 260. maddesi gereğince, katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için yasa yollarının açık olduğu gözetilip şikayetçi kurumun suçtan zarar görme olasılığına göre sanık hakkında kurulan hükmü temyize hakkı bulunduğu belirlenerek;
+1-Suç tarihi ve ele geçen eşyanın niteliğine göre sanığın eyleminin 4733 sayılı Yasanın 8/4. maddesi kapsamında kaldığı, ancak suç tarihinden sonra 11/04/2013 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 6455 sayılı Yasa ile 4733 sayılı Yasanın 8/4. maddesinin yürürlükten kaldırılarak atılı suça ilişkin düzenlemenin 5607 sayılı Yasanın 3/18. maddesi kapsamı içine alındığı ve halen yürürlükte bulunan 6545 sayılı Yasa ile değişik 3/18. maddesi ile de aynı düzenlemenin korunduğu cihetle,
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine 7242 sayılı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği ve anılan madde uyarınca suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı tutarındaki miktarın hüküm verilinceye kadar Devlet Hazinesine ödenmesi halinde verilecek cezada indirim uygulanacağının hüküm altına alındığı gözetilerek,
+Suç tarihinde yürürlükte olan 4733 sayılı Yasa ile 6545 ve 7242 sayılı Yasalar ile değiştirilen 5607 sayılı Yasanın 3/18. maddesinin yollamasıyla aynı Yasanın 3/5, 3/10, 3/22, 5/2. maddeleri somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanığın hukuki durumunun tayin ve takdiri ile 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Kabule göre de;
+1-Anayasa Mahkemesi'nin, TCK'nun 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 tarihli Resmi Gazete'de yayımlanan 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı göz önünde bulundurularak hüküm oluşturulmasının gerekmesi,
+2-Ele geçen kaçak eşyanın, 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm tesisi,
+3-Suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan Gümrük İdaresi'nin davaya katılan olarak kabul edilip lehine vekalet ücretine hükmolunması,
+Bozmayı gerektirmiş, müşteki ... vekilinin ve sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 16/05/2022 tarihinde oy birliğiyle karar verildi.
