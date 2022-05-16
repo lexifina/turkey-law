@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2021/3435 E. , 2022/2699 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Sakarya 2. Ağır Ceza Mahkemesinin 03.07.2017 tarih ve 2017/117 - 2017/215 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : İlk derece mahkemesi kararı kaldırılarak; CMK'nın 223/2-e maddesi uyarınca beraat
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Bozmaya uyularak yapılan yargılama sonucunda; ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, buna ilişkin delilin atılı suçun sübutu/vasfı açısından belirleyici nitelikte olması karşısında, mümkün olması halinde ilgili birimlerden ayrıntılı ByLock tespit ve değerlendirme raporu yeniden istenilmesi, ayrıca Bank ...’da talimat sonrası katılım hesabı açıp hurda altın alımı yaptığı ve örgütle iltisaklı Denge Eğitim derneğine üye olduğu ve bozma sonrası istinaf aşamasında yurt dışına kaçmaya çalışırken yakalandığı anlaşılan sanığın, bylock tespit ve değerlendirme tutanağının temin edilememesi halinde teknik olarak bu programı kullandığının tespiti açısından HIS (CGNAT) ve HTS kayıtları üzerinde bilirkişi incelemesi yaptırılması, yine UYAP bilgi havuzunda araştırma yapılarak sanık hakkında herhangi bir ifade yahut beyan bulunup bulunmadığının araştırılması, varsa onaylı örneklerinin dosya içerisine getirtilmesi, gerekirse de ifade yahut beyan sahiplerinin duruşmada tanık olarak dinlenmelerinin sağlanması; özellikle 13.08.2019 tarihli tutanakta sanığın “mahrem imam” olarak ifade edilmesi karşısında, bu hususa ilişkin tespitin neye göre yapıldığının ilgili kolluk biriminden sorulması, tüm bu delillerin CMK’nın 217. maddesi uyarınca duruşmada sanık ve müdafine okunup diyecekleri sorulduktan sonra sanığın hukuki durumunun takdir ve tayini gerekirken yetersiz belgelere dayanarak eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, bölge adliye mahkemesi Cumhuriyet savcısının temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Sakarya 2. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.05.2022 tarihinde oybirliğiyle karar verildi.
