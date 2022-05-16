@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14409 E. , 2022/5112 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık, bilişim sistemindeki verileri bozma, yok etme, değiştirme veya erişilmez kılma suçlarından sanık ... hakkında yapılan yargılama sırasında; Aydın 1. Ağır Ceza Mahkemesiyle Mersin 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Aydın 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 10. Ağır Ceza Mahkemesinin 16/07/2021 gün ve 2021/271 E. 2021/270 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/05/2022 tarihinde oy birliğiyle karar verildi.
