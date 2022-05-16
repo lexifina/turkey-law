@@ -1,0 +1,16 @@
+10. Ceza Dairesi 2020/21642 E. , 2022/6238 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Mahkûmiyet; İstanbul Anadolu 3. Ağır Ceza Mahkemesi 19.12.2019 - 2019/305 esas ve 2019/609 karar
+2- İstinaf başvurusunun esastan reddi; İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesinin 18.09.2020 - 2020/460 esas ve 2020/2091 sayılı kararı
+Bölge Adliye Mahkemesince verilen hüküm sanık müdafii tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteğinin 08/03/2018 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7079 sayılı Kanun'un 94. maddesi ile 5271 sayılı CMK'nın 299/1-1. cümlesine getirilen değişiklik uyarınca takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanık müdafiinin temyiz dilekçesinde belirttiği kararın usul ve yasaya aykırı olduğuna, delillerin mahkûmiyet için yeterli olmadığına dair temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Dosyada mevcut mahkemece yapılan keşif sonucu hazırlanan bilirkişi raporuna göre sanığın yakalandığı yerin ... Sokak üzerinde bulunan Aile Sağlığı Merkezine 158 metre mesafede olduğundan bahisle TCK’nın 188/4-b fıkrası uyarınca sanığın cezasında artırım yapılmış ise de; sanık ile hakkında kullanmak için uyuşturucu madde bulundurma suçundan işlem yapılan tanık arasındaki uyuşturucu madde alışverişinin yapıldığı yere ilişkin bir tespitin yapılmadığı gözetilerek bu hususta alışverişin yapıldığı yere ilişkin yeni bir keşif icra edilip sonucuna göre sanık hakkında TCK’nın 188/4 -b maddesinin uygulanma şartlarının belirlenmesi gerektiği gözetilmeden eksik araştırma ile hüküm kurulması,
+2- TCK'nın 53. maddesinin uygulanması açısından, hükümden sonra yürürlüğe giren 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde olup, İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesinin kararı hukuka aykırı bulunduğundan, 5271 sayılı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, tutuklama şartlarında değişiklik bulunmaması ve tutuklu kalınan süre göz önüne alınarak sanık hakkındaki tahliye talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın İstanbul Anadolu 3. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 16/05/2022 tarihinde oy birliği ile karar verildi.
