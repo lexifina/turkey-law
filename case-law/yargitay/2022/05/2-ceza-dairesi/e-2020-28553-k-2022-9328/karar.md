@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2020/28553 E. , 2022/9328 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kaybolmuş veya hata sonucu ele geçen eşya üzerinde tasarruf
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanık hakkında kaybolmuş veya hata sonucu ele geçen eşya üzerinde tasarruf suçundan kurulan mahkumiyet hükmüne yönelik katılanın temyiz isteminin incelenmesinde;
+Yoklukta verilip, 22/02/2016 tarihinde usulüne uygun şekilde tebliğ edilen kararı 1412 sayılı CMUK'nın 310. maddesinde öngörülen yasal bir haftalık süreden sonra 02/03/2016 tarihinde temyiz eden katılanın temyiz isteminin aynı Kanun'un 317. maddesi gereğince istem gibi REDDİNE,
+2-Sanık hakkında kaybolmuş veya hata sonucu ele geçen eşya üzerinde tasarruf suçundan kurulan mahkumiyet hükmüne yönelik sanığın temyiz isteminin incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının 15/04/2020 gün ve 31100 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-TCK'nın 160/1. maddesinde düzenlenen ve suç tarihi itibari ile de uzlaşmaya tabi olan sanığın üzerine atılı kaybolmuş veya hata sonucu ele geçmiş eşya üzerinde tasarruf suçu ile ilgili olarak soruşturma ve kovuşturma aşamalarında taraflara uzlaşma teklif edilmediği anlaşılmakla; 5271 sayılı CMK'nın 253 ve 254. maddeleri uyarınca taraflara uzlaşma teklif edilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerektiğinin gözetilmemesi,
+2-24.10.2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 17.10.2019 tarihli ve 7188 sayılı Kanun’un 24. maddesiyle değişik CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK'ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14.01.2021 tarihli ve 2020/81 E., 2021/4 K. sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK'nın 251/1. maddesi kapsamına giren suç yönünden; Anayasa’nın 38. maddesiyle 5237 sayılı TCK'nın 7 ve CMK'nın 251. maddeleri gereğince yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, 16/05/2022 gününde oy birliğiyle karar verildi.
