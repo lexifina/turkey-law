@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15640 E. , 2022/5126 K.
+
+"İçtihat Metni"Sesli, yazılı veya görüntülü bir ileti ile hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Samsun 11. Asliye Ceza Mahkemesiyle Konya 15. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 15. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun 11. Asliye Ceza Mahkemesinin 15/10/2021 gün ve 2021/1174 E. 2021/1352 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/05/2022 tarihinde oy birliğiyle karar verildi.
