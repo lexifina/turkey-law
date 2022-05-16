@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/15489 E. , 2022/5055 K.
+
+"İçtihat Metni"Cumhurbaşkanına hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 14. Asliye Ceza Mahkemesiyle ... 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Tebliğnamede yer alan karar tarihi ile esas ve karar numaralarından ... 6. Asliye Ceza Mahkemesinin kararının kaldırılmasının talep edildiğinin anlaşıldığı gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, Adana 14. Asliye Ceza Mahkemesi kararındaki gerekçeye ve CMK'nin 18/2 hükmüne göre, yerinde görülmeyen ... 6. Asliye Ceza Mahkemesinin 23/09/2021 gün ve 2021/349 E. 2021/494 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/05/2022 tarihinde oy birliğiyle karar verildi.
