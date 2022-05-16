@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14412 E. , 2022/5113 K.
+
+"İçtihat Metni"Hakaret, tehdit suçlarından sanık ... hakkında yapılan yargılama sırasında; Çeşme 3. Asliye Ceza Mahkemesiyle Edirne 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Çeşme 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Edirne 8. Asliye Ceza Mahkemesinin 04/03/2021 gün ve 2021/75 E. 2021/130 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/05/2022 tarihinde oy birliğiyle karar verildi.
