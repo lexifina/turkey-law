@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16153 E. , 2022/5099 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Siirt 1. Ağır Ceza Mahkemesiyle Seydişehir Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Siirt 1. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan Seydişehir Ağır Ceza Mahkemesince verilen yetkisizlik kararı ile dosyanın Tavşanlı Nöbetçi Ağır Ceza Mahkemesi yerine Dairemize gönderildiği, Tavşanlı Nöbetçi Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C. Başsavcılığına TEVDİNE 16/05/2022 tarihinde oy birliğiyle karar verildi.
