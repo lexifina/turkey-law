@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15060 E. , 2022/5115 K.
+
+"İçtihat Metni"Sahte banka veya kredi kartı kullanmak suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Kütahya 1. Asliye Ceza Mahkemesiyle Gaziosmanpaşa 20. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kütahya 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziosmanpaşa 20. Asliye Ceza Mahkemesinin 12/01/2021 gün ve 2020/688 E. 2021/16 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/05/2022 tarihinde oy birliğiyle karar verildi.
