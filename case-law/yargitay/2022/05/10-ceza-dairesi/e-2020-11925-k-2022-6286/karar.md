@@ -1,0 +1,18 @@
+10. Ceza Dairesi 2020/11925 E. , 2022/6286 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : a) Mahkumiyet: Konya 5. Ağır Ceza Mahkemesi 17/01/2019 - 2018/567 esas ve 2019/16 karar
+b) İstinaf başvurusunun esastan reddi
+Bölge Adliye Mahkemesince verilen hükümler sanık ..., sanıklar müdafileri ve Cumhuriyet savcısı tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A- Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan verilen istinaf başvurusunun esastan reddine ilişkin hükme yönelik temyiz isteğinin incelenmesi:
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan hükümlülüğünün “kullanmak için uyuşturucu madde bulundurma” suçuna ilişkin olduğu, 6545 sayılı Kanunla getirilen TCK'nın 191. maddesindeki değişiklikler ile koşullarının oluşması durumunda, "hükmün açıklanmasının geri bırakılması" ve “davanın düşmesi” seçeneklerine de yer verilmesi nedeniyle, tekerrüre esas alınan ilamla ilgili olarak yasal değişiklik sonrası bir uyarlama işlemi yapılıp yapılmadığının araştırılması, yapılmamışsa uyarlama yargılaması yapıldıktan sonra sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun infaz aşamasında gözetilmesi mümkün görülmüştür.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ve müdafiinin dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Sanık hakkında uyuşturucu madde ticareti yapma suçundan ilk derece mahkemesince kurulan mahkumiyet hükmüne ilişkin istinaf başvurusunun esastan reddine dair Konya Bölge Adliye Mahkemesi 3. Ceza Dairesi’nin kararı hukuka uygun bulunduğundan, sanık ve müdafiinin yerinde görülmeyen temyiz isteğinin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE,
+B- Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan verilen istinaf başvurusunun esastan reddine ilişkin hükme yönelik temyiz isteğinin incelenmesi:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+UYAP üzerinden yapılan incelemede sanık hakkında Konya 3. Ağır Ceza Mahkemesinin 2019/180 esas sayılı dosyasında derdest uyuşturucu madde ticareti yapma suçundan 13/06/2018 suç, 28/03/2019 iddianame tarihli başka bir davanın da bulunduğu anlaşıldığından, bu davaların birleştirilerek olaylar arasında geçen süre, aralarında irtibat olup olmadığı ve olaylar arasında fiili kesinti oluşup oluşmadığı hususları dikkate alınmak suretiyle ayrı ayrı iddianamelere konu her bir eylemin müstakil suç niteliğinde olup olmadığının ya da sanık hakkında TCK'nın 43. maddesinde yer alan zincirleme suç hükümlerinin uygulanıp uygulanmayacağının Yargıtay Ceza Genel Kurulunun 28/04/2015 tarihli 2014/462 esas, 2015/135 ve 2014/848 esas, 2015/136 sayılı kararı da göz önünde bulundurularak tartışılması ve sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik CMK'nın 304/1. maddesi uyarınca dosyanın Konya 5. Ağır Ceza Mahkemesine, kararın bir örneğinin Konya Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine 16.05.2022 tarihinde oy birliği ile karar verildi.
