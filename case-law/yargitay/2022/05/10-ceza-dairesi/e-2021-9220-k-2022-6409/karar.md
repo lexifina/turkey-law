@@ -1,0 +1,9 @@
+10. Ceza Dairesi 2021/9220 E. , 2022/6409 K.
+
+"İçtihat Metni"
+
+Mahkeme : ALANYA 1. Asliye Ceza Mahkemesi
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Suçun işlendiği 31.12.2007 tarihinden inceleme tarihine kadar, 5237 sayılı TCK'nın 66. maddesinin 1. fıkrasının (e) bendi ve 67. maddesinin 4. fıkrasında öngörülen 12 yıllık uzatmalı dava zamanaşımı süresinin dolduğu anlaşıldığından, diğer yönleri incelenmeksizin, hükümlerin BOZULMASINA; 5320 sayılı Kanun'un 8/1 ve 1412 sayılı CMUK’un 322. maddelerinin verdiği yetkiye dayanılarak, 5271 sayılı CMK'nın 223. maddesinin 8. fıkrası gereğince sanıklar hakkındaki kamu davalarının zamanaşımı nedeniyle DÜŞMESİNE, 17.05.2022 tarihinde oy birliği ile karar verildi.
