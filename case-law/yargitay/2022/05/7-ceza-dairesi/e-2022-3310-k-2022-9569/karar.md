@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2022/3310 E. , 2022/9569 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Mahkemece 23.03.2021 tarihinde Yargıtay(Kapatılan) 19. Ceza Dairesinin 08.10.2020 tarihli 2019/14011 Esas, 2020/12564 Karar sayılı ilamına uyulmasına karar verildiği halde, sanığa 5271 sayılı CMK'nun 226. maddesi uyarınca ek savunma hakkı tanınmadan 6545 sayılı Kanun ile değişik 5607 sayılı Kanunun 3/18.maddesi yollaması ile 3/5, 3/10. maddeleri uyarınca mahkumiyetine karar verilmesi,
+Kabule göre de;
+1-Suç tarihinde yürürlükte olan 5607 sayılı Yasanın 5/2. fıkrasının "Yedinci fıkrası hariç, 3 üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek, soruşturma evresi sona erinceye kadar suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hâzinesine ödediği takdirde, hakkında, bu kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında indirilir. Bu fıkra hükmü, mükerrirler hakkında veya suçun bir örgütün faaliyeti çerçevesinde işlenmesi halinde uygulanmaz" hükmünü içerdiği, 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında da etkin pişmanlık uygulamasının olanaklı hale geldiği ve 5607 sayılı Yasanın 5/2-son cümlesi kapsamında "Soruşturma evresinde ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır" düzenlemesinin getirildiği cihetle, soruşturma aşamasında kendisine etkin pişmanlık hususunda ihtarat yapılmayan sanık hakkında, talimat mahkemesince suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine ödediği takdirde cezada yapılacak indirimin "1/2" olacağının bildirilmesi gerekirken, 1/3 oranında indirim yapılacağı belirtilmesi suretiyle sanığın yanıltıldığı gözetilerek, sanık hakkında ödeme yapmadığından bahisle etkin pişmanlık hükmünün uygulanmaması,
+2-Sanık hakkında takdiri indirim uygulama maddesinin 5237 sayılı TCK'nun 62/1.maddesi yerine TCK'nun 62.maddesinin yazılması suretiyle CMK'nun 232/6. maddesine aykırı davranılması,
+3-Sanığa hapis cezası verildiği halde TCK’nun 53. maddesinde yer alan hak yoksunluklarına hükmedilmesi gerektiğinin gözetilmemesi,
+4-Yargıtay bozma ilamına uyulmasına karar verildiği halde, bozmaya aykırı hüküm tesisi
+Bozmayı gerektirmiş, sanık ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 17/05/2022 tarihinde oy birliğiyle karar verildi.
