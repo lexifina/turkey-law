@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2021/3861 E. , 2022/3506 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+MAHKEMESİ : Antalya 8. Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 13/06/2018 tarihinde verilen dilekçeyle elatmanın önlenmesi ve ecrimisil talep edilmesi üzerine yapılan duruşma sonunda; elatmanın önlenmesi talebi konusuz kaldığından karar verilmesine yer olmadığına ve ecrimisil talebinin kısmen kabulüne dair verilen 17/07/2019 tarihli hükmün istinaf yoluyla incelenmesi davalı vekili tarafından talep edilmiştir. Antalya Bölge Adliye Mahkemesi 1. Hukuk Dairesince istinaf talebinin kısmen kabulüne, HMK'nin 353/1-b-2. maddesi uyarınca ilk derece mahkemesi kararının kaldırılmasına, elatmanın önlenmesi talebi konusuz kaldığından bu hususta hüküm verilmesine yer olmadığına, ecrimisil talebinin kısmen kabulüne dair verilen kararın taraf vekillerince temyiz edilmesi üzerine süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten sonra dosya ve içeriğindeki tüm kağıtlar incelenerek gereği düşünüldü.
+KARAR
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 17/05/2022 tarihinde oy birliğiyle karar verildi.
