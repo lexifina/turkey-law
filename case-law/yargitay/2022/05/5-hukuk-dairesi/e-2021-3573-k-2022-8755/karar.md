@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2021/3573 E. , 2022/8755 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Sakarya Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+
+Taraflar arasındaki görülen davanın yapılan yargılaması sonucunda: ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtay'ca incelenmesi taraf vekillerince istenilmiş, davalılar vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen17/05/2022 günü temyiz eden taraf vekillerinin yüzlerine karşı duruşmaya başlanarak gelen vekillerin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+
+Dava, tapu kaydının mahkeme kararıyla iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun Sakarya Bölge Adliye Mahkemesi 3. Hukuk Dairesi'nce HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine dair hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.
+Dosya içindeki bilgi ve belgelere, kararın dayandığı gerekçelere göre; ... parsel sayılı, 25300 m² yüzölçümlü ve 1653 (yeni 153 ada, 488) parsel sayılı 19.480 m² yüzölçümlü tarla vasıflı taşınmazların toprak dağıtımı sebebiyle 14/09/1968 tarihinde davacıların miras bırakanı ... adına tescil edildiği, Gebze 3. Asliye Hukuk Mahkemesi'nin 2006/512 E. -2007/443 K. ve 2006/514 E. -2007/444 K. sayılı dosyalarında Orman İdaresi tarafından karşı dava olarak açılan tapu iptal ve tescil davası sonucunda taşınmazların tapu kayıtlarının iptali ile orman vasfı ile Hazine adına tesciline karar verildiği, kararın temyiz incelemesinden geçerek 16.10.2008 ve 18.09.2008 tarihlerinde kesinleştiği, eldeki davanın 02.05.2018 tarihinde 10 yıllık zamanaşımı süresi içerisinde açıldığı anlaşılmaktadır.
+Arsa niteliğindeki dava konusu taşınmazlara emsal incelemesi yapılarak değer biçilmesine ve taşınmazın gerçek bedelinin TMK'nın 1007. maddesi gereğince davalı Hazine'den tahsiline ilişkin ilk derece mahkemesince verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, davacılardan peşin alınan temyiz harcının Hazine'ye irad kaydedilmesine, 17/05/2022 gününde oybirliğiyle karar verildi.
