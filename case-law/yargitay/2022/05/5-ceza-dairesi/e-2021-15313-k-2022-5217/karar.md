@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15313 E. , 2022/5217 K.
+
+"İçtihat Metni"Bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan sanık Latif Lafcı ve diğer sanıklar hakkında yapılan yargılama sırasında; ... 49. Asliye Ceza Mahkemesiyle Erzurum 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 49. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erzurum 5. Asliye Ceza Mahkemesinin 07/10/2021 gün ve 2021/745 E. 2021/665 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 17/05/2022 tarihinde oy birliğiyle karar verildi.
