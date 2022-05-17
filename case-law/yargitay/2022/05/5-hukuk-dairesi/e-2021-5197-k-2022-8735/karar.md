@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2021/5197 E. , 2022/8735 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 36. Hukuk Dairesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün duruşmalı olarak Yargıtay’ca incelenmesi davalı vekilince istenilmiş olmakla, duruşma için belirlenen 17/05/2022 günü aleyhine temyiz olunan davacı vekilinin yüzüne karşı, usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davalı vekilinin yokluğunda duruşmaya başlanarak gelen vekilin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+Dava dilekçesinde, davalı tarafın ağaç dikmek ve kamera sistemi yerleştirmek sureti ile yaptığı haksız müdahalesinin önlenmesi ve eski hale getirilmesine karar verilmesi istenilmiştir.
+Mahkemece davanın kabulüne karar verilmiş, hükmün davalı tarafça istinaf edilmesi üzerine de İstanbul Bölge Adliye Mahkemesi 36. Hukuk Dairesi 2018/3190 Esas-2021 /322 Karar sayılı ilamı ile davalı tarafın istinaf başvurusunun esastan reddine karar vermiştir. Hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere ve HMK'nın 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp 634 sayılı Kat Mülkiyeti Kanunu'nun 19. maddesinin 1. fıkrasında yer alan kat maliklerinin anataşınmazın bakımı ve mimari durumu ile güzelliğini ve sağlamlığını titizlikle korumaya mecbur olduklarına ilişkin hükmü ile 2. fıkrasındaki, kat maliklerinden birinin, bütün kat maliklerinin beşte dördünün yazılı rızası olmadıkça anataşınmazın ortak yerlerinde inşaat, onarım, tesis ve değişiklik yaptıramayacağına dair hükmüne uygun karar da verilmiş olup verilen kararda bir isabetsizlik görülmemiştir.
+Bu nedenle yerinde olmayan bütün temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün HMK'nın 370/1. maddesi gereğince ONANMASINA, davalıdan peşin alınan temyiz harcının Hazine'ye irad kaydedilmesine, aleyhine temyiz olunan davacı taraf yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 3.815,00-TL vekalet ücretinin karşı tarafa yükletilmesine, 17/05/2022 gününde oybirliğiyle karar verildi.
