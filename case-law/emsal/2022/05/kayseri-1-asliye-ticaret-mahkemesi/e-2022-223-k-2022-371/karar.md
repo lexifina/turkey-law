@@ -1,0 +1,36 @@
+T.C. KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ
+T.C.
+KAYSERİ
+1. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA GEREKÇELİ KARAR
+
+ESAS NO : ...
+KARAR NO : ...
+HAKİM : ...
+KATİP : ...
+DAVACI : ...
+VEKİLİ : Av. ...
+DAVALI : HASIMSIZ
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : ...
+KARAR TARİHİ : ...
+KARAR YAZIM TARİHİ : 17/05/2022
+Mahkememize açılan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan yargılaması sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA : Davacı vekili dava dilekçesinde özetle; ... Bankası A.Ş. ... - ... Şubesi'ne ait, keşidecisi ... Metal Sanayi ve Ticaret Limited Şirketi olan, ... seri numaralı, ... keşide tarihli, 7.000,00-TL bedelli çekin zayi nedeniyle iptaline karar verilmesini dava ve talep etmiştir.
+Dava, kıymetli evrak iptali davasıdır.
+Davacı vekili ... tarihli dilekçesi ile iptalini talep ettikleri çekin müvekkili tarafından bulunduğunu bu nedenle davadan feragat ettiklerini bildirmiştir.
+Davacı vekilinin vekaletnamesinde davadan feragat etmeye yetkisinin bulunduğu görüldü.
+Kesin hüküm gibi hukuki sonuç doğuran, HMK'nun 307-312. maddelerinde düzenlenen davacının feragati nedeni ile davanın reddine karar vermek gerekmiş ve aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M : Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın, HMK'nun 307-312. maddeleri uyarınca feragat nedeniyle REDDİNE,
+2-Harç alındığından yeterli görülmekle yeniden alınmasına yer olmadğına,
+3-Davacı tarafın yaptığı yargılama giderlerinin üzerinde bırakılmasına,
+4-Davanın mahiyeti itibari ile vekalet ücreti takdirine yer olmadığına,
+5-Davacı tarafça yatırılan gider avansının kullanılmayan kısmının karar kesinleştiğinde ve talep halinde yatıran davacıya iadesine,
+6-Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşlerinin Yürütülmesine Dair Yönetmeliğin 203.maddesi uyarınca dosyanın tarih ve işlem sırasına düzenlenip dizi listesine bağlanmasına, Yazı İşleri Müdürü tarafından kontrolü yapıldıktan sonra İstinafa gönderilmesine veya arşive kaldırılmasına,
+Dair, tarafların yokluğunda gerekçeli kararın taraflara tebliğinden itibaren iki haftalık süre içerisinde Kayseri Bölge Adliye Mahkemesi'nde istinaf yasa yolu açık olmak üzere karar verildi. ...
+
+Katip ...
+
+Hakim ...
