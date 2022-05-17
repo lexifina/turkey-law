@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2022/2569 E. , 2022/7421 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN;
+MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık ... ve müdafiinin temyiz istemlerinin kararın usul ve yasaya aykırı olduğu, suç vasfına ve lehe hükümlerin uygulanmasına ilişkin olduğu belirlenerek yapılan incelemede;
+Oluş ve dosya içeriğine göre; sanık ...'in, annesi olan mağdur ...'ten müşterek konutlarında olay günü uyuşturucu madde satın almak için para istediği, müştekinin parasının olmadığını söylemesi üzerine sanığın müştekiye hitaben “ vermezsen verme orospu top seni öldüreceğim, senden anne mi olur sen anne değilsin “ diyerek sinkaflı küfürler ederek hakaret ve tehdit edip ayrıca attığı çakmak ile mağduru basit tıbbi müdehale ile ile giderilir şekilde yaralanmasına sebebiyet veren sanığın eyleminin paraya almaya yönelik olmadığı, annesinin para vermemesi üzerine duyduğu kızgınlık ile atılı eylemleri işlediği anlaşılmakla eyleminin 5237 sayılı yasanın TCK’nın 86/2. 86/3. ve 106/1.1. cümle maddelerinde düzenlenen nitelikli yaralama ve tehdit suçlarını oluşturduğu gözetilmeden, vasıflandırmada yanılgıya düşülerek yağmaya teşebbüs suçundan hüküm kurulması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, sanığın tutuklulukta geçirdiği süre göz önüne alınarak bihakkın TAHLİYESİNE başka suçtan hükümlü veya tutuklu değillerse derhal salıverilmesi için ... Cumhuriyet Başsavcılığı'na yazı yazılmasına, 5271 sayılı CMK'nın 304/2. maddesi uyarına yeniden incelenmek ve hüküm verilmek üzere dosyanın ... 12. Ağır Ceza Mahkemesi'ne bir örneğinin ise ... Bölge Adliye Mahkemesine 8. Ceza Dairesine gönderilmesine, 17.05.2022 tarihinde oybirliği ile karar verildi.
