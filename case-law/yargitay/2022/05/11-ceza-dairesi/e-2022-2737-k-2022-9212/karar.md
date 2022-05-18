@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2022/2737 E. , 2022/9212 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında dolandırıcılık
+HÜKÜM : Beraat
+
+Sanıklar hakkında özel belgede sahtecilik suçundan verilen düşme hükümleri ile tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında dolandırıcılık suçundan verilen beraat hükümlerine ilişkin İstanbul 12. Ağır Ceza Mahkemesinin 29.04.2021 tarih, 2021/27 Esas ve 2021/190 Karar sayılı ilamının Cumhuriyet savcısı, katılanlar ... ve ... vekili ile sanık ... müdafisi tarafından temyiz edilmesi üzerine, Dairemizin 23/03/2022 tarih, 2021/40361 Esas ve 2022/4965 Karar sayılı "Onama" kararına karşı Yargıtay Cumhuriyet Başsavcılığının 22.04.2022 tarih ve 2021/81952 sayılı itiraz yazısı ile sanıklar hakkında tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında dolandırıcılık suçundan verilen beraat hükümlerine ilişkin olarak sanıklar aleyhine itiraz kanun yoluna başvurulması üzerine Dairemize gönderilen dava dosyası ve ekleri yeniden incelenerek gereği görüşüldü:
+Dairemizin 23.03.2022 tarih, 2021/40361 Esas ve 2022/4965 Karar sayılı kararındaki gerekçeye göre Yargıtay Cumhuriyet Başsavcılığının vaki itirazı yerinde görülmediğinden KARARIN DÜZELTİLMESİNE YER OLMADIĞINA, 6352 sayılı Kanun ile değişik 5271 sayılı CMK'nin 308/3. maddesi uyarınca itiraz konusunda karar verilmek üzere dosyanın Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.05.2022 tarihinde oy birliğiyle karar verildi.
