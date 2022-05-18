@@ -1,0 +1,16 @@
+6. Ceza Dairesi 2021/20503 E. , 2022/7549 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜMLER : İstinaf başvurusunun esastan reddi, temyiz talebinin reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hükmedilen cezanın tür ve süresi itibarıyla koşulları bulunmadığından sanıklar ... ve ... müdafiinin duruşmalı inceleme istemi 5271 sayılı CMK'nun 299. maddesi uyarınca yerinde görülmeyerek yapılan incelemede;
+I-Sanık ... hakkında 05.10.2018 tarihli ek karara yönelik temyiz itirazının incelenmesinde;
+07.06.2018 tarihinde usulüne uygun olarak tebliğ edilen hükmü, 5271 sayılı CMK'nın 291. maddesinde belirtilen on beş günlük yasal süreden sonra temyiz eden sanık müdafiinin temyiz isteminin Bölge Adliye Mahkemesince reddine ilişkin 05.10.2018 tarihli ek kararın usul ve yasaya uygun olduğu anlaşıldığından, ek karara yönelik temyiz isteminin 5271 sayılı CMK’nın 298. maddesi gereğince REDDİ ile hükmün ONANMASINA,
+II-Sanıklar ..., ..., ... hakkında nitelikli yağma suçundan kurulan hükümlere yönelik temyiz itirazlarının incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanıklar ... ve ... müdafii ile sanık ... müdafiinin temyiz dilekçelerinde ileri sürdükleri sebeplere yönelik incelemede,
+Mağdur ...’a yönelik yağma suçunu silahla, birden fazla kişiyle birlikte, gece vakti ve işyerinde işlediği anlaşılan sanıklar hakkında; 5237 sayılı Yasanın 149. maddesinin 1. fıkrasının (a) (c) bendlerinin yanı sıra (d), (h) bendleri ile de uygulama yapılması gerektiğinin düşünülmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamış; 15.04.2020 gün ve 31100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile 5237 sayılı TCK'nın 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Oluş ve dosya içeriğine göre, sanıklar haklarında nitelikli yağma suçundan kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.
+Ayrıca dosyada CMK'nın 289. maddesinde sayılan hukuka kesin aykırılık hâllerinin herhangi birinin varlığı da tespit edilememiştir.
+Yapılan yargılamaya, dosya içeriğine göre, sanık hakkında nitelikli yağma suçundan kurulan hükümlerde ileri sürülen temyiz sebebi yönünden bir isabetsizlik bulunmadığı anlaşılmakla, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, sanıklar ... ve ... müdafii ile sanık ... müdafiinin yerinde görülmeyen TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKÜMLERİN ONANMASINA, CMK’nın 304/1. maddesi uyarınca dosyanın ... 1. Ağır Ceza Mahkemesi’ne, kararımızın bir örneğinin de ... Bölge Adliye Mahkemesi 8. Ceza Dairesi'ne gönderilmesine, 18.05.2022 gününde oy birliğiyle karar verildi.
