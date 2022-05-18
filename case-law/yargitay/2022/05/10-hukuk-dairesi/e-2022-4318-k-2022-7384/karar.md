@@ -1,0 +1,28 @@
+10. Hukuk Dairesi 2022/4318 E. , 2022/7384 K.
+
+"İçtihat Metni"Mahkemesi : Adana Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+No : 2022/74-2022/182
+İlk Derece
+Mahkemesi : Hatay İş Mahkemesi (Müstemir Yetkili)
+
+Dava, Bağ-Kur sigortalılık başlangıcının tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın reddine dair verilen karara karşı davacı vekili tarafından istinaf yoluna başvurulması üzerine, Adana Bölge Adliye Mahkemesi 12. Hukuk Dairesince istinaf isteminin reddine karar verilmiştir.
+Adana Bölge Adliye Mahkemesi 12. Hukuk Dairesince verilen kararın temyizen incelenmesi davacı vekili tarafından istenmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+I-İSTEM:
+Davacı vekili, müvekkilinin, sigorta başlangıç tarihinin vergi kaydı başlangıç tarihi olan 15.07.1994 tarihinden itibaren olduğunun tespitini talep etmiştir.
+II-CEVAP:
+Davalı vekili, davacının iddialarının gerçeği yansıtmadığını ve talebinin yasal olarak mümkün olmadığını beyan ederek davanın reddini talep etmiştir.
+III-MAHKEME KARARI:
+İlk derece mahkemesince davanın reddine karar verilmiştir.
+B-BÖLGE ADLİYE MAHKEMESİ KARARI
+Mahkeme hükmü yerinde görülerek istinaf isteminin reddine karar verilmiştir.
+IV-TEMYİZ KANUN YOLUNA BAŞVURU VE NEDENLERİ:
+Davacı vekili, eksik inceleme ve yanlış değerlendirme yapıldığını belirterek, kararın bozulmasını talep etmiştir.
+V-İLGİLİ HUKUK KURALLARI VE İNCELEME:
+11.09.2014 tarihli Mükerrer Resmi Gazetede yayımlanarak yürürlüğe giren 6552 sayılı Kanunun 64'üncü maddesi ile 5521 sayılı Kanunun 7'inci maddesinin üçüncü fıkra olarak “31/5/2006 tarihli ve 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ile diğer sosyal güvenlik mevzuatından kaynaklanan uyuşmazlıklarda, hizmet akdine tabi çalışmaları nedeniyle zorunlu sigortalılık sürelerinin tespiti talepleri hariç olmak üzere, dava açılmadan önce Sosyal Güvenlik Kurumuna müracaat edilmesi zorunludur. Diğer kanunlarda öngörülen süreler saklı kalmak kaydıyla yapılan müracaata altmış gün içinde Kurumca cevap verilmezse talep reddedilmiş sayılır. Kuruma karşı dava açılabilmesi için taleplerin reddedilmesi veya reddedilmiş sayılması şarttır. Kuruma başvuruda geçirilecek süre zamanaşımı ve hak düşürücü sürelerin hesaplanmasında dikkate alınmaz.” eklenen hüküm 7036 sayılı Yasanın 4/1. maddesinde de aynen zikredilmiştir.
+Dava şartları, mahkemenin davanın esası hakkında yargılamanın devamı için gerekli olan şartlardır. Diğer bir anlatımla; dava şartları, dava açılabilmesi için değil mahkemenin davanın esasına girebilmesi için aranan kamu düzeni ile ilgili zorunlu koşullardır.
+HMK.’nun 115/2. maddesindeki kurala göre, “Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için kesin süre verir. Bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddeder”. Düzenleme gereğince, eksik olan bir dava şartı, belirli bir süre verilerek giderilebilecek ise hâkim tarafından eksikliğin giderilmesi için kesin süre verilmesi gerekir. Bu süre içinde dava şartı eksikliği tamamlanmaz ise dava, dava şartı yokluğu sebebiyle usulden reddedilmelidir.
+Eldeki davanın 22.02.2021 tarihinde açıldığı anlaşılmakla, yukarıda belirtilen açıklamalar ışığında, 11.09.2014 tarihinde yürürlüğe giren 6552 sayılı Kanunun 64. maddesi ile 5521 sayılı Kanunun 7. maddesine 3. fıkra olarak eklenen düzenleme gereği, dava açılmadan önce Sosyal Güvenlik Kurumuna müracaatın olması ve Kurumca müracaata konu istemin zımnen ya da açıkça reddedilmesi gerektiği dava şartı olarak düzenlenmiş olup, davacı tarafından 5521 sayılı Kanunun 7/3 maddesine uygun bir şekilde, davaya konu istem hakkında, Sosyal Güvenlik Kurumuna müracaat ve Kurum tarafından bu müracaata konu istemin reddine ilişkin bir işlem veya eylem bulunmadığı görülmekle, mahkemece, 6552 sayılı Kanunun 29'üncü maddesi ile 3201 sayılı Kanunun 5. maddesinin son fıkrasına eklenen değişiklik dikkate alınarak, davacı tarafa 6100 sayılı HMK.'nun 115/2. maddesi uyarınca, 6552 sayılı Kanunun 64. maddesi ile 5521 sayılı Kanunun 7. maddesine üçüncü fıkra olarak eklenen düzenleme doğrultusunda, davaya konu istemi hakkında Sosyal Güvenlik Kurumuna müracaat etmesi ve bu müracaat hakkında anılan yasal düzenleme uyarınca Kurumun red iradesini gösterir işlem veya eyleminin olduğunun belgelenmesi için kesin süre ihtaratlı önel verilmeli, bu süre içerisinde dava şartı eksikliğinin tamamlanmaması halinde, dava, dava şartı yokluğu sebebiyle usulden reddedilmeli, Kuruma müracaat ve müracaatın reddine dair Kurum işlem veya eylemine ilişkin dava şartının tamamlanması halinde ise davanın esasına girilerek, varılacak sonuca göre karar verilmelidir.
+Mahkemenin, yukarıda belirtilen eksik incelemeye dayalı olarak, davanın esasına girerek, yazılı şekilde hüküm kurması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve Adana Bölge Adliye Mahkemesi 12. Hukuk Dairesinin istinaf başvurusunun esastan reddine ilişkin kararı kaldırılarak İlk Derece Mahkemesince verilen hüküm bozulmalıdır.
+SONUÇ: Adana Bölge Adliye Mahkemesi 12. Hukuk Dairesi kararının HMK'nın 373/1. maddesi gereğince kaldırılarak temyiz edilen ilk derece mahkemesi hükmünün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde ilgilisine iadesine, dosyanın kararı veren İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 18.05.2022 gününde oybirliğiyle karar verildi.
