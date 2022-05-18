@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+13. HUKUK DAİRESİ
+DOSYA NO: 2022/879 Esas
+KARAR NO: 2022/761 Karar
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 10. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 09/11/2021
+NUMARASI: 2018/670 Esas 2021/874 Karar
+DAVANIN KONUSU: İtirazın İptali
+KARAR TARİHİ: 18/05/2022
+İlk derece mahkemesi kararına karşı, davacı tarafından istinaf kanun yoluna başvurulduğu ve davalı vekili tarafından da istinafa cevap dilekçesi ile birlikte katılma yolu ile istinaf kanun yoluna başvurulduğu anlaşılmış olmakla; HMK 352 madde uyarınca dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ: Davalılar vekili 14/04/2022 tarihli istinafa cevap dilekçesi ile; ilk derece mahkemesi kararının bozulmasına ve davanın reddine karar verilmesini talep etmiştir. Davalıların talebi istinaf talebi olup; HMK'nın 348/1 maddesinin yollamasıyla HMK 344. ve 347. maddeleri uyarınca harç ve giderlerin yatırılması ve karşı tarafa tebliği gerekmektedir. 1-6100 sayılı HMK' nun 344. maddesi " İstinaf dilekçesi verilirken, istinaf kanun yoluna başvuru harcı ve tebliğ giderleri de dahil olmak üzere tüm giderler ödenir. Bunların hiç ödenmediği veya eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren mahkeme tarafından verilecek bir haftalık kesin süre içinde tamamlanması, aksi halde başvurudan vazgeçmiş sayılacağı hususu başvurana yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme başvurunun yapılmamış sayılmasına karar verir. " hükmünü içermektedir. HMK' nın 344. maddesindeki düzenlemeler dikkate alındığında istinaf incelemesinin yapılabilmesi için istinaf talebine ilişkin harç ve gider avansının ilk derece mahkemesi tarafından tamamlatılması zorunludur. Bu nedenlerle; HMK' nın 344. maddesi gereğince davalılar tarafından yatırılmayan 220,70.TL istinaf kanun yoluna başvurma harcı, 4.189,23.TL istinaf karar harcının tamamlanması için, katılma yolu ile istinaf talebinde bulunan davalılar vekiline kesin süreli tebligat yapılması, 2-6100 Sayılı HMK'nın 347/1.maddesi "İstinaf dilekçesi kararı veren mahkemece karşı tarafa tebliğ olunur" hükmünü içermektedir. HMK'nın 347/1.maddesindeki düzenleme dikkate alındığında katılma yoluyla istinaf dilekçesinin karşı tarafa tebliği zorunludur. UYAP sistemi ve istinafa konu dosya içerisinde davalılar vekili tarafından sunulan katılma yoluyla istinaf dilekçesinin davacıya tebliğ edildiğine ilişkin herhangi bir belge bulunmadığı anlaşıldığından, davalılar vekili tarafından sunulan katılma yoluyla istinaf dilekçesinin davacı vekiline tebliği yapılmış ise tebligat parçasının dosya içerisine konması, tebligat yapılmamış ise davalılar vekilinin katılma yoluyla istinaf dilekçesinin davacı vekiline usulüne uygun olarak tebliğ edilerek ve HMK' nın 347/2. maddesindeki süreler dolduktan sonra ve her halükarda davacının istinaf başvurusu bulunduğundan yeniden gönderilmesi için, dosyanın bu aşamada ilk derece mahkemesine geri çevrilmesine karar verilmiştir.
+HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İlk derece mahkemesi dosyasının MAHKEMESİNE GERİ ÇEVRİLMESİNE, 2-İstinaf sebeplerinin bu aşamada incelenmesine YER OLMADIĞINA, 3-Verilen kararın niteliğine göre harç ve yargılama giderleri yönünden bu aşamada bir karar verilmesine yer olmadığına, Dosya üzerinde yapılan ön inceleme sonucunda 18/05/2022 tarihinde oy birliği ile HMK' nın 352. maddesi uyarınca karar verildi.
