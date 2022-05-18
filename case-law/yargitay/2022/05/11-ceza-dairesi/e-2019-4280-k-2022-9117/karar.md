@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2019/4280 E. , 2022/9117 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Mahkumiyet
+
+Sanıklar müdafilerinin duruşmalı inceleme isteminin hükmolunan cezaların süresine göre koşulları bulunmadığından, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 318. maddesi uyarınca reddine oy birliğiyle karar verildikten sonra gereği görüşüldü;
+1)Ankara Cumhuriyet Başsavcılığının 11.11.2013 tarihli, 2014/368 Esas sayılı iddianamesi ile sanık hakkında 2009, 2010, 2011 ve 2012 takvim yıllarında sahte fatura kullanma suçundan kamu davası açılmış ise de; 213 sayılı VUK'nin 367. maddesi uyarınca kovuşturma şartı olan mütalaanın 2009, 2010, 2011 ve 2012 takvim yıllarında sahte fatura düzenleme suçuna ilişkin olduğu, atılı suç yönünden sanık hakkında verilmiş bir mütalaa bulunmadığı anlaşılmakla mahkeme tarafından öncelikle 213 sayılı VUK'nin 367. maddesi gereğince dava şartı olan mütalaanın verilip verilmeyeceğinin Vergi Dairesi Başkanlığından sorulması, verilmeyeceğinin anlaşılması durumunda dava şartı yokluğu nedeni ile davanın düşmesine karar verilmesi gerekeceği gözetilmeden, yargılamaya devamla mahkumiyet hükümleri kurulması,
+2)Hükümden sonra 15.04.2022 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren, 7394 sayılı Kanun’un 4 ve 5. maddeleriyle değişik 213 sayılı Kanun’un 359. maddesinin 3, 4, 5 ve 6. fıkra hükümleri uyarınca 5237 sayılı TCK’nin 7/2. maddesi de gözetilerek öncelikle lehe Kanun'un tespit edilip uygulama yapılması ve her iki Kanunla ilgili uygulamanın gerekçeleriyle birlikte denetime olanak verecek şekilde ayrıntılı olarak kararda gösterilmesi suretiyle sanıkların hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi gereğince BOZULMASINA, 18.05.2022 tarihinde oy birliğiyle karar verildi.
