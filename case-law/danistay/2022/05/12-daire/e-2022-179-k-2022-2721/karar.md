@@ -1,0 +1,41 @@
+Danıştay 12. Daire Başkanlığı 2022/179 E. , 2022/2721 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2022/179
+Karar No : 2022/2721
+
+TEMYİZ EDEN (DAVALI) : … Elektrik, Su, Havagazı, Otobüs ve Troleybüs Genel Müdürlüğü (… Genel Müdürlüğü)
+VEKİLLERİ : Av. …, Av. …
+
+KARŞI TARAF (DAVACI) : …'ı temsilen … Sendikası
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: ESHOT Genel Müdürlüğünde görev yapan davacı tarafından, davalı idare ile yetkili sendika olan … Sendikası arasında imzalanan 01/01/2020-31/12/2020 dönemi Toplu İş Sözleşmesinin 5. maddesinin (B) bendinin (f) alt bendinde yer alan sözleşmenin tarafı olan sendikaya üye olmayanların sözleşmeden yararlanmasının, memur taban aylığının %1,5 katı kadar aidat ödemeleri koşuluna bağlı olduğuna dair Toplu İş Sözleşmesi hükmünün iptali ile söz konusu düzenleme nedeniyle davacının aylığından yapılan kesintilerin yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; Sözleşmeye taraf olan sendikaya üye olmayan kamu görevlilerinden dayanışma aidatı veya başka adlar altında ödenti (aidat) alınmasına ilişkin sözleşmelere konulan hükümlerin kanuni bir dayanağının bulunmadığı, aksine bir yorumun adaletli bir ücret dağılımı yoluyla ekonomik ve sosyal barışı sağlama amacına aykırı olduğu, bu nedenle sendika üyesi olan ya da sendika üyesi olmayan ile başka bir sendikaya üye olanlar arasında bir ayrıma gidilemeyeceğinden bahisle, davalı idare ile yetkili sendika olan ...-Sen arasında imzalanan ve 01/01/2020-31/12/2020 dönemi Toplu İş Sözleşmesi'nin "Sözleşmenin Kapsamı ve Yararlanma Koşulları" başlıklı 5. maddesinin (B) bendinin (f) alt bendinin hukuka aykırı olduğu gerekçesiyle iptaline, tazmin isteminin kabulüne, hukuka aykırılığı yargı kararıyla saptanan Sözleşme hükmü nedeniyle davacının aylığından kesilen tutarların dava açma tarihinden (26/08/2020) itibaren işletilecek yasal faizi ile birlikte davacıya ödenmesine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: … Bölge Mahkemesi ... İdari Dava Dairesince; istinaf başvurusuna konu ... İdare Mahkemesi kararının ve dayandığı gerekçenin usul ve yasaya uygun olduğu ve davalı idare tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını gerektirecek nitelikte görülmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin üçüncü fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI: 4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 43. maddesi ile yollamada bulunduğu 2821 sayılı Sendikalar Kanunu'nun 61. maddesi uyarınca anılan aidatın kesilerek Sendikaya verilmesinin Kanun'un amir hükmü gereği olduğu, dayanışma aidatı ödemek suretiyle ya da sendikaya üye olarak toplu iş sözleşmesinden yararlanmanın çalışanların insiyatifinde olduğu, bu tercihlerin doğuracağı sonuçlardan idarelerinin sorumlu tutulamayacağı ileri sürülerek, Bölge İdare Mahkemesi kararının bozulması istenillmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ : …
+DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onikinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davalı idarenin temyiz isteminin reddine,
+2.Yukarıda özetlenen gerekçeyle, dava konusu Toplu İş Sözleşmesinin 5. maddesinin (B) bendinin (f) alt bendinin iptali ile tazmin isteminin kabulü ve söz konusu Sözleşme hükmü uyarınca davacıdan kesilen tutarların dava tarihinden (26/08/2020) itibaren işletilecek yasal faiziyle birlikte davacıya ödenmesine ilişkin ... İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına,
+4. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de … Bölge İdare Mahkemesi ... İdari Dava Dairesine gönderilmesini teminen dosyanın ... İdare Mahkemesine gönderilmesine, 18/05/2022 tarihinde kesin olarak oybirliğiyle karar verildi.
