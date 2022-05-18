@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15567 E. , 2022/5269 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Konya 1. Ağır Ceza Mahkemesiyle Şanlıurfa 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 1. Ağır Ceza Mahkemesinin 09/04/2021 gün ve 2021/175 E. 2021/221 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/05/2022 tarihinde oy birliğiyle karar verildi.
