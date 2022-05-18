@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2021/10972 E. , 2022/7514 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Mala zarar verme ve hakaret
+HÜKÜMLER : Hükmün açıklanmasının geri bırakılması, mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Katılan ...'ün hakaret suçundan sanık hakkında kurulan hükme yönelik temyiz itirazının incelenmesinde;
+Sanık hakkında hakaret suçundan 5271 sayılı CMK'nın 231/5. maddesi uyarınca verilen ''hükmün açıklanmasının geri bırakılmasına'' ilişkin karara karşı, 5271 sayılı CMK'nın 231/12. maddesine 06.12.2006 tarih ve 5560 sayılı Yasa ile ek fıkrası uyarınca itiraz yolu açık olup, temyiz olanağı bulunmadığından, katılan ...'ün bu konudaki temyiz isteğinin 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE, 5271 sayılı CMK'nın 264/1. maddesi uyarınca katılan ...'ün yasa yolu ile merciinde yanılması, haklarını ortadan kaldırmayacağından, aynı maddenin 2. fıkrasına göre itirazı incelemeye yetkili ve görevli mahkemeye iletilmek üzere, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+2-Katılan ...'ün mala zarar verme suçundan sanık hakkında kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (a) bendi ile aynı maddenin 3.fıkrasında uzlaştırmaya engel olan etkin pişmanlık hükmünün kaldırılmış olması nedeniyle 5237 sayılı TCK'nın 151/1. maddesinde tanımı yapılan mala zarar verme suçunun uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan ...'ün temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenle 1412 sayılı CMUK’nun 321. maddesi uyarınca, tebliğnameye uygun olarak BOZULMASINA, 18.05.2022 tarihinde oybirliğiyle karar verildi.
