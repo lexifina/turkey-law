@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2022/2908 E. , 2022/3597 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 15. Hukuk Dairesi
+MAHKEMESİ : Ankara 5. Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 25/06/2021 tarihinde verilen dilekçeyle ortaklığın giderilmesi davasında yargılamanın yenilenmesi talep edilmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 03/11/2021 tarihli hükmün istinaf yoluyla incelenmesi davacı vekili tarafından talep edilmiştir. Ankara Bölge Adliye Mahkemesi 15. Hukuk Dairesince istinaf talebinin esastan reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine Ankara Bölge Adliye Mahkemesi 15. Hukuk Dairesi tarafından 18/03/2022 tarihli ek kararı ile temyiz talebinin reddine karar verilmiştir. Temyiz talebinin reddine dair ek kararın davacı vekili tarafından temyiz edilmesi üzerine dosya ve içeriği incelenerek gereği görüşülüp düşünüldü.
+KARAR
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, temyiz olunan kararda yazılı gerekçelerle ve özellikle 6100 sayılı HMK'nın temyiz edilmeyen kararlar başlıklı 362/1-b maddesinde "4'üncü maddede gösterilen davalar ile ( 23/06/1965 tarihli ve 634 sayılı Kat Mülkiyeti Kanunundan doğup taşınmazın aynına ilişkin olan davalar hariç) özel kanunlarda sulh hukuk mahkemesinin görevine girdiği belirtilen davalarla ilgili kararlar" hükmü dikkate alındığında, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Ankara Bölge Adliye Mahkemesi 15. Hukuk Dairesinin ek kararının ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 18/05/2022 tarihinde oybirliği ile karar verildi.
