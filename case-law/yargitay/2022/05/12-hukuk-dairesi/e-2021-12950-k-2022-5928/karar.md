@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2021/12950 E. , 2022/5928 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın dosyası Dairemize gönderilmiş olup, dava dosyası için düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Temyiz incelemesine konu Bölge Adliye Mahkemesi kararının ve şikayetçilerin temyiz dilekçesinin davalı vekiline posta yolu ile tebliğ edildiği görülmüş olup, davalı vekilinin elektronik tebliğ adresi mevcut ise Tebligat Kanunu’nun 7/a maddesinin birinci fıkrasında tebligatın elektronik yolla yapılmasının zorunlu olduğu, posta yolu ile yapılan tebligatın yok hükmünde olduğu düzenlendiğinden, davalı vekiline belirtilen mahkeme kararı ve temyiz dilekçesinin elektronik yolla tebliğ edilerek yasal temyiz süresinin dolması beklendikten sonra, verilmesi halinde temyiz dilekçeleri ile tebligat evraklarının birlikte gönderilmesi, elektronik tebligat adresinin bulunmaması halinde bu hususun tespiti ile birlikte gönderilmesi için (şikayetçilerin temyiz başvurusunda bulundukları da dikkate alınarak) dosyanın mahalline GERİ ÇEVRİLMESİNE, 18/05/2022 gününde oy birliğiyle karar verildi.
