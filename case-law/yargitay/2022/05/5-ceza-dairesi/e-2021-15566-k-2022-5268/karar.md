@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15566 E. , 2022/5268 K.
+
+"İçtihat Metni"Koruma tedbiri nedeniyle tazminat talebine ilişkin yapılan inceleme sırasında; Niğde 1. Ağır Ceza Mahkemesiyle ... Nöbetçi Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Nevşehir 1. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan Niğde 1. Ağır Ceza Mahkemesince ... Nöbetçi Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, dosyanın bu mahkeme yerine Dairemize gönderildiği, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 18/05/2022 tarihinde oy birliğiyle karar verildi.
