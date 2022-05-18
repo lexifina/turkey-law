@@ -1,0 +1,15 @@
+6. Ceza Dairesi 2021/17546 E. , 2022/7454 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜM : İstinaf başvurusunun düzeltilerek esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız bozulmasını istediği temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir." ve aynı Kanunun 301. maddesinin "Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek, sanık ...’ın temyiz isteminin hakkında 5237 sayılı TCK'nın 149/1-a-c-h maddelerinin uygulandığına, ancak olayı tek başına gerçekleştirmiş olduğuna, adil yargılanmasını talep ettiğine yönelik olduğu belirlenerek anılan sebebe yönelik yapılan incelemede;
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ve 15.04.2020 gün ve 31100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesiyle 5237 sayılı TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi olanaklı görülmüştür.
+... Bölge Adliye Mahkemesi 14. Ceza Dairesinin başkan ve üyelerinin isim ve soyisimlerinin karar yerinde gösterilmemesi suretiyle CMK'nın 220/1-c maddesine aykırı davranılması kanuna aykırı ise de; mahallinde ikmali mümkün görülmüştür.
+... Bölge Adliye Mahkemesi 14. Ceza Dairesi kararının başlık bölümünde yer alan suçlar bölümündeki uygulama maddesinin TCK 149/1-a-d-h yerine TCK 149/1-a-c-h olarak gösterilmesi yerinde düzeltilebilir maddi hata olarak kabul edilmiştir.
+Sanık hakkında neticeten 6 yıl 1 ay 10 gün hapis cezası yerine 5 yıl 13 ay 10 gün hapis cezasına hükmedilmesi aleyhe temyiz olmaması nedeni ile bozma sebebi olarak belirtilmemiştir.
+Oluş ve dosya içeriğine göre, sanık hakkında nitelikli yağma suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.
+Ayrıca dosyada CMK'nın 289. maddesinde sayılan hukuka kesin aykırılık hâllerinin herhangi birinin varlığı da tespit edilememiştir.
+Yapılan yargılamaya, dosya içeriğine göre, sanık hakkında nitelikli yağma suçundan kurulan hükümde ileri sürülen temyiz sebebi yönünden bir isabetsizlik bulunmadığı anlaşılmakla, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, sanık ...’ın yerinde görülmeyen TEMYİZ İTİRAZININ ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKMÜN ONANMASINA, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 18/05/2022 tarihinde oy birliği ile karar verildi.
