@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15574 E. , 2022/5273 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İskenderun 1. Ağır Ceza Mahkemesiyle Tunceli 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; İskenderun 1. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan Tunceli 1. Ağır Ceza Mahkemesince Elazığ Nöbetçi Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, dosyanın bu mahkeme yerine Dairemize gönderildiği, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 18/05/2022 tarihinde oy birliğiyle karar verildi.
