@@ -1,0 +1,26 @@
+T.C. İstanbul Anadolu 3. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2022/89 Esas
+KARAR NO: 2022/464
+DAVA : Şirketin İhyası
+DAVA TARİHİ : 04/02/2022
+KARAR TARİHİ: 20/05/2022
+Mahkememizde görülmekte olan Şirketin İhyası davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+İDDİA, SAVUNMA ve DOSYA KAPSAMI:
+Davacı vekili dava dilekçesinde özetle; dava dışı borçlu şirket ------ adet çek bedelinin vade gününde ödenmemesi üzerine icra takibi başlatıldığını, takibe yasal süresi içerisinde itiraz edilmediğini ve takip kesinleştiğini, borçlu şirketin davalı ---tarafından ------- re’sen terkin edildiğini belirterek,---- TTK'nın geçici 7. maddesi uyarınca, ------takip dosyası yönünden, takip sonuçlanıncaya kadar geçerli olmak üzere ihyasını yargılama gideri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep ve dava etmiştir.
+Davalı usulüne uygun tebligata rağmen davaya cevap, beyan veya delil sunmamıştır.
+İNCELEME ve GEREKÇE :
+Dava; ------ resen silinen şirketin yeniden ihyası istemine ilişkindir.
+6102 Sayılı TTK. Geçici 7. maddesinin 1. fıkrası uyarınca 01.07.2015 tarihine kadar kanunda sayılan halleri tespit edilen ya da bildirilen anonim ve limited şirketler ile kooperatiflerin tasfiyeleri, ilgili kanunlardaki tasfiye usulüne uyulmaksızın bu madde uyarınca yapılır. Madde hükmüne göre anonim şirketler 559 Sayılı Türk -Kanununun Bazı Maddelerinde Değişiklik Yapılmasına dair Kanun Hükmünde Kararname gereğince sermayelerini öngörülen tutara çıkarmamış bulunmaları, 6102 Sayılı TTK'nın yürürlük tarihinden önce veya 01.07.2015 tarihine kadar münfesih olmaları, aralıksız son beş yıla ait olağan genel kurul toplantılarının yapılamaması, TTK'nın yürürlüğe girdiği tarihten önce tasfiye işlemlerine başlanılmış olmakla birlikte genel kurulun toplanamaması nedeniyle ara bilançoların ve kati bilançonun genel kurula tevdi edilemediği için ----- terkin edilememeleri sebepleriyle resen terkin edilebilirler. Kanunda yapılan düzenleme uyarınca ----- kapsam dahilindeki şirketlere bir ihtar gönderilir. Bu şirketler tasfiye memuru bildirdikleri takdirde maddede gösterilecek usulde tasfiye edilecek olup, ihtara rağmen tasfiye memuru bildirmeyen şirketlerin unvanı ise --------- re'sen silinir. Ancak, devam eden davası bulunan şirketler için bu madde hükmü uygulanmayacağı açıkca kabul edilmiştir. Kanun koyucu aynı maddenin 15. fıkrasında yapılan düzenleme ile ------- bu kanun hükümlerine göre kaydı silinen şirket alacaklıları ile hukuki menfaati bulunanlar haklı sebeplere dayanarak silinme tarihinden itibaren beş yıl içinde mahkemeye başvurarak, şirket veya kooperatifin ihyasını isteyebilirler.---uygulaması da bu yöndedir. ----- 6102 sayılı TTK. Geçici 7. madde uyarınca açılacak ihya davalarında davanın sadece ilgili ----- yöneltilmesi zorunlu ve yeterlidir. İhyası istenen şirket TTK. da öngörülen olağan tasfiye usulüne göre tasfiye edilmemiş olduğundan ve tasfiye memuru bulunmadığından ayrıca başkaca herhangi bir kişiye yönelik dava açılması mümkün değildir.
+Somut uyuşmazlıkta, ----- tarihinde TTK.nun geçici 7. maddesine göre resen ----terkin edildiği anlaşılmaktadır.
+İhyası istenen şirkete karşı devam eden icra dosyası olduğu ileri sürüldüğüne göre, bu iddianın doğru olması halinde, TTK. Geçici madde 7 nedeniyle terkin olan şirketin ihya olunmasını talep etmekte davacının hukuki yararı ve aktif husumetinin olduğu açıktır.
+Dayanak gösterilen ------sayılı dosya celp edilip incelendiğinde, davacının takipte alacaklı, ihyası istenen şirketin takipte borçlu olduğu, takibin derdest olduğu anlaşılmıştır.
+Özetle,TTK' nin Geçici 7. maddesine göre münfesih sayıldığından resen sicilden terk olunduğu, davalı ---- tarafından yapılan işlemlerde Usul ve Yasa' ya aykırılığın söz konusu olmadığı, derdest olan davada yargılamaya devam edilebilmesi için taraf teşkilinin sağlanması bakımından söz konusu şirketin ihyasının gerektiği, TTK' nın Geçici 7. Maddesi hükmü doğrultusunda davacının şirketin ihyasını talep edebilmesi için haklı sebebinin ve hukuki yararının mevcut olduğu, davalı ----- davanın niteliği gereği yasal hasım konumunda olduğu, bu sebeple ---- aleyhine vekalet ücreti ve yargılama gideri yükletilemeyeceği, sicil müdürlüğünün devan eden icra takibinden haberdar olduğunu gösteren bir belge-bilgi olmadığı, Yargıtay uygulamalarında da kabul edildiği üzere belirtilen şekilde terkin olan şirketin ihya olunması durumunda tasfiye memuru atanmasına da gerek olmadığı incelenen tüm dosya kapsamı ile anlaşılmış, aşağıdaki şekilde davanın kabulüne karar vermek gerekmiştir. ------
+HÜKÜM:Yukarıda açıklandığı üzere;
+----yöneltilen davanın KABULÜ ile,
+1------TTK'nın geçici 7. maddesi uyarınca, ------ takip dosyası yönünden, takip sonuçlanıncaya kadar geçerli olmak üzere İHYASINA,
+2-İhyaya ilişkin bu kararın ---- tarafından TESCİL ve İLANINA,
+3-Davanın mahiyeti itibariyle yargılama giderlerinin davacı üzerinde bırakılmasına,
+4- Alınması gerekli harç tam alındığından ayrıca harç alınmasına yer olmadığına,
+5- Kullanılmayan gider avansının karar kesinleştikten sonra talep halinde yatırana iadesine,
+Gerekçeli kararın taraf vekillerine tebliğinden itibaren 2 haftalık süre içinde İstinaf Kanun yolu açık olmak üzere davacı vekilinin yüzüne karşı oy birliği ile verilen karar açıkça okundu, usulen anlatıldı. 18/05/2022
