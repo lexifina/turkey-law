@@ -1,0 +1,29 @@
+T.C.
+KAYSERİ
+BÖLGE ADLİYE MAHKEMESİ
+6. HUKUK DAİRESİ
+ESAS NO: 2022/1176
+KARAR NO: 2022/1133
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 18/03/2022 (ARA KARAR)
+ESAS NO: 2022/225
+DAVANIN KONUSU: Menfi Tespit (Kambiyo Senetlerinden Kaynaklanan)
+İSTİNAF KARAR TARİHİ:23/05/2022
+İSTİNAF KARAR YAZIM TARİHİ:23/05/2022
+Kayseri 2. Asliye Ticaret Mahkemesi 'nin 18/03/2022 tarih ve 2022/225 Esas sayılı ara karar ilamına karşı,davacı vekili tarafından istinaf kanun yoluna başvurulması üzerine dosya dairemize gelmekle dosya üzerinden yapılan inceleme sonucunda;
+TARAFLARIN İDDİA VE SAVUNMALARININ ÖZETİ: 05/06/2020 tarih ve 50.000,00 TL bedelli çekin ibrazı halinde davalıya ve üçüncü kişilere karşı ödenmemesi hususunda ihtiyati tedbir kararı verilmesini talep etmiştir.
+İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesi tarafından yapılan yargılama sonucunda "...Somut uyuşmazlık ve bahse konu yasa maddeleri bir bütün olarak değerlendirildiğinde; davacı vekili tarafından her ne kadar tedbiren söz konusu çekin icra takibine konu edilmemesi (icra takibinin durdurulması) talep edilmiş ise de; dava dilekçesi ekinde sunulan delil ve belgeler, davacının haklılığını yaklaşık da olsa ispata elverişli olmayıp, davacının haklılığı ancak yargılama sırasında toplanacak deliller, alınacak bilirkişi raporu ile ortaya çıkacaktır. Bu nedenle; icra takibinin durdurulması yönündeki ihtiyati tedbir talebinin reddine..." dair karar verilmiştir.İş bu ara kararı davacı vekili süresinde istinaf etmiştir.
+İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ: İlk derece mahkemesince verilen 18/03/2022 tarihli ara kararının eksik inceleme ve hatalı değerlendirme ile verildiğini, davanın konusunun kambiyo senetlerinden kaynaklanan menfi tespit davası olduğunu, davaya konu evrakın da esasında bono olarak düzenlettirmeye çalışılmış bir evrak olduğunu, esas olarak yapılacak incelemenin öncelikle evrakın senet vasfını taşımaması nedeniyle müvekkili davacının borçlu olmadığını, daha sonra ilgili evrakın yasal olmayan şekilde cebir, şiddet ve tehdit ile alındığının gerekçesiyle borçlu olmadığının tespitinin yapılacağını, ilgili evrakın neticede bono olarak düzenlettirmeye çalışılan bir evrak olduğunu, ilk derece mahkemesi kararında bir çekten ve bu çekin ibrazı halinde ödenmemesi yönünde bir tedbir talebinden bahsetse de taraflarınca böyle bir beyan veya talepte bulunulmadığını, tüm bu nedenlerle mahkemece verilen ihtiyati tedbir talebinin reddine dair verilen kararın kaldırılmasını, talepleri gibi ihtiyati tedbir kararı verilmesini, yeniden yargılama yapılmasının mümkün olmadığı halde, dosyanın karar verilmek üzere mahkemesine gönderilesine karar verilmesini talep etmiştir.
+HUKUKİ NİTELENDİRME, DELİLLERİN VE İSTİNAF SEBEPLERİNİN DEĞERLENDİRİLMESİ: Derdest dava, 05/06/2020 vade tarihli 50.000 TL'lik bononun karşılıksız kaldığının tespitine (Menfi tespit), senedin iptaline karar verilmesi talebine ilişkindir.Davacı, dava dilekçesi ile dava konusu senedin davalı veya 3. Kişilerce icra takibine konu yapılmaması için ihtiyati tedbir kararı verilmesini istemiştir.
+Mahkeme 18/03/2022 tarihli gerekçeli ara kararı ile dava dilekçesi ve ekinde sunulan delil ve belgelerin davacının haklılığını yaklaşık da olsa ispata elverişli olmadığı, davacının haklılığının ancak yargılama sırasında toplanacak deliler, alınacak bilirkişi raporu ile ortaya çıkacağından bahisle davacı vekilinin sözkonusu ihtiyati tedbir talebinin reddine karar verilmiştir.Davacı vekili iş bu ara kararını süresinde istinaf etmiştir.İstinaf dilekçesinde ileri sürülen istinaf sebepleri, mahkemece verilmiş ve istinaf edilmiş ara kararda yazılı açıklamalar ile bu aşamadaki mevcut derdest dava dosya kapsamı birlikte incelenip değerlendirildiğinde; Dava konusu bono yönünden açılmış iş bu menfi tespit davasında istenen söz konusu ihtiyati tedbir talebinin kabulü için İ.İ.K 72. Maddesi kapsamında yasaca aranan gerekli ve yaklaşık ispata yeterli koşulların bulunmadığı anlaşıldığından işbu ihtiyati tedbir talebinin reddi gerektiği sonucuna varılmıştır.
+Açıklanan nedenler ve mahkemece verilmiş ve istinaf edilmiş ara kararda yazılı açıklamalar da birlikte gözetildiğinde, istinaf edilen ara kararda usul, yasa ve bu aşamadaki mevcut derdest dava dosya kapsamı yönlerinden herhangi bir isabetsizlik ve aykırılığın bulunmadığı, ara kararının hukuka uygun olduğu, bu nedenlerle davacı vekilinin istinaf sebeplerinin yerinde olmadığı anlaşıldığından, istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince esastan reddine karar vermek gerekmiş ve aşağıdaki gibi hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 18/03/2022 tarih ve 2022/225 E sayılı ara kararının hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE,
+2-Alınması gerekli olan 80,70 TL istinaf karar ve ilam harcı istinaf eden davacı tarafça peşin yatırıldığından başkaca harç alınmasına yer olmadığına,
+3-İstinaf başvurusunda bulunan davacı tarafından yapılan istinaf yargılama giderlerinin ve istinaf kanun yoluna başvurma harcının derdest dava sonunda ilk derece mahkemesince verilecek nihai kararda değerlendirilmesine,
+4-İstinaf incelemesi sırasında duruşma açılmadığından karşı taraf yararına vekalet ücreti takdirine yer olmadığına,
+5-HMK'nın 302/5.maddesi gereğince kesinleşme kaydı ve kesinleşme kaydı yapılan kararların yerine getirilmesi için gerekli bildirimlerin; harç tahsil işlemlerinin, HMK'nın 359/4 maddesi gereğince işbu kararın taraflara tebliği işlemlerinin yapılması ve varsa artan gider avansının ilgili tarafa iadesi işlemlerinin İlk Derece Mahkemesi tarafından yapılmasına,
+Dair, dosya üzerinden yapılan inceleme ile HMK 361/1-f ile 391/3 maddeleri uyarınca KESİN olmak üzere oy birliği ile karar verildi.23/05/2022
