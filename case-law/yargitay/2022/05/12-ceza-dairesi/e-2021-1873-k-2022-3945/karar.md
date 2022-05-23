@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2021/1873 E. , 2022/3945 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabülü ile 3.056,,00 TL maddi, 4.500,00 TL manevi tazminatın davalı hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan İzmir 1. Ağır Ceza Mahkemesinin 2013/451 Esas – 2014/254 Karar sayılı ceza dosyası kapsamında, davacının izinsiz olarak ateşli silah ve mermileri ülkeye sokma, imal etme, nakletme, satma suçundan 21.10.2013 - 10.02.2014 tarihleri arasında 112 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 12.09.2014 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu,
+Davacının 50.000,00 TL maddi, 50.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 3.056,00 TL maddi, 4.500,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedildiği anlaşılmakla;
+Karar tarihinde yürürlükte bulunan düzenleme dikkate alındığında, davacı lehine hükmolunan vekalet ücreti miktarında herhangi bir isabetsizlik bulunmadığı anlaşıldığından, tebliğnamedeki bu hususa ilişkin düzeltilerek onama isteyen görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin ve davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+Davacı hakkında düzenlenen tutuklama müzekkeresinin infaz edilip edilmediği, infaz edilmiş olması halinde, infaz tarihleri ceza infaz kurumundan sorularak infaz edilen tutukluluk süresinin tereddüte mahal vermeyecek şekilde tespit edilmesi gerektiğinin gözetilmemesi,
+Kabul ve uygulamaya göre de;
+Nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar davacının elde edeceği parasal değer dikkate alınıp, hak ve nasafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, davacı lehine belirlenen ölçütlere uymayacak miktarda eksik manevi tazminata hükmolunması,
+Bozmayı gerektirmiş olup, davalı vekilinin ve davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 23.05.2022 tarihinde oybirliğiyle karar verildi.
