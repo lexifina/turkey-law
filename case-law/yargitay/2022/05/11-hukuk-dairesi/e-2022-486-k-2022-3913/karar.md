@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2022/486 E. , 2022/3913 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Konya 4. Asliye Hukuk Mahkemesi’nce verilen 18.11.2020 gün ve 2020/389 E. - 2020/604 K. sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenmiş, UYAP sistemi üzerinden 28.04.2022 tarihinde davacı vekili tarafından verilen davadan feragat dilekçesi de dikkate alınarak, dosyanın incelemesinin evrak üzerinde yapılmasına karar verildikten sonra dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olduğundan davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacı vekilinin davadan feragatine ilişkin beyanı davaya son veren taraf işlemi niteliğinde olup, dosyadaki vekaletnamenin incelenmesinde HMK’nın 74. maddesi gereğince davacı vekilinin davadan feragat etme yetkisinin bulunduğu anlaşılmakla, HMK’nın 310/3. maddesi uyarınca dosyanın temyiz incelemesi yapılmaksızın feragate ilişkin ek karar verilmek üzere mahal mahkemesine tetkiksiz iade edilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının davadan feragate ilişkin ek karar verilmek üzere HMK’nun 310/3. maddesi uyarınca Konya 4. Asliye Hukuk Mahkemesi'ne TETKİKSİZ İADESİNE, ödediği peşin temyiz harcının isteği halinde temyiz eden davacıya iadesine, 23/05/2022 tarihinde oybirliğiyle karar verildi.
