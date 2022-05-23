@@ -1,0 +1,14 @@
+{
+  "court": "Antalya 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Antalya 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/64",
+  "karar_no": "2022/464",
+  "decision_date": "2022-05-23",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=759981200",
+  "source_id": "759981200",
+  "source_sha256": "bc049b944d414183f0b455b0bb5419558acca6ac7fcdefbf5856e4a8b47cc2d9",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:759981200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
