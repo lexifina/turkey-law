@@ -1,0 +1,15 @@
+8. Ceza Dairesi 2021/1936 E. , 2022/7506 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+...
+...
+
+Gereği görüşülüp düşünüldü:
+İftira suçunun özel bir halini düzenleyen TCK.nın 268. maddesinde öngörülen, başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçunun oluşabilmesi için, kişinin işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimliği veya kimlik bilgilerini kullanmasının gerektiği, bunun dışında resmi belgenin düzenlenmesinin gerektiği durumlarda resmi belgeyi düzenlemek yetkisine sahip olan kamu görevlisine karşı başkasının kimlik veya kimlik bilgilerini kullanma eyleminin ise, TCK.nın 206. maddesine uyan suçu oluşturacağı, hakkında soruşturma ve kovuşturma yapılmasını gerektiren bir suç bulunmayan veya resmi bir belgenin düzenlenmesini de gerektirmeyen hallerde görevle bağlantılı olarak sorulması halinde kamu görevlisine kimliği veya adresiyle ilgili bilgi vermekten kaçınan veya gerçeğe aykırı beyanda bulunan kişinin eyleminin ise Kabahatler Kanunu'nun 40. maddesine aykırılık olarak değerlendirileceği, bu kapsamda somut olay incelendiğinde;
+Kolluk kuvvetlerince yapılan yol uygulaması sırasında motosiklet ile giderken durdurulan sanığın, hakkındaki yakalama kararının yerine getirilmesini ve işlem yapılmasını engellemek amacıyla kendisini akrabası olan ... olarak tanıtması ancak kuşkulanan kolluk güçlerinin mağdurun nüfusa kayıtlı olduğu yer muhtarını araması, muhtarın beyanları üzerine müştekiye ulaşılması ile sanığın gerçek kimliğinin tespit edilmesi şeklinde sonuçlanan eylemde, tüm tutanakların gerçek kimlik bilgilerine göre tanzim edildiği ve gerçeğe aykırı olarak beyan ettiği isme göre düzenlenmiş herhangi bir belgenin bulunmaması hususları birlikte gözetildiğinde, sanığın eyleminin Kabahatler
+
+./..
+S/2
+
+Kanunu'nun 40. maddesinde “Görevle bağlantılı olarak sorulması halinde kamu görevlisine kimliği veya adresiyle ilgili bilgi vermekten kaçınılması veya gerçeğe aykırı beyanda bulunulması” şeklinde tanımlanan “kimliği bildirmeme” kabahatini oluşturacağı, bunun da aynı maddeye göre idari yaptırımı gerektirdiği, ancak anılan Yasanın 20/2-c maddesi uyarınca soruşturma zamanaşımı süresinin 3 yıl olduğu, kabahat tarihinden karar tarihine kadar bu sürenin gerçekleştiği anlaşılmakla, Mahalli C.Savcısı ve Üst Cumhuriyet Savcısının temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan, 5326 sayılı Kanunun 20/2-c maddesi uyarınca sanığın kabahat oluşturan eylemiyle ilgili soruşturma zamanaşımı dolduğundan hakkında aynı Kanunun 20/1. maddesi gereğince İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA, 23.05.2022 gününde oybirliğiyle karar verildi.
