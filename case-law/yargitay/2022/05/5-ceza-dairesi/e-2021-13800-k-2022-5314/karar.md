@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13800 E. , 2022/5314 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar Hasan Bitmiş ve Ümran Aydın hakkında yapılan yargılama sırasında; Turgutlu Ağır Ceza Mahkemesiyle Batman 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Turgutlu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Batman 1. Ağır Ceza Mahkemesinin 15/04/2021 gün ve 2021/273 E. 2021/355 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/05/2022 tarihinde oy birliğiyle karar verildi.
