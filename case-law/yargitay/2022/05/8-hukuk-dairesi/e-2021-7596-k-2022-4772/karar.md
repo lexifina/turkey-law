@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2021/7596 E. , 2022/4772 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+DAVA TÜRÜ : Kullanım Kadastrosu Tespitine İtiraz
+İLK DERECE
+MAHKEMESİ : Serik Kadastro Mahkemesi
+
+Taraflar arasında Serik Kadastro Mahkemesinde görülen dava sonucunda verilen hükme karşı davalı Hazine tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 8. Hukuk Dairesince istinaf başvurusunun kabulüne karar verilmiş olup, bu kez davalı Hazine tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Kullanım kadastrosu sırasında ... İli, ... İlçesi, ... Köyü Mahallesi çalışma alanında bulunan 521 ada 126 parsel sayılı taşınmaz beyanlar hanesinde “6831 sayılı Yasa'mn 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı”, “krokide A harfiyle gösterilen 931,92 m2 kısım ... ... Turizm Gıda Ticaret ve Sanayi A.Ş.’nin 2011 yılından beri kullanımında olduğu, B harfiyle gösterilen 1.531,17 m2 kısım ise kullanımsız olduğu” şerhi verilerek Hazine adına tespit edilmiştir.
+Davacı ... Turizm Gıda Ticaret ve Sanayi A.Ş., taşınmazın tamamı için şirket kullanımında olduğuna dair şerh yazılması isteğiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda davacının davasının kabulü ile 521 ada 126 parsel numaralı taşınmazın Hazine adına tesciline, beyanlar hanesine “... ... Turizm Gıda Ticaret ve Sanayi A.Ş.'nin kullanımındadır” şerhinin yazılmasına karar verilmiştir.
+Davalının istinaf başvurusunda bulunması üzerine, Bölge Adliye Mahkemesince davalı ... vekilinin istinaf başvurusunun yargılama gideri yönünden kabulüne, Serik Kadastro Mahkemesi'nin 25/12/2019 tarihli 2019/6 Esas 2019/56 Karar sayılı kararının HMK 353/1-b-2. maddesi uyarınca kaldırılmasına, Hazinenin harçtan muaf olması nedeniyle harç alınmasına yer olmadığına ve yapılan istinaf giderlerinin üzerinde bırakılmasına; davanın esasına ilişkin olarak ise davacının davasının kabulüne, dava konusu Serik İlçesi Kadriye Mahallesi 521 ada 126 numaralı parsele ait tespitinin iptaline, 521 ada 126 numaralı parselin Hazine adına tespit ve tesciline, beyanlar hanesine "... ... Turizm Gıda Ticaret ve Sanayi A.Ş.'nin kullanımındadır" şerhinin yazılmasına karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, harçtan muaf olduğundan Hazineden harç alınmasına yer olmadığına 23.05.2022 tarihinde oy birliğiyle karar verildi.
