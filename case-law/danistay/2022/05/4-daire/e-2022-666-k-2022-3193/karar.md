@@ -1,0 +1,32 @@
+Danıştay 4. Daire Başkanlığı 2022/666 E. , 2022/3193 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+DÖRDÜNCÜ DAİRE
+Esas No : 2022/666
+Karar No : 2022/3193
+
+TEMYİZ EDEN (DAVALI) :... Vergi Dairesi Başkanlığı
+VEKİLİ : Av. ...
+KARŞI TARAF (DAVACI) : ....Mühendislik İletişim Nakliye İnşaat Tekstil Sanayi Ticaret ve Pazarlama Taahhüt Limited Şirketi
+VEKİLİ : Av. ....
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi .... Vergi Dava Dairesinin ... tarih ve E:..., K:.. sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+TETKİK HÂKİMİ : ...
+DÜŞÜNCESİ : Temyiz isteminin kabulü gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dördüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+İNCELEME VE GEREKÇE :
+2577 sayılı İdari Yargılama Usulü Kanunu'nun “Dilekçeler üzerine ilk inceleme” başlıklı 14. maddesinin (3) numaralı fıkrasının (c) işaretli bendinde, dava dilekçelerinin ehliyet yönünden ilk incelemeye tabi tutulacağı belirtilmiş, (6) numaralı fıkrasında ise maddede sayılan hususların ilk incelemeden sonra tespit edilmesi halinde de davanın her safhasında 15. madde hükmünün uygulanacağı ifade edilmiştir. Kanun'un 15. maddesinin (1) numaralı fıkrasının (b) işaretli bendinde ise 14. maddenin (3) numaralı fıkrasının (c) işaretli bendinde yazılı hususta kanuna aykırılık görülürse davanın reddedileceği hükme bağlanmıştır.
+Türk Ticaret Kanunu hükümlerine göre şirketler, ticaret sicilinde tescil ile tüzel kişilik kazanmakta ve bu tarihten sonra haklara ve borçlara sahip olmaktadır. Diğer taraftan, şirketin herhangi bir nedenle sona ermesi halinde ticaret sicil kaydının terkin edilmesi ile birlikte tüzel kişilik son bulmaktadır.
+Tüzel kişiliğinin sona ermesi nedeniyle hak ve fiil ehliyetini yitiren şirketlerin, sona erme tarihinden sonra haklara sahip olması veya borçlu kılınması mümkün değildir. Tüzel kişiliğin sona ermesinden önceki dönemlere ilişkin olsa dahi tüzel kişiliği sona ermiş şirket adına vergi ve ceza ihbarnamesi düzenlenmesi veya başka bir idari işlem tesis edilmesi hiçbir hukuksal sonuç doğurmayacağı gibi bu şirketlerin yargı mercileri önünde temsil edilebilmelerine de olanak bulunmamaktadır.
+Dava dosyasının ve Ticaret Sicili Gazetesinin birlikte incelenmesinden; 6102 sayılı Türk Ticaret Kanunu'nun geçici 10. maddesi uyarınca belirlenen sürede sermayesini asgari tutarda yükseltmeyen şirketin 03/02/2015 tarihinde ticaret sicilinden terkin edilmek suretiyle tüzel kişiliğinin sona erdiği ve bu hususun 06/02/2015 tarih ve 8753 sayılı Türkiye Ticaret Sicili Gazetesi'nde ilan edildiği anlaşılmıştır.
+Türk Ticaret Kanunu hükümlerine göre şirketler, ticaret sicilinde tescil ile tüzel kişilik kazanmakta ve bu tarihten sonra haklara ve borçlara sahip olmaktadır. Diğer taraftan, şirketin herhangi bir nedenle sona ermesi halinde ticaret sicil kaydının terkin edilmesi ile birlikte tüzel kişilik son bulmaktadır.
+Tüzel kişiliğinin sona ermesi nedeniyle hak ve fiil ehliyetini yitiren şirketlerin, sona erme tarihinden sonra haklara sahip olması veya borçlu kılınması mümkün değildir. Tüzel kişiliğin sona ermesinden önceki dönemlere ilişkin olsa dahi tüzel kişiliği sona ermiş şirket adına vergi ve ceza ihbarnamesi düzenlenmesi veya başka bir idari işlem tesis edilmesi hiçbir hukuksal sonuç doğurmayacağı gibi bu şirketlerin yargı mercileri önünde temsil edilebilmelerine de olanak bulunmamaktadır.
+Bu durumda, tüzel kişiliği sona eren şirket tarafından açılan davanın ehliyet yönünden reddedilmesi gerekirken, dava konusu vergi ve cezaların hukuka uygunluğu incelenerek verilen Bölge İdare Mahkemesi kararında hukuka uygunluk görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Temyiz isteminin kabulüne,
+2. Temyize konu ... Bölge İdare Mahkemesi .... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın Vergi Dava Dairesine gönderilmesine, 23/05/2022 tarihinde oybirliğiyle karar verildi.
