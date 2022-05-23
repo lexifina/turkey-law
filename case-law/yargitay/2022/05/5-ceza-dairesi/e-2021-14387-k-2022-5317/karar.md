@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14387 E. , 2022/5317 K.
+
+"İçtihat Metni"Suç eşyasının satın alınması veya kabul edilmesi ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Samandağ Asliye Ceza Mahkemesiyle Karşıyaka 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Karşıyaka 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samandağ Asliye Ceza Mahkemesinin 12/07/2021 gün ve 2021/579 E. 2021/879 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/05/2022 tarihinde oy birliğiyle karar verildi.
