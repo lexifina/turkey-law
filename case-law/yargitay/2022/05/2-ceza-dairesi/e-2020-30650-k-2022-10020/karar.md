@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2020/30650 E. , 2022/10020 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhafaza görevini kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının sanık hakkında uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Sanığın, aracıyla yolda seyir halindeyken, polis ekiplerinin dur ihtarına uymayarak terk edip bıraktığı aracını çekildiği yediemin otoparkından geri aldığının anlaşılması karşısında; 5237 sayılı TCK'nın "resmen teslim olunan mala elkonulması ve bozulması" başlıklı 290. maddesinin "Muhafaza edilmek üzere başkasına resmen teslim olunan rehinli veya hacizli veya herhangi bir nedenle elkonulmuş olan taşınır malın bu kişinin elinden rızası dışında alınması halinde hırsızlık suçuna ilişkin hükümler uygulanır." şeklinde düzenlendiği, somut olayda yetkili trafik görevlilerince yol üzerine terk edilen sanığın aracının otoparka çekilmesi fiilinin trafiğin daha düzenli akışını sağlamak amacıyla geçici tedbir mahiyetinde olup, yasanın düzenlediği anlamda bir elkoyma işlemi sayılamayacağından, unsurları itibariyle oluşmayan suçtan sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Kabule göre de;
+2-24.10.2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 17.10.2019 tarihli ve 7188 sayılı Kanun’un 24. maddesiyle değişik CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK'ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14.01.2021 tarihli ve 2020/81 E., 2021/4 K. sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK'nın 251/1. maddesi kapsamına giren suç yönünden; Anayasa’nın 38. maddesiyle 5237 sayılı TCK'nın 7 ve CMK'nın 251. maddeleri gereğince yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan sebeplerden dolayı kısmen istem gibi BOZULMASINA, 23/05/2022 gününde oy birliğiyle karar verildi.
