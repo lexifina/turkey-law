@@ -1,0 +1,19 @@
+7. Ceza Dairesi 2020/6395 E. , 2022/10009 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında hükümlülük, müsadere, nakil aracın müsadere talebinin reddine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan ... İdaresi vekilinin sanık ... hakkında verilen beraat kararına yönelik temyiz isteminin incelenmesinde;
+Yapılan yargılamaya toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan ... İdaresi vekilinin temyiz isteminin reddi ile usul ve yasaya uygun hükmün ONANMASINA,
+II) Katılan ... İdaresi vekili ile sanık ...'in, sanık hakkında kurulan mahkumiyet hükmüne yönelik temyiz istemlerinin incelenmesinde;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği ve anılan madde uyarınca suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı tutarındaki miktarın hüküm verilinceye kadar Devlet Hazinesine ödenmesi halinde verilecek cezada indirim uygulanacağının hüküm altına alındığı gözetilerek, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası kapsamında ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Kabule göre ise;
+1-Sanık hakkında suç tarihinde yürürlükte bulunan ve 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 89. maddesiyle değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan Yasanın 3/5. maddesi uyarınca temel ceza belirlendikten sonra, aynı Yasanın 3/10. madde ve fıkrası gereğince uygulama yapılması, yine 3/22. fıkrasının da uygulama şartlarının oluşup oluşmadığının değerlendirilmesi gerektiği gözetilmeden, doğrudan 6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. madde ve fıkrasından yazılı şekilde hüküm tesisi,
+2- Ele geçen eşyanın gümrüklenmiş değerinin fahiş olduğu gözetilerek, 5607 sayılı Yasanın 3/22. maddesi uyarınca arttırım yapılması gerektiği gözetilmeden sanık hakkında eksik ceza tayini,
+3- Sanık hakkında takdiri indirim uygulama maddesinin 5237 sayılı TCK’nun 62/1. maddesi yerine TCK'nun 62. maddesinin; gün adli para cezasının uygulama maddesinin 5237 sayılı TCK’nun 52/2 maddesi yerine TCK’nun 52. maddesinin yazılması suretiyle CMK’nun 232/6. maddesine aykırı davranılması,
+4- Ele geçen kaçak eşyanın, 5607 sayılı Kanunun 13/1. maddesi yollamasıyla 5237 sayılı TCK’nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken TCK’nun 54. maddesi gereğince yazılı şekilde hüküm tesisi,
+5- Dava konusu kaçak eşyanın miktarı itibarıyla nakil aracı ile taşınmasının zorunlu olması, yine araç ve eşyanın değeri itibarıyla aracın müsaderesinin 5237 sayılı TCK’nun 54/3. maddesi gereğince işlenen suça nazaran daha ağır sonuçlar doğurmayacağı gibi hakkaniyete de aykırılık oluşturmayacağı gözetilerek; sanık ...'in aracı haricen satın aldığını, malen sorumlu ...'ın ise; aracı haricen ...'e sattığını beyan etmesi karşısında nakil aracının TCK'nun 54/1 maddesi uyarınca müsaderesi yerine yazılı şekilde iadesine karar verilmesi,
+6- Suç tarihinde adli sicil kaydı bulunmayan sanık ... hakkında hükmün açıklanmasının geri bırakılmasına ilişkin ilamlar yönünden ihbarda bulunulmasına karar verilmesi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekili ile sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 23/05/2022 tarihinde oy birliğiyle karar verildi.
