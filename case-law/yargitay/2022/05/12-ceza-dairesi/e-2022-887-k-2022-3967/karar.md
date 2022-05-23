@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2022/887 E. , 2022/3967 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK’ nın 89/1, 22/3, 53/6 maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 17/10/2019 tarihli ve 7188 sayılı Kanunun 24. maddesi yeniden düzenlenmiş olan ''Basit Yargılama Usulü ''başlıklı 251. maddenin 1. fıkrasında yer alan ''Asliye Ceza Mahkemesince iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanıp uygulanmama takdirinin mahkemeye bırakıldığı, temyizen incelenen kararda mahkemece genel hükümlere göre yargılamaya devam edilip karar verildiği gözetildiğinde mahkemenin uygulama yapılmayacağını ilişkin takdirinin olduğu anlaşılmakla, yapılan incelemede;
+TCK’nın 89/5. maddesine göre, bilinçli taksirle yaralama suçunun soruşturulmasının ve kovuşturulmasının, aynı Kanunun 89/1. maddesindeki yaralanma hali hariç olmak üzere, şikayete tabi olmadığı, ancak TCK 89. maddedeki bütün hallerin şikayete tabi olsun veya olmasın CMK'nın 253/1. maddesi gereğince uzlaşmaya tabi olduğu, uzlaşma kapsamında olan suç hakkında soruşturma aşamasında gerek sanığın gerekse de müştekinin uzlaşmak istediğini beyan etmelerine karşın, CMK’nın 253. maddesi gereğince sanıkla mağdur arasında uzlaştırma işlemleri gerçekleştirilmeden dava açıldığı, kovuşturma aşamasında da aynı Kanunun 254. maddesi uyarınca bu eksikliğinin giderilmediği anlaşılmakla, mahkemece CMK'nın uzlaşma başlıklı 253 ve 254. madde hükümleri uygulanmak suretiyle sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, uzlaşma işlemleri tamamlanmadan yargılamaya devamla, yazılı şekilde hüküm kurulması;
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca sair yönleri incelenmeksizin hükmün isteme aykırı olarak BOZULMASINA, 23.05.2022 tarihinde oybirliğiyle karar verildi.
