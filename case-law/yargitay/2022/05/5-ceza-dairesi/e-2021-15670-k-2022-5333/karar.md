@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15670 E. , 2022/5333 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Kütahya 3. Asliye Ceza Mahkemesiyle Büyükçekmece 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kütahya 3. Asliye Ceza Mahkemesinin 01/10/2021 gün ve 2021/489 E. 2021/531 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/05/2022 tarihinde oy birliğiyle karar verildi.
