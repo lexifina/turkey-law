@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16475 E. , 2022/5306 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Denizli 7. Ağır Ceza Mahkemesiyle İzmir 22. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen İzmir 22. Ağır Ceza Mahkemesinin 22/06/2021 gün ve 2021/201 E. 2021/102 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/05/2022 tarihinde oy birliğiyle karar verildi.
