@@ -1,0 +1,17 @@
+1. Hukuk Dairesi 2021/10069 E. , 2022/4055 K.
+
+"İçtihat Metni"MAHKEMESİ : SAMSUN BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı Samsun Bölge Adliye Mahkemesi 1.Hukuk Dairesince verilen 14.10.2021 tarihli ve 2021/1888 Esas 2021/2004 Karar sayılı asıl karar ve 26.10.2021 tarihli tashih kararı davacılar vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 23/05/2022 Pazartesi günü için yapılan tebligat üzerine temyiz eden davacılar vekili Avukat ..., Avukat ... ile temyiz edilen davalı ve vekili Avukat ... geldiler, duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekilllerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Dosya incelenerek gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Dava, muris muvazaası hukuki nedenine dayalı pay oranında tapu iptali ve tescil isteğine ilişkindir.
+İlk Derece Mahkemesince, mirasbırakanın mal kaçırma kastıyla hareket ettiği iddiasının ispatlanamadığı gerekçesiyle davanın reddine karar verilmiş, davacılar vekilinin istinafı üzerine, Samsun Bölge Adliye Mahkemesi 1. Hukuk Dairesince, İlk Derece Mahkemesinin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı gerekçesiyle istinaf başvurusunun esastan reddine karar verilmiş, 26.10.2021 tarihli tashih kararı ile, tüm davacıların istinaf başvurusunda bulunduğu halde, kararda sehven davacılardan ...'nın istinaf başvurusu yönünden bir karar verilmediği gerekçesiyle hükmün tashihi ile tüm davacıların istinaf başvurusunun esastan reddine karar verilmiştir.
+Bilindiği üzere; 6100 sayılı HMK.nın 362. maddesinde Bölge Adliye Mahkemelerinin temyiz olunamayan kararları düzenlenmiş, 1/a bendinde de "miktar veya değeri kırkbin Türk lirasını (bu tutar dahil) geçmeyen davalara ilişkin kararlar" hükmüne yer verilmiş, 2021 yılı itibarıyla HMK'nın 362/1-a bendinde belirtilen 40.000,00 TL’lik kesinlik sınırı 78.630,00 TL olarak uygulanmaya başlanmıştır.
+
+Hemen belirtilmelidir ki, pay oranında açılan muris muvazaası hukuksal nedenine dayalı davalarda davacılar arasında zorunlu dava arkadaşlığı bulunmayıp ihtiyari dava arkadaşlığı bulunduğundan, dava değerinin davayı açan mirasçı veya mirasçıların her birinin payına isabet eden değer olacağı kuşkusuzdur.
+Somut olayda, dava konusu 1307 ada 111 parsel sayılı taşınmazın dava tarihi itibarıyla keşfen saptanan değeri 359.118,52 TL olup, davacı ...’nin 12/192 miras payına isabet eden 22.444,90 TL, diğer davacılar ...’in ayrı ayrı 9/192’şer miras paylarına isabet eden ise 16.833,68 TL olup, anılan değerlerin 2021 yılı itibarıyla temyiz kesinlik sınırı olan 78.630,00 TL’nin altında kaldığı anlaşılmaktadır.
+Diğer taraftan, temyiz kesinlik sınırı içinde kalması nedeniyle temyiz kabiliyeti bulunmayan kararlar hakkında 01.06.1990 gün ve 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtayca da bir karar verilebileceği açıktır.
+Yukarıda açıklanan nedenden ötürü temyiz kesinlik sınırı içinde kaldığı anlaşılan eldeki dava yönünden davacılar vekilinin temyiz dilekçesinin değerden REDDİNE, 20/11/2021 tarihinde yürürlüğe giren Avukatlık Asgari Ücret Tarifesi gereğince gelen temyiz edilen davalı vekili için 3.815,00-TL duruşma vekâlet ücretinin temyiz eden davacılardan alınmasına, alınan peşin harcın istek halinde yatırana iadesine, 23/05/2022 tarihinde kesin olmak üzere oybirliğiyle karar verildi.
