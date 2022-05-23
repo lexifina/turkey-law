@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16470 E. , 2022/5303 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme, nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; İstanbul 13. Ağır Ceza Mahkemesiyle Erzincan 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 13. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erzincan 2. Ağır Ceza Mahkemesinin 25/11/2021 gün ve 2021/197 E. 2021/202 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/05/2022 tarihinde oy birliğiyle karar verildi.
