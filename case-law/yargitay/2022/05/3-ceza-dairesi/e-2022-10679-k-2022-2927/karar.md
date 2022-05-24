@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2022/10679 E. , 2022/2927 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Manisa 4. Ağır Ceza Mahkemesinin 04.12.2018 tarih ve 2018/526 - 2018/803 sayılı kararı
+Suç : Terör örgütü propagandası yapmak
+Hüküm : 3713 sayılı TMK'nın 7/2, TMK'nın 72/2-2. cümle, TCK'nın 43/1, 53/1-2-3, 62/1, 51 maddeleri gereğince mahkumiyetine ilişkin istinaf başvurusunun düzeltilerek istinaf başvurusunun esastan reddine dair karar
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyizin sebeplerine göre dosya incelendi gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanıyı oluşturan duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Bölge adliye mahkemesi kararının 22.04.2020 tarihinde usulüne uygun olarak sanık müdafiine tebliğ edildiği, bu kararın 5271 sayılı Kanunun 291/1. maddesinde görülen onbeş günlük yasal süresinden sonra sanık müdafii tarafından 23.06.2020 tarihinde temyiz edildiği görülmekte ise de Covid-19 salgını sebebiyle 7226 sayılı Kanunun geçici 1. maddesi ve 29.04.2020 tarih, 2480 sayılı Cumhurbaşkanı Kararı ile tüm adli sürelerin 13.03.2020 tarihinden itibaren 15.06.2020 tarihine kadar durdurulması, anılan sürenin 30.06.2020 tarihine kadar uzatılması karşısında; sanık müdafiinin temyiz talebinin süresinde olduğu anlaşılmakla, tebliğnamedeki temyiz talebinin süresinden sonra yapıldığı gerekçesiyle redde ilişkin görüşe iştirak edilmemiştir.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin ileri sürdüğü nedenler yerinde görülmediğinden CMK'nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Manisa 4. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İzmir Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.05.2022 tarihinde oy birliğiyle karar verildi.
