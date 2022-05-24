@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/12120 E. , 2022/7638 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kişiyi hürriyetinden yoksun kılma, hakaret
+...
+
+Gereği görüşülüp düşünüldü:
+Görevlilerce yapılan trafik uygulamasında, yolcu taşıma için gerekli belgesinin eksik olduğu tespit edilen aracın, trafikten men edileceğinin beyan edilmesi üzerine olay yerine gelen araç sahibi olan sanığın, ''Ben araç sahibiyim. Aracımı men edemezsiniz. Siz kim oluyorsunuz lan, or...spuluk mu yaptık terörist miyiz?'' diyerek çalışanının elinden aracın anahtarını alıp, içerisinde yolcuların bulunduğu araca binerek aracı çalıştırdığı, polis memuru olan katılanın da sanığın peşinden giderek araca bindiği, sanığın aracı hareket ettirerek yaklaşık 5 km. gittikten sonra katılanın ihbarı üzerine görevlilerce aracın durdurulduğu anlaşılan olayda, oluşa ve aşamalardaki sanık, katılan ve tanık beyanlarına göre, katılanın sanığın bulunduğu araca rızasıyla bindiği, sanığın katılanın hürriyetini kısıtlamaya yönelik bir kastı bulunmadığı; sanığın, katılana söylediği iddia ve kabul edilen "Siz kim oluyorsunuz, lan." şeklindeki sözlerin ise, muhataplarının onur, şeref ve saygınlığını rencide edici boyutta olmayıp, rahatsız edici, kaba ve nezaket dışı hitap tarzı niteliğinde olduğu hususları dikkate alındığında, kişiyi hürriyetinden yoksun kılma ve hakaret suçlarının unsurları itibariyle oluşmaması karşısında, sanığın mezkur eyleminin TCK'nın 265. maddesinde düzenlenen "Görevi yaptırmamak için direnme" suçunu oluşturduğu gözetilmeden suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 24.05.2022 gününde oybirliğiyle karar verildi
