@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15925 E. , 2022/5379 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; ... 46. Asliye Ceza Mahkemesiyle Karapınar Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 46. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karapınar Asliye Ceza Mahkemesinin 01/10/2021 gün ve 2021/497 E. 2021/703 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 24/05/2022 tarihinde oybirliğiyle karar verildi.
