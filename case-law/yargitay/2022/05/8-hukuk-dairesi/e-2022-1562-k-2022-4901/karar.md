@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2022/1562 E. , 2022/4901 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : 3402 Sayılı Kanun'un 41. Maddesi Uyarınca Yapılan Düzeltme İşlemine İtiraz
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın açılmamış sayılmasına karar verilmiş olup hükmün davacılar vekili tarafından temyiz edilmesi üzerine; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Mahkemece verilen önceki karar Yargıtay tarafından bozulmuş olup, bozma ilamında özetle; düzeltme işlemi ile yüzölçümü azaldığı iddia edilen davacıların hak sahibi oldukları 153 ada 2 parsel sayılı taşınmazın tapu kaydında malik olarak görünen ... ve ... ...’ın tüm mirasçılarının davaya katılımının sağlanması için davacılara süre verilmesi, bu şekilde aktif dava ehliyetindeki eksikliğin giderilmesinden sonra düzeltme işlemi ile davacıların hak sahibi oldukları parsel aleyhine yüzölçümü artan 153 ada 1 parsel sayılı taşınmazın güncel tapu kayıtları temin edilerek tapu kaydında malik olarak görünen kişilerin veya mirasçılarının davaya dahil edilmesi hususunda davacılara süre ve imkan tanınması, taraf teşkilinin sağlanması halinde dahili davalılardan savunma ve delillerinin sorulması, bildirdikleri takdirde delillerin toplanması, bundan sonra tüm deliller birlikte değerlendirilerek sonucuna göre bir hüküm kurulması gerektiğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda, HMK’nin 150. maddesi uyarınca davanın açılmamış sayılmasına karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve ilâmda belirlenip dayanılan gerektirici sebeplere göre yerinde olmayan temyiz itirazlarının reddi ile Usul ve Kanuna uygun bulunan hükmün ONANMASINA,HUMK'un 440/III-1, 2, 3 ve 4. bentleri gereğince ilama karşı karar düzeltme yolu kapalı bulunduğuna 59,30 TL peşin harcın onama harcına mahsubu ile kalan 21,40 TL'nin temyiz eden davacılardan alınmasına 24.05.2022 tarihinde oy birliğiyle karar verildi.
