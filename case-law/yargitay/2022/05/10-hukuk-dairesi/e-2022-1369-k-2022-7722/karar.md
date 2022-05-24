@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2022/1369 E. , 2022/7722 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+No : 2021/275-2021/546
+
+İş kazasından kaynaklanan maddi ve manevi tazminat zararlarının giderilmesi davasının yapılan yargılaması sonunda; bozmaya uyularak ilâmda yazılı nedenlerle davanın kısmen kabulüne ilişkin hükmün süresi içinde davalılar avukatları tarafından temyiz edilmesi ve de davalı ... Yat. İnş. ve Tic. A.Ş. vekili tarafından da duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 24.05.2022 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü duruşmalı temyiz eden davalı ... Yatırım İnş. ve Tic. A.Ş. adına Av. ... ile davacılar adına Av. ... geldiler. Diğer davalı adına gelen olmadı. Duruşmaya başlanarak, hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalılardan alınmasına, davacılar avukatı yararına takdir edilen 3.815,00 TL duruşma avukatlık parasının davalılara yükletilmesine, 24.05.2022 tarihinde karar verildi.
