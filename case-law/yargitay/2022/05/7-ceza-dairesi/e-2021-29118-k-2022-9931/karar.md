@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/29118 E. , 2022/9931 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : İlk derece mahkemesi kararının kaldırılmasına, sanık hakkında hükümlülük, müsadere
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında iş yerinde yapılan aramada ele geçen doldurulmuş makaronlar nedeniyle 5607 sayılı Yasaya muhalefet suçundan kamu davası açılmış olup, ele geçen doldurulmuş makaronların yabancı menşeili olduklarının tespiti halinde sanığın eyleminin suç tarihi ve ele geçen eşyanın niteliğine göre 5607 sayılı Yasanın 3/5. maddesi kapsamında olacağı, yerli olduklarının tespiti halinde ise suç tarihinde yürürlükte bulunan 4733 sayılı Yasanın 8/5. maddesinde belirtilen ve idari yaptırımı gerektiren kabahati oluşturacağı, bölge adliye mahkemesince alınan 23.12.2019 hakim havale tarihli bilirkişi raporunda doldurulmuş makaronlarda kullanılan makaronların yasal olarak piyasaya arz edilen makaronlar olduğu, kıyılmış tütünlerin de yine yurt içinde üretimi yapılan tütünler olduğunun belirtildiği olayda; sanığın atılı kaçakçılık suçundan beraati ile dava konusu eşyaların mülkiyetinin kamuya geçirilmesi gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5271 sayılı CMK'nun 302/2. maddesi gereğince BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın gereği için ... Bölge Adliye Mahkemesi 11. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 24.05.2022 tarihinde oy birliğiyle karar verildi.
