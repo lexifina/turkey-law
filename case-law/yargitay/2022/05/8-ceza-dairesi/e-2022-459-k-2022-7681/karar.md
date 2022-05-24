@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2022/459 E. , 2022/7681 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+...
+
+Gereği görüşülüp düşünüldü:
+Temyiz kapsamı dışında bulunan sanık ...' ın yokluğunda karar verildiği ve gerekçeli kararın sanığın yakalama yolu ile alınan savunmasında beyan ettiği "23 Nisan Mahallesi ... adresine tebliğe çıkartıldığı, adreste tanınmaması nedeniyle tebligatın iadesi üzerine, bu kez aynı adrese tebligat çıkartılarak Tebligat Kanunu'nun 35. maddesine göre tebliğ yapıldığı görülmüş ise de; daha önce aynı adrese kanuni usullere göre yapılmış bir tebligat bulunmamasına rağmen, Tebligat Kanunu'nun 35. maddesine göre yapılan tebliğin hukuki geçerliliğinin bulunmadığı, Tebligat Kanunu'nun 10. maddesine göre bilinen en son adreste tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde yer alan adresi araştırılarak buraya tebligat yapılması, bulunmaması halinde, kendisine daha önce kanuni usullere göre tebligat yapılmış olması şartı ile aynı adrese anılan Kanun'un 35. maddesine göre tebligat yapılması, daha önce kendisine tebligat yapılan adresin olmaması halinde ise, adres araştırması ile yeni adres tespitine çalışılıp, bulunamaması halinde ilanen tebligat yapılması gerektiği hususları göz önünde bulundurularak, gerekçeli kararın sanık ...' a usulüne uygun olarak tebliğ edilip, buna ait belge ve hükmü temyiz etmesi halinde temyiz dilekçesi eklenip ek tebliğname de düzenlendikten sonra iadesi, temyiz etmemesi halinde ise sanık ... müdafiinin temyizine hasren inceleme yapılmak üzere geri gönderilmesi kaydıyla dosyanın incelenmeksizin mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.05.2022 gününde oybirliğiyle karar verildi.
