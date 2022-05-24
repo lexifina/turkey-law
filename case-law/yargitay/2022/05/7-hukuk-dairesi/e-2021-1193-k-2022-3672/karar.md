@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2021/1193 E. , 2022/3672 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+MAHKEMESİ : Bakırköy 1. Tüketici Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 02/05/2015 tarihinde verilen dilekçeyle tapu iptali ve tescil, ikinci kademede tazminat talep edilmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 02/07/2019 tarihli hükmün istinaf yoluyla incelenmesi ihbar olunanlar vekilleri tarafından talep edilmiştir. İstanbul Bölge Adliye Mahkemesi 7. Hukuk Dairesinin istinaf talebinin usulden reddine dair verilen kararın Yargıtayca, duruşmalı olarak incelenmesi ihbar olunan Akbank T.A.Ş vekili, duruşmasız incelemesini Ak Finansal Kiralama A.Ş. vekili tarafından istenilmekle, tayin olunan 24/05/2022 günü için yapılan tebligat üzerine temyiz eden davalı ...A.Ş vekili Av. ... ile karşı taraftan davacı vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlenildi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği görüşülüp düşünüldü:
+-K A R A R-
+Dava konusu Istanbul ili, ... ilçesi, 382 ada 43 parsel sayılı taşınmaza dosya içerisinde bulunan 08.08.2017 tarihli 5137 yevmiye numaralı resmi senetle ipotek tesis edildiği anlaşıldığından; 1- ipoteğin tesciline ve terkinine esas tüm belgelerin 2- İstanbul ili, ... ilçesi, 382 ada 43 parselde kayıtlı ... numaralı bağımsız bölümün tüm tedavül kayıtlarının bütün hak ve mükellefiyetlerini gösterir tedavüllü kayıtları ile birlikte tapu müdürlüğünden istenerek Dairemize gönderilmesi için dosyanın MAHKEMESİNE İADESİNE, 24.05.2022 tarihinde oy birliği ile karar verildi.
