@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15928 E. , 2022/5382 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 51. Asliye Ceza Mahkemesiyle Yalova 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 51. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yalova 4. Asliye Ceza Mahkemesinin 13/09/2021 gün ve 2021/556 E. 2021/524 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 24/05/2022 tarihinde oybirliğiyle karar verildi.
