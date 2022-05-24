@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2020/28579 E. , 2022/10184 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- 6545 sayılı Yasa'nın 104. maddesi uyarınca Kanun'un yayımı tarihinde yürürlüğe gireceğinin belirtildiği, 6545 sayılı Yasa'nın 62. maddesi ile değişik TCK'nın 142/2-h maddesinin 28.06.2014 tarihli Resmi Gazete'de yayınlanarak yürürlüğe girdiği ve suç tarihinin 23/06/2014 olduğunun anlaşılması karşısında; sanığın eyleminin suç tarihinde yürürlükte bulunan ve daha lehe olan TCK'nın 142/1-b maddesinde düzenlenen suçu oluşturduğu ve 6545 sayılı Yasa ile yapılan değişiklikten önceki TCK'nın 142/1-b maddesi ile hüküm kurulması gerektiği gözetilmeden, suç tarihinde yürürlükte olmayan ve sanığın aleyhine olan TCK'nın 142/2-h maddesi ile hüküm kurulmak suretiyle sanığa fazla ceza tayini,
+2- Sanığın adli sicil kaydına göre, Tarsus 1. Asliye Ceza Mahkemesinin 25/01/2011 tarihli ve 2010/186 E., 2011/32 K. sayılı ilamına konu hırsızlık suçundan verilmiş 1 yıl 11ay 10 gün hapis cezasının daha ağır olması sebebiyle tekerrüre esas alınması gerektiği gözetilmeden, Tarsus 2. Asliye Ceza Mahkemesinin 28/11/2011 tarihli ve 2010/517 E., 2011/742 K. sayılı iki ayrı suçtan adli para cezasına dair mahkumiyet kararı bulunan ilamın tamamının tekerrüre esas alınması,
+3- Kabule göre de;
+5271 sayılı CMK'nın 196/2. maddesinde yer alan “Sanık, alt sınırı beş yıl ve daha fazla hapis cezasını gerektiren suçlar hariç olmak üzere, istinabe suretiyle sorguya çekilebilir.” şeklindeki düzenleme uyarınca, 5237 sayılı TCK'nın 142/2-h maddesinde düzenlenen hırsızlık suçuna ilişkin cezanın alt sınırının 5 yıl olması karşısında, sanığın yakalama emri üzerine istinabe suretiyle sorguya çekilemeyeceği gözetilmeden savunma hakkı kısıtlanarak yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, bozma sonrası kurulacak hükümde tekerrür hükümleri yönünden 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, 24/05/2022 tarihinde oybirliğiyle karar verildi.
