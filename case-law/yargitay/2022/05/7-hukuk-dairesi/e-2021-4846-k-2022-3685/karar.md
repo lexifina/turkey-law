@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2021/4846 E. , 2022/3685 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+MAHKEMESİ : İstanbul 8. Asliye Ticaret Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 18/03/2016 tarihinde verilen dilekçeyle mülkiyetin tespiti talep edilmesi üzerine yapılan duruşma sonunda davanın kabulüne dair verilen 26/03/2018 tarihli hükmün istinaf yoluyla incelenmesi davalı vekili tarafından talep edilmiştir. İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesince davalı vekilinin istinaf talebinin esastan reddine karar verilmiştir. Kararın Yargıtayca, duruşmalı olarak incelenmesi davalı vekili tarafından talep edilmiştir. İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesince 22/02/2021 tarihli ek karar ile temyiz başvurusunun yapılmamış sayılmasına karar verilmiş olup bu ek kararın duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle, tayin olunan 24/05/2022 günü için yapılan tebligat üzerine taraflardan duruşmaya gelen olmadı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içeriğindeki tüm kağıtlar incelenerek gereği görüşülüp düşünüldü:
+KARAR
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi ek kararının ONANMASINA, fazla alınan onama harcının ilgiliye iadesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 24/05/2022 tarihinde oy birliğiyle karar verildi.
