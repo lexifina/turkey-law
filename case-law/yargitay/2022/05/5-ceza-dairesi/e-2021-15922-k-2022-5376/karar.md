@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15922 E. , 2022/5376 K.
+
+"İçtihat Metni"Silahlı terör örgütü propagandası yapma suçundan sanık ... hakkında yapılan yargılama sırasında; Diyabakır 5. Ağır Ceza Mahkemesiyle Yalova 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Yalova 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 5. Ağır Ceza Mahkemesinin 20/09/2021 gün ve 2021/259 E. 2021/228 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 24/05/2022 tarihinde oybirliğiyle karar verildi.
