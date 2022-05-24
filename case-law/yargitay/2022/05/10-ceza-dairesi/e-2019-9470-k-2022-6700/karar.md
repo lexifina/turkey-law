@@ -1,0 +1,13 @@
+10. Ceza Dairesi 2019/9470 E. , 2022/6700 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Yapılan yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipinin doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Şüpheli hakkında, 6545 sayılı Kanun'un 68. maddesi ile değişik TCK'nın 191. maddesinin 2 ve 3. fıkraları uyarınca, kamu davasının açılmasının ertelenmesi kararı ile birlikte verilen tedavi ve denetimli serbestlik tedbiri kararının içeriğinde, şüphelinin bu karara itiraz hakkı bulunduğuna ilişkin, itiraz süresi ve merciinin de gösterilmemesi suretiyle usulüne uygun bir yasa yolu bildirimi yapılmadığı için karar şüpheli tarafından öğrenilmiş olsa bile, 16/09/2014 tarihli kamu davasının açılmasının ertelenmesi kararının kesinleşmediği ve kovuşturma şartlarının oluşmadığı dikkate alınarak, şüpheliye kamu davasının açılmasının ertelenmesi kararına karşı 15 gün içinde Sulh Ceza Hakimliğine itiraz hakkı bulunduğu ihtarı ile birlikte kararın yeniden tebliğ edilmesi gerektiğinden, bu kapsamda inceleme konusu olayda sanığın yükümlülüklere uymaması eylemini, kamu davasının açılmasının ertelenmesi kararı kesinleşmeden gerçekleştirdiği anlaşılmakla, sanık hakkında kovuşturma şartlarının oluşmaması nedeniyle, 5271 sayılı CMK'nın 223/8. maddesi gereğince kovuşturma şartının gerçekleşmesini beklemek üzere, kamu davasının durmasına ve gerekli tebligat işlemlerinin tamamlanarak, kararın infazına devam edilmesi için dosyanın Cumhuriyet Başsavcılığına gönderilmesine karar verilmesi yerine yargılamaya devamla sanık hakkında mahkûmiyet hükmü kurulması,
+Kabule göre;
+2) Suç ve karar tarihi itibariyle sabıkasız olan sanığın savunmasının alınması sırasında, hakkında mahkemece mahkûmiyet verilecek ise hükmün açıklanmasının geri bırakılmasını ve lehe hükümlerin uygulanmasını talep etmiş olması ve adli sicil kaydında sabıkası bulunmamasına rağmen, “Sanık hakkında şartları oluşmadığından CMK'nun 231/5 maddesinin uygulanmasına takdiren yer olmadığına,” şeklinde sanığın duruşmadaki tutum ve davranışları göz önünde bulundurulmadan dosya içeriğine uygun düşmeyen yetersiz gerekçe ile 5271 sayılı CMK’nın 231. maddesinin uygulanmamasına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, 24/05/2022 tarihinde oy birliği ile karar verildi.
