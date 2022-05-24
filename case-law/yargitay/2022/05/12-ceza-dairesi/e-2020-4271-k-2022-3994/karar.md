@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2020/4271 E. , 2022/3994 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 22/3, 62/1. maddeleri uyarınca mahkumiyet
+.
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğinden ve UYAP üzerinden yapılan sorgulamada, suç tarihi itibariyle sürücü belgesi bulunmadığı anlaşılan sanık hakkında TCK'nın 53/6. maddesinin uygulanmamasında bir isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; sanık müdafiinin sanığın kusuru olmadığına ilişkin temyiz itirazlarının reddine, ancak;
+Sürücü belgesiz sanığın idaresindeki otomobil ile 1.66 promil alkollü olarak, olay günü saat 04.40 sıralarında, gece vakti, aydınlatma bulunmayan tek yönlü yolda, ters yol bölümünü kullanarak seyri sırasında olay yerine geldiğinde, normal kendi yol bölümünü kullanarak karşıdan gelmekte olan diğer sanık sürücü ... sevk ve idaresindeki kamyonla çarpıştığı, sanığın aracında bulunan bir kişinin ölümüne tam kusurlu olarak neden olduğu olayda; taksirli suçlar açısından temel cezanın belirlenmesinde; TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle, aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, tamamen kusurlu olarak meydana getirdiği kaza sonucu bir kişinin ölmesine neden olan sanık hakkında, adalet ve hakkaniyet kuralları uyarınca cezada orantılılık ilkesi gözetilerek alt sınırdan uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması;
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 24.05.2022 tarihinde oybirliğiyle karar verildi.
