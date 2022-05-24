@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2021/1378 E. , 2022/3668 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 31/10/2007 ve birleştirilen dava 08/12/2009 gününde verilen dilekçeler ile elatmanın önlenmesi, ecrimisil, kal, birleştirilen dava ile tapu iptal ve tescil talebi üzerine Yargıtay 14. Hukuk Dairesinin bozma ilamına uyularak yapılan duruşma sonunda; asıl dava ve birleştirilen 2009/552 Esas sayılı davanın kısmen kabulüne, birleştirilen 2011/534 Esas sayılı davanın reddine dair verilen 19/12/2019 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davalı-birleştirilen davada davacı ... birleştirilen dava davalıları ..., ..., ... duruşmasız incelenmesini davacı-davalı ... Belediyesi vekili tarafından istenilmekle, tayin olunan 24/05/2022 günü için yapılan tebligat üzerine temyiz eden davalı-birleştirilen davada davacı vekili Av. ... geldi. Karşı taraftan gelen olmadı. Duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlenildi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içeriğindeki tüm kağıtlar incelenerek gereği görüşülüp düşünüldü:
+
+K A R A R
+Mahkemece, Yargıtay 14. Hukuk Dairesinin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 24/05/2022 tarihinde oybirliği ile karar verildi.
