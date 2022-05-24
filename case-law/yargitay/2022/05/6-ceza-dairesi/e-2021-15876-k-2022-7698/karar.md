@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2021/15876 E. , 2022/7698 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜMLER : Red, istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıklar hakkında ... Anadolu 4. Ağır Ceza Mahkemesince kurulan 01/12/2016 gün ve 2013/169 E, 2016/362 K. sayılı kararına karşı sanıklar müdafileri tarafından istinaf kanun yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 14. Ceza Dairesinin 03/04/2017 gün ve 2017/380 E. 2017/458 K. sayılı kararı ile sanık ... müdafinin temyiz talebinin süresinden sonra yapılmış olması nedeniyle reddine, sanıklar ... ve ... hakkında kurulan hükümlere yönelik istinaf başvurularının ise esastan reddine karar verildiği, sanıklar ... ve ... müdafilerinin temyiz itirazları üzerine dosyanın Dairemize gönderildiği, ancak ... Bölge Adliye Mahkemesi 14. Ceza Dairesinin 02/06/2020 sayılı yazısı ile “dosyada bulunan sanıklardan ... müdafinin süresinde istinaf başvurusunda bulunmasına rağmen ilk derece mahkemesince dilekçenin sehven dosya içerisine alınmaması nedeniyle bu sanık yönünden yeniden istinaf incelemesi yapılması gerektiği anlaşıldığından dosyanın tamamının aslı gibidir onaylı fotokopilerinin temin edilerek” Dairelerine gönderilmesinin talep edildiği görülmekle; sanık ... hakkında istinaf incelemesi yapılıp, sanık tarafından temyiz talebinde bulunulması halinde temyiz dilekçesi de eklendikten sonra, dosyada mevcut tüm temyiz taleplerinin bir arada incelenmesi için Dairemize gönderilmek üzere, dosyanın ... Bölge Adliye Mahkemesi 14. Ceza Dairesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24/05/2022 tarihinde oybirliği ile karar verildi.
