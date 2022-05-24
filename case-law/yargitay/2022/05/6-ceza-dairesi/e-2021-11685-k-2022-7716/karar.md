@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2021/11685 E. , 2022/7716 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Yapacak nitelikte emval veren ağaç kesme ve Dikili ağaç, fidan veya bağ çubuğuna zarar verme
+HÜKÜMLER : Beraat
+
+Mahalli Mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yargıtay Kanununun 6545 sayılı Kanun’un 31. maddesi ile değişik 14. maddesi ile Yargıtay Birinci Başkanlık Kurulunun 02/07/2021 gün ve 211 sayılı iş bölümüne ilişkin kararının ceza daireleri ortak hükümler bölümünde yer alan "Ceza Dairelerinin görevlerinin belirlenmesinde, mahkûmiyet kararlarında mahkeme hükmündeki, mahkûmiyet dışındaki kararların temyiz incelemesinde ise iddianame, varsa görevsizlik kararı ya da diğer dava açan belgedeki nitelenen suç esas alınır." ve "Birden fazla suçun yer aldığı hükümlerin temyiz incelemesi, incelemeye konu suçlardan yaptırımı en ağır olanına bakmakla görevli dairece yapılır. Çeşitli suçlara ilişkin açılan davalardan en ağırı belirlenirken suçun temel şekline göre hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır, üst sınırların eşit olması hâlinde ise alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu kabul edilir. " şeklindeki düzenlemelerde gözetilerek,
+Mahkumiyet kararındaki nitelendirmeye, tebliğname tarihine, 2797 sayılı Yargıtay Kanunu'nun 6110 sayılı Kanun'un 8. maddesi ile değişik 14. maddesi ve 02/07/2021 gün ve 211 sayılı iş bölümü kararına, temyizin kapsamına göre atılı suçlardan en ağır cezayı içeren 6831 sayılı Yasanın 91/1-1 maddesine uyan 6831 sayılı Orman Yasasına Muhalefet suçundan kurulan hükme yönelik temyizi inceleme görevi Yüksek Yargıtay 7. Ceza Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın Yargıtay 7.Ceza Dairesine gönderilmesine, 24.05.2022 gününde oy birliğiyle karar verildi.
