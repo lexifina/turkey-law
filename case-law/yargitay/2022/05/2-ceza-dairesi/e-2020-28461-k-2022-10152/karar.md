@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2020/28461 E. , 2022/10152 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+I-Sanık hakkında iş yeri dokunulmazlığının ihlali suçundan kurulan hüküm yönünden temyiz itirazlarına gelince;
+Yargıtay Ceza Genel Kurulu'nun 22/01/2013 tarih ve 2012/6-1431 Esas ve 2013/18 Karar sayılı kararında, hükümde sanığın mükerrir olduğunun belirtilmesinin yeterli olduğu, ayrıca tekerrüre esas alınan ilamın gösterilmesine gerek olmadığının kabul edilmesi karşısında, sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilmesine rağmen tekerrüre esas alınan ilamın kararda gösterilmemesinin infaz aşamasında gözetilmesi olanaklı bulunduğundan bozma nedeni yapılmamış, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren, 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının 15.04.2020 gün ve 31100 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+II-Sanık hakkında hırsızlık suçundan kurulan hüküm yönünden temyiz itirazlarına gelince;
+5271 sayılı CMK'nın 193/1. maddesinde yer alan “Kanunun ayrık tuttuğu hâller saklı kalmak üzere, hazır bulunmayan sanık hakkında duruşma yapılmaz. Gelmemesinin geçerli nedeni olmayan sanığın zorla getirilmesine karar verilir.”, aynı Kanun’un 196/1. maddesinde yer alan “Mahkemece sorgusu yapılmış olan sanık veya bu hususta sanık tarafından yetkili kılındığı hâllerde müdafii isterse, mahkeme sanığı duruşmada hazır bulunmaktan bağışık tutabilir.” ve 196/2. maddesinde yer alan “Sanık, alt sınırı beş yıl ve daha fazla hapis cezasını gerektiren suçlar hariç olmak üzere, istinabe suretiyle sorguya çekilebilir.” şeklindeki düzenlemeler uyarınca, 5237 sayılı TCK'nın 142/2-h maddesinde düzenlenen hırsızlık suçuna ilişkin cezanın alt sınırının 5 yıl olması karşısında, sanığın yakalama sureti ile başka mahkeme tarafından sorguya çekilemeyeceği gözetilmeden savunma hakkı kısıtlanarak hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı BOZULMASINA, 24 /05/2022 gününde oy birliğiyle karar verildi.
