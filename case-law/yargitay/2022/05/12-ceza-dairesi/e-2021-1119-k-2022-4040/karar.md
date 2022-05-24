@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2021/1119 E. , 2022/4040 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının davasının kısmen kabulüyle; 648,00 TL avukatlık ücreti ve 46,25 maddi, 100,00 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan İzmir 12. Ağır Ceza Mahkemesinin 2016/22 Esas - 2016/67 Karar sayılı ceza dosyası kapsamında, davacının yağma suçundan 08.01.2016 – 09.01.2016 tarihleri arasında 1 gün gözaltında kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 09.03.2016 tarihinde kesinleştiği, gözaltına alınma tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu;
+Davacının 3.650,00 TL maddi, 10.000,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 46,25 maddi, 100,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile ve 648,00 TL avukatlık ücretinin faiz olmaksızın davalıdan alınarak davacıya ödenmesine hükmedildiği anlaşılmakla,
+Dairemizce gidilen görüş değişikliğine göre; tazminat talebinin dayanağı olan ceza dava dosyasında beraat etmiş olması nedeniyle davacı lehine hükmedilen maktu vekalet ücretini aşan ve serbest meslek makbuzu ile ispatlanan kısmın davacı ile avukatı arasındaki hukuki ilişkiye dayandığı, bu nedenle koruma tedbirleri nedeniyle tazminat davasında zarar kapsamında değerlendirilemeyeceğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin avukatlık ücretinin tamamının maddi tazminat kapsamında ödenmesi gerektiğine ve sair nedenlere ilişkin tüm temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 24.05.2022 tarihinde oybirliğiyle karar verildi.
