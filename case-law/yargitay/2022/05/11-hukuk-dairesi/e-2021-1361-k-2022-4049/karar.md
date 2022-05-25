@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2021/1361 E. , 2022/4049 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Sinop 2. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 12.11.2020 tarih ve 2020/58 E. - 2020/413 K. sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının müvekkilinden satın aldığı mal bedellerini ödemediğini, alacağın tahsili için başlatılan ilamsız takibe de itiraz ettiğini ileri sürerek itirazın iptaline, takibin devamına ve %20 oranında icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı, cevap dilekçesi sunmamıştır.
+Mahkemece, iddia, savunma, uyulan bozma ilamı ve tüm dosya kapsamına göre, alacaklının Onurlar Kollektif Şirketi ...ve ... olduğu, borçlunun ... olduğu, 18.350,00 TL'lik takip başlatıldığı, borçlunun itirazı üzerine takibin durduğu, davacının takip dayanağı fatura konusu malları teslim ettiğini usulüne uygun delillerle ispat etmesi gerektiği, davacının iddia ettiği vakıaları yazılı delille ispatlama yükümlülüğü gereği tarafların ticari defterleri üzerinde bilirkişi incelemesi yaptırıldığı, ticari defter incelemesi sonucu davacının malları teslim ettiğini ispat edemediği, davalının dava konusu faturalarla ilgili -BA- beyannamesi vermediği, daha önce dayandığı yemin deliline göre de iddiasını ispat edemediği gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 26,30 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 25/05/2022 tarihinde oybirliğiyle karar verildi.
