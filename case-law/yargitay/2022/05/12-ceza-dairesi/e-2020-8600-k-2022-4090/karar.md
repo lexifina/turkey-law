@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2020/8600 E. , 2022/4090 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme, İntihara yönlendirme
+Hüküm : 1.Sanıklar ..., ..., ..., ..., ...'ün üzerine atılı başkasını intihara yönlendirme veya yardım etme suçundan; CMK'nın 223/2-e maddesi gereğince beraat
+2.Sanık ...'un üzerine atılı taksirle öldürme suçundan;CMK'nın 223/2-e maddesi gereğince beraat
+
+Sanıklar ..., ..., ..., ..., ...'ün üzerine atılı başkasını intihara yönlendirme veya yardım etme suçundan beraatlerine ilişkin hüküm katılan ... vekili, katılan ... vekili tarafından, sanık ...'un üzerine atılı taksirle öldürme suçundan beraatine ilişkin hüküm katılan ... vekili, katılan ... vekili tarafından temyiz edilmekle, gereği düşünüldü:
+Yargıtay Kanununun 28 ve Yargıtay İç Yönetmeliğinin 37. maddeleri gereğince yerel mahkemelerce verilen kararların temyiz yolu ile incelenmesinde Yargıtay Cumhuriyet Başsavcılığınca o konudaki hukuki görüşün açıklandığı bir tebliğname düzenlenmesi gerekmekte olup, katılan ... vekili ve katılan ... vekili tarafından Büyükçekmece 5. Asliye Ceza Mahkemesinin 02/03/2016 tarihli ve 2013/52 esas sayılı kararına kararına karşı temyiz istemininde bulunulduğu ancak, 14/10/2020 tarihli tebliğnamede katılan ... vekili ve katılan ... vekilinin, sanıklar ..., ..., ..., ..., ... hakkında başkasını intihara yönlendirme veya yardım etme suçundan açılan kamu davasının CMK’nın 223/2-e maddesi gereğince beraatlerine dair hükme yönelik temyiz istemi ile ilgili olarak görüş belirtilmediği anlaşıldığından; katılan ... vekili ve katılan ... vekilinin, sanıklar hakkında başkasınıintihara yönlendirme veya yardım etme suçundan açılan kamu davasının CMK’nın 223/2-e maddesi gereğince beraatlerine dair hükme yönelik temyiz istemi ile ilgili görüş bildirilmek ve düzenlenecek ek tebliğname ile birlikte gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25/05/2022 tarihinde oybirliğiyle karar verildi.
