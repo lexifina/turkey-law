@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2022/3157 E. , 2022/10368 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Sanık ... hakkında istinaf başvurusunun esastan reddi
+
+Dosya incelenerek gereği düşünüldü:
+Sanık ...’ın 18/04/2018 tarihli temyiz dilekçesinin içeriğine göre sadece hırsızlık suçundan kurulan hükmü temyiz ettiği belirlenerek yapılan incelemede,
+1-Sanık ... hakkında kurulan hükümlere yönelik olarak yapılan incelemede;
+Bölge Adliye Mahkemelerinin faaliyete geçmesinden önce, dava konusu olay ve sanık ile ilgili olarak Dairemizce hiç bir karar verilmediği gibi, 5235 sayılı Kanun'un 25 ve geçici 2. maddeleri uyarınca kurulan Bölge Adliye Mahkemelerinin, 07/11/2015 tarih ve 29525 sayılı Resmi Gazete'de yayımlanan karar uyarınca tüm yurtta 20/07/2016 tarihinde göreve başlaması, ilk derece mahkemesi hükmünün de 12/05/2017 tarihinde açıklanması karşısında, anılan hükmün CMK'nın 272. maddesi uyarınca istinaf kanun yoluna tabi olduğu, istinaf talebinin görevli ve yetkili Bölge Adliye Mahkemesi tarafından incelenmesinin gerektiği anlaşıldığından, sanık hakkında istinaf talebi ile ilgili karar verilmek üzere görevli ve yetkili Bölge Adliye Mahkemesine gönderilmesi için, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+2-Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin, cezanın mahkeme tarafından yüzüne okunmadığına yönelik olduğu belirlenerek yapılan incelemede;
+5237 sayılı TCK'nın 142. maddesinde 6545 sayılı Kanun'un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanığa yüklenen TCK'nın 142/2-h, 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulu'nun 14.10.2021 tarihli, 2021/35 E., 2021/473 K. sayılı kararı dikkate alınarak, 5271 sayılı CMK'nın 150/3. maddesi uyarınca sanığa zorunlu müdafii atanması gerektiği gözetilmeden, yargılamaya devam edilerek aynı Kanun’un 188/1 ve 289/1-e maddelerine aykırı davranılması suretiyle savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görüldüğünden diğer yönleri incelenmeyen hükmün bu sebepten dolayı istem gibi BOZULMASINA, dosyanın gereği için kararı veren ilk derece mahkemesine, kararın bir örneğinin de İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesine GÖNDERİLMESİNE, 25/05/2022 gününde oy birliğiyle karar verildi.
