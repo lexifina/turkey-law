@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2021/18460 E. , 2022/10094 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6831 sayılı Yasaya muhalefet
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında hükümlülük, HAGB, müsadere, iade
+
+Yerel mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Sanık ... hakkında kurulan hükme yönelik katılan vekilinin temyiz taleplerinin incelenmesinde,
+Hüküm tarihinde yürürlükte olan 5560 sayılı Kanun ile değişik 5271 sayılı CMK'nun 231/12. maddesi uyarınca, hükmün açıklanmasının geri bırakılması kararlarına karşı itiraz yolu açık olup, bu kararların temyizinin mümkün bulunmadığı ve hükmün açıklanmasının geri bırakılması ile birlikte müsadere, iade veya vekalet ücretine karar verilmemesinin bu sonucu değiştirmeyeceği cihetle, katılan vekilinin dilekçesinin itiraz merciince değerlendirilmek üzere dosyanın incelenmeksizin iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2-Sanık ... hakkında kurulan hükme yönelik katılan vekilinin temyiz taleplerinin incelenmesinde,
+Aksi ispatlanıncaya kadar geçerli suç tutanağı ve tüm dosya kapsamından sanığın kaçak orman emvalini nakliye tezkeresiz ve faturasız naklettiğinin anlaşılması karşısında; 6831 sayılı Kanunun 108/1. maddesinde düzenlenen kaçak emval nakletme suçunun sübuta erdiği ve 02.12.2016 tarihli Resmî Gazete'de yayımlanarak aynı gün yürürlüğe giren 6763 sayılı Kanunun 12. maddesi ile, 5237 sayılı Türk Ceza Kanunu'nun önödemeyi düzenleyen 75. maddesinde yapılan değişiklik sonucu, 6831 sayılı Kanunun 108. maddesine aykırılık suçunun önödeme kapsamına alındığı ve Anayasa Mahkemesi'nin 14.01.2021 tarihli ve 2020/81 Esas, 2021/4 Karar sayılı ve 25.06.2020 tarihli, 2020/16 E. 2020/33 K. sayılı iptal kararları ile 7188 sayılı Kanunla değişik 5271 sayılı CMK'nun 251/1. maddesi ile; sadece adli para cezasını ve/veya üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren suçlarda "basit yargılama usulü"nün uygulanması mümkün hale getirilmiş olduğu olmakla; sanık hakkında önödeme prosedürü ve basit yargılama usulünün uygulanarak, sonucuna göre hukukî durumlarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 25/05/2022 tarihinde oy birliğiyle karar verildi.
