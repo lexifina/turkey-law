@@ -1,0 +1,21 @@
+3. Ceza Dairesi 2021/16385 E. , 2022/2982 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Adana 11. Ağır Ceza Mahkemesinin 14.05.2018 tarih ve 2018/54 - 2018/198 sayılı kararı
+Suç : Silahlı terör örgütüne üye olmak, Silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etmek
+Hüküm : 1-Sanık ... hakkında TCK’nın 314/2, 3713 sayılı Kanunun 5/1, TCK’nın 62, 53/1-2-3, 58/9 ve 63. maddeleri uyarınca mahkumiyet kararına ilişkin İstinaf başvurusunun esastan reddine,
+2-Sanık ... hakkında TCK’nın 314/3 ve 220/7 maddeleri yollamasıyla 314/2, 220/7, 3713 sayılı Kanunun 5/1, TCK’nın 62, 53/1-2-3, 63 maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurusunun düzeltilerek esastan reddi
+
+Bölge adliye mahkemesince sanık ... hakkında kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK'nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan kanunun eklenen geçici 5. maddesinin 1/f bendinde belirtilen süre içinde temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+A-Sanık ... hakkındaki hükme yönelik temyiz talepleri yönünden;
+1-)Yargıtay Ceza Genel Kurulunun 26.09.2017 tarih, 2017/16-956 esas ve 2017/370 sayılı kararı ile onanarak kesinleşen, Dairemizin İlk Derece Mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas, 2017/3 sayılı kararında; "ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren delil olacağı"nın kabul edildiği gözetilmekle,
+ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, buna dair delilin atılı suçun sübutu açısından belirleyici nitelikte olması karşısında, ilgili birimlerden ayrıntılı ByLock tespit ve değerlendirme raporunun getirtilmesi ile CMK’nın 217. maddesi uyarınca duruşmada okunup tartışılmasından sonra sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ve yetersiz belge ile yazılı şekilde karar verilmesi,
+2-)Sanığın örgüte müzahir üniversiteye ve dershaneye gitmesinin atılı suç yönünden delil ya da örgütsel faaliyet olarak kabul edilemeyeceğinin gözetilmemesi,
+B-Sanık ... hakkındaki hükme yönelik temyiz talepleri yönünden;
+Ayrıntıları Dairenin 14.11.2017 tarih ve 2017/1824 esas 2017/5384 karar sayılı kararında açıklandığı üzere;
+Silahlı terör örgütüne yardım etmek suçundan yargılanan sanığın, yargılama aşamasında kendisinin seçtiği bir müdafii bulunmadığı gibi CMK'nın 156. maddesi gereğince re’sen müdafii görevlendirilmeyerek bulunduğu hal nedeniyle, delillere erişme ve savunma hazırlama imkanları itibariyle çelişmeli yargılamanın gereği olan “Silahların eşitliği” ilkesinin ve Anayasanın 36, Avrupa İnsan Hakları Sözleşmesinin 6. maddeleri ile teminat altına alınan adil yargılama hakkının ihlali sonucunu doğuracak biçimde, adaletin selameti açısından gerekli olan müdafiinin hukuki yardımından yararlandırılmadan yargılama yapılıp sorgusu tespit edilmek ve hüküm kurulmak suretiyle CMK'nın 101/3, 150/3, 188/1, ve 289/1-a-e maddelerine muhalefet edilmesi,
+Kanuna aykırı, temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sanık ... yönünden sair yönleri incelenmeyen hükümlerin bu sebeplerden dolayı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Adana 11. Ağır Ceza
+Mahkemesine, kararın bir örneğinin Adana Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.05.2022 tarihinde oy birliğiyle karar verildi.
