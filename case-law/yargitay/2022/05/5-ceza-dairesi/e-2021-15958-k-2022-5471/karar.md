@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15958 E. , 2022/5471 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Çerkezköy 5. Asliye Ceza Mahkemesiyle Yüksekova 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen Yüksekova 1. Asliye Ceza Mahkemesinin 09/10/2020 gün ve 2020/284 E. 2020/449 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 25/05/2022 tarihinde oy birliğiyle karar verildi.
