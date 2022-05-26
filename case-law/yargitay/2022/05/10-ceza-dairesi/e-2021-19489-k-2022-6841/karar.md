@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2021/19489 E. , 2022/6841 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+İnceleme konusu kararın, 5235 sayılı Adli Yargı İlk Derece Mahkemeleriyle Bölge Adliye Mahkemelerinin Kuruluş Görev ve Yetkileri Hakkında Kanun'un 25 ve geçici 2. maddeleri uyarınca kurulan ve yargı çevreleri belirlenen bölge adliye mahkemelerinin tüm yurtta göreve başlama tarihi olan 20/07/2016 tarihinden sonraya ait olmasına ve anılan Yasa'nın 37/1. maddesi gereğince bölge adliye mahkemesi ceza dairelerinin görevleri arasında adli yargı ilk derece ceza mahkemelerince verilen ve kesin olmayan hüküm ve kararlara karşı yapılacak başvuruları inceleyip karara bağlamanın da bulunmasına göre;
+Gerekli kararı verme görevi yetkili ve görevli ... Bölge Adliye Mahkemesi Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 26/05/2022 tarihinde oy birliği ile karar verildi.
