@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2021/17446 E. , 2022/13378 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇLAR : Kasten yaralama, hakaret
+HÜKÜMLER : Mahkumiyet
+K A R A R
+Yerel Mahkemece verilen hükümler temyiz edilmekle dosya görüşüldü:
+İddianamede açıklanıp hükümlerde kabul edilen eylemlere, Yargıtay Büyük Genel Kurulu'nun ceza daireleri arasındaki iş bölümüne dair kararına göre, temyiz kanun yoluna tabi olmaması nedeniyle ilk bakışta reddedilecek temyiz taleplerinin de görevli dairenin belirlenmesinde göz önünde bulundurulmayacağı anlaşılmakla, hakaret suçundan verilen hükmün miktar itibarıyla kesin nitelikte olması nedeniyle, kasten yaralama suçuna ilişkin olarak işin incelenmesinin Yüksek 1. Ceza Dairesi'nin görevine girdiği anlaşıldığından, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 26/05/2022 tarihinde oy birliğiyle karar verildi.
