@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2021/1 E. , 2022/4230 K.
+
+"İçtihat Metni"MAHKEMESİ : SAKARYA BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+İLK DERECE MAHKEMESİ: GEREDE ASLİYE HUKUK MAHKEMESİ
+
+Temyiz istemi, temyiz konusu miktar veya değerin kesinlik sınırının altında olduğu gerekçesiyle davacı vekilinin temyiz dilekçesinin reddine yönelik Sakarya Bölge Adliye Mahkemesi 1. Hukuk Dairesinin 12/11/2020 tarihli ek kararına ilişkindir.
+Miktar veya değeri temyiz kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362. maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366. maddesi atfıyla aynı Kanun’un 352. maddesinin birinci fıkrasının (b) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+Hemen belirtilmelidir ki, pay oranında açılan muris muvazaası hukuksal nedenine dayalı tapu iptali-tescil davalarında davacılar arasında zorunlu dava arkadaşlığı bulunmayıp ihtiyari dava arkadaşlığı bulunduğundan, dava değerinin davayı açan mirasçı veya mirasçıların her birinin payına isabet eden değer olacağı kuşkusuzdur.
+Dosya içeriğine göre, 124 ada 152 parsel (eski 173), 124 ada 71 parsel (eski 179), 129 ada 1 parsel (eski 207), 113 ada 27 parsel (eski 438), 116 ada 266 parsel (eski 1189) sayılı taşınmazlardaki dava konusu paylar ile dava konusu 116 ada 318 parsel (eski 1098) sayılı taşınmazın değerlerinin toplamı olan 44.645,41 TL üzerinden davacının 270/720 miras payına karşılık gelen değer 16.742,02 TL olup, temyize konu edilen bu miktar Bölge Adliye Mahkemesinin karar tarihi itibariyle kesinlik sınırı olan 72.070,00 TL’nin altında kalmaktadır.
+Temyiz dilekçesinin reddine ilişkin Sakarya Bölge Adliye Mahkemesi 1. Hukuk Dairesince verilen ek karar yukarıda anılan Kanun hükümlerine uygun olduğundan temyiz isteminin reddi ile söz konusu kararın onanması gerekir.
+SONUÇ: Yukarıda açıklanan nedenle, Sakarya Bölge Adliye Mahkemesi 1. Hukuk Dairesince verilen 12/11/2020 tarihli ek kararın ONANMASINA, aşağıda yazılı 26,30 TL bakiye onama harcının temyiz eden davacıdan alınmasına, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de kararı veren Bölge Adliye Mahkemesine gönderilmesine, 26/05/2022 tarihinde kesin olmak üzere oy birliğiyle karar verildi.
