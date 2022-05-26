@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14198 E. , 2022/5508 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Salihli Ağır Ceza Mahkemesiyle Kütahya 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Kütahya 3. Ağır Ceza Mahkemesi tarafından usulüne uygun şekilde verilmiş bir birleştirme veya birleştirmeye muvafakat etmeme kararı bulunmadığı, bu itibarla ortada çözümü gereken birleştirme uyuşmazlığının henüz doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/05/2022 tarihinde oy birliğiyle karar verildi.
