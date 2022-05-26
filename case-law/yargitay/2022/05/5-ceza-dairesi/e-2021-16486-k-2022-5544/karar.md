@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16486 E. , 2022/5544 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Siirt 2. Ağır Ceza Mahkemesiyle Adana 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Siirt 2. Ağır Ceza Mahkemesinin 02/11/2021 gün ve 2021/264 E. 2021/136 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/05/2022 tarihinde oy birliğiyle karar verildi.
