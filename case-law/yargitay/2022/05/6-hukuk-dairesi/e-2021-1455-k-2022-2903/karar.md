@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2021/1455 E. , 2022/2903 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki asıl ve birleşen davada alacak davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı asıl davanın kısmen kabulüne-birleşen davada davalı ... yönünden sübut bulmadığından reddine, davalı ... yönünden yeniden karar verilmesine yer olmadığına yönelik verilen hüküm asıl ve birleşen davalarda davacı ... San. A.Ş. duruşmalı ve asıl ve birleşen davalarda davalı ... vekilince duruşmasız temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. 26.05.2022 tarihinde asıl ve birleşen davada davacı vekili Avukat ... ile temyiz talebinde bulunan asıl ve birleşen davada davalılar vekili Avukat ...'ın gelmeleriyle duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçelerinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince inceleme yapılarak hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozmanın şümulü dışında kalarak kesinleşen cihetlere ait temyiz itirazlarının incelenmesinin artık mümkün olmamasına göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenler asıl ve birleşen davalarda davacı ... San. A.Ş ve asıl ve birleşen davalarda davalı ...'den alınmasına, Yargıtay duruşmasında vekille temsil olunan taraflar yararına takdir olunan 3.815,00 TL duruşma vekâlet ücretinin karşılıklı olarak alınarak birbirlerine verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine, 26.05.2022 gününde oy birliğiyle karar verildi.
