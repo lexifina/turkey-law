@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15557 E. , 2022/5517 K.
+
+"İçtihat Metni"Tehdit, hakaret, kişilerin huzur ve sükununu bozma ve kişisel verileri, hukuka aykırı olarak ele geçirmek veya yaymak suçlarından sanık ... hakkında yapılan yargılama sırasında; Araklı Asliye Ceza Mahkemesiyle Diyarbakır 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Araklı Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 2. Asliye Ceza Mahkemesinin 06/10/2021 gün ve 2021/551 E. 2021/458 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/05/2022 tarihinde oy birliğiyle karar verildi.
