@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15700 E. , 2022/5596 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; İstanbul Anadolu 19. Asliye Ceza Mahkemesiyle Alanya 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianame yerine geçen görevsizlik kararında olayın anlatılış biçimine, CMK'nin 18/2. maddesi hükmüne göre, yerinde görülmeyen Alanya 4. Asliye Ceza Mahkemesinin 22/06/2021 gün ve 2020/295 E. 2021/451 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/05/2022 tarihinde oy birliğiyle karar verildi.
