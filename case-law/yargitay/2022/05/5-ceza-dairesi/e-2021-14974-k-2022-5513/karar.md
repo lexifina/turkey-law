@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14974 E. , 2022/5513 K.
+
+"İçtihat Metni"5607 sayılı yasaya muhalefet ve resmi belgede sahtecilik suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; İstanbul Anadolu 1. Ağır Ceza Mahkemesiyle İstanbul Anadolu 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 1. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 1. Ağır Ceza Mahkemesinin 05/01/2016 gün ve 2016/2 E. 2016/3 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/05/2022 tarihinde oy birliğiyle karar verildi.
