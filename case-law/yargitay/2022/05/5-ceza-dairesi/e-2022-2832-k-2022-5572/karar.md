@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2832 E. , 2022/5572 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Trabzon 3. Asliye Ceza Mahkemesiyle Ankara 14. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 14. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Trabzon 3. Asliye Ceza Mahkemesinin 08/09/2021 gün ve 2021/497 E. 2021/510 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/05/2022 tarihinde oy birliğiyle karar verildi.
