@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2022/2214 E. , 2022/4095 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 5. Asliye Ticaret Mahkemesi'nce verilen 22.11.2007 gün ve 2003/137 - 2007/449 sayılı kararı onayan Daire'nin 11.03.2013 gün ve 2012-4784 E - 2013-4672 K sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Dairemizce verilen karara karşı davacı vekili karar düzeltme talebinde bulunmuş ise de, dosyanın incelenmesinde davalılardan ACA Yapı Market Mimarlık İnşaat Taahhüt Tur. Paz. İth. İhr. San. Tic. Ltd Şti’nin 04.05.2016 tarihinde ticaret sicilinden terkin edildiği anlaşılmakla, Dairemiz ilamının davalılara usulüne uygun tebliğ edilmesi için dosya geri çevrilmiştir. Geri çevirme kararı gereğince, mahkemece davacı vekiline ihya davası açmak için süre verilmesine rağmen davacı vekilince ihya davası açıldığına dair belgelerin süresi içerisinde sunulmadığı görülmüştür. Bu durumda, süresi içerisinde ihya davası açılmadığı takdirde karar düzeltme isteminin incelenmeyeceği ihtar edilerek davacıya ihya davası açması için iki haftalık kesin süre verilmesi ve sonucuna göre işlem tesis edilmesi için dosyanın Dairemize gönderilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksik hususların tamamlanması için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 26/05/2022 tarihinde oybirliğiyle karar verildi.
