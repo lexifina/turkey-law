@@ -1,0 +1,13 @@
+Danıştay 8. Daire Başkanlığı 2020/1363 E. , 2022/3509 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2020/1363
+Karar No : 2022/3509
+
+DOSYA ESAS KAYDININ KAPATILMASI KARARI
+Davacı … tarafından, Eskişehir Barosu'na kayıtlı avukat olarak görev yapan davacının, FETÖ/PDY soruşturması kapsamında tutuklu bulunduğundan bahisle "tedbiren işten yasaklamasına" dair … tarih ve … sayılı Eskişehir Barosu Disiplin Kurulu kararına yaptığı itirazın kabulüne ve tedbiren işten yasaklama kararının kaldırılmasına ilişkin … tarih ve E: … , K: … sayılı Türkiye Barolar Birliği Disiplin Kurulu kararının Adalet Bakanlığı tarafından bir daha görüşülmek üzere geri gönderilmesi üzerine Bakanlık geri gönderme gerekçesine uyularak itirazın reddi ile Eskişehir Barosu Disiplin Kurulu'nun … tarih ve E:… sayılı kararının onanarak davacının tedbiren işten yasaklanmasına ilişkin Türkiye Barolar Birliği Disiplin Kurulu'nun … tarih ve E:… , K:… sayılı kararının iptali istemiyle Türkiye Barolar Birliği Başkanlığı, Eskişehir Barosu Başkanlığı ve Adalet Bakanlığı'na karşı açılan davada; Danıştay Sekizinci Dairesinde verilen 11/10/2019 tarih ve E:2019/7755, K:2019/8646 sayılı temyiz istemin incelenmeksizin reddine ilişkin kararın, davacıya ve davalıya tebliğ edilmesinin ardından, davacı tarafından 21/01/2020 tarihinde sunulan dilekçe üzerine dava dosyası incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 'Yanlışlıkların düzeltilmesi' başlıklı 30. maddesinde; "1. İki tarafın adı ve soyadı ile sıfatı ve iddiaları sonucuna ilişkin yanlışlıklar ile hüküm fıkrasındaki hesap yanlışlıklarının düzeltilmesi de istenebilir. 2. 29 uncu maddenin son fıkrası dışında kalan hükümleri, bu istekler hakkında da uygulanır. 3. Yanlışlıkların düzeltilmesine karar verilirse, düzeltme ilamın altına yazılır." hükmüne yer verilmiş; 29. maddesinin 3. fıkrasında ise, kararı vermiş olan daire veya mahkemenin işi inceleyeceği öngörülmüştür.
+Davacı tarafından, 21/01/2020 tarihinde Mahkeme kayıtlarına giren dilekçe ile 2577 sayılı Kanunu uyarınca Danıştay Sekizinci Dairesince verilen 11/10/2019 tarih ve E:2019/7755, K:2019/8646 sayılı temyiz istemin incelenmeksizin reddine ilişkin karara ilişkin maddi hatanın düzeltilmesi talebine karşın, anılan dilekçenin sehven yeni bir esas numarası verilerek Dairemizin E:2020/1363 esasına kaydedildiği anlaşılmakta olup, işbu kararımız üzerine temyiz istemin incelenmeksizin reddine kararına ilişkin yanlışlığın düzeltilmesi istemli düzeltilmesi dilekçesinin Dairemizin E:2019/7755 esas sayılı dosyasına konulması gerekmektedir.
+Bu durumda, sehven açılan dosya esas kaydının kapatılmasına, 26/05/2022 tarihinde oybirliğiyle karar verildi.
