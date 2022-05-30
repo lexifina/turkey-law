@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16439 E. , 2022/5662 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Yalova 6. Asliye Ceza Mahkemesiyle İstanbul Anadolu 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK''nin 12/6. maddesi hükmüne göre, yerinde görülmeyen Yalova 6. Asliye Ceza Mahkemesinin 24/02/2021 gün ve 2021/117 E. 2021/77 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/05/2022 tarihinde oy birliğiyle karar verildi.
