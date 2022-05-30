@@ -1,0 +1,21 @@
+3. Ceza Dairesi 2022/6018 E. , 2022/3052 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : İzmir 16. Ağır Ceza Mahkemesinin 11.03.2019 tarih ve 2018/96 - 2019/160 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 221/4-son, 53, 58/9, 62, 63 maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme talebinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı, ancak;
+1) Anayasanın 138/1. maddesi hükmü, TCK'nın 61. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle 3/1. maddesinde düzenlenen orantılılık ilkesi çerçevesinde; suçun işleniş biçimi, işlenmesinde kullanılan araçlar,
+işlendiği zaman ve yer, konusunun önem ve değeri, meydana getirdiği tehlike ile sanığın kasta dayalı kusurunun ağırlığı, güttüğü amaç ve saik de göz önünde bulundurularak; hukuka, vicdana, dosya kapsamına uygun şekilde alt sınırdan cezaya hükmedilmesi gerektiği gözetilmeden teşdidin derecesinde yanılgıya düşülmek suretiyle fazla ceza tayin edilmesi,
+2) Suç işlemek amacıyla örgüt kurma, yönetme, örgüte üye olma, üye olmamakla birlikte örgüt adına suç işleme veya örgüte bilerek isteyerek yardım etme suçlarında etkin pişmanlık, şahsi cezasızlık veya cezadan indirim yapılması gereken hâl olarak kabul edilmiştir.
+Amaç suçun işlenişine iştirak etmeksizin, hakkında bir soruşturma başlamadan önce örgütten gönüllü olarak ayrıldığını ilgili makamlara bildirmesi halinde (TCK'nın 221/2 m.), hakkında soruşturma başladıktan sonra gönüllü olarak teslim olup örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ilgili bilgi vermesi halinde (TCK'nın 221/4 m. ilk cümlesi), verilen bilgilerin samimi ve örgütlü suçlarla mücadelede yararlı olması durumunda yakalandıktan sonra pişmanlık duyarak örgütün dağılmasını veya mensuplarının önemli ölçüde yakalanmasını sağlamaya elverişli bilgi vermesi halinde (TCK'nın 221/3 m.) sanık hakkında şahsi cezasızlık nedeni uygulanacaktır.
+Amaç suça elverişli vahim nitelikte sayılan eylemler gerçekleştirilmeden yakalanmış olup örgüt kuran, yöneten, örgüte üye olan, üye olmamakla birlikte örgüt adına suç işleyen veya örgüte bilerek isteyerek yardım edenlerin örgütün yapısı ve faaliyetleri hakkında bilgi vermesi halinde cezasından indirim yapılacaktır (TCK'nın 221/4. fıkra 2. cümlesi).
+Bu kapsamda, sanık savunmaları ve tüm dosya kapsamına nazara alındığında;
+TCK'nın 221/4-2. cümlesi gereğince hakkında etkin pişmanlıktan dolayı ceza indirimi uygulanan sanıkla ilgili olarak; etkin pişmanlıktan kaynaklı indirim oranını uygularken, sanığın örgütte kaldığı süre, konumu, uygun bilgiler vermek suretiyle suçun aydınlatılmasına katkı sağladığı etkin pişmanlığın gerçekleştiği aşama ve verilen bilgilerin niteliği dikkate alınarak sanık hakkında en üst seviyeden indirim oranı uygulanması gerekirken hataya düşülerek yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazı bu nedenlerle yerinde görülmüş olduğundan bu sebeplerden dolayı hükmün BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 Sayılı Kanunun 304. maddesi uyarınca dosyanın İzmir 16. Ağır Ceza Mahkemesine, kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.05.2022 tarihinde oy birliğiyle karar verildi.
