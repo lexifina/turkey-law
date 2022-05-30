@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14688 E. , 2022/5771 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Serik 3. Asliye Ceza Mahkemesiyle İstanbul 53. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Serik 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 53. Asliye Ceza Mahkemesinin 14/07/2021 gün ve 2021/151 E. 2021/131 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/05/2022 tarihinde oy birliğiyle karar verildi.
