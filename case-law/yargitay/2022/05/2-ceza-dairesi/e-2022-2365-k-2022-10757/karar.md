@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2022/2365 E. , 2022/10757 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dairemizin 06.12.2021 tarihli, 2020/14936 Esas - 2021/20668 Karar sayılı ilamı ile hükmün verildiği duruşmada başka suçlardan hükümlü olan temyiz dışı sanıklar ... ve ...’ın yüzlerine karşı verilen 11.02.2016 tarihli kararın yasa yolu bildiriminde CMK'nın 263'ncü maddesine göre bulunduğu cezaevi aracılığıyla vereceği dilekçe ile kararı temyiz edebileceğinin belirtilmemesi nedeniyle, gerekçeli kararın adı geçen sanıklara usulüne uygun şekilde tebliğ edilerek, tebliğ belgesi ile birlikte verilmesi halinde temyiz dilekçeleri de eklendikten ve ek tebliğname düzenlendikten sonra incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına gönderilmesine karar verilmiş; devamında temyiz dışı sanıklara usulüne uygun yapılan tebligatlar sonrasında sanık ...’ın temyiz dilekçesi sunduğu görülmüştür. Ancak Dairemiz kararından sonra, temyiz dışı sanık ...’ın 16.12.2021 tarihinde eski hale getirme ve temyiz talepli bir dilekçe sunması üzerine, Salihli 2. Asliye Ceza Mahkemesi 04.01.2022 tarihli ek kararı ile temyiz talepli eski hale getirme talebinin kabulü ile dosyanın temyiz talepli eski hale getirme taleplerini incelemeye yetkili Yargıtaya gönderilmesine karar vermesi karşısında, sanık ...’ın 16.12.2021 tarihli temyiz talepli eski hale getirme dilekçesi yönüyle tebliğnamede görüş belirtilmediği anlaşıldığından buna ilişkin ek tebliğname düzenlendikten sonra Dairemize iade edilmesi amacıyla dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 30.05.2022 gününde oybirliğiyle karar verildi.
