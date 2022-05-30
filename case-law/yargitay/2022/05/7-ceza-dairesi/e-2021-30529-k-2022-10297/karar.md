@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/30529 E. , 2022/10297 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Sanıklar ... ve ... yönünden ... Asliye Ceza Mahkemesinin 31/10/2017 tarih ve 2015/287 Esas, 2017/323 Karar sayılı beraat ve mahkumiyet kararlarının 5271 sayılı Ceza Muhakemesi Kanunu'nun 280/2 maddesi gereğince kaldırılmasına, sanık hakkında hükümlülük, müsadere
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Yokluğunda verilen mahkumiyet kararını temyiz etmeyen sanık ...'e gerekçeli kararın dosya kapsamına göre bilinen en son adresi olan ve yargılama aşamasında bildirilen adresine Tebligat Kanunu'nun 21/1. maddesi gereğince tebliğ edilmesi, bu adrese çıkartılacak tebligatın bila-tebliğ iade edilmesi halinde ise 6099 sayılı Yasa ile değişik 7201 sayılı Yasanın 21/2. maddesi uyarınca MERNİS adresine tebligat yapılması gerektiği cihetle; sanık ...'in kovuşturma evresinde en son bildirdiği adresine yapılan gıyabi karar tebliğinin bila-tebliğ iade edilmesi üzerine, MERNİS adresi de bulunmasına rağmen 7201 sayılı Yasanın 35. maddesine göre yapılan tebligat işlemi usulsüz olduğundan, adı geçen sanığın adres kayıt sistemindeki en son adresi belirlenerek gerekçeli kararın 6099 sayılı Yasa ile değişik 7201 sayılı Yasanın 21/2. maddesine göre usulüne uygun olarak yeniden tebliği ile temyiz edilmesi halinde, temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra Dairemize iadesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 30.05.2022 tarihinde oy birliğiyle karar verildi.
