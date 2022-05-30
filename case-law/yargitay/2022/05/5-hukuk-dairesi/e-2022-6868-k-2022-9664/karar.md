@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2022/6868 E. , 2022/9664 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki davada İstanbul Anadolu 17. İcra Hukuk ve ... (Yenihisar) İcra Hukuk Mahkemeleri’nce ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar Bölge Adliye Mahkemeleri’nin faaliyete geçmesinden sonra verilmiş ise de iki farklı Bölge Adliye Mahkemesi’nin yargı çevresinde kalan Mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanun'un 36/3. maddesi gereğince Bölge Adliye Mahkemeleri Hukuk Dairelerinin görevinin yargı çevresi içerisinde bulunan Adlî Yargı İlk Derece Hukuk Mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava, kıymet takdirine itiraza ilişkindir.
+İstanbul Anadolu 17. İcra Hukuk Mahkemesi’nce, şikayete konu taşınmazın İstanbul İli, Kartal İlçesi'nde bulunduğu, ... (Yenihisar) İcra Dairesi'nin 2021/710 Esas sayılı dosyasından talimat yazılarak, şikayete konu kıymet takdirinin İstanbul Anadolu Gayrimenkul Satış İcra Müdürlüğü'nün 2021/1379 Talimat sayılı dosyası ile yapılmış olduğu gerekçesiyle yetkisizlik kararı vermiştir.
+... (Yenihisar) İcra Hukuk Mahkemesi’nce, İİK'nın 128/a maddesinde "Kıymet takdirinin tebliğ edildiği ilgililer, raporun tebliğinden itibaren yedi gün içinde raporu düzenleten icra dairesinin bulunduğu yerdeki İcra Mahkemesi'nde şikayette bulunabilir" hükmünün düzenlendiği, takip dosyası incelendiğinde, kıymet takdirinin ... İcra Müdürlüğü'nün 2021/710 Esas sayılı dosyası üzerinden talimat yazılarak İstanbul Anadolu Gayrimenkul Satış Daire'nin 2021/1379 Talimat sayılı dosyasında düzenletildiğinden, anılan kanun maddesi gereğince kıymet takdirine yönelik şikayetin İstanbul Anadolu Gayrimenkul Satış Daire'nin bulunduğu yerdeki icra mahkemesine yapılacağı gerekçesiyle yetkisizlik kararı verilmiştir.
+İcra İflas Kanunu 128/a maddesindeki kıymet takdirinin tebliğ edildiği ilgililer, raporun tebliğinden itibaren yedi gün içinde raporu düzenleten icra dairesinin bulunduğu yerdeki icra mahkemesinde şikâyette bulunabilirler hükmü dikkate alındığında;
+Somut olayda, kıymet takdiri talimat yoluyla İstanbul Anadolu Gayrimenkul Satış İcra Müdürlüğü’nce yapıldığı anlaşılmakla şikayeti inceleme yetkisi İstanbul Anadolu 17. İcra Hukuk Mahkemesi’ne aittir.
+Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri ile 5235 sayılı Kanun'un 36/3. maddesi gereğince; İstanbul Anadolu 17. İcra Hukuk Mahkemesi’nin YARGI YERİ OLARAK BELİRLENMESİNE, 30/05/2022 gününde oybirliğiyle karar verildi.
