@@ -1,0 +1,43 @@
+T.C. KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ
+T.C.
+KAYSERİ
+1. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO : ...
+KARAR NO : ...
+
+HAKİM : ...
+KATİP : ...
+
+DAVACI : ...
+VEKİLİ : Av. ...
+DAVALI : ...
+VEKİLİ : Av. ...
+
+DAVA : Tazminat
+DAVA TARİHİ : ...
+KARAR TARİHİ : ...
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 01/06/2022
+
+Mahkememizde görülmekte olan tazminat davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA : Davacı vekili dava dilekçesinde özetle; müvekkili firmanın işletmecisi olduğu restoranın eski işletmecisi olan firmanın elektrik borcu nedeni ile elektriğinin kesildiği ve sonrasında ise; iki elektrik direği arasında bulunan ana elektrik hattının (yaklaşık olarak 50 metre) tamamının kesilerek müvekkili firmaya ait işletmeye, fatura borcu olmasa da, illegal olarak ... tarihinden itibaren, restoranın eski işletmecisinin elektrik taahkuk borcundan ötürü müvekkili firmanın bir borcu olmasa da, davalı firma görevlilerinin görev ve yetkilerini kötüye kullanmak sureti ile elektrik hatları tamamen kullanılamaz hale getirdiklerini, müvekkili firmaya ait ticari işletmeyi elektriksiz bıraktıklarını, elektrik kesintisi nedeni ile müvekkili firmaya ait soğuk hava deposunda bulunan gıda maddesinin buzlarının erimesi nedeni ile kokuştuğunu, jandarma nezaretinde imha edildiğini, müvekkili firmanın işletmeciliğini yaptığı ticarethanenin bilinçli olarak elektiriksiz bırakılması nedeni ile uğramış oldukları maddi zararın, yaptıkları bütün yargılama giderleri ve vekalet ücreti ile birlikte davalıdan alınarak müvekkili firmaya verilmesi talepli olarak davalı ... Elektrik Türk A.Ş. aleyhine ... tarihinde Kayseri ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı dosyası üzerinden dava açtıklarını, ancak Kayseri ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı davasına, dava tarihi olan ... tarihinden önceki maddi zararların konu edilmesi karşısında Kayseri ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı davasında, dava tarihi olan ... tarihinden önceki maddi zararlarımızın tazmini yönünde hüküm tesis olunacağını, bu sebeple ... tarihinden sonra ki uğramış olduğumuz maddi zararın fazlaya ilişkin talep etme ve tanzim olunacak bilirkişi raporu doğrultusunda dava değerini ıslah hakları saklı kalmak kaydıyla ticari faizi ile davalı tarafça tazmin edilmesi talepli olarak işbu davayı açtıklarını ve davanın Kayseri ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı dava dosyası ile birleştirilmesine karar verilmesini talep etmişlerdir.
+CEVAP : Davalı vekili tarihli cevap dilekçesinde özetle; müvekkili şirketin Enerji ve Tabi Kaynaklar Bakanlığı ile 12/01/1989 tarihinde imzalanan Görev Verme Sözleşmesi ve TEK ile 1990 yılında imzalanan İşletme Hakkı Devir Sözleşmesi gereği görev bölgesinde (... Görev Bölgesi) elektrik dağıtım hizmeti veren bir belediye iştiraki olduğunu, müvekkili şirket kayıtları incelendiğinde davacının “... Mahallesi ... Sokak ... ... -... /Kayseri” adresinde ... referans numaralı kaydı bulunduğunu, aynı adreste aynı referans numarası ile aynı sayaç üzerinde ... İnşaat Harfiyat Turizm Nakliye Gıda Tarım Hayvancılık Limited Şirketi isimli şirketin de aboneliğinin bulunduğu ve iki firmanın elektrik aboneliğine ilişkin tüm işlemlerinde Gökhan ... 'nün muhatap alındığının anlaşıldığını, işbu davanın tarafı olan davacı firmanın yetkilisi ... ise ... 'nün annesi olduğunu, ... ve ... firmaları adına yapılan bağlantı sözleşmelerinde ve tutulan iki usulsüz elektrik tespit tutanağında muhatabın hep söz konusu adreste ... Restaurant'ı işleten ... olduğunu, ... firması adına tahakkuk eden borcundan dolayı ... 'nün ödeme taahhüdünde bulunduğunu, ancak ödemediğini, buna karşılık aynı adreste ve aynı referans numarasıyla ... Restoranları Harfiyat Tic. Ltd. Şti. yetkilisi ... adına yeni bir abonelik sözleşmesi imzalamak suretiyle kötü niyetli olarak elektriğin kullanıma açılmasını sağladıklarını, dolayısıyla somut olayda farklı tüzel kişilikler kurularak muvazaalı işlemler ile kamu hizmetinden karşılıksız yararlanmaya çalışıldığını, karşılıksız yararlanma suçuna ilişkin şikayetleri üzerine konunun ... Cumhuriyet Başsavcılığı'nın ... Soruşturma sayılı dosyası ile soruşturulduğunu, davacı ... firmasının elektrik kesintisinin abonelik sözleşmesinden kaynaklandığını, bu sebeple davacının iddia ettiği üzere soğuk hava deposunda bulunan gıda malzemelerinin bozulmasından müvekkil şirketin sorumlu tutulmasının mümkün olmadığını, abonelik sözleşmesinin tarafının ... Perakende ve Satış A.Ş. (... ) olması sebebiyle, ilgili şirkete müzekkere yazılarak abonelik sözleşmesinin fesih sebeplerinin sorulması ve davanın ... 'a ihbarının gerektiğini, ayrıca abonelik dosyasının celbinin ardından standart formdaki abonelik sözleşme hükümleri incelendiğinde feshin geçerli olduğu anlaşılacağını, ... ve ... şeklinde iki farklı isimle ... Belediyesi'ne ait mülkiyette yıllardır aynı restoranı işleterek elektrik enerjisi tüketen buna karşılık borcunu ödememek için muvazaalı yollara başvuran ve de usulsüz elektrik kullanan aboneye mevzuata ve sözleşmeye uygun işlem tesis edildiğini, açıklanan nedenlerle müvekkili şirketin iş ve eylemleri usul ve yasaya uygun olduğunu, müvekkili şirketin herhangi bir kusuru bulunmadığından iş bu tazminat talebinin reddi gerektiğini beyanla davanın reddine karar verilmesini talep etmiştir.
+GEREKÇE: Dava; elektrik kesintisi nedeniyle uğranıldığı ileri sürülen zararın tazmini istemine ilişkindir.
+Yapılan ön incele duruşmasında da, taraf vekilleri eldeki işbu davanın Kayseri ... Asliye Ticaret Mahkemesininin ... Esas sayılı dava dosyası ile birleştirilmesi istediklerini beyan etmişlerdir.
+Kayseri ... Asliye Ticaret Mahkemesininin ... Esas sayılı dava dosyasının Uyap kayıtları mahkememizce incelenmiştir.
+Her iki dava dosyası üzerinde yapılan inceleme sonunda dosyalar arasında şahsi, fiili ve hukuki bağlantı bulunduğu, yargılamanın çabukluğu ve ucuzluğu ilkesine nazaran her iki davanın birlikte görülmesi ve yargılamalarının birlikte yürütülmesinin usul ekonomisi ilkesine uygun olacağı kanaatine varılmıştır.
+Tüm bu nedenlerle HMK'nun 166. maddesi gereğince bu davanın Kayseri ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı dava dosyası ile birleştirilmesine, mahkememiz esasının bu şekilde kapatılmasına, yargılamanın bundan böyle üzerinde birleştirilen Kayseri ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı dava dosyası üzerinden devamına ilişkin aşağıdaki şekilde karar vermek gerekmiştir.
+HÜKÜM: Yukarıda açıklanan nedenlerle:
+1-HMK'nun 166.maddesi uyarınca aralarında şahsi ve fiili bağlantı bulunması nedeni ile işbu davanın Kayseri ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı dava dosyası ile birleştirilmesine,
+2-Yargılamaya Kayseri ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı dava dosyası üzerinden devamına,
+3-Yargılama harçları, vekalet ücreti ve yargılama giderlerinin birleştirilen dosya üzerinden dikkate alınmasına,
+Dair, davacı vekilinin ve davalı vekilinin yüzüne karşı esas hüküm ile birlikte Kayseri Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. ...
+
+Katip ...
+E-imzalıdır
+
+Hakim ...
+E-imzalıdır
