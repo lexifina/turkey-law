@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2019/312 E. , 2022/10677 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanunu'na aykırılık
+HÜKÜMLER : Beraat
+
+Sanık ...'e yüklenen "2007 ve 2008 takvim yılları Vergi Usul Kanunu'na aykırılık" ve sanık ...'a yüklenen “2007, 2008 ve 2009 takvim yıllarında Vergi Usul Kanunu'na aykırılık suçlarının Kanundaki cezalarının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar; sanık ...'a yüklenen 2010 takvim yılında Vergi Usul Kanunu'na aykırılık suçunun ise Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanık ...'ın sorgusunun yapıldığı 12.02.2014 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 30.05.2022 tarihinde oy birliğiyle karar verildi.
