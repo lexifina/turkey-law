@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16446 E. , 2022/5669 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Kırıkhan Ağır Ceza Mahkemesiyle Mardin 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Kırıkhan Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan Mardin 5. Ağır Ceza Mahkemesince verilen yetkisizlik kararı ile dosyanın Gaziantep Nöbetçi Ağır Ceza Mahkemesi yerine Dairemize gönderildiği, Gaziantep Nöbetçi Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/05/2022 tarihinde oy birliğiyle karar verildi.
