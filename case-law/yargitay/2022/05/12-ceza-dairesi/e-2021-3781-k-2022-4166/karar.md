@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2021/3781 E. , 2022/4166 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının davasının kısmen kabulüyle 3.913.21 TL maddi, 5500 TL manevi tazminatın davalıdan alınıp davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Mersin 1. Ağır Ceza Mahkemesinin 2012/400 esas, 2013/423 karar sayılı ceza dosyası kapsamında kasten öldürmeye iştirak suçundan 09.07.2012 - 04.12.2012 tarihleri arasında 148 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 22.06.2015 tarihinde kesinleştiği, tazminat davasının CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemede açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 20.000 TL maddi, 50.000 TL manevi tazminatın gözaltı tarihinden itibaren işleyecek faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 3.913.21 TL maddi, 5.500 TL manevi tazminatın gözaltı tarihinden itibaren işleyecek faizi ile davalıdan alınarak davacıya ödenmesine karar verildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre;
+5271 sayılı Ceza Muhakemesi Kanununun 142/1. maddesine göre, koruma tedbirleri nedeniyle tazminat taleplerinin kararın kesinleştiğinin ilgilisine tebliğinden itibaren üç ay ve her halde karar veya hükümlerin kesinleşme tarihini izleyen bir yıl içinde dava konusu edilebileceği, bu kapsamda dava dosyası incelendiğinde, tazminat talebinin dayanağı olan Mersin 1. Ağır Ceza Mahkemesinin 2012/400 esas, 2013/423 karar sayılı ceza dava dosyasında davacı hakkında verilen ve 22.06.2015 tarihinde kesinleşen beraat kararının davacıya tebliğ edilip edilmediğinin araştırılması gerekirken eksik inceleme ile hüküm kurulması,
+Kabul ve uygulamaya göre de;
+1-Nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, gözaltına alınmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar davacının elde edeceği parasal değer dikkate alınıp, hak ve nasafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, davacı lehine belirlenen ölçütlere uymayacak miktarda eksik manevi tazminata hükmolunması,
+2-Maddi tazminatın, davacının tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanan "3.579,62" TL yerine, hatalı bilirkişi raporuna dayanılarak bu miktarın üstünde kalacak şekilde "3.913,21" TL olarak tayin edilmesi suretiyle, davacı lehine fazla maddi tazminata hükmolunması,
+3-Gerekçeli karar başlığında, ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün ''Haksız tutuklama nedeniyle tazminat" olarak yazılması,
+Kanuna aykırı olup, davalı vekilinin ve davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 30.05.2022 tarihinde oybirliğiyle karar verildi.
