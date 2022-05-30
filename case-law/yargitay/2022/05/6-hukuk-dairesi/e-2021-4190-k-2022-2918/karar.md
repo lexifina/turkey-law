@@ -1,0 +1,14 @@
+6. Hukuk Dairesi 2021/4190 E. , 2022/2918 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetvelindeki sıraya şikayet davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik verilen hüküm süresi içinde şikayetçi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+Şikayetçi vekili, müvekkilinin bedeli paylaşıma konu araçta bulunan rehninin davalının icra takibinden ve İİK'nın 100. madde uyarınca bilgi istenilen dosyalardan konulan hacizlerden daha eski ve rüçhanlı alacak olduğunu ileri sürerek, icra müdürlüğü tarafından yapılan sıra cetvelinin iptal edilerek yeniden sıra cetveli hazırlanmasına karar verilmesini talep etmiştir.
+Şikayet olunan vekili, şikayetin reddini talep etmiştir.
+Mahkemece şikayetin reddine dair verilen kararın şikayetçi vekilince temyiz edilmesi üzerine Yargıtay (Kapatılan) 23. Hukuk Dairesi’nin 03.10.2017 tarihli 2015/7771 Esas, 2017/2478 Karar sayılı ilamı ile; şikayetçinin taraf olmadığı bir şikayet hususunda verilen karar şikayetçi açısından hüküm ifade etmediği, şikayetçinin şikayetleri değerlendirilerek sonuca göre bir karar verilmesi gerektiği gerekçesiyle kararın bozulmasına karar verilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonucunda; sıra cetvelinde birinci sırasında bulunan şikayet olunana pay ayrıldığı, diğer alacaklılara dağıtılacak para kalmadığı ve bu payın harici tahsili nedeniyle şikayet olunana satış bedelinin ödenmeyeceği, bu durumda bu payın diğer alacaklılar arasında dağıtımı için yeni bir sıra cetveli düzenleneceğinden müştekinin hukuki yarar bulunmadığından reddine karar verilmiştir.
+Kararı, şikayetçi vekili temyiz etmiştir.
+Şikayet, sıra cetvelinin iptali istemine ilişkindir. Mahkemece sıra cetvelinin 1. sırasında yer alan alacaklının haricen alacağını tahsil ettiği bu nedenle icra müdürünce bu alacaklı dışındaki alacaklılara pay verilerek sıra cetvelinin yeniden düzenleneceği gerekçesi ile şikayet reddedilmiş ise de şikayete konu sıra cetveli iptal edilmeden icra müdürlüğünce yeni bir sıra cetveli düzenlenmesi mümkün olmaması nedeniyle bu gerekçe ile talebin reddi doğru olmamıştır.
+Bu durumda alacağını tahsil eden alacaklının sıra cetvelinden çıkarılması, şikayetçinin şikayet gerekçeleri değerlendirilerek yeni sıra cetvelinin hangi esaslara göre düzenleneceği de belirtilerek sıra cetvelinin iptaline karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin temyiz itirazlarının kabulü ile kararının şikayetçi yararına BOZULMASINA, peşin alınan harcın istek halinde temyiz edene iadesine, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere, 30.05.2022 tarihinde oy birliğiyle karar verildi.
