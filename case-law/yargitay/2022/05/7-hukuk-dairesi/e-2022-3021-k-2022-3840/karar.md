@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2022/3021 E. , 2022/3840 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 22. Hukuk Dairesi
+MAHKEMESİ : Bozdoğan Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 04.12.2013 tarihinde verilen dilekçeyle TMK'nın 724. maddesine dayalı tapu iptali ve tescil, olmadığı takdirde tazminat talep edilmesi üzerine yapılan duruşma sonunda davanın tazminat yönünden kabulüne dair verilen 16.03.2018 tarihli hükmün istinaf yoluyla incelenmesi davacılar vekili ve davalı ... vekili tarafından talep edilmiştir. İzmir Bölge Adliye Mahkemesi 22. Hukuk Dairesince davacılar vekilinin istinaf talebinin esastan reddine, davalı ...'nin istinaf başvurusunun kabulüne dair verilen kararın davacılar vekili tarafından temyiz edilmesi üzerine İzmir Bölge Adliye Mahkemesi 22. Hukuk Dairesi tarafından 14.01.2022 tarihli ek kararı ile temyiz talebinin reddine karar verilmiştir. Temyiz talebinin reddine dair ek kararın davacılar vekili tarafından temyiz edilmesi üzerine dosya ve içeriği incelenerek gereği görüşülüp düşünüldü.
+KARAR
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, temyiz olunan kararda yazılı gerekçelere ve özellikle dava değeri ve hükme esas alınan miktar itibari ile geçerli olan (2021 yılı için 78.630,00 TL'lik) temyiz sınırının altında kaldığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun İzmir Bölge Adliye Mahkemesi 22. Hukuk Dairesinin ek kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 30/05/2022 tarihinde oybirliği ile karar verildi.
