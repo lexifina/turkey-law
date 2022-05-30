@@ -1,0 +1,19 @@
+4. Hukuk Dairesi 2021/13611 E. , 2022/7892 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince başvurunun kabulüne dair karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından 20/10/2020 tarih ve 2020/İHK-21815 sayılı davalı vekilinin vekalet ücretine ilişkin itirazlarının kabulü ile vekalet ücreti yönünden kararın düzeltilmesine ve diğer itirazların reddine dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili, 21/05/2017 tarihinde müvekkilinin yolcu olarak bulunduğu aracın tek taraflı trafik kazası yapması sonucu müvekkilinin yaralandığını ve malul kaldığını, sigorta şirketince yapılan ödemenin eksik olması sebebiyle sigorta şirketine başvuru yapıldığını ancak bakiye zararın karşılamadığını iddia ederek, oluşan zararlarının tazmini için fazlaya ilişkin haklarını saklı kalmak kaydıyla 5.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Sigorta Uyuşmalık Hakem Heyeti tarafından, talebin kabulüne karar verilmiş; karara davalı vekili tarafından itiraz edilmiştir.
+Sigorta İtiraz Hakem Heyeti tarafından, davalı vekilinin vekalet ücretine yönelik itirazlarının kabulü ile vekalet ücretinin düzeltilmesine ve diğer itirazlarının reddine dair verilen karar, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, Sigorta İtiraz Hakem Heyeti kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre; davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazası nedeni ile cismani zarara dayalı maddi tazminat istemine ilişkindir.
+Hatır taşımaları bir menfaat karşılığı olmadığı cihetle, bu gibi taşımalarda 818 sayılı BK’nin 43.(6098 sayılı TBK’nin 51.) maddesi uyarınca tazminattan uygun bir indirim yapılması, gerek öğretide gerekse Yargıtay İçtihatlarında benimsenmiş ve yerleşmiş bulunmaktadır. Hakim tazminattan mutlaka indirim yapmak zorunda değilse de, bunun dahi gerekçesini kararında tartışması ve nedenlerini göstermesi gerekir.
+Somut olayda; davacı, temyiz eden davalıya sigortalı araçta yolcu konumundadır. Davalı vekili cevap dilekçesinde olayda hatır taşıması olduğunu savunmuş, Uyuşmazlık ve İtiraz Hakem Heyetlerince, başvuru sahibinin hatır için taşındığına ilişkin hiçbir bilgi belgeye rastlanmadığı, hatır taşımasının kanıtlanamadığı gerekçesiyle davalının itirazının reddine karar verilmiştir.
+Soruşturma aşamasındaki ifadelerden davacının ve dava dışı araç sürücüsünün arkadaş oldukları ve olay günü birlikte Sakarya’ dan Afyon’ a seyahat ettikleri sırada kazanın meydana geldiği anlaşılmaktadır. Dosya içeriğinden, somut olayda davacının davalı sigortalı araçta hatır için taşındığının kabulü gerekir. Aksi hususta ispat edilmiş değildir.
+Bu durumda, İtiraz Hakem Heyetince karar verilirken, somut olayda hatır taşıması bulunduğu kabul edilerek tazminattan Dairemizin yerleşik uygulaması uyarınca % 20 oranında hatır taşıması indirimi yapılması gerekirken yazılı olduğu şekilde ve hatalı gerekçe ile karar verilmesi doğru görülmemiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin sair temyiz itirazlarının REDDİNE; (2) numaralı bentte belirtilen nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 30/05/2022 gününde oybirliğiyle karar verildi.
