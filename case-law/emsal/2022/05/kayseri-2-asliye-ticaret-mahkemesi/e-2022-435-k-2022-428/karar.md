@@ -1,0 +1,39 @@
+T.C. KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ Esas - Karar No: ... Esas - ...
+T.C.
+KAYSERİ
+2. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO : ...
+KARAR NO : ...
+
+HAKİM : ...
+KATİP : ...
+
+DAVACI : ...
+VEKİLİ : Av. ...
+DAVALI : HASIMSIZ
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : ...
+KARAR TARİHİ : ...
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 30/05/2022
+Davacı tarafça mahkememize açılan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan incelemesi sonunda:
+GEREĞİ DÜŞÜNÜLDÜ:
+İDDİA: Davacı dava dilekçesinde; dava konusu ettiği ... bank Kayseri ... Şubesine ait ... çek numaralı ... keşide tarihli 50.000,00-TL bedelli ve keşidecisi davacı olan çekin müvekkilinin zilliyetinde iken kaybolduğunu belirterek işbu çekin iptaline karar verilmesini ve çek üzerine ödeme yasağı konulmasını talep etmiştir.
+GEREKÇE: Talep, 6102 sayılı TTK.nun 818/s maddesi yollamasıyla aynı yasanın 757 ilâ 764 maddelerine göre kaybolan çekin iptaline karar verilmesi talebine ilişkindir.
+Davacı vekili dava dilekçesindeki beyanında dava konusu edilen çekin müvekkili tarafından keşide edildiğini ve işbu çekin kaybolduğundan bahisle iptaline karar verilmesini talep ettiği, ancak çekin keşidecisinin davacı olduğu anlaşılmaktadır.
+İptali istenen çekte davacı keşideci konumunda olup, TTK nun 651. maddesindeki genel hüküm ve özel hüküm niteliğindeki TTK. nun 818/s maddesi yollamasıyla 757. maddesi uyarınca ancak hamilin zayi nedeniyle çekin iptalini talep edebileceği, keşideci olan davacının dava açma hakkı olmadığı anlaşılmıştır. Nitekim keşidecinin gönderdiği çekin kargoda kaybolduğu iddiasıyla keşideci tarafından açılan çek iptali davasına ilişkin Yargıtay ... Hukuk Dairesinin ... E. ... K sayılı kararında; "Mahkemece, tüm dosya kapsamına göre, iptali istenen çekin keşidecisinin davacı olduğu, çek iptali davası açma hakkının hamile tanındığı, keşideci tarafından çekin kaybı nedeniyle çek iptali davası açılamayacağı gerekçesiyle davanın reddine karar verilmiştir. Kararı, davacı vekili temyiz etmiştir. Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir. Sonuç: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün onanmasına," şeklinde karar verilmiştir.
+Dava basit usule tabi olup H.M.K.'nun 320. Maddesi gereğince Mahkeme mümkün olan hallerde tarafları duruşmaya davet etmeden dosya üzerinden de karar verebilir.
+Yukarıda açıklanan nedenlerle talebin reddine karar vermek gerekmiş ve aşağıdaki gibi hüküm kurulmuştur.
+HÜKÜM:Yukarıda açıklanan nedenlerle;
+1-Çekin iptali talebinin REDDİNE,
+2-Alınması gereken 80,70-TL harç davacıdan peşin olarak alındığından yeniden alınmasına yer olmadığına,
+3-Davacının yaptığı giderlerin üzerinde bırakılmasına, artan giderlerin karar kesinleştiğinde davacıya iadesine,
+Dair, davacının yokluğunda, kararın tebliğ tarihinden itibaren 2 hafta içerisinde mahkememize ve bulunulan yer asliye ticaret mahkemesine dilekçe ile başvurmak koşuluyla istinaf yasa yolu açık olmak üzere karar verildi. ...
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
