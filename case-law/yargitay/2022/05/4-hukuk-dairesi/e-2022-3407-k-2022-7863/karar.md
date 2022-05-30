@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2022/3407 E. , 2022/7863 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın husumet yokluğu nedeniyle usulden reddine dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Hükmüne uyulan bozma ilamında özetle; somut olayda, Türkiye Motorlu Taşıt Bürosunun görevleri arasında, üye sigortacılar tarafından düzenlenmiş yeşil kartı bulunan bir Türk plakalı aracın yeşil kart sistemine dahil diğer ülkelerde sebep olduğu zararları, üyelerinin katılımı ile kurulmuş olan Yeşil Kart Reasürans Havuzunun yöneticisi sıfatıyla, üyeleri adına gidermek yer almaktadır. Bir başka deyişle, yeşil kart poliçesi o ülkede düzenlenmiş zorunlu mali sorumluluk sigorta poliçesi gibi kabul edilecektir. Buna göre yeşil kart sigortası anlaşmaya dahil birbirlerine seyahat edilecek yabancı ülkelerin zorunlu mali sorumluluk sigortalarını bir araya getiren üniform ve beynelminel bir sigorta poliçesi olarak tanımlanmaktadır. Ülkemizin de üyesi bulunduğu Avrupa Konseyi mensuplarının 20 Nisan 1959 tarihinde imzaladıkları “Beynelmilel Mecburi Mesuliyet Sigortasına Dair Avrupa Sözleşmesi” gereğince ülkemizde de tüzel kişiliğe haiz Türkiye Sigorta ve Reasürans Şirketleri Birliği Motorlu Taşıt Bürosu kurulmuş olup, Yeşil Kart sisteminin uygulanmaya başladığına, Türkiye Motorlu Taşıt Bürosuna üye sigorta şirketlerinden davalı ...tarafından uluslararası Yeşil Kart poliçesi temin edilmiş bulunan aracın davacıların destekleri olan sürücü ...'in idaresinde iken İtalya'da meydana gelen tek taraflı trafik kazasında sürücü ...’in vefat ettiğine, bu durumda davanın husumetten reddi gerekirken kabulüne karar verilmesinin bozmayı gerektirdiğine değinilmiştir.
+Mahkemece, bozmaya uyulduktan sonra yapılan yargılama sonucunda, davanın husumet yokluğu nedeniyle reddine karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.
+Mahkeme kararında; davacı ...’in yargılama sırasında reşit hale geldiği gözetilerek, başlıkta davacılar ... ve ... isimlerinin yazılması gerekirken, sadece davacı ...’in isminin yazılması mahallinde düzeltilebilir maddi hata olarak görülmekle bozma sebebi yapılmamıştır. Dosyadaki yazılara ve mahkemece uyulan bozma gereğince karar verilmiş olmasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda dökümü yazılı 80,70 TL temyiz peşin harcın onama harcına mahsubuna, 30/05/2022 gününde oybirliğiyle karar verildi.
+
+...
