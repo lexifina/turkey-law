@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16482 E. , 2022/5694 K.
+
+"İçtihat Metni"Silahlı terör örgütü kurma veya yönetme suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 24. Ağır Ceza Mahkemesiyle Bursa 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 24. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 2. Ağır Ceza Mahkemesinin 24/11/2021 gün ve 2021/432 E. 2021/504 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/05/2022 tarihinde oy birliğiyle karar verildi.
