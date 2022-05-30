@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14708 E. , 2022/5789 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Diyarbakır 13. Ağır Ceza Mahkemesiyle Bolu 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve Bolu 1. Ağır Ceza Mahkemesinin 2021/210 Esas sayılı dosyasında 09/12/2021 tarihinde karar verilmiş olmasına göre, bu aşamada fiilen birleştirme imkanı bulunmadığından BİRLEŞTİRMEYE YER OLMADIĞINA, Diyarbakır 13. Ağır Ceza Mahkemesinin 05/10/2021 gün ve 2021/243 E. 2021/335 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/05/2022 tarihinde oy birliğiyle karar verildi.
