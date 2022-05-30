@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16465 E. , 2022/5684 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurma, suç işlemek amacıyla kurulan örgüte üye olma ve parada sahtecilik suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Eskişehir 3. Ağır Ceza Mahkemesiyle İstanbul Anadolu 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 3. Ağır Ceza Mahkemesinin 08/06/2021 gün ve 2021/264 E. 2021/261 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/05/2022 tarihinde oy birliğiyle karar verildi.
