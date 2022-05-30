@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/13974 E. , 2022/5750 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Adana 15. Asliye Ceza Mahkemesiyle Ankara 42. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 42. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 15. Asliye Ceza Mahkemesinin 08/04/2021 gün ve 2021/264 E. 2021/322 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/05/2022 tarihinde oy birliğiyle karar verildi.
