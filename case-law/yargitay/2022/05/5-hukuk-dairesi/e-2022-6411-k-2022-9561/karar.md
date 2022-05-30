@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2022/6411 E. , 2022/9561 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici mahkemesi sıfatıyla)
+
+Taraflar arasındaki davada Giresun 1. Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla) ile Afyonkarahisar 2. Asliye Hukuk Mahkemesince (Tüketici Mahkemesi sıfatıyla) ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar bölge adliye mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı bölge adliye mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanun’un 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+KARAR
+
+Dava, devremülk sözleşmesinden cayma nedeniyle sözleşmenin feshi, verilenlerin iadesi istemine ilişkindir.
+Giresun 1. Asliye Hukuk Mahkemesin'ce (Tüketici Mahkemesi sıfatıyla), taşınmazın aynına ilişkin davalarda kesin yetki kuralı gereğince taşınmazın bulunduğu yer mahkemelerinin yetkili olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+Afyonkarahisar 2. Asliye Hukuk Mahkemesi'nce (Tüketici Mahkemesi sıfatıyla) ise, davanın, devremülk sözleşmesinin cayma hakkı kullanıldığından bahisle feshi ve verilenin iadesi istemine ilişkin olup İhsaniye Tapu Müdürlüğü'nün 06/10/2021 tarihli yazı cevabı ve bilirkişi raporları ile sabit olduğu üzere sözleşme konusu taşınmazın davacıya tapuda devredilmediği, taraflar arasındaki uyuşmazlığın gayrimenkulün aynına yönelik olmayıp alacak istemine yönelik olduğu, HMK'nın 12/1 maddesinde düzenleme bulan kesin yetki kuralının somut olayda uygulanamayacağı, uyuşmazlığın davanın ilk açıldığı yer mahkemesinde görülmesi gerektiği gerekçesiyle yetkisizlik kararı verilmiştir.
+Devremülk hakkı Kat Mülkiyeti Kanunu’nda düzenlenen taşınmazın müşterek mülkiyet payına bağlı bir haktır. Mevcut uyuşmazlığın tüketici mahkemelerinde görülmesi için davaya konu sözleşmenin resmi şekilde düzenlenmesi gerekli olmayıp, şekil şartına uyulup uyulmadığı hususunun tüketici mahkemesince tartışılarak bir karara varılması gerektiğinden, 6502 sayılı Kanun kapsamındaki uyuşmazlığın tüketici mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+28/05/2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanun’un 73/5. maddesinde tüketici davalarının tüketicinin yerleşim yerinin bağlı bulunduğu mahkemelerde de açılabileceği hükmü düzenlenmiştir.
+Somut olayda, dava taraflar arasındaki devremülk sözleşmesinin cayma hakkı kullanıldığından bahisle sözleşmenin feshi ve verilenin iadesi istemine ilişkin olup, dava dilekçesi ve dosya kapsamından taşınmazın aynına ilişkin bir dava olmadığı anlaşılmaktadır. Bu durumda uyuşmazlığın, davanın ilk açıldığı yer mahkemesi olan Giresun 1. Asliye Hukuk Mahkemesinde (Tüketici Mahkemesi sıfatıyla) görülüp sonuçlandırılması gerekmektedir.
+Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri ile 5235 sayılı Kanun'un 36/3. maddesi gereğince Giresun 1. Asliye Hukuk Mahkemesi’nin (Tüketici Mahkemesi sıfatıyla) YARGI YERİ OLARAK BELİRLENMESİNE, 30/05/2022 gününde oybirliğiyle karar verildi.
