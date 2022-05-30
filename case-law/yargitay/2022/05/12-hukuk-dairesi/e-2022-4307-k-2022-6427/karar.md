@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2022/4307 E. , 2022/6427 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçinin, 08/12/2020 tarihli memur işleminin iptali ile ihalesi yapılan taşınmaz ile ilgili olarak fazla ödenen Katma Değer Vergisi’nin iadesini talep ettiği, mahkemece; şikayetin reddine karar verildiği, şikayetçinin istinaf yoluna başvurması üzerine Bölge Adliye Mahkemesince istinaf talebinin esastan reddine karar verildiği, kararın şikayetçi tarafından temyiz edildiği anlaşılmıştır.
+Mahkemenin, davanın esası hakkında yargılama yapabilmesi (davayı esastan inceleyebilmesi) için varlığı veya yokluğu gerekli olan hâllere dava şartları denir.
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 114. maddesinin 1. bendinin (b) alt bendi gereğince yargı yolunun caiz olması dava şartı olup 115. maddesine göre ise mahkeme, dava şartlarının mevcut olup olmadığını davanın her aşamasında kendiliğinden araştırır. Taraflar da dava şartı noksanlığını her zaman ileri sürebilirler.
+Dava şartı noksanlığının tespit edilmesi halinde ise 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 115/2. maddesi gereğince dava şartı yokluğundan usulden ret kararı verilmesi gerekmektedir.
+Somut olayda; Katma Değer Vergisi’nin tahsil edildiği noktasında tartışma bulunmamaktadır. Bu bağlamda verginin iadesinin muhatabı vergi dairesi olmuştur.
+Bu kapsamda açılan davada da; 3065 sayılı Kanun hükümleri gereğince katma değer vergisine ilişkin uyuşmazlığın görüm ve çözümü görevi, idari yargı içerisinde yer alan vergi mahkemelerine ait bulunmaktadır. Nitekim Uyuşmazlık Mahkemesi’nin 2021/524 Esas, 2022/120 Karar no ve 28/02/2022 tarihli kararı da aynı doğrultudadır.
+O halde mahkemece yargı yolunun caiz olmaması nedeniyle davanın usulden reddine karar verilmesi gerekirken işin esasının incelenerek yazılı şekilde hüküm kurulması, istinaf başvurusu üzerine de Bölge Adliye Mahkemesince, başvurunun esastan reddine karar verilmesi isabetsiz olup ilk derece mahkemesi kararının bozulması gerekmiştir.
+SONUÇ :
+Yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nin 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nin 373/1. maddesi uyarınca, ... Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 24/12/2021 tarih ve 2021/1277 E. - 2021/3079 K. sayılı kararının KALDIRILMASINA, ... 2. İcra Hukuk
+Mahkemesi'nin 04/03/2021 tarih ve 2020/519 E. - 2021/163 K. sayılı kararının re'sen BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, bozma nedenine göre şikayetçinin temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, dosyanın kararı veren İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesi'ne gönderilmesine, 30/05/2022 gününde oy birliğiyle karar verildi.
