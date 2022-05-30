@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16219 E. , 2022/5741 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 15. Ağır Ceza Mahkemesiyle Samsun 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 15. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun 4. Ağır Ceza Mahkemesinin 07/10/2021 gün ve 2021/373 E. 2021/225 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/05/2022 tarihinde oy birliğiyle karar verildi.
