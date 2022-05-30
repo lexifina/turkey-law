@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16235 E. , 2022/5634 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Şanlıurfa 8. Asliye Ceza Mahkemesiyle Kdz. Ereğli 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nin 12/6. maddesi hükmüne göre, yerinde görülmeyen Kdz. Ereğli 5. Asliye Ceza Mahkemesinin 03/09/2021 gün ve 2021/385 E. 2021/266 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/05/2022 tarihinde oy birliğiyle karar verildi.
