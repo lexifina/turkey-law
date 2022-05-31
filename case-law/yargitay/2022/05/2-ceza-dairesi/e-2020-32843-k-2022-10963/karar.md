@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2020/32843 E. , 2022/10963 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dikili ağaç, fidan veya bağ çubuğuna zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Kahramanmaraş ili,...........,ilçesi, ...., Mahallesi, 344 nolu parselin maliki olan sanığın, olay tarihinde kendi arazisinde bulunan zeytinliklere zarar vermemesi için katılana ait 345 nolu komşu parsel sınırında bulunan eski ve yaşlı ağaçları keserken katılanın arazisinde bulunan ağaçları da kesmek suretiyle zarar verdiği olayda, sanık her ne kadar sadece kendi arazisinde bulunan ağaçları kestiğini savunmuş ise de, Kahramanmaraş Cumhuriyet Başsavcılığınca tayin edilen alanında uzman bilirkişiler tarafından tanzim edilen 10.02.2014 tarihli raporda, sanık tarafından kesilen 32 adet ağaçtan 16’sının katılana ait arazi üzerinde bulunduğunun, katılanın olay yerinde daha önce ölçüm yapıldığını, ancak sanığın bu ölçümü dinlemeyerek kendilerine ait arazideki ağaçları da kestiğini, keserken kendisini uyarmasına rağmen dinlemediğini beyan ettiğinin, sanığın da olaydan önce aplikasyon krokisi çıkartarak sınırı tespit ettiğini, kestiği ağaçların tamamının kendi arazisinde kaldığını, bu nedenle zararı gidermeyi kabul etmediğini beyan ettiğinin, dosya kapsamında yer alan fotoğraflardan sınır tespiti yapıldığının, dolayısıyla sanığın kestiği ağaçların katılanın arazisinde olduğunu bildiğinin ve sanığın buna rağmen katılanın arazisindeki ağaçları kestiğinin anlaşılması karşısında; mahkemenin kabul ve değerlendirmesinde bir isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün isteme aykırı olarak ONANMASINA, 31.05.2022 gününde oybirliğiyle karar verildi.
