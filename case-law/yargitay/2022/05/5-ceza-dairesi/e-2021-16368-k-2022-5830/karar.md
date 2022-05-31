@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16368 E. , 2022/5830 K.
+
+"İçtihat Metni"Cumhurbaşkanına hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Küçükçekmece 26. Asliye Ceza Mahkemesiyle Ankara 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Küçükçekmece 26. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 2. Asliye Ceza Mahkemesinin 30/11/2021 gün ve 2021/875 E. 2021/720 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 31/05/2022 tarihinde oy birliğiyle karar verildi.
