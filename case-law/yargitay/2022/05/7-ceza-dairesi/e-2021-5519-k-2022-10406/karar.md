@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/5519 E. , 2022/10406 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 1632 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dosya kapsamına göre, suç tarihinden önce hapis cezasına ilişkin hükümlülüğü bulunmayan sanık hakkında tayin olunan 25 gün kısa süreli hapis cezasının, 5237 sayılı Türk Ceza Kanunu’nun 50/3. maddesindeki "Daha önce hapis cezasına mahkûm edilmemiş olmak koşuluyla, mahkûm olunan otuz gün ve daha az süreli hapis cezası ile fiili işlediği tarihte onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş bulunanların mahkûm edildiği bir yıl veya daha az süreli hapis cezası, birinci fıkrada yazılı seçenek yaptırımlardan birine çevrilir." hükmü uyarınca TCK'nun 50/1. maddesinde belirtilen seçenek yaptırım veya tedbirlerden birine çevrilmesi zorunluğunun gözetilmemesi,
+Yasaya aykırı ve sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Kanunun 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca,
+1-Hükmün TCK'nun 50. maddesinin uygulanmasına yer olmadığına ilişkin 6. maddesinin çıkartılarak yerine gelmek üzere "Sanık hakkında hükmedilen kısa süreli hapis cezasının suç tarihinden önce hapis cezasından mahkumiyeti olmaması nedeniyle 5237 sayılı TCK'nun 50/3 delaletiyle 50/1-a maddesi gereğince adli para cezasına çevrilmesine, sanığa verilen adli para cezasının TCK'nın 52/3. maddesi gereğince 25 tam gün karşılığı adli para cezası olarak belirlenmesine, TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve şahsi halleri göz önünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL olarak hesabıyla 500 TL adli para cezası ile cezalandırılmasına" cümlesinin eklenmesi,
+2-Adli para cezasında TCK'nun 53.maddesinin uygulama imkanı olmaması nedeniyle hükmün hak yoksunluklarına ilişkin 4. maddesinin hükümden çıkartılması ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 31.05.2022 tarihinde oy birliğiyle karar verildi.
