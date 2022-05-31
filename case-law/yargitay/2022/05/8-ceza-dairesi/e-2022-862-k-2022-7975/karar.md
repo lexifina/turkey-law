@@ -1,0 +1,18 @@
+8. Ceza Dairesi 2022/862 E. , 2022/7975 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Mühürde sahtecilik, resmi belgede sahtecilik, suç eşyasının satın alınması veya kabul edilmesi
+...
+...
+
+Gereği görüşülüp düşünüldü:
+Dairemizin 2020/394 Esas, 2021/22330 Karar sayılı 08.12.2021 tarihli tevdii kararından sonra mahkemesince el koymanın onaylanması kararının eklenerek gönderildiği anlaşılmakla yapılan incelemede;
+Ceza Genel Kurulunun 2018/20-1 Esas ve 2019/535 Karar sayılı kararında da belirtildiği üzere, Anayasanın "Temel Haklar ve Ödevleri" kısmında yer verilen "Özel hayatın gizliliği" ve "Konut dokunulmazlığı hakkı" dokunulmaz, devredilmez, vazgeçilmez, kişiliğe bağlı temel haklarındandır. Anayasanın 13, 20. ve 21. maddelerinde bu hakların hangi hallerde ve nasıl sınırlanabileceği belirtilirken, anılan hakların "vazgeçilmez" niteliği nedeniyle bu haklara müdahalenin ancak kanun ile öngörülmesi zorunlu kılınmıştır.
+Gerek Avrupa İnsan Hakları Sözleşmesinde gerekse Anayasanın ilgili maddelerinde ve 5271 sayılı Ceza Muhakemesi Kanunu'nda, özel hayatın gizliliği ve konut dokunulmazlığı hakkı ile kamu güvenliği arasında bir denge kurulmaya çalışılırken, birey ile kolluk arasındaki güç dengesizliği nedeniyle söz konusu hakların mümkün olduğunca yargı yerlerince verilen kararlarla sınırlanması esası benimsenmiştir. Ayrıca Avrupa İnsan Hakları Mahkemesi kararlarında bu haklara yapılacak müdahalelerin sadece kanunla düzenlenmesi yeterli görülmeyerek hangi amaç için olursa olsun sözleşme maddelerinde yer alan haklara kanun ile getirilen müdahalenin demokratik bir toplumun gereklerine uygun olması ve kamu otoritesine tanınan müdahale hakkının kötüye kullanılmasının da güvence altına alınması gerekliliğine işaret edilmiştir.
+
+./..
+
+S/2
+Adli arama, 5271 sayılı CMK'da 116. ve 119. maddeleri arasında düzenlenmiştir. CMK.nın 119. maddesine göre ancak hakim kararı veya gecikmesinde sanıkca bulunan hallerde Cumhuriyet Savcısının yazılı emri ile konutta arama yapılması mümkündür. Buna aykırı olarak gerçekleştirilen arama sonucunda ele geçirilen deliller, hukuka aykırı yöntemler ile elde edilmiş olacağından, Anayasanın 38. maddesinin 6. fıkrası ile CMK.nın 206. maddesinin 2. fıkrasının (a) bendi, 217. maddesinin 2. fıkrası, 230. maddesinin 1. fıkrasının (b) bendi uyarınca hükme esas alınmayacaktır.
+Bu açıklamalara göre; "... Oto Sanayi Sitesi ... sayılı yerde bulunan ...Oto isimli işyerinde ... Sanayi Sitesinde işyeri bulunan Rektefeci ... ve ... isimli şahıslar ... plakalı çalıntı bir ... marka kamyoneti çenç yapıyorlar." şeklindeki ihbar üzerine kolluk kuvvetleri tarafından Cumhuriyet Savcısının sözlü arama emrine istinaden yapılan aramada suça konu ... plakalı ... marka kamyonetin ele geçirildiği olayda; iş yeri veya konut ile burada bulunan kişilere ilişkin gerçekleştirilecek arama işlemi için hakimden karar veya Cumhuriyet Savcısından yazılı emir alınmasının gerekli olduğu, dosya içinde CMK.nın 116-119. maddeleri uyarınca alınmış bir adli arama kararı ya da işyerinde arama yapılmasına ilişkin açık bir arama emri bulunmamasına göre, hukuka aykırı olarak elde edilen delillerin Anayasanın 38. maddesinin 6. fıkrası ile CMK.nın 206. maddesinin 2. fıkrasının (a) bendi, 217. maddesinin 2. fıkrası, 230. maddesinin 1. fıkrasının (b) bendi uyarınca hükme esas alınamayacağı da gözetilerek sanıkların beraati yerine yazılı şekilde mahkumiyetlerine karar verilmesi,
+Yasaya aykırı, sanık ... müdafii ve diğer sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 31.05.2022 gününde oybirliğiyle karar verildi.
