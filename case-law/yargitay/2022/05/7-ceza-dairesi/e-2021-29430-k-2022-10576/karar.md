@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2021/29430 E. , 2022/10576 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : İlk derece mahkemesinin kararı kaldırılarak düzeltilerek istinaf başvurusunun esastan reddi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizce de kabul gören Yargıtay Ceza Genel Kurulu'nun 08.04.2014 tarihli, 2013/7-591 Esas, 2014/171 Karar ve 16.05.2017 tarih, 2015/398 Esas ve 2017/272 Karar sayılı kararlarında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip, sanığın eylemlerini bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve hakkında TCK'nun 43.maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+İncelemeye konu bu dosyaya ilişkin suç tarihinin 31/07/2013, iddianame düzenleme tarihinin 29/05/2017 olduğu,
+UYAP Sisteminden yapılan kontrolde istinaf edilmeksizin kesinleşen ... Asliye Ceza Mahkemesi'nin 2015/67 E. - 2017/489 K. Sayılı dosyasında suç tarihlerinin 18/12/2013, 18/03/2014, iddianame düzenleme tarihinin 08/01/2015, 10/05/2016 olduğu,
+Sanığın üzerine atılı eylemlerin benzer mahiyette olduğu dikkate alınarak, suç tarihine ve işlenen suçun niteliğine göre sanığın eylemlerinin TCK'nun 43. madde kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından sanık hakkında kesinleşen dosyaların getirtilip incelenerek ilgili belgelerin örneklerinin dosya arasına konulması ve eylemlerinin TCK'nun 43. maddesi kapsamında değerlendirilmesi halinde sanığın kesinleşen iki dosyasından cezaların mahsubuna karar verilmesinin düşünülmesi gerekirken yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5271 sayılı CMK'nun 302/2. maddesi gereğince BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Yasanın 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın dosyanın gereği için ... Bölge Adliye Mahkemesi 16. Ceza Dairesi'ne, gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31/05/2022 tarihinde oy birliğiyle karar verildi.
