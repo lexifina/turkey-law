@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16376 E. , 2022/5838 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Çubuk 1. Asliye Ceza Mahkemesiyle Turgutlu 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Turgutlu 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çubuk 1. Asliye Ceza Mahkemesinin 05/01/2021 gün ve 2020/790 E. 2021/6 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 31/05/2022 tarihinde oy birliğiyle karar verildi.
