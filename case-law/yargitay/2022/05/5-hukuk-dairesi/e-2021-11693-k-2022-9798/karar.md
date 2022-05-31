@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2021/11693 E. , 2022/9798 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 39. Hukuk Dairesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonucunda: ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtay'ca duruşmalı olarak incelenmesi davacılar vekilince istenilmiş olmakla, duruşma için belirlenen 31/05/2022 günü temyiz eden davacılar vekilinin yüzüne karşı, usulüne göre çağrı kağıdı gönderilmesine gelmediğinden davalı idare vekilinin yokluğunda karşı duruşmaya başlanarak gelen vekilin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın reddine ilişkin olarak verilen karara karşı, davacı vekili tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi'nce kısmen kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında hüküm kurulmasına dair verilen karar, davacılar vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; davacıların aynı taşınmaza ilişkin, EÜAŞ’ye Büyükçekmece 1. Asliye Hukuk Mahkemesi'nin 2015/241 Esas-2017/445 Karar sayılı dosyasında dava açtığı, o davada TEİAŞ’ın bakım ve onarımından sorumlu olduğu enerji nakil hatlarının dava konusu taşınmazdan geçtiği anlaşıldığından hükmedilecek bedelde indirim yapıldığı, karara karşı davacı tarafın istinaf ve temyiz talebi bulunmadığı, dosyanın Yargıtay denetiminden geçerek kesinleştiği, ilk davada ileri sürülmeyen sebeplerin iş bu davada ileri sürülemeyeceği anlaşıldığından davanın reddine ilişkin ilk derece mahkemesince verilen karara karşı yapılan istinaf başvurusunun kısmen kabulü ile 6100 sayılı HMK'nın 353/1-b-2 maddesi uyarınca vekalet ücreti yönünden düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacılar vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davacılardan peşin alınan temyiz harcının Hazine'ye irad kaydedilmesine, 31/05/2022 gününde oybirliğiyle karar verildi.
