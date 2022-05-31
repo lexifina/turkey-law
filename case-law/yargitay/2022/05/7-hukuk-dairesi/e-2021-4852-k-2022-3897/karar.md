@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2021/4852 E. , 2022/3897 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 2. Hukuk Dairesi
+MAHKEMESİ : İstanbul 9. Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 29/06/2016 tarihinde verilen dilekçeyle ecrimisil talep edilmesi üzerine yapılan duruşma sonunda; davalı şirket yönünden kabulüne, davalı ... yönünden reddine dair verilen 04/06/2018 tarihli hükmün istinaf yoluyla incelenmesi asıl ve birleştirilen dava davacılar vekili tarafından talep edilmiştir. İstanbul Bölge Adliye Mahkemesi 2. Hukuk Dairesinin istinaf talebinin kabulü ile ilk derece mahkemesi kararının kaldırılmasına, davanın kısmen kabulüne dair verilen kararın Yargıtayca, duruşmalı olarak incelenmesi asıl ve birleştirilen dava davacıları vekili tarafından istenilmekle, tayin olunan 31/05/2022 günü için yapılan tebligat üzerine temyiz eden davacılar- birleştirilen dava davacılar vekili Av. ... ile karşı taraftan davalılar- birleştirilen dava davalılar vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlenildi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği görüşülüp düşünüldü:
+
+-K A R A R-
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, temyiz olunan kararda yazılı gerekçelere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, 3.815,00TL Yargıtay duruşma vekalet ücretinin davacılar- birleştirilen dava davacılarından alınarak davalılar- birleştirilen dava davalılara verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 31/05/2022 tarihinde oy birliği ile karar verildi.
