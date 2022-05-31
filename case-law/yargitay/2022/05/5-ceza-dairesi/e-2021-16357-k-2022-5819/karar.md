@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16357 E. , 2022/5819 K.
+
+"İçtihat Metni"Çekle ilgili karşılıksızdır işlemi yapılmasına sebebiyet verme suçundan sanık ... hakkında yapılan yargılama sırasında; Antalya 7. İcra Ceza Mahkemesiyle Büyükçekmece 2. İcra Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, 5941 sayılı Yasa'nın 5/1. maddesi hükmüne ve Büyükçekmece 2. İcra Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 7. İcra Ceza Mahkemesinin 24/12/2020 gün ve 2019/711 E. 2020/632 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 31/05/2022 tarihinde oy birliğiyle karar verildi.
