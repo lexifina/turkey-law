@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16352 E. , 2022/5814 K.
+
+"İçtihat Metni"Bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Adana 20. Asliye Ceza Mahkemesiyle İstanbul Anadolu 59. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 59. Asliye Ceza Mahkemesinin 22/11/2021 gün ve 2021/653 E. 2021/805 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 31/05/2022 tarihinde oy birliğiyle karar verildi.
