@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/828 E. , 2022/5858 K.
+
+"İçtihat Metni"Bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Akhisar 1. Asliye Ceza Mahkemesiyle Antalya 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akhisar 1. Asliye Ceza Mahkemesinin 01/06/2021 gün ve 2020/146 E. 2021/648 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 31/05/2022 tarihinde oy birliğiyle karar verildi.
