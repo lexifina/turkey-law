@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2021/11687 E. , 2022/9793 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 39. Hukuk Dairesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonucunda: ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtay'ca duruşmalı olarak incelenmesi davacı vekilince istenilmiş olmakla, duruşma için belirlenen 31/05/2022 günü temyiz eden davacı vekili ile aleyhine temyiz olunan davalı Hazine vekili ile davalı ... vekilinin yüzlerine karşı duruşmaya başlanarak gelen vekillerin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+7143 sayılı Kanun'un Geçiçi 1. maddesi uyarınca davalı idareye devredilen dava konusu ... parsel sayılı taşınmazların ilgili madde gereğince kadastrosu yapıldı ise kadastro tutanakları ilgili kadastro müdürlüğünden istendikten, kadastro sonrası tescile dair tapu kaydı/kayıtları ilgili tapu müdürlüğünden getirtildikten, bu maddenin uygulanmasına ilişkin usul ve esasları belirleyen belediye meclisi veya belediye encümeni kararı, davacılara kadastro işlemleri sonrasında tapuda yer verilip verilmediği, paylarına ilişkin ne tür bir tasarrufta bulunulduğu, davacılara yer verildiyse pay verilen taşınmazın imardaki durumu ile ilgili belgeler davalı belediyeden istenildikten ve bu madde ile yapılan düzenlemenin tamamlanması için öngörülen bir süre varsa ne kadar olduğu, süreçte hangi aşamada bulunulduğu ilgili belediyeden sorulduktan ve ilgili evrak eklendikten,
+Sonra, alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 31/05/2022 gününde oybirliğiyle karar verildi.
