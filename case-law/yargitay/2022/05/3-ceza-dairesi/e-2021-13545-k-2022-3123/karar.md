@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2021/13545 E. , 2022/3123 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Bursa 9. Ağır Ceza Mahkemesinin 17.10.2018 tarih ve 2018/191 - 2018/291 sayılı kararı
+Suç : Silahlı terör örgütüne bilerek ve isteyerek yardım etme
+Hüküm : 5237 sayılı TCK'nın 314/3 ve 220/7 maddeleri delaletiyle 314/2, 220/7, 3713 sayılı Kanunun 3-5/1, TCK'nın 53 ve 62. maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+
+Bölge adliye mahkemesince kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanununun 29. maddesi ile 5271 sayılı CMK'nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen geçici 5. maddenin 1/f bendinde belirtilen süre içinde temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+BDDK’nın 29.05.2015 tarihli kararı ile temettü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen ve 22 Temmuz 2016 tarihli kararı ile de 5411 sayılı Bankacılık Kanunun 107. maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, FETÖ/PDY silahlı terör örgütü ile iltisaklı ... Katılım Bankası AŞ'de gerçekleştirilen rutin hesap hareketlerinin örgütsel faaliyet ya da örgüte yardım etmek kapsamında değerlendirilemeyeceğinin tespitiyle,
+Oluş ve dosya kapsamına göre somut olayda, sanığın Bank ...'da 2006 yılında vadesiz hesap açtığı, 2014 Ocak ayında katılım hesabı açtığı ve hesabında bulunan bakiyenin diğer kısa süre içinde sıfırlandığı, örgüt liderinin talimatı doğrultusunda talimat dönemlerinde ise Bank ...'da açılmış katılım hesabının olmadığı, sanığın savunması ve örgüt liderinin talimatı doğrultusunda hesabına para yatırmadığı gözetildiğinde, sanığın örgüte yardım kastıyla hareket ettiğine dair mahkumiyetini gerektirir her türlü kuşkudan uzak, kesin deliller bulunmaması karşısında, atılı suçtan beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı hükmün BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Bursa 9. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Bursa Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.05.2022 tarihinde oy birliğiyle karar verildi.
