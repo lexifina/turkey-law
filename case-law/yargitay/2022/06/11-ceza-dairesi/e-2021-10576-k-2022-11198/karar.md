@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/10576 E. , 2022/11198 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜMLER : Mahkumiyet
+
+Katılan vekilinin temyiz talebinin yalnızca vekalet ücretine yönelik olduğu gözetilerek yapılan incelemede:
+A) Sanık ... hakkında 2008 takvim yılında sahte fatura kullanma suçundan kurulan mahkûmiyet hükmüne yönelik sanık müdafisi ve katılan vekilinin temyizlerinin incelenmesinde:
+Sanığa yüklenen “2008 takvim yılında sahte fatura kullanma” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 25.12.2008 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık müdafisi ile katılan vekilinin temyiz nedenleri yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükmün BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+B) Sanıklar ... ve ... hakkında 2008 takvim yılında sahte fatura kullanma suçundan kurulan mahkûmiyet hükümlerine yönelik sanıklar müdafisi ve katılan vekilinin temyizlerinin incelenmesinde;
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; İstanbul Anadolu Cumhuriyet Başsavcılığının 03.01.2014 tarihli ve 2014/865 Esas sayılı iddianamesi ile mütalaaya uygun olarak sanıklar hakkında, "defter, kayıt ve belgeleri gizleme" suçundan kamu davası açıldığı, "sahte fatura kullanma" suçundan açılmış bir dava bulunmadığı gözetilmeden, iddianame dışına çıkılarak "sahte fatura kullanma" suçundan hüküm kurulması,
+Yasaya aykırı, sanıklar müdafisi ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi gereğince diğer yönleri incelenmeyen hükümlerin BOZULMASINA, 01.06.2022 tarihinde oy birliğiyle karar verildi.
