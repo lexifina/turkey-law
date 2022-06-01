@@ -1,0 +1,9 @@
+10. Ceza Dairesi 2022/6574 E. , 2022/7113 K.
+
+"İçtihat Metni"Mahkeme : MANİSA 2. Ağır Ceza Mahkemesi
+
+Suç: Uyuşturucu madde ticareti yapma
+Hükü : Mahkûmiyet
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 01/06/2022 tarihinde oy birliği ile karar verildi.
