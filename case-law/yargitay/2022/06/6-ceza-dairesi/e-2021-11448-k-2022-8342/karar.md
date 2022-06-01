@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2021/11448 E. , 2022/8342 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+I- Sanık tarafından çalınan demirlerin değerinin 30.00 TL olduğunun anlaşılması karşısında; suçun işleniş şekli ve özellikleri itibariyle ceza vermekten vazgeçilemeyecek ise de, hırsızlık konusunu oluşturan malın değerinin az olması nedeniyle TCK'nın 145. maddesi gereğince verilen cezadan belirlenecek oranda indirim yapılması gerektiğinin gözetilmemesi,
+II- CMK’nın 231/6. maddesinde, hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için; a) sanığın daha önce kasıtlı bir suçtan mahkûm olmamış bulunması, b) mahkemece, sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması, c) suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın, aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerektiği; yine erteleme hükümlerinin sanık hakkında uygulanıp uygulanmamasına karar verilirken, Türk Ceza Kanunun 51. maddesinin (a) bendinde sanığın daha önce kasıtlı bir suçtan dolayı üç aydan fazla hapis cezası ile cezalandırılmamış olması, (b) bendinde de, suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği konusunda mahkemede bir kanaatin oluşması gerektiği hükmü getirilmiş olmakla; eylemi ile mağdurda oluşan zararı gideren, adli sicil kaydında sabıkası bulunmayan ve “yargılama aşamasındaki tutum ve davranışı” nedeniyle hakkında TCK’nın 62. maddesinin uygulanmasına karar verilen sanık hakkında, “tekrar suç işlemeyeceği yönünde mahkememize kanaat gelmediğinden TCK'nın 51 ve 231/5. maddelerinin uygulanmasına yer olmadığına” şeklinde dosya kapsamına uygun düşmeyen gerekçe ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının temyiz istemi bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 01.06.2022 gününde oy birliğiyle karar verildi.
