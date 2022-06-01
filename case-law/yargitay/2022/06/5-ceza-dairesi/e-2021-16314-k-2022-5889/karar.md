@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16314 E. , 2022/5889 K.
+
+"İçtihat Metni"Hakaret, tehdit ve taksirle ölüme neden olma suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 2. Ağır Ceza Mahkemesiyle Şereflikoçhisar 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Şereflikoçhisar 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 04/11/2021 gün ve 2021/456 Esas, 2021/314 Karar sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİNE 01/06/2022 tarihinde oy birliğiyle karar verildi.
