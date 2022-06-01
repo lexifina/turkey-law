@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2022/4226 E. , 2022/8295 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozma üzerine ilamında belirtildiği şekilde, davanın kabulüne karar verilmiştir.
+Hükmün, tüm taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davalı şirketler ... ve ... vekili tarafından temyiz dilekçesi verilirken nispi temyiz karar harcı ve temyiz başvuru harcı yatırılması gerekirken, maktu temyiz karar harcı yatırılmak suretiyle temyiz harcının eksik tahsil edildiği, davalı ... Ltd Şti vekili tarafından kabul edilen tutar üzerinden nispi temyiz karar harcı ödemesi gerekirken bu hususa uyulmadığı ve 529,62 TL harç yatırılmak suretiyle eksik harç yatırıldığı anlaşılmakla, anılan davalı şirketlere temyiz harcının yatırılması için yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilmesi ve çıkartılan muhtıraya rağmen temyiz harcının tamamlanmaması halinde temyiz isteğinin reddi hususunda bir karar verilerek yöntemince tebliğ edildikten sonra, bu karar yönünden temyiz süresi geçtikten sonra, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan geri gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazın bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 01.06.2022 gününde oybirliğiyle karar verildi.
