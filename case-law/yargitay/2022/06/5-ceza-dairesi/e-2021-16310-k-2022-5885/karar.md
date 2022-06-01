@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16310 E. , 2022/5885 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma, nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Isparta 2. Ağır Ceza Mahkemesiyle Siirt 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Isparta 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Siirt 2. Ağır Ceza Mahkemesinin 06/10/2021 gün ve 2021/39 E. 2021/94 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/06/2022 tarihinde oy birliğiyle karar verildi.
