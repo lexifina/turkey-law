@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2022/1503 E. , 2022/9829 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtay’ca incelenmesi taraf vekillerince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekillerince yapılan istinaf başvurusunun, Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nce davacı idare yönünden HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine; davalı yönünden ise kabulü ile HMK'nın 353/1-b-2 maddesi gereğince ilk derece mahkemesi kararı kaldırılarak yeniden esas hakkında karar verilmiş olup; hüküm, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; dava konusu ... parsel sayılı taşınmaza değer biçilmesine ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine ilişkin ilk derece mahkemesince verilen karara karşı davacı idare vekili tarafından yapılan istinaf başvuru talebinin HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine; davalı vekilinin istinaf başvuru talebinin ise kabulü ile denetimden geçen dosyalar dikkate alınarak dava konusu taşınmazın arsa vasfında kabul edilerek emsal karşılaştırması sonucu tespit edilen bedel üzerinden ve davacı idare lehine hükmedilen vekalet ücreti kaldırılmak suretiyle 6100 sayılı HMK'nın 353/1-b-2 maddesi uyarınca yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir. Ancak;
+2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine 6459 sayılı Kanun'un 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içerisinde sonuçlandırılamadığından, tespit edilen bedele 19.08.2016 tarihinden ilk derece mahkemesi karar tarihi olan 20.10.2017 tarihine kadar yasal faiz işletilmesi gerekirken, yazılı şekilde hüküm kurulması,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nin 2019/1658 Esas ve 2021/1441 Karar sayılı ilamının 5 numaralı bendindeki (06.11.2017) tarihinin çıkartılmasına, yerine (20.10.2017) tarihinin yazılmasına,
+Hükmün böylece HMK'nın 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesi'ne GÖNDERİLMESİNE, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine, 01/06/2022 gününde oybirliğiyle karar verildi.
