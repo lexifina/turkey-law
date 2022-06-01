@@ -1,0 +1,14 @@
+{
+  "court": "İzmir 5. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İzmir 5. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/403",
+  "karar_no": "2022/557",
+  "decision_date": "2022-06-01",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=772137800",
+  "source_id": "772137800",
+  "source_sha256": "9b23cd5fd312aec96a28286e8e832b00ff95dc154f3294067fb95d200af6d411",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:772137800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
