@@ -1,0 +1,17 @@
+1. Ceza Dairesi 2022/3535 E. , 2022/4261 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten nitelikli yaralama
+HÜKÜM : TCK'nin 86/1, 86/3-e, 87/3, 29, 62, 51 maddeleri uyarınca erteli 1 yıl 2 ay 1 gün hapis cezasına mahkumiyet
+
+TÜRK MİLLETİ ADINA
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanığa verilen cezanın türüne ve miktarına göre, sanık müdafiinin duruşmalı inceleme isteminin, 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 318. maddesine göre reddine karar verilerek yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanığın üzerine atılı suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin edilmiş, cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, sanığın savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, bozma üzerine kurulan hükümde bozma nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin; mahkumiyete yeter delil bulunmadığına, şikayetten vazgeçme nedeniyle düşme kararı verilmesi gerektiğine, iştirakin bulunmadığına vesaireye yönelen ve yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+1)Adli tıp kriterleri açısından kemik kırıklarının hayat fonksiyonlarına etkisinin hafif (1) ila ağır (6) derece şeklinde sınıflandırılması ve 5237 sayılı TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarına etkisine göre cezanın en fazla (1/2) oranında artırılmasının öngörülmüş olması karşısında, mağdur hakkında düzenlenen adli raporda, vücudundaki kemik kırığının hayat fonksiyonlarına etkisinin hafif (1.) derece olduğu belirtilmesine rağmen, TCK'nin 3. maddesine göre orantılılık ilkesine aykırı olarak sanığın cezasında (1/4) oranında artırım yapılması suretiyle fazla ceza tayini,
+2)5271 sayılı CMK'nin 231. maddesi uyarınca açıklanması geri bırakılan hükmün, sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle yeniden ele alınıp açıklanmasına karar verilirken, CMK'nin 231/11. maddesi uyarınca önceki hükümde değişiklik yapılmadan aynen açıklanması gerektiği; ancak kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumu değerlendirerek, cezanın yarısına kadar belirlenecek bir kısmının infaz edilmemesi ya da koşullarının varlığı halinde hapis cezasının ertelenmesi veya seçenek yaptırımlara çevrilmesine dair cezanın bireyselleştirilmesinin mümkün olduğu, kendisine herhangi bir yükümlülük yüklenmeyen sanığın, denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle hükmün açıklanması durumunda ise erteleme ve seçenek yaptırımlara çevirme imkanının bulunmadığı gözetilmeden, sanık hakkında açıklanması geri bırakılan hükmün aynen açıklanması ile yetinilmesi gerekirken, 5237 sayılı TCK'nin 51. maddesi gereğince hapis cezasının ertelenmesine karar verilmesi,
+Kabul ve uygulamaya göre de;
+3)Mahkum olduğu uzun süreli hapis cezası ertelenen sanık hakkında, hapis cezasına mahkumiyetin kanuni sonucu olarak 5237 sayılı TCK'nin 53/1. maddesi gereğince hak yoksunluklarının uygulanması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, erteleme hükümleri yönünden CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 01.06.2022 gününde oy birliğiyle karar verildi.
