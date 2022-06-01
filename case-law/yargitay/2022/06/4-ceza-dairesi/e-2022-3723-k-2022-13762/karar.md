@@ -1,0 +1,17 @@
+4. Ceza Dairesi 2022/3723 E. , 2022/13762 K.
+
+"İçtihat Metni"K A R A R
+
+Hakaret suçundan sanık ...'nun, 5237 sayılı Türk Ceza Kanunu’nun 125/1, 125/4, 62 ve 52/2. maddeleri uyarınca 1.740,00 Türk lirası adlî para cezası ile cezalandırılmasına dair ... 39. Asliye Ceza Mahkemesinin 25/03/2021 tarihli ve 2020/811 esas, 2021/474 sayılı kararının Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığı'nın 21/01/2022 gün ve 2021/157606 sayılı tebliğnamesiyle dava dosyası Dairemize gönderilmekle incelendi:
+İstem yazısında;
+"Dosya kapsamına göre, sanık hakkında hakaret suçundan 5237 sayılı Kanun'un 125/1. maddesi gereğince cezalandırılması istemiyle açılan kamu davasına ilişkin yapılan yargılama sonucunda, her ne kadar suçun alenen işlendiğinden bahisle cezadan artırım yapılmış ise de, bu hususta her hangi bir gerekçe gösterilmeksizin ve ek savunma hakkı verilmeksizin anılan Kanun’un 125/1-4. maddesi uygulanmak suretiyle fazla ceza tayininde isabet görülmemiştir." denilmektedir.
+Hukuksal Değerlendirme:
+5237 sayılı TCK’nın 125. maddesinin 1. fıkrasında; Bir kimseye onur, şeref ve saygınlığını rencide edebilecek nitelikte somut bir fiil veya olgu isnat eden veya sövmek suretiyle bir kimsenin onur, şeref ve saygınlığına saldıran kişi, üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır. Mağdurun gıyabında hakaretin cezalandırılabilmesi için fiilin en az üç kişiyle ihtilât ederek işlenmesi gerekir.” hükmüne yer verilmiş, aynı Kanun’un 4. fıkrasında da “hakaretin alenen işlenmesi halinde ceza altıda biri oranında artırılır.” hükmü düzenlenmiştir.
+Aleniyet hakaret eyleminin herkesin duyabileceği, görebileceği ve sayısı belli olmayan birden fazla kişiler tarafından algılanabilir olması anlamına gelmektedir. Aleniyet nedeniyle artırım yapılmasının amaçlarından biri mağdurun onur ve şerefinin, fiili başkalarının duyması veya duymasına açık olması nedeniyle daha fazla zarar görmesi diğeri ise hukuka aykırılık teşkil eden fiilin bizatihi aleni olarak icra edilmesidir.
+İnceleme konusu somut olayda; sanığın hakaret eylemini telefonla arayarak gerçekleştirdiğinin kabul edilmesi karşısında, aleniyet unsurunun oluşmadığı gözetilmeden TCK'nın 125/4. maddesi uyarınca aleniyet nedeniyle cezada artırım yapılması hukuka aykırıdır.
+Sonuç ve Karar:
+Yukarıda açıklanan nedenlerle;
+Yargıtay Cumhuriyet Başsavcılığı’nın, kanun yararına bozma istemi doğrultusunda düzenlediği tebliğnamedeki düşünce yerinde görüldüğünden,
+1- Hakaret suçundan sanık ... hakkında, ... 39. Asliye Ceza Mahkemesinin 25/03/2021 tarihli ve 2020/811 esas, 2021/474 sayılı kararının 5271 sayılı CMK'nın 309. maddesi uyarınca BOZULMASINA,
+2- Karardaki hukuka aykırılık CMK'nın 309.maddesinin 4-d fıkrasına göre, sanığa daha hafif bir cezanın verilmesini gerektirmekle, sanığın TCK’nın 125/2-1 maddesi uyarınca belirlenen 90 gün adli para cezası ile cezalandırılmasına, TCK’nın 62/1. maddesi uyarınca 1/6 indirimle 75 gün adli para cezası ile CEZALANDIRILMASINA, sanığa verilen 75 gün adli para cezasının TCK' nın 52/1. maddesi uyarınca bir günlüğü 20,00 TL üzerinden hesaplanarak 1.500,00 TL adli para cezası ile CEZALANDIRILMASINA,
+3- İnfazın bu miktar üzerinden yapılmasına, kararda yer alan diğer hususların olduğu gibi bırakılmasına, dosyanın Yüksek Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 01/06/2022 tarihinde oy birliğiyle karar verildi.
