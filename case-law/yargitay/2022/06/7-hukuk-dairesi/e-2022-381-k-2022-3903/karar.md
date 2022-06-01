@@ -1,0 +1,19 @@
+7. Hukuk Dairesi 2022/381 E. , 2022/3903 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 03/07/2008 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine Yargıtay 16. Hukuk Dairesinin bozma ilamına uyularak yapılan duruşma sonunda; davanın reddine dair verilen 06/10/2020 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+
+K A R A R
+Dava, kadastral mülkiyet durumunun ihyasına yönelik tapu iptali ve tescil isteğine ilişkindir.
+Davacı vekili, öncesinde ihdasen Hazine adına tescil edilen 1185 parselin içinde bulunduğu alanda yapılan imar düzenlemesinin idari yargı yerinde iptal edilmesinden sonra bilahare Adana Büyükşehir Belediyesi tarafından yapılan imar düzenlemesinin de idari yargı yerinde iptal edildiğini ileri sürerek; kadastral parselin ihyası ile Hazine adına tesciline karar verilmesini istemiştir.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece davanın esastan reddine dair verilen ilk karar Yargıtay 16. Hukuk Dairesinin 18.04.2014 tarihli ve 2014/6918 Esas-2014/4764 Karar sayılı ilamı ile “... eksik inceleme nedeniyle...” bozulmasına karar verilmiştir.
+Mahkemece bozma ilamına uyularak davanın reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+Dava konusu taşınmaz davalı ... ve davalı ... Belediyesi tarafından imar uygulamalarına tabi tutulmuş, ancak davalı Belediyeler tarafından yapılan imar uygulamaları İdare Mahkemesi tarafından iptal edilmiştir. Böylece, davacının maliki olduğu kadastral parsel üzerinde imar uygulaması ile oluşan imar parsellerinin dayanağı idari işlemin iptal edilmesi nedeniyle sicil dayanaksız kalmış ve TMK'nın 1025. maddesi hükmü uyarınca imar parselleri yolsuz tescil durumuna düşmüşlerdir. Her ne kadar mahkemece dava tarihinden sonra gerçekleşen yasa değişikliği nedeniyle davanın reddine karar verilmesinde bir isabetsizlik bulunmamakta ise de; dava, davalı ... ile davalı ... Belediyesinin yapmış olduğu idari işlem nedeniyle açılmış olup, davanın açıldığı tarihte kadastral parselin ihyasını talep etmekte haklı olduğu anlaşılmaktadır. Bu nedenle, davacının davanın açılmasına sebebiyet verdiğinden söz edilemeyeceğinden ve davacının dava açma tarihinde haklı olduğu göz önüne alındığında, 6100 sayılı HMK'nın 331. maddesi gereği yapılan yargılama giderlerinden davanın açılmasına sebebiyet veren davalılar Adana Büyükşehir Belediyesi ile, dava konusu taşınmazın belediye sınırlarında meydana gelen değişiklik ile davalı ... Belediyesi sınırlarına dahil olan davalı ... Belediyesi sorumlu tutulması gerekirken, yazılı şekilde karar verilmesi doğru görülmemiştir.
+Ne var ki; anılan bu hususlar kararın bozulmasını gerektirmekte ise de yeniden yargılama yapılmasını gerektirmediğinden, HUMK'nın 438/7 maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının;
+1-Üçüncü bendinin çıkarılarak yerine "davacı tarafından yapılan 3.466,00 TL yargılama giderlerinin davalılar Adana Büyükşehir Belediyesi ile davalı ... Belediyesinden alınarak davacıya verilmesine, "ibarelerinin yazılmasına,
+2-Dördüncü bendinin çıkarılarak yerine "Davalı ... Belediyesi tarafından yapılan yargılama giderinin üzerine bırakılmasına" ibaresinin yazılmasına,
+3-Beşinci bendinin çıkarılarak yerine "Asgari Ücret Tarifesi uyarınca hesap edilen 3.400,00 TL vekalet ücretinin davalı ... Belediyesi ile davalı ... Belediyesinden müştereken ve müteselsilen tahsili ile davacıya verilmesine" ibaresinin eklenmesine, hükmün DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 01.06.2022 tarihinde oy birliği ile karar verildi.
