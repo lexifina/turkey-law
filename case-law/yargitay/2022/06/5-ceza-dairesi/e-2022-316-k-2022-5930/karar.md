@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/316 E. , 2022/5930 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 20. Ağır Ceza Mahkemesiyle Ankara 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Ankara 14. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan İzmir 20. Ağır Ceza Mahkemesince Adana Nöbetçi Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, dosyanın bu mahkeme yerine Dairemize gönderildiği, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 01/06/2022 tarihinde oy birliğiyle karar verildi.
