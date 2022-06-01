@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16344 E. , 2022/5917 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Gebze 3. Ağır Ceza Mahkemesi, Düzce 2. Ağır Ceza Mahkemesi ve İstanbul Anadolu 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Düzce 2. Ağır Ceza Mahkemesinin 12/08/2021 gün ve 2021/88 E. 2021/247 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİNE 01/06/2022 tarihinde oybirliğiyle karar verildi.
