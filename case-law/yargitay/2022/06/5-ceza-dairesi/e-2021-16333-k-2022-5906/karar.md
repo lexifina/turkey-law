@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16333 E. , 2022/5906 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul 40. Ağır Ceza Mahkemesiyle Diyarbakır 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 40. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 2. Ağır Ceza Mahkemesinin 29/06/2021 gün ve 2021/322 E. 2021/363 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/06/2022 tarihinde oy birliğiyle karar verildi.
