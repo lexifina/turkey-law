@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2021/10313 E. , 2022/8007 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki eşya güvence sigorta poliçesinden kaynaklanan maddi tazminat davasının Uyuşmazlık Hakem Heyetince yapılan yargılaması sonucunda; davacının davasının kısmen kabulüne dair verilen kararın davalı vekilinin başvurusu üzerine yapılan itiraz incelemesinde; İtiraz Hakem Heyetince, davalı vekilinin itirazının reddine dair verilen 24/12/2018 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+
+K A R A R
+
+Davacı vekili 24/04/2018 tarihli Sigorta Tahkim Komisyonuna başvurusunda; davacı ile davalı arasında 02/03/2016-02/03/2017 tarihleri arasında geçerli olmak üzere eşya güvence sigorta poliçesi tanzim edildiğini, Şırnak Valiliği'nce il merkezinde meydana gelen terör olayları nedeniyle 14/03/2016 tarihinde sokağa çıkma yasağı ilan edildiğini, can güvenlikleri olmadığı için kiracı olarak bulunduğu evden ayrıldıklarını, çıkan olaylarda evdeki eşyalarının zarar gördüğünü, 14/11/2016 tarihinde sokağa çıkma yasağının kalkması ile birlikte davalı ... şirketine 24/11/2016 tarihinde ihbarda bulunulduğunu, ancak zararının tazmin edilmediğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 50.000,00 TL maddi zararın yasal faizi ile birlikte davalı taraftan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili; başvurunun reddini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, davacının davasının kısmen kabulü ile 47.500,00 TL’nin 19/01/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte sigorta şirketinden tahsili ile başvurana ödenmesine karar verilmiş; Uyuşmazlık Hakem Heyeti kararına karşı davalı vekilince itiraz edilmesi üzerine davalı vekilinin itirazının reddine karar verilmiş; İtiraz Hakem Heyeti kararı, davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda dökümü yazılı 2.467,97 TL kalan onama harcının temyiz eden davalıdan alınmasına 01/06/2022 gününde oybirliğiyle karar verildi.
