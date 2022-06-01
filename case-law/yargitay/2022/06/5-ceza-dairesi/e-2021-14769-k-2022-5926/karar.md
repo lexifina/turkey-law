@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14769 E. , 2022/5926 K.
+
+"İçtihat Metni"Kasten yaralama, tehdit, hakaret ve 6136 sayılı Yasaya muhalefet suçlarından katılan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Trabzon Bölge Adliye Mahkemesi 3. Ceza Dairesiyle Samsun Bölge Adliye Mahkemesi 5. Ceza Dairesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Samsun Bölge Adliye Mahkemesi 5. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen Trabzon Bölge Adliye Mahkemesi 3. Ceza Dairesinin 21/09/2021 gün ve 2021/839 E. 2021/1328 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/06/2022 tarihinde oy birliğiyle karar verildi.
