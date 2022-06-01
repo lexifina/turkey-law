@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/555 E. , 2022/5950 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Sakarya 6. Ağır Ceza Mahkemesiyle İstanbul 20. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 20. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sakarya 6. Ağır Ceza Mahkemesinin 16/06/2021 gün ve 2021/201 E. 2021/326 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/06/2022 tarihinde oy birliğiyle karar verildi.
