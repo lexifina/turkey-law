@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16327 E. , 2022/5900 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Çorlu 3. Asliye Ceza Mahkemesiyle Nusaybin 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Nusaybin 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorlu 3. Asliye Ceza Mahkemesinin 03/09/2021 gün ve 2021/388 E. 2021/731 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/06/2022 tarihinde oy birliğiyle karar verildi.
