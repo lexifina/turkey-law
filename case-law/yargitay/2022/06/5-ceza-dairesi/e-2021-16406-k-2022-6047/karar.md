@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16406 E. , 2022/6047 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Çanakkale 1. Ağır Ceza Mahkemesiyle Aydın 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Aydın 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çanakkale 1. Ağır Ceza Mahkemesinin 14/12/2021 gün ve 2021/714 E. 2021/687 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/06/2022 tarihinde oy birliğiyle karar verildi.
