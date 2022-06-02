@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16427 E. , 2022/6068 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 21. Asliye Ceza Mahkemesiyle Akhisar 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 21. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akhisar 1. Asliye Ceza Mahkemesinin 29/04/2021 gün ve 2021/246 E. 2021/580 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/06/2022 tarihinde oy birliğiyle karar verildi.
