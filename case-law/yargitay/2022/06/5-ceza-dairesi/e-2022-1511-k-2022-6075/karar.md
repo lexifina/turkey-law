@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1511 E. , 2022/6075 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Bodrum Ağır Ceza Mahkemesiyle Samsun 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bodrum Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun 3. Ağır Ceza Mahkemesinin 20/12/2021 gün ve 2021/478 E. 2021/12741 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/06/2022 tarihinde oy birliğiyle karar verildi.
