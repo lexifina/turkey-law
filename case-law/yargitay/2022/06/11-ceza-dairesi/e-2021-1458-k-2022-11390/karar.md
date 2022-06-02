@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/1458 E. , 2022/11390 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜMLER : Mahkumiyet
+
+Mersin Cumhuriyet Başsavcılığının 01.10.2014 tarihli, 2014/12096 Esas sayılı iddianamesi ile sanık ... hakkında 2011 takvim yılında sahte fatura kullanma suçundan açılan kamu davasına ilişkin mahallinde hüküm kurulması mümkün görülmüştür.
+1)Mersin Cumhuriyet Başsavcılığının 01.10.2014 tarihli, 2014/12096 Esas sayılı iddianamesi ile sanık ... hakkında 2011 takvim yılında sahte fatura düzenleme ve kullanma suçlarından kamu davası açılmış ise de; 213 sayılı VUK'nin 367. maddesi uyarınca kovuşturma şartı olan mütalaanın 2011 takvim yılında sahte fatura kullanma suçuna ilişkin olduğu, sahte fatura düzenleme suçu yönünden sanık hakkında verilmiş bir mütalaa bulunmadığı anlaşılmakla, mahkeme tarafından öncelikle 213 sayılı VUK'nin 367. maddesi gereğince dava şartı olan mütalaanın verilip verilmeyeceğinin Vergi Dairesi Başkanlığından sorulması, verilmeyeceğinin anlaşılması durumunda dava şartı yokluğu nedeni ile davanın düşmesine karar verilmesi gerekeceği gözetilmeden, yargılamaya devamla sahte fatura düzenleme suçundan mahkumiyet hükmü kurulması,yasaya aykırı,
+2)Hükümden sonra 15.04.2022 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren, 7394 sayılı Kanun’un 4 ve 5. maddeleriyle değişik 213 sayılı Kanun’un 359. maddesinin 3, 4, 5 ve 6. fıkra hükümleri uyarınca 5237 sayılı TCK'nin 7/2. maddesi de gözetilerek öncelikle lehe Kanun’un tespit edilip uygulama yapılması ve her iki Kanunla ilgili uygulamanın gerekçeleriyle birlikte denetime olanak verecek şekilde ayrıntılı olarak kararda gösterilmesi suretiyle sanık ...’nin hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+3)Sanık ...’nın UYAP aracılığıyla MERNİS üzerinden ulaşılan nüfus kaydına göre hükümden sonra 20.05.2022 tarihinde öldüğü belirlendiğinden, bu durumun kesin olarak tespiti halinde 5237 sayılı TCK’nin 64/1 ve 5271 sayılı CMK’nin 223/8. maddeleri uyarınca kamu davasının düşmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi gereğince BOZULMASINA, 02.06.2022 tarihinde oy birliğiyle karar verildi.
