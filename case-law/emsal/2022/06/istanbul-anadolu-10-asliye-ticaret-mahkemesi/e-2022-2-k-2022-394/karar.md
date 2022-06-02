@@ -1,0 +1,22 @@
+T.C. İstanbul Anadolu 10. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2022/2 Esas
+KARAR NO: 2022/394
+DAVA: İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 03/01/2022
+KARAR TARİHİ: 02/06/2022
+Mahkememizde görülmekte olan İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekilinin dava dilekçesinde özetle;Fazlaya ilişkin her türlü talep ve dava haklarımız saklı kalmak kaydıyla arz ve izah olunan nedenlerle, -------Sayılı dosyasına davalı-borçlu tarafından yapılan haksız, dayanaksız ve kötüniyetli itirazın iptali ile takibin devamına, kötüniyetli davalıdan % 20'den az olmamak üzere icra inkar tazminatı alınarak tarafımıza ödenmesine, haksız ve kötüniyetli itiraz tarihinden itibaren tazminat tutarına TTK m. 1530 uyarınca belirlenen ticari temerrüt faizi yürütülmesine, yargılama giderleri ile vekalet ücretinin davalı-borçluya yükletilmesine karar verilmesini talep ve dava etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava, davalılar tarafından ----- sayılı icra takip dosyasına yapmış olduğu itirazın iptali talebine ilişkindir.
+İtirazın iptali davası İcra İflas Kanunun 67. Maddesinde “Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir.Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edilir.İtiraz eden veli, vasi veya mirasçı ise, borçlu hakkında tazminat hükmolunması kötü niyetin sübutuna bağlıdır.Birinci fıkrada yazılı itirazın iptali süresini geçiren alacaklının umumi hükümler dairesinde alacağını dava etmek hakkı saklıdır.Bu Kanunda öngörülen icra inkar tazminatı, kötü niyet tazminatı ve benzeri tazminatların tespitinde, takip talebi veya davadaki talep esas alınır.” şeklinde düzenlenmiştir. ------ sayılı icra takip dosyası celp edilmiş, yapılan incelenmesinde davacı alacaklı tarafından davalı borçluya karşı ilamsız icra takibi yapıldığı, borçlunun süresi içinde borca ve ferilerine itiraz ettiği görülmüştür.
+Davacı vekili bila tarihli dilekçesi ile; " uyuşmazlık hakkında anlaşmaya varılmış olup....yargılama giderlerinin tarafımıza bırakılmasına ve lehimize vekalet ücretine hükmedilmemesine" şeklinde talepte bulunduğu anlaşılmıştır.
+6100 sayılı HMK'nın 331. maddesinde; "Davanın konusuz kalması sebebiyle davanın esası hakkında bir karar verilmesine gerek bulunmayan hâllerde, hâkim, davanın açıldığı tarihteki tarafların haklılık durumuna göre yargılama giderlerini takdir ve hükmeder." şeklinde hüküm tesis edildiği görülmüştür. Yargılama giderleri yönünden ise HMK 331/1 maddesi gereğince yapılan değerlendirmede, davacının davanın açıldığı tarih itibariyle dava açmakta haklı olduğu, zira davalı tarafın itirazda bulunduğu icra takibine ilişkin daha sonra ödeme yaptığı ve bunu da davacı vekili tarafından bila tarihli dilekçeleri ile mahkememize bildirdiği anlaşılmış olup, -------- karar sayılı ilamı nazara alınarak yargılama gideri ve vekalet ücretinden davalının sorumlu olduğuna karar verilmiş ise de tarafların karşılıklı olarak yargılama gideri ve vekalet ücreti taleplerinin olmaması hususu nazara alınarak aşağıdaki şeklide hüküm kurulmuştur.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+1-Asıl alacağa ilişkin davanın konusuz kalması nedeniyle ESAS HAKKINDA KARAR VERİLMESİNE YER OLMADIĞINA,
+2-Davacı vekilinin talepleri nazara alınarak vekalet ücreti hakkında hüküm kurulmasına yer olmadığına,
+3-Peşin alınan 385,88 TL harçtan, alınması gerekli 80,70 TL peşin harcın düşümü ile geri kalan 305,18 TL harcın karar kesinleştiğinde ve talep halinde davacıya iadesine,
+4-Yargılama giderlerinin yapan üzerinde bırakılmasına ,
+5-Davacı tarafça peşin yatırılmış olan gider avansından artan kısmın, karar kesinleştiğinde ve talep halinde davacıya iadesine,
+6-1.320,00 TL Arabuluculuk ücretinin davacıdan tahsiliyle hazineye irad kaydına,
+Dair, Gerekçeli mahkeme kararının taraflara tebliğinden itibaren 2 hafta içinde ----------Adliye Mahkemesi'nde istinaf yolu açık olmak üzere davacı vekilinin ve davalı vekilinin yokluklarında verilen karar açıkça okunup, usulen anlatıldı. 02/06/2022
