@@ -1,0 +1,31 @@
+T.C. BAKIRKÖY 1. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/515 Esas
+KARAR NO : 2022/565
+
+DAVA : İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle)
+DAVA TARİHİ : 01/06/2022
+KARAR TARİHİ : 02/06/2022
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 02/06/2022
+Mahkememizde görülmekte olan İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Müvekkili şirketin alacağının tahsili amacıyla Bakırköy .... İcra Müdürlüğü ..... E. sayılı dosyası üzerinden ..... ACENTELİĞİ A.Ş. hakkında Emtia Nakli (Abonman Sözleşmesine Bağlı) Sigorta Poliçesinden kaynaklanan alacak sebebiyle ilamsız icra takibi başlatıldığını, davalı borçlunun, borçlu olmadığını iddia ederek borca itiraz ettiğini ve takibi durduğunu, itirazın sadece takibi sürüncemede bırakarak müvekkilini haklı alacağına kavuşmasını engellemek amacıyla yapılmış olduğunu, haksız ve mesnetsiz olduğunu, 19.12.2018 tarihli Resmi Gazetede yayımlanan 7155 sayılı Kanun ile Türk Ticaret Kanunu'na 5/A maddesi eklendiğini buna göre ticari davalarda, konusu belli bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabuluculuk yoluna başvurulması dava şartı haline getirildiğini, sigorta poliçesinden kaynaklanan alacak için icra takibine karşı itirazın iptali amacıyla İstanbul Anadolu Arabuluculık Bürosu'na başvuruda bulunulduğunu ve .... büro dosya numaralı, .... arabuluculuk numaralı dosya ile arabuluculuk süreci tarafımızca işletilmiş olup bu süreçte taraflar arasında anlaşma sağlanamamadığını, kanun hükümleri ve Yargıtay İçtihatları uyarınca huzurdaki davada görevli mahkemenin asliye ticaret mahkemeleri olduğunu, 6502 sayılı Tüketicinin Korunması Hakkında Kanun’un yürürlüğe girmesinden önce Türk Ticaret Kanunu uyarınca sigorta uyuşmazlıklarından kaynaklanan davaların, mutlak ticari davalardan olduğu ve bir olayda, talebin trafik kazası nedeniyle zarar görenlere davacı trafik sigortacısı tarafından ödenen tazminatın rücuen tazmini istemine ilişkin ve davanın, zorunlu mali sorumluluk sigortasına dayalı ve Türk Ticaret Kanunun 1483 vd. maddelerinde sayılan hususlardan olduğunun anlaşılması halinde TTK md. 3, 4 ve 5 maddeleri uyarınca, uyuşmazlığın Asliye Ticaret Mahkemesi görevine girdiği kabul edilmekte olduğunu ancak TKHK'nın yürürlüğüe girmesinden sonra gerçekleşen olaylarda, sigortacının kendi akidi olan tüketici niteliğindeki sigorta ettirene aralarındaki sigorta sözleşmesinden kaynaklanan rücu davasında görevli mahkemenin Tüketici mahkemeleri olacağının belirtildiğini, bu nedenlerle davanın kabulüne, davalının itirazının iptaline ve takibin takip tarihi itibariyle işleyecek faiz, vekalet ücreti ve tüm ferileri ile birlikte devamına, davalı aleyhine alacağın %20'sinden az olmamak üzere icra inkâr tazminatına hükmedilmesine, yargılama giderleri ve vekâlet ücretinin karşı taraf üzerine bırakılmasına karar verilmesini talep ve dava etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava, davacı sigorta şirketinin dava dışı sigortalıya ödediği bedelin rücuan tahsili için girişilen icra takibine itirazın iptali davasıdır.
+6102 sayılı TTK'nın 5/2. maddesi "Bir yerde asliye ticaret mahkemesi varsa, asliye hukuk mahkemesinin görevi içinde bulunan ve 4 üncü madde hükmünce ticari sayılan davalarla özel hükümler uyarınca ticaret mahkemesinde görülecek diğer işlere asliye ticaret mahkemesinde bakılır. Bir yerde ticaret davalarına bakan birden çok asliye ticaret mahkemesi varsa, iş durumunun gerekli kıldığı yerlerde Hâkimler ve Savcılar Yüksek Kurulunca, asliye ticaret mahkemelerinden biri veya birkaçı münhasıran bu Kanundan ve diğer kanunlardan doğan deniz ticaretine ve deniz sigortalarına ilişkin hukuk davalarına bakmakla görevlendirilebilir" şeklinde düzenlenmiştir.
+Anılan yasal düzenleme doğrultusunda Hakimler Savcılar Kurulunca, İstanbul ilinde bu tür davalara bakma görevi İstanbul ... Asliye Ticaret Mahkemesine verilmiştir. Bu mahkeme ile diğer asliye ticaret mahkemeleri arasındaki ilişki görev ilişkisi olup mahkemece resen dikkate alınır.
+Yapılan açıklamalardan sonra somut olayımıza dönecek olur isek, dava deniz yolu taşıması sırasında dava dışı sigortalının uğramış olduğu zararın davacı tarafından giderilmesi nedeniyle halefiyet kuralı gereği sigorta şirketinin ödediği bedelin davalıdan tahsili davası olup, olaya uygulanacak hükümler dava dışı sigortalı ile davalı arasındaki esas ilişki deniz taşımasından kaynaklı olması nedeniyle TTK'nın deniz ticaret hukukuna ilişkin hükümlerdir. Bu nedenle mahkememizin görevli olmadığı, Deniz İhtisas Mahkemelerinin görevli olduğu anlaşılmakla aşağıdaki şekilde hüküm kurmak gerekmiştir.
+HÜKÜM: Yukarıda açıklana nedenlerle;
+1-Davacının açtığı davada,mahkememizin görevli olmadığı anlaşılmakla;açılan davanın, HMK'nun 115/2.maddasi uyarınca aynı kanunun 114/1-(c) maddesinde belirtilen dava şartı noksanlığı nedeniyle usulden REDDİNE,mahkememizin GÖREVSİZLİĞİNE,
+2-6100 Sayılı HMK'nun 20. maddesi gereğince taraflardan birinin görevsizlik kararı süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten, kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren 2 hafta içerisinde mahkememize başvurarak dava dosyasının görevli mahkemeye gönderilmesini talep etmelerinin gerektiğin, aksi taktirde mahkememizce davanın açılmamış sayılmasına karar verileceğinin İHTARATINA,
+3-HMK'nun 20 maddesi uyarınca kararın kesinleşmesini müteakip yasal iki haftalık sürede talepte bulunulduğunda dosyanın görevli İSTANBUL .... ASLİYE TİCARET MAHKEMESİNE'ne tevzi edilmek üzere İstanbul Hukuk Mahkemeleri Tevzi Müdürlüğü’ne GÖNDERİLMESİNE,
+4-Mahkememizce verilen görevsizlik kararının kesinleşmesinden sonra dava yetkili ve görevli mahkemede devam edilmemesi ve talep halinde yargılama giderlerinin değerlendirilerek HMK' nun 331/2. maddesi gereğince bir karar verileceğinin İHTARATINA,
+5-Harç ve masrafların görevli mahkemede nazara ALINMASINA,
+Dair; 6100 sayılı HMK.'nun 341. ve devamı maddeleri gereğince gerekçeli kararın tebliğinden itibaren 2 haftalık süre içerisinde İstanbul Bölge Adliye Mahkemesi nezdinde İSTİNAF kanun yolu açık olmak üzere tarafların yokluğunda dosya üzerinde yapılan inceleme neticesinde karar verildi. 02/06/2022
+
+Katip ....
+¸e-imza
+
+Hakim ....
+¸e-imza
