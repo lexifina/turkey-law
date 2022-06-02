@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16296 E. , 2022/6024 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Edirne 5. Asliye Ceza Mahkemesiyle Hopa 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Edirne 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hopa 2. Asliye Ceza Mahkemesinin 18/04/2016 gün ve 2016/146 E. 2016/203 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/06/2022 tarihinde oy birliğiyle karar verildi.
