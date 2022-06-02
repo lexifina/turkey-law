@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2022/5713 E. , 2022/8486 K.
+
+"İçtihat Metni"Mahkemesi : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Dava, Kurum işleminin iptali istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı fer'i müdahil Kurum vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurusunun kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına, davanın reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Somut davada; davacı, haline münasip evi üzerine konulan haczin kaldırılmasını talep etmiştir. Dava konusu uyuşmazlıkla ilgili bilgi ve belgelerin eksik olduğu görüldüğünden 21.02.2022 tarihli geri çevirme kararıyla bilgi ve belgelerin gönderilmesi istenilmiş ise de; eksik hususların tamamlanmadığı görülmektedir. Davalı kurum 21.04.2022 tarihli yazısı ile davacının 1075128 ve 1126639 sicil nolu ... yerleri ile ilgili icraya intikal eden borçlar dolayısıyla gerçek kişi olarak takibe geçildiğini bildirmiş, 1075128 sicil nolu ... yerinin 2011/8,9 aylarına ilişkin prim borcu ile ilgili ödeme emri gönderilmiştir. Davaya konu taşınmaz üzerine konulan hacze ilişkin bilgi ve belgeler (haciz tutanağı vs.) ile haciz ile ilgili başka ödeme emirlerinin bulunması halinde kurumdan celbi ile gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 02.06.2022 gününde oybirliğiyle karar verildi.
