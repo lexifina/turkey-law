@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2022/3757 E. , 2022/5371 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki asıl menfi tespit davası ile birleşen itirazın iptali davasının mahkemece yapılan yargılaması sonucunda, davanın asıl davanın açılmamış sayılmasına, birleşen davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde asıl davada davalı/birleşen davada davacı vekili tarafından temyiz edilmesi üzerine; dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyanın incelenmesinden, mahkemece 14.05.2019 tarih, 2013/452 Esas, 2019/231 Karar sayılı karar ile asıl davanın HMK’nın 150. maddesi gereğince açılmamış sayılmasına, birleşen davanın ise kısmen kabulüne karar verildiği, kararın asıl davanın davalısı birleşen davanın davacısı ... tarafından temyiz edildiği, temyiz eden tarafından 17.09.2021 tarihli dilekçe ile, sunulan 08.09.2021 tarihli protokol gereği tarafların anlaşması neticesinde davanın konusuz kalması sebebiyle karar verilmesine yer olmadığına karar verilmesinin talep edildiği, bunun üzerine Dairemizin 23.09.2021 tarih, 2021/4224 Esas, 2021/8993 Karar sayılı ilamı ile temyiz incelemesi aşamasında ortaya çıkan sulh hakkında ek karar verilmesi için dosyanın mahkemesine işlemsiz olarak iadesine karar verildiği, ardından mahkemece 13.04.2022 tarihli ek karar ile tarafların anlaşmamış olması sebebiyle 14.05.2019 tarihli mahkeme kararı yönünden inceleme yapılmak üzere dosyanın Yargıtay'a gönderilmesine karar verildiği anlaşılmaktadır. Dosya içerisinde mahkemece verilen 13.04.2022 tarihli ek kararının tebliğine ilişkin dosyada bir bilgi ve belge bulunmamaktadır. Buna göre gerekli tebligat yapıldıktan ve taraflarca ek kararın temyiz edilmesi halinde gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 02/06/2022 tarihinde oy birliği ile karar verildi.
