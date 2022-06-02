@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15694 E. , 2022/5998 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma ve nitelikli dolandırıcılık suçlarından sanık ... hakkında yapılan yargılama sırasında; Ankara 29. Ağır Ceza Mahkemesiyle İstanbul 24. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 29. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 24. Ağır Ceza Mahkemesinin 23/03/2021 gün ve 2020/313 E. 2021/162 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/06/2022 tarihinde oy birliğiyle karar verildi.
