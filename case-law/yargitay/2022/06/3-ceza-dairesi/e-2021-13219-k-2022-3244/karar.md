@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2021/13219 E. , 2022/3244 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Bingöl 2. Ağır Ceza Mahkemesinin 06.04.2018 tarih ve 2017/422 - 2018/105 sayılı kararı
+Suç : Terör örgütü propagandası yapmak
+Hüküm : Sanığın mahkumiyetine ilişkin hükme yönelik istinaf isteminin süreden dolayı reddine dair Bingöl 2. Ağır Ceza Mahkemesince verilen 30.04.2018 tarihli ek kararına karşı yapılan istinaf başvurusunun bölgeadliye mahkemesince esastan reddi kararına yönelik temyiz başvurusun 05.11.2019 tarihli ek karar ile CMK'nın 296/1 maddesi gereğince reddi
+
+Bölge adliye mahkemesince verilen ek karar temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanık ... hakkında Bingöl 2. Ağır Ceza Mahkemesinin 06.04.2018 tarih, 2017/422 esas, 2018/105 karar sayılı ilamı ile terör örgütü propagandası yapmak suçundan 4 yıl 8 ay 7 gün hapis cezası ile cezalandırılmasına karar verildiği, mahkeme kararının 16.04.2018 tarihinde istinaf edilmeden kesinleştiği, verilen kararın yasal süre bittikten sonra 27.04.2018 tarihinde istinaf edildiği, mahkemece 30.04.2018 tarihinde ek karar ile sanığın 7 günlük yasal süre geçtikten sonra mahkemenin söz konusu kararını istinaf ettiğinin anlaşılması sebepleriyle sanığın 27.04.2018 tarihli istinaf talebinin süre yönünden reddine şeklinde karar verildiği, 30.04.2018 tarihinde verilen ek kararın da istinaf edilmesi üzerine Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesinin 25.05.2018 tarih 2018/609 esas 2018/154 sayılı ilamı ile başvurunun esastan reddine karar verilmiş akabinde sanık müdafinin bu karara yönelik de temyiz başvurusu bölge adliye mahkemesi 05.11.2019 tarihli ek karar ile reddine karar verilmiş olmakla, Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesinin 05.11.2019 tarihli ek kararı usul ve kanuna uygun bulunduğundan, temyizin isteminin reddine ilişkin ek kararın ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Bingöl 2. Ağır Ceza Mahkemesine, kararın bir örneğinin Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesinin gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.06.2022 tarihinde oy birliğiyle karar verildi.
