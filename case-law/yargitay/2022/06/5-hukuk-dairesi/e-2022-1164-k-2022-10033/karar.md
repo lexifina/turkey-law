@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2022/1164 E. , 2022/10033 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün ve 21/10/2021 tarihli ek kararının Yargıtay’ca incelenmesi davalı vekilince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı ve pilon yeri bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nce kısmen kabulü ile 6100 sayılı HMK’nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmiş olup; hüküm, taraf vekillerince, Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin tapu kaydındaki haczin bedele yansıtılmasına ilişkin 21/10/2021 tarihli ek kararı ise davalı vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... sayılı taşınmazın zeminine 2942 sayılı Kamulaştırma Kanunu'nun 11/1-g maddesi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak değer biçilmesine ve yine aynı Kanun'un 11/son maddesi uyarınca taşınmazın niteliği, tamamının yüzölçümü, geometrik durumu ve enerji nakil hattı güzergahı dikkate alınarak irtifak hakkı karşılığı ve trafo yerinin mülkiyet bedelinin tespit edilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusu sonucunda HMK'nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesinde ve HMK'nın 305/A maddesi gereğince ek karar ile tapu kaydındaki haczin bedele yansıtılmasında bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, taraflardan peşin alınan temyiz harçlarının Hazineye irad kaydedilmesine, 02/06/2022 gününde oybirliğiyle karar verildi.
