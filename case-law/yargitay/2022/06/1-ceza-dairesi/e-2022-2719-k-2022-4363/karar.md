@@ -1,0 +1,17 @@
+1. Ceza Dairesi 2022/2719 E. , 2022/4363 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli kasten öldürme
+HÜKÜMLER :1)... 7. Ağır Ceza Mahkemesinin 17/07/2020 tarih ve 2017/281 (E)- 2020/240 (K) sayılı;
+Sanık ... hakkında maktul ...'ye yönelik nitelikli kasten öldürme suçundan TCK'nin 82/1-d, 29, 62, 53, 63 maddeleri uyarınca 18 yıl 4 ay hapis cezası ile mahkumiyetine dair,
+2)Kararının istinafı üzerine ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 23/12/2020 tarih ve 2020/2675 (E)- 2020/2800 (K) sayılı;
+Sanık ... hakkında maktul ...'ye yönelik nitelikli kasten öldürme suçundan kurulan hükme yönelen istinaf başvurularının esastan reddine dair,
+3)Kararın temyizi üzerine Yargıtay 1. Ceza Dairesi'nin 16/09/2021 tarih ve 2021/7734 (E) 2021/12383 (K) sayılı kararı ile bozularak ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderildiği,
+4)... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 23/12/2020 tarih ve 2020/2675 (E) 2020/2800 (K) sayılı;Sanık ... hakkında maktul ...'ye yönelik nitelikli kasten öldürme suçundan TCK'nin 82/1-d, 29, 62, 53, 63 maddeleri uyarınca 18 yıl 4 ay hapis cezası ile cezalandırılması suretiyle Dairemizin 16/09/2021 tarih ve 2021/7734 (E) 2021/12383 (K) sayılıilamına DİRENİLMESİNE dair kararı
+TEMYİZ EDENLER : Sanık müdafi, katılanlar vekili, Cumhuriyet savcısı.
+TÜRK MİLLETİ ADINA
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 17/11/2021 tarih ve 2021/3214 (E)- 2021/3325(K) sayılı bozma üzerine vermiş olduğu hüküm temyiz edilmekle evrak okunarak;
+Dosya incelendi.
+Sanık ... hakkında maktul ...'yi nitelikli kasten öldürme suçundan yapılan yargılama sonunda; sanığın TCK'nin 82/1-d, 29, 62, 53. maddeleri gereğince 18 yıl 4 ay hapis cezası ile cezalandırılmasına ilişkin ... 7. Ağır Ceza Mahkemesinin 17/07/2020 tarih ve 2017/281 (E)- 2020/240 (K) sayılı hükmünün sanık müdafi ve katılanlar vekili tarafından istinafı üzerine, ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 23/12/2020 tarih ve 2020/2675 (E)- 2020/2800 (K) sayılı kararı ile istinaf başvurularının esastan reddine kararı verildiği, bu kararın sanık müdafi ve katılan vekili tarafından temyizi üzerine Dairemizin 16/09/2021 tarih ve 2021/7734 (E) 2021/12383 (K) sayılı ilamı ile sanık hakkındaki hükmün "Maktulden kaynaklanan ve sanığa yönelen hakaretten ibaret haksız sözler nedeniyle 18 yıldan 24 yıla kadar hapis cezası öngören TCK'nin 29. maddesi uyarınca asgari düzeyde indirim yapılması cezanın daha fazla belirlenmesi gerekirken yazılı şekilde 22 yıl hapis cezası belirlenerek eksik ceza tayini" gerekçesiyle bozulduğu, bozma kararı üzerine ... Bölge Adliye Mahkemesi 1. Ceza Dairesince sanığın maktul ...'ye yönelik nitelikli kasten öldürme suçundan TCK'nin 82/1-d, 29, 62, 53, 63 maddeleri gereği 18 yıl 4 ay hapis cezası ile cezalandırılması suretiyle eski hükümde "direnilmesine" karar verildiği görülmekle, 6763 sayılı Ceza Muhakemesi Kanunu'nun 36. maddesiyle değişik 5271 sayılı CMK’nin 307. maddesi ve aynı Kanun'un 38. maddesi ile değişik 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 10. maddesi uyarınca yapılan incelemede,
+Dairemizce verilen bozma kararı usul ve yasaya uygun olup ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin direnme gerekçesi yerinde görülmediğinden, dosyanın itiraz konusunda karar verilmek üzere Yargıtay Ceza Genel Kuruluna gönderilmesi amacıyla Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02/06/2022 gününde oy birliği ile karar verildi.
