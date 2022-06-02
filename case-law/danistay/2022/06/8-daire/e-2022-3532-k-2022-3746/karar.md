@@ -1,0 +1,13 @@
+Danıştay 8. Daire Başkanlığı 2022/3532 E. , 2022/3746 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2022/3532
+Karar No : 2022/3746
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ
+… vekili Av. … tarafından, 2021 yılı ... Dönem Polis Amirleri Eğitim Merkezi (PAEM) yazılı sınavında 80 puan alarak başarılı olduktan sonra 16-25 Kasım 2021 tarihleri arasında yapılan sözlü sınavdan başarısız sayılmasına ilişkin işlemin iptali istemiyle Emniyet Genel Müdürlüğü'ne karşı açılan dava sonucunda; uyuşmazlığın polis memuru olan davacının görevde yükselmesinden kaynaklanmadığı, Polis Akademisi Başkanlığı Polis Amirleri Eğitim Merkezi Giriş ve Eğitim- Öğretim Yönetmeliğinin uygulanmasına ilişkin olduğu anlaşıldığından işlemi tesis eden Emniyet Genel Müdürlüğünün bulunduğu yer idare mahkemesi olan Ankara İdare Mahkemesinin yetkili olduğuna ilişkin Adana 2. İdare Mahkemesinin 31/01/2022 gün ve E:2022/87, K:2022/75 sayılı yetki ret kararı ile davacının görevde yükselme ve özlük hakkına ilişkin olan dava konusu işlemden kaynaklanan uyuşmazlığın çözümünde, 2577 sayılı Yasanın 33/3. maddesinde düzenlenen özel yetki kuralı uyarınca ilgilinin görev yaptığı Adana İlinin idari yargı bakımından bağlı olduğu Van İdare Mahkemesinin yetkili olduğuna ilişkin Ankara 16. İdare Mahkemesinin 28/02/2022 gün ve E:2022/937, K:2022/468 sayılı kararı üzerine ortaya çıkan yetki uyuşmazlığında, 2577 sayılı Yasanın 43. maddesi uyarınca dava dosyası incelenerek işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanununun 32. maddesinde, "Göreve ilişkin hükümler saklı kalmak şartıyla bu Kanunda veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesinin, dava konusu olan idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesidir." kuralı yer almaktadır.
+Dosyanın incelenmesinden; uyuşmazlığın polis memuru olan davacının görevde yükselmesinden kaynaklanmadığı, Polis Akademisi Başkanlığı Polis Amirleri Eğitim Merkezi Giriş ve Eğitim - Öğretim Yönetmeliğinin uygulanmasına ilişkin olduğu anlaşıldığından, yukarıda anılan kanun hükmü uyarınca uyuşmazlığın görüm ve çözümünde, işlemi tesis eden Emniyet Genel Müdürlüğünün bulunduğu yer idare mahkemesi olan Ankara İdare Mahkemesinin yetkili olduğu sonucuna ulaşılmıştır.
+Açıklanan nedenlerle; dava konusu uyuşmazlığın görüm ve çözümünde Ankara İdare Mahkemesinin yetkili olduğunun belirlenmesine, dava dosyasının Ankara 16. İdare Mahkemesine gönderilmesine, kararın birer örneğinin Adana 2. İdare Mahkemesi'ne ve taraflara bildirilmesine, 02/06/2022 tarihinde oy birliğiyle karar verildi.
