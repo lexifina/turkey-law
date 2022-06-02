@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16426 E. , 2022/6067 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Büyükçekmece 15. Asliye Ceza Mahkemesiyle Erzurum 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 15. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erzurum 6. Asliye Ceza Mahkemesinin 28/04/2021 gün ve 2021/263 E. 2021/331 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/06/2022 tarihinde oy birliğiyle karar verildi.
