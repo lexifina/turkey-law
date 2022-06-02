@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2019/781 E. , 2022/11382 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Mahkumiyet
+
+1)Konya Cumhuriyet Başsavcılığının 06.09.2014 tarihli, 2014/13277 Esas sayılı iddianamesi ile sanık hakkında 2011 takvim yılında sahte fatura kullanma suçundan kamu davası açılmış ise de; 213 sayılı VUK'nin 367. maddesi uyarınca kovuşturma şartı olan mütalaanın 2011 takvim yılında sahte fatura düzenleme suçuna ilişkin olduğu, sahte fatura kullanma suçu yönünden sanık hakkında verilmiş bir mütalaa bulunmadığı anlaşılmakla, mahkeme tarafından öncelikle 213 sayılı VUK'nin 367. maddesi gereğince dava şartı olan mütalaanın verilip verilmeyeceğinin Vergi Dairesi Başkanlığından sorulması, verilmeyeceğinin anlaşılması durumunda dava şartı yokluğu nedeni ile davanın düşmesine karar verilmesi gerekeceği gözetilmeden, yargılamaya devamla sahte fatura kullanma suçundan mahkumiyet hükümleri kurulması,yasaya aykırı,
+2)Hükümden sonra 15.04.2022 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren, 7394 sayılı Kanun’un 4 ve 5. maddeleriyle değişik 213 sayılı Kanun’un 359. maddesinin 3, 4, 5 ve 6. fıkra hükümleri uyarınca 5237 sayılı TCK'nin 7/2. maddesi de gözetilerek öncelikle lehe Kanun’un tespit edilip uygulama yapılması ve her iki Kanunla ilgili uygulamanın gerekçeleriyle birlikte denetime olanak verecek şekilde ayrıntılı olarak kararda gösterilmesi suretiyle sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafisi ile Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi gereğince BOZULMASINA, 02.06.2022 tarihinde oy birliğiyle karar verildi.
