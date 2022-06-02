@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/325 E. , 2022/11238 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanık ...’ya gerekçeli kararın cezaevi aracılığı ile tebliğ edildiği fakat yapılan tebliğin okumak ve anlatılmak suretiyle yapılmadığı, usulüne uygun tebliğin bulunmadığı, bu nedenle sanığın 25/12/2015 tarihli temyiz isteminin süresinde olduğunun kabulü ile yapılan incelemede;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Tekerrür uygulamasına esas alınan İstanbul 44. Asliye Ceza Mahkemesinin 2014/700 Esas, 2014/84 Karar sayılı ilamındaki mahkûmiyetin kullanmak için uyuşturucu madde bulundurma suçuna ilişkin olduğu ve başka da tekerrüre esas mahkumiyetinin bulunmadığı anlaşılmakla, 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile değişik 5237 sayılı TCK'nın 191. maddesi ile aynı Kanunla 5320 sayılı Kanun'a eklenen geçici 7/2. maddesi uyarınca koşulları oluştuğu takdirde "davanın düşmesi" ve "hükmün açıklanmasının geri bırakılması" seçeneklerine de yer verilmesi nedeniyle, lehe olan bu düzenleme ve TCK'nın 7/2. maddesi uyarınca sözü edilen hükümlülüğün tekerrüre esas alınamayacağının kabulünde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükümlerin bu sebepten dolayı BOZULMASINA, ancak bu aykırılık yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından; 5237 sayılı TCK'nın 58. maddesinin uygulanması ile ilgili kısmın çıkartılmasına karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 02.06.2022 gününde oy birliğiyle karar verildi.
