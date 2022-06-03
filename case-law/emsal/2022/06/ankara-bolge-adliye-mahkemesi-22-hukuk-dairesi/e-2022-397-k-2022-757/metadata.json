@@ -1,0 +1,14 @@
+{
+  "court": "Ankara Bölge Adliye Mahkemesi 22. Hukuk Dairesi",
+  "chamber_as_listed": "Ankara Bölge Adliye Mahkemesi 22. Hukuk Dairesi",
+  "esas_no": "2022/397",
+  "karar_no": "2022/757",
+  "decision_date": "2022-06-03",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=784111500",
+  "source_id": "784111500",
+  "source_sha256": "44d6d81f0c01327867c23be616f0732a942fc1081b668bdbab2432cf51556b82",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:784111500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
