@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1053 E. , 2022/6253 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Van 1. Ağır Ceza Mahkemesiyle Antalya 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 9. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 1. Ağır Ceza Mahkemesinin 13/01/2021 gün ve 2021/36 E. 2021/14 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/06/2022 tarihinde oy birliğiyle karar verildi.
