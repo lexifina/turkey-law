@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/508 E. , 2022/6211 K.
+
+"İçtihat Metni"Tekerrür hükmünün uygulanmasına ve infazın durdurulmasına ilişkin hükümlünün talebi üzerine yapılan inceleme sırasında; Kayseri 3. Ağır Ceza Mahkemesiyle Tavşanlı İnfaz Hakimliği arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Tavşanlı İnfaz Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 3. Ağır Ceza Mahkemesinin 02/11/2021 gün ve 2019/507 E. 2020/35 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/06/2022 tarihinde oy birliğiyle karar verildi.
