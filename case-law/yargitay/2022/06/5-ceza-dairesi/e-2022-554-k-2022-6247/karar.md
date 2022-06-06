@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/554 E. , 2022/6247 K.
+
+"İçtihat Metni" Koşullu salıverilmenin geri alınması kararının kaldırılması ve infazın durdurulması talebi talebi üzerine yapılan inceleme sırasında; Antalya 1. İnfaz Hakimliğiyle Şanlıurfa İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Şanlıurfa İnfaz Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Antalya 1. İnfaz Hakimliğinin 02/09/2021 gün ve 2021/10209 İnfaz Hakimliği Dosyası, 2021/10323 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/06/2022 tarihinde oy birliğiyle karar verildi.
