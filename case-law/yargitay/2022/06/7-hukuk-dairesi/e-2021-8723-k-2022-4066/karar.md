@@ -1,0 +1,18 @@
+7. Hukuk Dairesi 2021/8723 E. , 2022/4066 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasından dolayı mahal mahkemesinden verilen hüküm bir kısım davalılar vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R
+7201 sayılı Tebligat Kanununun 35. maddesi gereğince; "Kendisine veya adresine Kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır." (m. 35/1)
+"Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır." (m. 35/2)
+"Daha önce tebligat yapılmamış olsa bile, tüzel kişiler bakımından resmi kayıtlardaki adresleri esas alınır ve bu madde hükümleri uygulanır." (m. 35/4)
+Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin ‘Adresin meçhul olması’ kenar başlıklı 48. maddesinde; "Bu Yönetmelik hükümleri uyarınca kendisine tebligat yapılamayan, tebliğ memuru tarafından adresi tespit edilemeyen, adres kayıt sisteminde de yerleşim yeri adresi bulunmayan kişinin adresinin tespiti için tebligatı çıkaran merci tarafından adres araştırması yapılır.
+(1) Tebligatı çıkaran merci, muhatabın adresini öncelikle resmî veya özel kurum ve dairelerden, bunlardan sonuç alınamadığı takdirde kolluk vasıtasıyla araştırabilir ve tespit ettirebilir. Yapılan araştırmalara rağmen muhatabın adresinin tespit edilememesi halinde adres meçhul sayılır.
+(2) Adresi meçhul olanlara tebligat ilanen yapılır.
+(3) İlânen tebligat, bu maddedeki usuller izlendikten sonra başvurulacak son çaredir." hükümlerine yer verilmiştir.
+Gerekçeli Karar Tebligat Kanununun 10. maddesine göre tebliğ edilmezse, mahkemece ilgilinin adresi, Yönetmeliğin 48. maddesinde belirtilen özel ve resmi kuruluşlardan araştırılmalı, buna rağmen adreste bulunmama halinde 7201 sayılı Tebligat Kanununun 28. maddesi gereğince ilanen tebligat yapılmalıdır.
+1. Yukarıda açıklanan ilkeler ışığında somut olaya gelince, Av. ... tüm gerçek kişi davalılar adına vekaleten temyiz isteminde bulunmuşsa da dosyada davalılardan ..., ..., ..., ... ve ...'ın adı geçen vekil adına vekaletname örneğine rastlanamadığından ilgilisinden temin edilmesi,
+2- Davalı ... adına (1.) bentte yazılı vekaletnamenin temin edilememesi halinde adı geçen davalıya gerekçeli kararın 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliği sağlanarak ve yasal temyiz süresinin beklenilmesi,
+3- Yine davalı ... adına (1.) bentte yazılı vekaletnamenin temin edilememesi halinde, adı geçen davalının MERNİS’te kayıtlı yerleşim yeri adresinin İsveç olması, 30.06.2006 tarihli adres araştırmasında adı geçen davalının yurt dışında yaşadığının tespit edilmesi karşısında gerekçeli karar tebliğinin Rami Vergi Dairesinin 11.07.2008 günlü müzekkere cevabı yazısında yer alan Bakırköy adresine 7201 sayılı Tebligat Kanununun 35. maddesine göre yapılmış olması usule uygun bulunmadığından; yukarıda bahsedilen yasal düzenlemelere göre yapılan araştırmalar neticesinde davalı ...'ın adresinin meçhul olduğunun anlaşılması halinde gerekirse ilanen tebliğ yoluyla 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde gerekçeli kararın tebliği ile yasal temyiz süresinin beklenilmesi,
+Belirtilen eksiklikler giderildikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın MAHKEMESİNE İADESİNE, 06.06.2022 tarihinde oy birliği ile karar verildi.
