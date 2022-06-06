@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2021/16544 E. , 2022/11460 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan Çanakkale Ağır Ceza Mahkemesinin 20.09.2001 tarihli ve 2000/30 E., 2001/284 K. sayılı ilamında birden fazla suçtan verilmiş cezalar olduğu gözetilerek, bu cezalardan en ağırının tekerrüre esas alınması gerektiği gözetilmeden, ilamın tamamının tekerrüre esas alınması suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK’nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılık yeniden yargılanmayı gerektirmediğinden, aynı Kanun’un 322. maddesi uyarınca sanık hakkında tekerrür hükmünün uygulanmasıyla ilgili olan hüküm fıkrası çıkartılarak yerine “Çanakkale Ağır Ceza Mahkemesinin 20.09.2001 tarihli ve 2000/30 E., 2001/284 K. sayılı ilamı ile 765 sayılı TCK’nın 382. maddesi uyarınca kasten bina yakma sonucu ölüme neden olma suçundan verilen müebbet ağır hapis cezasından dolayı sanık hakkında hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” ibarelerinin eklenmesine karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06.06.2022 gününde oy birliğiyle karar verildi.
