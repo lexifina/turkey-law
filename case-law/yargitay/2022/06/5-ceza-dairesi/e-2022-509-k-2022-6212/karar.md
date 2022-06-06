@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/509 E. , 2022/6212 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ... hakkında yapılan yargılama sırasında; Trabzon Bölge Adliye Mahkemesi 3. Ceza Dairesiyle Samsun Bölge Adliye Mahkemesi 3. Ceza Dairesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Samsun Bölge Adliye Mahkemesi 3. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen Trabzon Bölge Adliye Mahkemesi 3. Ceza Dairesinin 02/03/2021 gün ve 2021/106 E. 2021/363 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/06/2022 tarihinde oy birliğiyle karar verildi.
