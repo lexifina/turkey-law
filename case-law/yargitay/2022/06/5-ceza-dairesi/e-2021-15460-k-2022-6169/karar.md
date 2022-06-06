@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15460 E. , 2022/6169 K.
+
+"İçtihat Metni"Koruma tedbirleri nedeniyle tazminat talebi üzerine yapılan inceleme sırasında; Afyonkarahisar 1. Ağır Ceza Mahkemesiyle İzmir 22. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Afyonkarahisar 1. Ağır Ceza Mahkemesinin yetkisizlik kararına karşı davacı tarafından 05/11/2021 tarihli dilekçe ile itiraz edilmiş olup, bu itirazın merci tarafından usulünce incelenerek kararın kesinleşmesi sağlanmadan dosyanın Dairemize gönderildiği, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 06/06/2022 tarihinde oy birliğiyle karar verildi.
