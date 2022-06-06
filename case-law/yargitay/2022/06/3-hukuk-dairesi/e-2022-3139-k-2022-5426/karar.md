@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2022/3139 E. , 2022/5426 K.
+
+"İçtihat Metni"
+Davacı ..., davalı ... ile temlik eden ... ... arasındaki menfi tespit davasına dair İstanbul Anadolu 13. Asliye Hukuk Mahkemesinden verilen 12/07/2016 günlü ve 2014/450 E. 2016/174 K. sayılı hükmün bozulması hakkında Yargıtay (Kapatılan) 13. Hukuk Dairesince verilen 20/12/2018 tarihli ve 2017/1013 E. - 2018/12510 K. sayılı karşı temlik alan davalı ... vekili tarafından kararın düzeltilmesi istenilmiş olup, Dairemizce verilen 15/12/2020 günlü ve 2020/7722 E. - 2020/7842 K. sayılı ilam ile temlik alan davalının karar düzeltme talebinin kabulü ile, Yargıtay (Kapatılan) 13. Hukuk Dairesinin 20/12/2018 tarihli 2017/1013 E. 2018/12510 K. sayılı bozma ilamının kaldırılarak mahkeme kararının onanmasına karar verilmiştir. Verilen iş bu karara karşı maddi hatadan bahisle davacı ve temlik eden ... ... tarafından kesinleşme şerhinin kaldırılması istenilerek talepte bulunulmuş ve söz konusu taleplerinin reddine dair karar verilmiştir. Bu kez temlik eden ... ... vekili tarafından hükmün tamamlanması dilekçesi ile talepte bulunması üzerine; dosya incelenerek gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dairemizin temyiz incelemesi sonucu kesinleşen hükümlere karşı yeniden temyiz incelemesi yolu açık bırakılmadığı gibi dairemiz kararına karşı yasal yollar kullanılarak mahkeme kararı yasaya uygun olarak kesinleşmiş olduğundan, temlik eden ... ...’nin dilekçesindeki talepleri yasa ve mevzuata uygun görülmediğinden dilekçenin REDDİNE, peşin alınan harcın istek halinde temyiz edene iadesine, 06/06/2022 tarihinde oybirliğiyle karar verildi.
