@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2021/16658 E. , 2022/7251 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler: 1) Mahkûmiyet; Bakırköy 11. Ağır Ceza Mahkemesinin 26/02/2021 tarihli 2020/157 esas ve 2021/151 sayılı kararı
+2) İstinaf başvurularının düzeltilerek esastan reddi; İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesinin 29/06/2021 tarihli 2021/1616 esas ve 2021/1969 sayılı kararı
+Bölge Adliye Mahkemesince verilen hüküm sanıklar müdafileri tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanıklar Ali müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteminin, 08/03/2018 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7079 sayılı Kanun'un 94. maddesi ile 5271 sayılı Kanun'un 299/1-1. cümlesine getirilen değişiklik uyarınca; takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+CMK'nın 288 ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanıklar müdafilerinin dilekçelerinde belirttikleri temyiz sebeplerinin hükümlerin hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+CMK'nın 280/1-a maddesinde, bölge adliye mahkemesinin "İlk derece mahkemesinin kararında usule veya esasa ilişkin herhangi bir hukuka aykırılığın bulunmadığını, delillerde veya işlemlerde herhangi bir eksiklik olmadığını, ispat bakımından değerlendirmenin yerinde olduğunu saptadığında istinaf başvurusunun esastan reddine, 303'üncü maddenin birinci fıkrasının (a), (c), (d), (e), (f), (g) ve (h) bentlerinde yer alan ihlallerin varlığı hâlinde hukuka aykırılığın düzeltilerek istinaf başvurusunun esastan reddine" karar verebileceği düzenlenmiş olup, bölge adliye mahkemesince, "TCK'nın 188/5. maddesinin uygulanma koşullarının bulunmadığına," karar verilebilmesi için, CMK'nın 280/1-g maddesi uyarınca duruşma açılarak, delil değerlendirilmesi yapıldıktan sonra hüküm kurulması gerektiği gözetilmeyerek, duruşma açılmadan istinaf başvurularının düzeltilerek esastan reddine karar verilmesi,
+Kanuna aykırı, sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde olup, İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesinin 29.06.2021 tarih, 2021/1616 esas ve 2021/1969 sayılı kararı hukuka aykırı bulunduğundan, 5271 sayılı CMK'nın 302/2. maddesi uyarınca diğer yönleri incelenmeksizin BOZULMASINA,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik CMK'nın 304/2. maddesi uyarınca dosyanın İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesine, kararın bir örneğinin ise Bakırköy 11. Ağır Ceza Mahkemesine gönderilmesine, 06.06.2022 tarihinde oy birliği ile karar verildi.
