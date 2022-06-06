@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/537 E. , 2022/6235 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... Sapancı hakkında yapılan yargılama sırasında; Soma 1. Asliye Ceza Mahkemesiyle Alanya 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nin 12/6. maddesi hükmüne göre, yerinde görülmeyen Soma 1. Asliye Ceza Mahkemesinin 07/05/2021 gün ve 2021/335 E. 2021/443 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/06/2022 tarihinde oy birliğiyle karar verildi.
