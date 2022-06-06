@@ -1,0 +1,10 @@
+1. Hukuk Dairesi 2022/3111 E. , 2022/4555 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı İstanbul Anadolu 6. Asliye Hukuk Mahkemesince verilen 06/02/2020 tarihli ve 2019/633 Esas - 2020/94 Karar sayılı hükmün bozulmasına ilişkin olan 26/10/2021 tarihli ve 2021/691 Esas- 2021/6044 Karar sayılı kararın düzeltilmesi davacı ... ve ... vekili tarafından istenilmiş olmakla, dosya incelendi gereği görüşülüp düşünüldü:
+Dava, muris muvazaası hukuki nedenine dayalı tapu iptali ve tescil istemine ilişkindir.
+Mahkemece, davacı ... yönünden davanın feragat nedeniyle reddine, davacı ... yönünden davanın açılmamış sayılmasına, davalı ... San. Tic Ltd Şti. aleyhine açılan davanın husumet yokluğundan reddine, davalı ... aleyhine açılan davanın ise kabulüne karar verilmiş; İstanbul Bölge Adliye Mahkemesi 2. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş; Dairece davanın reddine karar verilmesi gereğine değinilerek Bölge Adliye Mahkemesi kararının ortadan kaldırılmasına, İlk Derece Mahkemesi kararının bozulmasına karar verilmiştir. Mahkemece bozma kararına uyularak yapılan yargılama sonucunda davacı ...'ın davasının feragat nedeniyle reddine, diğer davacıların davasının reddine dair verilen karar Dairece bozulmuştur.
+Karara karşı, bu kez davacı ... ve ... vekili tarafından karar düzeltme yoluna başvurulmuştur.
+Bilindiği üzere; 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'ndan farklı olarak 01.10.2011 tarihinde yürürlüğe giren Hukuk Muhakemeleri Kanunu'nda istinaf sisteminin yer aldığı olağan kanun yolu sisteminde karar düzeltme müessesesine yer verilmemiştir. Bu nedenle Bölge Adliye Mahkemelerinin denetiminden geçen kararına karşı karar düzeltme yolu kapalı bulunduğuna göre bu kararların yeniden incelenmesi mümkün değildir.
+Hal böyle olunca, davacı ... ve ... vekili 17/01/2022 tarihli karar düzeltme dilekçesinin REDDİNE, peşin alınan harcın istek halinde yatırana iadesine, 06/06/2022 tarihinde oybirliğiyle kesin olarak karar verildi.
