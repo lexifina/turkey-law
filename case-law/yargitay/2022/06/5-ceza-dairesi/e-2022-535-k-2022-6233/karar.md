@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/535 E. , 2022/6233 K.
+
+"İçtihat Metni"Özel hayata ilişkin görüntü ve sesleri ifşa etmek ve şantaj suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Trabzon 6. Asliye Ceza Mahkemesiyle Pazarcık Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Pazarcık Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Trabzon 6. Asliye Ceza Mahkemesinin 21/05/2021 gün ve 2021/260 E. 2021/248 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/06/2022 tarihinde oy birliğiyle karar verildi.
