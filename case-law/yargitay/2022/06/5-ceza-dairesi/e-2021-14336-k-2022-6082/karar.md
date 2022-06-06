@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/14336 E. , 2022/6082 K.
+
+"İçtihat Metni"Hükümlü hakkında ikinci kez mükerrirliğin uygulanıp uygulanmayacağı hususunda karar verilmesi talebi üzerine yapılan inceleme sırasında; Köyceğiz Asliye Ceza Mahkemesiyle Muğla İnfaz Hakimliği ve Bolvadin İnfaz Hakimliği arasında oluşan olumsuz yetki ve görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Bolvadin İnfaz Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Köyceğiz Asliye Ceza Mahkemesinin 07/09/2021 gün ve 2018/145 E. 2019/463 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/06/2022 tarihinde oy birliğiyle karar verildi.
