@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/455 E. , 2022/6176 K.
+
+"İçtihat Metni"6831 sayılı Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Fethiye 1. Asliye Ceza Mahkemesiyle Elmalı Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nin 18/2. maddesi hükmüne ve Elmalı Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Fethiye 1. Asliye Ceza Mahkemesinin 17/12/2020 gün ve 2019/706 E. 2020/827 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/06/2022 tarihinde oy birliğiyle karar verildi.
