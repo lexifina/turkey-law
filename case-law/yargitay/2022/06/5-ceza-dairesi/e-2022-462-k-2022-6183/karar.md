@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2022/462 E. , 2022/6183 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Osmaniye 3. Ağır Ceza Mahkemesiyle İstanbul 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Osmaniye 3. Ağır Ceza Mahkemesinin 10/12/2021 gün ve 2021/463 E. 2021/413 K. sayılı görevsizlik kararının yetkisizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nin 12/6. maddesi hükmüne ve İstanbul 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Osmaniye 3. Ağır Ceza Mahkemesinin 10/12/2021 gün ve 2021/463 E. 2021/413 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/06/2022 tarihinde oy birliğiyle karar verildi.
