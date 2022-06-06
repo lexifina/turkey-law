@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15044 E. , 2022/6091 K.
+
+"İçtihat Metni"Hükümlü hakkında düzenlenen süre belgesindeki yanlışlığın düzeltilmesinin talep edilmesi üzerine yapılan inceleme sırasında; Kütahya İnfaz Hakimliğiyle İstanbul İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve İstanbul İnfaz Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Kütahya İnfaz Hakimliğinin 01/10/2021 gün ve 2021/1891 E. 2021/1954 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/06/2022 tarihinde oy birliğiyle karar verildi.
