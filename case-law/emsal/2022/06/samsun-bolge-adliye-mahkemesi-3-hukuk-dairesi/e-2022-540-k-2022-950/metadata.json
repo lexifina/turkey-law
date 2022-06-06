@@ -1,0 +1,14 @@
+{
+  "court": "Samsun Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "chamber_as_listed": "Samsun Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "esas_no": "2022/540",
+  "karar_no": "2022/950",
+  "decision_date": "2022-06-06",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=788649100",
+  "source_id": "788649100",
+  "source_sha256": "433029f72030a2d79b40bfd6e95d8590da1ab1b0236f3050c4788de3e86a540a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:788649100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
