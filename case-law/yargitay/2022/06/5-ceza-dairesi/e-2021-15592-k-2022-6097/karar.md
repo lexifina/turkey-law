@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15592 E. , 2022/6097 K.
+
+"İçtihat Metni"Askeri Ceza Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Tokat 3. Asliye Ceza Mahkemesiyle Edirne 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tokat 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Edirne 3. Asliye Ceza Mahkemesinin 12/10/2021 gün ve 2021/514 E. 2021/477 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/06/2022 tarihinde oy birliğiyle karar verildi.
