@@ -1,0 +1,39 @@
+T.C. BAKIRKÖY 3. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/236 Esas
+KARAR NO : 2022/631
+
+DAVA : Alacak (Havale Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 08/03/2022
+KARAR TARİHİ : 07/06/2022
+K.YAZIM TARİHİ : 28/07/2022
+Mahkememizde görülmekte olan Alacak (Havale Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+TALEP:
+Davacı vekili tarafından verilen dava dilekçesinde özetle; Müvekkili ile davalının müvekkiline ait iş yerine makine alımı konusunda anlaştıklarını müvekkili tarafından makine karşılığı davalının hesabına 22/07/2019 tarihinde EFT ile ödeme yapıldığını, yapılan ödemeye rağmen davalı tarafından makinelerin teslim edilmediğini, gönderilen paranın da müvekkiline iade edilmediğini, bu nedenle iade edilmeyen paranın tahsili için Bakırköy .... İcra Müdürlüğünün ... Esas sayılı dosyası ile icra takibi başlatıldığını, davalı tarafından takibe itiraz edildiğini ve takibin durduğunu, arabuluculuk görüşmelerinde anlaşma sağlanamadığını, bu nedenle itirazın iptali ile asıl alacağın tüm ferileri, işlemiş ve işleyecek faizi ile birlikte takibin devamına, %20 'den aşağı olmamak üzere icra inkar tazminatına karar verilmesi talep ve dava etmiştir.
+CEVAP:
+Davalı vekili tarafından verilen cevap dilekçesinde özetle;Davacının takibe koyduğu alacağın zaman aşımına uğradığını, müvekkilinin davacıya hiçbir zaman makine satışını yapmadığını, davacının gönderdiğini iddia ettiği bedelin sebepsiz zenginleşme hükümlerine göre talep etse bile bu alacağın zaman aşımına uğramış bir alacak olduğunu bu nedenle davanın reddine karar verilmesini talep etmiştir.
+DELİLLER VE GEREKÇE:
+Huzurda görülen dava itirazın iptali davasıdır.
+6102 sayılı Türk Ticaret Kanunu'nun 4. maddesinde hangi işlerin ticari dava olarak nitelendirilecekleri belirlendikten sonra anılan kanunun 5. maddesinde ticaret mahkemelerinin kuruluşu ve hangi mahkemelerin ticaret mahkemesi sıfatıyla bakacağı belirlendikten sonra asliye ticaret mahkemesi ile asliye ve diğer hukuk mahkemeleri arasındaki ilişkinin görev ilişkisi olduğu belirtilmiştir.Ticari davaları, mutlak ticari davalar, nisbi ticari davalar, yalnızca bir ticari işletmeyle ilgili olmasına rağmen ticari nitelikte kabul edilen davalar olmak üzere üç grubta toplamak mümkündür.
+Mutlak ticari davalar, tarafların tacir olup olmadığına ve işin bir ticari işletmeyi ilgilendirip ilgilendirmediğine bakılmaksızın ticari sayılan davalardır. Mutlak ticari davalar, 6102 sayılı TTK'nın 4/1. maddesinde bentler halinde sayılmıştır. Bunların yanında Kooperatifler Kanunu (m.99), İcra İflas Kanunu (m.154), Finansal Kiralama Kanunu (m.31), Ticari İşletme Rehni Kanunu (m.22) gibi bazı özel kanunlarda belirlenmiş ticari davalar da bulunmaktadır. Bu guruptaki davaların ticari dava sayılabilmesi için taraflarının tacir olması veya ticari işletmeleriyle ilgili olması gibi şartlar aranmaz. TTK'nın 4/1. bendinde sınırlı olarak sayılan davalar arasında yer alması veya özel kanunlarda ticari dava olarak nitelendirilmesi yeterlidir. Bu davalar kanun gereği ticari dava sayılan davalardır.
+Nispi ticari davalar, her iki tarafın ticari işletmesiyle ilgili olması halinde ticari nitelikte sayılan davalardır. 6102 sayıl TTK'nın 4/1. maddesine göre, her iki tarafın ticari işletmesiyle ilgili hususlardan doğan ve iki tarafı da tacir olan hukuk davaları ticari dava sayılır. Bu hükme göre bir davanın ticari dava sayılabilmesi için, hem iki tarafın ticari işletmesini ilgilendirmesi, hem de iki tarafın tacir olması gereklidir. Bu şartlar birlikte bulunmadıkça, uyuşmazlık konusunun ticari iş niteliğinde olması veya ticari iş karinesi sebebiyle diğer taraf için de ticari iş sayılması davanın ticari dava olması için yeterli değildir. 6102 sayılı Türk Ticaret Kanunu'nun 19/2. maddesi uyarınca, taraflardan biri için ticari iş sayılan bir işin diğeri için de ticari iş sayılması, davanın niteliğini ticari hale getirmeyecektir. Zira; Türk Ticaret Kanunu, kanun gereği ticari dava sayılan davalar haricinde, ticari davayı ticari iş esasına göre değil, ticari işletme esasına göre belirlemiştir. Hal böyle olunca, işin ticari nitelikte olması davayı ticari dava haline getirmez.
+Üçüncü grup ticari davalar, yalnızca bir tarafın ticari işletmesini ilgilendiren havale, vedia ve fikri haklara ilişkin davalardır. Yukarıda açıklandığı üzere bir davanın ticari dava sayılması için kural olarak ya mutlak ticari davalar arasında yer alması ya da her iki tarafın ticari işletmesiyle ilgili bulunması gerekirken havale, vedia ve fikri haklara ilişkin davaların ticari nitelikte sayılması için yalnızca bir yanın ticari işletmesiyle ilgili olması TTK'da yeterli görülmüştür.
+Hukuk Muhakemeleri Kanunu'nun 2. maddesine göre;
+"(1) Dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir.
+(2) Bu Kanunda ve diğer kanunlarda aksine düzenleme bulunmadıkça, asliye hukuk mahkemesi diğer dava ve işler bakımından da görevlidir."
+Dosya ve tüm deliller birlikte değerlendirildiğinde; huzurda görülen davanın mutlak ticari davalardan olmaması nedeni ile mahkememizce davacı ve davalı gerçek kişinin tacir olup olmadığının tespiti için ilgili kurumlara müzekkereler yazılmıştır. İstanbul Ticaret Sicil Müdürlüğü tarafından verilen cevapta davacı ve davalı gerçek kişinin tacir kaydının bulunmadığı, vergi dairesi tarafından verilen cevapta ise davacının 1. sınıf tacir olduğu; davalının ise defter tutma yükümlülüğünün olmadığı belirtilmiştir. Gelen vergi cevabı doğrultusunda davalının tacir olmadığı anlaşılmakla kamu düzeninden sayılan mahkemenin görevli olmasının HMK'nın 114/1-c maddesinde dava şartı olarak düzenlenmesi, taraflarca ileri sürülmese bile yargılamanın her aşamasında mahkemece re'sen gözetilmesi gerektiği dikkate alınarak HMK'nın 2. maddesi uyarınca uyuşmazlığın çözümünde Bakırköy Asliye Hukuk Mahkemesi'nin görevli olduğu kanaati ile aşağıdaki şekilde hüküm kurmak gerekmiştir.
+
+HÜKÜM : Yukarıda açıklanan nedenlerle;
+1- Göreve ilişkin dava şartı yokluğu nedeniyle, HMK'nın 114/1-c ve 115/2. maddeleri gereğince DAVANIN USULDEN REDDİNE, uyuşmazlığın çözümünde Bakırköy Asliye Hukuk Mahkemesi'nin görevli olduğuna,
+2-6100 Sayılı HMK'nın 20. maddesi gereğince taraflardan birinin görevsizlik kararı süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten, kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren 2 hafta içerisinde mahkememize başvurarak dava dosyasının görevli mahkemeye gönderilmesini talep etmeleri gerektiğinin, aksi taktirde mahkememizce davanın açılmamış sayılmasına karar verileceğinin İHTARINA,
+3-HMK'nın 20. maddesi uyarınca kararın kesinleşmesini müteakip yasal iki haftalık sürede talepte bulunulduğunda dosyanın görevli Bakırköy Asliye Hukuk Mahkemesi'ne tevzi edilmek üzere Bakırköy Adliyesi Hukuk Mahkemeleri Tevzi Müdürlüğü'ne GÖNDERİLMESİNE,
+4-Mahkememizce verilen görevsizlik kararının kesinleşmesinden sonra usulüne uygun talepte bulunulmaması nedeniyle davaya görevli mahkemede devam edilmemesi ve talep halinde yargılama giderlerinin değerlendirilerek HMK'nın 331/2. maddesi gereğince bir karar verileceğinin İHTARINA,
+5- Yargılama gideri ve harçların nihai karar ile birlikte değerlendirilmesine,
+Dair; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 341. ile 360. madde hükümleri uyarınca mahkememize veya aynı sıfattaki başka bir mahkemeye verilecek dilekçe ile kararın tebliğinden itibaren iki hafta içerisinde veya istinaf dilekçesi kendisine tebliğ edilen taraf, başvuru hakkı bulunmasa veya başvuru süresini geçirmiş olsa bile mahkememize veya aynı sıfattaki başka bir mahkemeye vereceği cevap dilekçesi ile iki hafta içerisinde İSTİNAF yolu açık olmak üzere davacı vekili ve davalı vekilinin yüzüne karşı verilen karar açıkça okunup usulen anlatıldı. 07/06/2022
+
+Katip ...
+e-imzalı
+
+Hakim ...
+e-imzalı
