@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3701 E. , 2022/6308 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Mersin 1. Ağır Ceza Mahkemesiyle ... 12. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 12. Ağır Ceza Mahkemesinin 25/04/2022 gün ve 2022/146 E. 2022/210 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/06/2022 tarihinde oy birliğiyle karar verildi.
