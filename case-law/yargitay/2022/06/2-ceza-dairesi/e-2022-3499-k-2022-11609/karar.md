@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2022/3499 E. , 2022/11609 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Karar duruşmasında Kozan M Tipi Kapalı Ceza İnfaz Kurumunda başka suçtan hükümlü olduğu anlaşılan sanık ...’ın, SEGBİS vasıtasıyla yüzüne karşı verilen 01/06/2021 tarihli hükmün yasa yolu bildiriminde, CMK'nın 263'ncü maddesine göre bulunduğu cezaevi aracılığıyla vereceği dilekçe ile kararı temyiz edebileceğinin belirtilmemesi ve usule uygun şekilde sanığa herhangi bir tebligatın da yapılmadığının anlaşılması karşısında, gerekçeli karar sanığa usulüne uygun şekilde (Sanığın cezaevinde olması halinde cezaevinde 5271 sayılı CMK'nın 35/3. ve 263. maddelerine uygun olarak bizzat tebliği, aksi halde sanığın son bilinen adresine kararın tebliği, bu adrese de tebliğ yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliğ edilerek, tebliğ belgesi ile birlikte verilmesi halinde temyiz dilekçesi de eklendikten ve ek tebliğname düzenlendikten sonra incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 07/06/2022 gününde oybirliğiyle karar verildi.
