@@ -1,0 +1,18 @@
+2. Ceza Dairesi 2020/29003 E. , 2022/11501 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık ve konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+Dosya incelenerek gereği düşünüldü:
+I) Sanık ... hakkında konut dokunulmazlığının ihlali suçlarından verilen hükmün açıklanmasının geri bırakılması kararlarına yönelik temyiz isteminin incelenmesinde;
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların, CMK'nın 231/12. maddesi uyarınca itiraza tabi olduğu, bu kararların temyizi mümkün olmadığından, CMK'nın 264. maddesine göre de, kanun yolunun ve mercinin belirlenmesinde yanılma başvuranın hakkını ortadan kaldırmayacağından, sanığın dilekçesinin itiraz niteliğinde olduğu kabul edilerek itirazın mercince incelenmesi için dosyanın incelenmeksizin mahalline istem gibi İADESİNE,
+II) Katılan ... vekilinin temyiz isteminin incelenmesinde;
+Katılanın yüzüne karşı verilen ve 02/02/2016 tarihinde usulüne uygun olarak tefhim edilen hükümleri 1412 sayılı CMUK'nın 310/1-2. maddesinde öngörülen bir haftalık yasal süreden sonra 07/03/2016 tarihinde temyiz eden katılan vekilinin temyiz isteminin 1412 sayılı CMUK’nın 317. maddesi uyarınca istem gibi REDDİNE,
+III) Sanık ... hakkında konut dokunulmazlığının ihlali suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz istemlerinin incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+IV) Sanıklar ... ve ... hakkında hırsızlık suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz istemlerinin incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanıkların katılanlara ait ikametlere haksız yere elde bulundurulan anahtarla girdikten sonra atılı suçları işledikleri, 6545 sayılı Yasa'nın 104. maddesi uyarınca Kanun'un yayımı tarihinde yürürlüğe gireceğinin belirtildiği, 6545 sayılı Yasa'nın 62. maddesi ile değişik TCK'nın 142/2-h maddesinin 28.06.2014 tarihli Resmi Gazete'de yayınlanarak yürürlüğe girdiği ve suç tarihinin 25/05/2014 olduğunun anlaşılması karşısında; sanıkların eylemlerinin 6545 sayılı Kanun’un 63. maddesi ile getirilen değişiklikten önceki haliyle TCK'nın 142/2-d maddesinde tanımlanan suça uyduğu gözetilmeden, yazılı şekilde sanıkların suç tarihinde yürürlükte olmayan TCK'nın 142/2-d-h maddeleri uyarınca cezalandırılmalarına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, 07/06/2022 tarihinde oybirliğiyle karar verildi.
