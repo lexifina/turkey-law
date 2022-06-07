@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2021/16885 E. , 2022/11526 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Mahkumiyetin yasal sonucu olarak TCK'nın 53. maddesinde sayılan hak yoksunlukları hakkında bir karar verilmemiş ise de, aynı Kanun’un 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Dairemizin 11/07/2019 tarihli bozma ilamından önce verilen ve yalnızca sanık tarafından temyiz edilen 16/01/2015 tarihli kararda sanık hakkında hırsızlık suçundan 5237 sayılı TCK’nın 141/1, 143, 35 ve 62. maddeleri uyarınca hükmolunan 2 ay 27 gün hapis cezasının, 1412 sayılı CMUK’nın 326/son maddesi uyarınca sanık lehine infaz bakımından kazanılmış hak teşkil ettiği gözetilmeden, bozma üzerine yapılan yargılama sonucunda sanık hakkında 5237 sayılı TCK’nın 142/1-b, 143, 35 ve 62. maddeleri uyarınca verilen 5 ay 25 gün hapis cezasının, 2 ay 27 gün hapis cezası üzerinden infazı yerine sanığın 2 ay 27 gün ay hapis cezası ile cezalandırılmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, ancak bu aykırılığın 1412 sayılı CMUK’nın 322. maddesine göre düzeltilmesi mümkün olduğundan “5237 sayılı TCK’nın 142/1-b, 43, 35 ve 62. maddeleri uyarınca hükmolunan 5 ay 25 gün hapis cezasının, 1412 sayılı CMUK’nın 326/son maddesi uyarınca kazanılmış hak gözetilerek, 2 ay 27 gün hapis cezası üzerinden infazının yapılmasına” karar verilmek suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 07/06/2022 tarihinde oybirliğiyle karar verildi.
