@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2020/30960 E. , 2022/11555 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet, beraat
+
+Dosya incelenerek gereği düşünüldü:
+I- Sanık ... ve katılan sanık ... hakkında kasten yaralama suçundan kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+14.04.2011 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Yasanın 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3000 TL dahil adli para cezasına mahkumiyet hükmünün temyizi mümkün olmadığından sanık ..., katılan ... ve katılan sanık ...’un temyiz isteminin 1412 sayılı CMUK'nın 317. maddesi gereğince istem gibi REDDİNE,
+II-Katılan sanık ... hakkında konut dokunulmazlığının ihlali suçundan kurulan beraat hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün ONANMASINA,
+III- Sanık ... hakkında kasten yaralama suçundan kurulan hükme yönelik sanığın temyiz itirazlarına gelince;
+5237 sayılı TCK’nın 53. maddesinde öngörülen hak yoksunlukları uygulanırken, 15.04.2020 gün ve 31100 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanık hakkında kasten yaralama suçu yönünden, 24.10.2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 17.10.2019 tarih ve 7188 sayılı Kanun’un 24. maddesi ile düzenlenen 5271 sayılı CMK'nın 251. maddesindeki "Basit Yargılama Usulü"nün uygulanmasıyla ilgili olarak, 7188 sayılı Kanun’un 31. maddesiyle 5271 sayılı CMK'na eklenen geçici 5/1-d maddesi ile "01.01.2020 tarihi itibariyle kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarda seri muhakeme usulü ile basit yargılama usulü uygulanmaz" şeklinde sınırlama getirilmiş ise de; Hükümden sonra, 19.08.2020 tarihli ve 31218 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 25.06.2020 tarihli ve 2020/16 Esas, 2020/33 Karar sayılı iptal kararı ile yukarıda anılan geçici madde 5/1-d'de yer alan "Kovuşturma evresine geçilmiş" ibaresinin, bilahare 16.03.2021 tarihli ve 31425 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 14.01.2021 tarihli ve 2020/81 Esas, 2021/4 Karar sayılı iptal kararı ile de yukarıda anılan geçici madde 5/1-d’de yer alan “Hükme bağlanmış” ibaresinin aynı bentte yer alan, “Basit yargılama usulü” yönünden Anayasa’nın 38. maddesine aykırı olduğuna ve iptaline karar verilmiştir.
+CMK’nın 251/3. maddesinde “Basit yargılama usulü uygulanan dosyalarda sonuç ceza dörtte bir oranında indirilir” şeklindeki düzenleme gereği maddi ceza hukuku anlamında sanık lehine sonuç doğurmaya elverişli olması nedeniyle, temyize konu ve CMK’nın 251/1. maddesi kapsamına giren, TCK’nın 86/2, 86/3-a maddelerindeki suçlar yönünden, aynı Kanun’un 7. ve CMK’nın 251. maddeleri uyarınca yeniden değerlendirilme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, 07/06/2022 gününde oy birliğiyle karar verildi.
