@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/835 E. , 2022/6296 K.
+
+"İçtihat Metni"Müstehcen yayınların üretiminde çocukları kullanmak suçundan sanık ... hakkında yapılan yargılama sırasında; Ordu 6. Asliye Ceza Mahkemesiyle Rize 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Rize 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ordu 6. Asliye Ceza Mahkemesinin 22/04/2021 gün ve 2021/208 E. 2021/288 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/06/2022 tarihinde oy birliğiyle karar verildi.
