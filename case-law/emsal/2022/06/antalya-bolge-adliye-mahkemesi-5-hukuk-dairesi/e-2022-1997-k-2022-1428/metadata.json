@@ -1,0 +1,14 @@
+{
+  "court": "Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesi",
+  "chamber_as_listed": "Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesi",
+  "esas_no": "2022/1997",
+  "karar_no": "2022/1428",
+  "decision_date": "2022-06-07",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=767828600",
+  "source_id": "767828600",
+  "source_sha256": "2bec74aebb9db6d58ccaccf18db3c70f14652ca99e2b1ba445bf7f4e6f107c60",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:767828600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
