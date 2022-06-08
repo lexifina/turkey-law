@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2021/32052 E. , 2022/14515 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+KARAR
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ile temyiz sebebine göre dosya görüşüldü:
+5271 sayılı Kanunun 293/2. maddesinde yer alan "Hüküm, temyiz eden Cumhuriyet savcısına veya ilgililere gerekçesiyle birlikte açıklanmamışsa; hükmün temyiz edildiğinin Bölge Adliye Mahkemesince öğrenilmesinden itibaren gerekçe, yedi gün içinde tebliğ edilir." şeklindeki düzenlemeler karşısında, hüküm yüzüne karşı gerekçesiz olarak açıklanan sanığa Bölge Adliye Mahkemesi gerekçeli kararının yedi gün içinde temyiz nedenlerini içeren ek dilekçe verebileceği ihtarı ile tebliğ edilmesi zorunluluğuna uyulmadığı,
+Anlaşıldığından, sanık ...'ın temyiz davası istemi hakkında KARAR VERMEYE YER OLMADIĞINA, Bölge Adliye Mahkemesi gerekçeli kararının sanığa tebliği ve verilmesi halinde temyiz nedenlerini içeren ek dilekçe eklendikten sonra Dairemize yollanılmak üzere, dosyanın incelenmeksizin karar mahkemesine GERİ GÖNDERİLMESİNE, 08/06/2022 tarihinde oy birliğiyle karar verildi.
