@@ -1,0 +1,15 @@
+4. Hukuk Dairesi 2021/13163 E. , 2022/8406 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı itirazın reddine dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+- K A R A R -
+Davacı vekili; 23/07/2012 tarihinde müvekkilinin sevk ve idaresindeki araçla davalının trafik sigortacısı olduğu aracın karıştığı çift taraflı kazada davacının yaralanarak malul kaldığını belirterek; fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL tazminatın temerrüt tarihinden itibaren işleyecek temerrüt faizi ile birlikte davalı taraftan tahsiline karar verilmesini talep etmiş, dava değerini 64.544,03 TL'ye yükseltmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kabulü ile 2.959,16 TL geçici iş göremezlik, 61.584,87 TL sürekli iş göremezlik zararı olmak üzere toplam 64.544,03 TL'nin 14/11/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden alınarak başvuru sahibine ödenmesine karar verilmiş, davalı vekilinin karara itirazı üzerine İtiraz Hakem Heyetince itirazın reddine dair verilen karara karşı davalı vekili tarafından temyiz yoluna başvurulmuştur.
+1-Dava, trafik kazasından kaynaklanan cismani zarara dayalı maddi tazminat istemine ilişkindir.
+Dosya kapsamından; kaza tespit tutanağında kazaya karışan sigortalı araç sürücüsünün park etmenin trafik işareti ile yasaklandığı yerlerde park etmek kuralını ihlal ettiği, davacı sürücüsünün ise kural ihlalinin bulunmadığının belirtildiği, Uyuşmazlık Hakem Heyeti ara kararı ile davalının %100 kusurlu olduğunun kabulü ile zararın hesap edilmesinin istendiği, kusur raporu alınmadan hüküm tesis edildiği anlaşılmaktadır.
+O halde, İtiraz Hakem Heyetince, soruşturma dosyası ve varsa ceza mahkemesi dosyası da, dosya içerisine alınarak, dosyanın Adli Tıp Kurumu, İTÜ Kürsüsü veya
+Karayolları Genel Müdürlüğü Trafik Fen Heyeti gibi kurumlardan seçilecek konusunda uzman bilirkişi kuruluna tevdii ile kaza tespit tutanağı ve tüm dosya kapsamı ile oluş şekline göre olaydaki kusur oranlarının duraksamaya yer vermeyecek şekilde tespiti ve meydana gelebilecek çelişkilerin giderilmesi yönünden ayrıntılı, gerekçeli ve denetime açık rapor alınması, ondan sonra dosyadaki tüm deliller birlikte değerlendirilip varılacak sonuca göre karar verilmesi gerekirken, eksik incelemeyle yazılı şekilde hüküm kurulması doğru görülmemiştir.
+2-Bozma neden ve şekline göre davalı vekilinin sair temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle İtiraz Hakem Heyeti kararının BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 08/06/2022 gününde oybirliğiyle karar verildi.
