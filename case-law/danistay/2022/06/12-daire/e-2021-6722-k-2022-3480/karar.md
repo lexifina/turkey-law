@@ -1,0 +1,47 @@
+Danıştay 12. Daire Başkanlığı 2021/6722 E. , 2022/3480 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2021/6722
+Karar No : 2022/3480
+
+TEMYİZ İSTEMİNDE BULUNAN TARAFLAR :
+1- (DAVACI) : ...
+VEKİLİ : Av. ...
+
+2- (DAVALI) : ... Bakanlığı
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının taraflarca aleyhe olan kısımlarının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: ... Müdürlüğü Teftiş Kurulu Başkanlığı ... Bölge Başkanlığında ... sınıf ... olarak görev yapan davacının, 3201 sayılı Emniyet Teşkilat Kanunu'nun geçici 27. maddesi uyarınca re'sen emekliye sevk edilmesine ilişkin ... tarih ve ... sayılı ... Müdürlüğü Yüksek Değerlendirme Kurulu kararının iptaline karar verilmesi istenilmiştir.
+
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince, Danıştay Beşinci Dairesinin 07/07/2020 tarihli ve E:2017/8487, K:2020/3316 sayılı bozma kararına uyularak; görevine devam ettirilen personelin, kimi zaman sicil not ortalaması yüksek olmasına rağmen ödül ve takdirnameler, eğitim ve öğrenimle kazanılan bilgi, beceri bakımından re'sen emekli edilen personelin gerisinde kaldığı, bir personelin görevine devam edebilmesi için önünde engel olan bir fiilin diğer bir personel açısından engel olarak görülmediği, dolayısıyla, davalı idarece yapılan değerlendirmede dikkate alındığı belirtilen; personelin geçmiş hizmetleri, haklarındaki soruşturma ve cezalar, performans puanları, temsil ve yöneticilik yetenekleri, özgüveni, verimlilik ve benzeri özellikleri yönünden eşit, objektif ve istikrarlı bir uygulamanın söz konusu olmadığı, bunlardan birine öncelik verilmiş ise bunun gerekçelerinin açıklanmadığı anlaşıldığından, dava konusu işlemde hukuka uyarlık bulunmadığı; öte yandan, davalı idarece, davacının re'sen emekliye sevk edilip edilmeyeceği konusunda, açıklanan gerekçeler dikkate alınarak yeniden bir değerlendirme yapılacağından, bu kararın, davacının doğrudan görevine başlatılması sonucunu doğurmayacağı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
+
+TARAFLARIN İDDİALARININ ÖZETİ :
+1- Davacı tarafından, Mahkeme kararının davalı idarece, davacının re'sen emekliye sevk edilip edilmeyeceği konusunda, açıklanan gerekçeler dikkate alınarak yeniden bir değerlendirme yapılacağından, bu kararın, davacının doğrudan görevine başlatılması sonucunu doğurmayacağı kısmının karardan çıkartılması gerektiği ileri sürülmektedir.
+2- Davalı idare tarafından, Mahkeme kararının dava konusu işlemin iptaline ilişkin kısmının bozulması gerektiği ileri sürülmektedir.
+
+TARAFLARIN SAVUNMASININ ÖZETİ :
+1- Davacı tarafından, savunma verilmemiştir.
+2- Davalı idare tarafından, istemin reddi gerektiği savunulmaktadır.
+
+DANIŞTAY TETKİK HÂKİMİ : ...
+DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onikinci Dairesince; Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, dosya tekemmül ettiğinden yürütmenin durdurulması istemi hakkında ayrıca bir karar verilmeksizin işin gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 6545 sayılı Kanun ile değişik 50. maddesinin 4. fıkrasında, Danıştayın bozma kararına uyulduğu takdirde, bu kararın temyiz incelemesinin bozma kararına uygunlukla sınırlı olarak yapılacağı hükmüne yer verilmiştir.
+Temyizen incelenen kararda, İdare Mahkemesince bozma kararında belirtilen esaslara uyulduğu anlaşılmış olup, dilekçelerde ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Tarafların temyiz istemlerinin reddine,
+2. Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı temyize konu kararının ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına,
+4. Dosyanın anılan Mahkemeye gönderilmesine,
+5. 2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin birinci fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren 15 (onbeş) gün içinde karar düzeltme yolu açık olmak üzere, 08/06/2022 tarihinde oybirliğiyle karar verildi.
