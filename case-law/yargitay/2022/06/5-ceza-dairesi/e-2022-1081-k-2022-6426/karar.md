@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1081 E. , 2022/6426 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İzmir 9. Ağır Ceza Mahkemesiyle Denizli Nöbetçi Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; İzmir 9. Ağır Ceza Mahkemesince verilen yetkisizlik kararı ile dosyanın Denizli Nöbetçi Ağır Ceza Mahkemesi yerine Dairemize gönderildiği, Denizli Nöbetçi Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 08/06/2022 tarihinde oy birliğiyle karar verildi.
