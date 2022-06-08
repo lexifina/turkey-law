@@ -1,0 +1,18 @@
+4. Ceza Dairesi 2021/38373 E. , 2022/14644 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, tehdit
+HÜKÜMLER : Beraat
+
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1) Sanıklar ... ve ... hakkında hakaret suçundan kurulan hükümlerin temyizinde;
+Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye yönelik olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kişilere yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref, ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövmek fiilini oluşturması gerekmektedir. Yargılamaya konu somut olayda; sanıkların mağdur ...’e yönelttiği sözlerin, mağdurun onur, şeref ve saygınlığını rencide edici boyutta olmayıp, rahatsız edici, kaba ve nezaket dışı davranış niteliğinde olduğu ve hakaret suçunun unsurlarının oluşmadığından sanıkların CMK'nın 223/2-a maddesi uyarınca beraatine karar verilmesi gerekirken CMK'nın 223/2-e maddesi uyarınca beraatlerine karar verilmiş ise de, beraat hükmünün gerekçesine yönelik bir temyiz talebinin bulunmaması karşısında, bu husus sonuca etkili olmadığından bozma yapılamayacağı anlaşılmakla,
+Eylemlere ve yükletilen suça yönelik O Yer Cumhuriyet Savcısının temyiz iddiaları yerinde görülmediğinden tebliğnameye aykırı olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA,,
+2) Sanıklar ... ve ... hakkında tehdit suçundan kurulan hükümlerin temyizinde ise;
+Takibi şikayete bağlı olan TCK’nın 106/1-2.cümlesinde düzenlenen tehdit suçu nedeniyle, 13/04/2015 tarihli duruşmada müşteki ...’in, 25/05/2015 tarihli duruşmada müşteki ...’nün şikayetlerinden vazgeçtikleri ve 27/04/2015 tarihli duruşmada sanık ...’ın, 17/04/2015 tarihli talimat duruşmasında sanık ... ...’nin şikayetten vazgeçmeyi kabul etmeleri karşısında, sanıklar hakkındaki kamu davalarının TCK'nın 73/4, CMK'nın 223/8. madde ve fıkraları uyarınca düşürülmesi gerektiğinden, O Yer Cumhuriyet Savcısının temyiz nedenleri yerinde görüldüğünden tebliğnameye uygun olarak HÜKÜMLERİN BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Kanun'un 8/1. madde ve fıkrası aracılığıyla 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanarak TCK'nın 73/4, 223/8. maddeleri uyarınca sanıklar ... ve ... hakkında tehdit suçundan açılan KAMU DAVALARININ DÜŞMESİNE,
+3) Sanık ... hakkında tehdit suçundan kurulan hükmün temyizinde ise;
+TCK’nın 106/1-2. cümlesinde düzenlenen tehdit suçunun takibinin şikayete tabi olması, müşteki ...’nün 25/05/2015 tarihli duruşmada şikayetinden vazgeçtiğinin anlaşılması karşısında, sanıktan şikayetten vazgeçmeyi kabul edip etmediği sorularak sonucuna göre sanığın hukuki durumunun değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş ve O Yer Cumhuriyet Savcısının temyiz nedenleri yerinde görüldüğünden, tebliğnameye farklı gerekçeyle uygun olarak, başkaca yönleri incelenmeksizin, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 08/06/2022 tarihinde oy birliğiyle karar verildi.
