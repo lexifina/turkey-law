@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2022/8759 E. , 2022/3385 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : CMK'nın 223/2-e maddesi uyarınca beraat
+
+Bozma kararı üzerine ilk derece mahkemesince verilen hüküm temyiz edilmekle,
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- Yargıtay 16. Ceza Dairesi’ nin 2020/2325 esas ve 2021/3330 karar sayılı; 25.05.2021 tarihli bozma ilamına uyulmasına karar verilmesine rağmen, bozma ilamının gereği yerine getirilmeden yargılamaya devamla yazılı şekilde hüküm kurulması,
+2- Dairemizin 20.02.2018 tarih ve 2017/3618 esas 2018/705 sayılı kararı ile “ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle; örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde, kişinin örgütle bağlantısını gösteren delil olduğu"nun kabul edildiği dikkate alınarak, somut dosyada sanığın üzerine kayıtlı bulunan hat bakımından ByLock kullanıcısı olup olmadığının atılı suçun sübutu açısından belirleyici nitelikte olması karşısında; operatör kayıtları ile eşleştirmesi yapılmak üzere Bilgi Teknolojileri ve İletişim Kurumundan getirtilen CGNAT kayıtları ve dosya içerisindeki HTS sonuçları karşılaştırılıp belirtilen hat üzerinden ByLock kullanan kişinin sanık olup olmadığı doğrultusunda bilirkişiden teknik rapor alınarak yargılamaya devamla bir hüküm kurulması gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+3- Sanığın Bank Asya'daki 2014 yılı öncesi, geçmişe sari hesap kayıtları da dikkate alınarak, 2014 yılı öncesi ve sonrası hesap kayıtları üzerinde bilirkişi incelenmesi yaptırılıp, her iki döneme ait hesap kayıtları kıyaslanarak, 2014 yılındaki hesap açma işlemlerinin örgüt liderinin talimatı doğrultusunda ve bu talimata uygun yapılıp yapılmadığı, her türlü kuşkudan uzak olarak tespit edildikten sonra sonucuna göre suç kastının ve hukuki durumun tayin ve takdiri gerekirken, eksik araştırma ve inceleme ile yazılı şekilde karar verilmesi,
+Kanuna aykırı, Cumhuriyet savcısının temyiz istemi bu itibarla yerinde görülmüş olduğundan, belirtilen sebeplerden dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Rize Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.06.2022 tarihinde oy birliğiyle karar verildi.
