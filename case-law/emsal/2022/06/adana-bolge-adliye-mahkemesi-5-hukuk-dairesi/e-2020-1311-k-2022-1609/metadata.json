@@ -1,0 +1,14 @@
+{
+  "court": "Adana Bölge Adliye Mahkemesi 5. Hukuk Dairesi",
+  "chamber_as_listed": "Adana Bölge Adliye Mahkemesi 5. Hukuk Dairesi",
+  "esas_no": "2020/1311",
+  "karar_no": "2022/1609",
+  "decision_date": "2022-06-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=772998800",
+  "source_id": "772998800",
+  "source_sha256": "bb9b4af7868c4fda9fbb86f145c6818cb6085d46c0be9548e34588426d59ebbf",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:772998800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
