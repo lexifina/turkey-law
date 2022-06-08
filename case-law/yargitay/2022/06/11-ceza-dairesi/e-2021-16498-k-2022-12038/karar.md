@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/16498 E. , 2022/12038 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜMLER : Mahkumiyet
+
+Tekerrüre esas adli sicil kayıtları bulunan sanıklar hakkında 5237 sayılı TCK'nin 58. maddesi uyarınca tekerrür hükümlerinin uygulanmaması, aleyhe temyiz bulunmadığından bozma nedeni yapılmamış Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 23.01.2018 tarihli, 2017/463 Esas ve 2018/20 Karar sayılı ve 23.01.2018 tarihli, 2015/962 Esas ve 2018/16 Karar sayılı ilamlarında da belirtildiği üzere hükmolunan adli para cezasının ödenmemesi halinde uygulanacak olan 5275 sayılı Kanun’un 106/3. maddesinde 28.06.2014 tarihli Resmi Gazete’de yayımlanan 6545 sayılı Kanun'un 81. maddesiyle yapılan değişiklik ile TCK’nin 53. maddesinin uygulanmasında Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmalarda ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanıklar tarafından işlendiğinin tespit edildiği, suç vasıflarının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanıklar müdafisi ve sanık ...'ın temyiz nedenleri yerinde görülmediğinden, eleştiri dışında usul ve yasaya uygun bulunan hükümlerin ONANMASINA, 08.06.2022 tarihinde oy birliğiyle karar verildi.
