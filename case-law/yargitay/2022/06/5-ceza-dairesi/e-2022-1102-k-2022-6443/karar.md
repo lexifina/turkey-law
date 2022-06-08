@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1102 E. , 2022/6443 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara Batı 3. Ağır Ceza Mahkemesiyle Muğla 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Muğla 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara Batı 3. Ağır Ceza Mahkemesinin 30/09/2021 gün ve 2021/413 E. 2021/335 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/06/2022 tarihinde oy birliğiyle karar verildi.
