@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1106 E. , 2022/6446 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Edirne 1. Ağır Ceza Mahkemesiyle Ankara 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen Edirne 1. Ağır Ceza Mahkemesinin 20/05/2021 gün ve 2021/182 E. 2021/212 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/06/2022 tarihinde oy birliğiyle karar verildi.
