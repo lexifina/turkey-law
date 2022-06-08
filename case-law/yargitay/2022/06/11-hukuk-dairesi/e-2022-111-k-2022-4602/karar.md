@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2022/111 E. , 2022/4602 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Bulancak 1. Asliye Hukuk Mahkemesi'nce verilen 30.04.2019 gün ve 2014/513 - 2019/339 sayılı kararı onayan Daire'nin 29.06.2020 gün ve 2019/4761 - 2020/3310 sayılı kararı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Dava haklı nedenlerle anonim şirketin feshi istemine ilişkin olup, mahkemece yazılı gerekçelerle davanın reddine karar verilmiş ise de; davacılar tarafından dava dosyasında, temyiz dilekçesinde ve karar düzeltme dilekçesinde davacılar ile diğer şirket ortakları arasında devam eden soruşturma ve ceza davalarının olduğu ifade edilmiş, ancak söz konusu dosyalar mahkemece getirtilip incelenmemiştir. Buna göre, Bulancak Sulh Hukuk Mahkemesi 2016/172 esas, Bulancak Asliye Hukuk Mahkemesi 2015/609 esas, Bulancak Sulh Ceza Mahkemesi 2012/485 esas, Bulancak Asliye Ceza Mahkemesi 2016/583 esas sayılı dosyaları ile Bulancak Cumhuriyet Başsavcılığı 2012/1693 soruşturma dosyasının, dava açılmış ise ceza dosya örneği, takipsizlik kararı verilmiş ise takipsizlik dosyası eklerinin ilgili yerlerden temin edilerek dosyaya eklenip birlikte Dairemize gönderilmek üzere mahal mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksik hususların tamamlanması için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 08/06/2022 tarihinde oybirliğiyle karar verildi.
