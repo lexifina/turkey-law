@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2022/3784 E. , 2022/10955 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : İlk derece mahkemesi hükmünün kaldırılarak sanık hakkında beraat, idari para cezası, eşyanın mülkiyetinin kamuya geçirilmesi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Sanık hakkında kurulan beraat hükmüne yönelik temyiz isteminin incelenmesinde;
+5271 sayılı CMK'nun 288. ve 294. maddelerinde yer alan düzenlemeler nazara alınıp aynı Yasanın 289. maddesinde sayılan kesin hukuka aykırılık halleri ile katılan ... İdaresi vekilinin temyiz dilekçesinde belirttiği nedenler de gözetilerek yapılan değerlendirmede, Bölge Adliye Mahkemesi tarafından gerçekleştirilen inceleme neticesinde vaki istinaf başvurusunun kabulü ile hükmün kaldırılarak sanığın müsnet suçtan beraatine dair kurulan hükme yönelik temyiz sebepleri yerinde görülmediğinden, katılan ... İdaresi vekilinin temyiz isteminin 5271 sayılı CMK'nun 302/1. madde ve fıkrası gereğince ESASTAN REDDİNE,
+II-Kabahatler Kanunu'nun 27/7. maddesinde yer alan “Kovuşturma konusu fiilin suç değil de kabahat oluşturduğu gerekçesiyle idarî yaptırım kararı verilmesi halinde; fiilin suç oluşturmaması nedeniyle verilen beraat kararına karşı kanun yoluna gidildiği takdirde, idarî yaptırım kararına karşı itiraz da bu kanun yolu merciinde incelenir.” düzenlemesi karşısında, sanık hakkında hükmedilen idari yaptırım kararına karşı suçtan zarar gören ... vekilinin idari yaptırım kararına karşı itiraz hakkı bulunduğu gözetilerek yapılan incelemede;
+Hükmedilen idari para cezasının miktarına göre 5326 sayılı Kabahatler Kanunu'nun 20/2-c maddesinde yazılı soruşturma zamanaşımının dolmuş olduğu anlaşılmakla suçtan zarar gören ... vekilinin itirazları bu itibarla yerinde görülmüş olduğundan, 5326 sayılı Kabahatler Kanunu'nun 29/3. maddesi gereğince İTİRAZIN KABULÜNE, 5326 sayılı Kabahatler Kanunu'nun 20/1. maddesi gereğince sanığa İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA, 4733 sayılı Yasanın 8/9. ve 5326 sayılı Kabahatler Kanunu'nun 18/1. maddeleri uyarınca dava konusu EŞYANIN MÜLKİYETİNİN KAMUYA GEÇİRİLMESİNE, 08/06/2022 tarihinde oy birliğiyle karar verildi.
