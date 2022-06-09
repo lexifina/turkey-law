@@ -1,0 +1,20 @@
+DANIŞTAY İDARİ DAVA DAİRELERİ KURULU 2022/38 E. , 2022/28 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+İDARİ DAVA DAİRELERİ KURULU
+Esas No : 2022/38
+Karar No : 2022/28
+
+BÖLGE İDARE MAHKEMESİ KARARLARI ARASINDAKİ AYKIRILIĞIN GİDERİLMESİ İSTEMİ HAKKINDA KARAR
+
+Ankara Bölge İdare Mahkemesi Başkanlar Kurulunun 25/03/2022 tarih ve E:2022/53, K:2022/53 sayılı kararıyla;
+... tarafından, Ankara Bölge İdare Mahkemesi 11. İdari Dava Dairesinin 11/11/2021 tarih ve E:2019/2831, K:2021/4488 sayılı kararı ile Ankara Bölge İdare Mahkemesi 1. İdari Dava Dairesinin 15/10/2020 tarih ve E:2020/1109, K:2020/2383 sayılı kararları arasındaki aykırılığın giderilmesinin istenmesi nedeniyle,
+"Ankara Bölge İdare Mahkemesi Başkanlar Kurulunca; isteğe bağlı olarak yapılan emeklilik işlemlerinin, iradenin fesada uğratıldığından bahisle iptali istemiyle açılan davaların, her bir davanın farklı bir davacı tarafından açılmış olmasının yanı sıra, davacıların kadro ve görev unvanlarının farklılığı, fiilen yerine getirdikleri görevler, çalıştıkları kurum, emeklilik nedeninin oluşmasında kendilerine özel nedenler, bu talebin zamanlaması, emeklilik öncesi çalıştıkları kuruma ve Sosyal Güvenlik Kurumuna emekli aylık derece ve kademesi ve emekliliğe esas hizmet yıllarının tespiti amacıyla yaptıkları başvurular ile kurumsal bilgilendirmelerin farklılığı nedeniyle, emsal davalar olarak kabulünün mümkün olmadığı gerekçesiyle "davacı tarafın hüküm aykırılığının giderilmesi yolundaki başvurusunun Danıştay Başkanlığına iletilmesi yönündeki isteminin reddine" karar verilmiş, bu karara istemde bulunan tarafından itiraz edilmesi üzerine,
+Danıştay İdari Dava Daireleri Kurulunca, Tetkik Hâkimi ...'nin açıklamaları dinlendikten sonra konu ile ilgili kararlar ve yasal düzenlemeler incelenerek gereği görüşüldü:
+2576 sayılı Bölge İdare Mahkemeleri, İdare Mahkemeleri ve Vergi Mahkemelerinin Kuruluşu ve Görevleri Hakkında Kanun'a 18/06/2014 tarih ve 6545 sayılı Kanun ile eklenen 3/C maddesinin 4. fıkrasının (c) bendinde, "Benzer olaylarda, bölge idare mahkemesi dairelerince verilen kesin nitelikteki kararlar arasında veya farklı bölge idare mahkemeleri dairelerince verilen kesin nitelikteki kararlar arasında aykırılık veya uyuşmazlık bulunması hâlinde; resen veya ilgili bölge idare mahkemesi dairelerinin ya da istinaf yoluna başvurma hakkı bulunanların bu aykırılığın veya uyuşmazlığın giderilmesini gerekçeli olarak istemeleri üzerine, istemin uygun görülmesi hâlinde kendi görüşlerini de ekleyerek Danıştaydan bu konuda karar verilmesini istemek" bölge idare mahkemesi başkanlar kurulunun görevleri arasında sayılmış; 17/10/2019 tarih ve 7188 sayılı Kanun'un 7. maddesi ile değişik 5. fıkrasında ise, dördüncü fıkranın (c) bendine göre yapılacak istemlerin, konusuna göre İdari veya Vergi Dava Daireleri Kuruluna iletileceği; ilgili dava daireleri kurulunca üç ay içinde karar verileceği; aykırılık veya uyuşmazlığın giderilmesine ilişkin olarak bu fıkra uyarınca verilen kararların kesin olduğu kurala bağlanmıştır.
+Anılan maddenin gerekçesinde de, bölge idare mahkemesi dairelerinin benzer konularda birbiriyle çelişen kararlar vermesini önlemek amacıyla bu tür kararların Danıştay Başkanlığına gönderilmesinin sağlanması konusunda bölge idare mahkemesi başkanlar kurulunun görevlendirildiği belirtilmiştir.
+
+Yukarıda metnine yer verilen Kanun maddesinde, aykırılığın veya uyuşmazlığın giderilmesinin gerekçeli olarak istenmesi üzerine, başkanlar kurulunca istemin uygun görülmesi hâlinde, Danıştaydan bu konuda karar verilmesinin isteneceğinin düzenlendiği, ancak başkanlar kurulunun bu kapsamda alacağı kararlara ilişkin bir itiraz yolunun öngörülmediği anlaşılmaktadır.
+Bu durumda, Ankara Bölge İdare Mahkemesi Başkanlar Kurulunun, aykırılığının giderilmesi yolundaki başvurunun Danıştay Başkanlığına iletilmesi yönündeki isteminin reddine ilişkin kararının kaldırılması istemiyle yapılan başvurunun, Danıştay İdari Dava Daireleri Kurulunca incelenme olanağı bulunmamaktadır.
+Açıklanan nedenlerle; istemin İNCELENMEKSİZİN REDDİNE, kesin olarak, 09/06/2022 tarihinde oybirliği ile karar verildi.
