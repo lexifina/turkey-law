@@ -1,0 +1,14 @@
+3. Hukuk Dairesi 2022/3727 E. , 2022/5644 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL BÖLGE ADLİYE MAHKEMESİ 3. HUKUK DAİRESİ
+DAVALILAR :
+
+Taraflar arasında ilk derece mahkemesinde görülen alacak davasının kısmen kabulüne dair verilen karar hakkında bölge adliye mahkemesince yapılan istinaf incelemesi sonucunda; davalı ...’in istinaf başvurusunun kabulüne yönelik olarak verilen kararın süresi içinde davacı ve davalı ... vekili tarafından temyiz edilmesi üzerine dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+4/2/2011 Tarihli ve 27836 sayılı Resmi Gazete’de yayımlanarak 1/10/2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu’nun “Temyiz edilemeyen kararlar” başlıklı 362 nci maddesinin birinci fıkrasının (a) bendi; “Miktar veya değeri kırk bin Türk Lirasını (bu tutar dâhil) geçmeyen davalara ilişkin kararlar.” hükmünü içermekte olup, açıklanan bu düzenleme ile bölge adliye mahkemelerince verilen kararlara ilişkin tarafların temyiz ettiği dava değerinin 40.000 TL’de dahil olmak üzere bu miktarın altında olması halinde bu kararlar hakkında temyiz yoluna başvurulamayacağı kabul edilmiştir.
+Öte yandan, 6763 sayılı Kanun ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen Ek Madde 1; “200 üncü, 201 inci, 341 inci, 362 nci ve 369 uncu maddelerdeki parasal sınırlar her takvim yılı başından geçerli olmak üzere, önceki yılda uygulanan parasal sınırların; o yıl için 4/1/1961 tarihli ve 213 sayılı Vergi Usul Kanununun mükerrer 298 inci maddesi hükümleri uyarınca Maliye Bakanlığınca her yıl tespit ve ilan edilen yeniden değerleme oranında artırılması suretiyle uygulanır. Bu şekilde belirlenen sınırların on Türk lirasını aşmayan kısımları dikkate alınmaz.
+200 üncü ve 201 inci maddelerdeki parasal sınırların uygulanmasında hukuki işlemin yapıldığı, 341 inci, 362 nci ve 369 uncu maddelerdeki parasal sınırların uygulanmasında hükmün verildiği tarihteki miktar esas alınır.” hükmünü içermektedir.
+Açıklanan bu kanun hükümleri uyarınca; temyiz edilen hükmün verildiği tarihte temyiz (kesinlik) sınırı 78.630 TL olup, uyuşmazlığa konu alacak davasında davalı ... aleyhine davanın 3.917,34 TL'lik kısmın kabulüne karar verilmiş olması ve davacının istinaf yargı yoluna başvurmamış olması nedeniyle davasının 67.166,50 TL üzerinden kesinleşmiş olduğu anlaşıldığından temyiz edilen miktarlar bu sınırın altındadır. Temyiz kabiliyeti olmayan kararların temyiz istemleri hakkında, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 366 ncı maddesi atfıyla aynı Kanunun 352 nci maddesinin birinci fıkrasının (b) bendi uyarınca Yargıtay tarafından temyiz isteminin reddine karar verilebilir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı ve davalı ... vekilinin temyiz isteminin miktardan REDDİNE, peşin alınan temyiz harcının talebi halinde kararı temyiz edenlere iadesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 09/06/2022 tarihinde oy birliğiyle karar verildi.
