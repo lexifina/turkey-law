@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2022/4854 E. , 2022/10428 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtay’ca incelenmesi taraf vekillerince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı taraf vekillerince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nce esastan reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin istinaf başvurusunun reddi kararı kaldırıldıktan sonra Bafra 1. Asliye Hukuk Mahkemesi'nin 2020/154-2021/276 E/K sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... parsel sayılı taşınmaza emsal kıyaslaması yapılarak zeminine değer biçilmesi yöntem itibarıyla doğru olduğu gibi, üzerindeki yapılara resmi birim fiyatları esas alınarak ve yıpranma payı düşülerek, değer tespit edilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Kamulaştırma Kanunu'nun kıymet takdir esaslarını belirten 11. maddesinin 1.fıkrasının arsalara ilişkin (g) bendi uyarınca, arsaların bedelinin değerlendirme gününden önceki özel amacı olmayan emsal satışlara göre hesaplanması zorunludur.
+Bu itibarla, emsal satışların değerlendirme tarihindeki karşılıklarının fiyat artış endekslerinin uygulanması suretiyle tespiti, bundan sonra emsal ile dava konusu taşınmazın eksik ve üstün yönlerinin neler olduğu ve oranları açıklanmak suretiyle değer biçilmesi gerekir.
+Hükme esas alınan bilirkişi kurulu raporunda emsal taşınmaz olarak gösterilen ... parsel sayılı taşınmazın raporda belirtilen satış bedeli ve tarihi ile dosya içerisinde satışına ait belgelerde belirtilen satış bedeli ve tarihinin birbiriyle uyumlu olmadığından bu rapora göre hüküm kurulması mümkün değildir.
+Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğü'nden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların re'sen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde görüldüğünden hükmün BOZULMASINA, HMK’nın 373/1 maddesi uyarınca kararın bir örneğinin Sansun Bölge Adliye Mahkemesi 6. Hukuk Dairesine GÖNDERİLMESİNE, taraflardan peşin alınan temyiz harcının istenildiğinde iadesine, 09/06/2022 gününde oybirliğiyle karar verildi.
