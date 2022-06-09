@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2020/29707 E. , 2022/11947 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15/04/2020 gün ve 31100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun'un 10.maddesi ile TCK'nın 53.maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1) Sanığın, kayınvalidesi olan katılana ait evin camını kırarak mala zarar verme suçunu işlediğinin anlaşılması karşısında, sanık hakkında 5237 sayılı TCK'nın 167/1-b maddesi gereğince cezaya hükmolunamayacağının gözetilmemesi,
+2) Sanık hakkında hüküm kurulurken tekerrüre esas alınan mahkumiyet hükmünün, suç tarihinden sonra kesinleştiği ve tekerrüre esas teşkil etmeyeceği, sanığın adli sicil kaydında gözüken ve tekerrüre esas olan Gölcük 1. Asliye Ceza Mahkemesi’nin 2013/333 E. 2013/711 K. sayılı ilamıyla hükmolunan 3 ay 10 gün hapis cezasına ilişkin ilamda mahkumiyete konu suçun mala zarar verme suçu olduğu, 5237 sayılı TCK'nın 151/1. maddesinde düzenlenen mala zarar verme suçunun ise 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi gereğince uzlaşma kapsamına alındığı anlaşılmakla; TCK'nın 2. ve 7. maddeleri de gözetilerek, sanık hakkında bahse konu hükme ilişkin uzlaştırma işlemi yapılıp yapılmadığı mahkemesinden sorularak, sonucuna göre sanık hakkında TCK'nın 58. maddesinde düzenlenen tekerrür hükümlerinin uygulanıp uygulanmayacağının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA, tekerrüre esas alınacak ceza miktarı yönünden 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK.un 326/son maddesi uyarınca kazanılmış hakkının gözetilmesine, 09.06.2022 gününde oybirliğiyle karar verildi.
