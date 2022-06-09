@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2021/976 E. , 2022/10968 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan Gümrük İdaresi vekilinin sanık ... hakkında verilen beraat kararına yönelik temyiz isteminin incelenmesinde;
+Yapılan yargılamaya toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan Gümrük İdaresi vekilinin temyiz isteminin reddi ile usul ve yasaya uygun hükmün ONANMASINA,
+II) Katılan Gümrük İdaresi vekilinin sanık ... hakkında verilen Mahkumiyet kararına yönelik temyiz isteminin incelenmesinde ise;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği ve anılan madde uyarınca suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı tutarındaki miktarın hüküm verilinceye kadar Devlet Hazinesine ödenmesi halinde verilecek cezada indirim uygulanacağının hüküm altına alındığı gözetilerek, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası kapsamında ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Kabule göre de,
+Hükmün açıklanmasının geri bırakılmasına engel adli sicil kaydı bulunmayan sanığın savunmasında hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmasını talep etmesi karşısında, davaya konu eşyanın dosyada bulunan Kemt tutanağında belirtilen vergiler toplamı ile bilirkişi raporunda belirlenen vergiler toplamının açıkça birbirinden farklı olduğu anlaşılmakla,
+Mahkemece KEMT varakası ile bilirkişi raporu arasındaki çelişki sebebiyle lehe olan KEMT varakasında bildirilen dava konusu kaçak eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükümlülükler toplamının tespit edilip kamu zararı olduğu bildirilerek, ödeme için süre verilmesi ve sonucuna göre, gerektiğinde CMK'nun 231/9. maddesi de gözetilerek bir karar verilmesi gerekirken, yazılı şekilde sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, katılan Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 09/06/2022 tarihinde oy birliğiyle karar verildi.
