@@ -1,0 +1,43 @@
+T.C. KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ
+T.C.
+KAYSERİ
+1. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO : ...
+KARAR NO : ...
+
+HAKİM : ...
+KATİP : ...
+
+DAVACI : ...
+VEKİLİ : Av. ...
+DAVALI : ...
+VEKİLİ : Av. ...
+DAVA : Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat)
+DAVA TARİHİ : ...
+KARAR TARİHİ : ...
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 09/06/2022
+
+Mahkememize açılan Tazminat davasının yapılan yargılaması sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA : Davacı vekili dava dilekçesinde özetle; ... tarihinde Kayseri İlinde meydana gelen trafik kazasında davacının eşi ve ... T.C. Kimlik Numaralı ... hayatını kaybettiğini, şimdilik 2.000,00 TL maddi tazminatın kaza tarihi olan ... tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmekle,
+CEVAP : Davalı vekili dosyaya sunduğu cevap dilekçesinde; davanın reddini talep etmiştir.
+Dava, trafik kazası nedeniyle maddi tazminat talebine ilişkindir.
+Davacı vekili ... tarihli dilekçesi ile; davalı şirket ile haricen anlaştıklarını, açtıkları davadan feragat ettiklerini, yargılama gideri talepleri olmadığını bildirmiştir.
+Davalı ... vekili tarafından dosyaya sunulan ... tarihli dilekçede; davacı taraf ile sulh olmaları üzerine davadan feragat edildiğini, dosya kapsamında yargılama gideri ve vekalet ücreti talepleri bulunmadığını, feragat nedeniyle davanın reddine karar verilmesini talep etmiştir.
+Davacı vekilinin vekaletnamesinin incelenmesinde, davadan feragat yetkisinin mevcut olduğu anlaşılmakla, kesin hüküm gibi hukuki sonuç doğuran, HMK'nun 307-312. maddelerinde düzenlenen davacının feragati nedeni ile davacının davasının reddine karar vermek gerekmiş ve aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M : Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın feragat nedeniyle reddine,
+2-Alınması gerekli 80,70-TL ilam harcından, dava açılışı sırasında tahsil edilen 59,30-TL peşin harcın mahsubu ile bakiye 21,40-TL'nin davacıdan alınarak hazineye gelir kaydına,
+3-6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu 18/A-13. maddesi uyarınca ve Arabuluculuk Kanunu Yönetmeliği Tarife hükümleri uyarınca Adalet Bakanlığı bütçesinden ödenen 1.320,00-TL arabuluculuk ücretinin (yargılama gideri) davalıdan alınarak Hazine'ye gelir kaydına,
+4-Davacı tarafından yapılan yargılama giderlerinin davacı üzerinde bırakılmasına,
+5-Karar kesinleştiğinde ve talep halinde taraflarca yatırılan gider avansının kullanılmayan kısımlarının yatıranlara iadesine,
+6-Tarafların talebi bulunmadığından lehlerine yargılama gideri ve vekalet ücreti takdirine yer olmadığına,
+7-Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşlerinin Yürütülmesine Dair Yönetmeliğin 203.maddesi uyarınca dosyanın tarih ve işlem sırasına düzenlenip dizi listesine bağlanmasına, Yazı İşleri Müdürü tarafından kontrolü yapıldıktan sonra İstinafa gönderilmesine veya arşive kaldırılmasına,
+Dair, kararın taraflara tebliğinden itibaren iki haftalık süre içerisinde Kayseri Bölge Adliye Mahkemesi'nde istinaf yolu açık olmak üzere dosya üzerinden yapılan inceleme ile karar verildi. ...
+
+Katip ...
+
+Hakim ...
