@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2021/17014 E. , 2022/5583 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Kadastro
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup, hükmün davacılar vekili tarafından temyiz edilmesi üzerine; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Uygulama kadastrosu sırasında, ... Köyü çalışma alanında bulunan ve tapuda kamu orta malı mera vasfıyla kayıtlı bulunan eski 402 parsel sayılı 18.640.000,00 metrekare yüzölçümündeki taşınmaz, 101 ada 365 parsel numarasıyla ve 22.234.012,53 metrekare yüzölçümlü olarak tespit edilmiş, bilahare itiraz üzerine komisyon kararı ile yüzölçümü 22.200.027,35 metrekare olarak düzeltilmiştir.
+Davacılar ... ve ..., uygulama kadastrosu sırasında, murisleri adına kayıtlı olup çekişmeli taşınmaza komşu Çınarardı Köyünde bulunan taşınmazların davalı mera parseli içerisine dahil edildiğini öne sürerek Kadastro Mahkemesinde dava açmıştır.
+Kadastro Mahkemesince yapılan yargılama sonunda davanın reddine ve çekişmeli 101 ada 365 parsel sayılı taşınmazın yüzölçümü ve sınırları düzeltilmiş olarak uygulama paftasında olduğu gibi tapu kütüğüne aynen aktarılmasına karar verilmiş; hükmün, davacılar vekili tarafından temyizi üzerine, karar Yargıtay (Kapatılan) 16. Hukuk Dairesince “Davacı tarafından her ne kadar bölgede 3402 sayılı Kadastro Kanunu'nun (22/a) maddesi uyarınca yapılan uygulama kadastrosuna ilişkin askı ilan süresi içinde dava açılmış ise de, uyuşmazlığın uygulama kadastrosundan değil, mülkiyet ihtilafından kaynaklandığı anlaşılmaktadır. Çekişmeli taşınmazın tesis kadastro tutanağı dava tarihinden daha önceki tarihte kesinleşmiş olup, kadastro tespiti kesinleşen taşınmazlar hakkında mülkiyet iddiası ile açılacak davalarda görevli Mahkeme Asliye Hukuk Mahkemeleridir. Hal böyle olunca; Mahkemenin görevsizliğine, uygulama tutanağının aslının usulüne göre kesinleştirilme işlemi yapılmak üzere Kadastro Müdürlüğüne iadesine, kadastro tutanağının bir örneği içine konulmuk suretiyle dosyanın görevli Asliye Hukuk Mahkemesine gönderilmesine karar verilmesi gerekir” denmekle bozulmuş, bozma üzerine görevsizlik kararı verilerek dosya Asliye Hukuk Mahkemesine gönderilmiştir.
+Dava dosyasının gönderildiği Asliye Hukuk Mahkemesinde yapılan yargılama sonunda, davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre yerinde olmayan temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay ilamının tebliğinden itibaren 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 54,40 TL peşin harcın onama harcına mahsubu ile kalan 21,40 TL'nin temyiz edenden alınmasına 09.06.2022 tarihinde oy birliğiyle karar verildi.
