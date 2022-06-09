@@ -1,0 +1,18 @@
+1. Ceza Dairesi 2022/1878 E. , 2022/4805 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜMLER :A)Seydişehir Ağır Ceza Mahkemesinin 06/12/2017 tarih ve 2016/158 Esas, 2017/167 sayılı kararı ile;
+1)Sanık ... hakkında; mağdura yönelik silahla kasten yaralama suçundan TCK’nin 86/1, 3 a-e, 87/2-b, 87/2-son, 29, 62, 53. maddeleri uyarınca 5 yıl hapis cezasıyla,
+2)Sanık ... hakkında; mağdura yönelik silahla kasten yaralama suçundan TCK’nin 86/1, 3 a-e, 87/2-b, 87/2-son, 29, 62, 53. maddeleri uyarınca 5 yıl hapis cezasıyla cezalandırılmalarına dair karar,
+B)... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 22/03/2019 tarih ve 2018/6 Esas, 2019/888 sayılı kararı ile; hükümlerin CMK’nin 280/2. maddesi uyarınca kaldırılarak
+1)Sanık ... hakkında; mağdura yönelik kasten öldürmeye teşebbüs suçundan TCK’nin 81/1, 35, 29, 62, 53. maddeleri uyarınca 5 yıl 5 ay hapis cezasıyla cezalandırılmasına, netice cezanın CMK’nin 283. maddesi uyarınca 5 yıl olarak belirlenmesine,
+2)Sanık ... hakkında; mağdura yönelik kasten öldürmeye teşebbüs suçundan TCK’nin 81/1, 35, 62, 53. maddeleri uyarınca 10 yıl 10 ay hapis cezasıyla cezalandırılmasına, netice cezanın CMK’nin 283. maddesi uyarınca 5 yıl olarak belirlenmesine dair karar.
+
+TÜRK MİLLETİ ADINA
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 22/03/2019 tarih ve 2018/6 Esas, 2019/888 sayılı kararının, sanık ... müdafii ile sanık ... müdafii tarafından 5271 sayılı CMK'nin 291 ve 295. maddelerinde belirtilen süreler içinde, aynı Kanun’un 294. maddesi uyarınca gerekçeli olarak temyiz edildiği anlaşılmıştır.
+Gereği görüşülüp düşünüldü:
+İlk derece mahkemesince verilen kararın, bölge adliye mahkemesince duruşma açılarak, suç niteliğinin değiştirilmesi suretiyle hapis cezalarının artırılması nedeniyle 5271 sayılı CMK'nin 286/2-b maddesi gereğince kararın temyizi kabil olduğu belirlenerek yapılan incelemede;
+Sanıklar ... ve ... hakkında mağdura yönelik silahla kasten yaralama suçundan TCK’nin 86/1, 3-a-e, 87/2-b, 87/2-son, 29, 62, 53. maddeleri uyarınca ayrı ayrı 5 yıl hapis cezasıyla cezalandırılmalarına dair Seydişehir Ağır Ceza Mahkemesince kurulan hükümlere karşı sanıklar müdafileri tarafından istinaf başvurularında bulunulması üzerine, istinaf başvurularının kabulü ile duruşma açılarak yeniden kurulan hükümlerle, sanık ... hakkında mağdura yönelik kasten öldürmeye teşebbüs suçundan TCK’nin 81/1, 35, 29, 62, 53. maddeleri uyarınca 5 yıl 5 ay hapis cezasıyla cezalandırılmasına, netice cezanın CMK’nin 283. maddesi uyarınca 5 yıl olarak belirlenmesine, sanık ... hakkında; mağdura yönelik kasten öldürmeye teşebbüs suçundan TCK’nin 81/1, 35, 62, 53. maddeleri uyarınca 10 yıl 10 ay hapis cezasıyla cezalandırılmasına, netice cezanın CMK’nin 283. maddesi uyarınca 5 yıl olarak belirlenmesine ilişkin ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 22/03/2019 tarih ve 2018/6 Esas, 2019/888 sayılı kararında isabetsizlik görülmemiş olduğundan, anılan karara karşı süresi içerisinde temyiz talebinde bulunan sanık ... müdafinin suç niteliğine, haksız tahrikin derecesine, sanık ... müdafinin eksik incelemeye yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle; 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/2-b maddesi gereğince “Seydişehir Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.06.2022 gününde oy birliği ile karar verildi.
