@@ -1,0 +1,37 @@
+T.C. İstanbul Anadolu 8. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2022/313 Esas
+KARAR NO: 2022/553
+DAVA: İtirazın İptali (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ: 28/04/2022
+KARAR TARİHİ: 04/07/2022
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+İDDİA:
+Davacı vekili dava dilekçesinde özetle: müvekkili şirket tarafından işletilen köprü ve otoyoldan, davalıya ait ---- tarihinde ihlalli geçiş gerçekleştirildiğini, yasal süresi içerisinde ödenmeyen geçiş tutarları ve yasadan kaynaklı para cezalarının tahsili amacıyla----dosyası ile icra takibi başlattıklarını, ödeme emrinin davalıya tebliğ edildiğini, müvekkili şirkete herhangi bir borçları olmadığı iddiası ile takibe itiraz ettiklerini, itiraz konusu alacak hakkında takibin devamı amacıyla davayı açtıklarını, -----sayılı dosyasına yapılan itirazın iptalini, alacağın yasal faizi ve diğer tüm ferileri ile birlikte tahsili için takibin devamını, emsal kararlarda da hükmedildiği şekilde borçlu aleyhine % 20'den az olmamak üzere icra inkâr tazminatına hükmedilmesine ve yargılama giderlerinin davalı üzerinde bırakılmasını, lehine vekalet ücreti hükmedilmesine karar verilmesini talep ve dava etmiştir.
+SAVUNMA:
+Dava dilekçesi davalı tarafa tebliğ edilmiş, davalı tarafından cevap dilekçesi sunulmamıştır.
+İNCELEME ve GEREKÇE:
+Dava, hukuki niteliği itibari ile; İİK.nun 67.maddesinde düzenlenen itirazın iptali davasıdır.
+7155 sayılı Yasa ile 6102 sayılı Yasaya 5/A maddesi eklenerek ticari davalarda arabuluculuk dava şartı haline getirilmiş olup, mahkememizdeki dava ----- tarihinde açılmakla davacının dava şartı arabuluculuk koşulunu yerine getirdiği görülmüştür. Aynı Yasa ile 6325 sayılı Kanuna dava şartı arabuluculuk başlığı ile 18/A maddesi de eklenmiş olup bu madde uyarınca yapılan incelemede davacının arabulucuya başvurduğu, yapılan toplantıya tarafların katıldığı, toplantı neticesinde tarafların anlaşamadıklarına ilişkin arabuluculuk son tutanağının da düzenlenmiş olduğu görülmüştür.
+Dilekçeler aşaması tamamlanmakla, mahkememizin ön inceleme duruşmasında dava şartları ve ilk itirazlar incelenmiş, tarafların sulh olma imkanının bulunmadığının tespiti ile uyuşmazlık noktaları belirlenerek tahkikat aşamasına geçilip, deliller toplanmıştır.
+---- sayılı dosyası ---- alınmış, yapılan incelemesinde; davacı alacaklı tarafından davalı aleyhine ihlalli geçiş nedeniyle asıl alacak ve gecikme tutarı olarak toplamda ----- asıl alacağın tahsili için takip başlatıldığı, takip dosyasında ödeme emrinin tebliği ile davalının süresinde takibe itiraz ederek borcunun bulunmadığını bildirdiği, itiraz dilekçesinin davacı tarafa tebliğ edilmediği, mahkememizde açılan davanın süresinde olduğu tespit edilmiştir.
+Toplanan/sunulan deliller, ihlalli geçiş bildirimleri, takip dosyası, araç tescil kayıtları, iddia ve beyanlar ile tüm dosya mündericatı incelenip hep birlikte değerlendirildiğinde; Dava, ihlalli geçiş nedeniyle geçiş ücreti ve ceza tutarının tahsili amacıyla başlatılan icra takibine yapılan itirazın iptali davasıdır.
+4046, 3465 ve 3996 sayılı kanunlar çerçevesinde işletme hakkı verilen veya devredilen otoyollar veya erişme kontrolünün uygulandığı karayollarından geçiş ücretlerini ödemeden geçiş yapan araç sahiplerinden, işletici şirket tarafından geçiş ücreti ödemeden giriş çıkış yaptığı mesafeye ait geçiş ücreti ile birlikte, bu ücretin dört katı tutarında ceza, genel hükümlere göre tahsil edilir------
+Geçiş ücretlerini ödemeden geçiş yapanlardan, ödemesiz geçiş tarihini izleyen on beş gün içinde yükümlü olduğu geçiş ücretini usulüne uygun olarak ödeyenlere, bu maddenin birinci fıkrası ile beşinci fıkrasında belirtilen cezalar uygulanmaz.-----
+-------- Yapılan------- Numaralı Fıkrasının Birinci Cümlesinin İncelenmesi sonucunda, işletme hakkı verilen veya devredilen otoyollar veya erişme kontrolünün uygulandığı karayollarında, işletici şirketlerce işletme hakkının bir uzantısı olarak kontrolsüz geçişlerde takdir edildiği anlaşılan, geçiş ücretiyle doğrudan bağlantılı bulunduğu, işletme gelirleriyle irtibatlı olduğu ve işletme gelirleri üzerinde etki ve sonuç yarattığı değerlendirilen itiraz konusu kuraldaki cezanın, klasik anlamda idari yaptırım niteliğindeki idari para cezalarından farklı, idare hukuku alanından ziyade özel hukuk alanına yaklaşan, kendine--------- niteliğe sahip olduğu gerekçesi ile kuralın anayasaya aykırı olmadığı tespit edilerek anayasaya aykırılık başvurusu reddedilmiştir.
+Mahkememizce araçların --- hesap bilgileri ---- müzekkereler ile tespit edilmiştir.
+---yazı cevabında;---- plakalı araç üzerine belirtilen tarihlerde kayıtlı ---- hesabının bulunmadığı belirtilmiştir.
+--- cevabında; ---- tarihleri arasında ---- ürünü bulunmadığı belirtilmiştir.
+Sonuç olarak; davanın davalıya ait --- plakalı aracın ---- tarihinde gerçekleştiği iddia olunan ihlalli geçiş nedeniyle geçiş ücreti ve ceza tutarının tahsili amacıyla başlatılan icra takibine yönelik itirazın iptali talebine ilişkin olduğu, mahkememizce davalıya ait --- plakalı aracın ---tarihleri arası --- kayıtlarının celbi için--- müzekkere yazıldığı, her iki müzekkere cevabında da söz konusu araca ----ürününün bulunmadığının belirtildiği, davalıya ait aracın --- tarihinde davacıya ait otoyoldan geçiş yapmasına rağmen geçiş ücretini ödemediği, ayrıca geçiş tarihinden itibaren ---- içerisinde de geçiş ücretinin ödenmediği anlaşıldığından geçiş ücreti ve ceza tutarından davalının sorumlu olduğu, ----- üzerinden itirazın iptalinin gerektiği, hükmedilen bedelin % 20'si oranında inkar tazminatının kabulüne karar vermek gerekmiş ve aşağıdaki şekilde karar verilmiştir.
+H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere;
+DAVANIN KABULÜNE,
+1------ esas sayılı dosyasına yapmış olduğu itirazın iptali ile takibin --- asıl alacak üzerinden devamına, asıl alacağa takip tarihinden itibaren yıllık ---- oranında ve değişen oranlarda avans faiz işletilmesine,
+2- Alacak likit olmakla hükmedilen ---- oranında inkar tazminatının davalıdan alınarak davacıya verilmesine,
+3-Karar harcı 108,61 TL'den davacı tarafça peşin olarak yatırılan 80,70 TL harcın mahsubu ile bakiye 27,91 TL harcın davalı taraftan tahsili ile hazine adına irad kaydına,
+4-Davacı tarafından peşin olarak yatırılan 80,70 TL başvurma harcı ve 80,70 TL peşin harç olmak üzere toplam 161,40 TL harcın davalı taraftan tahsili ile davacı taraf ödenmesine,
+5-Davacı tarafından yapılan 37,50 TL yargılama giderinin davalı taraftan tahsili ile davacı tarafa ödenmesine,
+6-Davalı tarafından yapılan bir yargılama gideri olmadığından bu konuda karar verilmesine yer olmadığına,
+7-Davacı taraf kendisini vekille temsil ettirdiğinden karar tarihinde geçerli A.A.Ü.T'deki esaslara göre belirlenen 1.590,00 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+8-7155 sayılı Kanun ile 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'na eklenen 18/A maddesinin 13.fıkrası ve yürürlükte bulunan Arabuluculuk Ücret Tarifesi uyarınca Hazine tarafından karşılanan 1.560,00 TL arabuluculuk ücretinin davalı taraftan tahsili ile hazine adına irad kaydına,
+9-Dosyaya yatırılan ve sarf edilmeyen gider avansının karar kesinleştiğinde yatıran tarafa iadesine,
+Dair davacı vekilinin yüzüne karşı, davalının yokluğunda kararın taraflara tebliğinden 2 haftalık süre içinde istinaf yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.04/07/2022
