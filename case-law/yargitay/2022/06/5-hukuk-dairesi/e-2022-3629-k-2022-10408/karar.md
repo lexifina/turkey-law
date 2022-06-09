@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2022/3629 E. , 2022/10408 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtay’ca incelenmesi davalı Hazine vekilince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı Hazine vekili tarafından yapılan istinaf başvurusunun Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nce kısmen kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmiş; hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Dosyanın incelenmesinden, dava konusu ... parsel sayılı, 3.500 m² yüzölçümlü, tarla vasıflı taşınmazın 1964 yılında yapılan tapulama ile dava dışı kişi adına tespit ve tescil edildiği, davacıların 25/.../1991 tarihinde ½şer hisse ile taşınmazı satın aldığı, taşınmazın beyanlar hanesine 09/.../1992 ve 02/08/2012 tarihlerinde orman sınırları içerisinde kaldığına dair şerh konulduğu, yenileme kadastrosu ile taşınmazın ... ada, ... parsel ve 3.518,43 m² yüzölçümü ile tescil edildiği, Orman Genel Müdürlüğü tarafından açılan tapu iptal ve tescil davası sonucunda Yalova 1. Asliye Hukuk Mahkemesi'nin 2016/767 Esas, 2017/438 Karar sayılı kararı ile taşınmazın tapusunun iptali ile orman vasfı ile Hazine adına tesciline karar verildiği, kararın Kanun yolu incelemesinden geçmeksizin 22/12/2017 tarihinde kesinleştiği, eldeki davanın 16/02/2018 tarihinde açıldığı anlaşılmaktadır.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki ... Köyü, ... ada, ... parsel sayılı taşınmaza gelir metodu esas alınarak değer biçilmesine ve taşınmazın gerçek bedelinin TMK'nın 1007. maddesi gereğince davalı Hazine'den tahsiline ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kısmen kabulü HMK'nın 353/1-b-2 maddesi uyarınca yargılama giderine ilişkin hükmün düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK’nın 370. maddesi gereğince ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, 09/06/2022 gününde oybirliğiyle karar verildi.
