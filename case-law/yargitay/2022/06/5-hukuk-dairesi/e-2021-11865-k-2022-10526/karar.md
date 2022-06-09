@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2021/11865 E. , 2022/10526 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtay’ca incelenmesi taraf vekillerince istenilmiş, davalı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 09.06.2022 günü temyiz eden taraf vekillerinin yüzlerine karşı duruşmaya başlanarak gelen vekillerin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nce 6100 sayılı HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş olup; hüküm, taraf vekillerince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nin esastan ret kararı kaldırıldıktan sonra Gelibolu Asliye Hukuk Mahkemesinin 2019/575 Esas, 2020/343 Karar sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki ... İli, ... parsel sayılı taşınmazlara 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesinde bir isabetsizlik görülmemiştir.
+Davalı vekilinin tüm, davacı idare vekilinin aşağıdaki bent kapsamı dışında kalan temyiz itirazları yerinde değildir. Şöyle ki;
+Anayasa Mahkemesi'nin 27/11/2020 gün ve 31317 sayılı Resmi Gazete'de yayımlanan 16/07/2020 tarih 2018/104 Esas, 2020/39 Karar sayılı kararı ile 7139 sayılı Kanunla Değişik Kamulaştırma Kanunu'nun 10/8. fıkrasının dördüncü cümlesinin; “idarenin kıymet takdir komisyonunca tespit edilen bedelden az olması durumunda hâkim tarafından tespit edilen bedel, fazla olması durumunda idarenin kıymet takdir komisyonunca tespit ettiği bedel, peşin ve nakit olarak hak sahibi adına, kalanı ise bedele ilişkin kararın kesinleşmesine kadar üçer aylık vadeli hesapta nemalandırılmak ve kesinleşen karara göre hak sahibine verilmek üzere” bölümü ile yedinci cümlesinde yer alan “idarenin kıymet takdir komisyonunca tespit ettiği bedelden fazla olması halinde fazla olan tutarın bloke edildiğine” ibaresinin Anayasa’ya aykırı olduğu ve iptal edildiği nazara alınarak fark kamulaştırma bedelinin 19.01.2021 tarihli ek karar ile derhal ödenmesine karar verildiği anlaşıldığından dava tarihinden 4 ay sonrasından başlayarak ek karar tarihine kadar yasal faiz işletilmesi gerektiğinden,
+Gerekçeli kararın hüküm fıkrasının;
+a) 5 nolu bendinin hükümden çıkartılmasına, yerine (İş bu dosyaya depo edilen 30.034,69-TL bedelin üçer aylık vadeli hesapta işlemiş nemaları ile birlikte davalıya derhal ödenmesine, ilgili bankaya müzekkere yazılmasına karar verildiğinden yeniden müzekkere yazılmasına yer olmadığına,) cümlesinin yazılmasına,
+b) 6 nolu bendinde yer alan (kararın kesinleşme) ibaresinin çıkartılmasına, yerine (19.01.2021 ek karar) ibaresinin yazılmasına,
+Hükmün böylece HMK'nın 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi'ne GÖNDERİLMESİNE, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine, temyiz eden davacı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 3.815,00-TL vekalet ücretinin karşı tarafa yükletilmesine, 09/06/2022 gününde oybirliğiyle karar verildi.
