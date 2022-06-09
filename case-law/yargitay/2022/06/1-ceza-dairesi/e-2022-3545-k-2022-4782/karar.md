@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2022/3545 E. , 2022/4782 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ :Kasten yaralama
+HÜKÜM :5237 sayılı TCK'nin 86/1, 86/3-e, 87/3, 53, 58. maddeleri uyarınca 1 yıl 9 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Mahalli mahkemece bozma üzerine verilen kararın yapılan incelenmesinde;
+Gereği düşünüldü:
+7201 sayılı Tebligat Kanunu’nun 10/2. maddesinin “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, Tebligat Kanunu’nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun'un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından, tebligata, Tebligat Kanunu’nun 23/1-8 ve Tebligat Kanunu’nun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, Tebligat Kanunu'nun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği gözetilmeksizin yapılan tebligat işleminin usule aykırı Esas No olduğu anlaşılmakla, sanık müdafiinin öğrenme üzerine sunduğu 07.01.2021 tarihli temyiz isteminin süresinde olduğu belirlenerek yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanık ... hakkında katılan ...'e yönelik kasten yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayini mahkemece kabul ve takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin; sanığın suç kastının olmadığına, TCK'nin 86/3-e ve 87/3. maddelerinin uygulanmaması gerektiğine, haksız tahrike yönelen ve yerinde görülmeyen temyiz istemlerinin reddiyle, hükmün tebliğnamedeki düşünceye aykırı olarak ONANMASINA, 09.06.2022 gününde oybirliğiyle karar verildi.
