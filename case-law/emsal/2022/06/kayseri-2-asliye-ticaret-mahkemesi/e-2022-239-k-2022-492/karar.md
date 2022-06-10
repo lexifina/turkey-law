@@ -1,0 +1,36 @@
+T.C. KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ
+T.C.
+KAYSERİ TÜRK MİLLETİ ADINA
+2. ASLİYE TİCARET MAHKEMESİ GEREKÇELİ KARAR
+
+ESAS NO : ...
+KARAR NO : ...
+
+HAKİM : ...
+KATİP : ...
+
+DAVACI : ...
+VEKİLİ : Av. ...
+DAVALI : HASIMSIZ -
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : ...
+KARAR TARİHİ : ...
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı...vekili dava dilekçesinde özetle; müvekkilinin, ... Bankası A.Ş'ne ait ... seri nolu, 22.000,00-TL bedelli, ... keşide tarihli çekin kaybolduğunu, bu nedenle çekin iptaline karar verilmesini talep ve dava ettiği anlaşılmıştır.
+Dava çek iptali istemlidir. Davanın yasal dayanağı 6102 Sayılı TTK'nun 651 ve devamı maddeleridir. TTK'nun 651. maddesine göre; kıymetli evrak zayî olduğu taktirde mahkeme tarafından iptaline karar verilebilir. TTK'nun 757. maddesine göre de iradesi dışında poliçe elinden çıkan kişi ödeme veya hamilin yerleşim yerindeki Asliye Ticaret Mahkemesinden muhatabın poliçeyi ödemekten men edilmesini isteyebilir. 6102 Sayılı TTK'nun 759. maddesinde ise poliçeyi eline geçiren kimse bilinemiyorsa poliçenin iptaline karar vermesi istenebilir. 6102 Sayılı TTK'nun 818/s maddesindeki yollama nedeniyle poliçeyle ilgili bu hüküm "çek" için de uygulanır.
+Türkiye ... bank A.Ş Genel Müdürlüğü'ne dava konusu çekin ibraz edilip edilmediği hususunda yazılan müzekkereye verilen cevapta; çekin ... tarihinde ... San. Ve Tic. A.Ş tarafından Sirkeci şubesine ibraz edildiği bildirildiğinden mahkememizin ... tarihli müteferrik kararı ile davacı...vekiline, dava konusu çeki elinde bulunduran ... San. Ve Tic. A.Ş'ye karşı TTK'nın 818/1-s bendi yollamasıyla aynı yasanın 763. Maddesi gereğince iade (istirdat) davası açması için 2 haftalık kesin süre verilmiş, tebligat davacı...vekiline ... tarihinde tebliğ edilmiş olup dava açmak üzere verilen iki haftalık kesin sürenin ... tarihinde dolduğu ve kesin süre içerisinde davacı...vekili tarafından dava konusu çek yönünden istirdat davası açıldığına dair mahkememize bildirimde bulunulmadığı anlaşıldığından iş bu sebeple davanın reddine karar verilmiştir.
+
+HÜKÜM: Yukarıda açıklanan nedenler ile;
+1-Davanın REDDİNE,
+2-Alınması gereken 80,70-TL maktu karar ve ilam harcının dava açılırken davacı...tarafından peşin olarak alındığından yeniden harç alınmasına yer olmadığına,
+3-Davacı...tarafça yargılama boyunca yapılan yargılama giderlerinin davacı...taraf üzerinde bırakılmasına,
+4-Davacının yatırdığı gider avansından artan kısmın karar kesinleştiğinde ve talebi halinde davacıya iadesine,
+Dair, dosya üzerinden yapılan inceleme sonucu verilen gerekçeli kararın tebliğ tarihinden itibaren iki haftalık süre içerisinde Kayseri Bölge Adliye Mahkemesi'nde istinaf yasa yolu açık olmak üzere karar verildi. ...
+
+Katip ...
+¸E-imzalıdır
+
+Hakim ...
+¸E-imzalıdır
