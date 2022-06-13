@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16212 E. , 2022/6651 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Amasya 2. Ağır Ceza Mahkemesiyle Boğazlıyan Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Boğazlıyan Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Amasya 2. Ağır Ceza Mahkemesinin 02/04/2021 gün ve 2021/95 E. 2021/68 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/06/2022 tarihinde oy birliğiyle karar verildi.
