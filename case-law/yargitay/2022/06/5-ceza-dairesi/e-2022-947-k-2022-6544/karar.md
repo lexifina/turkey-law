@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/947 E. , 2022/6544 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; ... 11. Asliye Ceza Mahkemesiyle İskenderun 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen ... 11. Asliye Ceza Mahkemesinin 05/05/2021 gün ve 2021/287 E. 2021/271 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/06/2022 tarihinde oy birliğiyle karar verildi.
