@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2021/3421 E. , 2022/4638 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : İstinaf başvurusunun esastan reddi
+
+Davacının tazminat talebinin reddine ilişkin hükme yönelik, İzmir Bölge Adliye Mahkemesi 14. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 23.02.2017 tarihli, 2016/420 Esas, 2017/239 Karar sayılı "istinaf başvurusunun esastan reddine " ilişkin kararı davacı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Burhaniye 1. Ağır Ceza Mahkemesinin 2007/255 Esas – 2008/93 Karar sayılı ceza dosyası kapsamında, davacının silah kaçakçılığı suçundan 16.07.2007-14.02.2008 tarihleri arasında 213 gün gözaltı ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 18.04.2008 tarihinde kesinleştiği, tutuklama tarihi itibariyle davanın yürürlükte bulunan 5271 sayılı Ceza Muhakemeleri Kanununa tabi olduğu anlaşılmakla;
+Davacının 225.000,00 TL manevi tazminatın kesinleşme tarihinden faiz talebine ilişkin söz konusu davada, yerel mahkemece 5271 sayılı Ceza Muhakemeleri Kanununun 142/1. maddesinde öngörülen 1 yıllık hak düşürücü süre geçtikten sonra dava açıldığı gerekçesiyle davanın reddine hükmedilmesi üzerine davacı vekili tarafından yapılan istinaf başvurusu üzerine Bölge Adliye Mahkemesince yapılan istinaf incelemesi sonucunda istinaf başvurusunun esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacının davanın süresinde olduğuna ilişkin temyiz itirazlarının reddiyle, usul ve Kanuna uygun bulunan İzmir Bölge Adliye Mahkemesi 14.Ceza Dairesi'nin 23.02.2017 tarihli, 2016/420 Esas, 2017/239 Karar sayılı istinaf başvurusunun esastan reddine ilişkin karara karşı yapılan temyiz isteminin isteme uygun olarak 5271 sayılı CMK.nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için Burhaniye 2. Ağır Ceza Mahkemesi'ne; kararın bir örneğinin de İzmir Bölge Adliye Mahkemesi 14. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE; 13.06.2022 tarihinde oybirliğiyle karar verildi.
