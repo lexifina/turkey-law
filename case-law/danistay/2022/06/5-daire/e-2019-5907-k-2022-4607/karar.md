@@ -1,0 +1,29 @@
+Danıştay 5. Daire Başkanlığı 2019/5907 E. , 2022/4607 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2019/5907
+Karar No : 2022/4607
+
+Temyiz İsteminde Bulunan (Davacı): …
+Vekili : Av. …
+
+Karşı Taraf (Davalı) : … Bakanlığı / ANKARA
+Vekili : Hukuk Müşaviri …
+
+İstemin Özeti : Davalı idare bünyesinde emniyet amiri olarak görev yapmakta iken, 670 sayılı Kanun Hükmünde Kararname eki listesinde ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin … tarih ve … sayılı işlemin iptali ile anılan işlem nedeniyle yoksun kaldığı parasal haklarının yasal faiziyle birlikte ödenmesine, özlük haklarının iadesine karar verilmesi ve yine bu karar nedeniyle uğradığını iddia ettiği manevi zararlara karşılık olmak üzere 10.000,00 TL manevi tazminata hükmedilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurularının, davacı yönünden açıklamalı ve ek gerekçeli olarak reddine, davalı idare yönünden ise kabulüne, mahkeme kararının vekalet ücreti yönünden kaldırılmasına ve Avukatlık Asgari Ücret Tarifesi uyarınca belirlenen vekalet ücretinin davacıdan alınarak davalı idareye ödenmesine ilişkin … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Disiplin soruşturması yapılmadan, savunması alınmadan, şahsına hiçbir isnatta bulunulmadan, bireysel değerlendirme yapılmadan kamu görevinden çıkarılmasına karar verildiği, bu kararın yetki, şekil, sebep, konu ve amaç unsurları yönünden sakat olduğu, devletin faaliyet izni verdiği ve hatta teşvik ettiği özel eğitim kurumlarında çocuklarının eğitim aldığı, bu eğitim kurumlarının daha sonra örgüte müzahir olduğu gerekçesiyle kapatılmasından sorumlu tutulamayacağı, HTS kayıtlarındaki görüşmelerin görevi kapsamında yaptığı görüşmeler olduğu, faizsiz katılım bankası olması sebebiyle 2012 yılında Bank Asya'da hesap açtığı, 2015 yılında da kapattığı, FETÖ ile hiçbir bağlantısının bulunmadığı, adil yargılanma hakkının, ifade özgürlüğünün, suç ve cezaların kanuniliği ve geriye yürümezliği ilklerinin, adil yargılanma hakkının, hak arama hürriyetinin, maddi ve manevi varlığın koruma hakkının, din ve vicdan hürriyetinin, hukuki güvenlik ilkesinin, etkili başvuru hakkının, eşitlik ilkesinin, masumiyet karinesinin, ölçülülük ilkesinin, ihlal edildiği iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : …
+Düşüncesi : Temyiz isteminin reddi ile usul ve yasaya uygun olan İdare Dava Dairesi kararının aşağıda yer verilen gerekçenin eklenmesi suretiyle onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin varlığı halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirisine uymamaktadır.
+Her ne kadar Bölge İdare Mahkemesi tarafından, davacının (FETÖ/PDY) silahlı terör örgütüne üye olmak suçundan mahkumiyetine karar verildiği ve kararın kesinleştiği, böylece davacının kesinleşmiş mahkeme kararı ile anılan terör örgütüyle üyelik düzeyindeki ilişkisinin varlığı tespit edildiğinden, kesin hüküm nedeniyle kamu görevinden çıkarılmayı gerektiren diğer delillerin incelenmesine gerek kalmaksızın dava konusu işlemde hukuka aykırılık görülmediği gerekçesiyle istinaf isteminin reddine karar verilmiş ise de, davalı idarece 670 sayılı Kanun Hükmünde Kararname'nin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacının göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin işlemin gerekçesi olarak, davacının terör örgütlerine veya Milli Güvenlik Kurulunca Devletin milli güvenliğine karşı faaliyette bulunduğuna karar verilen yapı, oluşum veya gruplara iltisakı yahut bunlarla irtibatı olduğu yönündeki değerlendirme gösterilmiştir. Anılan komisyon tarafından yapılan bu değerlendirmenin, davalı idare tarafından dosyaya sunulan tespitlerle birlikte ceza yargılamasında terör örgütüne üyelikten mahkumiyete esas alınan davacı hakkındaki maddi tespitler de birlikte dikkate alınarak idari yargı yerlerince incelenmesi gerektiği açıktır.
+Bu bağlamda Dairemiz tarafından yapılan temyiz incelemesi neticesinde, komisyon kararı ve idare mahkemesi kararında davacı hakkında yer verilen tespitler ile ceza mahkemesi kararındaki maddi tespitler birlikte değerlendirildiğinde davacının FETÖ/PDY ile iltisak ve irtibatının bulunduğu sonucuna varıldığından, Bölge İdare Mahkemesi tarafından davacının kesinleşmiş mahkeme kararı ile anılan terör örgütü ile üyelik düzeyindeki ilişkisinin varlığı tespit edildiğinden, kamu görevinden çıkarılmayı gerektiren diğer delillerin incelenmesine gerek kalmaksızın dava konusu işlemde hukuka aykırılık görülmediği gerekçesiyle istinaf isteminin reddine karar verilmesinde sonucu itibariyle hukuka aykırılık görülmemiştir.
+Açıklanan nedenlerle, temyiz isteminin reddine, … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda belirtilen gerekçeyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 13/06/2022 tarihinde oybirliğiyle kesin olarak karar verildi.
