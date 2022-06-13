@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2020/12347 E. , 2022/4619 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 7.500 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan İstanbul Anadolu 5. Ağır Ceza Mahkemesinin 2014/155 Esas – 2015/359 Karar sayılı ceza dosyası kapsamında, davacı hakkında silahlı terör örgütüne üye olma suçundan 09.11.2009 tarihinde 6352 sayılı yasa ile yürürlükten kaldırılan 5271 sayılı CMK’nın 251/6. maddesi gereğince Merkez Komutanlığınca hazır edilerek Cumhuriyet Başsavcılığında ifade verdiği, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 19.11.2015 tarihinde kesinleştiği, işlem tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı anlaşılmakla;
+Davacının hukuk aykırı deliller ile ifade vermek zorunda bırakıldığı ve yargılandığı gerekçeleri ile 121.000 TL manevi tazminatın 09.11.2009 tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 7.500 TL manevi tazminatın 09.11.2009 tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin tüm ve davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Davacı tarafın 16.03.2016 tarihli dava dilekçesinde ileri sürdüğü iddialar 5271 sayılı CMK’nın 141/3. maddesinde düzenlenen hakimler ve Cumhuriyet savcılarının eylemlerinden ötürü tazminat istemine ilişkin olup, tazminata konu edilen eylemlerle ilgili olarak hakimler ve Cumhuriyet savcıları hakkında adli veya idari soruşturma yapılıp yapılmadığı, yapılmış ise akıbetinin ne olduğu Hakimler ve Savcılar Kurulundan sorulup, açıklığa kavuşturularak, sonucuna göre karar verilmesi gerektiği gözetilmeden, eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi,
+
+Kabul ve uygulamaya göre de;
+Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun, makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda fazla manevi tazminata hükmolunması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 13.06.2022 tarihinde oybirliğiyle karar verildi.
