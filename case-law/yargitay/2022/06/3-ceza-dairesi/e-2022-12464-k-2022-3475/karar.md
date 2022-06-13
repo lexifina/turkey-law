@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2022/12464 E. , 2022/3475 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : İstanbul 5. Ağır Ceza Mahkemesinin 22.05.2017 tarih ve 2014/159 - 2017/180 sayılı kararı
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, görevi yaptırmamak için direnme
+Hüküm : 1-5237 sayılı TCK'nın 220/6 ve 314/3 maddeleri delaletiyle 314/2, 3713 sayılı Kanun'un 5/1, TCK 'nın 220/6, 63 maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi 2-5237 sayılı TCK'nın 265/1-3, 3713 sayılı Kanu 5/1, TCK'nın 63 maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+
+Bölge adliye mahkemesince kesin olarak verilen silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçuna ilişkin kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK'nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan kanuna eklenen geçici 5. maddenin 1/f bendinde belirtilen süre içinde temyiz edilmekle;
+Görevi yaptırmamak için direnme suçuna ilişkin kesin olarak verilen hükmün 7188 sayılı Kanun yürürlüğe girmeden önce de temyiz edilmesine ve özellikle ifade özgürlüğünün kolektif kullanımı bağlamında ifadenin açıklama yöntemlerinden biri olarak değerlendirilen toplantı ve gösteri yürüyüşü esnasında işlenen görevi yaptırmamak için direnme suçunun 7188 sayılı Kanunun 29. maddesi kapsamında temyizi kabil suçlar arasında yer aldığı kabul edilerek yapılan incelemede;
+Sanık ... hakkında silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme ve görevi yaptırmamak için direnme suçlarından hüküm verilmiş ve sanık müdafii tarafından söz konusu hükümler temyiz edilmiş olduğunun anlaşılmış olması karşısında, sanık hakkında görevi yaptırmamak için direnme suçundan kurulan hükme yönelik tebliğnamede görüş belirtilmediği anlaşıldığından, bu hususta ek tebliğname düzenlenmesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.06.2022 tarihinde oy birliğiyle karar verildi.
