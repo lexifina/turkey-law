@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2022/3857 E. , 2022/5653 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Mükerrer Kadastro
+
+K A R A R
+
+Dairemizin önceki tarihli geri çevirme kararı ile; aşağıda belirtilen belgelerin getirtilmesi istenmiş; ancak bu belgeler getirtilmeksizin taşınmazlara ilişkin teknik evraklar getirtilerek dosyanın iade edildiği anlaşılmıştır.
+Bu nedenle;
+1)Davacıya (Kadastro Müdürlüğü tarafından mükerrer kadastro olduğunun tespiti ve yapılacak düzeltme işlemi için verilen süre), kendisine ait ... Köyü 242 ada 16 parsel (eski 127 ada 1 parsel) sayılı taşınmazın, ... Köyü 146 ada 1 parsel (eski 4978) sayılı taşınmaz ile mükerrer olduğunun bildirildiğinin belirtildiği ancak bu bildirime ilişkin belgelerin dosya içerisinde bulunmadığı anlaşılmakla, belirtilen mükerrer kadastro nedeniyle iptal işlemine ilişkin tüm bilgi ve belgenin (teknik rapor, raporun eki olan krokiler vs.) onaylı örnekleri ile bu işlemin taraflara tebliğine ilişkin tebliğ-tebellüğ belgelerinin getirtilerek dosya arasına konulması,
+2)Dosya kapsamından dava konusu taşınmazların bulunduğu bölgede yapılan uygulama kadastrosu sırasında çekişmeli taşınmazların da uygulama kadastrosuna konu edildiği anlaşıldığından, ... Köyü 242 ada 16 parsel (eski 127 ada 1 parsel) sayılı taşınmazın, ... Köyü 146 ada 1 parsel (eski 4978) sayılı taşınmazlara ait uygulama kadastro tutanaklarının onaylı örnekleri ile taşınmazlara ait uygulama kadastro paftasının, ölçü krokilerinin, ölçü cetvelinin ve diğer tüm eklerinin getirtilerek dosya içerisine konulması,
+3)Çekişmeli taşınmazların kadastro tespit tutanaklarının onaylı örnekleri (eksiksiz olarak) ile taşınmazların kadastro sonucu oluşan tapu kayıtlarının tesislerinden itibaren tüm tedavüllerinin (tüm tedavülleri takip edilebilecek şekilde tapu kütük sayfalarının) onaylı örneklerinin, hükmen kesinleşmeler varsa Mahkeme ilamları ile Yargıtay ilamlarının onaylı örneklerinin ilgili yerlerden getirtilerek dosyasına konulması
+4)Çekişmeli taşınmazlara ait tesis kadastrosu paftalarının (ayrı ayrı), bu taşınmazların tesis kadastrosu sırasında tanzim edilen orijinal ölçü krokilerinin okunaklı ve büyütülmüş örneği ile ölçü çizelgesi örneğinin getirtilerek dosyasına konulması, geri çevirme kararında sözü edilen eksikliklerin titizlikle takip edilmesi, yeni bir iade kararına mahal verilmeden bizzat hakim denetiminde gerekli dikkat ve özenin gösterilmesi, geri çevirme kararının yerine getirilmemesinin ilgililer hakkında yasal sorumluluk doğuracağı hususunun bilinmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahal Mahkemesine GERİ ÇEVRİLMESİNE, 13.06.2022 tarihinde oy birliğiyle karar verildi.
