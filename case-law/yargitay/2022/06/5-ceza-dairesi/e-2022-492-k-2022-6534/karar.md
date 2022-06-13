@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/492 E. , 2022/6534 K.
+
+"İçtihat Metni"7258 sayılı Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 56. Asliye Ceza Mahkemesiyle Konya 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 56. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 5. Asliye Ceza Mahkemesinin 17/11/2021 gün ve 2021/731 E. 2021/748 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/06/2022 tarihinde oy birliğiyle karar verildi.
