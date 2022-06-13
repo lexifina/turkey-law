@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/494 E. , 2022/6536 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 3. Ağır Ceza Mahkemesiyle ... 7. Ağır Ceza Mahkemesi ve Karabük Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nin 12/6. maddesi hükmüne göre, yerinde görülmeyen Karabük Ağır Ceza Mahkemesinin 01/12/2021 gün ve 2021/511 E. 2021/450 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/06/2022 tarihinde oy birliğiyle karar verildi.
