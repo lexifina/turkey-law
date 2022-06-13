@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/959 E. , 2022/6556 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve ... hakkında yapılan yargılama sırasında; ... 8. Ağır Ceza Mahkemesiyle Çarşamba Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çarşamba Ağır Ceza Mahkemesinin 23/12/2021 gün ve 2021/422 E. 2021/415 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/06/2022 tarihinde oy birliğiyle karar verildi.
