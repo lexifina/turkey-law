@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2021/3949 E. , 2022/4732 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Konya 1. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 10.03.2021 tarih ve 2021/51 E. - 2021/165 K. sayılı kararın duruşmalı olarak Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, duruşma için belirlenen 13.06.2022 günü başkaca gelen olmadığı yoklama ile anlaşılıp hazır bulunan davacı vekili Av. ... ile davalı ...Ş. vekili Av. ... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı şirketin yurt dışında birçok ülkede yatırılan paraların istenildiği her an geri çekilebileceği ve karşılığında yüksek oranda faiz verileceği vaadi ile para topladığını, müvekkilinin de davalı şirkete para verdiğini ancak verilen paranın bir türlü geri alınamadığını ileri sürerek müvekkilinin davalı şirkete ortak olmadığının tespiti ve alacak talep etmiştir.
+Davalılar davanın reddine karar verilmesini istemiştir.
+İlk derece mahkemesince uyulan bozma ilamı sonrasında yapılan yargılamada iddia, savunma ve tüm dosya kapsamı uyarınca davanın 05.12.2019 tarihinde 7194 sayılı Yasa’nın 41. maddesiyle 3332 sayılı Yasa’ya eklenen geçici 4. maddesi kapsamında olduğu gerekçesiyle açılan dava ile ilgili karar verilmesine yer olmadığına karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, takdir olunan 3.815,00 TL duruşma vekalet ücretinin davacıdan alınarak davalı ...Ş'ye verilmesine, aşağıda yazılı bakiye 21,40 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 13/06/2022 tarihinde oybirliğiyle karar verildi.
