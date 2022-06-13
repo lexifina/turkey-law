@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2022/3882 E. , 2022/10651 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtay’ca incelenmesi davacı idare ve davalı ... vd. vekillerince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı taraf vekilleri tarafından yapılan istinaf başvurusunun davalılar ... vd. yönünden esastan reddine, davacı idare yönünden kabulü ile dava konusu taşınmaz üzerindeki ağaç bedellerinin düzeltilerek yeniden esas hakkında karar verilmesine ilişkin olarak Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nce verilen hüküm, davacı idare ve davalı ... vd. vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... parsel sayılı taşınmazların zeminine 2942 sayılı Kamulaştırma Kanunu'nun 11/1-g maddesi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak; üzerindeki ağaçlara ise yaş, cins ve verim durumu dikkate alınmak suretiyle değer biçilmesine ve tespit edilen bedelin bloke ettirilerek davalı tarafa ödenmesine ilişkin ilk derece mahkemesince verilen karara karşı yapılan istinaf başvurusunun davalılar ... vd. yönünden esastan reddine, davacı idare yönünden kabulü ile hükmün dava konusu taşınmaz üzerindeki ağaç bedelleri yönünden düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı idare ve davalı ... vd. vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmasına yer olmadığına, davalı ... vd.'den peşin alınan temyiz harcının Hazineye irad kaydedilmesine, 13/06/2022 gününde oybirliğiyle karar verildi.
