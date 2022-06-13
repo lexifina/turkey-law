@@ -1,0 +1,15 @@
+6. Ceza Dairesi 2021/16204 E. , 2022/8960 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Suç eşyasının satın alınması veya kabul edilmesi, hizmet nedeniyle güveni kötüye kullanma ve nitelikli hırsızlık
+HÜKÜMLER : Beraat ve Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanıklar ... ve ... hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan verilen beraat hükümlerine yönelik olarak temyiz incelemesinde:
+Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye ve takdire göre, katılan vekilinin temyiz istemleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun ve takdire dayalı bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+II- Sanıklar ... ve ... hakkında nitelikli hırsızlık suçundan kurulan mahkumiyet hükümlerinin temyiz incelemesinde:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanıklar ... ve ... müdafiinin temyiz istemleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+III-Sanıklar ..., ... hakkında hizmet nedeniyle güveni kötüye kullanma; sanık ... hakkında suç eşyasının satın alınması veya kabul edilmesi suçlarından kurulan hükümlere yönelik temyiz istemlerinin incelenmesine gelince;
+1- Hükümden sonra 24/10/2019 tarihinde 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 165. maddesinde tanımı yapılan suç eşyasının satın alınması veya kabul edilmesi ve hizmet nedeniyle güveni kötüye kullanma suçlarının uzlaşma kapsamına alındıklarının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 7188 sayılı Kanunun 26. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanıklar ... ve ...’in hukuki durumlarının yeniden değerlendirilmesinde zorunluluk bulunması,
+2- Sanık ...’ın UYAP'tan alınan nüfus kayıt örneğine göre, hüküm tarihinden sonra 27.01.2020 tarihinde öldüğünün belirtilmiş olması karşısında, 5271 sayılı CMK'nın 223/8 ve TCK'nın 64/1. maddeleri uyarınca adı geçen sanığın öldüğünün anlaşılması hâlinde kamu davasının düşürülmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekili ile sanıklar ..., ... ve ... müdafiilerinin temyiz istemleri yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin açıklanan nedenlerle 1412 sayılı CMUK’nun 321. maddesi uyarınca, tebliğnameye uygun olarak BOZULMASINA, 13.06.2022 tarihinde oy birliğiyle karar verildi.
