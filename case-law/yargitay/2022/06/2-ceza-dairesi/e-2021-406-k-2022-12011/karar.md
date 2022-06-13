@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2021/406 E. , 2022/12011 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret, kasten yaralama, kamu malına zarar verme
+HÜKÜM : Mahkûmiyet, erteli cezanın aynen infazı
+
+Dosya incelenerek gereği düşünüldü:
+1- Sanık hakkında kasten yaralama suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+21.10.2015 tarihinde yüzüne karşı verilen hükmü, 27.10.2015 tarihli temyiz dilekçesinde kasten yaralama suçu bakımından temyiz etmediğini belirtmesine karşın, 1412 sayılı CMUK'nın 310/1. maddesinde öngörülen 1 haftalık temyiz süresi geçtikten sonra, 31.05.2016 tarihli dilekçesiyle temyiz eden sanık müdafiinin, süresinde yapılmayan temyiz isteğinin, aynı Kanun'un 317. maddesi gereğince istem gibi REDDİNE,
+2- Sanık hakkında kamu malına zarar verme suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Hükümlü hakkındaki erteli hapis cezasının aynen infazına ilişkin kararın, infaza ilişkin olması nedeniyle temyiz kabiliyeti bulunmayıp, 5275 sayılı Kanun'un 98. ve 101/3. maddeleri gereğince itiraza tabi olduğundan, hükümlünün kamu malına zarar verme suçu bakımından verilen 21.10.2015 tarihli karara yönelik temyiz dilekçesinin itiraz niteliğinde kabul edilerek merciince incelenerek karar verilmek üzere dosyanın incelenmeksizin mahalline İADESİNE,
+3- Sanık hakkında hakaret suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+5271 sayılı CMK’nın 231. maddesinin 8. fıkrasında, hükmün açıklanmasının geri bırakılması halinde, denetim süresi içinde dava zamanaşımının duracağı ve maddenin 11. fıkrasında, denetim süresi içinde kasten yeni bir suç işlenmesi halinde mahkemece hükmün açıklanacağı düzenlenmiş olup, duran zamanaşımının, denetim süresi içinde işlenen suçtan dolayı verilen hükümlülük kararının kesinleşmesi koşuluyla suçun işlendiği tarihte yeniden işlemeye başlayacağı, dosya kapsamına göre hükmün açıklanmasının geri bırakılması kararının kesinleştiği 18.08.2009 tarihi itibarıyla duran zamanaşımının kesinleşen sonraki mahkûmiyete konu suçun işlendiği 26.02.2013 günü yeniden işlemeye başladığı belirlenerek yapılan incelemede;
+Sanığın, katılan ve müşteki polis memurlarına küfür etmesi şeklinde gerçekleşen olayda, sanığın eyleminin TCK’nın 125/3-a, 43. maddelerinde düzenlenen hakaret suçunu oluşturduğu, bu suç için öngörülen cezanın üst sınırına göre aynı Kanun'un 66/1-e ve 67/4. maddeleri uyarınca hesaplanan 12 yıllık zamanaşımının, 02.02.2006 olan suç tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin ve o yer Cumhuriyet savcısının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının, 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 13.06.2022 gününde oy birliğiyle karar verildi.
