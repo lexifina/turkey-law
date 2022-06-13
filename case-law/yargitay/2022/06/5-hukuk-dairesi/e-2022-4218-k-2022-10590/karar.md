@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2022/4218 E. , 2022/10590 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 36. Hukuk Dairesi
+
+Taraflar arasında görülen davasının yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtay’ca incelenmesi davacı vekilince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+1-Dava konusu sitenin birden fazla parsel üzerinde kurulu olup olmadığı, kurulu ise diğer parsellerin ada ve parsel numarası tarafların açıklamalarına başvurulmak suretiyle düzenlenecek tutanakla tespit edilip sözü edilen sitenin üzerinde kurulduğu parsel ya da parsellerde kat mülkiyeti veya kat irtifakı kurulup kurulmadığı, birden fazla parselde kurulu ise 5711 sayılı Kanun ile değişik 634 sayılı Kat Mülkiyeti Kanunu hükümlerine göre toplu yapı yönetimine geçilip geçilmediği, geçilmiş ise tarihi, 5711 sayılı Kanun ile değişik Kat Mülkiyeti Kanunu'nun 66 ve 67. maddeleri gereğince toplu yapıyı oluşturan imar parselleri ve ortak yerlerin tapuda birbirleriyle bağlantıları sağlanmak suretiyle irtibatlandırılıp irtibatlandırılmadığı sorularak buna ilişkin tapu kayıtlarının ve toplu yapı yönetim planı örneğinin, toplu yapı kurulmamış ise ilgili ada ve parsellere ait tapu kayıtları ile yönetim planlarının örneklerinin ilgili tapu müdürlüğünden,
+2- Davacı site yönetimine ait yönetici seçimine ve davaya ilişkin yetki kararı verildiğine ilişkin kararların bulunduğu toplantı karar defterinin ilgili site yönetiminden,
+Getirtilerek dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın ilgili bölge adliyesine mahkemesine GERİ ÇEVRİLMESİNE, 13/06/2022 gününde oybirliğiyle karar verildi.
