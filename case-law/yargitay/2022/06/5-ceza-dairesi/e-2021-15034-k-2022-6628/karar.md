@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15034 E. , 2022/6628 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 2. Asliye Ceza Mahkemesiyle Şanlıurfa 7. Asliye Ceza Mahkemesi ve Midyat 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 7. Asliye Ceza Mahkemesinin 23/06/2021 gün ve 2021/150 E. 2021/402 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/06/2022 tarihinde oy birliğiyle karar verildi.
