@@ -1,0 +1,18 @@
+11. Ceza Dairesi 2018/7179 E. , 2022/12322 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Sahte fatura düzenleme
+HÜKÜMLER : Beraat, mahkumiyet
+TEMYİZ EDENLER : Sanık ... müdafisi, katılan vekili
+
+Sanıklar hakkında 2011-2012 takvim yıllarında sahte fatura düzenleme suçundan açılan kamu davasında sanık ...’nın aşamalardaki beyanlarında kendisinin ailevi nedenlerle işlerle ilgilenemediğini bu süre içinde sanık ...’nin bu suçu işlemiş olabileceğini bildirmesi nedeniyle sanıkların iştirak iradesi içinde eylemi gercekleştirmiş olabileceği değerlendirilerek, sanık ... hakkında mahkumiyet kararı verildiğinden zamanaşımı hükümleri uygulanmadığı belirlenerek yapılan incelemede;
+Sanıklar hakkında “2011-2012 takvim yıllarında sahte fatura düzenleme“ suçundan açılan kamu davasında; sanık ...’nın savunmasında suça konu faturaları düzenleyen şirketin ortağı ve müdürü olduğunu, sahte fatura düzenlemediğini, sanık ...’nin suçu işlemiş olabileceğini , sanık ...’nin kendisinin söz konusu şirkette ortaklığı olmadığı ve çalışmadığını isminin bu dosyaya nasıl karıştığını bilmediğini beyan etmeleri karşısında, maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+1)Dosyada bulunan faturaların sanıklara gösterilerek yazı ve imzaların kendilerine ait olup olmadığının sorulması, kendilerine ait olmadığını söylemeleri halinde; her iki sanığın temin edilecek yazı ve imza örnekleri ile faturalardaki yazı ve imzaların kime ait olduğu hususunda bilirkişi incelemesi yaptırılması,
+2)Faturalardaki yazı ve imzaların sanıklara ait olmadığının anlaşılması halinde ise;
+a)Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorulması, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+b)Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması, dava açılmış ise dosyalarının getirtilip incelenerek ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+c)Faturaları kullanan şirket yetkilileri veya kişilerin tanık sıfatıyla duruşmaya çağrılarak CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatıldıktan sonra sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıkları, sanığı tanıyıp tanımadıkları ve faturaların düzenlenmesi konusunda sanığın bir iştiraki bulunup bulunmadığının sorulması,
+3)Şirketin muhasebecisinin kim olduğu tespit edilerek tanık olarak duruşmaya çağrılması, CMK’nin 46/1-c. maddesi uyarınca çekinme hakkı hatırlatıldıktan sonra kendisinden sanıkları tanıyıp tanımadığının ve beyannamelere konu faturaların sanıklar tarafından kendisine getirilip getirilmediğinin sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanıkların hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile hükümler kurulması,
+4)Hükümlerden sonra 15.04.2022 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren, 7394 sayılı Kanun’un 4 ve 5. maddeleriyle değişik 213 sayılı Kanun’un 359. maddesinin 3, 4, 5 ve 6. fıkra hükümleri uyarınca 5237 sayılı TCK'nin 7/2. maddesi de gözetilerek öncelikle lehe Kanun’un tespit edilip uygulama yapılması ve her iki Kanunla ilgili uygulamanın gerekçeleriyle birlikte denetime olanak verecek şekilde ayrıntılı olarak kararda gösterilmesi suretiyle sanıkların hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafisinin ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükümlerin bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi gereğince BOZULMASINA, 13.06.2022 tarihinde oy birliğiyle karar verildi.
