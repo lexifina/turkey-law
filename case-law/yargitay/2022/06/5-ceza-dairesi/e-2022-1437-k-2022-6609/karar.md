@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1437 E. , 2022/6609 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Giresun 1. Ağır Ceza Mahkemesiyle Mersin 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nin 12/6. maddesi hükmüne ve Giresun 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 9. Ağır Ceza Mahkemesinin 18/01/2022 gün ve 2022/6 E. 2022/22 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/06/2022 tarihinde oy birliğiyle karar verildi.
