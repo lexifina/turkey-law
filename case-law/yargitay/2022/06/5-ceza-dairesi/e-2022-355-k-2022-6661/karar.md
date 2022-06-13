@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/355 E. , 2022/6661 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapmak suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 22. Ağır Ceza Mahkemesiyle Antalya 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 22. Ağır Ceza Mahkemesinin 29/09/2021 gün ve 2021/268 E. 2021/281 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/06/2022 tarihinde oy birliğiyle karar verildi.
