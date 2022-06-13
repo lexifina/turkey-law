@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2021/8917 E. , 2022/9201 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+...
+
+Gereği görüşülüp düşünüldü:
+Sanıktan ele geçen tabanca ile ilgili olarak Ankara Kriminal Polis Laboratuvarı Müdürlüğünce düzenlenen 04.02.2009 tarihli raporda, suça konu tabancanın, ses ve gaz fişeklerini istimal etmek üzere imal edilmiş olduğu, ancak namlusu içerisinde bulunan gaz ayırıcı parçasının daire şeklinde delikli bir yapıda olduğu, bu haliyle de özel şekil ve nitelikteki fişeklerin ucunda bulunan kurşun küre veya saçma tanelerinin geçebileceği kadar boşluk sağladığı, mermi çekirdeği niteliğini taşıyan ve ucunda kurşun küre bulunan ateşli bir silah fişeği niteliği kazanmış çapına uygun özel şekil ve nitelikteki fişekleri istimale elverişli olduğunun belirtilmesi, buna karşın sanıktan özel nitelikte mermi ele geçirilememiş olması ve sanığın suça konu silahın kuru sıkı olduğunu bildiğini savunması karşısında, ele geçen tabancanın vasıflarını bilerek bulundurduğuna dair her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı halde, sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 13.06.2022 gününde oybirliğiyle karar verildi.
