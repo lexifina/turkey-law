@@ -1,0 +1,20 @@
+5. Hukuk Dairesi 2022/862 E. , 2022/10666 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda: Davanın kısmen kabulüne, kısmen reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı ... ve davalı ... vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, müdahalenin meni ve eski hale getirilmesi istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davacı ... ve davalı ... vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; yapılan inceleme hüküm kurmaya elverişli değildir. Şöyle ki;
+Bir taşınmaza kamulaştırma yapılmadan el atılması halinde, müdahalenin önlenmesi talebi yanında eski hale getirme istemi de varsa, öncelikle taşınmazın müdahaleye konu kısmının bedelinin belirlenmesi, sonrasında taşınmazın eski hale getirme bedelinin tespit edilmesi; el konulan bölüm bedeli, eski hale getirme bedelinden az ise el konulan zemin bedelinin davalı idareden tahsili ve el konulan bölümün davacı üzerindeki tapusunun iptali ile yol olarak terkinine, eski hale getirme masrafları zemin bedelinden az ise bu durumda taşınmazın eski hale getirilmesi ile birlikte müdahalenin men'ine karar verilmesi gerekir.
+Bu itibarla; öncelikle dava konusu taşınmazın arsa mı, arazi mi olduğunun belirlenmesi gerektiğinden taşınmazın değerlendirme tarihi olan 21/05/2015 gününde 1/1000 ölçekli uygulama imar planı içinde olup olmadığı, değilse belediye veya mücavir alan sınırları dahilinde bulunup bulunmadığı, belediye hizmetlerinden yararlanıp yararlanmadığı ve etrafının meskun mahal olup olmadığı, en yakın yerleşim birimlerine, kamu kurum ve kuruluşlarına olan uzaklığının ne olduğu hususları Belediye Başkanlığından sorulup, alınacak yazı cevabına göre, taşınmazın vasfı belirlendikten sonra taşınmazın niteliğine göre oluşturulacak bilirkişi eşliğinde keşif yapılarak;
+a-Taşınmazın arsa olduğunun belirlenmesi durumunda;
+Kamulaştırma Kanunu'nun kıymet takdir esaslarını belirten 11.maddesinin 1.fıkrasının arsalara ilişkin (g) bendi uyarınca, arsaların bedelinin değerlendirme gününden önceki özel amacı olmayan emsal satışlara göre hesaplanması zorunludur.
+Bu itibarla, emsal satışların değerlendirme tarihindeki karşılıklarının fiyat artış endekslerinin uygulanması suretiyle tespiti, bundan sonra emsal ile dava konusu taşınmazın eksik ve üstün yönlerinin neler olduğu ve oranları açıklanmak suretiyle değer biçilmesi gerekir.
+Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, taşınmazın, değerlendirme tarihi itibarıyla, emsal alınacak taşınmazın ise satış tarihi itibarıyla imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğü'nden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değer belirlenmesi suretiyle oluşacak sonuca göre,
+b-Arazi niteliğinde olduğunun tespiti durumunda ise; bilirkişi kurulu eşliğinde yapılacak keşif sonucu gelir metodu esas alınarak belirlenmesi suretiyle oluşacak sonuca göre,
+Hüküm kurulması gerekirken, bu yönteme uyulmadan, eksik inceleme ile yazılı şekilde karar verilmesi,
+Doğru görülmemiştir.
+Davacı ve davalı ... vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenle HMK'nın 371. maddesi uyarınca BOZULMASINA, davacıdan ve davalı ...'ndan peşin alınan temyiz harcının istenildiğinde iadesine, 13/06/2022 gününde oybirliğiyle karar verildi.
