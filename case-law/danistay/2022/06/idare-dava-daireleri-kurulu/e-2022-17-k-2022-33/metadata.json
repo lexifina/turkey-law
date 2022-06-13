@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "İdare Dava Daireleri Kurulu",
+  "chamber_as_listed": "İdare Dava Daireleri Kurulu",
+  "esas_no": "2022/17",
+  "karar_no": "2022/33",
+  "decision_date": "2022-06-13",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=1098172700",
+  "source_id": "1098172700",
+  "source_sha256": "3daffed4948aba8c7bd51d7fdb8fe5054096d63ea367b29a7a6cf62c3890e358",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:1098172700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
