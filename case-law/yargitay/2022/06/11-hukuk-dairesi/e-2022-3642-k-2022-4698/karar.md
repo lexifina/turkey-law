@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2022/3642 E. , 2022/4698 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 6. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Konya Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nce verilen 25.06.2021 gün ve 2021/945 - 2021/1506 sayılı kararı onayan Daire'nin 27.12.2021 gün ve 2021/9148 - 2021/7375 sayılı kararı aleyhinde davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+
+6100 sayılı Hukuk Muhakemeleri Kanunu'nda, 1086 sayılı HUMK'dan farklı olarak kanun yolları arasında karar düzeltme müessesesine yer verilmemiş olup somut dava bakımından 6100 sayılı HMK'nın Geçici 3/2. maddesi uyarınca 1086 sayılı Kanun'un 5236 sayılı Kanun ile değiştirilen 440. maddesinin değişiklikten önceki hükmünün uygulanmasını gerektirir bir hal de söz konusu değildir. Bu itibarla, davalı ...vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Açıklanan nedenlerle, davalı ...vekilinin karar düzeltme dilekçesinin REDDİNE, Bölge Adliye Mahkemesi kararlarının temyizi üzerine Yargıtayca verilen kararlara karşı karar düzeltme yoluna gidilmesi mümkün olmayıp karar düzeltme talebinin kötüniyetle yapıldığı anlaşıldığından, HMK'nun 368. maddesi yollamasıyla aynı Kanunun 329/2. maddesi uyarınca karar düzeltme talep eden davalı ...’in takdiren 1.000,00 TL disiplin para cezası ile cezalandırılmasına, para cezasının mahal mahkemesince yerine getirilmesine, HMK 372 maddesi uyarınca işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 13/06/2022 tarihinde oybirliğiyle karar verildi.
