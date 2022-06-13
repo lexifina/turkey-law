@@ -1,0 +1,15 @@
+10. Ceza Dairesi 2021/11403 E. , 2022/7688 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1- 21/08/2014 tarihli olay tutanağında, sanığın üzerinde yapılan aramaya esas alındığı belirtilen Bursa 1. Sulh Ceza Hakimliğinin 2014/606 D.İş sayılı kararının aslı ya da onaylı örneği dosyaya konulduktan sonra sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden eksik araştırma ile hüküm kurulması,
+2- 7201 sayılı Tebligat Kanunu'nun 10/2. madde ve fıkrasının, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmüne aykırı olarak sanığın 21/08/2014 tarihli eylem nedeniyle verilen kamu davasının açılmasının ertelenmesi kararının bilinen son adresi ile aynı olan MERNİS adresine doğrudan Tebligat Kanununun 21/2. maddesi gereği yapılan tebligat usulsüzdür. Bu durumda karar sanık tarafından öğrenilmiş olsa bile kesinleştiğinden söz edilemez. Dolayısıyla bu usulsüzlüğü ortadan kaldırmak için, sanığa kamu davasının açılmasının ertelenmesi kararına karşı 15 gün içinde Sulh Ceza Hakimliğine itiraz hakkı bulunduğu ihtarı ile birlikte kararın yeniden tebliğ edilmesi gerektiğinden, bu kapsamda inceleme konusu olayda sanığın, 11.12.2014 tarihli eylemini, 24.10.2014 tarihli kamu davasının açılmasının ertelenmesi kararı kesinleşmeden gerçekleştirmesi nedeniyle kovuşturma şartlarının oluşmadığı anlaşıldığından,
+5271 sayılı CMK'nın 223/8. maddesi gereğince kovuşturma şartının gerçekleşmesini beklemek üzere, kamu davasının durmasına ve gerekli tebligat işlemlerinin tamamlanarak, kararın infazına devam edilmesi için dosyanın Cumhuriyet Başsavcılığına gönderilmesine karar verilmesi yerine, yargılamaya devam edilerek sanığın mahkûmiyetine karar verilmesi,
+Kabule göre;
+3- 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararına yanlış anlam verilerek 5237 sayılı TCK'nın 53/1-b maddesinin uygulanmaması ve hükümden sonra 7242 sayılı Kanun’un 10. maddesinde yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+4- Üretimi, bulundurulması, kullanılması, taşınması, alım ve satımı suç oluşturan, emanetin 2014/7177 sırasında kayıtlı suça konu uyuşturucu maddenin 5237 sayılı TCK'nın 54/4. maddesi yerine, TCK'nın 54/1. maddesi uyarınca müsaderesine karar verilmesi, emanetin 2015/20 sırasında kayıtlı suça konu uyuşturucu maddenin ve Bursa ve Diyarbakır Kriminal Polis Laboratuvarlarınca suç konusu uyuşturucu maddelerden alınan şahit numunelerin de müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, 13.06.2022 tarihinde oy birliği ile karar verildi.
