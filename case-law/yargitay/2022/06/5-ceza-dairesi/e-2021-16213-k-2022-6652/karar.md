@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16213 E. , 2022/6652 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve başkalarına ait kimlik veya kimlik bilgilerini kullanma suçlarından sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 1. Ağır Ceza Mahkemesiyle Nevşehir 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nevşehir 2. Ağır Ceza Mahkemesinin 13/10/2021 gün ve 2021/221 E. 2021/210 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/06/2022 tarihinde oy birliğiyle karar verildi.
