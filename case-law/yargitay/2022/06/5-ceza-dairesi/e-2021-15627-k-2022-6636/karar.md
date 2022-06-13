@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15627 E. , 2022/6636 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve kişisel verileri hukuka aykırı ele geçirme suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Seydişehir Ağır Ceza Mahkemesiyle Denizli 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Seydişehir Ağır Ceza Mahkemesinin 08/07/2021 gün ve 2021/133 E. 2021/190 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/06/2022 tarihinde oy birliğiyle karar verildi.
