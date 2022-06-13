@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1036 E. , 2022/6576 K.
+
+"İçtihat Metni"Türk milletini, Türkiye Cumhuriyeti Devletini, devletin kurum ve organlarını aşağılama suçundan sanık ... hakkında yapılan yargılama sırasında; Uşak 5. Asliye Ceza Mahkemesiyle İstanbul 26. Asliye Ceza Mahkemesi ve Edirne 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Uşak 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 26. Asliye Ceza Mahkemesinin 11/05/2021 gün ve 2021/92 E. 2021/306 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/06/2022 tarihinde oy birliğiyle karar verildi.
