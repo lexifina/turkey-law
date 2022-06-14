@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/25539 E. , 2022/8693 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki haksız şikayet ve haksız eylem nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonucunda; davanın reddine dair verilen 13.10.2021 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Hükmüne uyulan Dairemizin 19.10.2020 gün 2020/2851 E. 2020/3480 K. sayılı ilamında; “…Somut olayda, davacının haksız şikayet nedeniyle manevi tazminat talep ettiği eylemler bakımından davalıların eyleminin yasal şikayet hakkı kapsamında kaldığı ve emare olduğu anlaşılmakla istemin tümden reddine karar verilmesi gerekir. Davacının hakaret nedeniyle manevi tazminat talebi bakımından ise, Ankara 1. Sulh Ceza Mahkemesinin 2011/543 esas 2012/1852 karar sayılı dosyasında davalı ... hakkında hükmün açıklanmasının geri bırakılmasına karar verildiği anlaşılmakla hükmün açıklanmasının geri bırakılması kararları mahiyeti itibariyle hukuk hakimini bağlamayacağından ve dosya kapsamından da dava konusu eylem ispatlanamadığından davanın tümden reddi gerektiği” gerekçesiyle hükmün bozulmasına karar verilmiştir.
+Bozmaya uygun yapılan yargılama neticesinde, mahkemece davanın reddine karar verilmiş, söz konusu karar davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara ve mahkemece uyulan bozma gereğince karar verilmiş olmasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacıdan alınmasına, 14/06/2022 gününde oybirliğiyle karar verildi.
