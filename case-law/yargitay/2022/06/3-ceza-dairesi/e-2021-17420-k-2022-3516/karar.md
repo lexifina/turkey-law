@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2021/17420 E. , 2022/3516 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Tokat 2. Ağır Ceza Mahkemesinin 12.07.2018 tarih ve 2017/250 - 2018/289 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Sanık hakkında CMK'nın 223/2-e maddesi uyarınca verilen beraat hükmüne yönelik istinaf başvurusunun esastan reddi
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Örgütün hiyerarşik yapısına dahil olmaksızın örgüt liderinin talimatı doğrultusunda Bank ... hesabına rutinin dışına çıkan para yatırma, mevduat artışı, katılım hesabı açma vb. hesap hareketliliğinin tespit edilmesi halinde silahlı terör örgüte yardım suçunun oluşacağı; sanığın örgütün hiyerarşik yapısına dahil süreklilik, çeşitlilik ve yoğunluk oluşturan başkaca faaliyetlerinin tespit edilmesi halinde ise silahlı terör örgütüne üye olma suçunun oluşacağı gözetilerek;
+Dosyada mevcut Bank ... kayıtları, örgüte müzahir sendika ve dernek üyelik bilgileri ve sanık savunmaları nazara alınarak; sanığın savunmalarının denetlenmesi ve maddi gerçeğin kuşkuya yer vermeyecek şekilde aydınlatılması bakımından, sanığın 2014 yılından önceki dönem de dahil Bank ...'daki hesap kayıtlarının tekrar celp edilmesi, hesap kayıtları üzerinde uzman bilirkişi marifeti ile ayrıntılı inceleme yaptırılıp, örgüt liderinin talimatı doğrultusunda Bank ...'ya destek vermeye yönelik para yatırma, hesap açma yahut sair bankacılık işlemleri yapıp yapmadığının araştırılması, UYAP sistemindeki örgütlü suçlar soruşturma bilgi bankasından sanık hakkında ifade yahut beyan bulunup bulunmadığı araştırılıp varsa dosyaya getirtilmesi, elde edilecek tüm bu delillerin ve hükümden sonra dosyaya gelen ...'in olanaklı ise duruşmada tanık sıfatıyla dinlenilmesi, olanaklı değil ise beyanları duruşmada sanık ve müdafiine okunup diyeceklerinin sorularak sonucuna göre sanığın hukuki durumunun tayin ve takdir edilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, bölge adliye mahkemesi Cumhuriyet savcısının temyiz talepleri bu itibarla yerinde görülmüş olduğundan hükmün belirtilen sebeple BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Tokat 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.06.2022 tarihinde oy birliğiyle karar verildi.
