@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/435 E. , 2022/6814 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Eskişehir 3. Ağır Ceza Mahkemesiyle Ankara 36. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Ankara 36. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan Eskişehir 3. Ağır Ceza Mahkemesince Batman Nöbetçi Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, dosyanın bu mahkeme yerine Dairemize gönderildiği, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 14/06/2022 tarihinde oy birliğiyle karar verildi.
