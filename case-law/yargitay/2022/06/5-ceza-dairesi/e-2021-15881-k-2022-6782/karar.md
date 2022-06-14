@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15881 E. , 2022/6782 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Küçükçekmece 18. Asliye Ceza Mahkemesiyle Konya 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Küçükçekmece 18. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 5. Asliye Ceza Mahkemesinin 10/06/2021 gün ve 2021/419 E. 2021/283 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/06/2022 tarihinde oy birliğiyle karar verildi.
