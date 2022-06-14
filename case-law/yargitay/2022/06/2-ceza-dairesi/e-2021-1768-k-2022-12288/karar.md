@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2021/1768 E. , 2022/12288 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+I- Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesinde;
+14/04/2011 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 31/03/2011 tarihli ve 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3.000,00 TL dahil adli para cezasına mahkûmiyet hükümlerinin temyizi mümkün olmadığından sanık müdafiinin temyiz istemlerinin 1412 sayılı CMUK'nın 317. maddesi gereğince istem gibi REDDİNE,
+II- Sanık hakkında işyeri dokunulmazlığının ihlali suçundan kurulan hükmün temyiz incelemesinde;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+24/10/2019 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 17/10/2019 tarih ve 7188 sayılı Kanun’un 24. maddesi ile düzenlenen 5271 sayılı CMK'nın 251. maddesindeki "Basit Yargılama Usulü"nün uygulanmasıyla ilgili olarak, 7188 sayılı Kanun’un 31. maddesiyle 5271 sayılı CMK'na eklenen geçici 5/1-d maddesi ile "01/01/2020 tarihi itibariyle kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarda seri muhakeme usulü ile basit yargılama usulü uygulanmaz" şeklinde sınırlama getirilmiş ise de; hükümden sonra, 19/08/2020 tarihli ve 31218 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren Anayasa Mahkemesinin 25/06/2020 tarihli ve 2020/16 Esas, 2020/33 Karar sayılı iptal kararı ile yukarıda anılan geçici madde 5/1-d'de yer alan "kovuşturma evresine geçilmiş" ibaresinin bilahare 16.03.2021 tarihli ve 31425 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 14.01.2021 tarihli ve 2020/81 Esas, 2021/4 Karar sayılı iptal kararı ile de yukarıda anılan geçici madde 5/1-d'de yer alan "hükme bağlanmış" ibaresi aynı bentte yer alan, "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı olduğuna ve iptaline karar verilmiştir.
+CMK’nın 251/3. maddesinde “Basit yargılama usulü uygulanan dosyalarda sonuç ceza dörtte bir oranında indirilir” şeklindeki düzenleme gereği maddi ceza hukuku anlamında sanık Mehmet Karagöz lehine sonuç doğurmaya elverişli olması nedeniyle, temyize konu ve CMK’nın 251/1. maddesi kapsamına giren 5237 sayılı TCK’nın 116/2 maddesinde düzenlenen iş yeri dokunulmazlığının ihlali suçu yönünden, aynı Kanun’un 7. ve CMK’nın 251. maddeleri uyarınca yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 14/06/2022 gününde oybirliğiyle karar verildi.
