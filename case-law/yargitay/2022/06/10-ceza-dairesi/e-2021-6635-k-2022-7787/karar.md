@@ -1,0 +1,20 @@
+10. Ceza Dairesi 2021/6635 E. , 2022/7787 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL Bölge Adliye Mahkemesi 4. Ceza Dairesi
+
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Mahkûmiyet; Kırklareli 2. Ağır Ceza Mahkemesinin 16/12/2020 tarih, 2020/2 esas ve 2020/201 karar
+2- İstinaf başvurusunun düzeltilerek esastan reddi; İstanbul Bölge Adliye Mahkemesi 4. Ceza Dairesinin 03/03/2021 tarih, 2021/268 esas ve 2021/373 sayılı kararı
+Bölge Adliye Mahkemesince verilen hüküm sanıklar müdafileri ile sanık ... tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanıklar ... ve ... müdafileri süresinde duruşma talebinde bulunmuş iseler de; dosya kapsamı dikkate alınarak 5271 sayılı CMK'nın 299. maddesinin 1. fıkrası uyarınca sanıklar hakkındaki inceleme takdiren duruşmasız olarak yapılmıştır.
+A- Sanıklar ..., ... ve ... hakkında istinaf başvurularının esastan reddine ilişkin hükümlerin incelenmesinde;
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınıp, sanıklar müdafilerinin dilekçelerinde belirttikleri temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Sanıklar hakkında uyuşturucu madde ticareti yapma suçundan kurulan mahkûmiyet hükmüne yönelik istinaf talebinin düzeltilerek esastan reddine dair İstanbul Bölge Adliye Mahkemesi 4. Ceza Dairesinin kararı hukuka uygun bulunduğundan, sanıklar müdafilerinin temyiz istemi yerinde görülmediğinden CMK'nın 302/1. maddesi uyarınca temyiz istemlerinin ESASTAN REDDİNE,
+B- Sanık ... hakkında istinaf başvurusunun esastan reddine ilişkin hükmün incelenmesinde;
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınıp, sanık ve müdafiinin dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilen dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanığın tekerrüre esas alınan Kırklareli 1. Ağır Ceza Mahkemesinin 2016/27 esas 2018/41 sayılı kararı ile hükmolunan ve kesin nitelikteki adli para cezasına dair mahkûmiyet hükmünün, 15.04.2020 tarihli ve 31100 sayılı Resmî Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 14.04.2020 tarihli ve 7242 sayılı Kanun'un 17. maddesi ile CMK'nın 272. maddesinin son fıkrasına eklenen "Bu suretle verilen hükümler tekerrüre esas olmaz." şeklindeki ibare gereğince tekerrür hükümlerinin uygulanma koşulunun ortadan kalktığı ve sanığın adli sicil kaydında başkaca tekerrüre esas sabıkası da bulunmadığı halde sanık hakkında tekerrür hükümlerinin uygulanması,
+Yasaya aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde olduğundan hükmün 5271 sayılı CMK'nın 302/2-4. maddesi gereğince BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanunun 303. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesi hükmünde tekerrüre ilişkin bölümünün hükümden çıkartılması suretiyle hukuka aykırılığın DÜZELTİLEREK diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükmüne yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİNE,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Kırklareli 2. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmesine,
+14/06/2022 tarihinde oy birliği ile karar verildi.
