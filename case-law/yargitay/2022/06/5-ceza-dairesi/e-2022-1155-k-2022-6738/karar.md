@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1155 E. , 2022/6738 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Kırıkhan 1. Asliye Ceza Mahkemesiyle İzmir 28. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 28. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırıkhan 1. Asliye Ceza Mahkemesinin 06/04/2021 gün ve 2021/402 E. 2021/221 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/06/2022 tarihinde oy birliğiyle karar verildi.
