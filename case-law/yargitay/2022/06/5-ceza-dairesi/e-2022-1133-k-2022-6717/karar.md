@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1133 E. , 2022/6717 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapma suçundan sanık ... hakkında yapılan yargılama sırasında; Diyarbakır 4. Ağır Ceza Mahkemesiyle İstanbul 34. Ağır Ceza Mahkemesi ve Ankara 25. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 25. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 34. Ağır Ceza Mahkemesinin 14/12/2021 gün ve 2021/397 E. 2021/389 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/06/2022 tarihinde oy birliğiyle karar verildi.
