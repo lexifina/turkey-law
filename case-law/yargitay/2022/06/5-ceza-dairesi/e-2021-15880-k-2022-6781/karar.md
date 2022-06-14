@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15880 E. , 2022/6781 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma ve silahlı terör örgütüne yardım etme suçlarından sanık ... hakkında yapılan yargılama sırasında; Tokat 2. Ağır Ceza Mahkemesiyle Kayseri 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tokat 2. Ağır Ceza Mahkemesinin 10/11/2021 gün ve 2021/390 E. 2021/504 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/06/2022 tarihinde oy birliğiyle karar verildi.
