@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2021/7985 E. , 2022/4273 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 24/07/2009 gününde verilen dilekçe ile tapu iptali ve tescil (miras taksim sözleşmesi) ve tazminat talebi üzerine Yargıtay 8. Hukuk Dairesinin bozma kararına uyularak yapılan muhakeme sonunda; esas yönünden kesinleşen dava hakkında karar verilmesine yer olmadığına dair verilen 23/02/2021 günlü hükmün ve hükme ilişkin tavzih isteminin reddine dair verilen 25/03/2021 tarihli ek kararın Yargıtayca, duruşmalı olarak incelenmesi bir kısım davalılar vekili tarafından istenilmekle, tayin olunan 14/06/2022 günü için yapılan tebligat üzerine temyiz eden davalı ... Bilgin mirasçıları vekili Av. ... geldi. Karşı taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafın sözlü açıklamaları dinlendi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Mahkemece, Yargıtay 8. Hukuk Dairesinin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ve ek kararın ONANMASINA, aşağıda yazılı fazla yatırılan onama harcının yatırına iadesine, 14/06/2022 tarihinde oy birliği ile karar verildi.
