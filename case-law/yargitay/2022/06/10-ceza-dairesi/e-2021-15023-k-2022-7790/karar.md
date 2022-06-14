@@ -1,0 +1,12 @@
+10. Ceza Dairesi 2021/15023 E. , 2022/7790 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Ceza Mahkemesi
+Karar Tarihi-Numarası : 28/03/2016 - 2015/476 esas ve 2016/171 karar
+Suç : Kullanmak için uyuşturucu madde bulundurma
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Kullanmak için uyuşturucu madde bulundurma suçundan sanık hakkında yapılan soruşturma sonunda, Gaziantep Cumhuriyet Başsavcılığının 26/03/2015 tarihli kamu davasının açılmasının ertelenmesi ve tedavi ve denetimli serbestlik tedbiri uygulanmasına dair kararını müteakip, sanığın kendisine yüklenen yükümlülükleri ihlal ettiği gerekçesiyle kamu davası açılması üzerine; Mahkemece ısrar koşulunun ve buna bağlı olarak kovuşturma şartının gerçekleşmediğinden bahisle açılan kamu davasının CMK'nın 223/8. maddesi gereği düşürülmesine karar verildiği anlaşılmakla,
+5721 sayılı Ceza Muhakemesi Kanunu'nun 223/1. maddesinde; “Duruşmanın sona erdiği açıklandıktan sonra hüküm verilir. Beraat, ceza verilmesine yer olmadığı, mahkûmiyet, güvenlik tedbirine hükmedilmesi, davanın reddi ve düşmesi kararı, hükümdür.” ve aynı maddenin 8. fıkrasında "Türk Ceza Kanunu'nda öngörülen düşme sebeplerinin varlığı ya da soruşturma veya kovuşturma şartının gerçekleşmeyeceğinin anlaşılması hallerinde, davanın düşmesine karar verilir. Ancak, soruşturmanın veya kovuşturmanın yapılması şarta bağlı tutulmuş olup da şartın henüz gerçekleşmediği anlaşılırsa; gerçekleşmesini beklemek üzere, durma kararı verilir. Bu karara itiraz edilebilir." şeklinde düzenlemenin yer aldığı, tüm bu düzenlemeler karşısında somut olayda; hakkında kamu davasının açılmasının ertelenmesi kararı verilmiş olan sanığın kendisine yüklenen yükümlülüklere uygun davranmamakta ısrar etmesi şartının gerçekleşmediği gerekçesi ile düşme kararı verilemeyeceği, 5271 sayılı Ceza Muhakemesi Kanunu’nun 223/8-2. cümlesi uyarınca kamu davası hakkında durma kararı verildikten sonra tedavi ve denetimli serbestlik tedbiri ugulanmasına ilişkin kararın infazının sonucunun beklenilmesi, kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi hâlinde, yargılamaya devamla işin esasına girilerek hüküm kurulması gerektiği gözetilmeden, yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, Cumhuriyet Savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin, hükmün BOZULMASINA, 14/06/2022 tarihinde oy birliği ile karar verildi.
