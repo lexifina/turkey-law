@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2021/13740 E. , 2022/9099 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında tekerrrüre esas alınan ... ... 3. Asliye Ceza Mahkemesinin 2015/319 Esas 2015/763 Karar sayılı ilamındaki mahkumiyetin, 5237 sayılı TCK'nın 155/1. maddesinde düzenlenen güven kötüye kullanma suçuna ilişkin olması ve hükümden sonra 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nın 253. maddesine göre uzlaşma kapsamında kalması ve sanık ile müşteki arasında 6763 sayılı yasa ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma işleminin yapılması için dosyanın yeniden değerlendirilmesi lüzumu karşısında, 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilip hakkında bahsedilen ilamın esas alınarak TCK'nın 58. maddesinin uygulanıp uygulanmayacağı hususu infaz aşamasında gözetilmesi olanaklı kabul edilerek bozma nedeni yapılmamış, 15.04.2020 gün ve 31100 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesiyle 5237 sayılı TCK’nın 53. maddesinde yapılan değişikliğin ise infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre, sanık ...’in temyiz istemi yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 14/06/2022 tarihinde oy birliği ile karar verildi.
