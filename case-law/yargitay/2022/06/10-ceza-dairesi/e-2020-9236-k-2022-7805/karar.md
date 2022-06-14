@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2020/9236 E. , 2022/7805 K.
+
+"İçtihat Metni"Mahkeme : OSMANİYE 1. Asliye Ceza Mahkemesi
+
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Kamu davasının açılmasının ertelenmesi kararının 27/11/2014 tarihinde süpheliye tebliğ edildiği, Denetimli Serbestlik Şube Müdürlüğü tarafından çıkartılan ilk çağrı yazısının 11/11/2014 tarihinde süpheliye tebliğ edildiği, kesinleşme süreleri dikkate alındığında 15 günlük itiraz süresine tabi erteleme kararı tebliğ edilmeden ve itiraz hakkı beklenilmeden, dolayısıyla kesinleşmeden Denetimli Serbestlik Müdürlüğünce tedavi ve denetimli serbestlik tedbirinin infazına başlanamayacağı, kamu davasının açılmasının ertelenmesi ve denetimli serbestlik tedbiri uygulanmasına ilişkin kararının, şüpheliye tebliğ edilmekle birlikte kesinleşmesi beklenmeden infazı için Denetimli Serbestlik Müdürlüğüne gönderildiği, Denetimli Serbestlik Müdürlüğü tarafından düzenlenen ihtarlı çağrı kağıdının yükümlüye tebliğ edilerek tedbirin infazına başlanmasının hukukî sonuç doğurmayacağı anlaşıldığından, kovuşturma şartının gerçekleşmesini beklemek üzere kamu davasının durmasına ve gerekli tebligat işlemlerinin tamamlanarak kararın kesinleşmesi halinde infazına devam edilmesi için dosyanın Cumhuriyet Başsavcılığına gönderilmesine karar verilmesi yerine, yargılamaya devamla sanık hakkında mahkûmiyet hükmü kurulması,
+2) Kabule göre de;
+a) 28/06/2014 tarihinden önce yürürlükte olan 5560 sayılı Kanun ile değişik TCK’nın 191/1. maddesinde kullanmak için uyuşturucu madde bulundurma suçuna ilişkin ceza miktarının “bir yıldan iki yıla kadar hapis cezası” olduğu, daha sonra 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanunla yapılan değişiklikle ceza miktarının artırılarak “iki yıldan beş yıla kadar hapis cezası” olarak düzenlendiği, somut olayda suç tarihinde yürürlükte olan 6545 sayılı Kanun ile değişik TCK’nın 191/1. maddesi ile temel cezanın 2 yıl olarak belirlenmesine karşın, sanık hakkında ceza tayin edilirken temel ceza 1 yıl olarak belirlenerek eksik ceza tayin edilmesi,
+b) Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı hükmü ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanun’un 10. maddesinde yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA, 5320 sayılı Kanun'un 8/1 ve 1412 sayılı CMUK’un 326/son maddeleri uyarınca sonuç ceza yönünden sanığın kazanılmış hakkının saklı tutulmasına, 14/06/2022 tarihinde oy birliği ile karar verildi.
