@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2021/1848 E. , 2022/4253 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+MAHKEMESİ : Ceyhan 1. Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 28/07/2017 ve 07/02/2018 tarihlerinde verilen dilekçelerle asıl ve birleştirilen davada önalım hakkına dayalı tapu iptali ve tescil talep edilmesi üzerine yapılan duruşma sonunda; asıl ve birleştirilen davanın kabulüne dair verilen 24/06/2020 tarihli hükmün istinaf yoluyla incelenmesi birleştirilen davada davalı ... vekili tarafından talep edilmiştir. Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesince istinaf talebinin esastan reddine dair verilen kararın Yargıtayca duruşmalı olarak incelenmesi birleştirilen davada davalı ... vekili tarafından istenilmekle, tayin olunan 14/06/2022 günü için yapılan tebligat üzerine temyiz eden birleştirilen davada davalı ... vekili Av. ... ile karşı taraftan davacı vekili Av. ... geldiler. Başka gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içeriğindeki tüm kağıtlar incelenerek gereği görüşülüp düşünüldü:
+
+KARAR
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, 3.815,00 TL Yargıtay duruşma vekalet ücretinin birleştirilen davada davalı ...'ten alınarak davacıya verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 14/06/2022 tarihinde oy birliği ile karar verildi.
