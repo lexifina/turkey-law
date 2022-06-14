@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1148 E. , 2022/6731 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 11. Ağır Ceza Mahkemesiyle Gebze 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 3. Ağır Ceza Mahkemesinin 07/01/2022 gün ve 2022/4 E. 2022/6 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/06/2022 tarihinde oy birliğiyle karar verildi.
