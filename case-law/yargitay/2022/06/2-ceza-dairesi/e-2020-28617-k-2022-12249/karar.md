@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2020/28617 E. , 2022/12249 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+I) Sanık ... hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+II) Sanık ... hakkında mala zarar verme, sanık ... hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Tüm dosya içeriğine göre; olay günü saat 19:30 sıralarında suça konu ikametten üç şahsın hırsızlık yaptığına dair ihbar gelmesi üzerine olay yerine giden kolluk görevlilerince iki şahsın kaçtığının görüldüğü ve olay yerinde yakalanan sanık ...’in ile iştirak halinde suç işleyenlerden birinin de sanık ... olduğunun iddia ve kabul edildiği somut olayda; sanık ...’un sonradan inkar ettiği soruşturma aşamasındaki suç atma niteliğindeki anlatımları dışında; aşamalarda üzerine atılı suçlamaları kabul etmeyen sanık ...’ın savunmalarının aksine cezalandırılmasına yeterli, her türlü kuşkudan uzak, hukuka uygun, kesin ve inandırıcı kanıtların neler olduğu karar yerinde denetime olanak sağlayacak şekilde açıklanmadan yeterli olmayan gerekçe ile yazılı şekilde sanık ...’ın atılı suçlardan mahkumiyetine karar verilmesi,
+2- Sanık ...'ın lehe hükümlerin uygulanmasına dair isteğinin hakkında TCK'nın 50. maddesi uyarınca mala zarar verme suçundan tayin olunan kısa süreli hapis cezasının seçenek tedbirlere çevrilmesi talebini de içerdiği halde, bu konuda olumlu yada olumsuz bir karar verilmemesi,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı BOZULMASINA, 14/06/2022 tarihinde oy birliğiyle karar verildi.
