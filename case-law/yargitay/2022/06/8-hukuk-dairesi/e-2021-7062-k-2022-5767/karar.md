@@ -1,0 +1,18 @@
+8. Hukuk Dairesi 2021/7062 E. , 2022/5767 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+DAVA TÜRÜ : Kullanım Kadastrosu
+İLK DERECE
+MAHKEMESİ : ... Anadolu 2. Asliye Hukuk Mahkemesi
+
+Taraflar arasında ... Anadolu 2. Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hükmün davacı vekili tarafından istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince, istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davacı vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kullanım kadastrosu sonucunda, ... İli Sultanbeyli İlçesi Mimar ... Mahallesi çalışma alanında bulunan 106 ada 52 parsel sayılı 5.348,22 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Kanun’un 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmaz üzerindeki natamam binanın 14 yıldan beri ... tarafından kullanıldığı şerhi yazılarak, bahçe vasfıyla Hazine adına tespit ve tescil edilmiştir.
+Davacı ..., çekişmeli taşınmazın bir bölümünün kendi kullanımında olduğunu ileri sürerek, lehine kullanıcı şerhi verilmesi istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hükmün, davacı vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince istinaf başvurusu esastan reddedilmiş, bu karar, davacı vekili tarafından temyiz edilmiştir.
+1. Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre davacı vekilinin aşağıdaki bendin kapsamı dışındaki temyiz itirazları yerinde görülmemiştir.
+2. Davacı vekilinin vekalet ücretine yönelik temyiz itirazlarının incelenmesine gelince; Avukatlık Asgari Ücret Tarifesinin 3/2. maddesinde, ret sebebi ortak olan davalılar lehine tek avukatlık ücretine hükmolunacağı belirtilmiş olup, Mahkemece, eldeki davada ret sebebi aynı olan ve kendilerini vekille temsil ettiren davalı ve dahili davalı lehine tek vekalet ücreti tayin ve takdiri gerekirken, ayrı ayrı vekalet ücretine hükmedilmesi isabetsiz olmuştur.
+Ne var ki açıklanan hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden, Bölge Adliye Mahkemesi kararının kaldırılarak, İlk Derece Mahkemesi kararının vekalet ücreti yönünden düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine; (2) nolu bentte açıklanan nedenlerle vekalet ücretine yönelik temyiz itirazlarının kabulü ile ... Bölge Adliye Mahkemesi (6.) Hukuk Dairesinin 02.06.2020 tarihli ve 2019/2184 Esas, 2020/588 Karar sayılı kararının 6100 sayılı HMK'nin 373/1. maddesi uyarınca kaldırılmasına, İlk Derece Mahkemesinin 26.02.2019 tarihli ve 2014/149 Esas, 2019/79 Karar sayılı kararının hüküm fıkrasının (6) ve (7) numaralı bendlerinin hükümden çıkartılmasına ve yerine "Davalı Hazine ve dahili davalı ... kendilerini vekille temsil ettirmeleri nedeniyle hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca hesaplanan 2.725,00 TL maktu vekalet ücretinin davacıdan alınarak davalı Hazine ve dahili davalı ...’a verilmesine,” cümlesinin yazılmasına, hükmün DÜZELTİLMİŞ BU ŞEKLİ İLE ONANMASINA, dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, peşin harcın istek halinde temyiz eden davacıya iadesine, 14.06.2022 tarihinde oy birliğiyle karar verildi.
