@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15864 E. , 2022/6774 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 47. Asliye Ceza Mahkemesiyle Burdur 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 47. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Burdur 2. Asliye Ceza Mahkemesinin 23/03/2021 gün ve 2021/62 E. 2021/247 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/06/2022 tarihinde oy birliğiyle karar verildi.
