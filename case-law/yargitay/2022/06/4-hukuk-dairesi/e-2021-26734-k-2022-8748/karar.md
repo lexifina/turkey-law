@@ -1,0 +1,17 @@
+4. Hukuk Dairesi 2021/26734 E. , 2022/8748 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının Uyuşmazlık Hakem Heyetince yapılan yargılaması sonunda başvurunun kabulüne dair verilen kararın davalı vekilinin başvurusu üzerine yapılan itiraz incelemesinde İtiraz Hakem Heyetince itirazının reddine dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı vekili, 07/04/2017 tarihinde meydana gelen tek taraflı trafik kazasında davacı yolcunun yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 50.000 TL sürekli maluliyet tazminatının tahsilini talep etmiş, talebini 121.313,25 TL'ye arttırmıştır.
+Davalı vekili, başvurunun reddine karar verilmesi gerektiğini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kabulü ile 121.313,25 TL'nin 26/10/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; karara karşı davalı vekilinin itirazı üzerine İtiraz Hakem Heyeti'nce davalının itirazının reddine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, Sigorta İtiraz Hakem Heyeti kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre; davalı vekilinin aşağıdaki bentlerin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazası nedeni ile cismani zarara dayalı maddi tazminat istemine ilişkindir. Hatır taşımaları bir menfaat karşılığı olmadığı cihetle, bu gibi taşımalarda 818 sayılı BK’nin 43.(6098 sayılı TBK’nin 51.) maddesi uyarınca tazminattan uygun bir indirim yapılması, gerek öğretide gerekse Yargıtay İçtihatlarında benimsenmiş ve yerleşmiş bulunmaktadır. Hakim tazminattan mutlaka indirim yapmak zorunda değilse de, bunun dahi gerekçesini kararında tartışması ve nedenlerini göstermesi gerekir.
+Somut olayda; davacı, temyiz eden davalıya sigortalı araçta yolcu konumundadır. Davalı vekili cevap dilekçesinde olayda hatır taşıması olduğunu savunmuştur.
+Soruşturma aşamasındaki ifadelerden davacının ve dava dışı araç sürücüsünün arkadaş oldukları ve olay günü gezmek amacıyla araçta oldukları anlaşılmaktadır. Dosya içeriğinden, somut olayda davacının davalı sigortalı araçta hatır için taşındığının kabulü gerekir. Aksi hususta ispat edilmiş değildir.
+Bu durumda, İtiraz Hakem Heyetince karar verilirken, somut olayda hatır taşıması bulunduğu kabul edilerek tazminattan Dairemizin yerleşik uygulaması uyarınca % 20 oranında hatır taşıması indirimi yapılması gerekirken yazılı olduğu şekilde ve hatalı gerekçe ile karar verilmesi doğru görülmemiştir.
+3-5684 sayılı Sigortacılık Kanunu, Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16/13. maddesi ve karar tarihinde yürürlükte olan AAÜT'nin 17/2. maddesi gereği, davacı yararına hükmedilecek vekalet ücretinin, tarifeye göre belirlenen nispi vekalet ücretinin 1/5'i tutarında (maktu ücretin altında kalmamak kaydıyla) olması gerektiği gözetilmeden, fazla vekalet ücretine karar verilmesi de doğru görülmemiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE; (2 ve 3) numaralı bentlerde belirtilen nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 14/06/2022 gününde oybirliğiyle karar verildi.
