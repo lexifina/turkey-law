@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2018/875 E. , 2022/12581 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜMLER : Beraat
+
+5271 sayılı Ceza Muhakemesi Kanunu'nun "Hakim ve mahkeme kararlarına karşı Cumhuriyet savcısı, şüpheli, sanık ve bu Kanuna göre katılan sıfatını almış olanlar ile katılma isteği karara bağlanmamış, reddedilmiş veya katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolları açıktır" şeklindeki 260/1. maddesi gereğince, 08.01.2014 tarihli dilekçe ile katılma talebinde bulunan ve mahkemece bu talebi karara bağlanmayan suçtan zarar gören şikayetçi idarenin CMK'nin 237/2. maddesi uyarınca katılan, vekilinin de katılan vekili olarak davaya kabullerine karar verilerek yapılan incelemede;
+Sanığa yüklenen "2008 ve 2009 takvim yıllarında sahte fatura düzenleme" suçlarının Kanundaki cezalarının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabulle 31.12.2008 ve 31.12.2009 olan suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 15.06.2022 tarihinde oy birliğiyle karar verildi.
