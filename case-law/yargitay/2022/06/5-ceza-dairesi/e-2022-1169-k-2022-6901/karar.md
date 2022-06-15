@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1169 E. , 2022/6901 K.
+
+"İçtihat Metni"Şantaj, hakaret ve özel hayata ilişkin görüntü ve sesleri ifşa etme suçlarından sanık ... hakkında yapılan yargılama sırasında; Küçükçekmece 12. Asliye Ceza Mahkemesiyle Osmaniye 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Küçükçekmece 12. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Osmaniye 4. Asliye Ceza Mahkemesinin 18/06/2021 gün ve 2021/636 E. 2021/529 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 15/06/2022 tarihinde oy birliğiyle karar verildi.
