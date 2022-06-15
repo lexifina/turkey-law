@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2022/4167 E. , 2022/8831 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+
+6100 sayılı HMK'nın 314. maddesi "Sulh, hüküm kesinleşinceye kadar her zaman yapılabilir. (2)(Ek:22/7/2020-7251/30 md.) Sulh, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesi veya bölge adliye mahkemesince sulh doğrultusunda ek karar verilir. (3)(Ek:22/7/2020-7251/30 md.) Sulh, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı sulh hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir" düzenlemesini içermektedir.
+Davacı vekili Av. ... dosya temyiz incelemesine gönderildikten sonra vermiş olduğu 12/05/2022 tarihli dilekçe ile; karşı taraf ile sulh olduklarını, bu nedenle karar verilmesine yer olmadığına karar verilmesini beyan etmiştir.
+Davacı vekilinin Sulh nedeni ile davadan feragat hususunda ek karar verilmesi için dosyanın Sigorta Tahkim Komisyonu İtiraz Hakem Heyetine iletilmek üzere hakem kararını saklayan İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'ne İŞLEMSİZ İADESİNE, davalı vekilinin temyiz itirazlarının şimdilik incelenmesine yer olmadığına, 15/06/2022 tarihinde oybirliğiyle karar verildi.
