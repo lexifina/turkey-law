@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1163 E. , 2022/6897 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 20. Ağır Ceza Mahkemesiyle İstanbul 13. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; İstanbul 13. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan İzmir 20. Ağır Ceza Mahkemesince verilen yetkisizlik kararı ile dosyanın Şırnak Ağır Ceza Mahkemesi yerine Dairemize gönderildiği, Şırnak Nöbetçi Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 15/06/2022 tarihinde oy birliğiyle karar verildi.
