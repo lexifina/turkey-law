@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1539 E. , 2022/6881 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Ortaca 3. Asliye Ceza Mahkemesiyle Büyükçekmece 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ortaca 3. Asliye Ceza Mahkemesinin 27/09/2021 gün ve 2021/571 E. 2021/700 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 15/06/2022 tarihinde oy birliğiyle karar verildi.
