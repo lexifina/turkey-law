@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2022/3302 E. , 2022/5085 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten nitelikli yaralama
+HÜKÜM : TCK'nin 37/1 maddesi delaletiyle 86/1, 86/3-e, 87/3, 29, 62, 53, 58. ve CMUK'un 326/son maddesi uyarınca sanığın kazanılmış hakkı gözetilerek 10 ay hapis cezasına mahkumiyet
+
+TÜRK MİLLETİ ADINA
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Toplanan deliller karar yerinde incelenip, sanığın üzerine atılı suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, sanığın savunması inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre bozma üzerine kurulan hükümde bozma nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin; beraat kararı verilmesi gerektiğine, sanığın eylemi ile kırık arasında illiyet bağı bulunmadığına, suçun silahla işlenmediğine, lehe olan hükümlerin uygulanmadığına vesaireye yönelen ve yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+Sanığın adli sicil kaydında tekerrüre esas olan başka ilamının bulunmadığı da gözetildiğinde, sanık hakkında tekerrüre esas alınan Salihli 3. Asliye Ceza Mahkemesinin 18.09.2007 tarih ve 2005/336 Esas - 2007/212 Karar sayılı ilamıyla sanığın aynı katılana karşı, TCK'nin 151/1. maddesi gereğince "mala zarar verme", TCK'nin 86/2. maddesi gereğince "basit yaralama" ve TCK'nin 125/1. maddesi gereğince "hakaret" suçlarından cezalandırılmasına karar verildiği ancak; 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. maddesi ile uzlaşma hükümleri yeniden düzenlenerek, tekerrüre esas alınan "mala zarar verme" suçunun da uzlaşma kapsamına alındığı, bu nedenle "mala zarar verme" suçu ile birlikte aynı katılana karşı işlenen "basit yaralama ve hakaret" suçlarının da uzlaşmaya tabi hale geldiği anlaşılmakla; TCK'nin 2. ve 7. maddeleri de gözetilerek, sanık hakkında tekerrüre esas alınan hükme ilişkin uzlaştırma işlemi yapılıp yapılmadığı mahkemesinden sorularak, sonucuna göre TCK'nin 58/6. maddesinde düzenlenen mükerrirlere özgü infaz rejiminin uygulanıp uygulanmayacağının belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 15.06.2022 gününde oy birliğiyle karar verildi.
