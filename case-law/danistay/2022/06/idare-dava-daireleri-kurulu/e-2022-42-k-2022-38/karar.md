@@ -1,0 +1,12 @@
+DANIŞTAY İDARİ DAVA DAİRELERİ KURULU 2022/42 E. , 2022/38 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+İDARİ DAVA DAİRELERİ KURULU
+Esas No : 2022/42
+Karar No : 2022/38
+
+GÖNDERME KARARI
+Davacı ... vekili Av. ... tarafından; ikinci meslek derecesindeki ...rütbesinde görev yapmakta iken Yüksek Değerlendirme Kurulunun ... sayılı kararı ile kadrosuzluk nedeniyle resen emekliye sevk edilen müvekkilinin, 3201 sayılı Emniyet Teşkilat Kanunu'nun 55/17. maddesi uyarınca bir üst meslek derecesindeki emsallerine ödenen ek gösterge, zam ve tazminatlar ödenmeksizin emekliye sevk edilmesine yönelik işlemin iptali ile işlem nedeniyle mahrum kaldığı parasal haklarının faizi ile birlikte tarafına ödenmesine karar verilmesi istemiyle Emniyet Genel Müdürlüğüne karşı açılan davada; Ankara 5. İdare Mahkemesince verilen 30/11/2020 tarih ve E:2020/1220, K:2020/1872 sayılı ret kararının usul ve hukuka uygun olup, kaldırılmasını gerektiren bir neden bulunmadığından, istinaf isteminin reddine ilişkin Ankara Bölge İdare Mahkemesi 2. İdari Dava Dairesinin 23/12/2021 tarih ve E:2021/470 K:2021/2879 sayılı kararı ile aynı konuda açılan bir başka davada yine Ankara Bölge İdare Mahkemesi 2. İdari Dava Dairesince verilen 14/10/2020 tarih ve E:2020/618, K:2020/1761 sayılı karar arasında aykırılık bulunduğundan bahisle aykırılığın giderilmesi için dosyanın Danıştay İdari Dava Daireleri Kuruluna gönderilmesi talebiyle yapılan başvuru üzerine, Ankara Bölge İdare Mahkemesi Başkanlar Kurulunun 25/03/2022 tarih ve E:2022/47, K:2022/47 sayılı kararıyla, bu yolda talepte bulunulabilmesi için en az iki farklı daire tarafından verilmiş olan kararların varlığı gerektiğinden, aynı dairenin kararları arasında bulunduğu ileri sürülen aykırılığın giderilmesi için Danıştaya başvurulması yolundaki talebin incelenmesine usulen imkan bulunmadığı gerekçesiyle, davacı tarafın hüküm aykırılığının giderilmesi yolundaki başvurusunun Danıştay Başkanlığına iletilmesi yönündeki isteminin incelenmeksizin reddine, kararın taraflara tebliği için dosyanın Ankara Bölge İdare Mahkemesi 2. İdari Dava Dairesine gönderilmesine karar verilmiştir.
+Bunun üzerine, Ankara Bölge İdare Mahkemesi 2. İdari Dava Dairesince kararın taraflara tebliğ edilmesi gerekirken, Danıştay İdari Dava Daireleri Kuruluna hitaben yazılan 25/05/2022 tarihli üst yazısı ile dava dosyasının, sehven Kurulumuza gönderildiği anlaşılmıştır.
+Açıklanan nedenle, dosyanın esas kaydının kapatılmasına ve dosyanın Ankara Bölge İdare Mahkemesi 2. İdari Dava Dairesine gönderilmesine, 15/06/2022 tarihinde oybirliği ile karar verildi.
