@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 5. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 5. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/846",
+  "karar_no": "2022/430",
+  "decision_date": "2022-06-15",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=778762400",
+  "source_id": "778762400",
+  "source_sha256": "aeff1b93954ef4aa53da6656ba568deead9fb848e2de3edd1e689fa18c7c2163",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:778762400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
