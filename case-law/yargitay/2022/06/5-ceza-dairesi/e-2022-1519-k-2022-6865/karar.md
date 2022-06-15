@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1519 E. , 2022/6865 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 32. Asliye Ceza Mahkemesiyle Kocaeli 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen İstanbul 32. Asliye Ceza Mahkemesinin 06/10/2021 gün ve 2021/465 E. 2021/373 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 15/06/2022 tarihinde oy birliğiyle karar verildi.
