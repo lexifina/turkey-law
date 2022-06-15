@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1182 E. , 2022/6914 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İzmir 22. Ağır Ceza Mahkemesiyle Adana 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 22. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 6. Ağır Ceza Mahkemesinin 16/04/2021 gün ve 2021/167 E. 2021/130 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 15/06/2022 tarihinde oy birliğiyle karar verildi.
