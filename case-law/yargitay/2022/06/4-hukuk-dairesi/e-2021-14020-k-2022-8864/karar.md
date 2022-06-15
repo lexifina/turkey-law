@@ -1,0 +1,19 @@
+4. Hukuk Dairesi 2021/14020 E. , 2022/8864 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazası nedeniyle maddi tazminat davası üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun usulden reddine dair verilen karara davacı vekili tarafından yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davacı tarafın itirazının kabulü ile başvurunun kabulüne dair verilen kararın süresi içinde davalı tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili; 23/03/2019 tarihinde davalı ... nezdinde ... poliçesi ile sigortalı olan aracın davacının idaresindeki motosiklet ile çarpışmasına bağlı gerçekleşen trafik kazasında müvekkilinin yaralandığını ve malul kaldığını iddia ederek, fazlaya ilişkin haklarını saklı tutarak 41.750.00 TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiş ıslah ile talebini ıslah ile talebini 101.093,00-TL'ye yükseltmiştir.
+Davalı vekili davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, davanın usulden reddine karar verilmiş; Uyuşmazlık Hakem Heyeti kararına karşı davacı vekilince itiraz edilmesi üzerine itirazın kabulüne, başvurunun kabulü ile taleple bağlı kalınarak 43.000-TL'nin kabulü ile belirlenen bu tazminata 12/02/2019 temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden tahsiline karar verilmiş; İtiraz Hakem Heyeti kararı, davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine göre, davalı vekilinin yerinde görülmeyen diğer temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazası sonucu oluşan bedensel zarar nedeniyle maddi tazminat istemine ilişkindir.
+Davalı taraf, davacının istiap haddini aşar biçimde kendisi, eşi ve çocuğu ile motor kullanarak zararın doğmasına veye artmasına neden olduğunu, müterafik kusurlu sayılması gerektiğini savunmuş; İtiraz Hakem Heyeti tarafından davalının itirazlarına değer verilmemiş, müterafik kusur indirimi uygulanmamıştır.
+Zararın meydana gelmesinde veya artmasında mağdurun da kusurunun bulunması halinde sözkonusu olan müterafik kusur, Borçlar Kanunu'nun 52. maddesinde düzenlenmiştir. Mağdurun kusurunun, zararın meydana gelmesinde başlıca etken olması halinde zarar verenin sorumluluğunun kalkması sözkonusu olabileceği gibi belirlenen kusura göre zarar ve ziyandan indirim yapılması da gerekebilecektir.
+Somut olayda; davacı motorda kendisi, eşi ve çocuğunun bulunduğu sırada kazanın gerçekleştiğini doğrulamaktadır. Bu hali ile meydana gelen olayda istiap haddinin aşıldığının kabulü gerekmektedir.
+Bu durumda, İtiraz Hakem Heyeti tarafından davalının bu yöndeki itirazının kabul edilerek %20 oranında müterafik kusur indirimi yapılması gerekirken, bu hususun gözetilmemiş olması doğru görülmemiştir. istiap haddinin aşılarak seyahat edildiği açıktır.
+3-5684 sayılı Sigortacılık Kanunu, Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16/13. maddesi ve karar tarihinde yürürlükte olan AAÜT'nin 17/2. maddesi gereği, davacı yararına hükmedilecek vekalet ücretinin, tarifeye göre belirlenen nispi vekalet ücretinin 1/5'i tutarında (maktu ücretin altında kalmamak kaydıyla) olması gerektiği gözetilmeden, fazla vekalet ücretine karar verilmesi de doğru görülmemiştir.
+SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin diğer temyiz itirazlarının REDDİNE; (2) ve (3) nolu bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA; dosyanın hakem kararının saklanması kararını veren İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'ne GÖNDERİLMESİNE;
+
+peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine, 15/06/2022 gününde oybirliğiyle karar verildi.
