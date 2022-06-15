@@ -1,0 +1,14 @@
+6. Ceza Dairesi 2021/13713 E. , 2022/9228 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Nitelikli hırsızlık, iş yeri dokunulmazlığının ihlali, kamu malına zarar verme ve suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık ... hakkında hırsızlık, işyeri dokunulmazlığının ihlali ve kamu malına zarar verme suçlarından kurulan hükümlere yönelik temyiz istemlerinin incelenmesinde;
+Sanık ...'in hırsızlık eyleminin bina içinde gerçekleştiği ve davaya konu suç tarihinin 5237 sayılı TCK’nun 142. maddesinde değişiklik yapan 6545 sayılı Kanunun yürürlük tarihi olan 28.06.2014 tarihinden sonra olduğu, bu nedenle uygulanması gereken Kanun maddesinin de 6545 sayılı Kanunun 62. maddesi ile değişik 5237 sayılı TCK'nın 142/2-h maddesine tabi olduğu değerlendirilerek yapılan incelemede;
+Sanığın suç tarihi itibariyle üzerine atılı 5237 sayılı TCK'nın 142/2-h maddesinde öngörülen cezanın alt sınırının 5 yıl hapis cezası olması nedeniyle, sanığın duruşmada hazır bulundurulması, bunun mümkün olmaması durumunda ise SEGBİS sistemi aracılığıyla savunmasının alınması gerektiği gözetilmeden, talimat mahkemesince savunmasının alınması suretiyle 5271 sayılı CMK'nın 196/2. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanığın temyiz istemleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA,
+II-Sanık ... hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan kurulan hükme yönelik temyiz isteminin incelenmesine gelince;
+Hükümden sonra 24/10/2019 tarihinde 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 165. maddesinde tanımı yapılan suç eşyasının satın alınması veya kabul edilmesi suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz istemi bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenle 1412 sayılı CMUK’nun 321. maddesi uyarınca, tebliğname uygun olarak BOZULMASINA, 15/06/2022 tarihinde oy birliği ile karar verildi.
