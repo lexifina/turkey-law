@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1161 E. , 2022/6895 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 45. Asliye Ceza Mahkemesiyle Doğubayazıt 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; İstanbul 40. Asliye Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan İstanbul Anadolu 45. Asliye Ceza Mahkemesince verilen yetkisizlik kararı ile dosyanın Doğubayazıt 3. Asliye Ceza Mahkemesine gönderildiği, Doğubayazıt 3. Asliye Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 15/06/2022 tarihinde oy birliğiyle karar verildi.
