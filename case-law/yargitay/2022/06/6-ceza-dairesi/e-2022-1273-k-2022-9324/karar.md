@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2022/1273 E. , 2022/9324 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Nitelikli hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme
+HÜKÜMLER : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Müştekiye ait işyerinden gece vakti hırsızlık eyleminin gerçekleştiği olayda; daha önce hakkında mahkumiyet kararı kesinleşen sanık ...'ın aynı olay nedeniyle yargılandığı davada suç yerini gösteren kamera görüntülerinin bilirkişi ... tarafından izlenmesi sonucu düzenlenen raporun sonuç kısmında 1 numara ile gösterilen kişinin ... olabileceğinin belirtilmiş olması ve sanık ...'ın alınan savunmasında da görüntüdeki kişinin ... olabileceğini savunmuş olması karşısında; ...'in cezaevinden getirttirilen fotoğrafları ile dosya içerisindeki CD' de bulunan ve sanığa ait olabileceği ileri sürülen görüntüleri karşılaştırmak teknik donanımla mümkün olabileceğinden bu konuda konusunda uzman bilirkişi tarafından yaptırılması gerektiği, yine suç yerinde ele geçirilen sigara izmariti ile önceki dosyada sanık olarak yargılanan Ahmet Aslan'ın kan örneği DNA yönünden Adli Tıp Kurumunca karşılaştırılmış ise de profillerin uyumsuz olduğu tespit edilmiş olduğundan sanık ...'den alınacak kan örneği ile suç yerinden elde edilen sigara izmaritinin DNA'larının uzman bilirkişilerde karşılaştırılmasında sonra alınan bilirkişi raporları sonucuna göre delillerin bir bütün halinde değerlendirilerek sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik inceleme sonucu yazılı şekilde beraatine kararı verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz istemleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 16.06.2022 tarihinde oybirliği ile karar verildi.
