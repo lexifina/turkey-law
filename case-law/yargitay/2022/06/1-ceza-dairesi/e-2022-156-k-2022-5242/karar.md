@@ -1,0 +1,21 @@
+1. Ceza Dairesi 2022/156 E. , 2022/5242 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Kasten öldürme, kasten yaralama
+HÜKÜMLER :A)... 8. Ağır Ceza Mahkemesinin 07/04/2021 tarih, 2021/128 Esas ve 2021/173 Karar sayılı kararı ile;
+1)Sanıklar ..., ..., ... haklarında maktul ...'a yönelik "kasten öldürme" suçundan ayrı ayrı 5237 sayılı TCK'nin 37/1. maddesi yollamasıyla 81/1, 62, 53. maddeleri uyarınca 25 yıl hapis cezası ile mahkumiyetlerine,
+2)Sanık ... hakkında;
+a)Maktul ...'a yönelik "kasten öldürme" suçundan 5237 sayılı TCK'nin 37/1. maddesi yollamasıyla 81/1, 62, 53. maddeleri uyarınca 25 yıl hapis cezası ile mahkumiyetine,
+b)Katılan ...'ya yönelik "kasten yaralama" suçundan 5237 sayılı TCK'nin 37/1. maddesi yollamasıyla 86/2-3-e, 62, 53, 54. maddeleri uyarınca 5 ay hapis cezası ile mahkumiyetine,
+B)... Bölge Adliye Mahkemesi 2. Ceza Dairesinin 06/07/2021 tarih, 2021/999 Esas ve 2021/2126 Karar sayılı kararı ile; 5271 sayılı CMK'nin 280/1-a maddesi gereğince "istinaf başvurusunun esastan reddine" dair kararı.
+TÜRK MİLLETİ ADINA
+
+... Bölge Adliye Mahkemesi 2. Ceza Dairesinin 06/07/2021 tarih, 2021/999 Esas ve 2021/2126 Karar sayılı kararının sanıklar ... müdafiileri ve katılan ... vekili tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü;
+Sanıklar ... müdafilerinin duruşmalı inceleme isteminin 7079 sayılı Kanun'un 94. maddesi ile değişik 5271 sayılı CMK’nin 299. maddesi uyarınca reddiyle, incelemenin dosya üzerinden yapılması uygun görülmekle;
+1)Sanık ... hakkında katılan ...'e yönelik "kasten yaralama" suçu yönünden;
+Hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nin 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları, miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık müdafiinin temyiz isteminin 5271 sayılı CMK'nin 298/1. maddesi uyarınca istem gibi REDDİNE,
+2)Sanıklar... hakkında maktul ...'a yönelik "kasten öldürme"suçlarından hükmedilen hapis cezalarının 5 yılın üzerinde olması nedeniyle bölge adliye mahkemesi kararının 5271 sayılı CMK'nin 286/2-a maddesi gereğince temyize tabi olduğu belirlenerek yapılan incelemede;
+... 8. Ağır Ceza Mahkemesince, sanıklar ... hakkında maktul ...'a yönelik "kasten öldürme" suçlarından ayrı ayrı 5237 sayılı TCK'nin 81/1, 62, 53, 63. maddeleri uyarınca 25 yıl hapis cezası ile mahkumiyetlerine karar verildiği bu hükümlere karşı sanıklar .... ve katılan vekili tarafından süresinde istinaf kanun yoluna başvurulması üzerine "istinaf başvurularının esastan reddine" ilişkin ... Bölge Adliye Mahkemesi 2. Ceza Dairesinin 06/07/2021 tarih, 2021/999 Esas ve 2021/2126 Karar sayılı kararında bir isabetsizlik görülmemiş olduğundan; sanık ... müdafiinin; eksik inceleme ve hatalı değerlendirmeye, sanığın öldürme kastının olmadığına, meşru müdafaaya, haksız tahrikin varlığına, sanığın atılı suçu işlediğine dair kesin ve somut delil olmadığına, sanığın beraat etmesi gerektiğine, sanık ... müdafiinin; eksik inceleme ve hatalı değerlendirmeye, haksız tahrikin varlığına, sübuta, sanık ... müdafiinin; sanığın atılı suçu işlediğine dair kesin ve somut delil olmadığına, sanığın beraat etmesi gerektiğine, sanık ... müdafiinin; haksız tahrikin ve meşru müdafanın varlığına, katılan ... vekilinin; suç vasfına yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA, sanıklar Muhyıddın, Alı hakkında tayin olunan ceza miktarları ile temyiz incelemesi dışında tutuklu kaldıkları süre dikkate alınarak sanıklar Muhyıddın, Alı müdafiilerinin tahliye taleplerinin reddine,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince "... 8. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16/06/2022 gününde oy birliğiyle karar verildi.
