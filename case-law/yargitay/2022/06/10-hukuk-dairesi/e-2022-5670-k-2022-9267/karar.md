@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2022/5670 E. , 2022/9267 K.
+
+"İçtihat Metni"Mahkemesi : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Dava, ... kazası tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı davalı Kurum ve ... vekilleri tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın, davalı Kurum ve ... vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Eldeki dosya incelendiğinde, davalı ...’ya yapılan gıyabi hükme dair tebligatın, adı geçen davalıya ulaşılamadığından aynı konutta ikamet eden gelini sıfatıyla Fatima Feray Kaymakçı adına tebliğ edildiği, daha önce de gerekçeli kararın aynı adreste torunu sıfatıyla aynı isme tebliğ edildiği anlaşılmakla, tebliği alan kişinin sıfatı sebebiyle davalıya yapılan tebligatın usulsüz olduğu tespit edilmiş olup, gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, verilen gıyabi hükmün adı geçen davalı hakkında yapılacak araştırma ile adres kayıt sisteminde yazılı adresine Tebligat Kanununun maddelerine göre usulünce tebliğ edilerek; temyiz süresi geçtikten ve gerektiğinde Hukuk Muhakemeleri Kanununun geçici 3.maddesi gereği, Hukuk Usulü Muhakemeleri Kanunu’nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 16.06.2022 gününde oybirliğiyle karar verildi.
