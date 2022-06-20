@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16191 E. , 2022/7074 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Kocaeli 5. Ağır Ceza Mahkemesiyle Antalya 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 9. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 5. Ağır Ceza Mahkemesinin 01/07/2021 gün ve 2021/266 E. 2021/241 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/06/2022 tarihinde oy birliğiyle karar verildi.
