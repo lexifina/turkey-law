@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/901 E. , 2022/7102 K.
+
+"İçtihat Metni"Bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Akşehir 2. Asliye Ceza Mahkemesiyle Adana 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akşehir 2. Asliye Ceza Mahkemesinin 30/04/2021 gün ve 2021/389 E. 2021/533 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/06/2022 tarihinde oy birliğiyle karar verildi.
