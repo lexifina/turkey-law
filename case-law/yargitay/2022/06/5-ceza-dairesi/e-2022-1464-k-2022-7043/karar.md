@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1464 E. , 2022/7043 K.
+
+"İçtihat Metni"Artırmadan çıkar amaçlı çekilme suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Ankara 15. İcra Ceza Mahkemesiyle Turhal İcra Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Turhal İcra Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 15. İcra Ceza Mahkemesinin 16/06/2021 gün ve 2021/205 E. 2021/547 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/06/2022 tarihinde oy birliğiyle karar verildi.
