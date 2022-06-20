@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/925 E. , 2022/7110 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Osmaniye 3. Ağır Ceza Mahkemesiyle Ankara 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Osmaniye 3. Ağır Ceza Mahkemesinin 25/10/2021 gün ve 2021/239 E. 2021/298 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/06/2022 tarihinde oy birliğiyle karar verildi.
