@@ -1,0 +1,13 @@
+6. Hukuk Dairesi 2021/3596 E. , 2022/3444 K.
+
+"İçtihat Metni"Bandırma 2. Asliye Hukuk Mahkemesi (Tic. Mahk. Sıf.)
+
+Yukarıda tarih ve numarası yazılı olan bölge adliye mahkemesi hukuk dairesince verilen kararın temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı şirket vekili, davacının ekonomik durgunluktan etkilendiğini ileri sürerek, İİK'nun 285. ve TTK'nun 286. maddeleri hükümleri gereği konkordato geçici mühleti verilmesini ve konkordatonun tasdikini talep ve dava etmiştir.
+İlk derece mahkemesince, davacı şirketin borca batık durumda olduğu, mevcut sürünün beslenebilmesi için yeterli yem hammaddeyi bile temin edemediği ve projesinin başarıya ulaşma ihtimali bulunmadığı gerekçesiyle, talebin reddi ile davacının iflasının açılmasına dair verilen karar hakkındaki davacı vekilinin istinaf başvurusu, Bursa Bölge Adliye Mahkemesi 5. Hukuk Dairesi tarafından, projede öngörülen nakit akışının sağlanamadığı, mali durumun iyileştirilmesine yönelik kararlılık da tespit edilemediği belirtilerek, esastan reddedilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+1-İİK’nın 287 /5. maddesinin yollaması ile 292/ son fıkrası gereğince “Mahkeme, bu madde uyarınca karar vermeden önce borçlu ve varsa konkordato talep eden alacaklı ve alacaklılar kurulunu duruşmaya davet eder; diğer alacaklıları ise gerekli görürse davet eder.” hükmünü içermektedir.
+Somut olayda, konkordato talep eden borçlu şirketin yetkili temsilcisinin yargılama sırasında mahkemeye çağrılarak dinlenmediği, kanunun amir hükmünün yerine getirilmediği dosya kapsamından anlaşılmıştır. Bu durumda mahkemece, Yargıtay HGK'nın 18.05.2022 tarih ve 387-695 sayılı kararında da belirtildiği üzere, konkordato talep eden borçlu şirket yetkilisi mahkemeye çağrılarak dinlenmeden yazılı şekilde karar verilmesi doğru görülmemiştir.
+2-Bozma nedenine göre, davacı vekilinin temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, Bursa Bölge Adliye Mahkemesi 5. Hukuk Dairesinin, 25.03.2021 tarihli, 2020/1937 Esas, 2021/338 Karar sayılı kararı kaldırılarak, ilk derece mahkemesi kararının re'sen BOZULMASINA, (2) numaralı bentte açıklanan nedenle, davacı vekilinin temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz edene iadesine, HMK 373/1 maddesi gereğince dosyanın ilk derece mahkemesine, karardan bir örneğin ilgili Bölge Adliye Mahkemesine gönderilmesine, 20.06.2022 tarihinde oy birliğiyle karar verildi.
