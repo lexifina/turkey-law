@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/359 E. , 2022/7078 K.
+
+"İçtihat Metni"Bilişim sistemlerinin kullanılması suretiyle dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Antalya 30. Asliye Ceza Mahkemesiyle Gaziosmanpaşa 18. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nin 18/2. maddesi hükmüne ve Gaziosmanpaşa 18. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 30. Asliye Ceza Mahkemesinin 21/04/2021 gün ve 2019/555 E. 2021/341 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/06/2022 tarihinde oy birliğiyle karar verildi.
