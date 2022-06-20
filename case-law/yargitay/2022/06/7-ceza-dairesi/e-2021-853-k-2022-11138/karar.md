@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/853 E. , 2022/11138 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Birleşen 2011/871 Esas - 2011/758 sayılı dosyasında sanıklar ..., ..., ... hakkında örgüt kapsamında kaçakçılığa konu eşyayı bu özelliğini bilerek ticari amaçla satmak suçundan beraatlerine; sanıklar ..., ..., ..., ..., ... hakkında kaçak nitelikte bandrolsüz sigaraları ticari amaçla satın alma ve taşıma suçundan hükümlülük, sanıklar ..., ... ve ... haklarında erteleme; müsadere, aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. Sanık ...' in yokluğunda verilen karar 19/02/2016 tarihinde tebliğ edilmiş ise de; UYAP sisteminden yapılan sorgulamada, sanığın tebliğ tarihinde ... 1 Nolu T Tipi Kapalı Ceza İnfaz Kurumunda hükümlü olduğu ve halen ... T Tipi Kapalı Ceza İnfaz Kurumunda hükümlü bulunduğu anlaşılmakla; sanığa yapılan 19/02/2016 tarihli tebligatın usulsüz olduğu,
+2. Sanık ...'nin yokluğunda verilen kararın, sanığın bildirdiği adresine tebliğe çıkartılıp iade gelmesi halinde MERNİS adresine tebliğ yapılması gerekirken, bildirdiği adrese doğrudan MERNİS şerhi ile tebligat çıkartılıp, 7201 sayılı Yasanın 21/2. maddesi uyarınca tebliğ yapılması karşısında yapılan tebligatın geçerli sayılamayacağı cihetle, sanığa yapılan tebligatın usulüne uygun olmadığı anlaşılmakla, gıyabi kararın anılan sanıklara usulüne uygun olarak tebliği ile temyiz edilmesi halinde temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğame de düzenlendikten sonra iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 20/06/2022 tarihinde oy birliğiyle karar verildi.
