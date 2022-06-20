@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2021/6861 E. , 2022/5936 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVA TÜRÜ : Kullanım Kadastrosuna İtiraz
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davacı ... vekili ve davalı Hazine vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü.
+K A R A R
+Kullanım kadastrosu sırasında, ... İli Dilovası İlçesi Mimar ... Mahallesi çalışma alanında bulunan 134 ada 1 parsel sayılı 522.20 metrekare yüzölçümündeki taşınmaz kadastro tutanağının beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve taşınmaz üzerindeki binaların ... tarafından yapıldığı ve taşınmazın ...'nun fiili kullanımında bulunduğu şerhi yazılarak bahçe vasfıyla Hazine adına tespit edilmiştir.
+Davacı ..., taşınmazın kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır.
+Mahkemece usule ilişin bozma ilamına uyularak yapılan yargılama sonunda; davanın kabulüne, çekişmeli 134 ada 1 parsel sayılı taşınmazın kadastro tespitinin iptali ile taşınmazın kadastro tutanağının beyanlar hanesine "iş bu taşınmaz 31.12.2011 tarihinden beridir ... TC Kimlik numaralı ...'ın kullanımındadır, taşınmaz üzerinde bulunan 3 katlı betonarme bina, 1 katlı ahşap bina, garaj ve baraka 31.12.2011 yılından beridir ...'ın fiili kullanımındadır, taşınmazın tamamı 6831 sayılı Kanun'un 2/B maddesi gereği Hazine adına orman sınırı dışına çıkarılmıştır." ibaresi eklenerek bahçe niteliği ile Hazine adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davacı ... vekili ve davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu dairesinde hüküm tesis edildiğine göre yerinde olmayan temyiz itirazlarının reddi ile usul, kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay ilamının tebliğinden itibaren 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 54,40 TL peşin harcın onama harcına mahsubu ile kalan 29,30 TL'nin temyiz eden davacı ...'dan alınmasına, 20.06.2022 tarihinde oy birliğiyle karar verildi.
