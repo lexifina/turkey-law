@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1482 E. , 2022/7059 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Çorum 3. Ağır Ceza Mahkemesiyle Gaziantep 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Gaziantep 11. Ağır Ceza Mahkemesi tarafından usulüne uygun şekilde verilmiş bir birleştirme veya birleştirmeye muvafakat etmeme kararı bulunmadığı, bu itibarla ortada çözümü gereken birleştirme uyuşmazlığının henüz doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/06/2022 tarihinde oy birliğiyle karar verildi.
