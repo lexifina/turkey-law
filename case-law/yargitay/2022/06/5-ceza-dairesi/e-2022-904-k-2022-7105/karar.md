@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/904 E. , 2022/7105 K.
+
+"İçtihat Metni"Bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 28. Asliye Ceza Mahkemesiyle Trabzon 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Trabzon 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 28. Asliye Ceza Mahkemesinin 24/05/2021 gün ve 2021/150 E. 2021/212 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/06/2022 tarihinde oy birliğiyle karar verildi.
