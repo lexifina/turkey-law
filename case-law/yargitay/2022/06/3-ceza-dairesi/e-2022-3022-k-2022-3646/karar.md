@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2022/3022 E. , 2022/3646 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 221/4, 62, 53, 58/9, 63, 3713 sayılı Kanunun 5/1. maddeleri uyarınca mahkumiyet
+
+İlk derece mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre yapılan temyiz incelemesi sonunda dosya incelenerek gereği düşünüldü;
+24.10.2019 tarih ve 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 29. maddesi ile 5271 sayılı Ceza Muhakemesi Kanununun 286. maddesine eklenen 3. fıkrada Terörle Mücadele Kanununun 7. maddesinin 2. fıkrası kapsamında kurulan beş yıl veya daha az hapis cezasını gerektiren mahkumiyet hükümleri temyiz kapsamına dahil olduğu, aynı Kanunun 31. maddesi ile Ceza Muhakemesi Kanununa eklenen 5. maddesine göre 286. maddenin üçüncü fıkrasında yapılan düzenlemenin, bu maddenin yayımlandığı tarihten itibaren on beş gün içinde talep etmek koşuluyla aynı suçlarla ilgili olarak bölge adliye mahkemelerince verilmiş kesin nitelikteki kararlar hakkında da uygulanacağı belirtilmiş ise de, sanık hakkında ilk derece mahkemesince 03.05.2018 tarihinde sanık ve müdafiinin yüzüne karşı verilen hükmün, istinaf edilmeksizin kesinleştiği ve infazına başlandıktan sonra sanık tarafından 30.10.2019 tarihli dilekçesiyle temyiz talebinde bulunduğu anlaşılmakla; süresinde istinaf talebinde bulunmayan sanığın temyiz talebinin reddine dair 06.11.2019 tarihli ek kararınONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Elazığ 3. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığınca TEVDİİNE, 20.06.2022 tarihinde oy birliğiyle karar verildi.
