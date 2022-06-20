@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/374 E. , 2022/7086 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Elmalı Ağır Ceza Mahkemesiyle Adana 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Elmalı Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 14. Ağır Ceza Mahkemesinin 10/11/2021 gün ve 2021/356 E. 2021/369 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/06/2022 tarihinde oy birliğiyle karar verildi.
