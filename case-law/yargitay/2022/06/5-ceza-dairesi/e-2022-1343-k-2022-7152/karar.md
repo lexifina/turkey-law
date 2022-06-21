@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1343 E. , 2022/7152 K.
+
+"İçtihat Metni"Şantaj suçundan sanık ... hakkında yapılan yargılama sırasında; Turhal 1. Asliye Ceza Mahkemesiyle Mersin 14. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 14. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Turhal 1. Asliye Ceza Mahkemesinin 16/06/2021 gün ve 2021/439 E. 2021/413 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/06/2022 tarihinde oy birliğiyle karar verildi.
