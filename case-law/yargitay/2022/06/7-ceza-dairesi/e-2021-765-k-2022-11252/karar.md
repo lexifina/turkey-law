@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2021/765 E. , 2022/11252 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık, belgede sahtecilik
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+a) 7201 sayılı Tebligat Kanununun 10. maddesine 11/01/2011 tarih ve 6099 sayılı Kanunun 3. maddesi ile eklenen "Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır." hükmüne göre gıyabi kararın sanık ...'in dosyada bilinen son adresi olan "..." adresine tebligat çıkartılmadan doğrudan mernis adresine yapılan tebligatın usulsüz olduğu,
+b) 7201 sayılı Tebligat Kanunu'nun 10/2. maddesine göre bilinen en son adreste tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde yer alan adresi araştırılarak buraya tebligat yapılması, bunun da bulunmaması halinde, kendisine daha önce kanuni usullere göre tebligat yapılmış olması şartı ile aynı adrese anılan Yasanın 35. maddesine göre tebligat yapılması, daha önce kendisine tebligat yapılan adresin olmaması halinde ise, adres araştırması ile yeni adres tespitine çalışılıp, bulunamaması halinde ilanen tebligat yapılması gerektiği cihetle; gıyabi karar sanık ...'e Tebligat Kanunu'nun 35. maddesine göre tebliğ edilmiş ise de, dosya kapsamına göre bu adrese daha önce yapılan geçerli bir tebligat olmadığından, tebligatın usulsüz olduğu anlaşılmakla;
+Kararın sanıklar ... ve ...'e 6099 sayılı Yasa ile değişik 7201 sayılı Yasa hükümlerine göre usulüne uygun olarak tebliği ile temyiz etmeleri halinde temyiz dilekçeleri eklendikten ve bu temyizlere ilişkin ek tebliğname de düzenlendikten sonra iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21/06/2022 tarihinde oybirliğiyle karar verildi.
