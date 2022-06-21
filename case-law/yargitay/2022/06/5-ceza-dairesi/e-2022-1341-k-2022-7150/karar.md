@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1341 E. , 2022/7150 K.
+
+"İçtihat Metni"Hakeret suçundan sanık ... Kahraman hakkında yapılan yargılama sırasında; Cizre 1. Asliye Ceza Mahkemesiyle Samsun 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Samsun 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Cizre 1. Asliye Ceza Mahkemesinin 30/09/2021 gün ve 2021/770 E. 2021/969 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/06/2022 tarihinde oy birliğiyle karar verildi.
