@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2021/462 E. , 2022/11239 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Sanıklar ... ve ... hakkında beraat; sanık ... hakkında hükümlülük, müsadere, imha, nakil aracının iadesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I.Katılan Gümrük İdaresi vekilinin sanıklar ... ve ... hakkındaki beraat kararlarına ve nakil aracının iadesine ilişkin karara yönelik temyiz talebinin incelenmesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre, katılan Gümrük İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II.Sanık ... müdafiinin temyiz talebinin incelenmesinde;
+1-Kaçak eşyanın değerinin fahiş olması nedeniyle 5607 sayılı Yasanın 3/22. maddesi uyarınca artırım yapılması gerektiği gözetilmeden eksik ceza tayini,
+2-Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği ve anılan madde uyarınca suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı tutarındaki miktarın hüküm verilinceye kadar Devlet Hazinesine ödenmesi halinde verilecek cezada indirim uygulanacağının hüküm altına alındığı gözetilerek, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+3-Sanığın tekerrüre esas adli sicil kaydının 4733 sayılı Yasaya Muhalefet suçundan verilen mahkumiyet hükmüne ilişkin olduğu anlaşılmış olup, hükümden sonra 15.04.2020 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, sanık hakkında tekerrüre esas ilamla ilgili öncelikle uyarlama yargılaması yapılıp yapılmadığı mahkemesinden araştırılarak, neticesine göre söz konusu ilamın tekerrüre esas alınıp alınmayacağının değerlendirilmesinin gerekmesi,
+4-Dava konusu kaçak eşyaların müsaderesine dair kararla yetinilmesi gerekirken imhasına da hükmedilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 21.06.2022 tarihinde oy birliğiyle karar verildi.
