@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1346 E. , 2022/7155 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Hopa 2. Asliye Ceza Mahkemesiyle ... 24. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 24. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hopa 2. Asliye Ceza Mahkemesinin 05/01/2022 gün ve 2021/565 E. 2022/18 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/06/2022 tarihinde oy birliğiyle karar verildi.
