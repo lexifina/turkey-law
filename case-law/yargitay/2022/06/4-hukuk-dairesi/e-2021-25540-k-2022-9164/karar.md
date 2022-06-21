@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/25540 E. , 2022/9164 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen tazminat davası üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen kararın Yargıtayca incelenmesi taraf vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+
+Hükmüne uyulan Yargıtay 4. Hukuk Dairesi’nin 27/06/2018 tarih 2016/8542 Esas 2018/5147 Karar sayılı ilamında özetle “Eldeki davanın, rücuen tazminat istemine ilişkin olup, tazminatın kendi payına düşeninden fazlasını ödeyen kişinin, bu fazla ödemesi için diğer müteselsil sorumlulara karşı rücu hakkına sahip ve zarar görenin haklarına halef olacağı, tazminatın aynı zarardan sorumlu müteselsil borçlular arasında paylaştırılmasında bütün durum ve koşullar, özellikle onlardan her birine yüklenebilecek kusurun ağırlığı ve yarattıkları tehlikenin yoğunluğunun göz önünde tutulacağı, bu nedenle, mahkemece tarafların ayrı ayrı kusur oranı ve tazminat miktarının tespit edilerek hüküm kurulması gerektiği” gerekçesiyle hükmün bozulmasına karar verilmiştir.
+Bozmaya uygun yapılan yargılama neticesinde, mahkemece alınan kusur raporuna göre, dava konusu zararın meydana gelmesinde davacının kusurunun %30, davalının kusurunun %70 olarak belirlendiği, raporun hüküm kurmaya elverişli olduğu anlaşılmakla, davanın kısmen kabulüne karar verilmiş, söz konusu karar taraf vekillerince temyiz edilmiştir.
+Dosya içeriğine, bozmaya uygun karar verilmiş olmasına, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre taraf vekillerinin temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacıdan ve 5.560,61 TL kalan onama harcının temyiz eden davalıdan alınmasına, 21/06/2022 gününde oybirliğiyle karar verildi.
