@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/32056 E. , 2022/12920 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Özel belgede sahtecilik, Banka veya kredi kurumlarınca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak amacıyla dolandırıcılık
+HÜKÜMLER : Mahkumiyet
+TEMYİZ EDENLER : Sanık ... müdafisi, sanık ...
+
+5237 sayılı TCK'nin 158. maddesinin 1. fıkrasının (e), (f), (j), (k) ve (l) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerektiği gözetildiğinde; sanıklar hakkında temel cezanın 1050 gün olarak belirlenmesi gerekirken 600 gün olarak belirlenmek suretiyle eksik adli para cezası tayini aleyhe temyiz olmadığından bozma nedeni yapılmamış, 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmalarda ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiillerin sanıklar tarafından işlendiğinin tespit edildiği, suç vasıflarının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık ... müdafisi ile sanık ...’ün temyiz nedenleri yerinde görülmediğinden eleştiri dışında usul ve yasaya uygun bulunan hükümlerin ONANMASINA, 21.06.2022 tarihinde oy birliğiyle karar verildi.
