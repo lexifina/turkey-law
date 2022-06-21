@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2018/2136 E. , 2022/12904 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+Sanık hakkında “2012 ve 2013 takvim yıllarında sahte fatura düzenleme” suçlarından açılan kamu davasında; sanığın savunmasında işlerle kardeşi ... ilgilendiğini, kendisinin dükkanla ve işleyişiyle alakasının olmadığını beyan etmesi karşısında; maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+1- Fatura asılları temin edilip sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını ve ...’e ait olduğunu söylemesi halinde; ismi bildirilen kişinin tanık olarak çağrılması, duruşmada CMK'nin 48. maddesi uyarınca çekinme hakkı hatırlatıldıktan sonra faturalar gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması,
+2- Sanık hakkında ilgili takvim yılında tefecilik suçu yönünden soruşturma ve kovuşturma yapılıp yapılmadığın araştırılması, var ise dava dosyasının getirtilerek incelenmesi, bu davayı ilgilendirebilecek ve delil olabilecek belgelerin örneklerinin çıkartılarak dosya içine konulması,
+3- İlgili vergi dairesinden sanığın adlarına fatura düzenlediği ve mükellefiyeti olan kişiler hakkında sahte fatura kullanma suçuna ilişkin karşıt inceleme yapılıp yapılmadığının sorulması, yapılmış ise raporlarının onaylı örneklerinin istenmesi,
+4- Kanaat oluşturacak sayıda POS cihazı ile çekim yapılan kredi kartı sahiplerinin ve adlarına fatura düzenlenen mükelleflerin tespit edilerek CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, kredi kartlarından yapılan çekimlerin hangi hukuki ilişkiye dayanarak yapıldığının ve sanıktan gerçekten faturalarda yazılı malı alıp almadıklarının sorulması, ticari ilişki sırasında kiminle muhatap olduklarının, sanığı tanıyıp tanımadıklarının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile beraat hükmü kurulması,
+5- Suçun sübutu halinde ise; hükümden sonra 15.04.2022 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren, 7394 sayılı Kanun’un 4 ve 5. maddeleriyle değişik 213 sayılı Kanun’un 359 maddesinin 3,4,5 ve 6. fıkra hükümleri uyarınca 5237 sayılı TCK'nin 7/2. maddesi de gözetilerek öncelikle lehe Kanun’un tespit edilip uygulama yapılması ve her iki Kanunla ilgili uygulamanın gerekçeleriyle birlikte denetime olanak verecek şekilde ayrıntılı olarak kararda gösterilmesi suretiyle sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 21.06.2022 tarihinde oy birliğiyle karar verildi.
