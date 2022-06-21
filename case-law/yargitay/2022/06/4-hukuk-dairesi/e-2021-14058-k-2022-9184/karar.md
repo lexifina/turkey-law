@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2021/14058 E. , 2022/9184 K.
+
+"İçtihat Metni"MAHKEMESİ : Van Bölge Adliye Mahkemesi 2. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : Yüksekova 1. Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı istinaf başvurusunun esastan reddine dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili; ... tarafından Yüksekova ilçesinde 13/03/2016 tarihinden 01/06/2016 tarihinde kadar sokağa çıkma yasağı ilan edildiğini, sokağa çıkma yasağı süresince yaşanan yoğun çatışmalar nedeniyle müvekkilinin konutunun ve içindeki eşyaların tamamen kullanılamaz hale geldiğini, belirterek 187.250,00 TL zararının 03/06/2016 tarihinden itibaren işleyecek temerrüt faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili; davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan deliller ve benimsenen bilirkişi raporuna göre, poliçedeki %5 oranındaki muafiyetten bahisle davanın kısmen kabulüne 139.798,35-TL sigorta tazminatının 03/06/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine, fazlaya ilişkin talebin reddine karar verilmiş; hüküm davalı vekili tarafından istinaf edilmiştir.
+Van Bölge Adliye Mahkemesince, davalı vekilinin temerrüt tarihi ve vekalet ücreti yönünden istinaf başvurusunun kabulü ile esas yönünden davalı vekilinin istinaf başvurusunun ayrı ayrı esastan reddine karar verilmiş, yeniden kurulan hükümle davanın kısmen kabulü ile 139.798,35 TL sigorta tazminatının 18/07/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmiş, Bölge Adliye Mahkemesi kararı, davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kanuna uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK’nın 373. maddesi uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine ve aşağıda dökümü yazılı 7.187,12 TL kalan onama harcının temyiz eden davalıdan alınmasına 21/06/2022 gününde kesin olarak oybirliğiyle karar verildi.
