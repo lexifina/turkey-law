@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2021/7648 E. , 2022/4375 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 13/10/2006 tarihinde verilen dilekçeyle tapu iptali ve tescil talep edilmesi üzerine Yargıtay 8. Hukuk Dairesinin bozma ilamına uyularak yapılan duruşma sonunda; davanın Hazine için pasif husumet yokluğundan reddine, diğer davalılar yönünden ise esastan reddine dair verilen 07/11/2019 tarihli hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 21/06/2022 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraftan bir kısım davalılar ... vd. vekili, Av. ... ve bir kısım davalılar ... vd. vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlenildi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içeriğindeki tüm kağıtlar incelenerek gereği görüşülüp düşünüldü:
+K A R A R
+Mahkemece uyulan Yargıtay 8. Hukuk Dairesinin bozma ilamı doğrultusunda hüküm kurulmuş olmasına göre yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 3.815,00 TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak bir kısım davalılar ... vd. ile bir kısım davalılar ... vd. verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 21/06/2022 tarihinde oy birliği ile karar verildi.
