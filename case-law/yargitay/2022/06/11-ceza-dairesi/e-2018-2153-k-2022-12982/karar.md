@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2018/2153 E. , 2022/12982 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜMLER : Beraat
+
+Sanık ... hakkında verilen hüküm yönünden; 213 sayılı Kanun'un 367. maddesi uyarınca dava şartı olan mütalaanın sanık ... hakkında 2009 ve 2010 takvim yıllarında sahte fatura düzenleme suçuna ilişkin olduğu, iddianameye konu edilen sanık ... hakkında 2009 ve 2010 takvim yıllarında sahte fatura düzenleme suçlarından, usulüne uygun olarak verilmiş dava şartı olan mütalaa bulunmadığı, sanık ... hakkında mütalaa verilip verilmeyeceğinin ilgili vergi dairesinden sorulup sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden yargılamaya devamla beraat hükümleri kurulması yasaya aykırı ise de, zamanaşımının olumsuz bir muhakeme şartı olarak kovuşturmaya engel olduğunun anlaşılması karşısında;
+Sanıklara yüklenen “2009 ve 2010 takvim yıllarında sahte fatura düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanıkların sorgusunun yapıldığı 10.04.2014, 10.06.2014 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 21.06.2022 tarihinde oy birliğiyle karar verildi.
