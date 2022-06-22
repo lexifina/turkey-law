@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2022/2238 E. , 2022/4892 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 50/3, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 17/10/2019 tarihli ve 7188 sayılı Kanunun 24. maddesi yeniden düzenlenmiş olan “Basit Yargılama Usulü” başlıklı 251. maddenin 1. fıkrasında yer alan “Asliye Ceza Mahkemesince iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı 2 yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir." şeklindeki düzenlemeye göre basit yargılama usulünün uygulanıp uygulanmama takdirinin mahkemeye bırakıldığı, bozma ilamına uyularak yapılan yargılamada mahkemece basit yargılama usulünün uygulanması üzerine sanık müdafii tarafından yapılan itiraz neticesinde genel hükümlere göre yargılamaya devam edildiği anlaşılmakla yapılan incelemede;
+Yargıtay Ceza Genel Kurulunun 23/01/2018 tarih, 2017/463 Esas, 2018/20 Karar sayılı ve 23/01/2018 tarih, 2015/962 Esas, 2018/16 Karar sayılı ilamlarında vurgulandığı üzere, sanık hakkında hükmolunan adli para cezasının ödenmemesi halinin infaz aşamasında değerlendirilmesi gerektiği dikkate alındığında, 5237 sayılı TCK'nın 52/4. maddesine yönelik uygulama bozma nedeni yapılmamıştır.
+Olay günü sanığın sevk ve idaresindeki otomobil ile seyri sırasında rutin polis kontrolü sırasında yapılan alkol kontrolünde 1.02 promil alkollü olarak araç kullandığının tespit edildiği olayda, mahkemece sanığın mahkumiyetine karar vermesinde bir isabetsizlik görülmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin sanığın suç kastıyla hareket etmediği, trafik güvenliğini tehlikeye sokmadığı, beraatine karar verilmesi gerektiği ve sair nedenlere ilişkin temyiz itirazının reddi ile hükmün isteme uygun olarak ONANMASINA, 22.06.2022 tarihinde oybirliği ile karar verildi.
