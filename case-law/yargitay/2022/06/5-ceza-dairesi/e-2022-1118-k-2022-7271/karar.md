@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1118 E. , 2022/7271 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; Sakarya 12. Asliye Ceza Mahkemesiyle Trabzon 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Trabzon 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sakarya 12. Asliye Ceza Mahkemesinin 06/09/2021 gün ve 2021/334 E. 2021/322 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/06/2022 tarihinde oy birliğiyle karar verildi.
