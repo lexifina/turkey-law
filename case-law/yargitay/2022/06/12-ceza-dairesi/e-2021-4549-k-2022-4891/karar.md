@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2021/4549 E. , 2022/4891 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle ...
+Hüküm : İstinaf başvurusunun esastan reddi
+
+Davacının ... talebinin reddine ilişkin hükme yönelik, Bursa Bölge Adliye Mahkemesi 3. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 08.03.2018 tarihli, 2018/377 Esas, 2018/494 Karar sayılı "istinaf başvurusunun esastan reddine" ilişkin karar davacı tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+5320 sayılı Kanunun 6/1. maddesine göre, davacının ... talebinin 5271 sayılı CMK'nın 141. - 144. maddeleri hükümlerine göre incelenip karara bağlanacağı gözetilerek, 5271 sayılı CMK'nın 142/5. maddesi gereğince dava dilekçesi ve ekindeki belgeler davalı kuruma tebliğ edilip, aynı Kanunun 142/7. maddesi gereğince davacı vekili ile davalı vekili duruşmadan haberdar edilerek, Cumhuriyet savcısının da katılımıyla duruşma yapılarak karar verilmesi gerektiğinin düşünülmemesi suretiyle CMK’nın 188/1. maddesine muhalefet edilmesi,
+Kanuna aykırı olup, davacının temyiz itirazları bu nedenle yerinde görülmüş olduğundan, açıklanan nedenlerle, Bursa Bölge Adliye Mahkemesi 3. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 08.03.2018 tarihli, 2018/377 Esas, 2018/494 Karar sayılı "istinaf başvurusunun esastan reddine" dair hükmünün 5271 sayılı CMK'nın 302/2. madde ve fıkrası uyarınca sair yönleri incelenmeksizin isteme aykırı olarak BOZULMASINA; bozma kararı doğrultusunda işlem yapılmak üzere 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/2. maddesi uyarınca, dosyanın gereği için Bursa 7. Ağır Ceza Mahkemesine; kararın bir örneğinin de Bursa Bölge Adliye Mahkemesi 3. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 22.06.2022 tarihinde oybirliğiyle karar verildi.
