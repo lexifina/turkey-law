@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1808 E. , 2022/7303 K.
+
+"İçtihat Metni"Silahlı terör örgütü kurma veya yönetme suçundan sanık ... hakkında yapılan yargılama sırasında; Nevşehir 2. Ağır Ceza Mahkemesiyle Şırnak 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şırnak 2. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen Nevşehir 2. Ağır Ceza Mahkemesinin 06/12/2021 gün ve 2021/265 E. 2021/245 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/06/2022 tarihinde oy birliğiyle karar verildi.
