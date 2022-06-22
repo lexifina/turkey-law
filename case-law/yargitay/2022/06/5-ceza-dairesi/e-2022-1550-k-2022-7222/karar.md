@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1550 E. , 2022/7222 K.
+
+"İçtihat Metni"Sahte banka veya kredi kartı kullanma suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; ... 20 Asliye Ceza Mahkemesiyle Samsun 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun 6. Asliye Ceza Mahkemesinin 29/11/2021 gün ve 2021/1469 E. 2021/1675 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/06/2022 tarihinde oy birliğiyle karar verildi.
