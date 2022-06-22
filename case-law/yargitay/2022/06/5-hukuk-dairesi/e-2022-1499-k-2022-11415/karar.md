@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2022/1499 E. , 2022/11415 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtay’ca incelenmesi taraf vekillerince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu’nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun kısmen kabulü ile Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesi’nce HMK'nın 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurularının kısmen kabulü ile 6100 sayılı HMK’nın 353/1-b-3 maddesi uyarınca ilk derece mahkemesi hükmü kaldırılmak suretiyle, dava konusu taşınmaza arazi olarak değer biçen imzasız ve kim tarafından düzenlendiği belli olmayan raporun hükme esas alınmayacağı belirtilerek dava konusu ... parsel sayılı taşınmaza arsa olarak değer biçen 04.11.2017 tarihli rapordaki bedel esas alınarak eksik bedel depo ettirilmek ve tescil, vekalet, yasal faize ilişkin bentler de düzeltilmek suretiyle yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir. Ancak;
+1-Zemini arsa niteliğinde olan dava konusu taşınmaz üzerinde bulunan ağaçların yaşları ve miktarlarına göre kısmen kapama portakal kısmen kapama hurma bahçesi olduğu, meyve ağaçlarının yaşlarına göre tespit edilecek verim miktarları ile değerlendirme tarihi olan 2016 yılı kilogram satış fiyatları ve üretim masraflarına göre tespit edilecek net meyve geliri esas alınarak, kapitalizasyon faiz oranı da uygulanmak suretiyle belirlenecek bahçe değerinden; taşınmazın zeminine, o yörede ekilebilecek münavebe ürün gelirine göre biçilecek değeri düşülmek suretiyle ağaç bedellerinin tespit edilmesi gerektiği halde, bu yönteme uyulmadan hesaplama yapan bilirkişi raporu hükme esas alınarak yazılı şekilde karar verilmesi,
+2-Dava konusu taşınmazın tapu kaydında yer alan haczin hükmedilen bedele yansıtılmaması,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde görüldüğünden Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesi’nin 2019/925 E.-2021/1559 K. sayılı kararının HMK’nın 371. maddesi uyarınca BOZULMASINA, davalı ... vd.'den peşin alınan temyiz harcının istenildiğinde iadesine, 22/06/2022 gününde oybirliğiyle karar verildi.
