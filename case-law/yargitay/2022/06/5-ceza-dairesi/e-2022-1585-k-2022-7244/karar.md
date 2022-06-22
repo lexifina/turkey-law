@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1585 E. , 2022/7244 K.
+
+"İçtihat Metni"Özel hayata ilişkin görüntü ve sesleri ifşa etme suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 52. Asliye Ceza Mahkemesiyle Erdemli 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 52. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erdemli 3. Asliye Ceza Mahkemesinin 19/10/2021 gün ve 2021/527 E. 2021/574 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/06/2022 tarihinde oy birliğiyle karar verildi.
