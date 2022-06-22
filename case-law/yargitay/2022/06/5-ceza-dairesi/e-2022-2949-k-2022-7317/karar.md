@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2022/2949 E. , 2022/7317 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık Serkan Türk hakkında yapılan yargılama sırasında; İstanbul Anadolu 11. Ağır Ceza Mahkemesiyle Balıkesir 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Her ne kadar Dairemize gönderilen fiziki dosya içeriği ile UYAP'a yüklenen dosya içeriği farklı olsa da, tebliğnamenin fiziki dosyaya uygun düzenlendiği görülerek,
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Balıkesir 3. Ağır Ceza Mahkemesinin 05/04/2022 gün ve 2022/194 E. 2022/136 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/06/2022 tarihinde oy birliğiyle karar verildi.
