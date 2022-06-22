@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1616 E. , 2022/7256 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Edremit 2. Asliye Ceza Mahkemesiyle Ankara 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Edremit 2. Asliye Ceza Mahkemesinin 02/11/2021 gün ve 2021/565 E. 2021/564 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/06/2022 tarihinde oy birliğiyle karar verildi.
