@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1796 E. , 2022/7293 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Bayburt Ağır Ceza Mahkemesiyle Kırklareli 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kırklareli 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bayburt Ağır Ceza Mahkemesinin 14/04/2021 gün ve 2021/50 E. 2021/53 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/06/2022 tarihinde oy birliğiyle karar verildi.
