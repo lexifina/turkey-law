@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2021/4196 E. , 2022/10488 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+1- Hükmün açıklanmasının geri bırakılması kararının kesinleşmesinden sonra hükmün açıklanmasını gerektiren koşulların oluşup oluşmadığının tespiti bakımından sanığın adına çıkarılan ve "Denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getirmemesi halinde, duruşma açılmasını müteakip, gelmediği takdirde duruşmaya devam edilerek hükmün açıklanacağına ilişkin" ihtarını da içeren meşruhatlı davetiyenin tebligat çıkarılarak tebliğ edilmesi gerekirken, sanığın bilinen adresine yapılan meşruhatlı davetiyede ''Mazeretiniz olmadığı halde duruşmaya gelmediğinizde CMK'nın 176/2. maddesi uyarınca zorla getirileceğiniz, CMK'nın 206/1. maddesi uyarınca delillerin ortaya konulmasına başlanacağı; CMK'nın 98/3. maddesi gereğince hakkınızda yakalama emri düzenlenebileceği ihtar olunur.'' şerhi düşülerek, yokluğunda yargılama yapılmak suretiyle 5271 sayılı CMK'nın 196. maddesine aykırı davranılması,
+2- Sanık hakkında, hükmün açıklanmasının geri bırakılmasına karar verildikten sonra deneme süresi içerisinde işlenen ve ihbara gerekçe olarak gösterilen 5237 sayılı TCK'nın 106/1-1. maddesinde düzenlenen tehdit suçunun hükümden sonra yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve bu maddeye eklenen fıkraya göre uzlaştırma kapsamına alındığının anlaşılması karşısında, anılan hükme uyarlama yargılaması yapılıp yapılmadığının araştırılarak sonucuna göre hükmün açıklanıp açıklanmayacağının yeniden değerlendirilmesi zorunluluğu,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, 22.06.2022 gününde oybirliğiyle karar verildi.
