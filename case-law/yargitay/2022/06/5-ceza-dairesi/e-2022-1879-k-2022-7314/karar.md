@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1879 E. , 2022/7314 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Karşıyaka 9. Asliye Ceza Mahkemesiyle Yalova 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nin 18/2. maddesi hükmüne ve Yalova 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karşıyaka 9. Asliye Ceza Mahkemesinin 02/11/2020 gün ve 2020/287 E. 2020/359 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/06/2022 tarihinde oy birliğiyle karar verildi.
