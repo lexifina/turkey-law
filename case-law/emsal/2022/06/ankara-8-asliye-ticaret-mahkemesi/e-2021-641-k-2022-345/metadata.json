@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 8. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 8. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/641",
+  "karar_no": "2022/345",
+  "decision_date": "2022-06-22",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=950089100",
+  "source_id": "950089100",
+  "source_sha256": "3b8f3c78b40eeea71ad3094c11b609e7f6e9a74421b315e20b67e7edf658df4d",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:950089100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
