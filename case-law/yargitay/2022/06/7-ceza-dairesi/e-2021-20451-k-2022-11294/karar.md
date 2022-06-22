@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/20451 E. , 2022/11294 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6831 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Ceza Genel Kurulunun 2.03.1990 tarih ve 1990/8-3-70, 09.10.2007 tarih ve 2007/11-44-200 sayılı kararlarında vurgulandığı gibi, bir olayın açıklanması sırasında başka bir hadiseden söz edilmesi, o hadise hakkında da dava açıldığını göstermeyeceği ve dava konusu yapılan eylemin açıklıkla ve bağımsız olarak gösterilmesi gerektiği, buna karşılık sanık hakkında düzenlenen 23.10.2012 tarihli iddianamede suçun "yapacak nitelikte emval veren ağaç kesme" olarak gösterildiği, kaçak orman emvalini nakletme suçundan açılmış bir davanın bulunmadığı ve bu hususta ek iddianame ile dava açtırılmaksızın ek savunma verilip yargılamaya devamla yazılı şekilde eylem ikiye bölünerek, kesme suçundan beraat hükmü verilip, bulundurma suçu yönünden sanık hakkında mahkumiyet kararı verilmesi suretiyle CMK'nun 225. maddesine aykırı davranılması,
+Kabule göre de,
+02.12.2016 tarihli Resmî Gazete'de yayımlanarak aynı gün yürürlüğe giren 6763 Sayılı Kanunun 12. maddesi ile, 5237 Sayılı Türk Ceza Kanunu'nun önödemeyi düzenleyen 75. maddesinde yapılan değişiklik sonucu, 6831 sayılı Kanunun 108. maddesine aykırılık suçunun önödeme kapsamına alındığı ve Anayasa Mahkemesi'nin 14.01.2021 tarihli ve 2020/81 Esas - 2021/4 Karar sayılı ve 25.06.2020 tarihli, 2020/16 E. - 2020/33 K. sayılı iptal kararları ile 7188 sayılı Kanunla değişik 5271 sayılı CMK'nun 251/1. maddesi ile; sadece adli para cezasını ve/veya üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren suçlarda "basit yargılama usulü"nün uygulanması mümkün hale getirilmiş olduğu olmakla; sanık hakkında önödeme prosedürü ve basit yargılama usulünün uygulanarak, sonucuna göre hukukî durumlarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş ve sanık ile katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 22.06.2022 tarihinde oy birliğiyle karar verildi.
