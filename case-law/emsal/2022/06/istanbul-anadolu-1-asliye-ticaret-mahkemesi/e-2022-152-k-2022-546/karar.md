@@ -1,0 +1,21 @@
+T.C. İstanbul Anadolu 1. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2022/152 Esas
+KARAR NO : 2022/546
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 28/02/2022
+KARAR TARİHİ : 22/06/2022
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Keşidecisi --------- olan, ---------hesap numaralı, ---------- çek numaralı,----------- ait, ---------- keşide tarihli,-------- bedelli, Keşidecisi ---------- olan, --------- hesap numaralı,---------çek numaralı, --------Şubesi 'ne ait--------keşide tarihli ve----------- bedelli, Keşidecisi-----------olan, ----------hesap numaralı, ---------- çek numaralı, --------- Şubesi'ne ait, ------- keşide tarihli, --------- bedelli, Keşidecisi ---------olan, ----------- hesap numaralı, ---------çek numaralı, ---------- ait, ---------keşide tarihli ve ---------- bedelli, Keşidecisi -----------olan -------- hesap numaralı, ---------çek numaralı, -----------ait keşide tarihli,--------bedelli, Keşidecisi ------------------ olan -------------- hesap numaralı, ------------çek numaralı, --------ait, --------keşide tarihli, ---------- bedelli olmak üzere toplamda ----- adet ---------tutarlı çekin --------- alıcı adresine ---------- Tarihinde gönderildiğini, aradan -------- gün geçmesine rağmen kargonun alıcıya ulaşmaması üzerine kargo firması ile
+görüşüldüğünü ve kargo firmasının kargoyu kaybettiğini bildirdiğini beyan ederek öncelikle dava konusu çeklere ilişkin "ödeme yasağı" konulmasına karar verilmesini ve ilgili banka şubelerine bu konuda müzekkere yazılmasını, dava konusu çeklerin iptaline karar verilmesini talep ve dava etmiştir. Mahkememizin---------- tarihli tensip kararı uyarınca; Keşidecisi ---------olan ---------- hesap numaralı --------çek numaralı, ----------keşide tarihli ve ---------- bedelli çek yönünden davanın tefriki ile mahkememizin----------- Esas sayılı dosyasına kaydedilmesine karar verildiği anlaşılmıştır. Dava, TTK'nun 818 madde hükmü delaletiyle aynı yasanın 764.madde hükümleri uyarınca zayi nedeniyle çek iptali istemine ilişkindir.Davanın hasımsız olması nedeniyle deliller resen celbedilmiş ve bu deliller incelenmek suretiyle dava sonuçlandırılmıştır.TTK nun 762 madde hükmü uyarınca---------gazetesinde ---- hafta arayla ------- ilan yapılmış ve ilana ilişkin gazete nüshaları dosyamıza ibraz edilmiştir. Muhatap banka şubesine müzekkere yazılarak çek hesaplarının kime ait olduğunun ve çeklerin ibraz edilip edilmediğinin bildirilmesi istenilmiştir. Muhatap banka şubelerinden yazılarımıza yanıt verilmiş ve çek bilgileri teyit edilmek suretiyle çeklerin banka şubelerine ibraz edilmediği bildirilmiştir.Toplanan tüm bu deliller çerçevesinde yapılan inceleme ve değerlendirme sonucunda, davaya konu çeklerin üç aylık ilan süresi içerisinde gerek mahkememize gerekse bankaya ibraz edilmediği anlaşıldığından, zayi edildiği sonucuna varılmakla, çeklerin iptallerine dair aşağıdaki şekilde hüküm tesis edilmiştir.
+HÜKÜM : Yukarıda açıklanan nedenlerle;
+1-Keşidecisi ----------. olan, --------- hesap numaralı, ---------- çek numaralı, --------- ait, ------------keşide tarihli, ---------- bedelli,
+-Keşidecisi --------olan, --------- hesap numaralı, ----------çek numaralı, --------- ait ------- keşide tarihli ve --------- bedelli,
+-Keşidecisi --------olan, --------- hesap numaralı,---------- çek numaralı, --------ait,--------- keşide tarihli, --------- bedelli,
+-Keşidecisi -----------olan,--------- hesap numaralı, -------çek numaralı, -------- ait, -------- keşide tarihli ve ---------- bedelli,
+-Keşidecisi ---------olan ---------- hesap numaralı, ---------- çek numaralı, ---------- ait, ---------- keşide tarihli, ----------bedelli olmak üzere TOPLAM ----- ADET ÇEKİN ZAYİ NEDENİYLE İPTALLERİNE,
+2-Ödeme yasağının karar kesinleşene kadar devamına,
+3-Harç peşin alındığından bu konuda karar vermeye yer olmadığına,
+4-Davacı tarafından yapılan tüm yargılama giderlerinin kendi üzerinde bırakılmasına,
+5-Bakiye gider avansının karar kesinleştiğinde davacıya iadesine,
+Dair,davacı vekilinin yüzüne karşı, kararın tebliğinden itibaren----hafta içerisinde ------- yolu açık olmak üzere verilen karar açıkça okunup, usulen anlatıldı
