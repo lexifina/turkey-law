@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1487 E. , 2022/7274 K.
+
+"İçtihat Metni"Hükmedilen kısa süreli hapis cezasına seçenek yaptırımın değiştirilmesi talebi üzerine yapılan inceleme sırasında; Isparta İnfaz Hakimliğiyle Kütahya İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine, infaz evrakına ve Kütahya İnfaz Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Isparta İnfaz Hakimliğinin 13/12/2021 gün ve 2021/4717 İnfaz Hakimliği Dosyası 2021/4728 sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/06/2022 tarihinde oy birliğiyle karar verildi.
