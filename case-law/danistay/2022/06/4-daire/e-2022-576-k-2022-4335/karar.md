@@ -1,0 +1,50 @@
+Danıştay 4. Daire Başkanlığı 2022/576 E. , 2022/4335 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+DÖRDÜNCÜ DAİRE
+Esas No : 2022/576
+Karar No : 2022/4335
+
+TEMYİZ EDEN (DAVACI) : …
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVALI) : … Bakanlığı
+… Başkanlığı
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı tarafından, iş akdinin 07/05/2014 tarihinde imzalanan ikale sözleşmesi ile sona erdirilmesi üzerine, söz konusu sözleşme uyarınca takdiri ödeme ve rekabet etmeme ödemesi adı altında ödenen tutarlardan kesinti yapılmak suretiyle tahsil edilen gelir (stopaj) vergisinin iadesi istemiyle yapılan düzeltme şikayet başvurusunun zımnen reddine dair işlemin iptali ile tahsil edilen tutarın faiziyle birlikte iadesi istenilmiştir.
+Bölge İdare Mahkemesi kararının özeti: Danıştay bozma kararı üzerine Vergi Dava Dairesinin temyize konu kararıyla; olayda, davacıya, ikale sözleşmesi kapsamında rekabet etmeme ödemesi adı altında yapılan ödemenin, işsizlik sebebiyle ve sosyal güvenlik kapsamında yapılan bir ödeme olmadığı, davacının, işverenin faaliyette bulunduğu sektörde çalışmaması, pasif kalması, yani rekabet etmemesi, işverenin ticari sırlarını ve gizli bilgilerini açıklamaması karşılığında yapıldığı ve işverene verilen hizmetin ve çalışmanın devamı niteliğinde olduğu, dolayısıyla ücret olarak değerlendirilmesi gerektiği; takdiri ödeme adı altında davacıya yapılan ödemenin de ikale sözleşmesinde belirtildiği üzere, davacının daha önce vermiş olduğu hizmetlere karşılık olarak ilaveten yapılan ücret ödemesi niteliğinde olduğu anlaşıldığından, bu tutarlar üzerinden gelir vergisi kesintisi yapılmasında hukuka aykırılık bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle istinaf başvurusunun gerekçeli reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı tarafından, ikale sözleşmesine istinaden ödenen tutarlar üzerinden kesinti yapılmak suretiyle tahsil edilen gelir (stopaj) vergisinin ve dolayısıyla düzeltme şikayet başvurusunun reddine dair işlemin hukuka aykırı olduğu, temyiz isteminin kabulü ve Bölge İdare Mahkemesi kararının bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Temyiz isteminin reddi gerektiği savunulmuştur.
+TETKİK HÂKİMİ : …
+DÜŞÜNCESİ : Temyiz isteminin reddi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dördüncü Dairesince, … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan temyiz istemi Danıştay Vergi Dava Daireleri Kurulunun 03/11/2021 tarih ve E:2021/1296, K:2021/1463 sayılı kararı ile bozma kararına uygunluk yönünden reddedilerek, kararın diğer hükümlerine ilişkin temyiz incelemesinin sonuçlandırılması için Kurulca Dairemize gönderilen dosyada, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 17. maddesinin 2. fıkrası uyarınca duruşma istemi yerinde görülmeyerek işin gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+İşçi ile işverenin kendi aralarında bir anlaşma yapma yoluna giderek aralarındaki iş ilişkisini sonlandırmaları uygulamada ikale sözleşmesi olarak adlandırılmaktadır. İkale sözleşmesine ilişkin 4857 sayılı İş Kanunu'nda ve 6098 sayılı Türk Borçlar Kanunu'nda herhangi bir düzenleme yer almamakta, bu sözleşme türüne ilişkin uygulama daha çok Yargıtay tarafından verilen kararlarla şekillenmektedir.
+İkale sözleşmesi yapılırken, işçi ile işverenin anlaşarak ve özgürce belirleyecekleri koşullar çerçevesinde iş ilişkisini sonlandırmaları amaçlanmakta olup, sözleşmeye istinaden, işçi, ihbar tazminatı ve kıdem tazminatı talebinde bulunmaması, iş güvencesi kapsamında olsa bile işe iade davası açmaması ve buna bağlı olarak işe başlatmama tazminatından ve çalışılmayan döneme ilişkin ücret ve diğer haklarından vazgeçmesi karşılığında kayıplarını telafi edecek bir ödemenin yapılmasını sağlamakta; işveren ise, işçiye yaptığı ödeme sayesinde, ihbar tazminatı, kıdem tazminatı, işe başlatmama tazminatı ve çalışılmayan döneme ilişkin ücret ve diğer hakları ödeme yükümlülüğünden ve işe iade davası açılması yükünden kurtulmaktadır.
+193 Sayılı Gelir Vergisi Kanunu'nun 1. maddesinde, gerçek kişilerin gelirlerinin gelir vergisine tabi olduğu, gelirin bir gerçek kişinin bir takvim yılı içinde elde ettiği kazanç ve iratların safi tutarı olduğu belirtilmiş; 2. maddesinde gelire giren kazanç ve iratların, ticari kazançlar, zirai kazançlar, ücretler, serbest meslek kazançları, gayrimenkul sermaye iratları, menkul sermaye iratları ve diğer kazanç ve iratlar olduğu tadat edilmiş; 25. maddesinde de, gelir vergisinden müstesna olan tazminat ve yardımlar sayılmış, söz konusu maddenin 1.fıkrasının 1. bendinin olay tarihindeki halinde ise; ölüm, sakatlık hastalık (Değişik ibare:16/06/2009-5904 S.K./1.madde) ve işsizlik sebepleriyle (işe başlatmama tazminatı dahil) verilen tazminat ve yapılan yardımların gelir vergisinden müstesna olduğu açıklanmıştır.
+Aynı Kanunun 61. maddesinin 1. fıkrasında, ücretin, işverene tabi ve belirli bir işyerine bağlı olarak çalışanlara hizmet karşılığı verilen para ve ayınlar ile sağlanan ve para ile temsil edilebilen menfaatler olduğu; 2. fıkrasında, ücretin ödenek, tazminat, kasa tazminatı (mali sorumluluk tazminatı), tahsisat, zam, avans, aidat, huzur hakkı, prim, ikramiye, gider karşılığı veya başka adlar altında ödenmiş olmasının veya bir ortaklık münasebeti niteliğinde olmamak şartı ile kazancın belli bir yüzdesi şeklinde tayin edilmiş bulunmasının onun mahiyetini değiştirmeyeceği; 3. fıkrasının (2) numaralı bendinde, evvelce yapılmış veya gelecekte yapılacak hizmetler karşılığında verilen para ve ayınlarla sağlanan diğer menfaatlerin ücret sayılacağı düzenlenmiş, ayrıca, Kanunun 94. maddesinin 1. fıkrasının 1. bendinde de, hizmet erbabına ödenen ücretler ile 61. maddede yazılı olup ücret sayılan ödemelerden (istisnadan faydalananlar hariç) 103 ve 104. maddelere göre tevkifat yapılacağı kurala bağlanmıştır.
+Öte yandan, 213 sayılı Vergi Usul Kanunu'nun 116. maddesinde, vergi hatasının, vergiye müteallik hesaplarda veya vergilendirmede yapılan hatalar yüzünden haksız yere fazla veya eksik vergi istenmesi veya alınması olduğu belirtilmiş, 117. maddesinde, hesap hatalarının; matrah hataları, vergi miktarında hatalar ve verginin mükerrer olması olduğu, 118. maddesinde de vergilendirme hatalarının; mükellefin şahsında hata, mükellefiyette hata, mevzuda hata, vergilendirme veya muafiyet döneminde hata olduğu tahdidi olarak sayılmak suretiyle düzenlenmiş; 118. maddesinin 1. fıkrasının 3. bendinde, mevzuda hata, açık olarak vergi mevzuuna girmeyen veya vergiden müstesna bulunan gelir, servet, madde, kıymet, evrak ve işlemler üzerinden vergi istenmesi veya alınması olarak tanımlandıktan sonra, 122. maddesinde, mükelleflerin, vergi muamelelerindeki hataların düzeltilmesini vergi dairesinden yazı ile isteyebilecekleri, 124. maddesinde ise, vergi mahkemesinde dava açma süresi geçtikten sonra yaptıkları düzeltme talepleri reddolunanların şikayet yoluyla Maliye Bakanlığına müracaat edebilecekleri hükümlerine yer verilmiştir.
+Buna göre, dava açma süresi geçtikten sonra, ancak kanunda belirtilen durumlarla sınırlı olarak, hukuki ihtilaf içermeyen basit ve açık hataların düzeltme ve şikayet yoluna başvurulmak suretiyle dava konusu edilebilmesi mümkündür. Aksi takdirde, her türlü uyuşmazlığın düzeltme zamanaşımı içinde dava konusu edilebilmesi söz konusu olur ki, bunun da 2577 sayılı İdari Yargılama Usulü Kanunu'nun dava açma sürelerine ilişkin 7. maddesinin düzenlenme amacına uygun düşmeyeceği tartışmasızdır.
+Yukarıda yer verilen mevzuat hükümleri uyarınca, çalışanlara ücret, ödenek, tazminat veya başka adlar altında yapılan ödemelerin ücret olduğu, yapılan ödemelerin olay tarihi itibariyle ancak 4857 sayılı İş Kanunu'nda tanımlanan tazminatlardan biri veya mahkeme kararına dayalı işe iade edilmeme tazminatı olması halinde gelir vergisinden müstesna tutulabileceği; bu haliyle davacıya "takdiri ödeme ve rekabet etmeme ödemesi" adı altında yapılan ödemelerin ücret niteliği taşıdığı ve uyuşmazlığa konu durumun hukuki ihtilaf niteliğinde olduğu açık olup, dolayısıyla davacı tarafından ileri sürülen iddialar ancak ilgili vergi kesintisine karşı süresi içerisinde açılacak bir davada dikkate alınabilecektir.
+Bu durumda, hukuki ihtilaf niteliğindeki dava konusu uyuşmazlığın vergi hatası kapsamında değerlendirilmesi ve düzeltme şikayet başvurusuna konu edilebilmesi mümkün olmadığından, uyuşmazlığın esası incelenmek suretiyle verilen Vergi Dava Dairesi kararında sonucu itibarıyla hukuka aykırılık görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Temyiz isteminin reddine,
+2. Temyize konu … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda belirtilen gerekçeyle ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına,
+4. 492 sayılı Harçlar Kanunu'na bağlı (3) sayılı Tarife uyarınca, … TL maktu karar harcından, varsa evvelce ödenen harcın mahsubundan sonra kalan harç tutarının temyiz eden davacıdan alınmasına,
+5. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, kararın taraflara tebliğini ve bir örneğinin de Vergi Dava Dairesine gönderilmesini teminen dosyanın Vergi Mahkemesine gönderilmesine, 22/06/2022 tarihinde oyçokluğuyla karar verildi.
+
+(X) KARŞI OY :
+Davacıya rekabet etmeme ödemesi adı altında yapılan ödemenin ücret niteliği taşımadığı, söz konusu ödeme üzerinden gelir vergisi tevkifatı yapılmasının açık bir vergilendirme hatası olduğu, dolayısıyla tevkif edilen verginin iadesi istemiyle yapılan düzeltme şikayet başvurusunun zımnen reddine dair işlemde hukuka uyarlık bulunmadığı ve tahsil edilen verginin faizi ile birlikte davacıya iadesi gerektiği sonucuna varıldığından, temyiz isteminin kısmen kabulü ile Vergi Dava Dairesi kararının buna ilişkin kısmının bozulması gerektiği görüşüyle Dairemiz kararının bu kısmına katılmıyoruz.
