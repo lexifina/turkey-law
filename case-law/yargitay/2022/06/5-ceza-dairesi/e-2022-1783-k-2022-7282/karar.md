@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1783 E. , 2022/7282 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Tosya Asliye Ceza Mahkemesiyle İstanbul 14. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nin 18/2. maddesi hükmüne ve İstanbul 14. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tosya Asliye Ceza Mahkemesinin 06/10/2021 gün ve 2020/339 E. 2021/294 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/06/2022 tarihinde oy birliğiyle karar verildi.
