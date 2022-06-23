@@ -1,0 +1,14 @@
+Danıştay 8. Daire Başkanlığı 2022/4428 E. , 2022/4376 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2022/4428
+Karar No : 2022/4376
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ
+
+Davacı … tarafından, ... dönem POMEM sınavına başvuru yapan davacı tarafından, Malatya Polis Eğitim Merkezi Müdürlüğünde 22/02/2022 tarihinde yapılan ön sağlık kontrolünde gözünde renk körlüğü olduğundan bahisle başarısız sayılmasına ilişkin işlemin iptali istemiyle yapılan başvurunun reddine ilişkin Emniyet Genel Müdürlüğü'ne karşı açılan dava sonucunda; ...dönem POMEM sınavı POMEM ön sağlık testinde başarısız sayılmasına ilişkin işlemin hukuka ve mevzuata aykırı olduğundan bahisle iptali istemiyle açılan davanın görüm ve çözümünde, 2577 sayılı Kanun'un yukarıda aktarılan 32.maddesindeki genel yetki kuralı kapsamında işlemi tesis eden idarenin bulunduğu yer mahkemesi olan Ankara İdare Mahkemelerinin yetkili olduğuna ilişkin Malatya 2. İdare Mahkemesi'nin 22/03/2022 tarih ve E:2022/246, K:2022/305 sayılı yetki ret kararı ile dava konusu işlemin Malatya Polis Eğitim Merkezi Müdürlüğünce tesis edildiği anlaşıldığından, uyuşmazlığın görüm ve çözümünde, 2577 sayılı Kanun'un 32/1. maddesinde yer alan genel yetki kuralı uyarınca işlemi tesis eden idari merciin bulunduğu yerde bulunan Malatya İdare Mahkemelerinin yetkili olduğuna ilişkin Ankara 17. İdare Mahkemesi'nin 01/06/2022 tarih ve E:2022/730, K:2022/1178 sayılı kararı üzerine ortaya çıkan yetki uyuşmazlığında, 2577 sayılı Yasanın 43. maddesi uyarınca dava dosyası incelenerek işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanununun 32. maddesinde, "Göreve ilişkin hükümler saklı kalmak şartıyla bu Kanunda veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesinin, dava konusu olan idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesidir." hükmü yer almaktadır.
+Dosyanın incelenmesinden, ... dönem POMEM sınavına başvuru yapan davacı tarafından, Malatya Polis Eğitim Merkezi Müdürlüğünde 22/02/2022 tarihinde yapılan ön sağlık kontrolünde kısmi renk körü olduğundan bahisle başarısız sayılmasına ilişkin işlemin iptali istemiyle bakılmakta olan davanın açıldığı, dava konusu işlemin Malatya Polis Eğitim Merkezi Müdürlüğünce tesis edildiği anlaşıldığından, uyuşmazlığın görüm ve çözümünde, 2577 sayılı Kanun'un 32/1. maddesinde yer alan genel yetki kuralı uyarınca işlemi tesis eden idari merciin bulunduğu yerde bulunan Malatya İdare Mahkemelerinin yetkili olduğu sonucuna ulaşılmıştır.
+Açıklanan nedenlerle; dava konusu uyuşmazlığın görüm ve çözümünde Malatya 2. İdare Mahkemesinin yetkili olduğunun belirlenmesine, dava dosyasının Malatya 2. İdare Mahkemesine gönderilmesine, kararın birer örneğinin Ankara 17. İdare Mahkemesi'ne ve taraflara bildirilmesine, 23/06/2022 tarihinde oy birliğiyle karar verildi.
