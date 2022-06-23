@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2022/3679 E. , 2022/13243 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Sahte fatura düzenleme ve kullanma
+HÜKÜMLER : Düşme
+
+Kırıkkale Cumhuriyet Başsavcılığı'nın 19.04.2016 tarih ve 2016/1493 esas sayılı iddianamesi ile, sanık ... hakkında 2009 takvim yılında sahte fatura kullanma, sanık ... hakkında ise, 2009 takvim yılında sahte fatura kullanma ve düzenleme suçlarından kamu davası açıldığı, yapılan yargılama sonucunda ilk derece mahkemesi tarafından sanıklar hakkında 2010-2011-2012 takvim yıllarına ilişkin açılmış bir dava bulunmadığı gözetilmeden mahkumiyet kararları verildiği, söz konusu mahkumiyet hükümlerinin istinaf edilmesi üzerine Bölge Adliye Mahkemesince sanıklar hakkında 2010, 2011 ve 2012 takvim yıllarına ilişkin kurulan mahkumiyet hükümlerinin kaldırılarak, 2009 takvim yılında işlemiş oldukları sahte fatura düzenleme ve kullanma suçlarından açılan kamu davalarının dava zamanaşımının gerçekleştiği gerekçesi ile düşmesine karar verilmiş ise de, sanıklar hakkında 2009 takvim yılına ilişkin ilk derece mahkemesinde verilmiş ve istinaf kanun yoluna tabi bir hüküm bulunmadığından, Bölge Adliye Mahkemesince dosyanın hüküm kurulması amacıyla ilk derece mahkemesine gönderilmesi yerine kamu davalarının düşmesine karar vermesinin hukuki değerden yoksun olduğu anlaşıldığından, mahallinde gereğinin takdir ve ifası için dosyanın İNCELENMEKSİZİN İADESİNE, 23.06.2022 tarihinde oy birliğiyle karar verildi.
