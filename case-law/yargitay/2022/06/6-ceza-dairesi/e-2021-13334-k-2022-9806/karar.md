@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/13334 E. , 2022/9806 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Sanık hakkında, hükmün açıklanmasının geri bırakılmasına kararı verildiği, sanığın denetim süresi içerisinde kasıtlı suç işlemesi nedeniyle yapılan ihbar üzerine, duruşma açılıp, yeniden hüküm kurulmuş ise de, temyize, Yargıtay incelemesine tabi olacak ve kesinleşmesi halinde infaza verilecek hükmün, açıklanmasına karar verilecek yeni hüküm olduğu, bu nedenle kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eylemlerinin ve yüklenen suçların unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle, hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan, Anayasa'nın 141/3 ve 5271 sayılı CMK'nın 34 ve 223, 230. maddelerine aykırı davranılması,
+2-5271 sayılı CMK'nın 231/11. maddesi uyarınca sanık tarafından denetim süresi içinde kasten yeni bir suç işlemesi halinde, duruşma açılarak ve sanığın duruşmaya gelmediği takdirde yokluğunda duruşmaya devam edilerek hükmün açıklanacağına ilişkin ihtarı içeren meşruhatlı davetiye ile duruşmadan haberdar edilerek savunması alındıktan sonra, hükmün açıklanmasına karar verilmesi gerektiği gözetilmeksizin; duruşmaya gelmediği takdirde yokluğunda duruşmaya devam edilerek hükmün açıklanacağına dair şerhin yer almadığı tebligata dayanılarak sanığın savunması alınmadan, yokluğunda hükmün açıklanması suretiyle savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenlerle 1412 sayılı CMUK’un 321. maddesi uyarınca, tebliğnameye uygun olarak BOZULMASINA, 23.06.2022 tarihinde oy birliğiyle karar verildi.
