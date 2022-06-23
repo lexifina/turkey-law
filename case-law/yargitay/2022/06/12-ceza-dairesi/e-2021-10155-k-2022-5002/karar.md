@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2021/10155 E. , 2022/5002 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 22/3, 62, 53/6. maddeleri gereğince mahkumiyetine ilişkin Şebinkarahisar Ağır Ceza Mahkemesinin 22/05/2019 tarihli ve 2019/7 esas, 2019/35 sayılı karar hükmüne yönelik istinaf başvurusu üzerine ilk derece mahkemesi hükmünün CMK’nın 280/2. maddesi uyarınca kaldırılarak, istinaf başvurusunun kabulü ile TCK'nın 85/2, 62, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hükme yönelik Samsun Bölge Adliye Mahkemesi 1. Ceza Dairesince yapılan istinaf incelemesi sonucunda taksirle öldürme suçundan verilen “istinaf başvurusunun kabulü ile hükmün kaldırılarak, taksirle öldürme suçundan mahkumiyetine” ilişkin karar, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+UYAP sisteminden temin edilen nüfus kayıt örneğinde sanık ...'in 14/05/2022 tarihinde temyiz aşamasında öldüğünün tespit edilmiş olması karşısında, sanık hakkında açılan kamu davasının 5237 sayılı TCK’nın 64/1. maddesi uyarınca düşmesine karar verilmesinde zorunluluk bulunması nedeniyle hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA; bozma kararı doğrultusunda işlem yapılmak üzere 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/2. maddesi uyarınca, Samsun Bölge Adliye Mahkemesi 1. Ceza Dairesine GÖNDERİLMESİNE, 23/06/2022 tarihinde oybirliğiyle karar verildi.
