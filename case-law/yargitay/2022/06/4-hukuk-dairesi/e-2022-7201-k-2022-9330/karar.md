@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/7201 E. , 2022/9330 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, 22/07/2010 günü davalının trafik sigortacısı olduğu (...) aracın geçirdiği tek taraflı trafik kazasında araçta yolcu olarak bulunan davacının oğlunun vefat ettiğini, davacının ölenin desteğinden yoksun kaldığını belirterek davacı için şimdilik 1.000,00 TL destekten yoksun kalma tazminatının ve 1.000,00 TL defin giderinin temerrüt tarihinden itibaren işleyecek avans faizi ile tahsilini talep etmiş; ıslah dilekçesi ile maddi talebini artırmıştır.
+Davalı ... vekili, davanın reddini savunmuştur.
+Yapılan yargılama sonucu davanın kabulüne dair verilen hüküm, davacı vekili temyizi üzerine, Dairemizin 14/05/2019 gün ve 2016/13198 E. 2019/6066 K. sayılı ilamı ile bozulmuştur. Mahkemece, uyulmasına karar verilen bozma ilamı, toplanan delillere göre; davanın kısmen kabulü ile 162.327,00 TL destekten yoksun kalma tazminatının dava tarihi olan 11/02/2015 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin talep ile cenaze ve defin giderlerine ilişkin talebin reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına, uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 80,70 TL peşin alınan harcın onama harcına mahsubuna 23/06/2022 gününde oybirliğiyle karar verildi.
