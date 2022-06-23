@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/400 E. , 2022/7350 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Antalya 25. Asliye Ceza Mahkemesiyle Cizre 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Cizre 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 25. Asliye Ceza Mahkemesinin 27/10/2021 gün ve 2021/863 E. 2021/1377 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/06/2022 tarihinde oy birliğiyle karar verildi.
