@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2022/279 E. , 2022/5027 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK’nın 89/1, 22/3, 89/3-b maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Genel Kurulunun 26.11.2013 tarihli, 2013/50 esas, 2013/525 sayılı kararına ve süreklilik kazanmış uygulamalarına göre, şeklen direnme kararı verilmiş olsa dahi; yeni ve değişik gerekçelerle hüküm kurulmasından ve bozma kararında belirtilen hususların tartışılmasından dolayı yerel mahkemenin son uygulaması direnme kararı olmayıp, yeni hüküm niteliğinde olduğundan, direnme kararının eylemli uyma olarak kabulü ile hükmü temyizen inceleme görevinin Dairemize ait olduğu; 5271 sayılı CMK'nın 17/10/2019 tarihli ve 7188 sayılı Kanunun 24. maddesi yeniden düzenlenmiş olan "Basit Yargılama Usulü" başlıklı 251. maddenin 1. fıkrasında yer alan "Asliye Ceza Mahkemesince iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı 2 yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir." şeklindeki düzenlemeye göre basit yargılama usulünün uygulanıp uygulanmama takdirinin mahkemeye bırakıldığı, bozma ilamına eylemli uyularak yapılan yargılamada, gerekçeli kararda basit yargılama usulüne ilişkin değerlendirme mevcut olup mahkemece, basit yargılama usulünün uygulanmasına yer olmadığına ve genel hükümlere göre yargılamaya devam edilmesine karar verildiği gözetilerek yapılan incelemede;
+Oto temizlik işinde çalışan sürücü belgesiz sanığın idaresindeki araçla 205 promil alkollü iken, katılan ... idaresindeki bisiklete arkadan tam kusurlu olarak çarptığı olayda;
+Bozma ilamına eylemli uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusuru bulunmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 23.06.2022 tarihinde oybirliğiyle karar verildi.
