@@ -1,0 +1,26 @@
+10. Hukuk Dairesi 2022/6912 E. , 2022/9737 K.
+
+"İçtihat Metni"Mahkemesi : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+İlk DereceMahkemesi : ... 2. İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+İlk derece mahkemesince hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiş, karara davalı kurum ve davalı şirket vekilleri tarafından istinaf yoluna başvurulmuş, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 10. Hukuk Dairesi kararının, davalı kurum ve davalı şirket vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen rapor ve dosyadaki belgeler incelendi, gereği düşünüldü ve aşağıdaki karar tespit edildi:
+I-İSTEM
+Davacı davalı işveren şirket tarafından bildirilmeyen hizmetlerinin tespitini etmiştir
+II-CEVAP
+Davalı Kurum ve davalı şirket vekilleri davanın reddini savunmuştur.
+III-MAHKEME KARARI
+A-İLK DERECE MAHKEME KARARI
+Mahkemece, davanın kabulüne karar verilmiştir.
+B-BÖLGE ADLİYE MAHKEMESİ KARARI:
+Davalı şirket ve davalı kurum vekillerinin istinaf başvurusunun esastan reddine karar verilmiştir.
+IV-TEMYİZ KANUN YOLUNA BAŞVURU VE NEDENLERİ:
+Davalı Kurum ve davalı şirket vekilleri verilen kararın hatalı olduğunu belirtip, kararın bozulmasını istemiştir.
+V-İLGİLİ HUKUK KURALLARI VE İNCELEME:
+Dava ehliyeti, kişinin bizzat veya vekili aracılığıyla bir davayı davacı veya davalı olarak takip etme ve usuli işlemleri yapabilme ehliyetidir. Dava ehliyeti, medeni hakları kullanma ehliyetinin usul hukukunda büründüğü şekildir; dolayısıyla, medeni hakları kullanma ehliyetine ( fiil ehliyetine ) sahip gerçek ve tüzel kişiler dava ehliyetine de sahiptirler.
+Taraf sıfatına gelince; bir hakkı dava etme yetkisi ( dava hakkı ) kural olarak o hakkın sahibine aittir. Bir hakkın sahibinin kim olduğu, dolayısıyla o hakkı dava etme yetkisinin kime ait olduğu, ( o davada davacı sıfatının kime ait olacağı ) tamamen maddi hukuk kurallarına göre belirlenir. Ancak, bir davanın davacısının o dava yönünden davacı sıfatına sahip bulunmadığının belirlenmesi halinde, mahkeme dava konusu hakkın mevcut olup olmadığını inceleyemeyeceği ve sıfat yokluğundan davanın reddine karar vermek zorunda olduğu için, taraf sıfatı usul hukukunun da düzenleme alanındadır.
+Eş söyleyişle, sıfat, dava konusu sübjektif hak (dava hakkı) ile taraflar arasındaki ilişkidir. Taraf ehliyeti, dava ehliyeti ve davayı takip yetkisi, davanın taraflarının kişilikleriyle ilgili olduğu halde, taraf sıfatı dava konusu sübjektif hakka ilişkindir (...,...,..., Medeni Usul Hukuku, 7. baskı, ... 1995, s. 231). Bu nedenle, davanın tarafları, taraf ehliyetine sahip olmalıdır. Yani, bir davada taraf olabilmek için, ya, hakiki şahıs; ya da, hükmi şahıs olmak gerekir. Zira, taraf ehliyeti, medeni hukukun haklardan istifade ehliyetine tekabül eder ( Saim Üstündağ, Medeni Yargılama Hukuku, C. I-II, 7. Baskı, ... 2000, s.288).Yargıtay Hukuk Genel Kurulunun 06.06.2007 tarih, 2007/10-358 Esas, 2007/337 Karar sayılı kararında da benimsendiği üzere; ticari şirketin tüzel kişiliği ticaret sicilinden silinmesi (terkini) ile sona erer. Tüzel kişiliğin sona ermesi için tasfiye işlemlerinin eksiksiz yapılmış olması gerekir. Şayet tasfiye işlemleri gerektiği gibi tamamlanmamış ve tasfiyesi gereken hususlar eksik bırakılmış ise, tüzel kişilik ticaret sicilinden silinse bile şirketin tüzel kişiliğinin sona erdiğinin kabulü olanaksızdır. Bu durumda, tüzel kişiliğin yeniden ihyasına gidilerek taraf teşkili sağlanmak suretiyle yargılamanın devamının sağlanması gerekir. Şu halde yapılması gereken iş; anılan HGK kararı çerçevesinde, tüzel kişiliği sona eren davalı şirketin ihyası için tasfiye memurluğu ile Ticaret Siciline husumet yöneltilerek ayrı bir dava açılması için davacı tarafa uygun bir süre verilmeli, dava açıldığı takdirde bu davanın sonucu beklenmeli, tüzel kişiliğin yeniden ihyası halinde, taraf teşkili sağlanarak, sonucuna göre karar verilmelidir.
+Somut olayda; davalı ...Ş.’nin 30.10.2012 tarihinde ticaret sicilinden re’sen terkin edildiği, bu durumda taraf ehliyeti bulunmayan adı geçen davalı şirket adına karar verildiği anlaşılmış olmakla, anılan davalı şirket hakkında ihya yapılması için yasal prosedür işletilmek suretiyle ihyasına dair karar alındıktan sonra, usulüne uygun şekilde taraf teşkilinin sağlanması ve sonrasında karar verilmesi gerekirken, yanılgılı değerlendirme ve infazı mümkün olmayacak şekilde, karar verilmiş olması usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı kurum ve davalı şirket vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve ... Bölge Adliye Mahkemesi 10. Hukuk Dairesinin istinaf başvurusunun esastan reddine dair kararı kaldırılarak ilk derece mahkemesince verilen hüküm bozulmalıdır.
+SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi kararının HMK m.373/1 maddesi gereğince kaldırılarak temyiz edilen ilk derece mahkemesi hükmünün yukarıda açıklanan nedenlerle BOZULMASINA, dosyanın kararı veren ilk derece mahkemesine, kararın bir örneğinin ise Bölge Adliye Mahkemesine gönderilmesine, temyiz harcının istek halinde temyiz eden ilgiliye iadesine, 23.06.2022 gününde oy birliği ile karar verildi.
