@@ -1,0 +1,20 @@
+T.C. İstanbul Anadolu 12. ASLİYE TİCARET MAHKEMESİ
+ESAS NO:2022/186 Esas
+KARAR NO:2022/481
+DAVA:İtirazın İptali (Ticari Niteliktekinde Haksız Fiilden Kaynaklanan
+DAVA TARİHİ:18/03/2022
+KARAR TARİHİ :23/06/2022
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Niteliktekinde Haksız Fiilden Kaynaklanan --------- davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; taraflar arasında seramik ürün alım satımından kaynaklı borç ilişkisi bulunduğunu, davalıların müvekkilinin iyi niyetinden istifade ederek müvekkilini oyaladığını, bu zamana kadar da ödemediğini, faturalardan kaynaklı toplam ------ alacağın tahsili amacıyla İstanbul -------Esas sayılı dosyası üzerinden ilamsız icra takibi başlatıldığını borçlu davalıların itirazı üzerine takibin durduğunu bildirdiğinden bahisle itirazın iptali ile takibin aynen devamına karar verilmesini talep ve dava etmiştir.
+HUKUKİ NİTELENDİRME ve GEREKÇE:
+6100 sayılı HMK.'nın 114-(1)-c) maddesi uyarınca; görev mahkemeye ilişkin olumlu dava şartıdır. HMK.'nın 1 maddesi uyarınca; mahkemelerin görevi ancak kanunla düzenlenir. Göreve ilişkin kurallar kamu düzenindendir.Mahkeme tarafından dava şartlarının bulunup bulunmadığı, davanın her aşamasında re'sen araştırılır. Dava şartının bulunmaması halinde, HMK.'nın 115/2. maddesi uyarınca; davanın usulden reddine, karar verilir.
+----------TTK. 4. maddesinde; mutlak ve nispi ticari dava olarak düzenlenmiştir. Uyuşmazlığın------- düzenlenen bir hususa ilişkin olması veya davanın ticaret mahkemesinde görüleceğine dair açık bir yasal düzenlemenin bulunması halinde mutlak ticari dava, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan uyuşmazlıklarda ise; nispi ticari dava söz konusu olup, -------- görev alanı içinde kalacaktır. TTK.'nın 5. maddesine göre; --------- tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işleri ile özel kanunlardan doğan özel hükümler uyarınca---------görülecek diğer dava ve işlere bakmakla görevlidir.
+Somut olayda uyuşmazlık TTK 4. maddesinde sayılan sözleşmeler arasında düzenlenmemesine göre mutlak ticari dava niteliği bulunmamaktadır .Bu durumda dava da-------- görevli olup olmadığının belirlenebilmesi bakımından davanın nispi ticari yani uyuşmazlığın her iki tarafın tacir ve her iki tarafın ticari işletmesi ile ilgili olup olmadığının da tespiti önem arz edecektir.
+Dosyaya eklenen evrakların tetkikinden tarafların tacir olmadığı anlaşılmakla davaya bakmakla görevli 6100 sayılı HMK’nın 2. maddesi gereğince genel görevli-------- mahkemesi olduğundan davanın görev dava şartı yokluğundan reddine karar vermek gerekmiştir.
+H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere;
+1-Mahkememizin GÖREVSİZLİĞİNE, bu nedenle 6100 sayılı HMK'nın 115/2. Maddesi uyarınca dava şartı noksanlığından davanın usulden REDDİNE,
+2-Taraflardan birinin, karar süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren ----hafta içinde Mahkememize başvurarak, dava dosyasının görevli mahkemeye gönderilmesini talep etmesi halinde dosyanın görevli------- gönderilmesine,
+3-Yasal süre içinde Mahkememize başvurarak, dava dosyasının görevli mahkemeye gönderilmesi talep edilmediği takdirde, Mahkememize davanın açılmamış sayılmasına karar verileceğinin iş bu kararın tebliği ile İHTARINA,
+4-Dava dosyasının talep üzerine gönderilmesi halinde yargılama giderlerine görevli mahkemece hükmedilmesine,
+5-Sair hususların gerekçeli kararda belirtilmesine Dair, davacı vekilinin yüzüne ve davalıların yokluğunda, gerekçeli kararın taraflara tebliğinden itibaren --- hafta içerisinde mahkememize veya mahkememize gönderilmek üzere bulunulan yer yada başka bir yer------verilecek bir dilekçe ile başvurmak ve istinaf harç ve masraflarını karşılamak koşulu ile ---------açık olduğu, istinaf dilekçesinde istinaf edilen hususlar ile nedenlerinin belirtilmesinin gerektiği, süresi içerisinde kararın istinaf edilmemesi halinde hükmün kesinleşeceği ve infaz edilebileceği açıklanmak suretiyle açık duruşmada verilen karar açıkça okunup usulen anlatıldı.
