@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2022/3255 E. , 2022/9371 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 19/10/2021 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Hükmüne uyulan Dairemiz 30/05/2019 gün ve 2019/870 E.- 2019/3214 K. sayılı ilamında "..dava konusu .... plakalı aracın halen dava dışı borçlu .....Taah. İnş. Müh. Nak. Tur. Tic. Ltd. Şti. adına kayıtlı olduğu ve davacının alacağı dışında başkaca takip dosyaları nedeni ile araç üzerinde hacizler bulunduğu anlaşılmaktadır. Şu durumda dava konusu aracın trafik kaydı araştırılarak yeniden bilirkişi marifetiyle inceleme yapılması ve davacıya düşen pay olup olmadığının tespiti gerekir. Açıklanan nedenlerle, eksik incelemeye dayalı karar verilmiş olması doğru görülmemiş ve kararın bozulması gerekmiştir.” gerekçesiyle hükmün bozulmasına karar verilmiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonrasında davanın kısmen kabulü ile 17.121,41 TL’nin 11/02/2009 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacı tarafa verilmesine, fazlaya ilişkin talebin reddine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, bozmaya uygun karar verilmiş olmasına, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA ve 492 Sayılı Harçlar Yasasının 13/J maddesi uyarınca davalıdan harç alınmamasına 23/06/2022 gününde oybirliğiyle karar verildi.
