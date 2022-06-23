@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/448 E. , 2022/7386 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 9. Asliye Ceza Mahkemesiyle ... 55. Asliye Ceza Mahkemesi ve Trabzon 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 55. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 9. Asliye Ceza Mahkemesinin 19/11/2021 gün ve 2021/607 E. 2021/530 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/06/2022 tarihinde oy birliğiyle karar verildi.
