@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2284 E. , 2022/7556 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Balıkesir 1. Asliye Ceza Mahkemesiyle Büyükçekmece 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Balıkesir 1. Asliye Ceza Mahkemesinin 24/02/2022 gün ve 2022/325 E. 2022/384 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/06/2022 tarihinde oy birliğiyle karar verildi.
