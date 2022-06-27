@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1723 E. , 2022/7411 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 26. Asliye Ceza Mahkemesiyle Durağan Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Durağan Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 26. Asliye Ceza Mahkemesinin 20/05/2021 gün ve 2021/422 E. 2021/533 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/06/2022 tarihinde oy birliğiyle karar verildi.
