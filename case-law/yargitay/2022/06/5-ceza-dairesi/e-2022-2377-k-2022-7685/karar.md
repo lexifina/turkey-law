@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2377 E. , 2022/7685 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik, nitelikli dolandırıcılık suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Çorlu 2. Ağır Ceza Mahkemesiyle Balıkesir 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Çorlu 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Balıkesir 1. Ağır Ceza Mahkemesinin 02/12/2021 gün ve 2021/902 E. 2021/921 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/06/2022 tarihinde oy birliğiyle karar verildi.
