@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/21113 E. , 2022/9416 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen 24/04/2021 tarih ve 2021/İHK-11880 sayılı kararın, süresi içinde davalılar vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+KARAR
+6100 sayılı HMK’nın 314. maddesinin 2. fıkrası uyarınca; “Sulh, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesi veya bölge adliye mahkemesince sulh doğrultusunda ek karar verilir.
+28/07/2020 tarihinde yürürlüğe giren 7251 sayılı Kanun’un 30. maddesi ile HMK’nın 314. maddesine eklenen 3. fıkraya göre ise; ‘‘Sulh, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı sulh hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir.'' hükmünü içermektedir.
+Hükmün davalı ... şirketleri vekillerince temyiz edilmesi üzerine dosyanın temyiz incelemesine gönderilmesinden sonra davacı vekili Av. ... UYAP üzerinden gönderdiği 18/05/2022 tarihli dilekçesi ile davalılardan ...ile sulh olmaları nedeniyle bu davalı yönünden başvurudan feragat ettiklerini bildirmiş, davalı ...vekili de 18/05/2022 tarihli dilekçesinde davacıya yapılan ödeme ile müvekkilinin ibra edildiğini beyan edere başvurunun reddini istemiştir.
+Bu itibarla taraf vekillerinin vekaletnamelerinde sulh yetkisi bulunup bulunmadığı da denetlenmek ve sulhe ilişkin belgeler değerlendirilmek suretiyle Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince vaki sulh nedeniyle ek karar verilmesinin ardından, her halükarda kararı temyiz eden davalı ...Ş vekilinin temyizinin Dairemizce incelenerek karara bağlanabilmesi için tekrar Dairemize iade edilmek üzere dosyanın İstanbul Anadolu 4. Asliye Ticaret Mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; dava dosyasının gösterilen şekilde sulh hususunda ek karar verilerek işlem yapıldıktan sonra, davalılardan ..... Sigorta A.Ş vekilinin temyiz talebinin incelenmesi için Dairemize iade edilmek üzere İstanbul 4. Asliye Ticaret Mahkemesine GERİ ÇEVRİLMESİNE 27/06/2022 gününde oybirliğiyle karar verildi.
