@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1727 E. , 2022/7415 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Kayseri Bölge Adliye Mahkemesi 6. Ceza Dairesiyle Adana Bölge Adliye Mahkemesi 6. Ceza Dairesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri Bölge Adliye Mahkemesi 6. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen Adana Bölge Adliye Mahkemesi 6. Ceza Dairesinin 11/01/2022 gün ve 2021/2727 E. 2022/74 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/06/2022 tarihinde oy birliğiyle karar verildi.
