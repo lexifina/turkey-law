@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1716 E. , 2022/7797 K.
+
+"İçtihat Metni"Bilişim sitemindeki verileri bozma, yok etme, değiştirme veya erişilmez kılma suçundan sanık ... hakkında yapılan yargılama sırasında; Siirt 4. Asliye Ceza Mahkemesiyle Kocaeli 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Siirt 4. Asliye Ceza Mahkemesinin 30/12/2021 gün ve 2021/638 E. 2021/613 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/06/2022 tarihinde oy birliğiyle karar verildi.
