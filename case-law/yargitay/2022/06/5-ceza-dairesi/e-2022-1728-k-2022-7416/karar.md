@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1728 E. , 2022/7416 K.
+
+"İçtihat Metni"Göçmen kaçakçılığı suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Şanlıurfa 5. Asliye Ceza Mahkemesiyle Van 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 5. Asliye Ceza Mahkemesinin 20/09/2021 gün ve 2021/1265 E. 2021/963 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/06/2022 tarihinde oy birliğiyle karar verildi.
