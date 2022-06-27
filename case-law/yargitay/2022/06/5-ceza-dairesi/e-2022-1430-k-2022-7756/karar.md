@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1430 E. , 2022/7756 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Bingöl 1. Ağır Ceza Mahkemesiyle İzmir 3. Ağır Ceza Mahkemesi ve İzmir 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bingöl 1. Ağır Ceza Mahkemesinin 27/08/2021 gün ve 2021/274 E. 2021/232 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/06/2022 tarihinde oy birliğiyle karar verildi.
