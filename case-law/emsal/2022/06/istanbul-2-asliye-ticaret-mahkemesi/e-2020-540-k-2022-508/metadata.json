@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/540",
+  "karar_no": "2022/508",
+  "decision_date": "2022-06-27",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=782637300",
+  "source_id": "782637300",
+  "source_sha256": "50ad1a62d94a44c3d714448c33e6365f3ea7037e9598a781a428e52a89b94cb7",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:782637300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
