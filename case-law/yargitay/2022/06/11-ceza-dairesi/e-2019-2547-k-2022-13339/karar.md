@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2019/2547 E. , 2022/13339 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Sahte fatura düzenleme ve kullanma
+HÜKÜM : Mahkumiyet
+
+Sanıklardan ...’ın yokluğunda verilen hükmün, tebliğine ilişkin tebligat parçasının dosyada bulunmadığı, dosyada yer alan ptt sorgu ekranı çıktısına göre 22.05.2015 tarihinde 21. maddeye göre muhtara teslim edilerek tebliğinin yapıldığı, sanığın 17.01.2017 havale tarihli dilekçesinde hükümden haberinin olmadığını belirterek temyiz ettiği, mahkemece 19.01.2017 tarihli ek kararla temyiz talebinin reddine karar verildiği anlaşılarak; dosyada sanık tarafından imzalanmış 22.05.2015 tarihli hakim havalesi bulunmayan dilekçenin yer aldığı da görülmekle, öncelikle 22.05.2015 tarihli dilekçenin dosyaya kim tarafından, hangi tarihte sunulduğunun araştırılması, daha sonra sanığa gerekçeli kararın tebliğ edilip edilmediğinin araştırılarak, tebliğ edilmiş ise tebligat parçasının dosya arasına konulması, bulunamıyorsa tebliğin usulüne uygun yapılıp yapılmadığının denetlenebilmesi için tebliğin ne şekilde, hangi tarihte ve kime yapıldığı konularının ilgili PTT Müdürlüğünden sorularak buna ilişkin yazı cevabının ve varsa temyiz defterinin ilgili sayfalarının örneğinin eklenmesinden sonra iadesinin temini amacıyla mahalline gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.06.2022 tarihinde oy birliğiyle karar verildi.
