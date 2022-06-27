@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1742 E. , 2022/7423 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık Alparslan Yiğittürk ve diğer sanıklar hakkında yapılan yargılama sırasında; Gaziantep 11. Ağır Ceza Mahkemesiyle Muğla 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 1. Ağır Ceza Mahkemesinin 16/12/2021 gün ve 2021/418 E. 2021/500 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/06/2022 tarihinde oy birliğiyle karar verildi.
