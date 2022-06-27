@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1731 E. , 2022/7419 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Gebze 3. Ağır Ceza Mahkemesiyle Nizip Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Gebze 3. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan Nizip Ağır Ceza Mahkemesinin Şanlıurfa Ağır Ceza Mahkemesi yetkili olduğundan bahisle yetki uyuşmazlığının çözümü için dosyayı Dairemize gönderdiği ancak mahkemeler arası karşılıklı verilmiş yetkisizlik kararının bulunmadığı ve bu itibarla ortada çözümü gereken bir uyuşmazlık olmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/06/2022 tarihinde oy birliğiyle karar verildi.
