@@ -1,0 +1,26 @@
+4. Ceza Dairesi 2022/8327 E. , 2022/16055 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜMLER : Mahkumiyet, beraat
+TEMYİZ EDENLER : Katılan sanık ..., sanık ...
+
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- a-Sanık ...'in katılan ...'ya yönelik yükletilen tehdit ve hakaret eylemleriyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemlerin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tiplerine uyduğu,
+Seçimlik ceza öngören hakaret suçunda hapis cezasının tercih edilmesi halinde bu cezanın ancak adli para cezası dışındaki diğer seçenek yaptırımlara çevrilebileceği gözetilmeyerek, TCK'nın 50/2. maddesine aykırı davranılmış ise de, aleyhe temyiz bulunmadığından bozma yapılamayacağı,
+b- Sanık ... hakkında katılan ...'e yönelik tehdit ve hakaret suçlarından kurulan beraat hükümlerinin de usul ve Kanuna uygun olduğu,
+Anlaşıldığından, sanık ... ile katılan ...'in ileri sürdüğü nedenler yerinde görülmemiş olmakla, tebliğnameye kısmen uygun olarak TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA,
+2- Diğer hükümlere yönelik temyiz taleplerine gelince;
+a- Sanık ... hakkında katılan ...'e yönelik sair tehdit suçundan kurulan hüküm yönünden;
+aa- Katılan ...’in temyiz dilekçesinde sanık hakkındaki şikayetinden vazgeçtiği anlaşılmakla, takibi şikayete bağlı sair tehdit suçundan dolayı 5237 sayılı TCK'nın 73/6. maddesi gereğince sanık ...'e şikayetten vazgeçmeyi kabul edip etmediği de sorularak neticesine göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+bb- Seçimlik ceza öngören sair tehdit suçunda hapis cezasının tercih edilmesi halinde bu cezanın ancak adli para cezası dışındaki diğer seçenek yaptırımlara çevrilebileceği gözetilmeyerek, TCK'nın 50/2. maddesine aykırı davranılması,
+cc- 17/10/2019 gün ve 7188 sayılı Kanunun 24. maddesiyle değişik CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK'ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14/01/2021 tarihli ve 2020/81 esas, 2021/4 sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK'nın 251/1. maddesi kapsamına giren suç yönünden; Anayasa'nın 38. maddesi ile 5237 sayılı TCK'nın 7 ve CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+b- Sanık ... hakkında tehdit ve hakaret suçlarından kurulan hükümler yönünden;
+aa- 02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma hükümlerinin yeniden düzenlenmesi ve sanığa isnat edilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamına alınması, hakaret suçunun ise, suç tarihi itibariyle 5271 sayılı CMK’nın 253/3-son cümlesi uyarınca tehditle birlikte işlenmesi nedeniyle uzlaşma kapsamında bulunmadığının anlaşılması ve yeni düzenleme karşısında, hakaret suçu yönünden de uzlaştırma önerisinde bulunulmasının gerektiği anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu’nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda yeniden değerlendirilip belirlenmesinde zorunluluk bulunması,
+bb- Seçimlik ceza öngören hakaret suçunda hapis cezasının tercih edilmesi halinde bu cezanın ancak adli para cezası dışındaki diğer seçenek yaptırımlara çevrilebileceği gözetilmeyerek, TCK'nın 50/2. maddesine aykırı davranılması,
+cc- 17/10/2019 gün ve 7188 sayılı Kanunun 24. maddesiyle değişik CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK'ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14/01/2021 tarihli ve 2020/81 esas, 2021/4 sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK'nın 251/1. maddesi kapsamına giren suçlar yönünden; Anayasa'nın 38. maddesi ile 5237 sayılı TCK'nın 7 ve CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş, sanık ... ile katılan sanık ...'in temyiz nedenleri yerinde görülmüş olduğundan, tebliğnameye uygun olarak HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 27/06/2022 tarihinde oy birliğiyle karar verildi.
