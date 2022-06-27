@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2325 E. , 2022/7671 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ... hakkında yapılan yargılama sırasında; Ankara 31. Ağır Ceza Mahkemesiyle Şanlıurfa 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 31. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 1. Ağır Ceza Mahkemesinin 15/10/2021 gün ve 2020/668 E. 2021/569 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/06/2022 tarihinde oy birliğiyle karar verildi.
