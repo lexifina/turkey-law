@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2310 E. , 2022/7567 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Nevşehir 3. Asliye Ceza Mahkemesiyle Bitlis 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Nevşehir 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bitlis 2. Asliye Ceza Mahkemesinin 09/09/2021 gün ve 2021/435 E. 2021/557 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/06/2022 tarihinde oy birliğiyle karar verildi.
