@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2093 E. , 2022/7531 K.
+
+"İçtihat Metni"Dolandırıcılık ve özel belgede sahtecilik suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Diyarbakır 8. Asliye Ceza Mahkemesiyle İzmir 46. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 46. Asliye Ceza Mahkemesinin 19/11/2021 gün ve 2021/702 E. 2021/626 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/06/2022 tarihinde oy birliğiyle karar verildi.
