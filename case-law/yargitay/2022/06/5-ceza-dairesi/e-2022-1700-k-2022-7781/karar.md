@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1700 E. , 2022/7781 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Van 6. Asliye Ceza Mahkemesiyle İstanbul 54. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 54. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 6. Asliye Ceza Mahkemesinin 24/12/2021 gün ve 2021/711 E. 2021/641 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/06/2022 tarihinde oy birliğiyle karar verildi.
