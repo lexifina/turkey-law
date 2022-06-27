@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4339 E. , 2022/7811 K.
+
+"İçtihat Metni"Hükümlü hakkındaki koşullu salıverilme kararının geri alınması konusunda yapılan inceleme sırasında; Fethiye İnfaz Hakimliğiyle Antalya 2. İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Fethiye İnfaz Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Antalya 2. İnfaz Hakimliğinin 02/03/2022 gün ve 2022/1623 İnfaz Hakimliği Dosyası, 2022/1639 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/06/2022 tarihinde oy birliğiyle karar verildi.
