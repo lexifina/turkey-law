@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1420 E. , 2022/7746 K.
+
+"İçtihat Metni"Tehdit ve hakaret suçlarından sanık ... hakkında yapılan yargılama sırasında; Samsun 2. Asliye Ceza Mahkemesiyle Nusaybin 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Nusaybin 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun 2. Asliye Ceza Mahkemesinin 24/11/2021 gün ve 2021/736 E. 2021/902 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/06/2022 tarihinde oy birliğiyle karar verildi.
