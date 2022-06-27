@@ -1,0 +1,22 @@
+10. Ceza Dairesi 2022/5487 E. , 2022/8395 K.
+
+"İçtihat Metni"Mahkeme : AFYONKARAHİSAR 2. Ağır Ceza Mahkemesi
+
+Suç : Uyuşturucu madde ticareti yapma
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1- Sanıklar Neşat, Birkan ve Firdes hakkında verilen mahkûmiyet hükümlerinin incelenmesinde:
+Sanıklar müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteğinin, hükmolunan hapis cezasının süresine göre, 5320 sayılı Kanun'un 8. maddesinin 1. fıkrası, 1412 sayılı CMUK'un 318 ve 5271 sayılı CMK'nın 299. maddeleri uyarınca reddine karar verilerek, temyiz incelemesi duruşmasız olarak yapılmıştır.
+Hüküm tarihine kadar yapılan yargılama gideri toplamı, 5271 sayılı CMK'nın 324/4. maddesinde atıfta bulunulan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutardan az olduğu halde yargılama giderinin sanıklardan tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıklardan tahsili gereken yargılama giderlerinin yukarıda açıklanan terkin edilmesi gereken miktardan az olması halinde Devlet Hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1- TCK’nın 53. maddesi ile ilgili olarak 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından, sanıkların durumunun yeniden belirlenmesinde zorunluluk bulunması,
+2- Üretimi, bulundurulması, kullanılması, taşınması, alım ve satımı suç oluşturan uyuşturucu maddelerin TCK’nın 54/4. maddesi, uyuşturucu paketlemekte kullanılan defter ile hassas terazinin ise TCK’nın 54/1. maddesi gereğince müsaderesi yerine TCK'nın 54. maddesi gereğince müsaderesine karar verilmesi,
+Yasaya aykırı, sanıklar müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, hükümlerin BOZULMASINA; ancak bu durumun yeniden yargılama yapılmaksızın CMUK'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan,
+1-TCK'nın 53. maddesinin uygulanması ile ilgili paragrafların hüküm fıkralarından çıkarılarak, yerine “Anayasa Mahkemesinin 08.10.2015 tarihli iptal kararından ve 7242 sayılı Kanun'la yapılan değişiklikten sonra oluşan durumuna göre, sanık hakkında, TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması,
+2- Adli Emanetinin 2012/1481 sırasında kayıtlı suça konu uyuşturucu maddelerin TCK’nın 54/4. maddesi uyarınca, aynı emanet sırasında kayıtlı bir adet hassas terazi ile uyuşturucu madde paketlemekte kullanılan eşyaların TCK’nın 54/1. maddesi uyarınca müsaderesine” ibaresinin yazılması,
+Suretiyle, hükümlerin DÜZELTİLEREK ONANMASINA,
+2- Sanık ... hakkında verilen mahkûmiyet hükmünün incelenmesinde:
+5271 sayılı CMK’nın 150/3. maddesinde yer alan “Alt sınırı beş yıldan fazla hapis cezasını gerektiren suçlardan dolayı yapılan soruşturma ve kovuşturmada ikinci fıkra hükmü uygulanır.” şeklindeki düzenleme karşısında, suç tarihi itibariyle sanığın üzerine atılı uyuşturucu madde ticareti yapma suçunun cezasının alt sınırı gözetilerek zorunlu müdafii tayininin gerekmediği, ancak 28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile TCK’nın 188/3. maddesinde yapılan değişiklikle hapis cezasının alt sınırının on yıl olarak değiştirildiği, sanıkla ilgili lehe aleyhe yasa tartışması yapılmasının söz konusu olduğu cihetle, bozma sonrası sanığın beyanlarının alındığı tarihte 6545 sayılı Kanun’un yürürlükte bulunduğu ve CMK’nın 150. maddesi uyarınca uyuşturucu madde ticareti yapma suçunun cezasının alt sınırı itibariyle zorunlu müdafii tayinini gerektirdiği gözetilmeden, yargılamaya devamla yazılı şekilde karar verilerek sanığın savunma hakkının kısıtlanması,
+Kanuna aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, diğer yönleri incelenmeksizin hükmün BOZULMASINA,
+27/06/2022 tarihinde oy birliği ile karar verildi.
