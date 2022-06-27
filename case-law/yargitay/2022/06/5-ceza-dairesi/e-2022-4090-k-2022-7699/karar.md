@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4090 E. , 2022/7699 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Karşıyaka 2. Ağır Ceza Mahkemesiyle Tarsus 1. Ağır Ceza Mahkemesi ve İstanbul 21. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Karşıyaka 2. Ağır Ceza Mahkemesi ile İstanbul 21. Ağır Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen Tarsus 1. Ağır Ceza Mahkemesinin 13/10/2021 gün ve 2021/306 E. 2021/273 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/06/2022 tarihinde oy birliğiyle karar verildi.
