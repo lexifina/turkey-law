@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1986 E. , 2022/7481 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapmak suçundan sanık ... hakkında yapılan yargılama sırasında; Van 4. Ağır Ceza Mahkemesiyle Şanlıurfa 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 4. Ağır Ceza Mahkemesinin 07/01/2022 gün ve 2022/1 E. 2022/6 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/06/2022 tarihinde oy birliğiyle karar verildi.
