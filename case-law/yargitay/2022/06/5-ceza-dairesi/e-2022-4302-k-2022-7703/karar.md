@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4302 E. , 2022/7703 K.
+
+"İçtihat Metni"Sesli yazılı veya görüntülü bir ileti ile hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 40. Asliye Ceza Mahkemesiyle Konya 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 40. Asliye Ceza Mahkemesinin 04/04/2022 gün ve 2022/308 E. 2022/324 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/06/2022 tarihinde oy birliğiyle karar verildi.
