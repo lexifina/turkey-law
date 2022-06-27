@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1698 E. , 2022/7779 K.
+
+"İçtihat Metni"Karşılıksız çek düzenleme suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 3. İcra Ceza Mahkemesiyle Konya 4. İcra Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 3. İcra Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 4. İcra Ceza Mahkemesinin 13/12/2021 gün ve 2021/386 E. 2021/441 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/06/2022 tarihinde oy birliğiyle karar verildi.
