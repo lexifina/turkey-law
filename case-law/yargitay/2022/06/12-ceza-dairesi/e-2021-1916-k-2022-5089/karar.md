@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2021/1916 E. , 2022/5089 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’ nın 85/2, 53/6, 63. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Olay günü, saat 17:30 sıralarında, sanık ...’nın sevk ve idaresindeki kamyonet ile seyir halindeyken, olay mahalli olan Doğusandal köprüsü mevkiine geldiğinde aracının direksiyon hakimiyetini kaybederek seyrine göre yolun sağ tarafından bulunan korkuluklara vurarak dere yatağına doğru yoldan çıktığı ve aracının dere yatağında devrilmesi sonucunda iki kişinin hayatını kaybettiği olayda; sanığın sevk ve idaresindeki kamyonet ile seyrederken, mahal öncesi bulunan trafik işaret levhalarını dikkate almadığı, hızını aracının yük, teknik özelliği, kavşaklara yaklaşırken, dönemeçlere girerken, tepe üstlerine, yaya geçitlerine, hemzemin geçitlerine, tünellere, dar köprü ve menfezlere yaklaşırken yapım, onarım alanlarına girerken azaltmadığı, olay mahalli Doğusandal köprüsü mevkiine geldiğinde sevk ve idare hatasıyla aracının direksiyon hakimiyetini kaybederek seyrine göre yolun sağ tarafından bulunan korkuluklara vurarak dere yatağına doğru yoldan çıktığı ve aracının dere yatağında devrilmesi sonucu meydana gelen olayda dikkat ve özen yükümlülüklerine aykırı hareketiyle asli kusurlu olduğu anlaşılmakla, mahkemenin kabul ve takdirinde bir isabetsizlik görülmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin kusur durumuna ve ceza miktarına ilişkin temyiz itirazının reddi ile hükmün isteme uygun olarak ONANMASINA, 27.06.2022 tarihinde oybirliğiyle karar verildi.
