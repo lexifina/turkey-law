@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2019/3466 E. , 2022/13625 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tefecilik, Sahte belge düzenleme
+HÜKÜMLER : Mahkumiyet
+
+Sanığın, POS cihazlarını kullanım amaçları ve sözleşme koşulları dışında, kredi kartı sahiplerinin nakit ihtiyaçlarının karşılanması amacıyla kullanarak 5464 sayılı Kanun'un 36. maddesinde düzenlenen "gerçeğe aykırı olarak harcama belgesi düzenleme" suçunu işlediği iddiasıyla açılan kamu davasında; kullanılan ve harcama yapılan POS cihazlarının bağlı olduğu, suçtan zarar görme ihtimali bulunan ve duruşmadan da haberdar edilmeyen ilgili bankaların yokluğunda verilen gıyabi hükmün Dairemizin tevdii ilamı ile birlikte CMK'nin 34/2. maddesinde belirtilen başvurabilecek kanun yolu, süresi, merci ve şekli de belirtilmek suretiyle yöntemine uygun olarak anılan bankalara tebliği ile temyizi halinde ek tebliğnamede düzenlendikten sonra iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.06.2022 tarihinde oy birliğiyle karar verildi.
