@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/11477 E. , 2022/9604 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince başvurunun kısmen kabulüne dair karara karşı davacı vekili ile davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 26/11/2018 tarih 2018/İHK-9360 sayılı tarafların itirazlarının reddine dair verilen kararın süresi içinde davacı vekili ile davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Davacı vekili Sigorta Tahkim Komisyonu başvurusunda, davacıya ait aracın davalıca genişletilmiş kasko sigorta poliçesi ile sigortalı olduğunu, aracın karıştığı çift taraflı trafik kazası sonucu hasarlandığını belirterek fazlaya dair hakları saklı kalmak kaydı ile şimdilik 5.001,00 TL hasar bedelinin temerrüt tarihinden itibaren avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslahla talebini 141.216,00 TL olarak belirlemiştir.
+Davalı vekili davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kısmen kabulüne, 20.613,18 TL hasar bedelinin 13/11/2017 tarihinden itibaren işleyecek avans faizle birlikte davalıdan alınarak davacıya ödenmesine karar verilmiş; Uyuşmazlık Hakem Heyeti kararına karşı davacı vekili ile davalı vekili tarafından itiraz edilmesi üzerine tarafların itirazlarının reddine karar verilmiş; İtiraz Hakem Heyeti kararı, davacı vekili ile davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacı vekili ile davalı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA, aşağıda dökümü yazılı 44,80 TL kalan onama harcının temyiz eden davacıdan ve 1.057,00 TL kalan onama harcının temyiz eden davalıdan alınmasına, 28/06/2022 gününde oybirliğiyle karar verildi.
