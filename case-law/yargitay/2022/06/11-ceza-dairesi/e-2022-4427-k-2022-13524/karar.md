@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2022/4427 E. , 2022/13524 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜMLER : Mahkumiyet
+
+5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8/1 maddesinde yer alan, "Bölge adliye mahkemelerinin, 26.9.2004 tarihli ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2’nci maddesi uyarınca Resmî Gazetede ilân edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanunu'nun 322 nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326 ncı maddeleri uygulanır. (Ek cümle: 1/7/2016-6723/33 md.) Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." şeklindeki düzenlenme karşısında; somut olayda incelemeye konu hükmün bölge adliye mahkemelerinin göreve başladığı 20/07/2016 tarihinden sonra, Yargıtay (Kapatılan) 15. Ceza Dairesi'nin 27.03.2019 tarihli, 2017/204 esas ve 2019/2917 karar sayılı ilamı gereğince yapılan ihbar üzerine Adana Cumhuriyet Başsavcılığı'nın 03.10.2019 tarih ve 2019/21232 esas numaralı iddianamesi ile açılan kamu davasında verilmiş yeni bir hüküm olması nedeniyle kanun yolu incelemesinin istinaf olduğu anlaşılmakla, istinaf talebinin mercisince incelenmesi için dosyanın incelenmeksizin MAHALLİNE İADESİNE, 28.06.2022 tarihinde oy birliğiyle karar verildi.
