@@ -1,0 +1,17 @@
+8. Ceza Dairesi 2022/1850 E. , 2022/11048 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : 6136 sayılı Yasaya aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+1- Sanık ... hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanık müdafiinin usul ve yasaya aykırı karar verildiğine yönelik ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2- Sanık ... hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre, sanık müdafiinin sair temyiz itirazlarının reddine, ancak;
+Ceza Genel Kurulu'nun 03.04.2018 tarih ve 2017/853 Esas, 2018/135 Karar sayılı ilamı ve 09.02.2016 tarih ve 2014/71 Esas, 2016/42 Karar sayılı ilamı da gözetildiğinde; bozmadan önce verilen ve yalnızca sanık tarafından temyiz edilen 09.07.2014 tarihli karar ile sanık hakkında neticeten 6000 TL ve 400 TL adli para cezasına hükmedildiği gözetilmeden yazılı şekilde uygulama yapılarak 1412 sayılı CMUK.nın 326/son maddesinde yer alan kazanılmış hak kuralının ihlal edilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususların, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK’nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında sonuç cezanın belirlendiği bölümden sonra gelmek üzere ''CMUK.nın 326/son maddesi uyarınca sanığın cezasını, 6000 TL ve 400 TL adli para cezaları üzerinden infazına'' ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+3- Sanık ... hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre, sanık müdafiinin sair temyiz itirazlarının reddine, ancak;
+Ceza Genel Kurulu'nun 03.04.2018 tarih ve 2017/853 Esas, 2018/135 Karar sayılı ilamı ve 09.02.2016 tarih ve 2014/71 Esas, 2016/42 Karar sayılı ilamı da gözetildiğinde; bozmadan önce verilen ve yalnızca sanık tarafından temyiz edilen 09.07.2014 tarihli karar ile sanık hakkında neticeten 10 ay hapis ve 500 TL adli para cezasına hükmedildiği gözetilmeden yazılı şekilde uygulama yapılarak 1412 sayılı CMUK.nın 326/son maddesinde yer alan kazanılmış hak kuralının ihlal edilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususların, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK’nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında sonuç cezanın belirlendiği bölümden sonra gelmek üzere ''CMUK.nın 326/son maddesi uyarınca sanığın cezasının 10 ay hapis ve 500 TL adli para cezaları üzerinden infazına'' ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 28.06.2022 gününde oybirliğiyle karar verildi.
