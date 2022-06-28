@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2022/8338 E. , 2022/9605 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince başvurunun kabulüne dair karara karşı davalı ... AŞ vekili ile davalı ... AŞ vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 26/03/2022 tarih 2022/İHK-9216 sayılı davalıların itirazlarının ayrı ayrı reddine dair verilen kararın süresi içinde davalı ... AŞ vekili ile davalı ... AŞ vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+6100 sayılı HMK’nın 310.maddesi “(1) Feragat ve kabul, hüküm kesinleşinceye kadar her zaman yapılabilir. (2)(Ek:22/7/2020-7251/29 md.) Feragat veya kabul, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesi veya bölge adliye mahkemesince feragat veya kabul doğrultusunda ek karar verilir. (3)(Ek:22/7/2020-7251/29 md.) Feragat veya kabul, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir.” şeklinde düzenlenlenmiştir.
+Dosyanın incelemesinde; dosya temyiz incelemesine gönderildikten sonra davacı vekili tarafından gönderilen 17/05/2022 havale tarihli dilekçe ile Davalı ...Ş. yönünden davadan feragat ettiğini bildirdiğinden, davadan feragat hususunda davalı ... AŞ hakkında ek karar verilmesi, bilahare davalı ...Ş. vekilinin temyiz itirazları incelenmek üzere Dairemize gönderilmesi için dosyanın mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklandığı şekilde işlem yapılıp eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE 28/06/2022 gününde oybirliğiyle karar verildi.
