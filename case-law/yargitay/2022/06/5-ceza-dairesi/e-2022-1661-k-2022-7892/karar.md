@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1661 E. , 2022/7892 K.
+
+"İçtihat Metni"7258 sayılı Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Sivas 1. Asliye Ceza Mahkemesiyle Van 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sivas 1. Asliye Ceza Mahkemesinin 18/11/2021 gün ve 2021/382 E. 2021/1159 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 28/06/2022 tarihinde oy birliğiyle karar verildi.
