@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2021/39847 E. , 2022/13507 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜMLER : Mahkumiyet, beraat
+
+1)Sanık ... müdafisinin, nitelikli dolandırıcılık suçundan kurulan beraat hükmü nedeniyle vekalet ücreti verilmesi gerektiğine yönelik temyiz istemiyle sınırlı olarak yapılan incelemede;
+Yargıtay Ceza Genel Kurulunun 19.02.2013 tarih 2011/5-137 Esas ve 2013/58 Karar sayılı kararında da belirtildiği üzere "aynı davada yargılandığı bir suçtan beraat eden, diğer suçtan ise mahkum olan sanık hakkında müdafii tarafından sunulan avukatlık hizmetinin bölünmesi mümkün olmadığından beraat ettiği suç açısından vekalet ücretine hükmedilmesi gerekmeyeceği" nazara alındığında; sanık hakkında resmi belgede sahtecilik suçundan mahkumiyet karar verilmesi sebebiyle, nitelikli dolandırıcılık suçundan verilen beraat kararı yönünden sanığın vekalet ücretine hak kazanamayacağı ve vekalet ücreti verilmemesinde bir isabetsizlik bulunmadığı anlaşılmakla, sanık müdafisinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+2)Sanıklar hakkında resmi belgede sahtecilik suçundan verilen mahkumiyet hükümlerine yönelik sanık ... müdafisi ile sanık ...’ün temyizinin incelenmesinde;
+Sanıklara yüklenen “Resmi belgede sahtecilik” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 08.02.2007 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık ... müdafisi ile sanık ...’ün temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 28.06.2022 tarihinde oy birliğiyle karar verildi.
