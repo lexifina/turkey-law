@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1643 E. , 2022/7874 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık Herdes Muretsted ve diğer sanıklar hakkında yapılan yargılama sırasında; Van 5. Asliye Ceza Mahkemesiyle Ankara 20. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine CMK'nin 18/2. maddesi hükmüne ve Ankara 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 5. Asliye Ceza Mahkemesinin 24/02/2015 gün ve 2014/138 E. 2015/149 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 28/06/2022 tarihinde oy birliğiyle karar verildi.
