@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 3. Fikri ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "Ankara 3. Fikri ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2022/14",
+  "karar_no": "2022/224",
+  "decision_date": "2022-06-28",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=849976500",
+  "source_id": "849976500",
+  "source_sha256": "6f1374519fd4a22398bddcb0623978d2707d4ebaf4fa8da4effcfb4012c6ed6f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:849976500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
