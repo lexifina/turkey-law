@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/20321 E. , 2022/13619 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+5237 sayılı TCK'nin 158. maddesinin 1. fıkrasının (e), (f), (j), (k) ve (l) bentlerinde sayılan hallerde, adli para cezası belirlenirken, tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari bu miktara yükseltilerek belirlenecek gün sayısı üzerinden artırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı Kanun'un 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması suretiyle tespit edilmesi gerektiği gözetilmeden, adli para cezasına esas alınması gereken tam gün sayısının eksik belirlenmesi suretiyle, sanık hakkında eksik adli para cezası tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamış; 5237 sayılı TCK'nin 53. maddesinin uygulanmasında, Anayasa Mahkemesi’nin 08.10.2015 tarihli, 2014/140 esas ve 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden eleştiri dışında usul ve yasaya uygun bulunan hükümlerin ONANMASINA, 28.06.2022 tarihinde oy birliğiyle karar verildi.
