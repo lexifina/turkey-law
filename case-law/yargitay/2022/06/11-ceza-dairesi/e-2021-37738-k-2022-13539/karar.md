@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/37738 E. , 2022/13539 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhteviyatı itibariyle yanıltıcı belge düzenleme
+HÜKÜM : Beraat
+
+17.01.2012 tarihli dilekçe ile şikayetçi kurum adına davaya katılma talebini ifade eden ve mahkemeye dilekçe sunan şikayetçi Bursa Muhakemat Müdürlüğü vekilinin yerel mahkeme hükmünü temyiz ettiği, Yargıtay Ceza Genel Kurulunun 19.06.2012 tarih ve 2012/2-638 Esas sayılı kararında da belirtildiği üzere, yasa yolunda da davayı takip iradesini eylemli olarak ortaya koyduğu ve bu davranışın yerel mahkemece karara bağlanmayan katılma talebinin temyiz mercisince incelenip karara bağlanmasına yönelik bir istemi de içerdiği anlaşıldığından, sanığa yüklenen suçtan katılma hakkı bulunup CMK’nin 260/1. maddesi uyarınca hükmü temyiz hakkı olan şikayetçinin aynı Kanun'un 237/2. maddesi gereğince davaya katılmasına karar verilerek yapılan incelemede;
+Sanığa yüklenen "muhteviyatı itibariyla yanıltıcı belge düzenleme" suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanık hakkında bozma öncesi mahkûmiyet hükmünün kurulduğu 01.11.2012 tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden yargılamaya devamla beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 28.06.2022 tarihinde oy birliğiyle karar verildi.
