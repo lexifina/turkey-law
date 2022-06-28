@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3361 E. , 2022/7926 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Burdur Ağır Ceza Mahkemesiyle Samsun 4. Ağır Ceza Mahkemesi ve Denizli 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Burdur Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 5. Ağır Ceza Mahkemesinin 01/02/2021 gün ve 2021/67 E. 2021/47 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 28/06/2022 tarihinde oy birliğiyle karar verildi.
