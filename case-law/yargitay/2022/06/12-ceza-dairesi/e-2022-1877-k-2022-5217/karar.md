@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2022/1877 E. , 2022/5217 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 22/3, 62/1, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 17/10/2019 tarihli ve 7188 sayılı Kanunun 24. maddesi yeniden düzenlenmiş olan “Basit Yargılama Usulü” başlıklı 251. maddenin 1. fıkrasında yer alan “Asliye Ceza Mahkemesince iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı 2 yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir." şeklindeki düzenlemeye göre basit yargılama usulünün uygulanıp uygulanmama takdirinin mahkemeye bırakıldığı, bozma ilamına uyularak yapılan yargılamada yerel mahkemece genel hükümlere göre yargılamaya devam edilmesine karar verildiği anlaşılmakla yapılan incelemede;
+Dosya içeriğine göre; olay günü gece vakti aydınlatmalı, meskun mahal içi, 8.50 metre genişliğindeki sokakta sanığın sevk ve idaresindeki otomobil ile 0.66 promil alkollü olarak seyri sırasında sağda yer alan sokağa giriş yaptığı sırada sol tarafta kaldırım kenarında bulunan katılan yayaya çarpması neticesinde katılanın basit tıbbi müdahale ile giderilebilir şekilde yaralanması ile sonuçlanan olayda,
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, açıklanan gerekçeye göre, sanığın sair nedenlere ilişkin temyiz itirazlarının reddine, ancak;
+1-Olay sonrası kolluk tarafından yapılan alkol ölçümünde sanığın 0.66 promil alkollü olduğu anlaşılmış ise de, Dairemizin yerleşik içtihatları göz önünde bulundurularak kaza esnasında 1,00 promil altında bir miktarda alkollü olan sanık hakkında TCK'nın 22/3. maddesinde tanımlı bilinçli taksir hükümlerinin uygulanamayacağının gözetilmemesi;
+2-Yargıtay Ceza Genel Kurulunun 23/01/2018 tarih, 2017/463 Esas, 2018/20 Karar sayılı ve 23/01/2018 tarih, 2015/962 Esas, 2018/16 Karar sayılı ilamlarında vurgulandığı üzere, sanık hakkında hükmolunan adli para cezasının ödenmemesi halinin infaz aşamasında değerlendirilmesi gerektiği dikkate alındığında, 5237 sayılı TCK'nın 52/4. maddesi yerine 5275 sayılı Kanunun 106/3. maddesinin uygulanması;
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321.maddesi gereğince, hükmün isteme aykırı olarak BOZULMASINA; 28/06/2022 tarihinde oybirliğiyle ile karar verildi.
