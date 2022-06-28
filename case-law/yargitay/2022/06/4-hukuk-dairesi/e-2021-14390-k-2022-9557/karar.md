@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/14390 E. , 2022/9557 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+
+Dairemize temyiz incelemesine gönderilen dosyada, davalı vekilin 10/12/2019 tarihli temyiz dilekçesinin İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 2019/2679Dİ sayılı dosyası belirtilerek, Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti'nin 03/09/2019 tarih ve 2019/46631E-2019/70404K sayılı kararı üzerine İtiraz Hakem Heyeti tarafından verilen 03/12/2019 tarih ve 2019/15294E-2019/İHK18410K sayılı davalı ... AŞ vekilinin itirazının reddine dair kararının temyiz edildiği bildirilmiş,davalı vekili aynı mahkemeye verdiği 08/01/2020 tarihli beyan dilekçesinde ise esasen temyize konu edilen İtiraz Hakem Heyeti'nin yukarıda numarası belirtilen dava dosyanının İstanbul 9. Asliye Ticaret Mahkemesi'nin 2019/9057 Dİ sayılı dosyasından saklandığı, temyiz dilekçesinde sehven (davacının aynı kişi olması nedeniyle) İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 2019/2679Dİ numaralı dosyası belirtilerek temyiz kayıt işlemlerinin bu dosya üzerinden yürütüldüğü, esasen bu dosyadan verilen Uyuşmazlık Hakem Heyeti kararının kesin nitelikte olduğu, bu nedenle temyiz kayıt işleminin 8. Asliye Ticaret Mahkemesi'nin 2019/2679Dİ sayılı dosyadan iptal edilerek, belgelerin İstanbul 9. Asliye Ticaret Mahkemesi'nin 2019/9057 Dİ sayılı dosyaya aktarılması talep edilmiştir.
+Açıklanan sebepler ile incelenmesine gerek duyulan İstanbul 9. Asliye Ticaret Mahkemesi'nin 2019/9057 Dİ sayılı saklama dosyasının (UHH kararı ve İHH kararı dahil olmak üzere)dosya içine eklenerek gönderilmesi için dosyanın saklayan İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'ne GERİ ÇEVRİLMESİNE, 28/06/2022 gününde oybirliğiyle karar verildi.
