@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3013 E. , 2022/7980 K.
+
+"İçtihat Metni"Özel hayatın gizliliğini ihlal etmek suçundan sanık ... hakkında yapılan yargılama sırasında; Hatay 7. Asliye Ceza Mahkemesiyle Uzunköprü 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Uzunköprü 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay 7. Asliye Ceza Mahkemesinin 29/03/2022 gün ve 2022/137 E. 2022/429 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/06/2022 tarihinde oy birliğiyle karar verildi.
