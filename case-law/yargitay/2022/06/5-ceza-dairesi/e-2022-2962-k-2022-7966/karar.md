@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2962 E. , 2022/7966 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Karapınar Asliye Ceza Mahkemesiyle Burdur Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Burdur Ağır Ceza Mahkemesinin 2021/515 Esas sayılı dosyasında 09/07/2021 tarihinde karar verilmiş olmasına göre,bu aşamada fiilen birleştirme imkanı bulunmadığından BİRLEŞTİRMEYE YER OLMADIĞINA, Karapınar Asliye Ceza Mahkemesinin 17/02/2022 gün ve 2020/170 E. 2022/112 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/06/2022 tarihinde oy birliğiyle karar verildi.
