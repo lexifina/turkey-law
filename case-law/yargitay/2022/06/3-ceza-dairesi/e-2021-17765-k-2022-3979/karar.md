@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2021/17765 E. , 2022/3979 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Samsun 4. Ağır Ceza Mahkemesinin 11.05.2018 tarih2017/174 - 2018/198 sayılı kararı
+Suç : Silahlı terör örgütüne üye olmakararın niteliği dikkate alınarak yazılmamıştır
+Hüküm : TCK' nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9, 63 maddeleri gereğince hükmedilen mahkumiyet kararının kaldırılarak CMK 223/2- uyarınca beraatine
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+İlk derece mahkemesi tarafından silahlı terör örgütüne üye olma suçundan sanığın mahkumiyetine dair kararı hukuka aykırı olduğunu değerlendiren bölge adliye mahkemesinin, 5271 sayılı CMK'nın 280/1, 2 madde ve fıkraları gereğince usulüne uygun duruşma açıp sonucuna göre aynı Kanun maddesinin 2. fıkrası gereğince ilk derece mahkemesi hükmünü kaldırarak yeniden hüküm kurması gerekirken, kanun maddesine yanlış anlam yüklenerek sanık hakkında duruşma açmaksızın dosya üzerinden beraat karar verilmesi,
+Kanuna aykırı, bölge adliye mahkemesi Cumhuriyet savcısının temyiz talebi bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün belirtilen sebeplerden dolayı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca bozma içeriği doğrultusunda dosyanın Samsun Bölge Adliye Mahkemesi 8. Ceza Dairesine, gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.06.2022 tarihinde oy birliğiyle karar verildi.
