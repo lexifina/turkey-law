@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2022/4722 E. , 2022/13574 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : İstinaf başvurusunun esastan reddi, temyiz isteminin reddi
+
+Dosya incelenerek gereği düşünüldü:
+Sanık müdafiinin 03/03/2018 tarihli dilekçesinin içeriğine göre, 5271 sayılı CMK’nın 308/A maddesi uyarınca mahallince işlem yapılabileceği belirlenerek yapılan incelemede;
+Sanık hakkında hırsızlık suçundan Ankara Batı 7. Asliye Ceza Mahkemesinin 24/10/2017 tarihli, 2016/248 E., 2017/521 K. sayılı kararı ile 5237 sayılı TCK’nın 142/2-h ve 62. maddeleri uyarınca 4 yıl 2 ay hapis, mala zarar verme suçundan TCK’nın 151/1 ve 62. maddeleri uyarınca erteli 3 ay 10 gün hapis cezasına hükmedildiği, kararın sanık müdafii Av. ... tarafından istinaf edilmesi üzerine Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesinin 14/02/2018 tarihli, 2017/2972 E., 2018/238 K. sayılı kararı ile istinaf başvurusunun esastan reddine karar verildiği, sanık müdafiinin 03/03/2018 tarihli dilekçesi ile istinaf talebinin esastan reddi kararına karşı itiraz ve karar düzeltme talebinde bulunduğu, Ankara Bölge Adliye Mahkemesince 04/05/2018 tarihli ek karar ile, 5271 sayılı Kanun’un 296/1. maddesi uyarınca temyiz isteminin esastan reddine karar verildiği, sanık müdafiinin 29/03/2018 tarihli dilekçesi ile sanık müdafiiliğinden çekildiğini bildirdiği halde ek kararın sanık müdafiine 16/12/2021 tarihinde tebliğ edildiği, Yargıtay Cumhuriyet Başsavcılığının müdafiinin vekillikten çekilmesi nedeniyle ek kararın sanığa tebliğ edilmesi gerektiğinden bahisle dosyayı iadesi üzerine, ek kararın sanığa 26/11/2021 tarihinde tebliğ edildiği ancak sanığın ek karara yönelik temyiz talebinin bulunmadığının anlaşılması karşısında, dosyanın istem gibi incelenmeksizin mahalline İADESİNE, 29/06/2022 gününde oy birliğiyle karar verildi.
