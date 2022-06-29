@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2022/5025 E. , 2022/10148 K.
+
+"İçtihat Metni"
+Sanık ... hakkında nitelikli hırsızlık suçlarından yapılan yargılama sonunda; mahkumiyetine ilişkin ... 2. Asliye Ceza Mahkemesinin 21/02/2008 tarih ve 2007/154 Esas, 2008/124 Karar sayılı hükmünün sanık tarafından temyizi üzerine Yargıtay 6. Ceza Dairesinin 09/05/2012 gün ve 2008/28276 Esas, 2012/10310 Karar sayılı ilamı ile Onama yönündeki kararına karşı Yargıtay Cumhuriyet Başsavcılığının 09/06/2022 gün ve KD-2022/76656 sayılı yazısı ile özetle; sanığın 10.05.2022 tarihinde Yargıtay Cumhuriyet Başsavcılığının tebliğnamesinin kendisine tebliğ edilmediği gerekçesiyle karara itiraz ettiği dosya ve dilekçenin incelenmesinde; Yargıtay Cumhuriyet Başsavcılığının 15/12/2008 tarih ve 2008/237096 sayılı tebliğnamesi sanığa tebliğ edilmeyerek 5271 sayılı CMK m. 297/3'e aykırı davranılmıştır. Açıklanan nedenlerle Yüksek Daire kararına karşı sanık lehine 5271 sayılı Kanun’un 308. maddesi uyarınca itiraz olağanüstü kanun yoluna başvurulması gerektiği sonuç ve kanaatine varıldığı bu nedenlerle, Dairemizin 09/05/2012 gün ve 2008/28276 Esas, 2012/10310 Karar sayılı kararının kaldırılarak, Yargıtay Cumhuriyet Başsavcılığının 15/12/2008 tarih ve 2008/237096 sayılı tebliğnamesinin sanığa tebliğinden sonra yeniden temyiz incelemesi yapılarak bir karar verilmesi için itiraz talebinde bulunulması üzerine,
+Dosya Dairemize gönderilmekle okunarak gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+5271 sayılı CMK'nın 6352 sayılı Yasanın 99. maddesi ile değişik 308. maddesi gereğince yapılan incelemede;
+1-)Yargıtay Cumhuriyet Başsavcılığının İTİRAZININ KABULÜNE,
+2-)Yargıtay 6. Ceza Dairesinin 09/05/2012 gün ve 2008/28276 Esas, 2012/10310 Karar sayılı ilamının, sanık ... hakkında hırsızlık suçlarından kurulan onama ilamının KALDIRILMASINA, Yargıtay Cumhuriyet Başsavcılığının 15/12/2008 tarih ve 2008/237096 sayılı tebliğnamesinin ... H Tipi Kapalı Ceza İnfaz Kurumunda başka suçtan hükümlü olarak bulunan sanık ...’ya 5271 sayılı CMK’nın 35/3. maddesine uygun şekilde TEBLİĞİNE, Yargıtay Cumhuriyet Başsavcılığının 15/12/2008 tarih ve 2008/237096 sayılı tebliğnamesinin sanığa usulüne uygun tebliğinden sonra dosyanın yeniden İNCELENMESİNE, 29.06.2022 gününde oy birliğiyle karar verildi.
