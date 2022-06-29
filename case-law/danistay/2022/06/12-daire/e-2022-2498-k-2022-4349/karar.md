@@ -1,0 +1,14 @@
+Danıştay 12. Daire Başkanlığı 2022/2498 E. , 2022/4349 K.
+
+"İçtihat Metni"
+T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2022/2498
+Karar No : 2022/4349
+
+BAĞLANTI İSTEMİNE İLİŞKİN KARAR
+… vekili Av. … tarafından, Makina ve Kimya Endüstrisi Kurumu Genel Müdürlüğü Teftiş Kurulu Başkanlığında … olarak görev yapan davacının, 657 sayılı Devlet Memurları Kanunu'nun 125. maddesinin birinci fıkrasının (B) bendinin (l) alt bendi uyarınca ve bir alt ceza uygulanmak suretiyle uyarma cezasıyla cezalandırılmasına ilişkin ... tarih ve … sayılı işlemin iptali istemiyle … Genel Müdürlüğüne karşı açılan davada; davacının, Danıştay İkinci Dairesinin 2021/18963 sayılı temyiz dosyasıyla bağlantılı olarak görülmesine yönelik isteminin reddine ilişkin … İdare Mahkemesince verilen … tarih ve E:… sayılı karara itiraz edilmesi üzerine Danıştaya gönderilen dosya incelenerek işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "Bağlantılı davalar" başlıklı 38. maddesinin birinci fıkrasında; aynı maddi veya hukuki sebepten doğan ya da biri hakkında verilecek hüküm, diğerini etkileyecek nitelikte olan davaların bağlantılı davalar olduğu belirtilmiş, üçüncü fıkrasında; bağlantılı davalardan birinin Danıştayda bulunması halinde dava dosyasının Danıştaya gönderileceği hükme bağlanmış, "Bağlantının mahkemelerce kabul edilmemesi" başlıklı 41. maddesinde ise; "Bağlantı iddiaları mahkemelerce kabul edilmediği takdirde, bu hususta verilen ara kararı taraflara tebliğ edilir. Taraflar, tebliğ tarihini izleyen on beş gün içerisinde, aynı yargı çevresindeki mahkemeler için o yer bölge idare mahkemesine, 38. maddesinin 2. ve 3. fıkrasındaki durumlarla ilgili davalar için Danıştaya başvuruda bulunabilirler. Başvuru üzerine bölge idare mahkemesi veya Danıştay görevli dairesince durum, yukarıdaki maddelerde yazılı usullere göre incelenerek karara bağlanır" hükmüne yer verilmiştir.
+Dava dosyası ile UYAP kayıtlarının incelenmesinden; ... İdare Mahkemesinde, uyarma cezasının iptaline ilişkin işlemi dava konusu etmiş olan davacının, Danıştay İkinci Dairesinin 2021/18963 sayılı temyiz dosyasında Makina ve Kimya Endüstrisi Kurumu Genel Müdürlüğü Teftiş Kurulu Başkanlığında başmüfettiş iken bu görevinden alınarak Makina ve Maske Fabrikası Müdürlüğüne başuzman olarak atanmasına ilişkin işlemin dava konusu edilmiş olduğu ve sözü edilen davaların aynı maddi veya hukuki sebepten doğmadığı ve biri hakkında verilecek kararın diğerlerini etkileyecek nitelikte olmadığı anlaşıldığından, ... İdare Mahkemesince verilen bağlantı isteminin reddine ilişkin … tarih ve E:… sayılı kararda hukuka aykırılık görülmemiş olup, davacının bu karara yaptığı itirazın reddi gerektiği sonucuna varılmıştır.
+Açıklanan nedenlerle; bağlantı isteminin reddi yolundaki karara yapılan itirazın reddine, dava dosyasının Ankara 5. İdare Mahkemesine gönderilmesine, 29/06/2022 tarihinde oybirliğiyle karar verildi.
