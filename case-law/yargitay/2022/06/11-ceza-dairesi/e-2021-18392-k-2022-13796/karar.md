@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2021/18392 E. , 2022/13796 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Resmi belgede sahtecilik, bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜMLER : Mahkumiyet
+
+1) Resmi belgede sahtecilik suçundan verilen mahkumiyet hükmüne ilişkin temyiz incelemesinde;
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık müdafisinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+2) Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan verilen mahkumiyet hükmüne ilişkin temyiz incelemesinde;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafisinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+a) Sanık hakkında TCK'nin 158/1-f-son maddesinde öngörüldüğü şekilde ceza tayin edilmesine karşın, anılan maddenin son fıkrasının iddianamede ve esas hakkındaki mütalaada yer almaması karşısında, 5271 sayılı Ceza Muhakemesi Kanunu’nun 226. maddesi uyarınca sanığa ek savunma hakkı verilmeden TCK’nin 158/1-f-son madde ve fıkrası uygulanmak suretiyle savunma hakkının kısıtlanması,
+b) 5237 sayılı TCK'nin 158. maddesinin 1. fıkrasının (e), (f) (j), (k) ve (l) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı Kanun'un 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerektiği gözetilmeksizin TCK'nin 158/1-f-son maddesi gereğince temel ceza belirlenirken önce suçtan elde olunan haksız menfaat dikkate alınmaksızın, gün adli para cezası belirlenip indirimler yapıldıktan sonra doğrudan suçtan elde olunan haksız menfaat miktarının iki katı adli para cezası belirlenmek suretiyle sanık hakkında fazla ceza tayini,
+c) Hükmolunan adli para cezasının ödenmemesi halinde uygulanacak olan 5275 sayılı Kanun’un 106/3. maddesinde, 28.06.2014 tarihli Resmi Gazete’de yayımlanan 6545 sayılı Kanun'un 81. maddesiyle yapılan değişikliğin gözetilmemesi,
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 29.06.2022 tarihinde oy birliğiyle karar verildi.
