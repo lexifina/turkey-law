@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2927 E. , 2022/8046 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Seydişehir 1. Asliye Ceza Mahkemesiyle Manavgat 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Manavgat 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Seydişehir 1. Asliye Ceza Mahkemesinin 07/02/2022 gün ve 2022/5 E. 2022/38 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/06/2022 tarihinde oy birliğiyle karar verildi.
