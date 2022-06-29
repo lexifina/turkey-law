@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3018 E. , 2022/7982 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Afyonkarahisar 2. Asliye Ceza Mahkemesiyle Körfez 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Afyonkarahisar 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Körfez 1. Asliye Ceza Mahkemesinin 27/12/2021 gün ve 2021/701 E. 2021/863 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/06/2022 tarihinde oy birliğiyle karar verildi.
