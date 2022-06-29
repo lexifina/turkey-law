@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2769 E. , 2022/8039 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Patnos Ağır Ceza Mahkemesiyle Bulanık Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Patnos Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bulanık Asliye Ceza Mahkemesinin 01/04/2021 gün ve 2018/264 E. 2021/175 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/06/2022 tarihinde oy birliğiyle karar verildi.
