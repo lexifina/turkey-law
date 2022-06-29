@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2022/6853 E. , 2022/9985 K.
+
+"İçtihat Metni"Mahkemesi : ... Bölge Adliye Mahkemesi 33. Hukuk Dairesi
+
+Dava, 27.08.2012 tarihinde geçirilen kazanın ... kazası olduğunun ve maluliyet oranının tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle konusuz kalan dava hakkında karar verilmesine yer olmadığına dair verilen karara karşı davacı vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 33. Hukuk Dairesince istinaf başvurusunun kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına, konusuz kalan dava hakkında karar verilmesine yer olmadığına karar verilmiştir.
+Dairemiz bozma kararı sonrası, ... Bölge Adliye Mahkemesi 33. Hukuk Dairesi'nce bozmaya uyularak verilen kararın davalı ... vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu. Temyiz konusu hükme ilişkin dava, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesinde sayılı ve sınırlı olarak gösterilen hâllerden hiçbirine uymadığından, temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteğin reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, 29.06.2022 gününde oybirliğiyle karar verildi.
