@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3959 E. , 2022/7992 K.
+
+"İçtihat Metni"Müstehcen yayınların yayımlanmasına aracılık etme suçundan sanık ... hakkında yapılan yargılama sırasında; Gebze 11. Asliye Ceza Mahkemesiyle Karapınar Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karapınar Asliye Ceza Mahkemesinin 20/01/2022 gün ve 2021/645 E. 2022/44 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/06/2022 tarihinde oy birliğiyle karar verildi.
