@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/1731 E. , 2022/9655 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : Adana 6. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki İİK 277 ve devamı maddelerine dayalı tasarrufun iptali davasının yapılan yargılaması sonunda, yazılı nedenlerden dolayı davanın reddine dair verilen hükmün davacı vekili tarafından verilen dilekçe ile istinaf edilmesi üzerine istinaf talebinin reddine dair verilen kararın temyizi davacı vekili tarafından istenilmekle, dosyadaki kağıtlar okundu gereği düşünüldü:
+K A R A R
+Davacı vekili; davalı ...’den kira alacağı olduğunu, davalı borçlu aleyhine Adana 6. İcra Müdürlüğünün 2015/15560 sayılı dosyası ile icra takibi yapıldığını, takibin kesinleştiğini, davalı borçlunun acz halinde olduğunun anlaşıldığını, davalı borçlunun mal kaçırma gayesi ile adına kayıtlı Adana İli, .... İlçesi, Karalarbucağı Mah. 6595 ada, 5 parsel, A Blok 5 nolu bağımsız bölümü akrabası olan diğer davalı ... e devrettiğinin tespit edildiğini beyan ederek davalılar arasındaki tasarrufun iptalini talep ve dava etmiştir.
+Davalılar davanın reddini talep etmiştir.
+Mahkemece toplanan deliller ve tüm dosya kapsamına göre davanın davanın reddine hükmedilmiş, hükümdavacı vekili tarafından istinaf edilmiş, Adana Bölge Adliye Mahkemesi 3. Hukuk Dairesince istinaf başvurusunun reddine karar verilmiş, söz konusu karar ilamı davacı vekili tarafından temyiz edilmiştir.
+İlk Derece Mahkemesince verilen karara yönelik olarak davacı vekilinin istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesince esastan verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi, HMK'nın 371. maddesinin uygulanmasını gerektirici nedenlerin de bulunmamasına, göre davacı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının ilk derece Mahkemesine, Dairemiz karar örneğinin ise Bölge Adliye Mahkemesine gönderilmesine ve aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacıdan alınmasına 29/06/2022 gününde oybirliğiyle karar verildi.
