@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2021/1674 E. , 2022/13642 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığının ihlali, kişilerin huzur ve sükununu bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+I)Sanık hakkında konut dokunulmazlığının ihlali suçundan kurulan hükmün temyiz incelemesinde;
+18/06/2014 tarihinde kabul edilip 28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesi gereğince “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün, hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” hükmü gözetilmeden, sanık hakkında adli para cezasını ödemediği takdirde ödenmeyen para cezalarının hapse çevrileceği şeklinde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK’un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun’un 322. maddesine göre düzeltilmesi mümkün olduğundan, hükümden "ödenmeyen adli para cezasının hapse çevrileceğinin" şeklindeki ibarelerin çıkarılarak yerine "5275 sayılı Kanun'un 106/3. maddesi
+uyarınca, infaz aşamasında tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, iki saat çalışılması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verileceği, günlük çalışma süresinin, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirleneceği, hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uyulmaması halinde, çalışılan günler hapis cezasından mahsup edilerek kalan kısmın tamamının açık ceza infaz kurumunda yerine getirileceği" ibaresinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+II)Sanık hakkında kişilerin huzur ve sukununu bozma suçundan kurulan hükmün temyiz incelemesinde;
+1)Kişilerin huzur ve sükununu bozmak maksadıyla bir kimseye ısrarla telefon edilmesi, gürültü yapılması ya da aynı maksatla hukuka aykırı başka bir davranışta bulunulması halinde TCK’nın 123. maddesinde düzenlenen suçun oluşacağı, dosya kapsamının incelenmesinde suçun unsurlarının oluşmadığı anlaşılmasına rağmen sanık hakkında beraat kararı verilmesi gerekirken mahkumiyet kararı verilmesi,
+Kabule göre de;
+2)Sanık hakkında adli para cezasını ödemediği takdirde ödenmeyen para cezalarının hapse çevrileceği şeklinde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, 29/06/2022 tarihinde oy birliğiyle karar verildi.
