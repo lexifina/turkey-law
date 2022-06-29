@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2973 E. , 2022/7970 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 41. Asliye Ceza Mahkemesiyle Konya 12. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 41. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 12. Asliye Ceza Mahkemesinin 22/10/2021 gün ve 2021/816 E. 2021/882 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/06/2022 tarihinde oy birliğiyle karar verildi.
