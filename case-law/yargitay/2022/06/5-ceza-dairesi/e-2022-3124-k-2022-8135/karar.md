@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3124 E. , 2022/8135 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Niğde 1. Ağır Ceza Mahkemesiyle Gebze 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Niğde 1. Ağır Ceza Mahkemesinin 18/01/2022 gün ve 2022/44 E. 2022/16 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/06/2022 tarihinde oy birliğiyle karar verildi.
