@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3063 E. , 2022/8103 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Batman 2. Asliye Ceza Mahkemesiyle Afyonkarahisar 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Batman 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Afyonkarahisar 4. Asliye Ceza Mahkemesinin 27/11/2020 gün ve 2020/589 E. 2020/698 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/06/2022 tarihinde oy birliğiyle karar verildi.
