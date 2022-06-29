@@ -1,0 +1,25 @@
+T.C.
+ANTALYA
+1. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2022/117 Esas
+KARAR NO : 2022/595
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 11/02/2022
+KARAR TARİHİ : 29/06/2022
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı dava dilekçesinde özetle; ... Bankası ... Şubesinin 31/05/2017 keşide tarihli ... seri numaralı 13.320,00 TL bedelli çeki kaybettiğini, çekin 3.kişilere ödenmemesi yönünde ihtiyati tedbir kararı verilerek zayi nedeniyle çekip iptaline karar verilmesini talep ve dava etmiştir.
+Türkiye Ticaret Sicil Gazetesi Müdürlüğüne yazı yazılarak dava konusu çeki elinde bulunduranların ilk ilan tarihinden itibaren 3 ay içinde mahkememize başvurmaları, aksi takdirde çekin iptaline karar verileceği ilan ettirilmiş olup, ilk ilanın 23/02/2022 tarihinde yapıldığı, ilan üzerinden kanunda öngörülen 3 aylık sürenin dolduğu, çekin ortaya çıkmadığı anlaşıldığından, dava konusu çekin iptaline karar vermek gerekmiş, aşağıdaki hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1- Dava konusu edilen ... Bankası ... Şubesinin 31/05/2017 keşide tarihli ... seri numaralı 13.320,00 TL bedelli çekin ZAYİ NEDENİYLE İPTALİNE,
+2-Harç peşin alındığından yeniden alınmasına yer olmadığına,
+3- Davacı tarafından yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-Sarf edilmeyen gider avansının HMK.'nun 333. maddesi uyarınca davacıya iadesine,
+Dair, tarafların yokluğunda, gerekçeli kararın tebliğinden itibaren 2 hafta içinde İstinaf yasa yolu açık olmak üzere verilen karar verildi.
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
