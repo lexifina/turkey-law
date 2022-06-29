@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2983 E. , 2022/7973 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 27. Asliye Ceza Mahkemesiyle Rize 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 27. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Rize 4. Asliye Ceza Mahkemesinin 09/11/2021 gün ve 2021/332 E. 2021/501 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/06/2022 tarihinde oy birliğiyle karar verildi.
