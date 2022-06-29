@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2022/2902 E. , 2022/7957 K.
+
+"İçtihat Metni"Kasten yaralama ve tehdit suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; İslahiye 2. Asliye Ceza Mahkemesiyle Kilis Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Kilis Ağır Ceza Mahkemesinin itiraz üzerine verdiği 14/08/2014 gün ve 2014/952 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerlerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İslahiye 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kilis Ağır Ceza Mahkemesinin 14/08/2014 gün ve 2014/952 Değişik İş sayılı zımni GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/06/2022 tarihinde oy birliğiyle karar verildi.
