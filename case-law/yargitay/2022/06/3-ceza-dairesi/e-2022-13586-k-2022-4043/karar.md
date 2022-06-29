@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2022/13586 E. , 2022/4043 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Aydın 2. Ağır Ceza Mahkemesinin 09.07.2019 tarih ve 2018/305 - 2019/328 sayılı kararı
+Suç : Silahlı terör örgütüne yardım etme
+Hüküm : Sanık hakkında TCK'nın 220/7. maddesi yollamasıyla TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 220/7, 62, 53, 63. maddeleri uyarınca verilen mahkumiyet hükmüne yönelik düzeltilerek istinaf başvurusunun esastan reddine
+
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yapılan yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü sair temyiz taleplerinin reddine; ancak,
+Sanık hakkında silahlı terör örgütüne yardım etme suçundan kurulan mahkumiyet hükmüne dair temel cezanın belirlendiği uygulama maddesinin “TCK'nın 314/3 ve 220/7 maddeleri delaletiyle TCK’nın 314/2” olduğunun belirtilmesi gerekir iken “TCK'nın 220/7. maddesi delaletiyle 314/2. maddesi”nin gösterilmesi,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz talepleri bu itibarla yerinde görülmüş olduğundan hükmün belirtilen sebeple BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun CMK’nın 303/1-c. maddesi uyarınca düzeltilmesi mümkün bulunduğundan sanık hakkındaki hükmün 1. fıkrasındaki "TCK'nun 220/7 maddesi delaletiyle 314/2" ibaresinin çıkartılarak yerine "TCK'nın 314/3. ve 220/7. maddeleri delaletiyle TCK'nın 314/2" ibaresinin eklenmesi suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Aydın 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.06.2022 tarihinde oy birliğiyle karar verildi.
