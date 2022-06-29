@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2021/9595 E. , 2022/8153 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+CMK'nin 231/6. maddesi uyarınca hükmün açıklanmasının geri bırakılması için suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın, aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmekte ise de; Yargıtay Ceza Genel Kurulunun 03/02/2009 tarihli ve 2008/11-250 Esas, 2009/13 sayılı Kararında yer alan ''kanaat verici basit bir araştırma ile belirlenecek maddi zararların esas alınması, manevi zararların bu kapsama dahil edilmemesi gerektiği'' şeklindeki kabul ile sanıklar yönünden suç tarihine nazaran anılan hükmün uygulanmasına engel adli sicil kaydının bulunmaması karşısında, sanıkların görevlerini ihmal ederek azilnameyi gecikmeli olarak postaya verme eylemleri nedeniyle somut ve belirlenebilir bir zarar olmadığı takdirde aynı Kanun maddesinde düzenlenen hükmün açıklanmasının geri bırakılmasına engel hal bulunup bulunmadığı değerlendirilerek hükmün açıklanmasının geri bırakılması hususunda bir karar verilmesi gerektiği gözetilmeden, “Sanıkların müştekinin uğramış olduğu zararı gidermemiş olmaları” şeklindeki yasal ve yeterli olmayan gerekçe ile sanıklar hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yüklenen suçu TCK'nin 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen ve adli para cezası ile cezalandırılmasına karar verilen sanık ... ile yüklenen suçu TCK'nin 53/1-e maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen ve adli para cezası ile cezalandırılmasına karar verilen sanık ... haklarında aynı Kanun'un 53/5. maddesi gereğince, ayrıca, adli para cezasının tamamen infazından itibaren işlemeye başlamak üzere, hükümde belirtilen gün sayısının yarısından bir katına kadar anılan hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321 ve 326/son maddeleri uyarınca BOZULMASINA 29/06/2022 tarihinde oy birliğiyle karar verildi.
