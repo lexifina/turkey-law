@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3948 E. , 2022/7988 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; Sakarya 1. Ağır Ceza Mahkemesiyle Edirne 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Edirne 5. Asliye Ceza Mahkemesinin 2019/310 Esas sayılı dosyasında 26/10/2021 tarihinde karar verilmiş olmasına göre, bu aşamada fiilen birleştirme imkanı bulunmadığından BİRLEŞTİRMEYE YER OLMADIĞINA, Sakarya 1. Ağır Ceza Mahkemesinin 02/11/2021 gün ve 2021/129 E. 2021/431 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/06/2022 tarihinde oy birliğiyle karar verildi.
