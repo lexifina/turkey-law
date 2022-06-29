@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2926 E. , 2022/7959 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Bursa 10. Asliye Ceza Mahkemesiyle İstanbul 46. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 46. Asliye Ceza Mahkemesinin 22/09/2021 gün ve 2021/1118 E. 2021/884 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/06/2022 tarihinde oy birliğiyle karar verildi.
