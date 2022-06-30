@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2022/6895 E. , 2022/10088 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı ve davalı S.S. ... Deri Mamulleri Toplu İşyeri Yapı Kooperatifi vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekir.
+2-Eldeki dava dosyası incelendiğinde, bir önceki bozma kararının gereğinin yerine getirilmediği, davalıların sorumlu olduğu miktarların bozma ilamında belirtilen açıklamalara göre hesaplanmadığı anlaşılmaktadır. Dava konusu iş kazasına ilişkin kurum tarafından davalılar aleyhine açılan ilk davada, davalıların toplam %50 kusurlu oldukları tespit edilerek taleple bağlı kalınarak karar verildiği, onanarak kesinleştiği, bakiye kurum alacağının tahsili için iş bu davanın açıldığı anlaşılmaktadır. Mahkemece, toplam kurum zararının davalıların toplam %50 kusur oranı karşılığı hesaplanıp, ilk davada hükmedilen miktar mahsup edilmek suretiyle ve davalı... İnşaat Taahhüt ve Tic. Ltd. Şti. yönünden temyiz yoluna başvurmaması sebebiyle kurum lehine oluşan usuli kazanılmış hak gözetilerek karar verilmesi gerekirken, kurum zararının %75’i oranında davanın kabulüne karar verilmesi isabetsizdir. Somut davada, davalı S.S. ... Deri Mamulleri Toplu İşyeri Yapı Kooperatifi yönünden kurumun tahsil edebileceği miktar 14.359,17 TL, diğer davalı... İnşaat Taahhüt ve Tic. Ltd. Şti.yönünden ise 24.037,91 TL olup, buna göre karar verilmesi gerekirken yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davacı Kurum ve davalı S.S. ... Deri Mamulleri Toplu İşyeri Yapı Kooperatifi vekilinin bu yönleri amaçlayan itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz eden ilgiliye iadesine, 30.06.2022 gününde oybirliğiyle karar verildi.
