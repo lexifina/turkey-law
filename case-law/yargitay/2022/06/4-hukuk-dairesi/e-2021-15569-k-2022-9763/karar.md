@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2021/15569 E. , 2022/9763 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+6100 sayılı HMK'nın 314. maddesi "Sulh, hüküm kesinleşinceye kadar her zaman yapılabilir. (2)(Ek:22/7/2020-7251/30 md.) Sulh, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesi veya bölge adliye mahkemesince sulh doğrultusunda ek karar verilir. (3)(Ek:22/7/2020-7251/30 md.) Sulh, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı sulh hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir" düzenlemesini içermektedir.
+Başvuran (davacı) vekili Av. ... ( ....) 15/12/2021 tarihli dilekçesi ile, karşı taraf ile ile sulh olunduğunu ve dosyanın feragat sebebiyle işlemden düşürülmesini talep etmiş olmakla, feragat dilekçesinin içeriğinden Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 23/09/2020 tarih ve 2020.İ.11613 - 2020/İHK-18010 Sayılı kararına konu alacakla ilgili olarak tarafların sulh olduğunun belirtilmiş olduğu, ancak başvuru hakkındaki İtiraz Hakem Heyeti Kararının 02/10/2020-2020/İHK-13418 sayılı karar olduğu anlaşılmış olup öncelikle bu konu davacı vekiline açıklattırılarak devamında İtiraz Hakem Heyetince bu hususta ek karar verilmesi için dosyanın hakem kararını saklayan İstanbul Anadolu 3. Asliye Ticaret Mahkemesine gönderilmesine, 30/06/2022 gününde oybirliğiyle karar verildi.
