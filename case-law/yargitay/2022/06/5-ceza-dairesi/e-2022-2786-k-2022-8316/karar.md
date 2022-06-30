@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2786 E. , 2022/8316 K.
+
+"İçtihat Metni"Şantaj, kişilerin huzur ve sükununu bozma ve kişisel verileri, hukuka aykırı olarak ele geçirme veya yayma suçlarından sanık ... hakkında yapılan yargılama sırasında; Mardin 1. Asliye Ceza Mahkemesiyle Van 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C. Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Van 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mardin 1. Asliye Ceza Mahkemesinin 08/03/2022 gün ve 2022/301 E. 2022/445 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/06/2022 tarihinde oy birliğiyle karar verildi.
