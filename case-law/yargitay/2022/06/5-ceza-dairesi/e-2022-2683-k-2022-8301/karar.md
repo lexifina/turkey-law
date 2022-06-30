@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2683 E. , 2022/8301 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... ve ... hakkında yapılan yargılama sırasında; Adana 39. Asliye Ceza Mahkemesiyle İstanbul Anadolu 41. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 41. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 39. Asliye Ceza Mahkemesinin 01/12/2021 gün ve 2021/767 E. 2021/139 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/06/2022 tarihinde oy birliğiyle karar verildi.
