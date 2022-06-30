@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4151 E. , 2022/8174 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Van 6. Ağır Ceza Mahkemesiyle Küçükçekmece 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Küçükçekmece 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 6. Ağır Ceza Mahkemesinin 24/02/2022 gün ve 2022/55 E. 2022/40 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/06/2022 tarihinde oy birliğiyle karar verildi.
