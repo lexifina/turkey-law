@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4199 E. , 2022/8195 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Kayseri 8. Asliye Ceza Mahkemesiyle Manavgat 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Manavgat 4. Asliye Ceza Mahkemesinin 06/03/2020 gün ve 2020/571 E. 2020/562 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/06/2022 tarihinde oy birliğiyle karar verildi.
