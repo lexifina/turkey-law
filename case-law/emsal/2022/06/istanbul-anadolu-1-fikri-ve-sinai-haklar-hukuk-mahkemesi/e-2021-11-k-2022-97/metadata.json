@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2021/11",
+  "karar_no": "2022/97",
+  "decision_date": "2022-06-30",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=785926000",
+  "source_id": "785926000",
+  "source_sha256": "b3a0aa0836d6ed027228eeeb5588bf34c43f66b37487d2b748ee4b38546b9b1c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:785926000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
