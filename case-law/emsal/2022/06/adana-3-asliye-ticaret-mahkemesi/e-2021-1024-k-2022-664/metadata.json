@@ -1,0 +1,14 @@
+{
+  "court": "Adana 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Adana 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/1024",
+  "karar_no": "2022/664",
+  "decision_date": "2022-06-30",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1110002600",
+  "source_id": "1110002600",
+  "source_sha256": "160b7a8f05b3c12322be4f9268514891043a276f070386187d4fbba4267ff1af",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1110002600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
