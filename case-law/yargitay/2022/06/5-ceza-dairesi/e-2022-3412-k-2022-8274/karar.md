@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3412 E. , 2022/8274 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Bolvadin Ağır Ceza Mahkemesiyle Karşıyaka 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Karşıyaka 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bolvadin Ağır Ceza Mahkemesinin 06/04/2022 gün ve 2022/35 E. 2022/75 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/06/2022 tarihinde oy birliğiyle karar verildi.
