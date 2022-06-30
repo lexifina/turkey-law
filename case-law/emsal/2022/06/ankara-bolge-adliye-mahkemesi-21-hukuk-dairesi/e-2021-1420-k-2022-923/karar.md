@@ -1,0 +1,63 @@
+T.C.Ankara Bölge Adliye Mahkemesi 21.Hukuk Dairesi ...
+
+T.C.
+ANKARA
+BÖLGE ADLİYE MAHKEMESİ
+21.HUKUK DAİRESİ
+
+....
+
+TÜRK MİLLETİ ADINA
+KARAR
+
+.....
+
+İNCELENEN DOSYANIN
+MAHKEMESİ : ANKARA 12. ASLİYE ... MAHKEMESİ
+TARİHİ : 16/06/2021
+NUMARASI : 2021/103 Esas 2021/442 Karar
+DAVACI .....
+DAVA : Şirketin İhyası
+DAVA TARİHİ : 17/02/2021
+KARAR TARİHİ : 30/06/2022
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 05/07/2022
+
+Taraflar arasındaki şirketin ihyası istemine ilişkin davanın yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın davacının davasının kabulüne yönelik olarak verilen hükme karşı davalı tarafından süresinde istinaf kanun yoluna başvurulması üzerine dosya incelendi, gereği konuşulup düşünüldü.
+DAVA
+Davacı vekili dava dilekçesinde özetle; müvekkilinin hizmet alım ihalesinden kaynaklanan ilama bağlı işçilik alacağı tazminat ödemesinin rücuen tahsili için açtıkları davada yargılama sırasında.... ... sicilinden terkin edildiğini belirterek..... ihyasını talep ve dava etmiştir.
+CEVAP
+Davalı temsilcisi cevap dilekçesinde özetle; davanın açılmasına sebebiyet verilmediğini, şirketin terkin işleminin hukuka uygun olarak yapıldığını, yasadan kaynaklanan zorunlu hasım durumunda bulunduklarını bildirerek davanın reddini istemiştir.
+
+İLK DERECE MAHKEMESİ KARARI
+Mahkemece, TTK'nun geçici 7/1. maddesinde terkin sebeplerinin sınırlı olarak sayıldığı, 5174 sayılı Yasanın 10. ve 32. maddeleri kapsamında odaca kaydın silinmesinin bu madde kapsamında olmadığı, kaldı ki geçici 7/4-a maddesi uyarınca şirket yetkilisine usulüne uygun ihtarat yapıldığının da ispatlanamadığı, dava konusu şirket hakkında uygulanmaması gereken TTK'nun geçici 7. maddesinin uygulandığı gerekçesiyle davanın kabulüne, Ankara ... ... Müdürlüğünün ... ... numarasında kayıtlı .....bulunmaktadır.
+İSTİNAF SEBEPLERİ
+Davalı istinaf dilekçesinde özetle; dava tarihinde TTK'nun geçici 7/15. maddesinde yer alan 5 yıllık sürenin dolduğunu, ihya kararının derdest davanın sonuçlandırılmasıyla sınırlı olarak verilmesi gerekirken TTK'nun 547/2. maddesi göz ardı edilip ek tasfiye kararı vermeden tasfiye memuru ataması yapılmamasının hukuka aykırı olduğunu, ihtarın ulaşmadığı durumlarda ilan tarihinden itibaren 30. Günün akşamı itibarıyla tebliğin yapılmış sayılacağını, terkin işleminin hukuka uygun olduğunu, ek tasfiye ile tasfiye memuru atama kararı verilmesi gerektiğini, sicilin yasadan doğan zorunlu hasım olduğunu, aleyhlerine yargılama gideri ve vekalet ücretine hükmedilemeyeceğini bildirerek ilk derece mahkemesi kararının kaldırılmasına, davanın reddine karar verilmesini istemiştir.
+HUKUKİ NİTELENDİRME, DELİLLERİN VE İSTİNAF SEBEPLERİNİN DEĞERLENDİRİLMESİ
+Dava; şirketin ihyası istemine ilişkindir.
+6100 Sayılı HMK'nın 355.maddesi gereğince, istinaf incelemesinin istinafa gelen tarafın sıfatı ile istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırılık bulunup bulunmadığı hususu gözetilerek ilk derece mahkemesinin taraflar arasındaki ihtilafta görevli mahkeme oluşu ve eldeki davada kesin yetki kuralına da aykırılık bulunmadığı anlaşılmakla işin esasına girilerek yapılan incelemede;
+Ankara ... ... Müdürlüğü yazı cevabı, Şanlıurfa Asliye ... Mahkemesinin 2020/942 Esas sayılı dosyası UYAP sureti dosya içerisinde yer almaktadır.
+İlk derece mahkemesi karar başlığında davalı olarak "... ... ... Başkanlığı" yer almakta ise de, dava dilekçesinde Ankara ... Sicili Müdürlüğü'nün hasım olarak gösterildiği, yargılama aşamasında ... müdürlüğünün davaya cevap verdiği, istinaf kanun yoluna ... müdürlüğünce başvurulduğu anlaşıldığından bu hususun maddi hata niteliğinde olduğu gözetilerek Dairemiz karar başlığında doğru hasım olan ... ... Sicili Müdürlüğü davalı olarak gösterilmiştir.
+İhyası talep olunan .... münfesih sayılmasına rağmen TTK'nun geçici 7. maddesi uyarınca kendisine yapılan ihtar ve ilan üzerine süresi içerisinde bildirimde bulunmadığından 23/10/2014 tarihinde ... sicilinden resen silindiği, ihtarnamede infisah sebebi olarak 5174 sayılı kanuna göre odaca kaydı silinenler olarak yer aldığı dosya içeriğiyle sabittir.
+6102 sayılı TTK'nın geçici 7. maddesinde şirketlerin hangi şartlarda ve usullerde tasfiye ve ... sicilinden re'sen kayıtlarının silinmesinin düzenlendiği, aynı maddenin 4.fıkrasının "a" bendinde; kapsam dâhilindeki şirket ve kooperatiflerin ... sicilindeki kayıtlı son adreslerine ve ... kayıtlarına göre şirket veya kooperatifi temsil ve ilzama yetkilendirilmiş kişilere bir ihtar yollanacağı, yapılacak ihtarın, ilan edilmek üzere ... ... .. Gazetesi Müdürlüğüne aynı gün gönderileceği, ilanın, ihtarın ulaşmadığı durumlarda, ilan tarihinden itibaren otuzuncu günün akşamı itibarıyla, 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanunu hükümlerine göre yapılmış tebligat yerine geçeceği, aynı maddenin 11.bendinde ise; dördüncü fıkra uyarınca yapılan ihtar ve ilana rağmen süresi içerisinde cevap vermeyen veya tasfiye memuru bildirmeyen veyahut durumunu kanuna uygun hale getirmeyen veya faaliyette bulunduğunu adres ve kanıtları ile birlikte bildirmeyen şirketin unvanının ... sicilinden re'sen silineceği düzenlenmiştir.
+Somut uyuşmazlıkta şirketin 6102 sayılı TTK'nın geçici 7. maddesi kapsamında kaldığından bahisle davalı ... müdürlüğünce ihtarname hazırlandığı ve ihtarnamenin ... ... Gazetesi'nde yayınlandığı, ancak ihyası istenen şirket yetkilisine tebligat yapıldığına ilişkin herhangi bir bilgi belgenin veya tebligatın dosyaya sunulmadığı gibi dosyaya sunulan ihyası istenen şirkete çıkartılan tebligatın ise adresin kapalı olması nedeniyle bila tebliğ iade edildiği anlaşılmaktadır. 6102 sayılı TTK'nın geçici 7. maddesinin 4/a bendi uyarınca terkin işlemi öncesinde yapılması öngörülen ihtarın öncelikle şirkete ya da şirketin yetkisine tebliğ edilmeksizin doğrudan ... ... Gazetesinde ilan suretiyle yapılan ihtar usule aykırıdır. Bu nedenle dava konusu ihyası istenen şirketin terkin işleminin hukuka uygun olmadığı açıktır.
+Öte yandan 5174 Sayılı .... Kanunun 10/3.maddesinde; "Oda yönetim kurulu kararını takip eden yılbaşından itibaren iki yıl içinde, ilgilinin üyesi bulunduğu odaya müracaatla adres ve durumunu bildirmemesi halinde, oda yönetim kurulunun teklifi ve meclis kararıyla ... ... kaydının re'sen silinmesi için ... ... memurluğuna ihbarda bulunulur. İhbarı takip eden ayın ilk günü itibarıyla oda kaydı silinmiş sayılır. Bu süre içerisinde durumunu bildiren üyelerin aidat tahakkukları başlatılır. Ancak bu durumda olanlar tüm aidat borçlarını ödemedikçe seçmen listelerine tekrar kaydedilemeyeceği, hükmünü içermektedir.
+30/12/2012 gün ve 28513 sayılı resmi gazetede yayınlanan " Münfesih olmasına veya sayılmasına rağmen tasfiye edilmemiş.... ile Kooperatiflerin Tasfiyelerine ve ... Sicili Kayıtlarının Silinmesine İlişkin" Tebliğ'in 1. maddesinin "d" bendinde; "18/5/2004 tarihli ve 5174 sayılı .... Kanununun 10 ve 32 nci maddelerine göre adreslerinin ve durumlarının tespit edilememesi nedeniyle ilgili odadaki üyelikleri askıya alınan ve oda yönetim kurulu kararını takip eden yılbaşından itibaren iki yıl sonunda oda kaydı silinerek, ... kaydı silinmek üzere Müdürlüklere bildirilen şirketler ve kooperatifler." ifadesi ile kanunda olmayan bir hali tebliğ ile düzenlemiştir.
+6102 sayılı TTK'nın geçici 7. maddesinde; "01/07/2015 tarihine kadar aşağıdaki hâlleri tespit edilen ya da bildirilen anonim ve limited şirketler ile kooperatiflerin tasfiyeleri ve ... sicilinden kayıtlarının silinmesi, ilgili kanunlardaki tasfiye usulüne uyulmaksızın bu madde uyarınca yapılır" denilmek sureti ile ancak kanun metninde sayılan halleri tespit edilen şirketin tasfiyesi TTK hükümlerine uyulmaksızın anılan maddedeki usule göre tasfiye edileceği belirtilmiştir. Diğer bir anlatımla bu maddede belirtilen sınırlı hallere mühhasıran özel bir tasfiye yöntemi getirilmiştir. Bu nedenle tadadi nitelikteki (numerus clausus) bu haller dışındaki durumlarda geçici 7. maddeye göre değil TTK veya ilgili kanunlardaki tasfiye usulünü uygun tasfiye yapılacaktır. Maddenin geçici ve istisnai oluşu göz önüne alındığında anılan maddeki sayılan hallerin tadadi olduğu ve genişletilmeye tabi tutulamayacağı veya genişletici yorumda bulunulamayacağı açıktır. Kanunun istisnai tasfiye usulüne (geçici 7. Maddeye göre) tabi olacağını belirtmediği bir hal ikincil bir düzenleme ile de olsa geçici 7. madde kapsamına alınamaz. Hukuk Genel Kurulu'nun 14/06/2017 tarih ve 2017/4-1358 esas 2017/1193 karar sayılı kararında; "...Diğer taraftan normlar hiyerarşisi dikkate alındığında daha alt basamakta yer alan ve tamamen idarenin düzenleyici tasarrufu niteliğinde olan yönetmelikle, daha üst basamakta bulunan ve yasama organı tarafından objektif, soyut ve genel nitelikte bir yasama tasarrufu niteliğinde bulunan kanuna aykırı düzenleme getirilmesi mümkün değildir. Yönetmelik kaynağını kanundan alır ve ancak kanunun uygulanmasını gösterir. Kanunda bulunmayan bir düzenlemenin, yönetmelikle ihdası ve bu yolla kanunun önüne geçen bir uygulamanın benimsenmesi hukukun genel teorisine de aykırıdır" denilmek sureti ile yönetmeliğin kanunla çelişen hükümlerinin değil kanun hükümlerinin uygulanacağı belirtilmiştir.
+Özetle ikincil düzenlemeler dayandıkları kanun maddelerine aykırı olamaz ve çelişen hallerde ikincil düzenleme hükümleri dikkate alınmaz ve kanun hükümleri uygulanır.
+Doktrinde de bu çelişkiye dikkat çekilerek tebliğdeki düzenlemenin kanuni dayanağının bulunmadığı ve kanundaki sayımın sınırlı olduğu vurgulanmıştır. ( Murat Kaderoğlu Anonim Şirketlerin İnfisahı, sayfa 350-351, dipnot 251 atfı Çalışkan s. 200; Şengül Al Kılıç, Anonim Şirketlerde Tasfiyeden Dönme, sayfa 168 dipnot 418-aynı yöndeki atıf Karaman Coşgun s.316,)
+Davalı ... ... Müdürlüğünce ihyası istenen şirketin oda kaydından re'sen terkin edilmesi sebebi ile silinme hususu kanunda tadadi olarak sayılan hallerden olmadığından yapılan terkin işlemi bu nedenle de usul ve yasaya aykırıdır.
+Hal böyle olunca mahkemece, davalı ... ... müdürlüğünün 6102 sayılı TTK'nın geçici 7. maddesinde öngörülen usul ve şartlar gerçekleşmeden ihyası istenen şirketi ... sicilinden re'sen terkin ettiği, terkin işleminin usulsüz olduğu, ihyasına karar verilen şirketin asliye ... mahkemesi dosyasıyla sınırlı olmamak üzere ihyasına karar verilmesi ve tasfiyeye tabi tutulmasına gerek bulunmadığı gibi tasfiye memuru atanmasına da gerek olmadığı gözetilerek yazılı şekilde hüküm kurulmasında bir isabetsizlik görülmemiştir.
+6102 Sayılı TTK'nun geçici 7. maddesinin 15. fıkrası son cümlesi uyarınca, şirket alacaklıları ve hukuki menfaati bulunanlar haklı sebeplerle dayalı olarak silinme tarihinden itibaren 5 yıl içerisinde mahkemeye başvurarak şirketin ihyasını isteyebilirler. Eldeki dava ihyası istenen şirketin sicilden re'sen terkin edildiği 23/10/2014 tarihinden itibaren 5 yıllık hak düşürücü süre dolduktan sonra 17/02/2021 tarihinde açılmıştır. Şu halde davanın açıldığı tarihte anılan madde uyarınca dava açma süresi dolmuş ise de, davalı ... ... Müdürlüğü'nün TTK'nun geçici 7. maddesi kapsamında kalmayan bir şirket hakkında bu maddeyi işlettiği anlaşıldığından yasada öngörülen 5 yıllık hak düşürücü sürenin somut olayda uygulanması mümkün görülmemiştir.
+Öte yandan, mahkemece yapılan yargılama sonunda davalı aleyhine vekalet ücreti ve yargılama giderlerine hükmedilmiştir. Yukarıda açıklandığı üzere ihyası talep olunan şirketin ... sicilinden terkini davalı tarafından usul ve yasaya aykırı olarak yapılmıştır. Bu durumda mahkemece, davalı aleyhine vekalet ücreti ve yargılama giderlerine hükmedilmesinde bir isabetsizlik bulunmamaktadır.
+Tüm bu nedenlerle ilk derece mahkemesinin davanın kabulü yönündeki kararında herhangi bir isabetsizlik görülmediğinden davalının istinaf başvurusunun esastan reddine karar vermek gerekmiş ve takdiren aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda Açıklanan Nedenlerle;
+1-Davalının istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE,
+2-Davalıdan alınması gerekli olan 80,70 TL istinaf karar harcından peşin alınan 59,30 TL istinaf karar harcının mahsubu ile bakiye 21,40 TL'nin davalıdan tahsili ile hazineye irat kaydına,
+3-Davalı tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına,
+4-İstinaf incelemesi sırasında duruşma açılmadığından davacı yararına vekalet ücreti taktirine yer olmadığına,
+Dosya üzerinde yapılan inceleme sonucunda HMK'nın 361. maddesi uyarınca gerekçeli kararın tebliğinden itibaren iki haftalık süre içerisinde Yargıtay'da temyiz kanun yolu açık olmak üzere oy birliği ile karar verildi. 30/06/2022
+
+Başkan - Üye - Üye - Zabıt Katibi -
+
+Bu belge 5070 sayılı Elektronik İmza Kanunu hükümlerine göre UYAP sistemi üzerinden elektronik imza ile imzalanmıştır.
