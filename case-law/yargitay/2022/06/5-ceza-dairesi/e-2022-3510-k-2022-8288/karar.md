@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3510 E. , 2022/8288 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Samsun 4. Ağır Ceza Mahkemesiyle Isparta 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Isparta 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun 4. Ağır Ceza Mahkemesinin 21/02/2022 gün ve 2022/75 E. 2022/70 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/06/2022 tarihinde oy birliğiyle karar verildi.
