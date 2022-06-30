@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3416 E. , 2022/8276 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 6. Ağır Ceza Mahkemesiyle Gaziantep 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 3. Ağır Ceza Mahkemesinin 05/11/2021 gün ve 2021/518 E. 2021/634 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/06/2022 tarihinde oy birliğiyle karar verildi.
