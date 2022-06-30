@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4309 E. , 2022/8211 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Mersin 10. Ağır Ceza Mahkemesiyle ... 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Ağır Ceza Mahkemesinin 02/02/2022 gün ve 2022/60 E. 2022/51 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/06/2022 tarihinde oy birliğiyle karar verildi.
