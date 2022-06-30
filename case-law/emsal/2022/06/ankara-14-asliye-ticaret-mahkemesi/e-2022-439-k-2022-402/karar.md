@@ -1,0 +1,39 @@
+T.C. ...14. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: 2022/439 Esas - 2022/402 Karar
+T.C.
+ANKARA TÜRK MİLLETİ ADINA
+14. ASLİYE TİCARET MAHKEMESİ GEREKÇELİ KARAR
+ESAS NO : 2022/439
+KARAR NO : 2022/402
+
+HAKİM : ...
+KATİP :...
+
+DAVACI :...
+DAVALI :...
+
+DAVA : 3. Şahıs Tarafından Açılan Menfi Tespit
+DAVA TARİHİ : 28/06/2022
+KARAR TARİHİ : 30/06/2022
+KARAR YAZIM TARİHİ : 30/06/2022
+
+Mahkememize açılan davanın yapılan yargılaması sonucunda, dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ ;
+Davacı vekili ayrıntısı dava dilekçesinde yazılı olduğu üzere, davalı alacaklı tarafından dava dışı ...hakkında kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibi sırasında davacıya haciz ihbarnamesi gönderildiğini, davacının kendisine tebliğ edilen birinci ve ikinci haciz ihbarnamesine dosya borçlusuna herhangi bir borcunun bulunmaması ve borç doğuracak herhangi bir ilişki bulunmadığından itiraz etmediğini, dava dışı borçlunun davacıda herhangi bir hak ve alacağının bulunmadığını belirterek ...31. İcra Dairesinin 2017/21251 esas sayılı dosyasında davacı ile davalı arasında mevcut ve geçerli bir hukuki ilişkinin bulunmadığının tespitine, icra takibinin durdurulmasına, yargılama giderleri ile vekalet ücretinin davalı üzerinde bırakılmasına karar verilmesini talep ve dava etmiştir.
+Dava, 2004 sayılı İcra ve İflas Kanununun 89/3. maddesi kapsamında borçlu olunmadığının tespitine yönelik menfi tespit davasıdır.
+6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde sayılan davalar ve bazı özel kanunlarda belirlenmiş olan davalar (Kooperatifler Kanununun 99.; İcra ve İflas Kanununun 154.; Finansal Kiralama Kanununun 31.; Ticari İşletme Rehni Kanununun 22. maddesi) (mutlak ticari davalar), her iki tarafın ticari işletmesiyle ilgili olması halinde ticari nitelikte sayılan işlerden kaynaklanan davalar (nispi ticari davalar) ile yalnızca bir tarafın ticari işletmesini ilgilendiren havale, vedia ve fikri haklara ilişkin davalar (üçüncü grup ticari davalar) ticari dava olarak kabul edilmektedir ve bu davalarda Asliye Ticaret Mahkemeleri görevlidir.
+2004 sayılı İcra ve İflas Kanununun Alacaklar ve üçüncü şahıs elinde haczedilen mallar hakkında başlıklı 89/3. maddesi "... İkinci ihbarnameye süresi içinde itiraz etmeyen ve zimmetinde sayılan borcu icra dairesine ödemeyen veya yedinde sayılan malı icra dairesine teslim etmeyen üçüncü şahsa onbeş gün içinde parayı icra dairesine ödemesi veya yedinde sayılan malı teslim etmesi yahut bu süre içinde menfi tespit davası açması, aksi takdirde zimmetinde sayılan borcu ödemeye veya yedinde sayılan malı teslime zorlanacağı bildirilir. Bu bildirimi alan üçüncü şahıs, icra takibinin yapıldığı veya yerleşim yerinin bulunduğu yer mahkemesinde süresi içinde menfi tespit davası açtığına dair belgeyi bildirimin yapıltığı tarihten itibaren yirmi gün içinde ilgili icra dairesine teslim ettiği takdirde, hakkında yürütülen cebri icra işlemleri menfi tespit davası sonunda verilen kararın kesinleşmesine kadar durur. Bu süre içinde 106. maddede belirtilen süreler işlemez. Bu davada üçüncü şahıs, takip borçlusuna borçlu olmadığını veya malın takip borçlusuna ait olmadığını ispat etmeye mecburdur. Üçüncü şahıs açtığı bu davayı kaybederse, mahkemece, dava konusu şeyin yüzde yirmisinden aşağı olmamak üzere bir tazminata mahkum edilir. Bu fıkraya göre açılacak menfi tespit davaları maktu harca tabidir." şeklindedir.
+6100 sayılı Hukuk Muhakemeleri Kanununun Asliye hukuk mahkemelerinin görevi başlıklı 2/1. maddesi "Dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir." hükmünü içermektedir.
+İİK'nin 89/3. maddesi kapsamında açılan davalarda mahkemenin görevinin belirlenmesi sırasında dayanak takibin türünün dikkate alınması mümkün değildir. Dayanak takibin türüne göre görevli mahkemenin belirlenmeye çalışılması halinde tüketici işlemi nedeniyle düzenlenen kambiyo senetlerine ilişkin takip nedeniyle açılan davalarda Tüketici Mahkemesinin, tüketici işlemi dışında düzenlenen kambiyo senetlerine ilişkin takip nedeniyle açılan davalarda Asliye Ticaret Mahkemesinin, genel hükümlere göre açılan takiplere ilişkin davalarda tarafların sıfatlarına ve takip konusuna göre Asliye Hukuk, Asliye Ticaret, Fikri ve Sınai Haklar Hukuk Mahkemelerinin, mahkeme ilamına dayalı olarak açılan davalarda dayanak ilamı veren mahkemenin (Asliye Hukuk Mahkemesi, Asliye Ticaret Mahkemesi, Fikri ve Sınai Haklar Hukuk Mahkemesi, İş Mahkemesi, Aile Mahkemesi, İcra Hukuk Mahkemesi) görevli olması sonucunu doğuracağı, ceza mahkemeleri tarafından verilen kararlarda katılan yararına hükmedilen vekalet ücreti yönünden yapılan takiplerde ise görevli hukuk mahkemesinin hangisinin olacağı hususunun bu yolla tespitinin mümkün olmayacağı, sonuç olarak dayanak takibin türüne göre görevli mahkememin belirlenmeye çalışılması halinde tereddütler ortaya çıkacağı ortadadır. Bu nedenle görevli mahkemenin belirlenmesinde dayanak icra takibinin türü değil, davanın taraflarının ve varsa borçlu ile davacı arasındaki hukuki ilişkinin niteliği göz önünde bulundurulmalıdır.
+Dava konusu olayda, davacı üçüncü şahıs, davalı ise icra dosyası alacaklısıdır. Aralarında yada davacı ile icra dosyası borçlusu arasında doğrudan bir ticari ilişki bulunduğuna dair dosya kapsamında herhangi bir bilgi ve belge bulunmamaktadır.
+Tüm dosya kapsamı üzerinde yapılan değerlendirme neticesinde, davacı ile davalı arasında yada davacı ile icra dosyası borçlusu arasında doğrudan bir ticari ilişkinin bulunmadığı, davanın İİK'nin 89/3. maddesi kapsamında borçlu olunmadığının tespitine yönelik menfi tespit davası olduğu ve yukarıda sayılan ticari davalar arasında yer almadığı, görevli mahkemenin dayanak icra takibinin türüne göre belirlenmesinin mümkün olmadığı, bu hali ile uyuşmazlığın genel hükümlere göre çözümlenmesi gereken davalardan olduğu anlaşıldığından mahkememizin görevsizliğine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur (İİK'nin 89/3. maddesi kapsamında verilen kararların istinaf incelemesini yapmakla görevli ...BAM 23. HD. 27/05/2022 tarih, 2019/827 e, 2022/827 k; 23/05/2022 tarih, 2022/792 e, 2022/847 k; 28/01/2022 tarih, 2018/2249 e, 2022/90 k; 26/02/2020 tarih, 2020/386 e, 2020/390 k; 25/09/2020 tarih, 2020/1307 e, 2020/1160 k).
+H Ü K Ü M ; gerekçesi yukarıda açıklandığı üzere,
+1) 6102 sayılı Türk Ticaret Kanununun 4, 5, HMK'nin 2, 114/1-c, 115/2. maddeleri uyarınca DAVANIN USULDEN REDDİ ile MAHKEMEMİZİN GÖREVSİZLİĞİNE,
+2) Davaya bakmakla yetkili ve görevli mahkemenin ...ASLİYE HUKUK MAHKEMESİ OLDUĞUNA,
+3) Kararın kanun yoluna başvurulmaksızın kesinleşmesi halinde kararın kesinleştiği tarihten, kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki haftalık süre içinde yetkili ve görevli mahkemeye göndermeyi talep etmeleri halinde dosyanın ...ASLİYE HUKUK MAHKEMESİNE GÖNDERİLMESİNE,
+4) (a) Süresi içinde yapılan başvuru yapılması ve dosyanın görevli mahkemeye gönderilmesi halinde HMK'nin 331/2. maddesi uyarınca yargılama giderlerinin yetkili ve görevli mahkeme tarafından hüküm altına alınmasına,
+(b) Süresi içinde başvuru yapılmaması halinde ise HMK'nin 20/1-son cümlesi uyarınca davanın açılmamış sayılmasına karar verilmesine ve yargılama giderlerinin verilecek ek kararda hüküm altına alınmasına,
+Dair, davacı vekilinin ve davalının YOKLUĞUNDA, gerekçeli kararın tebliğinden itibaren 2 (iki) haftalık yasal süre içinde ...Bölge Adliye Mahkemesine istinaf kanun yolu açık olmak üzere verilen karar verildi. 30/06/2022
+
+Katip ... Hakim ...
+e - imzalıdır e - imzalıdır
+Bu gerekçeli karar güvenli elektronik imza ile imzalanmıştır.
