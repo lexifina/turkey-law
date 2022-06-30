@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4374 E. , 2022/8243 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Büyükçekmece 8. Asliye Ceza Mahkemesiyle Korkuteli Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Korkuteli Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Büyükçekmece 8. Asliye Ceza Mahkemesinin 14/01/2022 gün ve 2022/33 E. 2022/62 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/06/2022 tarihinde oy birliğiyle karar verildi.
