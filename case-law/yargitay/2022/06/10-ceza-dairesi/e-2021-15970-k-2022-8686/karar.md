@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2021/15970 E. , 2022/8686 K.
+
+"İçtihat Metni"
+Mahkemesi :Ceza Dairesi
+
+Suç : Uyuşturucu madde ticareti yapma
+
+Bölge Adliye Mahkemesince verilen hüküm sanık müdafii tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık hakkında uyuşturucu madde ticareti yapmak suçundan verilen mahkumiyet kararının sanık ve müdafii tarafından istinaf edilmesi üzerine İstanbul Bölge Adliyesi 5. Ceza Dairesi’nin 13.04.2021 tarih, 2021/623 esas ve 2021/1267 sayılı kararı ile istinaf talebinin esastan reddine karar verilerek Bölge Adliye Mahkmesinin gerekçeli kararı sanığın özel vekaletnameli müdafii Av....’a 18.05.2021 tarihinde tebliğ edildiği ve sanık müdafii tarafından 24.05.2021 tarihinde temyiz dilekçesi sunulduğu, sanık müdafiinin uyaptan gönderdiği 27.05.2021 tarihli dilekçesi ile vekillikten istifa ettiği, vekillikten istifa dilekçesinin sanığa hem Bakırköy 23. Ağır Ceza Mahkemesi tarafından cezaevi aracılığıyla 29.05.2021 tarihinde hem de İstanbul Bölge Adliye Mahkemesi aracılığı ile 05.06.2021 tarihinde tebliğ edildiği ancak yapılan bu tebliğlerde yalnızca istifa dilekçesinin tebliğ edildiği anlaşılmakla;istifa dilekçesi ile birlikte sanığın üzerine atılı suç nazara alındığında kendisine bir müdafi görevlendirmesi gerektiği, müdafi görevlendirmemesi halinde mahkemesince kendisine bir müdafi görevlendirilmesinin isteneceği hususunda meşruhatın eklenmek suretiyle sanığa meşruhatlı tebligat yapılması, sanık tarafından kendisine müdafi görevlendirilmemesi halinde barodan resen bir müdafi görevlendirilmesinin sağlanarak müdafiye gerekçeli karar tebliğ edilerek vermesi halinde temyiz dilekçesi dosyasına eklenmek suretiyle dosya belirtilen eksiklikler giderildikten sonra dairemize iade edilmek üzere esası incelenmeyen dosyanın İstanbul Bölge Adliye Mahkemesine 5. Ceza Dairesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 30/06/2022 tarihinde oy birliği ile karar verildi.
