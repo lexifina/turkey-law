@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2022/5217 E. , 2022/9755 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti'nce davanın kabulüne dair karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 09/02/2022 tarih, 2022/İHK-6476 sayılı itirazın kısmen kabulü ile itiraza konu kararın kaldırılmasına yeniden hüküm kurulmasına davanın kısmen kabulüne, dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+6100 sayılı HMK'nun 314. maddesi "Sulh, hüküm kesinleşinceye kadar her zaman yapılabilir. (2)(Ek:22/7/2020-7251/30 md.) Sulh, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesi veya bölge adliye mahkemesince sulh doğrultusunda ek karar verilir. (3) (Ek:22/7/2020-7251/30 md.) Sulh, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı sulh hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir" düzenlemesini içermektedir.
+Davacı vekili Av. ...’in 18/05/2022 tarihli dilekçesi ile tarafların sulh olduklarını ve talep bakımından ibralaştıklarını, davacı vekilinin feragat beyanı doğrultusunda karar verilmesi gerektiğini bildirdiğinden, taraflar arasındaki sulh ve ibra belgeleri de getirtilerek ek karar verilmesi için dosyanın mahkemesine (İtiraz Hakem Heyeti'ne iletilmek üzere, İtiraz Hakem Heyeti kararının saklanması kararını veren İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'ne) işlemsiz olarak iade edilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının gösterilen şekilde işlem yapılmak üzere yerel mahkemesine İŞLEMSİZ İADESİNE 30/06/2022 gününde oybirliğiyle karar verildi.
