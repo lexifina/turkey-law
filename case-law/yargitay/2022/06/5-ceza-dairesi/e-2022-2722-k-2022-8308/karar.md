@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2722 E. , 2022/8308 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Geyve Asliye Ceza Mahkemesiyle Akyazı 2. Asliye Ceza Mahkemesi ve İstanbul Anadolu 34. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 34. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Geyve Asliye Ceza Mahkemesinin 25/03/2021 gün ve 2021/201 E. 2021/240 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/06/2022 tarihinde oy birliğiyle karar verildi.
