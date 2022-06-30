@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2022/4678 E. , 2022/13739 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Düzeltilerek istinaf başvurularının esastan reddine, beraat
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanık hakkında konut dokunulmazlığının ihlali suçundan kurulan hükme ilişkin temyiz isteminin incelenmesinde;
+İlk derece mahkemesince sanık hakkında konut dokunulmazlığının ihlali suçundan TCK'nın 116/1. maddesi uyarınca 5 ay hapis cezasına hükmedildiği, sanığın istinaf talebi üzerine İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesince ilk derece mahkemesinin mahkumiyet hükmü kaldırılarak sanığın konut dokunulmazlığının ihlali suçundan beraatine karar verildiği anlaşılmakla; ilk derece mahkemesince hükmolunan cezanın miktar ve türü gözetildiğinde 5271 sayılı CMK’nın 286/2-d. maddesi uyarınca, ilk defa bölge adliye mahkemesince verilen ve aynı Kanun’un 272/3. maddesi kapsamı dışında kalan mahkumiyet kararları hariç olmak üzere, ilk derece mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dahil) hapis cezasını gerektiren suçlar ve bunlara bağlı adli para cezalarına ilişkin her türlü Bölge Adliye Mahkemesi kararlarının temyizi mümkün olmadığından, Bölge Adliye Mahkemesi savcısının temyiz isteminin 5271 sayılı CMK’nın 298. maddesi uyarınca REDDİNE,
+2-Sanık hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükümlere ilişkin temyiz isteminin incelenmesinde;
+İlk derece mahkemesince sanık hakkında hırsızlık suçundan 5237 sayılı TCK’nın 142/2-d ve 62/1. maddeleri uyarınca 4 yıl 2 ay hapis cezasına, mala zarar verme suçundan TCK’nın 151/1 ve 62. maddeleri uyarınca 3 ay 10 gün hapis cezasına hükmedildiği, sanığın istinaf talebi üzerine İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesince ilk derece mahkemesinin mahkumiyet hükümleri kaldırılarak sanığın üzerine atılı hırsızlık ve mala zarar verme suçlarından beraatine karar verilmek suretiyle düzeltilerek istinaf başvurularının esastan reddine karar verildiği anlaşılmakla, hükmün temyizi kabil olduğu belirlenerek yapılan incelemede;
+5271 sayılı CMK'nın 294. maddesinde düzenlenen, ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır.'' şeklindeki düzenlemede gözetilerek Bölge Adliye Mahkemesi savcısının temyiz dilekçesinde herhangi bir sebep göstermediğinin anlaşılması karşısında; Bölge Adliye Mahkemesi savcısının temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE, 30/06/2022 gününde oybirliğiyle karar verildi.
