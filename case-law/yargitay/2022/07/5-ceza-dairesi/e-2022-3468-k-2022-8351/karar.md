@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3468 E. , 2022/8351 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Şırnak 3. Ağır Ceza Mahkemesiyle Kozan Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kozan Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şırnak 3. Ağır Ceza Mahkemesinin 16/02/2022 gün ve 2022/49 E. 2022/36 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/07/2022 tarihinde oy birliğiyle karar verildi.
