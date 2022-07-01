@@ -1,0 +1,17 @@
+4. Ceza Dairesi 2021/43524 E. , 2022/16541 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, kasten yaralama
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece bozma üzerine verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre; dosya görüşüldü:
+Temyiz isteminin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler, gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+CMK'nın 170. maddesinin 3, 4 ve 6. fıkraları uyarınca, iddianamede mağdur veya suçtan zarar görenlerin kimliği, yüklenen suç ve uygulanması gereken kanun maddeleri mevcut delillerle ilişkilendirilerek yüklenen suçu oluşturan olaylar gösterilmeli, aynı Kanun'un 225. maddesine göre de, hüküm ancak iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilmelidir. Ayrıntıları Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 21/02/2012 gün 4/570-51 sayılı kararında açıklandığı üzere, soruşturma evresinde elde ettiği kanıtlardan ulaştığı sonuca göre iddianameyi hazırlamakla görevli iddia makamı, CMK'nın 225/1. maddesi uyarınca kovuşturma aşamasının sınırlarını belirlemektedir. Bu bakımdan iddianamede yüklenen suçun unsurlarını oluşturan fiil/fiillerin nelerden ibaret olduğunun hiçbir duraksamaya yer bırakmayacak biçimde açıklanması zorunludur. Böylelikle sanık, iddianameden üzerine atılı suçun ne olduğunu hiçbir kuşkuya yer vermeyecek şekilde anlamalı, buna göre savunmasını yapabilmeli ve kanıtlarını sunabilmelidir. İddianame, sanığa isnat edilen ve suç sayılan maddi fiilleri açıkça göstermeli, hukuki nitelendirmesi yapılan fiilin kanunda karşılığı olan suç ve cezası hakkında bilgi içermelidir. İsnat edilen suçun dayanağı olan maddi olaylar hakkında savunmasını yapabilecek şekilde sanığın bilgilendirilmemesi, Avrupa İnsan Hakları Sözleşmesi'nin adil yargılanma hakkına ilişkin 6/3-a maddesinin ihlaline de yol açacaktır. Bu sebeple, bir olayın açıklanması sırasında başka bir olaydan söz edilmesinin o olay hakkında dava açıldığını göstermeyecek, dava konusu yapılacak eylemin iddianamede bağımsız olarak anlatılması ve sevk maddesinin belirtilmesi gerekecektir.
+Bu açıklamalar ışığında, iddianame içeriğinde sanığın katılan ... Çiftçiye yönelik yaralama suçuna ilişkin herhangi bir anlatıma yer verilmeyip CMK'nın 170. maddesine uygun olarak açılmış bir davanın bulunmadığı gözetilmeden, dava konusu edilmeyen katılana yönelik kasten yaralama suçundan hüküm kurularak, 5271 sayılı CMK'nın 225. maddesine aykırı davranılması,
+Kabule göre;
+TCK’da hapis cezası ile adli para cezasının seçenekli yaptırım olarak öngörüldüğü hallerde, TCK'nın 61. maddesinde öngörülen ölçütlere göre somut olay irdelenip, anılan Kanunun 3. maddesindeki fiille orantılı ceza verilmesi ilkesi de gözetilerek, öncelikle seçenekli yaptırımlardan hangisinin seçildiğinin gösterilmesi, sonrasında da alt ve üst sınırlar arasında temel cezanın belirlenmesi gerektiği gözetilmeden, mükerrir olmayan sanık hakkında, seçimlik ceza öngören hakaret ve kasten yaralama suçlarında yeterli gerekçe gösterilmeden temel ceza olarak hapis cezası tercih edilmesi,
+Kanuna aykırı, sanık ...’in temyiz nedenleri yerinde görüldüğünden, tebliğnameye aykırı olarak, HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 01/07/2022 tarihinde oy birliğiyle karar verildi.
