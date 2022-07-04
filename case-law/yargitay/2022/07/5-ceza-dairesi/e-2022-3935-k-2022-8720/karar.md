@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3935 E. , 2022/8720 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Ödemiş 3. Asliye Ceza Mahkemesiyle Gaziantep 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ödemiş 3. Asliye Ceza Mahkemesinin 21/12/2021 gün ve 2019/307 E. 2021/591 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
