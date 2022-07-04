@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2021/5375 E. , 2022/11522 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : 6136 sayılı Yasaya aykırılık, genel güvenliği kasten tehlikeye sokacak şekilde ateş etme
+HÜKÜM : Mahkumiyet
+Gereği görüşülüp düşünüldü:
+
+Tekerrüre esas adli sicil kaydı bulunan sanık ... hakkında 5237 sayılı TCK.nın 58. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+1- Sanıklar hakkında 6136 sayılı yasaya muhalefet etme ve genel güvenliği kasten tehlikeye sokma suçundan kurulan hükümlere yönelik temyiz istemlerinin incelenmesinde;
+a- Bursa Kriminal ..... Laboratuvarı Müdürlüğünün 18.10.2016 tarihli ekspertiz raporuna göre, suça konu olup olay yerinden elde edilen 7.65x17 mm çap ve tipinde dört adet kovanın, 4 ayrı olayda ele geçen kovanlar ile irtibatlı olduğunun, 12.02.2016 tarihli ekspertiz raporuna göre ise, inceleme konusu 9x19 mm. çaplı kovanların 28.01.2016 tarihli başka bir olay ile irtibatlı olduğunun belirtildiği anlaşılmakla, 6136 sayılı Yasaya aykırılık suçunun kesintisiz suçlardan olması ve iddianamenin düzenlenmesi ile hukuki kesintinin oluşması karşısında, sanıkların mükerrer cezalandırılmasının önlenmesi bakımından bahsi geçen olaylar nedeniyle sanıklar hakkında 6136 sayılı Yasaya aykırılık suçundan dava açılıp açılmadığı saptanarak mümkün olduğunda davaların birleştirilmesi, aksi halde incelenerek dosya içerisine alınıp bu davaları ilgilendiren delillerin onaylı örneklerinin dosyaya konulduktan sonra tüm delillerin birlikte değerlendirilerek sanıkların hukuki durumunun buna göre takdir ve tayini gerektiği gözetilmeden, eksik araştırmayla hükümler kurulması,
+b- Oluşa ve tüm dosya kapsamına göre; suç tarihinde alkollü olan sanıkların mağdur ...'ın gazinosuna gittikleri, tuvalet kapısını sert şekilde kapatması nedeniyle uyarıda bulunan garsona kızan sanık ...'ın, ele geçirilemeyen tabancası ile işyeri çıkış kapısı tarafı ve garsonun bulunduğu tarafa doğru birden fazla ateş etmesi şeklinde gerçekleştirdiği eyleminin TCK.nın 106/2-a maddesinde düzenlenen silahla tehdit suçunu oluşturduğu gözetilmeden, suç vasfında yanılgıya düşülerek yazılı şekilde TCK.nın 170/1-c maddesi uyarınca cezalandırılmasına karar verilmesi,
+2- Tekerrüre esas adli sicil kaydı bulunan sanık hakkında 5237 sayılı TCK.nın 58. maddesinin uygulanmaması,
+Yasaya aykırı, sanık ... ile sanık ... müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321 ve 326. maddeleri gereğince ceza miktarı bakımından kazanılmış hakları saklı kalmak kaydıyla BOZULMASINA, 04.07.2022 gününde oybirliğiyle karar verildi.
