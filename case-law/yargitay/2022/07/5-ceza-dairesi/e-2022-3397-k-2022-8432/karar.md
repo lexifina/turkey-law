@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3397 E. , 2022/8432 K.
+
+"İçtihat Metni"Terörizmin Finansmanının Önlenmesi Hakkındaki Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Siirt 2. Ağır Ceza Mahkemesiyle Balıkesir 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Balıkesir 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Siirt 2. Ağır Ceza Mahkemesinin 11/03/2022 gün ve 2022/168 E. 2022/152 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
