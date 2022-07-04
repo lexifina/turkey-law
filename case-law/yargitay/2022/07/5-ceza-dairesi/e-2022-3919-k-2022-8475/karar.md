@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3919 E. , 2022/8475 K.
+
+"İçtihat Metni"Hakaret ve şantaj suçlarından sanık ... hakkında yapılan yargılama sırasında; Ankara 14. Asliye Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Ankara 14. Asliye Ceza Mahkemesinin yetkisizlik kararı üzerine ... Asliye Ceza Mahkemesine gönderilmesi yerine Dairemize gönderildiği, ... Asliye Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
