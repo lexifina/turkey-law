@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2021/10067 E. , 2022/11558 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+UYAP üzerinden yapılan incelemede, sanık müdafiinin memnu hakların iadesi talebinin mahkemenin 13/02/2019 tarih ve 2014/640 Esas 2016/319 Karar sayılı Ek kararı ile reddine karar verildiği, sanık müdafii 21.02.2019 tarihli dilekçesi ile bu hükme yönelik temyiz başvurusunda bulunmuş ise de; hükümlü hakkında yasaklanmış hakların geri verilmesi talebinin reddine ilişkin Afyonkarahisar 2. Asliye Ceza Mahkemesi'nin 13.02.2019 tarih, 2014/640 Esas 2016/319 Karar sayılı kararının bölge adliye mahkemelerinin göreve başladığı 20.07.2016 tarihinden sonra verilmiş olduğundan kanun yolu incelemesinin istinaf olduğu, hükmün daha önce Yargıtay denetiminden geçmediği, bu nedenle kanun yolu incelemesinin Bölge Adliye Mahkemesi Ceza Dairesince değerlendirilmesi gerektiği anlaşılmakla, temyiz isteminin reddine ilişkin 15.07.2016 tarihli ek karara yönelik yapılan temyiz incelemesinde;
+Sanık müdafiinin 14.07.2016 tarihli dilekçesinde "temyiz süresinin korunmasını" talep ettiği de nazara alındığında, yoklukta verilen hükme ilişkin gerekçeli karar tebliğinin usulsüz olduğu savunularak temyiz talebi ile birlikte talep edilen eski hale getirme hususunda karar verme yetkisinin CMK.nın 42/1. maddesine göre hükmü temyizen incelemekle görevli Yargıtay'a ait olduğu, mahkemece bu husus gözetilerek 15.07.2016 tarihli ek karar ile infazın durdurulmasına karar verildiği halde, ayrıca temyiz isteminin reddine dair 15.07.2016 günlü verilen ikinci ek kararının hukuki değerden yoksun olduğu değerlendirilmekle;
+Yokluğunda hükmolunan ve usulüne uygun 24.05.2016 tarihinde bizzat tebliğ edilen hükmü, CMUK'nın 310. maddesinde belirtilen bir haftalık yasal süreden sonra 14.07.2016 tarihinde temyiz eden sanık müdafiinin haklı sebebe dayanmayan eski hale getirme ve süresinden sonra yapılan temyiz istemlerinin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nın 317. maddesi gereğince REDDİNE, 04.07.2022 gününde oybirliğiyle karar verildi.
