@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2742 E. , 2022/8520 K.
+
+"İçtihat Metni"Hakaret ve iftira suçlarından sanık ... hakkında yapılan yargılama sırasında; Eskişehir 8. Asliye Ceza Mahkemesiyle Gebze 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Eskişehir 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 8. Asliye Ceza Mahkemesinin 12/10/2021 gün ve 2021/297 E. 2021/333 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
