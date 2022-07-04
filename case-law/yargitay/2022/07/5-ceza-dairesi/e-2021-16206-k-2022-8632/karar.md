@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/16206 E. , 2022/8632 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Kalecik Asliye Ceza Mahkemesiyle Ankara 51. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı ağır ceza mahkemesi yargı çevresinde bulunan Kalecik Asliye Ceza Mahkemesi ile Ankara 51. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlıklarının çözüm yeri CMK'nin 17. maddesi uyarınca ortak yüksek görevli Ankara Nöbetçi Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
