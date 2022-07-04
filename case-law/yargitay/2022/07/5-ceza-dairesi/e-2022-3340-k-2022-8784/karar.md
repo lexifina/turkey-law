@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3340 E. , 2022/8784 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Beykoz 2. Asliye Ceza Mahkemesiyle Antalya 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Beykoz 2. Asliye Ceza Mahkemesinin 01/02/2022 gün ve 2021/615 E. 2022/90 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
