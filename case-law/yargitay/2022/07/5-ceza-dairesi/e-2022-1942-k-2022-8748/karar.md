@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1942 E. , 2022/8748 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Çemişgezek Asliye Ceza Mahkemesiyle Elazığ 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Elazığ 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çemişgezek Asliye Ceza Mahkemesinin 22/06/2021 gün ve 2021/74 E. 2021/56 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
