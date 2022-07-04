@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3650 E. , 2022/8459 K.
+
+"İçtihat Metni"Hakaret ve özel hayatın gizliliğini ihlal suçlarından sanık ... hakkında yapılan yargılama sırasında; Saray (Tekirdağ) Asliye Ceza Mahkemesiyle Kocaeli 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Saray (Tekirdağ) Asliye Ceza Mahkemesinin 05/10/2021 gün ve 2021/154 E. 2021/729 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
