@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2022/1910 E. , 2022/8616 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; ... 1. Asliye Ceza Mahkemesiyle Denizli 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Birleştirme kararlarının esas hükümle birlikte temyiz edilebileceği gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayların anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... 1. Asliye Ceza Mahkemesinin 2020/1122 Esas sayılı davası ile Denizli 1. Asliye Ceza Mahkemesinin 2020/1093 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Denizli 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
