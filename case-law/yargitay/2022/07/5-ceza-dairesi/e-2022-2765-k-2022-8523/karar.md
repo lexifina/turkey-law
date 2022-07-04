@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2765 E. , 2022/8523 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Büyükçekmece 5. Asliye Ceza Mahkemesiyle Ankara 14. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 14. Asliye Ceza Mahkemesinin 18/01/2022 gün ve 2022/23 E. 2022/58 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
