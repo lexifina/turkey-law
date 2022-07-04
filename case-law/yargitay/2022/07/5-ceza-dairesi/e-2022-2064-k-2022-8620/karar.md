@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2064 E. , 2022/8620 K.
+
+"İçtihat Metni"Türkiye Cumhuriyeti Hükümetini alenen aşağılama suçundan sanık ... hakkında yapılan yargılama sırasında; Yalova 6. Asliye Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nin 18/2. maddesi hükmüne ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yalova 6. Asliye Ceza Mahkemesinin 02/11/2020 gün ve 2019/11 E. 2020/329 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
