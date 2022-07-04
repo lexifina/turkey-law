@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4175 E. , 2022/8391 K.
+
+"İçtihat Metni"Şantaj ve özel hayata ilişkin görüntü ve sesleri ifşa etmek suçlarından sanık ... hakkında yapılan yargılama sırasında; Mersin 19. Asliye Ceza Mahkemesiyle ... 39. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 39. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 19. Asliye Ceza Mahkemesinin 20/04/2022 gün ve 2022/349 E. 2022/155 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
