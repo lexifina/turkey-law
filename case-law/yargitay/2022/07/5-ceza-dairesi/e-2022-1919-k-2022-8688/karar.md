@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1919 E. , 2022/8688 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapmak suçundan sanık ... hakkında yapılan yargılama sırasında; Tunceli 2. Ağır Ceza Mahkemesiyle Edirne 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tunceli 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Edirne 2. Ağır Ceza Mahkemesinin 09/12/2021 gün ve 2021/614 E. 2021/671 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
