@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1238 E. , 2022/8648 K.
+
+"İçtihat Metni"Hakaret ve kişilerin huzur ve sükununu bozma suçlarından sanık ... hakkında yapılan yargılama sırasında; İstanbul 23. Asliye Ceza Mahkemesiyle Bandırma 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bandırma 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 23. Asliye Ceza Mahkemesinin 29/04/2021 gün ve 2021/547 E. 2021/341 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
