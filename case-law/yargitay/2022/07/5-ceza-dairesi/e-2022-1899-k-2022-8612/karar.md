@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1899 E. , 2022/8612 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve 2918 sayılı Yasaya muhalefet suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Hendek 1. Asliye Ceza Mahkemesiyle Mersin 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hendek 1. Asliye Ceza Mahkemesinin 16/04/2021 gün ve 2021/413 E. 2021/618 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
