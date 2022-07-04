@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4041 E. , 2022/8484 K.
+
+"İçtihat Metni"Tehdit ve kişisel verileri hukuka aykırı olarak ele geçirmek ve yaymak suçlarından sanık ... hakkında yapılan yargılama sırasında; Adana 39. Asliye Ceza Mahkemesiyle Gaziantep 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 39. Asliye Ceza Mahkemesinin 18/08/2021 gün ve 2021/652 E. 2021/4 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
