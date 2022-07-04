@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2022/907 E. , 2022/8636 K.
+
+"İçtihat Metni"Koruma tedbiri nedeniyle tazminat talebine ilişkin yapılan inceleme sırasında; Afyonkarahisar 1. Ağır Ceza Mahkemesiyle İzmir 2. İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Koruma tedbirleri nedeniyle tazminat talebine ilişkin İzmir 2. İnfaz Hakimliğinin 21/11/2021 tarih 2021/16873 dosya nolu, 2021/17738 nolu kararının içerik itibariyle görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine göre; Afyonkarahisar 1. Ağır Ceza Mahkemesince yetkisizlik kararı ile dosyanın İzmir Nöbetçi Ağır Ceza Mahkemesine gönderilmesine karar verildiği ancak İzmir Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
