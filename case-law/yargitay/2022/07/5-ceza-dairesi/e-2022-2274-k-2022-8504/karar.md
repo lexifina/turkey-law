@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2274 E. , 2022/8504 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 12. Asliye Ceza Mahkemesiyle Kızılcahamam Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kızılcahamam Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 12. Asliye Ceza Mahkemesinin 24/02/2022 gün ve 2022/181 E. 2022/136 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
