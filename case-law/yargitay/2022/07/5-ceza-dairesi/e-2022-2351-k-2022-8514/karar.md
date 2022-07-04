@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2351 E. , 2022/8514 K.
+
+"İçtihat Metni"Sesli yazılı veya görüntülü bir ileti ile hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 28. Asliye Ceza Mahkemesiyle Kırklareli 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kırklareli 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 28. Asliye Ceza Mahkemesinin 28/01/2022 gün ve 2021/909 E. 2022/121 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
