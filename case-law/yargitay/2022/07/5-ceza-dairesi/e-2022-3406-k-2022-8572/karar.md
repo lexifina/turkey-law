@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3406 E. , 2022/8572 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ankara 43. Asliye Ceza Mahkemesiyle Batman 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nin 12/6. maddesi hükmüne göre, yerinde görülmeyen Ankara 43. Asliye Ceza Mahkemesinin 11/06/2021 gün ve 2021/410 E. 2021/460 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
