@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4186 E. , 2022/8388 K.
+
+"İçtihat Metni"Özel hayata ilişkin görüntü ve sesleri ifşa etmek suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Kdz. Ereğli 4. Asliye Ceza Mahkemesiyle İstanbul 56. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 56. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kdz. Ereğli 4. Asliye Ceza Mahkemesinin 10/08/2021 gün ve 2021/348 E. 2021/241 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
