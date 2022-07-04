@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4216 E. , 2022/8377 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Adana 14. Ağır Ceza Mahkemesiyle Yalova 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 14. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yalova 1. Ağır Ceza Mahkemesinin 28/10/2021 gün ve 2021/339 E. 2021/340 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
