@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3723 E. , 2022/8465 K.
+
+"İçtihat Metni"Sesli yazılı veya görüntülü bir ileti ile hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Çarşamba 4. Asliye Ceza Mahkemesiyle Gölbaşı (Ankara) 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çarşamba 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gölbaşı (Ankara) 1. Asliye Ceza Mahkemesinin 19/08/2021 gün ve 2021/461 E. 2021/284 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
