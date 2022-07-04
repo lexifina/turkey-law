@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3407 E. , 2022/8769 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Van 3. Asliye Ceza Mahkemesiyle Batman 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 3. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen Batman 3. Asliye Ceza Mahkemesinin 06/07/2021 gün ve 2020/361 E. 2021/353 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
