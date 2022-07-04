@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2939 E. , 2022/8732 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Suruç Asliye Ceza Mahkemesiyle Ankara 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve yurt dışında işlenen askeri suçlarda yetkiyi düzenleyen Askeri Ceza Kanununun ek 19. maddesinin 3. fıkrası hükmüne göre, yerinde görülmeyen Ankara 3. Asliye Ceza Mahkemesinin 13/12/2018 gün ve 2018/1380 E. 2018/1304 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
