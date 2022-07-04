@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/8193 E. , 2022/5307 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 9. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Adana 1. Asliye Ticaret Mahkemesi’nce verilen 03.04.2019 tarih ve 2014/559 E- 2019/292 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin kabulüne dair Adana Bölge Adliye Mahkemesi 9. Hukuk Dairesi’nce verilen 31.03.2021 tarih ve 2019/1424 E- 2021/389 K. sayılı kararın Yargıtayca incelenmesi davalılar vekili tarafından istenmiş, UYAP sistemi üzerinden 22.06.2022 tarihinde davacı asıl tarafından verilen davadan feragat dilekçesi de dikkate alınarak, dosyanın incelemesinin evrak üzerinde yapılmasına karar verildikten sonra dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olduğundan davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacının davadan feragatine ilişkin beyanı davaya son veren taraf işlemi niteliğinde olup, HMK’nın 310/3. maddesi uyarınca dosyanın temyiz incelemesi yapılmaksızın feragata ilişkin ek karar verilmek üzere mahkemesine tetkiksiz iade edilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının davadan feragate ilişkin ek karar verilmek üzere HMK’nun 310/3. maddesi uyarınca Adana Bölge Adliye Mahkemesi 9. Dairesi’ne TETKİKSİZ İADESİNE, ödediği peşin temyiz harcının isteği halinde temyiz edenlere iadesine, 04/07/2022 tarihinde oybirliğiyle karar verildi.
