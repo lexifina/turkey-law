@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2022/5220 E. , 2022/13905 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+
+"Kamu malına zarar verme" ve "kamu kurum ve kuruluşlarındaki eşya hakkında hırsızlık" suçlarından sanık ...'in mahkumiyetlerine dair verilen Bursa 11.Asliye Ceza Mahkemesi'nin 08.04.2009 tarihli, 2008/141 Esas ve 2009/397 Karar sayılı hükmün sanık tarafından temyizi üzerine, dosya Yargıtay Cumhuriyet Başsavcılığı'nın 06.03.2012 tarih ve 2009/276871 sayılı "onama" talepli tebliğnamesiyle Yargıtay (Kapatılan) 15.Ceza Dairesine gönderilmiş ve Yargıtay (Kapatılan) 15. Ceza Dairesinin 18.06.2012 tarihli, 2012/5173 Esas ve 2012/39357 Karar sayılı "düzeltilerek onama" kararına karşı Yargıtay Cumhuriyet Başsavcılığının 20.06.2022 tarihli yazısı ile itiraz yasa yoluna başvurulması üzerine Dairemize gönderilen dava dosyası ve ekleri yeniden incelenerek gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının itirazı yerinde olduğundan KABULÜ ile,
+Yargıtay (Kapatılan) 15. Ceza Dairesinin 18.06.2012 tarihli, 2012/5173 Esas ve 2012/39357 Karar sayılı "düzeltilerek onama" kararının KALDIRILMASINA karar verilerek yapılan incelemede:
+Mahkemenin yargı çevresi içinde, başka suçtan Bursa E Tipi Kapalı Ceza İnfaz Kurumunda hükümlü olarak bulunan, duruşmadan vareste tutulma talebi de bulunmayan sanığın hükmün tefhim olunduğu oturuma getirtilmesi veya SEGBİS yolu ile katılımı sağlanmadan yokluğunda mahkumiyet hükümleri kurulması suretiyle 5271 sayılı CMK’nin 193 ve 196. maddelerine aykırı davranılarak savunma hakkının kısıtlanması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri bu aşamada incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, bozma nedenine göre sanık hakkında verilen hükümlerin İNFAZLARININ DURDURULMASINA, başka bir suçtan tutuklu veya hükümlü değilse derhal TAHLİYESİNE, salıverilmesinin temini için ilgili Cumhuriyet Başsavcılığına yazı yazılmasına, 04.07.2022 tarihinde oy birliğiyle karar verildi.
