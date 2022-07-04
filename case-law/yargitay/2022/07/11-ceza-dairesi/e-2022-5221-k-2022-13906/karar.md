@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2022/5221 E. , 2022/13906 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Sanıklar ... ve ...'in dolandırıcılık suçundan; sanık ...'in suç eşyasının satın alınması veya kabul edilmesi suçundan mahkumiyetlerine ilişkin Ankara 26. Asliye Ceza Mahkemesinin 18.02.2011 tarihli, 2010/113 Esas ve 2011/52 Karar sayılı hükümlerinin sanıklar tarafından temyiz edilmeleri üzerine Yargıtay (Kapatılan) 15. Ceza Dairesinin 25.12.2014 tarihli, 2013/6428 Esas ve 2014/22186 Karar sayılı ilamı ile dolandırıcılık suçundan verilen hükümlerin onandığı, sanık ... hakkında verilen hükmün bozulduğu; ancak sehven ilamın (1) nolu bendinin başlığında sanıklardan ...’in isminin yerine diğer sanık ...’in isminin yazıldığı belirtilmekle, söz konusu maddi hatanın düzeltilmesi talebiyle Yargıtay Cumhuriyet Başsavcılığının 20.06.2022 tarih, KD - 2022/87280 sayılı yazısı ile dosya Daireye gönderilmekle, incelenerek gereği düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının maddi hata dilekçesinde ileri sürülen düşünce yerinde görüldüğünden, talebin KABULÜNE,
+Yargıtay (Kapatılan) 15. Ceza Dairesinin 25.12.2014 tarihli, 2013/6428 Esas ve 2014/22186 Karar sayılı ilamının (1) nolu bendinin başlığında yer alan ... isminin çıkarılarak yerine ... yazılması suretiyle 5320 sayılı Kanun’un 8/1. maddesi gereğince MADDİ HATANIN DÜZELTİLMESİNE, ilamdaki diğer kısımların aynen bırakılmasına, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 04.07.2022 tarihinde oy birliğiyle karar verildi.
