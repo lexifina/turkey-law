@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3197 E. , 2022/8762 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Erzurum 3. Asliye Ceza Mahkemesiyle Adana 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erzurum 3. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen Adana 3. Asliye Ceza Mahkemesinin 28/10/2021 gün ve 2018/1264 E. 2021/669 K. Sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
