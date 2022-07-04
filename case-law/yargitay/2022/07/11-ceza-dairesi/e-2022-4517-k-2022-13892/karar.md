@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2022/4517 E. , 2022/13892 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Duruşma savcısının 11.08.2021 tarihli dilekçe ile temyiz talebinden vazgeçtiği anlaşılmakla, Üst yer Cumhuriyet savcısının temyiz talebiyle sınırlı olarak yapılan incelemede:
+Sanığın katılan şirkette atölye formeni olarak çalışmakta olduğu, kendisine ait ... plaka sayılı aracı ile iş yerine gelerek mazot tankı sorumlusu tanık ...’den atölyede bulunan otomatik makinalarda kullanacağını belirterek 25 litre civarında mazot istediği, mazotu bidona doldurarak götürdüğü, aldığı mazotu kendisine ait araçta kullandığı iddia olunan olayda, taraflar arasında hizmet ilişkisinin bulunduğu ve sanığa hizmet ilişkisi nedeniyle mazotun tevdii edilmiş olması nedeniyle suçun sübutu halinde eylemin bu haliyle TCK'nin 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçunu oluşturacağından tebliğnamedeki düşünceye iştirak edilmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı Mahkemece kabul ve takdir kılınmış olmakla, Cumhuriyet savcısının temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 04.07.2022 tarihinde oy birliğiyle karar verildi.
