@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1234 E. , 2022/8655 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İslahiye Ağır Ceza Mahkemesiyle ... 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; İslahiye Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan ... 7. Ağır Ceza Mahkemesince verilen yetkisizlik kararı ile dosyanın Niğde Ağır Ceza Mahkemesi yerine Dairemize gönderildiği, Niğde Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
