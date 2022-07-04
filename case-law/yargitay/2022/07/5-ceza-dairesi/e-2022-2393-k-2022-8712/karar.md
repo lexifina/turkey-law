@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2393 E. , 2022/8712 K.
+
+"İçtihat Metni" Terör örgütü propagandası yapmak suçundan sanık ... hakkında yapılan yargılama sırasında; Diyarbakır 4. Ağır Ceza Mahkemesiyle Ankara 20. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 20. Ağır Ceza Mahkemesinin 26/11/2021 gün ve 2021/218 E. 2021/296 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
