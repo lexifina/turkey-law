@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4131 E. , 2022/8407 K.
+
+"İçtihat Metni"Suç işlemek amacıyla kurulan örgüte üye olma suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Balıkesir 1. Asliye Ceza Mahkemesiyle İstanbul 52. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 52. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Balıkesir 1. Asliye Ceza Mahkemesinin 20/04/2022 gün ve 2022/477 E. 2022/860 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
