@@ -1,0 +1,13 @@
+10. Ceza Dairesi 2022/5321 E. , 2022/8701 K.
+
+"İçtihat Metni"Mahkeme : ... 9. Ağır Ceza Mahkemesi
+Suç : İzinsiz kenevir ekme
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Başka suçtan hükümlü bulunan sanığın SEGBİS yoluyla yüzüne karşı verilen hükümde, temyiz süresinin yüze karşı açıklanmasından itibaren başlayacağı bildirilmiş ise de; 5271 sayılı CMK'nın 263. maddesi uyarınca sanığa, hükümlü bulunduğu ceza infaz kurumu müdürüne beyanda bulunmak suretiyle veya bu hususta bir dilekçe vererek kanun yollarına başvurabileceğine ilişkin bildirimde bulunulmaması nedeniyle yasa yoluyla bildiriminin eksik olduğu ve sanığın yanıltıldığı anlaşıldığından, mahkemenin hukuki dayanaktan yoksun olarak verdiği 26.01.2022 tarihli temyiz talebinin reddine ilişkin ek karar kaldırılarak yapılan incelemede;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin yargılama sonucunda oluşan inanç ve takdiri ile incelenen dosya içeriğine göre; sanığın yerinde görülmeyen diğer temyiz itirazlarının reddi, ancak;
+Bozmadan önce sanık tarafından temyiz edilen ilk hükümde, ilk kez tekerrür hükmünün uygulanması karşısında, CMUK'un 326/4. maddesi uyarınca aleyhe değiştirme yasağı nedeniyle, sanık hakkında bozmadan sonra ikinci kez tekerrür hükmünü uygulanmasına karar verilemeyeceği, ancak tekerrür hükmü uygulanırken sanığın kazanılmış hakkı gözetilerek adli sicil kaydında yer alan, en ağır cezayı içeren ... Asliye Ceza Mahkemesinin 19/12/2012 tarihli, 2012/222 esas ve 2012/489 karar sayılı ilamının esas alınması gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan CMUK'un 321. maddesi gereğince hükmün BOZULMASINA, ancak bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun‘un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; sanık hakkında tekerrür uygulamasına ilişkin paragrafın hüküm fıkrasından çıkarılarak yerine, “Cihanbeyli Asliye Ceza Mahkemesinin 2012/222 esas ve 2012/489 karar sayılı ilamı ile hırsızlık suçundan hükmolunan 2 yıl 1 ay hapis cezası nedeniyle, sanık hakkında ./..
+
+hükmolunan cezanın TCK'nın 58. maddesinin 6 ve 7. fıkraları gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına; ancak sanığın kazanılmış hakkı gözetilerek, 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, Cihanbeyli Sulh Ceza Mahkemesinin 2008/28 esas ve 2009/77 karar sayılı ilamı ile hükmolunan 3.000 TL adli para cezası esas alınarak belirlenmesine” paragrafının yazılması suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 04.07.2022 tarihinde oy birliği ile karar verildi.
