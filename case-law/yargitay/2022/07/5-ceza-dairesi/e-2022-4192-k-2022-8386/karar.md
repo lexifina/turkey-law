@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4192 E. , 2022/8386 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı olarak girme ve orada kalma suçundan sanık ... hakkında yapılan yargılama sırasında; Diyarbakır 8. Asliye Ceza Mahkemesiyle Burhaniye 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Burhaniye 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 8. Asliye Ceza Mahkemesinin 10/03/2022 gün ve 2022/160 E. 2022/193 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
