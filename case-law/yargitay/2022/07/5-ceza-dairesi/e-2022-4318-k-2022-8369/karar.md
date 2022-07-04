@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4318 E. , 2022/8369 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul 39. Ağır Ceza Mahkemesiyle Sakarya 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nin 18/2. maddesi hükmüne göre, yerinde görülmeyen İstanbul 39. Ağır Ceza Mahkemesinin 18/10/2021 gün ve 2021/314 E. 2021/312 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/07/2022 tarihinde oy birliğiyle karar verildi.
