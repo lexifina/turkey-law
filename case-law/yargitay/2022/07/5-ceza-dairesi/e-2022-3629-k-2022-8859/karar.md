@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3629 E. , 2022/8859 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Yalova 1. Ağır Ceza Mahkemesiyle Sakarya 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yalova 1. Ağır Ceza Mahkemesinin 31/03/2022 gün ve 2022/180 E. 2022/146 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
