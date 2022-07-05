@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3762 E. , 2022/8931 K.
+
+"İçtihat Metni"Bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Çubuk 2. Asliye Ceza Mahkemesiyle Büyükçekmece 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çubuk 2. Asliye Ceza Mahkemesinin 11/03/2022 gün ve 2022/191 E. 2022/208 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
