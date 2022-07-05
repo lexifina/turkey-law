@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4137 E. , 2022/8901 K.
+
+"İçtihat Metni"Özel hayatın gizliliğini ihlal etme ve tehdit suçlarından sanık ... hakkında yapılan yargılama sırasında; İstanbul 56. Asliye Ceza Mahkemesiyle Samsun 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 56. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun 10. Asliye Ceza Mahkemesinin 22/12/2021 gün ve 2021/1351 E. 2021/1529 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
