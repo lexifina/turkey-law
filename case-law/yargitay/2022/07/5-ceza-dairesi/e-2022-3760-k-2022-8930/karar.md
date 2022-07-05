@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3760 E. , 2022/8930 K.
+
+"İçtihat Metni"Halkın bir kesimini sosyal sınıf din mezhep cinsiyet, bölge farklılığına dayanarak alanen aşağılama suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 15. Asliye Ceza Mahkemesiyle Nazilli 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 15. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nazilli 1. Asliye Ceza Mahkemesinin 01/12/2021 gün ve 2021/1148 E. 2021/1401 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
