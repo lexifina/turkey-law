@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2022/1228 E. , 2022/14021 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+I-Sanık ... hakkında 2008, 2009 ve 2010 takvim yıllarında sahte fatura düzenleme suçundan verilen beraat hükümlerine ilişkin istinaf başvurusunun esastan reddi kararına yönelik katılan vekilinin temyiz nedenlerinin incelenmesinde:
+5271 sayılı CMK'nin 286/2-g maddesi uyarınca, on yıl veya daha az hapis cezasını veya adli para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararları ile ilgili olarak istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, katılan vekilinin temyiz isteminin CMK'nin 298. maddesi gereğince REDDİNE,
+II-Sanık ... ... hakkında 2009 ve 2010 takvim yıllarında sahte fatura düzenleme suçlarından ilk derece mahkemesince verilen mahkumiyet hükümlerine ilişkin bölge adliye mahkemesi tarafından verilen bozma kararlarına yönelik katılan vekilinin temyiz nedenlerinin incelenmesinde:
+5271 sayılı CMK'nin 286/1 maddesi uyarınca, bölge adliye mahkemesi ceza dairelerinin bozma kararlarının temyizi mümkün olmadığından, katılan vekilinin temyiz isteminin CMK'nin 298. maddesi gereğince REDDİNE,
+III-Sanık ... ... hakkında 2008 takvim yılında sahte fatura düzenleme suçundan verilen düşme hükmüne yönelik katılan vekilinin temyiz nedenlerinin incelenmesine gelince;
+Sanığa yüklenen “2008 takvim yılında sahte fatura düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiği ve sanık hakkındaki kamu davasının düşmesine karar verilmesi gerektiği Mahkemece gerekçeleri gösterilerek kabul ve takdir kılınmış olmakla; katılan vekilinin temyiz nedenleri yerinde görülmediğinden, 5271 sayılı CMK'nin 302/1. maddesi uyarınca temyiz isteminin ESASTAN REDDİNE, dosyanın ilk derece mahkemesine, karardan bir örneğin Antalya Bölge Adliye Mahkemesi 13. Ceza Dairesine gönderilmesine, 05.07.2022 tarihinde oy birliğiyle karar verildi.
