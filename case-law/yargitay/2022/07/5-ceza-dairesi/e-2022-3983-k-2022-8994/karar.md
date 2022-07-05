@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3983 E. , 2022/8994 K.
+
+"İçtihat Metni"Bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Tekirdağ 6. Asliye Ceza Mahkemesiyle Ankara Batı 14. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tekirdağ 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara Batı 14. Asliye Ceza Mahkemesinin 16/07/2021 gün ve 2021/383 E. 2021/350 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
