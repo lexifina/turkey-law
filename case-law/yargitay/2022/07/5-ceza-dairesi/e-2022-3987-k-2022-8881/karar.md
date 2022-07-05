@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3987 E. , 2022/8881 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Kahramanmaraş 3. Asliye Ceza Mahkemesiyle Kızıltepe 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kahramanmaraş 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kızıltepe 3. Asliye Ceza Mahkemesinin 04/01/2022 gün ve 2021/471 E. 2022/2 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
