@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2443 E. , 2022/8804 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek, bulundurmak ve kullanmak suçundan sanık ... hakkında yapılan yargılama sırasında; Antalya 21. Asliye Ceza Mahkemesi ile Konya 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve Konya 10. Asliye Ceza Mahkemesinin 2016/570 Esas sayılı dosyasında 04/04/2017 tarihinde karar verilmiş olmasına göre, şu aşamada fiilen birleştirme imkanı bulunmadığından Antalya 21. Asliye Ceza Mahkemesinin 18/01/2022 gün ve 2020/494 E. 2022/42 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
