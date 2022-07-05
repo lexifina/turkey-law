@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3944 E. , 2022/8879 K.
+
+"İçtihat Metni"Görevi yaptırmamak için direnme suçundan sanık ... hakkında yapılan yargılama sırasında; Adana Bölge Adliye Mahkemesi 1. Ceza Dairesi ve Gaziantep Bölge Adliye Mahkemesi 9. Ceza Dairesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana Bölge Adliye Mahkemesi 1. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep Bölge Adliye Mahkemesi 9. Ceza Dairesinin 12/01/2022 gün ve 2021/2669 E. 2022/65 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
