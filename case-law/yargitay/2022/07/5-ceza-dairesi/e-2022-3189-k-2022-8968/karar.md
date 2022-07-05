@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3189 E. , 2022/8968 K.
+
+"İçtihat Metni"6136 sayılı Yasaya muhalefet suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ordu 2. Asliye Ceza Mahkemesiyle Bulancak Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bulancak Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ordu 2. Asliye Ceza Mahkemesinin 05/04/2022 gün ve 2022/213 E. 2022/210 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
