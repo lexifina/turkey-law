@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2021/26965 E. , 2022/14113 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Anayasa’nın 40/2, 5271 sayılı Ceza Muhakemesi Kanunu’nun 34/2, 231/2, 232/6 ve 291/1-2. maddeleri uyarınca karar ve hükümlerde, başvurulabilecek kanun yolu, süresi, sürenin ne zaman başlayacağı, mercii, başvuru şekli ve kanun yollarının açıkça gösterilmesinin zorunlu olduğunun belirtilmesi gerektiği, son celse cezaevinde bulunan sanığa yüzüne karşı hüküm tefhim edilirken hüküm fıkrasına "5271 sayılı CMK'nin 263/1. maddesi gereğince cezaevinde bulunan sanığın tutuklu bulunduğu ceza infaz kurumu ve tutukevi müdürüne beyanda bulunmak suretiyle veya bu hususta dilekçe vererek kanun yoluna başvurabileceğinin" de yazılması ve bu hususun da tefhim edilmesi gerektiği halde, bu hususun hüküm fıkrasına yazılmamış ve tefhim edilmemiş olması sebebiyle, sanığa gerekçeli kararın meşruhatlı tebligatla yeniden tebliğ edilmesi, temyiz dilekçesi verilmesi halinde ise bu hususta ek tebliğname düzenlenmesinden sonra iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 05.07.2022 tarihinde oy birliğiyle karar verildi.
