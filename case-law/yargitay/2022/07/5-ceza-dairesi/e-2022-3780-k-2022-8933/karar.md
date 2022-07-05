@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3780 E. , 2022/8933 K.
+
+"İçtihat Metni"Açığa imzanın kötüye kullanılması suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ceyhan 5. Asliye Ceza Mahkemesiyle Eskişehir 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ceyhan 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 1. Asliye Ceza Mahkemesinin 11/04/2022 gün ve 2022/565 E. 2022/614 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
