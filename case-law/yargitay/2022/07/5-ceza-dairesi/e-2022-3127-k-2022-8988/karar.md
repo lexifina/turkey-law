@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3127 E. , 2022/8988 K.
+
+"İçtihat Metni"Bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Gebze 8. Asliye Ceza Mahkemesiyle ... 55. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 55. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 8. Asliye Ceza Mahkemesinin 02/02/2022 gün ve 2022/49 E. 2022/115 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
