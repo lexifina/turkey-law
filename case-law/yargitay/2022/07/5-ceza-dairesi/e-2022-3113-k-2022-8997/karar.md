@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3113 E. , 2022/8997 K.
+
+"İçtihat Metni"Kişisel verileri hukuka aykırı olarak ele geçirmek veya yaymak, bilişim sistemindeki verileri bozma yok etme, erişilmez kılma, sisteme veri yerleştirme suçlarından sanık ... hakkında yapılan yargılama sırasında; Ezine 2. Asliye Ceza Mahkemesiyle Turhal 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Turhal 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ezine 2. Asliye Ceza Mahkemesinin 23/02/2022 gün ve 2022/38 E. 2022/92 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
