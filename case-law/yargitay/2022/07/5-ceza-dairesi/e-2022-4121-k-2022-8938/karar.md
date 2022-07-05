@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4121 E. , 2022/8938 K.
+
+"İçtihat Metni"Konut dokunulmazlığını ihlal etme suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesiyle İstanbul 12. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 12. Asliye Ceza Mahkemesinin 14/04/2022 gün ve 2019/1106 E. 2021/225 K. sayılı GÖREVSİZLİK kararı mahiyetindeki ek kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
