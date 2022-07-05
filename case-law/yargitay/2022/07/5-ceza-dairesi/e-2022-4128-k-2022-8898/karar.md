@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4128 E. , 2022/8898 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ... hakkında yapılan yargılama sırasında; Çanakkale 4. Asliye Ceza Mahkemesiyle Kırkağaç Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çanakkale 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırkağaç Asliye Ceza Mahkemesinin 08/02/2022 gün ve 2022/52 E. 2022/65 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
