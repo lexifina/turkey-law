@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2022/3589 E. , 2022/10641 K.
+
+"İçtihat Metni"
+Gasp ve 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun'a muhalefet suçlarından sanık ...'un, anılan Kanun'un 13/1, 765 sayılı Türk Ceza Kanunu'nun 497/1, 59/2, 72 ve 647 sayılı Cezaların İnfazı Hakkında Kanun'un 4. maddeleri gereğince 12 yıl 6 ay ağır hapis cezası ve 1.663.333 Türk lirası ağır para cezası ile cezalandırılmasına dair Artvin Ağır Ceza Mahkemesinin 04/05/1994 tarihli ve 1993/68 esas, 1994/25 sayılı kararının infazını müteakip, hükümlünün arşiv kaydının silinmesine yönelik talebinin kabulü ile söz konusu arşiv kayıtlarının silinmesine ilişkin Artvin Ağır Ceza Mahkemesinin 14/02/2020 tarihli ve 2020/42 değişik iş sayılı kararına karşı, Adalet Bakanlığı'nın 28.04.2022 gün ve 94660652-105-08-27821-2021-Kyb sayılı yazısı ile kanun yararına bozma ihbarında bulunulduğundan Yargıtay Cumhuriyet Başsavcılığı'nın 28.04.2022 gün ve 2022/41590 sayılı ihbarnamesiyle dosyanın Dairemize gönderildiği,
+
+MEZKUR İHBARNAMEDE;
+
+Karar tarihinden önce 11/04/2012 tarihli ve 28261 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6290 sayılı Adli Sicil Kanunu ile Sporda Şiddet ve Düzensizliğin Önlenmesine Dair Kanunda Değişiklik Yapılması Hakkında Kanun'un 2. maddesi ile değiştirilen, 5352 sayılı Adli Sicil Kanunu'nun 12. maddesinin 1. fıkrası (b) bendi ile arşiv kayıtlarının silinmesi koşullarının yeniden düzenlendiği ve anılan Kanun'un geçici 2. maddesi uyarınca arşiv kayıtlarının silinmesi işleminin Adli Sicil ve İstatistik Genel Müdürlüğünce yapılacağının hükme bağlandığı nazara alındığında, 11/04/2012 tarihinden itibaren adli sicil ve arşiv kayıtlarının silinmesi işleminin münhasıran Adli Sicil ve İstatistik Genel Müdürlüğünce yapılması gerektiği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden anılan kararın bozulması gerektiğinin ihbar olunduğu anlaşılmıştır.
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığı'nın ihbar yazısı incelenen dosya kapsamına göre yerinde görüldüğünden KABULÜ ile gasp ve 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun'a muhalefet suçlarından hükümlü ... hakkında Artvin Ağır Ceza Mahkemesinin 14/02/2020 tarihli ve 2020/42 değişik iş sayılı kararının 5271 sayılı CMK'nın 309. maddesinin 4. fıkrasının (a) bendi gereğince BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 05/07/2022 tarihinde oybirliğiyle karar verildi.
