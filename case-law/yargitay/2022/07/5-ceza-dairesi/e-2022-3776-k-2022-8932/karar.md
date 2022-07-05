@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3776 E. , 2022/8932 K.
+
+"İçtihat Metni"Göçmen kaçakçılığı suçundan sanık ... hakkında yapılan yargılama sırasında; İpsala Asliye Ceza Mahkemesiyle Kuşadası 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İpsala Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kuşadası 4. Asliye Ceza Mahkemesinin 15/12/2020 gün ve 2020/960 E. 2020/1231 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
