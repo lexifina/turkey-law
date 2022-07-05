@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3454 E. , 2022/8832 K.
+
+"İçtihat Metni"Kişisel verileri, hukuka aykırı olarak ele geçirme veya yayma suçlarından sanık ... hakkında yapılan yargılama sırasında; Adana 33. Asliye Ceza Mahkemesiyle Turhal 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 33. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Turhal 1. Asliye Ceza Mahkemesinin 14/09/2021 gün ve 2021/583 E. 2021/594 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
