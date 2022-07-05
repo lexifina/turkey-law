@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3894 E. , 2022/8946 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Tokat 2. Ağır Ceza Mahkemesiyle Bingöl 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bingöl 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tokat 2. Ağır Ceza Mahkemesinin 07/04/2022 gün ve 2022/109 E. 2022/126 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
