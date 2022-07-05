@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2489 E. , 2022/8818 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ... hakkında yapılan yargılama sırasında; Gebze 5. Asliye Ceza Mahkemesiyle Edirne 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Edirne 7. Asliye Ceza Mahkemesinin 29/04/2021 gün ve 2021/209 E. 2021/189 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
