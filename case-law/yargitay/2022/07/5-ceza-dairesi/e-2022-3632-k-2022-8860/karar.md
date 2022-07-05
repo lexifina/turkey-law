@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3632 E. , 2022/8860 K.
+
+"İçtihat Metni"Halkı kin ve düşmanlığa alenen tahrik etme suçundan sanık ... hakkında yapılan yargılama sırasında; Pozantı Asliye Ceza Mahkemesiyle Ankara 43. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Pozantı Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 43. Asliye Ceza Mahkemesinin 22/01/2021 gün ve 2020/514 E. 2021/46 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
