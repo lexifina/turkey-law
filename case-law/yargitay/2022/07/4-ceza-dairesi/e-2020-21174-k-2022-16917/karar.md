@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2020/21174 E. , 2022/16917 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Beraat
+
+K A R A R
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Beraat eden ve kendisini vekil ile temsil ettiren sanık ... lehine CMK’nın 324/1 ve Avukatlık Asgari Ücret Tarifesi'nin 13/5. madde ve fıkraları uyarınca maktu vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık ...'nun temyiz iddiaları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca HÜKMÜN BOZULMASINA, ancak bu aykırılık yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte olduğundan, 5320 sayılı Kanun'un 8/1. madde ve fıkrası aracılığıyla 1412 sayılı CMUK'nın 322. maddesi uyarınca, hüküm fıkrasına "karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre 1.500,00 TL maktu vekalet ücretinin Hazineden alınarak sanığa verilmesine" ibaresinin eklenmesi suretiyle tebliğnameye uygun olarak sair yönleri usul ve Kanun'a uygun olan HÜKMÜN DÜZELTİLEREK ONANMASINA, 05/07/2022 tarihinde oy birliğiyle karar verildi.
