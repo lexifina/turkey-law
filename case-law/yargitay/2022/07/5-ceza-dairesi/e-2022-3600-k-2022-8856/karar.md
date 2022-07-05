@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3600 E. , 2022/8856 K.
+
+"İçtihat Metni"Suçu ve suçluyu övmek suçundan sanık ... hakkında yapılan yargılama sırasında; Karakoçan Asliye Ceza Mahkemesiyle Ceylanpınar Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Ceylanpınar Asliye Ceza Mahkemesinin yetkisizlik kararı üzerine Karakoçan Asliye Ceza Mahkemesine gönderilmesi yerine Dairemize gönderildiği, Karakoçan Asliye Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
