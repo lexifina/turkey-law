@@ -1,0 +1,16 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+12. HUKUK DAİRESİ
+DOSYA NO: 2022/878
+KARAR NO: 2022/1035
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 9. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 03/03/2022
+NUMARASI: 2020/8 Esas 2022/147 Karar
+DAVA: Ticari Şirket (Genel Kurul Kararının İptali İstemli)
+İSTİNAF KARAR TARİHİ: 05/07/2022
+GEREĞİ DÜŞÜNÜLDÜ: Davanın kısmen kabulüne ilişkin karara karşı taraf vekilleri tarafından istinaf yoluna başvurulduktan sonra dosyanın Dairemizde ön inceleme safhasında bulunduğu sırada; davacı vekili 04/07/2022 tarihinde sunulan dilekçesiyle davadan feragat ettiğini bildirmiştir. Davalı vekili de 05/07/2022 tarihinde sunulan dilekçesiyle; davanın kısmen kabulüne ilişkin kararda müvekkili lehine hükmedilen yargılama giderlerinin tarafınca tahsil edildiğini, lehine hükmedilen yargılama giderleri haricinde ek bir yargılama gideri talebinin bulunmadığına ilişkin dilekçe sunması üzerine dosya re'sen ele alındı. Davadan feragat HMK.'nın 307. ve 309. maddeleri hükümleri gereğince uyuşmazlığı ve dolayısıyla davayı sona erdiren, davalının kabulünü gerektirmeyen ve kesin mahkeme hükmünün hukuksal sonuçlarını doğuran bir taraf işlemidir. H.M.K. 309. maddesi hükmüne uygun olarak, davacının davadan feragatinin mahkemece saptanması halinde feragat nedeniyle davanın reddine karar verilmesi gerekir. Feragat beyanı sunan davacı vekilinin vekaletnamesindeki yetki durumu incelendiğinde vekilin davadan feragata yetkili olduğu saptanmaktadır. Hükmün kesinleşmesine kadar davadan feragat mümkün olduğundan davanın feragat nedeniyle reddine karar verilmiş, davalı ilk derece mahkemesince verilen kararda müvekkili lehine hükmedilen yargılama giderlerinin tarafınca tahsil edildiğini, ek bir yargılama gideri talebinin bulunmadığını bildirdiğinden davalı yararına yargı gideri ve vekalet ücreti takdir edilmemiştir.
+HÜKÜM: Yukarıda açıklanan nedenlerle: İstanbul 9. Asliye Ticaret Mahkemesi'nin 2020/8 Esas-2022/147 Karar sayılı ve 03/03/2022 tarihli kararının HMK 307 vd. maddeleri uyarınca KALDIRILMASINA; "Vaki feragat nedeniyle davanın REDDİNE,"Davadan feragat edildiğinden davacı ve davalı vekillerinin istinaf başvurularının incelenmesine yer olmadığına, İlk Derece Yargılamasına ilişkin olarak; "Alınması gereken 80,70-TL istinaf karar harcından peşin yatan 54,40-TL harcın mahsubu ile bakiye 26,30-TL harcın davacıdan alınarak hazineye gelir kaydına, Davacı tarafından yapılan yargı giderinin üzerinde bırakılmasına, İlk derece mahkemesince verilen kararda davalı lehine hükmedilen yargılama giderlerinin davalı tarafından tahsil edildiğini bildirdiği, ek bir yargılama gideri talebinin bulunmadığından davalı yararına vekalet ücreti ve yargı gideri takdirine yer olmadığına, Taraflarca yatırılan ancak sarf olunmayan gider avansının talep halinde yatıran tarafa iadesine,"İstinaf yoluna başvuran davacı ve davalı tarafından yatırılan peşin istinaf karar harcının (Davacı 80,70-TL davalı 80,70-TL) istek halinde kendilerine iadesine, Gerekçeli kararın bir örneğinin taraf vekillerine tebliğine, HMK 'nun 361/1. maddesi uyarınca kararın tebliğ tarihinden itibaren iki hafta içinde temyiz yoluna başvurulabileceğine, dosya üzerinde yapılan inceleme sonucunda oy birliğiyle karar verildi. 05/07/2022
