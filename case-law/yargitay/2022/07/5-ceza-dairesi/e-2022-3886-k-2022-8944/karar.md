@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3886 E. , 2022/8944 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu madde kabul etmek veya bulundurmak suçundan sanık ... hakkında yapılan yargılama sırasında; Lice Asliye Ceza Mahkemesiyle Antalya 25. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 25. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Lice Asliye Ceza Mahkemesinin 21/10/2021 gün ve 2021/167 E. 2021/196 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
