@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3708 E. , 2022/8918 K.
+
+"İçtihat Metni"Halkı kin ve düşmanlığa alenen tahrik etme suçundan sanık ... hakkında yapılan yargılama sırasında; Güroymak Asliye Ceza Mahkemesiyle Gaziantep 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Güroymak Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 8. Asliye Ceza Mahkemesinin 02/07/2021 gün ve 2021/508 E. 2021/722 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
