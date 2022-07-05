@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2020/5816 E. , 2022/11646 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması suretiyle dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Ayrıntıları Yargıtay Ceza Genel Kurulu'nun 30.03.2010 gün, 2010/7 Esas, 2010/65 Karar no'lu ve 04.03.2014 gün, 1439/104 sayılı ilamında belirtildiği üzere, banka veya kredi kartlarının kötüye kullanılması suçu, Yasadaki düzenleniş şekli gözönüne alındığında banka veya kredi kartı ya da kart bilgilerinin hukuka aykırı olarak ele geçirilmesi durumunda oluşabilecek hırsızlık, yağma, güveni kötüye kullanma, dolandırıcılık gibi suçlar ile banka veya kredi kartlarını kötüye kullanma suçu arasında gerçek içtima kuralının uygulanarak failin her bir suçtan ayrı ayrı cezalandırılması gerektiği, 5237 sayılı TCK.nın 245/1. maddesindeki "her ne surette olursa olsun" ifadesinin ise banka veya kredi kartlarının sadece hukuka uygun yollardan ele geçirilmesini kapsadığı cihetle, somut olayda; sanığın hileli hareketlerle şikayetçiye ait kredi kartı bilgilerini ele geçirmesi fiilinin ayrıca dolandırıcılık suçunu oluşturup oluşturmadığı hususunun zamanaşımı süresi içinde değerlendirilmesi mümkün görülmüş ve bu nedenle zamanaşımı süresi içinde işlem yapılması mümkün görüldüğünden tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre,sanığın herhangi bir menfaat sağlamadığına,olayın hukuki mahiyette olduğuna yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 05.07.2022 gününde oybirliğiyle karar verildi.
