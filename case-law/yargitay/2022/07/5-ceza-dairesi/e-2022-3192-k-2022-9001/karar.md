@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3192 E. , 2022/9001 K.
+
+"İçtihat Metni"Hükümlünün disiplin cezasının infaz edilme ve kaldırılma tarihinin lehe değerlendirilmesi talebi üzerine yapılan inceleme sırasında; Bursa 3. İnfaz Hakimliğiyle Yozgat İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Yozgat İnfaz Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Bursa 3. İnfaz Hakimliğinin 21/03/2022 gün ve 2022/1784 İnfaz Hakimliği Dosyası 2022/1891 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
