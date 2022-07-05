@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4127 E. , 2022/8897 K.
+
+"İçtihat Metni"Sahte banka veya kredi kartı kullanmak suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Hatay 5. Ağır Ceza Mahkemesiyle Bursa 16. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 16. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay 5. Ağır Ceza Mahkemesinin 19/04/2021 gün ve 2021/152 E. 2021/132 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
