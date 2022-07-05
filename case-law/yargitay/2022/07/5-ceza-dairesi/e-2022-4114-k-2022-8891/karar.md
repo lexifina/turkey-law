@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4114 E. , 2022/8891 K.
+
+"İçtihat Metni"Koruma tedbiri nedeniyle tazminat talebi üzerine yapılan inceleme sırasında; İstanbul Anadolu 20. Asliye Hukuk Mahkemesiyle İstanbul Anadolu 2. Ağır Ceza Mahkemesi, Küçükçekmece 1. Ağır Ceza Mahkemesi ve ... 19. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve talebin niteliğine göre, yerinde görülmeyen ... 19. Ağır Ceza Mahkemesinin 31/03/2022 gün ve 2022/111 E. 2022/100 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/07/2022 tarihinde oy birliğiyle karar verildi.
