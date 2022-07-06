@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3799 E. , 2022/9088 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Batman 3. Ağır Ceza Mahkemesiyle Ankara 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Batman 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 6. Ağır Ceza Mahkemesinin 28/02/2022 gün ve 2022/167 E. 2022/125 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/07/2022 tarihinde oy birliğiyle karar verildi.
