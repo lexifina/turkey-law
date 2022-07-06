@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3797 E. , 2022/9086 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Mersin 14. Asliye Ceza Mahkemesiyle Espiye 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Espiye 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 14. Asliye Ceza Mahkemesinin 19/01/2022 gün ve 2021/462 E. 2022/26 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİN 06/07/2022 tarihinde oy birliğiyle karar verildi.
