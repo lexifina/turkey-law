@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4396 E. , 2022/9050 K.
+
+"İçtihat Metni"Koşullu salıverme kararının geri alınmasına yönelik itiraz konusunda yapılan inceleme sırasında; Eskişehir 1. İnfaz Hakimliğiyle Bursa 1. İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Eskişehir 1. İnfaz Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Bursa 1. İnfaz Hakimliğinin 10/03/2022 gün ve 2022/1405 İnfaz Hakimliği Dosyası 2022/1583 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/07/2022 tarihinde oy birliğiyle karar verildi.
