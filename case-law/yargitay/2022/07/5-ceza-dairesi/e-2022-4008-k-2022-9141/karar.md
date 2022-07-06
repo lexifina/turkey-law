@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4008 E. , 2022/9141 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Afyonkarahisar 1. Ağır Ceza Mahkemesiyle Adana 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Afyonkarahisar 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 5. Ağır Ceza Mahkemesinin 16/12/2021 gün ve 2021/429 E. 2021/381 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/07/2022 tarihinde oy birliğiyle karar verildi.
