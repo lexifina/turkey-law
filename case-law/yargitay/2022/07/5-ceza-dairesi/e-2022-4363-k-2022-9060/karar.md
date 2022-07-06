@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4363 E. , 2022/9060 K.
+
+"İçtihat Metni"Sahte banka veya kredi kartı kullanmak suretiyle yarar sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Bursa 7. Asliye Ceza Mahkemesiyle Nazilli 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Nazilli 5. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen Bursa 7. Asliye Ceza Mahkemesinin 08/04/2021 gün ve 2021/559 E. 2021/615 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/07/2022 tarihinde oy birliğiyle karar verildi.
