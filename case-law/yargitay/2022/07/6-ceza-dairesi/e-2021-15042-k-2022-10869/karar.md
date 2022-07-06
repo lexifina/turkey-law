@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2021/15042 E. , 2022/10869 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Mala zarar verme, tehdit, kasten yaralama ve hakaret
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında kasten yaralama ve kamu görevlisine hakaret suçlarından kurulan hükümlerin temyiz incelemesinde;
+15.04.2020 gün ve 31100 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun'un 10. maddesi ile 5237 sayılı TCK'nun 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’un temyiz istemleri yerinde görülmediğinden reddine ve usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+II-Sanık hakkında hakaret, mala zarar verme ve tehdit suçlarından kurulan hükümlerin temyiz incelemesine gelince;
+Hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 3. fıkrasında yer alan ''etkin pişmanlık hükümlerine yer verilen suçlar ile'' ibaresinin madde metninden çıkarıldığı, 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek sanığın eylemine uyan 5237 sayılı 151. maddesinde tanımı yapılan mala zarar verme suçu ile aynı Kanunun 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 106/1. maddesinde tanımı yapılan tehdit suçunun da uzlaşma kapsamına alındığı; suç tarihi itibariyle hakaret suçu yönünden ise uzlaşma önerisinin yapıldığı tarihte 5271 Sayılı CMK’nın 253/3. maddesinde engel bulunduğu gözetilerek yeni düzenleme karşısında sanığa, 6763 sayılı Kanunun 35. maddesi ile değişik CMK’nın 254. maddesi uyarınca aynı Kanun'un 253. maddesinde belirtilen esas ve usule göre tüm maddeler yönünden uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’un temyiz istemleri bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin açıklanan nedenle 1412 sayılı CMUK’un 321. maddesi uyarınca, tebliğnameye uygun olarak BOZULMASINA, 06.07.2022 tarihinde oybirliğiyle karar verildi.
