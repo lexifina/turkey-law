@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3809 E. , 2022/9070 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olmamakla birlikte bilerek ve isteyerek yardım etme suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 11. Ağır Ceza Mahkemesiyle Mardin 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen Mardin 3. Ağır Ceza Mahkemesinin 21/03/2022 gün ve 2022/46 E. 2022/92 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/07/2022 tarihinde oy birliğiyle karar verildi.
