@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2022/4592 E. , 2022/9020 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Polatlı 1. Asliye Ceza Mahkemesiyle İzmir 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev ve yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İzmir 3. Ağır Ceza Mahkemesi tarafından Polatlı 1. Asliye Ceza Mahkemesine görevsizlik kararı verildiği, ancak İzmir 3. Ağır Ceza Mahkemesi ile Polatlı 1. Asliye Ceza Mahkemesi arasında görev uyuşmazlığı çıkmayacağı gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nin 18/2. maddesi hükmüne göre, yerinde görülmeyen Polatlı 1. Asliye Ceza Mahkemesinin 25/02/2022 gün ve 2020/480 E. 2022/149 K. sayılı kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/07/2022 tarihinde oy birliğiyle karar verildi.
