@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4367 E. , 2022/9059 K.
+
+"İçtihat Metni"Hakaret ve tehdit suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Bolu 2. Asliye Ceza Mahkemesiyle Antalya 36. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 36. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bolu 2. Asliye Ceza Mahkemesinin 02/12/2021 gün ve 2021/728 E. 2021/762 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/07/2022 tarihinde oy birliğiyle karar verildi.
