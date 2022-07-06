@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4572 E. , 2022/9031 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Konya 5. Ağır Ceza Mahkemesiyle Gaziantep 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 4. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen Konya 5. Ağır Ceza Mahkemesinin 24/01/2022 gün ve 2022/16 E. 2022/26 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/07/2022 tarihinde oy birliğiyle karar verildi.
