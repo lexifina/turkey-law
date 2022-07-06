@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4606 E. , 2022/9012 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Adana 12. Ağır Ceza Mahkemesiyle İstanbul 37. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 12. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 37. Ağır Ceza Mahkemesinin 15/03/2022 gün ve 2022/104 E. 2022/82 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/07/2022 tarihinde oy birliğiyle karar verildi.
