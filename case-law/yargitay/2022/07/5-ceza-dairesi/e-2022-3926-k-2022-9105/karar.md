@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3926 E. , 2022/9105 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve hakaret suçlarından sanık ... hakkında yapılan yargılama sırasında; Küçükçekmece 3. Ağır Ceza Mahkemesiyle Diyarbakır 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Küçükçekmece 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 11. Ağır Ceza Mahkemesinin 07/01/2022 gün ve 2022/11 E. 2022/7 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/07/2022 tarihinde oy birliğiyle karar verildi.
