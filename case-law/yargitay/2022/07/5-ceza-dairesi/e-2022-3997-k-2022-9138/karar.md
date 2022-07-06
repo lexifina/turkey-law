@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3997 E. , 2022/9138 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Kdz. Ereğli Ağır Ceza Mahkemesiyle İstanbul Anadolu 13. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 13. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kdz. Ereğli Ağır Ceza Mahkemesinin 28/02/2022 gün ve 2022/39 E. 2022/47 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/07/2022 tarihinde oy birliğiyle karar verildi.
