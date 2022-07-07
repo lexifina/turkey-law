@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2731 E. , 2022/9469 K.
+
+"İçtihat Metni"5607 sayılı Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Bölge Adliye Mahkemesi 16. Ceza Dairesiyle İstanbul 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Bölge Adliye Mahkemesi 16. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 1. Asliye Ceza Mahkemesinin 19/01/2021 gün ve 2020/770 E. 2021/39 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/07/2022 tarihinde oy birliğiyle karar verildi.
