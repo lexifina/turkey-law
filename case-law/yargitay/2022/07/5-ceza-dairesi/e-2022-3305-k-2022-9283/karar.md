@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3305 E. , 2022/9283 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Bergama 3. Asliye Ceza Mahkemesiyle Gerze Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bergama 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gerze Asliye Ceza Mahkemesinin 16/09/2021 gün ve 2021/164 E. 2021/390 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/07/2022 tarihinde oy birliğiyle karar verildi.
