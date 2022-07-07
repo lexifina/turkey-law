@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3315 E. , 2022/9290 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 9. Ağır Ceza Mahkemesiyle Kırıkhan Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 9. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırıkhan Ağır Ceza Mahkemesinin 10/01/2022 gün ve 2022/28 E. 2022/6 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/07/2022 tarihinde oy birliğiyle karar verildi.
