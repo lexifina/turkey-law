@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3311 E. , 2022/9288 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 22. Asliye Ceza Mahkemesiyle Köyceğiz Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 22. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Köyceğiz Asliye Ceza Mahkemesinin 04/08/2020 gün ve 2020/266 E. 2020/381 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/07/2022 tarihinde oy birliğiyle karar verildi.
