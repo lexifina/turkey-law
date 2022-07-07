@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3196 E. , 2022/9259 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; İzmir 20. Asliye Ceza Mahkemesiyle İstanbul 46. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 46. Asliye Ceza Mahkemesinin 14/12/2021 gün ve 2021/760 E. 2021/1326 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/07/2022 tarihinde oy birliğiyle karar verildi.
