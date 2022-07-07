@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2022/2550 E. , 2022/9458 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Adana Bölge Adliye Mahkemesi 11. Ceza Dairesiyle Ankara Bölge Adliye Mahkemesi 7. Ceza Dairesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Adana Bölge Adliye Mahkemesi 11. Ceza Dairesinin 01/04/2021 gün ve 2021/608 E. 2021/866 K. Sayılı iade kararının yetkisizlik mahiyetinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve Ankara Bölge Adliye Mahkemesi 7. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen Adana Bölge Adliye Mahkemesi 11. Ceza Dairesinin 01/04/2021 gün ve 2021/608 E. 2021/866 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/07/2022 tarihinde oy birliğiyle karar verildi.
