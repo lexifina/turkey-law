@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3131 E. , 2022/9228 K.
+
+"İçtihat Metni"Başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan sanık ... hakkında yapılan yargılama sırasında; Kırıkkale 5. Asliye Ceza Mahkemesiyle Yalova 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Yalova 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırıkkale 5. Asliye Ceza Mahkemesinin 30/12/2021 gün ve 2021/440 E. 2021/832 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/07/2022 tarihinde oy birliğiyle karar verildi.
