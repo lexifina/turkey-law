@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3134 E. , 2022/9230 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul 20. Asliye Ceza Mahkemesiyle Kayseri 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 8. Asliye Ceza Mahkemesinin 27/12/2021 gün ve 2021/1101 E. 2021/917 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/07/2022 tarihinde oy birliğiyle karar verildi.
