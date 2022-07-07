@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3057 E. , 2022/9480 K.
+
+"İçtihat Metni"Hükümlü veya tutuklunun kaçması suçundan sanık ... hakkında yapılan yargılama sırasında; Iğdır 4. Asliye Ceza Mahkemesiyle Tatvan 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nin 18/2. maddesi hükmüne ve Iğdır 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tatvan 2. Asliye Ceza Mahkemesinin 14/09/2021 gün ve 2021/159 E. 2021/487 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/07/2022 tarihinde oy birliğiyle karar verildi.
