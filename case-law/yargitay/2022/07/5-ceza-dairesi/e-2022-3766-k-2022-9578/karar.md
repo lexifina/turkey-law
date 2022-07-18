@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3766 E. , 2022/9578 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve kişisel verileri hukuka aykırı olarak ele geçirmek veya yaymak suçlarından sanık ... hakkında yapılan yargılama sırasında; Afyonkarahisar 1. Ağır Ceza Mahkemesiyle Kırklareli 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kırklareli 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Afyonkarahisar 1. Ağır Ceza Mahkemesinin 08/03/2022 gün ve 2022/102 E. 2022/154 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/07/2022 tarihinde oy birliğiyle karar verildi.
