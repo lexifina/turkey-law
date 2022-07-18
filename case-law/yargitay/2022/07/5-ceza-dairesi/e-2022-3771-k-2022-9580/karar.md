@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3771 E. , 2022/9580 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Kütahya 6. Asliye Ceza Mahkemesiyle Soma 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kütahya 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Soma 2. Asliye Ceza Mahkemesinin 07/02/2022 gün ve 2022/85 E. 2022/164 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/07/2022 tarihinde oy birliğiyle karar verildi.
