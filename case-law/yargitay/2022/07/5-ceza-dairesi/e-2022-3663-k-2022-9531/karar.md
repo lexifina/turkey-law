@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3663 E. , 2022/9531 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Çorlu 1. Ağır Ceza Mahkemesiyle Gaziantep 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorlu 1. Ağır Ceza Mahkemesinin 20/01/2022 gün ve 2021/487 E. 2022/14 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/07/2022 tarihinde oy birliğiyle karar verildi.
