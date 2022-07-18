@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2021/9157 E. , 2022/9588 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhmali davranışla görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yüklenen suçu TCK'nin 53/1-e maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işleyen sanık hakkında aynı Kanun'un 53/5. maddesi uyarınca hak yoksunluğuna karar verilmesi gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni sayılmamış, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanık hakkında tayin edilen kısa süreli hapis cezasının adli para cezasına çevrilmesi sırasında adli para cezasına esas alınan tam gün sayısının hüküm fıkrasında gösterilmemesi suretiyle TCK'nin 52/3 ve CMK'nin 232/6. maddelerine muhalefet edilmesi,
+Hükümden önce 28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesi hükmüne aykırı olarak infaz yetkisini kısıtlayacak şekilde ödenmeyen adli para cezasının hapse çevrileceğine karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek1412 sayılı CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların aynı Yasa'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkrasının 5. paragrafının "5237 sayılı TCK'nin 50/1-a madde ve fıkrası gereğince, kısa süreli hapis cezasının sanığın kişiliğine ve suçun işlenmesindeki özelliklere göre takdiren 90 gün adli para cezasına çevrilmesine ve aynı Yasa'nın 52/2. maddesi gereğince de sanığın sosyal ve ekonomik koşulları ile gelir seviyesi nazara alınarak 1 gün karşılığı takdiren 40 TL'den hesap edilerek kısa süreli hapis cezası yerine sanığın neticeten 3.600 TL adli para cezası ile cezalandırılmasına" şeklinde değiştirilmesi, yine hüküm fıkrasının 7. paragrafında yer alan "ve ödenmeyen adli para cezasının hapse çevrileceği" şeklindeki ibarenin de hüküm fıkrasından çıkarılması suretiyle eleştiri dışında sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA 18/07/2022 tarihinde oy birliğiyle karar verildi.
