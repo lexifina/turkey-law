@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3613 E. , 2022/9513 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Sakarya 6. Ağır Ceza Mahkemesiyle Ankara 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sakarya 6. Ağır Ceza Mahkemesinin 04/03/2022 gün ve 2022/92 E. 2022/97 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/07/2022 tarihinde oy birliğiyle karar verildi.
