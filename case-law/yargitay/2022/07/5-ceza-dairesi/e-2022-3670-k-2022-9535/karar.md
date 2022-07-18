@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3670 E. , 2022/9535 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Küçükçükmece 21. Asliye Ceza Mahkemesiyle Kozluk Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Küçükçekmece 21. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kozluk Asliye Ceza Mahkemesinin 28/05/2021 gün ve 2020/334 E. 2021/173 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/07/2022 tarihinde oy birliğiyle karar verildi.
