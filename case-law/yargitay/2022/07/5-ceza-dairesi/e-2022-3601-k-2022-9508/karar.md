@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/3601 E. , 2022/9508 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Afyonkarahisar 1. Ağır Ceza Mahkemesiyle Kocaeli 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Afyonkarahisar 1. Ağır Ceza Mahkemesinin 07/04/2022 gün ve 2022/163 E. 2022/252 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/07/2022 tarihinde oy birliğiyle karar verildi.
