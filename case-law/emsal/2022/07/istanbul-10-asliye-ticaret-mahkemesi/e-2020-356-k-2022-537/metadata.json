@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 10. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 10. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/356",
+  "karar_no": "2022/537",
+  "decision_date": "2022-07-19",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=785537300",
+  "source_id": "785537300",
+  "source_sha256": "6090d8b0ae78aefb20b6fae009567cdcc9bbe36b4591f550e2a48b604d829f97",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:785537300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
