@@ -1,0 +1,36 @@
+T.C. KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ
+T.C.
+KAYSERİ
+1. ASLİYE TİCARET MAHKEMESİ TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO : ...
+KARAR NO : ...
+
+HAKİM : ...
+KATİP : ...
+
+DAVACI : ...
+VEKİLİ : Av. ...
+DAVALI : HASIMSIZ
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : ...
+KARAR TARİHİ : ...
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ: Davacı Vekili dava dilekçesinde özetle; davacı ...'ın alacağına karşılık olarak nama yazılı olarak keşidecisi ... Hırdavat Ve Makine San. Tic. Ltd. Şti. olan ... Bankası ... Şubesi'ne ait ... çek seri nolu, ... keşide tarihli, 60.000,00 bedelli bir adet çek aldığını, yasal hamil olarak davacı ...‘ın yedinde bulunduğu sırada çalınmış veya kaybolmuş bulunduğundan tahsilatları mümkün olmadığını, bu durumun da davacının mağduriyetine neden olduğunu, çek bedelinin talep edilebilmesi bakımından çekin iptaline karar verilmesi için bu davanın açılmasının zorunlu olduğunu beyan etmiş, ileride telafisi imkansız zararlara uğramasının önlenmesi bakımından elinden rızası hilafına çıkan çekin iptaline karar verilmesini talep ve dava etmiştir.
+Dava, zayi nedenine dayalı hasımsız çek iptali istemine ilişkindir.
+Mahkememizce 6102 Sayılı TTK'nun 762. maddesi gereğince; dava konusu çeki elinde bulunduranın çekin vade tarihi olan ... tarihinden itibaren üç ay içerisinde mahkememiz dosyasına getirmeleri, aksi taktirde çekin iptaline karar verileceği hususunda Ticaret Sicili Gazetesinde ilânlar yaptırılmış,çekin vade tarihinden itibaren 3 aylık süre geçmesine rağmen mahkememize bir müracaat olmamıştır.Aynı zamanda banka şubesine yazılan müzekkere cevabından da çekin bankaya ibraz edilmediği anlaşılmıştır. TTK'nun 764. maddesine göre elden çıkan çek, verilen süre içerisinde mahkemeye sunulmazsa mahkemece çekin iptaline karar verilir. 6102 Sayılı TTK'nun 818/1-s maddesine göre; poliçenin iptali ile ilgili 757-764 madde hükümleri çek için de uygulanır.Toplanılan delillerden davaya konu edilen çekin zayi olduğu anlaşıldığından davanın kabulüne karar vermek gerekmiştir.
+HÜKÜM:Yukarıda açıklanan nedenlerle;
+1- Davanın KABULÜ ile keşidecisi ... Hırdavat ve Makine San. Tic. Ltd. Şti. olan ... Bankası ... Şubesi'ne ait ... çek seri nolu, ... keşide tarihli, 60.000,00 bedelli çekin zayi nedeniyle iptaline,
+2-Yeterince harç alındığından bu hususta bir karar verilmesine yer olmadığına,
+3-Davacı tarafça yapılan yargılama giderlerinin davacı üzerinde bırakılmasına, lehine vekalet ücreti takdirine yer olmadığına,
+4-Davacı tarafından yatırılan gider avansından varsa kullanılmayarak artan kısmın karar kesinleştiğinde ve talep halinde davacı tarafa iadesine,
+Dair, davacının yokluğunda, dosya üzerinden yapılan inceleme sonucu, gerekçeli kararın tebliğinden itibaren 2 haftalık süre içerisinde Kayseri Bölge Adliye Mahkemesi'nde İstinaf kanun yolu açık olmak üzere verilen karar açıkça okunup anlatıldı. ...
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
+
+Bu belge 5070 Sayılı Elektronik İmza Kanununa göre güvenli elektronik imza ile imzalanmıştır.
