@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 12. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 12. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/616",
+  "karar_no": "2022/761",
+  "decision_date": "2022-07-28",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=791262100",
+  "source_id": "791262100",
+  "source_sha256": "3ce8ee0004b5ba84924f2c42e73179c21e8df9d59dd9b8c5573bea62465ba35e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:791262100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
