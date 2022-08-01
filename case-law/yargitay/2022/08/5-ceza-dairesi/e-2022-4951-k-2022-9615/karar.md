@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4951 E. , 2022/9615 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Ankara 9. Ağır Ceza Mahkemesiyle Adana 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK.nın 18/2. maddesi hükmüne ve Ankara 9. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 3. Ağır Ceza Mahkemesinin 13/12/2021 gün ve 2021/387 E. 2021/415 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/08/2022 tarihinde oy birliğiyle karar verildi.
