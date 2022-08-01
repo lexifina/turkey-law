@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4887 E. , 2022/9611 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; İzmir 21. Asliye Ceza Mahkemesiyle ... 50. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 50. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 21. Asliye Ceza Mahkemesinin 28/03/2022 gün ve 2022/268 E. 2022/168 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/08/2022 tarihinde oy birliğiyle karar verildi.
