@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4958 E. , 2022/9616 K.
+
+"İçtihat Metni"Devletin birliğini ve ülke bütünlüğünü bozma suçundan hükümlü ...'un talebi üzerine yapılan inceleme sırasında; Hakkari 2. Ağır Ceza Mahkemesiyle Diyarbakır İnfaz Hakimliği arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Diyarbakır İnfaz Hakimliğinin kararındaki gerekçeye göre, yerinde görülmeyen Hakkari 2. Ağır Ceza Mahkemesinin 26/05/2022 gün ve 2019/41 E. 2019/212 Ek Karar sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/08/2022 tarihinde oy birliğiyle karar verildi.
