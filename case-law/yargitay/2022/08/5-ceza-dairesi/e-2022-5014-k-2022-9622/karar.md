@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5014 E. , 2022/9622 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Sakarya Bölge Adliye Mahkemesi 3. Ceza Dairesiyle Van Bölge Adliye Mahkemesi 5. Ceza Dairesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya Bölge Adliye Mahkemesi 3. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen Van Bölge Adliye Mahkemesi 5. Ceza Dairesinin 22/03/2022 gün ve 2022/172 E. 2022/550 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/08/2022 tarihinde oy birliğiyle karar verildi.
