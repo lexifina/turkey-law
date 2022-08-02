@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5164 E. , 2022/9624 K.
+
+"İçtihat Metni"Ceza içtima konusunda talepte bulunan hükümlü ... hakkında yapılan inceleme sırasında; İstanbul Anodolu 3. İnfaz Hakimliğiyle Manavgat İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Talebin niteliğine, incelenen dosya içeriğine ve Manavgat İnfaz Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 3. İnfaz Hakimliğinin 27/04/2022 gün ve 2022/5063 İnfaz Hakimliği Dosyası, 2022/5054 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/08/2022 tarihinde oy birliğiyle karar verildi.
