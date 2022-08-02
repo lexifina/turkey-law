@@ -1,0 +1,32 @@
+T.C.
+ANTALYA
+3. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/470 Esas
+KARAR NO : 2022/602
+DAVA : Alacak (Cari Hesap Veya Ticari Kredi Sözleşmesi Kaynaklı)
+DAVA TARİHİ : 19/07/2022
+KARAR TARİHİ : 02/08/2022
+
+Mahkememizde görülmekte olan Alacak (Cari Hesap Veya Ticari Kredi Sözleşmesi Kaynaklı) davasının dosya üzerinden yapılan incelemesi sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; tarafların tacir olduğunu, uyuşmazlığın tarafların ticari işletmeleri ile ilgili olması nedeniyle işbu davada Asliye Ticaret Mahkemelerinin görevli olduğunu, temlik eden ... A.Ş ile imzalanan sözleşme hükümlerine uyulmaması üzerine İzmir ... İcra Müdürlüğünün ... Esas sayılı dosyası ile borçlular ... Şti, ... ve ... ile diğer borçlular aleyhine icra takibi başlatıldığını, söz konusu kredi alacağının müvekkili ... A.ş'ye temlik edildiğini, borçluların alacaklılardan mal kaçırdıklarını, davalı ... ve işletmesinin davalı/borçluların ... işletmesi olması sebebiyle müvekkili şirketin alacaklarını ... işletmeden talep etme hakkı bulunduğunu, davaya konu edilen alacaklarının tahsilini teminen teminatsız olarak, davalı ...'ün menkul, gayrimenkul malları ile 3. kişilerdeki hak ve alacaklarının ihtiyaten haczine karar verilmesini, mahkeme teminat hususunda aksi kanatte ise, teminat oranının ölçülülük ilkesine uygun olarak belirlenmesi, tazminat alacağımızın (dava değeri) tamamına dair talebimiz dikkate alınarak teminat mukabilinde ihtiyati haciz kararı verilmesini, davanın kabulüne, alacaklarının davalı ...'ten tahsiline, yargılama giderleri ile vekalet ücretinin davalılara yükletilmesine karar verilmesini talep ve dava etmiştir.
+Dava tarihi itibarı ile yürürlükte bulunan 6102 sayılı Türk Ticaret Kanunu'nun 4/1-a maddesi gereği her iki tarafın ticari işletmesi ile ilgili olup olmadığına bakılmaksızın Türk Ticaret Kanunu'nda düzenlenen hususlar ticari davalardır. TTK 5/1. maddesi gereği ticari davalara bakmakla görevli mahkeme Asliye ticaret mahkemeleridir. 6102 sayılı Türk Ticaret Kanunu'nun yürürlüğe girdiği 01.07.2012 tarihinden itibaren Yasanın 5/3. maddesi gereği asliye hukuk mahkemeleri ile asliye ticaret mahkemeleri arasındaki ilişki işbölümü olmaktan çıkmış görev ilişkisi haline gelmiştir. Hukuk Muhakemeleri Kanunu'nun 1. maddesi gereği göreve ilişkin kurallar kamu düzeni ile ilgili olup mahkemece kendiliğinden dikkate alınması gerekmektedir. HMK'nın 1.maddesine göre göreve ilişkin kurallar, kamu düzenindendir. HMK'nın 114/1-c bendi ile mahkemenin görevli olması dava şartı olarak kabul edilmiş olup 115/1. maddesine göre de mahkeme dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırır.
+Somut uyuşmazlıkta davacı vekili, dava dilekçesinde davalı ...'ün dava dışı borçlu ... Şirketi'nde yetkilileri olan ...'ün müşterek çocukları olduğunu, borç doğumundan sonra borçlular ile aynı iştigal konusunda vergi açılışı yaptığını ve bu nedenle istihkak iddiasının muvazaalı olduğunu iddia etmiştir.
+Yargıtay ... Hukuk Dairesinin ... tarih, ... Esas ve ... Karar sayılı ilamında "... borçlunun gerçekte kendi adına satın almak üzere bedelini ödediği bir taşınmaz (veya bir aracı) alacaklılarından kaçırmak amacı ile yakını adına tescil ettirmiş olması halinde tasarrufun (hukuki işlemin) dışarıdan üçüncü kişiler arasında yapılmış görünmesine rağmen gerçekte bedeli borçlunun mal varlığından çıkmış fakat karşılığı borçlunun arkasına gizlendiği kişinin mal varlığına girmiş olduğundan ... ile gizlenmiş muvazaalı işlem için iptal davası açılabileceği ..." yönünde karar verilmiştir.
+Emsal nitelikte ki Yargıtay 17. Hukuk Dairesinin 03/05/2016 tarih, 2016/2431 E. ve 2016/5353 K. sayılı kararında ise " davacının davasını özellikle BK'nın 18.maddesine dayalı olarak açtığını bildirmesi ve dava açma hakkını muvazaa yönünde tercih etmiş olması karşısında mahkemece davanın BK.nun 18.maddesindeki (Yeni TBK'nın 19.maddesi) genel muvazaaya dayalı tapu iptal ve tescil istemi doğrultusunda değerlendirilmesi, iptal kararı verilmesi halinde İİK' nın 283/1 maddesinin kıyas yoluyla uygulanması, tarafların iddia, savunma ve delillerinin bu yönde incelenip sonuçlandırılması gerekir." şeklinde karar verilerek TBK'nın 19. maddesi uyarınca açılan muvazaa hukuksal olgusuna dayalı tasarrufun iptali davalarında İİK' nın 283/1 maddesinin kıyas yoluyla uygulanacağı kabul edilmiştir.
+Somut uyuşmazlıkta dava, TBK'nın 19. maddesi gereğince açılmış muvazaa hukuksal nedenine dayalı olarak şahsi nitelikte ve borçlunun tasarruflarına yönelik ... istemine ilişkin alacak davası olduğuna göre, açılan dava TTK'nın 4/1. maddesi kapsamında mutlak ticari dava değildir. Tarafların tacir olması ve davanın çözümlenmesinde tüzel kişilik perdesinin aralanması ilkesinin uygulanması da davayı mutlak ticari dava haline getirmeyecektir. Esasen davacı alacağını tahsil etmek gayesi ile borçlunun tasarrufunun iptalini talep ettiğinden dava, Yargıtay 17. Hukuk Dairesinin içtihatlarında açıklandığı üzere asliye hukuk mahkemelerinin görevine girmektedir. Dava tarihi itibariyle yürürlükte bulunan TTK'nun 5/3. maddesi gereğince Asliye Hukuk Mahkemesi ile Asliye Ticaret Mahkemesi arasında iş bölümü değil, görev ilişkisi bulunduğu göz önüne alındığında görevli mahkeme Asliye Hukuk Mahkemesidir.
+Yargıtay Hukuk Genel Kurulu'nun ... E. Ve ... K. Sayılı ... tarihli kararı, Yargıtay 17. Hukuk Dairesi'nin yukarıda esas ve karar numaraları belirtilen kararları, HMK md.2, HMK md.114/1-c, HMK md.115/2 hükümleri dosya kapsamı ile birlikte değerlendirildiğinde aşağıdaki şekilde karar vermek gerekmiştir.
+K A R A R: Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın göreve ilişkin dava şartı noksanlığı nedeniyle HMK'nın 114/1-c ve 115/2.mad.uyarınca USULDEN REDDİNE,
+2-Davaya bakmaya Antalya Asliye Hukuk Mahkemesinin görevli OLDUĞUNA,
+3-Kararın kesinleştiği tarihten itibaren 2 hafta içinde taraflardan birinin talep etmesi halinde dosyanın davaya bakmakla görevli Antalya Asliye Hukuk Mahkemesine GÖNDERİLMESİNE,
+4-Taraflarca bu süre içinde istemde bulunulmaması halinde HMK 20/1-son ve 331/2 maddesi gereğince yapılacak işlemin mahkememizce DEĞERLENDİRİLMESİNE,
+5-Dosyanın süresinde görevli mahkemeye aktarılması durumunda harç ve yargılama giderinin HMK'nın 331/2. Maddesi gereğince görevli mahkemece nazara ALINMASINA,
+Dair, dosya üzerinde yapılan inceleme sonucunda HMK 345. Maddesi uyarınca kararın tebliğ tarihinden itibaren 2 haftalık süre içinde Antalya Bölge Adliye Mahkemesi nezdinde istinaf yolu açık olmak üzere verilen karar açıkça okunup anlatıldı. 02/08/2022
+
+Katip ...
+¸e-imza
+
+Hakim ...
+¸e-imza
