@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5578 E. , 2022/9637 K.
+
+"İçtihat Metni"İnfaz hukukuna ilişkin ... hakkında cezanın infazı sırasında ve açık ceza infaz kurumuna sevkinde nasıl bir denetime tabi tutulacağı hususunda yükümlülük kararı verilmesi talebi üzerine yapılan inceleme sırasında; Kayseri 1. İnfaz Hakimliğiyle Kırşehir İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine, iddianamede olayın anlatılış biçimine ve Kırşehir İnfaz Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 1. İnfaz Hakimliğinin 19/07/2022 gün ve 2022/7831 İnfaz Hakimliği Dosyası, 2022/7843 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/08/2022 tarihinde oy birliğiyle karar verildi.
