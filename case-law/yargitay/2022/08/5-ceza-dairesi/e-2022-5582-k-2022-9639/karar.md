@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5582 E. , 2022/9639 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde nakli ve ticareti yapma veya sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 4. Ağır Ceza Mahkemesiyle Gebze 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 4. Ağır Ceza Mahkemesinin 30/06/2022 gün ve 2022/434 E. 2022/331 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/08/2022 tarihinde oy birliğiyle karar verildi.
