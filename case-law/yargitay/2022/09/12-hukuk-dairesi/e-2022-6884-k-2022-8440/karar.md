@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2022/6884 E. , 2022/8440 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalılar tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... 1. İcra Hukuk Mahkemesi'nin 04/10/2021 tarih ve 2021/485 E. - 2021/529 K. sayılı şikayetin kabulü ile memur işleminin iptali kararına karşı davalılar tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi'nin 01/04/2022 tarih ve 2022/48 E. - 2022/739 K. sayılı istinaf başvurusunun esastan reddi hükmü hakkında davalılar vekilince temyiz yoluna başvurulduktan sonra, aynı vekilinin Dairemize hitaben gönderdiği 12.08.2022 tarihli dilekçe ile; davacı ile sulh olunması sebebiyle karar verilmesine yer olmadığına karar verilmesi talebini içeren talep yazısını sunduğu anlaşıldığından, 7251 sayılı Kanun’un 30. maddesi ile 6100 sayılı HMK’nun 314. maddesine eklenen 3. fıkra gereğince, sulh hakkında İlk Derece Mahkemesi’nce ek karar verilmek üzere dosyanın temyiz incelemesi yapılmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Davalılar vekilinin Sulh Beyanı hakkında İlk Derece Mahkemesi’nce ek karar verilmek üzere HMK'nun 314/3. maddesi uyarınca dosyanın İlk Derece Mahkemesi’ne gönderilmesine, 01/09/2022 tarihinde oybirliğiyle karar verildi.
