@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2022/3437 E. , 2022/8492 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+... İcra Hukuk Mahkemesi'nin 17/02/2021 tarih ve 2020/36 E. 2021/101 K. sayılı kararına karşı davalı vekili tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nin 07/10/2021 tarih ve 2021/1742 E. 2021/2656 K. sayılı kararı ile istinaf başvurusunun HMK’nun 353/1-b.1 maddesi gereğince esastan reddedildiği, bu kararın davalı tarafından temyiz edilmesi üzerine Bölge Adliye Mahkemesince temyiz talebinin de süre yönünden reddine karar verildiği, son karar temyiz konusu yapıldıktan sonra, aynı vekilin 23/05/2022 havale tarihli dilekçesi ile temyizden feragat ettiği anlaşılmakla, temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ : Davalı vekilinin temyiz isteminin feragat nedeniyle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 366 ve 349/2. maddeleri uyarınca (REDDİNE), 01/09/2022 gününde oybirliğiyle karar verildi.
