@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5379 E. , 2022/9832 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 15. Ağır Ceza Mahkemesiyle İstanbul 17. Ağır Ceza Mahkemesi ve Kocaeli 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve yerinde görülmeyen İstanbul 17. Ağır Ceza Mahkemesinin 18/02/2021 gün ve 2020/43 E. 2021/41 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/09/2022 tarihinde oy birliğiyle karar verildi.
