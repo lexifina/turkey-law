@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2503 E. , 2022/9701 K.
+
+"İçtihat Metni"Başkasına ait kredi veya banka kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 22. Asliye Ceza Mahkemesiyle Nusaybin 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 22. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nusaybin 1. Asliye Ceza Mahkemesinin 30/06/2020 gün ve 2020/272 E. 2020/423 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/09/2022 tarihinde oy birliğiyle karar verildi.
