@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4136 E. , 2022/9764 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 3. Asliye Ceza Mahkemesiyle Tokat 3. Asliye Ceza Mahkemesi ve Erzincan 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Tokat 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 3. Asliye Ceza Mahkemesinin 04/11/2021 gün ve 2019/701 E. 2021/718 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/09/2022 tarihinde oy birliğiyle karar verildi.
