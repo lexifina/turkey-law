@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5528 E. , 2022/9847 K.
+
+"İçtihat Metni"Sporda Şiddetin ve Düzensizliğin Önlenmesine Dair Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; ... 3. Asliye Ceza Mahkemesiyle Sivrihisar Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sivrihisar Asliye Ceza Mahkemesinin 13/05/2022 gün ve 2022/167 E. 2022/133 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/09/2022 tarihinde oy birliğiyle karar verildi.
