@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2329 E. , 2022/9653 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Zonguldak 3. Ağır Ceza Mahkemesiyle Söke 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Söke 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Zonguldak 3. Ağır Ceza Mahkemesinin 28/01/2022 gün ve 2022/26 E. 2022/31 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/09/2022 tarihinde oy birliğiyle karar verildi.
