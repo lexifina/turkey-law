@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5372 E. , 2022/9825 K.
+
+"İçtihat Metni"Atatürkün hatırasına alanen hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; ... 6. Asliye Ceza Mahkemesiyle Antalya 35. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 35. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Asliye Ceza Mahkemesinin 22/02/2022 gün ve 2021/477 E. 2022/144 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/09/2022 tarihinde oy birliğiyle karar verildi.
