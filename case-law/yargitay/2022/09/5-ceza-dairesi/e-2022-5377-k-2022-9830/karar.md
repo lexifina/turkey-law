@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5377 E. , 2022/9830 K.
+
+"İçtihat Metni"Silahlı terör örgütüne yardım etme suçundan sanık ... hakkında yapılan yargılama sırasında; Balıkesir 2. Ağır Ceza Mahkemesiyle Diyarbakır 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Balıkesir 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 4. Ağır Ceza Mahkemesinin 18/03/2022 gün ve 2022/100 E. 2022/119 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/09/2022 tarihinde oy birliğiyle karar verildi.
