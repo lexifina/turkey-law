@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2717 E. , 2022/9729 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 22. Asliye Ceza Mahkemesiyle İzmir 35. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 22. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 35. Asliye Ceza Mahkemesinin 13/12/2021 gün ve 2021/790 E. 2021/1060 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/09/2022 tarihinde oy birliğiyle karar verildi.
