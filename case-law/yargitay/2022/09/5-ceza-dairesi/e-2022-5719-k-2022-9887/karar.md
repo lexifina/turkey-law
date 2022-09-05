@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2022/5719 E. , 2022/9887 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Kars 3. Asliye Ceza Mahkemesiyle İzmir 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Kars 3. Ağır Ceza Mahkemesince mükerrer olarak verilen 25/12/2021 tarihli 2021/721 E. 2021/695 K. sayılı yetkisizlik kararının hukuki değerden yoksun olduğu kabul edilerek;
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kars 3. Asliye Ceza Mahkemesinin 24/04/2018 gün ve 2017/979 E. 2018/829 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/09/2022 tarihinde oy birliğiyle karar verildi.
