@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4913 E. , 2022/9784 K.
+
+"İçtihat Metni"Kamu görevlisine hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Çorlu 5. Asliye Ceza Mahkemesiyle Trabzon 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Trabzon 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorlu 5. Asliye Ceza Mahkemesinin 25/10/2021 gün ve 2021/521 E. 2021/770 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/09/2022 tarihinde oy birliğiyle karar verildi.
