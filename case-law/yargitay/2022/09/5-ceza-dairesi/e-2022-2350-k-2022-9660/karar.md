@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2350 E. , 2022/9660 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ankara 10. Asliye Ceza Mahkemesiyle Gercüş Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gercüş Asliye Ceza Mahkemesinin 14/06/2021 gün ve 2021/98 E. 2021/163 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/09/2022 tarihinde oy birliğiyle karar verildi.
