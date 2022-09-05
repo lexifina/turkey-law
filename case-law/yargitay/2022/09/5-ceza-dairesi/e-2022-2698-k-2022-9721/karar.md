@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2698 E. , 2022/9721 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Gaziosmanpaşa 19. Asliye Ceza Mahkemesiyle Alanya 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziosmanpaşa 19. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Alanya 9. Asliye Ceza Mahkemesinin 11/10/2021 gün ve 2021/283 E. 2021/308 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/09/2022 tarihinde oy birliğiyle karar verildi.
