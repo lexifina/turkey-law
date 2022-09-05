@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2022/4025 E. , 2022/5484 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasındaki dava sonucu mahkemece verilen hükmün Dairemizce bozulması üzerine, verilen direnme kararına ilişkin dava dosyası 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Yasa’nın geçici 4/1. maddesi uyarınca Dairemize gönderilmiş olmakla, dosyadaki kağıtlar okundu gereği görüşülüp düşünüldü:
+Dosyanın incelenmesinde, Dairemizce verilen 25.11.2013 gün ve 2013/6373 E. 2013/21328 K. sayılı bozma kararı usul ve yasaya uygun bulunduğu, mahkemece verilen direnme kararının yerinde olmadığı gerekçesiyle temyiz incelemesinin yapılmak üzere dosyanın 6763 sayılı Kanunun 43. maddesi ile değişik 6100 sayılı HMK’nın 373. maddesinin 5. fıkrası uyarınca yetkili ve görevli Yargıtay Hukuk Genel Kurulu'na gönderildiği, Hukuk Genel Kurulu’nun 2017/11-15 Esas, 2020/545 Karar sayılı ilamı ile "Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince bozulmasına, uyulan kısım yönünden kurulan hükme yönelik temyiz itirazlarının incelenmesi için dosyanın 11. Hukuk Dairesi'ne gönderilmesine, ancak karar düzeltme yolunun açık olması nedeniyle öncelikle mahkemenin bu işlemleri yerine getirilmesine karar düzeltme yoluna başvurulması halinde dosyanın Yargıtay Hukuk Genel Kuruluna gönderilmesine" karar verildiği, Karar düzeltme yolunun açık olması nedeniyle öncelikle mahkemesince tebligat işlemlerinin yerine getirilmek üzere mahkemesine gönderilen dosya, mahkemesince Dairemize gönderilmişse de, dosya içeriğinden yerel mahkemece Hukuk Genel Kurulu kararının taraflara usulüne uygun tebliğ edilip edilmediği hususu değerlendirilmek üzere dosyanın Yargıtay Hukuk Genel Kurulu’na gönderilmesine 05/09/2022 tarihinde oybirliği ile karar verildi.
