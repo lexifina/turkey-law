@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1309 E. , 2022/9924 K.
+
+"İçtihat Metni"Kişilerin huzur ve sükununu bozma suçundan sanık ... hakkında yapılan yargılama sırasında; Eskişehir 3. Asliye Ceza Mahkemesiyle Küçükçekmece 19. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Eskişehir 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Küçükçekmece 19. Asliye Ceza Mahkemesinin 04/10/2021 gün ve 2021/604 E. 2021/678 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/09/2022 tarihinde oy birliğiyle karar verildi.
