@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1291 E. , 2022/9907 K.
+
+"İçtihat Metni"Dolandırıcılık ve başkasına ait kimlik veya kimlik bilgilerini kullanma suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Denizli 9. Asliye Ceza Mahkemesiyle Ereğli (Konya) 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nin 18/2. maddesi hükmüne ve Denizli 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ereğli (Konya) 2. Asliye Ceza Mahkemesinin 16/09/2021 gün ve 2016/304 E. 2021/833 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/09/2022 tarihinde oy birliğiyle karar verildi.
