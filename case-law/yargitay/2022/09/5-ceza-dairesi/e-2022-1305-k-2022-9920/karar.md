@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1305 E. , 2022/9920 K.
+
+"İçtihat Metni"Cumhurbaşkanına hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Küçükçekmece 12. Asliye Ceza Mahkemesiyle Sarız Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Küçükçekmece 12. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sarız Asliye Ceza Mahkemesinin 29/11/2021 gün ve 2021/192 E. 2021/296 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/09/2022 tarihinde oy birliğiyle karar verildi.
