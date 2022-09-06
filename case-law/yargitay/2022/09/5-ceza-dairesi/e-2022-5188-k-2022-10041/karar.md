@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5188 E. , 2022/10041 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Gaziantep 4. Ağır Ceza Mahkemesiyle Düzce 1. Ağır Ceza Mahkemesi ve Gebze 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Düzce 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 3. Ağır Ceza Mahkemesinin 12/05/2022 gün ve 2022/377 E. 2022/246 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/09/2022 tarihinde oy birliğiyle karar verildi.
