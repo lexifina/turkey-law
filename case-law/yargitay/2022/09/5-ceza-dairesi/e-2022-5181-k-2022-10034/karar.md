@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5181 E. , 2022/10034 K.
+
+"İçtihat Metni"Bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Silifke 3. Asliye Ceza Mahkemesiyle İstanbul 20. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silifke 3. Asliye Ceza Mahkemesinin 05/01/2022 gün ve 2022/1 E. 2022/4 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/09/2022 tarihinde oy birliğiyle karar verildi.
