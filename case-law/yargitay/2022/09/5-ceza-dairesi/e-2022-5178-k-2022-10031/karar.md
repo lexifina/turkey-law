@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5178 E. , 2022/10031 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Gercüş Asliye Ceza Mahkemesiyle Van 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gercüş Asliye Ceza Mahkemesinin 03/01/2022 gün ve 2021/177 E. 2022/1 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/09/2022 tarihinde oy birliğiyle karar verildi.
