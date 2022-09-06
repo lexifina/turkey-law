@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/2342 E. , 2022/9955 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; İslahiye Ağır Ceza Mahkemesiyle Kırıkhan Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İslahiye Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırıkhan Ağır Ceza Mahkemesinin 09/07/2021 gün ve 2021/289 E. 2021/223 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/09/2022 tarihinde oy birliğiyle karar verildi.
