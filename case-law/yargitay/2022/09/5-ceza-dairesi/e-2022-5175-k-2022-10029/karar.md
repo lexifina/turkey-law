@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5175 E. , 2022/10029 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Denizli 4. Ağır Ceza Mahkemesiyle Balıkesir 3. Ağır Ceza Mahkemesi ve Bodrum Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bodrum Ağır Ceza Mahkemesinin 02/03/2022 gün ve 2022/94 E. 2022/94 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/09/2022 tarihinde oy birliğiyle karar verildi.
