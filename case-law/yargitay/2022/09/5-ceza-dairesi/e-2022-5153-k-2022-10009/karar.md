@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5153 E. , 2022/10009 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 18. Ağır Ceza Mahkemesiyle Konya 7. Ağır Ceza Mahkemesi ve Ankara Batı 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara Batı 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 7. Ağır Ceza Mahkemesinin 14/01/2022 gün ve 2022/19 E. 2022/7 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/09/2022 tarihinde oy birliğiyle karar verildi.
