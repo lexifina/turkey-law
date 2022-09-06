@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/15865 E. , 2022/9900 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; İstanbul Bölge Adliye Mahkemesi 13. Ceza Dairesiyle Bursa Bölge Adliye Mahkemesi 6. Ceza Dairesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Bölge Adliye Mahkemesi 13. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa Bölge Adliye Mahkemesi 6. Ceza Dairesinin 12/10/2021 gün ve 2020/57 E. 2021/1712 K. sayılı yetkisizlik kararı olarak kabul edilen tevdi kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/09/2022 tarihinde oy birliğiyle karar verildi.
