@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/1300 E. , 2022/9915 K.
+
+"İçtihat Metni"Cumhurbaşkanına alenen hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 2. Asliye Ceza Mahkemesiyle İzmir 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 1. Asliye Ceza Mahkemesinin 04/10/2021 gün ve 2021/1571 E. 2021/2022 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/09/2022 tarihinde oy birliğiyle karar verildi.
