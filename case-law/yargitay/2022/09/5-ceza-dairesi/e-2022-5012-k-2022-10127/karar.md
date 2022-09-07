@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5012 E. , 2022/10127 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ankara 24. Ağır Ceza Mahkemesiyle Bursa 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen Ankara 24. Ağır Ceza Mahkemesinin 22/03/2022 gün ve 2022/98 E. 2022/103 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/09/2022 tarihinde oy birliğiyle karar verildi.
