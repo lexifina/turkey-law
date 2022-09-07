@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4941 E. , 2022/10079 K.
+
+"İçtihat Metni"6415 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Balıkesir 2. Ağır Ceza Mahkemesiyle İstanbul 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Balıkesir 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 14. Ağır Ceza Mahkemesinin 15/04/2022 gün ve 2022/150 E. 2022/98 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/09/2022 tarihinde oy birliğiyle karar verildi.
