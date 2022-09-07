@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2021/12316 E. , 2022/10075 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanık hakkında hükmolunan kısa süreli hapis cezası ertelendiği halde TCK'nın 53/1. maddesi gereğince hak yoksunluğuna hükmedilerek aynı Yasa'nın 53/4. maddesine aykırı davranılması,
+Suçun 5237 sayılı TCK'nın 53/1-e madde-fıkra-bendindeki hak ve yetkilerin kötüye kullanılması suretiyle işlendiği kabul edilmesine rağmen, aynı Kanun'un 53/5. maddesinin uygulanması sırasında, bu hak ve yetkilerin kullanılmasının yasaklanmasına karar verilmesi gerekirken hangi hak ve yetkiye ilişkin olduğu gösterilmeksizin maddenin tümünü kapsayacak ve infazda tereddüt oluşturacak biçimde hüküm kurulması ile TCK'nın 53/5. maddesinde yer alan "... cezanın infazından sonra işlemek üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilir" şeklindeki düzenlemeye göre; cezanın bir katından anlaşılması gerekenin, cezanın kendisi olup sanık hakkında hükmedilen 2 ay 15 gün hapis cezasını geçemeyeceği gözetilmeden 3 ay süreyle hak yoksunluğuna karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmediğinden aynı Yasa'nın 322. maddesinin verdiği yetkiye dayanılarak TCK'nın 53/1. maddesi uyarınca hak yoksunluğu uygulanmasına ilişkin hüküm fıkrasının tümüyle hükümden çıkartılması ve hüküm fıkrasının 1 numaralı bendinin 4. paragrafının "Yüklenen suçu 5237 sayılı TCK'nın 53/1-e maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işleyen sanığın aynı Kanun'un 53/5. madde ve fıkrası gereğince, ayrıca, cezasının infazından sonra başlamak üzere TCK'nın 53/1-e madde-fıkra-bendinde belirtilen hak ve yetkileri kullanmaktan 2 ay 15 gün süreyle yasaklanmasına," şeklinde değiştirilmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA 07/09/2022 tarihinde oy birliğiyle karar verildi.
