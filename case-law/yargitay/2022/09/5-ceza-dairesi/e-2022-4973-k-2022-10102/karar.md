@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4973 E. , 2022/10102 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Gebze 8. Asliye Ceza Mahkemesiyle İstanbul 22. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Gebze 8. Asliye Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan İstanbul 22. Asliye Ceza Mahkemesinin İstanbul Anadolu Asliye Ceza Mahkemesi yetkili olduğundan bahisle yetki uyuşmazlığının çözümü için dosyayı Dairemize gönderdiği ancak mahkemeler arası karşılıklı verilmiş yetkisizlik kararının bulunmadığı ve bu itibarla ortada çözümü gereken bir uyuşmazlık olmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/09/2022 tarihinde oy birliğiyle karar verildi.
