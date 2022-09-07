@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4983 E. , 2022/10111 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 7. Ağır Ceza Mahkemesiyle Kocaeli 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nin 18/2. maddesi hükmüne göre, yerinde görülmeyen İstanbul 7. Ağır Ceza Mahkemesinin 08/02/2022 gün ve 2021/631 E. 2022/58 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/09/2022 tarihinde oy birliğiyle karar verildi.
