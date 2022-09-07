@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2022/2429 E. , 2022/5598 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 1. Asliye Ticaret Mahkemesi'nce verilen 25.12.2019 gün ve 2019/477 - 2019/1078 sayılı kararı bozan Daire'nin 24.11.2021 gün ve 2020/5566 - 2021/6522 sayılı kararı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davalı şirket ile 18.09.2010 tarihli 5 yıl süreli bayilik sözleşmesi ile protokol akdedildiğini, diğer davalının kefil olduğunu, davalı şirketin bayilik sözleşmesini süresinden önce haksız olarak feshettiğini belirterek feshin haksız olduğunun tespiti ile fazlaya ilişkin hakları saklı kalmak kaydıyla 20.000.- TL cezai şart ve 20.000.- TL kâr mahrumiyeti alacaklarının fesih tarihinden itibaren ticari faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama toplanan deliller ve tüm dosya kapsamına göre, davanın kısmen kabulü ile cezai şarttan 4/5 oranında indirim yapılmak kaydıyla 20.000,00 TL'nin fesih tarihi olan 17/12/2012 tarihinden itibaren avans faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, diğer hususlar bakımından herhangi bir bozma olmadığından yeniden karar verilmesine yer olmadığına dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Bu kez, davalılar vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre davalılar vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin karar düzeltme isteklerinin HUMK 442. maddesi gereğince REDDİNE, alınması gereken 168,30 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca, takdiren 709,50 TL para cezasının karar düzeltilmesini isteyenlerden alınarak Hazine’ye gelir kaydedilmesine, 07/09/2022 tarihinde oybirliğiyle karar verildi.
