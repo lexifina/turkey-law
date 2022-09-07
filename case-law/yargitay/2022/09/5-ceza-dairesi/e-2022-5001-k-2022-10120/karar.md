@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5001 E. , 2022/10120 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 3. Asliye Ceza Mahkemesiyle Amasya 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, Askeri Ceza Kanununun ek 19. maddesi hükmüne ve İstanbul 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Amasya 3. Asliye Ceza Mahkemesinin 07/12/2021 gün ve 2017/566 E. 2021/558 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/09/2022 tarihinde oy birliğiyle karar verildi.
