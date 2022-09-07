@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2022/2150 E. , 2022/5410 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Sistemi engelleme, bozma, verileri yok etme veya değiştirme
+
+Sistemi engelleme, bozma, verileri yok etme veya değiştirme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Mahalli mahkemece verileri hukuka aykırı olarak verme veya ele geçirme suçundan kurulan 31.03.2010 tarihli mahkumiyet hükmünün Yargıtay 12. Ceza Dairesince incelenip, 07.10.2013 tarihli, 2012/30097 - 2013/22718 sayılı ilamla bozulmasına karar verildiği ve bozma ilamına uyularak yapılan yargılama sonucu sistemi engelleme, bozma, verileri yok etme veya değiştirme suçundan verilen 06.05.2014 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin kararın açıklanmasına dair 24.09.2020 tarihli mahkumiyet hükmünün temyiz edildiği belirlenerek yapılan incelemede:
+Sanık müdafii tarafından temyiz incelemesine konu edilen eyleme ilişkin mahkeme kararındaki nitelendirmeye, 28.06.2014 tarihli ve 29044 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 31. maddesi ile değişik Yargıtay Kanununun 14. maddesindeki; “Ceza dairelerinde: a) Daireler arasındaki ... bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır.” hükmüne göre, 28.01.2022 tarihli, 31733 sayılı Resmi Gazetede yayımlanan ve tebliğname tarihine göre uygulanması gereken 26.01.2022 tarihli ve 2022/1 sayılı Yargıtay Büyük Genel Kurulu kararı gereğince temyize konu sistemi engelleme, bozma, verileri yok etme veya değiştirme suçuna ilişkin mahkumiyet kararının incelenmesi görevi Yargıtay 8. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye GÖNDERİLMESİNE, 07.09.2022 tarihinde oybirliğiyle karar verildi.
