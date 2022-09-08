@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4884 E. , 2022/10183 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Şanlıurfa 7. Ağır Ceza Mahkemesiyle Diyarbakır 12. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nin 18/2. maddesi hükmüne ve Şanlıurfa 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 12. Ağır Ceza Mahkemesinin 29/03/2022 gün ve 2022/183 E. 2022/133 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/09/2022 tarihinde oy birliğiyle karar verildi.
