@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2022/3463 E. , 2022/5488 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+2863 sayılı Kanuna aykırılık suçundan sanıklar hakkında açılan kamu davasının zamanaşımı nedeniyle düşmesine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin 27/10/2021 tarih, 2021/1065 Esas, 2021/7355 Karar sayılı bozma kararı üzerine, mahkemece bozma ilamına uyulup uyulmadığı hususunda bir ara karar verilmemiş ise de; Ceza Genel Kurulunun kararlılık gösteren içtihatlarında da açıkça belirtildiği üzere, mahkemece bozma kararı doğrultusunda uygulama yapılması ve bozmadan sonra yapılan inceleme, araştırma ve yeni kanıtlara dayanarak hüküm kurulması karşısında, mahkemenin bozmaya eylemli olarak uyduğu değerlendirilerek yapılan incelemede;
+Bozma ilamına uyularak yapılan yargılama sonunda, sanıklar hakkında açılan kamu davasının, zamanaşımını kesen son işlem olan 01/11/2013 tarihli sanık savunmasından itibaren 5237 sayılı TCK’nın 66/1-e maddelerinde öngörülen olağan zamanaşımı süresinin karar tarihi itibariyle dolduğu, gerekçeleri gösterilerek mahkemece düşmesine karar verilmesinde isabetsizlik bulunmadığından, katılan vekilinin, kararın usul ve yasaya aykırı olduğuna, eksik inceleme ve araştırma ile karar verildiğine, zamanaşımını kesen işlemlerin göz önüne alınmadığına ilişkin temyiz itirazlarının reddiyle, davanın düşmesine ilişkin hükmün isteme uygun olarak ONANMASINA, 08/09/2022 tarihinde oybirliğiyle karar verildi.
