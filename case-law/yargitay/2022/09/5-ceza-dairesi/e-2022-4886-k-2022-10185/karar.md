@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4886 E. , 2022/10185 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Yozgat 1. Ağır Ceza Mahkemesiyle Akhisar Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Akhisar Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yozgat 1. Ağır Ceza Mahkemesinin 07/04/2022 gün ve 2022/97 E. 2022/133 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/09/2022 tarihinde oy birliğiyle karar verildi.
