@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2022/2840 E. , 2022/5640 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 16. Asliye Ticaret Mahkemesi'nce verilen 15.04.2021 gün ve 2021/8 - 2021/246 sayılı kararı onayan Daire'nin 28.02.2022 gün ve 2021/5189 - 2022/1332 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin davalı şirkette hissedar ve yönetim kurulu üyesi olduğunu, davalı şirket tarafından, müvekkiline hiç haber verilmeden, çağrısız ve usulsüz bir biçimde, 09.10.2014 tarihinde, 5 karar nolu yönetim kurulu kararı alarak müvekkilinin bilgisi dışında hukuken hiç gerekmediği halde davalı şirketin 31.10.2014 tarihinde genel kurulunun toplanması için karar alındığını ve 31.10.2014 tarihli olağanüstü genel kurulda alınan kararlardan 3 ve 5 nolu kararların kanuna, usule ve dürüstlük kuralına aykırı olduğunu ileri sürerek, anılan yönetim kurulu kararının geçersizliğinin tespiti ile genel kurulda alınan 3 ve 5 nolu kararların iptalini talep etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece bozmaya uyularak davanın kabulüne dair verilen karar davalı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Bu kez davalı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, alınması gereken 168,30 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca, takdiren 709,50 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine’ye gelir kaydedilmesine, 08/09/2022 tarihinde oybirliğiyle karar verildi.
