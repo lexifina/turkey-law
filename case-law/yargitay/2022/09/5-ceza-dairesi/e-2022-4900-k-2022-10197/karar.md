@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/4900 E. , 2022/10197 K.
+
+"İçtihat Metni"5549 sayılı Suç Gelirlerinin Aklanmasının Önlenmesi Hakkındaki Kanunun 15/1. maddesine muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Torbalı 2. Asliye Ceza Mahkemesiyle Mersin 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Torbalı 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 10. Asliye Ceza Mahkemesinin 18/10/2021 gün ve 2021/403 E. 2021/490 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/09/2022 tarihinde oy birliğiyle karar verildi.
