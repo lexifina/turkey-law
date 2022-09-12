@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5894 E. , 2022/10233 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Konya 5. Ağır Ceza Mahkemesiyle Adana 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 5. Ağır Ceza Mahkemesinin 16/06/2022 gün ve 2022/208 E. 2022/249 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/09/2022 tarihinde oy birliğiyle karar verildi.
