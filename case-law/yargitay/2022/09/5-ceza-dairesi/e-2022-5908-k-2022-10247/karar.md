@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5908 E. , 2022/10247 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ... hakkında yapılan yargılama sırasında; Antalya 10. Ağır Ceza Mahkemesiyle Nevşehir 1. Ağır Ceza Mahkemesi ve Kırıkhan Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen Nevşehir 1. Ağır Ceza Mahkemesinin 05/04/2021 gün ve 2021/101 E. 2021/148 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/09/2022 tarihinde oy birliğiyle karar verildi.
