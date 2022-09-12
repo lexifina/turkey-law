@@ -1,0 +1,18 @@
+10. Ceza Dairesi 2021/4937 E. , 2022/8872 K.
+
+"İçtihat Metni"Mahkeme : SİVEREK 1. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : Mahkûmiyet
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz incelemesi sonucu bozularak, CMK'nın 304. maddesi uyarınca dosyanın ilk derece mahkemesine gönderilmesi üzerine, ilk derece mahkemesinin bozmaya uyarak verdiği hüküm, temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesinin, sanıkların cezalandırılmasına yönelik Siverek Ağır Ceza Mahkemesi kararının istinaf edilmesi üzerine, istinaf isteminin düzeltilerek esastan reddine dair ilamının Dairemizce bozulmasından sonra yeniden yapılan yargılama sonucu Siverek 1. Ağır Ceza Mahkemesince verilen mahkûmiyet hükmünün temyiz edilmesi üzerine dosya doğrudan Dairemize gelmekle,
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanıklar müdafileri ve sanık ...'nin dilekçelerinde belirttikleri temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+1- Sanıklara verilen adli para cezasının TCK’nın 52/4. maddesi uyarınca "taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceğinin sanığa ihtarına” karar verildikten sonra kararda “ödenmeyen adli para cezasının hapse çevrileceği” ihtarı belirtilmeyerek TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanıkların durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafileri ve sanık ...'nin temyiz istemleri bu nedenlerle yerinde görülmüş olduğundan, CMK'nın 302. maddesi gereğince hükümlerin BOZULMASINA, ancak bu durumların yeniden duruşma yapılmaksızın aynı Kanun'un 303. maddesi gereğince düzeltilmesi mümkün bulunduğundan,
+1- Hüküm fıkrasının, sanıklara verilen adli para cezasının taksitlerden birinin ödenmemesi halinde kalan kısmın tamamının tahsiline ilişkin paragraflarına “...tahsil edileceğinin” ibaresinden sonra gelmek üzere “ve ödenmeyen adli para cezasının hapse çevrileceğinin ” ibaresinin eklenmesi,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili bölümlerin hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesinin 08.10.2015 tarihli iptal kararından ve 7242 sayılı Kanun'un 10. maddesinde yapılan değişiklikten sonra oluşan durumuna göre, sanık hakkında, TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması,
+Suretiyle, diğer yönleri usul ve kanuna uygun olan Siverek 1. Ağır Ceza Mahkemesi hükmünün DÜZELTİLEREK TEMYİZ İSTEMİNİN ESASTAN REDDİNE,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Siverek 1. Ağır Ceza Mahkemesine gönderilmesine, 12/09/2022 tarihinde oy birliği ile karar verildi.
