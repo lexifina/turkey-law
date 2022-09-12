@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2022/5049 E. , 2022/6352 K.
+
+"İçtihat Metni"MAHKEMESİ : KAHRAMANMARAŞ 1. ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen menfi tespit ve istirdat davasının kabulüne dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davalı tarafın istinaf başvurusunun kabulüne ve ilk derece mahkemesi kararının kaldırılarak davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle ilk derece mahkemesince muhtıra ile verilen 1 haftalık kesin süre içerisinde istinaf başvuru harcı ve eksik posta giderlerinin yatırılmaması nedeni ile ek kararla 27.03.2021 tarihinde davacının istinaf başvurusunun yapılmamış sayılmasına karar verildiği ve davacının bu ek karara karşı istinaf yoluna başvurmadığı anlaşılmakla; bölge adliye mahkemesi kararının gerekçesinde davacının da istinaf yoluna başvurduğu kabul edilerek başvurusunun reddine karar verilmiş olmasının mahallinde her zaman düzeltilebilir maddi hata niteliğinde olduğunun anlaşılmasına göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan bölge adliye mahkemesi kararının 6100 sayılı HMK’nın 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 12/09/2022 tarihinde oybirliği ile karar verildi.
