@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2022/4510 E. , 2022/5726 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 14. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada İstanbul Anadolu 6. Asliye Ticaret Mahkemesince verilen 17.02.2021 tarih ve 2018/975 E. - 2021/191 K. sayılı kararın davalılar vekili tarafından istinaf edilmesi üzerine, istinaf istemlerinin reddine dair İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nce verilen 11.05.2022 tarih ve 2022/816 E. - 2022/564 K. sayılı kararın Yargıtay'ca incelenmesi davalılar vekili tarafından istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.Mahkemece davanın kısmen kabulüne karar verilmiş,bu kararın davalılar vekili tarafından istinaf edilmesi üzerine, ilk derece mahkemesince çıkarılan muhtıraya rağmen nispi istinaf karar harcının süresinde yatırılmadığı gerekçesiyle istinaf talebinin yapılmamış sayılmasına dair ek karar verildiği, bu ek kararın istinaf edilmesi üzerine ise
+istinaf mahkemesince istinaf isteminin süreden reddine karar verildiği anlaşılmıştır.
+Karara karşı davalılar vekili tarafından temyiz yoluna başvurulmuştur.
+Dosyadaki yazılara, kararın dayandığı gerektirici sebepler ile HMK'nın 352/1. maddesi uyarınca istinaf isteminin süresinde yapılmadığı yönündeki tespitin usul ve yasaya uygun olmasına göre Bölge Adliye Mahkemesi kararının onanması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan Bölge Adliye Mahkemesi kararının ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 12/09/2022 tarihinde kesin olarak oybirliği ile karar verildi.
