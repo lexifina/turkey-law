@@ -1,0 +1,39 @@
+T.C. KONYA . ASLİYE TİCARET MAHKEMESİ Esas-Karar No: ... Esas - ...
+T.C.
+KONYA
+.... ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO : ... Esas
+KARAR NO : ...
+
+HAKİM : .....
+KATİP : .....
+
+DAVACI : .....
+VEKİLİ : Av. .....
+DAVALI : .....
+DAVA : Alacak (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : .....
+KARAR TARİHİ : .....
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : .....
+
+Davacı vekili tarafından davalı aleyhine açılan Alacak davasının evrak üzerinden yapılan incelemesi sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Davacı şirket davalı bankanın müşterisi konumunda olduğu, tarafların arasındaki ilişkiye istinaden davalı banka ile çeşitli kanallarda çalışmakta, mobil bankacılık vb. yollarla işlemlerini yapmaktadır. 24.06.2022 tarihinde müvekkil şirket işyerinin .....numaralı sabit telefonu aranmış, aramada şirket ortağı ..... telefona cevap vermiş ve Vakıfbank Genel Müdülüğü'nden aradığını sistemde değişiklikler yapılacağını şirket yetkilisi ile görüşmek istediğini bildirmiş; ..... da "Vakıfbank'tan aradığınızı nerden bileceğim" bunun üzerine sabit telefondan aradıklarını herhangi sorun olmayacağını bir bilgi istemediklerini ifade etmişler sadece onay mesajını uugulamdan onaylaması gerektiğini belirten şahsa yetkilinin kimlik numarsını sabit telefondan girmesini istemiş ve ..... diğer ortağı yetkilininkimlik numarsını girdiğini, bunun üzerine Hasan Öztoker'e hesabından 90.000,00 TL: çekildiğini ilişkin mesaj ulaşınca, dolandırıldıklarını anlamışlar ve hesaba bloke koyulmasını istedikleri sırada 90.000,00 TL. Daha çekilmiş toplam 180.000,00 TL. ... Ziraat Bankası hesabına aktarıldığını oradan da biance isimli başka bir hesaba aktarıldığını, davacı şirket hesabından toplam 180.000,00 TL. Para çekilerek bloke konulamadan aktarıldığını bu sebeple şirket hesabından haksız olarak tahsil edilen 180.000,00 tl bedelin eft tarihi olan 24.06.2022 tarihinden itibaren işleyecek avans faizi ile birlikte istirdatını, yargılama giderleri ile ücreti vekaletin karşı tarafa tahmiline karar verilmesini talep ve dava etmiştir.
+Davanın, Alacak davası olduğu görülmüştür.
+Tüm dosya kapsamı ve deliller birlikte değerlendirildiğinde;Davacı taraf; davacı şirket hesabından toplam 180.000,00 TL. Para çekilerek bloke konulamadan aktarıldığını bu sebeple şirket hesabından haksız olarak tahsil edilen 180.000,00 tl bedelin eft tarihi olan 24.06.2022 tarihinden itibaren işleyecek avans faizi ile birlikte istirdatını, yargılama giderleri ile ücreti vekaletin karşı tarafa tahmiline karar verilmesini karar verilmesini talep ettiği,
+30/11/2021 tarihli ve 31675 sayılı Resmi Gazete de yayımlanan Hakimler Savcılar Kurulu Genel Kurulunun 25/11/2021 tarihli ve 1232 sayılı kararı ile "Finans ile ilgili açılacak davalara bakacak mahkemeler nezdinde ihtisas mahkemelerinin belirlenmesi hususu görüşülerek; 26.09.2004 tarihli ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun’un 5. maddesinin beşinci fıkrasında, özel kanunlarda başkaca hüküm bulunmadığı takdirde ihtisaslaşmanın sağlanması amacıyla, gelen işlerin yoğunluğu ve niteliği dikkate alınarak daireler arasındaki iş dağılımının Hâkimler ve Savcılar Kurulu tarafından belirlenebileceği düzenlenmiştir. Asliye ticaret mahkemelerine gelen işlerin vasıf ve mahiyeti itibarıyla çeşitli olması, bu çerçevede finans davalarının yoğunluğu ve niteliklerinin farklı olması göz önünde bulundurularak, gerek uygulama birliğinin sağlanması, gerekse etkinlik ve verimliliğin artırılması ile ihtisaslaşmanın önemi nazara alınarak, finans davalarında iş dağılımı bakımından iki veya daha fazla dairesi bulunan mahallerde ihtisaslaşmaya gidilmesinde fayda olacağı değerlendirilmiştir. Kanuni düzenlemelerden ya da Hâkimler ve Savcılar Kurulunun kararlarından kaynaklı olarak, asliye ticaret mahkemesinin hangi dairelerinin iflâs ve konkordato, deniz ticareti ve deniz sigortaları gibi davalar dolayısıyla gelecek işlere ilişkin ihtisas mahkemesi sıfatıyla bakacağı gözetilerek, aynı dairelerde iş yoğunluğu oluşmaması bakımından finans davalarına olabildiğince farklı dairelerde bakılmak üzere ihtisas mahkemeleri belirlenmiştir. Bu itibarla; 1) 13.01.2011 tarihli ve 6102 sayılı Türk Ticaret Kanunu’nun 4. maddesinin birinci fıkrasının (f) bendinden, 2) 22.11.2001 tarihli ve 4721 sayılı Türk Medeni Kanunu’nun, rehin karşılığında ödünç verme işi ile uğraşanlar hakkındaki 962 ilâ 969. Maddelerinden, 3) 19.10.2005 tarihli ve 5411 sayılı Bankacılık Kanunu’ndan (142. Maddesinde düzenlenenler hariç), 4) 23.02.2006 tarihli ve 5464 sayılı Banka Kartları ve Kredi Kartları Kanunu’ndan, 5) 21.11.2012 tarihli ve 6361 sayılı Finansal Kiralama, Faktoring, Finansman ve Tasarruf Finansman Şirketleri Kanunu’ndan, 6) 06.12.2012 tarihli ve 6362 sayılı Sermaye Piyasası Kanunu’ndan 7) 20.06.2013 tarihli ve 6493 sayılı Ödeme ve Menkul Kıymet Mutabakat Sistemleri, Ödeme Hizmetleri ve Elektronik Para Kuruluşları Hakkında Kanun’dan, Kaynaklanan ve asliye ticaret mahkemesinin görev alanına giren ticari davalara ve ticari nitelikteki çekişmesiz yargı kapsamında gelecek işlere; a) İki veya üç asliye ticaret mahkemesi bulunan yerlerde 2 numaralı, b) Dört veya beş asliye ticaret mahkemesi bulunan yerlerde 4 numaralı, c) Altı veya daha fazla asliye ticaret mahkemesi bulunan yerlerde 6 numaralı, d) On veya daha fazla asliye ticaret mahkemesi bulunan yerlerde 6 ve 7 numaralı, e) On dört veya daha fazla asliye ticaret mahkemesi bulunan yerlerde 6, 7 ve 8 numaralı, f) Yirmi veya daha fazla asliye ticaret mahkemesi bulunan yerlerde 6, 7, 8 ve 9 numaralı asliye ticaret mahkemelerinin bakmasına, (Örneğin asliye ticaret mahkemelerine bu kapsamda gelecek dava ve işlere; a) Kayseri’de iki asliye ticaret mahkemesi bulunması nedeniyle 2 numaralı, b) Konya’da dört asliye ticaret mahkemesi bulunması nedeniyle 4 numaralı, c) İzmir’de yedi asliye ticaret mahkemesi bulunması nedeniyle 6 numaralı, d) İstanbul Anadolu’da on üç asliye ticaret mahkemesi bulunması nedeniyle 6 ve 7 numaralı, e) Ankara’da on dört asliye ticaret mahkemesi bulunması nedeniyle 6, 7 ve 8 numaralı, f) İstanbul’da yirmi bir asliye ticaret mahkemesi bulunması nedeniyle 6, 7, 8 ve 9 numaralı asliye ticaret mahkemelerinin bakmasına) Bu kapsamda görülmekte olan dava ve işlerin iş bölümüne dayanılarak mezkûr mahkemelere gönderilmemesine, 15.12.2021 tarihinden itibaren gelecek yeni dava ve işlerin ise anılan ihtisas mahkemelerine tevzi edilmesine ve dosya sayısına göre genel tevziden de iş verilmeye devam edilmesine," şeklinde düzenlemesi ile birlikte değerlendirildiğinde, işbu davanın Konya ..... Asliye Ticaret Mahkemesinde görülmesi gerektiği anlaşıldığından dosyanın Konya .....Asliye Ticaret Mahkemesine tevzi edilmek üzere Konya Hukuk Mahkemeleri Tevzi Bürosuna gönderilmesine, esasın bu şekilde kapatılmasına dair aşağıdaki hükmün kurulmasına karar vermek gerekmiştir.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın esası hakkında KARAR VERİLMESİNE YER OLMADIĞINA,
+2-Esas defterinin ilgili sütununun bu şekilde KAPATILMASINA,
+3-Karardan bir örneğinin karar kartonuna TAKILMASINA,
+4-Dosyanın Konya......Asliye Ticaret Mahkemesine tevzi edilmek üzere Konya Hukuk Mahkemeleri Tevzi Bürosuna GÖNDERİLMESİNE,
+Dair, evrak üzerinde yapılan inceleme sonunda kesin olarak karar verildi. 12/09/2022
+
+Katip .....
+¸e-imzalıdır
+
+Hakim .....
+¸e-imzalıdır
