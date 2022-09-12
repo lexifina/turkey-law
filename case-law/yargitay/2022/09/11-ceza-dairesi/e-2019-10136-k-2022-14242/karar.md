@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2019/10136 E. , 2022/14242 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Sanık hakkında, Batman/Beşiri Milli Eğitim Müdürlüğünden almış olduğu sahte ilkokul bitirme diplomasıyla Cizre İlçe Emniyet Müdürlüğüne başvurarak sürücü belgesi alıp kullanmak suretiyle resmi belgede sahtecilik suçunu işlediği iddiasıyla açılan kamu davasında; sanığın ilkokul mezunu olmadığı halde sahte olarak adına düzenlenen diploma ile başvurup sahte sürücü belgesi alarak kullandığı, Beşiri İlçe Milli Eğitim Müdürlüğünün 25.04.2013 tarihli cevabi müzekkeresinde sanığın da aralarında bulunduğu 66 kişiye ait diplomanın iptal edildiğinin belirtildiği; buna göre sanığın bir suç işleme kararının icrası kapsamında sahte diploma ve sahte sürücü belgesini kullanmak suretiyle zincirleme olarak resmi belgede sahtecilik suçunu işlediğinin sabit olduğu gözetilmeden, dosya kapsamına uygun düşmeyen gerekçe ile sanık hakkında mahkumiyet yerine beraat hükmü kurulması,
+Yasaya aykırı, Cumhuriyet savcısının temyiz nedeni bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 12.09.2022 tarihinde oy birliğiyle karar verildi.
