@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2022/7562 E. , 2022/10319 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 11. Hukuk Dairesi
+
+Dava, ödeme emrinin iptali istemine ilişkindir
+İlk Derece Mahkemesince, davanın reddine dair verilen karara karşı, davacılardan ... vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 11. Hukuk Dairesince davacılardan ... vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 11. Hukuk Dairesince verilen kararın davacılardan ... vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Önceki geri çevirmeye dair Dairemiz ilamında; “Davaya konu borca ilişkin ödeme emirleri ile ..., ..., ... Mah. 26603 ada 1 parsel sayılı ... hissesine konulan haczin dayanağı olan tüm bilgi ve belgeler, tebligat belgeleri, 15.05.2001 tarihli haciz bildirisinde yazılı 1998/1341, 14.04.1998 tarih 98/109 sayılı haciz bildirisinde yazılı 1997/4828, 1997/4856, 1997/5617 sayılı takip dosyasının dosyaya celbi” gereğine işaret edilerek dosya geri çevrilmiş ise de geri çevirme gereklerinin tam olarak yerine getirilmediği, gönderilen ödeme emri ve teblig mazbatalarının bir kısmının okunaklı olmadığı anlaşılmakla, davaya konu borca ilişkin (okunaklı olacak şekilde) ödeme emirleri ile tebligat belgeleri, ..., ..., ... Mah. 26603 ada 1 parsel sayılı ... hissesine konulan haczin dayanağı olan tüm bilgi ve belgeler, ve 1997/4828, 1997/4856, 1997/5617, 1997/1064, 1998/1341 sayılı takip dosyalarının dosyaya celb edilerek gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 12.09.2022 gününde oy birliğiyle karar verildi.
