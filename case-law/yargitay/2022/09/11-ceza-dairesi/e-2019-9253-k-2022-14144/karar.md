@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2019/9253 E. , 2022/14144 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+1-Kambiyo senetlerinde yapılan sahteciliğin resmi belgede yapılmış sayılabilmesi için ilgili kambiyo senedinin Türk Ticaret Kanunu'nda öngörülen bütün unsurlarını taşıması gerekli olup; ayrıntıları Yargıtay İçtihadı Birleştirme Kurulu'nun 14.12.1992 tarih ve 1/5 ve Ceza Genel Kurulu'nun 24.03.1998 tarih ve 51/106 sayılı kararlarında açıklandığı üzere; kambiyo senetlerinde bulunması zorunlu olan keşide yerinin bir duraksamaya meydan vermeyecek biçimde açık ve anlaşılır olması gerekmektedir. Dosya arasında bulunan suça konu 15.01.2011 keşide tarihli çek fotokopisi üzerinde yapılan incelemede; keşide yeri bölümünde sadece tarih bilgisinin bulunması karşısında, adli emanetin 2011/2661 sırasına kayıtlı çek aslının duruşmaya getirtilerek, unsurlarının tam olup olmadığı, aldatıcılık niteliğinin bulunup bulunmadığının değerlendirilmesi ve keşide yerinin bulunmadığının tespiti durumunda da eylemin özel belgede sahtecilik suçunu oluşturacağının gözetilmemesi, yasaya aykırı,
+2- 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 12.09.2022 tarihinde oy birliğiyle karar verildi.
