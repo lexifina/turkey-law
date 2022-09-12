@@ -1,0 +1,45 @@
+Danıştay 4. Daire Başkanlığı 2020/349 E. , 2022/4623 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+DÖRDÜNCÜ DAİRE
+Esas No : 2020/349
+Karar No : 2022/4623
+
+TEMYİZ EDEN (DAVALI) :…Vergi Dairesi Başkanlığı
+(…Vergi Dairesi Müdürlüğü)
+VEKİLİ : Av. …
+KARŞI TARAF (DAVACI) : …
+İSTEMİN KONUSU : …Bölge İdare Mahkemesi …Vergi Dava Dairesinin …tarih ve E:…, K:…sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı adına kanuni temsilci sıfatıyla …Grup Matbaa Promosyon San. ve Tic. Ltd. Şti.'nin ödenmeyen muhtelif vergi borçlarının tahsili için düzenlenen …tarih ve …takip no'lu ödeme emrinin iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: …Vergi Mahkemesince verilen …tarih ve E:…, K:…sayılı kararda; asıl borçlu …Grup ve Matbaa Promosyon Kutu San. ve Tic. Ltd. Şti. adına yapılan mal varlığı araştırması hakkında idarece dosyaya sunulan belgelerin incelenmesinden, dava konusu ödeme emri muhteviyatı amme alacağına ilişkin şirket adına düzenlenen ödeme emirlerinin usulüne uygun olarak tebliğ edilmesine rağmen ödemede bulunulmadığı anlaşıldıktan sonra, şirket hakkında haciz varakaları düzenlenerek mal varlığı araştırmasına geçildiği, Tapu (takbis), Türkpatent Müşteri Bilgileri, Motorlu Taşıt, Deniz Taşıtları, Sivil Havacılık sorgulaması sonucu malvarlığı araştırmasının yapıldığı, bunun dışında şirket hakkında bankalar nezdinde malvarlığı araştırması yapıldığına ilişkin bilgi ve belgelerin dosyaya ibraz edilmediği görüldüğünden, yapılan 04/01/2019 tarihli ara karar ile anılan asıl borçlu şirket hakkında ülke çapında bankalar nezdinde malvarlığı araştırması yapılıp yapılmadığının sorulduğu, bunun üzerine 24/01/2019 tarihinde davalı idare tarafından dosyaya sunulan dilekçe eki belgelerde bankalar nezdinde malvarlığı araştırması yapıldığına ilişkin herhangi bir bilgi ve belgenin dosyaya ibraz edilmediği, bu itibarla, davalı idare tarafından asıl borçlu şirket hakkında usulüne uygun bir malvarlığı araştırması yapıldığı hususunun davalı idarece ortaya konulamadığı anlaşıldığından, davacı adına düzenlenen dava konusu ödeme emrinde hukuka uyarlık bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: Bölge İdare Mahkemesince; istinaf başvurusuna konu Vergi Mahkemesi kararının usul ve hukuka uygun olduğu ve davalı tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+TEMYİZ EDENİN İDDİALARI : Davalı idare vekili tarafından yapılan işlemin hukuka uygun olduğu, aksi yönde verilen kararın bozulması gerektiği ileri sürülmektedir.
+KARŞI TARAFIN SAVUNMASI : Cevap verilmemiştir.
+TETKİK HÂKİMİ : …
+DÜŞÜNCESİ : Temyiz isteminin kabulü gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dördüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+213 sayılı Vergi Usul Kanunu'nun 10. maddesinde; tüzel kişilerle küçüklerin ve kısıtlıların, vakıflar ve cemaatlar gibi tüzel kişiliği olmayan teşekküllerin mükellef veya vergi sorumlusu olmaları halinde bunlara düşen ödevlerin kanuni temsilcileri, tüzel kişiliği olmayan teşekkülleri idare edenler ve varsa bunların temsilcileri tarafından yerine getirileceği, yazılı olanlarca bu ödevlerin yerine getirilmemesi yüzünden mükelleflerin veya vergi sorumlularının varlığından tamamen veya kısmen alınamayan vergi ve buna bağlı alacakların kanuni ödevleri yerine getirmeyenlerin varlıklarından alınacağı, tüzel kişilerin tasfiye haline girmiş veya tasfiye edilmiş olmalarının kanuni temsilcilerin tasfiyeye giriş tarihinden önceki zamanlara ait sorumluluklarını kaldırmayacağı düzenlenmiştir.
+6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un “Terimler” başlıklı 3. maddesinde, amme borçlusu veya borçlu teriminin, amme alacağını ödemek mecburiyetinde olan hakiki ve hükmi şahısları ve bunların kanuni temsilci veya mirasçılarını ve vergi mükelleflerini, vergi sorumlusunu, kefili ve yabancı şahıs ve kurumlar temsilcilerini ifade ettiği belirtilmiş, tahsil edilemeyeceği anlaşılan amme alacağı terimi ise, amme borçlusunun bu Kanun hükümlerine göre yapılan mal varlığı araştırması sonucunda haczi kabil herhangi bir mal varlığının bulunmaması, haczedilen mal varlığının satılarak paraya çevrilmesine rağmen satış bedelinin amme alacağını karşılamaması gibi nedenlerle tahsil edilemeyen amme alacakları şeklinde tanımlanmıştır.
+Bu çerçevede, 213 sayılı Kanun'un 10. maddesi hükmüne göre kanuni temsilci sıfatıyla ilgili kişilerin takip edilebilmesi için, asıl borçlu şirket nezdinde vergi borcunun usulüne uygun bir biçimde tarh, tahakkuk ve tebliğ safhalarından geçerek kesinleştirilmesi ve amme alacağının vergi borçlusundan kısmen veya tamamen tahsil imkanının bulunmadığının somut biçimde ortaya konulması, bir başka ifadeyle, asıl borçlu hakkında 6183 sayılı Kanun ile belirlenen takip ve tahsil yollarının tüketilmesi gerekmektedir.
+Dosyanın incelenmesinden; dava konusu … sayılı ödeme emri içeriği amme alacakları için asıl borçlu şirket adına düzenlenen ödeme emirlerinin usulüne uygun tebliğ edildiği, asıl borçlu şirket hakkında yapılan mal varlığı araştırmasının yeterli olduğu ve amme alacaklarının şirketten tahsil edilemeyeceğinin ortaya konulduğu davacı adına kanuni temsilci sıfatıyla ödeme emri düzenlendiği, amme alacaklarının ait olduğu dönemlerde davacının kanuni temsilcilik sıfatını haiz olduğu, öte yandan davacı tarafından söz konusu amme alacaklarının asıl borçlu şirketten tahsil edilebileceğine, diğer bir ifadeyle şirketin vergi borçlarını karşılayacak yeterli mal varlığının bulunduğuna dair somut bir itiraz ileri sürülmediği anlaşılmaktadır.
+Bu itibarla, asıl borçlu şirketten tahsil edilemeyeceği açık olan amme alacaklarının tahsili amacıyla davacı adına düzenlenen …tarih ve …sayılı ödeme emrinde hukuka aykırılık bulunmadığından Vergi Dava Dairesi kararında isabet görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Temyiz isteminin kabulüne,
+2. Temyize konu …Bölge İdare Mahkemesi …Vergi Dava Dairesinin …tarih ve E:…, K:…sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın Vergi Dava Dairesine gönderilmesine, 12/09/2022 tarihinde oyçokluğuyla karar verildi.
+
+(X) KARŞI OY :
+213 sayılı Vergi Usul Kanunu'nun 10. maddesinde; tüzel kişilerle küçüklerin ve kısıtlıların, vakıflar ve cemaatlar gibi tüzel kişiliği olmayan teşekküllerin mükellef veya vergi sorumlusu olmaları halinde bunlara düşen ödevlerin kanuni temsilcileri, tüzel kişiliği olmayan teşekkülleri idare edenler ve varsa bunların temsilcileri tarafından yerine getirileceği, yazılı olanlarca bu ödevlerin yerine getirilmemesi yüzünden mükelleflerin veya vergi sorumlularının varlığından tamamen veya kısmen alınamayan vergi ve buna bağlı alacakların kanuni ödevleri yerine getirmeyenlerin varlıklarından alınacağı, tüzel kişilerin tasfiye haline girmiş veya tasfiye edilmiş olmalarının kanuni temsilcilerin tasfiyeye giriş tarihinden önceki zamanlara ait sorumluluklarını kaldırmayacağı düzenlenmiştir.
+
+6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un “Terimler” başlıklı 3. maddesinde, amme borçlusu veya borçlu teriminin, amme alacağını ödemek mecburiyetinde olan hakiki ve hükmi şahısları ve bunların kanuni temsilci veya mirasçılarını ve vergi mükelleflerini, vergi sorumlusunu, kefili ve yabancı şahıs ve kurumlar temsilcilerini ifade ettiği belirtilmiş, tahsil edilemeyeceği anlaşılan amme alacağı terimi ise, amme borçlusunun bu Kanun hükümlerine göre yapılan mal varlığı araştırması sonucunda haczi kabil herhangi bir mal varlığının bulunmaması, haczedilen mal varlığının satılarak paraya çevrilmesine rağmen satış bedelinin amme alacağını karşılamaması gibi nedenlerle tahsil edilemeyen amme alacakları şeklinde tanımlanmıştır.
+Bu çerçevede, 213 sayılı Kanun'un 10. maddesi hükmüne göre kanuni temsilci sıfatıyla ilgili kişilerin takip edilebilmesi için, asıl borçlu şirket nezdinde vergi borcunun usulüne uygun bir biçimde tarh, tahakkuk ve tebliğ safhalarından geçerek kesinleştirilmesi ve amme alacağının vergi borçlusundan kısmen veya tamamen tahsil imkanının bulunmadığının somut biçimde ortaya konulması, bir başka ifadeyle, asıl borçlu hakkında 6183 sayılı Kanun ile belirlenen takip ve tahsil yollarının tüketilmesi gerekmektedir.
+Dosyanın incelenmesinden; asıl amme borçlusu şirket adına düzenlenen ödeme emirlerinin 16/05/2017 tarihinde e-tebliğ yoluyla tebliğ edildiği, şirket hakkında yapılan mal varlığı araştırmasının ise 13/04/2018 tarihinde yapıldığı görülmektedir.
+Asıl borçlu şirket hakkında yapılan mal varlığı araştırmasının şirkete düzenlenen ödeme emirlerinin tebliğinden sonraki tarihte yapıldığı görüldüğü, bu nedenle şirket hakkında kanunun aradığı şekilde tüm takip yollarının tamamlandığından söz edilemeyeceği sonucuna varılmış olup, belirtilen gerekçe ile temyiz isteminin reddi gerektiği görüşüyle Dairemiz kararına katılmıyoruz.
