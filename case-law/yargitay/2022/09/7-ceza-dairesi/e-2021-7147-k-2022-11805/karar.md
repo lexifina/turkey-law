@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2021/7147 E. , 2022/11805 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere, aracın müsaderesine yer olmadığına, tasfiye
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tarihinde sanığın sevk ve idaresinde bulunan ... plakalı aracın durdurularak yapılan aramada 2400 litre motorin ele geçirilmesi şeklinde gerçekleşen olayda; dosya kapsamına göre aramaya dayanak olarak gösterilen 25/11/2013 tarihli arama kararında Cumhuriyet Savcısının imzası bulunmadığından usulüne uygun verilmiş bir arama kararınından bahsedilemeyeceği, buna göre yapılan aramanın usul ve yasaya aykırı olduğu ve ele geçen delillerin de hukuka aykırı delil niteliğinde olup, Anayasamızın 38. maddesinin 6. fıkrası da "Kanuna aykırı olarak elde edilmiş bulgular delil olarak kabul edilemez." hükmü ve yine 5271 sayılı CMK'nun 206/2-a, 217/2, 230/1. madde ve fıkraları da hukuka uygun surette elde edilen delillerin kullanılabileceğini, kanuna aykırı elde edilenlerin ise hükme esas alınamayacağı şeklinde açık düzenlemeleri karşısında, hiçbir aşamada suçlamayı kabullenmemiş olan sanık hakkında hukuka aykırı şekilde elde edilen ve kaçak olduğu anlaşılan eşyanın hükme esas alınamayacağı gözetilerek sanık hakkında beraat kararı verilmesi gerekirken yazılı şekilde mahkumiyet kararı verilmesi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 12/09/2022 tarihinde oy çokluğuyla karar verildi.
+KARŞI OY
+Önleyici hizmet devriyesi jandarma görevlisinin olay tarihinde, sanığın sevk ve idaresinde bulundurduğu ... plakalı araçta gümrük kaçağı motorin olduğundan şüphelenilmesi üzerine Cumhuriyet Savcısının telefonla aranarak, arama talimatı alındığı, Cumhuriyet Savcısı görüşme
+tutanağından da anlaşıldığı, zaman geçirilmeden yazılı arama kararı verildiği, yapılan kontrolde 2400 litre Gümrük kaçağı motorin ele geçirilen soruşturmada Cumhuriyet Savcılığınca hazırlanan yazılı onama kararında Cumhuriyet Savcısının onayının sevhen olmadığı anlaşılmakla şekil noksanlığının ikmali gerekir iken yazılı arama kararının tümüyle kanuna aykırı kabul edilerek beraat kararı verilmesini içeren çoğunluğun görüşüne muhalifim.
