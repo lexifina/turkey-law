@@ -1,0 +1,20 @@
+11. Hukuk Dairesi 2021/2933 E. , 2022/5718 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 21. HUKUK DAİRESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Ankara Bölge Adliye Mahkemesi 21. Hukuk Dairesi'nce bozmaya uyularak davanın kabulüne dair verilen 28.12.2020 tarih ve 2020/531 E- 2020/1397 K. sayılı kararın Yargıtay'ca incelenmesi davalılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+
+Davacı vekili, müvekkilinin yatırılan paraların istendiği her an geri çekilebileceği ve karşılığında yüksek oranlarda faiz verileceği garantisi ile davalı şirkete para verdiğini, müvekkilinin defalarca talep etmesine rağmen parasını geri alamadığını ileri sürerek ödediği paranın davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar davanın reddini istemiştir.
+Bölge Adliye Mahkemesince uyulan bozma ilamı sonrasında yapılan yargılamada taraflar arasında görülmekte olan davanın 05.12.2019 tarihinde 7194 sayılı Yasa’nın 41. maddesiyle 3332 sayılı Yasa’ya eklenen geçici 4. maddesi kapsamında olduğu gerekçesiyle ilk derece mahkemesi kararının kaldırılmasına, açılan dava ile ilgili karar verilmesine yer olmadığına karar verilmiştir.
+Kararı, davalılar vekili temyiz etmiştir.
+1- İlk Derece Mahkemesince verilen karara yönelik olarak yapılan istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesince esastan verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nın 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre davalılar vekilinin aşağıdaki bent dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava; geçerli şekilde ortaklık ilişkisinin kurulmadığının tespiti ve bu amaçla verilen paranın tahsili istemine ilişkindir.
+Bölge Adliye Mahkemesince uyulan bozma ilamı sonrasında yapılan yargılamada uyuşmazlığa 3332 sayılı Yasa’nın geçici 4. maddesinin uygulanması gerektiğinden bahisle ilk derece mahkemesi kararı kaldırılarak dava ile ilgili hüküm kurulmasına yer olmadığına karar verilmiştir.
+Ancak, HMK’nın 114/1-ı-i maddleri uyarınca, aynı davanın, daha önceden açılmış ve hâlen görülmekte olmaması ve aynı davanın, daha önceden kesin hükme bağlanmamış olması dava şartları olarak belirlenmiştir. HMK’nın 115/1-2. maddeleri uyarınca, mahkemeler dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırmak zorundadır. Taraflar da dava şartı noksanlığını her zaman ileri sürebilecektir. Öte yandan mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. HMK 303/1 maddesi ise bir davaya ait şeklî anlamda kesinleşmiş olan hükmün, diğer bir davada maddi anlamda kesin hüküm oluşturabilmesi için, her iki davanın taraflarının, dava sebeplerinin ve ilk davanın hüküm fıkrası ile ikinci davaya ait talep sonucunun aynı olması gerektiğini hüküm altına almıştır.
+Bu durumda, dava şartlarından olan kesin hüküm itirazının öncelikle incelenmesi gerekirken Bölge Adliye Mahkemesince 05.12.2019 tarihinde 7194 sayılı Yasa’nın 41. maddesiyle 3332 sayılı Yasa’ya eklenen geçici 4. maddesi kapsamında değerlendirme yapılarak künyesi verilen kanun maddesine öncelik tanınması doğru olmamış bozmayı gerektirmiştir.
+SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davalılar vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, davalılar vekilinin temyiz isteminin kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA, HMK'nın 373/2. maddesi uyarınca dava dosyasının Bölge Adliye Mahkemesi'ne gönderilmesine, ödediği peşin temyiz harcının isteği halinde temyiz eden davalılara iadesine, 12/09/2022 tarihinde oybirliğiyle karar verildi.
