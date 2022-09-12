@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/24150 E. , 2022/11919 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+SUÇ : 1072 sayılı Yasaya muhalefet
+HÜKÜM : Hüküm fıkrasına "Halen Karabük Valiliği Çevre ve Şehircilik İl Müdürlüğü Milli Emlak Müdürlüğü arşivinde muhafaza edildiği anlaşılan suça konu oyun makinesinin, TCK'nın 54/4. maddesi gereğince MÜSADERESİNE" cümlesinin yazılması suretiyle hükmün düzeltilerek istinaf başvurusunun esastan reddine
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nun 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun düzeltilerek esastan reddine dair Bölge Adliye Mahkemesi kararlarının temyizi mümkün olmadığı gibi atılı suç 24/10/2019 tarih ve 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Yasanın 29. maddesiyle 5271 sayılı CMK'nun 286. maddesine eklenen 3. fıkrada düzenlenen suçlar arasında da yer almadığı cihetle; sanık müdafinin temyiz isteminin 5271 sayılı CMK'nun 298. maddesi uyarınca REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın Karabük 3. Asliye Ceza mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 23. Ceza Dairesine gönderilme üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12/09/2022 tarihinde oy birliğiyle karara verildi.
