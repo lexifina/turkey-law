@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5929 E. , 2022/10268 K.
+
+"İçtihat Metni"Başkalarına ait kimlik veya kimlik bilgilerini kullanma suçundan sanık ... hakkında yapılan yargılama sırasında; Van 1. Asliye Ceza Mahkemesiyle Diyarbakır 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 5. Asliye Ceza Mahkemesinin 11/03/2021 gün ve 2019/1163 E. 2021/340 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/09/2022 tarihinde oy birliğiyle karar verildi.
