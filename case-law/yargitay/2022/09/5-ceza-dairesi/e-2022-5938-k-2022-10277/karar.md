@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5938 E. , 2022/10277 K.
+
+"İçtihat Metni"Zimmet suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 11. Ağır Ceza Mahkemesiyle İstanbul Anadolu 15. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 15. Ağır Ceza Mahkemesinin 20/06/2022 gün ve 2022/357 E. 2022/293 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/09/2022 tarihinde oy birliğiyle karar verildi.
