@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2022/7812 E. , 2022/6765 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Basit yaralama suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu'nun 86/2. maddesi uyarınca 1 yıl hapis cezası ile cezalandırılmasına dair Kayseri 3. Asliye Ceza Mahkemesinin 08.09.2021 tarihli ve 2020/6 Esas, 2021/742 Karar sayılı kararına karşı Adalet Bakanlığının 30.05.2022 tarihli ve 2021/25436 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığının 23.06.2022 tarihli ve 2022/81569 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Sanık hakkında mahkumiyetine karar verilen basit yaralama suçunun uzlaştırma kapsamında bulunduğunun anlaşılması karşısında, 5271 sayılı Kanun’un 254/1. maddesinde yer alan, "Kamu davası açıldıktan sonra kovuşturma konusu suçun uzlaşma kapsamında olduğunun anlaşılması halinde, kovuşturma dosyası, uzlaştırma işlemlerinin 253'üncü maddede belirtilen esas ve usûle göre yerine getirilmesi için uzlaştırma bürosuna gönderilir.” şeklindeki düzenleme uyarınca uzlaştırma işleminin yapılması için dosyanın uzlaştırma bürosuna gönderilmesi ve sonucuna göre sanığın hukuki durumunun takdir ve tayin edilmesi gerektiğinin gözetilmemesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+
+TÜRK MİLLETİ ADINA
+
+İncelenen dosyada; sanık hakkında silahla kasten basit yaralama suçundan açılan kamu davasının yargılama neticesinde sanığın uzlaşmaya engel olan silahla kasten basit yaralama suçu yerine kasten basit yaralama suçundan mahkumiyetine karar verilmiştir. Bu hali ile kasten basit yaralama suçu da 5271 sayılı CMK'nin 253. maddesine gereğince uzlaşma kapsamında kalmaktadır.
+5271 sayılı CMK’nin 254/1. maddesindeki “Kamu davası açıldıktan sonra kovuşturma konusu suçun uzlaşma kapsamında olduğunun anlaşılması halinde, kovuşturma dosyası, uzlaştırma işlemlerinin 253'üncü maddede belirtilen esas ve usûle göre yerine getirilmesi için uzlaştırma bürosuna gönderilir.” şeklindeki düzenleme uyarınca kasten basit yaralama suçu bakımından uzlaştırma işleminin yapılması için dosyanın uzlaştırma bürosuna gönderilmesi ve sonucuna göre sanığın hukuki durumunun takdir ve tayin edilmesi gerekmektedir.
+Bu nedenle, Adalet Bakanlığının kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; sanık hakkında kasten basit yaralama suçundan Kayseri 3. Asliye Ceza Mahkemesinin 08.09.2021 tarihli ve 2020/6 Esas, 2021/742 Karar sayılı kararının 5271 sayılı CMK'nin 309/4. maddesi gereğince KANUN YARARINA BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.09.2022 gününde oy birliğiyle karar verildi.
