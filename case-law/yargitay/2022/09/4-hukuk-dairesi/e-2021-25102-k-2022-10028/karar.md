@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/25102 E. , 2022/10028 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacılar vekili Av. ... tarafından, davalılar ..., Aviva Sigorta A.Ş. ve ... aleyhine 12/11/2014 gününde verilen dilekçe ile trafik kazası sonucu ölüm ve cismani zarar nedeniyle tazminat istenmesi üzerine mahkemece yapılan yargılama sonucunda; maddi tazminat talebi hakkında yeniden karar verilmesine yer olmadığına, manevi tazminat talebinin kısmen kabulüne dair verilen 01/07/2021 günlü kararın Yargıtayca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+KARAR
+Hükmüne uyulan Dairemizin 27/01/2021 gün 2020/3470 E. 2021/233 K. sayılı ilamında; “…mahkemece bozma ilamına uyulmakla birlikte, bozma ilamının gereği yerine getirilmemiştir. Davacıların, kazada ölenin anne ve babası olmaları, davalının tali kusurlu bulunması ve yukarıdaki ilkeler göz önüne alındığında, hükmedilen manevi tazminat miktarları az olmuştur. Davacılar yararına daha üst düzeyde manevi tazminata hükmedilmesi gerekirken, yazılı biçimde karar verilmiş olması doğru görülmemiş ve bozmayı gerektirmiştir.” denilerek hükmün bozulmasına karar verilmiştir.
+Bozmaya uygun yapılan yargılama neticesinde, mahkemece maddi tazminat davası hakkında yeniden karar verilmesine yer olmadığına, manevi tazminat davasının kısmen kabulüne karar verilmiş, söz konusu karar davacılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacılardan alınmasına 12/09/2022 gününde oybirliğiyle karar verildi.
