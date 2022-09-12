@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2022/7212 E. , 2022/10277 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, (kapatılan) 21. Hukuk Dairesinin bozma ilamına uyularak ilamında belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün davalı Kurum avukatı tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, davacının 03.03.2008 tarihinden 31.01.2010 tarihine kadar davalı işverene ait iş yerinde geçen ve davalı Kuruma bildirilmeyen sigortalı çalışmalarının tespiti istemine ilişkindir.
+Mahkemece Davacının davalı ...'a ait ... sicil sayılı işyerinde 19/06/2008-31/01/2010 tarihleri arasında hizmet akdine bağlı olarak kesintisiz ve asgari ücretle çalıştığının tespitine karar verilmiştir.
+Mahkemece uyulan bozma ilamında "....Yapılacak iş, davalı Kurumdan davalı işyerinin dönem bordrolarını getirtmek, ihtilaflı döneme ilişkin dönem bordrolarında kayıtlı ve tarafsız tanıklar saptanarak bunların bilgilerine başvurmak, gerektiğinde davalı işyeri adresinde, Sosyal Güvenlik Kurumu, zabıta, maliye, meslek odası aracılığı ve muhtarlık marifetiyle işyerine o tarihte komşu olan diğer işyerlerinde uyuşmazlık konusu dönemde çalıştığı tespit edilen kayıtlı komşu işyeri çalışanları; yoksa işyeri sahipleri araştırılıp tespit edilerek gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde ortaya koyduktan sonra sonucuna göre karar vermek " gerektiği belirtilmiştir.
+Mahkemece bozma ilamına uyulmasına karşın, uyulan ilamın gerekleri tam olarak yerine getirilmemiştir ve kurulan hüküm eksik araştırmaya dayalıdır. Bu nedenle kayıtlı tüm çalışanlar dinlenmeli yine davacının çalışmasını bilebilecek durumda olan komşu işyeri tanık ifadelerine başvurulmalı, komşu işyerleri tanıklarının faaliyet süreleri resmi kayıtlara dayandırılarak, işyerlerine ait faaliyet sürelerini belirtir vergi kayıtları ve dinlenen kamu tanıklarının çalışma sürelerini belirtir sigorta kayıtları da celp edilerek, davacının çalışma süresine ilişkin ayrıntılı açık ve net beyanları alınmalı, varsa beyanlar arasındaki çelişkiler giderilmeli, toplanan tüm kanıtlar birlikte değerlendirildikten sonra elde edilecek sonuca göre bir karar verilmelidir.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece eksik inceleme ve araştırma sonucu yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz eden ilgiliye iadesine, 12.09.2022 gününde oybirliğiyle karar verildi.
