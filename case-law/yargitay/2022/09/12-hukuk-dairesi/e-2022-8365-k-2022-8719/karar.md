@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2022/8365 E. , 2022/8719 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 20. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... 3. İcra Hukuk Mahkemesi'nin 16/06/2021 tarih ve 2021/317 E. - 2021/672 K. ile 2021/481 E. 2021/364 K. sayılı kararına karşı davalı tarafından istinaf yoluna başvurulduğu, Dairemizin bozma kararından sonra ... Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nin 27/04/2022 tarih ve 2022/1217 E. 2022/1528 K. sayılı istinaf başvurusunun kabulüne, ilk derece mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı davacı tarafından temyiz yoluna başvurulduktan sonra, 05/09/2022 havale tarihli dilekçesi ile (asıl ve birleşen) davadan feragat ettiği anlaşıldığından, davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Davacı vekilinin (asıl ve birleşen) davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 13/09/2022 gününde oybirliğiyle karar verildi.
