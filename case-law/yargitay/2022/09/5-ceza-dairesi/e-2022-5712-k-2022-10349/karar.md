@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5712 E. , 2022/10349 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... hakkında yapılan yargılama sırasında; Yenice (Karabük) Asliye Ceza Mahkemesiyle İzmir 20. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Yenice (Karabük) Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 20. Asliye Ceza Mahkemesinin 19/04/2022 gün ve 2022/391 E. 2022/313 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/09/2022 tarihinde oy birliğiyle karar verildi.
