@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5696 E. , 2022/10340 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Muğla 3. Asliye Ceza Mahkemesiyle Balıkesir 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Balıkesir 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 3. Asliye Ceza Mahkemesinin 06/04/2022 gün ve 2022/251 E. 2022/245 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/09/2022 tarihinde oy birliğiyle karar verildi.
