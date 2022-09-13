@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/1300 E. , 2022/14577 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK’nın 53. maddesinde öngörülen hak yoksunlukları uygulanırken, 15.04.2020 gün ve 31100 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+1-Sanık ...’ın zararı ödemek istediğini ifade etmesi karşısında; oluşan zarar miktarı tespit edilerek sanıklara makul bir süre de bildirilip bir ödeme yeri gösterilerek sonucuna göre sanıklar hakkında TCK'nın 168/2. maddesinde tanımlanan etkin pişmanlık hükümlerinin uygulanma olanağının tartışılması gerektiğinin gözetilmemesi,
+2-Sanık ... hakkında tekerrüre esas alınan Mersin 5. Asliye Ceza Mahkemesinin 2012/201 esas sayılı ilamındaki mahkumiyetin, TCK'nın 141/1. maddesinde düzenlenen hırsızlık suçuna ilişkin olması ve hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi ile Bazı Kanunlarda Değişiklik Yapılmasına Dair kanunun 34.maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141/1. maddesinde tanımı yapılan hırsızlık suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2.maddesi uyarınca "Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur" hükmü de gözetilerek 6763 sayılı kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanun'un 253.maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilip hakkında bahsedilen ilamın esas alınarak TCK'nın 58. maddesinin uygulanıp uygulanmayacağı hususunun değerlendirilmesi gerekliliği,
+Bozmayı gerektirmiş, sanıklar müdafiileri ile sanık ...’ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı istem gibi BOZULMASINA, 13.09.2022 gününde oybirliğiyle karar verildi.
