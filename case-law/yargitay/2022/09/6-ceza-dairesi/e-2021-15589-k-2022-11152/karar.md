@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2021/15589 E. , 2022/11152 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında, ...’nin 23.02.2011 tarih ve 2009/134-2011/55 Esas ve Karar sayılı ilamı ile müştekiye yönelik silahla tehdit suçundan mahkumiyet kararı verilerek nitelikli konut dokunulmazlığının ihlali suçundan suç duyurusunda bulunulduğu, anılan mahkumiyet kararının temyizi üzerine Yüksek Yargıtay 4. Ceza Dairesi’nin 15.05.2015 tarih ve 2013/15343- 2015/29179 Esas ve Karar sayılı ilamı ile hükmün onanmasına karar verilmesinin ardından sanık hakkında nitelikli konut dokunulmazlığının ihlali suçundan ...’nin 03.03.2016 tarih ve 2015/674- 2016/112 Esas ve Karar sayılı ilamı ile verilen mahkumiyet kararının temyizi üzerine dosyanın Dairemize gönderildiği anlaşılmakta ise de; daha önce Yüksek Yargıtay 4. Ceza Dairesi tarafından onanmasına karar verilen ilam ile temyize gelen işbu dosya arasında hukuki ve fiili bağlantı bulunması sebebiyle Emirdağ Asliye Ceza Mahkemesinin 03.03.2016 tarih ve 2015/674- 2016/112 Esas ve Karar sayılı ilamı ile verilen mahkumiyet kararının daha önce verilen hükmü inceleyerek görüşünü açıklayan Yüksek Yargıtay 4. Ceza Dairesi tarafından incelenmesinin uygun olduğu anlaşılmakla; dosyayı inceleme ve esastan neticelendirme görevi Yüksek Yargıtay 4. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, görev uyuşmazlığının çözümü için dosyanın Başkanlar Kuruluna gönderilmesine, 13.09.2022 gününde oy birliğiyle karar verildi.
