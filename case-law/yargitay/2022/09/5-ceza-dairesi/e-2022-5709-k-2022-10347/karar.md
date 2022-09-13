@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5709 E. , 2022/10347 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve nitelikli hırsızlık suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Tarsus 1. Ağır Ceza Mahkemesiyle Gaziantep 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Tarsus 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 11. Ağır Ceza Mahkemesinin 12/05/2022 gün ve 2022/66 E. 2022/218 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/09/2022 tarihinde oy birliğiyle karar verildi.
