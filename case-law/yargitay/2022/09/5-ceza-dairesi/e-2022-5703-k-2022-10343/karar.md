@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5703 E. , 2022/10343 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Hatay 8. Asliye Ceza Mahkemesiyle Çanakkale 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çanakkale 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay 8. Asliye Ceza Mahkemesinin 09/03/2022 gün ve 2022/132 E. 2022/99 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/09/2022 tarihinde oy birliğiyle karar verildi.
