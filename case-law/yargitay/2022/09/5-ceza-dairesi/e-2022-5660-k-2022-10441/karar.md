@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5660 E. , 2022/10441 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve kişisel verilerin aykırı olarak ele geçirilmesi suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Van 6. Ağır Ceza Mahkemesiyle ... 20. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 20. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 6. Ağır Ceza Mahkemesinin 06/04/2022 gün ve 2022/53 E. 2022/124 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/09/2022 tarihinde oy birliğiyle karar verildi.
