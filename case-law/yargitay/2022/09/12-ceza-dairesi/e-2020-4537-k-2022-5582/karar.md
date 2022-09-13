@@ -1,0 +1,6 @@
+12. Ceza Dairesi 2020/4537 E. , 2022/5582 K.
+
+"İçtihat Metni"Mahkemesi:Ağır Ceza Mahkemesi
+Suç: Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:Sanığın idaresindeki otomobille, meskun mahal dışı, gece vakti, aydınlatmanın bulunmadığı, bölünmüş asfalt kaplama karayolunda seyrederken, olay mahalli olan dört yönlü kontrollü kavşağa geldiğinde, kendisine hitap eden kırmızı ışığa uymayarak kavşağa giriş yaptığı esnada, aracının sağ yan kısımlarına, karşıdan gelen sürücü . idaresindeki motorlu bisikletin ön kısımlarıyla çarpmasıyla, sanığın asli kusuruyla bir kişinin ölümüne, bir kişinin ise hayati tehlike geçirecek ve vücudunda 4. dereceden kemik kırığı oluşacak şekilde yaralanmasına sebebiyet verdiği olayda;Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanık müdafiinin eksik inceleme sonucu hüküm kurulduğuna, hükmün usul ve Yasaya aykırı olduğuna ilişkin, katılan vekilinin genel usul ve yasaya aykırılık dışında özel bir sebebe dayanmayan temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 13/09/2022 tarihinde oy birliğiyle karar verildi.
