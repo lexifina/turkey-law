@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2021/1684 E. , 2022/14581 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığının ihlali, kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında kasten yaralama suçundan kurulan hükmün gerekçesinde, sanığın sopa ile müştekiye vurduğu kabul edildiği halde hüküm fıkrasında sanık hakkında TCK’nın 86/3-e maddesinin uygulanmaması suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamış, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren, 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının 15.04.2020 gün ve 31100 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında tekerrüre esas alınan Uşak 2. Asliye Ceza Mahkemesinin 2013/583 Esas sayılı ilamında, sanık hakkında birden fazla suçtan verilmiş cezalar olduğu gözetilerek, bu cezalardan en ağırının tekerrüre esas alınması gerektiği gözetilmeden, ilamın tamamının tekerrüre esas alınması suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları, bu itibarla yerinde görüldüğünden hükümlerin 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA; ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkarılmasına ve yerine Uşak 2. Asliye Ceza Mahkemesinin 2013/583 Esas, 2014/503 Karar sayılı ilamındaki, TCK 142/1-b. maddesi gereğince hırsızlık suçundan verilen 1 yıl 8 ay hapis cezasının tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve infazdan sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmek suretiyle sair yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 13/09/2022 gününde oybirliğiyle karar verildi.
