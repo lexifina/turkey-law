@@ -1,0 +1,6 @@
+12. Ceza Dairesi 2020/4532 E. , 2022/5587 K.
+
+"İçtihat Metni"Mahkemesi:Ağır Ceza Mahkemesi
+Suç: Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:1998 doğumlu sürücü ... idaresindeki farları bulunmayan tescilsiz toplama motosikletle, gece vakti, aydınlatmanın bulunmadığı, meskun mahal dışı, bölünmüş asfalt kaplama karayolunda sağ şeritte seyrederken, aracının ön kısımlarıyla, gidiş yönüne göre sağdan toprak yoldan ana yola çıkış yapmakta olan sanık idaresindeki traktörün sol yan ve ön kısımlarına çarpmasıyla, sanığın kontrolsüzce ve seyrine gereken dikkati vermeyerek tali kusuruyla iki kişinin ölümüne sebebiyet verdiği olayda; Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanık müdafiinin bir sebebe dayanmayan, katılanlar vekilinin kusur durumuna, bilirkişi raporlarının hükme esas almaya elverişli olmadığına, ceza miktarına ve eksik araştırma sonucu hüküm kurulduğuna ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 13/09/2022 tarihinde oy birliğiyle karar verildi.
