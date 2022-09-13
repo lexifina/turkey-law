@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5966 E. , 2022/10396 K.
+
+"İçtihat Metni"Verileri hukuka aykırı olarak verme veya ele geçirme ve dolandırıcılık suçlarından sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 63. Asliye Ceza Mahkemesiyle Geyve Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 63. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Geyve Asliye Ceza Mahkemesinin 09/06/2022 gün ve 2022/533 E. 2022/487 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/09/2022 tarihinde oy birliğiyle karar verildi.
