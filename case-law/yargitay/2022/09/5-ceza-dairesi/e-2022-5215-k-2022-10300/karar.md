@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5215 E. , 2022/10300 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Mersin 8. Asliye Ceza Mahkemesiyle Büyükçekmece 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 8. Asliye Ceza Mahkemesinin 11/04/2022 gün ve 2022/272 E. 2022/217 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/09/2022 tarihinde oy birliğiyle karar verildi.
