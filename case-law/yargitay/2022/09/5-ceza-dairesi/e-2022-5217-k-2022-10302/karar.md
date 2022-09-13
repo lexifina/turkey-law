@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5217 E. , 2022/10302 K.
+
+"İçtihat Metni"Çocukların kullanıldığı müstehcen yayınları ülkeye sokmak, çoğaltmak, satmak, nakletmek ve ihraç etmek suçundan sanık ... hakkında yapılan yargılama sırasında; Kahramanmaraş 7. Asliye Ceza Mahkemesiyle İzmir 29. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kahramanmaraş 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 29. Asliye Ceza Mahkemesinin 18/05/2022 gün ve 2022/442 E. 2022/397 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/09/2022 tarihinde oy birliğiyle karar verildi.
