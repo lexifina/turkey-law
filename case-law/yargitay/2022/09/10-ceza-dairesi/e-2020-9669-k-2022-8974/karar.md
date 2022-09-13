@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2020/9669 E. , 2022/8974 K.
+
+"İçtihat Metni"Mahkeme : SAMSUN 4. Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre diğer temyiz itirazlarının reddine, ancak;
+22/10/2014 tarihli kamu davasının açılmasının ertelenmesi kararı ile birlikte verilen tedavi ve denetimli serbestlik kararının 11/11/2014 tarihinde şüpheliye tebliğ edildiği ancak kesinleşmesi beklenmeden infazı için dosyanın 27/10/2014 tarihinde Denetimli Serbestlik Müdürlüğüne gönderildiği, kamu davasının açılmasının ertelenmesi kararı kesinleşmeden tedbirin infazına başlanmasının hukukî sonuç doğurmayacağı gözetilmeksizin denetime başlanıldığı, Denetimli Serbestlik Müdürlüğü tarafından düzenlenen ihtarlı çağrı kağıdının 11/11/2014 tarihinde tebliği üzerine yükümlünün başvurmaması nedeniyle ikinci bir uyarı yapılmaksızın denetimli serbestlik dosyasının kapatıldığı, tedavi ve denetimli serbestlik tedbirinin infazına başlamak üzere çıkarılan ilk uyarılı başvuru davetiyesinin tebliği üzerine, müracaatta bulunmayan şüphelinin, aynı Kanun'un 191. maddesinin 4. fıkrasının (a) bendi uyarınca kendisine yüklenen yükümlülüklere veya tedavinin gereklerine uygun davranmamakta "ısrar" ettiğinin kabul edilebilmesi için; "önceki tebligat gereğince başvuruda bulunmadığı, bu tebligat üzerine öngörülen süre içinde de başvurmaması halinde yükümlülüklere ve tedavinin gereklerine uymamakta ısrar etmiş sayılacağı" uyarısı ile yeniden tebligat yapılması gerekirken kovuşturma şartı olan ısrar koşulunun da sağlanmadığı anlaşıldığından, kovuşturma şartının gerçekleşmesini beklemek üzere 5271 sayılı Ceza Muhakemesi Kanunu’nun 223/8-2. maddesi uyarınca kamu davasının durmasına ve erteleme kararı ile birlikte verilen tedavi ve denetimli serbestlik tedbirinin infazına devam edilmesi için dosyanın Cumhuriyet Başsavcılığına gönderilmesine karar verilmesi yerine, yargılamaya devam edilerek sanığın mahkûmiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA, 13/09/2022 tarihinde oy birliği ile karar verildi.
