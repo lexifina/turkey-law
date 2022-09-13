@@ -1,0 +1,16 @@
+4. Hukuk Dairesi 2021/16028 E. , 2022/10081 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkındaki Sigorta Tahkim Komisyonunu İtiraz Hakem Heyetinin 14/02/2021 tarih ve 2021/İHK-3147 sayılı kararının davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Başvuru sahibi Sigorta Tahkim Komisyonuna başvurusunda; davalı ... şirketinin ZMM sigortası ile sigortaladığı aracın davacının desteği Seymen’in yolcu olarak bulunduğu motosiklete çarparak ölümüne neden olduğunu belirterek fazlaya ilişkin hakları saklı kalmak koşulu ile 5.000,00 TL destek tazminatı talep etmiş, daha sonra talebini 87.590,71 TL 'ye çıkarmıştır.
+Davalı vekili davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, talebin kabulüne karar verilmiş, Uyuşmazlık Hakem Heyeti kararına karşı davalı vekilince itiraz edilmesi üzerine itirazı red edilmiş ve İtiraz Hakem Heyeti kararı, davalı vekili tarafından temyiz edilmiştir.
+Dava trafik kazası sonucu ölüm nedeni ile istenilen destek tazminatına ilişkindir.
+1-Zararın meydana gelmesinde veya artmasında mağdurun da kusurunun bulunması halinde söz konusu olan müterafik kusur, 6098 sayılı TBK'nun 52. maddesinde düzenlenmiştir. Mağdurun kusurunun zararın meydana gelmesinde başlıca etken olması halinde zarar verenin sorumluluğunun kalkması söz konusu olabileceği gibi belirlenen kusura göre zarar ve ziyandan indirim yapılmasını da gerektirebilir.
+Somut olayda; ölen Seymen’in motosiklette yolcu olduğu ve kask takmadığı anlaşılmaktadır. Müterafik kusur indiriminde, her somut olayın özelliğine göre olayın meydana geliş tarzı ve zararın artmasında zarar görenin kusurlu davranışının sonuca etkisi değerlendirilerek uygun oranda bir indirim yapılması gerekmektedir. Buna göre hesaplanan tazminattan Dairemiz uygulamalarına göre 6098 sayılı TBK'nun 52. maddesi gereğince %20 oranında müterafık kusur indirimi yapılması gerekirken, yazılı olduğu şekilde karar verilmesi usul ve yasaya aykırıdır.
+2-5684 Sayılı Sigortacılık Kanunu 30/17. maddesi ve 19/01/2016 tarihli ve 29598 sayılı Resmi Gazete'de yayımlanan Sigortacılıkta Tahkime İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik'in 6. maddesi ile Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16. maddesinin 13. fıkrasına "(13) (Ek: RG-19/1/2016-29598) tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir." hükmü eklenmiştir.
+İtiraz Hakem Heyetince verilen kararda davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16/13 maddesinin uygulanması gerektiği göz önüne alınarak AAÜT'nin 17. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi, ancak hesaplanan miktarın maktu ücretin altında kalması halinde maktu ücrete hükmedilmesi gerekirken yazılı şekilde vekalet ücretine hükmedilmesi doğru görülmemiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 13/09/2022 gününde oybirliğiyle karar verildi.
