@@ -1,0 +1,17 @@
+10. Ceza Dairesi 2022/9394 E. , 2022/8950 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Hükmedilen hapis cezasının süresine göre 5320 sayılı Kanun'un 8/1, 1412 sayılı CMUK'un 318. ve 5271 sayılı CMK'nın 299. maddeleri uyarınca sanık müdafiinin duruşma isteminin reddine karar verilerek duruşmasız inceleme yapılmıştır.
+Gerekçeli karar başlığında tutuklama tarihinin gösterilmemesi ve suç tarihinin“17/01/2012, 19/01/2012, 27/01/2012, 07/02/2012” yerine “2012” olarak yazılması, mahallinde düzeltilmesi mümkün maddi yazım hatası olarak kabul edilmiştir.
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+1- 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesinde yer alan “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir...” şeklindeki düzenleme ve TCK‘nın 52/4. maddesinde yer alan “...ödenmeyen adli para cezasının hapse çevrileceği belirtilir.” ibaresi birlikte dikkate alındığında, ilk derece mahkemesince mevcut yasal düzenlemelerle çelişmeyecek ve infazı kısıtlamayacak şekilde, "ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına" karar verilmesi gerekirken, "... ödenmeyen kısıma karşılık gelen gün miktarı hapis cezasına çevirilerek sanığın iki saat çalışması karşığı 1 gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verileceğinin sanığa ihtarına (ihtar edilemedi)" ibaresi yazılmak suretiyle TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, CMUK'un 321. maddesi gereğince hükmün BOZULMASINA, ancak bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan;
+1- TCK’nın 52/4. maddesi uyarınca adli para cezalarının taksitlendirilmesine ilişkin hüküm fıkrasında yer alan “...ödenmeyen kısıma karşılık gelen gün miktarı hapis cezasına çevirilerek sanığın iki saat çalışması karşığı 1 gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verileceğinin sanığa ihtarına (ihtar edilemedi)” ibaresinin çıkarılarak, yerine “ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına” ibaresinin yazılması,
+2- TCK'nın 53. maddesinin uygulanması ile ilgili bölümlerde “ ...2014/140 esas ve 2015/85 sayılı iptal kararı” ibaresinden sonra gelmek üzere “ve 7242 sayılı Kanunla yapılan değişiklikler” ibaresinin yazılması,
+Suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 13/09/2022 tarihinde oy birliği ile karar verildi.
