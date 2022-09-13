@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5743 E. , 2022/10375 K.
+
+"İçtihat Metni"Hükümlü hakkında uygulanacak tedavi ve yükümlülüklerin belirlenmesi talebi üzerine yapılan inceleme sırasında; İstanbul İnfaz Hakimliğiyle Kayseri 2. İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve İstanbul İnfaz Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 2. İnfaz Hakimliğinin 26/07/2022 gün ve 2022/6239 İnfaz Hakimliği Dosyası, 2022/6236 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/09/2022 tarihinde oy birliğiyle karar verildi.
