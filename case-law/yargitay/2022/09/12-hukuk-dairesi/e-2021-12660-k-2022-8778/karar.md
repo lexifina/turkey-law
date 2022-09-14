@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2021/12660 E. , 2022/8778 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalılardan ... ile ...Otomotiv Ticaret ve Sanayi Limited Şirketi tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+2004 sayılı İcra ve İflas Kanunu’nun 97/son, aynı Kanunun 18/1. ve 366/1. maddesinin atfıyla 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 369/7. maddesi de gözetildiğinde icra mahkemesinde görülen işler ivedi işlerden sayıldığından temyiz incelemesinin duruşmalı yapılması talebinin oybirliği ile reddine karar verildikten sonra işin esası incelendi:
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre ilgili davalıların yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA, alınması gerekli olan 7.172,55'er TL onama harcı için peşin alınan 59,30'ar TL harcın mahsubu ile kalan 7.113,25'er TL harcın temyiz eden davalılardan ... ile ... Otomotiv Ticaret ve Sanayi Limited Şirketi'nden tahsiline, 14/09/2022 gününde oy birliğiyle karar verildi.
