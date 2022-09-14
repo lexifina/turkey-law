@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2022/5002 E. , 2022/6515 K.
+
+"İçtihat Metni"İSTANBUL ANADOLU 14. ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen asıl davada adi ortaklığın fesih ve tasfiyesi ile karşı davada ortaklıktan çıkarma davasının asıl davanın kısmen kabulüne; karşı davanın reddine dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davacılar/karşı davalıların istinaf başvurusunun kabulü ile yeniden esas hakkında asıl davanın kısmen kabulüne, birleşen davanın reddine; davalı/karşı davacının ek karara yönelik istinaf talebinin kısmen kabulü ile ek karar gerekçesinin düzeltilmesine yönelik olarak verilen kararın, süresi içinde taraf vekillerince temyiz edilmesi üzerine; temyiz dilekçelerinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle temyiz olunan bölge adliye mahkemesi kararında yazılı gerekçelere göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan bölge adliye mahkemesi kararının 6100 sayılı HMK’nın 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA, fazla alınan 317,10 TL temyiz harcının temyiz eden davacılar/karşı davalılara, 4.332,60 TL temyiz harcının davalı/karşı davacıya iadesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 14/09/2022 tarihinde oybirliği ile karar verildi
