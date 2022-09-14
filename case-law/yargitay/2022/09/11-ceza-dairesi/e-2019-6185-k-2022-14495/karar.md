@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2019/6185 E. , 2022/14495 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+1)Belgelerde sahtecilik suçlarında, belgenin nesnel olarak aldatıcılık yeteneğinin bulunması ve aldatma keyfiyetinin belgeden objektif olarak anlaşılması gerektiği, muhatabın hatasından, dikkatsizlik veya özensizliğinden kaynaklanan fiili iğfalin, aldatma yeteneğinin varlığını göstermeyeceği ve fotokopi üzerinde mahkemece söz konusu belgenin objektif olarak aldatma yeteneğinin bulunup bulunmadığının tespitinin mümkün olmaması nazara alındığında; somut olayda ... adına düzenlenmiş suça konu nüfus cüzdanı aslının ele geçirilemediği ve bu nedenle aldatma yeteneğinin olup olmadığının tespit edilemeyecek olması karşısında, yüklenen resmi belgede sahtecilik suçunun unsurlarının oluşmayacağı ve sanık hakkında beraat kararı verilmesi gerektiği gözetilmeden, belge aslı ele geçmediğinden eylemin özel belgede sahtecilik suçunu oluşturduğu kabul edilerek mahkumiyet kararı verilmesi yasaya aykırı,
+2)Kabule göre de; 5237 sayılı TCK'nin 53. maddesine ilişkin uygulamanın, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 14.09.2022 tarihinde oy birliğiyle karar verildi.
