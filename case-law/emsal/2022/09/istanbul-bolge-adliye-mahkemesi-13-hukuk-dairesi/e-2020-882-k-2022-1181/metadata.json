@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 13. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 13. Hukuk Dairesi",
+  "esas_no": "2020/882",
+  "karar_no": "2022/1181",
+  "decision_date": "2022-09-14",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=798843200",
+  "source_id": "798843200",
+  "source_sha256": "53d867bf2a89909fb77143cd8c04909baa922d356252afee8a22e58b801ae285",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:798843200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
