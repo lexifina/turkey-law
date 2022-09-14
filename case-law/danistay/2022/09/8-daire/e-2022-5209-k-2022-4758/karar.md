@@ -1,0 +1,14 @@
+Danıştay 8. Daire Başkanlığı 2022/5209 E. , 2022/4758 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2022/5209
+Karar No : 2022/4758
+
+DOSYA ESAS KAYDININ KAPATILMASI KARARI
+Davacı ... İnşaat Turizm Gıda Sosyal Hizmetler Sanayi ve Ticaret Limited Şirketi vekili Av. ... tarafından, davacı şirket adına kayıtlı ... plakalı aracın 2918 sayılı Karayolları Trafik Kanununun Ek 2/3-(a) maddesi uyarınca 60 gün süre ile trafikten men edilmesine ilişkin ... tarih ve ... sayılı işlemin iptali istemiyle Bursa Valiliği'ne karşı açılan davada işin gereği görüşüldü:
+Dosyanın incelenmesinden; davacı şirketin adına kayıtlı ... plakalı aracın 2918 sayılı Karayolları Trafik Kanununun Ek 2/3-(a) maddesi uyarınca 60 gün süre ile trafikten men edilmesine ilişkin ... tarih ve ... sayılı işlemin iptali istemiyle bakılan davanın açıldığı, ... İdare Mahkemesi'nin ... tarih ve E:... , K:... sayılı kararıyla dava konusu işlemin iptaline karar verildiği; söz konusu karara karşı davalı idare tarafından istinaf yoluna başvurulması üzerine ... Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin ... tarih ve E:..., K:... sayılı kararıyla istinaf başvurusunun kabulüne, ... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararının kaldırılmasına ve davanın reddine temyiz yolu açık olarak karar verildiği; anılan karara karşı davacı tarafından 15.04.2022 tarihli temyiz dilekçesi ile temyiz başvurusunda bulunulduğu ve fakat temyiz harç ve posta ücretinin ödenmemesi sebebiyle ... Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin 21.04.2022 tarihli Başkanlık yazısıyla harç ve posta ücreti eksikliğinin 15 gün içerisinde tamamlanması gerektiği, aksi halde temyiz isteminden vazgeçilmiş sayılacağının davacı tarafa bildirildiği, söz konusu yazının 27.04.2022 tarihinde temyiz talebinde bulunan davacı vekiline tebliğ edildiği; ancak noksanlığın yasal süre içerisinde ve halen tamamlanmadığı anlaşıldığından ... Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin ... tarih ve E:... , K:..., Temyiz No:... sayılı kararıyla Daire kararının temyiz edilmemiş sayılmasına karar verildiği görülmekte olup, davacı şirketçe anılan Mahkemenin "kararın temyiz edilmemiş sayılmasına" ilişkin kararına karşı temyiz isteminde bulunulmadığı halde bakılan dosyanın söz konusu karar temyiz edilmiş gibi sehven Danıştay'a gönderildiği ve Dairemiz esasına kaydının yapıldığı anlaşılmaktadır.
+Temyiz incelemesi yapılabilmesi için öncelikle temyiz isteminde bulunulduğuna ilişkin tarafça verilmiş bir temyiz dilekçesinin mevcut olması gerekmektedir.
+Bu durumda, temyiz isteminde bulunulmayan dosya hakkında Dairemizce karar verilebilmesine hukuken olanak bulunmamaktadır.
+Açıklanan nedenle, dosya esas kaydının kapatılmasına ve dosyanın ... Bölge İdare Mahkemesi ... İdari Dava Dairesine gönderilmesine, 14/09/2022 tarihinde oybirliğiyle karar verildi.
