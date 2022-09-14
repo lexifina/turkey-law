@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2022/7477 E. , 2022/8774 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... (İcra Hukuk) Asliye Hukuk Mahkemesinin 17/09/2020 tarih, 2020/4 E. - 2020/8 K. sayılı kararına karşı şikayetçi vekili tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesinin 11/04/2022 tarih, 2021/2927 E. - 2022/1068 K. sayılı istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1. maddesi uyarınca esastan reddi kararına karşı şikayetçi tarafından temyiz yoluna başvurulduktan sonra, davalı alacaklı ve aynı zamanda ihale alıcısı da olan ... A.Ş. vekilinin 24/06/2022 havale tarihli dilekçesi ile şikayetçinin açmış olduğu ihalenin feshi davasını kabul ettiği anlaşıldığından, davanın kabulü hakkında ilk derece mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Davalı alacaklı/ihale alıcısının davayı kabulü hakkında ilk derece mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 14/09/2022 gününde oybirliğiyle karar verildi.
