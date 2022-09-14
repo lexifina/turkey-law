@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2021/1357 E. , 2022/12002 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Sanık ...'in temyiz istemi yönünden yapılan incelemede;
+UYAP sisteminden alınan güncellenmiş nüfus kayıt örneğine göre sanık ...’in hükümden sonra 03.05.2017 tarihinde vefat ettiği anlaşıldığından 5237 sayılı TCK'nun 64. maddesi uyarınca kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’in temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA,
+II-Sanık ...'ın temyiz istemi yönünden yapılan incelemede ise;
+Olay tutanağına göre, şüphe üzerine durdurulan sanığın sürücüsü olduğu aracın bagajında bulunan siyah poşet içerisinde 100 karton gümrük kaçağı sigara ele geçirildiği ve sanık ...’ın aşamalardaki savunmasında, arkadaşı olan diğer sanık ...’in kendisine ait poşetlerini alıp gelmesini istediğini, poşetlerde sigara olduğunu bilmediğini beyan ettiği olayda; sanık ve kaçak eşya konusunda mahkemece verilmiş usulüne uygun bir arama kararı olmadığı gibi gecikmesinde sakınca olduğu gerekçesiyle Cumhuriyet Savcısı tarafından da verilmiş bir yazılı arama izni ya da Cumhuriyet Savcısı'na ulaşılamaması nedeniyle kolluk amirince verilmiş yazılı arama emri de bulunmaması karşısında hukuka aykırı arama sonucu ele geçen eşyanın yasak delil niteliğinde olduğu, bu eşyanın kaçak olmasının durumu değiştirmeyeceği, sanığın sigaraları ticari amaçla aldığına dair herhangi bir ikrarı da bulunmadığı nazara alındığında Anayasanın 38/2, 5271 sayılı CMK'nun 206/2-a, 217/2, 230/1. madde ve fıkralarına göre hukuka aykırı surette elde edilen delillere dayanılarak yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık ...’ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 14.09.2022 tarihinde oy birliğiyle karar verildi.
