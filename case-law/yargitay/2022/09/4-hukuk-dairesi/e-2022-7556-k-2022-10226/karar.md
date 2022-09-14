@@ -1,0 +1,20 @@
+4. Hukuk Dairesi 2022/7556 E. , 2022/10226 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazası nedeniyle maddi tazminat davası üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun kabulüne dair verilen karara davalı vekili tarafından yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davalı tarafın itirazının reddine dair verilen kararın süresi içinde davalı tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü
+KARAR
+Davacı vekili; 04/05/2016 tarihinde davalı ... nezdinde zorunlu mali mesuliyet sigorta poliçesi ile sigortalı olan araç ile davacının sevk ve idaresindeki motorsikletin çarpışmasına bağlı gerçekleşen trafik kazasında müvekkilinin yaralandığını ve malul kaldığını iddia ederek, fazlaya ilişkin haklarını saklı tutarak 5000 TL maddi tazminatın temerrüt tarihinden temerrüt faizi ile beraber davalıdan tahsiline karar verilmesini talep etmiş, ıslah ile talebini 65.002,71 TL'ye yükseltmiştir.
+Davalı vekili davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, davanın kabulü ile sürekli iş göremezlik için 65.002,71 TL, maddi tazminatın 02/02/2017 tarihinden itibaren yasal faizi ile birlikte davalı ... şirketinden tahsiline karar verilmiş; Uyuşmazlık Hakem Heyeti kararına karşı davalı vekilince itiraz edilmesi üzerine itirazın reddine karar verilmiş; İtiraz Hakem Heyeti kararı, davalı vekili tarafından temyiz edilmiştir.
+1-Başvuru, trafik kazasından kaynaklanan bedensel zarara dayalı iş göremezlik tazminatı istemine ilişkindir.
+Davacı vekili, davacının meydana gelen kazada yaralandığını ve malul kaldığını açıklayıp iş göremezlik tazminatı talebinde bulunmuştur.
+Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının usulüne uygun şekilde belirlenmesi gerekmektedir. Söz konusu belirlemenin ise kaza tarihi 11/10/2008 tarihinden önce ise Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11/10/2008 tarihi ile 01/09/2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01/09/2013-01/06/2015 tarihleri arası Maluliyet Tespiti İşlemleri Yönetmeliği, 01/06/2015-20/02/2019 tarihleri arası Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurul Raporları Hakkında Yönetmelik, 20/02/2019 tarihinden sonra Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümleri dikkate alınarak yapılması gerekmektedir.
+Somut olayda davacıda oluşan maluliyet oranının tespitine yönelik olarak düzenlenen raporda Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri esas alınmıştır.
+
+Maluliyete ilişkin alınacak raporların kaza tarihinde yürürlükte olan mevzuat hükümlerine göre düzenlenmesi gereklidir.
+Davaya konu kaza tarihi 04/05/2016 olup, kaza tarihi itibari ile yürürlükte olan yönetmelik, Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurul Raporları Hakkında Yönetmeliktir.
+Buna göre, İtiraz Hakem Heyetince kaza tarihi itibari ile yürürlükteki Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurul Raporları Hakkında Yönetmelik hükümleri uyarınca, usulüne uygun, denetime ve karar vermeye elverişli olacak şekilde davacının maluliyet derecesi ve oranının belirlenmesi amacıyla önceki raporların da irdelendiği yeni bir rapor alınıp hasıl olacak sonuca göre, temyiz eden davalının lehine usuli kazanılmış haklar da gözetilmek suretiyle karar verilmek üzere kararın bozulmasına karar vermek gerekmiştir.
+2-Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına karar verilmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA, (2) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 14/09/2022 gününde oybirliğiyle karar verildi.
