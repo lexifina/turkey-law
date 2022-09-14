@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2022/7055 E. , 2022/10517 K.
+
+"İçtihat Metni"Mahkemesi :Diyarbakır 1. İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı davalı ...Ş. vekili tarafından istinaf yoluna başvurulması üzerine, Diyarbakır Bölge Adliye Mahkemesi 8.Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+Diyarbakır Bölge Adliye Mahkemesi 8. Hukuk Dairesince verilen kararın, davacı ve davalı ...Ş. vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava açmada hukuki yararının bulunması dava şartlarından olduğu gibi temyiz Kanun yoluna başvuracak olan tarafın da temyiz yoluna başvuruda hukuki yararının bulunması gerekir. Davada haklı çıkmış olan taraf da hukuki yararı bulunmak şartıyla temyiz yoluna başvurabilir (HMK m. 361/2). İlk derece mahkemesi kararına karşı istinaf kanun yoluna başvurmayan veya süresini geçirdiği için istinaf yoluna başvurmamış olan taraf yönünden, verilen karar kesinleşeceği için artık bu tarafın temyiz yoluna başvurmasında hukuki yararı yoktur. Şayet, karşı tarafın istinaf yoluna başvurması üzerine bölge adliye mahkemesi tarafından yeniden esas hakkında karar verilmiş ise, o takdirde karara karşı istinaf yoluna başvurmamış olan taraf temyiz yoluna gidebilir. Zira, bunda hukuki yararı vardır. Eldeki davada;
+1-Davacı Kurum vekilinin ilk derece mahkemesinin kararına karşı, istinaf yoluna başvurmadığı görülmüştür. Bu durumda,davacı yönünden ilk derece mahkemesinin kararı kesinleştiğinden, temyiz yoluna başvurmasında hukuki yarar bulunmamaktadır. Bu itibarla, davacı Kurum vekilinin temyiz isteminin reddine,
+2- Davalı ...Ş. vekilinin temyizi yönünden;
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden ilgiliden alınmasına, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, 14/09/2022 gününde oybirliğiyle karar verildi.
