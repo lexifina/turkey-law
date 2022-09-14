@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2021/17596 E. , 2022/14475 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+1- Özel belgede sahtecilik suçundan kurulan hükmün incelenmesinde:
+5271 sayılı CMK'nin 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendirip suçun sübutu yönünden vicdani kanıya ulaşan Mahkemenin takdir ve kabulünde bir isabetsizlik görülmediğinden, tebliğnamedeki eksik incelemeden bozma isteyen düşünceye iştirak edilmemiştir.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+2- Nitelikli dolandırıcılık suçundan kurulan hükmün incelenmesinde:
+Sanığın, “T.C Diyanet i.b Yardım Vakfı” şeklinde kaşe düzenletip, kırtasiyeden temin ettiği para makbuzlarını bahse konu kaşe ile kaşelediği, daha sonra da Diyanet İşleri Başkanlığı adına, ihtiyaç sahibi kişilere ramazan paketi hazırlamak amacıyla yardım topladığını beyanla mağdurlardan paralar aldığı iddia ve kabul edilen somut olayda; “T.C Diyanet i.b Yardım Vakfı” adında bir vakfın bulunmaması ve sanığın eylemi sırasında dini inanç ve duyguları istismar etmesi karşısında, sanığın mağdurlara yönelik eylemlerin aynı anda ve tek bir fiil ile gerçekleştirilmemesi nedeniyle mağdur sayısınca TCK'nin 158/1-a maddesinde düzenlenen suçu oluşturduğu gözetilmeden suç vasfında hataya düşülerek hüküm kurulması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca sonuç ceza miktarı yönünden sanığın kazanılmış haklarının saklı tutulmasına, 14.09.2022 tarihinde oy birliğiyle karar verildi.
