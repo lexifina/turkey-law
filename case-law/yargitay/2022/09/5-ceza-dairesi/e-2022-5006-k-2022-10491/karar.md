@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5006 E. , 2022/10491 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Konya 7. Ağır Ceza Mahkemesiyle ... 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen Konya 7. Ağır Ceza Mahkemesinin 24/01/2022 gün ve 2022/63 E. 2022/21 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/09/2022 tarihinde oy birliğiyle karar verildi.
