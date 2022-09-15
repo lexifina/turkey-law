@@ -1,0 +1,18 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+9.HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+K A R A R
+ESAS NO: 2022/1408
+KARAR NO: 2022/1669
+İNCELENEN DOSYANIN
+MAHKEMESİ: İSTANBUL ANADOLU 13. ASLİYE TİCARET MAHKEMESİ
+KARAR TARİHİ: 21/03/2022
+NUMARASI: 2020/9 Esas - 2022/274 Karar
+DAVA: Sigorta (Trafik Sigortası Kaynaklı)
+KARAR TARİHİ: 15/09/2022
+Yukarıda yazılı İlk Derece Mahkemesi kararına karşı istinaf yasa yoluna başvurulması üzerine, Dairemiz Heyetince yapılan müzakere sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ: Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminat istemine ilişkindir. İlk Derece Mahkemesince yapılan yargılama sonucunda, davanın kabulüne karar verilmiştir. Bu karara karşı davalı vekili istinaf yasa yoluna başvurmuştur. Dosya istinaf incelemesi için dairemizde bulunduğu esnada, davalı vekili taraflar arasında sulh olduğunu belirtir üst yazıyı sunduğu, davacı vekili beyan dilekçesi ile tarafların aralarında sulh olduğunu, 30.05.2022 tarihli "kesin mutabakatname, ibraname, feragatname, makbuz" başlıklı belge kapsamında belirlenen ödemelerin tamamının kendilerine ödendiğini beyan etmiştir. Bu durumda istinaf talep eden davalı vekili ile davacı vekilinin beyanından dava konusu tazminatların tahsil edilerek tarafların sulh olduğu anlaşıldığından dava konusuz kalmıştır. Bu nedenle davalı vekilinin esasa ilişkin istinaf talepleri incelenmemiş, HMK'nın 353/1-b.2 maddeleri gereğince, İlk Derece Mahkemesi kararının kaldırılmasına ve dava konusuz kaldığından karar verilmesine yer olmadığına karar vermek gerekmiştir. HMK'nın 331/1. maddesine göre davanın konusuz kalması halinde hakim davanın açıldığı tarihteki tarafların haklılık durumuna göre yargılama giderini takdir ve hükmeder. İlk Derece Mahkemesince yapılan yargılama sırasında belirlenen kusur durumuna ve davalı vekili tazminatı ödeyerek sulh protokolü düzenlemesine göre dava açıldığı tarihte davacının dava açmakta haklı olduğu anlaşılmaktadır. Bu nedenle taraflar sulh sözleşmesi ve ibraname ile derdest davaya konu tüm talepler bakımından birbirlerini karşılıklı ibra ettiklerinden yargılama gideri ve vekalet ücretine hükmedilmemiştir. Açıklanan nedenlerle, HMK'nın 353/1-b.2 maddesi gereğince aşağıda yazılı olduğu şekilde yeniden hüküm kurulmasına, davalı vekilinin istinaf başvurusu konusuz kaldığından hakkında karar verilmesine yer olmadığına karar verilmiştir.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:A- Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA, Buna göre:1-Dava konusuz kaldığından karar verilmesine yer olmadığına,2-Alınması gereken 53,80 TL ilam harcının 54,40 TL peşin harçtan mahsubu ile bakiye 0,60 TL harcın karar kesinleştiğinde ve talep halinde davacıya iadesine,3-Davacı tarafından yapılan yargılama giderlerinin üzerinde bırakılması, 4-Kullanılmayan gider avansının karar kesinleştiğinde yatırana iadesine,
+B-İSTİNAF İNCELEMESİ BAKIMINDAN; 1-İstinaf talebi konusuz kaldığından, davalı vekilinin istinaf başvurusu hakkında karar verilmesine yer olmadığına, 2-İstinaf karar harcının istek halinde mahkemesince yatırana iadesine, 3-İstinaf aşamasında yapılan masrafların istinaf eden üzerinde bırakılmasına, artan gider avansının İlk Derece Mahkemesince istinaf talebinde bulunana iadesine, Dosya üzerinde yapılan inceleme sonunda, HMK'nın 361. maddesi uyarınca kararın tebliğ tarihinden itibaren iki hafta içerisinde Yargıtay ilgili hukuk dairesine hitaben verilecek temyiz dilekçesi ile temyiz yasa yolu açık olmak üzere oy birliği ile karar verildi.15/09/2022
