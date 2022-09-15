@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2020/4291 E. , 2022/5696 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 21:00 sıralarında, sanığın sevk ve idaresindeki aracı ile meskun mahalde, gece vakti yağmurlu havada, bölünmüş iki şeritli ıslak zeminli asfalt kaplama yolda seyir halindeyken, olay mahalline geldiğinde kendi ile aynı istikamette seyir halinde olan ...'in sevk ve idaresindeki motosikletin havanın yağışlı ve zeminin ıslak olması nedeniyle aracın direksiyon hakimiyetini kaybederek sol şeritte seyir halinde olan sanığın sevk ve idaresindeki aracın sağ arka ve yan kısımlarına çarptıktan sonra sürüklenerek başını asfalta çarpması sonucu öldüğü, mahkemece hükme esas alınan kaza tespit tutanağı ve 29.01.2016 tarihli bilirkişi raporuna göre, kazanın meydana gelmesinde sanığın kusursuz olduğu, kazanın gerçekleşme şekline ve tanık beyanlarına göre, mahkemenin sanığın beraatine ilişkin kabul ve uygulaması yerinde görülmekle yapılan incelemede;
+Yapılan yargılama sonunda, yüklenen suç açısından sanığın taksirinin bulunmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanlar vekilinin sanığın mahkumiyetine karar verilmesi gerektiğine, eksik incelemeye, beraat kararının usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 15/09/2022 tarihinde oybirliğiyle karar verildi.
