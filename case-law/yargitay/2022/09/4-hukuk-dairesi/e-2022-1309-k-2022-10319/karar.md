@@ -1,0 +1,19 @@
+4. Hukuk Dairesi 2022/1309 E. , 2022/10319 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : İstanbul Anadolu 5. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının yapılan yargılaması sonunda verilen kararın davalı ...Ş. vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+1-Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulunun 19/06/2020 tarih, 2019/4-2019/1 sayılı kararı ile 5684 Sayılı Sigortacılık Kanununun 30. maddesi ile kurulan sigorta tahkim komisyonu itiraz hakem heyetinin bölge adliye mahkemelerinin faaliyete başladığı 20/07/2016 tarihinden sonra itiraz üzerine verilen kararlarının temyiz kanun yoluna tabi olduğu kararlaştırıldığından, İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesinin 28/11/2019 tarih, 2019/27-572 sayılı kararının kaldırılarak karşı taraf (davalı) Axa Sigorta A.Ş. vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik temyiz isteminin incelenmesi gerekmiştir.
+Davalı ...Ş. vekilinin davacı ... yönünden temyiz itirazlarının incelenmesinde;
+2-5684 sayılı Sigortacılık Yasasının 30/12.maddesi gereğince sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01/06/1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir.
+İtiraz Hakem Heyetince davacı ... için 7.837,41 TL tazminatın tahsiline karar verilmiş, anılan karar davalı vekilince temyiz edilmiştir.
+Anılan davacı yönünden davalı aleyhine kabul edilen tazminat miktarı kesin nitelikte olup davalı vekilinin temyiz dilekçesinin reddine karar vermek gerekmiştir.
+Davalı ...Ş. vekilinin davacı ... yönünden temyiz itirazlarının incelenmesinde;
+3-Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ...Ş. vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+4-Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından, davacı ...’ün başvurusunun kabulü ile kendisini vekille temsil ettiren davacı yararına 8.486,74 TL vekalet ücretine karar verilmiştir.
+İtiraz Hakem Heyetince başvuru sahibi lehine vekalet ücretine karar verilirken Sigortacılık Kanununun 30. maddesinin 17. fıkrası ve 19/01/2016 tarihli, 29598 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16. maddesinin 13. fıkrasının uygulanması gerektiği gözönüne alınarak AAÜT'nin 13. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine(maktu ücretin altında kalmamak kaydı ile) karar verilmesi gerekirken yazılı şekilde tam nisbi vekalet ücretine karar verilmesi doğru değil bozma sebebi ise de, bu yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden kararın Hukuk Muhakemeleri Kanununun (HMK) 370.maddesinin 2.fıkrası uyarınca düzeltilerek onanmasına karar verilmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesinin 28/11/2019 tarih, 2019/27-572 sayılı kararının KALDIRILMASINA, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz dilekçesinin REDDİNE, (3) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (4) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile İtiraz Hakem Heyeti kararının davacı ... yararına, davalı ...Ş. aleyhine vekalet ücretine ilişkin bendindeki "...8.486,74 TL..." ibaresinin çıkarılarak yerine " ...1.980,00 TL..." ibaresinin yazılmasına ve kararın bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalı ...Ş.'ye geri verilmesine 15/09/2022 gününde oybirliğiyle karar verildi.
