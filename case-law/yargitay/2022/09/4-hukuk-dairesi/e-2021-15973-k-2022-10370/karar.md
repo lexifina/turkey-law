@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2021/15973 E. , 2022/10370 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davası üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun usulden reddine dair verilen karara karşı davacı vekili tarafından yapılan itiraz üzerine; İtiraz Hakem Heyetince davacı vekilinin itirazının kabulüne dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü.
+KARAR
+
+Davacı vekili, 01.12.2014 tarihinde zorunlu trafik sigortası bulunmayan aracın neden olduğu tek taraflı trafik kazasında yaya olan müvekkilinin yaralandığını ve malul kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla toplam 5.000,00 TL geçici ve sürekli maluliyet tazminatı ile bakıcı gideri talep etmiş, ıslahla talebini 272.711,00 TL ye yükseltmiştir.
+Davalı vekili, davanın reddi gerektiğini savunmuştur.
+... Uyuşmazlık Hakem Heyetince; başvurunun usulden reddine karar verilmiş, anılan karara karşı davacı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince davacı vekilinin itirazının kabulüne ve davanın kabulüne karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bendin dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Sigortacılık Kanunu’nun 30/17. maddesi ile 19.01.2016 tarihli ve 29598 Resmi Gazete'de yayımlanarak Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16/13 maddesinde "Tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir." hükmü eklenmiştir. Heyetçe verilen kararda davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16/13 maddesinin uygulanması gerektiği gözönüne alınarak AAÜT'nin 17. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi, ancak hesaplanan miktarın maktu vekalet ücretinin altında kalması halinde maktu vekalet ücretine hükmedilmesi gerekirken yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile ... kararının BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 15.09.2022 gününde oy birliğiyle karar verildi.
