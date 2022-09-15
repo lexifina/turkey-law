@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2022/6689 E. , 2022/12104 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkin davada, mahkemece davanın reddine dair verilen kararın Yargıtay (kapatılan) 18. Hukuk Dairesinin 06.05.2013 tarih ve 2013-5821 Esas ve 2013-7486 Karar sayılı ilamı ile bozulduğu, bozma kararına karşı yerel mahkeme tarafından direnme kararı verilmek suretiyle hüküm kurulduğu ve bu karara karşı davalıları temsilen Hazine vekilince temyiz talebinde bulunulduğu, dosyanın direnme nedeniyle Yargıtay Hukuk Genel Kurulu Başkanlığı'na gönderilmesi üzerine Hukuk Genel Kurulunca 2017(18)5-2764 Esas ve 2021-1628 Karar sayılı ilamı ile, usul hukuku anlamında gerçek bir direnme kararı bulunmadığından temyiz incelemesini yapmak üzere dosyanın dairemize gönderilmesine, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesi uyarınca kararın tebliği tarihinden itibaren on beş gün içerisinde karar düzeltme yolu açık olmak üzere karar verildiği ve davacı ... valiliğince karar düzeltme yoluna başvurulduğu anlaşıldığından,
+Dosyanın açıklanan nedenlerle Yargıtay Hukuk Genel Kurulu Başkanlığı'na GÖNDERİLMESİNE, 15/09/2022 gününde oybirliğiyle karar verildi.
