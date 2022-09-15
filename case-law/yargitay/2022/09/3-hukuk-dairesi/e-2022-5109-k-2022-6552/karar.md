@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2022/5109 E. , 2022/6552 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki asıl ve karşı alacak davasının mahkemece yapılan yargılaması sonucunda, asıl davanın kısmen kabulüne, karşı davanın reddine yönelik olarak verilen hükmün, tarafların temyizi üzerine Yargıtay 13. Hukuk Dairesinin (kapatılan) 17/04/2019 tarih, 2016/17102 E. 2019/5037 K. sayılı ilamı ile onanmış, davacı/karşı davalının karar düzeltme isteminin Dairemizin 23/02/2021 tarih, 2020/8419 E. 2021/1821 K. sayılı ilamıyla reddi ile hükmün kesinleşmesinden sonra taraflar hükme yönelik olarak tavzih talebinde bulunmuştur. Mahkemece verilen tavzih talebinin reddine dair 24/03/2022 tarihli ek kararın süresi içinde taraf vekillerince temyiz edilmesi üzerine; temyiz dilekçelerinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan tavzih talebinin reddine dair 24.03.2022 tarihli ek kararın ONANMASINA, 6100 sayılı HMK'nın Geçici Madde 3 atfıyla 1086 sayılı HUMK'nın 440. maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içinde karar düzeltme yolu açık olmak üzere, 15/09/2022 tarihinde oy birliği ile karar verildi.
