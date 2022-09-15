@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2022/12951 E. , 2022/4476 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyizin sebebine göre dosya incelendi gereği düşünüldü;
+Tayin olunan cezanın süresi itibariyle yasal şartları oluşmadığından, sanık müdafiinin duruşmalı inceleme isteminin 01.02.2018 tarih ve 7079 sayılı Kanunun 94. maddesi ile değişik CMK'nın 299. maddesi gereğince takdiren REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-TCK'nın 61. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle, 3/1. maddesinde düzenlenen orantılılık ilkesi çerçevesinde; suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, konusunun önem ve değeri, meydana getirdiği zarar ve tehlikenin ağırlığı ile sanıkların kasta dayalı kusurunun ağırlığı, güttüğü amaç ve saikleri de göz önünde bulundurularak hukuka, vicdana, dosya kapsamına uygun olarak makul bir cezaya hükmedilmesi gerekirken gerekirken silahlı terör örgütüne üye olma suçunun unsurları teşdit sebebi kabul edilmek suretiyle 5237 sayılı TCK'nın 61/3 maddesine muhalefet edilerek yazılı gerekçe ile fazla ceza tayini,
+2-Dosyaya yansıyan deliller ve ifadeleri nazara alındığında örgütün hiyerarşik yapısında yer aldığı anlaşılan sanığın, etkin pişmanlık hükümlerinden yararlanmak istediğini belirterek bu kapsamda örgütte kaldığı süre, örgütsel faaliyet ve örgüt mensupları ile ilgili örgütsel konum ve faaliyetlerine uygun ifade veren ve anlatımlarda bulunduğu anlaşılan mahkeme aşamasında da beyanlarının tamamından dönmeyen sanık hakkında verdiği bilgiler, bilgilerin niteliği, faydalılık derecesi ve etkin pişmanlıkta bulunduğu aşama nazara alınarak TCK'nın 221/4-2. cümlesine göre etkin pişmanlık hükümleri uygulanması gerekirken yazılı şekilde fazla ceza tayini,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, hükmolunan ceza miktarı ve tutuklulukta geçen süre göz önüne alındığında, sanık müdafiinin tahliye talebinin REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Malatya 5. Ağır Ceza Mahkemesine, kararın bir örneğinin ... Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.09.2022 tarihinde oy birliğiyle karar verildi.
