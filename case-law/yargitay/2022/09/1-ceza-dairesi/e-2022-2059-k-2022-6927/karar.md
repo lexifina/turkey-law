@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2022/2059 E. , 2022/6927 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Kasten yaralama sonucu ölüme neden olma
+HÜKÜMLER : 1) ... 1. Ağır Ceza Mahkemesinin 29/05/2018 tarih ve 2017/136 Esas, 2018/255 sayılı kararı ile; sanıklar hakkında maktule yönelik kasten yaralama sonucu ölüme neden olma suçundan TCK’nin 87/4, 62, 53, 58. maddeleri uyarınca ayrı ayrı 8 yıl 4 ay hapis cezasıyla cezalandırılmalarına dair karar.
+2) ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 18/03/2019 tarih ve 2018/2000 Esas, 2019/794 sayılı kararı ile; hükümlerin CMK’nin 280/2. maddesi uyarınca kaldırılarak, sanıklar hakkında maktule yönelik kasten yaralama sonucu ölüme neden olma suçundan TCK’nin 87/4, 29, 62, 53, 58. maddeleri uyarınca ayrı ayrı 6 yıl 3 ay hapis cezasıyla cezalandırılmalarına dair karar.
+
+TÜRK MİLLETİ ADINA
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 18/03/2019 tarih ve 2018/2000 Esas, 2019/794 sayılı kararının, sanıklar müdafileri tarafından 5271 sayılı CMK'nin 291 ve 295. maddelerinde belirtilen süreler içinde, aynı Kanun’un 294. maddesi uyarınca gerekçeli olarak temyiz edildiği anlaşılmıştır.
+Gereği görüşülüp düşünüldü:
+Sanıklar hakkında kasten yaralama sonucu ölüme neden olma suçundan hükmolunan ceza miktarlarının 5 yıl hapis cezasının üzerinde olması nedeniyle bölge adliye mahkemesi kararının 5271 sayılı CMK'nin 286/2-a maddesi uyarınca temyize tabi olduğunun tespiti ile yapılan incelemede;
+Sanıklar ..., ... ve ... hakkında maktul ...’a yönelik kasten yaralama sonucu ölüme neden olma suçundan TCK’nin 87/4, 62, 53, 58. maddeleri uyarınca ayrı ayrı 8 yıl 4 ay hapis cezasıyla cezalandırılmalarına dair ... 1. Ağır Ceza Mahkemesince kurulan hükümlere karşı sanıklar müdafileri ile katılan vekili tarafından istinaf başvurularında bulunulması üzerine, istinaf başvurularının kabulü ile duruşma açılarak yeniden kurulan hükümlerle, sanıklar hakkında maktule yönelik kasten yaralama sonucu ölüme neden olma suçundan TCK’nin 87/4, 29, 62, 53, 58. maddeleri uyarınca ayrı ayrı 6 yıl 3 ay hapis cezasıyla cezalandırılmalarına ilişkin ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 18/03/2019 tarih ve 2018/2000 Esas, 2019/794 sayılı kararında isabetsizlik görülmemiş olduğundan, anılan karara karşı süresi içerisinde temyiz talebinde bulunan sanıklar müdafilerinin mahkumiyete yeterli delil bulunmadığına yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle; 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/2-b maddesi gereğince “... 1. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15/09/2022 gününde oy birliği ile karar verildi.
