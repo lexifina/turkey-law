@@ -1,0 +1,14 @@
+{
+  "court": "İzmir Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "İzmir Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2019/2963",
+  "karar_no": "2022/1691",
+  "decision_date": "2022-09-15",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=798992400",
+  "source_id": "798992400",
+  "source_sha256": "71d2063c8ae8d8c9aa8314c193ee41d54220934931cfecb75e868952cec4f3d1",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:798992400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
