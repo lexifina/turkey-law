@@ -1,0 +1,20 @@
+4. Hukuk Dairesi 2021/21586 E. , 2022/10408 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı itirazın kısmen kabulüne dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Başvuru sahibi 14/10/2018 tarihinde, davalının trafik sigortacısı olduğu araçta yolcu olarak bulunan müvekkilinin desteği Şakir’in, dava dışı araç ile karıştığı trafik kazası neticesinde vefat ettiğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 7.000,00 TL destekten yoksun kalma tazminatının 27/11/2018 tarihinden itibaren işleyecek avans faizi ile birlikte tahsiline karar verilmesini talep etmiş, talebini 67.638,00 TL’ye yükseltmiştir.
+Davalı vekili, başvurunun reddini savunmuştur.
+Sigorta Hakem Heyeti tarafından, iddia, savunma, yapılan yargılama ve toplanan delillere göre; dava öncesi davalı ... şirket tarafından yapılan ödemenin yeterli olduğu,bakiye alacak oluşmadığı gerekçesiyle davacının talebinin reddine karar verilmiştir. karar verilmiş; karara davacı vekili tarafından itiraz edilmiştir.
+Sigorta İtiraz Hakem Heyeti tarafından başvuran vekilinin itirazının kabulü ile kararın kaldırılmasına, başvurunun kabulüne 67.638,00 TL’nin talep gibi kısmi ödeme tarihi olan 27/11/2018 tarihinden itibaren yasal faizi ile davalıdan tahsiline dair karar, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, hakem kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bentler kapsamı dışında kalan yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminat istemine ilişkindir.
+5684 sayılı Sigortacılık Kanunu'nun 30.maddesinin (17) numaralı fıkrası ve 19/01/2016 tarihli ve 29598 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Sigortacılıkta Tahkime İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik'in 6. maddesi ile adı geçen Yönetmelik'in 16. maddesine eklenen 13. Fıkra uyarınca tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir.
+
+Karar tarihinde yürürlükte bulunan AAÜT 17.maddesi (2) numaralı fıkrasına göre de Sigorta Tahkim Komisyonları, vekalet ücretine hükmederken, Tarifenin ikinci kısmının ikinci bölümünde asliye mahkemeleri için öngörülen ücretin altında kalmamak kaydıyla Tarifenin üçüncü kısmına göre avukatlık ücretine hükmeder. Tarifenin üçüncü kısmına göre nisbi avukatlık ücretine hükmedilen durumlarda da talebi kısmen ya da tamamen reddedilenler aleyhine tarifeye göre hesaplanan nisbi ücretin beşte birine hükmedilir.
+Açıklanan nedenlerle; İtiraz Hakem Heyeti'nce davacı lehine hükmedilecek vekalet ücretine ilişkin olarak Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16.maddesinin (13) numaralı fıkrasının uygulanması gerektiği gözönüne alınarak AAÜT'nin 13. maddesi ve AAÜT'nin 17. maddesi gereğince, maktu vekalet ücretinin altında kalmamak kaydıyla, hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi gerekirken, fazla vekalet ücretine karar verilmesi doğru olmamıştır. Ne var ki, belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, mahkeme kararının 6100 sayılı HMK'nın 370.maddesinin (2) numaralı fıkrası uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE;(2) nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazının kabulü ile İtiraz Hakem Heyetinin kararının 2 nolu bendindeki “7.790,18” rakamının hükümden çıkartılarak, yerine "2.725,00" rakamının yazılmasına ve İtiraz Hakem Heyeti kararının bu şekilde DÜZELTİLEREK ONANMASINA peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 15/09/2022 gününde oybirliğiyle karar verildi.
