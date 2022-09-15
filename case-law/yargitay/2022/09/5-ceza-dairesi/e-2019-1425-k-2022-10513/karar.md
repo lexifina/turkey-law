@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2019/1425 E. , 2022/10513 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Değişen suç vasfına göre; hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Dairemizin 02/12/2013 tarihli, 2012/11360 Esas ve 2013/11592 Karar sayılı aleyhe hüküm içeren bozma ilamına karşı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken CMUK'un 326/2. maddesine aykırı olarak sanığın savunması tespit edilmeden hüküm kurulmak suretiyle savunma hakkının kısıtlanması,
+Anayasa'nın 141/3, CMK'nın 34/1, 230/1 ve 289/1-g maddelerine göre Yargıtayın gerekçe üzerinde tutarlılık denetimini yapabilmesi için kararın dayandığı tüm verilerin, bu veriler konusunda mahkemenin ulaştığı sonuçların, iddianame ve savunma anlatımlarına ilişkin değerlendirmelerin, hangi anlatımın hangi gerekçeyle diğerine üstün tutulduğunun açık olarak kurulacak hükmün gerekçesine yansıtılması ve mahkemece ulaşılan kanaat, sanığın suç oluşturduğu sabit görülen fiilleri ve bunların nitelendirilmesinin yapılması gerekirken, gerekçesiz olarak hüküm kurulması,
+Hükümden sonra 24/10/2019 tarihinde 30928 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan hizmet nedeniyle güveni kötüye kullanma suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesinin ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur'' hükmü de gözetilerek, 6763 sayılı Kanun'un 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanun'un 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri yerine getirildikten sonra, sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Kanuna aykırı, sanık müdafin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321 ve 326/son maddeleri uyarınca sair yönleri incelenmeyen hükmün BOZULMASINA 15/09/2022 tarihinde oy birliğiyle karar verildi.
