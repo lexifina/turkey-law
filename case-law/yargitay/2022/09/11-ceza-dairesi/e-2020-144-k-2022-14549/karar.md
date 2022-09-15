@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2020/144 E. , 2022/14549 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gerekçeli karar başlığına yanlış yazılan suç tarihinin, sanık ... için, sahte sürücünü belgesini 2012 yılında bir şekilde tanıştığı ... ... vasıtasıyla temin ettiği yönündeki savunmada bulunduğunun anlaşılması nedeniyle, "2012" olarak mahallinde eklenmesi hususu ile, 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp gerekçeli karar da gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz nedenleri yerinde görülmemiştir.
+Sanığın adli sicil kaydında yer alan Mersin 9. Asliye Ceza Mahkemesinin 29.04.2014 tarihli, 2014/44 Esas ve 2014/329 Karar sayılı ilamıyla verilen 1 yıl 8 ay erteli hapis cezasının 06.05.2014 tarihinde kesinleşmesi nedeniyle, önceden işlenen suçtan dolayı verilen hüküm kesinleştikten sonra, ... bir suçun işlenmesi halinde maddede yazılı diğer şartlarında bulunması durumunda tekerrür hükümlerinin uygulanabileceği cihetle; suç tarihi 2012 olan eylemde, 5237 sayılı Kanun'un 58/1. maddesi uyarınca tekerrür hükümlerinin uygulanma koşullarının bulunmadığının gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, aynı Kanun'un 326/son maddesi gereğince sanığın kazanılmış haklarının gözetilmesine, 15.09.2022 tarihinde oy birliğiyle karar verildi.
