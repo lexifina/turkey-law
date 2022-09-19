@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2021/4492 E. , 2022/14987 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1) Sanık hakkında işyeri dokunulmazlığının ihlali suçundan kurulan mahkumiyet hükmüne yönelik temyiz incelemesinde :
+5237 sayılı TCK'nin 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nin 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+2) Sanık hakkında hırsızlık suçundan kurulan mahkumiyet hükmüne yönelik temyiz incelemesinde:
+5237 sayılı TCK'nin 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nin 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+5237 sayılı TCK'nin 142/2-h ve 143. maddeleri gereği hükmolunan "10 yıl 6 ay" hapis cezasından TCK'nin 43. maddesi uyarınca (1/4) oranında artırım yapılırken "12 yıl 13 ay 15 gün" hapis cezası yerine hesap hatası yapılarak "13 yıl 1 ay 15 gün" hapis cezasına hükmedilmesi ve devamında TCK'nin 62. maddesi uyarınca (1/6) oranında indirim yapılırken "10 yıl 11 ay 7 gün" hapis cezası yerine hesap hatası yapılarak "10 yıl 11 ay 15 gün" hapis cezasına hükmedilmesi suretiyle fazla ceza tayin edilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasında TCK'nin 43. maddesinin uygulandığı kısımdan "13 yıl 1 ay 15 gün" ibaresi çıkartılarak yerine "12 yıl 13 ay 15 gün" ibaresinin eklenmesi, devamında TCK'nin 62/1. maddesinin uygulandığı kısımdan "10 yıl 11 ay 15 gün" ibaresi çıkartılarak yerine "10 yıl 11 ay 7 gün" ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 19/09/2022 tarihinde oy birliğiyle karar verildi.
