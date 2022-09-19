@@ -1,0 +1,6 @@
+12. Ceza Dairesi 2021/3804 E. , 2022/5735 K.
+
+"İçtihat Metni"Mahkemesi:Ceza Dairesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hükme yönelik, ... Bölge Adliye Mahkemesi 11. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 08.06.2018 tarihli, 2018/1509 Esas, 2018/1718 Karar sayılı "düzeltilerek istinaf başvurusunun esastan reddine" ilişkin karar davacı vekili ve davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yargıtay Kanununun 28. ve Yargıtay İç Yönetmeliğinin 37. maddeleri gereğince yerel mahkemelerce verilen kararların temyiz yolu ile incelenmesinde Yargıtay Cumhuriyet Başsavcılığınca o konudaki hukuki görüşün açıklandığı bir tebliğname düzenlenmesi gerekmekte olup, Uyap ortamında ve dosya üzerinde yapılan incelemede, davalı vekili tarafından 19.07.2018 tarihli dilekçe ile ... Bölge Adliye Mahkemesi 11. Ceza Dairesinin 08.06.2018 tarihli, 2018/1509 Esas, 2018/1718 Karar sayılı ilamına karşı temyiz isteminde bulunulduğu, ancak, 21.06.2021 tarihli tebliğnamede davalı vekilinin temyiz istemi ile ilgili olarak görüş belirtilmediği anlaşıldığından; davalı vekilinin temyiz istemi ile ilgili görüş bildirilmek ve düzenlenecek ek tebliğname ile birlikte gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.09.2022 tarihinde oybirliğiyle karar verildi.
