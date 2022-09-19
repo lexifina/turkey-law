@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2022/6470 E. , 2022/10546 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Karaman Ağır Ceza Mahkemesiyle Gebze 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Dairemizin yerleşik uygulamaları gözönüne alınarak; iradesi fesada uğratılan mağdurun parayı gönderdiği sırada bulunduğu yer mahkemesi yetkili olduğundan tebliğnamedeki görüşe iştirak edilmemiştir.
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Karaman Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 3. Ağır Ceza Mahkemesinin 09/08/2022 gün ve 2022/635 E. 2022/424 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 19/09/2022 tarihinde oy birliğiyle karar verildi.
