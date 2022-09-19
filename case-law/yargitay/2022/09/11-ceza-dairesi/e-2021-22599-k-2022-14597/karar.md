@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2021/22599 E. , 2022/14597 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Sanık ... hakkında, müştekiler ... ve ... ile katılanlar ... ve ...‘e yönelik olarak gerçekleştirilen eylemleri nedeniyle, dolandırıcılık suçundan mahkûmiyet kararları verilmiş ve temyiz incelemesi amacıyla dosya Dairemize gönderilmiş ise de; Yargıtay Cumhuriyet Başsavcılığının 30.12.2019 tarihli ve 15-2019/68470 Tebliğname no‘lu tebliğnamesinin anlatım kısmının başlık bölümünde, sanığın müştekiler ... ve ... ile katılan ...‘ye yönelik eylemleri yönünden inceleme yapıldığı belirtildikten sonra, yalnızca müştekiler ... ve ...‘a yönelik eylemleri nedeniyle kurulan mahkûmiyet hükümlerinin bozulmasına karar verilmesinin talep edildiği; katılanlar ... ve ...‘e yönelik eylemleri nedeniyle dolandırıcılık suçundan kurulan mahkûmiyet hükümleri yönünden sanığın temyizine ilişkin tebliğnamede görüş bulunmadığı anlaşıldığından, bu hususta ek tebliğname düzenlendikten sonra iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.09.2022 tarihinde oy birliğiyle karar verildi.
