@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2022/1543 E. , 2022/5972 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 6. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Suşehri Asliye Hukuk Mahkemesi’nce verilen 27.04.2021 tarih ve 2017/482 E- 2021/145 K. sayılı kararın davalı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair Kayseri Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nce verilen 30.12.2021 tarih ve 2021/2156 E- 2021/2279 K. sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş, UYAP sistemi üzerinden 01.09.2022 tarihinde davalı vekili tarafından verilen temyizden feragat dilekçesi de dikkate alınarak, dosyanın incelemesinin evrak üzerinde yapılmasına karar verildikten sonra dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemece verilen karar, davalı vekili tarafından temyiz edilmiş ise de, davalı asıl tarafından ibraz edilen 01.09.2022 tarihli dilekçe ile temyiz isteminden feragat edilmiştir. HMK’nın 307. maddesine göre feragat, iki taraftan birinin netice-i talebinden vazgeçmesidir. Bu itibarla, davacı asılın temyiz isteminin usulüne uygun bulunan feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalının temyiz isteminin feragat nedeniyle REDDİNE, dosyanın İlk Derece Mahkemesine gönderilmesine, karardan bir örneğin Bölge Adliye Mahkemesine gönderilmesine, ödediği peşin temyiz harcının isteği halinde temyiz eden davalıya iadesine, 19/09/2022 tarihinde oybirliğiyle karar verildi.
