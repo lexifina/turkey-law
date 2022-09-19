@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5497 E. , 2022/10564 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Nevşehir 1. Ağır Ceza Mahkemesiyle Antalya 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 9. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nevşehir 1. Ağır Ceza Mahkemesinin 26/04/2022 gün ve 2022/153 E. 2022/129 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 19/09/2022 tarihinde oy birliğiyle karar verildi.
