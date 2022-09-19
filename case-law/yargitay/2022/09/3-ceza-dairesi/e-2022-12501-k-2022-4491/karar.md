@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2022/12501 E. , 2022/4491 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Yargıtay 3. Ceza Dairesinin 30.09.2021 tarih ve 2021/3662- 2021/9156 sayılı bozma ilamı üzerine yapılan yargılama neticesinde, ilk derece mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre yapılan temyiz incelemesi sonunda gereği düşünüldü;
+Tayin olunan cezanın süresi itibariyle yasal şartları oluşmadığından, sanık müdafinin duruşma isteminin CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Bozmaya uyularak yapılan yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü hususlar yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+Örgüt mensubu olduğuna karar verilen sanık hakkında mahkumiyet hükmünde TCK'nın 58/9. maddesi uyarınca tekerrür ve denetimli serbestlik hükümlerinin uygulanmasına karar verilmesi gerekirken sadece tekerrür hükümlerinin uygulanmasına şeklinde hüküm tesisi,
+Bozmayı gerektirmiş; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun 5271 sayılı CMK'nın 303. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkrasının 6. bendinde yer alan “UYGULANMASINA” ibaresi çıkartılarak yerine "ve hükmün infazından sonra da denetimli serbestlik tedbirinin uygulanmasına" ibaresi eklenmek suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın ... 2. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.09.2022 tarihinde oy birliğiyle karar verildi.
