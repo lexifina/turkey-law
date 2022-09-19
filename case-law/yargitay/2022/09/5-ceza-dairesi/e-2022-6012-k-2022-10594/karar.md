@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6012 E. , 2022/10594 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Hatay 8. Asliye Ceza Mahkemesiyle Yozgat 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hatay 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yozgat 2. Asliye Ceza Mahkemesinin 24/05/2022 gün ve 2022/261 E. 2022/305 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 19/09/2022 tarihinde oy birliğiyle karar verildi.
