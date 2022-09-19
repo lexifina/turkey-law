@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2022/2585 E. , 2022/9001 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 20. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacılar vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... 24. İcra Hukuk Mahkemesi'nin 01/02/2021 tarih ve 2021/141 E. 2021/223 K. sayılı kararına karşı davacılar vekili tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nin 23/12/2021 tarih ve 2021/1065 E. 2021/3574 K. sayılı istinaf başvurusunun reddine, ilk derece mahkemesinin kararının kaldırılarak, yeniden esas hakkında, davacı ...'in şikayetinin aktif husumet yokluğu nedeniyle HMK 114 ve 115/2 maddesi uyarınca usulden reddine, diğer davacıların şikayetlerinin reddine dair verilen karara karşı davacılar vekili tarafından temyiz yoluna başvurulduktan sonra, aynı vekilin 01/09/2022 havale tarihli dilekçesi ile davadan ve temyiz isteminden feragat ettiği tespit edilmiştir.
+HGK'nun 20/09/1995 tarih ve 1995/12-661 E.-1995/763 K. sayılı kararında da benimsendiği üzere davadan ve temyiz isteminden feragat edilen durumlarda öncelikle davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Davacılar vekilnin davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 19/09/2022 gününde oybirliğiyle karar verildi.
