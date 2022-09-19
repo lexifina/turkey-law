@@ -1,0 +1,43 @@
+T.C. SAMSUN ASLİYE TİCARET MAHKEMESİ Esas-Karar No:...
+/// TÜRK MİLLETİ ADINA ///
+
+T.C.
+SAMSUN
+ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+
+ESAS NO : ...
+KARAR NO : ...
+
+HAKİM : ...
+KATİP : ...
+
+TALEP EDEN :...
+VEKİLİ : ...
+
+TALEP : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+TALEP TARİHİ :...
+KARAR TARİHİ : ...
+GEREKÇELİ KARAR TARİHİ : ....
+
+Mahkememizde görülen Çek İptali davasının yapılan açık yargılamasının sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Talep eden vekili, dilekçesi ile özetle; Şekerbank ... Şubesine ait ... seri nolu, ... tarihli, ...-TL bedelli çekin, ... seri numaralı, ... tarihli, ...-TL bedelli çekin, ... seri numaralı, ... tarihli, ...-TL bedelli çekin ve ... seri numaralı, ... tarihli, ...-TL bedelli çekin zayi olduğunu beyanla, çeklerin ödenmemesi yönünde tedbir kararı verilmesini ve zayi sebebiyle iptalini talep etmiştir.
+Mahkememizin ... tarihli tensip zaptı ile ihtiyati tedbir yönünde karar verilmiş, ancak tedbir teminat yatırılmadığından infaz edilmemiştir. Talep eden vekiline, duruşma gün ve saatini bildirir meşruhatlı davetiye tebliğ edilmiştir.
+Mahkememizin ... tarihli 1. celsesinde talep eden vekilinin davayı takip etmediği görülmüş ve dosyanın işlemden kaldırılmasına karar verilmiştir. Dava 3 aylık yasal süre içinde de yenilenmemiştir.
+Bu veçhile, 6100 sayılı HMK m. 150/5 uyarınca davanın ... tarihi mesai saatinin bitimi itibariyle açılmamış sayılmasına karar vermek gerekmiş, aşağıdaki gibi hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+
+1-Davanın açılmamış sayılmasına,
+2-Harç peşin alındığından yeniden alınmasına yer olmadığına,
+3-Yargılama giderlerinin davanın nevi itibariyle talep eden üzerinde bırakılmasına,
+4-Gider avansından kullanılmayan kısmın karar kesinleştiğinde talep edene re'sen iadesine,
+Dair; gerekçeli kararın tebliğinden itibaren 2 hafta içinde mahkememize ya da mahkememize gönderilmek üzere başka yer emsal mahkemeye verilecek bir dilekçe ile Samsun BAM'da istinaf yolu açık olmak üzere dosya üzerinden karar verildi. ...
+
+Katip ...
+¸
+
+Hakim ...
+¸
+
+5070 sayılı Elektronik İmza Kanunu'nun 5. maddesi kapsamında e-imza ile imzalanmıştır.
