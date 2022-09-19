@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6004 E. , 2022/10591 K.
+
+"İçtihat Metni"Halkın bir kesiminin benimsediği dini değerleri alenen aşağılama ve kamu görevlisine hakaret suçlarından sanık ... hakkında yapılan yargılama sırasında; İmranlı Asliye Ceza Mahkemesiyle Büyükçekmece 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İmranlı Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Büyükçekmece 8. Asliye Ceza Mahkemesinin 03/06/2022 gün ve 2022/502 E. 2022/507 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 19/09/2022 tarihinde oy birliğiyle karar verildi.
