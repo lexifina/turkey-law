@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5976 E. , 2022/10579 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık, tehdit ve hakaret suçlarından sanık ... hakkında yapılan yargılama sırasında; Adana 14. Ağır Ceza Mahkemesiyle Kocaeli 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 14. Ağır Ceza Mahkemesinin 29/03/2022 gün ve 2022/145 E. 2022/136 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 19/09/2022 tarihinde oy birliğiyle karar verildi.
