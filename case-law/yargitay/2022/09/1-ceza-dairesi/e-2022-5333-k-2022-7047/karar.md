@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2022/5333 E. , 2022/7047 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli kasten öldürme, nitelikli kasten öldürmeye teşebbüs
+HÜKÜMLER :1)Akhisar Ağır Ceza Mahkemesinin 02/03/2021 tarih ve 2020/85 (E) - 2021/133 (K) sayılı kararı ile, sanık hakkında;
+A)Maktule yönelik nitelikli kasten öldürme suçundan TCK'nin 82/1-d, 29, 53 maddeleri uyarınca 24 yıl hapis cezası ile cezalandırılmasına,
+B)Katılan ...'e yönelik kasten öldürmeye teşebbüs suçundan TCK'nin 81/1, 35, 29, 53 maddeleri uyarınca 8 yıl 3 ay hapis cezası ile cezalandırılmasına,
+2)Kararın istinafı üzerine, ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 18/01/2022 tarih ve 2021/2359 (E) - 2022/179 (K) sayılı kararı ile; sanık hakkında kurulan hükümlerin CMK'nin 280/2 maddesi uyarınca kaldırılarak, yeniden kurulan hükümlerle, sanık hakkında;
+A)Maktule yönelik nitelikli kasten öldürme suçundan TCK'nin 82/1-a.d, 29, 53 maddeleri uyarınca 24 yıl hapis cezası ile cezalandırılmasına,
+B)Katılan ...'e yönelik kasten öldürmeye teşebbüs suçundan TCK'nin 82/1-a, 35, 29, 53 maddeleri uyarınca 11 yıl 3 ay hapis cezası ile cezalandırılmasına dair karar... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 18/01/2022 tarih ve 2021/2359 (E) - 2022/179 (K) sayılı kararının, katılan Aile ve Sosyal Hizmetler Bakanlığı vekiline tebliğ edildiğine dair tebliğ mazbatasının dosya kapsamında bulunmadığı anlaşılmakla, tebliğ edilmiş ise tebliğ mazbatasının dosya arasına alınması; edilmemiş ise gerekçeli kararın tebliği, verilirse temyiz dilekçesi ve bu durumda düzenlenecek ek tebliğnameyle birlikte Dairemize iadesi için, dosyanın incelenmeksizin ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmesine,
+Ayrıca, Yargıtay Ceza Genel Kurulu'nun 25/02/2020 tarih ve 2017/3-1053 (E) -2020/131 (K) sayılı kararı uyarınca, Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamede görüş bildirilmeyen bir hükümle ilgili olarak özel Dairece temyiz incelemesi yapılıp karar verilemeyeceği gözetilerek, sanık hakkında maktule yönelik eylemi nedeniyle verilen mahkumiyet kararına yönelik katılanlar ..., .... ve ... vekilinin 22/02/2022 tarihli temyiz dilekçesine ilişkin görüş bildirilmediği anlaşılmakla, bu hususta EK TEBLİĞNAME düzenlenmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.09.2022 gününde oy birliğiyle karar verildi.
