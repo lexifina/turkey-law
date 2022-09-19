@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2022/5289 E. , 2022/5975 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 11. Asliye Ticaret Mahkemesi'nce verilen 23.12.2019 gün ve 2015/202 - 2019/1054 sayılı kararı onayan Daire'nin 03.03.2022 gün ve 2020/7763 - 2022/1490 sayılı kararı aleyhinde davalı Türkiye Cumhuriyet Merkez Bankası A.Ş. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu’nun 5219 sayılı Kanun ile değişik 440/III-1 nci maddesi uyarınca 01/01/2022 tarihinden itibaren karar düzeltme sınırı 35.834,00 TL’ye yükseltilmiştir.
+Dava, banka hesabındaki 12.970 EURO’nun yetkisiz kişilere ödenmesi sebebine dayalı alacak istemine ilişkin olup mahkemece, davanın kabulüne dair verilen karar, davalı T.C. Merkez Bankası A.Ş. vekilinin temyiz istemi üzerine Dairenin 03.03.2022 günlü ilamıyla onanmıştır. Onama ilamına karşı davalı T.C. Merkez Bankası A.Ş. vekili tarafından karar düzeltme isteminde bulunulmuş ise de dava değeri olan 12.970 Euro'nun, dava tarihindeki T.C. Merkez Bankası efektif satış kuru karşılığında olan 27.120.00 TL'nin yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kaldığı anlaşıldığından davalı T.C. Merkez Bankası A.Ş. vekilinin karar düzeltme dilekçesinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı T.C. Merkez Bankası A.Ş. vekilinin karar düzeltme dilekçesinin miktar yönünden REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalı Türkiye Cumhuriyeti Merkez Bankası A.Ş.'ye iadesine, 19/09/2022 tarihinde oybirliğiyle karar verildi.
