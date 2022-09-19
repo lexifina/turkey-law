@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2021/3626 E. , 2022/14942 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında Van 3. Asliye Ceza Mahkemesinin 17/04/2014 tarihli ve 2013/330 Esas - 2014/264 Karar sayılı kararı ile hırsızlık suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın kesinleştiği 06/05/2014 tarihinden itibaren 5 yıllık denetim süresi içerisinde 03/10/2014 tarihinde işlediği kasıtlı suç nedeniyle ihbarda bulunan Van 6. Asliye Ceza Mahkemesinin 16/02/2016 tarihli ve 2015/278 Esas- 2016/77 Karar sayılı ilamı ile sanığın TCK’nın 165/1. maddesi uyarınca suç eşyasının satın alınması veya kabul edilmesi suçundan mahkumiyetine karar verildiği, ihbara konu hükümden sonra, 24.10.2019 tarihinde Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK’nın 253. maddesi ile uzlaşma hükümleri yeniden düzenlenmiş olup, sanığın eylemine uyan 5237 sayılı TCK’nın 165/1. maddesinde düzenlenen suç eşyasının satın alınması veya kabul edilmesi suçunun uzlaşma kapsamına alınmış olması nedeniyle ihbara konu ilamdaki suçun uzlaşma kapsamında olduğu anlaşılmakla; öncelikle ihbar dosyası yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılarak, uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı da tespit edildikten sonra suç eşyasının satın alınması veya kabul edilmesi suçundan hükmün açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı BOZULMASINA, 19/09/2022 gününde oy birliğiyle karar verildi.
