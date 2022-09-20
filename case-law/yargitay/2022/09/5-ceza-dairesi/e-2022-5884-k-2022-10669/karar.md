@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5884 E. , 2022/10669 K.
+
+"İçtihat Metni"Müstehçenlik suçundan sanık ... hakkında yapılan yargılama sırasında; Çermik Asliye Ceza Mahkemesiyle Şanlıurfa 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çermik Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 8. Asliye Ceza Mahkemesinin 20/05/2022 gün ve 2022/605 E. 2022/517 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/09/2022 tarihinde oy birliğiyle karar verildi.
