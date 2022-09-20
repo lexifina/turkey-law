@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6076 E. , 2022/10726 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Antalya 20. Asliye Ceza Mahkemesiyle Nusaybin 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nusaybin 2. Asliye Ceza Mahkemesinin 19/01/2022 gün ve 2022/16 E. 2022/27 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/09/2022 tarihinde oy birliğiyle karar verildi.
