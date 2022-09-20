@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2021/17650 E. , 2022/4620 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Anayasal Düzene Karşı İşlenen Suçlar Soruşturma Bürosunun 18.04.2017 tarih ve 2017/68532 sayılı soruşturması kapsamında ele geçirilen FETÖ/PDY emniyet mahrem yapılanmasına ilişkin dijital verilerin incelenmesi sonucunda düzenlenen veri inceleme raporunun ve gizli tanık beyanlarının ayrı ayrı tek başına emare delil olduğu nazara alındığında; veri inceleme raporunun içeriğinde belirtilen hususların doğruluğu araştırılıp ve UYAP'ta oluşturulan örgütlü suçlar bilgi havuzunda sanık hakkında bilgi ve beyan bulunup bulunmadığı araştırılıp, varsa aşama beyanlarının aslı veya onaylı suretleri getirtilerek, CMK'nın 217. maddesi uyarınca duruşmada sanık ve müdafiine okunup diyecekleri sorulduktan sonra, gerekirse tanık olarak ifadelerine başvurularak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+2-Kovuşturma aşamasında kendisinin seçtiği bir müdafi bulunmadığı gibi CMK'nın 156. maddesi uyarınca da hakkında resen bir müdafi görevlendirilmeyen sanığın, silahlı terör örgütü üyeliği suçundan yargılanması yapıldığı dikkate alındığında, CMK'nın 101/7. maddesinin 2. fıkrası ve 150. maddesinin 2 ve 3. fıkraları uyarınca hakkında müdafi görevlendirilmesinin zorunlu olduğu gözetilmeksizin CMK'nın 101/3, 150/3, 188/1, 197/1 ve 289/1-a-e maddelerine muhalefet edilmesi,
+Kanuna aykırı, bölge adliye mahkemesi Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Tunceli 2. Ağır Ceza Mahkemesine, kararın bir örneğinin Erzurum Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.09.2022 tarihinde oy birliğiyle karar verildi.
