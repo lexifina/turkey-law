@@ -1,0 +1,7 @@
+3. Ceza Dairesi 2022/4130 E. , 2022/4576 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararların niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Bölge adliye mahkemesi kararının sanık ve müdafiinin yüzüne karşı tefhim edildiği, sanık müdafiinin 05.02.2021 tarihli temyiz dilekçesinin yasal süresinden sonra verilmesi nedeniyle Erzurum Bölge Adliye Mahkemesinin 08.02.2021 tarihli ek kararı ile temyiz talebinin reddine karar verildiği, bölge adliye mahkemesinin temyiz talebinin reddine ilişkin kararının sanık müdafiine 14.02.2021 tarihinde usulüne uygun olarak tebliğ edildiği ancak sanık müdafiinin ek karara karşı temyiz dilekçesini 7 günlük yasal süresinden sonra 23.02.2021 tarihinde sunduğu, temyiz dilekçeleri kapsamında sanık ve müdafii ile sanığın eşinin sundukları eski hale getirme istemlerinin de yerinde olmadığı anlaşılmakla; sanık ve müdafii ile sanık eşinin temyiz istemlerinin 5271 sayılı CMK’nın 298. maddesi uyarınca REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın Bingöl 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.09.2022 tarihinde oy birliğiyle karar verildi.
