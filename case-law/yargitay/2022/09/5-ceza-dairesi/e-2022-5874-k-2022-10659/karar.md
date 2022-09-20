@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5874 E. , 2022/10659 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 14. Asliye Ceza Mahkemesiyle Nizip 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 14. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nizip 3. Asliye Ceza Mahkemesinin 30/03/2022 gün ve 2022/251 E. 2022/225 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/09/2022 tarihinde oy birliğiyle karar verildi.
