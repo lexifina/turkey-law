@@ -1,0 +1,14 @@
+6. Ceza Dairesi 2021/16630 E. , 2022/11898 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama ve mala zarar verme
+HÜKÜMLER : Hükmün açıklanmasının geri bırakılması, beraat ve mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Katılan sanıklar ..., ..., ... hakkında kasten yaralama suçu yönünden kurulan hükümlere yönelik temyiz istemlerinin incelenmesinde:
+Katılan sanık hakkında kasten yaralama suçundan 5271 sayılı CMK.'nın 231/5. maddesi uyarınca verilen ''hükmün açıklanmasının geri bırakılmasına'' ilişkin karara karşı, 5271 sayılı CMK'nın 231/12. maddesine 06.12.2006 tarih ve 5560 sayılı Yasa ile ek fıkrası uyarınca itiraz yolu açık olup, temyiz olanağı bulunmadığından, 5271 sayılı CMK'nın 264/1. maddesi uyarınca sanıkların yasa yolu ile merciinde yanılması, haklarını ortadan kaldırmayacağından, aynı maddenin 2. fıkrasına göre itirazı incelemeye yetkili ve görevli mahkemeye iletilmek üzere, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+2-Katılan sanık ... hakkında mala zarar verme suçu yönünden kurulan hükme yönelik temyiz istemlerinin incelenmesinde:
+Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye ve takdire göre, katılan sanıklar ..., ..., ...’ın temyiz istemleri yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun ve takdire dayalı bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+3-Katılan sanıklar ..., ..., ... hakkında mala zarar verme suçu yönünden kurulan hükümlerine yönelik temyiz istemlerinin incelenmesine gelince;
+Hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 3. fıkrasında yer alan ''etkin pişmanlık hükümlerine yer verilen suçlar ile'' ibaresinin madde metninden çıkarıldığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek sanığın eylemine uyan 5237 sayılı TCK'nın 151/1. maddelerinde düzenlenen mala zarar verme suçunun uzlaşma kapsamında bulunması sebebiyle 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre katılan sanıkların hukuki durumlarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan sanıklar ..., ..., ...’ın temyiz istemleri bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin açıklanan nedenle 1412 sayılı CMUK’nun 321. maddesi uyarınca, tebliğnameye uygun olarak BOZULMASINA, 20.09.2022 tarihinde oy birliği ile karar verildi.
