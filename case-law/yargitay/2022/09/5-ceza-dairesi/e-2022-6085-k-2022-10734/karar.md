@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6085 E. , 2022/10734 K.
+
+"İçtihat Metni"5607 sayılı Kanununa muhalefet suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ortaca 1. Asliye Ceza Mahkemesiyle Posof Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ortaca 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Posof Asliye Ceza Mahkemesinin 19/01/2022 gün ve 2022/10 E. 2022/10 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/09/2022 tarihinde oy birliğiyle karar verildi.
