@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6131 E. , 2022/10776 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve silahlı terör örgütüne üye olma suçlarından sanık ... hakkında yapılan yargılama sırasında; Ankara 19. Ağır Ceza Mahkemesiyle Diyarbakır 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 19. Ağır Ceza Mahkemesinin 17/02/2022 gün ve 2022/54 E. 2022/25 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/09/2022 tarihinde oy birliğiyle karar verildi.
