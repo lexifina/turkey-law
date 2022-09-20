@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/9697 E. , 2022/14760 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+5271 sayılı CMK'nin 231/8-son cümlesi uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 21.05.2010 tarihinden, denetim süresi içinde, ikinci suçun işlendiği 13.11.2013 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+Sanığın, adına düzenlenen sahte motorlu taşıt sürücü sertifikası ile emniyet müdürlüğüne başvuruda bulunup sürücü belgesini alarak kullandığının iddia olunduğu somut olayda; Uyap sisteminden yapılan sorgulamada, ... Has sürücü kursu yetkilileri hakkında Muş 1. Ağır Ceza Mahkemesinin 2006/235 Esas sayılı dosyası ile dava açıldığının anlaşılması karşısında, sanığın eyleminin TCK'nin 204/2. maddesinde düzenlenen kamu görevlisinin resmi belgede sahteciliği suçuna iştirak suçunu oluşturup oluşturmayacağına ilişkin delilleri değerlendirme görevinin üst dereceli Ağır Ceza Mahkemesine ait bulunduğu gözetilip görevsizlik kararı verilmesi gerekirken, yargılamaya devamla mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükmün BOZULMASINA, aynı Kanun'un 326/son maddesi gereğince sanığın kazanılmış hakkının saklı tutulmasına, 20.09.2022 tarihinde oy birliğiyle karar verildi.
