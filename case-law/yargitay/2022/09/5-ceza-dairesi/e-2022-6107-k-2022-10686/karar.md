@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6107 E. , 2022/10686 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında;Ankara Bölge Adliye Mahkemesi 8. Ceza Dairesiyle Kayseri Bölge Adliye Mahkemesi 8. Ceza Dairesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine,sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara Bölge Adliye Mahkemesi 8. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri Bölge Adliye Mahkemesi 8. Ceza Dairesinin 21/02/2022 gün ve 2021/1456 E. 2022/169 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/09/2022 tarihinde oy birliğiyle karar verildi.
