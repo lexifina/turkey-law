@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2022/1089 E. , 2022/6764 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında birleştirilerek görülen adi ortaklığın fesih ve tasfiyesi ile alacak davalarının mahkemece yapılan yargılaması sonucunda, davaların kabulüne yönelik olarak verilen hüküm, taraf vekillerince duruşmalı olarak temyiz edilmekle; duruşma günü olarak belirlenen 20/09/2022 tarihinde asıl ve birleşen davalarda davacı vekili Av. ... ile asıl ve birleşen davalarda davalı asil ... ve vekili Av. ... geldiler. Açık duruşmaya başlandı ve hazır bulunanların sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat 14.00'e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın bozmaya uygun olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 8.400'er TL Yargıtay duruşması vekalet ücretinin yekdiğerinden alınıp yekdiğerine verilmesine, 36.462,10 TL bakiye temyiz harcının temyiz eden davalıya yükletilmesine, 6100 sayılı HMK'nın Geçici Madde 3 atfıyla 1086 sayılı HUMK'nın 440. maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içinde karar düzeltme yolu açık olmak üzere, 20/09/2022 tarihinde oy birliği ile karar verildi.
