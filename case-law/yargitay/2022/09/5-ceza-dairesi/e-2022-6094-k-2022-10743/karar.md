@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6094 E. , 2022/10743 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa Muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Ezine 1. Asliye Ceza Mahkemesiyle Doğubayazıt 1. Asliye Ceza Mahkemesi ve Mazgirt Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ezine 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Doğubayazıt 1. Asliye Ceza Mahkemesinin 01/04/2020 gün ve 2020/182 E. 2020/444 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/09/2022 tarihinde oy birliğiyle karar verildi.
