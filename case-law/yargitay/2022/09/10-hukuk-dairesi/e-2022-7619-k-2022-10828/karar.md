@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2022/7619 E. , 2022/10828 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece,bozmaya uyularak ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalılar ... (...) Sigorta A.Ş. vekili ve ... tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı ...’ın tüm, davalı ... (...) Sigorta A.Ş. vekilinin aşağıdaki bent kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-2918 sayılı Kanunun 98, 99 ve 108. maddeleri ile 03.05.1997 tarihinde Resmi Gazetede yayımlanan Karayolları Trafik Garanti Fonu Yönetmeliğinin 12, 13 ve 14. maddelerinde yazılı şekilde sigorta şirketine başvurulmasına karşın sekiz iş günü içerisinde ödeme yapılmadığı takdirde anılan sürenin sonunda temerrüt olgusunun gerçekleştiğinin ve faiz başlangıcının da bu süre sonuna karşılık gelen tarih olduğunun kabulü gerekmektedir. Hiç başvurulmaması veya gerekli belgeler eklenmeksizin başvurulması durumunda ise, sigorta şirketinin temerrüdünden söz edilemeyeceğinden, şirkete karşı girişilen icra takip tarihinin veya takibe girişilmeden dava açılmışsa dava tarihinin faiz başlangıcı olarak kabulü zorunludur.
+Mahkemece yapılan yargılamada, davalı ... şirketi temerrüde dava tarihi itibariyle düşürüldüğünden, faiz başlangıcının onay tarihi olan 23.08.2011 tarihi olarak belirlenmesi isabetsiz bulunmuştur.
+Ne var ki bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun 370. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hükmün 1. Bendinin tamamen silinerek yerine, “1-Davanın kabulüne, 53.019,09 TL peşin sermaye değerli gelirin onay tarihi olan 23/08/2011 tarihinden itibaren (davalı ... şirketi yönünden dava tarihinden itibaren) işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine,” yazılmasına ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, temyiz harcının istek halinde ilgilisine iadesine, aşağıda yazılı temyiz harcının ilgiliden alınmasına,20/09/2022 gününde oybirliğiyle karar verildi.
