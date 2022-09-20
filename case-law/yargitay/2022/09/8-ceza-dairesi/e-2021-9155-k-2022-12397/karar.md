@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2021/9155 E. , 2022/12397 K.
+
+"İçtihat Metni"
+İhbarname No : KYB - 2021/27870
+
+Kumar oynanması için yer ve imkan sağlama suçundan sanık ...'ün, 5237 sayılı Türk Ceza Kanunu'nun 228/1, 62 ve 52/2. maddeleri uyarınca 10 ay hapis ve 3.320,00 Türk lirası adli para cezası ile cezalandırılmasına dair Torbalı 3. Asliye Ceza Mahkemesinin 11/01/2018 tarihli ve 2017/708 esas, 2018/49 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre, somut olayda suç tarihinde sanığa ait işyerinde geçirilen ve 1072 sayılı Rulet, Tilt ve Benzeri Oyun Aletleri ve Makinaları Hakkında Kanunun 1. maddesi kapsamında bulunduğu belirtilen kumar makinesi ile kumar oynatma şeklindeki eyleminin kumar oynanması için yer ve imkan sağlama ve 1072 sayılı Kanun'a muhalefet suçlarını oluşturduğu, 5237 sayılı Kanun'un 44. maddesindeki “İşlediği bir fiil ile birden fazla farklı suçun oluşmasına sebebiyet veren kişi, bunlardan en ağır cezayı gerektiren suçtan dolayı cezalandırılır.” şeklindeki düzenleme uyarınca daha ağır cezayı gerektiren 1072 sayılı Kanun'a muhalefet suçundan cezalandırılması gerektiği gözetilmeden suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulmasında isabet görülmediğinden bahisle 5271 sayılı CMK.nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 16.02.2021 gün ve 2020-11398 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 17.03.2021 gün ve KYB - 2021/27870 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Yargıtay Ceza Genel Kurulunun 02.12.2021 tarih, 2021/69-606 Esas ve Karar sayılı ilamında; "1072 sayılı Rulet, Tilt ve benzeri oyun aletleri ve makineleri hakkında kanun kapsamına giren alet ve makinelerle kumar oynatılması halinde hem TCK'nın 228. maddesinde düzenlenen kumar oynanması için yer ve imkan sağlama hem de 1072 sayılı Yasaya aykırılık suçlarının birlikte oluşacağı" belirtilmiştir.
+11.07.2017 tarihli, 2017/1106 sayılı iddianamede hükümlünün kumar oynanması için yer ve imkan sağlama ve 1072 sayılı Yasaya aykırılık suçlarından cezalandırılması istemiyle kamu davası açıldığı halde; mahkemesince kumar oynanması için yer ve imkan sağlama suçundan hüküm kurulduğu ancak 1072 sayılı Yasaya aykırılık suçundan hüküm kurulmadığı anlaşıldığından; 1072 sayılı Yasaya aykırılık suçundan zamanaşımı süresi içerisinde işlem yapılması mümkün görülmüş olup hükümlü hakkında 5237 sayılı TCK'nın 228. maddesi gereğince ceza tayininde isabetsizlik görülmemiştir.
+Adalet Bakanlığı'nın kanun yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığı'nca düzenlenen ihbarname içeriği, açıklanan nedenlerle yerinde görülmediğinden kanun yararına bozma isteminin REDDİNE, dosyanın Adalet Bakanlığı'na gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.09.2022 gününde oybirliğiyle karar verildi.
