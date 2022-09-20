@@ -1,0 +1,13 @@
+3. Hukuk Dairesi 2021/9255 E. , 2022/6759 K.
+
+"İçtihat Metni"HAKKARİ ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen istirdat davasının kısmen kabulüne dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davalı vekilinin istinaf başvurusunun esastan reddine, davacı vekilinin istinaf başvurusunun kısmen kabulü ile yeniden davanın kısmen kabulüne yönelik verdiği karar, davalı vekili tarafından duruşmalı, davacı vekili tarafından duruşmasız olarak temyiz edilmekle; duruşma günü olarak belirlenen 20/09/2022 tarihinde vekili Av. ... ile davalı vekili Av. ... geldi. Açık duruşmaya başlandı ve hazır bulunan vekillerin sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat 14.00'e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+1) Davacı vekilinin temyiz istemi yönünden;
+Miktar veya değeri kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 362 nci maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde HMK'nın 366 ncı maddesi atfıyla aynı Kanun’un 352 nci maddesinin birinci fıkrasının (b) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+Dosya içeriğine göre, hüküm altına alınan ve davacı tarafından temyize konu edilen miktar bölge adliye mahkemesinin karar tarihi itibari ile kesinlik sınırı olan 78.630 TL’nin altında kalmaktadır.
+Bu itibarla; davacının temyiz dilekçesinin reddi gerekmiştir.
+2) Davalının temyiz isteminin incelenmesinde;
+Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle temyiz olunan bölge adliye mahkemesi kararında yazılı gerekçelere göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan bölge adliye mahkemesi kararının 6100 sayılı HMK’nın 370/1 maddesi uyarınca onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının temyiz dilekçesinin REDDİNE, ikinci bentte açıklanan nedenlerle davalı tarafın temyiz itirazlarının reddi ile bölge adliye mahkemesince verilen kararın HMK'nın 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA, 8.400 TL Yargıtay duruşması vekalet ücretinin davalıdan alınıp davacıya verilmesine, 4.250,25 TL bakiye temyiz harcının temyiz eden davalıya yükletilmesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 20/09/2022 tarihinde oy birliği ile karar verildi.
