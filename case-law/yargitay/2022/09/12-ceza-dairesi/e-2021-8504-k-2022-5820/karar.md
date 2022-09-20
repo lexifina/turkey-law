@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2021/8504 E. , 2022/5820 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliği tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 17/10/2019 tarihli ve 7188 sayılı Kanunun 24.maddesi yeniden düzenlenmiş olan ''Basit Yargılama Usulü'' başlıklı 251. maddenin 1. fıkrasında yer alan ''Asliye Ceza Mahkemesince iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı 2 yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir'' şeklindeki düzenlemeye göre basit yargılama usulünün uygulanıp uygulanmama takdirinin mahkemeye bırakıldığı, temyizen incelenen kararda mahkemece genel hükümlere göre yargılamaya devam edilip karar verildiği gözetildiğinde, mahkemenin uygulama yapılmayacağına ilişkin takdirinin olduğu anlaşılmakla yapılan incelemede;
+Sanığın alkollü olarak idaresindeki aracıyla, kontrol uygulaması yapmakta olan kolluk görevlilerin ''Dur'' ihtarlarına uymayarak, seyrine devam ettiği, bunun üzerine kolluk görevlilerinin sanığın idaresindeki aracı takip etmeye başladığı, takip sırasında bir kez de havaya ateş açılarak sanığın durdurulmaya çalışmasına karşın hızını arttırarak kaçmaya devam ettiği, aracın ancak kanal yolunda durdurulabildiği olayda; anılan eylemlerle, kişilerin hayat, ... ve mal varlığı açısından tehlikeli olabilecek şekilde araç sevk ve idare eden sanık hakkında mahkemece kurulan hükümde bir isabetsizlik görülmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanığın oluşa ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 20/09/2022 tarihinde oybirliğiyle karar verildi.
