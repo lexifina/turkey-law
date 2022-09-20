@@ -1,0 +1,17 @@
+4. Hukuk Dairesi 2021/14052 E. , 2022/10626 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonucunda Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen başvurunun kabulüne dair verilen karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince verilen davalı vekilinin itirazının reddine dair verilen kararın davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, 26/09/2019 tarihinde İstanbul'da meydana gelen depremde müvekkili davacının konutunun hasar gördüğü belirterek şimdilik 5.100,00 TL tazminatın temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, dava değerini 60.373,28 TL'ye yükseltmiştir.
+Davalı vekili; davanın reddini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvuru sahibinin talebinin kabulü ile 60.373,28 TL zarar bedelinin 27/02/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak başvuru sahibine verilmesine, karar verilmiştir. Davalı vekilinin söz konusu karara itirazı üzerine İtiraz Hakem Heyeti davalının itirazının reddine karar vermiş, davalı vekili anılan kararı temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı kanıtlarla yasaya uygun gerekçelere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin aşağıdaki bent kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, zorunlu deprem sigorta sözleşmesine dayalı alacak istemine ilişkindir.
+Davacı taraf, söz konusu hasarın depremden kaynaklandığını ve poliçe teminatı kapsamı içinde olduğunu iddia etmiş, davalı taraf ise hasarın bina kusurundan ileri gelip gelmediğinin tespiti gerektiğini savunmuş, hakem heyetince bilirkişi incelemesi yapılmadan karar verilmiştir.
+Uyuşmazlık konusu hususlar ve hasar bedelinin belirlenmesi özel ve teknik bilgiyi gerektirdiği halde, HMK'nın 266 md hükmüne göre dosya kapsamında teknik bilirkişi raporuna rastlanmamıştır. Eksik inceleme ile karar verilmesi doğru değildir.
+
+O halde iddia ve savunmaların karşılanması için binaya ait yapı ruhsatı- proje vs. belgelerin ilgili yerlerden temin edilmesinden sonra; konusunda uzman 1 jeoloji mühendisi, 1 inşaat mühendisi ve 1 sigorta hukukçusundan oluşan bilirkişi heyetinden, deprem ile binanın yıkılması arasında illiyet bağının olup olmadığı, sigortalı konutun riskli ve ağır hasarlı olarak tespitine neden olan hasarlarının, davaya konu deprem olayının doğrudan etkisiyle mi yoksa binanın yapısal özellikleri (yapım eksiği) ile zaman içinde ortaya çıkan yapısal bozulmaları nedeniyle mi meydana geldiğinin tespiti ile depremin doğrudan etkisiyle hasarın oluştuğunun (zararın ZDS teminatında olduğunun) saptanması halinde, ZDS Genel Şartları ve ZDS poliçesi gereği davacının talep edebileceği tazminat miktarının ne olduğu hususlarında ayrıntılı, gerekçeli ve denetime açık rapor alınıp, sonucuna göre karar verilmesi gerekirken, eksik incelemeyle karar verilmesi bozmayı gerektirmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarınn REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 20/06/2022 gününde oybirliğiyle karar verildi.
