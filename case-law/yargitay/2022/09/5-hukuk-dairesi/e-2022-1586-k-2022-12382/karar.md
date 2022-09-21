@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2022/1586 E. , 2022/12382 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtayca incelenmesi, davalı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanun'la değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, uyulan bozma ilamı uyarınca hüküm kurulmuş; karar, davalı vekili tarafından temyiz edilmiştir.
+Arazi niteliğindeki ... İli, ... İlçesi, ... Köyü, 108 ada 11 parsel ve 109 ada 1 parsel sayılı taşınmazlara olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tespit edilerek değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir.Ancak;
+1-Mahkemece bloke edilen bedellerin tamamı dikkate alınarak fazla bloke edilen bedellerin davacı idareye iadesi yönünde hüküm kurulmaması,
+2-Mahkemece verilen hüküm, Dairenin bozma kararı ile ortadan kalktığı halde, yeniden tescil hükmü kurulmaması,
+Doğru görülmemiştir.
+Hükmün yukarıda açıklanan gerekçelerle davalı vekilinin temyiz isteminin kabulü ile HUMK'un 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine, 21.09.2022 tarihinde oy birliğiyle karar verildi.
