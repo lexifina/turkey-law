@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2022/7153 E. , 2022/12010 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Devletin birliğini ve ülke bütünlüğünü bozmak, nitelikli yağma, kişiyi hürriyetinden yoksun kılma, mala zarar verme, 6136 sayılı kanuna muhalefet, tehlikeli maddelerin izinsinsiz olarak bulundurulması veya el değiştirmesi ve resmi belgede sahtecilik
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Mahkumiyet kararındaki nitelendirmeye, tebliğname tarihine, Yargıtay Kanunun 14. maddesi ile Mahkemece verilen 24.03.2015 günlü hükümlerin temyiz talebi ile Yargıtay'a gönderilmesi üzerine incelemesi Yargıtay 16. Ceza Dairesince yapılarak, 24/01/2017 gün ve 2016/7007 Esas, 2017/311 Karar sayılı ilamı ile görüş bildirildiği anlaşıldığından, sonraki hükmün de temyiz incelemesinin önceki hükmü inceleyerek görüş açıklayan Yargıtay 16. Ceza Dairesince yapılması gerekliliği ve yine 2797 sayılı Yargıtay Kanununun 6110 sayılı Kanunun 8. maddesi ile değişik 14. maddesi ve 02/07/2021 gün ve 211 sayılı iş bölümü kararına, temyizin kapsamına göre atılı suçlardan en ağır cezayı içeren ve sanık ... hakkında 5237 sayılı Yasanın 302. maddesine uyan devletin birliğini ve ülke bütünlüğünü bozmak suçundan kurulan hükme yönelik temyizi inceleme görevi Yüksek Yargıtay 16. Ceza Dairesine ait olduğu ancak Yargıtay Birinci Başkanlık Kurulunun 22/06/2021 tarihli ve 196 sayılı kararıyla 16. Ceza Dairesinin kapatılarak dosyalarının 3. Ceza Dairesine devredildiği bu nedenle temyiz incelemesi yapma görevinin Yüksek 3. Ceza Dairesine ait olduğu anlaşıldığından, Dairemizin GÖREVSİZLİĞİNE, 21.09.2022 tarihinde oy birliğiyle karar verildi.
