@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5804 E. , 2022/10833 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Van 6. Asliye Ceza Mahkemesiyle Gebze Nöbetçi Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Van 6. Asliye Ceza Mahkemesinin yetkisizlik kararı üzerine dosyanın Gebze Nöbetçi Asliye Ceza Mahkemesine gönderilmesi yerine Dairemize gönderildiği, Gebze Asliye Ceza Mahkemelerince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 21/09/2022 tarihinde oy birliğiyle karar verildi.
