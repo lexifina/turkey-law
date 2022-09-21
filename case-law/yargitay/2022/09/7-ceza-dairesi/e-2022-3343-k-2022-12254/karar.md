@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2022/3343 E. , 2022/12254 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 1. Fikrî ve Sınaî Haklar Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın hizmet üretmek suretiyle katılanların marka hakkına tecavüz ettiği iddiasıyla yargılandığı dosya kapsamında; 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle Ceza Muhakemesi Kanunu'nun 253. maddesinde değişiklik yapılmadan önce de, üreticiler yönünden etkin pişmanlık hükmünün uygulanma olanağı bulunmadığı, bu eylemin suç tarihi itibarıyla de uzlaşmaya tabi olduğu ancak uzlaştırmanın usulüne uygun yapılmadığı anlaşılmakla; soruşturulması ve kovuşturulması şikayete bağlı olan (suç ve karar tarihinde yürürlükte bulunan) 556 sayılı Kanun Hükmünde Kararnamenin 61/A-1. maddesinde düzenlenen ve sanığın eylemine uyan suçun, CMK'nun 253. ve 254. maddeleri uyarınca uzalaşmaya tabi olması karşısında, anılan maddelerde öngörüldüğü biçimde yöntemine uygun olarak uzlaşma prosedürünün uygulanması ve sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 21.09.2022 tarihinde oy birliğiyle karar verildi.
