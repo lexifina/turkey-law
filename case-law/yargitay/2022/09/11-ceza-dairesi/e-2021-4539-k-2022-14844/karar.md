@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2021/4539 E. , 2022/14844 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Büyükçekmece Cumhuriyet Başsavcılığının 07.01.2015 tarih ve 2015/134 Esas sayılı iddianamesi ile sanık ... hakkında taklit olarak bastırılan 089810 seri numaralı suça konu faturayı gerçeğe aykırı olarak düzenlediği, sanık ... hakkında suça konu faturayı kullandığı iddiasıyla açılan kamu davasında; sanıklara yüklenen “sahe fatura düzenleme” ve “sahte fatura kullanma” suretiyle 213 sayılı Kanun’a aykırılık suçu yönünden, kovuşturmanın her aşamasında müdahale yoluyla kamu davasına katılma hakkı bulunan ve suçtan zarar gören Vergi Dairesi Başkanlığına iddianame ve duruşma günü usûlen tebliğ edilmeden yargılama yapılarak hüküm kurulduğu anlaşılmakla; yüklenen suçtan doğrudan zarar gören kuruma gerekçeli karar tebliğ edilerek, temyiz edilmesi halinde ek tebliğname düzenlendikten sonra iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.09.2022 tarihinde oy birliğiyle karar verildi.
