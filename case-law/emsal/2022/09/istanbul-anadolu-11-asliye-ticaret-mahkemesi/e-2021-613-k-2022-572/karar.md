@@ -1,0 +1,19 @@
+T.C. İstanbul Anadolu 11. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO:2021/613 Esas
+KARAR NO:2022/572
+
+DAVA:Ticari Şirket (Tasfiyenin Kapatılması)
+DAVA TARİHİ:29/09/2021
+KARAR TARİHİ:21/09/2022
+Mahkememizde görülmekte olan Ticari Şirket (Tasfiyenin Kapatılması) davasının yapılan açık yargılaması sonunda,
+TALEP VE DAVA:
+Davacı Tasfiye Halinde-----marifetiyle verilen --- harçlandırma tarihli dava dilekçesinde özetle; ---. dosyasının---sayılı kararı ile ---numarası ile kayıtlı tasfiye halindeki---fesih ve tasfiyesine karar verildiğini, karar kesinleştiğini, şirkete tasfiye işlemlerini tamamlamak üzere ----olarak atandığını, şirketin tasfiye işlemleri yürütülüp tamamlandıktan sonra terkin işlemlerinin yapılabilmesi için ---- yaptığı şirketin terkin başvurusunun Müdürlükçe ---- tarihinde red edildiğini, re sebebi olarak da kati bilançonun tasdiklendiğine dair kesinleşmiş mahkeme kararı istendiğini, --- sistemine açısından kati bilançonun tasdiklendiği ibaresini içeren mahkeme kararı istendiğinin bildirildiğini,) açıklanan sebeplerle,---- terkin ve sicil kaydının silinebilmesi için şirketin kati bilançonun tasdiklendiğine dair kesinleşmiş karar temini için bu davanın açılması gerektiğini belirterek, tasfiye halinde--- terkin edilmesi ve sicil kaydının silinebilmesi için şirketin kati bilançonun tasdik edilmesine dosya üzerinde karar verilmesini talep ve dava etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE :
+Mahkememiz tarafından, deliller toplanılmış, ilgili belgeler ve deliller celp edilerek dosya içerisine alınmıştır. --- yazılan müzekkerelere cevap verildiği görüldü.Mahkememizde açılan işbu davanın hasımsız olarak açıldığı, davanın tasfiyenin sona erdirilmesi ve şirketin kapatılması ve terkini için bilançonun tasdikine ilişkin olduğu görülmüş, yargılamanın uzamaması için davacı şirket ---- tarafından tanzim edilen tasfiye bilançosu kapsamı ve davacı şirket kayıt ve mal varlığına ilişkin ticari defter ve kayıtlar ile demirbaş kayıt defteri incelenmek suretiyle, davacı şirketin tasfiye bilançosunun tasdiki koşullarının, işbu talebin mahkemeden yapılması konusunda hukuki menfaat koşulunun oluşup oluşmadığı konusunda ( dava açmadan genel kurul toplama suretiyle tasfiye bilançosunun tasdik edilmesinin mümkün olup olmadığı raporda tartışılarak) --- incelemesi yapılmasına karar verilmiş,--- heyetine dosya tevdi edilmiştir.
+--- tarihinde Mahkememize sundukları raporda özetle, TASFİYE HALİNDEKİ--- tasfiye işlemlerinin başlatılarak --- ilan verildiğini, tasfiyeye giriş bilançosunun sunulduğu, son ilandan itibaren--- aşan sürede şirketin hiçbir alacaklısı yada borçlusunun olarak --- bir başvuru yapılmadığı, şirketin bağlı olduğu --- kurumlarına borcunun bulunmadığı beyanının alındığı, yapılan kaydi envanter işlemlerinden sonra---sermayenin zarar edilerek yitirilmiş olduğu, tasfiye sonu bilançosunun bu haliyle raporlarında gösterildiği, bu nedenler ile; --- mükellefi,TASFİYE HALİNDEKİ--- terkin işlemlerinin yapılabilmesi için Tasfiye sonu bilançosun onanabilir olduğu yönünde tespit yapıldığı, bilirkişi raporunun dosya kapsamına uygun ve hüküm kurmaya elverişli olduğu görülmekle davanın kabulüne karar vermek gerekmiş ve aşağıdaki hüküm kurulmuştur.
+HÜKÜM :Yukarıda açıklanan nedenlerle;
+1-Davanın KABULÜNE
+--- sayılı kararı ile fesih ve tasfiyesine karar verilen ---sicil nosunda kayıtlı--- sicilden terkini için gerekli şartları taşıyan tasfiye bilançosunun tasdikine,
+2-Alınması gereken --- harçtan peşin alınan --- harcın mahsubu ile kalan --- harcın davacıdan alınarak hazineye irat kaydına,
+3-Yargılama giderinin davacı üzerinde bırakılmasına, kullanılmayan gider avansının kararın kesinleşmesinden sonra talep halinde davacıya iadesine,Dair --- yüzüne gerekçeli kararın taraflara tebliğinden itibaren --- hafta içinde-- Bölge Adliye Mahkemesinde istinaf yasa yolu açık olmak üzere oybirliği ile verilen karar açıkça okunup usulen anlatıldı.
