@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2022/5212 E. , 2022/6816 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Bankası arasındaki ibra belgesinin geçersizliğinin tespitine dair Diyarbakır 1. Asliye Hukuk Mahkemesinden verilen davanın kabulüne ilişkin 16/07/2019 tarihli ve 2015/124 E. 2019/389 K. sayılı karar hakkında, ... Bölge Adliye Mahkemesi 13. Hukuk Dairesi tarafından yapılan istinaf incelemesi sonucunda; davacı tarafın istinaf başvurusunun esastan reddine, davalı tarafın istinaf istinaf başvurusunun kabulü ile yeniden esas hakkında davanın reddine dair verilen karar, süresi içinde davacı vekili tarafından temyiz edilmiş, bölge adliye mahkemesince ek kararla temyiz isteminin reddine yönelik olarak verilen 17/09/2021 günlü ve 2019/3160 E. 2021/993 K. sayılı kararın onanması hakkında Dairece verilen 10/02/2022 günlü ve 2021/7662 E.2022/920 K. sayılı kararın düzeltilmesi davacı vekili tarafından istenilmekle, dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Düzeltilmesi istenilen daire kararı, bölge adliye mahkemesi hukuk dairesine ait kararın temyiz incelemesi sonucunda verilmiştir.
+6100 sayılı HMK'da, bölge adliye mahkemesi hukuk dairesinden verilen kararların onanmasına veya bozulmasına ilişkin Yargıtay kararlarına karşı karar düzeltme yoluna gidileceğine ilişkin bir hüküm bulunmamaktadır.
+SONUÇ: Yukarıda açıklanan nedenlerle dilekçenin REDDİNE, peşin alınan harcın istem halinde düzeltme isteyene iadesine, 21/09/2022 tarihinde oy birliğiyle karar verildi.
