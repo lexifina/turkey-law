@@ -1,0 +1,17 @@
+4. Ceza Dairesi 2020/17250 E. , 2022/17610 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, tehdit
+
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1) Sanık hakkında TCK’nın 106/1-1. cümlesinde düzenlenen tehdit ve hakaret suçlarından kamu davası açıldığı, her ne kadar sanığın hakaret eylemi uzlaşma kapsamında olup, soruşturma aşamasında taraflara uzlaşma teklifi yapılmış ise de, bu tarihte atılı TCK’nın 106/1- 1. cümlesinde düzenlenmiş olan tehdit suçunun uzlaşma kapsamında olmaması ve CMK’nın 253/3. fıkrasının ikinci cümlesi dikkate alındığında soruşturma aşamasında yapılan uzlaşma teklifinin geçersiz olduğu ancak, 6763 sayılı Kanun'un 34. maddesi ile değişik CMK'nın 253. maddesi uyarınca, TCK’nın 106. maddenin 1. fıkrasının 1. cümlesinde düzenlenen tehdit suçunun uzlaştırma kapsamına alınmış olması karşısında; sanık hakkında katılana yönelik hakaret ile tehdit suçlarının uzlaşmaya tabi hale geldiği anlaşılmakla, 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirilip sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+2) TCK'nın 125/4. maddesinde ağırlaştırıcı neden olarak öngörülen aleniyetin gerçekleşmesi için olay yerinde başkalarının bulunması yeterli olmayıp, hakaretin belirlenemeyen sayıda kişi ve herkes tarafından görülme, duyulma ve algılanabilme olasılığının bulunması, herhangi bir sınırlama olmaksızın herkese açık olan yerlerde işlenmesi gerekmekte olup, hakaret suçunun müştekinin evinin önünde işlenmesi karşısında, aleniyet unsurunun oluşup oluşmadığı tartışılmadan eksik inceleme yetersiz gerekçe ile hüküm kurulması,
+3) Kabule göre ise;
+a) 17/10/2019 gün ve 7188 sayılı Kanunun 24. maddesiyle değişik CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK'ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14/01/2021 tarihli ve 2020/81 Esas, 2021/4 sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK'nın 251/1. maddesi kapsamına giren suçlar yönünden; Anayasa'nın 38. maddesi ile 5237 sayılı TCK'nın 7 ve CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+b) Sanık hakkında tekerrüre esas alınan ilamın dayanağı olan TCK’nın 106/1-1. cümlesinde düzenlenen tehdit suçunun, 6763 sayılı Kanun'un 34. maddesi ile değişik CMK'nın 253/1-b-3. maddesi uyarınca uzlaşma kapsamına alınmış olması karşısında, sözü edilen suçtan mahkumiyeti içeren ilam yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılarak,
+sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağının değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...'nın temyiz nedenleri yerinde görüldüğünden tebliğnameye uygun olarak HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 21/09/2022 tarihinde oy birliğiyle karar verildi.
