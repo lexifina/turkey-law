@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/18277 E. , 2022/10750 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davacı vekilince istenmiş olmakla duruşma için tayin edilen 21/09/2022 Çarşamba günü davacı vekili Av. Gizem Tuğçe Akhan ile davalı vekili Av. Kadri Gökhan Sultan geldiler. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan tarafların vekilleri dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 4. Hukuk Dairesi’nin 19/12/2018 tarih 2017/4017 Esas 2018/8111 Karar sayılı ilamında özetle “Dönemin ana muhalefet partisi lideri olan davalı tarafından yaşanan güncel olaylara ilişkin olarak açıklamalarda ve davacı ...e yapılan yardım ve bağışlara yönelik eleştirilerde bulunulduğu, davaya konu ifadelerin, Yargıtay, AYM ve AİHM’nin istikrar bulmuş içtihatlarına göre; ifade özgürlüğü sınırları içerisinde kaldığı ve davacı ...in şöhret ve itibarına saldırı oluşturmadığı anlaşıldığından mahkemece istemin tümden reddi yerine kısmen kabulüne karar verilmesi yerinde görülmeyerek kararın davalı yararına bozulması gerektiği” gerekçesiyle hükmün bozulmasına karar verilmiştir.
+Bozmaya uygun yapılan yargılama neticesinde, mahkemece davanın reddine karar verilmiş, söz konusu karar davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara ve mahkemece uyulan bozma gereğince karar verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 36,30 TL kalan onama harcının temyiz eden davacıdar alınmasına 3.815,00 TL vekalet ücretinin davacıdan alınarak duruşmada vekille temsil olunan davalıya verilmesine, 21/09/2022 tarihinde oybirliğiyle karar verildi.
