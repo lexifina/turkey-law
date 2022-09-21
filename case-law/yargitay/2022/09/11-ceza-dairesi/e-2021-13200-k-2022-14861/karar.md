@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2021/13200 E. , 2022/14861 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Sanıkların üzerine atılı resmi belgede sahtecilik suçu yönünden, yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmalarda ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanıklar tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı; sanıkların üzerine atılı dolandırıcılık suçu yönünden ise yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suç açısından sanıkların kastının bulunmadığı Mahkemece kabul ve takdir kılınmış olmakla, sanıklar müdafisinin, katılan vekilinin ve Cumhuriyet savcısının temyiz nedenleri yerinde görülmediğinden mahkûmiyet ve beraate ilişkin hükümlerin ONANMASINA, 21.09.2022 tarihinde oy birliğiyle karar verildi.
