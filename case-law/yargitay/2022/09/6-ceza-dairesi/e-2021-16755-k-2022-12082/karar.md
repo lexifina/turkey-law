@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/16755 E. , 2022/12082 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kamu malına zarar verme ve görevi yaptırmamak için direnme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Açılan davadan haberdar edilmeyen, kamu malına zarar verme suçundan katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan müşteki ...’nın 5271 sayılı CMK'nın 260/1. maddesi uyarınca yasa yollarına başvurma hakkı bulunduğundan ve temyiz yetkisi bulunduğunun anlaşılması karşısında; Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 19.10.2010 tarih, 2010/9-149 Esas ve 2010/205 Karar sayılı kararında da belirtildiği üzere mağdurun katılan sıfatını alabilecek surette suçtan zarar gördüğü konusunda araştırma yapmayı gerektirecek bir tereddüt bulunmadığı görüldüğünden, CMK'nın 237/2. maddesi uyarınca suçtan zarar gören müşteki ...’nın davaya kamu malına zarar verme suçundan katılan sıfatının kabulüne karar verilmekle yapılan incelemede;
+5271 sayılı CMK'nın 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasından sonra, 5271 sayılı CMK'nın 231/11. maddesi gereğince denetim süresi içerisinde kasten yeni bir suç işlenmesi halinde duruşma açılıp, 5271 sayılı CMK'nın 195/1. maddesine göre sanığın duruşmaya gelmediği takdirde yokluğunda duruşmaya devam edilerek hükmün açıklanacağına ilişkin ihtarı içeren meşruhatlı davetiye ile duruşmadan haberdar edilerek savunması alındıktan sonra hükmün açıklanmasına karar verilmesi gerektiği gözetilmeden, sanığın duruşmaya gelmediği takdirde yokluğunda duruşmaya devam edilerek hükmün açıklanacağına dair meşruhatlı davetiyenin usulüne uygun tebliğ olunmadan yokluğunda hükmün açıklanması suretiyle savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanık müdafiinin ve katılan kurum vekilinin temyiz istemleri bu bakımdan yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin açıklanan nedenle, 1412 sayılı CMUK’un 321. maddesi uyarınca, tebliğnameye aykırı olarak BOZULMASINA, 21/09/2022 tarihinde oy birliğiyle karar verildi.
