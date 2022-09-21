@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5793 E. , 2022/10822 K.
+
+"İçtihat Metni"Muhafaza görevini kötüye kullanma suçundan sanık ... hakkında yapılan yargılama sırasında; Bingöl 2. Asliye Ceza Mahkemesiyle Hopa 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hopa 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bingöl 2. Asliye Ceza Mahkemesinin 04/03/2022 gün ve 2022/135 E. 2022/123 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/09/2022 tarihinde oy birliğiyle karar verildi.
