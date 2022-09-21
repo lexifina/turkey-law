@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5813 E. , 2022/10842 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 15. Asliye Ceza Mahkemesiyle Erzincan 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, İstanbul 15. Asliye Ceza Mahkemesinin yetkisizlik kararına karşı müşteki vekili tarafından 13/05/2022 havale tarihli dilekçe ile itiraz edilmiş olup, bu itirazın merci tarafından usulünce incelenerek kararın kesinleşmesi sağlanmadan dosyanın Dairemize gönderildiği, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 21/09/2022 tarihinde oy birliğiyle karar verildi.
