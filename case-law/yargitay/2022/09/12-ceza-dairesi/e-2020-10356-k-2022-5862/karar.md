@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2020/10356 E. , 2022/5862 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Asliye Ceza Mahkemesi
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, incelenen dosya kapsamına göre, katılan vekilinin eksik inceleme ile hüküm tesis edildiğine ilişkin temyiz itirazlarının reddine ancak;
+1- Sanığın, 03/04/2014 günü şikayetçi ...’nin evinde gerçekleştirdiği hırsızlık suçuna ilişkin olarak hakkında yürütülen soruşturma kapsamında, ... 2. Sulh Ceza Mahkemesinin 05/04/2014 gün ve 2014/121 Değişik ... sayılı arama kararına istinaden ikametgahında yapılan aramada, bağımsız bilirkişi raporu ile 69 adedi 2863 sayılı Kanun kapsamında kaldığı tespit edilen toplam 81 adet sikkenin ele geçirildiği, sanığın savunmasında, hırsızlık yaptığı gün 6 ayrı ikamete girdiğini, daha sonra 7 no’lu ikamete girdiğini, 7 no’lu ikametin çalışma odasında bulunan raftan kutu içerisindeki eski paraları aldığını beyan ettiği, ...’nin aşamalardaki beyanlarında ise 81 adet sikkenin kendisine ait olmadığını, sanığın olay günü bir çok evden hırsızlık yaptığından eserleri hangi evden çaldığını karıştırmış olabileceğini ifade ettiği, ... Cumhuriyet Başsavcılığının 17/03/2015 gün ve 2014/3404 soruşturma numaralı kararı ile şüpheli ... hakkında, suça konu kültür varlıklarına ilişkin olarak 2863 sayılı Kanuna aykırılık suçundan ek kovuşturmaya yer olmadığına dair karar verildiği, suçtan zarar gören ... vekilinin vaki itirazı üzerine ... Sulh Ceza Hakimliğinin 19/06/2015 gün ve 2015/1009 Değişik ... sayılı kararı ile itirazın reddedildiği anlaşılmakla, sanığın, sübut bulan 2863 sayılı Kanunun 70. maddesinde düzenlenen “izinsiz kültür varlığı bulundurmak” suçundan mahkumiyetine karar verilmesi gerektiği gözetilmeksizin, delillerin takdirinde yanılgıya düşülerek beraat kararı verilmesi kanuna aykırı,
+2- Gerekçeli karar başlığında suç tarihinin “06/04/2014” şeklinde gösterilmesi,
+İsabetsiz olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA; 21/09/2022 tarihinde oybirliğiyle karar verildi.
