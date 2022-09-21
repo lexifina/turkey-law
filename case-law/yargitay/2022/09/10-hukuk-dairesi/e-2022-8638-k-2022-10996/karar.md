@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2022/8638 E. , 2022/10996 K.
+
+"İçtihat Metni"Mahkemesi : Samsun 3. İş Mahkemesi
+
+Dava, davacının 2926 sayılı Yasa kapsamında Tarım Bağ-Kur sigortalılığının tespitine,bu talebi uygun görülmezse tarım bağ-kur sigortalılığı için yatırdığı primin isteğe bağlı SSK primi olarak veya askerlik borçlanma bedeli karşılığı sayılmasına,kesilen yaşlılık aylığının başından itibaren geçerli olduğunun tespitine karar verilmesi istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın reddine dair verilen karara karşı davacı vekili tarafından istinaf yoluna başvurulması üzerine, Samsun Bölge Adliye Mahkemesi 7. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+Samsun Bölge Adliye Mahkemesi 7. Hukuk Dairesince verilen kararın, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemece, ..., ..., ... Birlik, Tekel ve ... Fabrikaları da dahil ilgili merciilerden 01.05.1987 tarihi öncesine ait davacı tarafından ürün satışı veya bu satışlardan yapılan prim tevkifatı bulunup bulunmadığı hususlarının sorulması ile ayrıca Kurumdan da yine davacıya ait 01.05.1987 tarihi öncesine ilişkin ürün satışı veya bu satışlardan yapılan prim tevkifatına ilişkin kayıtların olup olmadığının sorulması, gelen bilgi ve belgeler dosya kapsamına alındıktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 21.09.2022 gününde oybirliğiyle karar verildi.
