@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5824 E. , 2022/10853 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Kemer 2. Asliye Ceza Mahkemesiyle Mustafakemalpaşa 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mustafakemalpaşa 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kemer 2. Asliye Ceza Mahkemesinin 26/11/2021 gün ve 2021/287 E. 2021/495 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/09/2022 tarihinde oy birliğiyle karar verildi.
