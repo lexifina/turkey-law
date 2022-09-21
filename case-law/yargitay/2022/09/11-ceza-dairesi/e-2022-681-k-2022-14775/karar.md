@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2022/681 E. , 2022/14775 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Olay tarihinde temyiz dışı sanık ...’nin, katılan ...'ı arayarak kendisini emniyet görevlisi olarak tanıttığı ve terör örgütü üyeleri tarafından katılanın banka hesaplarına girilerek terör örgütüne yardım edildiğini, hesaplarındaki parasını çekerek bildireceği banka hesaplarına yatırmasını söyleyerek 1.400 TL parayı sanık ...’in hesabına yatırtmak suretiyle dolandırıcılık suçunu işlediğinin iddia edilmesi karşısında; eylemin, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 14. maddesi ile 5237 sayılı TCK'nin 158/1.maddesine eklenen (L) bendi kapsamında öngörülen nitelikli dolandırıcılık fiiline ilişkin delillerin takdiri ile lehe yasa değerlendirmesinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aleyhe temyiz olmadığından ceza miktarı yönünden kazanılmış hakkının saklı tutulmasına, 21.09.2022 tarihinde oy birliğiyle karar verildi.
