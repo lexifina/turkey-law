@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2022/5373 E. , 2022/7181 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Neticesi sebebiyle ağırlaşmış yaralama
+HÜKÜM : Sanığın, mağdura yönelik neticesi sebebiyle ağırlaşmış yaralama suçundan TCK'nin 86/1, 86/3-e, 87/1-c, son, 29/1, 62/1 maddeleri gereğince 3 yıl 1 ay 15 gün hapis cezasına mahkumiyetine dair karar.
+
+TÜRK MİLLETİ ADINA
+
+Mahalli mahkemece bozma üzerine verilen hüküm sanık tarafından temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanıklar hakkında kurulan hükümde TCK'nin 86/1. maddesine göre temel ceza belirlendikten sonra, TCK'nin 86/3-e maddesine göre yarı oranında artırım yapılması ve belirlenen cezada TCK'nin 87/1-c maddesine göre bir kat artırım yapıldıktan sonra cezanın beş yılın altında kalması halinde TCK'nin 87/1-son maddesine göre beş yıl hapis cezasına çıkarılması gerektiği gözetilmeden, TCK'nin 87/1-c maddesi uyarınca bir kat artırım uygulanmadan doğrudan TCK'nin 87/1-son maddesi uyarınca beş yıl hapis cezasına hükmedilmesi, sonuç ceza doğru olduğundan bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığın, katılana yönelik neticesi sebebiyle ağırlaşmış yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı haksız tahrik ve takdiri indirim sebeplerinin niteliği ve derecesi takdir kılınmış, sanık savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma ilamına uyularak verilen hükümde eleştiri ve düzeltme sebebi dışında bir isabetsizlik görülmemiş olduğundan, sanığın ağır tahrike, mağdurun yüzünde sabit iz kalmadığına, suçun zaman aşımına uğradığına yönelen ve yerinde görülmeyen temyiz sebeplerinin reddine,
+Ancak,
+Bozma ilamı öncesi verilen hükümde, sanığın neticeten “2 yıl 1 ay” hapis cezası ile cezalandırılmasına karar verildiği, anılan hükmün yalnızca sanık tarafından temyiz edilmesi ve aleyhe temyiz bulunmaması nedeniyle 1412 sayılı CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkı saklı tutularak hükmün bozulduğu gözardı edilerek, bozma ilamı sonrası yapılan yargılamada sanığın neticeten “3 yıl 1 ay 15 gün” hapis cezası ile cezalandırılmasına karar verilmesi suretiyle kazanılmış hakkı ihlal edilerek fazla ceza tayin edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 6723 sayılı Kanun’un 33. maddesi ile değişik 5320 sayılı Kanun’un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi uyarınca, hüküm fıkrasında yer alan TCK’nin 62. maddesinin uygulandığı fıkrasından sonra gelmek üzere "Ancak ilk hüküm yalnızca sanık tarafından temyiz edilmiş olup, aleyhe temyiz bulunmadığından ve bu durum sanık lehine 1412 sayılı CMUK'un 326/son maddesi gereği kazanılmış hak oluşturduğundan, sanığın sonuç olarak 2 yıl 1 ay hapis cezası olarak cezasının infazına" cümlesinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 22.09.2022 gününde oy birliğiyle karar verildi.
