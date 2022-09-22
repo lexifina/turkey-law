@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2022/3841 E. , 2022/12448 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın yokluğunda verilen mahkumiyet hükmünün; 7201 sayılı Tebligat Kanununun 10/2. madde ve fıkrasının, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü karşısında, hükmün öncelikle sanığın 30.03.2021 havale tarihli dilekçesinde belirtmiş olduğu "..." adresine tebligat çıkartılması gerekirken doğrudan MERNİS kayıt sistemindeki adresine yapılan tebliğin usule aykırı olmasından dolayı yapılan tebligatın geçerli sayılamayacağı ve yapılan tebligatın usulsüz olduğu anlaşılmakla; gıyabi hükmün Dairemizin tevdii ilamı ile birlikte CMK'nun 34/2. madde ve fıkrasında belirtilen başvurulabilecek kanun yolu, süresi, mercii ve şekli de belirtilmek suretiyle yöntemine uygun olarak sanığa tebliği sağlanarak tebellüğ belgesi ve temyiz edilmesi halinde dilekçesi de eklenip ek tebliğname düzenlendikten sonra iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.09.2022 tarihinde oy birliğiyle karar verildi.
