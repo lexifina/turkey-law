@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/3450 E. , 2022/15300 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Hükümden sonra, 19.08.2020 tarihli ve 31218 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 25.06.2020 tarihli ve 2020/16 Esas, 2020/33 Karar sayılı iptal kararı ile yukarıda anılan geçici madde 5/1-d'de yer alan "Kovuşturma evresine geçilmiş" ibaresinin, bilahare 16.03.2021 tarihli ve 31425 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 14.01.2021 tarihli ve 2020/81 Esas, 2021/4 Karar sayılı iptal kararı ile de yukarıda anılan geçici madde 5/1-d’de yer alan “Hükme bağlanmış” ibaresinin aynı bentte yer alan, “Basit yargılama usulü” yönünden Anayasa’nın 38. maddesine aykırı olduğuna ve iptaline karar verilmiştir.
+CMK’nın 251/3. maddesinde “Basit yargılama usulü uygulanan dosyalarda sonuç ceza dörtte bir oranında indirilir” şeklindeki düzenleme gereği maddi ceza hukuku anlamında sanık lehine sonuç doğurmaya elverişli olması nedeniyle, sanığın üzerine atılı temyize konu ve CMK’nın 251/1. maddesi kapsamına giren, TCK’nın 116/1 maddesinde düzenlenen konut dokunulmazlığının ihlali suçu yönünden aynı Kanun’un 7. ve CMK’nın 251. maddeleri uyarınca yeniden değerlendirilme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 22/09/2022 gününde oybirliğiyle karar verildi.
