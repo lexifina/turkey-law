@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2022/5577 E. , 2022/12475 K.
+
+"İçtihat Metni"MAHKEMESİ : Fikrî ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 sayılı Yasaya muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5846 sayılı Kanunun, 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanun ile değişik soruşturma ve kovuşturma usulünü düzenleyen 75. maddesindeki; "...71 ve 72. maddelerde sayılan suçlardan dolayı soruşturma ve kovuşturma yapılması şikayete bağlıdır. Yapılan şikayetin geçerli kabul edilebilmesi için hak sahiplerinin veya üyesi oldukları meslek birliklerinin haklarını kanıtlayan belge ve sair delilleri Cumhuriyet Başsavcılığına vermeleri gerekir. Bu belge ve sair delillerin şikayet süresi içinde Cumhuriyet Başsavcılığına verilmemesi halinde kovuşturmaya yer olmadığı kararı verilir...” şeklindeki düzenlemeye göre, temyiz eden meslek birliğinin şikayet ve katılma dilekçelerine ekledikleri belge ve delillerin incelenmesi sonucunda;
+Şikayetçi ... Meslek Birliğinin yabancı meslek birliği ... ile "karşılıklı temsil sözleşmesi" imzaladığı, ancak suça konu yabancı eserlerin hak sahibi olan gerçek veya tüzel kişilerin şikayet ve temsil haklarını adı geçen yabancı birliğe devrettiklerine dair hukuken geçerli ve yeterli belgelerin kanuni süresi içinde dosyaya sunulmadığı anlaşıldığından, temyiz isteminin reddine ilişkin 17.01.2022 tarihli ve 2021/346 Esas ve 2021/609 Karar sayılı ek kararı usul ve yasaya uygun bulunduğundan, şikayetçi ... vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle redde dair ek kararın isteme uygun olarak ONANMASINA, 22.09.2022 tarihinde oy birliğiyle karar verildi.
