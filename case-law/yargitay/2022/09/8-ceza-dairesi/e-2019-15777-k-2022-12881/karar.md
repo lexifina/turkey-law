@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2019/15777 E. , 2022/12881 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama, kişiyi hürriyetinden yoksun kılma, 6136 sayılı Yasaya aykırılık
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+I-Sanık hakkında kasten yaralama ve kişiyi hürriyetinden yoksun kılma suçlarından kurulan hükümlere yönelik temyiz istemlerinin incelenmesinde;
+Mağdur ...'ın kemik kırığının hayat fonksiyonlarını ağır (4.derece) mağdur ...'in kemik kırığının hayat fonksiyonlarını orta (3.derece) etkileyecek nitelikte olduğunun kabul edilmesine göre, 5237 sayılı TCK.nın 87/3. maddesinde kemik kırığının hayat fonksiyonlarındaki etkisine göre cezanın yarısına kadar artırılabileceğinin öngörülmesi, Adli Tıp Kurumu kriterlerinde de kemik kırıklarının hayat fonksiyonlarını etkileme derecelerinin hafif (1. derece), orta (2. ve 3. derece) ve ağır (4., 5. ve 6. derece) olarak sınıflandırılması karşısında, 5237 sayılı TCK.nın 87/3. maddesi uyarınca kırığın hayat fonksiyonlarına etkisi dikkate alınarak makul oranda bir artırım yapılması gerekirken, 5237 sayılı TCK.nın 3. maddesindeki orantılılık ilkesini ihlal edecek şekilde her ikisi yönünden (1/3) oranında artırım yapılmak suretiyle sanık hakkında eksik ceza tayin edilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanığın, herhangi bir nedene dayanmayan temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+II- Sanık hakkında 6136 sayılı yasaya aykırılık suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Suç tarihinin, CMK.nın 250/1. maddesinde 08.07.2021 tarihinde yapılan değişiklikten öncesine ait olmakla;
+Anayasa Mahkemesi’nin, 02.08.2022 gün ve 31911 sayılı Resmi Gazete’de yayımlanan 21.04.2022 gün ve 2020/87 esas, 2022/44 sayılı kararı ile; 5271 sayılı Ceza Muhakemesi Kanununa 17.10.2019 tarih ve 7188 sayılı Kanunun 31. maddesiyle eklenen geçici 5. maddesinin (d) bendinde yer alan “”...kovuşturma evresine geçilmiş, hükme bağlanmış…” ibaresinin “...seri muhakeme usulü…” yönünden Anayasa’ya aykırı olduğuna ve iptaline karar verilmiş olması ve yargılama konusu suçun seri yargılama usulüne tabi olması karşısında; sanık hakkında 5271 sayılı Ceza Muhakemesi Kanunu’nun 250. maddesinde düzenlenen Seri Yargılama Usulünün uygulanabilmesi için yerel mahkemece dosyanın Cumhuriyet Başsavcılığı’na tevdii edilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. ve 326/son maddeleri gereğince BOZULMASINA, 22.09.2022 gününde oybirliğiyle karar verildi.
