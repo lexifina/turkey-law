@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2021/10612 E. , 2022/11123 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, 4447 Sayılı Yasanın geçici 10. Maddesinde yer alan teşvik indiriminden faydalandırılma ve başvurunun işleme alınması gerektiğinin tespiti istemine ilişkindir.
+Mahkeme, bozmaya uyarak, ilamında belirtilen gerekçelerle davanın esası hakkında karar verilmesine yer olmadığına ilişkin karar vermiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle 4447 sayılı Yasanın geçici 10. Maddesi hükümlerinden faydalandırılmak ve teşvikin değiştirilmesi ile belgelerin işleme alınması istemine ilişkin olarak 27.10.2017 tarihinde açılmış olan davada, yargılama sırasında 01.04.2018 tarihi itibari ile 5510 sayılı Yasanın ek 17. maddesi yürürlüğe girmiş olup, davacının 30.05.2018 tarihli başvurusunun, EK 17. Maddesinin ikinci fıkrası kapsamında davalı Kurumca işleme alınmış olmasına ve 26.09.2019 tarihli davacı başvurusuna dayalı olarak EK 17. Maddesinin üçüncü fıkrası kapsamında davalı Kurumca işlem yapılmış olmasına göre, 4447 Sayılı Yasanın geçici 10. Maddesinde yer alan teşvik indiriminden faydalandırılma ve başvurunun işleme alınmasına yönelen dava konusunun yargılama sırasında ortadan kalktığının anlaşılması karşısında, yerinde bulunmayan bütün temyiz itirazlarının reddiyle, usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, 22.09.2022 gününde oybirliğiyle karar verildi.
