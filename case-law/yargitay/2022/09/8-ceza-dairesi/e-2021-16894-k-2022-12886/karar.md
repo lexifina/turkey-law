@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2021/16894 E. , 2022/12886 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Beraat
+
+Bölge Adliye Mahkemesince verilen hükümler, temyiz edilmekle dosya incelenerek gereği görüşülüp düşünüldü:
+Ceza Genel Kurulunun 17.05.2022 tarih ve 2020/248 Esas, 2022/359 sayılı kararı ile duruşma açılmaksızın beraat kararı verilebileceği belirtildiğinden Tebliğnamedeki bu yönde bozma isteyen düşünceye iştirak edilmemiştir.
+1-Her ne kadar sanık ...’nin suça konu tabancanın, hakkında hükmün açıklanmasının geri bırakılması kararı verilen diğer sanığa ait olduğu yönündeki savunmasının diğer sanık tarafından doğrulanmış olması nedeniyle Bölge Adliye Mahkemesince mahkumiyet kararı kaldırılarak adı geçen sanık hakkında beraat kararı verilmiş ise de, 07.08.2017 tarihli kolluk tutanağı, İzmir Kriminal Polis Laboratuvarı’nın 22.12.2017 tarihli ekspertiz raporu ve tüm dosya kapsamına göre, sanık ...’nin diğer sanıkla birlikte motosikletle gezerken kolluk görevlilerince durdurulmasından sonra suça konu tabancanın sanık ...'nin üzerinde ele geçtiği ve yine tabancanın çap ve tipine uygun 8 adet merminin de sanığın cebinde bulunduğu anlaşılan olayda, suça konu tabancanın sanık ...’ye ait olmasa bile, 6136 sayılı Yasa’nın 13/1. maddesinde düzenlenen ruhsatsız silah taşıma suçunun unsurlarının oluştuğu gözetilmeksizin sanığın atılı suçtan mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+2-Kabule göre de;
+Anayasa Mahkemesi'nin, 02/08/2022 gün ve 31911 sayılı Resmi Gazete'de yayımlanan 21/04/2022 gün ve 2020/87 esas, 2022/44 sayılı kararı ile; 5271 sayılı Ceza Muhakemesi Kanunu'na 17/10/2019 tarih ve 7188 sayılı Kanun'un 31. maddesiyle eklenen geçici 5. maddenin (d) bendinde yer alan "...kovuşturma evresine geçilmiş, hükme bağlanmış..." ibaresinin "...seri muhakeme usulü..." yönünden Anayasaya aykırı olduğuna ve iptaline karar verilmiş olması ve yargılama konusu suçun seri muhakeme usulüne tabi olması karşısında, sanık hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun 250. maddesinde düzenlenen seri yargılama usulünün uygulanabilmesi için dosyanın Cumhuriyet Başsavcılığı'na tevdi edilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5271 sayılı CMK.nın 302/2. maddesi uyarınca BOZULMASINA, 5271 sayılı Kanunun 304/2. maddesi uyarınca dosyanın İzmir Bölge Adliye Mahkemesi 12. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.09.2022 gününde oybirliğiyle karar verildi.
