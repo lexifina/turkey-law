@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2022/4877 E. , 2022/6889 K.
+
+"İçtihat Metni" ESKİŞEHİR 3. ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen itirazın iptali davasının kısmen kabulüne dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelenmesi sonucunda; davalı tarafın istinaf başvurusunun esastan reddine, davacı tarafın istinaf talebinin kabulü ile ilk derece mahkemesi kararı kaldırılarak davanın kabulü ile davalının Eskişehir 3. İcra Dairesi'nin 2016/12936 Esas sayılı icra takip dosyasına yapmış olduğu (125.000,00 TL asıl alacak ve 4.099,32 TL işlemiş faiz) itirazın iptali ile, icra takibinin devamına, asıl alacağın %20'si oranında (25.000,00TL) icra inkar tazminatının davalıdan alınarak davacıya verilmesinedair karar süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle temyiz olunan bölge adliye mahkemesi kararında yazılı gerekçelere göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan bölge adliye mahkemesi kararının 6100 sayılı HMK’nın 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA, 6.613,80 TL bakiye temyiz harcının temyiz edene yükletilmesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 22/09/2022 tarihinde oybirliği ile karar verildi.
