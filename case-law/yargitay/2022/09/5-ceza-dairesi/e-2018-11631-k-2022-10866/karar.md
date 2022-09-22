@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2018/11631 E. , 2022/10866 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 14/02/2017 tarihli, 2015/5-95, 2017/71 sayılı ve benzer Kararlarında da belirtildiği üzere "suçtan zarar görme" kavramının "suçtan doğrudan doğruya zarar görmüş bulunma hali" olarak anlaşılması gerektiği, dolaylı veya muhtemel zararların davaya katılma ... vermeyeceği, bu nedenle sanıklar hakkında atılı suçtan açılan kamu davalarına CMK'nın 237. maddesine göre suçtan doğrudan zarar görmeyen ...'un katılma ... olmadığı, mahkemece usulsüz olarak verilen katılma kararının da temyiz ... vermeyeceği, bu itibarla hükümleri temyiz yetkisi bulunmadığından 5320 sayılı Yasa'nın 8/1. maddesi de gözetilerek 1412 sayılı CMUK'un 317. maddesi uyarınca vekilinin temyiz isteminin REDDİNE, CMK'nın 260/1. maddesine göre zimmet suçundan katılan sıfatını alabilecek surette zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükümlerin vekili tarafından 7417 sayılı Kanun'un yürürlük tarihi olan 05/07/2022 tarihinden önce temyiz edilmesi karşısında, 3628 sayılı Yasa'nın değişiklik öncesindeki 18/2. madde ve fıkra hükmü uyarınca Hazinenin başvuru tarihinde müdahil sıfatını kazandığı gözetilerek incelemenin katılan Hazine vekili ile katılan ... vekilinin temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Hüküm fıkrasında CMK'nın 223/2-c madde-fıkra-bendine yer verilmeyerek aynı Kanun'un 232/6. maddesine muhalefet edilmesi,
+Kanuna aykırı, katılanlar vekillerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Yasa'nın 8/1. maddesi de gözetilmek suretiyle CMUK'un 321. maddesi uyarınca hükümlerin BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmeyip aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 1. paragrafına "ayrı ayrı BERAATLERİNE" ibaresinden önce "5271 sayılı CMK'nın 223/2-c maddesi uyarınca" ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA 22/09/2022 tarihinde oy birliğiyle karar verildi.
