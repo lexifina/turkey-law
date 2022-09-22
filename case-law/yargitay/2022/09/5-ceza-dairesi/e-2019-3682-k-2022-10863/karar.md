@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2019/3682 E. , 2022/10863 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, kamu görevlisinin resmi belgede sahteciliği, icrai davranışla görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+1163 sayılı Kooperatifler Kanunu'nun Ek 2/son maddesi gereğince ilgili bakanlığın, kooperatifler ve üst kuruluşlarının yönetim ve denetim kurulu üyeleri ile memurları hakkında görevlerine ilişkin olarak işledikleri suçlardan dolayı açılan kamu davalarına katılma talebinde bulunma hakkına sahip olduğu, bu sıfatının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için Tarım ve Orman Bakanlığının dava ve duruşmalardan haberdar edilmesi gerektiği, diğer yandan aynı Kanun'un 260/1. maddesine göre kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği ancak dosyada adı geçen bakanlığın duruşmadan haberdar edildiğine ilişkin bilgi ve belgelere rastlanmadığının anlaşılması karşısında; evvela davanın ve hükmün Tarım ve Orman Bakanlığına bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlığının giderilmesi ile tebellüğ belgesinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/09/2022 tarihinde oy birliğiyle karar verildi.
