@@ -1,0 +1,43 @@
+Danıştay 9. Daire Başkanlığı 2020/5781 E. , 2022/4202 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+DOKUZUNCU DAİRE
+Esas No : 2020/5781
+Karar No : 2022/4202
+
+TEMYİZ EDEN (DAVACI) : … Petrol Ürünleri Gıda ve Tekstil Sanayi
+Ticaret Limited Şirketi
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVALI) : … Vergi Dairesi Müdürlüğü-...
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ:
+Dava konusu istem: Davacı şirket adına, madeni yağ toptan ticareti faaliyeti olmadığı halde varmış gibi sahte belge kullandığı ve düzenlediği, sahte fatura düzenlemek suretiyle elde ettiği komisyon geliri için fatura düzenlemediği ve önceki dönemden devreden katma değer vergisinin sıfır olduğu yolunda düzenlenen vergi inceleme raporuna dayanılarak 2017/Aralık dönemi için re'sen tarh edilen üç kat vergi ziyaı cezalı katma değer vergisinin kaldırılması istemine ilişkindir.
+
+İlk Derece Mahkemesi kararının özeti: ... Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; davacı şirket hakkında düzenlenen vergi inceleme raporunda davacı şirketin 2017/Aralık döneminde düzenlediği tüm madeni yağ satış faturalarının herhangi bir mal teslimi ve hizmet ifasına dayanmayan sahte faturalar olduğu ve bu nedenle komisyon geliri elde ettiğinin tespit edildiği, elde edilen komisyon geliri üzerinden katma değer vergisi tarhiyatının hesaplandığı, hesaplanan bu miktar üzerinden kabul edilen indirilecek katma değer vergisinin mahsup edilmesi suretiyle ödenecek katma değer vergisinin bulunduğu, davacı şirket tarafından, 2017 yılında sahte fatura düzenleyerek komisyon geliri elde ettiği yolunda düzenlenen vergi inceleme raporuna istinaden adına yapılan kurumlar vergisi tarhiyatına karşı ... Vergi Mahkemesinin E:… esasına kayıtlı dosyasında açılan davada … tarih ve K:… sayılı karar ile davacı şirketin komisyon geliri elde etmek amacıyla sahte belge düzenlediği sonucuna ulaşılarak davanın reddine karar verildiği görüldüğünden, elde edilen komisyon geliri üzerinden hesaplanan vergi ziyaı cezalı katma değer vergisinde hukuka aykırılık görülmediği gerekçesiyle davanın reddine karar verilmiştir.
+
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusuna konu Vergi Mahkemesi kararının hukuka ve usule uygun olduğu ve davacı tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI: Haklarında düzenlenen vergi tekniği raporunun eklerinin kendilerine tebliğ edilmemesinin, savunma hakkını kısıtladığı, vergi incelemesi yapmaya görevli şahsın yasal mevzuat çerçevesinde görevlendirilip görevlendirilmediğinin bilinemediği, düzenlenen raporda, fiili envanter tespiti nedeniyle iş yerine gidildiği, iş yerinin kapalı olması ve şirket müdürünün hastası olduğunu beyan etmesine rağmen bu tespitlerin daha sonra yeniden neden yapılmadığının açıklanmadığı, yapılan karşıt tespitlerin farklı yorumlandığı, yıllık cirosu 50.0000,000,00-TL civarında olan firmanın cüzi tutarlardaki Sosyal Güvenlik Kurumu borcunun ödenmemiş olmasının aleyhlerine kullanılmasının mantıklı olmadığı, şirketin müşterileri hakkında düzenlenen vergi tekniği raporlarının tek başına delil olarak kabul edilemeyeceği, ticaret yapılan 45 firmadan sadece bitkisel yağ ticareti yapılan … A.Ş ile olan ticari ilişkinin gerçek olduğunun kabul edildiği, söz konusu dönemde faaliyetinin olup olmadığı tespit edilmediği gibi iş yerinde fiili envanter sayımı yapılmadığı, sahte olduğu iddia edilen faturalarla ilgili ödeme ve resmi banka kayıtlarının irdelenmediği, yine sevk irsaliyeleri ve taşıma makbuzları üzerinde durulmadığı, diğer firmalarla ilgili karşıt inceleme yapılıp yapılmadığı, karşıt inceleme var ise düzenlenen raporlara karşı dava açılıp açılmadığı ve kesinleşip kesinleşmediğinin belli olmadığı iddialarıyla kararın bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI: Yasal dayanaktan yoksun olan temyiz isteminin reddi gerektiği yolundadır.
+
+DANIŞTAY TETKİK HÂKİMİ …'İN DÜŞÜNCESİ: Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dokuzuncu Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1.Davacının temyiz isteminin reddine,
+2.Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Vergi Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA,
+3.Temyiz isteminde bulunandan 492 sayılı Harçlar Kanunu'na bağlı (3) sayılı Tarife uyarınca hesaplanacak nisbi harcın alınmasına
+4.2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, onama kararının taraflara tebliğini ve bir örneğinin de … Bölge İdare Mahkemesi ... Vergi Dava Dairesine gönderilmesini teminen dosyanın ... Vergi Mahkemesine gönderilmesine, 22/09/2022 tarihinde kesin olarak oybirliğiyle karar verildi.
