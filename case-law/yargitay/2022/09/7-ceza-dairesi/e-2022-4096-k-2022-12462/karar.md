@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2022/4096 E. , 2022/12462 K.
+
+"İçtihat Metni"MAHKEMESİ : Fikrî ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 sayılı Yasaya aykırılık
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay 19. Ceza Dairesinin 17.06.2021 tarih, 2020/3606 E. ve 2021/6885 K. sayılı bozma ilamına uyulmasına karar verildiği halde bozma ilamının gereği olarak sanık hakkında 5846 sayılı Kanunun 81/4, TCK'nun 43/1 ve 62/1 maddeleri uyarınca 1 yıl 15 gün hapis ve 100 TL adli para cezasına hükmedildikten sonra, bozma öncesi kurulan hükümlerin sanık lehine kazanılmış hak oluşturması nedeniyle sanık hakkında 2 kez 6.000 TL ve 80 TL adli para cezası tayini ve adli para cezalarının ödenmemesi halinde infaz edilecek hapis cezasının 1 yıl 15 günü geçemeyeceğinin belirtilmesi gerekirken, bozma ilamının yanılgılı değerlendirilmesi suretiyle sanığın, TCK'nun 43/1. maddesi uyarınca zincirleme suç hükümleri kapsamında bulunan 29.01.2013 ve 15.07.2013 tarihli eylemleri nedeniyle 5846 sayılı Kanunun 81/4. maddesi uyarınca ayrı ayrı olmak üzere 6000 TL ve 80 TL adli para cezasına hükmedilmesi ve devamında da sanık hakkında verilen adli para cezalarının ödenmemesi halinde infaz edilecek cezanın 1 yıl 15 günü geçmemek üzere infazına karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 22.09.2022 tarihinde oy birliğiyle karar verildi.
