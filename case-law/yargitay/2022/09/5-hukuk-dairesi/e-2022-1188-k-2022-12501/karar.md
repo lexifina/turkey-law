@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2022/1188 E. , 2022/12501 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtayca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanun'la değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece uyulan bozma ilamı gereğince inceleme ve işlem yaparak belirlenen kamulaştırma bedeli iki kez verilen süreye rağmen davacı idarece bankaya bloke edilmediğinden davanın reddine karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; tespit edilen kamulaştırma bedelinin bloke edilmesi için davacı idare vekiline 2942 sayılı Kamulaştırma Kanunu'nun 10/8. maddesi uyarınca usulüne uygun olarak verilen yasal süreler içerisinde bedel depo edilmediğinden davanın reddine karar verilmiş ise de, dosyaya sunulan 08.02.2022 tarihli banka dekontuna göre davacı idarenin karar tarihinden sonra depo kararını yerine getirdiği anlaşıldığından, usûl ekonomisi gözetilerek, davalı tarafın da beyanı alınmak suretiyle sonucuna göre işin esasına girilip karar verilmesi gerektiğinden,
+Taraf vekillerinin temyiz itirazları doğrultusunda hükmün açıklanan nedenlerle HUMK'un 428. maddesi gereğince BOZULMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine, 22/09/2022 tarihinde oy birliğiyle karar verildi.
