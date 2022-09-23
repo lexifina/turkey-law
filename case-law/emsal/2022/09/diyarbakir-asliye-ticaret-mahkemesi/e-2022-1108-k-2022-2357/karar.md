@@ -1,0 +1,41 @@
+TÜRK MİLLETİ ADINA
+T.C.
+DİYARBAKIR
+ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+ESAS NO :
+KARAR NO :
+
+HAKİM :
+KATİP :
+
+DAVACI :
+VEKİLLERİ :
+
+DAVALI :
+VEKİLLERİ :
+
+DAVA : Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat)
+DAVA TARİHİ : 30/11/2017
+KARAR TARİHİ : 23/09/2022
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH :
+
+Mahkememizde görülmekte olan Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Çınar Asliye Hukuk Mahkemesi (Ticaret Mahkemesi Sıfatıyla) .... Esas 2022/24 Karar sayılı ilamı ile Hâkimler ve Savcılar Kurulu'nun 07/07/2021 tarihli 608 K. sayılı kararına ve bu karar ile Diyarbakır Asliye Ticaret Mahkemesi'nin yargı çevresinin Diyarbakır ili mülki sınırları olarak değiştiği gerekçesiyle görevsizlik kararı verilerek dosyanın Diyarbakır Asliye Ticaret Mahkemesi'ne gönderilmesine karar verilmiştir.
+Hâkimler ve Savcılar Kurulu Genel Kurulu'nun 07/07/2021 tarihli 608 K. sayılı kararı ile, Asliye Ticaret Mahkemeleri'nin yargı çevresi yeniden düzenlenmiş, Diyarbakır Asliye Ticaret Mahkemesi yönünden de yargı çevresi Diyarbakır ilinin mülki sınırları olarak belirlenmiştir. Kararın, 01/09/2021 tarihinden itibaren uygulanacağı açıkça belirtilmiştir.
+Öncelikle ifade edilmelidir ki; uyuşmazlık konusunu teşkil eden her hukuki olay, meydana geldiği tarihteki yasal düzenlemelere tabidir ve olayın meydana geldiği zamanda mevcut olan mahkemeler tarafından çözümlenmelidir. Buna göre, yeni bir mahkeme kurulurken veya mahkemenin yargı çevresi yeniden belirlenirken, o mahkemenin kuruluş yasasında ya da yargı çevresini yeniden belirleyen idari kararda zaman bakımından faaliyete geçme gününden önceki uyuşmazlıklara bakacak mahkemelerle ilgili özel bir düzenleme bulunmadığı taktirde her uyuşmazlık, meydana geldiği tarihte bu işe bakacak olan mahkemece çözümlenecektir. Başka bir anlatımla, her dava açıldığı koşullara göre görülüp sonuçlandırılacaktır.
+Yukarıda işaret edildiği üzere, Hâkimler ve Savcılar Kurulu Genel Kurulu'nun 07/07/2021 tarihli 608 K. sayılı kararı ile, Asliye Ticaret Mahkemeleri'nin yargı çevreleri yeniden düzenlenmiş ve Diyarbakır Asliye Ticaret Mahkemesi yönünden yargı çevresi Diyarbakır ilinin mülki sınırları olarak belirlenmiştir. Ancak kararda, derdest davaların yeni yargı çevresinde yetkili hale gelen Asliye Ticaret Mahkemesine devredileceğine ilişkin bir düzenleme bulunmamaktadır. O hâlde, mahkememiz yargı çevresini yeniden belirleyen kararın yürürlük tarihi olan 01/09/2021 tarihinden önce açılmış davaların, istek üzerine veya doğrudan doğruya görevsizlik ya da gönderme kararı ile mahkememize gönderilmesine olanak yoktur.
+Nitekim, özel kanunlarına göre kurulmuş olan ihtisas mahkemelerinin yargı alanlarının yeniden belirlenmesi ile ilgili bir uyuşmazlığı konu edinen Yargıtay Hukuk Genel Kurulu'nun 04/04/2019 tarih ve 11-10/401 sayılı kararında da aynı ilkeler benimsenmiştir.
+Bu sebeplerle, 01/09/2021 tarihinden önce açılan davaların mahkememizin görev alanı dışında kaldığı ve bu davalara davanın açıldığı tarihteki görevli mahkemenin bakmaya devam etmesi gerektiği değerlendirilmekle mahkememizin görevsizliği nedeni ile HMK nun 114/1-c ve 115/2 maddesi uyarınca davanın usulden reddine, karar verilmesi gerektiği kanaatine varılmış ve aşağıdaki hüküm tesis kılınmıştır.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+1-Mahkememizin görevsizliği nedeniyle HMK.'nun 114/1-c maddesi ve 115/2. maddeleri gereğince davanın dava şartı yokluğu nedeniyle USULDEN REDDİNE,
+Daha önceden görevsizlik kararı veren ÇINAR ASLİYE HUKUK MAHKEMESİNİN (TİCARET MAHKEMESİ SIFATIYLA) GÖREVLİ OLDUĞUNA,
+2-Dosyanın Çınar Asliye Hukuk Mahkemesince (Ticaret Mahkemesi Sıfatıyla) görevsizlik kararı verilerek mahkememize gönderilmiş olması nazara alınarak mahkememiz kararının istinaf yoluna başvurulmaksızın kesinleşmesi halinde, olumsuz görev uyuşmazlığının giderilmesi hususunda merci tayini için dosyanın DİYARBAKIR BÖLGE ADLİYE MAHKEMESİ İLGİLİ HUKUK DAİRESİ BAŞKANLIĞINA GÖNDERİLMESİNE.
+3-HMK'nun 331/2. maddesi uyarınca yargılama giderlerinin görevli mahkemece hüküm altına alınmasına,
+4-Artan delil/gider avansından artan kısmın karar kesinleştiğinde talep halinde yatırana iadesine,
+5-Süresinde dosyanın görevli mahkemeye gönderilmesi talep edilmediği takdirde ve talep halinde mahkememizce davanın açılmamış sayılmasına karar verilerek yargılama giderlerinin hüküm altına alınmasına,
+Dair dosya üzerinden yapılan inceleme neticesinde, gerekçeli kararın tebliğ tarihinden itibaren yasal 2 haftalık süre içerisinde Diyarbakır Bölge Adliye Mahkemesi nezdinde istinaf başvuru yolu açık olmak üzere karar verildi.
+
+Katip Hakim
