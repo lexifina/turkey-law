@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2022/5065 E. , 2022/15022 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık ... ve müdafisi, sanık ... müdafisi ve sanık ...’nın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Sanıklar hakkında hükmolunan adli para cezasının ödenmemesi halinde uygulanacak olan 5275 sayılı Kanun’un 106/3. maddesinde, 28.06.2014 tarihli Resmi Gazete'de yayımlanan 6545 sayılı Kanun'un 81. maddesiyle yapılan değişiklik gözetilmeden, ödenmeyen adli para cezasının hapse çevrilmesine karar verilmesi,
+Yasaya aykırı, sanık ... ve müdafisi, sanık ... müdafisi ve sanık ...’nın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükümlerin 5271 sayılı CMK'nin 302/2. maddesi gereğince BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 303. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkralarında yer alan “Ödenmeyen adli para cezasının hapse çevrilebileceği hususunun ihtarına (ihtar edildi)” ibarelerinin çıkartılarak, yerlerine "ödenmeyen adli para cezasının 5275 sayılı Kanun'un 6545 sayılı Kanun'la değişik 106/3. maddesi gereğince infazına" ibaresinin yazılması suretiyle, TEMYİZ İSTEMİNİN DÜZELTİLEREK ESASTAN REDDİNE, dosyanın ilk derece mahkemesine, kararın bir örneğinin ise Ankara Bölge Adliye Mahkemesi 25. Ceza Dairesine gönderilmesine, 26.09.2022 tarihinde oy birliğiyle karar verildi.
