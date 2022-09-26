@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6410 E. , 2022/10931 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık, iftira ve kişisel verileri hukuka aykırı olarak ele geçirme veya yayma suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 9. Ağır Ceza Mahkemesiyle Ankara 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 9. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 9. Ağır Ceza Mahkemesinin 03/06/2022 gün ve 2022/309 E. 2022/368 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/09/2022 tarihinde oy birliğiyle karar verildi.
