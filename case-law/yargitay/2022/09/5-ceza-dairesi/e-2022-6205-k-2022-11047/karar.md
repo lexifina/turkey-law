@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6205 E. , 2022/11047 K.
+
+"İçtihat Metni"Terörle mücadelede görev almış kişileri hedef gösterme suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 29. Ağır Ceza Mahkemesiyle Ankara 22. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 29. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 22. Ağır Ceza Mahkemesinin 11/05/2022 gün ve 2022/105 E. 2022/61 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/09/2022 tarihinde oy birliğiyle karar verildi.
