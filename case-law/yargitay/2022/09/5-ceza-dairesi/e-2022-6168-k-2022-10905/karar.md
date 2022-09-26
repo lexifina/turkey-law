@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6168 E. , 2022/10905 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Şanlıurfa 7. Ağır Ceza Mahkemesiyle Kastamonu Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kastamonu Ağır Ceza Mahkemesinin 07/06/2022 gün ve 2022/317 E. 2022/343 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/09/2022 tarihinde oy birliğiyle karar verildi.
