@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2022/5716 E. , 2022/6243 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 14.HUKUK DAİRESİ
+
+Taraflar arasında görülen davada İstanbul 13. Asliye Ticaret Mahkemesi’nce verilen 13.12.2018 tarih ve 2015/1184 E- 2018/1156 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin kabulüne dair İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nce verilen 18.05.2022 tarih ve 2019/2240 E- 2022/581 K. sayılı kararın duruşmalı olarak Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın yapılan ilk incelemesinde; Bölge Adliye Mahkemesi kararının ve davacı vekilinin temyiz başvuru dilekçesinin davalı ... vekili olarak 24.05.2021 tarihinde vekillikten çekilen Av. ...’e ve 02.03.2017 tarihinde azledilen Av.... tarafından yetkilendirilen Av. ...’a tebliğ edildiği, bu hali ile davalı asıla yapılan tebligatın usulüne uygun olmadığı anlaşılmakla, davalı asıl ... ile ilgili karar ve temyiz dilekçesine yönelik tebligat eksikliğinin giderilerek temyiz ve temyize cevap süresi beklenilmesi, her halükarda davacı vekilinin temyiz isteminin incelenmesi için iade edilmek üzere dosyanın Bölge Adliye Mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle dava dosyasının Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE, 26/09/2022 tarihinde oybirliğiyle karar verildi.
