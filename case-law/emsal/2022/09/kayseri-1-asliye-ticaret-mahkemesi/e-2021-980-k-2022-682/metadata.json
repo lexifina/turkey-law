@@ -1,0 +1,14 @@
+{
+  "court": "Kayseri 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Kayseri 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/980",
+  "karar_no": "2022/682",
+  "decision_date": "2022-09-26",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=816588100",
+  "source_id": "816588100",
+  "source_sha256": "74bce58c0e568f4a44dfc7ba77ca259ab8a396b29c9d768f383734ca0a0ab1da",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:816588100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
