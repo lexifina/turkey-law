@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5972 E. , 2022/11026 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Şırnak Asliye Ceza Mahkemesiyle Beykoz 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Beykoz 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şırnak Asliye Ceza Mahkemesinin 05/11/2021 gün ve 2021/921 E. 2021/1170 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/09/2022 tarihinde oy birliğiyle karar verildi.
