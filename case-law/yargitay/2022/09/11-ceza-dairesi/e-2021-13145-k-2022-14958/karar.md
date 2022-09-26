@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/13145 E. , 2022/14958 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Sanık ... hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik sanığın, sanık ... ve ... hakkında nitelikli dolandırıcılık ile sanık ... hakkında resmi belgede sahtecilik suçlarından kurulan beraat hükümlerine yönelik katılan vekilinin temyizinin incelenmesinde;
+Sanık ...'in üzerine atılı resmi belgede sahtecilik suçu yönünden, yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık ... tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı; sanık ...'ın üzerine atılı nitelikli dolandırıcılık ve resmi belgede sahtecilik, sanık ...'in üzerine atılı nitelikli dolandırıcılık suçları yönünden ise yüklenen suçların yasal unsurları itibarıyla oluşmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek Mahkemece kabul ve takdir kılınmış olmakla, katılan vekili ve sanık ...'in temyiz nedenleri yerinde görülmediğinden mahkûmiyet ve beraate ilişkin hükümlerin ONANMASINA, 26.09.2022 tarihinde oy birliğiyle karar verildi.
