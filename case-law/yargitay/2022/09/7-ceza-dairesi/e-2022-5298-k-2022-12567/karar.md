@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2022/5298 E. , 2022/12567 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın daha önce usulüne uygun tebligat yapılmamış olan adresine, 7201 sayılı Tebligat Yasasının 35. maddesine göre yapılan tebligatın usulsüz olduğu cihetle, uyulmasına karar verilen Yargıtay 19. Ceza Dairesi'nin 07/07/2020 tarih, 2019/4796 Esas - 2020/10017 Karar sayılı bozma ilamında belirtildiği üzere, 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanunun 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği, soruşturma aşamasında 5607 sayılı Yasanın 5/2. maddesi uyarınca daha önce sanığa bu hususta ihtar yapılmamış olduğu da gözetilerek, sanığa suça konu eşyanın gümrüklenmiş değerinin iki katı katını ödemesi halinde, cezasında 1/2 oranında indirim yapılacağı usulüne uygun olarak ihtar edilmeden, yazılı şekilde hüküm tesisi,
+Kanuna aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 26.09.2022 tarihinde oy birliğiyle karar verildi.
