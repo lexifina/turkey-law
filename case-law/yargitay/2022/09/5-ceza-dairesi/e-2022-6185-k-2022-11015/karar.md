@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6185 E. , 2022/11015 K.
+
+"İçtihat Metni"Koruma tedbiri nedeniyle tazminat talebine ilişkin yapılan inceleme sırasında; Ankara 36. Ağır Ceza Mahkemesiyle Ağrı 2. Ağır Ceza Mahkemesi ve Doğubayazıt Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Ankara 36. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Doğubayazıt Ağır Ceza Mahkemesinin 27/05/2022 gün ve 2022/178 E. 2022/177 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/09/2022 tarihinde oy birliğiyle karar verildi.
