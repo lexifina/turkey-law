@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6318 E. , 2022/10889 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Mersin 12. Asliye Ceza Mahkemesiyle Muğla 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 12. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 3. Asliye Ceza Mahkemesinin 27/04/2022 gün ve 2022/311 E. 2022/313 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/09/2022 tarihinde oy birliğiyle karar verildi.
