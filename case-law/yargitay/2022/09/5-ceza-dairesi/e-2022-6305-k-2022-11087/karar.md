@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6305 E. , 2022/11087 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... hakkında yapılan yargılama sırasında; Mut 2. Asliye Ceza Mahkemesiyle Ankara 22. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 22. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mut 2. Asliye Ceza Mahkemesinin 08/04/2022 gün ve 2022/124 E. 2022/104 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/09/2022 tarihinde oy birliğiyle karar verildi.
