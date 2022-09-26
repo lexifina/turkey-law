@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6165 E. , 2022/10902 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Bursa 27. Asliye Ceza Mahkemesiyle Küçükçekmece 20. Asliye Ceza Mahkemesi ve Büyükçekmece 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 27. Asliye Ceza Mahkemesinin 26/11/2021 gün ve 2021/843 E. 2021/1012 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/09/2022 tarihinde oy birliğiyle karar verildi.
