@@ -1,0 +1,18 @@
+1. Ceza Dairesi 2022/7821 E. , 2022/7300 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Nitelikli hırsızlık, konut dokunulmazlığını ihlal etme ve muhtelif suçlardan ... 1. İnfaz Hâkimliğinin 05/07/2021 tarihli ve 2021/8027 Esas, 2021/8094 sayılı kararıyla 18 yıl 173 ay 446 gün hapis cezasına hükümlü ...'ın, cezasının infazı sırasında, içtimaya konu mahkum olduğu cezaların bir kısmının ceza zamanaşımı dolması sebebiyle ortadan kaldırılmasına ilişkin talebinin kabulüne dair ... 1. İnfaz Hâkimliğinin 09/08/2021 tarihli ve 2021/6296 Esas, 2021/7106 sayılı kararı ile ilgili olarak;
+5237 sayılı Türk Ceza Kanunu'nun "Ceza Zamanaşımı" üst başlıklı 68. maddesinde yer alan "(1) Bu maddede yazılı cezalar aşağıdaki sürelerin geçmesiyle infaz edilmez:
+a) Ağırlaştırılmış müebbet hapis cezalarında kırk yıl.
+b) Müebbet hapis cezalarında otuz yıl.
+c) Yirmi yıl ve daha fazla süreli hapis cezalarında yirmidört yıl.
+d) Beş yıldan fazla hapis cezalarında yirmi yıl.
+e) Beş yıla kadar hapis ve adlî para cezalarında on yıl...
+(5) Ceza zamanaşımı, hükmün kesinleştiği veya infazın herhangi bir suretle kesintiye uğradığı günden itibaren işlemeye başlar ve kalan ceza miktarı esas alınarak süre hesaplanır." şeklindeki düzenleme nazara alındığında,
+Somut olayda, hükümlünün talebi üzerine ... 17. Asliye Ceza Mahkemesinin 2008/217 Esas, 2008/905 sayılı kararı, ... 2. Çocuk Mahkemesinin 2008/111 Esas, 2010/268 sayılı kararı, ... 3. Çocuk Mahkemesinin 2010/113 Esas, 2010/758 sayılı kararı, ... 10. Asliye Ceza Mahkemesinin 2010/228 Esas, 2010/897 sayılı kararı ve ... 27. Asliye Ceza Mahkemesinin 2010/67 Esas, 2010/582 sayılı kararına ilişkin dosyalarda hükmolunan cezaların, ceza zaman aşımının dolması nedeniyle ortadan kaldırılmasına dair ... 1. İnfaz Hâkimliğinin 09/08/2021 tarihli kararı verilmiş ise de;
+... 27. Asliye Ceza Mahkemesinin 22/06/2010 tarihli ve 2010/67 Esas, 2010/582 sayılı kararında suç tarihinin 15/12/2008 olduğu ve 02/08/1990 doğumlu olan hükümlünün anılan tarih itibariyle 18 yaşını ikmal ettiği, hükümlünün nitelikli hırsızlık, konut dokunulmazlığını ihlal etme ve mala zarar verme suçlarından 1 yıl 8 ay, 5 ay ve 3 ay hapis cezalarına mahkum edildiği, anılan kararın 21/02/2013 tarihinde Yargıtay incelemesinden geçerek kesinleştiği, 5 yıla kadar hükmolunan hapis cezalarında, 18 yaşından büyük olan hükümlüler için ceza zamanaşımının 10 yıl olduğu, dolayısıyla sözü edilen hapis cezaların kesinleşme tarihinin 21/02/2013, herhangi bir kesinti oluşmaksızın infaza başlama tarihinin ise 15/06/2021 olduğu nazara alındığında, 5237 sayılı Türk Ceza Kanunu'nun 68. maddesinde öngörülen ceza zamanaşımının henüz gerçekleşmediği gözetilmeden karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 30/05/2022 gün ve 94660652-105-16-25695-2021-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre açıklanan sebeple yerinde görüldüğünden, ... 1. İnfaz Hâkimliğinin 09/08/2021 tarihli ve 2021/6296 Esas, 2021/7106 sayılı kararının 5271 sayılı CMK'nin 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/09/2022 gününde oy birliğiyle karar verildi.
