@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2022/6021 E. , 2022/12582 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında tayin edilen 304 gün adli para cezası, TCK’nun 52/2. maddesi gereğince gün karşılığı adli para cezasına çevrilerek, daha sonra CMUK’nun 326/son maddesi uyarınca infaz edilecek cezanın 6.000 TL olduğunun belirtilmesi yerine yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK’nun 321. maddesi gereğince bozulmasına, ancak bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Kanunun 8.maddesi gereğince yürürlükte bulunan CMUK’nun 322.maddesi uyarınca; hüküm fıkrasının TCK’nun 62. maddesinin uygulandığı (2) no’lu bendinden sonra gelmek üzere “Sanığa verilen gün para cezasının sanığın ekonomik şahsi ve sosyal durumu nazara alınarak TCK'nun 52/2. maddesi gereğince bir gün karşılığı takdiren 20,00 TL üzerinden hesaplanmak suretiyle 6.080 TL adli para cezası ile cezalandırılmasına” ibaresinin eklenmesi, (4) no’lu bendindeki “304 gün adli para cezası” ibaresi çıkartılarak yerine “ 304 gün adli para cezası karşılığı 6.080 TL adli para cezası” ibaresinin yazılması ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 26.09.2022 tarihinde oy birliğiyle karar verildi.
