@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6490 E. , 2022/10978 K.
+
+"İçtihat Metni"İftira suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 42. Asliye Ceza Mahkemesiyle Kayseri 15. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 42. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 15. Asliye Ceza Mahkemesinin 23/05/2022 gün ve 2022/637 E. 2022/866 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/09/2022 tarihinde oy birliğiyle karar verildi.
