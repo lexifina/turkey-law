@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6211 E. , 2022/10916 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Kütahya 3. Ağır Ceza Mahkemesiyle Salihli Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Salihli Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kütahya 3. Ağır Ceza Mahkemesinin 30/03/2022 gün ve 2022/130 E. 2022/98 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/09/2022 tarihinde oy birliğiyle karar verildi.
