@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6255 E. , 2022/11008 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Ankara 5. Ağır Ceza Mahkemesiyle Bursa 13. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 13. Ağır Ceza Mahkemesinin 29/04/2022 gün ve 2022/216 E. 2022/223 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/09/2022 tarihinde oy birliğiyle karar verildi.
