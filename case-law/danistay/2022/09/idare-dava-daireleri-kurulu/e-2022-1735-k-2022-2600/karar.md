@@ -1,0 +1,53 @@
+DANIŞTAY İDARİ DAVA DAİRELERİ KURULU 2022/1735 E. , 2022/2600 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İDARİ DAVA DAİRELERİ KURULU
+Esas No : 2022/1735
+Karar No : 2022/2600
+
+TEMYİZ EDEN (DAVACI) : ...
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVALI) : ... Kurulu
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : Danıştay Beşinci Dairesinin 16/11/2021 tarih ve E:2016/58929, K:2021/3782 sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacının 667 sayılı Olağanüstü Hal Kapsamında Alınan Tedbirlere İlişkin Kanun Hükmünde Kararname'nin 3/1. maddesi uyarınca FETÖ ile iltisak ve irtibatının olduğu gerekçesiyle meslekte kalmasının uygun olmadığına ve meslekten çıkarılmasına ilişkin Hâkimler ve Savcılar Kurulu Genel Kurulunun ... tarih ve ... sayılı kararına karşı yapılan yeniden inceleme talebinin reddine ilişkin ... tarih ve ... sayılı kararın iptaline karar verilmesi istenilmiştir.
+Daire kararının özeti: Danıştay Beşinci Dairesinin 16/11/2021 tarih ve E:2016/58929, K:2021/3782 sayılı kararıyla;
+Davalı idarenin usule ilişkin iddiaları yerinde ve davacının Anayasa'ya aykırılık iddiası ise ciddi görülmemiş,
+"Maddi Olay ve Hukuki Süreç" ile "İlgili Mevzuat"a yer verilmiş; "Yargılamada İzlenen Usul ve Süreç", "FETÖ'ye İlişkin Tespit ve Değerlendirmeler", "Demokratik Anayasal Düzene Sadakat Yükümlülüğü", "Dava Konusu Edilen Kararın Hukuki Niteliği" başlıkları altında genel; "Kişiselleştirme ve Delillerin Değerlendirilmesi" başlığı altında hem genel hem de davacıya özel değerlendirmelerde bulunularak,
+Davacı Yönünden Yapılan Değerlendirmede;
+Davacının, ceza yargılaması sonucunda ... Ağır Ceza Mahkemesinin ... tarih ve E:..., K:... sayılı kararı ile silahlı terör örgütüne üyelik suçundan 3 yıl 9 ay hapis cezası ile cezalandırılmasına karar verildiği; Dairenin karar verdiği tarih itibarıyla UYAP ortamında yapılan inceleme sonucu anılan mahkumiyet kararının kesinleşmediğinin görüldüğü,
+ByLock delili yönünden, davacı hakkında düzenlenen "ByLock Tespit ve Değerlendirme Tutanağı"ndan, davacı tarafından ... ve ... GSM numaralarından, ... ve ... IMEI numaralı cihazla ByLock uygulamasının yüklendiği, davacının ".." ve "..." ID numaralarıyla bu ağa dâhil olduğunun anlaşıldığı,
+Davacı hakkındaki tanık beyanları yönünden, davacının örgütün içinde yer aldığına, örgüt toplantılarına katıldığına, örgüte himmet verdiğine, üniversitede örgüt evlerinde kaldığına, lise döneminde örgüte müzahir dershaneye gittiğine, sınavlara örgütün hakim-savcı sınav çalışma evlerinde hazırlandığına, Bylock kullandığına ve diğer hususlara yönelik ifadelerin değerlendirilmesi sonucunda, davacının FETÖ ile süregelen bir ilişki içerisinde olduğu sonucuna varıldığı,
+YARSAV üyeliği yönünden, davacının YARSAV üyeliğinin FETÖ ile iltisak ve irtibatına yönelik destekleyici bir unsur olduğunun değerlendirildiği belirtilerek,
+Dava dosyasında bulunan bilgi ve belgeler ile kararda yer verilen açıklamalar bir bütün olarak değerlendirildiğinde; davacının, FETÖ ile iltisak ve irtibatının olduğu ve bu nedenle demokratik anayasal düzene sadakat yükümlülüğünü ihlal ettiği, dava konusu kararla özel hayatına saygı hakkına yapılan müdahalenin AİHS ve Anayasa anlamında durumun gerektirdiği ölçüde bir tedbir niteliğinde olduğu anlaşıldığından dava konusu kararda hukuka aykırılık görülmediği gerekçesiyle davanın reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı tarafından, hakkında tesis edilen meslekten çıkarma işleminin OHAL süresi boyunca geçerli olması gereken bir tedbir olarak nitelendirilmesi gerektiği, OHAL şartlarının sona ermesinden sonra artık mesleğine dönmesinin Avrupa İnsan Hakları Sözleşmesinin ve Anayasanın 15. maddesinin bir gereği olduğu, oysa Daire kararında dava konusu işlemin yeni bir tedbir olarak kabul edildiği; davacı hakkında uygulanan tedbirin açıkça ceza niteliğinde olduğu, 667 sayılı KHK ile getirilen kriterlerin ancak bu düzenleme sonrası işlenen filler için uygulanabileceği ancak aksi yönde hareket eden idare tarafından OHAL dönemi bile askıya alınamayacak olan Sözleşmenin 7. maddesinin ihlal edilmiş olduğu, suç ve cezaların geçmişe yürümezliği kuralının yok sayıldığı; Bylock kullanımına ilişkin yapılan tespit ve isnatların da 15 Temmuz 2016 tarihinden öncesine ilişkin olduğu için 667 sayılı KHK 'ya dayanılarak tesis edilen işlemin hukuka aykırı olduğu, dava konusu işlem sebebiyle bir daha kamuda istihdam edilemeyeceği, bunun sonucunda eğitimine uygun bir meslek yapamamasının sivil ölüm oluşturduğu; davacının YARSAV'a üye olmasının işleme dayanak alınamayacağı, bunun AİHS'nin 11. maddesi kapsamında korunan örgütlenme özgürlüğüne haksız bir müdahale niteliğinde olduğu; davacının tamamen barışçıl dini sohbetlere katılmış olmasının işleme sebep oluşturamayacağı, zira işleme dayanak alınan bütün fiillerin 2016 yılından öncesine dayandığı, bu dini toplantılarla 15 Temmuz 2016 tarihindeki şiddet olayları arasında bağlantı kurulamadığı gibi işlem dosyasına sonradan eklendiği; davacı hakkında ceza yargılamasında mahkumiyet kararı verildiği ve sonrasında ceza niteliğindeki dava konusu işlemle ikinci kez aynı fiillerden dolayı cezalandırılmış olmasının hukuka aykırı olduğu; davacıya, gerek işlemin tesisinden önce gerekse de yargılama aşamasında aleyhinde toplanan bilgi ve belgelerin tebliğ edilerek cevap verilmesinin sağlanmadığı, bu şekilde çekişmeli yargılanma hakkının ihlal edildiği; süresiz olarak kamuda çalışamama şeklinde sonuç doğuran işlem nedeniyle özel hayata saygı hakkının (çalışma hakkı); suç ve cezaların geriye yürümezliği ile kanunsuz suç ve ceza olmaz ilkeleri ile masumiyet hakkının ihlal edildiği iddia edilerek davanın reddi yönündeki Daire kararının bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından, Danıştay Beşinci Dairesince verilen kararın usul ve hukuka uygun bulunduğu ve temyiz dilekçesinde öne sürülen nedenlerin, kararın bozulmasını gerektirecek nitelikte olmadığı belirtilerek temyiz isteminin reddi gerektiği savunulmaktadır.
+
+DANIŞTAY TETKİK HÂKİMİ ...'İN DÜŞÜNCESİ : Temyiz isteminin reddi ile Daire kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay İdari Dava Daireleri Kurulunca, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME :
+Danıştay dava dairelerinin nihai kararlarının temyizen incelenerek bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan;
+"a) Görev ve yetki dışında bir işe bakılmış olması,
+b) Hukuka aykırı karar verilmesi,
+c) Usul hükümlerinin uygulanmasında kararı etkileyebilecek nitelikte hata veya eksikliklerin bulunması" sebeplerinden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, temyiz dilekçesinde ileri sürülen iddialar kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+Öte yandan, UYAP kayıtlarının incelenmesinden, Daire kararının "Maddi Olay ve Hukuki Süreç" kısmının "Davacıya İlişkin Süreç" bölümünde sözü edilen ve hükme esas alınmayan, davacının “silahlı terör örgütüne üyelik” suçundan 3 yıl 9 ay hapis cezası ile cezalandırılmasına ilişkin ... Ağır Ceza Mahkemesinin ... tarih ve E:..., K:... sayılı kararının kesinleşmediği görülmüştür.
+667 sayılı KHK uyarınca, hâkimlerin ve savcıların terör örgütüne üyelik ve mensubiyeti bulunmasa da terör örgütü ile iltisaklı veya irtibatlı olmaları nedeniyle meslekte kalmalarının uygun olmadığına ve meslekten çıkarılmalarına yönelik işlem tesis edilebilmesi mümkündür. Nitekim dava konusu işlem de davacının FETÖ/PDY terör örgütü ile iltisak ve irtibatının bulunduğu gerekçesiyle tesis edilmiştir.
+Anayasa Mahkemesi, 14/11/2019 tarih ve E:2018/89, K:2019/84 sayılı kararında iltisaklı kavramını ''kavuşan, bitişen, birleşen'', irtibatlı kavramını ise ''bağlantılı'' olarak tanımlamış, bu kavramların hukuki niteliği ve objektif anlamının yargı içtihatlarıyla belirlenebileceğini belirtmiştir. Bu kavramlar ile, kişilerin cezai sorumluluğunu gerektiren örgüte üyelik ve mensubiyet kavramlarına nazaran terör örgütleri ile daha az yoğun ve atipik bir bağlantının vurgulandığı açıktır. Bu kapsamda kişilerin terör örgütleri ile irtibat ve iltisaklarının ortaya konulabilmesi için, örgütün amaçlarının gerçekleştirilmesi ya da örgütten yarar sağlamak maksadıyla gerek örgütten gelen talimatlar doğrultusunda gerekse inisiyatif alarak bulundukları hâl ve hareketler neticesinde örgüte veya kendilerine yarar sağladıkları ya da örgüt ile amaç birliği veya sosyal birliktelik görünümü içinde oldukları yönünde kanaat oluşması yeterlidir.
+Bu itibarla, ceza muhakemesinde terör örgütüne üye olma suçunun tespitinde delil olarak değerlendirilecek bir kısım fiil ve davranışlar, üstün bir kamu gücü olan yargı yetkisini kullanan hâkim ve savcılar hakkında tesis edilen idari tedbir niteliğindeki işlemlerde terör örgütüne irtibat veya iltisakın sübut bulup bulmadığı yönünden örgüt üyeliğine göre farklı değerlendirilebilecek nitelikte olduğundan, davacının terör örgütü ile iltisak veya irtibatının bulunup bulunmadığına yönelik yargısal denetime ilişkin bu davada, ''silahlı terör örgütüne üye olmak'' isnadıyla açılan ceza davasında verilecek nihai kararın beklenilmesi gerekmemektedir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davacının temyiz isteminin reddine,
+2. Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Beşinci Dairesinin temyize konu 16/11/2021 tarih ve E:2016/58929, K:2021/3782 sayılı kararının ONANMASINA,
+3. Kesin olarak, 26/09/2022 tarihinde oybirliği ile karar verildi.
