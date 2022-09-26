@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6155 E. , 2022/10892 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Burhaniye 1. Ağır Ceza Mahkemesiyle Sakarya 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Burhaniye 1. Ağır Ceza Mahkemesinin 03/02/2022 gün ve 2022/39 E. 2022/26 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/09/2022 tarihinde oy birliğiyle karar verildi.
