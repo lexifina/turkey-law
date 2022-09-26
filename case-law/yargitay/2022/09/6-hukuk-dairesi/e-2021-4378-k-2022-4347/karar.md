@@ -1,0 +1,15 @@
+6. Hukuk Dairesi 2021/4378 E. , 2022/4347 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : Kayseri Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : Kayseri 4. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın esastan reddine yönelik verilen hüküm davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili Avukat ... geldi. Tebligata rağmen karşı taraftan gelen olmadığından onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+HMK 362/1-a maddesi ve 6763 sayılı Kanun’un 42. maddesi uyarınca Bölge Adliye Mahkemesi Hukuk Dairesi'nin miktar veya değeri kırkbin Türk lirasını (bu tutar dâhil) geçmeyen davalara ilişkin kararları verildiği anda kesin olup temyiz edilemez. HMK’nın ek 1. madde gereğince bu miktar 2017 ve sonrası yıllarda her yıl yeniden değerlendirme oranında artırılacaktır. Bu hükümlere göre hesaplama yapıldığında Bölge Adliye Mahkemesi kararları yönünden 2021 yılı için temyiz kesinlik sınırı 78.630,00 TL’dir.
+Yukarıda sözü edilen kurallar ve yapılan açıklamalarla birlikte değerlendirildiğinde; somut olayda 25.467,75 TL’nin tahsili talep edilmiş, ilk derece mahkemesince davanın reddine karar verilmiş, ret yönünden davacı istinaf başvurusunda bulunmuş, Bölge Adliye Mahkemesi Hukuk Dairesi’nce istinaf başvurusunun esastan reddine karar verilmiş ve bu hükme karşı yine davacı tarafından temyiz başvurusunda bulunulmuştur. Bu durumda temyiz başvurusu Bölge Adliye Mahkemesi kararı ile istinaf isteminin reddine karar verilen 25.467,75 TL için yapılmış olduğundan Bölge Adliye Mahkemesi karar tarihine göre temyiz eden yönünden kesinlik sınırı altında kalmaktadır.
+Temyiz dilekçesi, kanuni süre geçtikten sonra verilir veya kesin olan bir karara ilişkin olursa, kararı veren Bölge Adliye Mahkemesi Hukuk Dairesi temyiz dilekçesinin reddine karar verir ve 344'üncü maddeye göre yatırılan giderden karşılanmak suretiyle ret kararını kendiliğinden ilgiliye tebliğ eder (HMK 346/1 ve 366). Temyiz edilen karar kesin olduğu halde bu konuda inceleme yapılıp karar verilmeksizin dosya Yargıtay’a gönderilmiş ise 01.06.1990 tarih 1989/3 Esas, 1990/4 sayılı İçtihadı Birleştirme Kararı gereğince dosyanın mahalline çevrilmesine gerek olmaksızın Yargıtay tarafından da temyiz talebinin reddine karar verilebilir. Bu İçtihadı Birleştirme Kararı HUMK hükümleri nedeniyle verilmiş olsa da HMK’daki benzer düzenlemeler de aynı yorum ve sonucu doğurduğu için HMK hükümlerine göre temyiz yönünden de uygulanması gerektiğinden temyiz isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz isteminin, Bölge Adliye Mahkemesi Hukuk Dairesi kararının miktar itibarıyla kesin olması nedeniyle REDDİNE, peşin alınan harcın istek halinde temyiz edene iadesine, 26.09.2022 gününde oy birliğiyle karar verildi.
