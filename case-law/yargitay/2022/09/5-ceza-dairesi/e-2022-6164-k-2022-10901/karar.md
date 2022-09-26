@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6164 E. , 2022/10901 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Antalya 6. Asliye Ceza Mahkemesiyle Ankara 22. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 22. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 6. Asliye Ceza Mahkemesinin 31/12/2021 gün ve 2021/1155 E. 2021/1296 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/09/2022 tarihinde oy birliğiyle karar verildi.
