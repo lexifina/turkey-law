@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6161 E. , 2022/10898 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Mersin 3. Ağır Ceza Mahkemesiyle Van 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 6. Ağır Ceza Mahkemesinin 08/02/2022 gün ve 2022/17 E. 2022/43 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/09/2022 tarihinde oy birliğiyle karar verildi.
