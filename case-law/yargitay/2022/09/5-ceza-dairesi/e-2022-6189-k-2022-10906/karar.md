@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6189 E. , 2022/10906 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Tokat 1. Ağır Ceza Mahkemesiyle Çorlu 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çorlu 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tokat 1. Ağır Ceza Mahkemesinin 13/12/2021 gün ve 2021/559 E. 2021/473 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/09/2022 tarihinde oy birliğiyle karar verildi.
