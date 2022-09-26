@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6493 E. , 2022/10979 K.
+
+"İçtihat Metni"Bilişim sistemindeki verileri bozma, yok etme, erişilmez kılma, sisteme veri yerleştirme suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Gaziantep 20. Asliye Ceza Mahkemesiyle Kocaeli 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 20. Asliye Ceza Mahkemesinin 20/04/2022 gün ve 2022/418 E. 2022/316 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/09/2022 tarihinde oy birliğiyle karar verildi.
