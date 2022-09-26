@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2022/5634 E. , 2022/6239 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İSTANBUL BÖLGE ADLİYE MAHKEMESİ 14. HUKUK DAİRESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nce verilen 02.06.2020 gün ve 2019/575 - 2020/466 sayılı kararı onayan Daire'nin 13.04.2022 gün ve 2020/5844 - 2022/2987 sayılı kararı aleyhinde davalılar ... ve ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+6100 sayılı Hukuk Muhakemeleri Kanunu'nda, 1086 sayılı HUMK'dan farklı olarak kanun yolları arasında karar düzeltme müessesesine yer verilmemiş olup somut dava bakımından 6100 sayılı HMK'nın Geçici 3/2. maddesi uyarınca 1086 sayılı Kanun'un 5236 sayılı Kanun ile değiştirilen 440. maddesinin değişiklikten önceki hükmünün uygulanmasını gerektirir bir hal de söz konusu değildir. Bu itibarla, davalılar... Lokman Hekim ... Ltd. Şti. ve ... vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Açıklanan nedenlerle, davalılar... Lokman Hekim ... Ltd. Şti. ve ... vekilinin karar düzeltme dilekçesinin REDDİNE, Bölge Adliye Mahkemesi kararlarının temyizi üzerine Yargıtayca verilen kararlara karşı karar düzeltme yoluna gidilmesi mümkün olmayıp karar düzeltme talebinin kötüniyetle yapıldığı anlaşıldığından, HMK'nın 368. maddesi yollamasıyla aynı Kanunun 329/2. maddesi uyarınca karar düzeltme talep eden davalılar... Lokman Hekim ... Ltd. Şti. ve ...’ın takdiren 1.000,00 TL disiplin para cezası ile CEZALANDIRILMALARINA, para cezasının mahal mahkemesince yerine getirilmesine, HMK 372 maddesi uyarınca işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalılar... Lokman Hekim Gıda, Tarım, Bitki ve Botanik Medikal San. ve. Tic. Ltd. Şti.'ye iadesine, 26/09/2022 tarihinde oybirliğiyle karar verildi.
