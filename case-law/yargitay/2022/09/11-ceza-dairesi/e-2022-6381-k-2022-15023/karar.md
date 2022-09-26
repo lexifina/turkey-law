@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2022/6381 E. , 2022/15023 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+1) Defter, kayıt ve belgeleri gizleme suçundan verilen istinaf başvurusunun esastan reddi hükmüne yönelik temyiz incelemesinde;
+5271 sayılı CMK'nin 286/2-g maddesi uyarınca, on yıl veya daha az hapis cezasını veya adli para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararları ile ilgili olarak istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, katılan vekilinin temyiz isteminin CMK'nin 298. maddesi gereğince REDDİNE,
+2) 2008 takvim yılında sahte fatura düzenleme suçundan verilen beraat hükmüne yönelik temyiz incelemesinde;
+Sanığa yüklenen "2008 takvim yıllında sahte fatura düzenleme" suçunun Kanun’daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5271 sayılı CMK'nin 302/2. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun‘un 303/1-a maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi gereğince DÜŞMESİNE, dosyanın ilk derece mahkemesine, karardan bir örneğin İstanbul Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmesine, 26.09.2022 tarihinde oy birliğiyle karar verildi.
