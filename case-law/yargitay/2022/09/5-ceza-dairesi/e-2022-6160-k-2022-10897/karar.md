@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6160 E. , 2022/10897 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Bismil 1. Asliye Ceza Mahkemesiyle ... 9. Asliye Ceza Mahkemesi ve İstanbul 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bismil 1. Asliye Ceza Mahkemesinin 07/10/2020 gün ve 2019/1139 E. 2020/556 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/09/2022 tarihinde oy birliğiyle karar verildi.
