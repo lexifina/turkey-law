@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6310 E. , 2022/11088 K.
+
+"İçtihat Metni"Hakaret ve tehdit suçlarından sanık ... hakkında yapılan yargılama sırasında; Marmaris 2. Asliye Ceza Mahkemesiyle Bursa 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Marmaris 2. Asliye Ceza Mahkemesinin 14/12/2021 gün ve 2021/1184 E. 2021/871 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/09/2022 tarihinde oy birliğiyle karar verildi.
