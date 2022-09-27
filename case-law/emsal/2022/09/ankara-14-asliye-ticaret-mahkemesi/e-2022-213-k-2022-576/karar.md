@@ -1,0 +1,40 @@
+T.C. ANKARA 14. ASLİYE TİCARET MAHKEMESİ
+T.C.
+ANKARA
+14. ASLİYE TİCARET
+MAHKEMESİ "TÜRK MİLLETİ ADINA"
+KARAR
+ESAS NO : 2022/213 Esas
+KARAR NO : 2022/576
+
+BAŞKAN : ... ...
+ÜYE : ... ...
+ÜYE : ... ...
+KATİP : ... ...
+
+DAVACI : ... - ...
+DAVALI : ... - ...
+DAVALI VASİSİ : ... - ...
+
+DAVA : Ticari Şirket (Fesih İstemli)
+DAVA TARİHİ : 28/03/2022
+İŞLEMDEN KALDIRILMA
+TARİHİ : 23/06/2022
+KARAR TARİHİ : 27/09/2022
+KARAR YAZIM TARİHİ : 27/09/2022
+
+Taraflar arasında görülmekte olan işbu dava, davacı tarafça takip edilmediğinden, 23/06/2022 tarihli duruşmada yenileninceye kadar dosyanın işlemden kaldırılmasına karar verilmiş, aradan geçen 3 aydan fazla zamana rağmen yenilenmediği anlaşıldığından davanın açılmamış sayılmasına karar vermek gerekmiştir.
+KARAR :
+HMK. nın 150. maddesi gereğince 26/09/2022 tarihi itibariyle DAVANIN AÇILMAMIŞ SAYILMASINA,
+492 Sayılı Harçlar Kanunu gereğince alınması gereken 80,70 TL karar ve ilam harcı peşin alındığından yeniden harç alınmasına yer olmadığına,
+Davacının yapmış olduğu yargılama giderlerinin üzerinde bırakılmasına, kullanılmayan gider avansının karar kesinleştiğinde davacıya iadesine
+Dair, dosya üzerinde yapılan inceleme sonucunda kararın tebliğinden itibaren İKİ HAFTA içerisinde ANKARA BÖLGE ADLİYE MAHKEMESİ'ne İSTİNAF BAŞVURU YOLU açık olmak üzere oy birliği ile karar verildi. 27/09/2022
+
+Başkan ...
+✍e-imzalı
+Üye ...
+✍e-imzalı
+Üye ...
+✍e-imzalı
+Katip ...
+✍e-imzalı
