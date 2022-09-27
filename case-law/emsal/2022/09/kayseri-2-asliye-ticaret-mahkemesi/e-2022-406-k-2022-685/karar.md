@@ -1,0 +1,53 @@
+T.C. KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ
+T.C.
+KAYSERİ TÜRK MİLLETİ ADINA
+2. ASLİYE TİCARET MAHKEMESİ GEREKÇELİ KARAR
+
+ESAS NO : ...
+KARAR NO : ...
+
+BAŞKAN : ... .
+ÜYE : ...
+ÜYE : ...
+KATİP : ...
+
+DAVACILAR : 1- ...
+2- ...
+VEKİLİ : Av. ...
+DAVALI : ...
+DAVA : Şirketin İhyası
+DAVA TARİHİ : ...
+KARAR TARİHİ : ...
+KARAR YAZIM TARİHİ : 29/09/2022
+
+Mahkememizde görülmekte olan Şirketin İhyası davasının yapılan açık yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacılar vekili dava dilekçesinde özetle; müvekkilleri ... ile ...'in eşit oranda hissedarı oldukları ... ... Tekstil İthalat İhracat San. Ve Tic. Ltd. Şti'nin ... tarihli genel kurul kararı ile Kayseri ... Noterliği'nin ... tarih ve ... yevmiye sayılı tasdikli kararı ile tasfiyeye girdiğini ve tasfiye işlemlerinin sonuçlandırılarak terkin edildiğini, ancak şirket adına kayıtlı olan Kayseri ... Sanayi Bölgesinde bulunan Kayseri İli, ... İlçesi ... Manallesi, ... ada, ... parsel sayılı 6051,08 m2 arsa vasıflı taşınmazın şirket ortakları adına 1/2 hisse ile devir ve tasfiye edilmeden şirketin tasfiye işlemlerinin eksik yapılmış olduğunu öğrendiklerini, ek tasfiye nedeni ile devir yazısı satış ve devir işlemlerini yapmak üzere şirketin tasfiye haline dönüşmesi ve tüzel kişiliğinin ihyasının gerektiğini bildirerek ... ... Tekstil İthalat İhracat Sanayi ve Ticaret Limited Şirketi'nin tüzel kişiliğinin ek tasfiye nedeni ile ihyasına karar verilmesini ve gerekli işlemlerin yapılabilmesi için tasfiye memuru olarak müvekkili ...'in atanmasına karar verilmesini talep etmiştir.
+CEVAP: Davalı ... Sicil Müdürlüğü davaya karşı cevap dilekçesi vermemiştir.
+DELİLLER:
+Tasfiye Halinde ... ... Tekstil İthalat İhracat Sanayi ve Ticaret Limited Şirketi'nin ticaret sicilinden terkin edilip edilmediğinin ve terkin edilmiş ise terkin tarihinin mahkememize bildirilmesi, ticaret sicil kaydının çıkartılarak mahkememize gönderilmesi için ...ne müzekkere yazılmış olup ... tarihli müzekkere cevabı dosyamız arasına alınmıştır.
+... Tapu Müdürlüğü'ne müzekkere yazılarak Kayseri İli, ... İlçesi, ... Mahallesi, ... ada, ... parsel sayılı 6051,08 m2 arsa vasıflı taşınmazın takyidatları tapu kayıtları dosyamız arasına celbedilmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava, Ticaret Sicilinden tasfiye kapanışı yapılmak suretiyle terkin edilen Tasfiye Halinde ... ... Tekstil İthalat İhracat Sanayi ve Ticaret Limited Şirketi'nin ihyası talebine ilişkindir.
+İhyası istenen şirketin en son tarihli ticaret sicil kaydı celbedilerek yapılan tetkikinde; Tasfiye Halinde ... ... Tekstil İthalat İhracat Sanayi ve Ticaret Limited Şirketi'nin Kayseri Ticaret Sicil Memurluğu'nun ... sicil numarasında kayıtlı bir şirket iken ... tarihli tasfiye kapanış tescili ile kapandığı anlaşılmıştır.
+Tüm dosya kapsamı yapılan genel açıklamalar çerçevesinde değerlendirildiğinde; dosya arasında yer Kayseri Ticaret Sicil Müdürlüğü'nün cevabi yazısından da anlaşılacağı üzere davacılar ... ile ...'in kurucuları ve yetkilileri oldukları Tasfiye Halinde ... ... Tekstil İthalat İhracat Sanayi ve Ticaret Limited Şirketi'nin ... tarihinde tasfiyeye girdiği, tasfiye memurluğuna ise ...'in atandığı ve ... tarihinde de şirketin tasfiye kapanışının yapılarak ticaret sicilinden terkin edildiği anlaşılmıştır. ... Tapu Müdürlüğü'nden getirtilen tapu kayıtları incelendiğinde ise Kayseri İli, ... İlçesi, ... Mahallesi, ... ada, ... parsel sayılı 6051,08 m2 arsa vasıflı taşınmazın ihyası talep edilen şirket adına kayıtlı olduğu ve bu taşınmazın şirket ortakları adına devir ve tasfiyesi yapılmadan şirketin tasfiye işlemlerinin eksik yapılmış olduğu anlaşılmıştır. Dolayısıyla ticaret sicilinden tasfiye kapanışı yapılmak suretiyle terkin edilen ve halen üzerine kayıtlı taşınmaz bulunan Tasfiye Halinde ... ... Tekstil İthalat İhracat Sanayi ve Ticaret Limited Şirketi'nin davacıların talebi üzerine ihyasına karar verilmesinin mümkün olduğu anlaşılmıştır. Tasfiye Halinde ... ... Tekstil İthalat İhracat Sanayi ve Ticaret Limited Şirketi unvanlı ve terkin durumdaki şirket adına kayıtlı taşınmazın bulunması nedeniyle şirket ihyası için yasaca aranan haklı ve yeterli sebeplerin bulunduğu saptanmıştır. Bu doğrultuda davacılar terkin durumundaki Tasfiye Halinde ... ... Tekstil İthalat İhracat Sanayi ve Ticaret Limited Şirketi'nin ihyasını istemekte haklıdır. Bu nedenle açılan davanın kabulü ile terkin durumdaki Tasfiye Halinde ... ... Tekstil İthalat İhracat Sanayi ve Ticaret Limited Şirketi'nin Kayseri İli, ... İlçesi, ... Mahallesi, ... ada, ... parsel sayılı 6051,08 m2 arsa vasıflı taşınmazın satış ve devir işlemleri ile sınırlı olmak üzere ihyasının gerektiği değerlendirilmiştir.
+Tasfiye Halinde ... ... Tekstil İthalat İhracat Sanayi ve Ticaret Limited Şirketi adına kayıtlı Kayseri İli, ... İlçesi, ... Mahallesi, ... ada, ... parsel sayılı 6051,08 m2 arsa vasıflı taşınmazın satış ve devir işlemlerini yapmak üzere şirketin temsilcisi ve son tasfiye memuru olan davacı ...'in bu şirkete tasfiye memuru olarak atanmasına ve tasfiye memuruna ücret takdirine yer olmadığına dair karar vermek gerekmiş ve Yargıtay ... Hukuk Dairesi'nin ... tarih ... Esas ve ... Karar sayılı emsal içtihatı da dikkate alındığında Ticaret Sicil Müdürlüğü'nün iş bu davada yasal hasım olması nedeniyle yargılama giderlerinin davacılar üzerinde bırakılmasına dair karar verilerek aşağıdaki şekilde hüküm kurmak gerekmiştir.
+HÜKÜM: Yukarıda açıklanan nedenler ile;
+1-DAVANIN KABULÜ ile; Kayseri Ticaret Sicil Müdürlüğü'nün ... sicil numarasında kayıtlı TASFİYE HALİNDE ... ... TEKSTİL İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ'nin Kayseri İli, ... İlçesi, ... Mahallesi, ... ada, ... parsel sayılı 6051,08 m2 arsa vasıflı taşınmazın satış ve devir işlemleri ile sınırlı olmak üzere 6102 sayılı TTK'nın 547/1. Maddesi gereğince İHYASI ile yeniden Kayseri Ticaret Siciline tesciline,
+2-6102 sayılı TTK'nın 547/2 hükmü gereğince Kayseri İli, ... İlçesi, ... Mahallesi, ... ada, ... parsel sayılı 6051,08 m2 arsa vasıflı taşınmazın satış ve devir işlemleri ile sınırlı olmak üzere ... T.C. Kimlik numaralı ...'in tasfiye memuru olarak atanmasına, karar kesinleştiğinde Kayseri Ticaret Sicilinde tesciline,
+3-Tasfiye memuruna ücret takdirine yer olmadığına,
+4-Karar kesinleştiğinde tasfiye memurunun göreve başlamasına,
+
+5-Alınması gereken 80,70-TL karar ve ilam harcı dava açılırken davacılardan peşin olarak alındığından yeniden harç alınmasına yer olmadığına,
+6-Davacılar tarafından yapılan yargılama harç ve giderlerinin; davalı ... Sicil Müdürlüğü'nün yasal hasım olması ve davanın açılmasına sebebiyet vermemiş olması nedeniyle davacılar üzerinde bırakılmasına ve davacılar lehine vekalet ücreti takdirine yer olmadığına,
+7-HMK'nun 333/1. maddesi gereğince varsa artan gider avansından kullanılmayan kısmın karar kesinleştikten sonra yatıran ilgili tarafa iadesine,
+Dair, davacılar vekilinin yüzüne karşı davalının yokluğunda gerekçeli kararın taraflara tebliğinden itibaren 2 haftalık süre içerisinde Kayseri Bölge Adliye Mahkemesi istinaf kanun yolu açık olmak üzere oybirliği ile verilen karar açıkça okunup anlatıldı. ...
+
+Başkan ...
+¸E-imzalıdır
+Üye ...
+¸E-imzalıdır
+Üye ...
+¸E-imzalıdır
+Katip ...
+¸E-imzalıdır
