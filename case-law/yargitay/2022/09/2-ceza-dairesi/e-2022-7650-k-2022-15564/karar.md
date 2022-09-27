@@ -1,0 +1,18 @@
+2. Ceza Dairesi 2022/7650 E. , 2022/15564 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme ve 6136 sayılı Yasa'ya muhalefet
+HÜKÜM : Mahkumiyet, beraat
+
+Dosya incelenerek gereği düşünüldü:
+I) Sanıklar ..., ..., ... ve ... hakkında 6136 sayılı Yasa’ya muhalefet suçundan verilen beraat kararlarına yönelik temyiz isteminin incelenmesinde;
+6136 sayılı Yasa’ya muhalefet suçundan açılan davada suçtan doğrudan zarar görmeyen ve bu nedenle de davaya katılma hakkı bulunmayan katılan vekilinin hükmü temyiz etme hakkı olmadığı anlaşılmakla temyiz isteminin aynı Kanun'un 317. maddesi gereğince istem gibi REDDİNE,
+II) Sanıklar ..., ... ve ... hakkında mala zarar verme suçundan kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesinde;
+Doğrudan hükmolunan adli para cezasının miktar ve türüne göre; 14.04.2011 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2. maddesi gereğince hükmolunan 3000 TL dahil adli para cezasına mahkumiyet hükümlerinin temyizi mümkün olmadığından sanık ... ve müdafii ile sanıklar ... ve ...’nun temyiz istemlerinin CMUK'nın 317. maddesi gereğince istem gibi REDDİNE,
+III) Sanık ... hakkında konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan beraat hükümleri, sanık ... hakkında hırsızlık ve konut dokunulmazlığının ihlali ile sanıklar ... ve ... hakkında konut dokunulmazlığının ihlali suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz istemlerinin incelenmesinde;
+Sanıklar....., ... ve ... bakımından 5237 sayılı TCK’nın 53. maddesinde öngörülen hak yoksunlukları uygulanırken, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+IV) Sanık ... hakkında hırsızlık suçundan kurulan beraat hükmü ile sanıklar ... ve ... hakkında hırsızlık suçundan kurulan mahkumiyet hükümlerine yönelik temyiz istemlerine gelince;
+1- 5237 sayılı TCK'nın 142. maddesinde 6545 sayılı Kanun'un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanıklara yüklenen TCK'nın 142/2-h, 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun 14.10.2021 tarihli ve 2021/35 E., 2021/473 K. sayılı kararı dikkate alınarak, 5271 sayılı CMK'nın 150/3. maddesi uyarınca sanıklara zorunlu müdafii atanması gerektiği gözetilmeden, yargılamaya devam edilerek aynı Kanun’un 188/1 ve 289/1-e maddelerine aykırı davranılması suretiyle savunma haklarının kısıtlanması,
+2- 5271 sayılı CMK'nın 196/2. maddesinde yer alan “Sanık, alt sınırı beş yıl ve daha fazla hapis cezasını gerektiren suçlar hariç olmak üzere, istinabe suretiyle sorguya çekilebilir.” şeklindeki düzenleme uyarınca, 5237 sayılı TCK'nın 142/2-h maddesinde düzenlenen hırsızlık suçuna ilişkin cezanın alt sınırının 5 yıl olması karşısında, sanık ...’ın talimat ile başka mahkeme tarafından sorguya çekilemeyeceği gözetilmeden savunma hakkı kısıtlanarak hakkında yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu bakımdan yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin açıklanan nedenle BOZULMASINA, 27/09/2022 tarihinde oybirliğiyle karar verildi.
