@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6339 E. , 2022/11133 K.
+
+"İçtihat Metni"Verileri hukuka aykırı olarak verme veya ele geçirme ve bilişim sistemine girme suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul 21. Asliye Ceza Mahkemesiyle Bolu 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 21. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bolu 3. Asliye Ceza Mahkemesinin 20/04/2022 gün ve 2022/319 E. 2022/248 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/09/2022 tarihinde oy birliğiyle karar verildi.
