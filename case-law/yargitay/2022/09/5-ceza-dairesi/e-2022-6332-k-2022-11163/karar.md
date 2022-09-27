@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6332 E. , 2022/11163 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Kahramanmaraş 6. Asliye Ceza Mahkemesiyle Büyükçekmece 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kahramanmaraş 6. Asliye Ceza Mahkemesinin 22/02/2022 gün ve 2021/770 E. 2022/168 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/09/2022 tarihinde oy birliğiyle karar verildi.
