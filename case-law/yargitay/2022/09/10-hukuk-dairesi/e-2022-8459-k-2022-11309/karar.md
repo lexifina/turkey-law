@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2022/8459 E. , 2022/11309 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No : 2008/21-2014/219
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde, davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalılar ..., Milangaz LPG Dağıtım A.Ş. ile İsviçre Sigorta A.Ş. vekilleri tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar verildi.
+7201 sayılı Tebligat Kanunu'nun 12. maddesine göre, tüzel kişilere tebligat yetkili temsilcilerine yapılır.
+Bir ticaret şirketinin taraf bulunduğu bir dava devam ederken şirket tasfiye haline girerse, şirketin taraf ehliyeti son bulmaz. Zira, şirketin tüzel kişiliği tasfiye amacıyla sınırlı olmak üzere devam eder. Şirket davada taraf olarak kalmayı sürdürür; yalnız, şirket davada tasfiye memurları tarafından temsil edilir (Baki Kuru, Hukuk Muhakemeleri Usulü, C. I, ... 2001, s. 935, aynı yönde görüş için bkz. İlhan E. Postacıoğlu, Medeni Usul Hukuku Dersleri, 6. Bası, ... 1975, s. 209 ). Ancak ortaklık, ticaret sicilinden kaydı silininceye kadar tüzel kişiliğini korur. Bu nedenle, gerek infisah gerekse fesih kararı, ortaklığın sonunu değil, tasfiye işlemlerinin başlangıcını ifade eder. (Hasan Pulaşlı, Şirketler Hukuku Temel Esaslar, 10. Baskı, 2011, s. 511; İsmail Doğanay, Türk Ticaret Kanunu Şerhi, C. II, 4. Baskı, 2004, s. 1309)
+Nitekim, Yargıtay Hukuk Genel Kurulu’nun 10.06.2009 gün ve 2009/11-173 E. -2009/247 K sayılı ve 14.3.2012 tarih ve E. 2011/12-850, K. 2012/147 sayılı ilamlarında da; iflas eden şirketin ticaret sicilinden kaydı silinmekle dava ve taraf ehliyetinin sona ereceği kabul edilmiştir.
+Dairemiz geri çevirme ilamından sonra dosyaya celp edilen belgelerden, Diyarbakır Bölge Adliye Mahkemesi 6. Hukuk Dairesi’nin 02.12.2021 tarihli kararı ile tasfiye nedeniyle sicilden terkin edilen davalı Özedinler Ulus. Nak. Pet. Ürün. İnş. Gıda Paz. San. Tic. Ltd Şti.’nin ek tasfiye işlemleri sonuçlandırılıncaya kadar ihyası ile yeniden tesciline, tasfiye memuru olarak Ali Güven’in atanmasına karar verildiği, gerekçeli karar ve temyiz dilekçesinin tasfiye memuruna tebliğ edilmediği anlaşılmaktadır.
+Mahkemece, davalı Özedinler Ulus. Nak. Pet. Ürün. İnş. Gıda Paz. San. Tic. Ltd Şti. tasfiye memurunun kimlik ve adres bilgileri sorularak, tasfiye memuruna gerekçeli karar ve temyiz dilekçesi ile davalı Güven – Şen Karuser Tanker İmalatı San. ve Tic. Ltd. Şti. tasfiye memuruna temyiz dilekçesi yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 27.09.2022 gününde oy birliğiyle karar verildi.
