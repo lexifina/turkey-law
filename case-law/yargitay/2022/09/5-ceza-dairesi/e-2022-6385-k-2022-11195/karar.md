@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6385 E. , 2022/11195 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Tunceli 2. Ağır Ceza Mahkemesiyle Elazığ 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tunceli 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elazığ 2. Ağır Ceza Mahkemesinin 12/04/2022 gün ve 2022/95 E. 2022/148 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/09/2022 tarihinde oy birliğiyle karar verildi.
