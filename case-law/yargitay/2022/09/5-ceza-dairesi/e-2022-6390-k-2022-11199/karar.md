@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6390 E. , 2022/11199 K.
+
+"İçtihat Metni"Hakaret ve tehdit suçlarından sanık ... hakkında yapılan yargılama sırasında; Ankara 3. Asliye Ceza Mahkemesiyle Tekirdağ 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nin 18/2. maddesi hükmüne ve Ankara 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tekirdağ 5. Asliye Ceza Mahkemesinin 09/11/2021 gün ve 2020/185 E. 2021/351 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/09/2022 tarihinde oy birliğiyle karar verildi.
