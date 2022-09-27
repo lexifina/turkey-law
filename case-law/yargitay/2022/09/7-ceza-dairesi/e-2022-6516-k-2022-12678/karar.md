@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2022/6516 E. , 2022/12678 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, aracın müsaderesine yer olmadığına
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan kurum vekilinin nakil aracının iadesi kararına yönelik temyizi üzerine yapılan incelemede;
+Katılan ... İdaresi vekilinin ... plakalı nakil aracının iadesi kararına yönelik temyizi üzerine; Yargıtay 7. Ceza Dairesinin 09/02/2021 tarihli kararı ile nakil aracı yönünden onanarak kesinleştiği, sanığın mahkumiyetine ilişkin hükmün bozulmasına karar verildiği ve bozma sonrası yapılan yargılamada mahkemece bu husus gözardı edilerek ... plakalı aracın müsaderesine yer olmadığına dair kararın hukuksal anlamda yok hükmünde olduğu anlaşılmakla temyiz talebinin incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE,
+II) Sanık müdafiinin ve katılan kurum vekilinin mahkumiyet hükmünü temyizleri üzerine yapılan incelemede;
+Suç tarihinde yürürlükte olan 5607 sayılı Yasanın 5/2. fıkrasının "Yedinci fıkrası hariç, 3 üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek, soruşturma evresi sona erinceye kadar suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hâzinesine ödediği takdirde, hakkında, bu kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında indirilir. Bu fıkra hükmü, mükerrirler hakkında veya suçun bir örgütün faaliyeti çerçevesinde işlenmesi halinde uygulanmaz" hükmünü içerdiği, 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında da etkin pişmanlık uygulamasının olanaklı hale geldiği, 5607 sayılı Yasanın 5/2-son cümlesinin "Soruşturma evresinde ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır" hükmünü içerdiği, sanığa soruşturma aşamasında etkin pişmanlık konusunda ihtarat yapılmadığı, bozma sonrası sanığa yapılan 14/07/2021 tarihli ödeme ihtaratında indirim oranının 1/2 olarak bildirilmesi gerekirken yazılı şekilde 1/3 olarak bildirilerek sanığın yanıltılması ve hakkında ödemediğinden bahisle etkin pişmanlık hükümlerinin uygulanmaması,
+Kabule göre;
+Sanık hakkında takdiri indirim uygulanırken uygulama maddesi olarak TCK'nun 62/1. maddesi yerine TCK'nun 62/2. maddesinin gösterilmesi suretiyle CMK'nun 232/6. maddesine muhalefet edilmesi,
+Bozmayı gerektirmiş, sanık müdafii ve katılan kurum vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 27.09.2022 tarihinde oy birliğiyle karar verildi.
