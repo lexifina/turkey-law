@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2022/3886 E. , 2022/6363 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 3. Asliye Ticaret Mahkemesi'nce verilen 14.07.2020 gün ve 2019/142 - 2020/256 sayılı kararı bozan Daire'nin 14.03.2022 gün ve 2021/286 - 2022/1856 sayılı kararı aleyhinde taraf vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davacının SSK prim borcunu kredi kullandırılarak ödenmesi için davalıya yazılı talimat verdiğini, ancak davalının talimat gereğini tam olarak yerine getirmeyip davacının SSK borcunu kısmi olarak ödediğini, davacının kamu borcunun bulunması nedeniyle kazanmış olduğu iki ayrı ihalede ihale dışı bırakıldığını, davacının ihaleler için yatırmış olduğu geçiçi teminatların gelir kaydedildiğini, davacının ihale dışı bırakılması nedeniyle ticari itibarının sarsıldığını ileri sürerek 57.000.-TL maddi, 50.000.-TL manevi tazminatın davalıdan tahsilini talep etmiştir.
+Davalı vekili, davacının, ihaleye girmeden 4 gün önce SSK prim borçlarının eksik ödendiğini bildiğini, davacının kendi kusuru ile zararın artmasına neden olduğunu, maddi ve manevi tazminat koşullarının oluşmadığını savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma, uyulan bozma ilamı ve bilirkişi raporuna göre, davanın kısmen kabulüne ilişkin verilen kararın taraf vekillerince temyizi üzerine karar Dairemizce bozulmuştur.
+Taraf vekilleri, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, taraf vekillerinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin karar düzeltme isteklerinin HUMK 442. maddesi gereğince REDDİNE, alınması gereken 168,30 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca, takdiren 709,50 TL para cezasının karar düzeltilmesini isteyen taraflardan alınarak Hazine’ye gelir kaydedilmesine, 27/09/2022 tarihinde oybirliğiyle karar verildi.
