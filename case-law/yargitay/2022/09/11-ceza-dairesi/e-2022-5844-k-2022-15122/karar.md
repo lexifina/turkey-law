@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2022/5844 E. , 2022/15122 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Sanık hakkında İstanbul Bölge Adliye Mahkemesi 18.Ceza Dairesinin 15.01.2019 tarihli esastan ret kararını sanığın temyiz etmesi üzerine 22.01.2021 tarihli ek karar ile talebin reddine karar verildiği, sanık tarafından 19.02.2021 tarihli dilekçe ile bu ek kararın temyiz edilmesi üzerine Dairemizin 09.11.2021 tarihli 2021/37742 Esas, 2021/9999 Karar sayılı kararı ile temyiz talebinin reddine karar verildiği, sanığın dairemizce yapılan inceleme ve karar sonrasında mahkemesine 06.12.2021 tarihli yeni bir dilekçe gönderdiği, dairemizce bu dosyanın karara bağlanmasına rağmen, Yargıtay Cumhuriyet Başsavcılığı tarafından dosyanın yeniden ele alınarak esas numarası verilip 25.06.2022 tarihli yeni bir tebliğname ile dairemize gönderildiğinin tespit edilmesi neticesinde; bu dosyanın dairemizin 09.11.2021 tarihli kararı ile incelenerek karara bağlanmış olması karşısında, Dairemizce bu aşamada karara bağlanabilecek bir husus bulunmadığı anlaşılmakla, dosyanın Yargıtay Başsavcılığı’na İADESİNE, 27.09.2022 oybirliğiyle karar verildi.
