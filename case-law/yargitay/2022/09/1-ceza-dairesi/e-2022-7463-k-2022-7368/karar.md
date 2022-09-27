@@ -1,0 +1,18 @@
+1. Ceza Dairesi 2022/7463 E. , 2022/7368 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜMLER : 1) Sanık ...’ın katılan ...’yi kasten öldürmeye teşebbüs suçundan; 5237 sayılı TCK’nin 81/1, 35/2, 29/1, 62, 53 ve 63. maddeleri uyarınca 8 yıl 12 ay 22 gün hapis cezası ile mahkumiyetine dair; Kayseri 1. Ağır Ceza Mahkemesinin 05/11/2020 tarih ve 2020/386 Esas - 2020/368 Karar sayılı kararı,
+2) Kararın istinafı üzerine “Kayseri 1. Ağır Ceza Mahkemesinin 05/11/2020 tarih ve 2020/386 Esas - 2020/368 Karar sayılı kararının 5271 sayılı CMK’nin 280/2. maddesi uyarınca kaldırılarak, sanığın nitelikli kasten yaralama suçundan TCK’nin 86/1, 86/3-e, 87/2-b, 29, 62/1, 53 ve 63. maddeleri uyarınca 5 yıl 24 ay 10 gün hapis cezası ile cezalandırılmasına” dair; Kayseri Bölge Adliye Mahkemesi 1. Ceza Dairesinin 04/03/2021 tarih ve 2020/1620 Esas - 2021/431 Karar sayılı kararı,
+3)Kararın temyizi üzerine Yargıtay 1. Ceza Dairemizin 11/01/2022 tarih ve 2021/8907 Esas – 2022/99 Karar sayılı ilamı ile "Bozulmasına" karar verilerek dosyanın Kayseri Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmesi üzerine,
+4) Kayseri Bölge Adliye Mahkemesi 1. Ceza Dairesinin 16/03/2022 tarih ve 2022/509 Esas – 2022/550 Karar sayılı; “Sanığın, katılan ...’yi kasten öldürmeye teşebbüs suçundan; 5237 sayılı TCK’nin 81, 35/2, 29, 62/1 ve 53. maddeleri uyarınca 9 yıl 22 gün hapis cezası ile mahkumiyetine” dair kararı.
+
+TÜRK MİLLETİ ADINA
+
+Bozmaya uyularak yapılan yargılama sonucunda verilen Kayseri Bölge Adliye Mahkemesi 1. Ceza Dairesinin 16/03/2022 tarih ve 2022/509 Esas – 2022/550 Karar sayılı kararının sanık ... müdafii ve katılan ... vekili tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Sanık hakkında kurulan hükmün 5271 sayılı CMK’nin 307/3. maddesi uyarınca temyize tabi olduğu belirlenerek yapılan incelemede;
+Sanık hakkında hükmedilen ceza miktarına göre, sanık müdafii ile katılan vekilinin duruşmalı inceleme talebinin CMK’nin 299. maddesi gereğince reddine karar verilerek yapılan incelemede,
+Kayseri Bölge Adliye Mahkemesi 1. Ceza Dairesinin 16/03/2022 tarih ve 2022/509 Esas – 2022/550 Karar sayılı; “Sanığın, katılan ...’yi kasten öldürmeye teşebbüs suçundan; 5237 sayılı TCK’nin 81, 35/2, 29, 62/1 ve 53. maddeleri uyarınca 9 yıl 22 gün hapis cezası ile mahkumiyetine” dair hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanık müdafiinin; taraflar arasında öldürmeyi gerektirir bir husumet bulunmadığına, yaralama eylemini iradi olarak gerçekleştirmediğine, sanığın öldürme ve yaralama kastı ile hareket etmediğine, suçun vasfına, yaralamanın ağırlığı ve derecesinin öldürme kastı ile hareket edildiğine ilişkin kanaat için tek başına yeterli olmadığına, eksik incelemeye, katılan vekilinin; sanık hakkında TCK’nin 29. maddesi uyarınca haksız tahrik indiriminin yapılmaması gerektiğine yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince tebliğnamedeki düşünce gibi TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, ceza miktarı ve sanığın tutuklulukta geçirdiği süre dikkate alınarak sanığın tahliye talebinin REDDİNE,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/4. maddesi uyarınca "Kayseri 1. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Kayseri Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere" Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27/09/2022 gününde oy birliği ile karar verildi.
