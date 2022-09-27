@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6240 E. , 2022/11124 K.
+
+"İçtihat Metni"Halkı kin ve düşmanlığa tahrik veya aşağılama suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 14. Asliye Ceza Mahkemesiyle İstanbul 43. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Ankara 14. Asliye Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan İstanbul 43. Asliye Ceza Mahkemesince Antalya Nöbetçi Asliye Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, dosyanın bu mahkeme yerine Dairemize gönderildiği, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 27/09/2022 tarihinde oy birliğiyle karar verildi.
