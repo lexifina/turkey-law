@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 15. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 15. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/461",
+  "karar_no": "2022/692",
+  "decision_date": "2022-09-27",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=815441900",
+  "source_id": "815441900",
+  "source_sha256": "022def4917eaca591f1e0c687c21115e546fb78b016c3c5b95626070e3c8cae9",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:815441900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
