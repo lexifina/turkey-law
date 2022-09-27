@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/24579 E. , 2022/10876 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 2330 sayılı Kanundan kaynaklanan rücuen tazminat davası üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen kararın Yargıtayca incelenmesi davacı vekili ile davalı ... tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Hükmüne uyulan Yargıtay 4. Hukuk Dairesi’nin 24/09/2019 tarih 2017/310 Esas 2019/4110 Karar sayılı ilamında özetle “davalıların görevli memura direnme suçunu işledikleri ceza yargılamasında sabit olup ilgili karar Yargıtay 2. Ceza Dairesinin temyiz incelemesinden geçerek kesinleşmiş olmakla birlikte davalıların eyleminin sonuca etkili olmadığının düşünülemeyeceği, ceza yargılamasındaki kesinleşen vakıalar ve talep de birlikte değerlendirilerek dava konusu olayda eylemin oluş şekli de dikkate alınarak gerekirse hakkaniyet indirimi hususunun tartışılarak sonuca gidilmesi gerekirken davanın reddine ilişkin hüküm kurulmasının doğru olmadığı” gerekçesiyle hükmün bozulmasına karar verilmiştir.
+Bozmaya uygun yapılan yargılama neticesinde, mahkemece davanın kısmen kabulüne,13.601,90 TL tazminatın ödeme tarihinden itibaren yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline, fazlaya ilişkin istemin reddine karar verilmiş; söz konusu karar, davacı vekili ile davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, bozmaya uygun karar verilmiş olmasına, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekili ile davalı ... vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, 492 Sayılı Harçlar Yasası'nın 13/J maddesi uyarınca davacıdan harç alınmamasına ve aşağıda dökümü yazılı 692,14 TL kalan onama harcının temyiz eden davalıdan alınmasına 27/09/2022 gününde oybirliğiyle karar verildi.
