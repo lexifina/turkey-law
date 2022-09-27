@@ -1,0 +1,6 @@
+7. Ceza Dairesi 2022/7384 E. , 2022/12717 K.
+
+"İçtihat Metni"MAHKEMESİ : Kanun Yararına Bozma Bürosu
+
+Yargıtay Cumhuriyet Başsavcılığı'nın KYB-2020/93120 numaralı kanun yararına bozma talepli tebliğnamesi sonucu Dairemizce verilen 14/02/2022 tarihli, 2021/13154 Esas ve 2022/2671 Karar sayılı ilamının son paragrafında, ... İcra Ceza Mahkemesi'nin 30.01.2018 tarih, 2016/281 Esas, 2018/8 sayılı kararının ''...CMK'nun 309/4-b maddesi uyarınca...'' yerine ''...CMK'nun 309/4-a maddesi uyarınca...'' bozulduğu belirtilerek maddi hatanın düzeltilmesi talebi ile dosyanın Yargıtay Cumhuriyet Başsavcılığının 29/04/2022 tarihli ve KD- 2020/93120 sayılı yazısı ile yeniden Dairemize gönderildiği anlaşılmakla;
+Yeniden yapılan inceleme sonucunda Yargıtay Cumhuriyet Başsavcılığı'nın maddi hatanın düzeltilmesi isteği yerinde görülmüş olduğundan maddi hata talebinin kabulü ile Dairemizin 14/02/2022 tarihli, 2021/13154 Esas ve 2022/2671 Karar sayılı ilamının son paragrafında yer alan ''...CMK'nun 309/4-a maddesi uyarınca...'' ibaresi çıkartılıp yerine ''...CMK'nun 309/4-b maddesi uyarınca...'' yazılması suretiyle 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8. maddesinin 1. fıkrası gereğince ilamın DÜZELTİLMESİNE, diğer hususların ise aynen bırakılmasına, 27/09/2022 tarihinde oy birliğiyle karar verildi.
