@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6412 E. , 2022/11206 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 20. Asliye Ceza Mahkemesiyle İstanbul Anadolu 21. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 21. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 20. Asliye Ceza Mahkemesinin 16/06/2022 gün ve 2022/392 E. 2022/391 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/09/2022 tarihinde oy birliğiyle karar verildi.
