@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2022/14985 E. , 2022/5405 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı,başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+CGK'nun 24.02.2022 tarih 2019/16-573 esas-2022/119 karar sayılı kararında belirtildiği üzere temyize konu kararın ayrıca sanığa tebliğinin zorunlu olması karşısında; dosya kapsamına göre söz konusu kararın sanığa tebliğ edilmediği, sanığın müdafii ile birlikte 10.08.2020 tarihinde temyiz talebinde bulunduğu, bu kapsamda tebliğ tarihinin öğrenme tarihi olan 10.08.2020 tarihi olduğu ve süresinde yapıldığı anlaşılmış olup tebliğnamedeki düşünceye iştirak edilmemiştir.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık ve müdafiinin temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Düzce 1. Ağır Ceza Mahkemesine, kararın bir örneğinin ... Bölge Adliye Mahkemesi 2.Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.09.2022 tarihinde oy birliğiyle karar verildi.
