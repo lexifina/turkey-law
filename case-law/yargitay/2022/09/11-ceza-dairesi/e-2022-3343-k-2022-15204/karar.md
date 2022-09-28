@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2022/3343 E. , 2022/15204 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Sanıkların üzerine atılı “dolandırıcılık” suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle mahkemece dosyanın uzlaştırmacıya tevdi edildiği, ilk uzlaştırma teklifinin yapıldığı 16.12.2019 tarihinden uzlaşmanın sağlanamadığına ilişkin raporunun uzlaştırma bürosuna verildiği 07.01.2020 tarihine kadar Ceza Muhakemesi Uzlaştırma Yönetmeliğinin 34. maddesi uyarınca dava zamanaşımının durduğu gözetilerek yapılan temyiz incelemesinde;
+Sanıklara yüklenen "dolandırıcılık suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanıkların sorgularının yapıldığı 11.06.2012 ve 27.11.2012 tarihlerinden hüküm tarihine kadar gerçekleştiği gözetilmeden, yargılamaya devamla mahkumiyet hükümleri tesisi,
+Yasaya aykırı, sanık ... müdafisi ve sanık ...'nın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 28.09.2022 tarihinde oy birliğiyle karar verildi.
