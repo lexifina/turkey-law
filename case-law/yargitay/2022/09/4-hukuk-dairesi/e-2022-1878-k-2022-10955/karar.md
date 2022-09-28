@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/1878 E. , 2022/10955 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Mahkemece hükmüne uyulan Yargıtay (kapatılan) 17. Hukuk Dairesinin 10/03/2021 gün ve 2020/597 Esas 2021/2529 Karar sayılı ilamında "Dava konusu hasarın gerçekleştiği yerde su birikintisi olmasaydı aracın hasarlanmasının mümkün olmayacağı, olayın oluş biçimi karşısında, trafiğin aktığı bir caddede davacı sigortalısının aracı ile seyrine devam etmesinin illiyet bağını ortadan kaldıracak boyutta bir davranış olmadığı, buna göre de olayda illiyet bağının bulunduğunun kabulü ile davalının sorumluluğunun buna göre değerlendirilmesi gerekirken, yalnızca tanık beyanı dikkate alınarak davacı sigortalısı dava dışı araç sürücüsünün tam kusurlu olduğu gerekçesiyle davanın reddine karar verilmesinin doğru olmadığı” gerekçesiyle davacı yararına hükmün bozulmasına karar verilmiştir.
+Bozmaya uygun yapılan yargılama neticesinde; davanın kısmen kabulü ile Antalya 14.İcra Dairesi'nin 2014/241 E.sayılı dosyasında başlatılan ilamsız takibe yönelik itirazın kısmen iptaline ve takibin 36.950,98 TL asıl alacak ile 2.659,36 TL takip tarihine kadar işlemiş faiz olmak üzere toplam 39.610,34 TL üzerinden devamına, fazlaya ilişkin istemin reddine, inkar tazminatı isteminin reddine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, bozmaya uygun karar verilmiş olmasına, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre; davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 2.029,33 TL kalan onama harcının temyiz eden davalıdan alınmasına 28/09/2022 gününde oybirliğiyle karar verildi.
