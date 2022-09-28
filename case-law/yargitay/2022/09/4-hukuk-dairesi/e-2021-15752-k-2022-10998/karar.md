@@ -1,0 +1,18 @@
+4. Hukuk Dairesi 2021/15752 E. , 2022/10998 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazası nedeniyle maddi tazminat davası üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun kabulüne dair verilen karara davalılar vekili tarafından yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davalılar vekillerinin tarafıların itirazlarının reddine dair verilen kararın süresi içinde davalı ...Ş. vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü
+
+KARAR
+
+Davacı vekili; 03/11/2017 tarihinde davalı ... şirketleri nezdinde Zorunlu Mali Mesuliyet Sigorta poliçesi ile sigortalı olan araçların karıştığı trafik kazasında müvekkilinin yaralandığını ve malul kaldığını iddia ederek, fazlaya ilişkin haklarını saklı tutarak 6.000,00 TL maddi tazminatın davalılardan eşit olarak tahsiline karar verilmesini talep etmiştir.
+Davalı vekili davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvuru sahibi talebinin kabulü ile sürekli iş göremezlik tazminatı olarak taleple bağlılık gereği 39.550-TL'nin davalı Halk Sigorta A.Ş.'den alınarak başvurana ödenmesine, söz konusu alacağa 11/03/2019 tarihinden başlayarak yasal faiz işletilmesine, 32.555-TL'nin davalı ...Ş.'den alınarak başvurana ödenmesine, söz konusu alacağa 21/05/2020 tarihinden başlayarak yasal faiz işletilmesine karar verilmiş; Uyuşmazlık Hakem Heyeti kararına karşı davalılar vekillerince itiraz edilmesi üzerine itirazın reddine karar verilmiş; İtiraz Hakem Heyeti kararı, davalı ...Ş. vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ...Ş. vekilinin aşağıdaki bent kapsamı dışında kalan yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklı cismani zarar nedeniyle maddi tazminat istemine ilişkindir.
+5684 sayılı Sigortacılık Kanunu'nun 30/17. md. ve 19/01/2016 tarihli ve 29598 sayılı Resmi Gazete'de yayımlanan Sigortacılıkta Tahkime İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik'in 6. maddesi ile Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16. maddesinin 13. fıkrasına "tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan
+asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir" hükmü eklenmiştir.
+Açıklanan nedenlerle; İtiraz Hakem Heyetince davacı lehine hükmedilecek vekalet ücretine ilişkin olarak Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16/13 maddesinin uygulanması gerektiği gözönüne alınarak AAÜT'nin 13. maddesi ve AAÜT'nin 17. maddesi gereğince, maktu vekalet ücretinin altında kalmamak kaydıyla, hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi gerekirken, fazla vekalet ücretine karar verilmesi doğru olmamıştır. Ne var ki, belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, hakem kararının 6100 sayılı HMK'nun 370/2.maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı ...Ş. vekilinin sair temyiz itirazlarının REDDİNE; (2) nolu bentte açıklanan nedenlerle davalı ...Ş. vekilinin temyiz itirazlarının kabulü ile uyuşmazlık hakem heyeti kararının ii.a bendinde yer alan "5.932,50-TL" ibaresi hükümden çıkartılarak yerine "3.400,00-TL" ibaresinin yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalı ...Ş.'ne geri verilmesine 28/09/2022 gününde oybirliğiyle karar verildi.
