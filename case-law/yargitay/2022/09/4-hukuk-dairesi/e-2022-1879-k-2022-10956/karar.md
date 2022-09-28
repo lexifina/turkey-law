@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/1879 E. , 2022/10956 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Mahkemece hükmüne uyulan Yargıtay (kapatılan) 17. Hukuk Dairesinin 07/10/2020 gün ve 2018/4272 Esas 2020/5199 Karar sayılı ilamında "Dava konusu hasarın gerçekleştiği yerde su birikintisi olmasaydı aracın hasarlanmasının mümkün olmayacağı, olayın oluş biçimi karşısında, trafiğin aktığı bir caddede davacı sigortalısının aracı ile seyrine devam etmesinin illiyet bağını ortadan kaldıracak boyutta bir davranış olmadığı, buna göre de olayda illiyet bağının bulunduğunun kabulü ile davalının sorumluluğunun buna göre değerlendirilmesi gerekirken; yalnızca tanık beyanı dikkate alınarak davacı sigortalısı dava dışı araç sürücüsünün tam kusurlu olduğu gerekçesiyle davanın reddine karar verilmesinin doğru olmadığı” gerekçesiyle davacı yararına hükmün bozulmasına karar verilmiştir.
+Bozmaya uygun yapılan yargılama neticesinde; davanın kısmen kabulü ile Antalya 14.İcra Dairesinin 2014/6 E.sayılı dosyasında başlatılan ilamsız takibe yönelik itirazın kısmen iptaline ve 5.862,40 TL asıl alacak, 406,19 TL takip tarihine kadar işlemiş faiz olmak üzere toplam 6.268,59 TL üzerinden takibin aynen ve olduğu gibi devamına, fazlaya ilişkin istemin reddine, inkar tazminatı isteminin reddine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, bozmaya uygun karar verilmiş olmasına, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre; davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 375,14 TL kalan onama harcının temyiz eden davalıdan alınmasına 28/09/2022 gününde oybirliğiyle karar verildi.
