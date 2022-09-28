@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2022/5098 E. , 2022/6413 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 12. Asliye Ticaret Mahkemesi'nce verilen 23.12.2019 gün ve 2016/196 - 2019/1218 sayılı kararı bozan Daire'nin 28.04.2022 gün ve 2020/6303 - 2022/3577 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacılar vekili, müvekkili ...'ün kuyumculuk sektöründe faaliyet gösterdiğini, dükkanında bulunan bir kısım altın ve saatleri davalı banka ile yapmış olduğu kasa sözleşmesine istinaden bankaya teslim ettiğini, davalı bankanın müvekkillerine ait kasanın açılacağını bildirme yükümlülüğünü yerine getirmeden kasayı açtığını, kasada bulunması gereken bir kısım malların eksik olduğunu, davalının kusuru nedeniyle müvekkillerinin zarara uğradıklarını ileri sürerek, şimdilik 2.000.-TL'nın olay tarihi olan 29.04.2009 tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir. Davacılar vekili, 06.06.2016 tarihli dilekçesi ile dava değerini 1.799.907 TL olarak açıklamıştır.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece bozma ilamına uyularak, ispatlanamayan davanın reddine dair verilen kararın davacılar vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Bu kez, davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, alınması gereken 168,30 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca, takdiren 709,50 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine’ye gelir kaydedilmesine, 28/09/2022 tarihinde oybirliğiyle karar verildi.
