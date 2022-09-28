@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2021/14933 E. , 2022/13208 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması, resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜMLER : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+1-TCK.nın 268. maddedeki suçun oluşması için öncelikle, fail tarafından işlenen bir suçun bulunması gerekmektedir. Başka deyişle iftira suçunun aksine, bu madde bakımından gerçek bir suçun işlenmesi ve bu suçun faili ile 268. maddedeki eylemin failinin aynı kişi olması zorunludur.
+Tüm dosya kapsamından, araç içinde uyuşturucu kullanması nedeniyle araçtan inip kaçan ve yakalanması üzerine hakkında soruşturmaya başlandığı sırada kimliğini ... olarak beyan eden sanık hakkında uyuşturucu suçundan ayrıca dava açılmadığı dosya kapsamından ve UYAP sistemindeki araştırmadan anlaşılmakla; sanığın "işlediği bir suçtan" söz edilemeyeceği cihetle TCK.nın 268. maddesinde tanımlanan suçun unsurları oluşmadığı, sanığın eyleminin bir bütün olarak TCK.nın 206/1. maddesinde düzenlenen resmi belgenin düzenlenmesinde yalan beyan suçunu oluşturduğu gözetilmeden, ayrıca yazılı şekilde başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan da hüküm kurulması yasaya aykırı,
+2-Anayasa Mahkemesi'nin, 02.08.2022 gün ve 31911 sayılı Resmi Gazete'de yayımlanan 21.04.2022 gün ve 2020/87 Esas, 2022/44 sayılı kararı ile; 5271 sayılı Ceza Muhakemesi Kanunu'na 17.10.2019 tarih ve 7188 sayılı Kanun'un 31. maddesiyle eklenen geçici 5. maddenin (d) bendinde yer alan "...kovuşturma evresine geçilmiş, hükme bağlanmış..." ibaresinin "...seri muhakeme usulü..." yönünden Anayasaya aykırı olduğuna ve iptaline karar verilmiş olması ve yargılama konusu suçun seri muhakeme usulüne tabi olması karşısında, sanık hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun 250. maddesinde düzenlenen seri muhakeme usulünün uygulanabilmesi için yerel mahkemece dosyanın Cumhuriyet Başsavcılığı'na tevdi edilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nın 321. maddesi gereğince BOZULMASINA, 28.09.2022 gününde oybirliğiyle karar verildi.
