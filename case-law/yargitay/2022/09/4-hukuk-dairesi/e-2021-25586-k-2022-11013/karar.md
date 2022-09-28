@@ -1,0 +1,15 @@
+4. Hukuk Dairesi 2021/25586 E. , 2022/11013 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : Bucak 1. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan istinaf incelemesi sonunda; kararda yazılı nedenlerden dolayı davalı ... vekilinin istinaf başvurusunun esastan reddine, davacı vekilinin istinaf başvurusunun kısmen kabulüne dair verilen hükmün süresi içinde davacı vekili ve davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili; 08/09/2006 tarihinde meydana gelen trafik kazasında davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 10.000,00 TL maddi tazminat ile 20.000,00 TL manevi tazminatın davalılardan tahsilini talep etmiş, maddi tazminat talebini 98.286,27 TL'ye arttırmıştır.
+Davalı ... vekili; davanın reddini savunmuştur.
+İlk derece mahkemesi tarafından yapılan yargılamada toplanan delillere göre; davanın kısmen kabulü ile 10.000,00 TL maddi ve 15.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile davalı ...'dan tahsiline, davalı ... yönünden davanın reddine karar verilmiş, davacı vekili ve davalı ... vekilince istinaf yoluna başvurulmuş; Bölge Adliye Mahkemesi tarafından davacının manevi tazminata yönelik istinaf başvurusunun kabulüne, sair itirazlarının reddine, davalı ... vekilinin vekalet ücretine yönelik istinaf başvurusunun kabulüne, sair itirazlarının reddine, ilk derece mahkemesi kararının kaldırılmasına ve hükmün HMK'nın 353/1-b,2 madde ve bendi uyarınca yeniden oluşturulmasına, davanın kısmen kabulü ile, maddi tazminat yönünden 10.000,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsili ile davacıya verilmesine, fazlaya ilişkin talebin reddine, manevi tazminat yönünden 20.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsili ile davacıya verilmesine, fazlaya ilişkin talebin reddine, davalı ... yönünden açılan davanın ise ayrı ayrı reddine karar verilmiş; karar, davacı vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK 355. maddesindeki kamu düzenine aykırılık halleri re'sen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş olmasına; dava şartları, delillerin toplanması ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre, davacı vekili ve davalı ... vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK'nın 370/1. maddesi gereğince ONANMASINA; HMK'nın 373. maddesi uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacıdan ve 1.537,05 TL kalan onama harcının temyiz eden davalıdan alınmasına, 28/09/2022 gününde oybirliğiyle karar verildi.
