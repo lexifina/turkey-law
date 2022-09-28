@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/5775 E. , 2022/11274 K.
+
+"İçtihat Metni"Cumhurbaşkanına hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 20. Asliye Ceza Mahkemesiyle Şanlıurfa 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 2. Asliye Ceza Mahkemesinin 14/01/2022 gün ve 2021/1213 E. 2022/86 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 28/09/2022 tarihinde oy birliğiyle karar verildi.
