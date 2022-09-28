@@ -1,0 +1,16 @@
+4. Hukuk Dairesi 2022/8459 E. , 2022/11026 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının yapılan yargılaması sonunda İtiraz Hakem Heyetince itirazın reddine dair verilen kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Davacı vekili; davalı şirkete sigortalı aracın karıştığı kazada davacının yaralandığını, maluliyetini %39 oranında olduğunun tespit edildiğini, yapılan başvuruya rağmen ödeme yapılmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL'nin davalıdan tahsilini talep etmiş, 28.07.2017 tarihli dilekçesi ile talebini 126.734.24 TL'ye yükseltti.
+Uyuşmalık Hakem Heyeti tarafından, iddia, savunma, yapılan yargılama ve toplanan delillere göre; başvuranın talebinin kısmen kabulü ile 95.050.68 TL tazminatın 14.10.2016 tarihinden itibariyle işleyecek ticari faizi ile birlikte davalıdan tahsiline karar verilmiş; karara, davalı vekili tarafından itiraz edilmiştir.
+İtiraz Hakem Heyeti tarafından verilen, uyuşmazlık hakem heyetince verilen karara davalı vekilinin yapmış olduğu itirazın reddine dair karar, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bent kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle tazminat istemine ilişkindir.
+Hatır taşımaları bir menfaat karşılığı olmadığı cihetle, bu gibi taşımalarda 818 sayılı BK’nin 43.(6098 sayılı TBK’nin 51.) maddesi uyarınca tazminattan uygun bir indirim yapılması, gerek öğretide gerekse Yargıtay İçtihatlarında benimsenmiş ve yerleşmiş bulunmaktadır.
+Hakim tazminattan mutlaka indirim yapmak zorunda değilse de, bunun dahi gerekçesini kararında tartışması ve nedenlerini göstermesi gerekir.
+Somut olayda, davacı yolcu konumundadır. Soruşturma dosyasındaki ifade tutanaklarına göre davacı ile davalı şirket tarafından sigortalı bulunan araç sürücüsünün arkadaş oldukları anlaşılmaktadır. Davalı vekili cevap dilekçesinde; olayda hatır taşıması olduğunu belirtmiştir. İtiraz hakem heyetince hatır taşıması bulunmadığı yönünde hatalı şekilde değerlendirme yapılmış ise de hem araç sürücüsü hem de davacı ifadelerinde arkadaş olduklarını İzmir'den Aydın'a gittiklerini belirtmiş olduğuna göre kazanın meydana gelmesi nedeniyle olayda hatır taşıması bulunduğunun kabulü ile tazminattan %20 oranında hatır taşıması indirimi yapılarak karar verilmesi gerekirken yazılı şekilde karar verilmesi bozmayı gerektirmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 28.09.2022 gününde oybirliğiyle karar verildi.
