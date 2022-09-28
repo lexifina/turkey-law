@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6563 E. , 2022/11283 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Gebze 10. Asliye Ceza Mahkemesiyle İstanbul 15. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 15. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 10. Asliye Ceza Mahkemesinin 10/01/2022 gün ve 2022/13 E. 2022/2 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 28/09/2022 tarihinde oy birliğiyle karar verildi.
