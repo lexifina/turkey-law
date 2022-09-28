@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2022/7118 E. , 2022/11102 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Konya Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : Konya 4. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davalı vekilinin istinaf başvurusunun kabulüne dair verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili; 23/07/2017 tarihinde müvekkilinin sevk ve idaresindeki araçla davalının trafik sigortacısı olduğu aracın karıştığı kazada davacının malul kaldığını belirterek; belirsiz alacak davası olarak fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 1.200,00 TL maddi tazminatın temerrüt tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili; davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, davanın kısmen kabulü ile davacının geçici iş göremezlik süresinde uğradığı zararlara ilişkin 1.053,05 TL, sürekli malüliyeti nedeniyle oluşan maddi zararı için 89.507,27 TL, kaçınılmaz tedavi giderinden doğan maddi zararı için 2.000,00 TL olmak üzere toplam 92.560,32 TL tazminat bedelinin davalı ... firmasından temerrüt tarihi olan 03/07/2020 tarihinden itibaren işleyecek yasal faizi ile birlikte (poliçe limiti dahilinde ve tahsilde tekerrür olmamak kaydıyla) tahsili ile davacıya verilmesine, bakıcı gideri, fizik tedavi giderleri ve motor ve koruyucu ekipman zarar taleplerinin reddine karar verilmiştir. Davalı vekili karara karşı istinaf kanun yoluna başvurmuştur. Bölge Adliye Mahkemesince, davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesinin (2) numaralı alt bendi uyarınca düzeltilmek üzere kaldırılması ve düzeltilerek yeniden esas hakkında hüküm kurulmak suretiyle Konya C. Savcılığının 2017/41703 esas sayılı dosyasında taraflar edimsiz uzlaşmış bulunduğundan iş bu dosya ile açılmış tazminat davasının CMK'nun 253/19 madde gereği reddine karar verilmiş; karar, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş olmasına, dava şartları, delillerin toplanması ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre davacı vekilinin yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK’nun 370/1. maddesi gereğince ONANMASINA,
+HMK 373. maddesi uyarınca dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesi Hukuk Dairesine gönderilmesine ve aşağıda dökümü yazılı 80,70 TL temyiz peşin harcının onama harcına mahsubuna 28/09/2022 gününde oy birliğiyle karar verildi.
