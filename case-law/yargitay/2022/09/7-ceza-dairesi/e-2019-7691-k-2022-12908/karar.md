@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2019/7691 E. , 2022/12908 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Tüm dosya kapsamının incelenmesinde olay günü sanığın sevk ve idaresindeki ... plaka sayılı araçta yapılan arama sonucunda toplam 555 litre kaçak akaryakıt ele geçirilmesi şeklindeki eylemde sanığın savunmalarında araçta şoförlük yaptığını, aracı olay günü kendisine ... isimli şahsın teslim ettiğini, depoda bulunan akaryakıtı da kendisinin doldurmadığını beyan etmesi, malen sorumlu ...’in aracın gerçek sahibi ve işleteninin ... olduğu ve aracın deposundaki yakıtın da gerçek sahibinin ... olduğuna dair beyanı, tanık sıfatıyla ifadesi alınan ...’in de olay günü rahatsızlanması üzerine sanığı araçtaki yükleri taşıması için çağırdığını, depoda bulunan akaryakıtın bir kısmını kaçak akaryakıt satan şahıslardan kendisinin alarak depoya koyduğunu beyan ederek sanığın savunmasını doğrulaması karşısında ... hakkındaki suç duyurusunun akıbetinin araştırılarak, kamu davası açılması halinde dosyaların birleştirilmesi, kovuşturmaya yer olmadığı kararı verilmesi halinde ise evrakların dosya içerisine alınarak ve deliller birlikte değerlendirilerek sanığın hukuki durumunun tayin ve takdiri yerine, eksik inceleme sonucu yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 28/09/2022 tarihinde oy birliğiyle karar verildi.
