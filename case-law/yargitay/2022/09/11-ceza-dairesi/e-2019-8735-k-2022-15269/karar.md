@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2019/8735 E. , 2022/15269 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Sanığın denetim süresi içerisinde kasıtlı bir suç işlediğinden bahisle ihbarda bulunulması üzerine, 5271 sayılı CMK'nin 231/11. maddesi gereğince hükmün açıklanmasına karar verilmiş ise de; Mahkemenin 05.12.2013 tarihli, 2011/303 Esas ve 2013/378 Karar sayılı ilamı ile sanık hakkında CMK’nin 231. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararın 11.03.2014 tarihinde kesinleştiği; ihbara konu Bursa 1. Ağır Ceza Mahkemesinin 24.12.2014 tarihli, 2014/323 Esas ve 2014/517 Karar sayılı mahkûmiyet ilamına ilişkin, sanığa yüklenen sahtecilik ve dolandırıcılık suçlarında ise suç tarihinin 16.10.2008 olduğu anlaşılmakla; hükmün açıklanmasının geri bırakılmasına ilişkin kararın kesinleşme tarihinden önce işlenen suç nedeniyle verilen mahkûmiyet kararına dayanılarak CMK’nin 231/11 maddesi uyarınca hükmün açıklanmasına karar verilemeyeceği, hükmün açıklanması koşullarının oluşmadığı gözetilmeden yargılamaya devamla hükmün açıklanmasına,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükmün BOZULMASINA, 28.09.2022 tarihinde oy birliğiyle karar verildi.
