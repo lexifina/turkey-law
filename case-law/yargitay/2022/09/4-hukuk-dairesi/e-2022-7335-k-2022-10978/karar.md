@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2022/7335 E. , 2022/10978 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... adına Karşıyaka Orman İşletme Müdürlüğü vekili Avukat ... tarafından, davalılar ...ve ... aleyhine 16/09/2010 gününde verilen dilekçe ile orman yangını nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+
+K A R A R
+
+Hükmüne uyulan bozma ilamında özetle; ...Somut olayda, yangının örtü yangını mahiyetinde olduğu anlaşıldığına göre, davalıların 6831 sayılı Kanun'un 114. maddesi uyarınca ağaçlandırma giderinden sorumluluğuna karar verilemeyeceği, mahkemece ağaçlandırma gideri konusundaki talebin reddi gerektiği, dava konusu yangın nedeniyle helikopter kullanımından kaynaklanan gerçek bir zarar olup olmadığı, varsa bu zararın miktarının tespit edilmesi gerektiği, orman yangınına müdahale ettiği belirtilen 5 adet arazöz, 1 pikap, 1 devriye aracının kullanımına ilişkin ücretin ne şekilde belirlendiği, araçların davacı kuruma ait olup olmadığı, kiralık iseler kira sözleşmelerinin bulunup bulunmadığına yönelik herhangi bir araştırma yapılmadan karar verilmesi, yangın söndürmede görev aldığı belirtilen yangın işçisi ve diğer görevlilerine sabit ücretleri dışında bir ödeme yapılıp yapılmadığının araştırılması, sabit ücretleri dışında bir ücret ödemesi var ise, mahkemece bunun sonucuna göre anılan giderler hakkında karar verilmesi gereğine değinilmiştir.
+Mahkemece, bozmaya uyulduktan sonra yapılan yargılama sonucunda, davacının davasının kısmen kabulüne, 480,16 TL tazminatın olay tarihi olan 19/07/2009 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsil edilerek davacıya ödenmesine, fazlaya ilişkin 49.594,53 TL’nin reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 492 sayılı Harçlar Yasasının 13/J maddesi uyarınca davacıdan harç alınmamasına 28/09/2022 gününde oybirliğiyle karar verildi.
