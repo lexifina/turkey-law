@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2021/13255 E. , 2022/15240 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Sanıklara yüklenen suçtan doğrudan zarar görmesi nedeniyle kamu davasına katılma hakkı bulunan şikayetçi Bemfil Mensucat şirketi adına duruşmalara katılıp, sanıklar hakkında şikayetçi olup cezalandırılmalarını isteyen, duruşmada kendisine davaya katılmak isteyip istemediği sorulmamış ise de hükümleri süresinde temyiz ederek katılma iradesini ortaya koyan şikayetçi vekilinin, 5271 sayılı CMK’nin 260. maddesi uyarınca hükmü temyiz etme hakkı bulunduğu anlaşılmakla; 5271 sayılı CMK’nin 237/2 maddesi uyarınca şikayetçi Bemfil Mensucat San. ve Tic. A.Ş.nin katılan, vekilinin ise katılan vekili olarak davaya kabulüne karar verilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçun sanıklar tarafından işlendiğinin sabit olmadığı Mahkemece kabul ve takdir kılınmış olmakla, katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA, 28.09.2022 tarihinde oy birliğiyle karar verildi.
