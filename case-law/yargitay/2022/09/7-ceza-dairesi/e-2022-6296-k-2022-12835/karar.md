@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2022/6296 E. , 2022/12835 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık tarafından temyiz edilmesi üzerine Yargıtay 19. Ceza Dairesi'nin16.02.2021 tarihli ilamı ile bozulmasına karar verilen Adana 3. Asliye Ceza Mahkemesi'nin 23.10.2014 tarihli hükmü ile sanığın 5846 sayılı Yasanın 71/1 ve 81/13. maddeleri uyarınca doğrudan hükmedilen 8100 TL adli para cezası ile cezalandırılmasına karar verildiği, temyiz incelemesine konu hükümde sanığın aynı yasanın 81/4. maddesi uyarınca 10 ay hapis ve 80 Tl adli para cezası ile cezalandırılmasına karar verilerek sanığın kazanılmış hakkı bulunduğu gerekçesi ile "sonuç olarak 6080,00 TL ile cezalandırılmasına" "hükmedildiği anlaşılmakla,
+Mahkemece, öncelikle TCK'nun 61. maddesi de gözetilerek belirlenecek cezaya ilişkin TCK'nun 50 ve 51. maddelerinin de değerlendirilmesi suretiyle tayin edilecek sonuç cezaya göre karşılaştırma yapılmak suretiyle sanığın cezada kazanılmış hakkının ihlal edilip edilmediğinin tespiti gerekirken, sanığın kazanılmış hakkı bulunduğu gerekçesi ile "6080 TL ile cezaladırılmasına" karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA,CMUK'nun 326/son maddesi gereğince sanığın cezada kazanılmış hakkının saklı tutulmasına, 28/09/2022 tarihinde oy birliğiyle karar verildi.
