@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2022/486 E. , 2022/15201 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+5271 sayılı CMK’nin 231/8-son cümlesi uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 08.07.2011 tarihinden, denetim süresi içinde ikinci suçun işlendiği 12.12.2015 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+5237 sayılı TCK’nin 7 ve 5252 sayılı TCK’nin Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9. maddeleri karşısında; sanığa yüklenen “ Resmi belgede sahtecilik (765 sayılı TCK'nin 342/1)” suçunun Kanundaki cezasının miktarı ve üst sınırına göre, suç tarihinden sonra yürürlüğe giren ve lehe olan 5237 sayılı TCK’nin 66/1-e. maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanık hakkında ilk mahkûmiyet hükmünün kurulduğu 23.11.2006 tarihinden, hüküm tarihine kadar gerçekleştiği gözetilmeden yargılamaya devamla mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun'un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 28.09.2022 tarihinde oy birliğiyle karar verildi.
