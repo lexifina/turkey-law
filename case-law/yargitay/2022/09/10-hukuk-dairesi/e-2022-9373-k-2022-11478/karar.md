@@ -1,0 +1,28 @@
+10. Hukuk Dairesi 2022/9373 E. , 2022/11478 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, prime esas kazanç tutarının tespiti istemine ilişkindir.
+Mahkemece, bozmadan sonra ilâmında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalılar vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun Geçici 7. maddesi uyarınca davanın yasal dayanağı 506 sayılı Sosyal Sigortalar Kanununun 77 ve 5510 sayılı Kanunun 80. maddesidir.
+Somut uyuşmazlıkta; mahkemece bozma ilamına uyulmasına rağmen bir önceki bozma kararında belirtilen hususların yerine getirilmediği, işçilik alacaklarına yönelik kesinleşen karar sonrasında işverence sigortalıya ödeme yapılması kaydıyla yapılan ödemenin sadece hizmetin gerçekleştiği son ayın prime esas kazancına dahil edilebileceği, öncesi dönemler için delil teşkil etmeyeceğinden oranlama yapılarak hükme esas alınması hatalı olduğu belirtilmiş, ancak yine, davacıya tazminat ödemesinde ödenen miktarın, asgari ücretin 2.4026 katına tekabül ettiği, her ne var ki davalılar lehine oluşan usuli kazanılmış hak gereği emsal ücretin asgari ücrete oranlanması sonucu hesaplanan miktarlar esas alınarak hüküm kurulduğu görülmektedir. Mahkemece, uyulan bozma ilamı gereği, işçilik alacaklarına yönelik kesinleşen karar sonrasında işverence sigortalıya ödeme yapılması kaydıyla yapılan ödemenin sadece hizmetin gerçekleştiği son ayın prime esas kazancına dahil edilebileceği, öncesi dönemler yönünden ise, talebe konu hususun yazılı delillerle ispatlanamaması halinde günlük kazancın asgari ücret esas alınarak karar verilmesi gerekirken, yazılı şekilde hüküm kurulması isabetsizdir.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece, eksik inceleme ve yanılgılı değerlendirme sonucu, yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+.../...
+O hâlde davalılar vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde ilgilisine iadesine, Üye ...'ın muhalefetine karşı, Başkan ..., Üyeler ..., ... ve ...'nın oyları ve oy çokluğuyla, 29.09.2022 gününde karar verilmiştir
+
+(M)
+
+G.D.
+K.Şefi: S. BİÇER
+
+KARŞI OY GEREKÇESİ
+Dairemizin 2021/7772 E, 2021/11456 Karar sayılı ilamında yazılan karşı oy gerekçelerinde açıklandığı üzere;
+1. 5510 sayılı kanunun 80/1.d maddesindeki son aya mal etme uygulaması, yanlış bir yorumla yapılmaktadır. Zira maddeye göre “Ücretler hak edildikleri aya mal edilmek suretiyle prime tabi tutulur. Diğer ödemeler ise öncelikle ödendiği ayın kazancına dahil edilir ve ücret dışındaki bu ödemelerin yapıldığı ayda üst sınırın aşılması nedeniyle prime tabi tutulamayan kısmı, ödemenin yapıldığı ayı takip eden aydan başlanarak iki ayı geçmemek üzere üst sınırın altında kalan sonraki ayların prime esas kazançlarına ilâve edilir. Toplu iş sözleşmelerine tabi işyerleri işverenlerince veya kamu idareleri veya yargı mercilerince verilen kararlara istinaden, sonradan ödenen ücret dışındaki ödemelerin hizmet akdinin mevcut olmadığı veya askıda olduğu bir tarihte ödenmesi durumunda, 82 nci madde hükmü de nazara alınmak suretiyle prime esas kazancın tabi olduğu en son ayın kazancına dahil edilir”. Görüldüğü gibi son aya mal edilecek ödeme, ücret dışındaki ödemelerdir. Oysa burada karar altına alınan ücret olduğuna göre son aya değil, tüm hizmet süresine mal edilmesi ve ödenip ödenmemesine bakılmaması gerekecektir.
+2. Somut uyuşmazlıkta, davacının kesinleşmiş ve dönemlerine göre de işçilik alacakları tespitine esas olmuş belirlenen ücreti işçilik alacaklarında ödeme olgusuna bağlı olarak ödenmiş ise son aya mal etme yönünde yerel mahkeme kararının bozulmasına karar verilmiş ve bozma sonrası mahkemece her aya mal etme yönünde karar verilmiştir. Karar altına alınan ücret olduğuna ve ücretler hak edildikleri aya mal edileceğine göre yerel mahkemenin kararı isabetlidir.
+3. Diğer taraftan her ne kadar mahkemeye uyulmuş ise de Sosyal güvenliğin finansmanı genel olarak dünyada işçi, işveren ve devletten tahsil edilen prim veya katkı payları ile sağlanmaktadır. Sosyal güvenlikte prim, işçi ve işverenden tahsil edilen ve genelde hak edilen ücretin belli bir oranı üzerinde alınan bir finansman kaynağıdır. Sosyal sigorta primi, kanunun kendilerine karşı güvence sağladığı sosyal risklerden birinin gerçekleşmesi halinde yapılacak sigorta yardımları ile kurum giderlerinin karşılığı olarak kanuna göre belirlenen oranlar üzerinden sigortalının kazancından bir meblağ üzerinden alınan parayı ifade eder. 5510 sayılı Kanunun 79. maddesi uyarınca prim gelirleri iki alanda kullanılmalıdır. Bu düzenleme emredici bir kuraldır. Buna göre prim gelirleri;
+a) Sigorta kollarının gerektirdiği yardım ve ödemeler ile
+b)Kurumun yönetim giderlerinde kullanılmalıdır. Güzel/Okur/ Caniklioğlu. Sosyal Güvenlik Hukuku. Yenilenmiş 17. Bası. s: 226). Bu nedenle prim alacağı kamu alacağıdır. Kamu alacağının sözkonusu olduğu yerde kesin delillerin de delil serbestisi kapsamında değerlendirilmesi gerekir.
+Prime esas kazanç tespiti bu yönü ile kamu düzeninden olup, bozmaya uyulması müktesep hak da teşkil etmeyecektir.
+3. Kararın onanması gerektiği düşüncesinde olduğumdan, çoğunluğun salt ücret yönünden son aya mal etme nedeni ile kararı bozması yasanın açık düzenlemesine aykırı olup, temel sosyal güvenlik hakkını ortadan kaldırmaktadır. Bu nedenle bozma kararına katılınmamıştır.
