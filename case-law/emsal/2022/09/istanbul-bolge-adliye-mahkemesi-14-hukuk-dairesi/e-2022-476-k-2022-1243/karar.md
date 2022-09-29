@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+14. HUKUK DAİRESİ
+DOSYA NO: 2022/476
+KARAR NO: 2022/1243
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İstanbul Anadolu 2. Asliye Ticaret Mahkemesi
+TARİHİ: 17/11/2021
+NUMARASI: 2017/699 E. - 2021/1220 K.
+DAVANIN KONUSU: Tazminat
+Taraflar arasındaki tazminat davasının ilk derece mahkemesince yapılan yargılaması sonucunda davanın kabulüne dair verilen hükmüne karşı, her iki taraf vekillerince yasal süreleri içinde istinaf kanun yoluna başvurulması üzerine Dairemize gönderilmiş olan dava dosyasında, davacı vekili tarafından davadan feragat edildiğine dair dilekçe verilmesi üzerine, dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ: Her ne kadar ilk derece mahkemesince esas hakkında verilen hükme karşı taraf vekillerince istinaf başvurusu yapılmış ise de davacı vekili 28.09.2022 tarihli dilekçesiyle, karardan sonra tarafların uzlaştıklarını, uzlaşma doğrultusunda davadan feragat ettiğini beyan etmiştir. Davacı vekilinin vekaletnamesinde davadan feragat yetkisinin bulunduğu, dilekçenin elektronik imzayla imzalandığı belirlenmiştir. HMK'nın 307. maddesi uyarınca feragat, davacının, talep konusundan kısmen veya tamemen vazgeçmesidir. Aynı Kanun'un 310. maddesi uyarınca, feragat ve kabul, hüküm kesinleşinceye kadar her zaman yapılabilir. Bu nedenle, istinaf aşamasında da davadan feragat mümkündür. Bu gerekçelerle, ilk derece mahkemesinin istinaf incelemesine konu kararının kaldırılmasına ve davanın feragat nedeniyle reddine dair aşağıdaki hüküm verilmiştir.
+HÜKÜM: Yukarıda açıklanan gerekçelerle; İstinaf incelemesine konu İstanbul Anadolu 2. Asliye Ticaret Mahkemesinin 17.11.2021 tarihli, 2017/699 Esas - 2021/1220 Karar sayılı kararının kaldırılmasına, davacı vekilinin davadan feragat dilekçesi doğrultusunda Dairemizce yeniden hüküm verilmesine, bu doğrultuda; 1-Davanın feragat nedeniyle REDDİNE, 2-Alınması gerekli 80,70 TL harcın, dava açılırken peşin yatırılmış olan 5.680,80 TL'den mahsubu ile artan 5.600,10 TL harcın, karar kesinleştiğinde ve talep halinde, ilk derece mahkemesince davacı tarafa iadesine, 3-Davacı tarafından yapılan yargılama giderlerinin kendi üzerinde bırakılmasına, 4-Taraflarca yatırılan gider avansınlarından artan kısımlarının, yatıran taraflara iadesine,5-Feragat dilekçesine ekli olarak sunulan ihtiyari arabuluculuk tutanağının 3.3 maddesine göre taraflar, karşılıklı olarak yargılama gideri ve avukatlık ücreti almayacaklarını kararlaştırdıklarından, davalı yararına avukatlık ücreti tayinine yer olmadığına, 5-İstinaf aşamasındaki harç ve yargılama giderleri yönünden; a)Davacı vekilince yatırılan 220,70 TL istinaf kanun yoluna başvuru harcının Hazineye gelir kaydına; davacı vekilince yatırılan 80,70 TL peşin istinaf karar harcının, karar kesinleştiğinde ve talep halinde, ilk derece mahkemesince iadesine,b)Davalı tarafça yatırılan 220,70 TL başvuru harcının Hazineye gelir kaydına; davalı tarafından yatırılan 4.260,52 TL peşin istinaf karar harcının, karar kesinleştiğinde ve talep halinde ilk derece mahkemesince davalıya iadesine, c)Taraf vekillerinin yaptıkları kanun yolu giderlerinin kendi üzerlerinde bırakılmasına, 6-Gerekçeli kararın Dairemiz Yazı İşleri Müdürlüğünce taraf vekillerine tebliğine dair; Dosya üzerinde yapılan inceleme sonucunda, 29.09.2022 tarihinde, oybirliğiyle ve temyizi kabil olmak üzere karar verildi.
+KANUN YOLU: HMK'nın 361. maddesi uyarınca, iş bu gerekçeli kararın taraf vekillerine tebliğ tarihlerinden itibaren iki haftalık süreler içinde temyiz yolu açıktır.
