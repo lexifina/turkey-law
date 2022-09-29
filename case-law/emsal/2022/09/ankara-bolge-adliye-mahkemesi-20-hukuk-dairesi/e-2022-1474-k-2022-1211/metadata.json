@@ -1,0 +1,14 @@
+{
+  "court": "Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesi",
+  "chamber_as_listed": "Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesi",
+  "esas_no": "2022/1474",
+  "karar_no": "2022/1211",
+  "decision_date": "2022-09-29",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=814901700",
+  "source_id": "814901700",
+  "source_sha256": "e628b0321525aa6c33ae48a1a915a266e150b37d30d9e46fa6d740727b9b352f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:814901700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
