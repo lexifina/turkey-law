@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2019/12296 E. , 2022/13341 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kişiyi hürriyetinden yoksun kılma, konut dokunulmazlığının ihlali, trafik güvenliğini tehlikeye sokmak, kamu görevlilerine görevini yapmasını engellemek amacıyla direnme
+HÜKÜMLER : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+2797 sayılı Yargıtay Kanunu'nun 6545 sayılı Kanun'la değişik 14. ve eklenen geçici 13. maddeleri uyarınca; bir dairenin bozma ya da her ne suretle olursa olsun daire dışına gönderdiği ve kendi görev alanına girmeyen bir suça yeniden bakma zorunluluğu bu suçun dairenin temyiz inceleme görevine giren bir suç ile birlikte gelmesi durumunda söz konusu olacağı, yerel mahkemece kişiyi hürriyetinden yoksun kılma suçundan kurulan ilk hükmün onandığı, Dairemizce hükmün açıklanmasının geri bırakılması kararı verilen diğer suçların incelenmeksizin iadesine karar verildiği, hükmün açıklanmasının geri bırakılması kararlarından sonra denetim süresi içerisinde kasıtlı yeni bir suç işlenmesi sebebiyle açıklanan ve temyize konu edilen konut dokunulmazlığını ihlal, trafik güvenliğini tehlikeye sokma, hakaret ve görevi yaptırmamak için direnme suçlarından kurulan mahkumiyet hükümlerine, tebliğname tarihi, temyizin kapsamına ve Yargıtay Birinci Başkanlık Kurulu'nın 31.01.2019 günlü Resmi Gazete'de yayımlanan 30.01.2019 gün ve 2019/1 sayılı kararının Ceza Daireleri İşbölümüne ilişkin ortak hükümlerin 6. fıkrası uyarınca, temyiz inceleme görevi Yargıtay Yüksek (2.) Ceza Dairesine ait olmakla Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 29.09.2022 gününde oybirliğiyle karar verildi.
