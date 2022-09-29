@@ -1,0 +1,50 @@
+T.C.
+ANTALYA
+BÖLGE ADLİYE MAHKEMESİ
+11. HUKUK DAİRESİ
+
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+
+İNCELENEN KARARIN
+MAHKEMESİ : DENİZLİ ASLİYE TİCARET MAHKEMESİ
+KARAR TARİHİ: 10/03/2020
+DAVANIN KONUSU: İtirazın İptali (Ticari Satımdan Kaynaklanan)
+GEREKÇELİ KARAR
+YAZIM TARİHİ: 29/09/2022
+
+İlk Derece Mahkemesinin kararı süresi içerisinde istinaf edilmiş olduğundan dosya içerisinde bulunan belgeler okunup incelendi.
+Üye hakimin görüşü değerlendirildi.
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili, davacının davalıdan olan alacağının tahsili için 30/11/2017 tarihinde Denizli 7. İcra Dairesinde ... Esas sayılı dosyası ile icra takibine başlandığını, ödeme emrinin davalıya 04/12/2017 tarihinde tebliğ edildiğini ve davalının süresi içerisinde icra takibine haksız ve yersiz olarak itirazda bulunarak takibi durdurduğunu, müvekkili şirket ile davalı arasında ticari iş ilişkisi kurulduğunu, müvekkili şirketin muhasebe kayıtlarında davalının 20.513,59 TL müvekkil şirkete borçlu olduğunun anlaşıldığını, davalının bu borca karşılık hiçbir ödeme yapmadığını, söz konusu faturanın altında davalının imzasının bulunduğunu ve davalı itirazında faturadan kaynaklanan borcunu kabul ettiğini, davalının bu faturayı ödediğine dair hiçbir belge ya da makbuz ibraz etmediğini, davalının faturadan kaynaklanan borcuna karşılık senet vermiş olsa dahi bu senetlerin ödendiğini kanıtlamak zorunda olduğunu, davalı aleyhine girişilen icra takibinin "tahsilde tekerrür olmamak" kaydıyla başlatıldığını ancak senet düzenlenmiş olmasının borcun yenilenmesi anlamına gelmediğini, davalının iddia etmiş olduğu senetleri ödediğini kanıtlamak zorunda olduğunu, müvekkilinin icra takip dosyasındaki alacağını alabilmesi için davayı açma zorunluluğunun oluştuğunu, davanın kabulü ile davalı tarafın haksız ve yersiz olarak yaptığı itirazlarının iptaline, icra takibinin takip talebindeki şartlarla devamına, davalının takip miktarının %20'sinden aşağı olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
+Davalı, davacı tarafça Denizli 7. İcra Müdürlüğünde başlatılan icra takibindeki borca karşılık senet ile ödeme yaptığı için yasal süresinde itiraz ettiğini, davacı tarafın dava dilekçesinde ileri sürdüğü muhasebe kayıtlarında, 20.513,59 TL davacıya borcunun olduğunu ileri sürdüğü iddiası davacının basiretli ve bir tacir olarak hareket etmediğini gösterdiğini, takibe konu alacağına istinaden dilekçe ekinde sunduğu senetlerin davacıya teslim edildiğini, ticari defterlerin incelemesinde de bu durumun ortaya çıkacağını, davacı tarafından mal alımlarına karşılık ödeme olarak verdiği senetlerin kötü niyetli bir şekilde 3.kişilere ciro edilmek suretiyle verildiğini vadeleri geldiğinde öğrendiğini ve senetleri elinde bulunduran 3.kişilere ödemelerini vadesinde yaptığını, davacı tarafından ciro edilmesi ile birlikte alacaklı konumuna geçen ... San. ve Tic. A.Ş. ile ...'a ödeme yapılmasının yasa gereği olduğu ve ödeme nedeniyle davacı ile alacaklı ve borçlu durumunun kalktığını, davacı tarafa hiçbir borcunun bulunmamasına rağmen davacının itirazın iptali davası açmasında hiçbir hukuki yararı bulunmamasına rağmen haksız ve kötü niyetli olarak iş bu davayı açtığını, davacının kötü niyetli olarak mükerrer ödeme yaptırma gayesi içerisinde olduğunu, davacı taraf ile borç konusu senetlerin ciro edildiği şahıs ve şirketlerin ticari defter ve kayıtlarının incelenmesi halinde davacıdan almış olduğu malzemelerin bedeli karşılığında verilen senetlerin ciro edildiğinin görüleceğini, davanın dava şartı yokluğundan reddi gerektiğini, davacı tarafın alacaklı olmadığı halde icra takibi ve itirazın iptali davası açması sebebiyle haksız ve kötü niyetli davranması nedeniyle davacının %20'den aşağı olmamak üzere tazminata mahkum edilmesine, yargılama giderlerinin ve avukatlık ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
+Mahkemece, 30/01/2017, 28/02/2017, 28/02/2017, 28/02/2017 düzenleme tarihli senetler, ödeme belgelerine göre taraflar arasında inşaat malzemeleri satışına dayalı ticari ilişki bulunduğu, düzenlenen fatura ve faturanın teslimine ilişkin taraflar arasında herhangi bir ihtilafın bulunmadığı, fatura bedelinin KDV dahil 20.513,59 TL olduğu, davalının davacıya verdiği senetlere istinaden ciro nedeniyle dava dışı ... toplam 5.000,00 TL ödemede bulunduğu, davalı tarafından düzenlenen 15/09/2017 vadeli 1.000,00 TL tutarlı senedin ödendiği davalı tarafından ispat edilemediği, her ne kadar senetlerin keşide tarihleri ile faturanın düzenlenme tarihi uyuşmasa da taraflar arasında inşaat malzemeleri satışına ilişkin düzenlenen fatura dışında başka bir ticari ilişki bulunduğu ispatlanamadığından davacının davalıdan takip tarihi itibariyle 15.513,59 TL alacaklı olduğu gerekçesiyle, davalının icra takibine yaptığı itirazın kısmen iptali ile Denizli 7. İcra Müdürlüğünün ... Esas sayılı dosyasından yapılan takibin 15.513,59 TL asıl alacak üzerinden aynı koşullar ile devamı ile koşulları oluşmakla hüküm altına alınan 15.513,59 TL nin %20'si oranındaki icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
+Davacı vekili 08/10/2020 tarihli dilekçesi ile davalı taraf yargılama esnasında davalı hiçbir şekilde vekil ile temsil edilmemiş olmasına rağmen davalı tarafa vekalet ücreti taktir edilmesi yönünden kararın tavzihen düzeltilmesini talep etmiştir.
+Mahkeme 15/10/2022 tarihli ek kararında tavzihle sadece maddi hataların düzeltilebileceğini, vekalet ücreti yönünden hükümde değişiklik yapılamayacağını belirterek, tavzih talebinin reddine karar vermiştir.
+15/10/2020 tarihli Ek Karara karşı, davacı vekili istinaf başvurusunda bulunmuştur.
+Davacı vekili ek karara karşı istinaf dilekçesinde özetle; tavzih talebinin reddedilmesinin usul ve yasaya aykırı olduğunu ileri sürerek ek kararın kaldırılmasını ve gerekçeli kararın düzeltilmesini talep etmiştir.
+Dava, itirazın iptali istemine ilişkindir.
+Mahkemece yazılı gerekçeyle, tavzih talebinin reddine karar verilmiştir.
+Dairemizce istinaf incelemesi, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
+Her ne kadar ilk derece mahkemesince HMK 'nın 305 maddesi uyarınca tavzihle taraflara tanınan haklar ve yüklenen borçların sınırlandırılamayacağı, hükmün genişletilemeyeceği ve değiştirilemeyeceği gerekçesiyle talebi reddetmiş ise de, bu kuralın somut olayda uygulanamayacağı, zira davalı tarafın yargılamada vekil ile temsil edilmediği, bu nedenle karar başlığında da vekilinin belirtilmediği, vekil ile takip edilmeyen yargılamada taraf lehine vekalet ücreti verilmesinde usul ve yasaya uygunluk bulunmadığı, bu nedenle hüküm kısmının buna ilişkin bendinin kaldırılması HMK 305 anlamında bir sınırlandırma yada genişletme yaratmayacağından davacı vekilinin ek karara karşı istinafının yerinde olduğu anlaşılmış, asıl hükümde davalı lehine verilen vekalet ücretine ilişkin kısmın hükümden çıkarılması gerekmiştir.
+Sonuç olarak, davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince esastan kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;
+1-Yukarıda açıklanan nedenlerle, davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun ESASTAN KABULÜNE,
+2-6100 sayılı HMK'nın 353/1-b-2. maddesi gereğince DENİZLİ ASLİYE TİCARET MAHKEMESİnin 15/10/2020 tarih ve ... Esas, ... Karar sayılı EK KARARININ KALDIRILMASINA,
+3-Davacı vekilinin tavzih talebinin kabulü ile
+4-Davanın Kısmen Kabulü ile, Denizli 7. İcra Müdürlüğünün ... Esas sayılı dosyasında yapılan itirazın iptali ile takibin 15.513,59.-TL asıl alacak üzerinden aynı koşullar ile devamına,
+5- Koşulları oluşmakla hüküm altına alınan 15.513,59.-TL nin %20 si oranındaki icra inkar tazminatının davalıdan alınarak davacıya verilmesine,
+6-Alınması gerekli 1.059,73 TL nispi karar ve ilam harcından peşin alınan 35,90 TL harcın mahsubu ile 1.023,83 TL harcın davalıdan alınarak hazineye irat kaydına,
+Bu konuda Denizli Asliye Ticaret Mahkemesinin 24/11/2020 tarih ve ... Esas ... Karar sayılı, ..... Harç sayılı Harç Tahsil Müzekkeresinin ilk derece mahkemesince İPTALİNE,
+7-Davacı tarafından yapılan peşin harç dahil 77,00 TL ilk masraf, 722,50 TL bilirkişi, müzekkere ve tebligat gideri olmak üzere toplam 799,50 TL yargılama giderinin kabul ve ret oranına göre hesaplanan 510,16 TL'nin davalıdan alınarak davacıya verilmesine, kalan kısmın davacı üzerinde bırakılmasına,
+8-Davacı vekilince yatırılan gider avansından kullanılmayan kısmın HMK'nun 333. maddesi gereğince hükmün kesinleşmesinden sonra istek halinde iadesine,
+9-Davacı kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT. gereğince kabul olunan kısım üzerinden hesaplanan 3.400,00 TL nispi vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+10-İstinaf incelemesi yönünden;
+a-Davacının istinaf başvurusu kabul edildiğinden 492 Sayılı Harçlar Kanunu gereğince peşin olarak yatırılan 54,40 TL maktu istinaf karar harcının talebi halinde davacıya İADESİNE,
+b-Davacı tarafından istinaf incelemesi için yapılan 148,60 TL istinaf kanun yoluna başvurma harcı, 43,00 TL posta masrafı, 39,00 TL tebligat gideri olmak üzere toplam 230,60 TL yargılama giderinin davalıdan alınarak davacıya VERİLMESİNE,
+c-İstinaf incelemesi duruşmasız yapıldığından davacı lehine vekalet ücreti takdirine YER OLMADIĞINA,
+d-İstinaf gider avansından kullanılmayan kısmının 6100 Sayılı HMK'nın 333. maddesi uyarınca İlk Derece Mahkemesince ilgilisine İADESİNE,
+4-Kararın İlk Derece Mahkemesince taraflara TEBLİĞİNE,
+Dair, 6100 sayılı HMK'nın 353/1-b-2. maddesi gereğince dosya üzerinde yapılan inceleme sonucunda oybirliğiyle, 6100 Sayılı HMK'nın 362/1-a. maddesi gereğince dava değerinin karar tarihi itibariyle temyiz kesinlik sınırı olan 107.090,00 TL'nin altında kalması nedeniyle kesin olarak karar verildi.29/09/2022
+
+...
