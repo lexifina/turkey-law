@@ -1,0 +1,48 @@
+T.C.
+İZMİR
+BÖLGE ADLİYE MAHKEMESİ
+11. HUKUK DAİRESİ
+
+DOSYA NO : 2019/2942
+KARAR NO : 2022/1333
+
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+
+İNCELENEN KARARIN
+MAHKEMESİ : İZMİR 5. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 11.06.2019
+NUMARASI : 2016/1390 Esas 2019/676 Karar
+DAVANIN KONUSU : Tazminat
+KARAR TARİHİ : 29.09.2022
+KARAR YAZIM TARİHİ : 29.09.2022
+
+İzmir 5. Asliye Ticaret Mahkemesinin 11.06.2019 tarih 2016/1390 Esas 2019/676 Karar sayılı kararın Dairemizce incelenmesi taraf vekilleri tarafından istenmiş ve istinaf dilekçesinin süresi içinde verildiği anlaşılmış olmakla, üye ... tarafından düzenlenen rapor dinlenip ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendi.
+GEREĞİ DÜŞÜNÜLDÜ :
+DAVA : Davacı vekili, dava dışı ...'nın ... plakalı aracın maliki olduğunu, ... plakalı aracın Zorunlu Mali Sorumluluk sigorta poliçesinin davalı şirket tarafından düzenlendiğini, poliçe numarasının 224691386 olduğunu, davacının 6. Oto Sanayide ... otonun sahibi olduğunu, 13/10/2016 tarihinde kaza yapmış ve hasarlanmış olan ... plakalı aracın davacı tarafından tamir edildiğini, araç maliki ...'nın davalı ... şirketinden alacağını davacıya temlik ettiğini, bu şekilde sigorta şirketine karşı araç malikinin halefi olduğunu, bunun haricinde hakların talebi yönünden davacı asile vekaletname verdiğini, davalı ... şirketine yapılan başvuru üzerine 3/710418 no'lu hasar dosyasının oluşturulduğunu, davalı şirketin poliçedeki limit dahilinde talep edilen bedellerden sorumlu olduğunu, dava konusu aracın karşı tarafın kusuru ile hasar gördüğü ve değer kaybına uğradığını ileri sürerek, dava konusu kazada kusur oranının tespiti ile ... plakalı araçta oluşan ve fazlaya ilişkin hakları saklı kalmak kaydı ile 2.000,00 TL hasar bedeli, 2.000,00 TL değer kaybı, 354,00 TL eksper ücreti ve 236,00 TL çekici ücreti olmak üzere toplam 4,590,00 TL'nin kaza tarihinden itibaren faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davacı taraf, 14.02.2019 tarihinde talep edilen tazminat bedelini 27.536,00 TL olarak arttırdıklarından bahisle, iş bu bedeli talep ettiği görülmüştür.
+CEVAP : Davalı vekili, davacı tarafın müraacat şartını yerine getirmediğini, davalı tarafından sigortalı araç malikine davanın ihbarının istendiğini, temlik hakkının tespit edilmesi gerektiğini, kusur tespitinin ATK tarafından yapılmasının istendiğini, davalı şirketin gerçek zarardan sorumlu olduğunu, talep edilen bedellerin teminat kapsamında olmadığını, ekspertiz ücreti ve çekici ücretine ilişkin tazminat talebinin dolaylı zarar niteliğinde olması nedeni ile davalı şirket açısından bu talebin reddi gerektiğini savunarak davanın reddini istemiştir.
+İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, 13/10/2016 tarihinde meydana gelen trafik kazasında, dava dışı ...'ya ait ... plakalı araç ile davalı şirket tarafından sigortalı ... plakalı aracın çarpıştığı kazada davalı şirket tarafından ZMSS sigortası ile sigortalı araç sürücüsünün %50 oranında, davacı tarafından davalı ... şirketinden tahisili istenen bedeli temlik alınan ... plakalı araç sürücüsünün %50 oranında kusurlu olduğu, davacının oto servis işi ile meşgul olduğu, araçta oluşan hasarı tamir eden kişi olduğu, araç maliki tarafından sigorta şirketinden tahsil edilecek bedelin davacıya temlik edildiği, davacı tarafından araçta oluşan hasar bedeli değer kaybı ve eksper ücretinin ve çekici ücretini talep ettiği, söz konusu kazada ... plakalı aracın kaza nedeni ile hasar gördüğü araçta düzenlenen bilirkişi rapona göre 25.800,00 TL hasarın oluştuğu, ayrıca 1.500,00 TL değer kaybına uğradığı, çekici bedelinin ise 236,00 TL olduğu, tarafların kusur oranları dikkate alındığında davacının davalıdan %50 kusur indirimi yapılarak 12.900,00 TL hasar bedeli, 750,00 TL değer kaybı ve 118.,00 TL çekici bedeli olmak üzere toplam 13.768,00 TL zarar bedelinin oluştuğundan bahisle davanın kısmen kabulü ile 12.900,00 TL hasar bedelli, 750,00 TL değer kaybı, 118,00 TL çekici bedeli olmak üzere toplam 13.768,00 TL tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine, fazlaya ilişkin istemin reddine karar verilmiştir.
+Karara karşı taraf vekilleri tarafından istinaf yoluna başvurulmuştur.
+İSTİNAF NEDENLERİ : Davacı vekili, mahkemece dinlenilen tanık beyanı dikkate alınmadan belirlenen kusur oranını kabul etmediklerini, kaza mahallinin 13.10.2016 kaza tarihi itibari ile ışık çalışma sistemi istenip ek rapor düzenlenmesi gerektiğini, hasar kaybı ve değerin düşük olarak raporda belirlendiğini, kaza tarihinden itibaren faize karar verilmesi gerektiğini istinaf nedenleri olarak ileri sürmekle kararın kaldırılmasını istemiştir.
+Davalı vekili, mahkemece kısmen kabul kararı verilmesine rağmen reddedilen kısım yönünden davalı şirket lehine vekalet ücretine hükmedilmediğini, davalı şirketin yalnızca gerçek zarardan sorumlu olduğunu, Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının gerek kaza, gerekse poliçe tanzim tarihi ile geçerli bulunduğunu, gerçek değer kaybının belirlenmesi gerektiğini, müvekkilinin gerçek zararı hesaplayarak değer kaybı tazminatına davacıya ödediğini, davacının taleplerinin teminat kapsamı dışında olduğunu, tramerden başka kazaya karışıp karışmadığının araştırılması gerektiğini istinaf nedenleri olarak ileri sürmekle kararın kaldırılmasını istemiştir.
+GEREKÇE : Dava, 13.10.2016 tarihinde meydana gelen trafik kazası sebebi ile sürücü ... yönetimindeki ... plakalı araç ile davalı tarafından ZMMS ile sigortalanan ... plaka sayılı araçların çarpışması nedeniyle araçta meydana gelen hasar bedeli, değer kaybı bedeli, çekici ücretine yönelik olarak dava dışı ...'dan iş bu alacağı 29.10.2016 tarihli temlik sözleşmesine istinaden karşı yan ZMMS sigortacısı olan davalıdan tazmini istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kısmen kabulüne karar verilmiştir.
+Dairemizce HMK'nın 355. maddesi uyarınca istinaf nedenleriyle ve resen kamu düzenine ilişkin sebeplerle sınırlı olarak istinaf incelemesi yapılmıştır.
+Mahkemece mahallinde keşif icra kılınmış, keşifte tanık ... dinlenilmiş, trafik bilirkişisi ve makine bilirkişilerinden kusur ve tazminat bedeline yönelik rapor alınmış, bilahare dosya ATK Trafik İhtisas Dairesi'ne gönderilmiş, ATK tarafından tanzim edilen raporda, her iki araç sürücüsünün de kırmızı ışıkta geçtiği kanaati ile otomobil sürücüsü ...'nın %50 oranında, minübüs sürücüsü ...'nın %50 oranında kusurlu olduğuna ilişkin kusur raporu esas olmak suretiyle tazminat hesaplaması yapılarak, davacının davasının kısmen kabulüne karar verilmiş, iş bu kusur raporu ve dosyada alınan bilirkişi raporları olayın oluşuna uygun, hükme esas almaya yeterli ve elverişli görülmekle davacı vekilinin istinaf nedenleri ile davalı vekilinin vekalet ücreti haricindeki istinaf nedenleri yerinde görülmemiştir.
+Ancak ilk derece mahkemesince yukarıda belirtilen şekilde davanın kısmen kabulü ile kısmen reddine karar verilmiş olmasına rağmen, davanın reddedilen kısmı yönünden davalı yararına vekalet ücretine hükmedilmemesi doğru görülmemiştir.
+Bu durumda, yeniden yargılama yapılmasına ihtiyaç duyulmadığından Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca davalı tarafın istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesi kararı kaldırılarak yeniden esas hakkında karar verilmesi gerekmektedir.
+HÜKÜM : Yukarıda açıklanan nedenlerle;
+1-Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE,
+2-Davalı vekilinin istinaf başvurusunun KISMEN KABULÜ ile İzmir 5.Asliye Ticaret Mahkemesinin 11.06.2019 tarih 2016/1390 E. - 2019/676 K. sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA,
+3-DAVANIN KISMEN KABULÜNE,
+12.900,00 TL hasar bedelli, 750,00 TL değer kaybı, 118,00 TL çekici bedeli olmak üzere toplam 13.768,00 TL tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine,
+Fazlaya ilişkin istemin REDDİNE,
+Kabul edilen bedel üzerinden hesaplanan 940,49 TL harçtan, peşin alınan 470,39 TL harcın mahsubu ile bakiye 470,10 TL karar ve ilam harcının davalıdan alınarak Hazineye gelir kaydına,
+Davacı kendisini vekille temsil ettirdiğinden yürürlükte bulunan AAÜT'ne göre 9.200,00 TL vekalet ücretinin davalıdan alınarak davacıya ödenmesine,
+Davalı kendisini vekille temsil ettirdiğinden yürürlükte bulunan AAÜT'ne göre 9.200,00 TL vekalet ücretinin davacıdan alınarak davalıya ödenmesine,
+Davacı tarafından yapılan 111,89 TL başvuru harcı, 392,00 TL tamamlama harcı, 768,00 TL Bilirkişi ücreti, 489,30 TL tebligat yazışma ve ulaşım gideri, 221,80 TL keşif gideri, 314,50 TL ATK gideri, 354,00 TL eksper ücreti olmak üzere toplam 2.651,49 TL yargılama giderinden kabul red oranı dikkate alınarak 1.325,74 TL'sinin davalıdan alınarak davacıya verilmesine, kalan kısmının davacı üzerinde bırakılmasına,
+Karar kesinleştiğinde artan gider avansının taraflara ödenmesine,
+4-İstinaf yoluna başvuran davalının yatırdığı istinaf karar harcının istek halinde kendisine iadesine,
+5-Davacı yönünden istinaf karar harcı olan 80,70 TL'den peşin alınan 44,40 TL'nin mahsubu ile bakiye 36,30 TL'nin davacıdan alınarak hazineye gelir kaydına,
+6-İstinaf başvurusu nedeniyle tarafların yaptıkları giderlerin kendi üzerlerinde bırakılmasına,
+Dosya üzerinden yapılan inceleme neticesinde, HMK'nın 362/1-a maddesi uyarınca miktar itibariyle kesin olmak üzere 29.09.2022 tarihinde oy birliğiyle karar verildi.
