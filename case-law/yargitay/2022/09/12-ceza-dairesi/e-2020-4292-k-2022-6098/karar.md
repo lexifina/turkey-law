@@ -1,0 +1,6 @@
+12. Ceza Dairesi 2020/4292 E. , 2022/6098 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Ceza Mahkemesi
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 14:20 sıralarında sanığın sevk ve idaresindeki otomobili ile 9 metre genişliğindeki bölünmüş iki şeritli asfalt kaplama yolda seyir halindeyken, olay mahalline geldiğinde seyir istikametine göre yolun solundaki orta refüjden yolun karşısına kontrolsüz şekilde geçmek isteyen yaya ...'a çarparak ölümüne neden olduğu, mahkemece hükme esas alınan Adli Tıp Kurumu ... Trafik İhtisas Dairesinin 18/12/2015 tarihli raporuna göre, kazanın meydana gelmesinde sanığın tali kusurlu olduğunun kabul ve tespit edildiği olayda; Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, kararın usul ve kanuna aykırı olduğuna; katılan vekilinin eksik incelemeye, keşif yapılmadığına, kusur tespitine, tayin edilen cezaya, ölenin oğlunun beyanının alınmadığına, kararın yasa ve usule aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 29/09/2022 tarihinde oybirliğiyle karar verildi.
