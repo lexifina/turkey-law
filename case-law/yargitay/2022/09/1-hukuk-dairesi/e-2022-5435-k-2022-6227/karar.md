@@ -1,0 +1,9 @@
+1. Hukuk Dairesi 2022/5435 E. , 2022/6227 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Antalya 3. Asliye Hukuk Mahkemesinden verilen 30/04/2014 tarihli ve 2001/704 Esas - 2014/66 Karar sayılı kararın Yargıtayca incelenmesi asıl davada davacı vekili tarafından duruşma istemli olarak, asıl ve birleşen davalarda davalılardan ... ve ... vekili tarafından istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+-KARAR-
+
+Dairenin 12.01.2022 tarihli ve 2020/3833 Esas - 2022/171 Karar sayılı geri çevirme kararı ile; “davalılar ..., ..., , ..., ..., ..., ..., ..., ..., ..., ..., ve ...’a gerekçeli kararın MERNİS adreslerine TK.nın 21/2. maddesi uyarınca tebliğinin sağlanması ve temyiz süresi beklendikten sonra gönderilmesi” istendiği halde, geri çevirme sonrası adı geçen davalılardan ... adına Tebligat Kanunu'nun 35.maddesine göre tebliğ işleminin yapıldığı, ancak UYAP ortamından alınan nüfus kayıt tablosuna göre ...’ın yerleşim yeri adresinin “Girne/Kuzey Kıbrıs Türk Cumhuriyeti” olduğunun görüldüğü, bu durumda adı geçen davalının Girne/KKTC’deki açık adresinin tespit edilmesi ve usulüne uygun tebligatın bu adrese yapılması gerekmekte iken bu hususun yerine getirilmediği, ayrıca yine önceki geri çevirme kararında adı geçen davalılardan ... adına çıkarılan tebligatın dönmediği, (...’a gerekçeli kararın tebliğine ilişkin belgelerin dosya arasında yer almadığı) anlaşılmaktadır.
+O halde; gerekçeli kararın davalılardan ...’a tebliğine ilişkin evrakın dosya arasına alınması, ayrıca davalı ...’ın Girne/KKTC’deki açık adresinin tespit edilmesi, bu adrese usulüne uygun şekilde tebligat işleminin yapılması, tebligat evrakının dosya arasına alınması, temyiz süresininin beklemesi, daha sonra dosyanın temyiz incelemesine esas olmak üzere gönderilmesi için dosyanın Yerel Mahkemesine GERİ ÇEVRİLMESİNE, 29/09/2022 tarihinde oybirliğiyle karar verildi.
