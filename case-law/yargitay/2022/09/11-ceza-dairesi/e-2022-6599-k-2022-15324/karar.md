@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2022/6599 E. , 2022/15324 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Bozmaya uyularak yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşan uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafisinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Sanık hakkında bozma öncesi verilen 21.02.2019 tarihli hükümde adli para cezasının 24 taksitte ödenmesine karar verildiği, ancak bozma sonra verilen hükümde 5320 sayılı Kanun'un 8/1. maddesi gereğince halen uygulanması gereken 1412 sayılı CMUK'nin 326/son maddesi uyarınca bozmadan önce verilen hükmün yalnızca sanık tarafından temyiz edilmiş olması nedeni ile hükmün kazanılmış hak teşkil ettiği gözetilmeyip adli para cezasının 10 taksitte ödenmesine karar verilmiş olması,
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında adli para cezasının taksitlendirilmesine ilişkin "10 Eşit halinde" ibaresinin çıkartılarak yerinde "24 eşit taksit halinde" ibaresinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 29.09.2022 tarihinde oy birliğiyle karar verildi.
