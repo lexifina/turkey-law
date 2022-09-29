@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2022/5488 E. , 2022/12987 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin, 6545 sayılı Yasanın 89. maddesi ile değişik 5607 sayılı Yasada hüküm altına alınması nedeniyle, suç tarihinde yürürlükte olan 6455 sayılı Yasanın 3/18. maddesi ile sonradan yürürlüğe giren 6545 sayılı Yasanın 3/18 maddesi delaletiyle 3/5, 3/10, 3/22, 5/2. maddeleri ayrı ayrı uygulanarak lehe Yasanın tespiti yerine, 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. maddesine göre belirlenen temel cezayla birlikte 7242 sayılı Yasa ile değiştirilen 3/22. maddenin uygulanması suretiyle karma uygulama yapılması,
+Kabule göre;
+1- Tahsil edilmeyen gümrük vergileri miktarı gözetilip temel cezanın belirlenmesine ilişkin TCK'nun 61. maddesi ile çelişecek şekilde ve benzer olaylarla karşılaştırıldığında eylem ile ceza arasındaki dengeyi bozacak şekilde doğrudan hükmedilen adli para cezasında teşdit uygulanması,
+2- Uzun süreli hapis cezası ertelenen sanık hakkında, 5237 sayılı TCK’nun 53. maddesinin 3. fıkrası uyarınca, aynı maddenin 1. fıkrasının (c) bendinde yer alan hak yoksunluğunun, sanığın kendi alt soyu üzerindeki yetkileri açısından uygulanamayacağı diğer kişiler yönünden ise hapis cezasının infazı tamamlanıncaya kadar uygulanması gerektiğinin gözetilmemesi,
+3- Suç tarihi ve ele geçen eşyanın niteliğine göre, suçtan doğrudan zarar görmeyen ve davaya katılma hakkı bulunmayan ve de 09.03.2021 tarihli duruşmada katılan sıfatının kaldırılmasına karar verilen ...'nın gerekçeli karar başlığında katılan olarak gösterilmesi,
+4- Bozma öncesi kurulan hükümde taksit sayısının 24 eşit taksit olarak belirtilmesi ve yalnız sanık tarafından temyiz edilip Özel Dairece lehe bozulmasından sonra, kazanılmış hak uyarınca infazın bozma öncesi hükümdeki adli para cezasının taksit sayısı üzerinden belirlenmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı ve sanık müdafinin temyiz itirazları bu nedenlerle yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 29.09.2022 tarihinde oy birliğiyle karar verildi.
