@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "2. Daire",
+  "chamber_as_listed": "2. Daire",
+  "esas_no": "2021/13147",
+  "karar_no": "2022/4697",
+  "decision_date": "2022-09-29",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=919867900",
+  "source_id": "919867900",
+  "source_sha256": "aac0a122d850603cee70a311fdd1d2d3d40f383987f6fee2ff840f1e7d403fff",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:919867900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
