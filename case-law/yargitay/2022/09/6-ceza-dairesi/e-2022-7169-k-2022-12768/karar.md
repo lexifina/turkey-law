@@ -1,0 +1,16 @@
+6. Ceza Dairesi 2022/7169 E. , 2022/12768 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli yağma, kişi hürriyetinden yoksun kılmak, nitelikli hırsızlığa teşebbüs ve mala zarar verme
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanıklar hakkında nitelikli hırsızlığa teşebbüs ve mala zarar verme suçlarından kurulan mahkumiyet hükümlerine dair istinaf başvurusunun esastan reddi kararına yönelik temyiz istemlerinin incelenmesinde;
+Hükmedilen cezaların miktarı itibariyle 5271 sayılı CMK 286/2. maddesi uyarınca kesin olması sebebiyle temyiz edilemez olduğu anlaşılmakla, bu suçlardan kurulan hükümlere yönelik sanıklar ... ve ... ile bütün sanıkların müdafiilerinin temyiz istemlerinin CMK 298.maddesi gereğince tebliğnameye uygun olarak REDDİNE,
+2-Sanıklar hakkında nitelikli yağma ve kişiyi hürriyetinden yoksun kılma suçlarından kurulan mahkumiyet hükümlerine dair istinaf başvurularının esastan reddi kararına yönelik temyiz istemlerinin incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek, sanıklar ... ve ... ile bütün sanıkların müdafiilerinin “..suç işleme kastının bulunmadığı.. şüpheden sanığın yararlanması gerektiğine lehe hükümlerin uygulanmadığına” dair temyiz dilekçesinde gösterilen hususlar ile re’sen incelenmesi gereken konular yönünden CMK'nın 288. ve 289. maddeleri kapsamında olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanık ...’in tekerrüre esas alınan ilamında TCK'nın 58. maddesinin uygulandığı anlaşılmakla uygulandığı anlaşılmakla, sanığın ikinci kez mükerrir olduğunun tespiti ile cezasının 2. kez mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi gerektiğinin düşünülmemesi hususları karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Oluş ve dosya içeriğine göre, sanıklar hakkında nitelikli yağma ve kişiyi hürriyetinden yoksun kılma suçlarından kurulan mahkumiyet hükümlerinde herhangi bir isabetsizlik bulunmadığı anlaşılmakla sanıklar ... ve ... ile bütün sanıkların müdafiilerinin yerinde görülmeyen temyiz istemlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, eleştiri dışında usul ve yasaya uygun olan ... Bölge Adliye Mahkemesi 14. Ceza Dairesinin, 21/04/2022 tarih, 2022/850 E. 2022/1306 K. sayılı “ İstinaf Başvurularının Esastan Reddi” kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKÜMLERİNİN ONANMASINA, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 29.09.2022 tarihinde oy birliği ile karar verildi.
