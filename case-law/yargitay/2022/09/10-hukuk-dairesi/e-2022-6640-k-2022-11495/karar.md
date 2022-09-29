@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2022/6640 E. , 2022/11495 K.
+
+"İçtihat Metni"Mahkemesi : Aydın 1. İş Mahkemesi
+
+Asıl ve birleşen dava, 2001/3 ila 2006/4. aylarındaki müstahsil makbuzlarının davacıya aidiyetinin ve anılan müstahsil makbuzlarındaki kesintileri takip eden aybaşından itibaren davacının Tarım Bağ-Kur sigortalılığının tespiti ile 7143 sayılı Yasa kapsamında yapılandırma hakkının saklı tutulması istemlerine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı davalı vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince davalı SGK Başkanlığı vekilinin istinaf talebinin kısmen kabulüyle; Aydın 1. İş Mahkemesi'nin, 08.07.2021 tarihli, 2017/387 E, 2021/254 K. sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b.2 maddesi uyarınca kaldırılmasına, asıl dava yönünden davanın kısmen kabulüne; birleşen Aydın 1. İş Mahkemesi'nin 2018/175 Esas - 2018/325 Karar sayılı dosyasında; davanın reddine, dair karar verilmiştir.
+... Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın temyizen incelenmesinin taraf vekilleri tarafından istenmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacının 7143 sayılı Yasa kapsamından yararlandığını beyan etmesi üzerine Kurum tarafından kabul edilen sürelerin ayrıntılı olarak davalı Kurumdan sorularak, varsa buna ilişkin evrakların ikmal edilerek gönderilmesi için, dosyanın mahalline GERİ ÇEVRİLMESİNE, 29.09.2022 gününde oybirliğiyle karar verildi.
