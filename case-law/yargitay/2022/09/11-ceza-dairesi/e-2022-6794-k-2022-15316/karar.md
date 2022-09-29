@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2022/6794 E. , 2022/15316 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafisinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Sanık hakkında hükmolunan adli para cezasının ödenmemesi halinde uygulanacak olan 5275 sayılı Kanun’un 106/3. maddesinde, 28.06.2014 tarihli Resmi Gazete'de yayımlanan 6545 sayılı Kanun'un 81. maddesiyle yapılan değişiklik gözetilmeden, ödenmeyen adli para cezasının hapse çevrilmesine karar verilmesi,
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5271 sayılı CMK'nin 302/2. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 303. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından TCK'nin 52/4. maddesinin uygulanmasına ilişkin paragraftan "ödenmeyen adlî para cezasının hapse çevrileceğinin bildirilmesine" ibaresinin çıkartılarak, yerine "ödenmeyen adli para cezasının 5275 sayılı Kanun'un 6545 sayılı Kanun'la değişik 106/3. maddesi gereğince infazına" ibaresinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan Bölge Adliye Mahkemesi hükmüne yönelik temyiz isteminin DÜZELTİLEREK ESASTAN REDDİNE, dosyanın ilk derece mahkemesine, karardan bir örneğin Ankara Bölge Adliye Mahkemesi 25. Ceza Dairesine gönderilmesine, 29.09.2022 tarihinde oy birliğiyle karar verildi.
