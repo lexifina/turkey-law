@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2022/4991 E. , 2022/13531 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin, 6545 sayılı Yasanın 89. maddesi ile değişik 5607 sayılı Yasada hüküm altına alınması nedeniyle, suç tarihinde yürürlükte olan 6455 sayılı Yasanın 3/18. maddesi ile sonradan yürürlüğe giren 6545 sayılı Yasanın 3/18 maddesi delaletiyle 3/5, 3/10, 3/22, 5/2. maddeleri ayrı ayrı uygulanarak lehe Yasanın tespiti yerine, 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. maddesine göre belirlenen temel cezayla birlikte 7242 sayılı Yasa ile değiştirilen 3/22. maddenin uygulanması suretiyle karma uygulama yapılması,
+Kabule göre de,
+1)Hükmün açıklanmasının geri bırakılmasına karar verilmesini kabul ettiğini beyan eden, adli sicil kaydında sabıkası olmayan ve dosya içerisinde bulunan 23.06.2021 tarihli alındı belgesine göre Gümrük İdaresi’nce hesaplanan vergiler toplamını ödeyen sanık hakkında, 5271 sayılı CMK'nun 231/6. madde ve fıkrası kapsamında objektif ve subjektif şartlar değerlendirilip gerekçelendirilmeden yazılı şekilde zararını gidermediğinden bahisle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2)Hapis cezası ertelenen sanık hakkında denetim süresinin belirlenmesine, sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine ve denetim süresinin iyi halli olarak geçirilmesi halinde cezanın infaz edilmiş sayılacağına karar verilirken uygulama maddelerinin gösterilmemesi suretiyle 5271 sayılı CMK'nun 232/6. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ile katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 29.09.2022 tarihinde oy birliğiyle karar verildi.
