@@ -1,0 +1,14 @@
+{
+  "court": "Bursa 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bursa 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/956",
+  "karar_no": "2022/909",
+  "decision_date": "2022-09-30",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=816827200",
+  "source_id": "816827200",
+  "source_sha256": "d6f611a843edc2fbb453369a2d54fb4d6ac9b69d8b014b8ab6d9331630bc658f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:816827200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
