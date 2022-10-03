@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2021/8760 E. , 2022/7606 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu İptali Ve Tescil
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup, hükmün davalı Hazine vekili tarafından temyiz edilmesi üzerine; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Kadastro sırasında, ... ilçesi ... Köyü çalışma alanında bulunan 139 ada 12 parsel sayılı taşınmaz, devletin hüküm ve tasarrufu altındaki yerlerden olduğu belirtilerek, ham toprak niteliği ile davalı Hazine adına tespit edilmiş ve tespitin kesinleşmesi ile 12.10.2009 tarihinde tapuya tescil edilmiştir.
+Davacı ..., ... ilçesi ... Köyünde yapılan kadastro çalışmaları sırasında 217 ada 2 parsel numaralı 4.211,78 m2 yüzölçümlü taşınmazın tarla vasfıyla adına tespit yapıldığını, yüzölçümünün 8.000 m2 olmasına rağmen eksik yazıldığını belirterek, taşınmazın bütününe ait ve devamı niteliğinde olan kadastro heyetince ölçüm ve tespit dışı bırakılan kısmın arazi üzerinde fiilen yer alan sabit sınırlara göre ölçüm ve tespitinin yapılarak 217 ada 2 parsel sayılı taşınmaza eklenmek suretiyle adına kayıt ve tesciline karar verilmesi istemiyle ... Kadastro Mahkemesine dava açmış ve yargılama sırasında, 28.10.2013 tarihli celsede, talebinin aslında 139 ada 12 numaralı parselde fen raporunda "12-A" rumuzu ile gösterilen kırmızı boyalı kısma ilişkin olduğunu, bu kısmın tapu kaydının iptali ile adına tescilini talep ettiğini beyan etmiş ve bunun üzerine ... Kadastro Mahkemesince, davanın askı ilan süresinden sonra açıldığı gerekçesiyle görevsizlik kararı verilerek dava dosyası Safranbolu Asliye Hukuk Mahkemesine gönderilmiştir.
+Safranbolu Asliye Hukuk Mahkemesince yapılan yargılama sonunda, davanın kabulüne, 139 ada 12 numaralı parselin fen raporunda (A) ile gösterilen 6.286,09 m2'lik kısmının tapu kaydının iptali ile aynı ada son parsel numarası verilmek suretiyle davacı adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu dairesinde hüküm tesis edildiğine göre yerinde olmayan temyiz itirazlarının reddi ile usul, kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay ilamının tebliğinden itibaren 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 03.10.2022 tarihinde oy birliğiyle karar verildi.
