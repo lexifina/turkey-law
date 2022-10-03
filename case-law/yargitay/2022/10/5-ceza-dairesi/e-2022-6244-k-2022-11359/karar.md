@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6244 E. , 2022/11359 K.
+
+"İçtihat Metni"Kişilerin huzur ve sükununu bozma suçundan sanık ... hakkında yapılan yargılama sırasında; Boyabat Asliye Ceza Mahkemesiyle Beykoz 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Beykoz 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Boyabat Asliye Ceza Mahkemesinin 23/02/2022 gün ve 2022/128 E. 2022/137 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/10/2022 tarihinde oy birliğiyle karar verildi.
