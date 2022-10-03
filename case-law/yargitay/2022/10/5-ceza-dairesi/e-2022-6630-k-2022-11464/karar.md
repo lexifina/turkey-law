@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6630 E. , 2022/11464 K.
+
+"İçtihat Metni"Çocukların kullanıldığı müstehcen yayınları ülkeye sokma, çoğaltma, satma, nakletme, ihraç etme suçundan sanık ... hakkında yapılan yargılama sırasında; ... 5. Asliye Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 20/08/2021 gün ve 2021/523 E. 2021/645 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/10/2022 tarihinde oy birliğiyle karar verildi.
