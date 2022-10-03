@@ -1,0 +1,21 @@
+10. Ceza Dairesi 2020/9761 E. , 2022/9857 K.
+
+"İçtihat Metni"Mahkeme : İSKENDERUN 2. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Değişen suç vasfına göre kullanmak için uyuşturucu madde bulundurma suçundan mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanığın savunmasının aksine ele geçen maddeyi uyuşturucu madde ticareti yapmak amacıyla bulundurduğuna ilişkin her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı anlaşıldığından, tebliğnamede yer alan bozma düşüncesine iştirak edilmemiştir.
+1- Suç tarihinden önce 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasının olaya tatbik kabiliyeti bulunup bulunmadığının tesbiti açısından; sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan dolayı, bu suç tarihinden önce açılmış başka bir dava veya soruşturma olup olmadığının, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve denetimli serbestlik tedbirinin infazı sırasında veya 6545 sayılı Kanun yürürlüğe girdikten sonra verilmiş olan bir kamu davasının açılmasının ertelenmesi kararının erteleme süresi zarfında işleyip işlemediğinin ve önceki dava sonucunun araştırılması, gerektiğinde Cumhuriyet Başsavcılığından ve Denetimli Serbestlik Müdürlüğünden suç tarihinde sanığın infazda olan başka bir tedavi ve denetimli serbestlik tedbiri kararının bulunup bulunmadığı sorulup belirlendikten sonra;
+Sanık bu suçu, daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve denetimli serbestlik tedbirinin infazı sırasında veya 6545 sayılı Kanun'la değişik TCK'nın 191/2. maddesi uyarınca verilmiş bir "kamu davasının açılmasının ertelenmesi'' kararının erteleme süresi zarfında işlemişse; 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlal nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz" hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, CMK'nın 223. maddesinin 8. fıkrası uyarınca "davanın düşmesine" ve tedavi ve/veya denetimli serbestlik tedbiri uygulanmasına ilişkin kararı veren ilgili mahkemeye ya da kamu davasının açılmasının ertelenmesi kararı veren ilgili Cumhuriyet Başsavcılığına ihbarda bulunulmasına karar verilmesi; aksi halde 6545 sayılı Kanun'un 68. maddesi ile değişik 5237 sayılı TCK'nın 191. maddesi uyarınca, yargılamaya devam olunarak, hüküm kurulması gerektiği gözetilmeden, eksik araştırma ile hüküm kurulması,
+2- (1) nolu bozma sebebine göre yapılacak araştırma sonucunda sanığın bu suçu "başka bir kullanma suçu" nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemediğinin tespiti durumunda ise;
+5237 sayılı TCK’nın 191/8. maddesinin;
+‘‘Bu Kanunun;
+a) 188 inci maddesinde tanımlanan uyuşturucu veya uyarıcı madde imal ve ticareti,
+b) 190 ıncı maddesinde tanımlanan uyuşturucu veya uyarıcı madde kullanılmasını kolaylaştırma, suçundan dolayı yapılan kovuşturma evresinde,
+suçun münhasıran bu madde kapsamına girdiğinin anlaşılması hâlinde, sanık hakkında bu madde hükümleri çerçevesinde hükmün açıklanmasının geri bırakılması kararı verilir.’’ hükmü karşısında sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğinin gözitlmemesi,
+Kabule göre;
+3- Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanun’un 10. maddesiyle yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+4- Adana Kriminal Polis Laboratuvarı’nca suç konusu uyuşturucu maddeden alınan şahit numunelerin de müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA, 03.10.2022 tarihinde oy birliği ile karar verildi.
