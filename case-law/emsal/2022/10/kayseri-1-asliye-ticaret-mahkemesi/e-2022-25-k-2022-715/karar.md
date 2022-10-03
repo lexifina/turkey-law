@@ -1,0 +1,66 @@
+T.C. KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: ... Esas - ...
+
+T.C.
+KAYSERİ
+1. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO : ...
+KARAR NO : ...
+
+BAŞKAN : ...
+ÜYE : ...
+ÜYE : ...
+KATİP : ...
+
+DAVACI : ...
+VEKİLİ : Av. ...
+DAVALI : HASIMSIZ
+
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : ...
+KARAR TARİHİ : ...
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 25/10/2022
+
+Mahkememizde görülmekte olan kıymetli evrak iptali (çek iptali (hasımsız)) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA : Davacı vekili dava dilekçesinde özetle; keşideci ..., ... keşide tarihli, 35.000,00 TL tutarlı, ...Bankası A.Ş. Adana/ ... Şubesi’ne ait ... seri numaralı; keşideci ... Yapı Gayrımenkul Tic. Ltd. Şti., ... tarihli, 30.000,00 TL tutarlı ...Bankası A.Ş. Adana/ ... Şubesi'ne ait ... seri numaralı; keşideci ..., ... keşide tarihli, 100.000,00 TL tutarlı, ...Bankası A.Ş. Sivas/ ... Çarşı Şubesi’ne ait ... seri numaralı; keşideci ..., ... keşide tarihli, 10.000,00 TL tutarlı, ...Bankası A.Ş. Yozgat Şubesi’ne ait ... seri numaralı; keşideci ... Mühendislik San. Ve Tic. Ltd. Şti., ... keşide tarihli, 60.000,00 TL tutarlı, Türkiye ... Bankası A.Ş. Osmaniye/ ... Şubesi’ne ait ... seri numaralı; keşideci ..., ... keşide tarihli, 50.000,00 TL tutarlı, Türkiye ... Bankası A.Ş. Isparta/ ... Şubesi’ne ait ... seri numaralı; keşideci ..., ... keşide tarihli, 20.000,00 TL tutarlı, ... ... bank A.Ş. Kayseri/ ... Şubesi’ne ait ... seri numaralı; keşideci ..., ... keşide tarihli, 20.000,00 TL tutarlı, ... bank A.Ş. Nevşehir Şubesi’ne ait ... seri numaralı; keşideci ... Doğalgaz Isıtma Soğutma İnşaat San. Tic. Ltd. Şti., ... keşide tarihli, 30.000,00 TL tutarlı, ... bank A.Ş. Tarsus/ ... Şubesi’ne ait ... seri numaralı; keşideci ... Mühendislik İnşaat San. Tic. Ltd. Şti., ... keşide tarihli, 10.000,00 TL tutarlı, ... A.Ş. Yozgat Şubesi’ne ait ... seri numaralı; keşideci ... Ortaklığı, ... keşide tarihli, 25.000,00 TL tutarlı, ... bank ... Konya/ ...Şubesi’ne ait ... seri numaralı; keşideci ... Ortaklığı, ... keşide tarihli, 25.000,00 TL tutarlı, ... bank ... Konya/ ... Şubesi’ne ait ... seri numaralı; keşideci ..., ... keşide tarihli, 60.000,00 TL tutarlı, ... bank ... Konya/ ... Şubesi’ne ait ... seri numaralı; keşideci ..., ... keşide tarihli, 60.000,00 TL tutarlı, ... bank ... Konya/ ... Şubesi’ne ait ... seri numaralı;
+keşideci ... Yapı İnşaat Nakliye Tic. San. Ltd. Şti., ... keşide tarihli, 10.000,00 TL tutarlı, ... bank ... Çorum/ ... Şubesi’ne ait ...seri numaralı; keşideci ... Doğalgaz Mühendislik San. Ve Tic. Ltd. Şti., ... keşide tarihli, 17.000,00 TL tutarlı, ... bank ... Hatay/... Şubesi’ne ait ...seri numaralı; toplam 16 adet çekin değişik cirantalar üzerinden, en son müvekkilinin bayileri kanalıyla müvekkilin emrine keşide edilerek verildiğini, dolayısıyla müvekkili ... Isı Su Tesisatı Yapı Malz. San. Tic. Ltd. Şti.'nin zayii olduğu belirtilen davaya müstenit 16 adet çekin yasal hamili olduğunu, müvekkili şirket yetkilisinin, söz konusu çekleri, kendi tedarikçilerine vermek veya göndermek üzere yanına almış, kargo şirketine gittiğini, ancak daha sonra, dava konusu çeklerin kargo şirketinde kaybolduğunu, uzun araştırmalara rağmen bulunamadığını, dava konusu çeklerin her ne kadar emre yazılı olsa da, çekin kötü niyetli üçüncü şahısların eline geçme ihtimalinin bulunduğunu, bu nedenle, kötü niyetli üçüncü kişilerin haksız işlemlerine engel olmak ve müvekkilinin mağdur olmaması için, dava konusu çeklere ilişkin, öncelikle ihtiyati tedbir kararı verilerek ödeme yasağı konulmasını ve söz konusu çeklerin iptaline karar verilmesini talep etmiştir.
+GEREKÇE: Dava; zayi nedeniyle açılan hasımsız çek iptali davasıdır.
+Zayi nedeniyle iptali istenen dava konusu keşideci ..., ... keşide tarihli, 35.000,00 TL tutarlı, ...Bankası A.Ş. Adana/ ... Şubesi’ne ait ... seri numaralı; keşideci ... Yapı Gayrımenkul Tic. Ltd. Şti., ... tarihli, 30.000,00 TL tutarlı ...Bankası A.Ş. Adana/ ... Şubesi'ne ait ... seri numaralı; keşideci ..., ... keşide tarihli, 100.000,00 TL tutarlı, ...Bankası A.Ş. Sivas/ ... Çarşı Şubesi’ne ait ... seri numaralı; keşideci ..., ... keşide tarihli, 10.000,00 TL tutarlı, ...Bankası A.Ş. Yozgat Şubesi’ne ait ... seri numaralı; keşideci ... Mühendislik San. Ve Tic. Ltd. Şti., ... keşide tarihli, 60.000,00 TL tutarlı, Türkiye ... Bankası A.Ş. Osmaniye/ ... Şubesi’ne ait ... seri numaralı; keşideci ..., ... keşide tarihli, 50.000,00 TL tutarlı, Türkiye ... Bankası A.Ş. Isparta/ ... Şubesi’ne ait ... seri numaralı; keşideci ..., ... keşide tarihli, 20.000,00 TL tutarlı, ... ... bank A.Ş. Kayseri/ ... Şubesi’ne ait ... seri numaralı; keşideci ..., ... keşide tarihli, 20.000,00 TL tutarlı,... bank A.Ş. Nevşehir Şubesi’ne ait ... seri numaralı; keşideci ... Doğalgaz Isıtma Soğutma İnşaat San. Tic. Ltd. Şti., ... keşide tarihli, 30.000,00 TL tutarlı, ... bank A.Ş. Tarsus/ ... Şubesi’ne ait ... seri numaralı; keşideci ... Mühendislik İnşaat San. Tic. Ltd. Şti., ... keşide tarihli, 10.000,00 TL tutarlı, ... A.Ş. Yozgat Şubesi’ne ait ... seri numaralı; keşideci ... Ortaklığı, ... keşide tarihli, 25.000,00 TL tutarlı, ... bank ... Konya/ ...Şubesi’ne ait ... seri numaralı; keşideci ... Ortaklığı, ... keşide tarihli, 25.000,00 TL tutarlı, ... bank ... Konya / ... Şubesi’ne ait ... seri numaralı; keşideci ..., ... keşide tarihli, 60.000,00 TL tutarlı, ... bank ... Konya/... Şubesi’ne ait ... seri numaralı; keşideci ..., ... keşide tarihli, 60.000,00 TL tutarlı, ... bank ... Konya/ ... Şubesi’ne ait ... seri numaralı; keşideci ... Yapı İnşaat Nakliye Tic. San. Ltd. Şti., ... keşide tarihli, 10.000,00 TL tutarlı, ... bank ... Çorum/ ... Şubesi’ne ait ...seri numaralı; keşideci ... Doğalgaz Mühendislik San. Ve Tic. Ltd. Şti., ... keşide tarihli, 17.000,00-TL tutarlı, ... bank ... Hatay/ ... Şubesi’ne ait ...seri numaralı; toplam 16 adet çek olduğu anlaşılmaktadır.
+Dava konusu çekler hakkında ilgili bankalara yazılan yazıya verilen cevapta bu çeklerin bankaya ibraz edilmediği bildirilmiştir.
+Dava konusu çeklerin kaybolduğundan ve iptali istendiğinden bahisle Türkiye Ticaret Sicili Gazetesi'nde usulünce 3 kez ilan edilmiştir. İlana ilişkin gazete nüshaları dava dosyasına gelmiştir. Davaya konu çeklerin son keşide tarihi olan ... tarihinden itibaren 3 aylık yasal ilan süresi geçmiştir. Üç aylık yasal süre beklenmesine ve geçmesine rağmen dava konusu çek hakkında mahkememize herhangi bir başvuruda bulunan olmamış ve çek aslı mahkememize ibraz edilmemiştir.
+Davanın yasal dayanağı TTK'nun 651. ve devamı maddeleridir. TTK'nun 651. maddesine göre kıymetli evrak zayi olduğu taktirde mahkeme tarafından iptaline karar verilebilir. TTK'nun 757. maddesine göre de rızası olmaksızın poliçe elinden çıkmış olan kimse, ödeme veya hamilin yerleşim yerindeki mahkemeden muhatabın poliçeyi ödemekten men edilmesini isteyebilir. TTK'nun 759. maddesinde ise poliçeyi eline geçiren kimse bilinemiyorsa poliçenin iptaline karar verilebilir. TTK'nun 818. maddesindeki yollama nedeniyle poliçeyle ilgili bu hükümler "çek" için de uygulanır.
+Dava, zayi nedeni ile çek iptali davası olup, davacının hamili-hak sahibi olduğu anlaşılan dava konusu çeklerle ilgili yapılan ilanlara rağmen dava konusu çekler hakkında yasal süresinde mahkememize herhangi bir başvurunun olmadığı ve çeklerin davacının elinde iken zayi olduğu anlaşılmıştır. Bu nedenlerle, TTK'nun 651 ve 818/1-s bendi yollaması ile aynı Yasa'nın 757, 759, 760, 762 ve 764. maddeleri uyarınca, davacının üzerinde hamil ve hak sahibi olduğu anlaşılan dava konusu edilen keşideci ..., ... keşide tarihli, 35.000,00 TL tutarlı, ...Bankası A.Ş. Adana/ ... Şubesi’ne ait ... seri numaralı; keşideci ... Yapı Gayrımenkul Tic. Ltd. Şti., ... tarihli, 30.000,00 TL tutarlı ...Bankası A.Ş. Adana/ ... Şubesi'ne ait ... seri numaralı; keşideci ..., ... keşide tarihli, 100.000,00 TL tutarlı, ...Bankası A.Ş. Sivas/ ... Şubesi’ne ait ... seri numaralı; keşideci ..., ... keşide tarihli, 10.000,00 TL tutarlı, ...Bankası A.Ş. Yozgat Şubesi’ne ait ... seri numaralı; keşideci ... Mühendislik San. Ve Tic. Ltd. Şti., ... keşide tarihli, 60.000,00 TL tutarlı, Türkiye... Bankası A.Ş. Osmaniye/ ... Şubesi’ne ait ... seri numaralı; keşideci ..., ... keşide tarihli, 50.000,00 TL tutarlı, Türkiye ... Bankası A.Ş. Isparta/ ...Şubesi’ne ait ... seri numaralı; keşideci ..., ... keşide tarihli, 20.000,00 TL tutarlı, ... ... bank A.Ş. Kayseri/ ... Şubesi’ne ait ... seri numaralı; keşideci ..., ... keşide tarihli, 20.000,00 TL tutarlı, ... bank A.Ş. Nevşehir Şubesi’ne ait ... seri numaralı ; keşideci ... Doğalgaz Isıtma Soğutma İnşaat San. Tic. Ltd. Şti., ... keşide tarihli, 30.000,00 TL tutarlı, ... bank A.Ş. Tarsus /... Şubesi’ne ait ... seri numaralı; keşideci ... Mühendislik İnşaat San. Tic. Ltd. Şti., ... keşide tarihli, 10.000,00 TL tutarlı, ... A.Ş. Yozgat Şubesi’ne ait ... seri numaralı; keşideci ... Ortaklığı, ... keşide tarihli, 25.000,00 TL tutarlı, ... bank ... Konya/ ...Şubesi’ne ait ... seri numaralı; keşideci ... Ortaklığı, ... keşide tarihli, 25.000,00 TL tutarlı, ... bank ... Konya/ ... Şubesi’ne ait ... seri numaralı; keşideci ..., ... keşide tarihli, 60.000,00 TL tutarlı, ... bank ... Konya/... Şubesi’ne ait ... seri numaralı; keşideci ..., ... keşide tarihli, 60.000,00 TL tutarlı, ... bank ... Konya/ ... Şubesi’ne ait ... seri numaralı; keşideci ... Yapı İnşaat Nakliye Tic. San. Ltd. Şti., ... keşide tarihli, 10.000,00 TL tutarlı, ... bank ... Çorum/ ... Şubesi’ne ait ...seri numaralı; keşideci ... Doğalgaz Mühendislik San. Ve Tic. Ltd. Şti., ... keşide tarihli, 17.000,00 TL tutarlı, ... bank ... Hatay/ ... Şubesi’ne ait ...seri numaralı; toplam 16 adet çekin zayi nedeniyle iptaline karar vermek gerekmiş ve aşağıdaki gibi hüküm kurulmuştur.
+HÜKÜM : Yukarıda açıklanan nedenlerle;
+1-Davacının davasının KABULÜ ile, dava konusu edilen;
+a)...Bankası A.Ş. Adana/ ... Şubesi’ne ait, keşideci ..., ... keşide tarihli, 35.000,00 TL tutarlı, ... seri numaralı çekin ZAYİ NEDENİYLE İPTALİNE,
+b)...Bankası A.Ş. Adana/ ... Şubesi'ne ait, keşideci ... Yapı Gayrımenkul Tic. Ltd. Şti., ... tarihli, 30.000,00 TL tutarlı, ... seri numaralı çekin ZAYİ NEDENİYLE İPTALİNE,
+c)...Bankası A.Ş. Sivas/ ... ... Şubesi’ne ait keşideci ..., ... keşide tarihli, 100.000,00 TL tutarlı, ... seri numaralı çekin ZAYİ NEDENİYLE İPTALİNE,,
+ç)...Bankası A.Ş. Yozgat Şubesi'ne ait keşideci ..., ... keşide tarihli, 10.000,00 TL tutarlı, ... seri numaralı çekin ZAYİ NEDENİYLE İPTALİNE,,
+d)Keşideci ... Mühendislik San. Ve Tic. Ltd. Şti., ... keşide tarihli, 60.000,00 TL tutarlı, Türkiye ... Bankası A.Ş. Osmaniye/ ... Şubesi’ne ait ... seri numaralı çekin ZAYİ NEDENİYLE İPTALİNE,
+e)Türkiye ... Bankası A.Ş. Isparta/ ... Şubesi’ne ait, Keşideci ..., ... keşide tarihli, 50.000,00 TL tutarlı, ... seri numaralı çekin ZAYİ NEDENİYLE İPTALİNE,
+f)... ... bank A.Ş. Kayseri/ ... Şubesi’ne ait, keşideci ..., ... keşide tarihli, 20.000,00 TL tutarlı, ... seri numaralı çekin ZAYİ NEDENİYLE İPTALİNE,
+g)... bank A.Ş. Nevşehir Şubesi’ne ait, keşideci ..., ... keşide tarihli, 20.000,00 TL tutarlı, ... seri numaralı çekin ZAYİ NEDENİYLE İPTALİNE,
+ğ)... bank A.Ş. Tarsus/ ... Şubesi’ne ait, keşideci ... Doğalgaz Isıtma Soğutma İnşaat San. Tic. Ltd. Şti., ... keşide tarihli, 30.000,00 TL tutarlı, ... seri numaralı çekin ZAYİ NEDENİYLE İPTALİNE,
+h)... A.Ş. Yozgat Şubesi’ne ait, keşideci ... Mühendislik İnşaat San. Tic. Ltd. Şti., ... keşide tarihli, 10.000,00 TL tutarlı, ... seri numaralı çekin ZAYİ NEDENİYLE İPTALİNE,
+ı)... bank ... Konya/ ...Şubesi'ne ait keşideci ... Ortaklığı, ... keşide tarihli, 25.000,00 TL tutarlı, ... seri numaralı çekin ZAYİ NEDENİYLE İPTALİNE,
+i)... bank ... Konya/ ...Şubesi'ne ait keşideci ... Ortaklığı, ... keşide tarihli, 25.000,00 TL tutarlı, ... seri numaralı çekin ZAYİ NEDENİYLE İPTALİNE,
+j)... bank ... Konya/ ... Şubesi'ne ait keşideci ..., ... keşide tarihli, 60.000,00 TL tutarlı, ... seri numaralı çekin ZAYİ NEDENİYLE İPTALİNE,
+k)... bank ... Konya/ ... Şubesi'ne ait keşideci ..., ... keşide tarihli, 60.000,00 TL tutarlı, ... seri numaralı çekin ZAYİ NEDENİYLE İPTALİNE,
+l)... bank ... Çorum/ ... Şubesi'ne ait keşideci ... Yapı İnşaat Nakliye Tic. San. Ltd. Şti., ... keşide tarihli, 10.000,00 TL tutarlı, ...seri numaralı çekin zayi nedeniyle iptaline,
+m)... bank ... Hatay/ ... Şubesi’ne ait, keşideci ... Doğalgaz Mühendislik San. Ve Tic. Ltd. Şti., ... keşide tarihli, 17.000,00 TL tutarlı, ...seri numaralı çekin ZAYİ NEDENİYLE İPTALİNE,
+2-492 sayılı Harçlar Kanunu'na ekli (1) sayılı tarife gereğince alınması gereken 80,70-TL maktu karar ve ilam harcı dava açılırken peşin harç olarak alındığından yeniden alınmasına yer olmadığına,
+3-Davacı tarafça yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-HMK'nun 333/1. maddesi gereğince varsa artan gider avansından kullanılmayan kısmın karar kesinleşmesinden sonra yatıran davacı tarafa iadesine,
+Dair, davacı vekilinin yüzüne karşı gerekçeli kararın tebliğ tarihinden itibaren 2 hafta içinde Kayseri Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere oy birliği ile verilen karar açıkça okunup usulen anlatıldı. ...
+
+Başkan ...
+E-imzalıdır
+Üye ...
+E-imzalıdır
+Üye ...
+E-imzalıdır
+Katip ...
+E-imzalıdır
