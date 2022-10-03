@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2022/9575 E. , 2022/13172 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Nüfus kaydının düzeltilmesine ilişkin olarak açılan davada Konya 4. Asliye Hukuk ile Ankara 18. Asliye Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar Bölge Adliye Mahkemeleri’nin faaliyete geçmesinden sonra verilmiş ise de iki farklı Bölge Adliye Mahkemesinin yargı çevresinde kalan Mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince Bölge Adliye Mahkemeleri Hukuk Dairelerinin görevinin yargı çevresi içerisinde bulunan Adlî Yargı İlk Derece Hukuk Mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, nüfus kaydının düzeltilmesi istemine ilişkindir.
+Konya 4. Asliye Hukuk Mahkemesince, davacıların Türkiye'de yerleşim yeri adresi olmadığı gibi sâkin olduğu bir adresin de olmadığı gerekçesiyle yetkisizlik kararı verilmiştir.
+Ankara 18. Asliye Hukuk Mahkemesince, davacının Türkiye'de herhangi bir yerleşim yerinin bulunmadığı, ancak kaydı düzeltilmesi istenilen ...'nın Türkiye'de iken sâkin olduğu yerin Mardin olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+5490 sayılı Nüfus Hizmetleri Kanunu'nun 36. maddesinin 1/a bendine göre nüfus kayıtlarına ilişkin düzeltme davaları, düzeltmeyi isteyen şahıslar ile ilgili resmî dairenin göstereceği lüzum üzerine Cumhuriyet Savcıları tarafından yerleşim yeri adresinin bulunduğu yerdeki görevli Asliye Hukuk Mahkemesinde açılması gerekir. Bu yer mahkemesinin yetkisi itiraza tabi olmayıp kamu düzenine ilişkin kesin yetkidir. Dolayısıyla mahkemece itiraz olup olmadığına bakılmaksızın bu husus mahkemece resen gözetilir.
+5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun'un 41. maddesinde “Türk vatandaşlarının kişi hâllerine ilişkin davaları, yabancı ülke mahkemelerinde açılmadığı veya açılamadığı takdirde Türkiye'de yer itibariyle yetkili mahkemede, bulunmaması hâlinde ilgilinin sâkin olduğu yer, Türkiye'de sâkin değilse Türkiye'deki son yerleşim yeri mahkemesinde, o da bulunmadığı takdirde Ankara, İstanbul veya İzmir mahkemelerinden birinde görülür.” hükmü gereğince; dosya kapsamından, nüfus kaydının düzeltilmesi istenilen davacının Türkiye‘de yerleşim yerinin ve sâkin olduğu adresinin olmadığı anlaşılmakla davanın Ankara 18. Asliye Hukuk Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddesi ve 5235 sayılı Kanun'un 36/3. maddesi gereğince Ankara 18. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 03.10.2022 tarihinde oy birliğiyle karar verildi.
