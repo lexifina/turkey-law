@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2021/1819 E. , 2022/15362 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+...
+
+5271 sayılı CMK’nin 231/8-son cümlesi uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 04.07.2013 tarihinden, denetim süresi içinde ikinci suçun işlendiği 27.06.2014 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+Sanığın, katılan adına kayıtlı GSM hattını, katılanın rızası dışında sahibi olduğu şirket adına devrini sağlamak için katılan yerine abonelik devir sözleşmesini imzaladığı iddia ve kabul edilen somut olayda; suç tarihinden önce 10.11.2008 tarih ve 27050 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren, 6518 sayılı Kanun’un 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan, aynı Kanun’un 56. maddesinin 2. fıkrasındaki "İşletmeci veya adına iş yapan temsilcisine abonelik kaydı sırasında abonelik bilgileri konusunda gerçek dışı belge ve bilgi verilemez" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükümleri karşısında; eylemin özel hüküm niteliğinde bulunan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki suçu oluşturduğu belirlenerek yapılan incelemede;
+Hükümden sonra 05.07.2022 tarih ve 31887 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 7417 sayılı Kanun'un 52. maddesi ile 5809 sayılı Elektronik Haberleşme Kanunu'na eklenen “Dava ve Cezaların ertelenmesi” başlıklı Geçici 7. madde ile "Kovuşturma evresinde, kovuşturmanın ertelenmesine karar verilir.” hükmü gereğince sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 03.10.2022 tarihinde oy birliğiyle karar verildi.
