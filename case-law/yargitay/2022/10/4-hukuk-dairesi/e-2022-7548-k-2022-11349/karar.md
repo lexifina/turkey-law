@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/7548 E. , 2022/11349 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Uyuşmazlık Hakem Heyetince başvurunun kabulüne dair verilen karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 25/02/2020 tarih 2020/İHK-4459 sayılı itirazın reddine dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Davacı vekili, davacının sevk ve idaresindeki motosiklet ile davalı nezdinde ... poliçesi olan aracın karıştığı çift taraflı trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 19.000,00 TL sürekli ve 1.000,00 TL geçici işgöremezlik tazminatı olmak üzere toplam 20.000,00 TL’nin temerrüt tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiş; ıslah dilekçesi ile talebini toplam 110.798,60 TL’ye yükseltmiştir.
+Davalı vekili, davanın reddi gerektiğini savunmuştur.
+Uyuşmazlık Hakem Heyetince, iddia, savunma ve toplanan kanıtlara göre; başvurunun kabulü ile 19.934,23 TL geçici işgöremezlik ve 90.864,37 TL sürekli işgöremezlik tazminatı olmak üzere toplam 110.798,60 TL tazminatın 07/06/2019 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiştir. Anılan karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetince davalı vekilinin itirazının reddine karar verilmiştir. Karar, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan İtiraz Hakem Heyeti kararının ONANMASINA ve aşağıda dökümü yazılı 5.676,83 TL kalan onama harcının temyiz eden davalıdan alınmasına 03/10/2022 gününde oybirliğiyle karar verildi.
