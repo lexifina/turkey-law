@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2022/5832 E. , 2022/15926 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan ve 5271 sayılı CMK'nın 260/1. maddesi uyarınca hükmü temyiz hakkı bulunduğu belirlenen müşteki kurum vekilinin 11/02/2021 bozma ilamı öncesinde 24/12/2019 tarihli katılma talebini içeren dilekçesi konusunda olumlu veya olumsuz bir karar verilmemesi 5271 sayılı CMK'nın 234 ve 238/2. maddelerine aykırı ise de, müşteki kurum vekilinin hükmü temyiz etmekle katılma iradesini gösterdiği kabul edilerek aynı Kanun'un 237/2. maddesi uyarınca müşteki kurumun davaya katılmasına karar verilerek katılan vekilinin temyiz dilekçesi ile yalnızca katılan kurum lehine vekalet ücreti verilmemesi hususunu temyiz ettiği, hükmün diğer yönleriyle ilgili herhangi bir temyiz isteminin bulunmadığı; Anayasa'nın 40/2, 5271 sayılı CMK'nın 34/2, 231/2 ve 232/6. maddeleri uyarınca, mahkeme kararlarında başvurulacak kanun yolu, mercii, başvuru şekli, süresi ve bu sürenin başlangıcının açıkça ve ilgiliyi yanıltmayacak biçimde gösterilmesi gerektiği halde, katılan vekilinin 03/06/2021 tarihli yüzüne karşı tefhim edilen hükümde, kanun yoluna başvuru süresinin tefhimden itibaren ''bir hafta'' yerine ''15 gün'' içinde olacağının belirtilmesi karşısında, katılanın 18/06/2021 tarihli temyiz talebinin süresinde olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre sanığın temyiz itirazları yerinde görülmemiştir. Ancak;
+Kendisini vekille temsil ettiren katılan kurum lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 14/1. maddesi gereğince maktu vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, ancak bu aykırılığın 1412 sayılı CMUK'nın 322. maddesine göre düzeltilmesi mümkün olduğundan hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'ne göre 4.080 TL maktu vekalet ücretinin sanıktan alınarak katılana verilmesine" karar verilmek suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03/10/2022 gününde oy birliğiyle karar verildi.
