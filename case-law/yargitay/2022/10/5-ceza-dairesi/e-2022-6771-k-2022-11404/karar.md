@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6771 E. , 2022/11404 K.
+
+"İçtihat Metni"677 sayılı Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Akhisar 1. Asliye Ceza Mahkemesiyle Gebze 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Akhisar 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 5. Asliye Ceza Mahkemesinin 06/05/2022 gün ve 2022/246 E. 2022/373 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/10/2022 tarihinde oy birliğiyle karar verildi.
