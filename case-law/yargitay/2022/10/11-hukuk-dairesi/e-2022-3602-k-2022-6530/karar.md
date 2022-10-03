@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2022/3602 E. , 2022/6530 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ6. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Bor Asliye Hukuk Mahkemesi Mahkemesi’nce verilen 17.09.2021 tarih ve 2018/461 E. - 2021/704 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair Kayseri Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nce verilen 10.03.2022 tarih ve 2022/542 E. - 2022/584 K. sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş, UYAP sistemi üzerinden 20.09.2022 tarihinde davacı asıl tarafından verilen temyizden feragat dilekçesi de dikkate alınarak, dosyanın incelemesinin evrak üzerinde yapılmasına karar verildikten sonra dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemece verilen karar, davacı vekilince temyiz edilmiş ise de, davacı asıl tarafından ibraz edilen 20.09.2022 tarihli dilekçe ile temyiz isteminden feragat edilmiştir. HMK’nın 307. maddesine göre feragat, iki taraftan birinin netice-i talebinden vazgeçmesidir. Bu itibarla, davacı asılın temyiz isteminin usulüne uygun bulunan feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz isteminin feragat nedeniyle REDDİNE, işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine gönderilmesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, ödediği peşin temyiz harcının isteği halinde temyiz eden davacı asile iadesine, 03/10/2022 tarihinde oybirliğiyle karar verildi.
