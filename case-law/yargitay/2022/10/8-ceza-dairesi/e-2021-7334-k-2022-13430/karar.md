@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2021/7334 E. , 2022/13430 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz etme
+HÜKÜM : Beraat
+Gereği görüşülüp düşünüldü:
+Sanık hakkında suça konu ... köyü 112 nolu mera parselinin T11 ve T12 kodlu yerleri üzerinde sanığın babasından kalma suça konu ev ve eklentilerinin bulunduğu gerekçesiyle ... Asliye Ceza Mahkemesinin 2013/336 Esas sayılı dosyasından mahkumiyet kararı verildiği kararın dairemizce onanarak kesinleştiği, adı geçen dosya üzerinden yapılan ihbar üzerine işbu davanın açıldığı mahkemece yapılan keşifte suça konu ev ve eklentilerinin halen mevcut olduğu ve sanığın babasından kalan ev ve eklentilerini sahiplendiği anlaşılmakla atılı suçtan mahkumiyeti yerine yazılı şekilde beraatine hükmedilmesi yasaya aykırı,
+Hükümden sonra Anayasa Mahkemesi'nin, 02.08.2022 gün ve 31911 sayılı Resmi Gazete'de yayımlanan 21.04.2022 gün ve 2020/87 Esas, 2022/44 sayılı Kararı ile; 5271 sayılı Ceza Muhakemesi Kanunu'na 17.10.2019 tarih ve 7188 sayılı Kanun'un 31. maddesiyle eklenen geçici 5. maddenin (d) bendinde yer alan "...kovuşturma evresine geçilmiş, hükme bağlanmış..." ibaresinin "...seri muhakeme usulü..." yönünden Anayasaya aykırı olduğuna ve iptaline karar verilmiş olması ve yargılama konusu suçun seri muhakeme usulüne tabi olması karşısında, sanık hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun 250. maddesinde düzenlenen seri muhakeme usulünün uygulanabilmesi için yerel mahkemece dosyanın Cumhuriyet Başsavcılığı'na tevdii edilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan ... vekilinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 03.10.2022 gününde oybirliğiyle karar verildi.
