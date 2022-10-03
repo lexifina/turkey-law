@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2022/7259 E. , 2022/11294 K.
+
+"İçtihat Metni"MAHKEMESİ : Sakarya Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : Gebze 2. Asliye Hukuk Mahkemesi
+
+Davacı ... vekili tarafından, davalı şirket aleyhine 02/06/2017 gününde verilen dilekçe ile İcra İflas Kanunu'nun 89/3. maddesi uyarınca açılan menfi tespit davası üzerine mahkemece yapılan yargılama sonunda; davanın konusuz kaldığından karar verilmesine yer olmadığına dair verilen 26.02.2020 günlü karara karşı davacı vekilinin istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına, yeniden hüküm tesisi ile davanın güncel hukuki yarar yokluğundan usulden reddine dair verilen 09.02.2022 günlü karara karşı yapılan temyiz talebinin reddine dair verilen 10.03.2022 tarihli ek kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+
+K A R A R
+
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 362/1-a maddesinde öngörülen kesinlik sınırı, 6763 sayılı Kanunun 44. maddesiyle HMK’ya eklenen Ek-Madde 1’de öngörülen yeniden değerleme oranı dikkate alındığında 2022 yılı için 107.090,00 TL’dir.
+HMK 362/1-a ve 362/2. maddeleri gereğince temyiz edenin sıfatına göre hükmedilen ya da mahkemece kabul edilmeyen bölümünün miktar veya değeri 107.090,00 TL’yi geçmeyen davalara ilişkin Bölge Adliye Mahkemesi kararlarının temyizi kabil değildir. Kesin olan kararların temyizinin istenilmesi halinde Bölge Adliye Mahkemesi Hukuk Dairesi tarafından bu konuda temyiz dilekçesinin reddine karar verilebileceği gibi, verilmemiş olması halinde Yargıtayca da temyiz isteminin reddine karar verilebilecektir.
+İlk Derece Mahkemesince konusuz kalan dava hakkında karar verilmesine yer olmadığına karar verilmiş, karara karşı davalı vekili tarafından istinaf başvurusunda bulunulmuş, bölge adliye mahkemesince istinaf başvurusunun kabulüne, ilk derece mahkemesi kararı kaldırılarak davanın güncel hukuki yokluğundan usulden reddine karar verilmiş, istinaf mahkemesi kararına karşı davacı vekili tarafından temyiz isteminde bulunmuştur.
+Davacı vekili tarafından temyize konu edilen miktar yukarıda belirtilen temyiz kesinlik sınırının altında kalmaktadır. O halde Bölge Adliye Mahkemesi kararının temyiz kabiliyeti olmayıp davacı vekilinin temyiz dilekçesinin HMK’nun 362/1-a maddesi gereğince reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz dilekçesinin HMK 362/1-a maddesi gereğince REDDİNE, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesi Hukuk Dairesine gönderilmesine, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 03/10/2022 gününde oybirliğiyle karar verildi.
