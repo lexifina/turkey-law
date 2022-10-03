@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6773 E. , 2022/11406 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Niğde 1. Ağır Ceza Mahkemesiyle Balıkesir 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Balıkesir 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Niğde 1. Ağır Ceza Mahkemesinin 05/04/2022 gün ve 2022/133 E. 2022/134 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/10/2022 tarihinde oy birliğiyle karar verildi.
