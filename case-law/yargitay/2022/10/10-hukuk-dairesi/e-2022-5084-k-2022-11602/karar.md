@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2022/5084 E. , 2022/11602 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... 16. İş Mahkemesinden verilen 19/01/2021 tarih ve 2019/527-2021/26 sayılı karara karşı davacı vekili tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince 01/10/2021 tarih ve 2021/849-2021/1500 sayılı esastan reddine dair hükmün, Dairemizin 26.1.2022 tarih 2021/13101-2022/1115 sayılı ilamı ile onanmasına karar verilmiştir. Onama kararına karşı davacı vekili tarafından karar düzeltme yoluna başvurulması üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Yeniden geri çevirmeye mahal bırakmaksızın, davalı Kurumdan davacının eşi ... ...’in çalıştığı belirtilen ... işyerine ilişkin davacının eşine ait kayıtların celp edilerek dosyaya eklenip gönderilmek üzere dosyanın ilk derece mahkemesine GERİ ÇEVRİLMESİNE, 03.10.2022 günü oybirliği ile karar verildi.
