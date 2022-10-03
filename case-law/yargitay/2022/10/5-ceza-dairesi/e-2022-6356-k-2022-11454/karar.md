@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6356 E. , 2022/11454 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde satın alma, kabul etme, bulundurma suçundan sanık ... hakkında yapılan yargılama sırasında; ... 4. Asliye Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 22/03/2022 gün ve 2022/292 E. 2022/479 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/10/2022 tarihinde oy birliğiyle karar verildi.
