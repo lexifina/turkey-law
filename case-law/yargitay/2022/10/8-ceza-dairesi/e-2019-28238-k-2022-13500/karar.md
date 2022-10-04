@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2019/28238 E. , 2022/13500 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Duruşmadan usulüne uygun haberdar edilmeyen müşteki ...'nin gerekçeli kararın tebliği üzerine hükmü temyiz ettiği anlaşıldığından, şikayetçi Kurumun 5271 sayılı CMK.nın 260/1. maddesi uyarınca yasa yollarına başvurma hakkı bulunduğu ve katılma iradesini açıklamış sayılacağından CMK.nın 237/2. maddesi uyarınca davaya katılan olarak kabulüne karar verilerek yapılan incelemede;
+UYAP ortamından alınan nüfus kayıt örneğine göre sanığın hükümden sonra 08.10.2020 tarihinde vefat ettiğinin belirtilmesi karşısında; bu husus araştırılarak, 5237 sayılı TCK.nın 64. ve 5271 sayılı CMK.nın 223/8. maddeleri gereğince ölüm nedeniyle düşürülmesi hususunun mahallince değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve katılan Hazine vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 04.10.2022 gününde oybirliğiyle karar verildi.
