@@ -1,0 +1,17 @@
+4. Hukuk Dairesi 2022/1371 E. , 2022/11423 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının Uyuşmazlık Hakem Heyetince yapılan yargılaması sonunda başvurunun kabulüne dair verilen kararın davacı vekili ve davalı vekilinin başvurusu üzerine yapılan itiraz incelemesinde İtiraz Hakem Heyetince taraf vekillerinin itirazlarının reddine dair verilen kararın süresi içinde davacı vekili ve davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili, 21/07/2010 tarihinde meydana gelen trafik kazasında davacının eşinin vefat ettiğini belirterek fazlaya ilişkin haklarını saklı tutarak 5.000 TL tazminatın davalıdan tahsilini talep etmiş, talebini 126.423,00 TL'ye arttırmıştır.
+Davalı vekili, talebin reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince, başvurunun kabulü ile 126.423,00 TL tazminatın 18/07/2019 tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmiş; Uyuşmazlık Hakem Heyeti kararına davacı vekili ve davalı vekilince itiraz edilmiştir. İtiraz Hakem Heyetince tarafların itirazlarının reddine karar verilmiştir. Karar davacı vekili ve davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, destekten yoksun kalma tazminatı istemine ilişkindir.
+Somut olayda, Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından, davacı için 126.423,00 TL tazminatın davalıdan tahsiline ve kendisini vekille temsil ettiren davacı yararına toplam 12.863,84 TL vekalet ücretine hükmedilmiştir.
+Sigortacılık Yasası 30/17 md. ve 19.01.2016 tarihli ve 29598 Resmi Gazetede yayımlanarak Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16. maddesinin 13. fıkrasına "(13) (Ek:RG-19/1/2016-29598) tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir." hükmü eklenmiştir.
+Uyuşmazlık Hakem Heyetince verilen kararda davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16.13 maddesinin uygulanması gerektiği gözönüne alınarak AAÜT'nin 17. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi ancak hesaplanan miktarın maktu ücretin altında kalması halinde maktu ücrete hükmedilmesi gerekirken yazılı şekilde vekalet ücretine hükmedilmesi doğru değil bozma sebebi ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden, kararın 6100 sayılı HMK'nın 370/2. maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin tüm, davalı vekilinin sair temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile uyuşmazlık hakem heyeti kararının 2. nolu bendindeki "12.863,84 TL" ibaresinin çıkarılarak yerine "2.725,00 TL" ibaresinin yazılmasına ve kararın bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda dökümü yazılı 26,30 TL kalan onama harcının temyiz eden davacıdan alınmasına, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine, 04/10/2022 gününde oybirliğiyle karar verildi.
