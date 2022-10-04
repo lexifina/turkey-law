@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6861 E. , 2022/11654 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Balıkesir 1. Ağır Ceza Mahkemesiyle Konya 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Balıkesir 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 5. Ağır Ceza Mahkemesinin 30/05/2022 gün ve 2022/155 E. 2022/222 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/10/2022 tarihinde oy birliğiyle karar verildi.
