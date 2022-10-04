@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/1803 E. , 2022/11399 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, davalı kurum tarafından yapılan boru hattı çalışmaları sırasında davacının kiracısı olduğu taşınmaza, iş makineleri ile girilerek, davacıya ait 6700 adet 2 yaşında kavak fidanı, 810 adet aşılı 2 yaşında akasya fidanına zarar verildiğini, fidanların bu şekilde harap edilmesi nedeniyle büyük zarara uğradığını ileri sürerek fazlaya ilişkin talep haklarını saklı tutarak 22.500,00 TL tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, dava konusu taşınmazda daimi irtifak kamulaştırması yapıldığını, Bursa 1. Asliye Hukuk Mahkemesinin 2007/312 E. sayılı dosyası ile bedel tespiti ve tescil davası açıldığını, hak sahiplerinin kendilerine verilmeyen bir hakkı haksız olarak kullanmaları nedeniyle tazminat talep edemeyeceklerini, davanın haksız ve yersiz olduğunu ileri sürerek reddine karar verilmesini talep etmiştir.
+Mahkemece, Botaş tarafından taşınmaz malikleri aleyhine açılan Kamulaştırma Kanunu 10. maddesi uyarınca tespit ve tescil davasında, söz konusu kavak ve akasya fidanlarının değerlerinin belirlenerek, idarece taşınmaz paydaşlarına ödendiğini, davacının, sebepsiz zenginleşme kurallarına göre parayı tahsil eden taşınmaz paydaşlarından talepte bulunabileceği gerekçesiyle davanın reddine karar verilmiştir. Anılan karar davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına göre; davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 44,80 TL kalan onama harcının temyiz eden davacıdan alınmasına 04/10/2022 gününde oybirliğiyle karar verildi.
