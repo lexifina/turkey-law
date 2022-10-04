@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2021/23225 E. , 2022/15487 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Özel belgede sahtecilik, hizmet nedeniyle güveni kötüye kullanma
+...
+
+1)Özel belgede sahtecilik suçundan kurulan hükme yönelik temyiz incelemesinde;
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+2)Hizmet nedeniyle güveni kötüye kullanma suçundan kurulan hükme yönelik temyiz incelemesinde;
+Yargıtay Ceza Genel Kurulunun 22.04.2014 tarihli, 2013/11-397 Esas ve 2014/202 Karar sayılı kararında da belirtildiği üzere; 5237 sayılı TCK'nin “Kamu güvenine karşı suçlar” bölümünde düzenlenen ve belgenin gerçeğe aykırı olarak düzenlenmesi ile kamu güveninin sarsıldığı kabul edilerek suç sayılıp yaptırıma bağlanan “belgede sahtecilik” suçunun hukuki konusunun kamu güveni olduğu, suçun işlenmesi ile kamu güveninin sarsılması dışında, bir veya birden fazla kişi de haksızlığa uğrayıp, suçtan zarar görmesi halinde dahi, suçun mağdurunun toplumu oluşturan bireylerin tamamının, diğer bir ifadeyle kamunun olduğuna dair kabulünün etkilenmeyeceği, 24.10.2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile 5271 sayılı CMK'nin 253. maddesinin üçüncü fıkrasına “birlikte” ibaresinden sonra gelmek üzere “aynı mağdura karşı” ibaresi eklenmiş olup, anılan Kanun maddesinde yapılan değişiklikle uzlaştırma kapsamına giren bir suçun, bu kapsama girmeyen bir başka suçla birlikte aynı mağdura karşı işlenmiş olması halinde uzlaşma hükümlerinin uygulanamayacağının düzenlendiği de dikkate alınarak, sanığın üzerine atılı özel belgede sahtecilik suçunun mağdurunun kamu olduğu, hizmet nedeniyle güveni kötüye kullanma suçunun mağdurunun ise ... olduğu, dolayısıyla sanığa isnat edilen özel belgede sahtecilik suçu ile hizmet nedeniyle güveni kötüye kullanma suçunun mağdurlarının farklı olduğu anlaşılmakla, sanığa yüklenen ve 5237 sayılı TCK’nin 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçu nedeniyle, 24.10.2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 04.10.2022 tarihinde oy birliğiyle karar verildi.
+
+Yz.İşl.Md.Y.
+
+...
