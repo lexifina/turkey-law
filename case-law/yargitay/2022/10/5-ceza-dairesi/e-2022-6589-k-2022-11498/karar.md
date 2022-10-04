@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6589 E. , 2022/11498 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; ... 5. Asliye Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... Asliye Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan ... 5. Asliye Ceza Mahkemesince verilen yetkisizlik kararı ile dosyanın ... Nöbetçi Asliye Ceza Mahkemesi yerine Dairemize gönderildiği, ... Nöbetçi Asliye Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 04/10/2022 tarihinde oy birliğiyle karar verildi.
