@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2022/192 E. , 2022/8566 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+HÜKÜM : Sanığın atılı suçtan mahkumiyetine dair Ceyhan 1. Ağır Ceza Mahkemesinden verilen 05.11.2020 gün ve 2020/184 Esas, 2020/387 Karar sayılı hükme yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle başvurunun muhtevası nazara alınarak dosya tetkik edildi, gereği görüşüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, ilk derece mahkemesinin soruşturma ile kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdiriyle anılan hükme ilişkin Bölge Adliye Mahkemesi kararı nazara alındığında yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Mağdurenin aşamalarda sanığın kendisini tehdit ettiğine dair tutarsız beyanları, savunma ve tüm dosya içeriği nazara alındığında, ilk derece mahkemesince sanığın suç tarihinde on beş yaşından küçük mağdureye yönelik istismar eylemini tehditle gerçekleştirdiğine dair her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı ve sanığın, mağdureyi yanağından, dudağından öpüp kıyafetleri üzerinden göğüslerine ve vücuduna dokunması şeklindeki fiziksel temas içeren eyleminin kısa süreli, ani ve kesintili gerçekleşmesi nedeniyle sarkıntılık düzeyinde kaldığı nazara alınarak eylemine uyan 5237 sayılı TCK'nın 103/1-2. cümle, 103/3-c, 43. maddeleri gereğince mahkumiyetine hükmedilmesi gerekirken suç vasfının tayininde yanılgıya düşülerek yazılı şekilde hüküm kurulması karşısında, anılan karara yönelik istinaf başvurusunun kabulü yerine esastan reddedilmesi,
+Kanuna aykırı, sanık ve müdafisinin temyiz itirazları bu itibarla yerinde görüldüğünden, Adana Bölge Adliye Mahkemesi 12. Ceza Dairesinin 28.10.2021 gün ve 2021/2049 Esas, 2021/1584 Karar sayılı vaki istinaf başvurusunun esastan reddine dair kurulan hükmün 5271 sayılı CMK'nın 302/2-4. madde ve fıkrası gereğince BOZULMASINA, dosyanın ilk derece mahkemesine, kararın bir örneğinin Adana Bölge Adliye Mahkemesi 12. Ceza Dairesinin gönderilmesine 04.10.2022 tarihinde oy birliğiyle karar verildi.
