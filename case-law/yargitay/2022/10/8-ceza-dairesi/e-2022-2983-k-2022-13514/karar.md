@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2022/2983 E. , 2022/13514 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Temyiz süresinin 1412 sayılı CMUK.nın 310. maddesine göre bir hafta olduğu halde, yerel mahkemece temyiz süresinin 15 gün olduğu belirtilerek yasa yoluna başvuru süresinde sanık ... müdafinin yanıltıldığının anlaşılması karşısında, temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık ... müdafinin, sanığın atılı suçu işlemediğine, suçun unsurlarının oluşmadığına, sanığın mahkumiyetine yeterli delil olmadığına, sanığın katılanın sadece kolundan tutmasının cinsel amaçla kişiyi hürriyetinden yoksun kılma suçunu oluşturmayacağını, kararın bozulmasına, sanığın beraatine, sanık ... müdafinin, sanığın cezalandırılması için yeterli somut delil olmadığına, şüpheden sanık yararlanır ilkesine de dayanarak, sanık hakkında verilen mahkumiyet kararının bozulması gerekmektiğine, suçun unsurlarının oluşmadığına, bozma ve sanığın beraatine yönelik ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 04.10.2022 gününde oybirliğiyle karar verildi.
