@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2022/8097 E. , 2022/11375 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında, Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; başvurunun reddine dair verilen karara karşı davacı vekili tarafından yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davacı vekilinin itirazının kabulü ile başvurunun kabulüne dair verilen 21/10/2019 günlü kararın davalı vekilince yapılan temyizi üzerine Yargıtay’ca incelenmesi sonucu bozma kararı sonrası İtiraz Hakem Heyetince davacı vekilinin itirazının kabulü ile başvurunun kabulüne dair verilen 23/03/2022 günlü karar davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Davacı vekili, 22/08/2015 tarihinde davalıya sigortalı araç ile davacının yolcu olarak bulunduğu aracın karışmış olduğu trafik kazasında davacının yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla sürekli iş göremezlik tazminatı için 100,00 TL, geçici iş göremezlik tazminatı için 2.700,00 TL, yol gideri için 1.000,00 TL ve rapor ücreti için 1.200,00 TL tazminatın davalıdan tahsilini talep etmiştir. Davacı vekili bedel arttırım dilekçesi ile taleplerini 90.142,13 TL'ye yükseltmiştir.
+Uyuşmazlık Hakemince, iddia, savunma ve toplanan kanıtlara göre; başvuru sahibinin talebinin reddine, karar verilmiş, karara davacı vekili tarafından itiraz edilmiştir. İtiraz Hakem Heyeti tarafından davacının itirazının kabulüne, sürekli iş göremezlik tazminatı 78.684,32 TL, geçici iş göremezlik tazminatı 9.457,81 TL ve ulaşım gideri 2.000,00 TL olmak üzere toplam 90.142,13 TL tazminatın 06/10/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden alınarak başvuru sahibine ödenmesine karar verilmiş, karar, davalı vekili tarafından temyiz edilmiştir. Yargıtay 4.Hukuk Dairesi'nin 2021/2801 Esas- 2021/3179 Karar sayılı 16/06/2021 günlü bozma kararı sonrası İtiraz Hakem Heyetince, davacının itirazının kabulüne, sürekli iş göremezlik tazminatı 78.684,32 TL, geçici iş göremezlik tazminatı 9.457,81 TL ve ulaşım gideri 2.000,00 TL olmak üzere toplam 90.142,13 TL tazminatın 06/10/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden alınarak başvuru sahibine ödenmesine dair verilen karar, davalı vekili tarafından temyiz edilmiştir.
+
+../...
+
+-2-
+
+Dosyadaki yazılara, uyulan bozma kararı gereğince karar verilmiş olmasına ve bozmanın kapsamı dışında kalarak kesinleşmiş olan yönlere ilişkin temyiz itirazlarının incelenmesi olanağı bulunmamasına göre yerinde görülmeyen temyiz itirazlarının reddiyle İtiraz Hakem Heyeti kararının ONANMASINA ve aşağıda dökümü yazılı 4.814,30 TL kalan onama harcının temyiz eden davalıdan alınmasına 04/10/2022 tarihinde oybirliğiyle karar verildi.
