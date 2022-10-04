@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2022/5297 E. , 2022/5793 K.
+
+"İçtihat Metni"MAHKEMESİ : Kayseri Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+KARAR
+Dava, kadastro öncesi zilyetlik nedenine dayalı tapu iptali ve tescil istemine ilişkindir.
+2797 sayılı Yargıtay Kanununun 6723 sayılı Kanunun 21. maddesi ile değişik 60/3. maddesi gereğince, Yargıtay Büyük Genel Kurulunun Hukuk Dairelerinin işbölümünü düzenleyen 26/01/2022 tarihli ve 2022/1 sayılı Kararına ve davanın açıklanan niteliğine göre temyiz inceleme görevi Yargıtay 1. Hukuk Dairesine ait bulunmaktadır.
+SONUÇ: Yukarıda belirtilen nedenlerle dosyanın sözü edilen görevli Yüksek Daire Başkanlığına GÖNDERİLMESİNE, 04/10/2022 tarihinde oy birliğiyle karar verildi.
