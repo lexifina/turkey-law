@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2021/12815 E. , 2022/18628 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Göçmen kaçakçılığı
+
+KARAR
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvuruların süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü
+Yokluğunda verilen hükme ilişkin gerekçeli kararın katılan ...'nın duruşmada bildirdiği adresine doğrudan Tebligat Kanunu’nun 21/2. maddesine göre tebliğ edildiği, bu nedenle tebliğin usulsüz olduğu ve temyiz iradesinin belirlenmesi bakımından yokluğunda verilen kararın katılan ...'ya usule uygun şekilde tebliğ edilmesi gerektiği,
+Anlaşıldığından, O Yer Cumhuriyet Savcısının temyiz davası istemi hakkında KARAR VERMEYE YER OLMADIĞINA, gerekçeli kararın katılan ...'ya yöntemince tebliğ edilerek, tebliğe ilişkin evrak ve verilmesi halinde temyiz dilekçesi de eklenip, ek tebliğname düzenlenerek Dairemize gönderilmek üzere, dosyanın incelenmeksizin karar mahkemesine GERİ GÖNDERİLMESİNE, 04/10/2022 tarihinde oy birliğiyle karar verildi.
