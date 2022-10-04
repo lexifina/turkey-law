@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2022/8214 E. , 2022/11717 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum vekili ve davalılar ..., ..., ... vekili ile davalı ... .... A.Ş. vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Şirketlerin adresi, ... Memurluğunda kayıtlı bulunan adresidir. Öncelikle davalının ticaret unvanı ve adresi ... Memurluğundan belirlenmelidir. Tebligat Kanununun 12. maddesine göre, hükmi şahıslara tebliğin selahiyetli mümessillerine, bunlar birden ziyade ise yalnız birine yapılır. Aynı Kanunun 13. maddesine göre de; tebliğ yapılacak bu kişiler her hangi sebeple mutad iş saatlerinde işyerinde bulunmadıkları veya o sırada evrakı bizzat alamayacakları bir halde oldukları takdirde tebliği orada hazır bulunan memur veya müstahdemlerinden birine yapılır. Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 20. ve 21. maddelerinde de tüzel kişilere yapılacak tebligat usulü belirlenmiştir.
+Tebligat Kanununun 7/a maddesinde, “Tebligata elverişli bir elektronik adres vererek bu adrese tebligat yapılmasını isteyen kişiye, elektronik yolla tebligat yapılabilir. ... ve sermayesi paylara bölünmüş komandit şirketlere elektronik yolla tebligat yapılması zorunludur.
+Birinci ve ikinci fıkra hükümlerine göre elektronik yolla tebligatın zorunlu bir sebeple yapılamaması hâlinde bu Kanunda belirtilen diğer usullerle tebligat yapılır” denilmiş, elektronik ortamda yapılacak tebligatlara ilişkin usul ve esasları düzenleyen “Elektronik Tebligat Yönetmeliği” çıkarılmıştır (R.G. 19.1.2103 t. S. 28533).
+
+Yukarıda belirtilen mevzuat hükümleri uyarınca gerekçeli karar ve temyiz dilekçesinin, davalı .... ve Tic. Ltd. Şti.’nin güncel ... adresi sorularak, tespit edilecek bu adrese Tebligat Kanunu’na uygun olarak normal tebligat yapılması, tebligatın iade gelmesi, tebligat yapılamaması, iade zarfında yeni bir adres tespit edilememesi durumunda, ... Memurluğundan gelen ticari sicil adresine usulüne uygun tebliğinin sağlanmasına (Tebligat Kanunu 35. maddesine göre) takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere,
+2-Davalı ...’a gerekçeli karar Tebligat Kanununa uygun, yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3.maddesi gereği, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 04.10.2022 gününde oybirliğiyle karar verildi.
