@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2022/5490 E. , 2022/13557 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Mahkemece lehe değerlendirme yapılarak sanık hakkında 7242 sayılı Yasa ve 6545 sayılı Yasa ile değişik 5607 sayılı Yasa uyarınca hüküm kurulduğu anlaşılmakla, anılan Yasanın 3/5. maddesinde hapis cezasının alt sınırının 1 yıl olduğu gözetilmeden, temel cezanın yazılı şekilde 6 ay hapis cezası üzerinden tayin edilmesi ve sanık hakkında 5809 sayılı Yasanın 55. maddesi delaletiyle 63/9. maddesi uyarınca belirlenen bin gün adli para cezasının gün karşılığı 20,00-TL üzerinden 20.000,00 TL olduğu halde hesap hatası ile eksik cezaya hükmedilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yükletilen suçun sanık tarafından işlendiğinin kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve Kanun’da öngörülen suç tipine uyduğu, cezanın kanuni bağlamda uygulandığı anlaşıldığından, sanık müdafinin temyiz nedenleri yerinde görülmemiş olmakla, temyiz itirazlarının reddiyle hükmün ONANMASINA, 04.10.2022 tarihinde oy birliğiyle karar verildi.
