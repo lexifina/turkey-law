@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6830 E. , 2022/11624 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Antalya 16. Asliye Ceza Mahkemesiyle Silifke 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 16. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silifke 3. Asliye Ceza Mahkemesinin 29/11/2021 gün ve 2021/466 E. 2021/582 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/10/2022 tarihinde oy birliğiyle karar verildi.
