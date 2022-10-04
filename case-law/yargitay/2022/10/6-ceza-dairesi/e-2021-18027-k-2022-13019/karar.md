@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/18027 E. , 2022/13019 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Nitelikli hırsızlık ve nitelikli konut dokunulmazlığının ihlali
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin uygulaması yönünden, 24.11.2015 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren Anayasa Mahkemesi’nin 08.10.2015 gün, 2014/140-2015/85 Esas ve Karar sayılı kararın ve 15.04.2020 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7242 sayılı Yasanın 10. maddesinin infaz aşamasında gözetilmesi olanaklı kabul edilmiştir.
+5237 sayılı TCK’nın 58.maddesinin 6.fıkrası gereğince hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilen sanık hakkında, tekerrüre esas olarak birden fazla ilam gösterilmiş ise de, sanık hakkında tekerrüre esas alınan ... 6. Asliye Ceza Mahkemesinin 2013/332 Esas, 2014/265 Karar sayılı ilamında yer alan ve TCK’nın 141/1. maddesinde düzenlenen hırsızlık suçu yönünden 6763 SK veçhile uzlaştırma yolunun denendiği, ancak Uyap sisteminden yapılan kontrolde 12.02.2021 günlü ek karara göre uzlaşmanın sağlandığı, ancak ... 6. Asliye Ceza Mahkemesinin 2013/2 Esas, 2013/91 Karar sayılı ilamında yer alan ve TCK’nın 141/1. maddesinde düzenlenen hırsızlık suçu yönünden 6763 SK veçhile uzlaştırma yolunun denendiği, ancak Uyap sisteminden yapılan kontrolde 12.05.2017 günlü ek karara göre, uzlaşmanın vâki olmadığının anlaşılması karşısında; tekerrür uygulamasında ... 6. Asliye Ceza Mahkemesinin 2013/2 Esas, 2013/91 Karar sayılı ilamın hukukî olduğu kabul edilmiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanıklar ..., ... ve ... müdafiilerinin temyiz istemleri yerinde görülmemiş olduğundan reddiyle, usul ve yasaya uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 04.10.2022 tarihinde oybirliği ile karar verildi.
