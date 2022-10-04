@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2022/1966 E. , 2022/13295 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasında görülen davasının yapılan yargılaması sonucunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtayca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+1-Davalı ...’ın temyize cevap dilekçesinde temyiz sebepleri ileri sürdüğü anlaşıldığından, bu dilekçesinin temyiz dilekçesi olarak temyiz defterine kaydedilip kaydedilmediği, kaydedilmiş ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 25.01.1985 tarihli ve 1984/5 Esas 1985/1 sayılı kararı uyarınca temyiz harcının hesaplanarak temyiz edenden istenip istenmediği araştırılarak harç istenmiş ve yatırılmış ise makbuzunun, istenmesine rağmen harç yatırılmamış ise, bu konuda mahkeme kalemince tanzim edilen belge varsa, bu belge dosya içine konulduktan,
+Mahkeme kalemince belge tanzim edilmemiş ise HUMK’un 2494 sayılı Kanunla değişik 434/3 maddesi uyarınca temyiz harcının süresinde yatırılması için muhtıra tebliğ edilip, harcın yatırılmaması durumunda 434/son maddesi uyarınca işlem yapıldıktan,
+2-Davalı ...’e yapılan tebligat geçersizdir. Şöyle ki; adı geçen çıkarılan ilk tebligatta adreste tanınmadığından iade gelmiş; ikinci kez mernis adresi şerhi ile çıkarıldığında Tebligat Kanunu'nun 21. maddesine aykırı şekilde “yakını ...”isimli kişiye tebligat yapılmıştır.
+Bu durumda; adı geçenin adresi, 2942 sayılı Kamulaştırma Kanunu'nun 7. maddesi ve Tebligat Kanununun 28. maddesinde yazılı tapu, vergi ve nüfus kayıtları üzerinden, resmi ve özel müessese ile dairelerden ve ayrıca zabıta marifetiyle araştırılarak tespit edilen adresine; mümkün olmaması durumunda Tebligat Kanunu'nun 10/2 maddesi gereğince adres kayıt sisteminde bulunan adresine gerekçeli kararın ve davacı idarenin temyiz dilekçesinin tebliğe çıkartılması, adresinin tespit edilememesi halinde ilânen tebligat yapıldıktan ve temyiz süresi de beklendikten,
+Sonra, gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 04/10/2022 tarihinde oy birliğiyle karar verildi.
