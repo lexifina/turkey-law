@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2019/1948 E. , 2022/15534 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+...
+
+5237 sayılı TCK’nin 53. maddesinin uygulanmasında Anayasa Mahkemesinin 08/10/2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 18.06.2013 tarihli, 2013/8-151/304 sayılı kararında açıklandığı üzere, birden fazla tekerrüre esas alınabilecek hükümlülüğün bulunması halinde bunlardan en ağırının esas alınması gerektiği, Büyükçekmece 3. Asliye Ceza Mahkemesinin 2009/1099 Esas ve 2010/2 Karar sayılı ilamının, Mahkemece tekerrüre esas alınan İstanbul Anadolu 36. Asliye Ceza Mahkemesinin 2010/1190 Esas ve 2011/243 karar sayılı ilamından daha ağır hükümlülük içerdiği, bu sebeple tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından TCK'nin 58. maddesinin uygulanmasına ilişkin bölümlerin çıkartılarak, yerine "Sanık hakkında verilen Büyükçekmece 3. Asliye Ceza Mahkemesinin 2009/1099 esas ve 2010/2 karar sayılı hükmü tekerrür oluşturduğundan, TCK’nin 58/6-7. maddeleri uyarınca verilen cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına, ikinci kez mükerrirlik hükümlerinin uygulanmaması gerektiği yönünden sanığın kazanılmış hakkının gözetilmesine" cümlesinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; aleyhe temyiz bulunmadığından, 1412 sayılı CMUK'nin 326/son ve 5275 sayılı Kanun’un 108/2. maddeleri gereğince koşullu salıverilmeye eklenecek sürenin, hatalı uygulama sonucu hükümde gösterilen ilam nedeniyle koşullu salıverilmeye eklenecek süreden fazla olmayacağı hususunun infaz aşamasında gözetilmesine, 04.10.2022 tarihinde oy birliğiyle karar verildi.
+
+...
