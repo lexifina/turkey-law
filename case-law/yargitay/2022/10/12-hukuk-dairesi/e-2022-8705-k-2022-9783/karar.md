@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2022/8705 E. , 2022/9783 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 19. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalılardan ... Bankası A.Ş. tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+7251 sayılı Hukuk Muhakemeleri Kanunu ile Bazı Kanunlarda Değişiklik yapılması Hakkında Kanunun 29. maddesinde; “ 6100 Sayılı Kanununu 310 uncu maddesine aşağıdaki fıkralar eklenmiştir.
+(2) Feragat veya kabul, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesi veya bölge adliye mahkemesince feragat veya kabul doğrultusunda ek karar verilir.
+(3) Feragat veya kabul, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir.” düzenlemesine yer verilmiştir.
+Asıl dava ve birleşen davada davacıların, ihalenin feshi istemiyle icra mahkemesine başvurduğu, mahkemece; asıl dava ile birleşen davanın reddi ile davacılar aleyhine para cezasına hükmedildiği, karara karşı asıl dava davacısı ile birleşen dosya davacısı tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince istinaf başvurularının kabulüne, ilk derece mahkemesi kararının kaldırılmasına, ihalenin feshine karar verildiği, karara karşı alacaklı tarafından temyiz yoluna başvurulduktan sonra asıl dava davacısı ... ile birleşen dava davacısı ... Akaryakıt Nak.Tic.Ltd.Şti'nin davadan feragat ettikleri anlaşıldığından, asıl dava ve birleşen davalarda davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ:
+Asıl dava davacısı ile birleşen dosya davacısının davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 04/10/2022 gününde oybirliğiyle karar verildi.
