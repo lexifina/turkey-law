@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2021/13725 E. , 2022/11380 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı Uyuşmazlık Hakem Heyeti tarafından başvurunun kabulüne dair verilen karara karşı davalı vekilinin itirazı üzerine İtiraz Hakem Heyeti tarafından verilen 27/12/2020 tarihli davalı vekilinin itirazının reddine dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, 22/11/2019 tarihinde davalıya İMMS teminatını içerir KASKO poliçesi ile sigortalı araç ile davacıya ait aracın karıştığı maddi hasarlı trafik kazasında davacının aracının hasar gördüğünü, davalı şirkete yapılan başvurunun reddedildiğini belirterek şimdilik fazlaya ilişkin hakları saklı kalmak kaydıyla 41.125,75 TL hasar tazminatının yasal faizi ile tahsiline karar verilmesini talep etmiştir.
+Davalı vekili; başvurunun reddine karar verilmesini talep etmiştir.
+Uyuşmazlık Hakem Heyetince, başvurunun kabulü ile 41.125,75 TL hasar tazminatının 16/07/2020 tarihinden itibaren işleyecek yasal faizi ile sigorta şirketinden alınarak başvurana ödenmesine, karar verilmiştir. Davalı vekilinin söz konusu karara itirazı üzerine İtiraz Hakem Heyeti davalının itirazının kısmen kabulüne, vekalet ücretinin düzeltilmesine karar vermiş, davalı vekili anılan kararı temyiz etmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin yerinde görülmeyen diğer temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, kasko sigorta poliçesinden kaynaklanan hasar teminatı istemine ilişkindir.
+Uyuşmazlık Hakem Heyeti tarafından, başvurunun kabulü ile 41.125,75 TL tazminatın davalıdan alınarak başvuru sahibine ödenmesine karar verilmiş ve kendisini vekille temsil ettiren davacı yararına 6.146,25 TL vekalet ücreti ödenmesine hükmedilmiştir. Davalı vekili tarafından, davacı taraf için hükmedilen vekalet ücreti de itiraza konu edilmiş, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından, davalının vekalet ücretine ilişkin itirazının kabulü ile vekalet ücretinin 1.229,25 TL olarak düzeltilmesine karar verilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda dökümü yazılı 2.047,66 TL kalan onama harcının temyiz eden davalıdan alınmasına 04/10/2022 gününde oybirliğiyle karar verildi.
