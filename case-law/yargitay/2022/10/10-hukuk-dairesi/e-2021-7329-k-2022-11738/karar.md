@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2021/7329 E. , 2022/11738 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 24. Hukuk Dairesi
+No :
+
+Dava tazminat istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabul ve kısmen reddine dair verilen karara karşı, davalılar vekillerinin istinafa başvurması üzerine, ... Bölge Adliye Mahkemesi 24. Hukuk Dairesince istinaf istemlerinin esastan reddine dair karar verilmiştir.
+... Bölge Adliye Mahkemesi 24. Hukuk Dairesince verilen kararın, davalılar vekilleri tarafından temyiz edilmesi ve de davalı .... İth. İhr. Tic. Ltd. Şti. tarafından duruşmalı talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 04.10.2022 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü duruşmalı temyiz eden davalı .... İth. İhr. Tic. Ltd. Şti. adına Av. ... geldi. Davacı ve diğer davalı adına gelen olmadı. Gelenlerin yüzlerine karşı duruşmaya başlanarak, hazır bulunan avukatın sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dava dosyası her ne kadar temyiz incelemesi için Dairemize gönderilmiş ise de;
+1-Dosyada kayıtlı bilgi ve belgelerin ve ... Gazetesinin incelenmesinden, davalı “... A.Ş.” için ... Gazetesinin 18.06.2020 tarihli nushasında yapılan ilana göre Şirketin 15.06.2020 tarihinde ... ... Müdürlüğüne tescil edilen kaydına göre “... A.Ş.” unvanını alarak unvan değişikliğine gittiği anlaşılmakla, ... Müdürlüğünden bu durumun araştırılarak, anılan şekilde bir değişikliğin varlığının tespiti halinde anılan davalıyı temsil eden vekilin eski unvan üzerinden vekaletinin bulunduğu yeni unvan üzerinden düzenlenmiş vekaletinin bulunmadığı gözetilerek bu yeni unvan üzerinden düzenlenmiş vekalet varsa temini, yok ise Bölge Adliye Mahkemesi kararının iş bu davalıya tebliğ edilerek tebliğ parçasının dosyaya eklenmesi, HMK 77.maddesi kapsamında verilen temyiz dilekçesine icazetinin bulunup bulunmadığı hususunda beyanda bulunmasının temini,
+2-Davaya konu iş kazası olayı ile ilgili Cumhuriyet Başsavcılığı nezdinde bulunan soruşturma dosyasının tespit edilerek ilgili dosyanın mümkün ise aslının mümkün değil ise onaylı örneğinin dizi pusulasına bağlı örneğinin mahallinden temin edilerek dosyaya eklenmesi için,
+Dosyanın Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 04.10.2022 gününde oybirliğiyle karar verildi
