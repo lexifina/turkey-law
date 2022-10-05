@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2022/5116 E. , 2022/5839 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki önalım hakkından kaynaklanan tapu iptali ve tescil davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 06.06.2022 gün ve 2021/8085 Esas, 2022/4050 Karar sayılı ilamı ile onanmasına karar verilmişti. Süresi içinde taraf vekillerince kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün evrak incelenerek gereği düşünüldü:
+KARAR
+6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi uyarınca; bölge adliye mahkemelerinin Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunacağı; bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26/9/2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454'üncü madde hükümlerinin uygulanmasına devam olunacağı belirtilmiştir.
+Bölge adliye mahkemelerinin 20/07/2016 tarihinde tüm yurtta göreve başlayacağı 29525 sayılı Resmi Gazete'de ilan edildiğinden, bu tarihten sonra verilen kararlar hakkında 6100 sayılı Kanunun kanun yollarına ilişkin hükümleri uygulanacaktır. 6100 sayılı Kanunun 341 ila 381. maddelerinde istinaf, temyiz ve yargılamanın iadesi kanun yollarına yer verilmiş, 1086 sayılı HUMK döneminde tanınmış olan karar düzeltme yoluna yer verilmemiştir. Bölge adliye mahkemesi kararlarının temyizi üzerine Dairemizce verilen kararlar aleyhine karar düzeltme yoluna gidilmesi mümkün olmadığından bu yöndeki dilekçenin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, taraf vekillerince verilen karar düzeltme istemini içeren dilekçelerin REDDİNE, peşin yatırılan harcın yatırana iadesine, 05.10.2022 tarihinde oy birliği ile karar verildi.
