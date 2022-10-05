@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2021/4737 E. , 2022/6691 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Ankara 1. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 08.12.2020 tarih ve 2020/327 E. - 2020/781 K. sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; Tedaş'ın özelleştirme kapsamına alınması ve 20 ayrı dağıtım şirketine ayrılması kapsamında müvekkili ile davalı arasında 24.07.2006 tarihinde "İşletme Hakkı Devir Sözleşmesi" akdedildiğini, anılan sözleşmenin 7.1, 7.2, 7.3, 7.4, 7.5 ve 7.6 maddelerinde dağıtım faaliyetinin yürütülmesi amacıyla gerçekleştirilen iş ve işlemlerden kaynaklanan sorumluluğun dönemsel olarak paylaştırıldığını, davalının sözleşme öncesi gerçekleştirdiği işlemler nedeniyle kamulaştırmasız el atmadan kaynaklanan Küçükçekmece 3.Asliye Hukuk Mahkemesi'nin 2005/440E – 2006/64 K sayılı kararına istinaden müvekkilinin icra dosyasına toplam 22.847,90 TL ödediğini ileri sürerek, fazlaya ilişkin haklarını saklı tutarak şimdilik bu meblağın ödeme tarihinden itibaren işleyecek avans faiziyle davalıdan rücuen tahsilini talep ve dava etmiş, ıslah dilekçesiyle müvekkilinin toplam 231,65TL temyiz harç ve masrafı ödediğini de belirterek 231,65TL temyiz harç ve masrafının ödeme tarihinden itibaren avans faiziyle tahsilini talep etmiştir.
+Davalı vekili; zamanaşımı def'inde bulunmuş, davanın esasına ilişkin olarak da davacı Şirket'in özelleştirilmesinin hisse satışı suretiyle gerçekleştirildiğini, "İhale Şartnamesi ve Hisse Satış Sözleşmesi" hükümleri uyarınca müvekkilinden talepte bulunulamayacağını, davacı tarafından düzenlenen devre esas bilanço ile geçmişe yönelik borç ve alacak işlemlerinin kesinleştirildiğini savunarak, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda; Küçükçekmece 3. Asliye Hukuk Mahkemesi dosyasında verilen kararda davacı adına tescil işlemi olması, davalı adına herhangi bir tescil işlemi olmaması ve gelen tapu kaydında davalı adına herhangi bir tescil işlemi olmadığı gerekçesi ile, davanın reddine karar verilmiştir.
+Karara karşı, davacı vekili tarafından temyiz kanun yoluna başvurulmuştur.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 21,40 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 05/10/2022 tarihinde oybirliğiyle karar verildi.
