@@ -1,0 +1,16 @@
+6. Ceza Dairesi 2022/7665 E. , 2022/13110 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli yağma ve kişiyi hürriyetinden yoksun kılma
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ... müdafiinin sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçundan verilmiş bulunan hükme yönelen temyiz istemi bulunmadığı ve hükmün kesinleşmiş olduğu anlaşılmakla, anılan suç kapsam dışı bırakılarak yapılan incelemede:
+I-Sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükmün temyiz incelenmesinde;
+Hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizleri mümkün olmadığından, sanığın temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca tebliğnameye aykırı olarak REDDİNE,
+II-Sanıklar ... ve ... haklarında nitelikli yağma suçundan kurulan hükümlerin temyiz incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukukî yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin "Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usûle ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek, sanık ... müdafii ile sanık ...’nın temyiz dilekçelerinde belirttikleri sebeplere yönelik olarak yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hâkimler Kurulunun takdiri ile Bölge Adliye Mahkemesinin kararına göre; suçun sanıklar tarafından işlendiğini kabul ile nitelendirmede usûl ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+Sanıkların soruşturma aşamasında mağdurdan yağmalanan suça konu cep telefonunun mağdura iadesini sağladıkları, diğer suça konu saat ve çantanın ise iade edilmediği ancak; mağdurun soruşturma aşamasında yapılan kısmi iade nedeniyle sanıklar haklarında 5237 sayılı TCK'nın 168/4. maddesi uyarınca etkin pişmanlık hükümlerinin uygulanmasına ... göstermesi karşısında, sanıklar haklarında 5237 sayılı TCK’nın 168/3-1. maddesi uyarınca 1/3 ten fazla 1/2’ye kadar (½ dahil) indirim yapılması yerine yerine aynı Yasanın 168/3-2. maddesi uygulanarak fazla ceza tayini,
+Bozmayı gerektirmiş, sanık ... müdafii ile sanık ...’nın temyiz istemleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 5271 sayılı CMK'nın 304/2. maddesi uyarınca yeniden incelenmek ve hüküm verilmek üzere dosyanın Kilis Ağır Ceza Mahkemesi'ne gönderilmesine, 05/10/2022 tarihinde oy birliği ile karar verildi.
