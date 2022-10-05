@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "Vergi Dava Daireleri Kurulu",
+  "chamber_as_listed": "Vergi Dava Daireleri Kurulu",
+  "esas_no": "2022/116",
+  "karar_no": "2022/1131",
+  "decision_date": "2022-10-05",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=847257100",
+  "source_id": "847257100",
+  "source_sha256": "c6f06ee1be2b9323d34db349140b18c5ce35ff670fcf60be2ee5a0ae86ba261a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:847257100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
