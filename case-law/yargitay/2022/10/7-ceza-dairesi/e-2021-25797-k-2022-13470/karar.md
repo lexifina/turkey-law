@@ -1,0 +1,6 @@
+7. Ceza Dairesi 2021/25797 E. , 2022/13470 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı CMK'nun 288 ve 294. maddelerinde yer alan düzenlemeler nazara alınıp aynı Kanunun 289. maddesinde sayılan kesin hukuka aykırılık halleri ile sanığın temyiz dilekçesinde belirttiği nedenler de gözetilerek yapılan değerlendirmede, Bölge Adliye Mahkemesi tarafından yapılan yargılama sonucunda vaki istinaf başvurusunun kabulü ile suçta kullanılan aracın müsaderesi kararına yönelik, malen sorumlu ...'ın kaçak emvallerin sevk irsaliyesinin olduğunu, müsadere kararının usul ve yasaya aykırı olduğuna dair temyiz sebepleri yerinde görülmediğinden, malen sorumlunun temyiz isteminin 5271 sayılı CMK'nun 302/1. madde ve fıkrası gereğince ESASTAN REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın Fethiye 4. Asliye Ceza Mahkemesi'ne, kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 11. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 05/10/2022 tarihinde oy birliğiyle karar verildi.
