@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2021/19334 E. , 2022/5569 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Ağrı 2. Ağır Ceza Mahkemesinin 07.03.2018 tarih ve 2017/62 - 2018/158 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : 3713 sayılı Kanunun 7/1 maddesi delaletiyle TCK'nın 314/2, 3713 sayılı Kanunun 3-5/1, TCK'nın 62/1, 53/1-2-3, 58/9, 63 maddeleri uyarınca mahkumiyet kararına yönelik istinaf başvurusunun esastan reddi
+Temyiz edenler : Sanık müdafileri
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Hükmolunan cezanın süresine göre şartları bulunmadığından sanık müdafiinin duruşmalı inceleme isteminin CMK'nın 299. maddesi uyarınca REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, yapılan incelemede;
+BDDK’nın 29.05.2015 tarihli kararı ile temettü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen ve 22 Temmuz 2016 tarihli kararı ile de 5411 sayılı Bankacılık Kanunun 107. maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, FETÖ/PDY silahlı terör örgütü ile iltisaklı Asya Katılım Bankası AŞ'de gerçekleştirilen mutad hesap hareketlerinin örgütsel faaliyet ya da örgüte yardım etmek kapsamında değerlendirilemeyeceği gözetilerek, örgüt liderinin talimatı üzerine örgütün amacına hizmet eden ve bankanın yararına yapılan ödeme ve sair işlemlerin, örgüte üye olmak suçu bakımından örgütsel faaliyet, tek başına ise örgüte yardım etmek olarak kabul edilebileceği nazara alındığında; sanığın aşamalardaki beyanlarında iş adamı olduğunu, değişik bankalarda da hesabının ve para hareketlerinin bulunduğunu savunması karşısında, 2013 yılı öncesini de kapsar şekilde ilgili yerlerden Bank Asya ve diğer bankalardan hesap ve işlem hareketleri getirtilerek, Bank Asya'daki hesap hareketleri ile benzer mahiyette işlemlerin bulunup bulunmadığı temin edilip incelenmek ve bu konuda uzman bilirkişi raporu alınmak suretiyle örgüt liderinin talimatı üzerine örgütün amacına hizmet eden, bankanın yararına yapılan ödeme ve sair işlemlerin bulunup bulunmadığının kuşkuya yer bırakmayacak şekilde ortaya konmasından sonra, ayrıca sanık hakkında istinaf aşamasında dosyaya geldiği anlaşılan, tanıklar ...ve ....'ın istinaf aşamasında dosyaya geldiği anlaşıldığından tanıkların duruşmaya celp edilerek dinlenip sanığın eylem ve faaliyetlerinin hangi tarihe kadar devam ettiği sorulmak suretiyle etraflıca beyanlarının alınması, ayrıca UYAP’ta oluşturulan örgütlü suçlar bilgi bankasında sanık hakkında bilgi ve beyan olup olmadığının da araştırılarak varsa beyanların aslı veya onaylı suretlerinin dosya kapsamına alınması, gerekirse ilgili şahısların tanık olarak dinlenmelerinden sonra dosyanın bir bütün halinde değerlendirilerek sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Ağrı 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.10.2022 tarihinde oy birliğiyle karar verildi.
