@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2019/26661 E. , 2022/13547 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+2797 sayılı Yargıtay Kanunu'nun 6545 sayılı Kanun'la değişik 14. ve eklenen geçici 13. maddeleri uyarınca; mahkumiyet kararlarındaki nitelendirmeye, Tebliğname tarihi ve temyizin kapsamına göre, birden fazla suçun yer aldığı hükümlerin temyiz incelemesinde incelemeye konu suçlardan yaptırımı en ağır olanına bakmakla görevli dairece yapılacağından, Yargıtay Birinci Başkanlık Kurulu'nun, 02.07.2021 tarih ve 2021/211 sayılı iş bölümü kararının 5. ve 7. fıkralarına göre temyiz inceleme görevi Yargıtay Yüksek (6.) Ceza Dairesine ait olmakla Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 05.10.2022 gününde oybirliğiyle karar verildi.
