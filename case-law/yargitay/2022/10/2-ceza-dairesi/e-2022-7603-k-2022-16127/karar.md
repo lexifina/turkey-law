@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2022/7603 E. , 2022/16127 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+I- Katılan ...’ın temyiz istemi hakkında yapılan incelemede;
+Yüze karşı 02/12/2015 tarihinde verilen hükmü, 1412 sayılı CMUK’nın 310. maddesinde öngörülen yasal bir haftalık süreden sonra 30/12/2015 tarihinde temyiz eden katılanın temyiz isteğinin aynı Kanun’un 317. maddesi gereğince istem gibi REDDİNE,
+II- Sanık ...’nun temyiz istemi hakkında yapılan incelemede;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15/04/2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Suç tarihinde TCK'nın 151/1. maddesinde düzenlenen mala zarar verme suçunun uzlaşma kapsamında olmadığı, ancak hükümden sonra 02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik CMK’nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, CMK’nın 253/3. fıkrasında yer alan “etkin pişmanlık hükümlerine yer verilen suçlar” ibaresi madde metninden çıkarılmakla TCK’nın 151. maddesinde düzenlenen mala zarar verme suçunun da uzlaşma kapsamına alındığı nazara alınarak, mala zarar verme suçundan uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+
+2- Sanık hakkında 5237 sayılı TCK'nın 151/1. maddesi uyarınca belirlenen 6 ay hapis cezasından aynı Kanun’un 62. maddesi uyarınca 1/6 oranında indirim yapılması sırasında 5 ay hapis yerine hesap hatası sonucu 2 ay 15 gün hapis cezasına hükmedilmesi suretiyle eksik ceza tayin edilmesi,
+3- Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan ... 17. Asliye Ceza Mahkemesinin 24/04/2013 tarihli, 2012/1001 Esas, 2013/236 Karar sayılı ilamına konu basit dolandırıcılık suçundan aldığı mahkumiyet hükmü tekerrüre esas alınarak, sanık hakkında TCK'nın 58. maddesi uygulanmış ise de; 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı Yasa'nın 34.maddesi ile değişik 5271 sayılı CMK'nın 253.maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanığın eylemine uyan TCK'nın 157/1. maddesinde düzenlenen basit dolandırıcılık suçunun uzlaşma kapsamına alındığı nazara alındığında ve sanığın başkaca tekerrüre esas alınabilecek sabıkası olmadığının anlaşılması karşısında, yapılacak uyarlama yargılaması sonucunda uzlaşmanın sağlanması halinde bu suçun tekerrüre esas alınamayacağı gözetilerek, anılan ilamın tekerrüre esas olup olmayacağının uyarlama yargılaması neticesine göre değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, bozma sonrası kurulacak hükümde ceza miktarı yönünden 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, 05/10/2022 gününde oy birliğiyle karar verildi.
