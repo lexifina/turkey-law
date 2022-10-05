@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2022/4191 E. , 2022/15671 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+...
+...
+...
+
+Sanıklar hakkında kurulan hükümleri temyiz eden katılan vekilinin temyizine ilişkin tebliğnamede görüş bulunmadığından, bu hususta ek tebliğname düzenlendikten sonra iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.10.2022 tarihinde oy birliğiyle karar verildi.
