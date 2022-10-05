@@ -1,0 +1,14 @@
+Danıştay 2. Daire Başkanlığı 2020/367 E. , 2022/4800 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2020/367
+Karar No : 2022/4800
+
+DAVANIN AÇILMAMIŞ SAYILMASI KARARI
+
+Hazine ve Maliye Bakanlığı Sigortacılık Genel Müdürlüğünde …olarak görev yapan ve aynı zamanda sigorta hakemliği kaydı olan davacı … tarafından, Hazine ve Maliye Bakanlığı Sigortacılık Genel Müdürlüğünün "Devlet memurlarının ücret karşılığında sigorta hakemliği faaliyetinde bulunamayacaklarının ilgili sigorta hakemlerine duyurulmasına" ilişkin … günlü, E…. sayılı genel yazısının iptali istemiyle Hazine ve Maliye Bakanlığına karşı açılan dava dosyasında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 14. maddesi uyarınca ilk incelemeyle görevli Tetkik Hakimi …'un açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği görüşüldü;
+2577 sayılı İdari Yargılama Usulü Kanununun 6. maddesinin 5. fıkrası; "Dava açıldıktan sonra posta ücretinde tebliğ işlemlerinin yapılmasını engelleyecek şekilde azalma olması halinde, otuz gün içinde posta ücretinin tamamlanması daire başkanı veya görevlendireceği tetkik hakimi, mahkeme başkanı veya hakim tarafından ilgiliye tebliğ olunur. Tebligata rağmen gereği yerine getirilmediği takdirde bildirim aynı şekilde bir daha tekrarlanır. Posta ücreti süresi içinde tamamlanmazsa dosyanın işlemden kaldırılmasına karar verilir. Bu kararın tebliğ tarihinden başlayarak üç ay içinde, noksanı tamamlanmak suretiyle yeniden işleme konulması istenmediği takdirde davanın açılmamış sayılmasına karar verilir ve davacıya tebliğ olunur." hükmünü taşımaktadır.
+Dosyanın incelenmesinden, posta ücretinde tebliğ işlemlerinin yapılmasını engelleyecek şekilde azalma olması nedeniyle tebliğ işlemlerinin yapılabilmesi için davacıdan 50,00-TL posta ücretinin istenilmesine ilişkin 27/09/2021 günlü yazının 04/10/2021 tarihinde davacıya tebliğ edildiği halde noksanlığın süresinde tamamlanmadığı, 13/12/2021 tarihinde tebliğ edilen 23/11/2021 günlü yazı ile bildirimin tekrarlandığı, ancak otuz gün içinde belirtilen noksanlığın davacı tarafından giderilmediği anlaşıldığından, Dairemizin 01/03/2022 günlü, E:2020/367 sayılı kararıyla dava dosyasının işlemden kaldırılmasına karar verildiği; bu kararın 30/05/2022 tarihinde davacıya tebliğ edilmesine rağmen, davacı tarafından dosya masrafları tamamlanarak dosyanın işleme konulmasının istenilmediği anlaşılmıştır.
+Açıklanan nedenlerle; 2577 sayılı İdari Yargılama Usulü Kanunu'nun 6. maddesinin 5. fıkrası uyarınca davanın açılmamış sayılmasına, yargılama giderlerinin davacı üzerine bırakılmasına, Avukatlık Asgari Ücret Tarifesi uyarınca … TL vekalet ücretinin davacıdan alınarak davalı idareye verilmesine, tebliğ tarihini izleyen otuz (30) gün içinde Danıştay İdari Dava Daireleri Kuruluna temyiz yolu açık olmak üzere, 05/10/2022 tarihinde oybirliğiyle karar verildi.
