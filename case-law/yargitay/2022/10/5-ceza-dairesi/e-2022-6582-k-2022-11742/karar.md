@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6582 E. , 2022/11742 K.
+
+"İçtihat Metni"Halkın bir kesimini sosyal sınıf din mezhep cinsiyet, bölge farklılığına dayanarak alanen aşağılama suçundan sanık ... hakkında yapılan yargılama sırasında; Ereğli (Konya) 3. Asliye Ceza Mahkemesiyle Adana 20. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ereğli (Konya) 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 20. Asliye Ceza Mahkemesinin 23/12/2021 gün ve 2021/753 E. 2021/707 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/10/2022 tarihinde oy birliğiyle karar verildi.
