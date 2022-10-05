@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2022/5218 E. , 2022/9831 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalılardan ... Tekstil San. Ve Tic. A.Ş. tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Yargıtay ilamında belirtilen bozma sebepleri çerçevesinde işlem yapılarak karar verilmiş, bozma ile kesinleşen hususların yeniden temyiz sebebi yapılmasına usul hükümleri elvermemiş bulunmasına ve temyiz edilen kararda yazılı gerekçelere göre yerinde olmayan temyiz itirazlarının reddiyle bozma gereğine ve usule uygun Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370. maddeleri uyarınca ONANMASINA, alınması gereken 11.503,06 TL onama harcı için peşin alınan 2.875,77 TL harcın mahsubu ile kalan 8.627,29 TL harcın temyiz eden davalılardan ... Tekstil San. Ve Tic. A.Ş'nden tahsiline, 05/10/2022 gününde oybirliğiyle karar verildi.
