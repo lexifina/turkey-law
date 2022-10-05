@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2022/5626 E. , 2022/11561 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kasten öldürme nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 17.12.2014 günlü kararın Yargıtayca incelenmesi davalı ... ile dahili davalılar ... ve ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hâkimi tarafından hazırlanan rapor ile dosya içerisindeki kâğıtlar incelenerek gereği görüşüldü.
+
+K A R A R
+
+Davacılar vekili; müvekkillerinin desteği ...’ın 17/12/2005 tarihinde davalılar tarafından tasarlanarak öldürüldüğünü, ölenin cesedinin ormanlık alanda uçuruma atıldığı ve sadece çene kemiğinin bulunabildiğini belirterek müvekkili ölenin babası ... için 30.000,00 TL manevi, 5.000,00 TL destekten yoksun kalma tazminatı, müvekkili ölenin annesi ... için 30.000,00 TL manevi, 5.000,00 TL destekten yoksun kalma tazminatı, müvekkili ölenin kardeşi ... için 10.000,00 TL, müvekkili ölenin kardeşi ... için 10.000,00 TL ve müvekkili ölenin kardeşi ... için 10.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiş; bedel artırım dilekçesi ile destekten yoksun kalma tazminatı taleplerini müvekkili ... yönünden 20.644,73 TL ve müvekkili ... yönünden 23.493,81 TL olarak artırmıştır.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece iddia, savunma, aktüer bilirkişi raporu ve tüm dosya kapsamı uyarınca davanın kısmen kabulü ile davacı ... için 20.644,73 TL destekten yoksun kalma tazminatının ve 6.000,00 TL manevi tazminatın, davacı ... için 23.493,81 TL destekten yoksun kalma tazminatı ve 6.000,00 TL manevi tazminatın, davacı ... için 2.000,00 TL manevi tazminatın, davacı ... için 2.000,00 TL manevi tazminatın, davacı ... için 2.000,00 TL manevi tazminatın haksız eylem tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen davalılardan alınarak davacılara verilmesine karar verilmiş; hüküm, davalı ... ile dahili davalılar ... ve ... tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir isabetsizlik görülmemesine göre davalılardan ..., ... ve ...’in yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 3.183,00 TL kalan onama harcının temyiz eden davalı ... ile dahili davalılar ... ve ...’den alınmasına 05.10.2022 gününde oybirliğiyle karar verildi.
