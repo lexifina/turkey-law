@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2021/3190 E. , 2022/5627 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olma, terör örgütü propagandası yapmak
+Hüküm : Yargıtay 16. Ceza Dairesinin 24.01.2019 tarih ve 2018/3374 - 2019/444 sayılı bozma ilamından sonra direnme, Mardin 2. Ağır Ceza Mahkemesi tarafından sanık hakkında silahlı terör örgütüne üye olma suçundan CMK'nın 223/2-e, terör örgütü propagandası yapmak suçundan CMK'nın 223/2-a maddeleri gereği beraat hükmü kurulması
+
+Dosya incelenerek gereği düşünüldü:
+Mardin 2. Ağır Ceza Mahkemesinin 05.04.2018 tarih ve 2018/17 esas – 2018/171 karar sayılı beraat hükmünün Dairemizin 24.01.2019 tarih, 2018/3374 esas ve 2019/444 sayılı kararı ile sanık hakkında; dosya kapsamına göre başka dosya sanığı olup işbu dosyada tanık sıfatıyla ifadelerine başvurulan ve sanıkla aralarında husumet iddiası bulunmayan tanıklar Azat ve Gülbahar’ın bu dosyadaki yargılama sırasında verdikleri ilk beyanlarından dönmelerine karşın bu hususta makul bir açıklama getirmemelerine ve her iki tanığın da yargılandıkları dosyada hukuka uygun olarak alınan ilk beyanlarında sanığın YDG-H içerisinde faaliyet gösterdiğini, PKK terör örgütü mensupları ile birlikte hendek kazdığını, barikat yaptığını bildirmiş olmalarına göre tanıkların ilk beyanlarına itibar edilmesinin gerektiği, ayrıca sanığın sosyal paylaşım sitesindeki paylaşımları da dikkate alındığında atılı suçların sübut bulduğu gözetilmeden, mahkumiyeti yerine delillerin takdirinde düşülen yanılgı sonucu yazılı şekilde beraatine karar verilmesinin kanuna aykırı olduğu gerekçesiyle bozulmasına karar verildiği; bozma ilamı üzerine Mardin 2. Ağır Ceza Mahkemesince, 11.04.2019 tarih ve 2019/112 esas 2019/166 karar sayılı hüküm ile de eski kararda direnilerek yeniden beraat kararı verildiği, yapılan incelemede ise Dairemizin bozma ilamının yerinde olduğu görüldüğünden, 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemeleri Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 32. maddesi ile CMK’nın 307/3-2. cümlesinde yapılan değişiklik uyarınca dosyanın Yargıtay Ceza Genel Kuruluna gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.10.2022 tarihinde oy birliğiyle karar verildi.
