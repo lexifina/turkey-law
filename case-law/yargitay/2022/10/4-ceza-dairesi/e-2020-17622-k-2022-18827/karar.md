@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2020/17622 E. , 2022/18827 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, görevi yaptırmamak için direnme
+
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi, kararın niteliği ile suç tarihine göre dosya görüşüldü.
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1- TCK’nın 125/4. maddesinde ağırlaştırıcı neden olarak öngörülen aleniyetin gerçekleşmesi için olay yerinde başkalarının bulunması yeterli olmayıp, hakaretin belirlenemeyen sayıda kişi ve herkes tarafından görülme duyulma ve algılanabilme olasılığının bulunması, herhangi bir sınırlama olmaksızın herkese açık olan yerlerde işlenmesi gerekmektedir. Somut olayda, sanığın hakaret eylemlerini gerçekleştirdiği kabul edilen ekip aracının nezaret kısmının ve emniyet müdürlüğü bekleme salonunun ne şekilde aleni olduğu açıklanıp tartışılmadan sanık hakkında TCK’nın 125/4. maddesinin uygulanması,
+2- Görevi yaptırmamak için direnme suçuyla korunan hukuki yarar, kamu idaresinin güvenilirliği ve işleyişi olup; bu suçta, kamu faaliyetlerine kişilerin saygı göstermelerinin sağlanması ve kamu görevlerinin yerine getirilmesini, dolayısıyla da kamu görevini yerine getirenleri engellemeye yönelik fiillerin önüne geçilmesi amaçlanmıştır. TCK’nın 265. maddesinde düzenlenen ve seçimlik hareketli bir suç olan görevi yaptırmamak için direnme suçunda, kamu görevlisinin görevini yapmasını engellemek amacıyla, cebir veya tehdit niteliğindeki davranışların yanı sıra engellenmek istenen işin o kamu görevlisinin görevine giriyor olması gerekir. Bu açıklamalar ışığında somut olayda, hakkında yakalama kararı bulunan sanığın, müştekiler tarafından görülmesi üzerine müdahale edilip kelepçe takılmak suretiyle ekip aracının nezaret kısmına alındıktan ve emniyete getirildikten sonra tehdit niteliğinde sözler söylediğinin anlaşılması karşısında, yakalama işlemi yerine getirilen ve kelepçe takılan sanığın, müştekilerin hangi görevlerinin yapılmasına engel olmak için tehdit kullandığı denetime imkan verecek şekilde gerekçeleriyle karar yerinde gösterilmeden ve eylemlerin TCK’nın 106/1. maddesinde yer alan tehdit suçunu oluşturup oluşturmadığı tartışılmadan, yazılı şekilde hüküm kurulması,
+3- Sanığa ek savunma hakkı verilmeden, hakaret suçundan iddianamede talep olunmayan TCK’nın 43/2. maddesinin uygulanması suretiyle CMK'nın 226. maddesine aykırı davranılması,
+Kanuna aykırı ve sanık ...’un temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 05/10/2022 tarihinde oy birliğiyle karar verildi.
