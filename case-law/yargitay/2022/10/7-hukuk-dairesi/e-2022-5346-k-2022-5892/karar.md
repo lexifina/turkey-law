@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2022/5346 E. , 2022/5892 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki ortaklığın giderilmesi davasından dolayı mahal mahkemesinden verilen hüküm davalı ... tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R
+Yargıtay 14. Hukuk Dairesinin 02.11.2020 günlü 2016/18587 E, 2020/6671 K sayılı kararı ile davalı ...'e gerekçeli kararın usule uygun tebliği için dosyanın mahalline iadesine karar verilmiştir. Adı geçen davalının karar tarihinden sonra öldüğü, ... Noterliğinin 29.07.2016 günlü 5844 yevmiye sayılı mirasçılık belgesinin dosyaya ibraz edildiği görülmüştür. Davalı ... mirasçılarından ... ve ...'a gerekçeli kararın tebliğine ilişkin tebliğ mazbatasına dosya içerisinde rastlanamadığından mahalline iade kararı gereğinin bütünüyle yerine getirilmediği anlaşılmış, kararın bu kez dikkatlice okunarak gerekli özenin gösterilmesi, bir yazışmaya daha sebebiyet verilmemesi hususlarına hassasiyet gösterilerek mirasçılardan ... ... ve ...'a gerekçeli karar tebliğ edildiyse tebliğ mazbatalarının temini, tebliğ edilmediyse adı geçen mirasçılara 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde gerekçeli kararın tebliği sağlanarak ve yasal temyiz süresi beklenildikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın MAHKEMESİNE İADESİNE, 06.10.2022 tarihinde oy birliği ile karar verildi.
