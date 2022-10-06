@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6516 E. , 2022/11751 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... ve diğer sanıklar haklarında yapılan yargılama sırasında; ... 3. Asliye Ceza Mahkemesi ile ... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nin 18/2. maddesi hükmüne ve ... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 07/10/2021 gün ve 2018/346 E. 2021/951 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/10/2022 tarihinde oy birliğiyle karar verildi.
