@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/12293 E. , 2022/13612 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kişiyi hürriyetinden yoksun kılma, kasten yaralama
+HÜKÜMLER : Beraat
+
+Gereği görüşülüp düşünüldü:
+Mağdurların aşamalardaki beyanları, sanıkların soruşturma aşamasındaki mağdurların anlatımlarını destekler nitelikteki savunmaları, olay öyküsü ile uyumlu doktor raporları, sanık ...’ın kovuşturma aşamasındaki yaralama eylemine ilişkin ikrara yönelik beyanı ve tüm dosya kapsamına göre, mağdur ...’ın sanık ...’ın eşine mesaj atmasından sonra sanıkların mağdur ...’ı bulmak için önce mağdur ...’ın ağabeyi diğer mağdur ...’ın iş yerine gittikleri, mağdur ...’ü, kardeşi Ramazan’ın iş yerine götürmesi için zorla araca bindirdikleri, mağdur ...’ın iş yerine geldikten sonra sanıkların araçtan inmelerini fırsat bilen mağdur ...’ün araçtan inip olay yerinden kaçtığı, bu sırada sanıkların mağdur ...’ın işyerine girip, onu da zorla araca bindirip bir süre araç ile gezerek darp ettikleri, sonrasında da mağdur ...’ı araçtan indirdikleri olayda, sanık ...’ın mağdurlara yönelik eylemlerine uyan TCK’nın 109/2, 109/3-b ve 29. maddeleri ile mağdur ...’a yönelik eylemine uyan TCK’nın 86/1, 87/3 ve 29. maddelerinde, sanıklar ... ve ...’in mağdurlara yönelik eylemlerine uyan 109/2, 109/3-b maddeleri ile mağdur ...’a yönelik eylemlerine uyan TCK’nın 86/1, 87/3 maddelerinde düzenlenen kişiyi hürriyetinden yoksun kılma ve kasten yaralama suçlarından mahkumiyetleri yerine yazılı şekilde beraatlerine karar verilmesi,
+Yasaya aykırı, Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 06.10.2022 gününde oybirliğiyle karar verildi.
