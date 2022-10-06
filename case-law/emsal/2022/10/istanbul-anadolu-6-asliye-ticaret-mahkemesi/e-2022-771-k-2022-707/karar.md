@@ -1,0 +1,20 @@
+T.C.İstanbul Anadolu6. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO:2022/771 Esas
+KARAR NO:2022/707
+
+DAVA :Ticari Bankacılık İşlemlerinden Kaynaklanan Davalar (İtirazın İptali)
+DAVA TARİHİ:04/10/2022
+KARAR TARİHİ :06/10/2022
+Türkiye Cumhuriyeti Anayasası’nın 9. maddesine göre Türk Milleti adına yargılama yetkisini kullanan bağımsız --- Asliye Ticaret Mahkemesince, tarafça açılan dava üzerine yapılan yargılama nihayetinde;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde; davalı borçlunun kötü niyetli itirazının --- yönünden iptaline ve bu bedel yönünden takibin devamına karar verilmesini, borçlunun kötü niyeti sabit olup alacak da likit olduğundan --- az olmamak kaydı ile icra inkar tazminatına hükmedilmesini, yargılama giderleri ve avukatlık ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
+Dava, davacının banka hesabında bulunan paranın, --- rızası dışında --- yoluyla üçüncü kişinin hesabına ---edilmesi nedeniyle oluşan zararın tazmini istemine ilişkindir. Dosya, öncelikli olarak dava şartlarından olan görev yönünden değerlendirilmiştir.
+----tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkındaki Kanunun 3/k. maddesine göre; "Tüketici: ticari ve mesleki olmayan amaçlarla hareket eden gerçek ve tüzel kişiyi" ifade eder. Tüketici işlemi ise Kanunun m. 3/l. bendinde tanımlanmıştır. Buna göre;" Tüketici işlemi: Mal veya hizmet piyasalarında kamu tüzel kişileri de dahil olmak üzere ticari ve mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan eser, taşıma, simsarlık, sigorta, vekalet, bankacılık, vb. sözleşmeler de dahil olmak üzere her türlü sözleşme ve hukuki işlemi" kapsar. Tüketici işleminden kaynaklanan uyuşmazlığın veya sözleşmenin TTK'nun 4 ve 5.madde hükümleri kapsamında kalan kanunda özel olarak düzenlenen ve ticari dava sayılan bir sözleşmeden kaynaklanmasının herhangi bir önemi yoktur. Aynı kanunun 49. maddesine göre; "Finansal hizmetler, her türlü banka hizmeti, kredi, sigorta, bireysel emeklilik, yatırım ve ödeme ile ilgili hizmetleri ifade eder. Finansal hizmetlere ilişkin mesafeli sözleşme, finansal hizmetlerin uzaktan pazarlanmasına yönelik olarak oluşturulmuş bir sistem çerçevesinde, sağlayıcı ile tüketici arasında uzaktan iletişim araçlarının kullanılması suretiyle kurulan sözleşmelerdir." Kanunun 83/2. maddesine göre; "Taraflardan birini tüketicinin oluşturduğu işlemler ile ilgili diğer konularda düzenleme olması, bu işlemin tüketici işlemi sayılmasını ve bu Kanunun görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemez". Kanunun 73/1. maddesinde ise;" Tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda Tüketici Mahkemeleri görevlidir" düzenlemesi yer almaktadır.Somut olayda, davacının ticari amaçlı olmayan mevduat hesabından bir miktar paranın bilgisi ve rızası dışında tanımadığı kişilerin hesaplarına aktarıldığını öne sürdüğüne göre yukarıda açıklanan kanun hükümlerine göre işbu davada tüketici mahkemesi görevlidir. Bu cihette mahkememizce görevsizlik kararı verilmiştir.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın, görev dava şartı yokluğu nedeniyle USULDEN REDDİNE,
+2-Davaya bakmakla görevli mahkemenin--- Tüketici Mahkemesi OLDUĞUNA,
+3-Karar kesinleştiğinde ve süresinde başvuru olması halinde dosyanın görevli --- MAHKEMESİNE GÖNDERİLMESİNE,
+4-Yargılama ve harç giderlerinin HMK 323 ve 331. maddeleri uyarınca görevli mahkemece değerlendirilmesine,
+5-Dosyanın gönderilmesi için süresinde başvurulmazsa HMK 20/1 ve 331/2 maddeleri uyarınca dosya resen ele alınarak mahkememizce karar verilmesine,
+6-Mahkememizin bu kararına karşı gerekçeli kararın tebliğinden itibaren --- hafta içinde (HMK 345/1), mahkememize veya mahkememize gönderilmek üzere başka yer mahkemesine dilekçe verilmek suretiyle, Bölge Adliye Mahkemesi ilgili hukuk dairesince incelenmek üzere tarafların istinaf yasa yoluna başvuru hakkı bulunduğuna dair tarafların yokluğunda karar verildi.
