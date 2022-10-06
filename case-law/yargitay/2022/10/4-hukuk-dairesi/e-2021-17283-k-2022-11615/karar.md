@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/17283 E. , 2022/11615 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının Uyuşmazlık Hakem Heyetince yapılan yargılaması sonunda başvurunun kısmen kabulüne dair verilen kararın davalı vekilinin başvurusu üzerine yapılan itiraz incelemesinde İtiraz Hakem Heyetince itirazın kabulü ile davanın reddine dair verilen kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, 06/06/2020 tarihinde davalı ... şirketine kasko sigorta poliçesi ile sigortalı davacıya ait araç ile meydana gelen çok taraflı trafik kazasında davacının aracının hasarlandığını belirterek şimdilik 5.000,00 TL maddi zararın ve 792,69 TL ekspertiz ücretinin temerrüt tarihinden itibaren işleyecek avans faizi ile davalıdan tahsilini talep etmiş; 06/01/2021 tarihli ıslah dilekçesi ile talebini fazlaya ilişkin haklarını saklı tutarak 39.000,00 TL’ye yükseltmiştir.
+Davalı vekili, başvurunun reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince, iddia, savunma ve toplanan kanıtlara göre; 39.000,00 TL tazminat talebinin kabulüne, ekspertiz ücretinin 725,02 TL’sinin kabulüne kabul edilen 39.725,02 TL tazminatın 06/09/2020 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiş; karara, davalı vekili tarafından itiraz edilmiştir. İtiraz Hakem Heyetince; davalı sigortacının gerçekleşen rizikonun teminat dışı kaldığına ilişkin ispat külfetini yerine getirdiği gerekçesiyle davalı vekilinin itirazının kabulü ile kararın kaldırılarak davacının talebinin reddine dair verilen karar, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA ve aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacıdan alınmasına 06/10/2022 gününde oybirliğiyle karar verildi.
