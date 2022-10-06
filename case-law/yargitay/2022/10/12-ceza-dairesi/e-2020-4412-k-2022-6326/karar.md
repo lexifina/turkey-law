@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2020/4412 E. , 2022/6326 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Olay tarihinde, yerleşim yeri dışında,aydınlatma olmayan, iki yönlü yolda, gece saat 03:40 civarında, ölen ...., idaresindeki otomobil ile seyir halindeyken aracının ön kısmı ile önünde aynı istikamete seyreden arka ışık donanımı bulunmayan, reflektör bulunan, iki adet römork takılı olan sanık ...’ın yönetimindeki çakar tabir edilen dönen ışık sistemi olmayan traktörün arka römork kısmına çarpması sonucu otomobil sürücüsünün öldüğü,otomobildeki yolcunun ise basit tıbbi müdahale ile giderilebilecek şekilde yaralandığı olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafiinin ve katılanın sair temyiz itirazlarının reddine, ancak;
+1- Gece vakti, meskun mahal dışında, iki yönlü, aydınlatması olmayan yolda, sanığın idaresindeki ... lambası ve arka ışık donanımı bulunmayan traktör ve buna bağlı iki adet römork ile seyrettiği esnada, kendisi ile aynı yönde arkasından gelen aracın traktörün arkasına takılı römorka arkadan çarpması şeklinde gerçekleşen olayda bilinçli taksir koşullarının oluştuğunun gözetilmemesi,
+2- Eşdeğer kusurlu olarak kazaya sebebiyet veren sanık hakkında, neticenin ağırlığı dikkate alınarak, iki sınır arasında temel ceza belirlenirken suçun işleniş biçimi, failin taksire dayalı kusurunun yoğunluğu, maddede öngörülen cezanın üst sınırı nazara alınmak suretiyle, ... ve hakkaniyet kurallarına uygun şekilde asgari hadden bir miktar uzaklaşmak suretiyle ceza tayini gerektiği gözetilmeyerek, teşdidin derecesinde yanılgıya düşülmek suretiyle yazılı şekilde ceza tayini,
+Kanuna aykırı olup, katılanın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 06.10.2022 tarihinde oybirliğiyle karar verildi.
