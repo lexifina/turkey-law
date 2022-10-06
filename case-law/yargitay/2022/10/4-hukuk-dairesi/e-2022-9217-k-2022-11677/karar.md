@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/9217 E. , 2022/11677 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Uyuşmazlık Hakem Heyeti tarafından verilen karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetince davalı vekilinin itirazının kısmen kabulü ile davanın kısmen kabulüne dair verilen kararın süresi içinde davacı vekili ile davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+K A R A R
+Davacı vekili, 18/10/2017 tarihinde davalı tarafından zorunlu mali sorumluluk sigortası ile sigortalanan araçta davacının yolcu olarak bulunduğunu, aracın karıştığı tek taraflı trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak üzere şimdilik 1.000,00 TL sürekli işgöremezlik tazminatı ile geçici işgöremezlik tazminatının davalıdan yasal faizi ile tahsilini talep etmiştir.
+Davalı vekili; davanın reddini talep etmiştir.
+Uyuşmazlık Hakem Heyetince; başvurunun kabulü ile 117.691,04 TL geçici ve sürekli iş göremezlik tazminatının 02/10/2019 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiş; karara karşı davalı vekili itiraz yoluna başvurmuştur. İtiraz Hakem Heyetince, davalı vekilinin itirazının kısmen kabulü ile başvurunun kısmen kabulüne, 112.225,39 TL'nin davalıdan tahsiline dair verilen karara karşı davalı vekili ile vekalet ücreti yönünden davacı vekili temyiz yoluna başvurmuştur.
+Dosya içerisindeki bilgi ve belgelere, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre taraflar vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve yasaya uygun olan İtiraz Hakem Heyeti kararının ONANMASINA ve aşağıda dökümü yazılı 26,30 TL kalan onama harcının temyiz eden davacıdan alınmasına, aşağıda dökümü yazılı 6.123,48 TL kalan onama harcının temyiz eden davalıdan alınmasına 06/10/2022 gününde oybirliğiyle karar verildi.
