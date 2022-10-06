@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2021/6942 E. , 2022/7785 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVA TÜRÜ : Yenileme
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup, hükmün davacı vekili tarafından temyiz edilmesi üzerine; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Mahkemenin verdiği önceki karar Yargıtay tarafından bozulmuş olup, bozma ilamında özetle; "mahallinde üç kişilik yerel bilirkişi kurulu ve taraf tanıkları ile harita mühendisi sıfatına sahip üç kişilik bilirkişi kurulunun katılımıyla keşif yapılması ve bu keşifte, yerel bilirkişi ve tanıklardan davacıya ait taşınmazın doğal ya da yapay sınırlarının bulunup bulunmadığı, taşınmazın tesis kadastrosundaki sınırlarının neresi olduğu, bu sınırlarda zaman içerisinde herhangi bir değişiklik olup olmadığı hususlarında maddi olaylara dayalı ayrıntılı bilgi alınması, göstermeleri halinde söz konusu sınırların teknik bilirkişilere harita üzerinde işaretlettirilmesi, harita mühendisi bilirkişi kuruluna yukarıda belirtilen şekilde inceleme ve araştırma yaptırılarak denetime ve hüküm kurmaya elverişli rapor düzenlettirilmesi, düzenlenecek raporda önceki bilirkişi raporunun irdelenerek tesis kadastrosu paftasının hatalı olup olmadığının ve hatalı ise neden hatalı olduğunun bilimsel olarak açıklanmasının istenilmesi, bundan sonra da toplanmış ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmesi" gereğine değinilmiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda, davanın reddine, dava konusu ... ili Keçiören ilçesi ....,Mahallesi eski 110 yeni 111 ada 2 parsel sayılı taşınmazın uygulama tespiti gibi tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu dairesinde hüküm tesis edildiğine göre, yerinde olmayan temyiz itirazlarının reddi ile usul, kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay ilamının tebliğinden itibaren 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 59.30 TL peşin harcın onama harcına mahsubu ile kalan 21.40 TL'nin temyiz edenden alınmasına, 04.10.2022 tarihinde oy birliğiyle karar verildi.
