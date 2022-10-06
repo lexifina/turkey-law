@@ -1,0 +1,16 @@
+4. Ceza Dairesi 2022/8709 E. , 2022/18975 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1- Sanık ...'ye yükletilen hakaret suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+Kararda öngörülen cezanın nitelik ve niceliğine göre, verildiği tarih itibariyle hükmün temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca, tebliğnameye uygun olarak, sanık ... müdafisinin TEMYİZ İSTEMİNİN REDDİNE,
+2- Sanık ...'ye yükletilen tehdit ve hakaret suçlarından kurulan beraat hükümlerinin incelemesinde ise;
+Temyiz isteminin reddi nedenleri bulunmadığından işin esasına geçildi.
+Sanığa atılı suçların kanun maddelerinde öngörülen cezalarının üst sınırları uyarınca, 5237 sayılı TCK'nın 66/1-e maddesine göre, suçların tabi bulunduğu 8 yıllık olağan dava zamanaşımının gerçekleştiği anlaşıldığından, katılan ... vekilinin temyiz nedenleri bu itibarla yerinde görülmekle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, tebliğnameye aykırı olarak, başkaca yönleri incelenmeksizin HÜKÜMLERİN BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle, 5237 sayılı TCK'nın 66/1-e ve CMK'nın 223/8. maddeleri gözetilerek DÜŞMESİNE,
+3- Sanık ...'ye yükletilen tehdit suçundan kurulan mahkumiyet hükmünün incelenmesine gelince;
+a- 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçu uzlaştırma kapsamına alınmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda yeniden değerlendirilip belirlenmesinde zorunluluk bulunması,
+b- 6545 sayılı Kanun'un 72. maddesiyle, CMK’nın 231/8. maddesinde yapılan değişikliğin suç tarihi itibariyle yürürlükte olmaması nedeniyle, CMK'nın 231. maddesinin uygulanmasına engel mahkumiyeti bulunmayan sanığın, kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak, yeniden suç işleyip işlemeyeceği konusunda bir değerlendirme yapılıp, sonucuna göre bir karar verilmesi gerektiği gözetilmeden, "daha önce hakkında mahkum olduğu eylemden dolayı açıklanması geri bırakılan bir hükmün olması ve denetim süresi içerisinde tekrar bu kurumun uygulanamayacak olması" biçimindeki yasal ve yeterli olmayan gerekçeyle, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanık ... müdafisinin ve katılanlar ... ve ... vekilinin temyiz nedenleri yerinde görülmüş olduğundan, tebliğnameye aykırı olarak HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 06/10/2022 tarihinde oy birliğiyle karar verildi.
