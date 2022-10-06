@@ -1,0 +1,15 @@
+6. Ceza Dairesi 2021/22465 E. , 2022/13297 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli yağma ve kişiyi hürriyetinden yoksun kılma
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hükmedilen cezanın tür ve süresi itibarıyla koşulları bulunmadığından sanık ... müdafiinin duruşmalı inceleme isteminin 5271 sayılı CMK'nun 299. maddesi uyarınca yerinde görülmeyerek;
+I-Sanıklar hakkında kişiyi hürriyetinden yoksun bırakma suçu yönünden yapılan temyiz talebinin incelenmesinde;
+Hükmolunan cezaların miktarı ve türleri gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının temyizleri mümkün olmadığından, Bölge Adliye Mahkemesince verilen temyiz isteminin reddine ilişkin 10.03.2021 tarihli, 2020/2597 E. 2021/106 K. sayılı ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik sanıklar müdafiilerinin temyiz istemlerinin reddiyle, temyiz isteminin reddine dair ek kararın tebliğnameye uygun olarak ONANMASINA,
+II-Sanıklar hakkında nitelikli yağma suçu yönünden yapılan temyiz talebinin incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık ... müdafiinin yağma suçunun unsurlarının oluşmadığı, TCK’nın 150/1. maddesinin uygulanmaması ile usul ve yasaya aykırı kararın bozulması gerektiğine, sanık ... müdafiinin ise yağma suçunun unsurlarının oluşmadığı, sanık hakkında beraat kararı verilmesi gerektiği ve usul ve yasaya aykırı kararın bozulması gerektiğine, ilişkin temyiz sebeplerine yönelik yapılan incelemede;
+Oluş ve dosya içeriğine göre, olay tarihinde sanıkların mağdura yönelik gerçekleşen nitelikli yağma suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.
+Ayrıca dosyada CMK'nın 289. maddesinde sayılan hukuka kesin aykırılık hâllerinin herhangi birinin varlığı da tespit edilememiştir.
+Yapılan yargılamaya, dosya içeriğine göre, sanıklar hakkında nitelikli yağma suçundan kurulan hükümde ileri sürülen temyiz sebepleri yönünden bir isabetsizlik bulunmadığı anlaşılmakla, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, sanıklar müdafiilerinin yerinde görülmeyen TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKÜMLERİN ONANMASINA, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 06.10.2022 tarihinde oybirliği ile karar verildi.
