@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2020/17181 E. , 2022/19000 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, kişilerin huzur ve sükununu bozma
+
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Hakaret suçuna yönelik kararda öngörülen cezanın nitelik ve niceliğine göre hükmün temyiz edilemez olması karşısında, sanık ...’un temyiz iddiaları yerinde görülmediğinden tebliğnameye aykırı olarak, Yerel Mahkemenin redde ilişkin ek kararının ONANMASINA,
+2- Kişilerin huzur ve sükununu bozma suçundan kurulan hükme ilişkin temyiz talebine gelince:
+Yerel Mahkemece TCK’nın 123. maddesi uyarınca doğrudan hapis cezasına hükmedilip TCK’nın 50. maddesi uyarınca 1.500 TL adli para cezasına çevrildiği ancak sehven temel cezanın tayininde “90 gün hapis cezası yerine“ , “90 gün adli para cezası” yazıldığının anlaşılması karşısında, hükmün temyizi kabil olduğundan, temyiz isteminin reddine dair ek kararın kaldırılmasına karar verilerek, temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+a-) Temyiz kanun yoluna tabi olup kesinleşmesi halinde infaza verilecek olan ilamın, açıklanacak yeni hüküm olduğu, bu nedenle yargılama sonucunda ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan, önceki karara yollama yapılmak suretiyle Anayasanın 141, CMK'nın 34, 223 ve 230. maddelerine aykırı davranılması,
+b-) 17/10/2019 gün ve 7188 sayılı Kanun'un 24. maddesi ile 5271 sayılı CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK’ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14/01/2021 tarihli ve 2020/81 E. 2021/4 sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar vermesi karşısında, temyiz incelemesi yapılan ve CMK’nın 251/1. maddesi kapsamına giren suç yönünden; Anayasanın 38. maddesi ile 5237 sayılı TCK'nın 7 ve CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirdiğinden, sanık ...’un temyiz nedenleri yerinde görüldüğünden tebliğnameye uygun olarak, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 06/10/2022 tarihinde oy birliğiyle karar verildi.
