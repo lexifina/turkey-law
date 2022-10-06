@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/10342 E. , 2022/11627 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim yargılaması sonucunda Uyuşmazlık Hakem Heyeti tarafından verilen başvurunun kabulüne dair karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince itirazın kabulü ile Uyuşmazlık Hakem Heyeti kararının kaldırılarak davacının talebi ile iligili bir karar verilmesine yer olmadığına, dosyadan el çekilmesine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı vekili 06/05/2018 tarihinde davacıya ait davalı şirkete akaryakıt paket sigorta poliçesi ile sigortalı akaryakıt istasyonunda bölgede meydana gelen aşırı yağışlar nedeniyle yakıt tankında çatlak ve kırılmalar meydana geldiğini, davacı şirketin periyodik bakımları yaptığını, kullanılamaz hale gelen yakıt ve hatalı dolum nedeniyle meydana gelen zararların karşılanması gerektiğini beyanla, fazlaya ilişkin hakları saklı kalmak üzere; 15.000,00 TL maddi tazminatın temerrüt tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile talebini 141.040,82 TL'ye yükseltmiştir.
+Davalı vekili, talebin teminat dışı olduğunu beyanla davanın reddini savunmuştur.
+Uyuşmazlık hakem heyetince tüm dosya kapsamına göre; başvurunun kabulü ile 141.040,82 TL sigorta tazminatının 03/09/2018 tarihinden itibaren işletilecek ticari temerrüt faizi ile birlikte davalıdan tahsiline karar verilmiş; karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince; davalı vekilinin itirazının kabulü ile Uyuşmazlık Hakem Heyeti kararının kaldırılarak başvuru sahibinin talebi ile ilgili bir karar verilmesine yer olmadığına, dosyadan el çekilmesine karar verilmiş; İtiraz Hakem Heyeti karar, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan İtiraz Hakem Heyeti kararının ONANMASINA ve aşağıda dökümü yazılı 36,30 TL kalan onama harcının temyiz eden davacıdan alınmasına 06.10.2022 gününde oybirliğiyle karar verildi.
