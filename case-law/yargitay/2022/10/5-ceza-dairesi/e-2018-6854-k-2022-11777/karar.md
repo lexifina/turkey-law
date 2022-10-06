@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2018/6854 E. , 2022/11777 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Yargıtay Ceza Genel Kurulunun 14/02/2017 tarihli, 2015/5-95, 2017/71 sayılı ve benzer Kararlarında da belirtildiği üzere "suçtan zarar görme" kavramının "suçtan doğrudan doğruya zarar görmüş bulunma hali" olarak anlaşılması gerektiği, dolaylı veya muhtemel zararların davaya katılma hakkı vermeyeceği, bu nedenle sanığa yüklenen kamu görevlisinin resmi belgede sahteciliği ve ihmali davranışla görevi kötüye kullanma suçlarından açılan kamu davalarına CMK'nın 237. maddesine göre doğrudan zarar görmeyen Hazinenin katılma hakkının olmadığı, mahkemece usulsüz olarak verilen katılma kararının da hükümleri temyiz hakkı vermeyeceği anlaşıldığından, vekilinin bu suçlardan verilen beraat hükümlerine ilişkin temyiz talebinin 5320 sayılı Yasa'nın 8/1. maddesi de gözetilerek CMUK'un 317. maddesi uyarınca ayrı ayrı REDDİNE, başvurularının kapsamına göre incelemenin; zincirleme icbar suretiyle irtikap suçundan verilen beraat hükmüne yönelik katılan ... vekili ile tüm suçlardan verilen beraat hükümlerine ilişkin katılan ... ... vekilinin temyiz itirazları ile sınırlı yapılmasına karar verildikten sonra gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan yerinde görülmeyen katılanlar vekillerinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA 06/10/2022 tarihinde oy birliğiyle karar verildi.
