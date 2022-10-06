@@ -1,0 +1,13 @@
+Danıştay 2. Daire Başkanlığı 2022/2827 E. , 2022/4891 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2022/2827
+Karar No : 2022/4891
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+Emniyet Genel Müdürlüğü bünyesinde polis memuru olarak görev yapmakta iken 677 sayılı Kanun Hükmünde Kararname ile kamu görevinden çıkarılmasından sonra Olağanüstü Hal İşlemleri İnceleme Komisyonu kararıyla göreve iade edilen davacı … tarafından, kamu görevinden çıkarılmadan önceki görevi olan polis memurluğu kadrosuna atanması gerekirken, 7075 sayılı Kanun'un 10/A maddesi uyarınca Araştırma Merkezi Müdürlüğü emrine veri hazırlama ve kontrol işletmeni olarak atanmasına ilişkin 14/02/2022 günlü işlemin iptali ile eski kadro ve görevine iadesine hükmedilmesi istemiyle ... Bakanlığına karşı açılan davada; Denizli İdare Mahkemesince, kamu görevlisinin atanmasına ilişkin uyuşmazlığın görüm ve çözümünde 2577 sayılı Kanun'un 33/1. maddesi uyarınca davacının asıl kadrosunun bulunduğu yer idare mahkemesi olan Ankara İdare Mahkemesinin yetkili olduğu yolunda verilen 29/04/2022 günlü, E:2022/713, K:2022/807 sayılı karar ile Ankara 18. İdare Mahkemesince, kamu görevlisinin atanmasına ilişkin uyuşmazlığın görüm ve çözümünde 2577 sayılı Kanun'un 33/1. maddesi uyarınca davacının görev yaptığı ve atamasının yapıldığı yer idare mahkemesi olan Denizli İdare Mahkemesinin yetkili olduğu yolunda verilen 09/06/2022 günlü, E:2022/1264, K:2022/1500 sayılı karar üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 43. maddesinin 1. fıkrasının (b) bendi uyarınca incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 33/1. maddesinde, "Kamu görevlilerinin atanması ve nakilleri ile ilgili davalarda yetkili mahkeme, kamu görevlilerinin yeni veya eski görev yeri idare mahkemesidir." hükmü yer almaktadır.
+Bu durumda; asıl kadrosu İçişleri Bakanlığı Araştırma Merkezi Müdürlüğünde olan ve görevlendirme yolu ile Denizli Valiliği emrinde çalışan davacının, İçişleri Bakanlığı Araştırma Merkezi Müdürlüğü emrine veri hazırlama ve kontrol işletmeni kadrosuna atanmasına ilişkin işlemden kaynaklanan uyuşmazlık kamu görevlilerinin atanması ile ilgili olduğundan, davanın görümü ve çözümünde 2577 sayılı Kanun'un 33/1. maddesi uyarınca, davacının asıl kadrosunun bulunduğu yer Mahkemesi olan Ankara İdare Mahkemesi yetkili bulunmaktadır.
+Açıklanan nedenlerle, dava dosyasının, davanın görüm ve çözümünde yetkili olduğu belirlenen Ankara 18. İdare Mahkemesine gönderilmesine, kararın Denizli İdare Mahkemesine ve taraflara bildirilmesine, 06/10/2022 tarihinde oybirliğiyle karar verildi.
