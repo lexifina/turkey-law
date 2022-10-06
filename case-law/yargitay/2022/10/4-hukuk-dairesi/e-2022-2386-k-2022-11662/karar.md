@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2022/2386 E. , 2022/11662 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 2330 sayılı yasadan kaynaklanan rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 14/09/2021 günlü kararın Yargıtay’ca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Hükmüne uyulan Dairemizin 15/11/2017 tarih 2016/2148 Esas 2017/7259 Karar sayılı ilamında özetle “…davalının sorumluluğunun olay günündeki verilere ve bu bağlamda olay günündeki katsayılara göre yaptırılacak hesaplama doğrultusunda belirlenmesi gerekirken, karar gününde yürürlükte bulunan katsayılara göre hesaplanan miktar üzerinden istemin kabul edilmiş olması usul ve yasaya uygun düşmediğinden, kararın bozulması gerekmiştir.” Gerekçesi ile hükmün bozulmasına karar verilmiş, mahkemece bozma ilamına uyularak yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiş; hüküm, taraflar vekillerince temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma ilamı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, göre, taraflar vekillerinin yerinde olmayan tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 627,85 TL kalan onama harcının temyiz eden davalıdan alınmasına ve 492 sayılı Harçlar Yasasının 13/J maddesi uyarınca davacıdan harç alınmamasına 06/10/2022 gününde oybirliğiyle karar verildi.
