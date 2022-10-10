@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6745 E. , 2022/11828 K.
+
+"İçtihat Metni"Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin Kurum ve Organlarını aşağılama suçundan sanık ... hakkında yapılan yargılama sırasında; ... 12. Ağır Ceza Mahkemesiyle ... 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 12. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 9. Ağır Ceza Mahkemesinin 01/08/2022 gün ve 2022/246 E. 2022/305 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/10/2022 tarihinde oy birliğiyle karar verildi.
