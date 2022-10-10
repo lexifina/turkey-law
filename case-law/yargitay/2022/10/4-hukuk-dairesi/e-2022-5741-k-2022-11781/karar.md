@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2022/5741 E. , 2022/11781 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay (Kapatılan) 17. Hukuk Dairesinin 24/12/2019 gün 2018/606 Esas-2019/12446 Karar sayılı bozma ilamında; mahkemece; bozma öncesindeki ilk hükme esas alınan 25/04/2013 havale tarihli rapor yönünden davalı taraf lehine oluşan kazanılmış hakkın korunmasını temin etmek üzere, bozma öncesi davacı ... lehine hesaplanan tazminattan desteğin kusuru oranında indirim yapılması ve ödeme günü ile destekten yoksun kalma tazminatının hesaplandığı güne kadar geçen süredeki işlemiş yasal faizinin de ödeme tutarı ile birlikte hesaplanan destekten yoksun kalma tazminatından indirilmesi suretiyle sonuç tazminatın belirlenmesi konularında, rapor düzenleyen bilirkişiden ek rapor alınıp oluşacak sonuca göre karar verilmesi ve davalı ... şirketinin temerrüde düştüğü tarih belirlenerek o tarihten itibaren tazminata faiz yürütülmesi gerektiğine değinilmiştir.
+Mahkemece; ilgili bozma ilamına uyulmasına karar verilerek iddia, savunma, toplanan deliller, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kalarak kesinleşmiş olan yönlere ilişkin temyiz itirazlarının incelenmesi olanağı bulunmamasına göre davacı ... vekilinin yerinde olmayan tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 80,70 TL temyiz peşin harcının onama harcına mahsubuna 10/10/2022 gününde oybirliğiyle karar verildi.
