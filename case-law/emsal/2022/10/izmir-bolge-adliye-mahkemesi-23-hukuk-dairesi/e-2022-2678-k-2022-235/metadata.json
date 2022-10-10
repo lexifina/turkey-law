@@ -1,0 +1,14 @@
+{
+  "court": "İzmir Bölge Adliye Mahkemesi 23. Hukuk Dairesi",
+  "chamber_as_listed": "İzmir Bölge Adliye Mahkemesi 23. Hukuk Dairesi",
+  "esas_no": "2022/2678",
+  "karar_no": "2022/235",
+  "decision_date": "2022-10-10",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=809430900",
+  "source_id": "809430900",
+  "source_sha256": "510f90f3766b3e4e136c7f7e806c74d93ca88f001b4523759faae1017824e1a8",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:809430900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
