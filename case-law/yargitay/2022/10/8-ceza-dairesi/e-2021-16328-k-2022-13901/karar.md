@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2021/16328 E. , 2022/13901 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek gereği görüşülüp düşünüldü:
+Sanık ... müdafinin temyizine yönelik incelemede;
+5271 sayılı CMK.nın 293/2. maddesinde yer alan ''Hüküm, temyiz eden Cumhuriyet Savcısı'na veya ilgililere gerekçesiyle birlikte açıklanmamışsa; hükmün temyiz edildiğinin bölge adliye mahkemesince öğrenilmesinden itibaren gerekçe, yedi gün içinde tebliğ edilir.'' ve 5271 sayılı CMK.nın 295. maddesinde "Temyiz başvurusunda temyiz nedenleri gösterilmemişse temyiz başvurusu için belirlenen sürenin bitmesinden veya gerekçeli kararın tebliğinden itibaren yedi gün içinde hükmü temyiz olunan bölge adliye mahkemesine bu nedenleri içeren bir ek dilekçe verilir.'' şeklindeki düzenlemeler dikkate alınarak yapılan değerlendirmede, yüzüne karşı tefhim edilen hükme ilişkin süre tutum dilekçesi veren sanık müdafine gerekçeli kararın tebliğ edildiğine dair belgeye dosyada veya UYAP kayıtlarında rastlanmadığından, tebliğ edilmiş ise tebligat evrakının gönderilmesi, tebliğ edilmemiş ise gerekçeli hüküm usulüne uygun olarak sanık müdafine tebliğ edilerek, tebligat belgesi ve sunması halinde ek temyiz dilekçesi de eklenerek incelenmek üzere dosyanın iadesinin sağlanması için İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.10.2022 gününde oybirliğiyle karar verildi.
