@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/34443 E. , 2022/15797 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : İkna suretiyle irtikap, kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık
+...
+
+Tebliğname tarihinde uygulanacak olan 28.01.2020 tarihli ve 31022 sayılı Resmi Gazete’de yayımlanarak 01.02.2020 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulunun iş bölümüne ilişkin 23.01.2020 tarih ve 2020/1 sayılı kararının Yargıtay Ceza Daireleri İş Bölümü ortak hükümlerin 2. maddesindeki “Bu işbölümündeki düzenlemeler yürürlüğe girdiği tarih dahil olmak üzere tebliğnamesi bu tarihten sonra tanzim olunan işler için geçerli olup temyiz incelemesi bu işbölümüne göre görevli bulunan ceza dairesi tarafından yapılır”, 4. maddesindeki “ceza daireleri yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır. İşin birden fazla dairece temyiz incelemesinin yapıldığı hallerde ise temyiz incelemesi işi daire dışına gönderen dairece yapılır.” şeklindeki düzenlemelere ve davaya daha önce Yargıtay 5. Ceza Dairesince bakılarak 25.06.2020 tarihli 2016/1475 Esas ve 2020/11648 Karar sayılı bozma kararının verilmiş olmasına göre, temyiz inceleme görevinin Yüksek 5. Ceza Dairesine ait olduğu anlaşıldığından dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 10.10.2022 tarihinde oy birliğiyle karar verildi.
