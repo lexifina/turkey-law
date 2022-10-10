@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/17370 E. , 2022/11769 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davası üzerine, Uyuşmazlık Hakem Heyeti tarafından davanın usulden reddine ve İtiraz Hakem Heyeti tarafından davacı vekilinin itirazının reddine dair verilen kararın davacı vekili tarafından süresi içinde temyizi istenilmekle, temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Davacı vekili; davalının trafik sigortacısı olduğu aracın sebep olduğu kaza sonucunda yaya konumundaki davacının yaralanıp % 19 oranında malul kaldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 40.001,00 TL sürekli işgücü kaybı tazminatının faiziyle birlikte davalıdan tahsilini talep etmiştir.
+Davalı vekili; kazada sigortalı araç sürücüsünün kusuru bulunmadığından, zarardan sorumlu olmadıklarını belirterek davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyeti tarafından; davacının davaya konu kazaya karışan diğer aracın sigortacısına karşı açtığı davanın ve olaya ilişkin ceza davasının sonuçlanmadığı; anılan davalarda kusurun kesin olarak tespitine ilişkin verilecek kararlar ile davacının davalıya başvuru yapmış olmasının yerinde olacağı kanaatine varıldığı gerekçesiyle, davanın usulden reddine dair verilen karara davacı vekili tarafından yapılan itiraz üzerine, İtiraz Hakem Heyeti tarafından, davacı vekilinin itirazının reddine karar verilmiş; karar, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddi ile İtiraz Hakem Heyeti kararının ONANMASINA; dosyanın, hakem dosyasının saklanması kararını veren İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'ne gönderilmesine ve aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacıdan alınmasına 10/10/2022 gününde oybirliğiyle karar verildi.
