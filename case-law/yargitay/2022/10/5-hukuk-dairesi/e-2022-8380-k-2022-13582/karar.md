@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2022/8380 E. , 2022/13582 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mirasın reddi istemine ilişkin olarak açılan davada Balıkesir 3. Sulh Hukuk ile Amasya Sulh Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar Bölge Adliye Mahkemeleri’nin faaliyete geçmesinden sonra verilmiş ise de iki farklı Bölge Adliye Mahkemesi’nin yargı çevresinde kalan Mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince Bölge Adliye Mahkemeleri Hukuk Dairelerinin görevinin yargı çevresi içerisinde bulunan Adlî Yargı İlk Derece Hukuk Mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, mirasın gerçek reddi istemine ilişkindir.
+Balıkesir 3.Sulh Hukuk Mahkemesince, muris ...'nın nüfusa kayıtlı olduğu yerleşim yeri adresinin Amasya İli, Merkez İlçesi olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+Amasya Sulh Hukuk Mahkemesince, kolluk araştırması neticesinde miras bırakanın 17/06/2021 tarihinde "Yeni Mahalle, Bandırma Caddesi, No: 118 Susurluk/Özel Bizim Aile Bakım Merkezi" adresinde bulunan bakım merkezine yerleştiği ve burada kalmaktayken vefat ettiği, nitekim bakım merkezine yerleşmeden önceki adresinin de kolluk tarafından "Plevne Mahallesi, Eser Caddesi, .....K Altıeylül/ Balıkesir" olduğunun tespit edildiği, davacının da miras bırakanı olan babasının Balıkesir İlinde yaşadığını duyduğunu duruşmada beyan ettiği gerekçesiyle yetksizlik kararı verilmiştir.
+4721 sayılı TMK'nın 609. maddesinin dördüncü fıkrasında süresi içinde yapılmış olan ret beyanı, mirasın açıldığı yerin Sulh Mahkemesi’nce özel kütüğüne yazılır ve reddeden mirasçı isterse kendisine reddi gösteren bir belge verilir, hükmüne yer verilmiştir.Bu yasal düzenlemeye göre mirasın reddi istemi, mirasın açıldığı yerin Sulh Hukuk Mahkemesi’nde mirasçı tarafından sözlü veya yazılı beyanla yapılabilir. Buradaki yetki kesin olup, miras bırakanın son yerleşim yerindeki Sulh Hukuk Mahkemesi görevli ve yetkili mahkemedir.
+Dosya içerisinde bilgi ve belgeler ile yapılan kolluk araştırması sonucu mütevaffanın son yerleşim yeri adresinin "Altıeylül/ Balıkesir" olduğu anlaşılmaktadır. Bu durumda uyuşmazlığın Balıkesir 3. Sulh Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21. ve 22. maddeleri ile 5235 sayılı Kanun'un 36/3. maddesi gereğince Balıkesir 3. Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 10.10.2022 tarihinde oy birliğiyle karar verildi.
