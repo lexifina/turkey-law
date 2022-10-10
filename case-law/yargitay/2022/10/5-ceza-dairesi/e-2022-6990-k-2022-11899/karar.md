@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6990 E. , 2022/11899 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; ... ... 7. Ağır Ceza Mahkemesiyle ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 7. Ağır Ceza Mahkemesinin 01/04/2022 gün ve 2022/308 E. 2022/226 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/10/2022 tarihinde oy birliğiyle karar verildi.
