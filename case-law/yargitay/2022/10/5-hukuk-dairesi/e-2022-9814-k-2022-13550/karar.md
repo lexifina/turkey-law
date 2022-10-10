@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2022/9814 E. , 2022/13550 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mirasçılık belgesi verilmesi istemine ilişkin olarak açılan davada Biga Sulh Hukuk ve İpsala Sulh Hukuk Mahkemelerince ayn ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar Bölge Adliye Mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı Bölge Adliye Mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanun'un 36/3. maddesi gereğince Bölge Adliye Mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Dava, mirasçılık belgesi verilmesi istemine ilişkindir.
+Biga Sulh Hukuk Mahkemesince, söz konusu taşınmazın ...İli, ... İlçesi ... 418 ada 1 parsel olduğu, tapu kayıt maliki..'in mirasçılarının tam olarak tespit edilebilmesi işlemlerinin taşınmazdaki tanık dinleme, keşif vs. hususlarının mahal mahkemesince yapılabileceği, dava konusu taşınmazın Edirne İli, İpsala İlçesinde bulunması nedeni ile yargılamanın sürüncemede kalmaması için İpsala Mahkemelerinin yetkili olduğu gerekçesi ile yetkisizlik kararı verilmiştir.
+İpsala Sulh Hukuk Mahkemesince ise, mirasçılık belgesinin verilmesine ilişkin davanın 6100 sayılı HMK'nın 382. maddesinde düzenlenen çekişmesiz yargı işlerinden olduğu, bu davada kesin yetki kuralının bulunmadığı, tarafların da yetki itirazında bulunmadığı anlaşıldığından, davanın açıldığı ilk mahkeme olan Biga Sulh Hukuk Mahkemesinin yetkili olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+Mirasçılık belgesi verilmesine ilişkin dava 6100 sayılı HMK'nın geçici 3/2. maddesi ve HMK'nın 382. maddesinde çekişmesiz yargı işlerinden sayılmış 384. maddede ise Kanun'da aksine hüküm bulunmadıkça, çekişmesiz yargı işleri için talepte bulunan kişinin veya ilgililerden birinin oturduğu yer mahkemesinin yetkili olduğu, HMK'nın 11/3. maddesinde ise (3) mirasçılık belgesinin iptali ve yeni mirasçılık belgesi verilmesine ilişkin davalarda mirasçıların her birinin oturduğu yer mahkemesinin de yetkili olduğu belirtilmiştir. Bu hale göre mirasçılık belgesi verilmesi davalarında kesin yetki kuralı bulunmayıp, yetki itirazı da olmadığına göre, davanın açıldığı ilk mahkeme olan Biga Sulh Hukuk Mahkemesinde görülüp sonuçlandırılması gerekir.
+Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri ile 5235 sayılı Kanun'un 36/3. maddesi gereğince Biga Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 10.10.2022 tarihinde oy birliğiyle karar verildi.
