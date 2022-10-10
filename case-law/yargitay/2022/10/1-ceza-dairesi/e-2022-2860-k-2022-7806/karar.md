@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2022/2860 E. , 2022/7806 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜMLER :1)Bodrum Ağır Ceza Mahkemesinin 24.05.2018 tarih ve 2017/3 (E) - 2018/110 (K) sayılı kararı ile, sanık hakkında katılana yönelik kasten yaralama suçundan TCK'nin 86/1, 86/3-e, 87/1-d, 29, 62, 53 maddeleri uyarınca 3 yıl 9 ay hapis cezası ile cezalandırılmasına
+2)Kararın istinafı üzerine, ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 25.06.2019 tarih ve 2018/2102 (E) - 2019/1430 (K) sayılı kararı ile, ilk derece mahkemesince kurulan hükmün CMK'nin 280/2 maddesi uyarınca kaldırılmasına, yeniden kurulan hüküm ile, sanık hakkında katılana yönelik kasten öldürmeye teşebbüs suçundan TCK'nin 81/1, 35, 29, 62, CMK'nin 283/1, TCK'nin 53 maddeleri uyarınca 3 yıl 9 ay hapis cezası ile cezalandırılmasına
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 25.06.2019 tarih ve 2018/2102 (E) - 2019/1430 (K) sayılı kararının sanık müdafii tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü;
+İlk derece mahkemesinin sanık hakkında kasten yaralama suçundan 5237 sayılı TCK’nin 86/1, 86/3-e, 87/1-d, 29, 62, 53 maddeleri gereği 3 yıl 9 ay hapis cezası ile cezalandırılmasına dair kararının bölge adliye mahkemesince kaldırılarak sanık
+hakkında kasten öldürmeye teşebbüs suçundan 5237 sayılı TCK’nin 81/1, 35, 29, 62 maddeleri gereği 6 yıl 8 ay hapis cezası ile mahkumiyetine karar verilerek, aleyhe istinaf başvurusunun bulunmaması nedeniyle 5271 sayılı CMK’nin 283/1 maddesi gereği sanığın kazanılmış hakkı gözetilmek suretiyle netice ceza 3 yıl 9 ay hapis cezası olarak belirlenmiş ise de; bu hususun infaza ilişkin olduğu, Bölge Adliye Mahkemesince sanık hakkında hükmedilen hapis cezasının artırılmış olduğu, kararın bu haliyle 5271 sayılı CMK’nin 286/2-b maddesi gereği temyiz kanun yoluna tabi olduğu belirlenerek yapılan incelemede;
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 25.06.2019 tarih ve 2018/2102 (E) - 2019/1430 (K) sayılı hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından, sanık müdafiinin, suç vasfına yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK'nin 302/1. maddesi uyarınca usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Bodrum Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.10.2022 gününde oy birliğiyle karar verildi.
