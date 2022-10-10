@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/24495 E. , 2022/11840 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Av. ... tarafından, davalılar Star Medya Yayıncılık A.Ş. ve ... aleyhine 02/06/2011 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 28/04/2021 günlü kararın Yargıtayca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hâkimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Hükmüne uyulan Dairemizin 14/01/2020 tarihli ve 2017/2663 esas, 2020/43 karar sayılı ilamı ile; “davaya konu haberin gerçeği yansıtmadığı, davacının kişilik haklarına saldırının gerçekleştiği, yayımlanan haberin bir gün sonraki gazete nüshasında ve ilk yayımlandığından başka bir sayfada daha küçük puntolarla düzeltilmiş olmasının tazminat sorumluluğunu ortadan kaldırmayıp yalnızca tazminat miktarını etkilediği, yayının hukuka aykırı olduğu benimsenerek davacı yararına dosya içeriğine uygun şekilde bir miktar manevi tazminata hükmedilmesi” gereğine değinilerek, hükmün davacı yararına bozulmasına karar verilmiş; davalılar vekilinin karar düzeltme istemi ise Dairemizin 19/10/2020 tarihli ve 2020/2265 esas, 2020/3491 karar sayılı ilamı ile reddedilmiştir.
+Mahkemece bozmaya uyularak yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiş; hüküm, davalılar vekilince temyiz edilmiştir.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 358,70 TL kalan onama harcının temyiz eden davalılardan alınmasına 10/10/2022 gününde oybirliğiyle karar verildi.
