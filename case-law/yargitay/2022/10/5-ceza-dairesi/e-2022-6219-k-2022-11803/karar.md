@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6219 E. , 2022/11803 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; ... ... 5. Ağır Ceza Mahkemesiyle ... ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... ... 5. Ağır Ceza Mahkemesince verilen görevsizlik kararından sonra dosyanın kararda belirtilen ... ... 1. Ağır Ceza Mahkemesine gönderilmesi gerekirken, Dairemize gönderildiği anlaşıldığından, görev uyuşmazlığı henüz oluşmadığından ve karşı görevsizlik kararı verilmesi halinde dahi görev uyuşmazlığını ortak yetkili ... Bölge Adliye Mahkemesi çözmesi gerektiğinden, dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/10/2022 tarihinde oy birliğiyle karar verildi.
