@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2021/7019 E. , 2022/5770 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Balıkesir 2. Ağır Ceza Mahkemesinin 25.04.2018 tarih ve 2018/68 - 2018/195 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Sanık hakkında 3713 sayılı Kanunun 7/1. maddesi delaletiyle TCK’nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9, 63. maddeleri uyarınca verilen mahkumiyet hükmüne yönelik istinaf başvurusunun düzeltilerek esastan reddine dair karar
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre belirlenerek yapılan incelemede;
+1- Yargıtay Ceza Genel Kurulunun 26.09.2017 tarih, 2017/16-956 esas ve 2017/370 sayılı kararı ile onanarak kesinleşen, Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas, 2017/3 sayılı kararında; "ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren delil olacağı"nın kabul edildiği gözetilmekle,
+Sanığın söz konusu ölçütler doğrultusunda ByLock kullanıcısı olduğuna dair delilin atılı suçun sübutu açısından belirleyici nitelikte olması karşısında, ilgili birimlerden ayrıntılı ByLock tespit ve değerlendirme raporlarının yeniden talep edilmesi, UYAP'ta bulunan örgütlü suçlar bilgi havuzunda sanık hakkında başkaca bir beyan yahut delil bulunup bulunmadığının araştırılması, elde edilecek tüm bu delillerin, hükümden sonra UYAP sistemi üzerinden dosyaya giren dijital verilerin incelenmesine dair 14.02.2020 tarihli bilirkişi raporunun ve başka ByLock kullanıcılarına ait yazışmalarda sanığın örgüt içi izdivaç adaylığı ile ilgili bilgiler bulunduğu şeklinde değerlendirmelerin yer aldığı 04.01.2022 ve 03.09.2021 tarihli tutanakların CMK’nın 217. maddesi uyarınca duruşmada sanık ve müdafiine okunarak diyeceklerinin sorulması, var ise beyanda bulunan şahısların mahkeme huzurunda beyanlarının alınması ve sonucuna göre sanığın hukuki durumunun takdir ve tayin edilmesi gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+2- Kabule göre de,
+A- Sanığın örgüte müzahir dershanede eğitim görmesinin yahut yurtta kalmasının müsnet suç yönünden delil ya da örgütsel faaliyet olarak kabul edilemeyeceğinin gözetilmemesi,
+B- TCK’nın 221/4-2. cümlesi uyarınca etkin pişmanlık hükümlerinden faydalanma iradesini soruşturma ve kovuşturma aşamasında sürdürdüğü anlaşılan sanığın, incelenen dosya kapsamı ve delillere göre, yakalandıktan sonra soruşturma ve kovuşturma aşamalarında örgütte kaldığı süre ve konumu itibarıyla, örgütün yapısı, faaliyetleri ve örgüt mensupları ile ilgili verdiği kısmi bilgilerin faydalılık derecesi ve etkin pişmanlıkta bulunduğu aşama gözetilerek, TCK'nın 314/2 ve 3713 sayılı Kanunun 5/1. maddeleri uyarınca verilen cezalarda üçte birden dörtte üçe kadar indirim öngören TCK'nın 221/4-2. cümle maddesi gereğince adalet ve hakkaniyete uygun daha makul oranda indirim yapılması gerekirken, dosya kapsamı ile uyuşmayan ve yeterli olmayan gerekçe ile yazılı şekilde hüküm kurulmak suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz talebi bu itibarla yerinde görülmüş olduğundan hükmün belirtilen sebeplerle BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Balıkesir 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Bursa Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.10.2022 tarihinde oy birliği ile karar verildi.
