@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/7006 E. , 2022/11915 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 4. Ağır Ceza Mahkemesiyle ... 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 5. Ağır Ceza Mahkemesince suç yerinin ... olduğundan bahisle ... Nöbetçi Ağır Ceza Mahkemesine yetkisizlik kararı verildiği halde dosyanın bu mahkeme yerine ... 4. Ağır Ceza Mahkemesine gönderildiği ve ... 4. Ağır Ceza Mahkemesince de ... 5. Ağır Ceza Mahkemesine yetkisizlik kararı verildiği; bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 10/10/2022 tarihinde oy birliğiyle karar verildi.
