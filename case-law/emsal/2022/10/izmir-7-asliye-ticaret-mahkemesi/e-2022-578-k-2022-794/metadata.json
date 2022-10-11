@@ -1,0 +1,14 @@
+{
+  "court": "İzmir 7. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İzmir 7. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/578",
+  "karar_no": "2022/794",
+  "decision_date": "2022-10-11",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=810891100",
+  "source_id": "810891100",
+  "source_sha256": "d94763c8b5d1f11a9aac342546fe9e7231629086172c9b92b227df665ea1f665",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:810891100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
