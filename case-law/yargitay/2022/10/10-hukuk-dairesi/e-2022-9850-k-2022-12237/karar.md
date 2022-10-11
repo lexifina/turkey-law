@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2022/9850 E. , 2022/12237 K.
+
+"İçtihat Metni"1-... 2-... adlarına Av. ... ile ... A.Ş. adına Av. ... arasındaki dava hakkında ... 3. İş Mahkemesinden verilen 25/01/2018 günlü ve 2014/317 E. - 2018/8 K. sayılı karara karşı davalı avukatı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 7. Hukuk Dairesinin 25/09/2019 gün ve 2018/926 E. - 2019/868 K. sayılı hükmün, Dairemizin 26/04/2022 tarih 2021/2994 E. - 2022/6420 K. sayılı ilamı ile düzeltilerek onanmasına karar verilmiştir.
+Davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinin son fıkrası hükmüne göre İş Mahkemelerinden verilen kararlara karşı karar düzeltme yoluna başvurulamaz.
+25.10.2017 tarihinde yürürlüğe giren 7036 sayılı yeni İş Mahkemeleri Kanunu'nun 7. maddenin 3. fıkrasına göre "12/01/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun kanun yollarına ilişkin hükümleri, İş Mahkemelerince verilen kararlar hakkında da uygulanır." Geçici 1. maddenin 4. fıkrasına göre de " İlk Derece Mahkemeleri tarafından bu Kanunun yürürlüğe girdiği tarihten önce verilen kararlar, karar tarihindeki Kanun yoluna ilişkin hükümlere tabidir."
+Dairemiz kararında maddi hata bulunmadığı gibi 6100 sayılı Hukuk Muhakemeleri Kanunu'nda Yargıtay kararlarına karşı karar düzeltme yoluna başvurulabileceğine ilişkin bir hüküm bulunmadığı da dikkate alınarak, davalı vekilinin dilekçesinin reddi gerekir.
+SONUÇ: Yukarıda yazılı sebepten ötürü karar düzeltme talebinin REDDİNE, temyiz harcının istek halinde ilgilisine iadesine, 11/10/2022 gününde oybirliği ile karar verildi.
