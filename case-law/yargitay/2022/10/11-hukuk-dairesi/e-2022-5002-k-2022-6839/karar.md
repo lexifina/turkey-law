@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2022/5002 E. , 2022/6839 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 22. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Kastamonu 2. Asliye Hukuk Mahkemesi’nce (Asliye Ticaret Mahkemesi Sıfatıyla) verilen 20.09.2017 tarih ve 2015/10 E. - 2017/270 K. sayılı kararın davalı vekilli tarafından istinaf edilmesi üzerine, istinaf isteminin kabulüne dair Ankara Bölge Adliye Mahkemesi 22. Hukuk Dairesi’nce verilen 22.12.2020 tarih ve 2018/541 E. - 2020/1564 K. sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Heyetçe incelenmesine gerek görülen Kastamonu 3. İcra Müdürlüğü'nün 2011/5071 Esas sayılı icra takip dosyasının dosya arasına alınarak birlikte gönderilmesi için dosya Dairemizin 2021/1285 Esas ve 2022/5109 Karar sayılı ve 21.06.2022 tarihli kararı ile geri çevrilmesine rağmen dosyanın fiziki olarak gönderilmediği Uyap üzerinden bir kısım belgelerin gönderildiği, geri çevirme gereğinin yerine getirilmediği görülmüştür.
+Geri çevirme gereklerinin titizlikle yerine getirilmemesinin ilgililerin sorumluluğunu doğuracağı kuşkusuzdur. Gecikmeye mahal vermeden Kastamonu 3. İcra Müdürlüğü'nün 2011/5071 Esas sayılı icra takip dosyasının aslı veya onaylı örneğinin (yeniden geri çevirmeye mahal verilmemesi, bu doğrultuda; içeriğinde ödeme belgelerinin bulunduğu özellikle kontrol edilerek) eklenerek birlikte gönderilmesi için dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle dosyanın Ankara Bölge Adliye Mahkemesi 22. Hukuk Dairesine GERİ ÇEVRİLMESİNE, 11/10/2022 tarihinde oybirliğiyle karar verildi.
