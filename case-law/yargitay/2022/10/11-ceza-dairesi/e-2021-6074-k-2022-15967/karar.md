@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/6074 E. , 2022/15967 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+...
+
+1- Sanık hakkında işbu davaya konu olan İzmir Vergi Denetim Kurulu Başkanlığının 15.07.2014 tarih ve AGB -A -3816/17-8 sayılı defter ve belge isteme yazısının, sanık hakkında hükmün açıklanmasının geri bırakılması kararı verilen ve işbu dava ile konularının aynı olduğu değerlendirilen İzmir 7.Asliye Ceza Mahkemesinin 2013/251 Esas ve 2013/345 Karar sayılı dosyasına konu İzmir Vergi Denetim Kurulu Başkanlığının 30.12.2012 tarih ve AGB-A- 2523/104-66 sayılı istem yazısının istenme amacından farklı olarak sahte fatura ticareti yaptığı tespit edilen ... hakkında düzenlenen vergi tekniği raporuna istinaden 2009 yılına ait hesaplarının sınırlı olarak incelenmesi amacına yönelik olduğu, bu nedenle mükerrer kabul edilen dosya ile işbu dava dosyası arasında mükerrerlik bulunmadığı anlaşılmakla, İzmir 7. Asliye Ceza Mahkemesinin 2013/251 Esas ve 2013/345 Karar sayılı dosyasının bu dosya içerisine alınıp, yargılamaya devamla davanın esası hakkında bir karar verilmesi gerekirken, yazılı şekilde yanlış değerlendirme ile davanın reddine karar verilmesi,
+2- 5604 sayılı Mali Tatil İhdas Edilmesi Hakkında Kanun'un 1/1-4 maddesine göre; her yıl Temmuz ayının biri ile yirmisi arasında mali tatil uygulanacağı ve mali tatil süresi içinde inceleme amacıyla defter ve belgelerin ibrazının istenemeyeceğinin hükme bağlanması karşısında; AGB -A -3816/17-8 sayı ve 15.07.2014 tarihli isteme yazısının mali tatile denk gelmesi nedeniyle yüklenen suçun yasal unsurları itibariyle oluşmadığının gözetilmemesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 11.10.2022 tarihinde oy birliğiyle karar verildi.
