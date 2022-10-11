@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2022/2322 E. , 2022/10140 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesi kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu vekiline, gerekçeli kararın 19/10/2021 tarihinde e-tebligat ile tebliğ edildiği, borçlu vekilinin 01/11/2021 tarihinde yasal süre içerisinde temyiz başvurusunda bulunduğu anlaşıldığından, İstanbul Bölge Adliye 21. Hukuk Dairesi’nin 13/12/2021 tarih ve 2021/260 E.-2021/2305 K. sayılı "temyiz talebinin süreden reddine" ilişkin ek kararın kaldırılmasına oybirliği ile karar verildikten sonra asıl kararın incelenmesine geçildi;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nin 370. maddeleri uyarınca (ONANMASINA), alınması gereken 80,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 11/10/2022 gününde oy birliğiyle karar verildi.
