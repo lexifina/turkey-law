@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2021/19212 E. , 2022/13549 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhkem eşyayı kırarak hırsızlık
+HÜKÜM : Uyarlama talebinin reddine ve hükümlü hakkında Mahkemenin 1989/588 Esas, 1989/744 karar sayılı ilamı ile verilen mahkumiyet kararının aynen infazına
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hükümlü hakkında 06.08.1989 tarihinde işlediği iddia edilen muhkem eşyayı kırarak hırsızlık suçundan verilen 02.10.1989 tarihli hükmün hükümlü ... yönünden temyiz edilmeksizin 09.10.1989 tarihinde kesinleştiği ve uyarlama talebi üzerine hükümlü hakkında 16.11.2020 tarihinde uyarlama talebinin reddine ve hükümlü hakkında Mahkemenin 1989/588 Esas, 1989/744 Karar sayılı ilamı ile verilen mahkumiyet kararının aynen infazına karar verildiği ve bu kararın hükümlü ... tarafından temyiz edildiği, Yargıtay 6. Ceza Dairesinin 21.12.1989 gün 1989/8778 Esas 1989/10216 Karar sayılı kararının aynı suça iştirak eden diğer hükümlü ...’e ilişkin olması ve hükümlü ... yönünden istinaf mahkemeleri faaliyete geçmeden Yargıtay denetiminden geçmiş bir mahkumiyet kararı bulunmadığı gibi hükümlü ... yönünden Bölge Adliye Mahkemeleri'nin göreve başladığı 20.07.2016 tarihinden sonra uyarlama talebi üzerine verilen karar tarihi itibariyle de bu hükmün istinaf kanun yoluna tâbi olduğu anlaşılmakla, dosyanın incelenmeksizin mahalline İADESİNE, 5271 sayılı CMK'nın 264/1-2. maddesi hükümleri uyarınca kanun yolunda yanılmanın başvuranın haklarını ortadan kaldırmayacağından gerekli inceleme yapılmak üzere dosyanın yetkili ve görevli ... Bölge Adliye Mahkemesi Ceza Dairesi Başkanlığına gönderilmesine, 11.10.2022 tarihinde oybirliği ile karar verildi.
