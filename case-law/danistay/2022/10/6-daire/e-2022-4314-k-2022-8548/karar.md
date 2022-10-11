@@ -1,0 +1,38 @@
+Danıştay 6. Daire Başkanlığı 2022/4314 E. , 2022/8548 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2022/4314
+Karar No : 2022/8548
+
+TEMYİZ EDEN (DAVACI) : …
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVALI) : ... Belediye Başkanlığı
+VEKİLİ : Av. …
+
+İSTEMİN ÖZETİ : Ankara İli, Çankaya İlçesi, … Mahallesi, ... Sokak, No:.. adresinde bulunan tapunun … ada, ... parsel (yeni … ada, … parsel) sayılı taşınmazında bulunan gecekondusu için imar affı başvurusunda bulunulduğundan bahisle 2981 sayılı Kanunun 13/b maddesi uyarınca arsa tahsisi yapılması talebiyle davacı tarafından yapılan 31/08/2015 tarihli başvurunun reddine ilişkin Çankaya Belediye Başkanlığı Emlak ve İstimlak Müdürlüğünün … tarihli ve … sayılı işleminin iptali istemiyle açılan davanın süre aşımı nedeniyle reddi yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 27/05/2019 tarihli ve E:2019/14535, K:2019/5016 sayılı kararıyla bozulması üzerine, bozma kararına uyularak uyuşmazlığın esası incelenmek suretiyle davanın reddi yolunda ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı karara karşı yapılan istinaf başvurusunun reddi yolundaki … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
+
+DAVALI İDARENİN SAVUNMASININ ÖZETİ : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ …'IN DÜŞÜNCESİ : Temyiz isteminin reddi ile istinaf kararının kaldırılarak usul ve yasaya uygun olan İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+İNCELEME VE GEREKÇE:
+MADDİ OLAY:
+Ankara İli, Çankaya İlçesi, … Mahallesi, ... Sokak, No:… adresinde bulunan tapunun … ada, … parsel (yeni … ada, … parsel) sayılı taşınmazında bulunan gecekondusu için imar affı başvurusunda bulunulduğundan bahisle 2981 sayılı Kanunun 13/b maddesi uyarınca arsa tahsisi yapılması talebiyle davacı tarafından yapılan 31/08/2015 tarihli başvurunun reddine ilişkin Çankaya Belediye Başkanlığı Emlak ve İstimlak Müdürlüğünce … tarihli ve … sayılı işlem tesis edilmiştir.
+Bunun üzerine, söz konusu işlemin iptali istemiyle görülmekte olan dava açılmıştır.
+
+İLGİLİ MEVZUAT ve HUKUKİ DEĞERLENDİRME:
+2577 sayılı İdari Yargılama Usulü Kanununun 6545 sayılı Kanunun 19. maddesiyle değiştirilen "İstinaf" başlıklı 45. maddesinin birinci fıkrasında; idare ve vergi mahkemelerinin kararlarına karşı, başka kanunlarda aksine hüküm bulunsa dahi, mahkemenin bulunduğu yargı çevresindeki bölge idare mahkemesine, kararın tebliğinden itibaren otuz gün içinde istinaf yoluna başvurulabileceği, altıncı fıkrasında; bölge idare mahkemelerinin 46. maddeye göre temyize açık olmayan kararlarının kesin olduğu, 2577 sayılı Kanuna 4577 sayılı Kanunun 11. maddesiyle eklenen Geçici 4. maddesinde; bu Kanun'un 45. maddesinin değişik birinci fıkrasında yazılı uyuşmazlıklarla ilgili olarak verilen nihaî kararlardan, değişikliğin yürürlüğe girdiği tarihten önce verilen kararlar ile Danıştayın bozma kararı üzerine kararı bozulan mahkemece verilen kararların, Danıştayda temyiz edilebileceği kurala bağlanmıştır.
+2577 sayılı Kanuna 6545 sayılı Kanunun 27. maddesiyle eklenen Geçici 8. maddenin birinci fıkrasında; ivedi yargılama usulü hariç olmak üzere bu Kanunla idari yargıda kanun yollarına ilişkin getirilen hükümlerin, 2576 sayılı Kanun'un, bu Kanunla değişik 3. maddesine göre kurulan bölge idare mahkemelerinin tüm yurtta göreve başlayacakları tarihten sonra verilen kararlar hakkında uygulanacağı, bu tarihten önce verilmiş kararlar hakkında, kararın verildiği tarihte yürürlükte bulunan kanun yollarına ilişkin hükümlerin uygulanacağı belirtilmiş, Geçici 8. maddenin gerekçesinde ise, Resmî Gazete'de ilân tarihinden önce idare ve vergi mahkemelerince verilip ilân tarihinden önce ya da sonra kanun yollarına müracaat edilen ve bozulmak suretiyle idare ve vergi mahkemelerine gönderilen dosyalar hakkında da ilk kararın verildiği tarihte uygulanan kanun yoluna ilişkin hükümlerin uygulanacağı ifade edilmiştir.
+07/11/2015 tarih ve 29525 sayılı Resmî Gazete'de yayımlanan "Bölge Adliye Mahkemeleri ve Bölge İdare Mahkemelerinin Tüm Yurtta Göreve Başlayacakları Tarihe İlişkin Karar" ile bölge idare mahkemelerinin 20/07/2016 tarihinde tüm yurtta görevlerine başlayacakları ilân edilmiştir.
+Yukarıda yer alan düzenlemelerden; ivedi yargılama usulüne tâbi olan işlemlerden doğan uyuşmazlıklarla ilgili olarak ilk derece mahkemelerince verilen kararlara karşı hangi tarihte verildiğine bakılmaksızın temyiz yoluna başvurulabileceği, bunlar dışında kalan uyuşmazlıklarla ilgili olarak 20/07/2016 tarihinden önce verilen (ivedi yargılama usulüne tâbi olan uyuşmazlıklarla ilgili bulunanlar hariç olmak üzere) kararlar için kararın verildiği tarihte yürürlükte bulunan kanun yoluna ilişkin hükümlerin uygulamasına devam edileceği, 20/07/2016 tarihinden sonra verilen kararlara karşı kural olarak istinaf kanun yoluna başvurulabileceği, ancak bölge idare mahkemelerinin göreve başladığı tarihten önce idare ve vergi mahkemelerince verilmiş olup temyiz incelemesi sonucunda bozularak idare ve vergi mahkemelerine gönderilen dosyalar hakkında mahkemelerce bozma üzerine yeniden yapılan yargılama sonucunda verilen kararların ilk kararın verildiği tarihte uygulanan temyiz kanun yoluna tâbi olduğu sonucuna ulaşılmıştır.
+Bölge idare mahkemelerinin tüm yurtta göreve başladıkları tarih olan 20/07/2016 tarihinden önce idare veya vergi mahkemelerince verilmiş olan kararların bozularak mahkemelere gönderilmesi üzerine, mahkemelerce verilecek kararlar ilk kararın verildiği tarihte yürürlükte bulunan kanun yollarına tâbi olduğundan, ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın, istinaf değil Danıştay temyiz incelemesine tâbi tutulması gerektiği açıktır.
+Bu itibarla, istinaf başvurusu incelenmeden İdare Mahkemesince bozma kararımız üzerine verilen kararın temyiz yoluna tâbi olduğu değerlendirilmek suretiyle dosyanın Danıştaya gönderilmesi gerekmekte iken, temyiz başvurusu olarak kabul edilmesi gereken dilekçenin istinaf başvurusu olarak incelenmesi suretiyle istinaf başvurusunun reddi yolunda Bölge İdare Mahkemesi İdarî Dava Dairesince verilen kararda, usule uygunluk bulunmamaktadır.
+Açıklanan nedenlerle, istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın KALDIRILMASINA karar verilerek, davacının istinaf başvurusu temyiz başvurusu kabul edilerek, davanın reddi yolundaki İdare Mahkemesi kararının temyiz incelemesine geçilmiştir.
+... İdare Mahkemesinin … tarih ve E:…, K:,,, sayılı kararının temyiz incelemesine gelince;
+İdare ve vergi mahkemelerince verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+,,, Bölge İdare Mahkemesi ,,. İdari Dava Dairesince verilen ,,, tarih ve E… K:… sayılı kararın KALDIRILMASINA, ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA, dosyanın kararı veren ilk derece Mahkemesine gönderilmek üzere … Bölge İdare Mahkemesi ... İdari Dava Dairesine gönderilmesine, 2577 sayılı Kanunun (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren 15 gün içerisinde kararın düzeltilmesi yolu açık olmak üzere, 11/10/2022 tarihinde oybirliğiyle karar verildi.
