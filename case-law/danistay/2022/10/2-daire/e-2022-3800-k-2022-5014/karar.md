@@ -1,0 +1,14 @@
+Danıştay 2. Daire Başkanlığı 2022/3800 E. , 2022/5014 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2022/3800
+Karar No : 2022/5014
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+Kahramanmaraş ili, Elbistan İlçe Sağlık Müdürlüğü bünyesinde 657 sayılı Devlet Memurları Kanunu'nun 4/B maddesi kapsamında … olarak görev yapan davacı … vekili Av. … tarafından; davacının 663 sayılı KHK'nın 45/A maddesinin 4. fıkrası uyarınca 3 yıllık çalışma süresini doldurduğundan bahisle 657 sayılı Kanun'un 4/A maddesi kapsamındaki kadrolara atanma yönündeki başvurusunun reddine ilişkin 10/02/2020 günlü, E.423 sayılı işlemin iptali istemiyle ... Bakanlığına karşı açılan davada; Kahramanmaraş İdare Mahkemesince, uyuşmazlığın, davacının kadrolu Devlet memurluğuna ilk kez atanma talebinin reddedilmesinden kaynaklandığı anlaşıldığından, davanın görüm ve çözümünde 2577 sayılı Kanun'un 32/1. maddesinde düzenlenen genel yetki kuralı uyarınca işlemi tesis eden Sağlık Bakanlığının bulunduğu yer idare mahkemesi olan Ankara İdare Mahkemesinin yetkili olduğu yolunda verilen 18/12/2020 günlü, E:2020/197, K:2020/1158 sayılı karar ile Ankara 8. İdare Mahkemesince, Ankara Bölge İdare Mahkemesi 1. İdari Dava Dairesinin 12/05/2022 günlü, E:2021/2535, K:2022/2178 sayılı iade kararına uyularak, uyuşmazlık, kamu görevlilerinin atanmasına ilişkin olduğundan davanın görüm ve çözümünde, 2577 sayılı Yasanın 33/1. maddesinde düzenlenen özel yetki kuralı uyarınca ilgilinin görev yaptığı yer idare mahkemesi olan Kahramanmaraş İdare Mahkemesinin yetkili olduğu yolunda verilen 22/09/2022 günlü, E:2022/1526, K:2022/2081 sayılı karar üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 43. maddesinin 1. fıkrasının (b) bendi uyarınca incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 33/1 maddesinde, "Kamu görevlilerinin atanması ve nakilleri ile ilgili davalarda yetkili mahkeme, kamu görevlilerinin yeni veya eski görev yeri idare mahkemesidir." hükmü yer almaktadır.
+Kahramanmaraş ili, Elbistan İlçe Sağlık Müdürlüğü bünyesinde 657 sayılı Kanun'un 4/B maddesi kapsamında … olarak görev yapan davacı tarafından, 663 sayılı KHK'nın 45/A maddesinin 4. fıkrası uyarınca 3 yıllık çalışma süresini doldurduğundan bahisle 657 sayılı Kanun'un 4/A maddesi kapsamındaki kadrolara atanma yönündeki başvurunun reddine ilişkin işlemden kaynaklanan uyuşmazlık, kamu görevlilerinin atanması ile ilgili olduğundan, 2577 sayılı Kanun'un 33/1 maddesi kapsamında olup, uyuşmazlığı çözmeye, davacının halihazırda görev yaptığı Kahramanmaraş ilinin idari yargı yetkisi bakımından bağlı bulunduğu idare mahkemesi olan Kahramanmaraş İdare Mahkemesi yetkili bulunmaktadır.
+Açıklanan nedenlerle, dava dosyasının, davanın görüm ve çözümünde yetkili olduğu belirlenen Kahramanmaraş İdare Mahkemesine gönderilmesine, kararın Ankara 8. İdare Mahkemesine ve taraflara bildirilmesine, 12/10/2022 tarihinde oybirliğiyle karar verildi.
