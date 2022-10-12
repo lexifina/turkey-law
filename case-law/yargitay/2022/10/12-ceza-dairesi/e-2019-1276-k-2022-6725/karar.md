@@ -1,0 +1,5 @@
+12. Ceza Dairesi 2019/1276 E. , 2022/6725 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Ceza Mahkemesi
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında tesis edilen hükmün açıklanmasının geri bırakılmasına ilişkin karar, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:Hükmün açıklanmasının geri bırakılması kararının, 5271 sayılı CMK'nın 231/12. maddesi uyarınca itiraz kanun yoluna tabi bulunduğu, aynı Kanunun 264. maddesi uyarınca kabul edilebilir bir başvuruda mercide yanılmanın başvuranın hakkını ortadan kaldırmayacağı, sanık hakkındaki karara katılan vekili ve sanık müdafii tarafından yapılan itirazın, ... Ağır Ceza Mahkemesinin 12/11/2018 tarih ve 2018/735 değişik ... sayılı kararı ile kesin olarak sonuçlandırıldığı anlaşılmakla, sanık müdafinin, adı geçen sanık hakkındaki karara yönelik temyiz istemi bakımından dosyanın incelenmeksizin mahkemesine iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 12/10/2022 tarihinde oybirliğiyle karar verildi.
