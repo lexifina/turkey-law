@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/24780 E. , 2022/12034 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkındaki Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 12.05.2021 tarih 2021/İHK-14194 sayılı kararının davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili; 06.11.2016 tarihinde meydana gelen çift taraflı kazada, davalının ... sigortacısı olduğu aracın davacının sevk ve idaresindeki motosiklete çarparak yaralanmasına neden olduğunu, Mersin Üniversitesi Tıp Fakültesi Adli Tıp Ana Bilim Dalından alınan % 10,3 maluliyet raporunun değerlendirilmesi sonucunda Adana 2. Asliye Ticaret Mahkemesinin 2017/565 Esas sayılı dava dosyasında 25.104,00 TL ana para üzerinden sulh olunduğunu fakat geçen zaman zarfında müvekkilinin maluliyetinde artış meydana geldiğini, Çukurova Üniversitesi Adli tıp anabilim dalından alınan rapora göre maluliyetinin % 12 olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL tazminatın davalıdan tahsilini talep etmiş; ıslah ile talebini 113.304,17 TL'ye yükseltmiştir.
+Davalı vekili, başvurunun reddini savunmuştur.
+Sigorta Hakem Heyeti tarafından, iddia, savunma, yapılan yargılama ve toplanan delillere göre, talebin tamamen kabulü ile 113.304,17 TL tutarındaki tazminatın 09.07.2020 tarihinden itibaren işleyecek yasal faiziyle birlikte aleyhinde başvuru yapılmış olan Koru Sigorta A.Ş'den alınarak başvuru sahibi ...'a verilmesine karar verilmiş; bu karara davalı vekili, İtiraz Hakem Heyeti nezdinde itiraz etmiştir.
+Sigorta İtiraz Hakem Heyeti tarafından davalı vekilinin itirazının kabulüne, itiraza konu kararın kaldırılmasına, yeniden hüküm kurulmasına, başvurunun reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve yasaya uygun olan İtiraz Hakem Heyeti kararının ONANMASINA, aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacıdan alınmasına, 12/10/2022 gününde oybirliğiyle karar verildi.
