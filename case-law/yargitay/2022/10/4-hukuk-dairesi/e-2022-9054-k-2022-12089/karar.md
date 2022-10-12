@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/9054 E. , 2022/12089 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince başvurunun reddine dair verilen karara karşı davacı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen itirazın reddine dair verilen kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Davacı vekili; trafik sigortası bulunmayan aracın 26.12.2018 tarihinde karıştığı kazada davacının yaralandığını ve %15 oranında malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 15.000,00 TL sürekli iş göremezlik tazminatının davalıdan tahsilini talep etmiştir.
+Davalı vekili; başvuru sahibine 24.12.2019 tarihinde 36.442,00 TL tutarında tazminat ödendiğini, davacı tarafın bakiye tazminat alacağının bulunmadığını belirterek başvurunun reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince; davacı taraf için ödeme tarihi itibariyle 33.123,21 TL tutarında sürekli iş göremezlik tazminatı hesaplandığı ancak, davalı kurum tarafından 24.12.2019 tarihinde davacıya 36.442,00 TL sürekli iş göremezlik tazminat ödemesi yapıldığı göz önüne alındığında davalı tarafından yeterli ödeme yapıldığı gerekçesiyle başvurunun reddine karar verilmiştir. Bu karara karşı davacı vekili tarafından yapılan itiraz üzerine İtiraz Hakem Heyetince; itirazın reddine karar verilmiştir. Davacı vekili, itiraz hakem heyeti kararını temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerekçeye, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan İtiraz Hakem Heyeti kararının ONANMASINA; dosyanın, hakem dosyasının saklanması kararını veren İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'ne gönderilmesine ve aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacıdan alınmasına 12.10.2022 gününde oybirliğiyle karar verildi.
