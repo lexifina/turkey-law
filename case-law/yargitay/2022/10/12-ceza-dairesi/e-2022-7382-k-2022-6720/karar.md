@@ -1,0 +1,5 @@
+12. Ceza Dairesi 2022/7382 E. , 2022/6720 K.
+
+"İçtihat Metni"Mahkemesi:Ceza Dairesi
+
+Özel hayatın gizliliğini ihlal suçundan sanığın mahkumiyetine ilişkin hükme yönelik ... Bölge Adliye Mahkemesi 3. Ceza Dairesince yapılan istinaf incelemesi sonucunda özel hayatın gizliliğini ihlal suçundan verilen 12.01.2022 tarihli, 2021/991 - 2022/12 sayılı “istinaf talebinin kabulüyle ilk derece mahkemesi hükmünün kaldırılmasından sonra yeniden kurulan mahkumiyet hükmüne” ilişkin karar, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü: Sanığın, hükümden sonra temyiz aşamasında ... Bölge Adliye Mahkemesi 3. Ceza Dairesine sunduğu 20.09.2022 havale tarihli dilekçesinde temyiz isteminden feragat ettiğini belirtmiş olması karşısında, TEMYİZ İNCELEMESİNE YER OLMADIĞINA, sanık adına müdafii tarafından yapılan temyiz istemi ile ilgili olarak dosyanın incelenmeksizin mahalline iade edilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.10.2022 tarihinde oybirliğiyle karar verildi.
