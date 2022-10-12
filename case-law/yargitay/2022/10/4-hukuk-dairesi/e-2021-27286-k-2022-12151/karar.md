@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/27286 E. , 2022/12151 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazasından kaynaklanan yaralanma nedeniyle maddi tazminat davasının Uyuşmazlık Hakem Heyetince yapılan yargılaması sonucunda; davacının davasının kabulüne dair verilen kararın davalı vekilinin başvurusu üzerine yapılan itiraz incelemesinde; İtiraz Hakem Heyetince, davalı vekilinin itirazının reddine dair verilen 23/08/2020 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Davacı vekili 09/10/2019 tarihli Sigorta Tahkim Komisyonuna başvurusunda; 03/04/2013 tarihinde davacının sürücüsü olduğu araç davalıya sigortalı aracın karıştığı çift taraflı kazada davacının yaralandığını belirterek fazlaya ilişkin haklar saklı kalmak kaydıyla 1.000,00 TL sürekli işgöremezlik tazminatının temerrüt tarihinden itibaren yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, dava değerini 73.476,67 TL olarak ıslah etmiştir.
+Davalı vekili; başvurunun reddini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, davanın kabulü ile 73.476,67 TL sürekli iş göremezlik tazminatının 05/03/2019 tarihinden itibaren yasal faiziyle davalıdan tahsiline karar verilmiş; Uyuşmazlık Hakem Heyeti kararına karşı davalı vekilince itiraz edilmesi üzerine davalı vekilinin itirazının reddine karar verilmiş; İtiraz Hakem Heyeti kararı, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve yasaya uygun olan İtiraz Hakem Heyeti kararının ONANMASINA ve aşağıda dökümü yazılı 3.818,79 TL kalan onama harcının temyiz eden davalıdan alınmasına 12/10/2022 gününde oybirliğiyle karar verildi.
