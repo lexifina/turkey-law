@@ -1,0 +1,8 @@
+10. Ceza Dairesi 2022/12615 E. , 2022/10248 K.
+
+"İçtihat Metni"Talep yazısı ve dava dosyası incelendi.
+Yargıtay Cumhuriyet Başsavcılığı'nın 19/09/2022 tarih, KD - 2022/99666 sayılı yazısı ile; Ünye Ağır Ceza Mahkemesi'nin 05/03/2013 tarihli, 2013/2 esas ve 2013/32 sayılı kararının temyiz incelemesinde Yargıtay (Kapatılan) 20. Ceza Dairesi'nin 19/02/2019 tarih, 2015/10716 esas ve 2019/1005 karar sayılı ilamının (C) bendi başlığında dosya içeriğine aykırı olarak "uyuşturucu madde ticareti yapma" ibaresi yerine sehven "uyuşturucu madde bulundurma" ibaresinin yazıldığı belirtilerek maddi hatanın düzeltilmesi talebinde bulunulmuştur.
+Dosyanın ve ilamın incelenmesinde, 2015/10716 esas ve 2019/1005 karar sayılı ilamın "incelenen kararla ilgili bilgiler" başlığı altında yer alan "tebliğnamedeki düşünceler" bölümünde de "uyuşturucu madde ticareti yapma" ibaresi yerine sehven "uyuşturucu madde bulundurma" ibaresinin yazıldığı anlaşılmıştır.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1-Yerinde olan Yargıtay Cumhuriyet Başsavcılığı'nın maddi hatanın düzeltilmesi talebinin kabulüne,
+2-Yargıtay (Kapatılan) 20. Ceza Dairesi'nin 19/02/2019 tarih, 2015/10716 esas ve 2019/1005 karar sayılı ilamının diğer yönleri aynı kalmak kaydıyla, ilamın "incelenen kararla ilgili bilgiler" başlığı altında "tebliğnamedeki düşünceler" bölümünde ve "ilamının (C) bendi" başlığında yer alan "uyuşturucu madde bulundurma" ibarelerinin "uyuşturucu madde ticareti yapma" olarak düzeltilmesi suretiyle 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8. maddesinin 1. fıkrası gereğince DAİREMİZİN (YARGITAY (KAPATILAN) 20. CEZA DAİRESİ'NİN) BELİRTİLEN İLAMININ DÜZELTİLMESİNE, 12.10.2022 tarihinde oy birliği ile karar verildi.
