@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2022/5524 E. , 2022/13840 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Mahkemece sanık hakkında açılan kamu davasının yargılaması sonucunda dava zamanaşımı süresi dolduğu gerekçesi ile kamu davasının düşürülmesine karar verilmiş ise de;
+Sanığın eyleminin Dairemizin 12/06/2014 tarih 2013/12871 E-2014/11810 K. sayılı bozma ilamında belirtildiği üzere 5607 sayılı Yasanın 3/1. ve 3/1-2. cümlesi kapsamında gümrük vergileri ödenmeksizin, gümrük kapısı dışından kaçak eşya sokulması suçunu oluşturduğu, suçun daha ağır ceza verilmesini gerektiren nitelikli hâllerinin de 5237 sayılı TCK'nun 66/3. maddesi uyarınca dava zamanaşımı sürelerinin hesabında dikkate alınması gerektiği nazara alınarak, 5237 sayılı TCK'nun 66/1-d ve 67/4. maddelerine göre hesaplanan 15 yıllık olağan ve 22 yıl 6 aylık olağanüstü zamanaşımı sürelerinin hüküm tarihinde dolmadığı gözetilmeden sanığın eylemi 5015 sayılı Yasaya Muhalefet kabul edilerek hakkında davanın zamanaşımı nedeniyle tensiple düşme kararı verilmesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 12/10/2022 tarihinde oy birliğiyle karar verildi.
