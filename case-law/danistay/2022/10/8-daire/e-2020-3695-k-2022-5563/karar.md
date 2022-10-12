@@ -1,0 +1,15 @@
+Danıştay 8. Daire Başkanlığı 2020/3695 E. , 2022/5563 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2020/3695
+Karar No : 2022/5563
+
+TEMYİZ İSTEMİNDE BULUNULMAMIŞ SAYILMA KARARI
+
+Davacı ... tarafından, Polis Akademisi Başkanlığında araştırma görevlisi olarak 02/01/2012 tarihinde göreve başlayan davacının, görev süresinin uzatılmamasına ilişkin 16/12/2014 tarihli işlemin iptali ve görevine son verildiğinden itibaren yoksun kaldığı tüm parasal hakların yasal faiziyle birlikte tazminine karar verilmesi istemiyle İçişleri Bakanlığına karşı açılan davada istinaf başvurusu sonucunda ... İdari Dava Dairesi'nin ... günlü, E:... , K:... sayılı kararıyla istinaf başvurusunun reddedilmesi üzerine gönderilen temyiz dilekçesi incelenerek işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 48. maddesinin 6. fıkrasında, "Temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamının ödenmemiş olması halinde kararı veren; merci tarafından verilecek yedi günlük süre içerisinde tamamlanması, aksi halde temyizden vazgeçilmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen süre içinde harç ve giderler tamamlanmadığı takdirde, ilgili merci, kararın temyiz edilmemiş sayılmasına karar verir. Temyizin kanuni süre geçtikten sonra yapılması veya kesin bir karar hakkında olması halinde de kararı veren merci, temyiz isteminin reddine karar verir. İlgili merciin bu kararları ile bu maddenin 2. fıkrasında belirtilen temyiz isteminde bulunulmamış sayılmasına ilişkin kararlarına karşı, tebliğ tarihini izleyen günden itibaren yedi gün içinde temyiz yoluna başvurulabilir." hükmüne; 7. fıkrasında, "Temyiz dilekçesi verilirken gerekli harç ve giderlerin ödenmemiş olduğu, dilekçenin 3 üncü madde esaslarına göre düzenlenmediği, temyizin kanuni süre içinde yapılmadığı veya kesin bir karar hakkında olduğunun anlaşıldığı hâllerde, 2. ve 6. fıkralarda sözü edilen kararlar, dosyanın gönderildiği Danıştayın ilgili dairesi ve kurulunca, kesin olarak verilir." hükmüne yer verilmiştir.
+Dosyanın incelenmesinden, davacı tarafından sunulan 03/06/2020 tarihli temyiz dilekçesinde adli yardım isteminde bulunulduğu, Dairemizin 30/03/2022 tarih ve E:2020/3695 sayılı kararıyla adli yardım isteminin reddine ve ödenmeyen harç ve posta ücretinin ödenmesi için davacıya otuz gün süre verilmesine karar verildiği, bu sürede eksikliğin giderilmemesi üzerine harç ve posta giderinin yedi gün içinde ödenmesi gerektiği, aksi takdirde temyiz isteminde bulunulmamış sayılmasına karar verileceğine yönelik Dairemizin 19/09/2022 tarihli yazısının, 23/09/2022 tarihinde davacıya tebliğ edilmesine rağmen bu yazı gereğinin yerine getirilerek eksikliğin giderilmediği anlaşılmaktadır.
+Bu durumda, verilen süre içinde harç ve posta gideri eksikliği tamamlanmayan temyiz isteminin, 2577 sayılı Kanun'un 48/6. ve 7. fıkraları uyarınca incelenmesine olanak bulunmamaktadır.
+Açıklanan nedenlerle, 2577 sayılı Kanun'un 48/6. ve 7. fıkraları uyarınca temyiz isteminde bulunulmamış sayılmasına, 12/10/2022 tarihinde oybirliğiyle karar verildi.
