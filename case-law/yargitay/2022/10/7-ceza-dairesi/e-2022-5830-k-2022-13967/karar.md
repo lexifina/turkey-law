@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2022/5830 E. , 2022/13967 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Gümrük İdaresi vekilinin temyiz istemine yönelik yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen Gümrük İdaresi'nin davaya katılma ve hükmü temyize yetkisi bulunmadığı gibi katılmasına karar verilmesi de hükmü temyiz yetkisi vermeyeceğinden, Gümrük İdaresi vekilinin temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK'nun 317. maddesi uyarınca REDDİNE,
+II- Katılan ... Bakanlığı vekilinin temyiz istemine yönelik yapılan incelemede ise;
+1- 5237 sayılı TCK'nun 51/7. maddesi gereğince hapis cezası ertelenen sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceği, TCK'nun 51/8. maddesi gereğince denetim süresinin iyi halli olarak geçirilmesi halinde ise cezanın infaz edilmiş sayılacağının ihtaratının yapılmaması,
+2- Sanığın kasıtlı bir suçtan hapis cezasına mahkumiyetine karar verilmiş olması karşısında 5237 sayılı TCK’nun 53/1-2-3 madde ve fıkraları uyarınca belli hakları kullanmaktan mahrumiyetine hükmedilmesi gerektiğinin gözetilmemesi,
+3- Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan zarar gören ve katılan sıfatı alan (kapatılan Tütün ve Alkol Piyasası Düzenleme Kurumu yerine) ... Bakanlığı lehine vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, katılan ... Bakanlığı vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 322. maddesi uyarınca;
+1- Hükümde TCK'nun 51/3. maddesinin uygulamasından sonra gelmek üzere; “5237 sayılı TCK’nun 51/7. maddesi gereğince hapis cezası ertelenen sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin sanığa ihtarına” ve “TCK’nun 51/8. maddesi gereğince denetim süresinin iyi halli olarak geçirilmesi halinde ise cezanın infaz edilmiş sayılacağının ihtaratına,” ibarelerinin eklenmesi,
+2- Hükmün TCK'nun 53. maddesine ilişkin bendin çıkartılarak yerine “24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK’nun 53/1-2-3. madde ve fıkralarının tatbikine,” ifadesinin eklenmesi,
+3- Hükmün (15.) bendinden sonra gelmek üzere "Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 4.080,00 TL maktu vekalet ücretinin sanıktan alınarak katılan ... Bakanlığı'na verilmesine" ibaresinin eklenmesi ile diğer hususların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 13.10.2022 tarihinde oy birliğiyle karar verildi.
