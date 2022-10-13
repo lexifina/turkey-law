@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi",
+  "esas_no": "2022/953",
+  "karar_no": "2022/1348",
+  "decision_date": "2022-10-13",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=813954700",
+  "source_id": "813954700",
+  "source_sha256": "65fdf334fb7344ec6bbaac6944052f11437dfb8724f24c4273b2ff4d966daa3b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:813954700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
