@@ -1,0 +1,14 @@
+{
+  "court": "Samsun Bölge Adliye Mahkemesi 2. Hukuk Dairesi",
+  "chamber_as_listed": "Samsun Bölge Adliye Mahkemesi 2. Hukuk Dairesi",
+  "esas_no": "2022/1274",
+  "karar_no": "2022/1109",
+  "decision_date": "2022-10-13",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=819381000",
+  "source_id": "819381000",
+  "source_sha256": "5a85c6404c3a39f1c47dfca58b81ab4c57aa7201306523f0765e6427c869a694",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:819381000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
