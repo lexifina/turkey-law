@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2021/7302 E. , 2022/6069 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Kütahya 3. Ağır Ceza Mahkemesinin 17.05.2018 tarih ve 2017/193 - 2018/207 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm: TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/7, 58/9, 63 maddeleri uyarınca mahkumiyetine ilişkin istinaf başvurusunun esastan reddi
+Temyiz edenler : Sanık müdafileri
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafii Av. ...'ın duruşmalı inceleme talebinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Sanığın Bylock iletişim sistemi kullanıcısı olduğunun belirtilmesi karşısında; Yargıtay Ceza Genel Kurulunun 26.09.2017 tarih, 2017/16-956 esas ve 2017/370 sayılı kararı ile onanarak kesinleşen, dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas, 2017/3 sayılı kararında; "Bylock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bir suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren delil olacağı"nın kabul edildiği gözetilmekle,
+Bylock kullanıcısı olduğunu kabul etmeyen sanığın, anılan uygulamayı kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, Bylock kullanıcısı olduğuna dair delilin atılı suçun sübutu açısından belirleyici nitelikte olması karşısında, ilgili birimlerden ayrıntılı Bylock tespit ve değerlendirme raporunun getirtilmesi; ayrıca temyiz aşamasında UYAP üzerinden dosyaya gönderilen Rukiye Çaçan isimli şahsın sanık hakkındaki teşhis ve beyanlarına ilişkin tutanakların ve UYAP'ta bulunan örgütlü suçlar bilgi havuzunda sanık hakkında herhangi bir beyan veya ifade olup olmadığının araştırılması, varsa bu ifade ve beyanların dosya içerisine getirtilerek duruşmada CMK’nın 217. maddesi uyarınca sanık ve müdafiine okunarak diyeceklerinin sorulması ile tüm dosya kapsamının bir bütün halinde değerlendirilmesi suretiyle sanığın hukuki durumunun takdir ve tayini gerekirken yetersiz belgelere dayanarak eksik araştırma ile yazılı şekilde karar verilmesi,
+2- Terör örgütüne üye olmak suçundan mahkumiyetine karar verilen sanık hakkında TCK’nın 58/9. maddesi uyarınca tekerrür hükümlerinin uygulanmasına karar verilmesi gerekirken, uygulama yeri bulunmayan 58/7 maddesine de yer verilmesi,
+Kanuna aykırı olmakla, sanık müdafiilerinin temyiz istemi bu nedenlerle yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Kütahya 3. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Bursa Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.10.2022 tarihinde oy birliğiyle karar verildi.
