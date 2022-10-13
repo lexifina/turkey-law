@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/665 E. , 2022/12230 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonucunda Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen başvurunun kabulüne dair karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince verilen itirazın kabulü ile davanın kabulüne dair verilen kararın davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı asıl Sigorta Tahkim Komisyonu başvurusunda, davalı şirkete kasko sigortalı aracının hasarlanarak pert olduğunu, sigorta şirketi tarafından teklif edilen bedelin yetersiz olduğunu beyanla, fazlaya ilişkin hakları saklı kalmak üzere 10.000,00 TL tazminatın davalıdan tahsiline karar verilmesini talep etmiş, ıslahla talebini 57.50,00 TL'ye yükseltmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince tüm dosya kapsamına göre; başvurunun kabulü ile 57.500,00 TL'nin davalı ... şirketinden tahsiline karar verilmiş; karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince; davalı vekilinin itirazının kabulü ile başvurucunun talebinin kabul edilmesine, başvurucunun ... plakalı aracın "trafikten çekilmiştir" kaşeli tescil belgesinin ibraz edilmek ve aracın mülkiyetinin Halk Sigorta A.Ş.'ye devredildiğine dair noter satış belgesi aslı, kararın infazı aşamasında ilgili merciiye ibraz edilmek suretiyle sigorta şirketinden alınarak başvuru sahibine verilmesine karar verilmiş; İtiraz Hakem Heyeti kararı, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan itiraz hakem heyeti kararının ONANMASINA ve aşağıda dökümü yazılı 2.981,77 TL kalan onama harcının temyiz eden davalıdan alınmasına 13/10/2022 gününde oybirliğiyle karar verildi.
