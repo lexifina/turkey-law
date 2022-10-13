@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/14060 E. , 2022/12257 K.
+
+"İçtihat Metni"MAHKEMESİ : Erzurum Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : Yüksekova 2. Asliye Hukuk (Tüketici) Mahkemesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda kararda yazılı nedenlerden dolayı davanın kabulüne dair ilk derece mahkemesi kararına karşı davalı vekilinin istinaf başvurusunun reddine dair verilen kararın Yargıtayca incelenmesi süresi içinde davalı vekili tarafından istenmiş olmakla dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, davacının konutunu davalı ... şirketi nezdinde Grev, Lokavt, Kargaşalık, Halk Hareketleri, Kötü Niyetli Hareketler ve Terör rizikosu kapsamında teminat altına aldırdığını, Yüksekova İlçesinde 13/03/2016 tarihinden 30/05/2016 tarihine kadar sokağa çıkma yasağı ilan edildiğini, bu sebeple davacının evini terk etmek zorunda kaldığını, sokağa çıkma yasağının sona ermesiyle geri döndüğünü, çatışmalar neticesinde konutun tamamen kullanılamaz hale geldiğini, konut içerisinde bulunan eşyalarının da tamamının yanmış olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL tazminatın tahsiline karar verilmesini talep etmiş, ıslah dilekçesiyle talep sonucunu 150.000,00 TL'ye yükseltmiştir.
+Davalı vekili, talebin teminat dışında kaldığını ileri sürerek davanın reddini savunmuştur.
+İlk derece mahkemesince, davanın kabulü ile 150.000,00 TL’nin tahsiline karar verilmiş, karara karşı davalı vekili tarafından istinaf yoluna başvurulmuş, Bölge Adliye Mahkemesince, davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiş; Bölge Adliye Mahkemesi kararı, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan Bölge Adliye Mahkemesi kararının ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesi Hukuk Dairesine gönderilmesine ve aşağıda dökümü yazılı 7.685,00 TL kalan onama harcının temyiz eden davalıdan alınmasına 13/10/2022 gününde oybirliğiyle karar verildi.
