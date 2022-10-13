@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2022/2259 E. , 2022/8000 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVA TÜRÜ : 2/B İşleminin İptali
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalılar vekilleri tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü.
+K A R A R
+Kadastro sırasında, ... İli Akçadağ İlçesi ...., Köyü çalışma alanında bulunan 108 ada 21 parsel sayılı 11.532,43 metrekare yüzölçümündeki taşınmaz bahçe vasfıyla 2004 yılında yapılan kadastro çalışmalarında Hasan Yaylagül adına tespit edilmiş, 2008 yılında 2/B vasfıyla orman sınırları dışına çıkarılmıştır.
+Davacı ... İdaresi çekişmeli taşınmazın 2/B uygulaması ile orman sınırları dışına çıkarıldığını ancak orman vasfının devam ettiği ve 31.12.1981 tarihinde orman vasfında olduğu iddiasıyla 2/B uygulamasının iptali ile orman vasfı ile Hazine adına tesciline karar verilmesini talep etmiştir.
+Mahkemece yapılan yargılama sonunda; davanın kabulüne çekişmeli 108 ada 30 parsel numaralı taşınmazın hakkındaki 2/B uygulaması ile orman tahdidi dışına çıkarma işleminin iptaline, taşınmaz orman vasfıyla Hazine adına tapuya tescilli olduğundan yeniden orman vasfıyla Hazine adına tesciline yer olmadığına karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+6831 sayılı Kanun'un 11/3. maddesine göre, orman sınırları dışına çıkarma işlemlerine karşı Orman Yönetimince açılacak davalarda hasım, hak sahibi gerçek ve tüzel kişilerdir. Çekişmeli 108 ada 21 parsel sayılı taşınmazın Hasan Yaylagül adına tespit edildiği ancak davada taraf olmadığı anlaşılmaktadır.
+Hal böyle olunca; doğru sonuca ulaşılabilmesi için, öncelikle, tespit malikinin davaya dahil edilmesi için davacıya süre ve imkan tanınmalı, taraf teşkilinin sağlanması halinde dahili davalıdan savunma ve delilleri sorulmalı, bildirdiği takdirde delilleri toplanmalıdır.
+Ayrıca Orman İdaresi, Hazine ile Tarım ve Orman Bakanlığını taraf göstererek eldeki davayı açmıştır. Dava açıldığı tarihte yürürlükte bulunan 6831 sayılı Kanun'un 11/3. maddesi uyarınca ilgili Bakanlığının davaya dahil edilerek husumetin yaygınlaştırılması doğru ise de, 01.03.2014 tarihli ve 28928 sayılı Resmî Gazete'de yayımlanarak (konumuzla ilgili hükümleri bakımından) yayımı tarihinde yürürlüğe giren 26.02.2014 tarihli ve 6527 sayılı Kanun'un 1. maddesiyle, 6831 sayılı Kanun'un 11. maddesinin birinci ilâ dördüncü fıkraları değiştirilmiş olup, bu değişiklikle ilgili Bakanlık hasım mevkiinden çıkarılmıştır. Mahkemece Bakanlığın bu tür davalarda taraf sıfatının bulunmadığı dikkate alınarak sonucuna göre karar verilmelidir.
+SONUÇ: Yukarıda açıklanan nedenle davalılar vekilinin temyiz itirazları yerinde görüldüğünden kabulü ile hükmün 6100 sayılı HMK'nin Geçici 3. maddesi yollaması ile 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şu aşamada incelenmesine yer olmadığına, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay ilamının tebliğinden itibaren 15 gün içinde karar düzeltme isteğinde bulunulabileceğine,
+13.10.2022 tarihinde oy birliğiyle karar verildi.
