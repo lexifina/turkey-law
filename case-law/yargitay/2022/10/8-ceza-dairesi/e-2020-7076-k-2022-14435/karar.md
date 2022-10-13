@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2020/7076 E. , 2022/14435 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Başkasına ait banka veya kredi kartlarının kötüye kullanılması suretiyle yarar sağlama
+HÜKÜMLER : Beraat
+
+Gereği görüşülüp düşünüldü:
+Oluşa ve tüm dosya kapsamına göre, olay tarihinde sanıkların işletmekte olduğu çağrı merkezince müştekinin arandığı, arayan şahsın müştekiye acil yardım hizmetlerine üye olduğunu, borcunun bulunduğunu, eğer ödemezse faizi ile birlikte adresine haciz geleceğini, şimdi öderse borcunun yapılandırılarak 359,99 TL’lik çekim yapacaklarını söylemeleri üzerine inanarak kredi kartı bilgilerini verdiği, daha sonra müştekinin kredi kartından rızası hilafına 199,00 TL çekim yapıldığı, dosya içerisinde bulunan Yapı Kredi Bankası A.Ş’nin cevabi yazısından işlemin mail order yöntemi ile yapıldığının belirtildiği, müştekiden önceden borcu olduğu söylenerek kredi kartı bilgilerinin istendiğini, inanarak kredi kartı bilgilerini verdiğini beyan ettiği anlaşılmakla; sanıkların, suç tarihinde mağdurun iradesini fesada uğratarak elde ettiği kredi kartı bilgilerini kullanarak rızası dışında para tahsilatı suretiyle atılı TCK.nın 245/1. maddesinde düzenlenen başkasına ait banka veya kredi kartlarının kötüye kullanılması suçunu işledikleri anlaşılmakla; sanıkların, mağdurun zararını giderip gidermediği araştırılarak sanıklar hakkında etkin pişmanlık hükümlerinin uygulanma alanı olup olmadığı da değerlendirilerek sanıkların TCK.nın 245/1. maddesi gereğince cezalandırılmasına karar verilmesi gerektiği gözetilmeden yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 13.10.2022 gününde oybirliğiyle karar verildi.
