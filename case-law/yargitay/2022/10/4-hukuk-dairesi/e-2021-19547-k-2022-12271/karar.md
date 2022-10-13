@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/19547 E. , 2022/12271 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabul, kısmen reddine dair verilen hükmün davalı ... Taşımacılık Servis ve Turizm A.Ş. vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Davacı vekili, davalılardan ...'nun sevk ve idaresindeki araçla sokakta geri manevra ile seyrini sürdürdüğü sırada davacıya çarpması şeklinde gerçekleşen kazada davacının yaralandığını ve malul kaldığını, davalılardan ... Taşımacılık Servis ve Turz. Tic. A.Ş.'nin aracın işleteni, davalı ...'nun ise aracın maliki, davalı ...'nun da aracın sürücüsü olarak zarardan sorumlu olduklarını açıklayıp 1.000,00 TL maddi tazminat ile 20.000,00 TL manevi tazminatın tahsiline karar verilmesini talep etmiş, yargılama sırasında bilahare davalı ...Ş. aleyhine açılan davadan feragat ettiklerini beyan etmiştir.
+Davalılar davanın reddini savunmuşlardır.
+Mahkemece, Yargıtay (kapatılan) 17. Hukuk Dairesinin 02/04/2018 gün, 2015/9065 esas, 2018/3715 karar sayılı bozma ilamına uyularak yapılan yargılama sonunda davalı ... AŞ aleyhine açılan davanın feragat nedeni ile reddine, diğer davalılar yönünden davanın kısmen kabulü ile 440,00 TL maddi, 3.500,00 TL manevi tazminatın tahsiline karar verilmiş, hüküm, davalı ... Taşımacılık Servis ve Turizm A.Ş. vekilince süresi içerisinde temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davalı ... Taşımacılık Servis ve Turizm A.Ş. vekilinin yerinde olmayan tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 164,20 TL kalan onama harcının temyiz eden davalı ... Taşımacılık Servis ve Turizm A.Ş.'den alınmasına 13/10/2022 gününde oybirliğiyle karar verildi.
