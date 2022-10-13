@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/4130 E. , 2022/12236 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükme karşı davacı vekili tarafından istinaf kanun yoluna başvurulması üzerine Bölge Adliye Mahkemesince davacının istinaf başvurusunun kısmen kabulü ile yeniden hüküm kurulmasına, davanın aktif husumet yokluğu nedeniyle reddine dair verilen kararın davacı vekili tarafından temyizi üzerine Bölge Adliye Mahkemesince kararın kesin olması sebebiyle davacının temyiz başvurusunun reddine dair verilen 03.11.2021 tarihli kararın süresi içinde davacı ... tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili tarafından, davalı aleyhine açılan itirazın iptali davasının mahkemece yapılan yargılaması sonunda; davanın reddine dair verilen 29.01.2020 günlü karara karşı davacı vekili tarafından yapılan istinaf başvurusu üzerine yapılan incelemede; davacı vekilinin istinaf başvurusunun kısmen kabulü ile davanın aktif husumet yokluğu nedeniyle reddine dair verilen 03.06.2021 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmiş, istinaf mahkemesince kararın kesin olarak verildiği gerekçesi ile 03.11.2021 tarihli karar ile temyiz isteminin reddine karar verilmiş, Bölge Adliye Mahkemesi kararı, davacı tarafça temyiz edilmiştir.
+Bölge Adliye Mahkemesince; HMK 353/1.b-2 hükmü gereğince verilen kararın kesin olduğunun belirtilmiş olmasına göre davacının temyiz isteminin reddine ilişkin 03.11.2021 tarihli karar usul ve yasaya uygun bulunduğundan bu karara yönelik temyiz itirazlarının reddiyle Bölge Adliye Mahkemesi kararının ONANMASINA, dosyasının İlk Derece Mahkemesine, Dairemiz karar örneğinin ise Bölge Adliye Mahkemesine gönderilmesine ve aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacıdan alınmasına 13.10.2022 gününde oybirliğiyle karar verildi.
