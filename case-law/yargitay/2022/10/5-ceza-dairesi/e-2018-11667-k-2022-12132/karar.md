@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2018/11667 E. , 2022/12132 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+SUÇ : Sanık ... hakkında zincirleme nitelikli zimmet, diğer sanıklar hakkında zincirleme nitelikli zimmet suçuna yardım eden sıfatıyla iştirak etme
+HÜKÜM : Sanık ... hakkında eylemlerinin zincirleme basit zimmet suçunu oluşturduğu kabulüyle mahkumiyet, diğer sanıklar hakkında atılı suçtan beraat
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Başvurularının kapsamına göre incelemenin; katılan vekilinin sanıklar ... ve ... hakkında zincirleme nitelikli zimmet suçuna yardım eden sıfatıyla iştirak etme suçundan kurulan beraat, müdafin sanık ... hakkında verilen mahkumiyet hükmüne yönelik temyiz itirazlarıyla sınırlı yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanıklar ... ve ... hakkında zincirleme nitelikli zimmet suçuna yardım eden sıfatıyla iştirak etme suçundan verilen beraat hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Dairemizce de benimsenen Ceza Genel Kurulunun 16/10/1978-2/324-350 sayılı Kararında belirtilen "Avukatlık Asgari Ücret Tarifesi, vekalet ücretinin tayininde esas ilke olarak sanıkların adedi ya da sanığın birden çok suç işlemiş olmasını değil, usulünce açılan ve avukat tarafından takip edilen davaların adedini esas almış ve taraflara yükletilecek avukatlık parasının her dava için ayrı ayrı tayinini öngörmüş olması karşısında; ayrı ayrı dava açılmadıkça ücreti vekaletin de ayrı ayrı tayin ve takdirinin mümkün bulunmadığı" hususu nazara alınarak, kendilerini tek vekille temsil ettiren ve haklarında beraat kararları verilen sanıklar ... ve ... lehine tek vekalet ücretine hükmedildiği anlaşılmakla tebliğnamedeki düzeltilerek onama isteyen düşünceye iştirak edilmemiştir.
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan yerinde görülmeyen katılan vekilinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+Sanık ... hakkında zincirleme basit zimmet suçundan kurulan mahkumiyet hükmüne ilişkin temyiz itirazlarının incelenmesinde ise;
+Yüklenen suçu TCK'nın 53/1-a madde-fıkra-bendindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen sanık hakkında, 53/5. maddesi uyarınca, ayrıca, cezasının infazından sonra işlemek üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin düşünülmemesi aleyhe temyiz olmadığından bozma sebebi sayılmamıştır.
+Delillerle iddia ve savunma, yapılan yargılama göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafin temyiz itirazlarının reddiyle eleştirilen husus dışında usul ve kanuna uygun olan hükmün ONANMASINA 13/10/2022 tarihinde oy birliğiyle karar verildi.
