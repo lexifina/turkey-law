@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6961 E. , 2022/12148 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ... hakkında yapılan yargılama sırasında; ... 48. Asliye Ceza Mahkemesiyle ... 41. Asliye Ceza Mahkemesi ve ... 23. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, ... 23. Asliye Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan ... 41. Asliye Ceza Mahkemesince verilen yetkisizlik kararı ile dosyanını ... Nöbetçi Asliye Ceza Mahkemesine gönderildiği ancak ... 48. Asliye Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 13/10/2022 tarihinde oy birliğiyle karar verildi.
