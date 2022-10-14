@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 5. Fikri ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "Ankara 5. Fikri ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2022/18",
+  "karar_no": "2022/263",
+  "decision_date": "2022-10-14",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=851109200",
+  "source_id": "851109200",
+  "source_sha256": "77624efba23827d6797ce5b3fabb0fad52295a1423e7687106b341c75dd9c3ec",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:851109200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
