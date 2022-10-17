@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6271 E. , 2022/12171 K.
+
+"İçtihat Metni"Hükmün açıklanmasının geri bırakılması kararına itiraza ilişkin olarak yapılan inceleme sırasında; ... Batı 2. Ağır Ceza Mahkemesiyle ... Bölge Adliye Mahkemesi 18. Ceza Dairesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, 5271 sayılı Yasanın 231/12 hükmüne ve ... Bölge Adliye Mahkemesi 18. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen ... Batı 2. Ağır Ceza Mahkemesinin 30/05/2019 gün ve 2019/777 Değişik ... sayılı görevsizlik olarak değerlendirilen karar verilmesine yer olmadığı kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 17/10/2022 tarihinde oy birliğiyle karar verildi.
