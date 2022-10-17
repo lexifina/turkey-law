@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2021/9887 E. , 2022/12310 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 26. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : Ankara 4. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının kabulüne dair verilen karara karşı, davalı vekili tarafından yapılan istinaf başvurusunun esastan reddine ilişkin verilen kararın süresi içinde davalı vekili tarafından temyizi istenilmekle, temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+
+Davacı vekili; davalının trafik sigortacısı olduğu aracın davacının idaresindeki motosiklete çarpmasıyla oluşan kaza sonucunda davacının yaralanıp malul kaldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 200,00 TL tazminatın kaza tarihinden işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiş; 28/02/2018 tarihli ıslah dilekçesiyle, taleplerini 128.206,66 TL'ye yükseltmiştir.
+Davalı vekili; kusur ve maluliyete itiraz ettiklerini, davacının kask takmamakla müterafik kusurlu olduğunu ve tazminattan bu nedenle indirim yapılması gerektiğini de belirterek davanın reddini savunmuştur.
+İlk derece mahkemesi tarafından yapılan yargılamada toplanan delillere göre; davanın kabulü ile 128.206,66 TL işgücü kaybı tazminatının 04/03/2016 tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsiline dair verilen karara karşı davalı vekili tarafından yapılan istinaf başvurusunun esastan reddine karar verilmiş; karar, davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK 355. maddesindeki kamu düzenine aykırılık halleri re'sen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş olmasına; dava şartları, delillerin toplanması ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK'nın 370/1. maddesi gereğince ONANMASINA; HMK'nın 373. maddesi uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de Ankara Bölge Adliye Mahkemesi 26. Hukuk Dairesi'ne gönderilmesine ve aşağıda dökümü yazılı 6.568,34 TL kalan onama harcının temyiz eden davalıdan alınmasına 17/10/2022 gününde oybirliğiyle karar verildi.
