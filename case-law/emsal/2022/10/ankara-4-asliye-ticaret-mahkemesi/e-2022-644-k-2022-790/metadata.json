@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 4. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 4. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/644",
+  "karar_no": "2022/790",
+  "decision_date": "2022-10-17",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=935912000",
+  "source_id": "935912000",
+  "source_sha256": "078ecf9f3697202bd5f9a1d74d7a408223487ae7776cb8f96fbd08abb832f85a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:935912000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
