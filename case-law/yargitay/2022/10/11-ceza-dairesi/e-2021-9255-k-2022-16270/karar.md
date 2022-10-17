@@ -1,0 +1,21 @@
+11. Ceza Dairesi 2021/9255 E. , 2022/16270 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Defter, kayıt ve belgeleri gizleme, sahte fatura düzenleme
+...
+...
+...
+
+I) Defter, kayıt ve belgeleri gizleme suçundan kurulan hükmün açıklanmasının geri bırakılması kararına yönelik sanığın temyizinin incelenmesinde;
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların 5560 sayılı Kanun ile değişik 5271 sayılı CMK’nin 231/12. maddesi uyarınca temyizi mümkün olmayıp itiraz yoluna tabi olduğundan;sanığın temyiz talebinin itiraz dilekçesi olarak kabulü ile mercisinde incelenmek üzere dosyanın incelenmeksizin mahalline İADESİNE,
+II) 2009 yılında sahte fatura düzenleme suçundan kurulan beraat kararına yönelik katılan vekilinin; 2010 ve 2011 yıllarında sahte fatura düzenleme suçundan kurulan mahkumiyet hükümlerine yönelik sanığın temyizinin incelenmesinde;
+A) 2009 yılında sahte fatura düzenleme suçundan kurulan beraat hükmü açısından; sanık hakkında “2009 takvim yılında sahte fatura düzenleme“ suçundan açılan kamu davasında, resmi kayıtlara göre sanığın suça konu şirketi 07.12.2009 yılında devraldığı, mahkemece bu yıl içinde sahte fatura düzenlendiğine dair delil olmadığından bahisle beraat kararı verilmiş ise de; sanığın savunmasında, resmi devir işleminden önce mükellef şirketi nisan veya mayıs ayında fiilen devraldığını belirtmesi, vergi tekniği raporuna göre de 2009 takvim yılında 289 adet sahte faturanın düzenlenmesi karşısında, maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+1)Dosyada bulunan faturaların sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını ve mükellef şirketi devraldığı ... 'a ait olduğunu söylemesi halinde; ismi bildirilen kişinin açık kimlik ve adres bilgilerinin tespiti ile tanık olarak çağrılması, duruşmada çekinme hakkı hatırlatıldıktan sonra faturalar gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması,
+2) ... 'ın da faturalardaki yazı ve imzaların kendisine ait olmadığını söylemesi halinde bu kişinin temin edilecek yazı ve imza örnekleri ile faturalardaki yazı ve imzaların kime ait olduğu hususunda bilirkişi incelemesi yaptırılması,
+3)Faturalardaki yazı ve imzaların sanığa ya da ... 'a ait olmadığının anlaşılması halinde ise;
+a)Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorulması, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+b)Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması, dava açılmış ise dosyalarının getirtilip incelenerek ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+c)Faturaları kullanan şirket yetkilileri veya kişilerin tanık sıfatıyla duruşmaya çağrılarak CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatıldıktan sonra sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıkları, sanığı tanıyıp tanımadıkları ve faturaların düzenlenmesi konusunda sanığın bir iştiraki bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile beraat hükmü kurulması,
+B)2010 ve 2011 yıllarında sahte fatura düzenleme suçundan kurulan mahkumiyet hükümleri ile sübut bulması halinde 2009 takvim yılı sahte fatura düzenleme suçu yönünden hükümlerden sonra 15.04.2022 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren, 7394 sayılı Kanun’un 4 ve 5. maddeleriyle değişik 213 sayılı Kanun’un 359 maddesinin 3,4,5 ve 6. fıkra hükümleri uyarınca 5237 sayılı TCK'nin 7/2. maddesi de gözetilerek öncelikle lehe Kanun’un tespit edilip uygulama yapılması ve her iki Kanunla ilgili uygulamanın gerekçeleriyle birlikte denetime olanak verecek şekilde ayrıntılı olarak kararda gösterilmesi suretiyle sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca 2010 ve 2011 takvim yılları yönünden diğer yönleri incelenmeyen hükümlerin BOZULMASINA, 17.10.2022 tarihinde oy birliğiyle karar verildi.
