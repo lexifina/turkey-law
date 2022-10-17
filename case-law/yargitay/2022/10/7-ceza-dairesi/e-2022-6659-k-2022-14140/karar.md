@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2022/6659 E. , 2022/14140 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Sanık ... hakkında hükümlülük, sanık ... hakkında hükümlülük, erteleme; müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Sanık ... yönünden; Sanığın, tekerrüre esas alınan mahkumiyetine ilişkin TCK'nun 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçunun 24/10/2019 tarihinde 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 26. maddesi ile değişik 5271 sayılı CMK'nun 253. maddesinin 1. fıkrasının (b) bendine göre uzlaşma kapsamında kaldığı anlaşılmakla; bu suç yönünden uzlaştırma hükümlerinin uygulanıp uygulanmadığı mahkemesinden araştırılarak sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağının yeniden değerlendirilmesinde zorunluluk bulunması,
+2- Sanık ... yönünden; 08/09/2014 tarihli olay tutanağına göre, hakkında mahkumiyet kararı verilen sanık ...'nin ikametinden elinde poşetle çıkması üzerine önleme arama kararına istinaden yapılan aramada 60 adet gümrük kaçağı cep telefonu ele geçirildiği, ikametten bebek arabası ile çıkan sanık ...'nin diğer sanığın eşi olduğu ve çantasında 158 adet cep telefonu ele geçirildiği olayda; sanık ...'nin çantadaki telefonları çöpe atmaya götürdüğünü savunması ve diğer sanığın da bu savunmayı doğrulaması karşısında, sanık ...'nin eşi olan sanık ...'nin kaçak telefonları ticari maksatla bulundurma suçuna iştirak ettiğine ilişkin cezalandırılmasına yeterli delil bulunmadığı gözetilmeden beraati yerine yazılı şekilde mahkumiyetine dair hüküm tesisi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekili ile sanık ...'nin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 17/10/2022 tarihinde oy birliğiyle karar verildi.
