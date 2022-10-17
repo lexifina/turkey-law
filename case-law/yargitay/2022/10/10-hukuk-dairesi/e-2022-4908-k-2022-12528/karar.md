@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2022/4908 E. , 2022/12528 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Kurumu Başkanlığı adına Av. ... ve Vezirköprü ... arasındaki dava hakkında Vezirköprü 1. Asliye Hukuk (İş) Mahkemesinden verilen 21.12.2018 günlü ve 2016/236-2018/290 sayılı karara karşı feri müdahil Kurum vekili tarafından istinaf yoluna başvurulması üzerine Samsun Bölge Adliye Mah. 7. Hukuk Dairesinin 9.9.2020 gün ve 2019/614–2020/1182 sayılı hükmün, Dairemizin 13.9.2021 tarih 2020/11234- 2021/10070K sayılı ilamı ile onanmasına karar verilmiştir.
+Dairemiz onama kararından sonra davalı Vezirköprü ...’ne Yargıtay onama ilamı ve Bölge Adliye Mahkemesi kararının tebliği ve davalı tarafından Bölge Adliye Mahkemesi kararının temyizi neticesinde dosyanın Dairemize gönderilmesi üzerine dosya incelendi.
+Dairemiz onama kararı öncesinde davalı Vezirköprü ...’ne Bölge Adliye Mahkemesi kararının tebliğ edilmediği anlaşılmakta olup, Bölge Adliye Mahkemesi kararının 20.10.2021 tarihinde tebliği edilmesi akabinde süresi içinde davalı Vezirköprü ...’ce temyiz yoluna başvurması üzerine, başvurunun kabulüne karar vermek gerekmiştir.
+SONUÇ :1- Dairemizin 13.9.2021 tarih 2020/11234- 2021/10070K sayılı ilamının kaldırılmasına,
+2-Davalı Vezirköprü ... ve feri müdahil Kurum vekilinin temyiz başvurunun incelenmesi neticesinde;
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davalı Vezirköprü ... ve feri müdahil Kurum vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının ilgilisinden alınmasına, 17.10.2022 gününde oybirliğiyle karar verildi.
