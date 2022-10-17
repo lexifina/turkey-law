@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2022/3440 E. , 2022/14482 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hükümlü veya tutuklunun kaçması
+HÜKÜM : Mahkumiyet
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, incelenen dosya kapsamına göre sanığın, yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanık hakkında 5237 sayılı TCK.nın 58. maddesi uyarınca tekerrüre esas alınan ...Asliye Ceza Mahkemesinin 2008/858 esas 2009/12 karar sayılı ilamının 25.10.2010 tarihinde infaz edildiği ve infaz tarihinden itibaren TCK.nın 58/2-b maddesinde yer alan 3 yıllık sürenin geçmiş olması nedeniyle söz konusu ilamın tekerrüre esas alınamayacağının fakat Yargıtay Ceza Genel Kurulunun 18.06.2013 tarih, ... Karar sayılı kararı uyarınca sanığın adli sicil kaydında yer alan tekerrüre esas olan geçmiş hükümlülüklerden en ağırı olan Aydın 2. Asliye Ceza Mahkemesinin 01/09/2015 tarih, ... Karar sayılı ilamının esas alınması gerektiği hususunun gözetilmemesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün 4. paragrafı çıkarılarak yerine ‘‘sanığın ... Asliye Ceza Mahkemesinin 01.09.2015 tarih, ... karar sayılı ilamının tekerrüre esas alınmasına ve sanığa verilen cezanın TCK.nın 58/6. madde ve fıkrası gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine, ancak 5275 sayılı Yasanın 108. maddesinin uygulanması yönünden kazanılmış hakkı gözetilerek birinci kez mükerrir sayılmasına ve sanık hakkında denetimli serbestlik hükümlerinin uygulanmasına’’ ibareleri yazılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17.10.2022 gününde oybirliğiyle karar verildi.
