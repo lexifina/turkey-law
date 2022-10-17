@@ -1,0 +1,14 @@
+6. Ceza Dairesi 2021/16796 E. , 2022/13837 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli hırsızlık, işyeri dokunulmazlığının ihlali ve mala zarar verme
+HÜKÜMLER : İstinaf başvurularının esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I- Sanık ... hakkında kurulan hükümlerin incelenmesinde;
+5271 sayılı CMK'nın 294. maddesinde düzenlenen, ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır.'' şeklindeki düzenleme de gözetilerek sanık müdafiinin temyiz dilekçesinde herhangi bir sebep göstermediğinin anlaşılması karşısında; sanık müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+I-Sanık ... hakkında mala zarar verme suçundan kurulan hükmün incelenmesinde;
+Hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının temyizi mümkün olmadığından, sanık ve müdafiinin temyiz istemlerinin 5271 sayılı CMK'nın 298. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+II-Sanık ... hakkında nitelikli hırsızlık suçundan kurulan hükmün temyiz incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık ve müdafiinin temyiz istemlerinin, beraat etmesi ve lehe hükümlerin uygulanması gerektiğine yönelik olduğu gözetilerek yapılan incelemede;
+Oluş ve dosya içeriğine göre, sanık hakkında nitelikli hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik sanık ve müdafiinin yerinde görülmeyen TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKMÜN ONANMASINA, CMK’nın 304/1. maddesi uyarınca dosyanın ... 17. Asliye Ceza Mahkemesine, kararımızın bir örneğinin de ... Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 17/10/2022 tarihinde oy birliği ile karar verildi.
