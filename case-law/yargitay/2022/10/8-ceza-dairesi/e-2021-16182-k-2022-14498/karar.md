@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2021/16182 E. , 2022/14498 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Resmi belgede sahtecilik, başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜMLER : İstinaf başvurusunun esastan reddi, beraat
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek gereği görüşülüp düşünüldü:
+1)Sanık hakkında resmi belgede sahtecilik suçundan kurulan hükme yönelik temyiz incelenmesinde;
+5271 sayılı CMK.nın 286/1. maddesi uyarınca, Bölge Adliye Mahkemesi Ceza Dairelerinin bozma dışında kalan hükümlerinin temyiz edilebileceği, hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK.nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az süreli hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, ayrıca CMK.nın 286/2-b maddesi uyarınca 7188 sayılı Yasa ile değişik CMK.nın 286/3 maddesi kapsamında bulunmadığından, sanık müdafinin temyiz isteminin CMK.nın 296/1. maddesine göre reddine dair ek kararın usul ve yasaya uygun olduğu anlaşıldığından, ek karara yönelik temyiz isteminin CMK'nın 298. maddesi uyarınca REDDİNE,
+2-Sanık hakkında başkasına ait kimlik veya kimlik bilgilerinin kullanması suçundan kurulan hükme yönelik temyiz incelenmesinde ise ;
+Sanık müdafinin temyizinin beraat eden sanık lehine vekalet ücretine hükmedilmemesine yönelik olup temyizde hukuki yararı bulunduğu kabul edilerek yapılan incelemede;
+Mahkemece kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle verilen beraat kararı usul ve yasaya uygun bulunduğundan ve ilk derece mahkemesinde aynı davada yargılandığı resmi belgede sahtecilik suçundan mahkumiyet kararı verilmiş sanık hakkında, avukatlık hizmetinin bölünmesi mümkün olmadığından beraat ettiği suç açısından ayrıca vekalet ücretine hükmedilmemesinde isabetsizlik görülmediğinden sanık müdafinin, vekalet ücretine hükmedilmemesine yönelik yerinde görülmeyen temyiz itirazlarının reddiyle 5271 sayılı CMK.nın 302/1. maddesi uyarınca TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile hükmün ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın İstanbul 17.Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için İstanbul Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.10.2022 gününde oybirliğiyle karar verildi.
