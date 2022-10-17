@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2020/5395 E. , 2022/16294 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Sahte fatura kullanma, defter, kayıt ve belgeleri gizleme
+...
+...
+
+1)Defter, kayıt ve belgeleri gizleme suçundan kurulan beraat hükmüne yönelik katılan vekilinin temyizinin incelenmesinde;
+Defter, kayıt ve belgeleri gizleme suçunun varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunan defter ve belgelerin vergi incelemesine yetkili kimselere ibraz edilmemesi ile oluştuğu, yüklenen defter ve belgeleri gizleme suçunun oluşmasında defter ve belgeleri saklama sorumluluğunun mükellef sanığa ait olduğu, 213 sayılı VUK'nin 253. maddesi uyarınca defter ve belgelerin ait olduğu yılı takip eden takvim yılından başlamak üzere 5 yıl saklama ve tekrar istendiğinde ibraz edilme zorunluluğu bulunduğu; ayrıntıları Yargıtay Ceza Genel Kurulunun 23.11.1999 tarih ve 1999/11- 273/288 sayılı içtihadında da açıklandığı üzere defter ve belgelerin çalındığı- kaybolduğu-bulunmadığı ileri sürülerek ibrazından kaçınılması halinde VUK'nin 139. maddesinde yazılı hususlarda usulüne uygun tebligat aranmayacağı; somut olayda, 2010, 2011 ve 2012 takvim yıllarına ait defter ve belgelerinin vergi incelemesi için istenmesine dair yazının ikamet adresinde sanığın annesine imzasız şekilde yapılan tebliğinin usulsüz olduğu ancak, sanığın savunmasında yanında çalışan ... isimli kişinin şirkete ait evrakları alıp kayıplara karıştığını söyleyerek ibraz edemediğini beyan ettiğinin anlaşılması karşısında, sanığın savunmasının 213 sayılı VUK'nin 13. maddesinde belirtilen mücbir sebeplere veya kastı kaldıran diğer nedenlerden birine dayanmadığı ve defter belgeleri saklama zorunluluğuna dair sorumluluğun başkasına devredilemeyeceği gözetilerek, sanığın unsurları itibarıyla oluşan "defter, kayıt ve belgeleri gizleme" suçundan mahkumiyeti yerine beraatine karar verilmesi,
+2)2010, 2011, 2012 ve 2013 takvim yıllarında sahte fatura kullanma suçundan kurulan mahkumiyet hükümlerine ilişkin sanık müdafisinin temyizinin incelenmesinde;
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; İstanbul Cumhuriyet Başsavcılığının 24.02/.014 tarihli iddianamesi ile sanık hakkında “sahte fatura düzenleme” suçundan kamu davası açıldığı, “sahte fatura kullanma” suçundan açılmış bir dava bulunmadığı gözetilmeden, iddianame dışına çıkılarak “sahte fatura kullanma” suçundan hükümler kurulması yasaya aykırı,
+3)Hükümlerden sonra 15.04.2022 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren, 7394 sayılı Kanun’un 4 ve 5. maddeleriyle değişik 213 sayılı Kanun’un 359. maddesinin 3, 4, 5 ve 6. fıkra hükümleri uyarınca 5237 sayılı TCK'nin 7/2. maddesi de gözetilerek öncelikle lehe Kanun’un tespit edilip uygulama yapılması ve her iki Kanunla ilgili uygulamanın gerekçeleriyle birlikte denetime olanak verecek şekilde ayrıntılı olarak kararda gösterilmesi suretiyle sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafisinin ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükümlerin BOZULMASINA, 17.10.2022 tarihinde oy birliğiyle karar verildi.
+
+Yz.İşl.Md. Y.
+
+...
