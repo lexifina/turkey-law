@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2022/5516 E. , 2022/7021 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Tekirdağ 1. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 21.06.2022 gün ve 2022/155 E. - 2022/207 K. sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenmiş, UYAP sistemi üzerinden 11.10.2022 tarihinde davalı vekili tarafından verilen temyizden feragat dilekçesi de dikkate alınarak, dosyanın incelemesinin evrak üzerinde yapılmasına karar verildikten sonra dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemece verilen karar, davalı vekilince temyiz edilmiş ise de, davalı vekili tarafından ibraz edilen 11.10.2022 tarihli dilekçe ile temyiz isteminden feragat edilmiştir. Temyiz eden davalı vekili tarafından ibraz edilen dosyada mevcut vekaletname örneği incelendiğinde vekile HMK’nın 74. maddesi gereğince temyizden feragat etme yetkisinin tanınmış olduğu görülmüştür. HMK’nın 307. maddesine göre feragat, iki taraftan birinin netice-i talebinden vazgeçmesidir. Bu itibarla, davalı vekilinin temyiz isteminin usulüne uygun bulunan feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin feragat nedeniyle REDDİNE, dava dosyasının mahal mahkemesine gönderilmesine, ödediği peşin temyiz harcının isteği halinde temyiz eden davalıya iadesine, 17/10/2022 tarihinde oybirliğiyle karar verildi.
