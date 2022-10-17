@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2021/5208 E. , 2022/8100 K.
+
+"İçtihat Metni"MAHKEMESİ : Diyarbakır Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+DAVA TÜRÜ : Geçici 8. Madde Kapsamında Yapılan Kadastro Tespitine İtiraz
+İLK DERECE MAHKEMESİ : ... Kadastro Mahkemesi
+
+Taraflar arasında ... Kadastro Mahkemesinde görülen dava sonucunda verilen hükme karşı davalı ... vekili tarafından istinaf yoluna başvurulması üzerine Diyarbakır Bölge Adliye Mahkemesi 5. Hukuk Dairesince istinaf başvurusunun reddine karar verilmiş olup, bu kez davalı ... vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro Kanunu'nun Geçici 8. maddesi gereğince yapılan kadastro sırasında, ... İli ...., İlçesi ..., Köyü çalışma alanında bulunan 3149 parsel sayılı 20.174,29 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir.
+Davacı Hazine, çekişmeli taşınmazın imar - ihya edilmediği gibi davalı taraf yararına iktisap koşullarının da gerçekleşmediğini ileri sürerek dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın kabulüne, çekişmeli 3194 parsel sayılı taşınmazın kadastro tespitinin iptaline, tutanaktaki yüzölçümü ve "Orman" vasfıyla Hazine adına tapuya kayıt ve tesciline karar verilmiş; hükmün davalı ... vekili tarafından istinaf edilmesi üzerine, Diyarbakır Bölge Adliye Mahkemesi 5. Hukuk Dairesince, ... Kadastro Mahkemesinin 08.11.2019 tarihli ve 2016/428 Esas, 2019/416 Karar sayılı kararının HMK'nin 353/(1)-b.2 maddesi gereğince kaldırılarak yeniden hüküm kurulmasına; davanın kabulüne, çekişmeli 3149 parsel sayılı taşınmazın kadastro tespitinin iptaline, tutanaktaki yüzölçümü ve "Orman" vasfıyla Maliye Hazinesi adına tapuya kayıt ve tesciline karar verilmiş bu karar, davalı ... vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 54,40 TL peşin harcın onama harcına mahsubu ile kalan 26,30 TL'nin temyiz eden davalıdan alınmasına 17.10.2022 tarihinde oy birliğiyle karar verildi.
