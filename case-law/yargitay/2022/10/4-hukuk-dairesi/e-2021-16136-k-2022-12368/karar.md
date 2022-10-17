@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2021/16136 E. , 2022/12368 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+
+Dairemize temyiz incelemesine gönderilen hakem dosyasının incelenmesinde, ... T.C. nolu davacı ... ’in, davalı Güvence Hesabı aleyhine Sigorta Tahkim Komisyonunda 24/08/2020 tarihli 2020.E.67098 nolu tahkim başvurusunu yapmış olduğu, Uyuşmazlık Hakem Heyetinin 15/01/2021 tarihli K-2021/6145 sayılı kararı ile başvurunun kabulüne karar verildiği anlaşılmıştır.
+Ancak dosyanın devamında söz konusu başvuruya ilişkin evrakların bulunmadığı, bunun yerine [TCKN] T.C. nolu ... ismindeki başka bir davacının, davalı .... aleyhine 18/08/2020 tarihinde yapmış olduğu 2020.E.65021 sayılı tahkim başvurusuna ait İtiraz Hakem Heyetince verilen 19/03/2021 tarihli 2021/İHK-4284 sayılı kararın dosyaya eklendiği, kararın davacı ... vekili ve davalı .... vekiline tebliğ edildiği, davacı ... vekili ve davalı .... vekilinin anılan kararı temyiz ettiği anlaşılmıştır.
+Şu durumda ... T.C. nolu davacı ... ile ... T.C. nolu ... isimli davacıların dosyalarının sehven karıştırılarak Dairemize gönderildiği, temyiz incelemesi yapılabilmesi ve denetime olanak sağlanması bakımından davacı ... T.C. nolu ...’un davalı .... aleyhine 18/08/2020 tarihinde yapmış olduğu 2020.E.65021 sayılı tahkim başvurusuna ait tüm bilgi ve belgelerin ve Uyuşmazlık Hakem Heyetinin bu başvuruya ilişkin verdiği 05/01/2021 tarihli K-2021/1369 sayılı kararın dosya arasına konulması, ... T.C. nolu davacı ... ’in, davalı Güvence Hesabı aleyhine yaptığı 24/08/2020 tarihli 2020.E.67098 nolu tahkim başvurusuna ait dosya arasında bulunan belgelerin de kendi dosyasına iletilmesi ve ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın kararı saklayan İstanbul Anadolu 1. Asliye Ticaret Mahkemesine GERİ ÇEVRİLMESİNE 17/10/2022 gününde oybirliğiyle karar verildi.
