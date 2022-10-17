@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/7515 E. , 2022/16255 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Defter, kayıt ve belgeleri gizleme, sahte fatura düzenleme
+...
+...
+
+Sanık hakkında defter, kayıt ve belgeleri gizleme suçundan verilen beraat hükmüne yönelik katılan vekilinin, sahte fatura düzenleme suçundan verilen mahkumiyet hükmüne yönelik sanık müdafisinin temyizlerinin incelenmesinde:
+1)Defter, kayıt ve belgeleri gizleme suçu yönünden; defter, kayıt ve belgeleri gizleme suçunun oluşabilmesi için,"..varlığı noter tasdik kayıtları veya sair suretlerle sabit olan" defter ve belgelerin, saklama zorunluluğu olan 5 yıllık süre içerisinde usulüne uygun olarak yapılan tebligata rağmen vergi incelemesi için yetkili memura ibraz edilmemesinin gerektiği, Düzce Cumhuriyet Başsavcılığının 24.02.2014 tarihli iddianamesi ile 213 sayılı VUK’nin 367. maddesine göre dava şartı olan mütalaa ve vergi suçu raporuna uygun olarak sanık hakkında, "defter ve kayıt ve belgeleri gizleme” suçundan da kamu davası açılmış ise de, defter ve belge isteme yazısının dosya arasında bulunmadığının anlaşılması karşısında, defter ve belge isteme yazısının aslının ya da onaylı suretlerinin ilgili vergi dairesinden getirtilerek hangi belgelerin hangi amaçla istendiğinin, istemin 5 yıllık saklama süresi içerisinde yapılıp yapılmadığının tespit edilmesinden sonra sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, eksik inceleme ile beraat hükmü verilmesi
+2)Sahte fatura düzenleme suçundan verilen mahkumiyet hükmü ve sübutu halinde defter, kayıt ve belgeleri gizleme suçu yönünden;
+Hükümlerden sonra 15.04.2022 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren, 7394 sayılı Kanun'un 4 ve 5. maddeleriyle değişik 213 sayılı Kanun'un 359. maddesinin 3, 4, 5 ve 6. fıkra hükümleri uyarınca 5237 sayılı TCK'nin 7/2. maddesi de gözetilerek öncelikle lehe Kanun'un tespit edilip uygulama yapılması ve her iki Kanunla ilgili uygulamanın gerekçeleriyle birlikte denetime olanak verecek şekilde ayrıntılı olarak kararda gösterilmesi suretiyle sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekili ve sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi gereğince BOZULMASINA, 17.10.2022 tarihinde oy birliğiyle karar verildi.
