@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/9922 E. , 2022/12233 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+
+Görevi kötüye kullanma suçundan sanık ... hakkında yapılan yargılama sonunda atılı suçtan beraatine yönelik ... (Kapatılan) 3. Sulh Ceza Mahkemesince verilen 14/01/2014 tarihli ve 2011/793 Esas, 2014/42 sayılı Kararın vekalet ücreti yönünden sanık müdafi tarafından temyizi üzerine Yüksek 9. Ceza Dairesinin 17/06/2021 tarihli, 2020/7392 Esas ve 2021/3199 Karar sayılı sanık hakkında açılan kamu davasının zamanaşımı nedeniyle düşmesine ilişkin ilamında sanığın ...... olarak yazılan ad ve soyadının ... olarak değiştirilmesi Yargıtay C.Başsavcılığının 05/07/2021 tarihli ve KD-2014/244424 sayılı maddi hatanın düzeltilmesi konulu yazısı ile talep edilmiş olmakla dosya incelenerek gereği düşünüldü:
+Temyize konu kararın; sanık ... hakkında görevi kötüye kullanma suçundan verilen beraat hükmü olduğu anlaşılmakla, Yargıtay C.Başsavcılığının maddi hatanın düzeltilmesine yönelik talebi yerinde görüldüğünden istemin KABULÜNE, Yüksek 9. Ceza Dairesinin 17/06/2021 tarihli, 2020/7392 Esas ve 2021/3199 sayılı Kararında ...... olarak yazılan sanığın ad ve soyadının ... olarak değiştirilmesi suretiyle maddi hatanın DÜZELTİLMESİNE, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 17/10/2022 tarihinde oy birliğiyle karar verildi.
