@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/7204 E. , 2022/12191 K.
+
+"İçtihat Metni"Çekle ilgili karşılıksızdır işlemi yapılmasına sebebiyet verme suçundan sanık ... hakkında yapılan yargılama sırasında; ... 14. İcra Ceza Mahkemesiyle ... 1. İcra Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve ... 1. İcra Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 14. İcra Ceza Mahkemesinin 17/10/2021 gün ve 2021/454 E. 2021/663 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 17/10/2022 tarihinde oy birliğiyle karar verildi.
