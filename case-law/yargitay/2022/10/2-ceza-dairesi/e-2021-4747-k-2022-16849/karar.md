@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2021/4747 E. , 2022/16849 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığını ihlal etme, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+1-Sanıklar hakkında mala zarar verme suçundan kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+2- Sanıklar hakkında hırsızlık ve iş yeri dokunulmazlığını ihlal etme suçlarından kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+a- Suça konu bakır çubukların çalınmasının ardından başlatılan soruşturma sırasında sanıkların suça konu bakır çubukları sattıkları kişi olan beraat eden sanık ...’un iş yerini göstermeleri sonucunda müştekiye bakır çubukların iade edildiği dosya kapsamından anlaşılmış ise de; Yargıtay Ceza Genel Kurulunun 26.03.2013 gün ve 2012/6-1232 Esas - 2013/106 Karar sayılı kararında da açıklandığı üzere; 4721 sayılı Türk Medeni Kanunu'nun 763. maddesi uyarınca suça konu eşyayı bir üçüncü kişiye satmak suretiyle zilyetliği devreden sanıkların, satıştan elde ettiği menfaati iade etmeden üzerinde tasarruf yetkisi bulunmayan eşyayı sattığı yeri göstermesi, etkin pişmanlık olarak değerlendirilemeyeceği gibi, eşyanın, satın alan kişiden alınarak müştekiye iade edilmiş olması da 5237 sayılı TCK'nın 168. maddesi kapsamında sanık tarafından gerçekleştirilmiş bir iade veya tazmin olarak kabulünün mümkün olmaması nedeniyle; çalınan bakır çubukları satın alan beraat eden sanık ...’un zararı giderilmediğinden, sanıklar hakkında koşulları bulunmayan TCK'nın 168/1. maddesindeki etkin pişmanlık hükümlerinin uygulanamayacağının gözetilmemesi,
+b- Suça konu bakır çubukların otelin teknik servis deposundan çalındığı olayda, raf yapımında kullanılan bakır çubukların muhafazası için kullanılan depo vasfındaki yerin iş yeri niteliğinde olmadığı da dikkate alınarak, mahallinde keşif yapılıp, burada herhangi bir ticari faaliyetin sürdürülüp sürdürülmediği, bu yerin işyerinin eklentisi niteliğinde olup olmadığının tespiti ile işyeri dokunulmazlığının ihlali suçunun oluşup oluşmayacağı hususlarının araştırılmasından sonra sonucuna göre sanıkların hukuki durumlarının değerlendirilmesi gerektiği gözetilmeden eksik kovuşturma sonucu yazılı şekilde hükümler verilmesi,
+c- Kabule göre de;
+Sanıklar hakkında iş yeri dokunulmazlığını ihlal etme suçundan hükümler kurulurken TCK’nın 116/2. maddesi delaletiyle aynı Kanun’un 116/4. maddesinden cezalar tayin edilmesi gerektiği gözetilmeden, her iki kanun maddesinden ayrı ayrı cezalar tayin edilmesi,
+Bozmayı gerektirmiş, sanıklar ... ve ... müdafii ile sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan sebeplerden dolayı istem gibi BOZULMASINA, yeni kurulacak hükümde 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, 17.10.2022 gününde oy birliğiyle karar verildi.
