@@ -1,0 +1,18 @@
+11. Ceza Dairesi 2022/1598 E. , 2022/16423 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Defter, kayıt, belgeleri gizleme, Sahte fatura düzenleme
+...
+...
+...
+
+1-Sanık ... hakkında 2009, 2010, 2011 ve 2012 takvim yıllarında sahte fatura düzenleme suçları ile defter, kayıt ve belgeleri gizleme suçundan verilen mahkumiyet hükümlerine yönelik sanık ve müdafisinin temyizinin incelenmesinde:
+Sanığın yokluğunda verilen, dosyada bilinen en son adresi olan sorguda beyan ettiği adresine tebliğe çıkartılıp 03.08.2016 tarihinde tebliğ olunmadan iade edilmesi üzerine MERNİS adresine Tebligat Kanunu'nun 21. maddesi uyarınca usulüne uygun olarak 18.08.2016 tarihinde tebliğ olunan hükmün, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 310. maddesinde öngörülen bir haftalık yasal süreden sonra 26.07.2021 tarihli dilekçe ile sanık tarafından 13.09.2021 tarihli dilekçe ile sanık müdafisi tarafından temyiz edildiği anlaşıldığından; sanık ve müdafisinin temyiz isteminin 1412 sayılı CMUK’nin 317. maddesi uyarınca REDDİNE,
+2-Sanık ... hakkında 2010, 2011 ve 2012 takvim yıllarında sahte fatura düzenleme suçlarından verilen beraat hükümlerine yönelik katılan vekilinin temyizinin incelenmesinde:
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçların sanık tarafından işlendiğinin sabit olmadığı Mahkemece kabul ve takdir kılınmış olmakla, katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA,
+3-Sanık ... hakkında 2009 takvim yılında sahte fatura düzenleme suçundan verilen beraat hükmüne yönelik katılan vekilinin temyizinin incelenmesinde:
+Sanığa yüklenen “ 2009 takvim yılında sahte fatura düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+
+4-Sanık ... hakkında 2013 takvim yılında sahte fatura düzenleme suçundan verilen beraat hükmüne yönelik katılan vekilinin temyizinin incelenmesinde:
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamade açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı, İstanbul Anadolu Cumhuriyet Başsavcılığının 11.12.2014 tarih ve 2014/59295 Esas sayılı iddianamesi ile sanığın "2009, 2010, 2011 ve 2012 takvim yıllarında sahte fatura düzenleme" suçlarını işlediğinden bahisle hakkında kamu davası açıldığı, "2013 takvim yılında sahte fatura düzenleme " suçundan açılmış bir dava bulunmadığı halde iddianame dışına çıkılarak bu suçtan da beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi gereğince diğer yönleri incelenmeyen hükmün BOZULMASINA, 18.10.2022 tarihinde, oy birliğiyle karar verildi.
