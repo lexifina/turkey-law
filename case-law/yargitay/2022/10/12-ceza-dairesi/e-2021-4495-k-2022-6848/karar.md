@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2021/4495 E. , 2022/6848 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hükme yönelik, ... Bölge Adliye Mahkemesi 19. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 22.12.2017 tarihli, 2017/3615 Esas, 2017/4097 Karar sayılı "düzeltilerek istinaf başvurusunun esastan reddine" ilişkin kararı davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Karar tarihi itibariyle temyiz kesinlik sınırının 41.530 TL olduğu ve uyuşturucu veya uyarıcı madde imal ve ticareti suçundan 15/11/2004 - 06/07/2005 tarihleri arasında 233 gün tutuklu kalan kalan davacının 1.000 TL maddi ve 50.000 TL manevi tazminat talebinin kısmen kabulü ile İlk Derece Mahkemesince 2.342,53 TL maddi ve 8.000 TL manevi tazminat takdir edilmesi üzerine Bölge Adliye Mahkemesince maddi tazminatın 2.193,99 TL’ye, manevi tazminatın 5.000 TL’ye indirilmesi suretiyle düzeltilerek istinaf başvurusunun esastan reddine karar verilmesi nedeniyle toplam 7.193,99 TL tazminata ilişkin hükmün davalı açısından kesin olduğu görülmekle;
+Davalı vekilinin temyizinin katılma yolu ile yapılmadığı dikkate alınarak, 6100 sayılı HMK’nın 24.11.2016 tarih ve 6763 sayılı Kanunun 42. maddesi ile değişik 362. maddesinin 1/a bendinde yer alan temyiz sınırı ve kabul edilen tazminat miktarına göre hükmün kesin olması nedeniyle, davalı vekilinin temyiz istemin CMK'nın 298. maddesi gereğince isteme uygun olarak REDDİNE; dosyanın gereği için ... (Kapatılan) 3. Ağır Ceza Mahkemesine; kararın bir örneğinin de ... Bölge Adliye Mahkemesi 19. Ceza Dairesi'ne iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 18/10/2022 tarihinde oybirliğiyle karar verildi.
