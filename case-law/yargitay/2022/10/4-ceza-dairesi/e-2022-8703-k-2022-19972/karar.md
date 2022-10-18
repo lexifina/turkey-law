@@ -1,0 +1,20 @@
+4. Ceza Dairesi 2022/8703 E. , 2022/19972 K.
+
+"İçtihat Metni"KARAR
+
+Basit tehdit suçundan sanık ...'un, 5237 sayılı Türk Ceza Kanunu’nun 106/1-2. cümlesi ve 62. maddeleri uyarınca 25 gün hapis cezası ile cezalandırılmasına dair ... Asliye Ceza Mahkemesinin 06/02/2019 tarihli ve 2017/509 esas, 2019/120 sayılı kararının Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığı'nın 12/05/2022 gün ve 2022/56004 sayılı tebliğnamesiyle dava dosyası Dairemize gönderilmekle incelendi:
+İstem yazısında; "Dosya kapsamında bulunan adlî sicil kaydına göre, suç tarihinden önce hapis cezasına ilişkin hükümlülüğü bulunmayan sanık hakkında tayin olunan 25 gün hapis cezasının, 5237 sayılı Kanun’un 50/3. maddesindeki “Daha önce hapis cezasına mahkûm edilmemiş olmak koşuluyla, mahkûm olunan otuz gün ve daha az süreli hapis cezası ile fiili işlediği tarihte onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş bulunanların mahkûm edildiği bir yıl veya daha az süreli hapis cezası, birinci fıkrada yazılı seçenek yaptırımlardan birine çevrilir” hükmü uyarınca sanığın daha lehine olacak şekilde, aynı maddenin 1. fıkrasında yazılı seçenek yaptırımlardan birine çevrilmesi gerektiğinin gözetilmemesinde isabet görülmemiştir." denilmektedir.
+Hukuksal Değerlendirme:
+5237 sayılı Türk Ceza Kanunu’nun 50. maddesinin 1. fıkrasında, kısa süreli hapis cezasının suçlunun kişiliğine, sosyal ve ekonomik durumuna, yargılama sürecinde duyduğu pişmanlığa ve suçun işlenmesindeki özelliklere göre, maddede sayılan seçenek yaptırımlara çevrilebileceği düzenlenmiş, aynı Kanun'un 3. fıkrasında ise, "Daha önce hapis cezasına mahkûm edilmemiş olmak koşuluyla, mahkûm olunan otuz gün ve daha az süreli hapis cezası ile fiili işlediği tarihte onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş bulunanların mahkûm edildiği bir yıl veya daha az süreli hapis cezası, birinci fıkrada yazılı seçenek yaptırımlardan birine çevrilir." hükümlerine yer verilmiştir.
+İncelenen somut olayda; anılan Kanun hükümleri dikkate alınarak yapılacak değerlendirmeye göre, daha önce hapis cezasına mahkumiyeti bulunmayan sanığa, 5237 sayılı TCK'nın 106/1. maddesinin 2. cümlesi ve 62/1. maddeleri uyarınca verilen 25 gün hapis cezasının, TCK'nın 50/3. maddesindeki amir hüküm gereğince, anılan maddenin 1. fıkrasında belirtilen seçenek yaptırımlardan birisine çevrilmesi zorunluluğu gözetilmeden, hapis cezasına mahkumiyetine karar verilmesi hukuka aykırıdır.
+Sonuç ve Karar:
+Yukarıda açıklanan nedenlerle;
+Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemi doğrultusunda düzenlediği tebliğnamedeki düşünce yerinde görüldüğünden,
+1- Tehdit suçundan sanık ... hakkında, ... Asliye Ceza Mahkemesinin 06/02/2019 tarihli ve 2017/509 esas, 2019/120 sayılı kararının, 5271 sayılı CMK'nın 309. maddesi uyarınca BOZULMASINA,
+2- Bozma nedenine göre karardaki hukuka aykırılığın, CMK'nın 309. maddesinin 4-d fıkrası uyarınca Yargıtay tarafından düzeltilmesini gerektirdiğinden;
+a- TCK’nın 106/1. maddesinin 2. cümlesi uyarınca, sanığın 1 ay hapis cezası ile CEZALANDIRILMASINA,
+b- TCK’nın 62/1. maddesi uyarınca cezanın takdiren 1/6 oranında indirilerek, sanığın 25 gün hapis cezası ile CEZALANDIRILMASINA,
+c- TCK'nın 106/1. maddesinin 2. cümlesi uyarınca verilen 25 gün hapis cezasının, TCK'nın 50/3 ve 52/2. maddeleri uyarınca günlüğü takdiren 20 TL'den paraya çevrilerek sanığın 500 TL ADLİ PARA CEZASIYLA CEZALANDIRILMASINA,
+d- Adli para cezasının miktarı ve sanığın ekonomik durumu nazara alındığında, hükmolunan adli para cezasının, TCK'nın 52/4. maddesi uyarınca taksitlendirilmesine veya sanığa mehil VERİLMESİNE YER OLMADIĞINA,
+e- TCK'nın 53. maddesinin uygulanmasına ilişkin fıkranın ve TCK'nın 50. ve 51. maddelerinin değerlendirilmesine dair ibarenin HÜKÜMDEN ÇIKARILMASINA,
+3- Kararın diğer yönlerinin olduğu gibi bırakılmasına, dosyanın Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 18/10/2022 tarihinde oy birliğiyle karar verildi.
