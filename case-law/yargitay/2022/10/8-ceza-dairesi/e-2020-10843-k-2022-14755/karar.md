@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2020/10843 E. , 2022/14755 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İnfaz kurumuna veya tutukevine yasak eşya sokmak
+HÜKÜM : Mahkumiyet
+Gereği görüşülüp düşünüldü:
+....Tipi Kapalı Ceza İnfaz Kurumu'na yakalanarak getirilen sanığın, kuruma girişi sırasında duyarlı kapıdan geçtiği, X-Ray cihazından geçirildikten sonra yapılan detaylı aramada çantasında 35 adet MKE üretimi 9 mm parabellum tabanca fişeğinin bulunduğunun anlaşılması karşısında sanık hakkında tamamlanmış suçtan ceza tayini gerekirken teşebbüs hükümleri uygulanarak eksik ceza tayini aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Tekerrüre esas alınan ilamda yer alan 5237 sayılı TCK.nın 165/1. maddesinde düzenlenen ''suç eşyasının satın alınması veya kabul edilmesi'' suçunun, hükümden sonra 24/10/2019 tarihinde 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma kapsamına alındığının anlaşılması karşısında, anılan hükme ilişkin, uyarlama yargılaması yapılıp yapılmadığı araştırılarak sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağı infaz aşamasında gözetilebileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanık müdafiinin, sübuta, eksik inceleme ile karar verildiğine, suç işleme kastı bulunmadığına, atılı suçun unsurlarının tamamlanmadığına, beraat kararı verilmesi gerektiğine yönelik temyiz itirazının reddiyle hükmün ONANMASINA, 18.10.2022 gününde oybirliğiyle karar verildi.
