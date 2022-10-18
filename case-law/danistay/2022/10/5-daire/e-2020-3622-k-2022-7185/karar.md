@@ -1,0 +1,28 @@
+Danıştay 5. Daire Başkanlığı 2020/3622 E. , 2022/7185 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2020/3622
+Karar No : 2022/7185
+
+Temyiz İsteminde Bulunan (Davacı) : …
+Vekili : Av. …
+
+Karşı Taraf (Davalı) : …
+Vekili : Hukuk Müşaviri …
+
+İstemin Özeti : Davalı idare bünyesinde polis memuru olarak görev yapmakta iken, 672 Sayılı Kanun Hükmünde Kararname'nin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin … tarih ve …sayılı işlemin iptaline, bu işlem nedeniyle yoksun kaldığı parasal haklarının yasal faiziyle birlikte ödenmesine ve özlük haklarının iadesin karar verilmesi istemiyle açılan davanın reddi yolunda verilen … İdare Mahkemesinin … tarih ve E:…, K:…sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin … Bölge İdare Mahkemesi … İdare Dava Dairesinin … tarih ve E:…, K:…sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Dava konusu meslekten çıkarılma işlemi ile Avrupa İnsan Hakları Sözleşmesi'nde güvence altına alınan temel hak ve hürriyetlerinin, adil yargılanma hakkının, savunma hakkının, özel hayata saygı hakkının, mülkiyet hakkının, eğitim hakkının, kanunsuz suç ve ceza olmaz ilkesinin, masumiyet karinesinin, ayrımcılık yasağının ihlal edildiği, FETÖ/PDY terör örgütü ile irtibat veya iltisakını gösteren herhangi bir somut ve hukuki delil gösterilmediği, savunma hakkı tanınmadan ve soruşturma yürütülmeden tesis edilen dava konusu işlemin açıkça hukuka aykırı olduğu, Resmi Gazete'de yayımlanan OHAL KHK'larının TBMM tarafından 30 gün içerisinde onaylanmadığı, bu nedenle kamu görevinden çıkarma işleminin yasal dayanağının ortadan kalktığı, anılan Kanun Hükmünde Kararnamenin amaç, konu ve süre bakımından hukuka ve Anayasa'ya aykırı olduğu belirtilerek Bölge İdare Mahkemesi kararının bozulması gerektiği iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Savunma verilmemiştir.
+
+Danıştay Tetkik Hakimi : …
+Düşüncesi : İdare Dava Dairesi kararının gerekçe eklenmek suretiyle onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. maddesi uyarınca Dairemizce adli yardım talebi kabul edilmiş olan davacının, aynı Kanun'un 335. maddesinin 3. fıkrasında yer alan "adli yardım, hükmün kesinleşmesine kadar devam eder." düzenlemesi gereğince temyiz aşamasındaki adli yardım talebi hakkında karar verilmesine yer olmadığına karar verilerek, davacının Anayasa'ya aykırılık iddiası ciddi bulunmayarak gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirisine uymamaktadır.
+Bununla birlikte, davacı hakkında yürütülen ceza yargılaması neticesinde verilen … Ağır Ceza Mahkemesinin …tarih ve E:…, K:…sayılı kararında yer alan; "...sanık (davacı) ByLock programını kullanmadığını belirtmiş ise de ByLock Tespit ve Değerlendirme Tutanağına göre sanığın (davacının) ByLock programına … ID numarasıyla kaydolduğu, bu ID'yi ekleyen kişiler olduğu, ID'ye bağlı kişi ve mail listeleri ile yazışmalar bulunduğu anlaşılmıştır. Bunların haricinde CGNAT sorgusuna göre …numaralı telefon ile ByLock hedef IP numaralarından olan …IP numarasına 12/03/2015 ile 02/04/2016 tarihleri arasında 36 kez bağlantı, … numaralı telefon ile ByLock hedef IP numaralarından olan … IP numarasına 23/02/2015 ile 02/04/2016 tarihleri arasında 399 kez bağlantı sağladığı anlaşılmıştır. ..." şeklindeki tespitler, bakılmakta olan dava dosyasında yer alan diğer tespitler ile birlikte değerlendirildiğinde, davacının FETÖ/PDY silahlı terör örgütü ile iltisak ve irtibatının bulunduğu sonucuna varılmıştır.
+Öte yandan, davacı hakkında, Anayasal düzeni ortadan kaldırmaya teşebbüs etme ve silahlı terör örgütüne üye olmak suçlarından yürütülen ceza yargılaması neticesinde … Ağır Ceza Mahkemesinin …tarih ve E:…, K:…sayılı kararı ile silahlı terör örgütüne üyelik suçundan 6 yıl 3 ay hapis cezası ile cezalandırılmasına karar verildiği, anılan karara karşı yapılan istinaf başvurusunun … Bölge Adliye Mahkemesi … Ceza Dairesinin …tarih ve E:…, K:…sayılı kararı ile esastan reddedildiği, davacı tarafından Bölge Adliye Mahkemesince verilen kararın temyiz edilmesi üzerine Yargıtay … Ceza Dairesinin …tarih ve E:…, K:…sayılı kararı ile davacının temyiz isteminin esastan reddi ile hükmün düzeltilerek onanmasına karar verildiği ve davacı hakkındaki mahkumiyet kararının 14/04/2021 tarihinde kesinleştiği anlaşılmıştır.
+… Bölge İdare Mahkemesi … İdare Dava Dairesinin yukarıda belirtilen kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, temyiz aşamasında tahsil edilmeyen yargılama giderlerinin, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin 1. fıkrası uyarınca davacıdan tahsili için Mahkemesince ilgili merciine müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 18/10/2022 tarihinde oybirliğiyle kesin olarak karar verildi.
