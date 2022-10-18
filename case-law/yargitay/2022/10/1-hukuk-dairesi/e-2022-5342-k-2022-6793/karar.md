@@ -1,0 +1,39 @@
+1. Hukuk Dairesi 2022/5342 E. , 2022/6793 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen tapu iptali-tescil, tenkis ve tazminat davası sonunda Yerel Mahkemece verilen hükmün Dairece bozulması üzerine, verilen direnme kararı davalı ... vekili ve davalı ... v.d. vekili tarafından süresi içinde temyiz edilmekle; temyiz dilekçesinin kabulüne karar verildikten sonra, dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacılar asıl ve birleştirilen davalarında, mirasbırakanları ......’in paydaşı olduğu dava konusu 1112 ada 15 sayılı parseldeki 24/450 payını davalı oğlu .....’a, 19/450 payını davalı oğlu ......’e, 15/450 payını birleştirilen davanın davalısı gelini .....’ya, 19/450 payını davalı oğlu ......’e 13.12.2002 tarihinde, 19/450 payını ise davalı oğlu .....’a 16.12.2002 tarihinde satış suretiyle devrettiğini, bilahare ......’in temellük ettiği payı 01.05.2006 tarihinde birleştirilen davanın davalısı .....’e, adı geçenin de birleştirilen davanın davalısı .....’a sattığı, davalı ...’nın ise temellük ettiği 15/450 payı 14.10.2003 tarihinde birleştirilen davanın davalısı ......’a, adı geçenin de 07.03.2012 tarihinde dava dışı üçüncü kişiye devrettiğini, dava konusu devirlerin mirasçıdan mal kaçırma amaçlı ve muvazaalı olduğunu ileri sürerek miras payları oranında iptal ve tescile, olmadığı takdirde tenkise karar verilmesini istemişler, yargılama aşamasında davalı ... hakkındaki davalarından feragat edip, birleştirilen davanın davalısı ..... hakkındaki davalarını da tazminata dönüştürmüşlerdir.
+II. CEVAP
+Davalılar, dava konusu devirlerin muvazaalı olmadığını, satış bedellerinin ödendiğini, mirasbırakanın Silivri’de yaptırdığı ev nedeniyle paraya ihtiyacı olduğunu belirterek davanın reddini savunmuşlardır.
+III. MAHKEME KARARI
+Bakırköy 9. Asliye Hukuk Mahkemesinin 10/12/2013 tarihli ve 2011/316 E. 2013/597 K. sayılı kararıyla; davalı ... hakkındaki davanın feragat nedeni ile reddine, muvazaa iddiasının kanıtlandığı gerekçesiyle kayıt maliki olan davalılar ..... ve ...... bakımından tapu iptali ve tescile, davalı ... yönünden ise tazminat isteminin kabulüne karar verilmiştir.
+IV. TEMYİZ
+1. Temyiz Yoluna Başvuranlar
+Mahkemenin yukarıda belirtilen kararına karşı süresi içinde davalılar ..... ve ..... vekili, davalı ... vekili, davalı ... ve davalı ... temyiz başvurusunda bulunmuştur.
+2. Birinci Bozma Kararı
+Dairenin 02/12/2015 tarihli ve 2015/16040 E. 2015/14035 K. sayılı kararıyla; "...Somut olaya gelince, sözlü yargılama ve hüküm için tayin edilen 10.12.2013 tarihli celse için önceki duruşmada hazır bulunmayan davalı ...'a 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 186/1. maddesi kapsamında davetiye tebliğ edilmeden sonuca gidilmiş olması doğru değildir. Hâl böyle olunca; 6100 sayılı HMK'nın 186/1. maddesi hükmü doğrultusunda taraflara meşruhatlı davetiye gönderilmesi, belirlenen günde hazır olan taraf veya taraflara son söz hakkı verilmesi, ondan sonra hasıl olacak sonuca göre bir karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı olduğu üzere karar verilmiş olması doğru değildir..." gerekçesiyle karar bozulmuştur.
+3. Mahkemesince Bozmaya Uyularak Verilen İkinci Karar
+Bakırköy 9. Asliye Hukuk Mahkemesinin 29/09/2016 tarihli ve 2016/147 E. 2016/444 K. sayılı kararıyla; davalı ... hakkındaki davanın feragat nedeniyle reddine, muvazaa iddiasının kanıtlandığı gerekçesiyle kayıt maliki davalılar ..... ve ...... bakımından tapu iptali ve tescil isteğinin kabulüne, davalı ... yönünden ise tazminat isteminin kabulüne karar verilmiştir.
+4. Bozma Sonrası Mahkeme Kararına Karşı Temyiz Yoluna Başvuranlar
+Mahkemenin yukarıda belirtilen kararına karşı süresi içinde davalı ... vekili ile davalı ... temyiz isteminde bulunmuştur.
+5. İkinci Bozma Kararı
+Dairenin 20/09/2018 tarihli ve 2017/4221 E. 2018/12673 K. sayılı kararıyla; “...Somut olayda, mirasbırakan ...’nun dava konusu taşınmaz dışında adına kayıtlı başkaca taşınmazların bulunduğu, çekişmeli taşınmazın 140/450 payı muris adına kayıtlı iken toplamda 96/450 payı temlik ettiği, 44/450 payın halen mirasbırakan adına kayıtlı olduğu, tanık anlatımlarına göre işlemlerin gerçek satış niteliğinde olduğu, mirasbırakanla davacılar arasında bir problem olmadığı, bir başka ifade ile mirasçılardan mal kaçırmasını gerektirecek bir neden bulunmadığı gibi mirasbırakanın davalılara yaptığı temliklerin muvazaalı yapıldığının da davacılar tarafından usulünce ispat edilemediği anlaşılmaktadır. Hal böyle olunca, yukarıda değinilen somut olgular, açıklanan ilkeler çerçevesinde değerlendirildiğinde, mirasbırakan .....’in davalılara yapmış olduğu temliklerin mal kaçırma amaçlı olmadığı ve gerçek satış niteliğinde olduğundan davanın reddine karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde karar verilmiş olması doğru değildir...” gerekçesiyle karar bozulmuştur.
+6. Mahkemece Verilen Direnme Kararı
+Bakırköy 9. Asliye Hukuk Mahkemesinin 29/05/2019 tarihli ve 2019/92 E., 2019/243 K. sayılı kararıyla; önceki kararda direnilmesine karar verilmiştir.
+7. Direnme Kararına Karşı Temyiz Yoluna Başvuranlar
+Mahkemenin yukarıda belirtilen kararına karşı süresi içinde davalı ... vekili ile davalılar Fatma ve Hasan vekili temyiz isteminde bulunmuştur.
+8. Temyiz Nedenleri
+Davalı ... vekili; direnme kararının usul ve yasaya aykırı olduğunu, davalı ... ile mirasbırakan arasında gerçek bir alım-satım ilişkisinin mevcut olduğunu, bu hususun belgelerle defalarca dile getirilmesine rağmen Yerel Mahkemece bu deliller göz önünde bulundurulmadan karar verildiğini, ayrıca tanıkların da beyanlarında dava konusu taşınmazın davalı tarafından satın alındığını, bedelinin her ay taksitler halinde ödendiğini, ödemelerin bir deftere yazıldığını beyan ettiklerini, bu defterin de Mahkemeye sunulduğunu belirterek, hükmün bozulmasını istemiştir.
+Davalılar ..... ve .... vekili; direnme kararının usul ve yasaya aykırı olduğunu, Yargıtay bozma kararının yerinde olduğunu belirterek, hükmün bozulmasını istemiştir.
+9. Gerekçe
+9.1. Uyuşmazlık ve Hukuki Nitelendirme
+Asıl ve birleştirilen dava, muris muvazaası hukuksal nedenine dayalı tapu iptali ve tescil, olmazsa tenkis ve tazminat isteklerine ilişkindir.
+9.2. İlgili Hukuk
+9.2.1. Yerleşmiş Yargıtay içtihatlarında ve 01.04.1974 tarihli ve 1/2 sayılı İçtihadı Birleştirme Kararında açıklandığı üzere, görünürdeki sözleşme tarafların gerçek iradelerine uymadığından, gizli bağış sözleşmesi de Türk Medeni Kanunu'nun 706., Türk Borçlar Kanunu'nun 237. (Borçlar Kanunu'nun 213.) ve Tapu Kanunu'nun 26. maddelerinde öngörülen şekil koşullarından yoksun bulunduğundan, saklı pay sahibi olsun veya olmasın miras hakkı çiğnenen tüm mirasçılar dava açarak resmi sözleşmenin muvazaa nedeni ile geçersizliğinin tespitini ve buna dayanılarak oluşturulan tapu kaydının iptalini isteyebilirler.
+9.3. Değerlendirme
+Somut olayda, mirasbırakanın dava konusu taşınmaz dışında adına kayıtlı başkaca taşınmazların bulunduğu, çekişmeli taşınmazın 140/450 payı mirasbırakan adına kayıtlı iken toplamda 96/450 payı temlik ettiği, 44/450 payın halen mirasbırakan adına kayıtlı olduğu, tanık anlatımlarına göre işlemlerin gerçek satış niteliğinde olduğu, mirasbırakanla davacılar arasında bir problem olmadığı, bir başka ifade ile mirasçılardan mal kaçırmasını gerektirecek bir neden bulunmadığı gibi temliklerin muvazaalı olduğunun da davacılar tarafından usulünce ispat edilemediği sonucuna varılmaktadır.
+Hal böyle olunca, davanın reddine karar verilmesi gerektiği yönündeki bozma kararı yerindedir.
+V. SONUÇ:
+Açıklanan nedenlerle; bozma kararının düzeltilmesine gerek görülmediğinden, temyiz incelemesinin yapılmak üzere dosyanın 6763 sayılı Kanun'un 43. maddesi ile değişik 6100 sayılı HMK'nın 373. maddesinin 5. fıkrası uyarınca görevli Yargıtay Hukuk Genel Kuruluna GÖNDERİLMESİNE, 18/10/2022 tarihinde oybirliği ile karar verildi.
