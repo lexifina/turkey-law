@@ -1,0 +1,14 @@
+{
+  "court": "İzmir 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İzmir 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/512",
+  "karar_no": "2022/777",
+  "decision_date": "2022-10-18",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=824959900",
+  "source_id": "824959900",
+  "source_sha256": "e5155cfe7440fa842692924e9cd876233ac55674131d28ab361212f4cce54ccd",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:824959900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
