@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 53. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 53. Hukuk Dairesi",
+  "esas_no": "2022/30",
+  "karar_no": "2022/165",
+  "decision_date": "2022-10-18",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=825432100",
+  "source_id": "825432100",
+  "source_sha256": "961c0e5a2dc4590da46ce0c7ab3f7dc9424bc970434dc0b920f168aa296c4d92",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:825432100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
