@@ -1,0 +1,28 @@
+Danıştay 5. Daire Başkanlığı 2021/5417 E. , 2022/7176 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2021/5417
+Karar No : 2022/7176
+
+Temyiz İsteminde Bulunan (Davacı): …
+Vekili : Av. …
+
+Karşı Taraf (Davalı) : …
+Vekili : Av. …
+
+İstemin Özeti : 672 sayılı Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin … tarih ve … sayılı işlemin iptaline karar verilmesi istemiyle açılan davanın reddi yolunda verilen …. İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin … Bölge İdare Mahkemesi …. İdare Dava Dairesinin .. tarih ve E:.., K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Olağanüstü hal KHK hükümleri ile ihraç kararı verilemeyeceği, disiplin soruşturması yapılmadan ve savunma hakkı tanınmadan tesis edilen kamu görevinden ihraç işleminin hukuka aykırı olduğu, ceza yargılamasının sonucunun beklenilmesi gerektiği, hakkında kesinleşmiş bir mahkumiyet kararının bulunmadığı, ByLock programını kullanmadığı, ByLock programını kullandığının ispat edilemediği, FETÖ/PDY terör örgütü ile irtibat veya iltisakını gösteren somut herhangi bir delil ortaya konulmadığı, dershanelerine gitmediği, yurtlarında kalmadığı, katalog evliliği yapmadığı, yayın organlarına aboneliğinin bulunmadığı, sohbetlerine katılmadığı, dava konusu işlem ile masumiyet karinesinin, hukuki güvenlik ve hukuki belirlilik ilkelerinin, ölçülülük ilkesinin ihlal edildiği belirtilerek Bölge İdare Mahkemesi kararının bozulması gerektiği iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Davalı idare tarafından temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : …
+Düşüncesi : İdare Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+… Bölge İdare Mahkemesi …İdare Dava Dairesinin yukarıda belirtilen kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bıkarılmasına, 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 18/10/2022 tarihinde oybirliğiyle kesin olarak karar verildi.
