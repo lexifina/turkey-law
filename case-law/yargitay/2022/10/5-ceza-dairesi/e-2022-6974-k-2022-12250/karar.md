@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6974 E. , 2022/12250 K.
+
+"İçtihat Metni"Başkasına ait marka hakkına iktibas veya iltibas suretiyle satışa arz etme veya satma suçundan sanık ... hakkında yapılan yargılama sırasında; ... 1. ve ... Haklar Ceza Mahkemesiyle ... 2. ve Sınai Haklar Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. .... ve Sınai Haklar Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. ... ve Sınai Haklar Ceza Mahkemesinin 08/12/2021 gün ve 2021/395 E. 2021/366 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/10/2022 tarihinde oy birliğiyle karar verildi.
