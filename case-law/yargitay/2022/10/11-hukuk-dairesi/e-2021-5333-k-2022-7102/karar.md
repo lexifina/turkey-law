@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2021/5333 E. , 2022/7102 K.
+
+"İçtihat Metni"MAHKEMESİ :TÜKETİCİ MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Kocaeli 1. Tüketici Mahkemesi’nce verilen 27.03.2018 gün ve 2016/1994 E. - 2018/232 K. sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Davanın Kocaeli Asliye Ticaret Mahkemesi'nde açıldığı, anılan mahkemece verilen 28/05/2015 tarih, 2014/1611 Esas-2015/437 Karar sayılı görevsizlik kararının taraflarca temyiz edilmeksizin kesinleşmesi üzerine dosyanın görevli Kocaeli 1. Tüketici Mahkemesi'ne gönderildiği, bu mahkemece 12/01/2016 tarihli karar ile karşı görevsizlik kararı verildiği ve dosyanın yargı yerinin belirlenmesi için gönderildiği Yargıtay 20. Hukuk Dairesi'nce, Kocaeli 1. Tüketici Mahkemesi'nin yargı yeri olarak belirlendiği, mahkemece yapılan yargılama sonucunda da nihai kararın 27.03.2018 tarihinde verildiği anlaşılmıştır.
+5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkındaki Kanun'un 25. ve geçici 2. maddeleri uyarınca kurulan ve yargı çevreleri belirlenen Bölge Adliye Mahkemeleri, 20.07.2016 tarihinde göreve başlamış olup, İlk Derece Mahkemesince verilen nihai nitelikteki kararın, Bölge Adliye Mahkemelerinin faaliyete geçtiği tarihten sonra verildiği açıktır. Yargıtay 20. Hukuk Dairesi'nce verilen merci tayini kararı, kanun yolu incelemesi bakımından herhangi bir etkiye sahip değildir.
+Bu nedenle, mahkemece verilen kararın kanun yolu incelemesi Bölge Adliye Mahkemesine ait olup, yasa gereğinin takdir ve ifası bakımından dava dosyasının mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın mahkemesine TETKİKSİZ İADESİNE, 18/10/2022 tarihinde oybirliğiyle karar verildi.
