@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2022/5162 E. , 2022/14286 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Yasaya muhalefet
+HÜKÜM :Nakil aracının müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Katılan ... İdaresi vekilinin ... plaka sayılı araçların iadesine ilişkin temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere göre katılan ... İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II- Katılan ... İdaresi vekilinin ... plaka sayılı aracın iadesine ilişkin temyiz itirazlarının incelenmesinde;
+Mahkemece uyulmasına karar verilen Dairemizin 16/02/2021 tarihli bozma ilamında; ... plaka sayılı araçla ilgili olarak 06/06/2017 tarihli bozma ilamının gereği yerine getirilerek araç üzerinde change olarak tabir edilen sahteciliğin yapılıp yapılmadığı konusunda bilirkişi incelemesi yaptırılması ve 27.01.2017 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6770 sayılı Yasanın 31. maddesiyle 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na eklenen geçici 10. madde ve 19.07.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7186 sayılı Yasanın 21. maddesiyle 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na eklenen Geçici 11. madde kapsamında müracaatta bulunup bulunulmadığı ve bu maddeler hükmünden yararlanıp yararlanılmadığı hususunun Gümrük İdaresinden sorularak neticesine göre karar verilmesi gerektiği belirtilmesine karşın; Denizli İl Emniyet Müdürlüğü'nün 26/03/2021 tarihli cevabi yazısına göre plakası ... olarak değiştiği, halen aktif olduğu ve ... adlı şahıs adına kayıtlı bulunduğu, Denizli Gümrük Müdürlüğü'nün bila tarihli cevabi yazısına göre de müracaat bilgilerinin oto ihtisasa yetkili gümrük idaresinden istenilmesi gerektiği belirtilen araç üzerinde her iki bozma sebebinin gereği yerine getirilmeden ''kaçak olduğu belirlenemediğinden ve aksi bir durum dosyaya yansımadığı, suç tarihi itibariyle de aracın temininin ve sahiplik bilgilerine ulaşılmasının da zorluğu göz önüne alınarak'' şeklindeki yasal olmayan gerekçeyle iade kararı verilmesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 18/10/2022 tarihinde oy birliğiyle karar verildi.
