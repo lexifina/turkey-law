@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/25857 E. , 2022/12435 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kurum zararından kaynaklanan maddi tazminat davası üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+
+K A R A R
+
+Hükmüne uyulan Yargıtay 4. Hukuk Dairesi’nin 24/12/2019 tarih 2019/1055 Esas 2019/6281 Karar sayılı ilamında özetle “Dosya kapsamında bulunan davacı ile davaya konu rödovans sözleşmesi ve ek protokolün tarafı olan dava dışı ... şirketi arasında düzenlemiş olan 03/02/2007 tarihli “22/05/1995 tarihli ve Ek Sözleşmelerden Doğan İhtilafların Sulhen Sonuçlandırılması ve Tarafların İbralaşmasına İlişkin Anlaşma” nın konu kısmı ile tarafların yükümlülüklerine ilişkin yukarıda açıklanan “III. 1 ve III. 2” maddelerinden ... şirketi ile davacı arasındaki tüm alacakların, dava dışı şirketin sigortacısı tarafından bankaya yatırılan paranın 630.000,00 YTL'lik kısmından tahsil edileceği ve tarafların başkaca bir hak ve alacaklarının bulunmadığının kararlaştırıldığı anlaşılmakla; her ne kadar davalılardan ... ve vefatı üzerine mirasçıları davaya dahil edilen ... navlun ödemesi nedeniyle görevi kötüye kullanmaktan mahkum edilmiş iseler de, borç ödenmekle sakıt olduğundan, artık müteselsil sorumlu bu görevliler dahil tüm davalılar yönünden sona ermiş olup, navlun ödemesine dayanak 06/07/1998 tarihli Ek Protokol de dava tarihinden önce yapılmış olduğundan, mahkemece davanın tümden reddine karar verilmesi gerekirken,kısmen kabul kararı verilmiş olmasının doğru olmadığı” gerekçesiyle hükmün bozulmasına karar verilmiştir.
+Bozmaya uygun yapılan yargılama neticesinde, mahkemece davanın reddine karar verilmiş, söz konusu karar davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara ve mahkemece uyulan bozma gereğince karar verilmiş olmasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacıdan alınmasına 18/10/2022 gününde oybirliğiyle karar verildi.
