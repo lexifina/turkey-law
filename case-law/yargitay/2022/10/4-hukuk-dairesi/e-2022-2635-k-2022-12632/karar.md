@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2022/2635 E. , 2022/12632 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 26. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : Kırıkkale 2. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki trafik kazası sonucu meydana gelen ölüm nedeniyle maddi ve manevi tazminat davasının mahkemece yapılan yargılaması sonunda; davanın kısmen kabulüne dair verilen kararın istinaf incelemesinde; davalı ... vekilinin istinaf başvurusunun esastan reddine, davacılar vekilinin istinaf başvurusunun kısmen kabulüne dair verilen karar, davacılar vekili ile davalı ... vekili tarafından süresi içinde temyiz edilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun (HMK) 362/1-a maddesinde öngörülen kesinlik sınırı, 6763 sayılı Kanun’un 44. maddesiyle HMK’ya eklenen Ek-Madde 1’de öngörülen yeniden değerleme oranı dikkate alındığında 2021 yılı için 78.630,00 TL’dir.
+HMK 362/1-a ve 362/2. maddeleri gereğince temyiz edenin sıfatına göre hükmedilen ya da mahkemece kabul edilmeyen bölümünün miktar veya değeri 78.630,00 TL’yi geçmeyen davalara ilişkin bölge adliye mahkemesi kararlarının temyizi kabil değildir. Kesin olan kararların temyizinin istenilmesi halinde Bölge Adliye Mahkemesi Hukuk Dairesi tarafından bu konuda temyiz dilekçesinin reddine karar verilebileceği gibi, verilmemiş olması halinde Yargıtayca da temyiz isteminin reddine karar verilebilecektir.
+Bu nedenle, davacılar vekilinin temyiz dilekçesinin ayrı ayrı reddine karar vermek gerekmiştir.
+Davalının ihtiyari dava arkadaşı olan davacılara yönelik talebi bakımından temyiz sınırı her bir davacı lehine hükmedilen tutar açısından ayrı ayrı belirlenecektir. Temyize konu edilen miktarlar, yukarıda belirtilen temyiz kesinlik sınırının altında kalmaktadır. O halde Bölge Adliye Mahkemesi kararının temyiz kabiliyeti olmayıp davalı ...'in davacılara yönelik temyiz dilekçelerinin HMK’nın 362/1-a maddesi gereğince reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin davalılara yönelik ve davalı ...'in vekilinin davacılara yönelik temyiz dilekçesinin HMK 362/1-a maddesi gereğince REDDİNE, HMK 373. maddesi uyarınca dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesi Hukuk Dairesine gönderilmesine, peşin alınan harcın istek halinde temyiz eden davacılar ve davalı ...'e geri verilmesine 19.10.2022 gününde oybirliğiyle karar verildi.
