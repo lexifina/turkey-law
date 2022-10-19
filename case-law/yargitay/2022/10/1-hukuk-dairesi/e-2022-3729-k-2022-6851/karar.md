@@ -1,0 +1,14 @@
+1. Hukuk Dairesi 2022/3729 E. , 2022/6851 K.
+
+"İçtihat Metni"MAHKEMESİ : BURSA BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+İLK DERECE MAHKEMESİ : BURSA 7. ASLİYE HUKUK MAHKEMESİ
+
+- K A R A R -
+
+Taraflar arasında görülen asıl ve birleştirilen davada;
+Temyiz istemi, temyiz konusu miktar veya değerin kesinlik sınırının altında olduğu gerekçesiyle asıl ve birleştirilen davalarda davacıların temyiz dilekçesinin reddine yönelik Bölge Adliye Mahkemesinin 22/03/2022 tarihli ek kararına ilişkindir.
+Miktar veya değeri temyiz kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362. maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366. maddesi atfıyla aynı Kanun’un 352. maddesinin birinci fıkrasının (b) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+Pay oranında açılan muris muvazaası hukuki nedenine dayalı tapu iptali-tescil davalarında davacılar arasında zorunlu dava arkadaşlığı bulunmayıp ihtiyari dava arkadaşlığı bulunmaktadır. Diğer taraftan, birleştirilen davalar birlikte görülmekle beraber ayrı dava olma özelliklerini koruduklarından her bir dava hakkında ayrı ayrı hüküm kurulması gerekmektedir. Nitekim 6100 sayılı HMK'nın 297/2. maddesinde hüküm kısmında isteklerden her biri hakkında verilen hükümle taraflara yüklenen borç ve tanınan hakların açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi ve infaza imkan sağlayacak içerikte bulunmasının zorunlu olduğu düzenlenmiştir. Bu ilke uyarınca, hüküm ile birlikte her bir dava yönünden hükmün fer’ilerinin de ayrı ayrı belirtilmesi gerekmekte olup, eldeki asıl ve birleştirilen davalarda dava değerinin davayı açan mirasçı veya mirasçıların her birinin payına isabet eden değer olacağı kuşkusuzdur.
+Dosya içeriğine göre, dava ve temyiz konusu edilen her bir taşınmazın keşfen saptanan asıl dava tarihindeki toplam 356.251,29 TL değeri üzerinden asıl ve birleştirilen davalarda her bir davacının talep ettiği 1/8’er miras payına isabet eden değer 44.531,41 TL olup, anılan miktar Bölge Adliye Mahkemesinin karar tarihi itibari ile kesinlik sınırı olan 107.090,00 TL’nin altında kalmaktadır.
+Temyiz dilekçesinin reddine ilişkin Bölge Adliye Mahkemesince verilen ek karar yukarıda anılan Kanun hükümlerine uygun olduğundan asıl ve birleştirilen davalarda davacıların temyiz isteminin reddi ile söz konusu kararın onanması gerekir.
+SONUÇ: Yukarıda açıklanan nedenle, Bursa Bölge Adliye Mahkemesi 1. Hukuk Dairesince verilen 22/03/2022 tarihli, 2021/94 Esas, 2022/167 Karar sayılı ek kararın ONANMASINA; alınması gereken harç peşin alındığından yeniden alınmasına yer olmadığına; fazla yatırılan 80,70’er TL temyiz karar harcının yatıranlara iadesine, dosyanın Bursa 7. Asliye Hukuk Mahkemesine, kararın bir örneğinin kararı veren Bursa Bölge Adliye Mahkemesi 1. Hukuk Dairesine gönderilmesine, 19/10/2022 tarihinde kesin olmak üzere oy birliğiyle karar verildi.
