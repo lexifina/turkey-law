@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/9984 E. , 2022/12657 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+
+5684 sayılı Sigortacılık Kanunu’nun 30/12. maddesinde “Beş bin Türk Lirasının altındaki uyuşmazlıklar hakkında verilen hakem kararları kesindir. Beş bin Türk Lirası ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı karara Komisyon nezdinde itiraz edilebilir. İtiraz talebi münhasıran bu talepleri incelemek üzere Komisyon tarafından teşkil edilen hakem heyetlerince incelenir.” hükmü düzenlenmiştir.
+Somut olayda; davacının maliki bulunduğu aracın karıştığı kaza nedeniyle aracında meydana gelen hasar sonucu mahrumiyet bedeli, hasar tazminatı ve değer kaybı zararının tazmini amacı ile hakem heyetine yapılan başvuruda, fazlaya ilişkin haklar saklı tutulmak suretiyle 200,00 TL talep edilmiş, Sigorta Tahkim Komisyonu Uyuşmazlık Hakemince alınan bilirkişi raporunda 8.153,17 TL hasar tazminatı, 3.000,00 TL değer kaybı bedeli tespit edilmiştir. Uyuşmazlık Hakem Heyeti tarafından taleple bağlı kalınarak 1.985,00 TL hasar bedeli, 3.000,00 TL değer kaybı bedeli olmak üzere 4.985,00 TL’nin davalıdan tahsiline kesin olarak karar verilmiştir. Karar davalı vekili tarafından temyiz edilmiştir. 5684 sayılı Sigortacılık Kanunu’nun 30/12 maddesinde belirtildiği gibi hakem heyeti kararlarına karşı itiraz taleplerinin Komisyon tarafından teşkil edilen itiraz hakem heyetince incelenmesi gereklidir. Ancak, dosyada itiraz hakem heyeti kararı bulunmamaktadır.
+Temyiz incelemesinin yapılabilmesi için yukarıda açıklanan nedenlerle, bilirkişi raporunda tespit edilen miktar da dikkate alınarak kararın itiraza açık olması gözetilmek suretiyle Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince bir karar verilmesi gerektiğinden dosyanın saklama kararı veren mahkemesine gönderilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının gösterilen şekilde işlem yapılmak üzere saklama kararı veren mahkemesine İŞLEMSİZ İADESİNE, 19.10.2022 gününde oybirliğiyle karar verildi.
