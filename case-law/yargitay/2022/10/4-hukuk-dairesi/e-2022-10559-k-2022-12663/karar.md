@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2022/10559 E. , 2022/12663 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince başvurunun kabulüne dair karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 05.06.2022 tarih 2022/İHK-27551 sayılı itirazın kabulü ile başvurunun reddine dair verilen kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+5684 sayılı Sigortacılık Kanunu'nun 30. maddesinin 12. fıkrası gereği sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi 01.06.1990 tarih, 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtayca da temyiz isteminin reddine karar verilebilir.
+Somut olayda; başvuru dilekçesinde, fazlaya ilişkin haklar saklı kalmak kaydıyla 5.500.00 TL maddi tazminatın tahsili talep edilmiş; Uyuşmazlık Hakem Heyetince başvurunun kabulü ile 5.500,00 TL’nin davalıdan tahsiline karar verilmiş, bu karara karşı davacı taraf itiraz hakkını kullanmayarak bu başvuru için talebini 5.500,00 TL ile sınırlamıştır. İtiraz Hakem Heyetince davalının itirazının kabulü ile başvurunun reddine karar verilmiştir. Talebini 5.500,00 TL ile sınırlayan temyiz eden davacı aleyhine reddedilen miktar 40.000,00 TL'lik kesinlik sınırının altındadır. Bu nedenle davacı vekilinin temyiz dilekçesinin miktar yönünden reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz dilekçesinin İtiraz Hakem Heyeti kararının miktar itibariyle kesin olması nedeniyle REDDİNE ve peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 19.10.2022 gününde oybirliğiyle karar verildi.
