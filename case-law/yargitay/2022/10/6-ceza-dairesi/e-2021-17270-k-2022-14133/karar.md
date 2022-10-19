@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2021/17270 E. , 2022/14133 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli hırsızlık ve konut dokunulmazlığının ihlali
+HÜKÜMLER : Mahkumiyet ve istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında konut dokunulmazlığını ihlali suçundan kurulan hükme yönelik yapılan incelemede;
+Hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının temyizleri mümkün olmadığından, Bölge Adliye Mahkemesince verilen temyiz isteminin reddine ilişkin 02.06.2017 tarihli, 2017/578 Esas ve 2017/1003 Karar sayılı ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik sanığın temyiz itirazlarının reddiyle, temyiz isteminin reddine dair ek kararın ONANMASINA,
+II-Sanık hakkında nitelikli hırsızlık suçundan kurulan hükümlerin incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır'', aynı Kanun’un 294. maddesinin ''temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir'' ve aynı Kanun’un 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar'' şeklinde düzenlendiği de gözetilerek yapılan incelemede;
+28.06.2014 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 62. maddesi ile değişik 5237 sayılı TCK'nın 142/2-h ve 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırı dikkate alınarak, 5271 sayılı CMK’nın 150/3. maddesi uyarınca sanığa zorunlu müdafii atanması gerektiği gözetilmeden, ilk derece ve istinaf mahkemelerince yargılamaya devam edilerek aynı Kanunun 188/1. ve 289/1-e maddelerine aykırı davranılması suretiyle sanığın savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanığın temyiz istemleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin hükümlerin öncelikle bu nedenle CMK'nın 302/2. maddesi uyarınca tebliğnameye aykırı olarak BOZULMASINA, CMK’nın 304/2. maddesi gereğince dosyanın gereğinin ifası için ... 6. Asliye Ceza Mahkemesine gönderilmesine, 19/10/2022 tarihinde oy birliğiyle karar verildi.
