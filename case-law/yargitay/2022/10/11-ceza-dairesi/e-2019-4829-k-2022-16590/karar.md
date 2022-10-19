@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2019/4829 E. , 2022/16590 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi Belgede Sahtecilik, Ölçme, seçme ve yerleştirme Merkezi Hizmetleri Hakkında Kanun'a aykırılık
+...
+...
+...
+
+Resmi belgede sahtecilik ve Ölçme, Seçme ve Yerleştirme Merkezi Hizmetleri Hakkında Kanun'a aykırılık suçlarından doğrudan zarar gören Türkiye Cumhuriyeti Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığının yokluğunda verilen kararın, usulüne uygun şekilde tebliği ile temyizi halinde ek tebliğname de düzenlendikten sonra iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.10.2022 tarihinde oy birliğiyle karar verildi.
