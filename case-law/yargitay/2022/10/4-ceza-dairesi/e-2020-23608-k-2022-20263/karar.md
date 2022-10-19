@@ -1,0 +1,16 @@
+4. Ceza Dairesi 2020/23608 E. , 2022/20263 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler, gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-TCK'nın 125/3-a maddesi gereğince gün adli para cezasının alt sınırının 365 gün olduğu gözetilmeksizin, temel cezanın 360 gün karşılığı adli para cezası şeklinde belirlenmesi suretiyle eksik ceza tayin edilmesi,
+2-Tehdit suçundan kurulan hükümde TCK'nın 62. maddesinin uygulanması sırasında sonuç cezanın 6 ay 7 gün yerine, 5 ay 37 gün olarak belirlenmesi suretiyle, TCK'nın 61. maddesine aykırı davranılması,
+3-Sanık hakkında seçimlik ceza öngören hakaret suçundan kurulan hükümde adli para cezası tercih edilmesine rağmen, tehdit suçundan kurulan hükümde yeterli gerekçe gösterilmeden hapis cezası seçenek yaptırımlara çevrilmeyerek çelişki oluşturulması,
+4-CMK'nın 231. maddesi uyarınca beş yıllık denetim süresi içerisinde suç işleyen sanık hakkında, hükmün açıklanmasına sebebiyet veren ihbara konu ilamda, sanığın suç tarihinde uzlaşmaya tabi olmayan, mala zarar verme suçu ile uzlaşmaya tabi olan kasten yaralama ve hakaret suçlarından mahkum olmuş olması ve 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren, 6763 saylı Kanunun 34. maddesiyle değişiklik, 5271 sayılı CMK'nın 253. maddesine göre de, mala zarar verme suçunun uzlaştırma kapsamına alınmış olması karşısında, sözü edilen suçlardan mahkumiyeti içeren ilam yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılarak, anılan hüküm yönünden uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip, sonucuna göre, açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesi zorunluluğu,
+5-17/10/2019 gün ve 7188 sayılı Kanun'un 24. maddesiyle değişik CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK'ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin Anayasa Mahkemesi’nin 14/01/2021 tarihli ve 2020/81 Esas, 2021/4 sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK'nın 251/1. maddesi kapsamına giren suçlar yönünden; Anayasa'nın 38. maddesi ile 5237 sayılı TCK'nın 7 ve 5271 sayılı CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirdiğinden, sanık ...’ın temyiz nedenleri yerinde görülmekle, tebliğnameye uygun olarak HÜKÜMLERİN BOZULMASINA, yeniden hüküm kurulurken 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 19/10/2022 tarihinde oy birliğiyle karar verildi.
