@@ -1,0 +1,28 @@
+Danıştay 10. Daire Başkanlığı 2022/6086 E. , 2022/4588 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2022/6086
+Karar No : 2022/4588
+
+TEMYİZ EDEN (DAVALI) : … Bakanlığı / ANKARA
+VEKİLİ : Av…
+
+KARŞI TARAF (DAVACI) : …
+VEKİLİ : Av…
+
+İSTEMİN_ÖZETİ : … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+SAVUNMANIN ÖZETİ : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ : …
+DÜŞÜNCESİ : Temyiz isteminin esasının incelenmesi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onuncu Dairesince, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 14. maddesi uyarınca Tetkik Hâkiminin raporu ve sözlü açıklamaları dinlendikten sonra, gereği görüşüldü:
+Dava, gümrük müşaviri olan davacının bir yıl süreyle mesleki faaliyetten alıkoyma disiplin cezası ile cezalandırılmasına ilişkin Ticaret Bakanlığı Merkez Disiplin Kurulu Başkanlığının ... tarih ve ... sayılı kararının iptali istemiyle açılmıştır.
+Dava dosyasının incelenmesinden; .... İdare Mahkemesinin … tarih ve E…, K:… sayılı ret kararına karşı davacı tarafından yapılan istinaf başvurusunun kabulü ile anılan ilk derece mahkemesi kararı kaldırılarak dava konusu işlemin iptali yolunda Danıştay'a temyiz yolu açık olmak üzere verilen … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, davalı idare vekili tarafından Danıştay'a hitaben verilen ve 22/07/2022 tarihinde kayda giren dilekçe ile temyizen incelenerek bozulmasının istenildiği anlaşılmaktadır.
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 6545 sayılı Kanun'la eklenen geçici 8. maddesinde, 6545 sayılı Kanun'la kanun yollarına ilişkin getirilen hükümlerin 2576 sayılı Kanun'un anılan Kanun'la değişik 3. maddesine göre kurulan bölge idare mahkemelerinin tüm yurtta göreve başlayacakları (20/07/2016) tarihten sonra verilen kararlar hakkında uygulanacağı, aynı Kanun'un "İstinaf" başlıklı 45. maddesinin 6. fıkrasında, bölge idare mahkemelerinin 46. maddeye göre temyize açık olmayan kararlarının kesin olduğu ve "Temyiz" başlıklı 46. maddesinde, Danıştay dava dairelerinin nihai kararları ile bölge idare mahkemelerinin bu maddede sayılan davalar hakkında verdikleri kararlara karşı Danıştay'da temyiz isteminde bulunulabileceği, "Temyiz dilekçesi" başlıklı 48. maddesinin 6. fıkrasında, temyizin kesin bir karar hakkında olması hâlinde kararı veren mercinin temyiz isteminin reddine karar vereceği, aynı maddenin 7. fıkrasında ise temyizin kesin bir karar hakkında olması hâlinde 6. fıkrada sözü edilen kararın Danıştay'ın ilgili dairesince kesin olarak verileceği kurala bağlanmıştır.
+Bu durumda, gümrük müşaviri olan davacının bir yıl süreyle mesleki faaliyetten alıkoyma disiplin cezası ile cezalandırılmasına ilişkin işlemin iptali istemiyle açılan dava, 2577 sayılı Kanun'un 46. maddesinde sayılan davalar arasında yer almadığından, Ankara Bölge İdare Mahkemesince, her ne kadar temyiz yolu açık gösterilmişse de istinaf başvurusunun reddi yolunda verilen kararın temyizen incelenmesine hukuki olanak bulunmamaktadır.
+Açıklanan nedenlerle, davalı idarenin TEMYİZ İSTEMİNİN REDDİNE, artan posta ücretinin istemi hâlinde davalı idareye iadesine, 19/10/2022 tarihinde oy birliğiyle kesin olarak karar verildi.
