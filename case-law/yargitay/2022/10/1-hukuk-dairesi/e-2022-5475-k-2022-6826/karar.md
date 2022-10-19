@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2022/5475 E. , 2022/6826 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Diyarbakır 6. Asliye Hukuk Mahkemesinden verilen 14/04/2015 tarihli ve 2014/587 Esas, 2015/190 Karar sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+-KARAR-
+
+Temyiz incelemesine esas olmak üzere yapılan incelemede;
+Dairenin 29/06/2020 tarihli geri çevirme kararı ile ''Davacı ...'ın 25.11.2017 tarihinde öldüğü; Mahkemenin gerekçeli kararının ölümle vekalet görevi sona eren davacı vekili Av. ...'a 21.02.2018 tarihinde tebliğ edildiği ve hükmün adı geçen davacı vekili tarafından davacı adına temyiz edildiği anlaşıldığından;
+Davacı ...'ın yasal mirasçılarının tespit edilerek, mirasçıların davacı vekili Av. ...'ı vekil tayin ettiğine dair vekaletname verilmiş ise vekaletnamelerin temini ile evraka eklenmesi, aksi halde; gerekçeli kararın davacı ...'ın tüm mirasçılarına usulüne uygun tebliğ edilerek tebligat parçalarının evraka eklenmesi ve yasal temyiz süresinin beklenmesi,'' istenilmiş olup; ölen davacının bir kısım mirasçılarına usulüne uygun tebligatlar yapılmış ise de mirasçılardan ...'a (kendisine ve mirasçılardan ...'a vesayeten) yapılan tebligatların usulüne uygun olduğunu söyleyebilme olanağı bulunmamaktadır. Şöyle ki; mirasçı ...'a yapılan tebligatların adı geçen kişinin yurt dışında olduğundan bahisle iade edildiği, bunu üzerine adı geçenin yurtiçi MERNİS adresine tebligat çıkartılmak suretiyle tebliğ yapıldığı anlaşılmakla, yapılan tebligatlar usulüne uygun değildir.
+Bu itibarla;
+Ölen davacı mirasçısı ...'ın geçici olarak yurt dışına gidip gitmediğinin tespit edilmesi, mirasçı ...'ın kendisine ve mirasçılardan ...'a vesayeten ...'a; adı geçen yurt dışından dönmüş ise yeniden yurt içi adresine gerekçeli kararın tebliğ edilmesi, yurt dışında yaşıyor ise yurt dışı adresinin araştırılması, tespit edilecek yurt dışı adresine, yurt dışı tebligat hükümleri ve ilgili ülke de gözetilmek suretiyle (Tebligat Kanunu'nun 25/a maddesinde açıklanan tebligat usulüne uygun olarak) gerekçeli kararın tebliğ edilmesi, yasal temyiz süresinin beklenilmesi ve tebligat belgelerinin evraka eklenilmesi, gerekli işlemler tamamlanarak dosyanın temyiz incelemesi yapılmak üzere Daireye gönderilmesi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerle, belirtilen işlemlerin yerine getirilmesi, geri çevirme ile istenilen hususun eksiksiz yerine getirtilip getirtilmediği Mahkeme hâkimi tarafından bizzat denetlendikten sonra sonucuna göre işlem yapılması, temyiz edilmesi halinde gönderilmesi için dosyanın Diyarbakır 6. Asliye Hukuk Mahkemesine GERİ ÇEVRİLMESİNE, 19/10/2022 tarihinde oy birliğiyle karar verildi.
