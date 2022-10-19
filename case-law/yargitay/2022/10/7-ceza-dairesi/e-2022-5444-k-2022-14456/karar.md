@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2022/5444 E. , 2022/14456 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 4733 sayılı Yasaya muhalefet
+HÜKÜM : Düşme
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Müşteki Gümrük İdaresi vekilinin sanık hakkındaki düşme hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Kamu davasının niteliğine göre suçtan doğrudan zarar görmeyen Gümrük İdaresi'nin davaya katılma ve hükmü temyize yetkisi bulunmadığı gibi katılmasına karar verilmesi de hükmü temyiz yetkisi vermeyeceğinden, Gümrük İdaresi vekilinin temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK'nun 317. maddesi uyarınca REDDİNE,
+II-Suçtan zarar gören ... vekilinin 06.12.2012 tarihli katılma talebi hakkında olumlu veya olumsuz bir karar verilmemiş ise de, 5271 sayılı CMK'nun 260. maddesi gereğince, katılan sıfatını alabilecek surette suçtan zarar gören ... Bakanlığı’nın yokluğunda verilen kararı temyiz hakkı olduğu kabul edilmekle, temyiz isteminin reddine dair mahkemenin 05.03.2021 tarihli ek kararı kaldırılarak yapılan incelemede;
+Sanık hakkında isnat edilen eylem için öngörülen cezanın türü ve miktarı açısından 5237 sayılı TCK'nun 66. maddesinin 1. fıkrasının (e) bendine göre suç için asli dava zamanaşımı süresinin 8 yıl olduğu, zamanaşımını kesen son işlem olan sanık hakkında mahkumiyet kararı verilen 17.09.2013 tarihinden itibaren karar tarihine kadar zamanaşımının gerçekleşmediği ve esasa ilişkin bir karar verilmesi gerektiği gözetilmeden yazılı şekilde kamu davasının düşürülmesine karar verilmiş ise de, hükmün inceleme tarihi itibariyle zamanaşımına uğradığı anlaşılmakla,
+Suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nun 66. maddesinin 1. fıkrasının (e) bendine göre suç için asli dava zamanaşımı süresinin 8 yıl olduğu, zamanaşımını kesen en son işlem olan sanık hakkında mahkumiyet kararı verilen 17.09.2013 tarihinden itibaren 8 yıllık asli dava zamanaşımının inceleme tarihine kadar gerçekleştiği anlaşılmakla, suçtan zarar gören ... Bakanlığı vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412
+sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanık hakkındaki davanın zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, dava konusu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince MÜSADERESİNE, 19.10.2022 tarihinde oy birliğiyle karar verildi.
