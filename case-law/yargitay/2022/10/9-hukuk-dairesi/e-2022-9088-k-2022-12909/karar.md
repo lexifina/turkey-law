@@ -1,0 +1,81 @@
+9. Hukuk Dairesi 2022/9088 E. , 2022/12909 K.
+
+"İçtihat Metni"
+
+BÖLGE ADLİYE
+MAHKEMESİ : ... 6. Hukuk Dairesi
+
+İLK DERECE
+MAHKEMESİ : ... 66. ... Mahkemesi
+
+Taraflar arasındaki alacak davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+
+Kararın davalı ... vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına ve yeniden esas hakkında hüküm kurulmak suretiyle davanın reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkilinin davalıya ait işyerinde çalıştığını, 02.04.2018 tarihinde 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) kapsamında sürekli işçi kadrosuna geçirildiğini, taşeron bünyesinde çalışmakta iken ücretinin asgari ücretin belirli bir oran fazlası olarak belirlendiğini ve ödendiğini, kadroya geçerken bireysel ... sözleşmesi imzaladığını ve ücretinin yine asgari ücretin belirli bir oran fazlası olarak belirlendiğini iddia ederek ödenmeyen ücret, ilave tediye ve ikramiye fark alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde; zamanaşımı def'inde bulunduklarını, Bakanlık yazısına istinaden ilgililerin 31.12.2018 tarihinde almakta oldukları ücretlerinin %4 zam yapılmak suretiyle ödendiğini, ücrette indirime gidilmediğini, hukuka aykırı bir uygulamanın söz konusu olmadığını savunarak davanın reddine karar verilmesini istemiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davacı ile davalı İdare arasında imzalanan belirsiz süreli ... sözleşmesinin ilgili maddesinde, davacının ücretinin asgari ücretin belirli bir oran fazlası olacağına dair düzenleme olduğundan hareketle belirsiz süreli ... sözleşmesinin ve toplu ... sözleşmesinin ilgili hükümleri uyarınca yapılan hesaplama doğrultusunda davanın kabulüne karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+Davalı vekili istinaf dilekçesinde; zamanaşımı def'inde bulunduklarını, toplu ... sözleşmesinin ücret zammı maddesine uygun olarak davacının 01.01.2019 tarihindeki ücretine %4 oranında zam yapıldığını, Bakanlıkça bu oranda zam yapılmasının hukuka uygun olduğunu, bordrolar incelendiğinde tüm ücretlerinin ödenmiş olduğunun görüleceğini belirterek Mahkeme kararının kaldırılarak davanın reddine karar verilmesini talep etmiştir.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile dosya kapsamında davacıyla 2018 yılında kadroya geçirilirken yapılan belirsiz ... sözleşmesi bulunmadığından sözleşme getirtilerek yapılan incelemede kadroya geçirilirken imzalanan ... sözleşmesinde ücret miktarının belirtilmediği, ücretin asgari ücretin % ... fazlası olarak ödeneceğinin belirtildiği ancak bir oran belirlenmediğinden, aldığı ücrete Yüksek Hakem Kurulu tarafından karara bağlanan toplu ... sözleşmesi zamları (%4) uygulanarak ödenen ücret doğru olmakla Mahkemece verilen kabul kararının yerinde olmadığı gerekçesiyle davalının istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının ortadan kaldırılması ile yeniden esas hakkında hüküm kurulmak suretiyle davanın reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davacı vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+Davacı vekili temyiz dilekçesinde, davacı ile yapılan kadroya geçiş sırasında imzalanan ... sözleşmesinde açıkça oran yazıldığı hâlde işverence dikkate alınmayarak Yüksek Hakem Kurulu tarafından karara bağlanan toplu ... sözleşmesi zamları (%4) uygulanarak ödendiğini, yapılan ödemenin sözleşmeye aykırı olduğunu belirterek Bölge Adliye Mahkemesi kararının bozularak ortadan kaldırılmasına ve davanın kabulüne karar verilmesini talep etmiştir.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Uyuşmazlık, 696 sayılı KHK kapsamında sürekli işçi kadrosuna geçirilen davacı işçinin, kadroya geçişte düzenlenen belirsiz süreli ... sözleşmesi hükümlerine göre ücretinin tespiti ile talep edilen fark alacaklarının bulunup bulunmadığı, varsa alacakların hesabı hususlarındadır.
+2. İlgili Hukuk
+1 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 369 uncu maddesinin birinci fıkrası ile 371 inci maddesi.
+
+2. 20.11.2017 tarihli ve 696 sayılı KHK’nın 127 nci maddesi ile 375 sayılı Kanun Hükmünde Kararname'nin (375 sayılı KHK) eklenen geçici 23 üncü maddesinde belirtilen kamu idareleri ve bunlara bağlı döner sermayeli kuruluşlarda ve yine maddede belirtilen idarelerin merkez ve taşra teşkilatlarında, 4734 sayılı Kamu İhale Kanunu ve diğer mevzuattaki hükümler uyarınca personel çalıştırılmasına dayalı hizmet alım sözleşmeleri kapsamında yükleniciler tarafından 04.12.2017 tarihi itibarıyla çalıştırılmakta olanların, maddede öngörülen şartları taşımaları, yazılı olarak başvurmaları ve yapılacak sınavda başarılı olmaları kaydıyla sürekli işçi kadrolarına geçirilecekleri düzenlenmiştir.
+
+3. 375 sayılı KHK'nın geçici 23 üncü maddesinin ilgili bölümü şöyledir :
+"...
+Sürekli işçi kadrolanna geçirilenlerden, geçiş işlemi yapılırken mevcut işyerinin girdiği işkolunda kurulu işyerinden bildirilenlerin ücreti ile diğer mali ve sosyal haklan, bu madde kapsamındaki idarelerde geçişten önce alt işveren işçilerini kapsayan Yüksek Hakem Kurulu tarafından karara bağlanan ve süresi en son sona erecek toplu ... sözleşmesinin bitimine kadar bu toplu ... sözleşmesinin uygulanması suretiyle oluşan ücret ile diğer mali ve sosyal haklardan fazla olamaz. Sürekli işçi kadrolarına geçirilenlerden; geçişten önce toplu ... sözleşmesi bulunmadığından kadroya geçirildiği tarihte yürürlükte olan bireysel ... sözleşmesi hükümlerinin geçerli olduğu işçiler ile geçiş işleminden önce yapılan ve geçişten sonra yararlanmaya devam ettiği toplu ... sözleşmesi bulunmakta birlikte bu madde kapsamındaki idarelerde alt işveren işçilerini kapsayan, Yüksek Hakem Kurulu tarafından karara bağlanan ve süresi en son sona erecek toplu ... sözleşmesinin bitiminden önce toplu ... sözleşmesi sona eren işçilerin ücreti ile diğer mali ve sosyal haklan, bu madde kapsamındaki idarelerde geçişten önce alt işveren işçilerini kapsayan Yüksek Hakem Kurulu tarafından karara bağlanan ve süresi en son sona erecek toplu ... sözleşmesine göre belirlenir. ...
+..."
+
+4. 375 sayılı Kanun Hükmünde Kararnamenin Geçici 23. Maddesi Uyarınca İdarelerce Sürekli İşçi Kadrolarına Geçirilen İşçilerin Ücret ile Diğer Mali ve Sosyal Haklarının Belirlenmesinde Esas Alınacak Toplu ... Sözleşmesi Hükümleri'nin ilgili bölümü şöyledir:
+"375 Sayılı Kanun Hükmünde Kararnamenin geçici 23. maddesinin altıncı fıkrasında; geçişten önce alt işveren işçilerini kapsayan, Yüksek Hakem Kurulu tarafından karara bağlanan ve süresi en son sona erecek toplu ... sözleşmesinin, anılan madde kapsamında yer alan idarelerce sürekli işçi kadrolarına geçirilen işçilerin ücreti ile diğer mali ve sosyal haklarının belirlenmesinde esas alınacağı düzenlemiştir. Geçiş işlemleri tamamlanan işçilere idarelerce uygulanmak üzere, Yüksek Hakem Kurulu tarafından karara bağlanan ve 31.10.2020 tarihine kadar uygulanacak olan toplu ... sözleşmesinin ücret, mali ve sosyal haklara ilişkin hükümleri aşağıda yer almaktadır.
+ÜCRET ZAMMI:
+
+01.07.2018- 31.12.2018 tarihleri arası ücret zammı:
+İşçilerin 30.....2018 tarihinde almakta olduklan günlük çıplak ücretlerine 01.07.2018 tarihinden itibaren %4 (yüzde dört) oranında zam yapılmıştır.
+01.01.2019- 30.....2019 tarihleri arası ücret zammı:
+İşçilerin 01.01.2019 tarihinde almakta oldukları günlük çıplak ücretlerine aynı tarihten itibaren %4 (yüzde dört) oranında zam yapılmıştır.
+
+5. 4857 sayılı ... Kanunu'nun "Çalışma koşullarında değişiklik ve ... sözleşmesinin feshi" kenar başlıklı 22 nci maddesinin birinci fıkrasının ilgili bölümü şöyledir:
+"İşveren, ... sözleşmesiyle veya ... sözleşmesinin eki niteliğindeki personel yönetmeliği ve benzeri kaynaklar ya da işyeri uygulamasıyla oluşan çalışma koşullarında esaslı bir değişikliği ancak durumu işçiye yazılı olarak bildirmek suretiyle yapabilir. Bu şekle uygun olarak yapılmayan ve işçi tarafından altı işgünü içinde yazılı olarak kabul edilmeyen değişiklikler işçiyi bağlamaz. ..."
+
+3. Değerlendirme
+1.Somut uyuşmazlıkta; davalı Bakanlığa bağlı işyerinde ihale ile hizmet alımı yapılan alt işveren şirketler nezdinde çalışmakta iken 696 sayılı KHK’nın 127 nci maddesi ile 375 sayılı KHK’ya eklenen geçici 23 üncü madde kapsamında 02.04.2018 tarihinde sürekli işçi kadrosuna geçirilmiş olan davacı işçi, temel ücretinin geçiş esnasında düzenlenen belirsiz süreli ... sözleşmesinin aylık ücretin düzenlendiği 7 nci maddesinde yazılı bulunan oran dikkate alınmaksızın hatalı belirlendiğini ileri sürerek eksik ödeme yapıldığı iddia etmiştir. Kadroya geçiş aşamasında imzalanan ... sözleşmesinde, ücretin her ay için ileriye etkili olarak asgari ücretin belli bir oranda fazlası şeklinde ödeneceği kararlaştırılmışsa sözü edilen kural her asgari ücret artış dönemi için işvereni bağlar.
+
+2. Somut uyuşmazlıkta, istinaf aşamasında davacının çalıştığı davalı işyeri tarafından dosyaya sunulan 02.04.2018 tarihli ve onaylı sözleşmede, açıkça davacıya her ay asgari ücretin %7 fazlası üzerinden ücret ödeneceğine dair hüküm bulunduğu görülmektedir. Davacı tarafça dava açılırken sunulan sözleşmede de aynı hüküm mevcuttur. Bu durumda, ... sözleşmesinde açıkça oran belirlenmediği gerekçesiyle davanın reddine karar verilmesi hatalı olup bozmayı gerektirmiştir.
+
+3. İlk Derece Mahkemesinin kabul şekline göre de ikramiye alacağı yönünden açık bir ödeme tarihi belirlenmediğinden arabuluculuk son tutanak tarihinden faiz işletilmesi gerekirken bilirkişi raporundaki temerrüt tarihlerinden itibaren faiz işletilmesi de isabetsiz olmuştur.
+
+VI. KARAR
+Açıklanan sebeple;
+Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA,
+
+Dosyanın kararı veren Bölge Adliye Mahkemesine, kararın bir örneğinin İlk Derece Mahkemesine gönderilmesine,
+
+19.10.2022 tarihinde oy birliğiyle karar verildi.
