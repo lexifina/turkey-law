@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2021/12506 E. , 2022/14947 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : İnfaz kurumuna veya tutukevine yasak eşya sokma
+HÜKÜM : Beraat
+
+Bölge Adliye Mahkemesince verilen hüküm, temyiz edilmekle dosya incelenerek gereği görüşülüp düşünüldü:
+Ceza Genel Kurulu’nun 17.05.2022 gün ve 2020/248 Esas, 2022/359 Karar sayılı ilamı ve 5271 sayılı CMK'nın 280/1-a maddesinde ''İlk derece mahkemesinin kararında usule veya esasa ilişkin herhangi bir hukuka aykırılığın bulunmadığını, delillerde veya işlemlerde herhangi bir eksiklik olmadığını, ispat bakımından değerlendirmenin yerinde olduğunu saptadığında istinaf başvurusunun esastan reddine, 303 üncü maddenin birinci fıkrasının (a), (c), (d), (e), (f), (g) ve (h) bentlerinde yer alan ihlallerin varlığı hâlinde hukuka aykırılığın düzeltilerek istinaf başvurusunun esastan reddine'' duruşma açılmasına gerek olmadan karar verilebileceğinin düzenlenmiş olması ve aynı yasanın 303/1-a bendinde ''Olayın daha ziyade aydınlanması gerekmeden beraate veya davanın düşmesine ya da alt ve üst sınırı olmayan sabit bir cezaya hükmolunması gerekirse'' şeklinde yer alan düzenleme birlikte değerlendirildiğinde istinaf mahkemesince dosya üzerinden verilen beraat kararında usul ve yasaya aykırılık bulunmadığı belirlenerek yapılan incelemede:
+Bölge Adliye Mahkemesi’nin kabul ve uygulamasında bir isabetsizlik bulunmadığından tebliğnamedeki sanık ... hakkında mahkumiyet kararı verilmesi gerektiğine yönelik bozma isteyen düşünceye iştirak edilmemiştir.
+Mahkemece, kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle verilen beraat kararı usul ve yasaya uygun bulunduğundan, Cumhuriyet Savcısının, suçun sabit olduğuna yönelik temyiz itirazları yerinde görülmediğinden 5271 sayılı CMK.nın 302/1. maddesi uyarınca TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/2. maddesi
+uyarınca dosyanın .... Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için ... Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 20.10.2022 gününde oy birliğiyle karar verildi.
