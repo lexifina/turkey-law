@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2022/3771 E. , 2022/14955 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, başkasına ait banka veya kredi kartlarının kötüye kullanılması suretiyle yarar sağlama
+HÜKÜMLER : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+1- Oluşa, ve tüm dosya kapsamına göre; olay günü sanıkların, katılanın ATM'de unuttuğu banka kartını buldukları ve banka kartını ATM'lerden şifre girilerek kullanmaya çalıştıkları iddia ve kabul edilen somut olayda; sanıkların olay günü akşam vakti ATM önüne geldiklerinde bir kredi kartının yuvasında çıkmış vaziyette ve tutulu durumda kaldığını gördüğünü bir başkasına ait olabileceğini ve kötü niyetli kişilerin eline geçebileceğini düşünerek en azından ATM makinasının banka kartı yutması için bu kartı tekrar yuvasına soktuklarını rastgele aslında yutması için şifre girdiklerine ilişkin savunmada bulunmaları ve banka kartının ATM yuvasında takılı bulunması nedeniyle kendisine veya başkasına bir yarar sağlamak maksadıyla bulunduğu yerden almaya yönelik bir eylemlerinin bulunmaması karşısında, sanıkların hırsızlık ve başkasına ait banka veya kredi kartını izinsiz kullanması suretiyle yarar sağlama suçunu işleme kastı ile hareket ettiğine dair mahkumiyetine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı ve hırsızlık suçunun unsurunun da oluşmadığı gözetilmeden sanıkların beraatleri yerine, yazılı şekilde mahkumiyetlerine karar verilmesi,
+2- Kabul ve uygulamaya göre de; hırsızlık suçundan kurulan hükümlerde, dosya içeriğine göre, suçun saat 20.47 sıralarında gerçekleştiği, UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre suç tarihinde gece vaktinin saat 21.56'da başladığı, bu suretle hırsızlık suçunun gece vakti işlenmediği gözetilmeden sanıklar hakkında 5237 sayılı TCK'nın 143. maddesinin uygulanması suretiyle fazla ceza tayini,
+Yasaya aykırı, Cumhuriyet Savcısının temyiz itirazlan bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyanınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 20.10.2022 gününde oybirliğiyle karar verildi.
