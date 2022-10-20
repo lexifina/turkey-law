@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2022/11333 E. , 2022/10762 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 18. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki şikayetçi vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçi ...’ün meskeniyet iddiası ile hacizlerin kaldırılması istemiyle icra mahkemesine başvurduğu, mahkemece, şikayetinin kabulü ile haczin kaldırılmasına karar verildiği, alacaklı tarafından istinaf kanun yoluna başvurulması üzerine Bölge Adliye Mahkemesince, ilk derece mahkemesi karar tarihinden sonra borçlunun vefatı ile davanın konusuz kaldığı belirtilerek esas hakkında karar verilmesine yer olmadığına karar verildiği görülmüştür.
+Şikayetçinin 09.01.2021 tarihinde vefat ettiği, vekilin 23.11.2021 tarihinde temyiz dilekçesi verdiği, kararın bilahare mirasçılara tebliğ edildiği ancak, mirasçılar tarafından temyiz dilekçesi verilmediği anlaşılmıştır.
+SONUÇ: Her ne kadar karar şikayetçi vekili tarafından temyiz edilmiş ise de, şikayetçinin ilk derece mahkemesi karar tarihinden sonra 09.01.2021 tarihinde öldüğü, ölümle vekalet ilişkisinin son bulduğu, kararın şikayetçinin mirasçılarına tebliğine rağmen mirasçıların temyiz isteminde bulunmadıkları anlaşıldığından, vekalet ilişkisi sona eren vekil tarafından verilen 23.11.2021 tarihli temyiz dilekçesinin (REDDİNE), 20.10.2022 gününde oybirliğiyle karar verildi
