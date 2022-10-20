@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2022/8667 E. , 2022/12756 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Uyuşmazlık Hakem Heyeti tarafından verilen karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetinin itirazın kısmen kabulüne dair verilen kararının süresi içinde davacı vekili ile davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+
+K A R A R
+
+Davacı vekili başvurusunda; 23/07/2018 tarihinde davacı idaresindeki araç ile davalıya zorunlu trafik sigortalı araç sürücüsünün karıştığı çift taraflı kazada davacının yaralanarak malul kaldığını beyanla, belirsiz alacak olarak 100,00 TL sürekli iş göremezlik tazminatı, 3.000,00 TL geçici iş göremezlik zararı ve 1.900,00 TL geçici bakıcı gideri olmak üzere toplam 5.000,00 TL'nin temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, alınan bilirkişi raporu doğrultusunda dava değerini 79.025,99 TL'ye yükseltmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince, başvurunun kabulü ile 59.093,54 TL sürekli iş göremezlik, 15.283,05 TL geçici iş göremezlik ve 4.649,40 TL geçici bakıcı gideri olmak üzere toplam 79.025,99 TL tazminatın 11/04/2020 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden alınarak başvuru sahibine ödenmesine karar verilmiş, davalı vekilinin karara itirazı üzerine İtiraz Hakem Heyetince davalı tarafın itirazının kabulüne, başvurunun kısmen kabulü ile 2.224,13 TL bakiye sürekli iş göremezlik, 9.298,80 TL geçici iş görmezlik, 4.649,40 TL geçici bakıcı gideri olmak üzere 16.172,33 TL tazminatın 11/04/2020 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden alınarak başvuru sahibine ödenmesine, fazlaya ilişkin talebin reddine dair verilen karara karşı davacı vekili ile davalı vekili tarafından temyiz yoluna başvurulmuştur.
+Dosya içerisindeki bilgi ve belgelere, itiraz hakem heyeti kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekili ve davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan kararın ONANMASINA ve aşağıda dökümü yazılı 26,30 TL kalan onama harcının temyiz eden davacıdan alınmasına, aşağıda dökümü yazılı 882,73 TL kalan onama harcının temyiz eden davalıdan alınmasına 20/10/2022 gününde oybirliğiyle karar verildi.
