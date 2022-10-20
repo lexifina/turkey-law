@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2022/8900 E. , 2022/12738 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+-K A R A R-
+
+Dosyanın incelenmesinde,İtiraz Hakem Heyetince hükme esas alınan maluliyet raporu ile tebliğine ilişkin evrak ile varsa itiraz dilekçelerinin dosyaya eklenmesi dosya arasında ve UYAP ortamında bulunmaması sebebiyle Dairemizin 09/02/2022 gün 2021/8855 Esas 2022/1916 Karar sayılı ilamı ile anılan evrakların dosya arasına alınması için dosyanın hakem kararını saklayan Mahkeme'ye geri çevrilmesine karar verildiği, ancak tahkim komisyonu üst yazısı ile yargılama aşamasında temin edilen bir rapor olmadığı gerekçesiyle (davacı tarafın BAM gönderme kararından önce sunduğu rapor sunulup) evrak eklenmemiş ise de dosya kapsamındaki BAM gönderme kararının maluliyet raporu teminine yönelik olduğu, yine gönderme kararından sonra itiraz hakem heyeti kararı gerekçesinde 30/11/2018 tarihli ara karar ile davacı tarafça rapor sunulduğu ifade edilmiş olmakla üst yazı kapsamı ile itiraz hakem heyeti kararı gerekçesi çelişkili olup gönderme kararından sonra alınan maluliyet raporunun dosya arasına eklenmesi, alınmış bir rapor yoksa bahsi geçen çelişkiye açıklama getirilmesi, yeniden geri çevirmeye mahal bırakılmaksızın dosya içerisine konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın (itiraz hakem heyetine iletilmek üzere) hakem kararını saklayan Mahkeme'ye ikinci kez GERİ ÇEVRİLMESİNE, 20.10.2022 gününde oybirliğiyle karar verildi.
