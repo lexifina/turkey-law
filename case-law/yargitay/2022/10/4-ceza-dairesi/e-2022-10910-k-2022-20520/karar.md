@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2022/10910 E. , 2022/20520 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+
+K A R A R
+Yerel Mahkemece bozma üzerine verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar ve belgeler ile gerekçe içeriğine göre, mahkemece bozma ilamından sonra yapılan 07.10.2020 tarihli oturumda basit yargılama usulünün uygulanmamasına dair karar verilmesi karşısında, tebliğnamedeki bu hususta bozma isteyen görüşe iştirak edilmeyerek yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+CMK'nın 253. maddesinin dördüncü fıkrasında, büro tarafından görevlendirilen uzlaştırmacının, şüpheli ile mağdur veya suçtan zarar görene uzlaşma teklifinde bulunacağı, uzlaştırmacının, uzlaşma teklifini açıklamalı tebligat veya istinabe yoluyla da yapabileceği düzenlenmiş, şüpheli, mağdur veya suçtan zarar görenin, kendisine uzlaşma teklifinde bulunulduktan itibaren üç gün içinde kararını bildirmediği takdirde teklifi reddetmiş sayılacağı belirtilmiştir. Eğer uzlaştırmacı taraflara ulaşamamış ise ancak açıklamalı tebligat veya istinabe yoluyla uzlaşma teklifinde bulunabilecektir. Uzlaştırmacının tarafların bulunduğu yerdeki uzlaştırma bürosuna talimat yazma hak ve yetkisi bulunmamaktadır. Uzlaştırmanın yargı işlemi niteliğinde olduğu nazara alındığında anılan fıkrada sözü edilen açıklamalı tebligat, kazai mercilerce yapılacak tebligatı düzenleyen 7201 sayılı Tebligat Kanunu hükümlerine göre yapılacak olan tebligattır ve normal posta yoluyla bu işlem gerçekleştirilemeyecektir. Açıklamalı tebligat ya da istinabe işlemi ancak uzlaştırmacıya görev veren uzlaştırma bürosu aracılığıyla yerine getirilebilecektir.
+Bu açıklamalar karşısında, uzlaşma teklif formunun, mağdurun yargılama aşamasında bildirdiği son adrese değil, doğrudan MERNİS adresine gönderildiği, tebligatın iade edilmesi üzerine bu kez yine MERNİS adresine Tebligat Kanunu 21/2. madde uyarınca tebliğ edildiği, sanık adına ise uzlaşma davetiyesinin tebliğine ilişkin herhangi bir belgenin dosya arasında bulunmadığı, bu haliyle uzlaşma tekliflerinin taraflara yasaya uygun şekilde ve yöntemince yapılmadığı gözetilmeden, yargılamaya devamla sanığın mahkumiyetine hükmolunması,
+Kanuna aykırı ve O yer Cumhuriyet savcısının temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 20.10.2022 tarihinde oy birliğiyle karar verildi.
