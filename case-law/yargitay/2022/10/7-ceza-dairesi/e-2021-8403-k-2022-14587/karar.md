@@ -1,0 +1,6 @@
+7. Ceza Dairesi 2021/8403 E. , 2022/14587 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nun 66. maddesinin 1. fıkrasının (e) bendine göre asli dava zamanaşımı süresinin 8 yıl olduğu, zamanaşımını kesen en son işlem olan sanığın mahkumiyetine karar verildiği 12.06.2014 tarihi itibarıyla öngörülen 8 yıllık asli dava zamanaşımının temyiz inceleme tarihine kadar gerekleştiği anlaşılmış ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 5237 sayılı TCK'nun 66/1-e maddesi ve 5271 sayılı CMK'nun 223/8. maddesi gereğince sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, dava konusu kaçak akaryakıtın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK’nun 54/4. maddesi uyarınca MÜSADERESİNE,dava konusu 1 adet metal varil, 2 adet akaryakıt deposu, 3 adet plastik fıçı, 1adet plastik bidon, 1 adet akaryakıt pompası ve hortumların iadesine, 20.10.2022 tarihinde oy birliğiyle kabul edildi.
