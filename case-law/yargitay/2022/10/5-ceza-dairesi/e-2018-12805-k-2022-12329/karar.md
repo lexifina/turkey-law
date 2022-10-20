@@ -1,0 +1,17 @@
+5. Ceza Dairesi 2018/12805 E. , 2022/12329 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanıklar ..., ... ve ... müdafilerin tayin olunan ceza miktarları itibarıyla yasal koşulları bulunmayan, sanık ... müdafin ise yasal süresinden sonra vaki duruşmalı inceleme istemlerinin CMUK'un 318. maddesi gereğince ayrı ayrı reddine ve incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+1-Sanıklar ... ve ... haklarında kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+TCK'nın 53. maddesinin uygulanmasıyla ilgili olarak Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 sayılı Kararının infaz aşamasında gözetilmesi mümkün bulunmuş, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Yüklenen suçu TCK'nın 53/1-a madde-fıkra-bendindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen sanıklar haklarında aynı Kanun'un 53/5. maddesi gereğince hak yoksunluğuna hükmolunmaması,
+Kanuna aykırı, O yer Cumhuriyet savcısının, katılan Hazine vekilinin ve sanıklar müdafilerin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak düzeltilmesi mümkün bulunduğundan mahkemenin takdir ve uygulaması da gözetilerek hükmün A-1 fıkrasına "Yüklenen suçu 5237 sayılı TCK'nın 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği anlaşılan sanıklar ... ve ...'in aynı Kanun'un 53/5. maddesi gereğince, ayrıca, cezasının infazından sonra işlemek üzere, 53/1-a madde-fıkra-bendindeki hak ve yetkileri 3 yıl 9 ay süreyle kullanmaktan ayrı ayrı yasaklanmalarına," ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA,
+2-Sanıklar ..., ... ve ... haklarında verilen mahkumiyet hükümlerine ilişkin temyiz itirazlarının incelenmesinde ise;
+Tüm dosya kapsamından; sanıkların, ... ve ... ile fikir ve eylem birliği içerisinde hareket etmek suretiyle yüklenen suçu işledikleri hususunun kuşkulu kaldığı, savunmalarının aksine mahkumiyetlerine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği, kuşkudan sanığın yararlanacağı gözetilerek atılı suçtan beraatlerine karar verilmesi gerekirken dosya kapsamına uygun düşmeyen gerekçe ve yanılgılı değerlendirmeler ile yazılı şekilde mahkumiyetlerine karar verilmesi,
+Kabule göre de;
+Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 sayılı iptal Kararının 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle TCK'nın 53/1. maddesiyle ilgili yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Yüklenen suçu TCK'nın 53/1-a madde-fıkra-bendindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen sanıklar hakkında aynı Kanun'un 53/5. maddesi gereğince hak yoksunluğuna hükmolunmaması,
+Kanuna aykırı, O yer Cumhuriyet savcısının, katılan Hazine vekilinin ve sanıklar müdafilerin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA 20/10/2022 tarihinde oy birliğiyle karar verildi.
