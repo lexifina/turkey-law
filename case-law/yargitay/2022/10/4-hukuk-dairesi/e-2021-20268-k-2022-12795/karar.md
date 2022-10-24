@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2021/20268 E. , 2022/12795 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+Dosyanın ve davalı vekilinin temyiz dilekçesinin incelenmesinden; davalı yanca zorunlu mali sorumluluk sigorta poliçesiyle sigortalı olduğu iddia edilen ... plakalı araca ilişkin kaza (06/01/2019) tarihini kapsar zorunlu mali sorumluluk sigorta poliçe örneğinin ve belirtilen araca ilişkin satıştan dolayı iptal zeyli düzenlenmişse iptal zeyil belgelerinin dosya arasında bulunmadığı; yine, ... plakalı aracın 04/01/2019 tarihinden sonraki satış işlemlerini gösterir belge örneklerinin de dosya içinde yer almadığı görülmüştür.
+Dairemizce yapılacak temyiz incelemesi bakımında gerekli olduğundan, ... plakalı araca ilişkin kaza (06/01/2019) tarihini kapsar zorunlu mali sorumluluk sigorta poliçe örneğinin davalıdan temin edilmesi ve belirtilen araca ilişkin satıştan dolayı iptal zeyli düzenlenip düzenlenmediği de davalıdan sorularak, düzenlenmişse iptal zeyil belgelerinin temin edilmesi; ayrıca, ... plakalı aracın 04/01/2019 tarihinden sonraki satış işlemlerini gösterir belge örneklerinin, ilgili trafik tescil şube müdürlüğünden temin edilip dosya arasına konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için, dosyanın hakem kararının saklanması kararını veren İstanbul Anadolu 8. Asliye Ticaret Mahkemesine GERİ ÇEVRİLMESİNE 24/10/2022 gününde oybirliğiyle karar verildi.
