@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2020/10906 E. , 2022/15072 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Yalan tanıklık
+HÜKÜM : Mahkumiyet
+Gereği görüşülüp düşünüldü:
+Sair itirazların reddine, ancak;
+TCK.nın 272. maddesinde düzenlenen yalan tanıklık suçunun oluşması için; hukuka aykırı bir fiil nedeniyle soruşturma kapsamında tanık dinlemeye yetkili kişi veya kurul önünde gerçeğe aykırı olarak tanıklık yapılması ya da mahkeme veya yemin ettirerek tanık dinlemeye yetkili kişi veya kurul önünde gerçeğe aykırı olarak tanıklık yapılmasının zorunlu bulunması, başka deyişle hukuksal bir uyuşmazlığa konu bir olayla ilgili olarak bilgisini aktaran kişinin yasalar gereği “tanık” sıfatıyla dinlenilmesi gerekli olup, anılan suç, kendisinin katılmadığı olaylara ilişkin bildiklerini tanık dinlemeye yetkili merciler önünde açıklamaya zorunlu olan kimselerin yalan söylemesi veya gerçeği inkar etmesi yahut dinlendiği konudaki bilgilerini az veya çok söylememesi ile gerçekleşir. Somut olayda sanık ...'ın .... Asliye Ceza Mahkemesinin 2014/525 E sayılı dosyasının 24.06.2015 tarihinde gerçekleşen 3. celsesinde müşteki sıfatıyla ifadesinin alındığı, bu sıfatla verdiği ifade nedeniyle doğruları söylemeyip yalan tanıklıkta bulunduğu iddiasıyla suç duyurusunda bulunulmuş ve dava konusu dosya ortaya çıkmış ise de, sanığın müşteki sıfatıyla ifade verip tanıklığa ilişkin yeminlerinin de yaptırılmamış olması göz önüne alındığında, sanığın üzerine atılı yalan tanıklık suçunun yasal unsurlarının gerçekleşmediğinden beraat kararı verilmesi gerektiği gözetilmeden, yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı,sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 24.10.2022 gününde oybirliğiyle karar verildi.
