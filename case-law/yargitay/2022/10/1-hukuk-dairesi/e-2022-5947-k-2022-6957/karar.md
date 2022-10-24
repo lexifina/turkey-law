@@ -1,0 +1,8 @@
+1. Hukuk Dairesi 2022/5947 E. , 2022/6957 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+-K A R A R-
+
+2797 sayılı Yargıtay Kanunu'nun 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede; önceki günlü geri çevirme kararı gerekleri tam olarak yerine getirilmeden dosya temyiz incelemesine gönderilmiştir. Şöyle ki; davacıların dayandıkları 30.11.1973 tarihli ve 6 sıra ve Temmuz 1959 tarihli ve 22 sıra numaralı tapu kayıtlarının tesisinden itibaren tüm tedavüllerinin Tapu Müdürlüğü ve Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından sorularak getirtilmesi, tapu kayıtları revizyon görmüş ise revizyon gördüğü taşınmazların da tutanak örnekleri ile tapu kayıtlarının getirtilerek dosya içerisine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosya Mahkemesine geri çevrilmişse de, dosyaya celp edilen evraklardan hiçbirisinin okunaklı olmadığı, bu evraklarla temyiz denetiminin yapılabilme imkanının bulunmadığı anlaşılmıştır. Bu nedenle; davacıların dayandıkları 30.11.1973 tarihli ve 6 sıra ve Temmuz 1959 tarihli ve 22 sıra numaralı tapu kayıtlarının tesisinden itibaren tüm tedavüllerinin Tapu Müdürlüğü ve Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından sorularak getirtilmesi, tapu kayıtları revizyon görmüş ise revizyon gördüğü taşınmazların da tutanak örnekleri ile tapu kayıtlarının bilgisayar ortamında hazırlanmış onaylı örneklerinin getirtilmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenle, belirtilen işlemin yerine getirilmesi için dosyanın hükmü veren Çukurca Asliye Hukuk Mahkemesine GERİ ÇEVRİLMESİNE, 24/10/2022 tarihinde oybirliğiyle karar verildi.
