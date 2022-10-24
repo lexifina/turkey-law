@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2021/11823 E. , 2022/8436 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVA TÜRÜ : Kadastro Tespitine İtiraz
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacı ... İdaresi vekili tarafından temyiz edilmesi üzerine; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Mahkemenin verdiği önceki karar Yargıtay tarafından bozulmuş olup, Yargıtay bozma ilamında özetle; “Orman İdaresinin 30 günlük kısmi ilan süresi içerisinde orman kadastrosuna itiraz davası açması nedeniyle dava konusu taşınmazlar hakkında malik hanesi boş bırakılmak suretiyle tespit tutanağı düzenlenmesi gerekirken malik haneleri doldurularak tespit tutanakları düzenlendiğine göre, 3402 sayılı Yasanın 27., 28. ve 29. maddeleri gereğince yargılamaya devamla, tespit tutanağında yazılı hak sahiplerinin davaya dahil edilip, husumet yaygınlaştırılarak taraf teşkili sağlandıktan sonra, 3402 sayılı Yasanın 30/2. maddesi gereğince tarafların gösterecekleri deliller ile mahkemece re'sen lüzum görülen diğer deliller de toplanıp dava konusu taşınmazın gerçek hak sahibi adına tapuya tesciline karar verilmesi ” gereğine değinilmiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonunda; davanın reddine ....., İli ....,İlçesi ....,-....., Mahallesi, ....,evkii 323 ada 3- 4- 5- 6- 7- 8- 9- 10- 11- 12- 13- 14- 15- 16- 17- 18- 20- 21 parsel sayılı taşınmazların tespit gibi tapuya tesciline, Mal Müdürlüğüne karşı açılan davanın husumet yokluğu nedeniyle reddine, Oymalıtepe Belediye Başkanlığına karşı açılan davada daha önce feragat nedeniyle Mahkemece red kararı verildiğinden bu hususta bir karar verilmesine yer olmadığına karar verilmiş; hüküm, davacı ... İdaresi vekili tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu dairesinde hüküm tesis edildiğine göre yerinde olmayan temyiz itirazlarının reddi ile usul, kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay ilamının tebliğinden itibaren 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 3402 sayılı Kanun'un 36/A maddesi gereğince harç alınmasına mahal olmadığına, 24.10.2022 tarihinde oy birliğiyle karar verildi.
