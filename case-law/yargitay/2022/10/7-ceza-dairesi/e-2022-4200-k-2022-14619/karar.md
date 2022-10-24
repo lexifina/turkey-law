@@ -1,0 +1,23 @@
+7. Ceza Dairesi 2022/4200 E. , 2022/14619 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Sanık ... hakkında beraat; sanık ... hakkında hükümlülük, müsadere, nakil aracının iadesine
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Sanık ... müdafiinin temyiz isteminin incelenmesinde;
+Sanık müdafiine tefhim edilen hükmü CMUK'nun 310/1. maddesinde öngörülen bir haftalık temyiz süresi geçtikten sonra 22/03/2016 tarihinde temyiz ettiği gözetilerek, sanık müdafiinin temyiz inceleme isteminin 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+II) Katılan ... İdaresi vekilinin nakil aracının iadesine ilişkin karara yönelik temyiz isteminin incelenmesinde;
+Yapılan yargılamaya toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre, katılan ... İdaresi vekilinin temyiz isteminin reddi ile usul ve yasaya uygun hükmün ONANMASINA,
+III) Katılan ... İdaresi vekilinin, sanık ... hakkında verilen beraat kararı ile sanık ... müdafiinin, bu sanık hakkında kurulan mahkumiyet hükmüne yönelik temyiz istemlerinin incelenmesinde;
+a) Sanık ... yönünden yapılan incelemede;
+Sanık ...'ın sevk ve idaresinde bulunan araçta 3400 karton gümrük kaçağı sigara ele geçirilmesi şeklinde gerçekleşen olayda; sanık ...'ın araçta sigara olduğunu bilmediğine dair savunmasına itibar edilerek sanık hakkında beraat kararı verilmiş ise de; Ele geçen eşyanın miktarı, olay saati, sanıkların yakalanış şekli ve tüm dosya kapsamı birlikte değerlendirildiğinde, sanığın savunmasının suçtan kurtulmaya yönelik olduğu, savunmasına itibar edilemeyeceği ve atılı suçu işlediğinden müsnet suçtan mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+b) Sanık ... yönünden yapılan incelemede;
+1-Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği ve anılan madde uyarınca suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı tutarındaki miktarın
+hüküm verilinceye kadar Devlet Hazinesine ödenmesi halinde verilecek cezada indirim uygulanacağının hüküm altına alındığı gözetilerek, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası kapsamında ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2- Sanık hakkında suç tarihinde yürürlükte bulunan ve 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 89. maddesiyle değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan Yasanın 3/5. maddesi uyarınca temel ceza belirlendikten sonra, aynı Yasanın 3/10. madde ve fıkrası gereğince uygulama yapılması, yine 3/22. fıkrasının da uygulama şartlarının oluşup oluşmadığının değerlendirilmesi gerektiği gözetilmeden, doğrudan 6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. madde ve fıkrasından temel ceza belirlenerek yazılı şekilde hüküm tesisi,
+3- Ele geçen eşyanın gümrüklenmiş değerinin fahiş olduğu gözetilerek, sanık hakkında 5607 sayılı Yasanın 3/22. maddesi uyarınca arttırım yapılması gerektiği gözetilmeden sanık hakkında eksik ceza tayini,
+4- Ele geçirilen kaçak eşyanın miktarına göre, sanık hakkında temel cezada TCK'nun 61. maddesi uyarınca teşdit uygulanarak alt sınırdan uzaklaşılması suretiyle hüküm kurulması gerekirken, alt sınırdan hüküm kurmak suretiyle eksik ceza tayini,
+5- 24.11.2015 tarihli 29542 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Anayasa Mahkemesi’nin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK’nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+6- Ele geçen kaçak eşyanın, 5607 sayılı Kanunun 13/1. maddesi yollamasıyla 5237 sayılı TCK’nun 54/4. maddesi uyarınca; müsaderesine karar verilmesi gerekirken TCK’nun 54. maddesi gereğince yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekili ile sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. Maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 24/10/2022 tarihinde oy birliğiyle karar verildi.
