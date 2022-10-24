@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2021/4241 E. , 2022/4921 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki asıl ve birleşen davada alacak davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı asıl davanın reddine, birleşen 2015/1325 Esas sayılı davanın kabulüne, birleşen 2017/258 Esas sayılı davanın kısmen kabulüne yönelik verilen hüküm asıl ve birleşen davalarda davalı .... ... Konut Yapı Kooperatifi vekilince duruşmalı, asıl ve birleşen davalarda davacı .... 87 Konut Yapı Kooperatifi vekilince duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde asıl ve birleşen davalarda davalı vekili Avukat ... ile asıl ve birleşen davalarda davacı vekili Avukat ...'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince inceleme yapılarak hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozmanın şümulü dışında kalarak kesinleşen cihetlere ait temyiz itirazlarının incelenmesinin artık mümkün olmamasına ve özellikle asıl davada talep edilen sözleşme dışı fazladan yapılan dükkanların bedelinin ve uğranılan zararların eksik imalat kalemi içerisinde bulunmasına göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşmasında vekille temsil olunan taraflar yararına takdir olunan 8.400,00 TL duruşma vekalet ücretinin taraflardan karşılıklı alınarak birbirlerine verilmesine, aşağıda yazılı onama harcının temyiz eden taraflardan alınmasına, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine, 24/10/2022 gününde oy birliğiyle karar verildi.
