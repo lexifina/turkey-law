@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2021/16913 E. , 2022/12936 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine dair verilen hükmün davacılar vekili, davalı ... vekili ve davalı Metro İstanbul Ulaşım Sanayi Ticaret A.Ş. vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Davacılar vekili, davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu araçların karşılıklı kazasında araçta yolcu olarak bulunan davacıların bakıma muhtaç hale gelecek şekilde yaralandıklarını açıklayıp her bir davacı için ayrı ayrı 1.000,00 TL maddi tazminatın tüm davalılardan, davacı ... için 15.000,00 TL, davacı ... için 10.000,00 TL, diğer davacıların her biri için 5.000,00 TL manevi tazminatın sigorta şirketi dışındaki davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalılar kusura ve tazminat miktarına itiraz ederek davanın reddini savunmuşlardır.
+Mahkemece, Yargıtay (kapatılan) 17. Hukuk Dairesinin 13/12/2018 gün, 2016/2162 esas, 2018/12173 karar sayılı bozma ilamına uyularak yapılan yargılama sonunda toplanan delillere, benimsenen bilirkişi raporuna göre; davanın kısmen kabulü ile maddi tazminat yönünden davacı ... için 18.989,83 TL, davacı ... için 2.716,66 TL, davacı ... Demirel için 48,16 TL, davacı ... için 64,21 TL’nin, manevi tazminat yönünden davacı ... için 7.000,00 TL, davacı ... için 4.000,00 TL, diğer davacıların her biri için 1.000,00 TL olmak üzere toplam 13.000,00 TL'nin tahsiline karar verilmiş; hüküm, davacılar vekili, davalı ... vekili ve davalı Metro İstanbul Ulaşım Sanayi Ticaret A.Ş. vekilince süresi içerisinde temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davacılar vekili, davalı ... vekili ve davalı Metro İstanbul Ulaşım Sanayi Ticaret A.Ş. vekilinin yerinde olmayan tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacılardan alınmasına, aşağıda dökümü yazılı 504,63TL kalan onama harcının temyiz eden davalılar ... ve Metro İstanbul Ulaşım San. Tic. A.Ş.den alınmasına 24/10/2022 gününde oybirliğiyle karar verildi.
