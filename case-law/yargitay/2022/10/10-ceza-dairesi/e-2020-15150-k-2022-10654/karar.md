@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2020/15150 E. , 2022/10654 K.
+
+"İçtihat Metni"Mahkeme : KONYA 2. Ağır Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık hakkında 09/04/2014 tarihli eylemi nedeniyle Konya Cumhuriyet Başsavcılığının 03/06/2014 tarihli ve 2014/9020 esas sayılı iddianamesi ile açılan davada, Konya 2. Ağır Ceza Mahkemesi'nin 25/11/2014 gün 2014/280 esas ve 2014/478 sayılı kararı ile hükmedilen hapis cezası yönünden “6545 sayılı Kanun'un geçici 7/2. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına” karar verildiği, Konya 4. Asliye Ceza Mahkemesi’nin 01.11.2019 tarihli ve 2018/78 esas sayılı ihbar yazısı üzerine sanığın, 5 yıllık erteleme süresi içinde 08/10/2017 tarihinde tekrar kullanmak için uyuşturucu madde bulundurma suçunu işlediğinin anlaşılması nedeniyle, Konya 2. Ağır Ceza Mahkemesinin, 03/12/2019 gün 2019/288 esas ve 2019/349 sayılı kararı ile incelemeye konu kararın verildiği ve söz konusu kararın Yargıtay incelemesinden geçmediği anlaşılmakla,
+5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1. maddesinin, "Bölge adliye mahkemelerinin, 26.09.2004 tarihli ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2. maddesi uyarınca Resmî Gazete'de ilân edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanununun 322. maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326. maddeleri uygulanır. (Ek cümle: 01/07/2016-6723/33 md.) Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." şeklindeki düzenleme karşısında; Yargıtay incelemesinden geçmeyen ve Bölge Adliye Mahkemelerinin göreve başlama tarihinden sonra 11/02/2020 tarihinde verilmiş olan kararın istinaf kanun yoluna tabi olduğu anlaşılmakla, istinaf incelemesinin yapılması için dosyanın görevli ve yetkili Bölge Adliye Mahkemesinin ilgili dairesine gönderilmek üzere incelenmeksizin İADESİNE, 24.10.2022 tarihinde oy birliği ile karar verildi.
