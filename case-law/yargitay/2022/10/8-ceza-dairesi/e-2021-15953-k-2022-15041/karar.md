@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2021/15953 E. , 2022/15041 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Beraat
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek gereği görüşülüp düşünüldü:
+Mahkemece kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle verilen beraat kararı usul ve yasaya uygun bulunduğundan, katılan hazine vekilinin suçun sabit olduğuna yönelik temyiz itirazı yerinde görülmediğinden, 5271 sayılı CMK'nın 302/1. maddesi uyarınca temyiz isteminin esastan reddi ile hükmün ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanun'un 8. maddesiyle değişik 5271 sayılı Kanun'un 304/1. maddesi uyarınca, dosyanın .... Asliye Mahkemesine, kararın bir örneğinin bilgi için ... Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 24.10.2022 gününde oybirliğiyle karar verildi.
