@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2022/9990 E. , 2022/10766 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Tekirdağ İcra Hukuk Mahkemesi'nin 20/04/2022 tarih ve 2022/32 E. 2022/232 K. sayılı kararına karşı davacı tarafından istinaf yoluna başvurulduğu, İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesi'nin 05/07/2022 tarih ve 2022/2197 E. 2022/2189 K. sayılı istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1. maddesi uyarınca esastan reddi kararına karşı davacı vekili tarafından temyiz yoluna başvurulduktan sonra, davacının diğer vekilinin 11/10/2022 havale tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkında ilk derece mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Davacı vekilinin davadan feragatı hakkında ilk derece mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 24/10/2022 gününde oybirliğiyle karar verildi.
