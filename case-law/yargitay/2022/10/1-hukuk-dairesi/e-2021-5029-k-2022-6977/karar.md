@@ -1,0 +1,6 @@
+1. Hukuk Dairesi 2021/5029 E. , 2022/6977 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dosya kapsamından 1990/150 E., 1990/214 E., 1990/345 Esas sayılı birleşen davalar olduğu halde, yapılan temyiz incelemesinde dosya içerisinde birleşen dava dosyalarının bulunmadığı anlaşıldığından, dosya eki birleşen davaların bu dosya arasına konulması, eldeki dava dosyasının eki niteliğinde olan tüm dosyaların mahkeme arşivi veya dosya eklerinin bulunabileceği diğer yerlerden sıkıca ve titizlikle araştırılması, dosyanın eki niteliğinde olan ancak gönderilmeyen başka dosya ve belgelerin bulunması halinde eldeki dosya ile birleştirilmesi, bulunamaması halinde bu hususun resmi belge ile tevsik edilmesi; bu aşamada yapılacak tüm işlemlerin tutanağa bağlanması, bulunan dosya ve eklerinin dosya içerisine konulması, sözü geçen eksiklik giderildikten ve gecikmeye mahal vermemek için bizzat mahkeme hakimi tarafından kontrol edildikten sonra temyiz incelemesi yapılmak üzere dosyanın Daireye gönderilmesi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerle, belirtilen işlemlerin yerine getirilmesi için dosyanın hükmü veren İlk Derece Mahkemesine GERİ ÇEVRİLMESİNE, 24/10/2022 tarihinde oybirliği ile karar verildi.
