@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2022/5568 E. , 2022/14501 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : Gaziosmanpaşa 2. Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtayca incelenmesi taraf vekillerince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, 4650 sayılı Kanun'la değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekillerince yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, taraf vekillerince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesinin esastan ret kararı kaldırıldıktan sonra, Gaziosmanpaşa 2. Asliye Hukuk Mahkemesinin 2016/115 Esas, 2020/183 Karar sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki İstanbul İli, Arnavutköy İlçesi, Boyalık Mahallesi 130 ada 4 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanunu'nun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesine ve tespit edilen bedelin bloke ettirilmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Anayasa Mahkemesinin 27/11/2020 tarih, 31317 sayılı Resmî Gazete'de yayımlanan 16.07.2020 tarihli ve 2018/104 Esas, 2020/39 Karar sayılı kararı ile 7139 sayılı Kanun'la Değişik Kamulaştırma Kanunu'nun 10/8. fıkrasının dördüncü cümlesinin; “idarenin kıymet takdir komisyonunca tespit edilen bedelden az olması durumunda hâkim tarafından tespit edilen bedel, fazla olması durumunda idarenin kıymet takdir komisyonunca tespit ettiği bedel, peşin ve nakit olarak hak sahibi adına, kalanı ise bedele ilişkin kararın kesinleşmesine kadar üçer aylık vadeli hesapta nemalandırılmak ve kesinleşen karara göre hak sahibine verilmek üzere” bölümü ile yedinci cümlesinde yer alan “idarenin kıymet takdir komisyonunca tespit ettiği bedelden fazla olması halinde fazla olan tutarın bloke edildiğine” ibaresinin Anayasaya aykırı olduğu ve iptal edildiği nazara alınarak kamulaştırma bedeline dava tarihinden 4 ay sonrasından başlayarak Dairemiz karar tarihine kadar yasal faiz işletilmesi ve derhal ödenmesi gerektiğinden,
+Gaziosmanpaşa 2. Asliye Hukuk Mahkemesinin 2016/115 Esas, 2020/183 Karar sayılı ilamının hüküm fıkrasının (1) numaralı bendinin 2 nci ve 4 üncü paragraflarının hükümden çıkartılarak, yerine ayrı bir bent olarak (Derhal ödenmesine karar verilen 162.795,00 TL’ye 02.07.2016 tarihinden itibaren ilk derece mahkemesinin karar tarihi olan 16.06.2020 tarihine; üçer aylık vadeli hesapta nemalandırılan 75.458,74 TL kamulaştırma fark bedeline ise 02.07.2016 tarihinden hak sahibine derhal ödeme yapılmasına ilişkin Yargıtay 5. Hukuk Dairesinin karar tarihi olan 24.10.2022 tarihine kadar faiz işletilmesine,) cümlesinin yazılmasına,
+Hükmün böylece HMK'nın 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesine GÖNDERİLMESİNE, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine, 24.10.2022 tarihinde oy birliğiyle karar verildi.
