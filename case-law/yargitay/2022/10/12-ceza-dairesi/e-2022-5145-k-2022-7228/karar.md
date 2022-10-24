@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2022/5145 E. , 2022/7228 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 6.125,78 TL maddi ve 25.000,00 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan ... 2. Ağır Ceza Mahkemesinin 2012/993 Esas - 2013/15 Karar sayılı ceza dosyası kapsamında, davacının terör örgütüne üye olma suçundan 06/04/2012 – 07/01/2013 tarihleri arasında 276 gün tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 26/02/2013 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 25.000,00 TL maddi, 25.000,00 TL manevi tazminatın tahliye tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 6.125,78 TL maddi, 9.000,00 TL manevi tazminatın tahliye tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmesi üzerine dairemizce yapılan incelemede, davacı lehine belirlenen ölçütlere uymayacak miktarda az manevi tazminata hükmolunması gerekçesi ile hükmün bozulması üzerine yerel mahkemece duruşma açılıp, 6.125,78 TL maddi, 25.000,00 TL manevi tazminatın tahliye tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verildiği anlaşılmakla;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin tazminat miktarlarının fahiş olduğuna ve sair nedenlere ilişkin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 24/10/2022 tarihinde oybirliğiyle karar verildi.
