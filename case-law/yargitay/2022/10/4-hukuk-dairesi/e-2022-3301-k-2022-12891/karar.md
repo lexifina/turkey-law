@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2022/3301 E. , 2022/12891 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Dairemizin 25/05/2021 tarih 2021/3214 Esas ve 2021/1687 Karar sayılı ilamında; kaza tarihinin 18/06/2018 olup, uygulanması gereken yönetmeliğin Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Yönetmeliği olduğu, dolayısıyla dosya kapsamında kaza tarihi itibariyle uygulanan yönetmeliğe uygun düzenlenmiş maluliyet raporu bulunduğu anlaşıldığından bu raporun hükme esas alınarak aktüer bilirkişiden rapor alınıp sonucuna göre karar verilmesi gerekirken yazılı şekilde davanın usulden reddine karar verilmesinin isabetli olmayıp kararın bozulması gerektiği” hususlarına değinilerek hükmün bozulmasına karar verilmiştir.
+İtiraz Hakem Heyetince, bozma ilamına uyularak yapılan yargılama sonucunda; davacı vekilinin itirazının kabulüne, davalı vekilinin vekalet ücretine yönelik itirazının kabulüne, diğer itirazlarının reddine, Uyuşmazlık Hakem Heyeti kararının kaldırılarak yeni hüküm kurulmasına, başvurunun kabulü ile 154.363,89 TL'nin 08/07/2019 tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisinde, bozmaya uygun karar verilmiş olmasına kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan itiraz hakem heyeti kararının ONANMASINA ve aşağıda dökümü yazılı 9.771,42 TL kalan onama harcının temyiz eden davalıdan alınmasına 24/10/2022 gününde oybirliğiyle karar verildi.
