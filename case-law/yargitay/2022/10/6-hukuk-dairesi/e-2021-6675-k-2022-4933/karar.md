@@ -1,0 +1,14 @@
+6. Hukuk Dairesi 2021/6675 E. , 2022/4933 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : Yalova 4. Asliye Hukuk Mahkemesi
+
+KARAR
+
+Karar, davacı vekilleri tarafından temyiz edildikten sonra davacı vekili Av. ..., 13.10.2022 tarihli Uyap sisteminde güvenli elektronik imza ile imzalanmış dilekçesi ile davadan feragat etmiştir. Davacı vekilinin Yalova 1. Noterliği'nin 04.02.2019 tarih ve 00774 sayılı vekaletnamesinden davadan feragat yetkisinin olduğu görülmüştür.
+Feragat, 6100 sayılı HMK'nun 311'inci madde hükmü uyarınca, kesin hüküm sonuçlarını doğurduğu gibi, aynı Kanun'un 309/2'nci maddesi uyarınca karşı tarafın kabulüne de bağlı bulunmamaktadır. Öte yandan, aynı Kanun'un 310'uncu maddesi uyarınca davadan feragat, karar kesinleşinceye kadar her aşamada mümkündür
+28.07.2020 tarihinde yürürlüğe giren 7251 sayılı Kanun’un 29’uncu maddesi ile HMK’nın 310’uncu maddesine eklenen 3’üncü fıkraya göre, ‘‘Feragat veya kabul, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir'' hükmünü içermektedir.
+Bu itibarla, davacı vekilinin davadan feragatin az yukarıda açıklanan etkisi de gözetilerek davadan feragat iradesi doğrultusunda gerekli araştırma yapılarak bu husus ile ilgili ek karar verilebilmesi için dosyanın yerel mahkemesine gönderilmesine karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının ilk derece mahkemesine GÖNDERİLMESİNE, temyiz peşin harcın talep halinde temyiz edene iadesine, 24.10.2022 tarihinde oy birliğiyle karar verildi.
