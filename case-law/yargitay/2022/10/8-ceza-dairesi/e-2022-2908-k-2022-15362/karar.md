@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2022/2908 E. , 2022/15362 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kumar oynanması için yer ve imkan sağlama
+HÜKÜM : Mahkumiyet
+Gereği görüşülüp düşünüldü:
+Yargıtay Cumhuriyet Başsavcılığı'nın 21.06.2022 günlü ve 2022/75368 sayılı itirazının, 6325 sayılı Kanunun 99. maddesi ile değişik 5271 sayılı CMK.nın 308/3. maddesi gereğince kabulüyle, Dairemizin 13.01.2022 günlü ve 2021/15578 esas, 2022/612 sayılı kumar oynanması için yer ve imkan sağlama suçundan verilen onama kararı kaldırılarak, 7188 sayılı Yasa ile getirilen düzelemeler de gözetildikten sonra yeniden yapılan incelemede;
+1- Anayasa Mahkemesi’nin, 02.08.2022 gün ve 31911 sayılı Resmi Gazete’de yayımlanan 21.04.2022 gün ve 2020/87 Esas, 2022/44 sayılı Kararı ile; 5271 sayılı Ceza Muhakemesi Kanununa 17.10.2019 tarih ve 7188 sayılı Kanunun 31. maddesiyle eklenen geçici 5. maddesinin (d) bendinde yer alan “...kovuşturma evresine geçilmiş, hükme bağlanmış…” ibaresinin “...seri muhakeme usulü…” yönünden Anayasa’ya aykırı olduğuna ve iptaline karar verilmiş olması ve yargılama konusu suçun seri yargılama usulüne tabi olması karşısında; sanık hakkında 5271 sayılı Ceza Muhakemesi Kanunu’nun 250. maddesinde düzenlenen Seri Yargılama Usulünün uygulanabilmesi için yerel mahkemece dosyanın Cumhuriyet Başsavcılığı’na tevdii edilmesinde zorunluluk bulunması,
+2- Kabule göre de; suç tarihinden önce hapis cezasına ilişkin hükümlülüğü bulunmayan sanık hakkında kumar oynanması için yer ve imkan sağlama suçundan tayin olunan kısa süreli hapis cezasının, 5237 sayılı Türk Ceza Kanunu’nun 50/3. maddesinde yer alan, “Daha önce hapis cezasına mahkûm edilmemiş olmak koşuluyla, mahkûm olunan otuz gün ve daha az süreli hapis cezası ile fiili işlediği tarihte onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş bulunanların mahkûm edildiği bir yıl veya daha az süreli hapis cezası, birinci fıkrada yazılı seçenek yaptırımlardan birine çevrilir” şeklindeki hüküm uyarınca aynı maddenin 1. fıkrasında yazılı seçenek yaptırımlardan birine çevrilmesi gerektiğinin gözetilmemesi,
+
+Bozmayı gerektirmiş, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, 25.10.2022 gününde oybirliğiyle karar verildi.
