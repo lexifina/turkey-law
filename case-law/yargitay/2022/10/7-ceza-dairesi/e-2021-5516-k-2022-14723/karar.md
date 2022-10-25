@@ -1,0 +1,5 @@
+7. Ceza Dairesi 2021/5516 E. , 2022/14723 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Ankara Bölge Adliye Mahkemesi 9. Ceza Dairesi'nin 20/04/2017 tarih ve 2017/339 Esas, 2017/1364 Karar sayılı “davanın reddine” dair kararının tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, CMK'nun 302/1. maddesi gereğince temyiz isteminin esastan REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Yasanın 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın gereği için Ankara 43. Asliye Ceza Mahkemesi'ne, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 9. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 25/10/2022 tarihinde oy birliğiyle karar verildi.
