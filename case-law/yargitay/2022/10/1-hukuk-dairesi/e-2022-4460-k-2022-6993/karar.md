@@ -1,0 +1,16 @@
+1. Hukuk Dairesi 2022/4460 E. , 2022/6993 K.
+
+"İçtihat Metni"MAHKEMESİ : ADANA BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+İLK DERECE MAHKEMESİ : HATAY 3. ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki tapu iptali ve tescil – tenkis davasından dolayı yapılan yargılama sonunda, Adana Bölge Adliye Mahkemesi 1. Hukuk Dairesinden verilen 09/05/2022 tarihli ve 2021/1153 E., 2022/744 K. sayılı karar, yasal süre içerisinde davalılar vekilleri tarafından duruşma istekli temyiz edilmiş olmakla; duruşma günü olarak saptanan 25/10/2022 Salı günü için yapılan tebligat üzerine temyiz eden davalılar ... v.d. vekili Avukat ... ile temyiz edilen davacı ... vekili Avukat ... geldiler, davetiye tebliğine rağmen diğer temyiz eden davalı ... vekili gelmedi. Yokluğunda duruşmaya başlandı, süresinde verilen ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, Dosya incelenerek gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Dava, muris muvazaası hukuki nedenine dayalı pay oranında tapu iptali ve tescil, mümkün olmazsa tenkis isteğine ilişkindir.
+İlk Derece Mahkemesince, muvazaa iddiasının sabit olduğu gerekçesiyle davanın kabulüne karar verilmiş, davalılar vekillerinin istinaf başvurusu, Adana Bölge Adliye Mahkemesi 1. Hukuk Dairesince, 6100 sayılı HMK’nın 353/1-b-1. maddesi uyarınca esastan reddedilmiş, karar süresi içerisinde davalılar vekilleri tarafından temyiz edilmiştir.
+Bilindiği üzere; 6100 sayılı HMK'nın 362. maddesinde bölge adliye mahkemelerinin temyiz olunamayan kararları düzenlenmiş, 1/a bendinde de miktar veya değeri kırk bin Türk lirasını (bu tutar dahil) geçmeyen davalara ilişkin kararlar" hükmüne yer verilmiş, 2022 yılı itibarıyla HMK'nın 362/1-a bendinde belirtilen 40.000.00 TL’lik kesinlik sınırı 107.090,00 TL olarak uygulanmaya başlanmıştır.
+Hemen belirtilmelidir ki, pay oranında açılan muris muvazaası hukuki nedenine dayalı davalarda, davacılar ve ayrı temlikler yapılan davalılar arasında zorunlu dava arkadaşlığı bulunmayıp ihtiyari dava arkadaşlığı bulunduğundan, dava değerinin davayı açan mirasçı veya mirasçıların her birinin payına isabet eden değer olacağı kuşkusuzdur.
+Somut olayda, dava konusu 423 ve 2181 parsel sayılı taşınmazların keşfen saptanan toplam değeri (taşınmazdaki payları dikkate alındığında) davalılar ..... ve diğer davalıların mirasbırakanı ..... bakımından ayrı ayrı 836.006,25'er TL olmakla, her bir davalı yönünden belirtilen değer üzerinden davacının 1/9 miras payına karşılık gelen değer olan 92.889,58'er TL'nin 2022 yılı itibarıyla temyiz kesinlik sınırı olan 107.090,00 TL’nin altında kaldığı anlaşılmaktadır.
+Diğer taraftan, temyiz kesinlik sınırı içinde kalması nedeniyle temyiz kabiliyeti bulunmayan kararlar hakkında 01.06.1990 tarihli ve 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtayca da bir karar verilebileceği açıktır.
+Yukarıda açıklanan nedenlerle temyiz kesinlik sınırı içinde kaldığı anlaşılan eldeki dava yönünden davalıların temyiz dilekçesinin değerden REDDİNE, alınan temyiz harçlarının istek halinde temyiz edenlere geri verilmesine, 03/09/2022 tarihinde yürürlüğe giren Avukatlık Asgari Ücret Tarifesi gereğince gelen temyiz edilen davacı vekili için 8.400,00 TL duruşma vekâlet ücretinin temyiz eden davalılardan alınmasına, kesin olmak üzere 25/10/2022 tarihinde kesin olmak üzere oybirliğiyle karar verildi.
