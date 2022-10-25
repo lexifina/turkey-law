@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/8083 E. , 2022/12537 K.
+
+"İçtihat Metni" İdari para cezasına itiraz üzerine yapılan inceleme sırasında; ... 1. Sulh Ceza Hakimliğiyle ... 1. Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 1. Sulh Ceza Hakimliğinin yetkisizlik kararından sonra dosyanın kararda belirtilen ... ... Nöbetçi Sulh Ceza Hakimliğine gönderilmesi gerekirken ... Nöbetçi Sulh Ceza Hakimliğine gönderildiği ... ... Sulh Ceza Hakimliğince usulüne uygun verilmiş bir karşı yetkisizlik kararının bulunmadığı bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 25/10/2022 tarihinde oy birliğiyle karar verildi.
