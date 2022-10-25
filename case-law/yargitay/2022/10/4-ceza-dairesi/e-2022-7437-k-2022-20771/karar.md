@@ -1,0 +1,20 @@
+4. Ceza Dairesi 2022/7437 E. , 2022/20771 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, hakaret
+
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, sanık ... hakkında katılan ...’ye yönelik hakaret suçundan açılmış bir dava ve temyize konu bir hüküm bulunmadığı ve yine sanık ... hakkında kasten yaralama suçundan verilen hükmün açıklanmasının geri bırakılması kararına yönelik itirazın, itiraz mercii tarafından değerlendirildiği belirlenmekle bu hususlar temyiz incelemesi dışında bırakılarak dosya görüşüldü:
+A-) Suça süreklenen çocuk ... hakkında kasten yaralama suçundan kurulan beraat hükmünün temyiz incelemesinde;
+Suçun mağdurunun ... olduğu, temyiz isteminde bulunan ve suçtan doğrudan zarar görmediği anlaşılan katılan ...'in açılan davaya katılma ve hükmü temyize hak ve yetkisi bulunmadığı, anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca, katılan ... vekilinin, tebliğnameye uygun olarak, TEMYİZ İSTEMİNİN REDDİNE,
+B-) Diğer hükümlerin temyiz incelemesinde;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-) Sanık ... hakkında hakaret suçundan kurulan beraat hükmünün temyizinde;
+Eyleme ve yükletilen suça yönelik, katılan ... vekilinin temyiz sebepleri yerinde görülmediğinden, tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA,
+2-) Sanık ... hakkında kasten yaralama suçundan kurulan mahkumiyet hükümlerinin temyizinde; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+a-) Olayın çıkış sebebine dair tarafların karşılıklı iddiaları ve dosya kapsamına göre ilk haksız hareketin kimden geldiğinin şüpheye yer bırakmayacak şekilde tespit edilemediğinde sanık hakkında haksız tahrik hükümlerinin uygulanması gerektiği yönündeki Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 22/10/2002 tarih ve 2002/4-238-367 E-K sayılı kararı doğrultusunda, haksız tahrik hükümlerini düzenleyen TCK’nın 29. maddesi kapsamında bir değerlendirme yapılmadan sanık hakkında hüküm kurulması,
+b-) Sanığın, sabıkasında görülen ilamların hükmün açıklanmasının geri bırakılmasına ilişkin olması, 6545 sayılı Yasanın 72. maddesiyle CMK'nın 231/8. maddesine değişiklik getiren ve hükmün açıklanmasının geri bırakılmasına bir kez karar verileceğine ilişkin düzenlemenin, suç tarihinde sonra 28/06/2014 tarihinde yürürlüğe girmesi dikkate alındığında; sanığın sabıkasında yer alan hükmün açıklanmasının geri bırakılmasına ilişkin kararların engel oluşturmaması karşısında hükmedilen hürriyeti bağlayıcı cezanın yeniden suç işlemeyeceği kanaati oluşması sebebiyle TCK'nın 51. maddesi gereğince ertelenmesine rağmen, CMK'nın 231/5. maddesinin uygulanmasını talep eden sanık hakkında; ertelemeden daha lehe olan hükmün açıklanmasının geri bırakılması kurumu tartışılırken yasal ve yerinde olmayan gerekçeyle, anılan Kanun maddesinin uygulanmamasına karar verilmesi,
+c-) 17/10/2019 gün ve 7188 sayılı Kanunun 24. maddesiyle değişik CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK'ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14/01/2021 tarihli ve 2020/81 Esas, 2021/4 sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK'nın 251/1. maddesi kapsamına giren suçlar yönünden; Anayasa'nın 38. maddesi ile 5237 sayılı TCK'nın 7 ve CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş, sanık ... müdafisi ve katılan ... vekilinin temyiz sebepleri yerinde görülmekle, tebliğnameye uygun olarak, HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayıp sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 25/10/2022 tarihinde oy birliğiyle karar verildi.
