@@ -1,0 +1,39 @@
+Danıştay 9. Daire Başkanlığı 2019/5941 E. , 2022/5057 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+DOKUZUNCU DAİRE
+Esas No : 2019/5941
+Karar No : 2022/5057
+
+TEMYİZ EDEN (DAVALI) : … Vergi Dairesi Müdürlüğü
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVACI): … Petrokimya Ürünleri San. ve Tic. A.Ş.
+VEKİLİ: Av. …
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ:
+Dava konusu istem: Davacı şirket adına salınan özel tüketim vergisi üzerinden katma değer vergisi hesaplanması gerektiği yolunda düzenlenen vergi inceleme raporuna dayanılarak 2016/Ağustos dönemi için re'sen tarh edilen katma değer vergisi ile kesilen üç kat vergi ziyaı cezasının kaldırılması istemine ilişkindir.
+İlk Derece Mahkemesi kararının özeti: ... Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; davacı hakkında düzenlenen … tarih ve … sayılı vergi tekniği raporu ve raporda bahsi geçen … Petrokimya Gıda Nakliyat İthalat İhracat Sanayi ve Ticaret Limited Şirketi hakkında düzenlenen … tarih ve … sayılı vergi tekniği raporunun incelenmesi sonucunda, davacı şirketin genel maksatlı müstahzar alışlarının gerçek olmadığı hususunun açık ve net olarak ortaya koyulamadığı, yapılan tarhiyatın eksik incelemeye dayandığının anlaşıldığı gerekçesiyle davanın kabulüne, vergi ziyaı cezalı katma değer vergisinin kaldırılmasına karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusuna konu Vergi Mahkemesi kararının hukuka ve usule uygun olduğu ve davalı idare tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI: Genel maksatlı müstahzar alışları gerçek olmayan davacının bu durumu gizlemek amacıyla muhteviyatı itibarıyla yanıltıcı belge düzenlediği, yapılan tarhiyatta hukuka aykırılık bulunmadığı iddialarıyla kararın bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI: Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ …'IN DÜŞÜNCESİ: Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dokuzuncu Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1.Davalının temyiz isteminin reddine,
+2.Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin Vergi Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:... sayılı kararının ONANMASINA,
+3.2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, onama kararının taraflara tebliğini ve bir örneğinin de … Bölge İdare Mahkemesi ... Vergi Dava Dairesine gönderilmesini teminen dosyanın ... Vergi Mahkemesine gönderilmesine, 25/10/2022 tarihinde, kesin olarak oybirliğiyle karar verildi.
