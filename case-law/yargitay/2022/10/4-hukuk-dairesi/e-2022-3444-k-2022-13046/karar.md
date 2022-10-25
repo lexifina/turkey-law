@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2022/3444 E. , 2022/13046 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalılar vekilleri tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Davacılar vekili, davalılardan ...’in müvekkillerine olan borcu nedeniyle hakkında yaptıkları icra takibi sırasında borcuna yetecek haczi kabil mallarının bulunmadığını, alacaklılardan mal kaçırmak amacı ile kendisine ait taşınmazını 21/01/2012 tarihinde davalı ...’e o da davalı ...’e, onun da dava dışı şahsa sattığını, öne sürerek yapılan tasarrufların iptalini, taşınmaz bedelinin davalı ... ve ...’ten tahsilini talep etmiştir.
+Davalı ... vekili, müvekkilinin taşınmazı raiç bedelden aldığını, üzerindeki ipoteğin kaldırıldığını haksız açılan davanın reddi gerektiğini savunmuştur.
+Diğer davalılar cevap dilekçesi sunmamıştır.
+Mahkemece, davalı ...’in borçlu ...’in yeğeni, ...’in ise eniştesi olduğu, davalılar arasındaki akrabalık bağı, aynı tarihte ve borcun doğumundan sonra taşınmazların gerçek bedelinin yaklaşık yarısı kadar bir fiyatla devredildiği ve kısa bir süre sonra tekrar devirlerle elden çıkarılmış olması hususları dikkate alındığında, dava konusu yapılan tasarrufların icra takibine konu edilen alacağın tahsilini imkansız hale getirmek, alacaklıdan mal kaçırmak ve ızrar kastı ile yapıldığı kanaatine varıldığından bahisle davanın kabulü ile davacının 75.200,00 TL alacağının tahsilini teminen rayiç satış bedeli 88.780,00 TL ile sorumlu olarak davalı ...'dan; 57.717,00 TL ile sorumlu olarak ...'dan, icra takibindeki alacak ve ferileriyle sınırlı olarak ve tekerrür oluşturmayacak şekilde tahsiline karar verilmiş,hüküm davalılar vekilleri tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkeme gerekçesi ve delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına, göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 1.284,24 TL kalan onama harcının temyiz eden davalılardan alınmasına 25/10/2022 gününde oybirliğiyle karar verildi.
