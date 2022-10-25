@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/5161 E. , 2022/7354 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+İstanbul Anadolu 9. Asliye Ticaret Mahkemesi’nin 07.04.2021 gün ve 2021/233-2021/214 D.İş sayılı kararı ile saklanmasına karar verilen Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti'nin 08.03.2021 gün ve 2021/İHK-6421 sayılı kararının Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararı davalı vekilinin e-posta adresine 12.03.2021 tarihinde gönderilmiştir. 7202 sayılı Tebligat Kanunu'nun 7/a-4 maddesinde de "elektronik yolla tebligatın, muhatabın elektronik adresine ulaştığı tarihi izleyen beşinci günün sonunda yapılmış sayılacağı" düzenlenmiştir. Bu durumda davalı vekiline söz konusu tebligat anılan hüküm uyarınca 17.03.2022 tarihinde yapılmıştır. Davalı vekili tarafından 06.04.2021 tarihinde harcı yatırılarak UYAP üzerinde temyiz dilekçesi sunulmuştur. Ancak, bu tarih itibariyle HMK'nın 361. maddesinde öngörülen iki haftalık yasal temyiz süresi geçmiş bulunmaktadır. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 tarihli ve 1989/3 E. - 1990/4 K. sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da karar verilebileceğinden, davalı vekilinin süresi geçtikten sonra yapılan temyiz isteminin reddi gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin süreden REDDİNE, 25/10/2022 tarihinde oybirliğiyle karar verildi.
