@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/7671 E. , 2022/12547 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 45. Asliye Ceza Mahkemesiyle ... 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 45. Asliye Ceza Mahkemesinin 09/05/2022 gün ve 2022/434 E. 2022/417 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 25/10/2022 tarihinde oy birliğiyle karar verildi.
