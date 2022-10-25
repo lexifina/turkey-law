@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2022/2484 E. , 2022/7409 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık müdafinin, duruşmalı inceleme isteminin, uygun görülmemesi nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 318. maddesi gereğince reddine karar verilerek yapılan incelemede;
+Sanığın sevk ve idaresindeki otomobil ile gündüzün meskun mahal dışındaki bölünmüş iki şeritli her iki tarafında banket bulunan 9,7 metre platform genişliği bulunan yolun sağ şeridinden seyri sırasında önünde seyretmekte olan tırı sollamak üzere arkasındaki trafiği kontrol etmeden kontrolsüzce sola manevra yaptığı sırada sol şerit üzerinden seyir halinde bulunan katılan ... idaresindeki aracın sağ ön yan kısmına kendi aracının sol arka çamurluk ve jant kısmından çarpması sonucu katılanın direksiyon hakimiyetini kaybedip “V” şeklindeki refüj kanalına girip yükselerek karşı istikametten seyretmekte olan Boysan idaresindeki aracın üzerinden çarparak geçip yol dışındaki tarlaya düştüğü, katılanın aracında iki, Boysan’ın aracında kendisi dahil üç olmak üzere toplamda beş kişinin ölümüne ve bir kişinin hayati tehlike geçirecek şekilde yaralanmasına yakın mesafeden gelmekte olan katılanın aracına rağmen aniden sol şeride giriş yaparak hatalı sollama sonucu tam kusurlu şekilde sebebiyet verdiği olayda;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin kusur durumuna, eksik araştırmaya ve hükmedilen cezanın fazla olduğuna yönelik yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 25/10/2022 tarihinde oybirliğiyle karar verildi.
