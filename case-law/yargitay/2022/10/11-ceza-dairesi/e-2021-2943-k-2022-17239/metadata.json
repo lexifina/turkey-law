@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "11. Ceza Dairesi",
+  "chamber_as_listed": "11. Ceza Dairesi",
+  "esas_no": "2021/2943",
+  "karar_no": "2022/17239",
+  "decision_date": "2022-10-25",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=829039100",
+  "source_id": "829039100",
+  "source_sha256": "6e29a005c273fda08328d7e2d01d356b15d6c989f44550775576171c5b9d2795",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:829039100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
