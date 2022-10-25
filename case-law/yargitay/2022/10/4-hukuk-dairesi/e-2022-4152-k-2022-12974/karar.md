@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/4152 E. , 2022/12974 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının yapılan yargılaması sonunda; İtiraz Hakem Heyetince verilen kararın davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Davacı vekili, 24/04/2018 tarihinde meydana gelen çift taraflı trafik kazasında sürücü konumunda bulunan davacı ...’in yaralandığını ve % 100 oranında malul kaldığını, bu nedenlerle fazlaya ilişkin hakları saklı kalmak kaydı ile 5.000,00 TL maluliyet tazminatının temerrüt tarihinden itibaren işleyecek yasal faizi ile tahsilini talep etmiştir.
+Davalı vekili, başvurunun reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince, iddia, savunma ve toplanan kanıtlara göre; başvurunun kabulü ile, 360.000,00 TL maluliyet tazminatının 05.02.2019 tarihinden itibaren işleyecek yasal faizi ile davacıya ödenmesine, karar verilmiş, karara davalı vekili itiraz etmiştir. İtiraz Hakem Heyetince davalı vekilinin itirazlarının reddine karar verilmiş, kararı davalı vekili temyiz etmiştir. Dairemizin 11.03.2021 tarih ve 2020/8942 esas-2021/2629 karar sayılı bozma ilamı ile İtiraz Hakem Heyeti kararının maluliyet raporu, müterafik kusur ve vekalet ücreti yönünden bozulmasına karar verilmiş, İtiraz Hakem Heyetince bozma sonrası davalı vekilinin itirazlarının kısmen kabulü ile, 360.000,00 TL maluliyet tazminatının 05.02.2019 tarihinden itibaren işleyecek yasal faizi ile davacıya ödenmesine, karar verilmiş, karar davalı vekilince temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına ve bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davalı vekilinin yerinde olmayan tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan İtiraz Hakem Heyeti kararının ONANMASINA, aşağıda dökümü yazılı 18.443,70 TL kalan onama harcının temyiz eden davalıdan alınmasına, 25.10.2022 tarihinde oybirliği ile karar verildi.
