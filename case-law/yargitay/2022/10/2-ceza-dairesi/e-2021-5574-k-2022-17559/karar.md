@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/5574 E. , 2022/17559 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın adli sicil kaydında yer alan Akçadağ Asliye Ceza Mahkemesinin 13.02.2013 tarihli ve 2012/192 E., 2013/153 K. sayılı ilamında 5237 sayılı TCK'nın 58. maddesinin uygulanmış olması nedeniyle sanığın ikinci kez mükerrir sayılması gerekirken mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmesi ile yetinilmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamış; 5237 sayılı TCK’nın 53. maddesinde öngörülen hak yoksunlukları uygulanırken, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirinin ne şekilde uygulanacağı, süresi ve bu hususta karar verecek merci 5275 sayılı CGTİHK'nın 108. maddesinde düzenlenmiş olup, aynı maddenin 5. fıkrası ile tekerrür dolayısıyla belirlenen denetim süresinde koşullu salıverilmeye ilişkin hükümlerin uygulanacağı belirtilmiştir. Bu nedenle, denetimli serbestlik tedbirinin süresinin infaz aşamasında 5275 sayılı Kanun hükümleri uyarınca belirlenmesinin gerektiği gözetilerek, 5237 sayılı TCK'nın 58/7. maddesi gereğince sanık hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının belirtilmesiyle yetinilmesi gerekirken, infazı kısıtlar biçimde sanık hakkında bir yıl süreyle denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün bu sebepten dolayı BOZULMASINA, ancak bu aykırılığın 1412 sayılı CMUK'nın 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından sanık hakkında tekerrür hükümlerinin uygulanmasıyla ilgili kısımda yer alan ''takdiren 1 yıl süre ile” şeklindeki ibarenin çıkarılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25/10/2022 tarihinde oybirliğiyle karar verildi.
