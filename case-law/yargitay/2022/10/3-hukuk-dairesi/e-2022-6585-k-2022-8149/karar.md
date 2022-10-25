@@ -1,0 +1,27 @@
+3. Hukuk Dairesi 2022/6585 E. , 2022/8149 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL BÖLGE ADLİYE MAHKEMESİ 49. HUKUK DAİRESİ
+İLK DERECE MAHKEMESİ : İSTANBUL 14. SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen itirazın iptali davası sonucunda verilen kararın Dairece bozulmasına dair verilen karara, bölge adliye mahkemesince verilen direnme kararının, davalı vekili tarafından temyiz edilmesi üzerine; 6763 sayılı Kanun'un 43. maddesi ile değişik 6100 sayılı HMK'nın 373/5 maddesi uyarınca dosyadaki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dairemizce verilen 05/11/2021 tarih ve 2021/3213 Esas, 2021/10951 Karar sayılı bozma kararı usul ve yasaya uygun bulunmuş olup, bölge adliye mahkemesi hukuk dairesince verilen direnme kararının yerinde olmadığı anlaşıldığından, temyiz incelemesi yapılmak üzere dosyanın 6763 sayılı Kanunun 43. maddesi ile değişik 6100 sayılı HMK'nın 373. maddesinin 5. fıkrası uyarınca yetkili ve görevli Yargıtay Hukuk Genel Kurulu'na gönderilmesine, 25/10/2022 tarihinde oy çokluğuyla karar verildi.
+
+KARŞI OY
+
+İlk derece mahkemesi tarafından verilen hükmün istinaf edilmesi üzerine, Bölge Adliye Mahkemesi Tarafından dosya üzerinden yapılan inceleme ile HMK 353/1-a.6 maddesi uyarınca yargılamanın eksiklikler tamamlanarak kaldığı yerden devamı için dosyanın mahkemesine iadesine kesin olarak karar verilmiştir.
+Daire çoğunluğu ile aramızdaki ihtilaf, Bölge Adliye Mahkemelerince HMK 353/1-a.6 maddesi kapsamında eksikliklerin tamamlanması yönünde verilen kararların temyizi kabil nitelikte olup olmadığı yönündedir.
+1 Ekim 2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu’nun, kanun yollarından İstinafı düzenleyen sekizinci kısım birinci bölümde yer alan, duruşma yapılmadan verilecek kararları öngören 353. Maddesi:
+“(1) Ön inceleme sonunda dosyada eksiklik bulunmadığı anlaşılırsa;
+a) Aşağıdaki durumlarda Bölge Adliye Mahkemesi, esası incelemeden kararın kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren mahkemeye veya kendi yargı çevresinde uygun göreceği başka bir yer mahkemesine ya da görevli ve yetkili mahkemeye gönderilmesine duruşma yapmadan kesin olarak karar verir:
+6) (Değişik:22/7/2020-7251/35 md.) Mahkemece, uyuşmazlığın çözümünde etkili olabilecek ölçüde önemli delillerin toplanmamış veya değerlendirilmemiş olması ya da talebin önemli bir kısmı hakkında karar verilmemiş olması.” (…)
+7251 sayılı Kanun ile Hukuk Muhakemeleri Kanunu’nun 362. maddesine eklenen (g) bendine göre “353 üncü maddenin birinci fıkrasının (a) bendi kapsamında verilen kararlar” hakkında temyiz yoluna başvurulamayacağı açıkça hüküm altına alınmış olup, hükmün gerekçesinde de; 353. maddenin birinci fıkrasının (a) bendi kapsamına giren durumlarda bölge adliye mahkemesinin duruşma yapmadan kesin olarak karar vereceği, fıkraya eklenen yeni (g) bendiyle, 353. madde hükmü ile uyum sağlanarak Kanunun bütünlüğünün korunması amaçlandığı ifade edilerek 353. maddenin birinci fıkrasının (a) bendi kapsamında verilen kararların kesin nitelikte olduğu vurgulanmıştır.
+HMK 353/1-a maddesi kapsamında Bölge Adliye Mahkemelerinin verdikleri gönderme kararları usuli nitelikte olup madde 361 kapsamında temyizi kabil nihai kararlardan değildir. 353/1-a maddesinde, verilen kararın kesin olduğu belirtilmiş, ayrıca 362/1-g maddesinde de temyiz edilemeyeceği açıkça vurgulanmıştır. Yasal düzenlemeler açık ve yoruma imkân vermeyecek şekildedir.
+BAM’ın verdiği eksiklik nedeniyle gönderme kararları HMK 353/1-a maddesi kapsamında kararlardır. Gönderme kararlarının uygulanabileceği kanunda başka usul hükmü bulunmamaktadır.
+Kanunda kesin olduğu belirtilen kararlar aleyhine kanun yoluna başvurularak denetim yapılamaz. Mahkeme kararının hukuka uygun olmaması sonuca etkili değildir. Kanun koyucu, “uyuşmazlığın çözümünde etkili olabilecek ölçüde önemli delillerin toplanmamış veya değerlendirilmemiş olması ya da talebin önemli bir kısmı hakkında karar verilmemiş olması” denetimini BAM’a vermiştir. BAM denetimini yaparken hata da yapabilir.
+Verilen kararın kesin olması, kararda hata yapılması halini de kapsamaktadır. Aksi halde BAM takdiri yerinde ise karar kesin, yerinde değilse temyizi kabil hale gelir. Ayrıca BAM kararı yerinde değilse Yargıtayca bozma kararı verilmesi, yerinde ise kesinlik nedeniyle dilekçenin reddi kararı da çelişki oluşturacaktır. Çünkü karar yanlış ise bozma kararı veriliyorsa, doğru olduğunda da onama kararı verilmesi gerekmektedir.
+HMK 353/1-a maddesi kapsamında Bölge Adliye Mahkemelerinin verdikleri gönderme kararlarının kesin olduğu, temyizi kabil nitelikte olmadığı Hukuk Genel Kurulunun da kabulündedir. (HGK 27.5.2021 t. E. 2020/(20)5-451, K. 2021/636 )
+İlk derece yargılaması Bölge Adliye Mahkemesindeki yargılamayı da kapsamaktadır. BAM, ilk derece mahkeme kararını kaldırdığı zaman kendisi ilk derece mahkemesi yerine geçerek yeniden esastan hüküm kurmaktadır. Bu kararlar temyizi kabildir. Eğer BAM tarafından HMK madde 353/1-a kapsamında verdiği kararlara temyiz yolu açılacak olursa bir ara temyiz yolu olacak ve yargılamanın çok uzamasına yol açacaktır.
+Sonuç olarak Bölge Adliye Mahkemeleri tarafından HMK 353/1-a maddesi kapsamında verdikleri, “eksiklikler tamamlanarak yargılamanın kaldığı yerden devamı için dosyanın mahkemesine iadesi kararları”, yasanın lafzı ile kesin nitelikte kararlar olup 362/1-g maddesinde de temyiz edilemeyeceği açıkça belirtildiğinden, Bölge Adliye Mahkemesinin direnme kararının Onanması düşüncesinde olduğumdan Sayın Çoğunluğun görüşüne katılmıyorum.
