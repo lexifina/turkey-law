@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2021/4920 E. , 2022/17565 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının
+geri bırakılması
+
+Dosya incelenerek gereği düşünüldü:
+I) Sanık ... hakkında konut dokunulmazlığının ihlali suçundan verilen hükmün açıklanmasının geri bırakılmasına dair karara yönelik temyiz isteminin incelenmesinde;
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların, CMK'nın 231/12. maddesi uyarınca itiraza tabi olduğu, bu kararların temyizi mümkün olmadığından, CMK'nın 264. maddesine göre de, kanun yolunun ve mercinin belirlenmesinde yanılma başvuranın hakkını ortadan kaldırmayacağından, sanığın dilekçesinin itiraz niteliğinde olduğu kabul edilerek itirazın mercince incelenmesi için dosyanın incelenmeksizin mahalline istem gibi İADESİNE,
+II) Sanık ... hakkında hırsızlık, sanık ... hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz istemlerinin incelenmesinde;
+Katılanların soruşturma aşamasında alınan beyanlarında; 01/06/2014 günü saat 22:30-23:30 sıralarında evlerine geldiklerinde suça konu ikametten kaçan şahısları gördüklerini beyan ettikleri, dosya içerisindeki olay, yakalama ve üst arama tutanağında; saat 23:00 sıralarında katılanlara ait ikamette hırsızlık şüphelisi şahıs olduğunun anons edilmesi üzerine olay yerine intikal edildiğinde mahalle sakinlerince sanık ...’nin yakalandığının belirtildiği, UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre, güneşin batış saatinin 20:16 olduğu ve TCK'nın 6/1-e maddesine göre gece vakti sayılan zaman diliminin saat 21:16’dan itibaren başladığı ve bu suretle hırsızlık ve konut dokunulmazlığının ihlali suçlarının gece vakti işlendiğinin anlaşılması karşısında, sanıklar ... ve ... hakkında hırsızlık suçundan hükmolunan cezaların 5237 sayılı TCK'nın 143/1. maddesiyle artırılması ve sanık ... hakkında konut dokunulmazlığının ihlali suçundan aynı Kanun'un 116/1. maddesi yerine 116/4. maddesinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış; 5237 sayılı TCK’nın 53. maddesinde öngörülen hak yoksunlukları uygulanırken, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+III) Sanık ... hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+UYAP ortamından alınan nüfus kayıt örneğine göre, sanığın karar tarihinden sonra, 23/03/2020 tarihinde öldüğü anlaşılmakla, TCK’nın 64/1 ve CMK'nın 223/8. maddeleri uyarınca, ölüm nedeniyle hakkında düşme kararı verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin bu sebepten dolayı istem gibi BOZULMASINA, 25/10/2022 tarihinde oybirliğiyle karar verildi.
