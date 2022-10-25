@@ -1,0 +1,14 @@
+6. Ceza Dairesi 2021/18141 E. , 2022/14513 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme ve banka veya kredi kartlarının kötüye kullanılması
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I- Konut dokunulmazlığının ihlali, mala zarar verme ve banka veya kredi kartlarının kötüye kullanılması; suçlarından kurulan hükümlerin incelenmesinde;
+Hükmolunan cezaların miktarları ve türlerine göre 5271 sayılı CMK'nın 286/2-b maddesi uyarınca temyizi mümkün olmadığından, sanık müdafinin temyiz istemlerinin 5271 sayılı CMK'nın 298. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+II- Nitelikli hırsızlık suçundan kurulan hükmün incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' aynı Kanunun 301. maddesinin "Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek, temyiz dilekçelerinde gösterilen hususlar ile re’sen incelenmesi gereken konular yönünden CMK'nın 288 ve 289. maddeleri kapsamında olduğu belirlenerek anılan sebebe yönelik yapılan incelemede;
+1- 28.06.2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 62. maddesi ile değişik 5237 sayılı TCK'nın 142/2-h ve 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırı dikkate alınarak, 5271 sayılı CMK’nın 150/3. maddesi uyarınca sanık ...’a zorunlu müdafii atanması gerektiği gözetilmeden, yargılamaya devam edilerek aynı Kanunun 188/1 ve 289/1-e-h maddelerine aykırı davranılması suretiyle savunma hakkının kısıtlanması,
+2-Sanık ... hakkında düzenlenen iddianamede TCK’nın 143. maddesinin uygulanmasının istenmemiş olması karşısında, 5271 sayılı CMK'nın 226. maddesi uyarınca ek savunma hakkı verilmeden 5237 sayılı TCK'nın 143. maddesi ile uygulama yapılması,
+Bozmayı gerektirmiş, sanığın temyiz istemi bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin hükümlerin öncelikle bu nedenle CMK'nın 302/2. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, CMK’nın 304/2-a maddesi gereğince dosyanın gereğinin ifası için Sarıoğlan Asliye Ceza Mahkemesine, kararın bir örneğinin ... Bölge Adliye Mahkemesi 13. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 25/10/2022 tarihinde oybirliği ile karar verildi.
