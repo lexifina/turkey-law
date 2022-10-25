@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2021/10205 E. , 2022/15188 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+Duruşma açılmadan karar verilmesi nedeniyle; davaya katılma olanağı sağlanmayan müştekinin temyiz dilekçesinin katılma talebi niteliğinde olduğu anlaşılmakla; müştekinin hükmü temyize yetkili olduğu kabul edilerek yapılan incelemede;
+a- 5271 sayılı CMK.nın 175. maddesinin 2. fıkrası uyarınca duruşma günü belirlenerek, hazır bulunması gereken kişilerin çağrılması ve CMK’nın 182 ve devamı maddeleri gereğince duruşma yapılması gerektiği gözetilmeden, duruşma açılmadan tensip kararı ile dosya üzerinden yazılı şekilde karar verilmesi,
+b- Müşteki kurum Tarım İşletmeleri Genel Müdürlüğü'nün malları tabi olduğu 233 sayılı KHK uyarınca kamu malı niteliğinde olduğundan 5237 Sayılı TCK.nın 154/1. maddesinin uygulama alanı bulunmadığı ancak sanık hakkında 3091 sayılı Yasa uyarınca aynı yere ilişkin iki ayrı men kararı verilip her iki men kararının da infaz edildiğinin anlaşılması karşısında, sanığın eyleminin 3091 sayılı Yasanın 15/a. maddesine aykırılık suçunu oluşturduğu gözetilmeden yazılı şekilde hüküm kurulması,
+c- Dairemizin 2020/2463 Esas sayılı dosyasında 01.10.2020 tarihli kararla, somut norm denetimi yoluyla iptal istemli başvuru üzerine Anayasa Mahkemesinin 14.01.2021 gün ve 2020/81 Esas, 2021/4 sayılı Kararı ile 5271 sayılı Ceza Muhakemesi Kanununa 17.10.2019 tarih ve 7188 sayılı Kanunun 31. maddesiyle eklenen geçici 5. maddesinin "01.01.2020 tarihi itibariyle... hükme bağlanmış ve kesinleşmiş dosyalarda .... basit yargılama usulü uygulanmaz" bölümündeki hükme bağlanmış" ibaresinin Anayasanın 38. maddesine aykırı olduğuna ve iptaline karar verilmiştir.
+2709 sayılı Türkiye Cumhuriyeti Anayasasının 38. maddesinde suçun kanuniliği ve cezanın kanuniliği güvence altına alınmıştır. Avrupa İnsan Hakları Sözleşmesinin 7/1 maddesinde de aynı güvencelere yer verilerek "lehe kanunun uygulanması ilkesi" benimsenmiştir.
+Maddi ceza hukukuna ilişkin hükümler içeren basit yargılama usulünün "hükme bağlanmış dosyalarda" uygulanmasını engelleyen 5271 sayılı CMK.nın geçici 5. maddesinin (d) bendindeki "hükme bağlanmış" ibaresinin basit yargılama usulü yönünden Anayasa Mahkemesi tarafından iptal edilmesi nedeniyle temyiz davasına konu dosyalarda lehe hükümler içeren CMK.nın 251/3. maddesinin uygulanması imkanının doğması ve bu konuda mahkemesince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş, müşteki kurum vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 25.10.2022 gününde oybirliğiyle karar verildi.
