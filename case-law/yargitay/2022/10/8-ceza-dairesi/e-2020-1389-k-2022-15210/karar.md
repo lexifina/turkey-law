@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2020/1389 E. , 2022/15210 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+5271 sayılı CMK.nın 217. maddesinde hakimin kararını ancak duruşmaya getirilmiş ve huzurda tartışılmış delillere dayandırabileceği hususunun düzenlenmesi karşısında, her ne kadar aynı Kanunun 236. maddesinin ikinci fıkrasının birinci cümlesinde, "İşlenen suçun etkisiyle psikolojisi bozulan çocuk veya mağdur, bu suça ilişkin soruşturma veya kovuşturmada tanık olarak bir defa dinlenebilir." ifadesine yer verilmiş ise de, ilk derece mahkemesince maddi gerçeğin aydınlatılması açısından zorunlu olduğu durumlarda mağdurenin tekrar dinlenebileceği nazara alınıp, aynı zamanda olayın tek tanığı konumundaki mağdurenin 5271 sayılı CMK.nın 210/1. ve 236/2. maddeleri gereğince temin edilerek ayrıntılı ifadesinin alınması, mağdurenin soruşturma aşamasındaki beyanında geçen ve sanığın kullandığı araçta bulunduğunu iddia ettiği Suat isimli şahsın açık kimliği tespit edildikten sonra tanık sıfatıyla beyanının alınması ve olay tarihinde kayıp olarak aranan mağdurenin kolluk kuvvetleri tarafından araştırıldığı sırada taksi durağında çalışan ve soruşturma aşamasında bilgi sahibi olarak beyanına başvurulan Mehmet Toker isimli şahsın tanık sıfatıyla duruşmada dinlenmesinden sonra tüm deliller birlikte değerlendirilerek sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanığın, temyiz itirazı bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/l. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, 25.10.2022 gününde oybirliğiyle karar verildi.
