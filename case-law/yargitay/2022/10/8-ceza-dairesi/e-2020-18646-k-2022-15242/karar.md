@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2020/18646 E. , 2022/15242 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakkı olmayan yere tecavüz
+HÜKÜMLER : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Tebligat Kanunu'nun 21/2. maddesine göre yapılacak tebligatın geçerlilik koşulları Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik'in 31. maddesinde gösterilmiş olup, anılan maddeye göre; muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbiri bildirilen adreste bulunamazsa, muhatabın adres kayıt sistemindeki (MERNİS) yerleşim yeri adresine meşruhat verilerek tebliğ olunacak evrakın o yerin muhtar veya ihtiyar heyeti veya meclis üyesinden birine veya kolluk amir veya memuruna imza karşılığında teslim edilmesi, tebliğ memurunun 2 no.lu haber kağıdını kapıya yapıştırıp buna dair bilgi verilen komşu, yönetici veya kapıcının isminin belirtilmesi ve imzasının alınması, imzadan imtina var ise bu durumun da belirtilmesi gerektiği anlaşılmakla; somut olayda, sanığın yokluğunda verilen hükme ilişkin tebligat evrakında, tebliğ muhatabın adreste bulunmadığının belirtildiği ancak adresten geçici veya kalıcı olarak ayrıldığına ilişkin bir hususun belirtilmediği ve ihbarnamenin kapıya yapıştırıldığına ilişkin ve haber verilen komşusunun imzasının yer almadığı ya da imzadan çekinme nedenlerinin bulunmadığı görülmüş olup, tebligatın usulüne uygun olmadığı, sanık ...’ın temyiz isteminin öğrenme üzerine ve süresinde olduğu belirlenerek yapılan incelemede;
+Anayasa Mahkemesi'nin, 02.08.2022 gün ve 31911 sayılı Resmi Gazete'de yayımlanan 21.04.2022 gün ve 2020/87 Esas, 2022/44 sayılı kararı ile; 5271 sayılı Ceza Muhakemesi Kanunu'na 17.10.2019 tarih ve 7188 sayılı Kanun'un 31. maddesiyle eklenen geçici 5. maddenin (d) bendinde yer alan "...kovuşturma evresine geçilmiş, hükme
+
+bağlanmış..." ibaresinin "...seri muhakeme usulü..." yönünden Anayasaya aykırı olduğuna ve iptaline karar verilmiş olması ve yargılama konusu suçun seri muhakeme usulüne tabi olması karşısında, sanıklar hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun 250. maddesinde düzenlenen seri muhakeme usulünün uygulanabilmesi için yerel mahkemece dosyanın Cumhuriyet Başsavcılığı'na tevdi edilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ..., ..., .... ve sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 25.10.2022 gününde oybirliğiyle karar verildi.
