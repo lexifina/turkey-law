@@ -1,0 +1,15 @@
+4. Hukuk Dairesi 2021/17875 E. , 2022/12963 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 17. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : Gaziantep 1. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki ilk derece mahkemesinde görülen tazminat davasının yapılan yargılaması sonunda kararda yazılı nedenlerden dolayı davanın kabulüne ilişkin kararın Gaziantep Bölge Adliye Mahkemesi 17. Hukuk Dairesince yapılan istinaf incelemesi sonucunda; esas yönünden istinaf isteminin reddine ilişkin kararın, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, temyiz dilekçesinin kabulüne karar verildikten sonra,dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili; 25/11/2018 tarihinde davalı ... şirketi nezdinde zorunlu mali mesuliyet sigorta poliçesi ile sigortalı olan, dava dışı ...'un sevk ve idaresindeki araçta yolcu konumunda iken meydana gelen trafik kazasında müvekkillerinin desteği ...'ın vefat ettiğini, müvekkillerinin murisin desteğinden yoksun kaldıklarını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 2.000,00 TL destekten yoksun kalma tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece tüm dosya kapsamına göre, davanın kabulüne, davacı ... yönünden 207.108,13 TL destekten yoksun kalma tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak bu davacıya verilmesine, davacı ... yönünden 17.061,33 TL destekten yoksun kalma tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak bu davacıya verilmesine, karar verilmiş, karara karşı davalı vekilince süresi içerisinde istinaf kanun yoluna başvurulmuştur.
+Gaziantep Bölge Adliye Mahkemesince, tüm dosya kapsamına göre, incelenen kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b,1. maddesi gereğince esastan reddine karar verilmiş, Bölge Adliye Mahkemesi kararı, davalı vekili tarafından temyiz edilmiştir.
+İlk Derece Mahkemesi'nce verilen karara yönelik olarak davacı vekili tarafından yapılan istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesi'nce esastan verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nın 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre, usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının ilk derece mahkemesine, kararın bir örneğinin ise Bölge Adliye Mahkemesi'ne gönderilmesine ve aşağıda yazılı 11.698,41 TL. kalan onama harcının temyiz eden davalıdan alınmasına 25/10/2022 gününde oybirliğiyle karar verildi.
