@@ -1,0 +1,17 @@
+1. Ceza Dairesi 2022/7299 E. , 2022/8252 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürmeye teşebbüs
+
+HÜKÜMLER :1)Afyonkarahisar 1. Ağır Ceza Mahkemesinin27/01/2020 tarih ve 2018/679 Esas, 2020/47 Karar sayılı ilamı ile; sanığın katılanı nitelikli kasten yaralama suçundan TCK'nin 86/1, 86/3-e, 87/2-b, 62/1, 53, 54. maddeleri uyarınca 10 yıl hapis cezası ile cezalandırılmasına dair kararın
+2)Lehe ve aleyhe istinaf edilmesi üzerine Konya Bölge Adliye Mahkemesi 1. Ceza Dairesinin 11/11/2020 tarih ve 2020/655 Esas, 2020/1521 Karar sayılı kararı ile;nitelikli kasten yaralama suçundan kurulan hükme yönelik istinaf başvurularının hükümde TCK'nin 86/3-e maddesinin uygulandığı bentte yer alan ''4 yıl'' ibaresinin ''3 yıl 12 ay'', TCK'nin 87/2-b maddesinin uygulandığı bentte yer alan ''12 yıl'' ibaresinin ''9 yıl 36 ay'' ve TCK'nin 62. maddesinin uygulandığı bentte yer alan ''10 yıl'' ibaresinin ''8 yıl 24 ay'' olarak değiştirilmesi suretiyle düzeltilerek esastan reddine dair karar verildiği,
+3) Bu kararın lehe ve aleyhe temyiz edilmesi üzerine Yargıtay 1. Ceza Dairesinin 23/11/2021 tarih ve 2021/10897 Esas, 2021/14335 Karar sayılı ilamı ile hükmün bozularak; dosyanın Konya Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmesine karar verilmesi üzerine
+4) Bozma ilamına uyan Konya Bölge Adliye Mahkemesi 1. Ceza Dairesinin 09/02/2022 tarih ve 2022/5 Esas, 2022/354 Karar sayılı ilamı ile; anılan
+mahkumiyet hükmünün CMK'nin 280/2. maddesi uyarınca kaldırılarak sanığın kasten öldürmeye teşebbüs suçundan TCK'nin 81/1, 35/2, 62/1, 53, 63. maddeleri uyarınca 12 yıl 1 ay hapis cezası ile cezalandırılmasına dair kararı
+
+TÜRK MİLLETİ ADINA
+Konya Bölge Adliye Mahkemesi 1. Ceza Dairesinin 09/02/2022 tarih ve 2022/5 Esas, 2022/354 Karar sayılı kararının sanık müdafiileri, katılan vekili tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır. Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Sanık hakkında kurulan hükmün 5271 sayılı CMK'nin 307/3. maddesi gereğince temyize tabi olduğu anlaşılarak yapılan incelemede;
+Konya Bölge Adliye Mahkemesi 1. Ceza Dairesinin 09/02/2022 tarih ve 2022/5 Esas, 2022/354 Karar sayılı bozma üzerine verilen hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından, sanık müdafiilerinin; TCK'nin 27. maddesi uygulanarak beraat kararı verilmesi gerektiğine, aksi halde haksız tahrik ve diğer lehe hükümlerin uygulanması gerektiğine, eylemin olsa olsa taksirle yaralama veya kasten yaralama suçuna vücut verdiğine, sanığın öldürme kastının bulunmadığına, teşebbüs nedeniyle ceza belirlenirken alt sınırdan uzaklaşmayı gerektirecek bir durumun bulunmadığına, katılan vekilinin; teşebbüs nedeniyle üst sınırdan ceza verilmesi gerektiğine, TCK'nin 62. maddesinin uygulanmasının hakkaniyete aykırı olduğuna yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, istem gibi TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, hükmolunan ceza miktarı ve tutuklulukta geçen süre göz önüne alındığında, sanık müdafiilerinin tahliye taleplerinin REDDİNE,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince Afyonkarahisar 1. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Konya Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.10.2022 gününde oy birliği ile karar verildi
