@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/6164 E. , 2022/7392 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Ordu 1. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 27/01/2021 gün ve 2019/522 E. - 2021/20 K. sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava, usulsüz olarak çekildiği iddia edilen mevduatın iadesi istemine ilişkin alacak davası olup, mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda, yazılı gerekçelerle davanın kabulüne karar verilmiştir. HUMK'nın 21/07/2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/2. maddesi hükmüne göre, miktar veya değeri 1.000,00 TL'yi geçmeyen taşınır mal ve alacak davalarına ilişkin nihai kararlar kesindir. Bu miktar, karar tarihi olan 27/01/2021 tarihi itibariyle 4.270,00 TL'dir. Dolayısıyla kabul edilen tutar 3.133,37 TL olup kararın verildiği tarih itibariyle temyiz sınırının altında kaldığı anlaşılmaktadır. Bu itibarla, HUMK 432/4 madde ve fıkrası ile 01/06/1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca temyizi kabil olmayan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, Yargıtay tarafından da bir karar verilebileceğinden davalı vekilinin temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin temyiz isteminin miktar yönünden REDDİNE, ödediği peşin temyiz harcının isteği halinde temyiz eden davalıya iadesine, 25/10/2022 tarihinde oybirliğiyle karar verildi.
