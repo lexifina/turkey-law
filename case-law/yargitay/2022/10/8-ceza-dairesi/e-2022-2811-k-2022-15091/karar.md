@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2022/2811 E. , 2022/15091 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hükümlü veya tutuklunun kaçması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, mahkemenin soruşturma sonucunda oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın, yerinde görülmeyen sair temyiz itirazların reddine, ancak;
+Sanığın TCK.nın 292/1. maddesi gereğince cezalandırılmasına karar verilirken, hüküm fıkrasında temel cezaya atıf yapan 5275 sayılı Kanunun 105/A-8. maddesinin gösterilmemesi suretiyle CMK.nın 232/6. maddesine aykırı davranılması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 CMUK.nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün B-1. fıkrasındaki "eylemine uyan suçtan" ibaresinden sonra gelmek üzere "5275 sayılı Kanunun 105/A-8. maddesinin yollamasıyla" ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 25.10.2022 gününde oybirliğiyle karar verildi.
