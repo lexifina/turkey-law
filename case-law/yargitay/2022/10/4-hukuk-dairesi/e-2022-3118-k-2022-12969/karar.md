@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2022/3118 E. , 2022/12969 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacılar vekili; 28/11/2014 günü ...'ün sevk ve idaresindeki araçla çarpması sonucu davacıların oğlu ...'nin vefat ettiğini, kazaya karışan aracın davalı ... şirketine sigortalı olup yapılan başvuru sonucu davalının 21.238,51 TL ödeme yaptığını, ancak yapılan hesaplamada eksik ödeme yapılmış olduğu tespit edildiğinden davacıların çocuğunun vefatı nedeniyle her bir davacı için ayrı ayrı 500,00'er TL olmak üzere toplam 1.000,00 TL destekten yoksun kalma tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili; davanın reddini savunmuştur.
+Mahkemece iddia, savunma toplanan deliller ve benimsenen bilirkişi raporuna göre, davacının maddi tazminat talebinin kabülü ile davacı ... için 17.863,94 TL tazminatın 25/12/2014 tarihinden itibaren işleyecek yasal faiz oranı üzerinden davalıdan tahsil edilerek davacıya verilmesine, davacı ... için 13.738,30 TL tazminatın 25/12/2014 tarihinden itibaren işleyecek yasal faiz oranı üzerinden davalıdan tahsil edilerek davacıya verilmesine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir. Yargıtay (kapatılan) 17. Hukuk Dairesi'nin 14/11/2019 gün ve 2017/4860-2019/10698 Karar sayılı ilamı ile destek payları ve yetiştirme gideri yönünden karar bozulmuştur. Mahkemece bozmaya uyularak yapılan yargılama neticesinde tüm dosya kapsamına göre, davanın kabulüne, davacı ... için 102.272,00 TL, davacı ... için 65.202,00 TL destekten yoksun kalma tazminatının 25/12/2014 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacılara verilmesine, yargılama sırasında Mersin 8.İcra Müdürlüğünün 2017/8354 sayılı dosyasından ödenen 49.516,12 TL'nin infaz aşamasında dikkate alınmasına, karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin yerinde olmayan tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 80,70 TL peşin alınan harcın onama harcına mahsubuna 25/10/2022 gününde oybirliğiyle karar verildi.
