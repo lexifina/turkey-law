@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2018/11486 E. , 2022/12626 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zincirleme basit zimmet, resmi belgede zincirleme sahtecilik
+HÜKÜM : Zincirleme nitelikli zimmet ve resmi belgede zincirleme sahtecilik suçlarından mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Her iki suç bakımından da TCK'nın 53. maddesinin Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 sayılı iptal Kararı doğrultusunda uygulanmasının infaz sırasında nazara alınması mümkün bulunmuş, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre zimmet suçu yönünden sair temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Yüklenen zimmet suçunun 5237 sayılı Yasa'nın 53/1-a madde-fıkra-bendindeki hak ve yetkilerin kötüye kullanılması suretiyle işlendiği kabul edilmesine rağmen sanık hakkında aynı Yasa'nın 53/5. maddesinin uygulanmaması,
+Kanuna aykırı, katılan vekili ile sanık müdafin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan hüküm fıkrasının "B" bendinin "ı" alt bendinden sonra gelmek üzere mahkemenin takdir ve uygulaması da gözetilerek "Suçun 5237 sayılı Yasa'nın 53/1-a maddesindeki hak ve yetkilerin kötüye kullanılması suretiyle işlenmesi nedeniyle sanık hakkında anılan Yasa'nın 53/5. maddesi uyarınca takdiren 4 yıl 8 ay 8 gün süreyle, ayrıca, cezasının infazından sonra işlemek üzere 53/1-a madde-fıkra-bendindeki hak ve yetkileri kullanmasının yasaklanmasına," ibaresi eklenmek suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK, delillerle iddia ve savunma, yapılan yargılama göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen katılan vekili ile sanık müdafin temyiz itirazlarının reddiyle usul ve kanuna uygun olan resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmünün ise DOĞRUDAN ONANMASINA 26/10/2022 tarihinde oy birliğiyle karar verildi.
