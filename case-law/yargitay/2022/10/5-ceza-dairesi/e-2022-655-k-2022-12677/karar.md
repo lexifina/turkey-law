@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2022/655 E. , 2022/12677 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+SUÇ : Rüşvet alma, rüşvet almaya teşebbüs ve suç delillerini yok etme (sanık ... hakkında), rüşvet vermeye teşebbüs (sanık ... hakkında), rüşvet suçuna aracılık (sanık ... hakkında)
+HÜKÜM : 1-... ... 6. Ağır Ceza Mahkemesinin 14/02/2020 tarihli ve 2019/358 Esas, 2020/58 sayılı Kararı ile; 19/11/2019 tarihli olay nedeniyle rüşvet verme ve rüşvet almaya teşebbüs suçlarından beraat, 28/05/2019 tarihli olay nedeniyle rüşvet alma, rüşvete aracılık ve suç delillerini yok etme suçlarından mahkumiyet,
+2-... Bölge Adliye Mahkemesi 13. Ceza Dairesinin 04/06/2020 tarihli ve 2020/750 Esas, 2020/793 sayılı Kararı ile; sanık ... hakkında rüşvete aracılık suçundan kurulan mahkumiyet hükmünün kaldırılarak beraat kararı verilmek suretiyle istinaf başvurusunun düzeltilerek esastan reddi, rüşvet alma ile rüşvet verme ve rüşvet almaya teşebbüs suçlarından kurulan hükümlere yönelik istinaf başvurularının esastan reddi,
+3-... Bölge Adliye Mahkemesi 13. Ceza Dairesinin 26/06/2020 tarihli ve 2020/750 Esas, 2020/793 sayılı Ek Kararı ile; suç delillerini yok etme suçundan kurulan hükme yönelik istinaf başvurularının esastan reddi,
+4-... Bölge Adliye Mahkemesi 13. Ceza Dairesinin 22/07/2020 tarihli ve 2020/750 Esas, 2020/793 sayılı Ek Kararı ile; sanık ... müdafin rüşvet alma ve suç delillerini yok etme suçlarından anılan sanık hakkında verilen istinaf başvurularının esastan reddi kararlarına yönelik temyiz talebinin reddi.
+Bölge Adliye Mahkemesince verilen istinaf başvurularının esastan reddine ilişkin asıl ve ek kararlar ile temyiz isteminin reddine ilişkin ek karar temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık ... hakkında 19/11/2019 tarihli olay nedeniyle rüşvet almaya teşebbüs suçundan verilen beraat hükmüne yönelik istinaf başvurusunun esastan reddine ilişkin kararın da katılan vekili tarafından temyiz edilmesine rağmen, 21/01/2022 tarihli ve 5-2020/81860 sayılı tebliğnamede bu hususta görüş bildirilmediği anlaşıldığından açıklanan noksanlığın giderilip ek tebliğname düzenlendikten sonra iade edilmek üzere esası incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİNE 26/10/2022 tarihinde oy birliğiyle karar verildi.
