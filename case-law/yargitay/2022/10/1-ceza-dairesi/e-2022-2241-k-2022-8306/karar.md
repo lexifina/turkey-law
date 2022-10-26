@@ -1,0 +1,16 @@
+1. Ceza Dairesi 2022/2241 E. , 2022/8306 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten yaralama sonucu ölüme neden olma
+HÜKÜM : 1) Nevşehir 1. Ağır Ceza Mahkemesinin 23/10/2018 tarih ve 2018/230 Esas - 2018/310 Karar sayılı kararıyla; sanık ... hakkında: maktul ...'a yönelik kasten yaralama sonucu ölüme neden olma suçundan TCK'nin 85/1 ve 22/6. maddeleri uyarınca verilen ceza verilmesine yer olmadığına dair,
+2) ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 26/04/2019 tarih ve 2018/3403 Esas - 2019/1080 Karar sayılı kararıyla; verilen hüküm kaldırılarak, sanık ... hakkında; maktul ...'a yönelik kasten yaralama sonucu ölüme neden olma suçundan TCK'nin 87/4-2.c, 62 ve 53. maddeleri uyarınca 10 yıl hapis cezası ile cezalandırılmasına dair kararı.
+
+TÜRK MİLLETİ ADINA
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 26/04/2019 tarih ve 2018/3403 Esas - 2019/1080 Karar sayılı kararının sanık ... müdafii ve katılan kurum vekili tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü;
+Sanık ... hakkında 5237 sayılı TCK'nin 87/4-2.c maddesi gereğince cezalandırılması talebiyle açılan kamu davasında, ilk derece mahkemesince sanık hakkında ceza verilmesine yer olmadığına, bölge adliye mahkemesi tarafından ise
+sanığın TCK'nin 87/4-2.c ve 62. maddeleri uyarınca 10 yıl hapis cezası ile cezalandırılmasına karar verildiği, Yargıtay Ceza Genel Kurulunun 20/03/2018 tarih ve 2018/11-38 Esas - 2018/113 Karar sayılı kararı uyarınca, ilk derece mahkemesince verilen "ceza verilmesine yer olmadığına" kararı, istinaf mercii tarafından "mahkumiyet" kararı verilerek hüküm türü değiştirildiğinden, kararın temyize tabi olduğu belirlenerek yapılan incelemede;
+Sanık ... hakkında maktul ...'a yönelik TCK'nin 85/1 ve 22/6. maddeleri uyarınca "ceza verilmesine yer olmadığına" dair Nevşehir 1. Ağır Ceza Mahkemesince kurulan hükme yönelik olarak katılan kurum vekili ve Cumhuriyet Savcısı tarafından istinaf başvurusunda bulunulması üzerine, ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin duruşma açarak verdiği 26/04/2019 tarih ve 2018/3403 Esas - 2019/1080 Karar sayılı sanık ... hakkında maktul ...'a yönelik kasten yaralama sonucu ölüme neden olma suçundan TCK'nin 87/4-2.c ve 62. maddeleri uyarınca 10 yıl hapis cezasıyla cezalandırılmasına ilişkin kararında bir isabetsizlik bulunmadığı anlaşılmakla; sanık ... müdafiinin eylemin taksirle gerçekleştiğine ve bu nedenle TCK'nin 22/6. maddesi uyarınca sanık hakkında ceza verilmesine yer olmadığına kararı verilmesi gerektiğine, katılan kurum vekilinin teşdiden ceza tayin edilmesi gerektiğine yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince isteme uygun olarak TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28/02/2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince "Nevşehir 1. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere" Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/10/2022 gününde oy birliğiyle karar verildi.
