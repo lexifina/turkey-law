@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6924 E. , 2022/12652 K.
+
+"İçtihat Metni"Şantaj ve özel hayatın gizliliğini ihlal suçlarından sanık ... hakkında yapılan yargılama sırasında; ... ... 33. Asliye Ceza Mahkemesiyle ... 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 33. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 10. Asliye Ceza Mahkemesinin 31/12/2021 gün ve 2021/977 E. 2021/1009 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/10/2022 tarihinde oy birliğiyle karar verildi.
