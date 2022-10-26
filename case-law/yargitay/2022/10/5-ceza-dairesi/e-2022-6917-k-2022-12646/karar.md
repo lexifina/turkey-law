@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/6917 E. , 2022/12646 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; ... 2. Ağır Ceza Mahkemesiyle ... 11. Ağır Ceza Mahkemesi ve ... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Ağır Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen ... 11. Ağır Ceza Mahkemesinin 18/03/2022 gün ve 2022/137 E. 2022/150 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/10/2022 tarihinde oy birliğiyle karar verildi.
