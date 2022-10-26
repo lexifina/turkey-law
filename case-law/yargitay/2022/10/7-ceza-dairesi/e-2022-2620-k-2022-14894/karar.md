@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2022/2620 E. , 2022/14894 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Suç tarihinde yürürlükte olan 5607 sayılı Yasanın 5/2. fıkrasının "Yedinci fıkrası hariç, 3 üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmalık göstererek, soruşturma evresi sona erinceye kadar suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hâzinesine ödediği takdirde, hakkında, bu kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında indirilir. Bu fıkra hükmü, mükerrirler hakkında veya suçun bir örgütün faaliyeti çerçevesinde işlenmesi halinde uygulanmaz" hükmünü içerdiği, 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında da etkin pişmalık uygulamasının olanaklı hale geldiği ve 5607 sayılı Yasanın 5/2-son cümlesi kapsamında "Soruşturma evresinde, ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır" düzenlemesinin getirildiği cihetle, soruşturma aşamasında kendisine etkin pişmanlık hususunda ihtarat yapılmayan sanık hakkında, mahkemece suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine ödediği takdirde cezada yapılacak indirimin "1/2" olacağının bildirilmesi gerekirken, 1/3 oranında indirim yapılacağı belirtilmesi suretiyle sanığın yanıltılması suretiyle etkin pişmanlık hükmünün uygulanmaması,
+2-Sanık hakkında belirlenen adli para cezası üzerinden TCK'nun 62. maddesi uyarınca 1/6 oranında indirim yapılırken gün adli para cezasının 41 gün ve sonuç adli para cezasının da 820-TL yerine, hesap hatası sonucu yazılı şekilde fazla cezaya hükmedilmesi,
+Kabule göre de;
+Sanıkta ele geçen kaçak sigaralar hakkında 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK’nun 54/4. maddesi gereğince müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 26.10.2022 tarihinde oy birliğiyle karar verildi.
