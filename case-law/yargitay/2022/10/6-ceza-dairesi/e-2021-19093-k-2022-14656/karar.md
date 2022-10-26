@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2021/19093 E. , 2022/14656 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Kamu malına zarar verme, kamu görevlisine karşı görevinden dolayı hakaret, görevi yaptırmamak için direnme ve trafik güvenliğini tehlikeye sokma
+HÜKÜMLER : İstinaf başvurusunun esastan reddine ilişkin kararın temyiz isteminin reddine
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+... Bölge Aliye Mahkemesinin 18.03.2020 tarih ve 2019/2409 Esas, 2020/908 Karar sayılı kararı ile sanık ... hakkında kamu malına zarar verme, görevi yaptırmamak için direnme ve trafik güvenliğini tehlikeye sokma suçlarından kesin olarak, kamu görevlisine karşı görevinden dolayı hakaret suçundan ise temyiz yolu açık olarak karar verilmiş, anılan kararı sanığın temyiz etmesi üzerine, 15.10.2020 tarihli ek kararı ile temyiz isteminin süresinde yapılmadığı gerekçesiyle red kararı verilmiş ise de; sanık hakkında kamu görevlisine karşı görevinden dolayı hakaret suçu açısından hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahke- melerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanığın temyiz isteminin değişik gerekçe ile 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİ ile tebliğnameye uygun olarak HÜKMÜN ONANMASINA, CMK’nın 304/1. maddesi uyarınca dosyanın ... 6. Asliye Ceza Mahkemesine, kararımızın bir örneğinin de ... Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 26.10.2022 gününde oy birliğiyle karar verildi.
