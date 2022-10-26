@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/5203 E. , 2022/13211 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın açılmamış sayılmasına dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Davacı vekili dilekçesinde özetle; davalı ... ve ...’dan alacaklı olduğunu, boçlular aleyhine icra takibi yapıldığını, borçluların mal kaçırma gayesi ile adına kayıtlı mallarını diğer davalılara devrettiğinin tespit edildiğini beyan ederek, davalılar arasındaki tasarrufların iptalini talep ve dava etmiştir,
+Mahkemece; davacının dosyayı takip etmemesine, dosyasının işlemden kaldırılmasından sonra aradan üç ay süre geçtiği halde yenilenmemesi nedeniyle davanın açılmamış sayılmasına karar verilmiş hüküm vekalet ücreti yönünden davacı vekili tarafından temyiz edilmiştir.
+Mahkemece davanın açılmamış sayılmasına karar verildiği taktirde H.M.K'nun 323., 326, 331/3 madde hükümlerine göre davalı taraf yararına karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 7. maddesi hükmüne göre maktu vekalet ücretine hükmedilmesi gerekirken nispi vekalet ücretine hükmedilmesi doğru olmayıp bozma sebebi ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden, hükmün 6100 sayılı HMK'nun geçici 3/II. maddesi delaletiyle 1086 sayılı HUMK’nun 438/7. maddesi uyarınca, temyiz eden davacı yararına düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün 4. bendinde yer alan “9.550,00 TL” ibaresinin hükümden çıkartılarak yerine “Davalı, davanın açılmamış sayılması kararı verilen dosyada kendisini vekille temsil ettirmiş olduğundan, hüküm tarihinde yürürlükte bulunan AAÜT. gereğince 1.800,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine” bendinin eklenmesine ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 26/10/2022 gününde oybirliğiyle karar verildi.
