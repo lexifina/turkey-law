@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/11636 E. , 2022/8528 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Uygulama Kadastrosu
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece davanın kabulüne dair verilen hükmün davalı tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü.
+
+K A R A R
+Mahkemenin verdiği önceki karar Yargıtay tarafından bozulmuş olup, bozma ilamında özetle; “Mahkemece öncelikle, çekişmeli taşınmazlara ait arazi kadastrosu sırasında düzenlenen pafta haritası, ölçü krokisi, hesap cetveli, ölçü cetveli, arazi kadastrosunun yapıldığı tarihe en yakın tarihli hava fotoğrafları, temin edilebilen en eski ve güncel ortofoto ve uydu fotoğraflarının getirtilmesi, harita mühendisi sıfatına sahip üç kişilik uzman bilirkişi kurulundan detayı açklandığı şekilde taşınmazın tesis kadastrosu sırasındaki ve uygulama kadastrosu sırasındaki durumunu net olarak ortaya koyan, denetime elverişli ve somut rapor alınması” gereğine değinilmiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 228 ada 13 parsel sayılı taşınmazın tapu kaydının 20.10.2020 havale tarihli bilirkişi raporunda (A) harfi ile gösterilen 6,45 metrekarelik kısmının iptali ile bu kısmın 228 ada 6 parsel sayılı taşınmaza eklenmesine; 228 ada 13 parselin 544,56 metrekare, 228 ada 6 parselin 536,36 metrekare olarak tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu dairesinde hüküm tesis edildiğine göre yerinde olmayan temyiz itirazlarının reddi ile usul, kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay ilamının tebliğinden itibaren 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 59,30 TL peşin harcın onama harcına mahsubu ile kalan 21,40 TL'nin temyiz eden davalıdan alınmasına 26.10.2022 tarihinde oy birliğiyle karar verildi.
