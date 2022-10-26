@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2021/4811 E. , 2022/7527 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : İstinaf başvurusunun esastan reddi
+
+Davacının tazminat talebinin reddine ilişkin hükme yönelik, ... Bölge Adliye Mahkemesi 3. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 15.05.2018 tarihli, 2017/2833 Esas, 2018/1367 Karar sayılı "istinaf başvurusunun esastan reddine" ilişkin karar davacı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+5320 sayılı Kanunun 6/1. maddesine göre, davacıların tazminat talebinin 5271 sayılı CMK'nın 141. - 144. maddeleri hükümlerine göre incelenip karara bağlanacağı gözetilerek, 5271 sayılı CMK'nın 142/5. maddesi gereğince dava dilekçesi ve ekindeki belgeler Hazine ve ... Bakanlığının yargı yeri çevresindeki temsilcisine tebliğ edilip, aynı Kanunun 142/7. maddesi gereğince davacı ile Hazine vekili duruşmadan haberdar edilerek, Cumhuriyet savcısının da katılımıyla duruşma yapılarak karar verilmesi gerektiğinin düşünülmemesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeksizin hükmün açıklanan nedenlerle isteme uygun olarak, ... Bölge Adliye Mahkemesi 3. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 15.05.2018 tarihli, 2017/2833 Esas, 2018/1367 Karar sayılı "istinaf başvurusunun esastan reddine" dair hükmünün 5271 sayılı CMK'nın 302/2. madde ve fıkrası uyarınca BOZULMASINA; bozma kararı doğrultusunda işlem yapılmak üzere 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/2. maddesi uyarınca, dosyanın gereği için ... 1. Ağır Ceza Mahkemesine; kararın bir örneğinin de ... Bölge Adliye Mahkemesi 3. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 26.10.2022 tarihinde oybirliğiyle karar verildi.
