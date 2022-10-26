@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/129 E. , 2022/13100 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Hükmüne uyulan Yargıtay (kapatılan) 17. Hukuk Dairesi’nin 09.07.2020 tarih 2018/6414 Esas 2020/4591 Karar sayılı ilamında özetle “Mahkemece kusur konusunda rapor aldırılmasına gerek bulunmayıp dosya kapsamında bulunan delillere göre, davalıya sigortalı araç sürücüsünün de kusurlu olduğu kabul edilerek davalının kusurunun derecesi mahkemece belirlenerek hasıl olacak sonuca göre işin esasına girilerek karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.” hususlarına değinilmiş, Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda, davalıya sigortalı araç sürücüsünün ihlal ettiği kural ve olayın meydana geliş şekli dikkate alındığında sürücünün yüzde yirmi oranında kusurlu olduğunun, davacının %100 kusurlu olmasına göre 91.153,72 TL talep edebileceği, kusura oranlandığında bu miktarın 18.230,74 TL edeceği, davalının davacıya 48.840,46 TL ödeme yaptığı anlaşılmakla davacının talep edebileceği bir miktarın kalmadığı, davacı vekilinin bedel artırım dilekçesi dikkate alınarak davalının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davacının uğradığı zararın kusur oranında tazmini gerektiği, yapılan ödeme nazara alındığında davacının zararının giderilmesine yeterli olduğu anlaşıldığı gerekçesiyle davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma ilamı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozma ile kesinleşen yönlere ilişkin inceleme yapılmasının mümkün olmamasına göre, davacı vekilinin yerinde olmayan tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacıdan alınmasına 26.10.2022 gününde oy birliğiyle karar verildi.
