@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2021/9450 E. , 2022/6870 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Manisa 2. Ağır Ceza Mahkemesinin 19.01.2018 tarih ve 2017/441 - 2018/34 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm:TCK'nın 314/2, 3713 sayılı Kanunun 3, 5/1, TCK'nın 62, 53/1-2-3, 58/9 delaletiyle 58/6, 63 maddeleriuyarınca mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi:
+Sanık müdafinin duruşmalı inceleme talebinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği, kanunda öngörülen suç tipine uyduğu ve yaptırımın kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafinin temyiz dilekçesinde ileri sürdüğü sair nedenler yerinde görülmediğinden reddine. Ancak;
+Silahlı terör örgütüne üye olma suçu temadi eden suçlardan olup, yakalanma ile temadi kesileceğinden, ilk derece ve bölge adliye mahkemesinin karar başlıklarında suç tarihinin sanığın yakalanma tarihi olan "26/11/2016" yerine "15/07/2016" olarak yazılması,
+Örgüt mensubu olduğu kabul edilen sanık hakkında verilen cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak sadece TCK’nın 58/9 maddesinin gösterilmesi gerekirken, anılan maddenin atıf maddesi olarak kabulü ile uygulama yeri bulunmayan TCK’nın 58/6 maddesi gereğince tekerrür hükümlerinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususların CMK'nın 303/1-c maddesi uyarınca düzeltilmesi mümkün bulunduğundan, ilk derece ve bölge adliye mahkemesinin karar başlıklarında suç tarihi olarak yazılan "15/07/2016" ibaresinin çıkarılması, yerine "26/11/2016" yazılması, hüküm fıkrasındaki "maddesi delaletiyle TCK'nın 58/6." ibaresinin çıkartılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Manisa 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE 26.10.2022 tarihinde oy birliğiyle karar verildi.
