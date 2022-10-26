@@ -1,0 +1,30 @@
+Danıştay 5. Daire Başkanlığı 2021/447 E. , 2022/7676 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2021/447
+Karar No : 2022/7676
+
+Temyiz İsteminde Bulunan (Davacı) : …
+Vekili : Av…
+
+Karşı Taraf (Davalı) : … Bakanlığı / ANKARA
+Vekili : Av. …
+
+İstemin Özeti : Davalı idare bünyesinde görev yapmakta iken 672 sayılı Kanun Hükmünde Kararname eki listesinde ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yapılan başvurunun reddine ilişkin … tarih ve …sayılı işlemin iptaline karar verilmesi istemiyle açılan davanın reddi yolunda verilen …İdare Mahkemesinin …tarih ve E:…, K:…sayılı kararına karşı yapılan istinaf başvurusunun açıklamalı olarak ve düzeltilerek reddine ilişkin … Bölge İdare Mahkemesi … İdare Dava Dairesinin …tarih ve E:…, K:…sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: İltisak ve irtibat kavramlarının öngörülebilir kavramlar olmadığı, ByLock'un münhasıran FETÖ/PDY'nin bir kısım mensupları tarafından kullanılan bir ağ olduğu iddiasının temelsiz olduğu, ByLock verilerinin yasa dışı delil olduğu ve bu nedenle hiçbir yargılamada kullanılamayacağı, silahların eşitliği ve çekişmeli yargılama ilkelerine riayet edilmediği, aynı eylem veya suçlamalar nedeniyle bir kişi hakkında iki ayrı yargılama yapılamayacağı, idare mahkemesince dinlenmeyen, herhangi bir görgüye dayanmayan, kendi içerisinde çelişkili tanık beyanlarına dayanılarak hüküm kurulmasının hukuka, usule ve yerleşik içtihatlara aykırı olduğu, hakkında uygulanan tedbirin ölçülü olmadığı, sadakat yükümlülüğünün içeriğinin hukuk devleti ilkesinin gereklerine aykırı şekilde yorumlandığı, Devlete olan sadakat yükümlülüğüne aykırı hareket ettiğine dair hiçbir somut delilin bulunmadığı, uluslararası hukuktan kaynaklanan pek çok yükümlülüğün ihlaline sebebiyet verildiği iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : …
+Düşüncesi : İdare Dava Dairesi kararının gerekçeli onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin varlığı halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirisine uymamaktadır.
+Her ne kadar İdare Mahkemesi kararının gerekçesinde, davacının …Ağır Ceza Mahkemesinin … sayılı esasında görülen ceza davasında FETÖ/PDY silahlı terör örgütüne üye olma suçundan hapis cezası ile cezalandırıldığı belirtilerek hüküm kurulmuş ise de, davacının anılan suçtan mahkumiyet kararı henüz kesinleşmemiş olduğundan, yargılama süreci devam eden ceza davasının davacı aleyhine bir durum olarak değerlendirilmesi masumiyet karinesi gereğince mümkün değildir.
+Bununla birlikte, dava dosyasında yer alan davacı hakkındaki tespitler ile davacı hakkında yürütülen ceza yargılaması neticesinde, …Ağır Ceza Mahkemesinin … tarih ve E:…, K:…sayılı kararında yer alan;
+"...Ankara C.Başsavcılığı tarafından yürütülen soruşturma neticesinde sanığın adına kayıtlı bulunan …numaralı GSM hattı ile Bylock isimli programı kullandığının tespit edildiği, sanığın … User İD numarası ile Bylock programını kullandığı, Bylock isimli programın serverinde bulunan kullanıcı bilgileri ile mesaj dökümlerinin yönetici oturumunda bulunan kişiler tarafından silindiği bu sebeple mesaj döküm ve içeriklerinin tespit edilemediği, sanığın mesaj döküm ve trafiğinin ele geçirilememesinin tamamen server'a yapılan bu müdahaleden kaynaklandığı, bu nedenle ortada sanık lehine yorumlanacak bir şüphenin bulunmadığı, sanık aşamalarda tespit edilen beyanlarında Bylock isimli programı kullanmadığını savunduğu, maddi gerçeğin ortaya çıkartılabilmesi için sanığın kullandığı …numaralı GSM hattına ait HTS, G-Nat kayıtları ile internet veri trafiği(GPRS) ve baz istasyonu kayıtlarının celp edildiği, söz konusu sayısal veriler üzerinde bilirkişi …tarafından düzenlenen 22/07/2018 tarihli bilirkişi raporunda özetle, sanığın kullandığı …numaralı GSM hattı ile 01/01/2014 tarihinden 01/01/2017 tarihine kadar 14 farklı tarihte …ve …numaralı Bylock İP.lerine toplam 35 kere bağlantı kurduğu, bağlantı esnasındaki veriler ile HTS, İnternet(GPRS) verilerinin tarih, saat, süre, İMEİ numarası ve baz istasyonu bilgilerinin tam olarak birbiri ile uyumlu bulunduğu, sanığın Bylock isimli programa bağlandığı tarihlerde iletişim kurduğu baz istasyonlarında yoğun sinyal bilgisi aldığının tespit edildiği, sanık …' ın açık bir şekilde Bylock isimli programı kullandığı, bu maddi bulgulara dayalı olarak hazırlanan bilirkişi raporunun sanığın Bylock isimli programı kullandığına ilişkin Ankara C.Başsavcılığı'nın tespiti ile uyumlu bulunduğu, başka bir ifade ile bilirkişi raporunun Ankara C.Başsavcılığı'nın tespitini doğruladığı..." tespitleri dikkate alındığında davacının örgütün gizli haberleşme programı olan ByLock programını kullandığı ve FETÖ/PDY silahlı terör örgütü ile iltisak ve irtibatının bulunduğu sonucuna varılmıştır.
+… Bölge İdare Mahkemesi … İdare Dava Dairesinin yukarıda belirtilen kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 26/10/2022 tarihinde oybirliğiyle kesin olarak karar verildi.
