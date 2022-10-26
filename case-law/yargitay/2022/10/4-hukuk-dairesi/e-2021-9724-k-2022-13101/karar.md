@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/9724 E. , 2022/13101 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 17. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : Gaziantep 1. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı istinaf başvurusunun esastan reddine dair verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili; 30.03.2013 tarihinde davalıya sigortalı araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada davacının yaralandığını ve malul kaldığını açıklayıp, fazlaya ilişkin haklarını saklı tutarak 1.000,00 TL maddi tazminatın tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile talebini artırmıştır.
+Davalı vekili; davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, iddia, savunma, toplanan delillere göre; soruşturma aşamasında davacı ile davalıya sigortalı araç sürücüsünün uzlaşması neticesinde soruşturmanın uzlaşmaya dayalı olarak takipsizlik kararı verilerek sonuçlandığı, 5271 sayılı CMK'nın 253/19 maddesi karşısında tazminat davası açılmasının mümkün olmadığı gerekçesiyle davanın reddine karar verilmiş; hüküm, davacı vekilince süresi içerisinde istinaf edilmiştir. Bölge Adliye Mahkemesince davacı vekilinin istinaf başvurusunun HMK’nın 353/1.-b (1) gereğince esastan reddine karar verilmiş, red kararı davacı vekili tarafından süresinde temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK’nın 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş olmasına, dava şartları, delillerin toplanması ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre davacı vekilinin yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK’nın 370/1. maddesi gereğince ONANMASINA, HMK’nın 373. madesi uyarınca dosyanın İlk Derece Mahkemesi'ne, kararın bir örneğinin de Bölge Adliye Mahkemesi Hukuk Dairesi'ne gönderilmesine ve aşağıda dökümü yazılı 26,30 TL kalan onama harcının temyiz eden davacıdan alınmasına 26.10.2022 gününde oybirliğiyle karar verildi.
