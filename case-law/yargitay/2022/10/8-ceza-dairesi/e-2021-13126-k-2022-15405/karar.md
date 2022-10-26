@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2021/13126 E. , 2022/15405 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kumar oynanması için yer ve imkan sağlama
+HÜKÜM : Temyiz başvurusunun reddi
+
+... Bölge Adliye Mahkemesi 10. Ceza Dairesince verilen hüküm temyiz edilmekle, dosya incelenerek gereği görüşülüp düşünüldü:
+5271 sayılı CMK.nın 286/1. maddesi uyarınca, Bölge Adliye Mahkemesi Ceza Dairelerinin bozma dışında kalan hükümlerinin temyiz edilebileceği, CMK.nın 286/2-a maddesinde ise, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına karşı istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları ile 5271 sayılı CMK.nın 286/2-b maddesinde ilk derece mahkemelerince verilen beş yıl veya daha az hapis cezalarını arttırmayan bölge adliye mahkemesi kararlarının temyiz edilemeyeceğinin düzenlenmiş olması ve ilk derece mahkemesi kararında 10 ay hapis ve 3320 lira adli para cezalarına hükmedildiği Bölge Adliye Mahkemesi tarafından eylem, yardım eden olarak kabul edilerek sonuç ceza 5 ay hapis ve 1660 lira adli para cezaları olmak üzere toplam cezanın azaltılmış olması karşısında; hükmün niteliği itibarı ile temyiz edilemez olması nedeniyle ... Bölge Adliye Mahkemesi 10. Ceza Dairesinin CMK.nın 296/1. maddesine göre temyiz isteminin reddine yönelik ek kararı usul ve yasaya uygun olduğu anlaşıldığından, CMK'nın 298. maddesi uyarınca ilgili Bakanlık vekilinin ek karara yönelik TEMYİZ İSTEMİNİN REDDİNE, 5271 sayılı CMK.nın 304/1. maddesi uyarınca dosyanın ... 19. Asliye Ceza Mahkemesi'ne, kararın bir örneğinin bilgi için ... Bölge Adliye Mahkemesi 10. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.10.2022 gününde oybirliğiyle karar verildi.
