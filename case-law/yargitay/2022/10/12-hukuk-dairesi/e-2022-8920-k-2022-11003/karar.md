@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2022/8920 E. , 2022/11003 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalılardan ... Motorlu Araçlar Alım Satım Kiralama Turizm Gıda Ve Giyim Sanayi Ticaret Anonim Şirketi tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+2004 sayılı İcra ve İflas Kanunu’nun 97/son, aynı Kanunun 18/1. ve 366/1. maddesinin atfıyla 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 369/7. maddesi de gözetildiğinde icra mahkemesinde görülen işler ivedi işlerden sayıldığından temyiz incelemesinin duruşmalı yapılması talebinin oybirliği ile reddine karar verildikten sonra işin esası incelendi:
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA, 13.948,00 TL peşin harcın onama harcına mahsubu ile kalan 41.840,23 TL'nin temyiz eden davalı ... Moturlu Araçlar Alım Satım Kiralama Turizm Gıda ve Giyim Sanayi Ticaret A.Ş.'den tahsiline, 26/10/2022 gününde oy birliğiyle karar verildi.
