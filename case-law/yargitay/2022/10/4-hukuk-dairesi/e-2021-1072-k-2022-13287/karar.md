@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2021/1072 E. , 2022/13287 K.
+
+"İçtihat Metni"MAHKEMESİ : Erzurum Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : Iğdır 2. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda kararda yazılı nedenlerden dolayı davanın kabulüne dair ilk derece mahkemesi kararına karşı davalının istinaf başvurusunun reddine dair verilen kararın Yargıtayca incelenmesi süresi içinde davalı tarafından istenmiş olmakla dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacılar vekili, davacıların eş/babasının çıkan kavgada davalı tarafından öldürüldüğünü, davacıların desteklerini kaybettiklerini, aynı zamanda manevi olarak büyük bir yıkım ile karşı karşıya kaldıklarını açıklayıp desteğin geride kalan eşi için 50.000,00 TL destekten yoksun kalma tazminatı ile 30.000,00 TL manevi tazminatın, desteğin geride kalan küçük çocuklarının her biri için 50.000,00 TL destekten yoksun kalma tazminatı ile ayrı ayrı 25.000,00 TL manevi tazminatın tahsiline karar verilmesini talep etmiştir.
+İlk derece mahkemesince, toplanan deliller ve benimsenen bilirkişi raporuna göre davanın kabulü ile davacı ... için 192.553,00-TL, davacı ... için 42.325,00-TL, davacı ... için 44.124,00-TL destekten yoksun kalma tazminatı ile, davacı ... için 30.000,00-TL,davacı ... için 25.000,00-TL, davacı ... için 25.000,00-TL manevi tazminatın tahsiline karar verilmiş, karara karşı davalı tarafından istinaf yoluna başvurulmuş, Bölge Adliye Mahkemesince, davalının istinaf başvurusunun esastan reddine karar verilmiş; Bölge Adliye Mahkemesi kararı, davalı tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmesi ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. Maddesi gereğince onanmasına, HMK 373. maddesi uyarınca dosyanın ilk derece mahkemesine kararın bir örneğinin de Bölge Adliye Mahkemesince Hukuk dairesine gönderilmesine, adli yardım talebi kabul edilmiş ise de HMK 339.maddesi gereğince temyizde haksız çıktığından aşağıda dökümü yazılı 24.524,00 TL harcın davalıdan tahsili ile hazineye irat kaydına
+27/10/2022 gününde oybirliğiyle karar verildi.
