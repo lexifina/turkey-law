@@ -1,0 +1,35 @@
+T.C.
+ANTALYA
+4. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/599 Esas
+KARAR NO : 2022/787
+DAVA : Alacak (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 23/08/2022
+KARAR TARİHİ : 27/10/2022
+
+Mahkememizde görülmekte olan Alacak (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı mahkememize sunmuş olduğu dava dilekçesinde, 16/06/2020 tarihinde davalıdan evinde kullanmak üzere koltuk takımı aldığını fakat faturasını şahsına ait işyerine keserek aldığını, mobilyaları kullanmaya başladıktan 1 yıl sonra koltuklarında sorun çıktığını, gelen teknik servise bildirildiğini, ve onlarında sonucu yazdığı ve tarafına bildirdiği müşteri şikayetleri servis formu verdiklerini, bunun üzerine yasal haklarını aramak için önce Kepez Kaymakamlığı Tüketici Hakem Heyetine başvuru yapmaya gittiğinde görevli memurların faturasının ticari kesildiğini ve Ticaret Mahkemesine başvurması gerektiğini söylediklerini, bu sebeplerle iş bu davanın açıldığı, bu nedenlerle ayıplı malın yenisi ile ek bir ücret istemeden değiştirilmesi veya tamir ve tadilatının ücretsiz olarak yapılmasını, yargılama giderlerinin davalı üzerinde bırakılmasını dava ve talep etmiştir.
+DELİLLER: Dosyada deliller toplanmış, davacının tacir araştırması yapılmak üzere Antalya Vergi Dairesi'ne, Ticaret Odası'na, Esnaf Odası'na ve Ticaret Sicil Müdürlüğü'ne yazılan müzekkere cevapları celp edilmiştir.
+DEĞERLENDİRME VE GEREKÇE:
+Dava ayıplı mal satışı iddiasına dayalı tazminat davasıdır.
+6100 sayılı H.M.K. 2. Maddesinde; "...Dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir..."
+6102 sayılı TTK'nın 4. maddesinde, bu kanundan doğan hukuk davalarının ticari dava sayıldığı, aynı kanunun 5. maddesinin 2. fıkrasında, bir yerde ticaret mahkemesi varsa Asliye Hukuk Mahkemesi'nin vazifesi içerisinde bulunan ve bu kanunun 4. maddesi uyarınca ticari sayılan davalara Ticaret Mahkemesi tarafından bakılacağı hususu düzenlenmiştir.
+Yargıtay 20.Hukuk Dairesi'nin 27/01/2016 tarih 2015/8409 Esas 2016/1048 Karar sayılı emsal içtihatında ; "...Dava açıldığı tarihte yürürlükte olan 6102 sayılı Türk Ticaret Kanununun 4/1 maddesine göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile tarafların tacir olup olmadıklarına bakılmaksızın; bu Kanunda öngörülen hususlardan doğan hukuk davaları ticari dava sayılır. Aynı Kanunun 5/1. maddesine göre ise "Aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın asliye ticaret mahkemesi tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işlerine bakmakla görevlidir. Somut olayda dava; temizlik işleri ile uğraşmakta olan davalı şirketin, davacı Belediyenin açmış olduğu temizlik ihalesini aldığı ve davacı belediye tarafından ihale gereği ödenmesi gereken bedelin ödenmesine rağmen, davalı şirketce icra takibine başvurulduğu ve icra takibinin kesinleşmesinden dolayı davacı belediyenin borçlu olmadığının tespitine ilişkindir. Her ne kadar, davalı taraf ticari şirket olsa da, davacının tacir olmadığı anlaşılmakla uyuşmazlığın 6102 sayılı Türk Ticaret Kanunu kapsamında kalmadığı, bu nedenle de davanın asliye hukuk mahkemesinde görülüp sonuçlandırılması gerektiği anlaşılmaktadır..."
+Yine Yargıtay 20.Hukuk Dairesi'nin 13/12/2016 Tarih 2016/13625 Esas 2016/12143 Karar sayılı emsal içtihatında da ; "...Her ne kadar davacı taraf ticari şirket olsa da; davalının tacir olmadığı anlaşılmakla uyuşmazlığın 6102 sayılı Türk Ticaret Kanunu kapsamında kalmadığı, itirazın iptali istemine ilişkin olduğundan asliye hukuk mahkemesinde görülüp sonuçlandırılması gerektiği..." belirtilmiştir.
+21 Temmuz 2007 gün ve 26589 s. Resmi Gazete'de yayınlanan, Esnaf ve Sanatkâr ile Tacir ve Sanayicinin Ayrımına İlişkin Bakanlar Kurulu Kararı'nın 1/b maddesi ile de, "213 sayılı Vergi Usul Kanununa istinaden birinci sınıf tacir sayılan ve bilanço esasına göre defter tutanlar ile işletme hesabına göre defter tutan ve bu Kararın (a) bendinde belirtilenlerin dışında kalanların tacir ve sanayici sayılmaları..." kararlaştırılmıştır.
+Vergi usul kanununun 177 inci maddesi gereği, bilanço esasına göre defter tutma hadleri; (177/1 gereği) alış tutarı kalemlerinde, 2016 yılı 168.000,00 TL, 2017 yılı 170.000,00 TL, 2018 yılı 190.000,00 TL, 2019 yılı 230.000,00 TL, 2020 yılı 280.000,00 TL, 2021 yılı için ise 300.000,00 TL'dir. Satış tutarı kalemlerinde, 2016 yılı 230.000,00 TL, 2017 yılı 230.000,00 TL, 2018 yılı 260.000,00 TL, 2019 yılı 320.000,00 TL, 2020 yılı 390.000,00 TL, 2021 yılı ise 420.000,00 TL'dir. Kanunun 177/2 maddesi gereği, yıllık gayrisafi iş hasılatı hadleri; 2016 yılı 90.000,00 TL, 2017 yılı 90.000,00 TL, 2018 yılı 100.000,00 TL, 2019 yılı 120.000,00 TL, 2020 yılı 140.000,00 TL, 2021 yılı 150.000,00 TL'dir. Kanunun 177/3 maddesi gereği, 1 ve 2 numaralı bentlerde yazılı, işlerin birlikte yapılması halinde İş hasılatının beş katı ile yıllık satış tutarının toplamı hadleri; 2016 yılı için 168.000,00 TL, 2017 yılı için 170.000,00 TL, 2018 yılı için 190.000,00 TL, 2019 yılı için 230.000,00 TL, 2020 yılı için 280.000,00 TL, 2021 yılı için 300.000,00 TL'dir.(https://www.alomaliye.com/2018/12/12/2019-defter-tutma-ve-sinif-degistirme-hadleri/) (https://.... com/2020/12/30/2021-yilinda-isletme-hesabindan-bilanco-esasi-gecis/)
+Müzekkere cevaplarına göre davacının esnaf boyutunda olduğu anlaşılmıştır.
+Yukarıda belirtilen kanun maddeleri ve emsal içtihat doğrultusunda yapılan değerlendirmede, davacı tarfın talebinin ayıplı mal satışı iddiasına dayalı tazminata ilişkin olduğu, davalı şirket tacir olsa dahi davacının tacir olmadığı, uyuşmazlığın mutlak ticari davalardan da olmadığı, uyuşmazlığın genel hükümler çerçevesinde asliye hukuk mahkemesince çözümlenmesi gereken davalardan olduğu anlaşıldığından davacının davasının görev dava şartı yokluğu nedeniyle usulden reddine karar verilmiş ve aşağıdaki gibi hüküm kurulmuştur.
+HÜKÜM: Ayrıntısı gerekçeli kararda açıklandığı üzere;
+1- Davanın 6100 sayılı Kanunun 114/1-c maddesi gereğince dava şartı yokluğu nedeniyle HMK'nun 115/2. Maddesi gereğince USULDEN REDDİ ile, Mahkememizin GÖREVSİZLİĞİNE, karar kesinleştikten sonra talep halinde dosyanın görevli Antalya Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine,
+2-Taraflardan birinin, H.M.K.'nun 20. Maddesi gereğince görevsizlik kararının kesinleşmesinden itibaren iki hafta içinde mahkememize başvurarak dava dosyasının görevli mahkemeye gönderilmesini talep edebileceği, aksi takdirde mahkememizce davanın açılmamış sayılacağına karar verileceğinin ihtarına
+3-Yargılama giderlerinin görevli mahkemece dikkate alınmasına,
+Dair, davacı asil ve davalı vekilinin yüzüne karşı kararın tebliğinden itibaren 6100 Sayılı Kanunun 345.maddesi gereğince 2 hafta içerisinde ilgili İstinaf Dairesi Başkanlığına sunulmak üzere Mahkememize verilecek dilekçe ile İstinaf yasa yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 27/10/2022
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
