@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2022/3639 E. , 2022/11082 K.
+
+"İçtihat Metni"MAHKEMESİ : Kayseri Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacılar tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+1-Davacı ...'in temyiz itirazlarının incelenmesinde;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre davacı ...'in yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA, alınması gereken 80,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz eden ...'den tahsiline,
+2-Davacılar ... ile ...'in davadan feragat dilekçelerinin değerlendirilmesinde;
+Kayseri 1. İcra Hukuk Mahkemesi'nin 16/12/2021 tarih ve 2021/520 E. 2021/719 K. sayılı kararına karşı davacılar tarafından istinaf yoluna başvurulduğu, Kayseri Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin 25/01/2022 tarih ve 2022/181 E. 2022/164 K. sayılı istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1. maddesi uyarınca esastan reddi kararına karşı davacılar vekili tarafından temyiz yoluna başvurulduktan sonra, davacılardan ... ve ...’in 04/07/2022 havale tarihli dilekçeleri ile davadan feragat ettikleri anlaşıldığından, davacılar ... ve ...’in davadan feragatleri hakkında ek karar verilmek üzere dosyanın İlk Derece Mahkemesine iade edilmesine, 27/10/2022 gününde oy birliğiyle karar verildi.
