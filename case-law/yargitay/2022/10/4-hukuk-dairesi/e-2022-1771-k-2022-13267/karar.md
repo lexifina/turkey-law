@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2022/1771 E. , 2022/13267 K.
+
+"İçtihat Metni"MAHKEMESİ : Konya Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : Ereğli(Konya) 1. Asliye Hukuk Mahkemesi
+
+Davacı .... vekili Avukat ... tarafından, davalı ... ve diğeri aleyhine 27/07/2020 gününde verilen dilekçe ile tasarrufun iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; dava konusuz kaldığından karar verilmesine yer olmadığına dair verilen 05/02/2021 günlü karara karşı davacı vekili ile davalıların istinaf başvurusu üzerine yapılan incelemede; davalıların istinaf başvurusunun reddine, davacı vekilinin istinaf isteminin kabulü ile hükmün vekalet ücreti yönünden düzeltilmesine ilişkin verilen 22/11/2021 günlü ve 22/12/2021 günlü Konya Bölge Adliye Mahkemesi 3. Hukuk Dairesi kararlarının asıl ve ek kararının Yargıtay’ca incelenmesi davalı ... tarafından süresi içinde istenilmekle, temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+
+K A R A R
+
+Davacı vekili tarafından açılan tasarrufun iptali davasının mahkemece yapılan yargılaması sonunda; davanın konusuz kaldığından karar verilmesine yer olmadığına dair verilen 05/02/2021 günlü karara karşı davacı vekili ile davalıların istinaf başvurusu üzerine yapılan incelemede; davalıların istinaf başvurusunun reddine, davacı vekilinin istinaf isteminin kabulü ile hükmün vekalet ücreti yönünden düzeltilmesine dair verilen 22/11/2021 günlü kararın Yargıtayca incelenmesi davalı ... tarafından süresi içinde istenilmiş, Bölge Adliye Mahkemesince kararın 6100 sayılı HMK'nın 362/1-a maddesi uyarınca kesin olarak verildiği gerekçesi ile 22/12/2021 tarihli ek karar ile temyiz isteminin reddine karar verilmiş, bu karar davalı ... tarafından temyiz edilmiştir.
+Bölge Adliye Mahkemesince HMK m. 353/1-a-6 hükmü gereğince verilen kararların kesin olduğunun belirtilmiş olmasına göre davalı ...’ın temyiz isteğinin reddine ilişkin 22/12/2021 tarihli ek karar usul ve yasaya uygun bulunduğundan bu karara yönelik temyiz itirazlarının reddiyle ek kararın ONANMASINA, dosyanın İlk Derece Mahkemesine, Dairemiz karar örneğinin ise Bölge Adliye Mahkemesine gönderilmesine ve aşağıda dökümü yazılı 80,70 TL peşin harcın onama harcına mahsubuna 27/10/2022 gününde oybirliğiyle karar verildi.
