@@ -1,0 +1,14 @@
+{
+  "court": "Adana Bölge Adliye Mahkemesi 5. Hukuk Dairesi",
+  "chamber_as_listed": "Adana Bölge Adliye Mahkemesi 5. Hukuk Dairesi",
+  "esas_no": "2022/3024",
+  "karar_no": "2022/2805",
+  "decision_date": "2022-10-27",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=822206400",
+  "source_id": "822206400",
+  "source_sha256": "2e3d68fbbaf6a4bf880002cb9352d5e504de3e2bd4a2e15ae4e8c120a79b1697",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:822206400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
