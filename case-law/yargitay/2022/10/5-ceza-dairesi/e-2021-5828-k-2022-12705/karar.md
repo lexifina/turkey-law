@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2021/5828 E. , 2022/12705 K.
+
+"İçtihat Metni"İNCELENEN KARARIN;
+MAHKEMESi :Sulh Ceza Mahkemesi
+
+SUÇ : Görevi kötüye kullanma (Sanıklardan ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... haklarında ikişer kez, ..., ...,, ..., ... ve ... haklarında üçer kez, diğer sanıklar haklarında ise birer kez)
+HÜKÜM: Beraat
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., , ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., , ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... haklarında verilen hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Sanıkların üzerlerine atılı görevi kötüye kullanma suçunun 5237 sayılı TCK'nın 257/1. maddesinde öngörülen cezasının üst sınırına göre aynı Kanun'un 66/1-e maddesinde belirtilen 8 yıllık asli dava zamanaşımı süresine tabi olduğu, zamanaşımını kesen son işlem olan 20/11/2013 tarihli sorgular ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilmek suretiyle CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasa'nın 322/1 ve 5271 sayılı CMK'nın 223/8. maddeleri gereğince sanıklar haklarında anılan suçtan açılan kamu davalarının zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE,
+Sanıklar ..., ..., ..., ..., ..., ... ve ... haklarında verilen hükümlere ilişkin temyiz itirazlarının incelenmesinde ise;
+Hükümden sonra sanıklardan ...'in 26/11/2014, ...'nun 05/04/2017, ...'ın 07/08/2018, ...'in 08/06/2019, ...'nin 18/07/2019, ...'ın 19/11/2019 ve ...'un 08/10/2021 tarihlerinde öldükleri UYAP sisteminden temin edilen nüfus kayıtlarından anlaşıldığından, bu hususların mahallinde araştırılarak sonucuna göre sanıklar haklarında 5237 sayılı TCK'nın 64 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca bir karar verilmesi lüzumu,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321. maddesi gereğince BOZULMASINA 27/10/2022 tarihinde oy birliğiyle karar verildi.
