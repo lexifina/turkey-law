@@ -1,0 +1,24 @@
+10. Ceza Dairesi 2021/12302 E. , 2022/10863 K.
+
+"İçtihat Metni"Mahkeme : İZMİR Bölge Adliye Mahkemesi 17. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1-Mahkûmiyet: Karşıyaka 3. Ağır Ceza Mahkemesi’nin, 09.10.2020 tarihli, 2019/51 esas ve 2020/268 sayılı kararı
+2-İstinaf başvurusunun eleştirilerek esastan reddi: İzmir Bölge Adliye Mahkemesi 17. Ceza Dairesi’nin 25/02/2021 tarihli, 2021/454 esas ve 2021/613 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hükümler sanıklar müdafileri ile sanıklar ..., ... ve ... tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+1-Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükmün incelenmesinde:
+Hükmün temyiz edilmesinden sonra, sanığın AfyonKarahisar 2 Nolu T Tipi Kapalı Ceza İnfaz Kurumu Müdürlüğü'nden gönderdiği 08/04/2021 ve 13/04/2021 tarihli dilekçesindeki “... Cezamın onanmasını Yargıtay ilgili Ceza Dairesi tarafından incelenmeden temyiz hakkımdan feragat ediyorum. ...” şeklindeki talebinin, temyiz isteğinden vazgeçme niteliğinde olduğu anlaşıldığından, temyizden vazgeçme nedeniyle hükmün İNCELENMESİNE YER OLMADIĞINA,
+2-Sanıklar ..., ... ve İsa hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükümlerin incelenmesinde:
+Sanık ... müdafii süresinde duruşma talebinde bulunmuş ise de; dosya kapsamı dikkate alınarak 5271 sayılı CMK'nın 299. maddesinin 1. fıkrası uyarınca sanık hakkındaki
+inceleme takdiren duruşmasız olarak yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanıklar müdafilerinin ve sanıklar ... ve ...'in dilekçelerindeki temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede,
+Sanıklar hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükümlere ilişkin istinaf taleplerinin eleştirilerek esastan reddine dair İzmir Bölge Adliye Mahkemesi 17. Ceza Dairesinin kararı hukuka uygun bulunduğundan, sanıklar müdafileri ile sanıklar Necdet ve Yener’in yerinde görülmeyen temyiz taleplerinin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanıklar hakkındaki tahliye taleplerinin reddine,
+3-Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükmün incelenmesinde:
+Sanık müdafii süresinde duruşma talebinde bulunmuş ise de; dosya kapsamı dikkate alınarak 5271 sayılı CMK'nın 299. maddesinin 1. fıkrası uyarınca sanık hakkındaki inceleme takdiren duruşmasız yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanık ve müdafilerinin dilekçelerindeki temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, 30.07.2019 tarihli eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile aşağıda belirtilen dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Zincirleme suça ilişkin TCK'nın 43. maddesiyle uygulama yapılabilmesi için cezalandırılabilir nitelikte birden fazla eylemin bulunması gerektiği, sanığın 30.07.2019 tarihli eylemi sabit ise de; sanığın 23/08/2019 tarihli eylemine ilişkin olarak, sanığın savunmasının aksine, sanık ve hakkında değişen suç vasfı ile kullanmak için uyuşturucu madde bulundurma suçundan düşme kararı verilen inceleme dışı sanık ...’ın içinde bulunduğu ...plaka sayılı araçta ele geçen uyuşturucu maddelerle ilgisi olduğuna ilişkin her türlü şüpheden uzak, kesin ve yeterli delil bulunmadığı anlaşıldığından, sanık hakkında TCK'nın 188/3. maddesi uyarınca ceza verilmesi ile yetinilmesi gerektiği halde, zincirleme suç hükümleri uyarınca TCK'nın 43. maddesi uygulanmak suretiyle fazla ceza tayini edilmesi,
+Kanuna aykırı, sanık ve müdafilerinin temyiz itirazları bu nedenlerle yerinde olduğundan, hükmün BOZULMASINA, hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık hakkındaki tahliye talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Karşıyaka 3. Ağır Ceza Mahkemesine, kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 17. Ceza Dairesine gönderilmesine,
+27/10/2022 tarihinde oy birliği ile karar verildi.
