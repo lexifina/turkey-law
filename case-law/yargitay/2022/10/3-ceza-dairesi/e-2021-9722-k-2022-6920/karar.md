@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2021/9722 E. , 2022/6920 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi :İzmir 13. Ağır Ceza Mahkemesi'nin 19.02.2018 tarih ve 2017/142 - 2018/104 sayılı kararı
+Suç: Silahlı terör örgütüne üye olma
+Hüküm: TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9, 63 maddeleri uyarınca mahkumiyetine ilişkin istinaf başvurusunun esastan reddi
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığı görüldü,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Son olarak Aliağa İlçe Emniyet Müdürlüğü bünyesinde polis memuru olarak görev yaptığı ve 2011 - 2012 yıllarında sohbetlere katıldığı bildirilen ancak sonradan değiştirilen tanık beyanları bulunan sanık hakkında, dosya içerisinde yer alan Garson kod adlı gizli tanıktan ele geçen SD kartın incelenmesi sonucunda oluşturulan veri inceleme raporunda tüm liste içerisinde sanığın derecesinin “...” olarak belirtilip, “...” kodlamasının; “FETÖ içerisinde olup örgüt benim örgütüm diyen ancak bazı zaafları olan” kişileri ifade ettiği, Güncel Liste'de 2015 Mart Alan Kodu "..." ve 2015 Mart Alan Dışı Kodu “0” olarak tespit edildiği, veri inceleme raporunda 2015 Mart Alan Dışı Kodu “0” olarak belirtilen kodlamanın o döneme ilişkin güncelleme yapılmadığı anlamına geldiği hususları gözetilerek; sanığın örgütün hiyerarşik yapısına organik bağla dahil olduğunun, eylem ve faaliyetlerinin yoğunluluk, süreklilik ve çeşitlilik gösterdiğinin her türlü kuşkudan uzak olarak tespiti bakımından UYAP'ta bulunan örgütlü suçlar bilgi havuzunda araştırma yapılarak sanık hakkında başkaca bir beyan yahut ifade bulunup bulunmadığı da araştırılıp, varsa bu beyan yahut ifadelerin aslı veya onaylı suretlerinin duruşmada CMK’nın 217. maddesi uyarınca sanık ve müdafiine okunarak diyeceklerinin sorulması, gerekirse ifade yahut beyan sahiplerinin tanık sıfatıyla bilgisine başvurulduktan sonra sonucuna göre hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan hükmün belirtilen sebeplerle BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın İzmir 13. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.10.2022 tarihinde oy birliğiyle karar verildi.
