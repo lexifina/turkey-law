@@ -1,0 +1,25 @@
+1. Ceza Dairesi 2022/2249 E. , 2022/8433 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Kasten öldürmeye teşebbüs, kasten yaralama
+HÜKÜMLER :1)Karaman Ağır Ceza Mahkemesinin 28.05.2019 tarih ve 2018/195 (E) - 2019/254 (K) sayılı kararı ile,
+A)Sanık ... hakkında mağdur ...'e yönelik kasten öldürmeye teşebbüs suçundan TCK'nin 81/1, 35, 29, 53, 58 (2.kez) maddeleri uyarınca 7 yıl 4 ay hapis cezası ile cezalandırılmasına
+B)Sanık ... hakkında katılan ...'e yönelik kasten öldürmeye teşebbüs suçundan TCK'nin 81/1, 35, 29, 53, 58 (2.kez) maddeleri uyarınca 6 yıl hapis cezası ile cezalandırılmasına
+C)Sanık ... hakkında mağdur ...'a yönelik kasten yaralama suçundan TCK'nin 86/2, 86/3-e, 53 maddeleri uyarınca 6 ay hapis cezası ile cezalandırılmasına
+2)Kararın istinafı üzerine, Konya Bölge Adliye Mahkemesi 1. Ceza Dairesinin 26.09.2019 tarih ve 2019/1918 (E) - 2019/1770 (K) sayılı kararı ile, sanık ... ve müdafii, sanık ...'in istinaf başvurularının esastan reddine dair karar
+3)Sanık ...'in temyizi üzerine, Konya Bölge Adliye Mahkemesi 1. Ceza Dairesinin 24.10.2019 tarih ve 2019/1918 (E) - 2019/1170 (K) sayılı ek kararı ile, temyiz isteminin reddine dair karar
+
+TÜRK MİLLETİ ADINA
+
+Yargıtay 1. Ceza Dairesinin 2022/6379 (E) sayılı dosyası ile ilgisi nedeniyle birlikte yapılan incelemede;
+Konya Bölge Adliye Mahkemesi 1. Ceza Dairesinin 26.09.2019 tarih ve 2019/1918 (E) - 2019/1770 (K) sayılı kararının sanık ... ve müdafii tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde; 24.10.2019 tarihli ek kararının sanık ... tarafından 5271 sayılı CMK'nin 296/2 maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü;
+1)Sanık ... hakkında mağdur ...'a yönelik kasten yaralama suçundan verilen ek karara yönelik temyiz isteminin incelenmesinde;
+Sanık ... hakkında hükmedilen hapis cezasının 5 yıldan az olması nedeniyle bölge adliye mahkemesi kararının 5271 sayılı CMK'nin 286/2-a maddesi uyarınca temyizi kabil olmadığı, sanık ...'in temyiz isteminin reddine dair Konya Bölge Adliye Mahkemesi 1. Ceza Dairesinin 24.10.2019 tarihli ek kararının hukuka uygun olduğu anlaşıldığından; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK’nin 296 ve 298. maddeleri gereğince, ek karara yönelik isteme uygun olarak ek karara yönelik TEMYİZ İSTEMİNİN REDDİ ile HÜKMÜN ONANMASINA,
+2)Sanık ...'ın katılan ...'e yönelik kasten öldürmeye teşebbüs suçundan sanık ve müdafiinin temyiz istemlerinin incelenmesinde;
+Sanık ... hakkında katılan ...'e yönelik kasten öldürmeye teşebbüs suçundan Karaman Ağır Ceza Mahkemesinin 28.05.2019 tarih ve 2018/195 (E) - 2019/254 (K) sayılı kararı ile, TCK'nin 81/1, 35, 29, 53 ve 58 maddeleri uyarınca 6 yıl hapis cezası ile mahkumiyetine karar verildiği, kararın katılan ..., sanık ... ve müdafiince istinaf edilmesi üzerine, Konya Bölge Adliye Mahkemesi 1. Ceza Dairesi'nin 26.09.2019 tarih ve 2019/1918 (E) - 2019/1770 (K) sayılı kararı ile, katılan ...'in istinaf başvurusunun şikayetten vazgeçme nedeniyle CMK'nin 279/1-b maddesi uyarınca reddine, sanık ve müdafiinin istinaf başvurularının esastan reddine karar verildiği, istinaf başvurusunun reddine dair karara karşı katılan ...'in 21.10.2019 tarihli itirazı üzerine, katılan ...'in başvurusunun kabulüne, sanık ... hakkında katılan ...'e yönelik kasten öldürmeye teşebbüs suçundan kurulan hükmün kaldırılmasına ve davanın yeniden görülmesine karar verilerek, yargılamanın 2019/2249 Esas sayılı dosya üzerinden devam edildiğinin anlaşılması karşısında, sanık ... ve müdafiinin temyiz istemine konu olabilecek herhangi bir karar bulunmadığından, dosyanın incelenmeden mahalline İADESİNE,
+3)Sanık ... hakkında mağdur ...'e yönelik kasten öldürmeye teşebbüs suçundan sanık ve müdafiinin temyiz istemlerinin incelenmesinde;
+Sanık hakkında hükmedilen hapis cezasının 5 yıldan fazla olması nedeniyle bölge adliye mahkemesi kararının 5271 sayılı CMK'nin 286/2-a maddesi uyarınca temyizi kabil olduğu belirlenerek yapılan incelemede;
+Konya Bölge Adliye Mahkemesi 1. Ceza Dairesinin 26.09.2019 tarih ve 2019/1918 (E) - 2019/1770 (K) sayılı “istinaf başvurularının esastan reddine” dair hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından, sanık ve müdafiinin, eksik inceleme ile karar verildiğine, meşru savunmanın varlığına, haksız tahrik hükümlerinin azami hadden uygulanması gerektiğine, suç vasfına, gönüllü vazgeçme hükümlerinin uygulanması gerektiğine, tekerrür hükümlerinin uygulanmaması gerektiğine yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK'nin 302/1. maddesi uyarınca usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Karaman Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Konya Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.10.2022 gününde oy birliğiyle karar verildi.
