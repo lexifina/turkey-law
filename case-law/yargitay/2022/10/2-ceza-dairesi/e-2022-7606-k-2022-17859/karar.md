@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2022/7606 E. , 2022/17859 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, görevi yaptırmamak için direnme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Suç tarihinde sanık ... ve hakkında kamu malına zarar verme suçundan erteli mahkumiyet, görevi yaptırmamak için direnme suçundan hükmün açıklanmasının geri bırakılması kararı verilip temyize gelmeyen ...’nin mahallelerinde bir otoyu durdurarak evrak kontrolü yapmak isteyen görevli polis memurlarına araçta bulunan şahısları kastederek, "mahallemizin çocuğudur, neyini inceleyeceksiniz, bırakın ulan" diyerek engel oldukları, daha sonra fiilen direnerek otodaki şahısların kaçmasını sağladıkları ve olay mahalline gelen polis memurlarına fiziken engel oldukları, ayrıca polis aracına taş atmak ve vurmak suretiyle hasar verdikleri olayda, temyize konu hükümler itibariyle, her iki sanığın da eylemlerine uyan ve 5237 sayılı TCK'nın 152/1-a maddesinde tanımlanan kamu malına zarar verme suçu; sanık ...’in eylemine uyan 5237 sayılı TCK'nın 265/1, 43/1 maddelerinde tanımlanan görevi yaptırmamak için direnme suçu için öngörülen cezanın türü ve üst sınırına göre, aynı Kanun'un 66/1-e maddesinde öngörülen 8 yıllık zamanaşımının mahkumiyet tarihi olan 02/09/2014 tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ... ve müşteki vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan hükümlerin açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanıklar ... ve ... hakkında kamu malına zarar verme suçundan; sanık ... hakkında görevi yaptırmamak için direnme suçundan açılan kamu davasının, 5271 sayılı CMK'nın 223/8. maddesi gereğince DÜŞÜRÜLMESİNE, 31/10/2022 gününde oy birliğiyle karar verildi.
