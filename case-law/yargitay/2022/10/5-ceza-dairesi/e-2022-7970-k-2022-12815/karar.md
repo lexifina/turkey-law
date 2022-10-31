@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/7970 E. , 2022/12815 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 1. Asliye Ceza Mahkemesiyle ... 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 16. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 05/11/2020 gün ve 2020/682 E. 2020/446 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 31/10/2022 tarihinde oy birliğiyle karar verildi.
