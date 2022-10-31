@@ -1,0 +1,21 @@
+4. Hukuk Dairesi 2021/17845 E. , 2022/13446 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasında İtiraz Hakem Heyetince verilen kararın davalı vekili tarafından süresi içinde temyizi istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+
+KARAR
+
+Davacı vekili, davalıya zorunlu trafik sigortalı araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada davacının yaralandığını ve malul kaldığını açıklayıp maddi tazminatın tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, iddia, savunma ve toplanan kanıtlara göre; talebin kabulüne 71.960,14 TL sürekli işgöremezlik tazminatının davalıdan tahsiline, 18.935,72 TL'nin reddine karar verilmiş, anılan karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince davalı vekilinin itirazının kısmen kabulüne karar verilmiş karar, davalı vekili tarafından temyiz edilmiştir.
+1- Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre; davalı vekilinin aşağıdaki bentlerin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazası sonucu oluşan bedensel zarar nedeniyle maddi tazminat istemine ilişkindir.
+Zararın meydana gelmesinde veya artmasında zarar görenin de kusurunun bulunması halinde söz konusu olan müterafik kusur 6098 sayılı TBK'nun 52. maddesinde düzenlenmiştir. Buna göre zarara uğrayan, zarar doğuran eyleme razı olmuş veya kendisinin sebep olduğu hal ve şartlar zararın meydana gelmesine etki yapmış veya tazminat ödevlisinin durumunu diğer bir surette ağırlaştırmış ise, hakim tazminat miktarını hafifletebilir.
+Müterafik kusur indiriminde her somut olayın özelliğine göre olayın meydana geliş tarzı ve zararın artmasında zarar görenin kusurlu davranışının sonuca etkisi değerlendirilerek uygun oranda bir indirim yapılmasını gerektirir ve zarar görenin müterafik kusurunun tespiti halinde TBK’nun 52. maddesi uyarınca tazminattan uygun bir indirim yapılması, gerek öğretide gerekse Yargıtay İçtihatlarında benimsenmiş ve yerleşmiş bulunmaktadır.
+Somut olayda; davacının traktör yolcu olarak bindiği ve direksiyon hakimiyetinin kaybedilmesi sonucu traktörün devrilmesiyle davacının yaralandığı anlaşılmıştır.
+Traktör yolcu taşımaya müsait olmayan araç olup Karayolları Trafik Yönetmeliğine göre belli şartlarda belli sayıda yolcu taşımasına izin verilmektedir.Olayda yolcu taşımaya müsait olmayan traktör üzerinde, yolculuk yaptığı anlaşıldığına göre, belirlenen tazminattan müterafik kusur indirimi yapılması gerekirken yazılı şekilde eksik inceleme ile karar verilmiş olması bozmayı gerektirmiştir.
+3-Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından, kendisini vekille temsil ettiren davacı yararına nispi vekalet ücretine hükmedilmiştir.
+Sigortacılık Yasası 30/17 madde ve 19.01.2016 tarihli ve 29598 Resmi Gazete'de yayımlanarak Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16. maddesinin 13. fıkrasına "(13) (Ek:RG-19.01.2016-29598) tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir." hükmü eklenmiştir.
+İtiraz Hakem Heyetince verilen kararda davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16/13 maddesinin uygulanması gerektiği gözönüne alınarak AAÜT'nin 17. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi, ancak hesaplanan miktarın maktu ücretin altında kalması halinde maktu ücrete hükmedilmesi gerekirken yazılı şekilde vekalet ücretine hükmedilmesi doğru olmamış, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE; (2) ve (3) nolu bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 31.10.2022 gününde oy birliğiyle karar verildi.
