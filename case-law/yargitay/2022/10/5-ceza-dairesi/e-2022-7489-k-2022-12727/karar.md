@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/7489 E. , 2022/12727 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve 2937 sayılı Yasaya muhalefet suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; ... 9. Ağır Ceza Mahkemesiyle ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 9. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 07/06/2022 gün ve 2022/295 E. 2022/191 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 31/10/2022 tarihinde oy birliğiyle karar verildi.
