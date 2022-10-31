@@ -1,0 +1,19 @@
+5. Ceza Dairesi 2018/4761 E. , 2022/12720 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇTAN ZARAR GÖREN : Hazine
+
+SUÇ : Sanık ... hakkında basit zimmet, diğer sanıklar hakkında bu suça yardım etme
+HÜKÜM : Sanık ... hakkında eyleminin zincirleme olarak icrai davranışla görevi kötüye kullanma suçunu oluşturduğu kabulüyle mahkumiyet, sanıklar ..., ... ve ... hakkında düşürülme, diğer sanıklar hakkında beraat
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanık ... müdafin süresinden sonra vaki ve tayin olunan cezanın miktarına göre de yasal koşulları bulunmadığından duruşma isteminin 5320 sayılı Yasa'nın 8/1. maddesi gözetilerek CMUK'un 318. maddesi uyarınca REDDİNE, CMK'nın 260/1. maddesine göre zimmet suçundan katılan sıfatını alabilecek surette zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükümlerin vekili tarafından 7417 sayılı Kanun'un yürürlük tarihi olan 05/07/2022 tarihinden önce temyiz edilmesi karşısında, 3628 sayılı Yasa'nın değişiklik öncesindeki 18/2. madde ve fıkra hükmü uyarınca başvuru tarihinde zimmet suçu bakımından müdahil sıfatını kazandığı gözetilerek incelemenin katılanlar vekillerinin aleyhe, sanık ... müdafin lehe temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanıklar ..., ... ve ... hakkında kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Kamu davalarının kovuşturma şartı gerçekleşmediğinden 5271 sayılı CMK'nın 223/8. maddesi uyarınca düşmesi yerine düşürülmesine karar verilmesi,
+Kanuna aykırı, katılanlar vekillerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasının 1 numaralı bendinde yer alan "düşürülmelerine" ibaresinin "düşmesine" şeklinde değiştirilmesi suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA,
+Sanık ... hakkında kurulan mahkumiyet ile sanıklar ..., ..., ..., ..., ... ve ... haklarında verilen beraat hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Sanık ...'a yüklenen ve oluşa uygun olarak kabul edilen eyleminin görevi kötüye kullanma, diğer sanıkların eylemlerinin ise bu suça yardım etme suçlarını oluşturacağı, anılan suçun 5237 sayılı TCK'nın 257/1. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanun'un 66/1-e ve 67/4. maddelerinde belirtilen 8 yıllık asli ve 12 yıllık ilaveli dava zamanaşımı sürelerine tabi olduğu, zamanaşımını kesen son işlem olan 26/11/2013 tarihli mahkumiyet hükmü ile inceleme günü arasında asli dava zamanaşımı süresinin gerçekleştiği anlaşıldığından hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilmek suretiyle CMUK'un 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasa'nın 322/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE,
+Sanık ... hakkından verilen hükme ilişkin temyiz itirazlarının incelenmesinde ise;
+Sanığın hükümden sonra 16/03/2020 tarihinde öldüğü UYAP sisteminden temin edilen nüfus kaydından anlaşıldığından, bu husus mahallinde araştırılarak sonucuna göre 5237 sayılı TCK'nın 64 ve 5271 sayılı CMK'nın 223/8. maddeleri gereğince bir karar verilmesi lüzumu,
+Bozmayı gerektirmiş, katılanlar vekillerinin temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321. maddesi uyarınca BOZULMASINA 31/10/2022 tarihinde oy birliğiyle karar verildi.
