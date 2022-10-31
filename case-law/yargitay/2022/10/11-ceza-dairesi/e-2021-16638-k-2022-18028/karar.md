@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/16638 E. , 2022/18028 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+...
+...
+...
+
+Sanık ... hakkında “kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık“ ve “resmi belgede sahtecilik“ suçlarından kurulan mahkûmiyet hükümlerinin, sanık tarafından ilk olarak 08.12.2015 tarihli dilekçe ile temyiz edildiği anlaşılmakla, sanığın temyizine ilişkin tebliğnamede görüş bulunmadığından, bu hususta ek tebliğname düzenlendikten sonra iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.10.2022 tarihinde oy birliğiyle karar verildi.
