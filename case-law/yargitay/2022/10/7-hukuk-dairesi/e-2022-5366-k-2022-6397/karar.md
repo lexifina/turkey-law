@@ -1,0 +1,24 @@
+7. Hukuk Dairesi 2022/5366 E. , 2022/6397 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 2. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : İstanbul Anadolu 20. Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 23/09/2016 tarihinde verilen dilekçeyle ecrimisil, meni müdahale ve kal talep edilmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 26/05/2021 tarihli hükmün istinaf yoluyla incelenmesi davalı ... vekili tarafından talep edilmiştir. İstanbul Bölge Adliye Mahkemesi 2. Hukuk Dairesince istinaf talebinin süre yönünden reddine dair verilen kararın davalı ... vekili tarafından temyiz edilmesi üzerine süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içeriğindeki tüm kağıtlar incelenerek gereği düşünüldü.
+KARAR
+Dava, ecrimisil, meni müdahale ve kal istemlerine ilişkindir.
+İlk derece mahkemesince, davanın kabulüne karar verilmiştir.
+Davalı ... vekilinin istinaf başvurusu üzerine, İstanbul Bölge Adliye Mahkemesi 2. Hukuk Dairesince davalı vekilinin istinaf talebinin HMK'nın 345, 346/2 ve 352/1 maddeleri uyarınca süre yönünden reddine karar verilmiştir.
+Hükmü, davalı ... vekili temyiz etmiştir.
+Bilindiği üzere; 28.02.2018 tarihli ve 7101 sayılı Kanun ile değişik 7201 sayılı Tebligat Kanununun 7/a maddesinin 1. fıkrasının 9. bendinde; baro levhasına yazılı avukatlara tebligatın elektronik yolla yapılmasının zorunlu olduğu, 4. fıkrasında ise elektronik yolla tebligatın, muhatabın elektronik adresine ulaştığı tarihi izleyen beşinci günün sonunda yapılmış sayılacağı düzenlenmiştir.
+Anılan maddeye dayanılarak hazırlanan ve 06.12.2018 tarihli 30617 sayılı Resmi Gazete'de yayımlanan, elektronik ortamda yapılacak tebligata ilişkin usul ve esasları düzenleyen Elektronik Tebligat Yönetmeliği 01.01.2019 tarihinde yürürlüğe girmiştir.
+Elektronik Tebligat Yönetmeliğinin 3. maddesinde;
+"Elektronik tebligat: Tebligat Kanunu ve bu Yönetmeliğe uygun olarak elektronik ortamda yapılan tebligat,
+Elektronik tebligat adresi: PTT tarafından, gerçek kişiler için kimlik bilgileri, tüzel kişiler için ise tabi oldukları sistem bilgileri esas alınmak suretiyle tek ve benzersiz şekilde oluşturulan ve UETS’ye kaydedilen tebligat adresi,
+UETS: Tebligat Kanunu ve bu Yönetmelik uyarınca yapılan elektronik tebligat işlemlerini yürütmek amacıyla PTT tarafından kurulan, işletilen ve güvenliği sağlanan sistem,
+Zaman damgası: 5070 sayılı Kanunun 3'üncü maddesinin birinci fıkrasının (h) bendinde tanımlanan zaman damgası"olarak tanımlanmıştır.
+5070 sayılı Elektronik İmza Kanununda ise "Zaman damgası: Bir elektronik verinin, üretildiği, değiştirildiği, gönderildiği, alındığı ve/veya kaydedildiği zamanın tespit edilmesi amacıyla, elektronik sertifika hizmet sağlayıcısı tarafından elektronik imzayla doğrulanan kaydı ifade eder." şeklinde belirtilmiştir.
+Elektronik Tebligat Yönetmeliğinin 5/ğ. maddesinde tebligatın elektronik yolla yapılması zorunlu olanlar arasında "Baro levhasına yazılı avukatlar" gösterilmiştir
+Yönetmeliğin 6. maddesinde elektronik tebligat adresi alma zorunluluğuna tabi olanlar için yapılacak başvuru, 8. maddesinin 1. fıkrasında PTT'nin başvurunun yapıldığı tarihten itibaren bir ay içinde elektronik tebligat adresini, gerçek kişiler için kimlik bilgilerini, tüzel kişiler için ise tabi oldukları sistem bilgilerini esas almak suretiyle tek ve benzersiz olacak şekilde oluşturacağı ve UETS’ye kaydedeceği, elektronik tebligatın hazırlanması ve muhataba ulaştırılmasını düzenleyen 9. maddesinde tebligat çıkarmaya yetkili makam ve mercinin, elektronik tebligat mesajını hazırlayarak, UETS’ye teslim edeceği, UETS'nin elektronik tebligat mesajını zaman damgasıyla ilişkilendirerek muhatabın elektronik tebligat adresine ulaştıracağı, elektronik yolla tebligatın muhatabın elektronik tebligat adresine ulaştığı tarihi izleyen beşinci günün sonunda yapılmış sayılacağı belirtilmiştir.
+Somut olayda, yukarıda yazılı yasal düzenlemelere göre; tebligat yapılan kişinin avukat olduğu nazara alındığında, 7201 sayılı Tebligat Kanununun 7/a maddesinin birinci fıkrası tebligatın elektronik yolla yapılmasını zorunlu kılıp posta yolu ile yapılan tebligat yok hükmünde olduğundan, davalı ...’ın gerekçeli karardan 20.08.2021 tarihinde icra emri ile haberdar olduğu dikkate alınarak, davalı ... vekilinin 01.09.2021 tarihli istinaf başvurusunun süresinde olduğu kabul edilerek işin esasının incelenmesi gerekirken, istinaf dilekçesinin süre yönünden ret edilmesi doğru görülmemiş, bu nedenle hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle ve HMK’nın 371. maddesi uyarınca İstanbul Bölge Adliye Mahkemesi 2. Hukuk Dairesi kararının BOZULMASINA, dosyanın istinaf talebi hakkında işin esasına yönelik karar verilmesi için dosyanın İstanbul Bölge Adliye Mahkemesi 2. Hukuk Dairesine GÖNDERİLMESİNE, peşin yatırılan harcın yatırana iadesine, 31.10.2022 tarihinde oy birliğiyle kesin olarak karar verildi.
