@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2022/9008 E. , 2022/13348 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen 05/01/2021 tarih ve 2020/İHK-29376 sayılı kararın davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+KARAR
+Davacı vekili; 08/10/2019 günü meydana gelen çift taraflı maddi hasarlı trafik kazası sonucu davacının aracının değer kaybına uğradığını, kazanın meydana gelmesinde davalıya trafik sigortalı araç sürücüsünün kusurlu olduğunu, araç başına kaza halinde limitin 39.000 TL olduğunu, bu bedelin davacıya ödenmesi gerektiğini, davalıya yapılan başvuru üzerine müvekkiline yapılan 1.652,17 TL ödemenin zararı karşılamadığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL değer kaybı tazminatının kaza tarihinden itibaren avans faiziyle birlikte davalıdan tahsilini talep etmiş; 31/10/2020 tarihli ıslah dilekçesiyle talebini 5.347,00 TL ye yükseltmiştir.
+Davalı vekili; talebin zamanaşımına uğradığını, yapılan ödeme ile sorumluluğun sona erdiğini, avans faizi isteminin yerinde olmadığını belirterek, başvurunun reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince; başvurunun kabulü ile 5.347,00 TL bakiye değer kaybı tazminatının 04/02/2020 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiş; karara karşı davalı vekili itiraz yoluna başvurmuştur.
+İtiraz Hakem Heyetince; kök rapordaki değerlendirmenin yerinde olmadığı gerekçesiyle; davalının itirazının kabulü ile uyuşmazlık hakem heyeti kararının kaldırılmasına ve başvurunun reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
+5684 sayılı Sigortacılık Yasasının 30/12. maddesi gereği sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir.
+Uyuşmazlık Hakem Heyeti tarafından verilen karara karşı davacı tarafından itirazda bulunulmamış, davacının talebi ve temyize konu miktar 5.347,00 TL ile sınırlanmıştır. Bu nedenle, İtiraz Hakem Heyeti kararı ile davacı yönünden aleyhine reddedilen 5.347,00 TL lik kısım, miktar itibariyle kesin nitelikte olduğundan, davacı tarafın temyiz isteminin miktar yönünden reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz dilekçesinin, kararın kesin olması nedeniyle REDDİNE, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 31/10/2022 gününde oybirliğiyle karar verildi.
