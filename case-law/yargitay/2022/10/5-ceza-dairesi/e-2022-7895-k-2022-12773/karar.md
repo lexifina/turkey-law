@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/7895 E. , 2022/12773 K.
+
+"İçtihat Metni"2863 sayılı Yasa'ya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; ... ... 67. Asliye Ceza Mahkemesiyle ... 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 67. Asliye Ceza Mahkemesinin 05/04/2022 gün ve 2022/557 E. 2022/582 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 31/10/2022 tarihinde oy birliğiyle karar verildi.
