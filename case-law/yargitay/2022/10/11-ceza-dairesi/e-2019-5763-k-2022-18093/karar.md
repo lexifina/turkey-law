@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2019/5763 E. , 2022/18093 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+...
+
+1) Sanığın olay günü polisler tarafından durdurulduğu, kimlik kontrolü sırasında müştekiye ait ve üzerine kendi fotoğrafını yapıştırdığı nüfus cüzdanını polislere verdiği, çelişkili beyanları üzerine yapılan incelemede nüfus cüzdanının müştekiye ait olduğunun anlaşıldığı, sanığın bu suretle atılı resmi belgede sahtecilik suçunu işlediğinin iddia ve kabul olunduğu kamu davasında;
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 09.10.2012 tarihli, 2011/8-335 Esas ve 2012/1804 Karar sayılı kararında da açıklandığı üzere; sahtecilik suçunun oluşabilmesi için belgenin nesnel olarak aldatıcılık niteliğinin bulunması ve keyfiyetin belgeden objektif olarak anlaşılması gerektiği, muhatabın hatasından, dikkatsizlik veya özensizliğinden kaynaklanan fiili iğfalin, aldatıcılık niteliğinin varlığını göstermeyeceği nazara alındığında, dosya içerisinde bulunan nüfus cüzdanı üzerinde heyetçe yapılan gözlemde; belgenin ön yüzünde soğuk damga izinin bulunmadığının anlaşılması karşısında, Nüfus Hizmetleri Kanununun Uygulanmasına İlişkin Yönetmelik'in 130. maddesinin 2. fıkrasında yer alan “...Soğuk damga fotoğrafın üzerine gelecek ve fotoğrafın görüntüsünü bozmayacak şekilde ve nüfus cüzdanının plastikle kaplanması işleminden sonra ay-yıldıza doğru uygulanır.” hükmüne uygun şekilde soğuk damga izi bulunmayan, üzerindeki fotoğrafın fotoğraf hanesi ile uyum sağlamayan nüfus cüzdanında bu haliyle aldatıcılık niteliği mevcut olmadığından, 5237 sayılı TCK’nin 204/1. maddesinde düzenlenen resmi belgede sahtecilik suçunun yasal unsurlarının somut olayda oluşmadığı gözetilmeden, sanığın beraati yerine mahkumiyetine hükmedilmesi,
+2) Kabule göre de; adli emanetin 2014/3438 sırasında kayıtlı bulunan suça konu nüfus cüzdanının akıbeti hakkında karar verilmemesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 31.10.2022 tarihinde oy birliğiyle karar verildi.
