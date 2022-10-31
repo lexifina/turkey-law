@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2019/489 E. , 2022/18026 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+...
+
+5271 sayılı CMK’nin 231/8-son cümlesi uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 28.05.2013 tarihinden, denetim süresi içinde ikinci suçun işlendiği 19.08.2013 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+1-Sanığa “Deneme süresi içinde kasıtlı suç işlenmesi nedeniyle dosyanın yeniden ele alınarak duruşma açıldığı; duruşmaya gelerek bu konuda savunma yapılmadığı takdirde açıklanması geri bırakılan hükmün açıklanacağı” uyarısı ile birlikte duruşma tarihi ve saatinin bildirilmesi gerekirken, usulüne uygun meşruhatı içerir davetiye tebliğ edilmeden savunma hakkını kısıtlayacak biçimde hükmün açıklanmasına karar verilmesi,
+2-Ceza yargılamasında mahkemeye gelmemiş sanık hakkında duruşma yapılamayacağına ilişkin temel kuralın istisnalarından biri olarak öngörülen 5271 sayılı CMK'nin 193/2. maddesinin, dosya kapsamında toplanan kanıtlara göre mahkûmiyet dışında bir hüküm kurulması gerektiğinin anlaşılması hali ile sınırlı olarak uygulama yerinin mevcut olduğu nazara alındığında; somut olayda, sorgusu yapılmayan ve birleşen dosya nedeniyle hakkında TCK‘nin 43. maddesinin uygulanması yönünden ek savunması da alınmayan sanık hakkında mahkûmiyet hükmü kurulması suretiyle CMK‘nin 193 ve 226. maddelerine muhalefet edilmesi yasaya aykırı,
+3-Sanığa isnat edilen “mühür bozma“ suçundan dolayı kurulan hükümden sonra, 02.08.2022 tarih ve 31911 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 21.04.2022 tarihli 2020/87 Esas ve 2022/44 Karar sayılı kararı ile 5271 sayılı Ceza Muhakemesi Kanunu’na 17.10.2019 tarih ve 7188 sayılı Kanun’un 31. maddesiyle eklenen geçici 5. maddesinin (d) bendinde yer alan “kovuşturma evresine geçilmiş, hükme bağlanmış” ibaresinin seri muhakeme usulü yönünden Anayasa’ya aykırı bulunarak iptal edilmiş olması karşısında, sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 31.10.2022 tarihinde oy birliğiyle karar verildi.
