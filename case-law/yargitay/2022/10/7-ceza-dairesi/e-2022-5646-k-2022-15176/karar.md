@@ -1,0 +1,24 @@
+7. Ceza Dairesi 2022/5646 E. , 2022/15176 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 4733 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere, nakil aracının iadesi
+Yerel mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I. Gümrük İdaresi vekilinin temyiz isteminin incelenmesinde;
+Suç tarihi ve ele geçen eşyanın niteliğine göre, suçtan doğrudan zarar görmeyen Gümrük İdaresi'nin davaya katılma ve hükmü temyize yetkisi bulunmadığı gibi katılmasına karar verilmesi de hükmü temyiz yetkisi vermeyeceğinden, Gümrük İdaresi vekilinin vaki temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II. Sanıklar ... ve ... hakkında kurulan mahkumiyet hükümlerine yönelik temyiz istemi ile nakil aracı yönünden yapılan incelemede;
+Yükletilen suçun sanıklar tarafından işlendiğinin kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanun’da öngörülen suç tipine uyduğu,
+Cezanın kanuni bağlamda uygulandığı anlaşılmıştır.
+Ancak,
+Katılan ... lehine hükmolunan vekalet ücretinin, sanıklardan eşit olarak alınacağının hükümde belirtilmemesi,
+Yasaya aykırı, sanıklar müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca,
+Hükmün katılan ... lehine vekalet ücretine hükmedilen bendinden ''sanıklardan'' ibaresinin çıkartılarak yerine gelmek üzere ''sanıklardan eşit olarak'' ibaresinin eklenmesi ve bozma sebepleri dışında kalan kısımlar aynen bırakılmak suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+III. Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz istemi yönünden yapılan incelemede;
+1. Dairemizce de kabul gören Yargıtay Ceza Genel Kurulu'nun 08/04/2014 tarih, 2013/7-591 Esas, 2014/171 Karar ve 16/05/2017 tarih, 2015/398 Esas, 2017/272 Karar sayılı kararlarında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip sanığın eylemlerini bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve hakkında TCK'nun 43. maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+Temyiz incelemesine konu bu dosyaya ilişkin suç tarihinin 25/11/2012, iddianame düzenleme tarihinin ise 14/03/2013 olduğu,
+Sanık hakkında Uşak 1. Asliye Ceza Mahkemesinde aynı tür suçtan açılan ve halen derdest olan mahkemenin 2022/722 Esas sayılı dosyasında suç tarihinin 04/12/2012, iddianame düzenleme tarihinin ise 30/01/2013 olduğu, anlaşılmakla;
+Bu dosyalardaki eylemlerin benzer suç vasfına yönelik olduğu gözetilerek suç tarihlerine ve işlenen suçun niteliğine göre adı geçen sanığın eylemlerinin TCK'nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından dosyaların incelenmesi gerektiğinde birleştirilmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+2. Sanığın tekerrüre esas alınan adli sicil kaydının 4733 sayılı Yasaya muhalefet suçundan verilen mahkumiyet hükmüne ilişkin olduğu anlaşılmış olup, hükümden sonra 15.04.2020 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, sanık hakkında tekerrüre esas alınan ilamla ilgili öncelikle uyarlama yargılaması yapılıp yapılmadığı mahkemesinden araştırılarak, neticesine göre söz konusu ilamın tekerrüre esas alınıp alınmayacağının değerlendirilmesi gerekmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 31/10/2022 tarihinde oy birliğiyle karar verildi.
