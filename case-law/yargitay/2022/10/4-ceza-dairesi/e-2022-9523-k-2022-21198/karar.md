@@ -1,0 +1,21 @@
+4. Ceza Dairesi 2022/9523 E. , 2022/21198 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, tehdit, mala zarar verme, kasten yaralama, konut dokunulmazlığının ihlali
+
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi, kararın niteliği ile suç tarihine göre ve katılan ... vekilinin temyizinin kapsamının yalnızca sanık ... hakkında katılan ...’na yönelik kasten yaralama suçundan verilen beraat kararına yönelik olduğu ve katılan ... vekilinin sanık ... hakkında kasten yaralama suçundan hükmün açıklanmasının geri bırakılması kararına yönelik temyiz talebinin olmadığı belirlenerek dosya görüşüldü:
+A- Katılan ...'e (...) vekaleten temyiz isteminin ve sanıklar ..., ..., ... ve ... hakkında mala zarar verme suçundan kurulan hükümlere ilişkin temyiz isteminin incelenmesinde:
+1-) Katılan ... (...) adına temyiz eden vekilin katılan ile vekalet ilişkisinin olmadığı, bu nedenle bu katılan adına temyize hak ve yetkisinin bulunmadığı,
+2-) Mala zarar verme suçundan doğrudan zarar görmeyen ve bu nedenle davaya katılma hakları bulunmadığı halde mahkemece Kanuna aykırı gerekçeyle bu suç yönünden kamu davasına katılan olarak kabullerinin, müştekiler ..., ... ve ...’a bu niteliği ve dolayısıyla Kanun yoluna başvurma hak ve yetkisini kazandırmadığı,
+Anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca müştekiler ... (...), ..., ... ve ... vekilinin tebliğnameye uygun olarak, TEMYİZ İSTEMİNİN REDDİNE,
+B- Diğer temyiz taleplerine gelince:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+1- ) Sanık ...’ye yükletilen kasten yaralama eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu,
+Cezanın kanuni bağlamda uygulandığı,
+Anlaşıldığından, katılan ... vekilinin ileri sürdüğü nedenler yerinde görülmemiş olmakla, tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA,
+2-) Sanık ...’a atılı kasten yaralama, sanıklar ... ve ...’a atılı kasten yaralama, tehdit, hakaret ve konut dokunulmazlığının ihlali ile sanık ...’a atılı hakaret, tehdit ve konut dokunulmazlığının ihlali suçlarına ilişkin yasa maddesinde öngörülen cezaların üst sınırı uyarınca, 5237 sayılı TCK’ nın 66/1-e. ve 67/2. maddelerine göre, suçların tabi bulunduğu 8 yıllık olağan dava zamanaşımının, sanıkların savunmalarının alındığı tarihten itibaren gerçekleştiği anlaşıldığından, katılan sanık ... müdafisi ile katılan sanık ... müdafisi ve katılanlar ... ve ... vekilinin temyiz nedenleri yerinde görülmekle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca, tebliğnameye aykırı olarak, HÜKÜMLERİN BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta CMUK.nın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkında açılan kamu davalarının gerçekleşen asli dava zamanaşımı nedeniyle, 5237sayılı TCK’ nın 66/1-e. ve CMK’nın 223/8. maddeleri gözetilerek DÜŞMESİNE,
+3-) Sanık ... hakkında hakaret, tehdit ve konut dokunulmazlığını ihlal suçlarından kurulan hükümlerde, UYAP sisteminden alınan güncel nüfus kaydına göre sanık ...’in 02/06/2018 tarihinde öldüğünün, anlaşılması karşısında, ölümün doğruluğu kesin biçimde saptanarak, TCK'nın 64. maddesi gereğince sanığın hukuki durumun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş ve katılanlar ..., ... ve ... vekilinin temyiz nedenleri yerinde görüldüğünden tebliğnameye uygun olarak, HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 31/10/2022 tarihinde oy birliğiyle karar verildi.
