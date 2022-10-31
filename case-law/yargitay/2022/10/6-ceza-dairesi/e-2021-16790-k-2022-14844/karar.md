@@ -1,0 +1,15 @@
+6. Ceza Dairesi 2021/16790 E. , 2022/14844 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık ... hakkında iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesinde;
+Hükmolunan cezaların miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizleri mümkün olmadığından, temyiz istemlerinin 5271 sayılı CMK'nın 298. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+II-Sanıklar ..., ... ve ... hakkında nitelikli hırsızlık suçundan kurulan mahkumiyet hükümlerine yönelik temyiz taleplerinin temyiz incelemesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek temyiz dilekçelerinde ileri sürülen sebeplere yönelik yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdiri ile Bölge Adliye Mahkemesinin kararına göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+31.01.2017 tarihli olay araştırma, yakalama, rızaen teslim alma ve muhafaza altına alma tutanağı içeriği ile 01.02.2017 tarihli teslim tutanağı içeriği ve tüm dosya kapsamına göre; sanık ...'in, yakalandığında, katılan ...’nun henüz şikayeti olmadan katılanın iş yerinden de hırsızlık yaptıklarını beyan edip suça konu eşyaları kolluğa teslim ederek katılana iadesini sağladığının anlaşılması karşısında; sanıklar hakkında 5237 sayılı TCK’nın 168/1. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanması gerektiği gözetilmeden ... şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ... müdafii, sanıklar ... ve ...’in temyiz istemleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 5271 sayılı CMK'nın 304/2. maddesi uyarına yeniden incelenmek ve hüküm verilmek üzere dosyanın ... 5. Asliye Ceza Mahkemesine gönderilmesine, 31.10.2022 tarihinde oy birliği ile karar verildi.
