@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2022/3136 E. , 2022/7675 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Dava Tarihi : 08/04/2016
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+1- Davalı vekilinin temyiz isteminin incelenmesinde;
+Karar tarihi itibariyle temyiz kesinlik sınırının 4.270,00 TL olduğu ve uyuşturucu madde imal ve ticareti suçundan 01.09.2015 – 02.09.2015 tarihleri arasında 1 gün gözaltında kalan davacının 1.000,00 maddi ve 30.000,00 manevi tazminat talebinin kısmen kabulü ile 90,00 TL maddi ve 250,00TL manevi tazminat takdir edilmesi nedeniyle toplam 340,00 TL tazminata ilişkin hükmün davalı açısından kesin olduğu görülmekle;
+Davalı vekilinin temyizinin katılma yolu ile yapılmadığı dikkate alınarak, 6100 sayılı HMK’nın geçici 3. maddesi uyarınca halen uygulanmakta olan ve 21.07.2004 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 2. maddesi ile değişik HUMK’un 427. ve ek 4. maddelerindeki temyiz sınırı ve hükmolunan tazminat miktarına göre hükmün kesin olması nedeniyle davalı vekilinin temyiz isteminin 1086 sayılı HUMK’un 432. maddesi gereğince isteme uygun olarak REDDİNE,
+2- Davacı vekilinin temyiz isteminin incelenmesine gelince;
+Tazminat talebinin dayanağı olan ... Cumhuriyet Başsavcılığının 02.02.2016 tarih ve 2015/39891 soruşturma sayılı ceza dosyası kapsamında, davacının uyuşturucu madde imal ve ticareti suçundan 01.09.2015 – 02.09.2015 tarihleri arasında 1 gün gözaltında kaldığı, yapılan soruşturma sonunda kovuşturmaya yer olmadığına karar verildiği, bu kararın 07.04.2016 tarihinde kesinleştiği, gözaltı tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 1.000,00 TL maddi, 30.000,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece maddi tazminat talebinin reddi ile, 500,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmesi üzerine dairemizce yapılan incelemede, davacı lehine uğranıldığı iddia edilen zarara ilişkin makul bir maddi tazminata hükmedilmesi gerektiği gözetilmeden, “davacının ev hanımı olduğu, maddi zararının olmadığı” şeklindeki yasal olmayan yetersiz gerekçelerle maddi tazminat talebinin reddine karar verilmesi, gerekçesi ile hükmün bozulması üzerine yerel mahkemece duruşma açılıp, 90,00 TL maddi, 250,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin tüm temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 31.10.2022 tarihinde oybirliğiyle karar verildi.
+
+Yazı.İşl.Md.
