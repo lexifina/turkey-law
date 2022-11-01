@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2021/14921 E. , 2022/8666 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 13. Hukuk Dairesi
+DAVA TÜRÜ : Mükerrer Kaydın İptali
+İLK DERECE MAHKEMESİ : ... Batı 2. Asliye Hukuk Mahkemesi
+
+Taraflar arasında ... Batı 2.Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hükme karşı davacı vekili tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 13. Hukuk Dairesince davacı vekilinin istinaf başvuru talebinin kısmen kabulüne, İlk Derece Mahkemesince verilen kararın kaldırılmasına ve davacının davasının reddine karar verilmiş olup bu kez davacı vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Dosya arasında bulunan ve mükerrerliği tespit eden 12.1.2017 tarihli teknik bilirkişi raporu ve eki krokide belirtilen ...Mahallesi eski 556 yeni 101 ada 1; eski 555 yeni 101 ada 2; eski 536 yeni 102 ada 6; eski 551 yeni 102 ada 27; eski 549 yeni 102 ada 28; eski 550 yeni 102 ada 26; eski 548 yeni 102 ada 29; eski 547 yeni 102 ada 30 parsel sayılı taşınmazlar ile;....., Mahallesi eski 1478 yeni 163 ada 53; eski 1483 yeni 163 ada 55; eski 1498 yeni 163 ada 84; eski 1499 yeni 163 ada 85; eski 1560 yeni 164 ada 21; eski 1561 yeni 164 ada 22; eski 2795 yeni 164 ada 23; eski 2793 yeni 164 ada 24; eski 2797 yeni 164 ada 37 parsel sayılı taşınmazlar hakkında mükerrer kadastro nedeniyle açılmış bulunan davalar bulunup bulunmadığı, bulunuyor ve derdest olanlar var ise derdest dosyalar hakkında, derdest oldukları mahkeme hakimince ayrıntılı olarak düzenlenecek dosya inceleme tutanakları; kesinleşmiş olanlar var ise kesinleşme şerhli ve onaylı karar örneklerinin dosya arasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 01.11.2022 tarihinde oy birliğiyle karar verildi.
