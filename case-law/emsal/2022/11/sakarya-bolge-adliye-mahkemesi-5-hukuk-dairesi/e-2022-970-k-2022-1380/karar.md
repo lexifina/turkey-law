@@ -1,0 +1,56 @@
+T.C. SAKARYA BAM 5. HUKUK DAİRESİ Esas-Karar No: 2022/970 - 2022/1380
+T.C.
+SAKARYA
+BÖLGE ADLİYE MAHKEMESİ
+5. HUKUK DAİRESİ
+
+DOSYA NO : 2022/970
+KARAR NO : 2022/1380
+KARAR TARİHİ : 01/11/2022
+
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+
+BAŞKAN : ....
+ÜYE : ....
+ÜYE : ....
+KATİP : ...
+
+İNCELENEN KARARIN
+MAHKEMESİ : KOCAELİ 1.ASLİYE TİCARET MAHKEMESİ
+DAVA TARİHİ : 18/04/2016
+KARAR TARİHİ : 17/11/2021
+NUMARASI : 2021/475 Esas - 2021/658 Karar
+
+DAVACI : ....
+VEKİLLERİ : Av. ...
+Av. ...
+Av. ...
+Av....
+
+DAVALI : ZETAŞ ZEMİN TEKNOLOJİSİ ANONİM ŞİRKETİ -
+VEKİLİ : Av....
+
+DAVA : Menfi Tespit
+KARARIN YAZIL. TARİH : 01/11/2022
+
+Kocaeli 1. Asliye Ticaret Mahkemesi'nin 17/11/2021 tarih, 2021/475 Esas, 2021/658 Karar sayılı kararına karşı taraf vekillerince istinaf talebinde bulunulması üzerirne 6100 Sayılı HMK.nun 352.maddesi uyarınca yapılan ön inceleme sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Taraflar arasındaki davanın yapılan yargılaması sonucunda; İzmir 5. Asliye Ticaret Mahkemesinin 2016/509 esas- 2016/1184 sayılı kararı ile dosyanın Kocaeli 1. Asliye Ticaret Mahkemesi'nin 2016/769 esas sayılı dosyası ile birleştirilmesine karar verildiği, Kocaeli 1. Asliye Ticaret Mahkemesi'nin 2016/769 esas sayılı dosyasının 15/09/2021 tarihli celsesinde; birleşen İzmir 5. Asliye Ticaret Mahkemesinin 2016/509 esas sayılı menfi tespit talepli, Kocaeli 1. Asliye Ticaret Mahkemesi'nde görülen 2016/769 esas sayılı dosyada itirazın iptali ve iflas talepli olarak dava açıldığı, Kocaeli 1. Asliye Ticaret Mahkemesi'nin 2016/769 esas sayılı dosyasından birleştirilen menfi tespit davasının HMK 167. Maddesi gereğince dosyaların tefrikine, menfi tespit davasının yeni bir esasa kaydedilmesine ve davanın yeni bir esas üzerinden yürütülmesine karar verildiği, yargılama sonucunda Mahkemesince davanın kısmen kabulüne karar verilmiş, bu karara karşı taraf vekillerinin istinaf kanun yoluna başvurması üzerine dosya dairemize gelmiştir.
+HMK'ya dayanılarak hazırlanan ve 06.08.2015 Tarihli 29437 sayılı Resmi Gazete'de yayınlanarak yürürlüğe giren Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 169/2. maddesi uyarınca, yazı işleri hizmetleri ilgilisine göre mahkeme başkanı veya hakimin denetimi altında ilgili yazı işleri müdür ve onun yönetiminde zabıt katibi, memur, mübaşir, hizmetli ve diğer görevliler tarafından yürütülür. Bu yönetmeliğin 203/1.m. uyarınca, dava dosyasının fiziksel olarak diğer bir mahkeme veya mercie gönderilmesi gerektiğinde, zabıt kâtibince dosya içerisindeki her türlü belgeyi gösteren bir dizi listesi yapılır ve altı imzalanır. Gönderilen dosyanın son duruşma tutanağının bir örneği ile dizi listesinin bir sureti alınarak geçici bir dosya açılır. 208/11. m. uyarınca kanun yoluna başvurulan dava veya işler, görevli daire doğru bir şekilde belirlendikten sonra kanun yolu formu ve dizi pusulası UYAP üzenden hazırlanarak ilgili mercie gönderilir. Belirtilen hükümlere göre, dava dosyalarının ve tüm kayıtların düzgün ve sağlıklı bir şekilde tutulmasından yazı işleri müdürü ile ilgili personel birlikte sorumludur.Bu yönetmelikle getirilen kurallar güvenli ve süratli bir yargılama için konulmuş kurallardır.
+İlk derece mahkemesince gönderilen dosyada dava dilekçesi ve ekleri, cevap dilekçeleri, tensip tutanakları, ara kararlar, bilirkişi raporları, bilirkişi raporlarına itirazlar, beyan dilekçeleri ve duruşma tutanaklarının bir kısmının dosya arasında bulunmadığı, uyap sisteminde kayıtlı evrakların bir kısmının okunaklı ve denetlenebilir olmadığı, evrakların tarih sırasına göre takılmadığı, tutanakların arasında müzekkere cevaplarının bulunduğu, dizi pusulası düzenlenmediği görülmüş olup, bu hali ile dosyanın incelenmesinin mümkün olmadığı değerlendirilmekle mahkemece bahse konu yönetmelik doğrultusunda, istinaf incelemesi için gönderilecek dosyanın düzenlemesi yapıldıktan sonra sevk edilmesi ve dosya aslının veya onaylı örneğinin eksiksiz olarak gönderilmesi gerektiği anlaşılmaktadır.
+Bu sebeplerle eldeki mevcut dosyanın; Kocaeli 1. Asliye Ticaret Mahkemesi'nin 2021/475 Esas esas sayılı dosya aslının tefrik edilen dosyadaki evraklar gözetilerek ve dizi listesine bağlanarak istinaf incelemesine esas olmak üzere eksiksiz ve denetlemeye uygun olarak dairemize gönderilmesi için ilk derece mahkemesine iadesine karar verilmesi gerekmiştir.
+HÜKÜM: Gerekçesi yukarıda izah edildiği üzere;
+Yukarıdaki eksikliğin giderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE,
+6100 Sayılı Hukuk Muhakemeleri Kanununun 352/1 maddesi gereğince dosya üzerinde yapılan inceleme sonucunda 01/11/2022 tarihinde KESİN olarak karar verildi. *
+....
+Başkan ...
+¸e-imzalı
+....
+¸e-imzalı
+....
+Üye ...
+¸e-imzalı
+....
+Katip...
+¸e-imzalı
