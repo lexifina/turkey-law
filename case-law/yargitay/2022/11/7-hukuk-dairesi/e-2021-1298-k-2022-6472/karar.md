@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2021/1298 E. , 2022/6472 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : Büyükçekmece 1. Asliye Hukuk Mahkemesi
+
+Asıl davada davacı- birleştirilen davada davalı vekili tarafından, davalılar aleyhine 18/12/2013-08/04/2016 tarihlerinde verilen dilekçelerle asıl davada satış vaadi sözleşmesine dayalı tapu iptali ve tescil ikinci kademede tazminat; birleştirilen davada satış vaadi sözleşmesinin iptali talep edilmesi üzerine yapılan duruşma sonunda; asıl davanın kısmen kabul kısmen reddine, birleştirilen davanın reddine dair verilen 22/01/2019 tarihli hükmün istinaf yoluyla incelenmesi asıl davada davalılar- birleştirilen davada davacılar vekili tarafından talep edilmiştir. İstanbul Bölge Adliye Mahkemesi 7. Hukuk Dairesince istinaf talebinin esastan reddine dair verilen kararın Yargıtayca duruşmalı olarak incelenmesi asıl davada davalılar- birleştirilen davada davacılar vekili tarafından istenilmekle, tayin olunan 01/11/2022 günü için yapılan tebligat üzerine temyiz eden asıl davada davalılar- birleştirilen davada davacılar vekili Av. .... Karşı taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenin sözlü açıklaması dinlendi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içeriğindeki tüm kağıtlar incelenerek gereği görüşülüp düşünüldü:
+KARAR
+Yapılan yargılamaya, toplanan delillere, tüm dosya içeriğine, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 01/11/2022 tarihinde oy birliğiyle karar verildi.
