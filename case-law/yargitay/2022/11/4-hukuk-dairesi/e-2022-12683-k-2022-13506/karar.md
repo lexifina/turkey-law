@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2022/12683 E. , 2022/13506 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda, İtiraz Hakem Heyetince verilen 22/06/2022 tarih KIT-2022/817 sayılı kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+KARAR
+İtiraz Hakem Heyeti'nce hükmüne uyulan Dairemizin 09/11/2021 tarih, 2021/5725 Esas ve 2021/8462 Karar sayılı ilamında özetle; İtiraz Hakem Heyetince trafiğe çıkış izni olmayan araçlara trafik sigortası yapılmasını engelleyen bir düzenleme olmadığı, bu nedenle kazaya karışan aracın verdiği zarardan ...’nın sorumlu olduğunun kabul edildiği, davalı tarafından kazaya karışan aracın tescil kaydının olmadığı ve hurdaya ayrıldığı iddiası üzerinde yeterince araştırma yapılmadığı anlaşılmakla, aracın kullanılamaz (hurda) hale gelmesinden kaynaklanan bir trafikten çekme durumu bulunup bulunmadığı, hurda belgeli araçların yeniden trafiğe tescil edilemeyeceği, aracın tescil kaydının olup olmadığı hususları üzerinde durularak varılacak sonuca göre karar verilmesi gerekirken, eksik inceleme sonucunda yanılgılı değerlendirmeyle yazılı biçimde karar verilmesinin bozmayı gerektirdiğine değinilmiştir.
+İtiraz Hakem Heyeti'nce bozmaya uyularak yapılan yargılama sonunda; davalı vekilinin itirazlarının kabulü ile UHH kararının kaldırılmasına ve davanın reddine karar verilmiş; karar, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA; dosyanın, hakem dosyasının saklanması kararını veren İstanbul Anadolu 3. Asliye Ticaret Mahkemesine gönderilmesine, ve aşağıda dökümü yazılı 80,70 TL temyiz peşin harcının onama harcına mahsubuna 01/11/2022 gününde oybirliğiyle karar verildi.
