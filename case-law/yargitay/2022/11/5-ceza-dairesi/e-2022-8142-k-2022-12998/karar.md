@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/8142 E. , 2022/12998 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması ve kişisel verilerin hukuka aykırı olarak ele geçirme veya yayma suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 43. Asliye Ceza Mahkemesiyle ... 21. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 43. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 21. Asliye Ceza Mahkemesinin 23/06/2022 gün ve 2022/173 E. 2022/557 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/11/2022 tarihinde oy birliğiyle karar verildi.
