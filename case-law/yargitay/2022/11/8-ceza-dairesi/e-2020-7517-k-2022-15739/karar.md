@@ -1,0 +1,16 @@
+8. Ceza Dairesi 2020/7517 E. , 2022/15739 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+1-Sanık ... hakkında kurulan hükme yönelik yapılan incelemede;
+UYAP kayıtlarının incelenmesinde karar tarihinde, başka suçtan Kartal H Tipi Kapalı Ceza İnfaz Kurumunda hükümlü olan ve duruşmalarda bulunmaktan bağışık tutulması hususunda talepte bulunulmamış ve bu hususta karar verilmemiş olan sanığın duruşmada hazır edilmeden veya SEGBİS sisteminde hazır edilmesi sağlanmadan, 5271 sayılı CMK.nın 196. maddesine aykırı davranılarak yokluğunda yapılan yargılama sonucunda mahkumiyetine karar verilmesi suretiyle savunma hakkının kısıtlanması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA,
+2-Sanık ... hakkında kurulan hükümlere yönelik yapılan incelemede;
+a-Sanık hakkında 6136 sayılı Kanuna Muhalefet suçundan kurulan hükme yönelik yapılan incelemede;
+Anayasa Mahkemesi'nin, 02.08.2022 gün ve 31911 sayılı Resmi Gazete'de yayımlanan 21.04.2022 gün ve 2020/87 Esas, 2022/44 sayılı Kararı ile; 5271 sayılı Ceza Muhakemesi Kanunu'na 17.10.2019 tarih ve 7188 sayılı Kanun'un 31. maddesiyle eklenen geçici 5. maddenin (d) bendinde yer alan "...kovuşturma evresine geçilmiş, hükme bağlanmış..." ibaresinin "...seri muhakeme usulü..." yönünden Anayasaya aykırı olduğuna ve iptaline karar verilmiş olması ve yargılama konusu suçun seri muhakeme usulüne tabi olması karşısında, sanık hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun 250.
+maddesinde düzenlenen seri muhakeme usulünün uygulanabilmesi için yerel mahkemece dosyanın Cumhuriyet Başsavcılığı'na tevdi edilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA,
+b-Sanık hakkında görevi yaptırmamak için direnme suçundan kurulan hükme yönelik yapılan incelemede;
+Fiilden sonraki ve yargılama sürecindeki davranışları olumlu bulunarak TCK'nın 62. maddesi uyarınca hakkında takdiri indirim uygulanan ve adli sicil kaydına göre suç tarihi itibariyle hükmün açıklanmasının geri bırakılması kararı verilmesine engel mahkumiyeti olmayan ve 5271 sayılı CMK'nın 231/5. maddesinin uygulanmasını talep eden sanık hakkında, 5271 sayılı CMK'nın 231/6-b maddesine göre kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda olumlu kanaate varılamaması sebebiyle hükmün açıklanmasının geri bırakılmasının uygulanmamasına karar verilip "sanığın kişiliği" gerekçe gösterilip kısa süreli hapis cezasının 5237 sayılı TCK.nın 50/1-a maddesi uyarınca adli para cezasına çevrilerek cezanın bireyselleştirilmesine ilişkin hükmün gerekçesinde çelişkiye neden olunması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 01.11.2022 gününde oybirliğiyle karar verildi.
