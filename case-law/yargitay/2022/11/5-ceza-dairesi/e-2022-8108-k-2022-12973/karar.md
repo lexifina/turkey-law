@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/8108 E. , 2022/12973 K.
+
+"İçtihat Metni"Hakaret ve tehdit suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 25. Asliye Ceza Mahkemesiyle ... 21. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 21. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 25. Asliye Ceza Mahkemesinin 20/12/2021 gün ve 2021/1186 E. 2021/1545 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/11/2022 tarihinde oy birliğiyle karar verildi.
