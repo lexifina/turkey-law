@@ -1,0 +1,6 @@
+12. Ceza Dairesi 2022/2158 E. , 2022/7776 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Ceza Mahkemesi
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki kamyonet ile gece vakti saat 21:50 sıralarında, olay saati itibari ile 0.85 promil alkollü olarak, aydınlatma olan meskun mahal ve iki yönlü yolda, sola dönüş kuralına riayet etmemek suretiyle, karşı yönden gelen katılan ... idaresindeki motosiklet ile çarpıştığı, motosiklette bir kişinin hayati tehlike geçirecek ve kemik kırığı oluşacak şekilde, bir kişinin de kemik kırığı oluşacak şekilde yaralanmasına tam kusurlu olarak neden olduğu olayda; Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin hükmün açıklanmasının geri bırakılması ve lehe hükümlerin uygulanması gerektiğine, katılan vekilinin ise cezanın az olduğuna, bilinçli taksir hükümlerinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 01.11.2022 tarihinde oybirliğiyle karar verildi.
