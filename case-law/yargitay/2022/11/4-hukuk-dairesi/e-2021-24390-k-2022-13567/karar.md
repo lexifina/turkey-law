@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2021/24390 E. , 2022/13567 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : İstanbul Anadolu 6. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davacılar vekilince istenmiş olmakla duruşma için tayin edilen 01/11/2022 Salı günü davacılar vekili Av. Anıl Arıkan geldi, davalılar adına gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacılar vekili dinlendikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacılar vekili; davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu aracın yaya konumundaki davacıların eşi/babası ...'ya çarpmasıyla ölümlü kaza meydana geldiğini, davacıların ölenin desteğinden yoksun kaldığını ve manevi zarara uğradığını belirterek, belirsiz alacak davası olarak açtıkları davada şimdilik 12.500,00 TL maddi ve her bir davacı için 3.500,00 TL manevi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte davalılardan tahsilini talep etmiştir.
+Davalılar vekilleri, kazada araç sürücüsünün kusuru bulunmadığını belirterek davanın reddini savunmuştur.
+İlk Derece Mahkemesi tarafından yapılan yargılamada toplanan delillere göre; davaya konu kazada davalı sürücünün kusuru bulunmadığının yapılan keşifle alınan raporla saptandığı ve davalıların zarardan sorumlu olmadığı gerekçesiyle, davanın reddine dair verilen karara karşı, davacılar vekili tarafından istinaf yoluna başvurulmuş; Bölge Adliye Mahkemesi tarafından, davacılar vekilinin istinaf başvurusunun esastan reddine karar verilmiş; karar, davacılar vekilince temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK 355. maddesindeki kamu düzenine aykırılık halleri re'sen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş olmasına; dava şartları, delillerin toplanması ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre, davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK'nın 370/1. maddesi gereğince ONANMASINA; HMK'nın 373. maddesi uyarınca dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi'ne gönderilmesine, duruşmada vekille temsil olunmayan davalılar yararına vekalet ücreti takdirine yer olmadığına ve aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacılardan alınmasına 01/11/2022 gününde oybirliğiyle karar verildi.
