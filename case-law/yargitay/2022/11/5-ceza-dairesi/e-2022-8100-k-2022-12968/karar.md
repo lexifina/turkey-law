@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/8100 E. , 2022/12968 K.
+
+"İçtihat Metni"Hakaret, tehdit, kişilerin huzur ve sükununu bozma ve özel hayatın gizliliğini ihlal suçlarından sanık ... hakkında yapılan yargılama sırasında; ... ... 65. Asliye Ceza Mahkemesiyle ... 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 65. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Asliye Ceza Mahkemesinin 16/08/2022 gün ve 2022/429 E. 2022/543 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/11/2022 tarihinde oy birliğiyle karar verildi.
