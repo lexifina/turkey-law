@@ -1,0 +1,6 @@
+12. Ceza Dairesi 2022/2197 E. , 2022/7818 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Ceza Mahkemesi
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:Sanık sürücü ... sevk ve idaresindeki özel ... otobüsü ile meskun mahal içerisinde, azami hız limitinin 30 km olduğu, bölünmüş, iki yönlü, asfalt kaplama sokak üzerinde gündüz vakti seyri esnasında olay yerine geldiğinde kontrolsüzce sağa dönüş yapmaya çalıştığı sırada, yaya kaldırımından geçiş yapmakta olan müteveffa ...'a çarpması sonucu sanığın asli kusurlu olarak maktulün ölümüne sebebiyet verdiği olayda;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusura, sanık hakkında fazla cezaya hükmedildiği ile sair nedenlere ilişkin ve katılanlar vekilinin asli kusurlu sanık hakkında hükmedilen cezanın eksik olduğuna ve sair nedenlere ilişkin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 01/11/2022 tarihinde oybirliğiyle ile karar verildi.
