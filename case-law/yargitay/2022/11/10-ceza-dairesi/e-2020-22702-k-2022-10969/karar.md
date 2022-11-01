@@ -1,0 +1,19 @@
+10. Ceza Dairesi 2020/22702 E. , 2022/10969 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : a) Mahkûmiyet; Bakırköy 2. Ağır Ceza Mahkemesinin 24/12/2019 tarih, 2018/500 esas ve 2019/529 sayılı kararı
+b) İstinaf başvurusunun esastan reddi; İstanbul Bölge Adliye Mahkemesi 28. Ceza Dairesinin 05/10/2020 tarih, 2020/2034 esas ve 2020/236 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm, sanık müdafii tarafından temyiz edilmekle temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanık müdafiinin temyiz isteminin CMK'nın 294/2. maddesi kapsamında hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere yönelik olarak yapılan incelemede;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile aşağıda belirtilenler dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+1- Hükümden sonra TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+2- Adli emanette kayıtlı uyuşturucu maddeler, şahit numuneler, ambalajlar ve hassas terazinin müsaderesine ilişkin hüküm fıkralarının gösterilmemesi suretiyle 5271 sayılı CMK’nın 232/6. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz istemleri bu nedenlerle yerinde görülmüş olduğundan, CMK'nın 302. maddesi gereğince hükmün BOZULMASINA, ancak bu durumların yeniden duruşma yapılmaksızın aynı Kanun'un 303. maddesi gereğince düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesi hükmünün;
+1- TCK'nın 53. maddesinin uygulanması ile ilgili bölümünün hüküm fıkrasından çıkarılması ve yerine “24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak
+yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile TCK’nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve aynı maddede 7242 sayılı Kanun’la yapılan değişiklikler gözetilerek oluşan duruma göre, sanık hakkında TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması,
+2- Hüküm fıkrasının TCK'nın 54. maddesine ilişkin kısımlarının çıkarılarak yerine “Bakırköy Adli Emanetinin 2019/5538 sırasında kayıtlı uyuşturucu madde ve İstanbul Kriminal Polis Laboratuarının 12.07.2018 tarihli tutanağı ile alınan şahit numune uyuşturucunun TCK’nın 54/4. maddesi uyarınca müsaderesine, Bakırköy Adli Emanetinin 2019/5538 sırasında kayıtlı ambalajlar ile Bakırköy Adli Emanetinin 2019/3360 sırasında kayıtlı hassas terazinin TCK’nın 54/1. maddesi uyarınca müsaderesine” ibaresinin yazılması,
+Suretiyle, diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükmünün DÜZELTİLEREK TEMYİZ İSTEMİNİN ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki salıverilme talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Bakırköy 2. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 28. Ceza Dairesine gönderilmesine, 01/11/2022 tarihinde oy birliği ile karar verildi.
