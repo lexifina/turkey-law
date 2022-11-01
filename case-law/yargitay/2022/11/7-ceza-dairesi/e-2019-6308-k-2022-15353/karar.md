@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2019/6308 E. , 2022/15353 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1) Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği ve anılan madde uyarınca suça konu eşyanın gümrüklenmiş değerinin iki katı tutarındaki miktarın hüküm verilinceye kadar Devlet Hazinesine ödenmesi halinde verilecek cezada indirim uygulanacağı hüküm altına alındığı gözetilerek, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2) Tekerrüre esas alınan Mahkemenin esas numarasının "2008/63" yerine "2008/68" olarak yazılması ve sanık hakkında hem adli para cezası hem de hapis cezası verildiği ve adli para cezaları için TCK’nun 58. maddesine göre tekerrür hükümleri uygulanamayacağı halde tekerrür hükümleri uygulanmasına karar verilirken hiçbir ayrım yapmaksızın sanığın para cezasının TCK’nun 58/6. maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+3) Suç konusu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi delaletiyle 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürülükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 01/11/2022 tarihinde oy birliğiyle karar verildi.
