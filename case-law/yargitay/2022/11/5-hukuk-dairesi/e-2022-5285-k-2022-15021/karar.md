@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2022/5285 E. , 2022/15021 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi
+İLK DERECE MAHKEMESİ: İstanbul 21. Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davanın yapılan yargılaması sonucunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtayca incelenmesi davalı idare vekilince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince, davanın kabulüne, ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesince 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine dair verilen karar davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre arsa niteliğindek ... Mahallesi, 2891 ada 93 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanunu'nun 11/1-g maddesi uyarınca emsal kıyaslaması yapılarak dava tarihindeki değerinin biçilmesinde ve imar planında "park" olarak bırakılan dava konusu parsel yönünden Anayasa Mahkemesinin 05.04.2019 tarihinde Resmî Gazete'de yayımlanan 20.12.2018 tarihli, 2016/181 Esas, 2018/111 Karar sayılı kararı ile 6745 sayılı Kanun'un 33. maddesiyle 2942 sayılı Kanun'a eklenen ek 1. maddenin "Bu süre içerisinde belirtilen işlemlerin yapılmaması halinde taşınmazların malikleri tarafından, bu Kanun'un geçici 6 ncı maddesindeki uzlaşma sürecini ve 3194 sayılı İmar Kanunu'nda öngörülen idari başvuru ve işlemleri tamamlandıktan sonra taşınmazın kamulaştırmasından sorumlu idare aleyhine idari yargıda dava açılabilir." kısmı iptal edildiğinden ve imar planının kesinleşmesinden itibaren 5 yıllık süre geçtiği de gözönüne alındığında hukuki el atmaya konu dava konusu taşınmaz için tazminata hükmedilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-l maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare idare vekilinin temyiz itirazları yerinde görülmediğinden usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, aşağıda yazılı kalan temyiz harcın davalı idareden alınmasına, 01.11.2022 tarihinde oy birliğiyle karar verildi.
