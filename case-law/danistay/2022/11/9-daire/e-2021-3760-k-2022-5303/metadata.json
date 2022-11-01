@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "9. Daire",
+  "chamber_as_listed": "9. Daire",
+  "esas_no": "2021/3760",
+  "karar_no": "2022/5303",
+  "decision_date": "2022-11-01",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=916146200",
+  "source_id": "916146200",
+  "source_sha256": "d75e87ee6f8df023228a2802251a2c0f527ec65ad7841ce5e6c59edd4f95e042",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:916146200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
