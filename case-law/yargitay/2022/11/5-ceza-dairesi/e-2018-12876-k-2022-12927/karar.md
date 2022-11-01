@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2018/12876 E. , 2022/12927 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+HÜKÜM : Beraat (sanık ... hakkında), mahkumiyet (sanık ... hakkında)
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+CMK'nın 260/1. maddesine göre zimmet suçundan katılan sıfatını alabilecek surette zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükmün vekili tarafından 7417 sayılı Kanun'un yürürlük tarihi olan 05/07/2022 tarihinden önce temyiz edilmesi karşısında, 3628 sayılı Yasa'nın değişiklik öncesindeki 18/2. madde ve fıkra hükmü uyarınca başvuru tarihinde müdahil sıfatını kazandığı gözetilerek, başvurularının kapsamına göre incelemenin katılan Hazine vekilinin sanık ... hakkında zimmet suçundan verilen beraat hükmüne, katılan köy tüzel kişiliği vekilinin sanıklar hakkında kurulan beraat ve mahkumiyet hükümlerine, müdafin ise sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz itirazları ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Mahkemece davanın, Çiftçi Mallarını Koruma Başkanlığına ihbarının mümkün olduğu gözetilerek yapılan incelemede;
+Anayasa'nın 141/3, CMK'nın 34/1, 230/1 ve 289/1-g maddelerine göre Yargıtayın gerekçe üzerinde tutarlılık denetimini yapabilmesi için kararın dayandığı tüm verilerin, bu veriler konusunda mahkemenin ulaştığı sonuçların, iddianame ve savunma anlatımlarına ilişkin değerlendirmelerin, hangi anlatımın hangi gerekçeyle diğerine üstün tutulduğunun açık olarak kurulacak hükmün gerekçesine yansıtılması ve mahkemece ulaşılan kanaat, sanığın suç oluşturduğu sabit görülen fiilleri ve bunların nitelendirilmesinin yapılması gerekirken, tamamen gerekçesiz olarak yazılı şekilde mahkumiyet hükmü kurulması,
+Kanuna aykırı, sanık ... müdafi ile katılanlar vekillerinin temyiz itirazları bu itibarla yerinde görüldüğünden, fiili ve hukuki bağlantı sebebiyle sair yönleri incelenmeyen tüm hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321. maddesi uyarınca BOZULMASINA 01/11/2022 tarihinde oy birliğiyle karar verildi.
