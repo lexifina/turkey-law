@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2022/10321 E. , 2022/13507 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 25. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : Ankara 5. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki haksız eylemden kaynaklanan maddi tazminat davası üzerine mahkemece yapılan yargılama sonunda; davanın açılmamış sayılmasına dair verilen 21/02/2022 günlü kararın istinaf incelemesi davacı vekili tarafından istenilmekle, Bölge Adliye Mahkemesince yapılan inceleme neticesinde davacı vekilinin istinaf talebinin esastan reddine dair verilen kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+
+Davacı vekili, davalı tarafın noter onaylı ihtarnamelerinde davacı hakkında çeşitli iftiralar ve hakaretlerde bulunduğunu belirterek davalının ödemesi gereken maddi ve manevi tazminat miktarlarının tespit edilmesi isteminde bulunmuştur.
+Davalı vekili, davanın reddi gerektiğini savunmuştur.
+İlk derece mahkemesince, davanın takip edilmemesi nedeni ile 17/11/2021 tarihli celsede HMK 150. maddesi gereğince, dosyanın yenileninceye kadar işlemden kaldırılmasına karar verilmiş olup, o tarihten itibaren, karar tarihi olan 21/02/2022 tarihine kadar aradan geçen 3 aylık süre içerisinde dosyanın yenilenmemiş olduğu anlaşıldığından, HMK'nın 150/5.maddesi uyarınca, davanın açılmamış sayılmasına karar verilmiş; karara karşı davacı vekili tarafından istinaf yoluna başvurmuş, Bölge Adliye Mahkemesince, davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiş; Bölge Adliye Mahkemesi kararı, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre davacı vekilinin yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de Ankara Bölge Adliye Mahkemesi 25. Hukuk Dairesine gönderilmesine ve aşağıda dökümü yazılı 80,70 TL peşin harcın onama harcına mahsubuna 01/11/2022 gününde oybirliğiyle karar verildi.
