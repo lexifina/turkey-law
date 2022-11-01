@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/10948 E. , 2022/15481 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükmü temyiz etmeyen sanık ...’in yokluğunda verilen kararın, dosya kapsamına göre bilinen en son adresi olan ve yargılama aşamasında bildirdiği adresine tebliğe çıkartılıp iade gelmesi halinde MERNİS adresine tebliğ yapılması gerekirken, bildirdiği adrese doğrudan MERNİS şerhi ile tebligat çıkartılıp, 7201 sayılı Yasanın 21/2. maddesi uyarınca tebliğ yapılması karşısında yapılan tebligatın geçerli sayılamayacağı cihetle, sanığa yapılan tebligatın usulüne uygun olmadığı,
+Hükmü temyiz etmeyen sanık ...’in yokluğunda verilen kararın, dosya kapsamına göre bilinen en son adresi olan ve yargılama aşamasında bildirdiği adresinde 30.03.2015 tarihinde tebliğine ilişkin tebligat parçasında “adreste birlikte sakin yeğeni ... imzasına tebliğ edildi” ifadesinin yazılı olduğu, sanığa yapılan tebligatın usule uygun olup olmadığının belirlenmesi açısından tebligatı teslim alan şahsın tebliğ tarihinde reşit ve ehil olup olmadığının araştırılması, reşit ve ehil olmadığının anlaşılması halinde, ehil ve reşit olup olmadığı belirtilmeyen yeğeni imzasına yapılan tebligatın usulüne uygun olmadığı anlaşılmakla; sanıklar ... ve ...’e gerekçeli kararın 6099 sayılı Yasa ile değişik 7201 sayılı Yasa hükümlerine göre usulüne uygun olarak tebliği ile temyiz edilmesi halinde, temyiz dilekçeleri eklendikten ve bu temyizlere ilişkin ek tebliğname de düzenlendikten sonra Dairemize iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.11.2022 tarihinde oy birliğiyle karar verildi.
