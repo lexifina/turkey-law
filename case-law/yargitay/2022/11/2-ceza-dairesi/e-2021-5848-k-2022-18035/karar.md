@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2021/5848 E. , 2022/18035 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+20/04/2021 tarihli Resmi Gazetede yayımlanıp yürürlüğe giren 20/11/2020 gün ve 2019/2 Esas, 2020/3 Karar sayılı Yargıtay İçtihadı Birleştirme kararında belirtildiği üzere muhatabın bilinen en son adresine çıkartılan tebligatın iade edilmesi ve adres kayıt sistemindeki yerleşim yeri adresinin bilinen adresten farklı olması halinde; adres kayıt sistemindeki yerleşim yeri adresine “MERNİS adresi” şerhi verilerek Tebligat Kanunu’nun 21/2. maddesi uyarınca doğrudan tebligat çıkartılması yeterli olup, öncelikle bu adrese normal bir tebligat çıkartılmasının gerekmediği, somut olayda da sanığın yokluğunda verilen 26/04/2016 tarihli kararın tebliği için bilinen en son adresine çıkartılan tebligatın muhatabın adreste tanınmadığı belirtilerek iade edildiği, bunun üzerine bilinen en son adresten farklı olan adres kayıt sistemindeki yerleşim yeri adresine “MERNİS adresi” şerhi verilerek Tebligat Kanunu’nun 21/2. maddesi uyarınca tebligat çıkartıldığı ve 2 nolu haber kağıdı 12/05/2016 tarihinde kapıya yapıştırılarak tebliğ işleminin gerçekleştirilmesi karşısında, sanığa yapılan tebligatın usulüne uygun olduğu bu nedenle yokluğunda verilen ve 12/05/2016 tarihinde usulüne uygun olarak tebliğ edilen hükmü, 1412 sayılı CMUK'un 310/1-2. maddesinde öngörülen bir haftalık yasal süreden sonra 01/08/2016 tarihinde temyiz eden sanığın yerinde olmayan eski hale getirme talebi ile süresinde olmayan temyiz isteminin aynı Kanun'un 317. maddesi gereğince REDDİNE, 01.11.2022 gününde oybirliğiyle karar verildi.
