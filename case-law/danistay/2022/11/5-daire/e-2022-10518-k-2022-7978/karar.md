@@ -1,0 +1,27 @@
+Danıştay 5. Daire Başkanlığı 2022/10518 E. , 2022/7978 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2022/10518
+Karar No : 2022/7978
+
+Temyiz İsteminde Bulunan (Davacı): …
+Vekili : Av. …
+
+Karşı Taraf (Davalı) : … Bakanlığı / …
+Vekili : Av. …
+
+İstemin Özeti : Davalı idare bünyesinde komiser yardımcısı olarak görev yapmakta iken, 672 sayılı Kanun Hükmünde Kararname eki listesinde ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonu'na yaptığı başvurunun reddine ilişkin … tarih ve … sayılı işlemin iptaline karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf reddine ilişkin … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Anayasa'nın 15. maddesi uyarınca masumiyet karinesinden yararlanma hakkının askıya alınamayacağı, AİHS'nin Ek 7. Protokolünün 4. maddesine göre aynı eylem ya da suçlamalar nedeniyle bir kişi hakkında iki ayrı yargılama yapılamayacağı gibi iki ayrı cezaya da hükmedilemeyeceği, irtibat ve iltisak kavramlarının ilk kez 2019 yılında bir mahkeme kararında açıklandığı, 15 Temmuz 2016 öncesi eylemlerin cezalandırılmasının kanunların öngörülebilir olması gerektiği ilkesine aykırı olduğu, Yargıtay Ceza Genel Kurulu'nun 24 Haziran 2008 tarihli kararında ''cemaatsel faaliyetlerin' suç olmadığının kesin hükümle saptandığı ve yeni bir yargı kararıyla aynı oluşumun terör örgütü olduğu saptanıncaya kadar yasal olduğu, somut olayda kendisi hakkında ceza hukuku anlamında bir suçlama bulunduğu için ceza hukukuna ilişkin tüm ilkelerin, insan haklarının ve adil yargılanma hakkının tüm gereklerinin uygulanması gerektiği, ByLock programını kullanmadığı, ByLock'un münhasıran FETÖ/PDY'nin bir kısım mensupları tarafından kullanılan bir ağ olduğu iddiasının temelsiz olduğu, ByLock programının dijital platformda dağıtılan bir program olduğu, ByLock verilerinin delil olarak kullanılamayacağı, çekişmeli yargılama, silahların eşitliği ve bağımsızlık ilkelerinin ihlal edildiği, ByLock'a ilişkin ana deliller (hard disk ve flaş bellek) üzerinde bilirkişi incelemesi yapılması gerektiği, telefona indirilen bir program nedeniyle hiçbir kimsenin terör örgütü üyesi olamayacağı, ByLock programının suç olabilmesi için yazılan mesajların örgütsel faaliyet kapsamında ve suç teşkil eden içerikte olması gerektiği, haberleşme özgürlüğünün ihlal edildiği, Birleşmiş Milletler Keyfi Tutuklamalar Çalışma Grubu 21/08/2018 tarihli "Mestan Yayman" kararında OHAL sürecinde görülen yargılamaların pek çok yönden açık hak ihlallerine neden olduğu hususunun belirtildiği, illegal eylemlere katılanlarla, sempati duyan ve destekleyenlerin ayrıma tabi tutulması gerektiği, ceza yargılamasının sonucuna bakılmamasının isabetli olacağı, anılan "Mesten Yayman" kararı ışığında ByLock kullanımının düşünce ve ifade özgürlüğü kapsamında değerlendirilmesi gerektiği, 19 Temmuz 2018 tarihi itibariyle OHAL uygulamasına son verildiğinden kamu görevinden çıkarma işleminin anayasal dayanağının kalmadığı, OHAL KHK'larının Resmi Gazetede yayımlandıkları gün TBMM'nin onayına sunulması ve en geç 30 gün içerisinde görüşülüp karara bağlanmasının zorunlu olduğu, ilgili KHK'nın TBMM onayına sunulduktan sonra 30 gün içerisinde onaylanmadığı, dolayısıyla yok hükmünde olduğu, bu sebeple dava konusu işlemin dayanaksız kaldığı, kamu görevinden çıkarılma işleminin Anayasa ve Avrupa İnsan Hakları Sözleşmesinde güvence altına alınan temel hak ve özgürlükleri ihlal ettiği, FETÖ/PDY'nin 26 Mayıs 2016 tarihinde terör örgütü olarak ilan edilmesi nedeniyle bu tarihten önce ilan edilmiş bir terör örgütü olmadığı için geçmişteki fiilleri nedeniyle terör örgütü üyeliğinden ceza verilemeyeceği belirtilerek Bölge İdare Mahkemesi kararının bozulması gerektiği ileri sürülmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Davalı idare tarafından; Bölge İdare Mahkemesi kararında usul ve esas bakımından hukuka aykırılık bulunmadığı, davacının temyiz iddialarının 2577 sayılı Kanun'un 49. maddesinde sayılan sebeplerden hiçbirisine uymadığı belirtilerek temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : …
+Düşüncesi : İdare Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+… Bölge İdare Mahkemesi ... İdare Dava Dairesinin yukarıda belirtilen kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 02/11/2022 tarihinde oybirliğiyle kesin olarak karar verildi.
