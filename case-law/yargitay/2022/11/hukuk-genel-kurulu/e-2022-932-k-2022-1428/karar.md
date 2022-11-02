@@ -1,0 +1,7 @@
+Hukuk Genel Kurulu 2022/932 E. , 2022/1428 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “tapu iptali ve tescil” davasından dolayı, bozma kararı üzerine direnme yoluyla ... Asliye Hukuk Mahkemesince verilen 03.12.2013 tarihli ve 2013/420 E. 2013/602 K. sayılı kararın, asıl ve birleşen dosyada davalılar temsilcisi Hazine vekilinin yeni hükme yönelik temyiz itirazlarının incelenmesi için dosyanın Yargıtay 5. Hukuk Dairesine gönderilmesine ilişkin Yargıtay Hukuk Genel Kurulunun 09.12.2021 tarihli ve 2017/(18)5-2764 E. 2021/1628 K. sayılı kararının, karar düzeltme yoluyla incelenmesi asıl dosyada davacı ... Özel İdaresine izafeten ... Valiliği vekili tarafından verilen dilekçe ile istenilmiş olmakla, Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulunun kararında yer alan açıklamalara göre, 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE,
+Aynı Kanun’un 442/3. ve 4421 sayılı Kanun’un 4/b-1. maddeleri gereğince takdiren 660TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 02.11.2022 tarihinde oy birliği ile kesin olarak karar verildi.
