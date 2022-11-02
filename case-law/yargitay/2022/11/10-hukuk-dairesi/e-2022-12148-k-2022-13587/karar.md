@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2022/12148 E. , 2022/13587 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 11. Hukuk Dairesi
+No :
+
+Dava, hizmet tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı feri müdahil Kurum vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 11. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 11. Hukuk Dairesince verilen kararın, feri müdahil Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+08.06.2022 tarihli Dairemiz geri çevirme kararında, “...Davalı ... San. ve Tic. A.Ş.'nin hukuki varlığını muhafaza edip etmediği, tasfiye veya terkin olup olmadığı noktasında dosya kapsamında bilgi ve belge bulunmadığı anlaşılmakla; bu durumların tespiti açısından ilgili Ticaret Sicil Müdürlüğünden sorulması gerekmektedir...Bu açıklamalara göre, davalı ... San. ve Tic. A.Ş. 'nin iflas veya tasfiyesi söz konusu ise iflas ve tasfiyenin gerçekleştiği tarih de gözetilerek, gıyabi hükmün iflas ve tasfiyenin niteliğine göre iflas dairesine veya iflas idare memurlarına tebliğ edilerek tebligat parçasının dosyaya eklendikten sonra...” şeklinde açıklayıcı ve yol gösterici şekilde belirtilmiş olmasına rağmen iflasının açılmasına karar verilen adı geçen şirketin tasfiyesinin adi tasfiye mi basit tasfiye mi olduğu belirlenmeden,gıyabi hükmün İnegöl İflas (İcra) Müdürlüğüne tebliğ edildiği anlaşılmakla;Yeni bir geri çevirme kararına mahal verilmeden davalı şirketin iflas tasfiye niteliğinin belirlenerek, adi tasfiye olması halinde iflas masasını temsile yetkili iflas idare memurlarına,basit tasfiye olduğunun anlaşılması halinde ise iflas müdürlüğüne tebligat yapıldığından işlem yapılmaksızın dosyanın Dairemize gönderilmek üzere, Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE, 02.11.2022 gününde oybirliği ile karar verildi.
