@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2021/7472 E. , 2022/7176 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+İlk derece mahkemesi : Mersin 7. Ağır Ceza Mahkemesinin 15.02.2018 tarih ve 2017/39 - 2018/92 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62/1, 53, 58/9 ve 63. maddeleri uyarınca mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin ibraz ettiği belgelere göre CMK'nın 40-42. maddeleri gereğince eski hale getirme talebi yerinde görüldüğünden temyizin süresinde olduğu kabul edilerek;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanık hakkında Mersin Cumhuriyet Başsavcılığının 02.02.2017 tarih, 2016/32871 soruşturma ve 2017/1016 esas numaralı iddianamesi ile ayrıca TCK'nın 309. maddesinde düzenlenen Anayasal düzeni ortadan kaldırmaya teşebbüs etme ve TCK'nın 312. maddesinde düzenlenen Türkiye Cumhuriyeti Hükûmetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme suçlarından açılan kamu davaları yönünden zamanaşımı süresi içerisinde her zaman bir karar verilmesi mümkün görülmüştür.
+Yargıtay Ceza Genel Kurulunun 26.09.2017 tarih, 2017/16-956 esas ve 2017/970 sayılı kararı ile onanarak kesinleşen, Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas ve 2017/3 sayılı kararında; ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bir suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren delil olacağının kabul edildiği gözetilmekle;
+ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, ByLock kullanıcısı olduğuna dair delilin atılı suçun sübutu açısından belirleyici nitelikte olması karşısında, ilgili birimlerden ByLock tespitine ilişkin belgelerin ve ayrıntılı ByLock tespit ve değerlendirme raporunun getirtilmesi; sanık hakkında Emniyet Genel Müdürlüğü KOM Daire Başkanlığının veri inceleme raporunun düzenlenip düzenlenmediği ilgili birimlerden sorularak, varsa bu rapora dayanak delilin elde edilişine ilişkin gizli tanık garsonun daha önce hâkim huzurunda verdiği ifadeye dair tutanaklar ve CMK'nın 134. maddesine göre alınan mahkeme kararının soruşturmayı yürüten Ankara Cumhuriyet Başsavcılığından araştırılıp temin edilmesi; ayrıca UYAP örgütlü suçlar bilgi bankasında sanık hakkında herhangi bir beyan yahut ifade olup olmadığı araştırılıp bulunması halinde beyan ve ifadelerin onaylı örneklerinin dosya arasına getirtilip CMK'nın 217. maddesi uyarınca duruşmada sanık ve müdafiine okunarak diyecekleri sorulduktan sonra bir karar verilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Mersin 7. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Adana Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.11.2022 tarihinde oy birliğiyle karar verildi.
