@@ -1,0 +1,18 @@
+7. Ceza Dairesi 2022/4696 E. , 2022/15527 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Şikayetçi ... Bakanlığı vekilinin temyiz talebinin incelenmesinde;
+Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen, davaya katılma ve hükmü temyize yetkisi bulunmayan ... Bakanlığı vekilinin vaki temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesiuyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II- O yer Cumhuriyet savcısı, katılan ... İdaresi vekili ve sanığın temyiz talebinin incelenmesinde;
+1- Suç tarihinde yürürlükte bulunan 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. maddesi ile suç tarihinden sonra yürürlüğe giren 6545 ve 7242 sayılı Yasalar ile değiştirilen 5607 sayılı Yasanın 3/5, 3/10, 3/22. madde ve fıkraları somut olaya uygulanarak sonuçların birbiriyle karşılaştırılması ve karar yerinde tartışılması suretiyle lehe olan Yasanın belirlenmesi ve sonucuna göre hüküm kurulması gerektiği cihetle,
+Somut olayda sanıktan ele geçirilen kaçak eşyanın gümrüklenmiş değerinin pek hafif olduğu gözetildiğinde, sanık hakkında 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 89. maddesiyle değişik 5607 sayılı Yasanın 3/18 maddesi delaletiyle anılan Yasanın 3/5. madde ve fıkrası uyarınca temel cezanın belirlenmesinden sonra 3/10. maddesi ve son fıkrası ile 7242 değişik yasa ile 5607 sayılı yasanın 3/22. maddesi gereğince uygulama yapılması gerektiği gözetilmeden yazılı şekilde doğrudan 5607 sayılı Yasanın 3/18. maddesi uyarınca hüküm tesisi,
+2- 5607 sayılı Yasa'nın 5/2. fıkrasında "Yedinci fıkrası hariç, 3 üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek, soruşturma evresi sona erinceye kadar suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hâzinesine ödediği takdirde, hakkında, bu kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında indirilir. Bu fıkra hükmü, mükerrirler hakkında veya suçun bir örgütün faaliyeti çerçevesinde işlenmesi halinde uygulanmaz" hükmünü içermesi karşısında; sanığa eşyanın gümrüklenmiş değerin iki katı tutarı yatırması halinde hakkında 5607 sayılı Yasanın 5/2. maddesinin uygulanabileceği ihtarı yapılarak sonucuna göre hukuki durumunun değerlendirilmesi gerekirken etkin pişmanlık ihtarı yapılmadan yazılı şekilde karar verilmesi suretiyle savunma hakkının kısıtlanması,
+3- Hükmün açıklanmasının geri bırakılmasına karar verilmesini kabul ettiğini beyan eden, adli sicil kaydında sabıkası olmayan ve dosya içerisinde bulunan 17.06.2021 tarihli işlem fişine göre Gümrük İdaresi’nce hesaplanan vergiler toplamı olan 8.103,62 TL miktarı ödeyen sanık hakkında, 5271 sayılı CMK'nun 231/6. madde ve fıkrası kapsamında objektif ve subjektif şartlar değerlendirilmesi suretiyle karar verilmesi gerektiğinin karar yerinde tartışılmaması,
+Kabule göre de,
+1- Kaçak olduğu anlaşılan sigaraların tasfiye edilip edilmediklerine bakılmaksızın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK’nun 54/4. maddesi gereğince müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+2- Kendisini vekil ile temsil ettiren katılan kurum lehine maktu vekalet ücretine hükmolunmaması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 02.11.2022 tarihinde oy birliğiyle karar verildi.
