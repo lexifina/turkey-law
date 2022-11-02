@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2022/2448 E. , 2022/7930 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+K
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre; 20/07/2014 günü saat 20:45 sıralarında katılan ...'ın sevk ve idaresindeki motosiklet ile meskun mahal dışı, aydınlatmanın mevcut olmadığı, 50 km/saat hız sınırı bulunan, iki yönlü, düz ve eğimli yolda seyir halindeyken, kaza mahalli olan kontrolsüz kavşağa geldiğinde kontrolsüzce sola doğru dönüş yaptığı sırada karşı istikametinde seyir halinde olan sanığın idaresindeki otomobil ile çarpışması şeklinde meydana gelen ve katılan ...'ın basit tıbbi müdahale ile iyileşemeyecek, vücudunda 3. derecede kemik kırığı ve yüzünde sabit iz oluşacak şekilde, ...'nın basit tıbbi müdahale ile iyileşebilecek şekilde, ...'ın ise basit tıbbi müdahale ile iyileşemeyecek ve vücudunda 3.derecede kemik kırığı oluşacak şekilde yaralandıkları kazada,
+Kaza tespit tutanağı ile keşfe binaen tanzim edilen 17/12/2015 tarihli bilirkişi raporunda: sanığın, kavşağa yaklaşırken hızını azaltmaması sebebiyle tali kusurlu olduğu, katılan ...'ın ise doğrultu değiştirme manevralarını yanlış yapması sebebiyle asli kusurlu olduğunun belirtildiği, hükme esas alınan bu raporların oluş ve dosya kapsamına uygun olduğu anlaşılmakla, mahkemenin kabul ve takdirinde bir isabetsizlik bulunmamıştır.
+Bozma ilamına uyularak, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin ceza miktarına ilişkin, sanık müdafinin ise kusur durumuna ve sair nedenlere ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 02/11/2022 tarihinde oybirliğiyle karar verildi.
