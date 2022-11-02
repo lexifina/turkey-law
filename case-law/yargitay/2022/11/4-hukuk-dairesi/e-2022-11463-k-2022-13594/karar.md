@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2022/11463 E. , 2022/13594 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazası nedeniyle maddi tazminat davası üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; davanın kabulüne dair verilen karara davalı vekili tarafından yapılan itiraz üzerine; İtiraz Hakem Heyetince davalı tarafın itirazının kısmen kabulü ile davanın kısmen kabulüne dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Hükmüne uyulan 4. Hukuk Dairesi’nin 22/12/2021 tarih ve 2021/7125 Esas, 2021/10909 Karar sayılı bozma ilamında; İtiraz Hakem Heyetince davacının maluliyet oranının tespiti için, Adli Tıp Kurumu veya üniversitelerin Adli Tıp Anabilim Dalı Başkanlıkları’ndan olay tarihinde yürürlükte olan “Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurul Raporları Hakkında Yönetmelik” hükümlerine uygun rapor alınması, davacının belirlenen maluliyet durumu açısından, kask takmış olsa idi maluliyeti yönünden sonucun değişip değişmeyeceği kaza nedeniyle oluşan maluliyetin oluşup oluşmayacağı ve kask takılmayışı ile oluşan maluliyet arasında illiyet bağı bulunup bulunmadığı hususunda uzman doktor bilirkişi heyetinden rapor alınması ile davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16. maddesinin 13. nolu fırkasının uygulanması gerektiği gözönüne alınarak AAÜT'nin 17. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi gerektiği hususlarına değinilerek, kararın davalı yararına bozulmasına karar verilmiştir.
+İtiraz Hakem Heyeti tarafından bozma ilamına uyularak; davalı vekilinin maluliyet raporuna ve vekalet ücretine yönelik itirazının kabulü ile sair itirazların reddine ve 90.700,95 TL maddi tazminatın 16/09/2017 tarihinden yasal faizi ile beraber davalıdan tahsiline karar verilmiş; karar davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan İtiraz Hakem Heyeti kararının ONANMASINA, aşağıda dökümü yazılı 4.132,78 TL kalan onama harcının temyiz eden davalıdan alınmasına, 02/11/2022 gününde oybirliğiyle karar verildi.
