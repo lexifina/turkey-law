@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2022/924 E. , 2022/1438 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “tapu iptali ve tescil, olmadığı takdirde taşınmazın yarı bedelinin tahsili, bununda olmaması durumunda sebepsiz zenginleşme hükümlerine göre alacak” davasından dolayı, bozma kararı üzerine direnme yoluyla ... Asliye Hukuk Mahkemesince verilen 09.10.2018 tarihli ve 2018/435 E., 2018/505 K. sayılı kararın, ilave gerekçe ve nedenlerden dolayı bozulmasına ilişkin Yargıtay Hukuk Genel Kurulunun 14.06.2022 tarihli ve 2019/14-799 E., 2022/911 K. sayılı kararının, karar düzeltme yoluyla incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla, Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu kararında yer alan açıklamalara göre, 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, 02.11.2022 tarihinde oy çokluğu ile kesin olarak karar verildi.
