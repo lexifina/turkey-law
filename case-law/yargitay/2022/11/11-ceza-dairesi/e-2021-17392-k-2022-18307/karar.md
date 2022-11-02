@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/17392 E. , 2022/18307 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Banka veya kredi kurumlarınca tahsis edilmemesi gereken krediyi sağlamak amacıyla dolandırıcılık, resmi belgede sahtecilik
+...
+
+Sanığın, kredi işlemleri sırasında Nüfus Müdürlüğünün maddi varlığı olan sahte nüfus cüzdanını kullanması nedeniyle eyleminin TCK'nin 158/1-j maddesinin yanında aynı Kanun'un 158/1-d maddesine de temas etmesine rağmen temel cezanın alt sınırdan uzaklaşılarak verilmesi gerektiğinin gözetilmemesi; sahtecilik suçu bakımından ise, kredi başvuru formunun da imzalanması nedeniyle 5237 sayılı TCK'nin 43/1. maddesi kapsamında, aynı suç işleme kararıyla kanunun aynı hükmünün birden fazla kez ihlal edilmiş olması karşısında, zincirleme suç hükümleri uygulanmayarak eksik ceza tayin edilmesindeki isabetsizlik aleyhe temyiz bulunmadığından bozma nedeni yapılmamış; 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiillerin sanık tarafından işlendiğinin tespit edildiği, suç vasıflarının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden eleştiriler dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin ONANMASINA, 02.11.2022 tarihinde oy birliğiyle karar verildi.
