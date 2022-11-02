@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2022/9128 E. , 2022/15420 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasa ile değişik 5607 sayılı Yasanın 5/2. maddesinin "Yedinci fıkrası hariç, 3'üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine;
+a) Soruşturma evresi sona erinceye kadar ödediği takdirde, hakkında bu Kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında,
+b) Kovuşturma evresinde hüküm verilinceye kadar ödediği takdirde, hakkında bu Kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza üçte bir oranında indirilir. Bu husus, soruşturma evresinde Cumhuriyet Savcısı tarafından şüpheliye ihtar edilir. Soruşturma evresinde ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır." hükmünü içermesi karşısında;
+Sanığa eşyanın gümrüklenmiş değerin iki katı tutarını yatırması halinde hakkında 5607 sayılı Yasanın 5/2. maddesinin uygulanabileceği ihtarı yapılarak sonucuna göre hukuki durumunun değerlendirilmesi gerektiği, ancak duruşmaya katılmayan sanık hakkında bahse konu ihtaratın yapılamadığı, tebligat ve ekli belgelerinde ise ihtarata ilişkin bir ibare bulunmadığı cihetle; etkin pişmanlık hükümleri açıkça anlatılarak, soruşturma aşamasında ihtar yapılmayan sanığa gümrüklenmiş değerinin iki katı tutarını ödemesi halinde, cezasında 1/2 oranında indirim yapılacağı usulüne uygun biçimde ihtar edilmeden eksik kovuşturma sonucu yazılı şekilde hüküm kurulması,
+2- Doğrudan verilen adli para cezasının bir gün karşılığının belirlenmesi sırasında TCK'nun 52/2. madde ve fıkrası yerine TCK'nun 52. maddesine atıf yapılmak suretiyle CMK'nun 232/6. maddesine muhalefet edilmesi,
+3- Gerekçeli karar başlığında Gümrük İdaresi ile birlikte ... da katılan olarak gösterildiği, suç tarihi itibariyle katılma hakkının Gümrük İdaresi’ne ait olduğu cihetle, hüküm fıkrasında hangi kurum lehine vekalet ücretine hükmedildiği belirtilmeden yazılı şekilde hüküm tesisi, Bozmayı gerektirmiş, katılan Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 02/11/2022 tarihinde oy birliğiyle karar verildi.
