@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2022/8987 E. , 2022/15537 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra ... Milleti adına gereği görüşülüp düşünüldü;
+I- Nakil aracının iadesi kararının incelenmesinde;
+Nakilde kullanılan araca ilişkin mahkeme gerekçesi yerinde olmakla iade kararının ONANMASINA,
+II- Mahkumiyet hükmüne yönelik incelemede;
+1- Suç tarihinde yürürlükte olan 5607 sayılı Yasanın 5/2. fıkrasının "Yedinci fıkrası hariç, 3'üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, ... pişmalık göstererek, soruşturma evresi sona erinceye kadar suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hâzinesine ödediği takdirde, hakkında, bu kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında indirilir. Bu fıkra hükmü, mükerrirler hakkında veya suçun bir örgütün faaliyeti çerçevesinde işlenmesi halinde uygulanmaz" hükmünü içerdiği, 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında da ... pişmalık uygulamasının olanaklı hale geldiği ve 5607 sayılı Yasanın 5/2-son cümlesi kapsamında "Soruşturma evresinde, ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır" düzenlemesinin getirildiği cihetle, soruşturma aşamasında kendisine ... pişmanlık hususunda ihtarat yapılmayan sanık hakkında, mahkemece suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine ödediği takdirde cezada yapılacak indirimin "1/2" olacağının bildirilmesi gerekirken, 1/3 oranında indirim yapılacağı belirtilmesi suretiyle sanığın yanıltıldığı gözetilerek, ödeme yapmadığından bahisle ... pişmanlık hükmünün uygulanmaması,
+2- Sanık hakkında ... 18. Asliye Ceza Mahkemesi'nin 30.12.2013 tarih, 2013/1558 Esas, 2013/548 Karar sayılı ilamının katılan vekili tarafından da temyiz edilmesine rağmen mahkemece bozma öncesi mahkumiyet hükmünün sadece sanık tarafından temyiz edildiği belirtilerek CMK'nun 307/4. maddesi uyarınca sanığın 2 yıl 11 ... hapis ve 20.000 TL adli para cezası ile cezalandırılmasına karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun
+321. maddesi uyarınca BOZULMASINA, aleyhe temyiz olmaması nedeniyle 1412 sayılı CMUK'nun 326/son maddesine göre sanığın kazanılmış hakkının saklı tutulmasına, 02/11/2022 tarihinde oy birliğiyle karar verildi.
