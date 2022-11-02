@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "10. Ceza Dairesi",
+  "chamber_as_listed": "10. Ceza Dairesi",
+  "esas_no": "2022/11926",
+  "karar_no": "2022/11093",
+  "decision_date": "2022-11-02",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=836434800",
+  "source_id": "836434800",
+  "source_sha256": "54967041d4ea527e11bc432609606bd4d9e0633227eb5d53c7432f6d45474b0d",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:836434800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
