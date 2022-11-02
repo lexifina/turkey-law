@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/9871 E. , 2022/13642 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen tazminat davasının mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen karar davacı vekili tarafından süresi içinde temyiz edilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Davacı vekili; Bodrum İlçe Emniyet Müdürlüğü kadrosunda görevli polis memuru ...'in 11.07.2002 tarihinde darp sonucu yaralandığını, bunun üzerine Bodrum 1. Asliye Ceza Mahkemesinin 2002/982 Esas sayılı dosyasında 14.12.2007 tarihli karar ile sanık ...'in görevli polis memuruna karşı müessir fiil suçunu işlemesi nedeniyle cezlandırılmasına karar verildiğini, daha sonra ...'nün Nakdi Tazminat ve Aylık Bağlanması Hakkındaki Kanun ve bu kanuna dayalı olarak çıkartılan yönetmelik gereğince 28.07.2009 tarih ve 2005/0935 nolu kararı ile polis memuru ...'e yaralanması nedeniyle 3.718,68 TL tutarında nakdi tazminat ödenmesine karar verildiğini ve ödeme yapıldığını, müvekkili idare tarafından ödenen 3.718,68 TL'nin ödeme tarihinden itibaren işlemiş ve işleyecek yasal faizi, vekalet ücreti ve yargılama giderleri ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili; davanın reddini talep etmiştir.
+Mahkemece davanın kısmen kabulüne ilişkin verilen karar Dairemizin 08.04.2015 gün 2015/3442 Esas, 2015/4353 Karar sayılı kararı ile davalıya usulüne uygun tebligat yapılmaması nedeni ile bozulmuş, mahkemece bozma ilamına uyularak yapılan yargılama sonucunda; davanın kısmen kabulüne ve 2.171,22 TL'nin davalıdan tahsiline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve 492 Sayılı Harçlar Yasasının 13/J maddesi uyarınca davacıdan harç alınmamasına 02.11.2022 gününde oybirliğiyle karar verildi.
