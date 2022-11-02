@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2018/3644 E. , 2022/18386 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Vergi Usul Kanunu'na aykırılık, tefecilik
+HÜKÜMLER : Mahkumiyet
+TEMYİZ EDENLER : Sanık müdafii, katılan vekili
+
+A)Tefecilik suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafiinin temyizinin incelenmesinde;
+1-UYAP'tan yapılan araştırmada sanığın tefecilik ve Vergi Usul Kanununa aykırılık suçlarından dolayı Isparta 3. Asliye Ceza Mahkemesinin 2012/717 esas sayılı dosyası ile yargılanıp mahkum olduğu, Yargıtay 11. Ceza Dairesinin 2019/2942 esas sayılı ilamı ile anılan hükümlerin bozulduğu, söz konusu davaya ait iddianamelerde suç tarihlerinin 2012 Mart ayına kadar götürüldüğü anlaşılmakla, mükerrer yargılama yapılmaması ve eylemlerin zincirleme suç içinde kalıp kalmadığının değerlendirilmesi açısından, söz konusu dosya ile varsa aynı mükellefiyeti ve aynı yıllara ilişkin diğer dava dosyalarının da duruşmaya getirtilip incelenmesi, mümkün olması halinde davaların birleştirilmesi, aksi durumda davayı ilgilendiren delillerin onaylı örneklerinin dosya arasına alınmasından sonra sanığın eylemlerinin zincirleme suç niteliğinde olup olmadığı veya mükerrer dava açılıp açılmadığının belirlenmesi ile sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerektiğinin gözetilmemesi yasaya aykırı,
+2-Kabule göre;
+a) Sanığın, POS cihazlarını kullanım amaçları ve sözleşme koşulları dışında, kredi kartı sahiplerinin nakit ihtiyaçlarının karşılanması veya kredi kartı borcunun ertelenmesi amacıyla kullanmaktan ibaret fiillerinin, 5464 sayılı Banka Kartları ve Kredi Kartları Kanunu'nun 36. maddesinde düzenlenen gerçeğe aykırı olarak harcama belgesi düzenleme suçunu oluşturduğu gözetilmeden tefecilik suçundan mahkumiyet hükmü kurulması,
+b)5237 sayılı TCK'nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesi’nin 08/10/2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+B) 2012 takvim yılında sahte fatura düzenleme suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafii ve katılan vekilinin temyizlerinin incelenmesinde;
+Hükümden sonra 15.04.2022 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren, 7394 sayılı Kanun’un 4 ve 5. maddeleriyle değişik 213 sayılı Kanun’un 359 maddesinin 3,4,5 ve 6. fıkra hükümleri uyarınca 5237 sayılı TCK'nin 7/2. maddesi de gözetilerek öncelikle lehe Kanun’un tespit edilip uygulama yapılması ve her iki Kanunla ilgili uygulamanın gerekçeleriyle birlikte denetime olanak verecek şekilde ayrıntılı olarak kararda gösterilmesi suretiyle sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafii ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, tefecililik suçundan kurulan ve 2012 takvim yılında sahte fatura düzenleme suçu yönünden diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 02.11.2022 tarihinde oy birliğiyle karar verildi.
