@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2021/5338 E. , 2022/7919 K.
+
+"İçtihat Metni"Mahkemesi:Ceza Dairesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hükme yönelik, ... Bölge Adliye Mahkemesi 14. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 11.10.2018 tarihli, 2017/2428 Esas, 2018/2044 Karar sayılı "istinaf başvurusunun esastan reddine" ilişkin kararı davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü: Karar tarihi itibariyle temyiz kesinlik sınırının 47.530 TL olduğu ve uyuşturucu veya uyarıcı madde imal ve ticareti suçundan 27/05/2015-22/12/2005 tarihleri arasında 209 gün gözaltında ve tutuklu kalan davacının 56.800 TL maddi ve 100.000 TL manevi tazminat talebinin kısmen kabulü ile İlk Derece Mahkemesince 6.191,63 TL maddi ve 10.000 TL manevi tazminat takdir edilmesi üzerine Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verilmesi nedeniyle toplam 16.191,63 TL tazminata ilişkin hükmün davalı açısından kesin olduğu görülmekle;
+Davalı vekilinin temyizinin katılma yolu ile yapılmadığı dikkate alınarak, 6100 sayılı HMK’nın 24.11.2016 tarih ve 6763 sayılı Kanunun 42. maddesi ile değişik 362. maddesinin 1/a bendinde yer alan temyiz sınırı ve kabul edilen tazminat miktarına göre hükmün kesin olması nedeniyle, davalı vekilinin temyiz isteminin CMK'nın 298. maddesi gereğince isteme uygun olarak REDDİNE; dosyanın gereği için ... 11. Ağır Ceza Mahkemesine; kararın bir örneğinin de ... Bölge Adliye Mahkemesi 14. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 02/11/2022 tarihinde oybirliğiyle karar verildi.
+
+Yazı.İşl.Md.
