@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2019/2727 E. , 2022/7695 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Denizli 4. Asliye Hukuk Mahkemesi'nce verilen 04.04.2017 gün ve 2016/851 - 2017/208 sayılı kararı onayan Daire'nin 11.02.2019 gün ve 2017/3976 - 2019/1059 sayılı kararı aleyhinde fer'i müdahiller TMSF ve OYAK vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+HUMK'nun 5219 sayılı Kanun ile değişik 440/III-1. maddesi uyarınca 01.01.2019 tarihinden sonra karar düzeltme sınırı 19.680 TL'ye yükseltilmiştir.
+Somut olayda, davacı vekili 4.000,00 TL'nin 07.10.1999 tarihinden itibaren işleyecek avans faiziyle davalıdan tahsilini talep ve dava etmiş, mahkemece davanın kabulüne karar verilmiş olup, bu kararın davalı vekili ve fer'i müdahiller TMSF ve OYAK vekillerince temyiz edilmesi üzerine karar, Dairemizin 12.02.2019 günlü ilamıyla onanmış, bu ilama karşı feri müdahiller TMSF ve OYAK vekilleri karar düzeltme isteminde bulunmuş ise de, kabul edilen kısım itibariyle yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kaldığı gibi davalı yanında fer'i müdahil olarak bulunan TMSF ve OYAK aleyhine hüküm kurulmadığından davalıdan ayrı ve tek başına kanun yoluna başvurma hakkının da bulunmadığı anlaşıldığından fer'i müdahiller TMSF ve OYAK vekillerinin karar düzeltme dilekçelerinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle fer'i müdahiller TMSF ve OYAK vekillerinin karar düzeltme dilekçelerinin REDDİNE, ödediği karar düzeltme harcın isteği halinde karar düzeltme isteyen OYAK'a iadesine, 02/11/2022 tarihinde oybirliğiyle karar verildi.
