@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2022/4407 E. , 2022/15196 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+İLK DERECE MAHKEMESİ: İstanbul Anadolu 13. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan yargılama sonunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtayca incelenmesi taraf vekillerince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü;
+
+- K A R A R -
+
+Dava, imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekillerince yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince davacı yönünden esastan reddine, davalı idare yönünden kısmen kabulü ile 6100 sayılı HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararının harç ve vekalet ücretine ilişkin bentleri düzeltilerek yeniden esas hakkında karar verilmiş olup, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, arsa niteliğindeki ... İli, ...İlçesi, ... Mahallesi 2373 ada 1 parsel, 2363 ada 7 parsel, 2363 ada 8 parsel, 2363 ada 18 parsel, 2373 ada 213 parsel, 2373 ada 219 parsel sayılı taşınmazlara 6745 sayılı Kanun'un 35. maddesi ile 2942 sayılı Yasaya eklenen geçici 12. maddesi uyarınca uygulamanın tapuda tescil edildiği tarih değerlendirme tarihi olarak esas alınıp, emsal karşılaştırması sonucu tespit edilen bedelin, Türkiye İstatistik Kurumu tarafından açıklanan Yurt İçi Üretici Fiyat Endeksi tablosuna göre dava tarihine güncellenmesi suretiyle değer biçilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kısmen kabulü ile 07.09.2016 tarihli, 29824 sayılı Resmî Gazete'de yayımlanan 6745 sayılı Kanun'un 35. maddesi ile 2942 sayılı Yasaya eklenen geçici 12. maddesinin 2. fıkrası ile getirilen değişiklik uyarınca, gerekçeli kararın hüküm fıkrasının harca ve vekalet ücretine ilişkin bentlerinin düzeltilerek 6100 sayılı HMK'nın 353/1-b-2 maddesi uyarınca yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK’nın 370. maddesi gereğince ONANMASINA, davacı Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, davalı idareden peşin alınan temyiz harcının Hazineye irad kaydedilmesine, 02.11.2022 tarihinde oy birliğiyle karar verildi.
