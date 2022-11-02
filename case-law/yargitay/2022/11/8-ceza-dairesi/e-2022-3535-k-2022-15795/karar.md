@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2022/3535 E. , 2022/15795 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+1) Sanıklar ... ve ... hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan mahkumiyet hükümlerine yönelik temyiz taleplerinin incelenmesinde;
+Sanık ...'in yokluğunda verilen 11.11.2014 tarihli hükmün mahkemenin 25.11.2014 tarih ve 2011/406 Esas sayılı yazısı ekinde cezaevi idaresi tarafından tebligatı sırasında, cezaevinde bulunan hükümlüye tebliğ edilirken, tebliğ edilen karar içeriği okunup anlatılmak suretiyle tebliğ edilmesinde yasal zorunluluk bulunması karşısında; cezaevi idaresince hükümlü hakkında düzenlenen 26.11.2014 tarihli tebliğ ve tebellüğ belgesi içeriğine göre, tebliğ işlemi, 5271 sayılı CMK'nın 35/3. maddesinde öngörülen usule uygun olmadığı ve geçersiz olduğu anlaşıldığından, hükümlünün öğrenme üzerine sunduğu 11.05.2018 tarihli eski hale getirme ve temyiz isteminin süresinde olduğu belirlenerek yapılan incelemede;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanık ... müdafinin, sanığın atılı suçu işlemediğine, lehe hükümlerin uygulanması gerektiğine, kararın usul ve yasaya aykırı olduğuna, sanık ...'in ise savunma hakkının kısıtlandığına yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2) Sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+
+Hüküm tarihinde başka suçtan ... E Tipi Ceza İnfaz Kurumu'nda hükümlü olarak bulunup kendiliğinden duruşmaya gelme olanağı bulunmayan ve sorgusu sırasında duruşmalardan bağışık tutulma hakkı hatırlatılmayan ve bu yönde talebi de bulunmayan sanığın, hükmün esasını oluşturan kısa kararın açıklandığı son oturumda hazır bulundurulması gerektiği gözetilmeden, yargılamaya devamla CMK.nın 196. maddesine aykırı davranılarak yazılı şekilde hüküm kurulmak suretiyle savunma hakkının kısıtlanması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nın 321. maddesi gereğince BOZULMASINA, 02.11.2022 gününde oybirliğiyle karar verildi.
