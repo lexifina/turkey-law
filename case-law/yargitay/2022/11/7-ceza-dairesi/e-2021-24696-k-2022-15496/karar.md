@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2021/24696 E. , 2022/15496 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+SUÇ : 6831 sayılı Yasaya muhalefet
+HÜKÜM : Beraat
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında işgal ve faydalanma suçu ile ağaç kesme suçlarından kurulan beraat hükümlerine yönelik incelemede;
+5271 sayılı CMK'nun 288. ve 294. maddelerinde yer alan düzenlemeler nazara alınıp aynı Kanunun 289. maddesinde sayılan kesin hukuka aykırılık halleri ile katılan vekilinin temyiz dilekçesinde belirttiği nedenler de gözetilerek yapılan değerlendirmede,
+Sanık hakkında 6831 sayılı Kanuna aykırılık suçları ile ilgili olarak mahkemece verilen hükmün açıklanmasının geri bırakılmasına dair kararın 26.03.2013 tarihinde kesinleştiği, sanığın denetim süresi içinde 13.06.2014 tarihinde işlediği başka kasıtlı suçtan kurulan hükmün kesinleşmesi ve ihbar üzerine hükmün açıklandığı, CMK’nun 231/8-c maddesi uyarınca hükmün açıklanmasının geri bırakılması kararının kesinleştiği tarih ile sanığın denetim süresi içinde yeni suç işlediği tarih arasında zamanaşımının durduğu kabul edilerek yapılan incelemede,
+Suç tarihi itibarıyla sanığa isnat edilen suçların gerektirdiği cezanın türü ve üst sınırına göre davanın 5237 sayılı TCK'nun 66/1-e ve 67. maddelerinde öngörülen 8 yıllık olağan, 12 yıllık olağanüstü zamanaşımı süresine tabi olduğu, suçun 14.07.2008 tarihinde işlendiği, suç tarihinden itibaren olağanüstü dava zamanaşımının temyiz inceleme gününde tamamlanmış bulunduğu anlaşılmakla, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 5271 sayılı CMK'nun 302/2. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta 5271 sayılı CMK'nun 303/1.a maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK'nun 66/1-e ve CMK'nun 223/8 maddeleri gözetilerek DÜŞÜRÜLMESİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik
+5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın Azdavay Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 9. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.11.2022 tarihinde oy birliğiyle karar verildi.
