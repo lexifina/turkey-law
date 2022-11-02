@@ -1,0 +1,6 @@
+12. Ceza Dairesi 2022/4711 E. , 2022/7989 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığa atılı taksirle yaralama suçunun TCK'nın 89/5. maddesi uyarınca takibinin şikayete tabi olduğu, vazgeçme yetkisi bulunan katılan vekilinin hükümden sonra temyiz aşamasında 26.04.2022 tarihinde UYAP üzerinden yolladığı dilekçe ile şikayetten vazgeçtiği, sanık müdafinin temyiz dilekçesinde şikayetten vazgeçme nedeniyle kararın bozulması gerektiğini beyan ettiği, bu itibarla yetkisi bulunan müdafii tarafından şikayetten vazgeçmenin kabul edildiği, dosya içeriği itibariyle de CMK'nın 223/9. maddesindeki derhal beraat kararı verilmesini gerektirir şartların bulunmadığı anlaşılmakla; hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; sanık hakkındaki davanın TCK'nın 73/4. ve CMK'nın 223. maddeleri gereğince DÜŞMESİNE; 02.11.2022 tarihinde oybirliği ile karar verildi.
