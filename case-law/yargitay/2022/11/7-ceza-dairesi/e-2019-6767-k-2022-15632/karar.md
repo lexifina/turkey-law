@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2019/6767 E. , 2022/15632 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+29.12.2014 tarihli olay tutanağına göre, sanığın elindeki siyah poşet içerisinde bulunan 50 karton sigaranın ele geçirildiği olayda, her ne kadar mahkemece aramanın hukuka uygun olmadığı gerekçesiyle sanığın beraatine karar verilmiş ise de;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 24.01.2017 tarihli, 2016/7-65 Esas ve 2017/21 Karar sayılı ilamında; bir suçla karşılaştığında suça el koymak, önlemek, sanık ve suç delillerini tespit etmekle görevli ve yetkili olan polislerin, mesleki tecrübelerine ve içinde bulundukları durumdan çıkardıkları izlenime göre; elinde poşet ile görülen sanığın durumundan şüphelendikleri, oluşan bu makul sebep nedeniyle yanına gittikleri ve sanığı durdurdukları, basit bir inceleme ile poşette bulunan sigaraların tespit edilebileceğinden arama kararına gerek bulunmadığı, dolayısıyla suçun delili ve konusunu oluşturan sigaraların ele geçirilip muhafaza altına alınmasının hukuka uygun olduğu ve hukuka aykırı bir delilden söz edilemeyeceğinden somut olaydaki aramanın hukuka uygun olduğunun kabul edildiği gözetilerek sigaraların miktar itibarıyla ticari miktar ve mahiyette olduğu ve kişisel kullanım miktarının üzerinde bulunduğu, bu nedenle sanığın mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, katılan Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, üyeler ... ve ...'in hükmün onanması gerektiğine dair karşı oyları ve oyçokluğu ile 03.11.2022 tarihinde karar verildi.
+KARŞI OY
+
+Yolda yürümekte olan sanığın, hiçbir arama kararı olmadan durdurularak siyah poşet içerisinden 50 karton kaçak sigara ele geçirilen olayda, kolluk görevlilerinin hiçbir arama
+kararına dayanmadan arama işlemi yaparak kaçağa konu sigaraları ele geçirmiş olmalarına göre aramanın usulsüz olduğu, usulsüz arama nedeniyle mahkumiyet doğrultusunda karar verilemeyeceğini ve sanığın beraati yönünde yerel mahkemece verilen kararın onanması gerektiğini düşündüğümüzden, sayın heyetimizin çoğunluk görüşüne katılmıyoruz.
