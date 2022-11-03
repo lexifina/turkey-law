@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2022/9920 E. , 2022/13793 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+KARAR
+
+Dosyanın tetkikinde, Dairemizin 11.02.2022 tarihli 2021/8673 - 2022/2300 sayılı ilamı ile dosya içerisinde bulunmayan hesap raporunun dosyaya eklenilmesi ve kazanın iş kazası olup olmadığı, iş kazası ise rücuya tabi ödeme bulunup bulunmadığı konularında SGK’ya yazı yazılması gerektiğinden bahisle dosyanın mahkemesine geri çevrilmesine karar verildiği, ancak SGK ile söz konusu yazışma yapılmadan geri çevirme ilamının gereği yerine getirilmeksizin dosyanın temyiz incelemesi için tekrar Dairemize gönderildiği anlaşılmaktadır.
+Bu durumda; davalı vekilinin iş kazası yönünde itirazlarının bulunması ve dosya içerisindeki kolluk ifade tutanaklarında kaza yapan aracın işyeri servis aracı olduğu belirtildiğinden; Dairemizce, temyiz talebinin değerlendirilebilmesi bakımından; SGK'ya yazı yazılarak dava konusu olay nedeniyle iş kazası yönünden herhangi bir inceleme yapılıp yapılmadığı, olayın iş kazası olarak kabul edilmiş olması halinde davacıya kalıcı iş göremezlik nedeniyle ödeme yapılıp yapılmadığı, ödeme yapılmış ise yapılan ödemenin miktarı ile ilk peşin sermaye değeri tutarının ne olduğu ve rücuya tabi olup olmadığı hususlarının sorulması, dayanak ödeme belgelerinin temin edilmesi, aynı konuda üçüncü bir iade kararına mahal verilmeden geri çevirme kararının gereğinin usul ekonomisi de gözetilerek yargılamanın uzamasına sebebiyet vermemek için Hâkim denetiminde titizlikle yerine getirilerek temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın İstanbul Anadolu 3. Asliye Ticaret Mahkemesine İKİNCİ KEZ GERİ ÇEVRİLMESİNE, 03.11.2022 gününde oybirliğiyle karar verildi.
