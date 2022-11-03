@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2022/7956 E. , 2022/15550 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 5237 sayılı TCK'nun 53/1. maddesi uygulanmamış ise de, hak yoksunluğu kasıtlı suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olup, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas, - 2015/85 Karar sayılı iptal kararı ile 15.04.2020 gün ve 31100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesiyle anılan maddede yapılan değişiklik de gözetilerek infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+1-Sanık hakkında hem adli para cezası, hem de hapis cezası verildiği ve adli para cezaları için TCK'nun 58. maddesine göre tekerrür hükümleri uygulanamayacağı halde tekerrür hükümleri uygulanmasına karar verilirken hiçbir ayrım yapmaksızın sanığın cezasının TCK'nun 58. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+2-İddianamede dava konusu kaçak 6 paket numune sigaranın müsaderesi istendiğinin ve numune dışındaki dava konusu kaçak sigaraların 19.08.2013 tarihinde imha edildiği nazara alınarak, sadece numune alınan 6 paket sigaranın 5607 sayılı Yasanın 13/1. maddesi delaleti ile TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerektiği gözetilmeksizin yazılı şekilde karar verilmesi,
+3-Bozma öncesi hükmün sadece sanık müdafi tarafından temyiz edildiği ve Yargıtay bozma ilamının sanık lehine olduğu gözetilmeksizin, bozma sonrası yapılan yargılama giderlerinin sanıktan tahsiline karar verilmesi,
+Yasaya aykırı ve sanık müdafinin temyiz itirazları bu nedenlerle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Kanunun 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca,
+1-Hükmün tekerrüre ilişkin kısmında bulunan "cezasının" ibaresinden önce gelmek üzere "hapis" ibaresinin eklenmesine,
+2-Hükmün müsadereye ilişkin 4. maddesinin çıkartılarak yerine "Suça konu numune olarak alınan 6 paket kaçak sigaranın 5607 sayılı Yasanın 13/1. maddesi delaletiyle 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine," cümlesinin eklenmesi,
+3-Hükmün yargılama giderine ilişkin 6. maddesinde yer alan "ve bozma ilamı sonrası yapılan 2 davetiye gideri 38-TL ve posta gideri 24,75-TL olmak üzere toplam 91,10-TL yargılama giderinin sanıktan tahsili ile hazineye gelir yazılmasına,
+" ibarelerinin hükümden çıkartılarak yerine gelmek üzere "yargılama giderinin sanıktan tahsili ile hazineye gelir yazılmasına, bozma ilamı sonrası yapılan yargılama giderlerinin ise lehe bozma olması sebebiyle Devlet Hazinesi üzerinde bırakılmasına" ibaresinin eklenmesi ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 03.11.2022 tarihinde oy birliğiyle karar verildi.
