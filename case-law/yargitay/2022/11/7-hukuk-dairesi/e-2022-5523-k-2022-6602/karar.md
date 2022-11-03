@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2022/5523 E. , 2022/6602 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki ortaklığın giderilmesi davasından dolayı mahal mahkemesinden verilen hüküm ve 13.07.2020 tarihli ek karar davalı ... vekili tarafından temyiz edilmekle dosya incelendi, gereği düşünüldü:
+K A R A R
+Yargıtay 14. Hukuk Dairesinin 06.02.2020 tarihli ve 2016/13224 Esas, 2020/1375 sayılı Kararı ile; gerekçeli kararın, davalılar ..., ..., ... ve ...'ya usulüne uygun şekilde tebliğ edilmediği belirtilerek, 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğinin sağlanması için dosyanın mahkemesine iade edildiği; ancak mahkemece, belirtilen eksikliklerin giderilmesi için davacı vekili yerine hükmü temyiz eden davalı ... vekiline muhtıra gönderilerek posta giderlerinin yatırılmasının talep edildiği, anılan davalı vekilince muhtıraya itiraz edildiği ve sonuç olarak mahalline iade kararı gereğinin yerine getirilmediği anlaşılmıştır.
+Bu kez kararın içeriği daha dikkatlice okunarak, yeni bir yazışmaya sebebiyet verilmeksizin ve aksine davranışın hukuki sorumluluk gerektireceği de dikkate alınarak; tebligat için gerekli masrafların davacı taraftan temin edilmek suretiyle gerekçeli kararın, 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde davalılar ..., ..., ... ve ...'ya tebliğinin sağlanması ve temyiz süresinin dolması da beklendikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın MAHKEMESİNE İADESİNE, 03.11.2022 tarihinde oy birliğiyle karar verildi.
