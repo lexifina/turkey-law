@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2022/8169 E. , 2022/15627 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1) Suç tarihinde yürürlükte olan 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. maddesi ile 6545 ve 7242 sayılı Yasalar ile değiştirilen 5607 sayılı Yasanın 3/18. maddesinin yollamasıyla 3/5, 3/10,3/10-son cümle, 3/22, 5/2. maddeleri somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanığın hukuki durumunun tayin ve takdiri gerekirken yazılı şekilde hüküm kurulması,
+2)15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasa ile değişik 5607 sayılı Yasanın 5/2. maddesinin "Yedinci fıkrası hariç, 3 üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine;
+a) Soruşturma evresi sona erinceye kadar ödediği takdirde, hakkında bu Kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında,
+b) Kovuşturma evresinde hüküm verilinceye kadar ödediği takdirde, hakkında bu Kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza üçte bir oranında indirilir. Bu husus, soruşturma evresinde Cumhuriyet savcısı tarafından şüpheliye ihtar edilir. Soruşturma evresinde ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır." hükmünü içermesi karşısında;
+Kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği, sanığa soruşturma aşamasında etkin pişmanlık konusunda ihtarat yapılmadığı cihetle, suça konu eşyanın gümrüklenmiş değerin iki katı tutarının hesaplanarak, verilecek cezada 1/2 oranında indirim yapılacağının sanığa bildirilmesi gerekirken yazılı şekilde 1/3 olarak bildirilerek sanığın yanıltılması ve hakkında ödemediğinden bahisle etkin pişmanlık hükümlerinin uygulanmaması,
+3) Sanıkta ele geçen 1220 karton sigara yönünden dosya arasında bulunan ve soruşturma aşamasında Gümrük İdaresi tarafından hesaplanan KEMT varakasında suça konu eşyanın gümrüklenmiş değeri 70.456,90-TL olarak belirlenmiş iken; mahkeme aşamasında alınan 11.11.2013 tarihli bilirkişi raporunda ise gümrüklenmiş değerinin 80.675,16-TL olarak belirtilmesi nedeniyle KEMT varakası ile bilirkişi raporu arasındaki çelişki giderilerek sonucuna göre ihtarat yapılması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 03/11/2022 tarihinde oy birliğiyle karar verildi.
