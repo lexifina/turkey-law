@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2019/5759 E. , 2022/8055 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+
+2863 sayılı Kanuna aykırılık suçundan sanıklar ..., ... ve ... hakkında tesis edilen hükmün açıklanmasının geri bırakılmasına ilişkin karar ile sanık ...’ın mahkumiyetine ilişkin hüküm, katılan vekili ve sanık ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1-Katılan vekilinin, ..., ... ve ... hakkında tesis edilen hükümlerin açıklanmasının geri bırakılması kararına yönelik temyiz isteminin incelenmesinde:
+Hükmün açıklanmasının geri bırakılması kararının 5271 sayılı CMK'nın 231/12. maddesi uyarınca itiraz kanun yoluna tabi bulunduğu, aynı Kanunun 264. maddesi uyarınca kabul edilebilir bir başvuruda mercide yanılmanın başvuranın hakkını ortadan kaldırmayacağı nazara alınarak, katılan vekilinin temyiz isteminin, itiraz mahiyetinde değerlendirilmesi suretiyle CMK'nın 264/2. maddesi uyarınca gereği mercince yapılmak üzere dosyanın incelenmeksizin mahkemesine iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2-Katılan vekilinin ve sanık ... müdafinin, adı geçen sanığın mahkumiyetine yönelik temyiz istemlerinin incelenmesine gelince:
+Olay günü saat 15:00 sıralarında kaçak kazı yapıldığı ihbarının alınması üzerine olay yerine giden kolluk kuvvetleri tarafından sanık ... ile haklarında hükmün açıklanmasının geri bırakılması kararı verilen diğer sanıklar ..., ... ve ...’ın kazı yaptıkları sırada suçustü yakalandıkları, kazının 1,30 metre derinliğinde olduğunun tespit edildiği, müze uzmanları tarafından hazırlanan 27/02/2015 tarihli raporda, kazı mahallinin 2863 sayılı Kanun kapsamında kaldığının belirlendiği, sanığın aşamalardaki savunmalarında atılı suçu işlediğini kabul ettiği anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin ve katılan vekilinin sair temyiz itirazlarının reddine, ancak;
+1-Suça konu yerin 2863 sayılı Kanunun 6. maddesi kapsamında korunması gerekli kültür varlığı olduğunun belirtilmesi karşısında, sanık hakkında 2863 sayılı Kanunun 74/1. cümlesi gereğince tayin edilen temel cezadan aynı maddenin 2. cümlesi uyarınca indirim yapılamayacağının gözetilmemesi,
+2-Hükmolunan hapis cezası ertelenen sanık hakkında denetim süresi belirlenirken uygulama maddesinin gösterilmemesi,
+3-Kendisini vekil ile temsil ettiren katılan kurum lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi kanuna aykırı,
+4-T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş olup, katılan vekilinin ve sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; 03/11/2022 tarihinde oybirliğiyle karar verildi.
