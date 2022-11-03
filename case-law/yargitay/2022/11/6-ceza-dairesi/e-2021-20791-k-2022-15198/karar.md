@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2021/20791 E. , 2022/15198 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜMLER : Mahkumiyet
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık ... müdafiinin temyiz isteminin TCK’nın 168. maddesinin uygulanması gerektiği, sanık ... müdafiinin temyiz isteminin ise suçla ilgisinin olmadığı, eyleme katılmadığı hususlarına yönelik olduğu belirlenerek yapılan incelemede;
+Sanık ...'ın, eşi olan diğer sanık ... ile birlikte hırsızlık yapmaya karar verip sanık ...'in eyleme araçta gözcülük yaptığı olayda, sanık ...'ın suça doğrudan iştirak ettiği anlaşılmakla, hırsızlık suçundan hüküm kurulurken 5237 sayılı TCK'nın TCK’nın 37/1. maddesi yerine aynı Kanun'un 39/2 maddesi gereğince uygulama yapılması, aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Oluş ve dosya içeriğine göre, sanıklar hakkında nitelikli hırsızlık suçundan kurulan hükümde, eleştiri dışında, herhangi bir isabetsizlik bulunmadığı anlaşılmakla istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik sanıklar müdafiilerinin yerinde görülmeyen TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKÜMLERİN ONANMASINA, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 03.11.2022 tarihinde oybirliği ile karar verildi.
