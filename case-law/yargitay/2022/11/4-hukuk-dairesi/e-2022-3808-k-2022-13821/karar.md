@@ -1,0 +1,18 @@
+4. Hukuk Dairesi 2022/3808 E. , 2022/13821 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında İtiraz Hakem Heyeti tarafından verilen kararın davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, davalıya trafik sigortalı araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada davacının yaralandığını ve malul kaldığını açıklayıp fazlaya dair hakları saklı kalmak kaydı ile 7.500,00 TL maddi tazminatın tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile talebini artırmıştır.
+Davalı vekili, davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince, iddia, savunma ve toplanan kanıtlara göre; davanın kısmen kabulü ile 59.247,49 TL sürekli iş göremezlik, 42.034,02 TL sürekli bakıcı gideri, 1.000,00 TL tedavi giderinin tahsiline karar verilmiş, anılan karara itiraz edilmesi üzerine İtiraz Hakem Heyetince davacı vekilinin ve davalı vekilinin itirazının reddine karar verilmiş, karar, davacı vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan bedensel zarara dayalı iş göremezlik tazminatı istemine ilişkindir.
+Davacı vekili, davacının meydana kazada yaralandığını ve malul kaldığını açıklayıp iş göremezlik tazminatı talebinde bulunmuştur.
+Maluliyet oranının tespitine yönelik alınan raporda davacının maluliyet oranının %81 olduğu, raporun geçerlilik süresinin 3 yıl olduğu belirtilmiş, hakem heyetince de anılan rapor karara esas alınarak 3 yıllık sürekli iş göremezlik tazminatına ve diğer tazminatlara karar verilmiştir. Varılan sonuç dosya kapsamına uygun düşmemektedir.
+Davacının talebi sürekli iş göremezlik ve sürekli bakıcı gideri talebi olup davacıda oluşan maluliyetin sürekli olup olmadığının belirlenmesi gerekmekte olup süreklilik oluşturmayan maluliyet oranının tazminata esas alınarak karar verilmesi hatalıdır.
+Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının usulüne uygun şekilde belirlenmesi gerekmektedir. Söz konusu belirlemenin ise kaza tarihi 11.10.2008 tarihinden önce ise Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11.10.2008 tarihi ile 01.09.2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01.09.2013-01.06.2015 tarihleri arası Maluliyet Tespiti İşlemleri Yönetmeliği, 01.06.2015-20.02.2019 tarihleri arası Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurul Raporları Hakkında Yönetmelik, 20.02.2019 tarihinden sonra Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümleri dikkate alınarak yapılması gerekmektedir.
+Maluliyete ilişkin alınacak raporların kaza tarihinde yürürlükte olan mevzuat hükümlerine göre düzenlenmesi gereklidir.
+Davaya konu kaza tarihi 12.04.2018 olup, kaza tarihi itibari ile yürürlükte olan yönetmelik, Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurul Raporları Hakkında Yönetmeliktir.
+Buna göre, İtiraz Hakem Heyetince kaza tarihi itibari ile yürürlükteki Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurul Raporları Hakkında Yönetmelik hükümleri uyarınca, usulüne uygun, denetime ve karar vermeye elverişli olacak şekilde davacının maluliyet derecesi ve oranının, maluliyetin sürekli olup olmadığının belirlenmesi amacıyla önceki raporların da irdelendiği yeni bir rapor alınıp hasıl olacak sonuca göre karar verilmek üzere kararın bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 03.11.2022 gününde oybirliğiyle karar verildi.
