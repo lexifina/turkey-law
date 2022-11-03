@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/24556 E. , 2022/13765 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden davanın kısmen kabulüne dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, müvekkilinin murisi ...'in dava dışı İş Bankasından kullanmış olduğu tüketici kredisi sebebiyle davalı sigorta şirketi ile hayat sigortası poliçesini imzalamış olduklarını, tüketici kredi borcunun sigorta şirketi tarafından ödenmesi gerektiğini, ancak sigorta şirketi tarafından bu ödemenin yapılmadığını belirterek 14.526,00 TL'nin davalı sigorta şirketinden tahsilini talep etmiştir.
+Davalı vekili, müvekkili ile dava dışı muris ... arasında İş Bankasından kullanmış olduğu, 3 yıl süreli tüketici kredilerine yönelik hayat sigortası poliçesi düzenlendiğini ve sigortalının 23/08/2010 tarihinde öldüğünü, bu durumda hayat sigortası menfaatlerinin İş Bankasına geçtiğini ve talep hakkının da bu bankada olduğunu belirterek usulden ve ayrıca sigortalının sigortadan önceki hastalığını gizlediğinden bahisle esastan davanın reddini savunmuştur.
+Yapılan yargılama sonucu davanın kısmen kabulüne dair verilen hüküm, davalı vekili temyizi üzerine, Dairemizin 07/11/2019 gün ve 2017/1654 E. 2019/10302 K. sayılı ilamı ile bozulmuştur. Mahkemece, uyulmasına karar verilen bozma ilamı, toplanan delillere göre; davanın kısmen kabulü ile 14.185,98 TL'nin dava tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak, davacıya verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, uyulan bozma ilamı uyarınca karar verilmiş olmasına, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına göre; davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 727,00 TL kalan onama harcının temyiz eden davalıdan alınmasına 03/11/2022 tarihinde oy birliğiyle karar verildi.
