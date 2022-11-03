@@ -1,0 +1,23 @@
+T.C. İstanbul Anadolu 3. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/808 Esas
+KARAR NO : 2022/774
+DAVA : Alacak (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 17/10/2022
+KARAR TARİHİ : 03/11/2022
+
+Mahkememizde görülmekte olan Alacak (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Davalı ------ sözleşmesi aktedildiğini, davalı tarafından teslim edilen ---- arızalandığını, bu arızaların davalı tarafından giderilemediğini bu nedenle davacı tarafından --- davalıya ödenerek sözleşmenin ---- gelen arıza nedeniyle feshedilmek zorunda kalındığını, davalı tarafın ödemeyi geri göndermeyerek ve--- kaldırarak feshe onay verdiğini, ihtarname gereğini yerine getirmediğini, davacının alamadığı hizmeti başka ---- suretiyle ek masraf yaptığını, davalının sözleşme gereği ifa yükümlülüğünü yerine getirmemesine rağmen, kira karşılığı olan çeklerin bedelini tahsil etmeye çalıştığını, davalı tarafında ---- çalışır halde bulundurmadığı halde kira borcu karşılığı verilmiş olan davacı tarafça borçlu olmadığı halde ödenmek zorunda kalınan ----------- ---- çeki ile ------------ tarihinden sonra işin devamı için kullanılmak zorunda kalınan---- 26.06.2022 tarihi arası ---- üzere toplam --- olmak üzere toplam ---- ettiklerini, ayrıca------ nedeniyle davacı şirketin dışarıdan temin ettiği ----- uzadığını, uzayan bir ay için davacı şirketin-------- olmak üzere ödeme zorunda kaldığı---------itibaren işleyecek ticari reeskont faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava; Hukuki niteliği itibariyle ;ticari nitelikte taşınır ---- sözleşmesinden kaynaklı alacak talebine ilişkindir.
+İncelenen tüm dosya kapsamına göre; Dava; "ticari nitelikte taşınır kira sözleşmesinden kaynaklı alacak" talebidir.
+Bir davanın Ticaret Mahkemelerinde görülebilmesi için açılan davanın mutlak veya nispi ticari davalardan olması gerekmektedir. Mutlak ticari davalar 6102 sayılı TTK'nun 4. Maddesi uyarınca TTK'nda düzenlenmiş olan bütün hususlardan doğan davalar ile TTK'nun 4. Maddesinde belirtilen özel kanunlardaki davalardır. Nispi ticari davalar ise her iki tarafın tacir olduğu ve dava konusu uyuşmazlığın her iki tarafın ticari işletmesi ile ilgili olduğu davalardır. Yine 6100 Sayılı HMK.'nın Sulh Hukuk Mahkemelerinin Görevi başlıklı 4/1-a maddesinde yer alan; "Kiralanan taşınırların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaları," hükmüne göre kira sözleşmesinden doğan uyuşmazlıkların tümüne bakmakla görevli mahkeme Sulh Hukuk Mahkemeleridir.
+Görev hususu kamu düzenine ilişkin olup taraflarca ileri sürülmese dahi yargılamanın her aşamasında resen nazara alınır.
+Somut davada, davacı ile davalı arasında ---- sözleşmesi yapıldığı anlaşılmakla, taraflar arasında yapılan sözleşmenin 13.üncü maddesinde --- davacı kiracının çalışanı olduğu,--- ve ödemelerinin davacı kiracı tarafından yapılacağı beyan edilmiştir. Buna göre, kiralamaya --- hakimiyetine terk edilmiş, kira bedeli de açıkça kararlaştırılmıştır--- sözleşmesinden kaynaklanan uyuşmazlığın Sulh Hukuk Mahkemesince görülüp sonuçlandırılması gerekir.---sayılı ilamı). Bu nedenle -----kaynaklanan alacak davalarında görevli mahkeme sulh hukuk mahkemesi olmakla; dava dilekçesinin mahkememizin görevsizliği nedeniyle reddine karar verilmesi gerekmiş aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M : Gerekçesi yukarıda açıklandığı üzere;
+1-Mahkememizin görevsizliği nedeniyle HMK.'nın 114(1)/c maddesinin yollamasıyla HMK.'nın 115(2). Maddesi uyarınca davanın dava şartı yokluğu nedeniyle usulden REDDİNE,
+2-HMK.'nın 20.maddesi uyarınca, iş bu kararın kesinleştiği tarihten itibaren iki haftalık süre içerisinde başvuru halinde, dava dosyasının görevli -- Nöbetçi Sulh Hukuk Mahkemesine gönderilmesine,
+3-HMK 'nun 331/2. maddesi son cümlesi uyarınca dosya süresi içinde görevli mahkemeye gönderilmediği takdirde talep halinde yargılama gideri ve vekâlet ücreti hususunda mahkememizce karar verilmesine,
+4-Karar kesinleştiğinde HMK'nun 20/1. maddesi uyarınca 2 haftalık kesin süre içinde başvurulması halinde dosyanın görevli mahkemesine gönderilmesine, belirlenen süre içinde başvurulmadığı takdirde mahkememizce davanın açılmamış sayılmasına karar verileceğinin ihtarına,
+Dair, dosya üzerinden yapılan inceleme sonucunda gerekçeli kararın tebliğinden itibaren 2 haftalık süre içerisinde İSTİNAF kanun yolu açık olmak üzere oy birliği ile karar verildi.
