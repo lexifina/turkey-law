@@ -1,0 +1,60 @@
+Danıştay 2. Daire Başkanlığı 2021/1726 E. , 2022/5635 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2021/1726
+Karar No : 2022/5635
+
+TEMYİZ EDEN (DAVALI) : … Genel Müdürlüğü
+VEKİLİ : Hukuk Müşaviri …
+
+KARŞI TARAF (DAVACI) : …
+
+İSTEMİN KONUSU : … İdare Mahkemesince verilen … günlü, E:…, K:… sayılı kararın, dilekçede yazılı nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesi uyarınca temyizen incelenerek bozulması isteminden ibarettir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Çankırı ili, … İlçe Emniyet Amiri olarak görev yapan davacı, 4. sınıf emniyet müdürü rütbesine terfi ettirilmemesine ilişkin … sayılı Yüksek Değerlendirme Kurulu kararının iptali istemiyle dava açmıştır.
+İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin temyize konu kararıyla; 3201 sayılı Emniyet Teşkilat Kanunu'nun 4638 sayılı Kanun ile değişik 55. maddesinde terfilerin kıdem ve liyakata göre yapılacağı, her bir rütbe için belirlenen zorunlu bekleme süreleri sonunda bir üst rütbeye terfii edebilmek için bekleme süresi kadar olumlu sicil alınması ve bir üst rütbede boş kadronun olması gerektiği; kıdem sırasının her yıl duyurulacağı, polis amirlerinin bir üst rütbeye terfiinde fiili çalışma süresinin esas alınacağı, kıdem sırasının belirlenmesinde ise bulunulan rütbeye terfi tarihinin esas alınacağı; 3201 sayılı Kanun'a dayanılarak 10/05/2015 günlü, 29351 sayılı Resmi Gazete'de yayımlanan Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışmalarına İlişkin Yönetmelik'in 8. maddesi uyarınca kurullarda görüşme sırasının kıdeme göre, rütbelere terfilerin ise 12. maddede belirtilen şartları taşımak kaydıyla likayate göre yapılacağı; bir üst rütbeye terfi konusundaki temel iki ölçütün, kıdem ve liyakat olduğu, Yönetmelikte değerlendirme kurullarınca verilecek karar türlerinin "terfi eder", "kadrosuzluk nedeniyle terfi etmez" ve "terfi etmez" şeklinde belirtildiği, davacının da olduğu pek çok personel için "eşitlik ilkesi gereği, herhangi bir liyakat değerlendirmesi yapılmaksızın prensip olarak terfi ettirilmeme" kararı alındığı, Yönetmelik'in 20. maddesi uyarınca liyakat değerlendirmesi yapılmasının gerekli olduğu; bu itibarla, Değerlendirme Kurulunun liyakat değerlendirmesi yapılmaksızın terfi etmez kararı alma yetkisinin bulunmadığı sonucuna varıldığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davalı idare tarafından özetle; … sayılı Yüksek Değerlendirme Kurulu Kararının 3. maddesinde, “YDK tarafından yapılan değerlendirmede; 3201 sayılı Kanun'un 55. maddesinin üçüncü fikrasında belirtilen rütbelere göre azami kadro oranı ve Bakanlık Makamının rütbelere göre terfi ettirilecek kadro sayılarına ilişkin 24/07/2015 tarihli onayına bağlı kalınarak, 3. sınıf ve 4. sınıf emniyet müdürü rütbesinde 2 yıl bekleme süresini dolduranlar ile emniyet amiri rütbesinde 3 yıl bekleme süresini dolduran ve aynı hukuksal durumda bulunan personel hakkında eşitlik ilkesi çerçevesinde, herhangi bir liyakat değerlendirmesi yapılmaksızın prensip olarak terfi ettirilmemesine, bu kapsamda bulunan personelin terfi durumunun, 3201 sayılı Kanun ve yönetmelik hükümleri çerçevesinde 2016 yılında toplanacak YDK tarafından değerlendirilmesine karar verilmiştir.” şeklinde karar alındığı, bu çerçevede 2015 yılında bir üst rütbeye terfi durumu değerlendirmeye alınan davacı hakkında “terfi etmez” kararı verildiği, anılan işlemin hukuka uygun olduğu ileri sürülmektedir.
+
+KARŞI TARAFIN CEVABI : Davacı tarafından cevap verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ : …
+DÜŞÜNCESİ : Temyiz isteminin reddi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay İkinci Dairesince; Danıştay Beşinci Dairesinin E:2016/30671 sayılı esasında kayıtlı iken, Danıştay Başkanlık Kurulunun, Danıştay dava daireleri arasındaki iş bölümünün belirlenmesine ilişkin 18/12/2020 günlü, K:2020/62 sayılı kararının "Ortak Hükümler" başlıklı kısmının 6. fıkrası uyarınca gönderme kararı verilmeksizin Dairemize devredilen dosyada, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, dosyanın tekemmül ettiği görülerek yürütmenin durdurulması istemi hakkında bir karar verilmeksizin işin gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+MADDİ OLAY :
+… günlü, … sayılı kararla Yüksek Değerlendirme Kurulunda, eşitlik ilkesi çerçevesinde herhangi bir liyakat değerlendirmesi yapılmaksızın davacının prensip olarak terfi ettirilmemesine karar verilmiştir.
+Bu işlemin iptali istemiyle temyizen incelenmekte olan dava açılmıştır
+
+İLGİLİ MEVZUAT :
+3201 sayılı Emniyet Teşkilat Kanunu'nun dava konusu işlem tarihinde yürürlükte olan 6638 sayılı Kanun ile değişik "Terfi ve atama" başlıklı 55. maddesinde "...Rütbelere terfi ettirilecek personelin kurullarda görüşülmesi kıdem sırasına göre, rütbelere terfiler ise bu maddede öngörülen sınav ve eğitim şartı saklı kalmak üzere liyakate göre yapılır." hükmü yer almaktadır.
+Bu maddeye dayanılarak hazırlanan ve 10/05/2015 günlü, 29351 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik'in 4. maddesinde "Liyakat", personelin bir üst rütbedeki görevlerin gereklerini yerine getirebilme niteliği olarak tanımlanmış; "Merkez ve Yüksek Değerlendirme Kurullarının değerlendirme ve karar usulü" başlıklı 20. maddesinde, "(1) Merkez ve Yüksek Değerlendirme Kurulları, terfi edecek personel hakkında;
+a) Bulunduğu rütbedeki performans değerlendirme, başarı ve üstün başarı belgesi bilgilerini,
+b) Mesleki bilgi, beceri ve davranışları ile geçmiş hizmetlerini,
+c) Bulunduğu rütbede, affa uğramış olsa bile, adli mercilerce verilen cezalarını,
+ç) Bulunduğu rütbede, affa uğramış olsa bile, verilen disiplin cezalarını,
+d) Hakkında devam etmekte olan soruşturma ve kovuşturma bilgilerini,
+e) Bu Yönetmelikte belirtilen sınavlar sonucunda elde ettiği başarı durumlarını dikkate alarak belirleyecekleri liyakat koşullarına göre değerlendirerek, edinecekleri kanaate göre oy çokluğu ile karar verirler.
+(2) Birinci fıkranın (d) bendi kapsamında yapılacak değerlendirmede; soruşturma açılmasına neden olan ihbar ve şikâyetlerin personeli mağdur etmek amacıyla yapıldığı yönünde Kurul üyelerinde kanaat oluşması halinde, yapılan soruşturma ve kovuşturmalar dikkate alınmaz.
+(3) Liyakatli olduğu değerlendirilen personel hakkında; terfi edeceği rütbede boş kadro bulunması halinde “Terfi eder.”, boş kadro bulunmaması halinde “Kadrosuzluk nedeniyle terfi etmez.” kararı verilir. Bir üst rütbeye terfi etmek için yetersiz görülen personel hakkında ise “Terfi etmez.” kararı verilir." hükmüne; "Kurullara hazırlık ve toplanma zamanı" başlıklı 21. maddesinde ise, "(1) Genel Müdürlük Personel Dairesi Başkanlığı tarafından;
+a) Yıl içinde terfi edecek polis amirlerinin sicili, adı, soyadı, rütbesi, grubu, bulundukları rütbedeki bekleme süreleri, bulunduğu rütbe ve üst rütbeye terfi tarihleri, performans değerlendirme puanlarının ortalaması, bulunduğu rütbedeki cezaları, başarı ve üstün başarı belgeleri, rütbede değerlendirilmeyecek süre ve sebepleri, yazılı ve sözlü sınav sonuçları, yöneticilik ile ilgili hizmetiçi eğitim başarı durumları ve liyakate esas alınacak diğer bilgi ve belgeler ilgili değerlendirme kuruluna sunulur." hükmüne yer verilmiştir.
+
+HUKUKİ DEĞERLENDİRME:
+3201 sayılı Kanun'un 6638 sayılı Kanun ile değişik 55. maddesi ile Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik hükümleri dikkate alındığında; rütbelere terfi ettirilecek personelin kurullarda görüşülmesinin kıdem sırasına göre, rütbelere terfilerin ise liyakate göre yapılacağı anlaşılmaktadır.
+Buna göre, rütbelere terfi ettirilecek personelden; liyakatli olduğu değerlendirilen personel hakkında kadronun bulunması halinde "terfi eder" kararı, kadro bulunmaması halinde ise "kadrosuzluk nedeniyle terfi etmez" kararı verilmesi, bir üst rütbeye terfi etmek için liyakat yönünden yeterli görülmeyen personel hakkında “terfi etmez” kararı verilmesi; personelin liyakat koşullarına göre değerlendirilmelerinde ise, bulunduğu rütbedeki performans değerlendirme notunun, başarı ve üstün başarı belgesi bilgilerinin, mesleki bilgi, beceri ve davranışları ile geçmiş hizmetlerinin, bulunduğu rütbede, affa uğramış olsa bile, adli mercilerce verilen cezalarının, verilen disiplin cezalarının, hakkında devam etmekte olan soruşturma ve kovuşturma bilgilerinin ve Yönetmelikte belirtilen sınavlar sonucunda elde ettiği başarı durumlarının bir bütün halinde dikkate alınması gerekmektedir.
+Diğer taraftan, davalı idarenin, ilgili personelin bir üst rütbeye terfi ettirilmesi konusunda takdir yetkisi bulunduğu açık ise de bu yetkinin, yukarıda belirtilen kapsamda uygulanması sırasında eşit, objektif ve istikrarlı bir uygulamanın sağlanması hukuk devleti ilkesinin gereğidir.
+Olayda, davalı idarece, Yüksek Değerlendirme Kurulunun 2015/3 sayılı kararının 3. maddesinde yer alan, “YDK tarafından yapılan değerlendirmede; 3201 sayılı Kanunun 55 inci maddesinin üçüncü fikrasında belirtilen rütbelere göre azami kadro oranı ve Bakanlık Makamının rütbelere göre terfi ettirilecek kadro sayılarına ilişkin 24/07/2015 tarihli onayına bağlı kalınarak, 3. Sınıf ve 4. Sınıf Emniyet Müdürü rütbesinde 2 yıl bekleme süresini dolduranlar ile Emniyet Amiri rütbesinde 3 yıl bekleme süresini dolduran ve aynı hukuksal durumda bulunan personel hakkında eşitlik ilkesi çerçevesinde, herhangi bir liyakat değerlendirmesi yapılmaksızın prensip olarak terfi ettirilmemesine, bu kapsamda bulunan personelin terfi durumunun, 3201 sayılı Kanun ve Yönetmelik hükümleri çerçevesinde 2016 yılında toplanacak YDK tarafından değerlendirilmesine karar verilmiştir.” şeklindeki kural uyarınca 2015 yılında bir üst rütbeye terfi durumu değerlendirmeye alınan davacı hakkında liyakat değerlendirmesi yapılmaksızın “terfi etmez” kararı verilmişse de yukarıda ayrıntısına yer verilen mevzuat hükümleri uyarınca davalı idare personelinin terfi değerlendirmelerinin liyakate göre yapılacağının ve yapılan değerlendirme sonucunda liyakatli olduğu değerlendirilen personel hakkında kadronun bulunması halinde "terfi eder", kadro bulunmaması halinde "kadrosuzluk nedeniyle terfi etmez", bir üst rütbeye terfi etmek için liyakat yönünden yeterli görülmeyen personel hakkında ise “terfi etmez” kararı verileceğinin kurala bağlanmış olması ve anılan düzenlemeler karşısında Yüksek Değerlendirme Kurulunun 2015/3 sayılı kararının 3. maddesinin herhangi bir dayanağının olmadığı ve bu şekilde bir prensip kararı alınmasının hukuka aykırı olduğu dikkate alındığında, davalı idarece, davacının terfi durumunun, bulunduğu rütbedeki performans değerlendirme notunun, başarı ve üstün başarı belgesi bilgilerinin, mesleki bilgi, beceri ve davranışları ile geçmiş hizmetlerinin, bulunduğu rütbede, affa uğramış olsa bile, adli mercilerce verilen cezalarının, verilen disiplin cezalarının, hakkında devam etmekte olan soruşturma ve kovuşturma bilgilerinin ve Yönetmelikte belirtilen sınavlar sonucunda elde ettiği başarı durumlarının bir bütün halinde dikkate alınarak liyakat yönünden yeniden değerlendirilmesi gerektiği sonucuna varıldığından, dava konusu işlemde hukuka uyarlık, dava konusu işlemin iptali yolundaki İdare Mahkemesi kararında sonucu itibarıyla hukuki isabetsizlik görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. DAVALI İDARENİN TEMYİZ İSTEMİNİN REDDİNE,
+2. … İdare Mahkemesince verilen ve hüküm fıkrası itibarıyla hukuka uygun bulunan … günlü; E:…, K:… sayılı temyize konu kararın yukarıda belirtilen gerekçeyle ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan davalı idare üzerinde bırakılmasına,
+4. Dosyanın Mahkemesine gönderilmesine,
+5. 2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren onbeş (15) gün içinde Danıştayda karar düzeltme yolu açık olmak üzere, 03/11/2022 tarihinde oybirliğiyle karar verildi.
