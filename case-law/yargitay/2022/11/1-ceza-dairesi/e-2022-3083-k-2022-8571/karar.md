@@ -1,0 +1,20 @@
+1. Ceza Dairesi 2022/3083 E. , 2022/8571 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürme, yardım eden sıfatıyla kasten öldürme
+HÜKÜMLER : A) ... 3. Ağır Ceza Mahkemesinin 06/07/2021 tarih ve 2020/218 Esas, 2021/306 sayılı kararı ile ;
+1) Sanık ... hakkında : maktule yönelik silahla kasten yaralama sonucu ölüme neden olma suçundan TCK’nin 87/4-son, 29, 62, 53. maddeleri uyarınca 8 yıl 9 ay hapis cezasıyla cezalandırılmasına,
+2) Sanık ... hakkında : maktule yönelik yardım eden sıfatıyla kasten öldürme suçundan CMK’nin 223/2-e maddesi uyarınca beraatine dair karar.
+B) ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 24/12/2021 tarih ve 2021/1490 Esas, 2021/2910 sayılı kararı ile ;
+1) Sanık ... hakkında kurulan beraat hükmüne yönelik istinaf başvurusunun esastan reddine,
+2) Sanık ... hakkında kurulan mahkumiyet hükmünün CMK’nin 280/2. maddesi uyarınca kaldırılarak, sanık ... hakkında : maktule yönelik kasten öldürme suçundan TCK’nin 81/1, 29, 53. maddeleri uyarınca 18 yıl hapis cezasıyla cezalandırılmasına dair karar.
+
+TÜRK MİLLETİ ADINA
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 24/12/2021 tarih ve 2021/1490 Esas, 2021/2910 sayılı kararının, sanık ... müdafii ile katılanlar vekili tarafından 5271 sayılı CMK'nin 291 ve 295. maddelerinde belirtilen süreler içinde, aynı Kanun'un 294. maddesi uyarınca gerekçeli olarak temyiz edildiği anlaşılmıştır.
+Sanık müdafii ile katılanlar vekilinin duruşmalı inceleme istemlerinin 7079 sayılı Kanun'un 94. maddesi ile değişik 5271 sayılı CMK’nin 299. maddesi uyarınca reddiyle, incelemenin dosya üzerinden yapılması uygun görülmekle;
+Gereği görüşülüp düşünüldü:
+Sanık ... hakkında hükmedilen hapis cezasının 5 yılın üzerinde olması nedeniyle bölge adliye mahkemesi kararının 5271 sayılı CMK'nin 286/2-a maddesi gereğince uyarınca, sanık ...’a isnat edilen 5237 sayılı TCK'nin 81/1, 39. maddelerinde düzenlenen yardım eden sıfatıyla kasten öldürme suçu için yasada öngörülen hapis cezasının üst sınırının on yıldan fazla olması nedeniyle ilk derece mahkemesince verilen "beraat" hükmüne yönelik istinaf başvurusunun esastan reddine dair kararın 5271 sayılı CMK'nin 286/2-g maddesi gereğince temyizi kabil olduğu belirlenerek yapılan incelemede;
+Sanık ... hakkında maktule yönelik silahla kasten yaralama sonucu ölüme neden olma suçundan TCK’nin 87/4-son, 29, 62, 53. maddeleri uyarınca 8 yıl 9 ay hapis cezasıyla cezalandırılmasına, sanık ... hakkında maktule yönelik yardım eden sıfatıyla kasten öldürme suçundan CMK’nin 223/2-e maddesi uyarınca beraatine dair ... 3. Ağır Ceza Mahkemesince kurulan hükümlere karşı sanık ... müdafii ve katılanlar vekili tarafından istinaf başvurularında bulunulması üzerine, sanık ... hakkında kurulan beraat hükmüne yönelik istinaf başvurusunun esastan reddine, katılanlar vekilinin istinaf başvurusunun kabulü ile duruşma açılarak yeniden kurulan hükümle, sanık ... hakkında maktule yönelik kasten öldürme suçundan TCK’nin 81/1, 29, 53.maddeleri uyarınca 18 yıl hapis cezasıyla cezalandırılmasına ilişkin ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 24/12/2021 tarih ve 2021/1490 Esas, 2021/2910 sayılı kararında isabetsizlik görülmemiş olduğundan, anılan karara karşı süresi içerisinde temyiz talebinde bulunan sanık ... müdafinin suç niteliğine, haksız tahrikin derecesine, katılanlar vekilinin suç niteliğine, haksız tahrik indirim nedeni bulunmadığına, sanık ... hakkında mahkumiyet kararı verilmesi gerektiğine yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle ; 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA, sanık ... hakkında
+hükmolunan ceza miktarı ile tutuklulukta kaldığı süre dikkate alınarak, müdafisinin tahliye talebinin REDDİNE,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/2-b maddesi gereğince “... 3.Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03/11/2022 gününde oy birliği ile karar verildi.
