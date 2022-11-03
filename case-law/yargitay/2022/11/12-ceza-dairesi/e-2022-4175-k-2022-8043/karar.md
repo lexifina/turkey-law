@@ -1,0 +1,6 @@
+12. Ceza Dairesi 2022/4175 E. , 2022/8043 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+2863 sayılı Kanuna aykırılık suçundan sanıklar hakkında verilen beraat hükmü, hükmün açıklanmasının geri bırakılmasına ilişkin karar ve 08/04/2021 tarihli ek karar, müşteki vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Kanununun 28. ve Yargıtay İç Yönetmeliğinin 37. maddeleri gereğince yerel mahkemelerce verilen kararların temyiz yolu ile incelenmesinde Yargıtay Cumhuriyet Başsavcılığınca o konudaki hukuki görüşün açıklandığı bir tebliğname düzenlenmesi gerekmekte olup, müşteki kurum vekili tarafından 24/04/2021 tarihli dilekçe ile, ... 9. Asliye Ceza Mahkemesinin 08/04/2021 tarihli ek kararına karşı da temyiz isteminde bulunulduğu, ancak, 29/05/2022 tarihli tebliğnamede müşteki kurum vekilinin, ... 9. Asliye Ceza Mahkemesinin 08/04/2021 tarihli ek kararına yönelik temyiz istemi ile ilgili olarak görüş belirtilmediği anlaşıldığından; müşteki kurum vekilinin ek karara yönelik temyiz istemi ile ilgili görüş bildirilmek ve düzenlenecek ek tebliğname ile birlikte gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 03/11/2022 tarihinde oybirliğiyle karar verildi.
