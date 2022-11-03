@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2022/7791 E. , 2022/15275 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+İLK DERECE
+MAHKEMESİ : Ödemiş 1. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan yargılama sonunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtayca incelenmesi davacı idare vekilince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü;
+- K A R A R -
+Dava, 4650 sayılı Kanun'la değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazınyol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davacı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesinin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra Ödemiş 1. Asliye Hukuk Mahkemesinin 2019/954 Esas, 2021/71 Karar sayılı kararının incelenmesinde,
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki İzmir İli, Ödemiş İlçesi, Bezdegüme Mahallesi 1809 parsel sayılı taşınmazın zeminine 2942 sayılı Kamulaştırma Kanunu'nun 11/1-g maddesi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak; üzerindeki yapıya aynı Kanun'un 11/1-h maddesi uyarınca resmi birim fiyatları esas alınıp yıpranma payı düşülerek, ağaçlara ise yaş, cins ve verim durumu dikkate alınmak suretiyle değer biçilmesine ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir.Ancak ;
+
+Dava konusu taşınmazın tapu kayıtlarından, daha önceden TEDAŞ lehine eski irtifak hakkı tesis edildiği anlaşıldığından, bu irtifak hakkının taşınmazın değerini olumsuz etki edeceği muhakkak olup, bu irtifak nedeniyle taşınmaz üzerinde oluşan olumsuz etki, oran ve miktarı araştırılarak, bedele yansıtılmadan eksik inceleme ile yazılı şekilde hüküm kurulması,
+Doğru görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olduğundan Ödemiş 1. Asliye Hukuk Mahkemesi hükmünün yukarıda açıklanan gerekçelerle HMK'nın 371. maddesi uyarınca BOZULMASINA, HMK’nın 373/1. maddesi uyarınca kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesine GÖNDERİLMESİNE, 03.11. 2022 tarihinde oy birliğiyle karar verildi.
