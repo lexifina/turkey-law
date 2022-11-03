@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2021/23847 E. , 2022/15546 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Emre itaatsizlikte ısrar suçundan sanık ... hakkında yapılan yargılama sonunda, her ne kadar sanık hakkında emre itaatsizlikte ısrar suçu işlediği iddiasıyla cezalandırılması talebiyle kamu davası açılmış ise de müsnet suçun unsurları itibariyle oluşmadığı sabit görüldüğünden CMK'nun 223. maddesi uyarınca sanığın beraatine dair (Kapatılan) 5. Kolordu Komutanlığı Askeri Mahkemesince verilen 02.09.2015 tarihli ve 2014/419 Esas ve 2015/1134 Karar sayılı hükmün Askeri Savcı tarafından temyizi üzerine;
+(Kapatılan) Askeri Yargıtay 3'üncü Dairesinin 05/01/2016 tarihli, 2015/617 Esas, 2016/13 Karar sayılı kararıyla; beraat hükmü eksik soruşturma yönünden bozulmuştur.
+Bozma üzerine (Kapatılan) 5. Kolordu Komutanlığı Askeri Mahkemesince önceki 02.09.2015 tarihli hükümde direnilmesine karar verilmiştir.
+(Kapatılan) 5. Kolordu Komutanlığı Askeri Mahkemesince verilen 10.03.2017 tarih 2016/95 Esas ve 2017/74 Karar sayılı (Askeri Mahkemelerin kapatılması sonrasında dosya Edirne 3. Asliye Ceza Mahkemesine devredilmiş ve aynı Mahkemenin 10.03.2017 tarihli ve 2014/665 Esas, 2017/565 Karar numarasını almıştır) direnme kararına konu dava dosyası Askeri Savcının temyizi üzerine dairemize gönderilmekle dosya incelendi, gereği görüşülüp düşünüldü;
+(Kapatılan) Askeri Yargıtay 3'üncü Dairesinin 05/01/2016 tarihli, 2015/617 Esas, 2016/13 Karar sayılı bozma kararının yerinde olduğu değerlendirilerek 5271 sayılı Ceza Muhakemesi Kanunu'nun 02.12.2016 gün ve 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 36. maddesiyle değişik 307. maddesinin dördüncü fıkrası gereğince direnme kararını incelemek üzere dosyanın Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.11.2022 tarihinde oy birliğiyle karar verildi.
