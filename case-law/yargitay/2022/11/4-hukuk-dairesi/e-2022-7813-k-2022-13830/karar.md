@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/7813 E. , 2022/13830 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında İtiraz Hakem Heyeti tarafından verilen kararın karşı taraf (davalı) vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, davalıya kasko sigortalı aracın gerçekleşen kazada hasarlandığını açıklayıp 120.000,00 TL maddi tazminatın tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince, iddia, savunma ve toplanan kanıtlara göre; davanın usulden reddine karar verilmiş, anılan karara karşı davacı vekilince itiraz edilmesi üzerine, İtiraz Hakem Heyetince davacı vekilinin itirazının kabulü ile hakem heyeti kararı kaldırılarak davanın kabulüne ve 120.000,00 TL’nin davalıdan tahsiline karar verilmiş, karar, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan kararın ONANMASINA ve aşağıda dökümü yazılı 6.916,30 TL kalan onama harcının temyiz eden davalıdan alınmasına 03/11/2022 gününde oybirliğiyle karar verildi.
