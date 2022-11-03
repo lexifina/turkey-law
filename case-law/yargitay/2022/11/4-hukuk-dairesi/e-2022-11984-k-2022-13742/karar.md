@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2022/11984 E. , 2022/13742 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+
+6100 sayılı HMK m. 314/2 maddesi uyarınca; sulh, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesi veya bölge adliye mahkemesince sulh doğrultusunda ek karar verilir. 28.07.2020 tarihinde yürürlüğe giren 7251 sayılı Kanun’un 30. maddesi ile HMK’nın 314. maddesine eklenen 3. fıkraya göre ‘‘Sulh, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı sulh hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir.'' hükmünü içermektedir.
+Karar, taraf vekillerince temyiz edildikten sonra davacı vekili Avukat ... 05/09/2022 tarihli dilekçesi ile davalı taraf ile sulh olduklarını bildirmiştir.
+Bu itibarla, sulh ve ödemeye ilişkin belgeler getirtilerek, davacı vekilinin vekaletnamesine sulh yetkisi bulunup bulunmadığı da denetlenmek suretiyle ... İtiraz Hakem Heyetince sulh hususunda ek karar verilebilmesi için dosyanın saklayan mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının gösterilen şekilde işlem yapılması için İtiraz Hakem Heyetine iletilmek üzere İstanbul Anadolu 11. Asliye Ticaret Mahkemesine İŞLEMSİZ İADESİNE, tarafların temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, 03/11/2022 tarihinde oybirliğiyle karar verildi.
+
+.
