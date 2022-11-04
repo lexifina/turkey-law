@@ -1,0 +1,15 @@
+Danıştay 8. Daire Başkanlığı 2022/6813 E. , 2022/6301 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2022/6813
+Karar No : 2022/6301
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ
+
+Davacı … vekili Av. … tarafından,Kara Kuvvetleri Komutanlığı'na bağlı İstanbul Tuzla Piyade Okul Komutanlığında … statünde eğitim gören müvekkilinin, subay temel askerlik ve subaylık anlayışı kazandırma eğitiminden beden eğitimi dersinden 2. kez başarısız olduğundan bahisle okulla ilişiğinin kesilmesine ilişkin Piyade Okul Komutanlığı'nın ... tarih ve ... sayılı işlemin iptali istemiyle Milli Savunma Bakanlığı'na karşı açılan dava sonucunda; genel yetki kuralı uyarınca uyuşmazlığın görüm ve çözümünde işlemi tesis eden idarenin bulunduğu yer idare mahkemesi olan Ankara İdare Mahkemesi'nin yetkili olduğuna ilişkin İstanbul 12. İdare Mahkemesinin 08/06/2022 tarih ve E:2022/961, K:2022/1034 sayılı yetki ret kararı ile uyuşmazlığın İstanbul Tuzla Piyade Okul Komutanlığı'nın 08.04.2022 tarih ve O-25066272 sayılı emriyle ilişik kesme işleminden kaynaklandığı dikkate alındığında, uyuşmazlığın görüm ve çözümünün anılan komutanlığın bulunduğu İstanbul İlinin idari yargı yetkisi bakımından bağlı bulunduğu İstanbul İdare Mahkemesi'nin yetkili olduğuna ilişkin Ankara 11. İdare Mahkemesinin 20/10/2022 tarih ve E:2022/1315, K:2022/2381 sayılı yetki ret kararı üzerine ortaya çıkan yetki uyuşmazlığında, 2577 sayılı Kanun'un 43. maddesi uyarınca dava dosyası incelenerek işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 32. maddesinde; "Göreve ilişkin hükümler saklı kalmak şartıyla bu Kanunda veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesi, dava konusu olan idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesidir." hükmü yer almaktadır.
+Dava dosyasının incelenmesinden; Kara Kuvvetleri Komutanlığı'na bağlı İstanbul Tuzla Piyade Okul Komutanlığında kursiyer Subay statünde eğitim gören davacı tarafından, subay temel askerlik ve subaylık anlayışı kazandırma eğitiminden beden eğitimi dersinden 2. kez başarısız olduğundan bahisle Piyade Okul Komutanlığı'nın ... tarih ve ... sayılı işlemi ile ilişiğinin kesilmesine ilişkin işlemin iptaline karar verilmesi istemiyle bakılmakta olan davanın açıldığı anlaşılmaktadır.
+Uyuşmazlık konusu olayda, davacının ilişiğinin İstanbul Tuzla Piyade Okul Komutanlığı'nın ...tarih ve ... sayılı ilişik kesme işleminden kaynaklandığı anlaşıldığından, uyuşmazlığın çözümünde yetkili mahkemenin, dava konusu işlemi tesis eden İstanbul Tuzla Piyade Okul Komutanlığı'nın bulunduğu İstanbul ilinin idari yargı yetkisi yönünden bağlı bulunduğu İstanbul İdare Mahkemesi olduğu sonucuna varılmıştır.
+Açıklanan nedenlerle; dava konusu uyuşmazlığın görüm ve çözümünde İstanbul İdare Mahkemesinin yetkili olduğunun belirlenmesine, dava dosyasının İstanbul 12. İdare Mahkemesine gönderilmesine, kararın birer örneğinin Ankara 11. İdare Mahkemesi'ne ve taraflara bildirilmesine, 04/11/2022 tarihinde oy birliğiyle karar verildi.
