@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi",
+  "esas_no": "2020/1800",
+  "karar_no": "2022/1877",
+  "decision_date": "2022-11-04",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=828698200",
+  "source_id": "828698200",
+  "source_sha256": "ce05742b5f5c68d62ec4bb41f000f8ec4ead31ef791706c3d284a76e09de1aaa",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:828698200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
