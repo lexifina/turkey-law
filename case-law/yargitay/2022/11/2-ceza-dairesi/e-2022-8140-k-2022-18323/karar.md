@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2022/8140 E. , 2022/18323 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK’nın 53. maddesinde öngörülen hak yoksunlukları uygulanırken, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+Tekerrüre esas alınan Ankara 19. Asliye Ceza Mahkemesinin 2007/1033 Esas, 2007/1074 Karar sayılı ilamın 20.05.2013 olan kesinleşme tarihinin suç tarihinden sonra olması nedeniyle tekerrüre esas alınamayacağı, ancak sanığa ait adli sicil kaydında yer alan ve TCK'nın 141/1. maddesinde yazılı ''hırsızlık'' suçuna ait olmakla birlikte CMK'nın 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alındığı ve UYAP kayıtlarının incelenmesinde anılan dosyada uzlaşmanın sağlanamaması sebebiyle 06.12.2017 tarihli ek karar ile ilamın aynen infazına karar verilen Ankara 3. Asliye Ceza Mahkemesi'nin 2009/556 Esas – 2009/649 Karar sayılı, kararının tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı isteme aykırı olarak BOZULMASINA, ancak bu aykırılığın 1412 sayılı CMUK'nın 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkraslarından sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bölümlerin çıkartılarak “Ankara 3. Asliye Ceza Mahkemesi'nin 2009/556 Esas – 2009/649 Karar sayılı, 3 ay 10 gün hapis cezasına ilişkin mahkumiyet kararının tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve buna bağlı olarak denetimli serbestlik tedbirinin uygulanmasına" karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 07.11.2022 tarihinde oybirliğiyle karar verildi.
