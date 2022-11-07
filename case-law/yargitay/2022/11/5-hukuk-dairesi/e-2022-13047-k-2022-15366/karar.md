@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2022/13047 E. , 2022/15366 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki davada Sarayköy Asliye Hukuk ve Denizli Asliye Ticaret Mahkemelerince verilen kararlar ile dosyadan el çekilerek yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi gereği düşünüldü;
+
+- K A R A R -
+
+Dava, trafik kazasında yaralanma nedeniyle maddi ve manevi tazminat istemine ilişkindir.
+Sarayköy Asliye Hukuk Mahkemesince (Asliye Ticaret Mahkemesi Sıfatıyla), HSK Birinci Dairesinin 08.07.2021 tarihli ve 568 sayılı müstemir yetkilerin belirlenmesine ilişkin kararı ile Denizli’de 01.09.2021 tarihinden itibaren asliye ticaret mahkemesi kurulup faaliyetine başlamasına karar verildiği, Denizli Asliye Ticaret Mahkemesinin yargı çevresinin Denizli ilinin mülki sınırları olarak belirlenmesine ilişkin karar 01.09.2021 tarihi itibarıyla uygulanacağından asliye ticaret mahkemesi sıfatıyla bakılan dosyada Sarayköy Asliye Hukuk Mahkemesinin bu tarih itibarıyla görevli olmayacağı gerekçesiyle dosyanın görevli ve yetkili Denizli Asliye Ticaret Mahkemesine devredilmesine karar verilmiştir.
+Denizli Asliye Ticaret Mahkemesince ise, Hakimler ve Savcılar Kurulu Genel Kurulunun 07.07.2021 tarihli ve 608 sayılı kararı ile Denizli Asliye Ticaret Mahkemesinin yargı çevresinin Denizli ili mülki sınırları olarak belirlenmesine, iş bu kararın 01.09.2021 tarihinden itibaren uygulanmasına karar verilmiş olup halihazırda açılmış davaların Denizli Asliye Ticaret Mahkemesine devredileceğine dair bir düzenleme mevcut olmadığı, bu nedenle iş bu davanın açılış tarihinin 01.09.2021 tarihinden önceki bir tarih olan 24.11.2010 tarihi olduğu da göz önüne alınarak istek üzerine veya doğrudan doğruya görevsizlik yada gönderme kararı ile derdest dosyaların Denizli Asliye Ticaret Mahkemesine gönderilmesine olanak bulunmadığı gerekçesiyle görevsizlik kararı verilmiştir.
+Hakimler ve Savcılar Genel Kurulunun 07.07.2021 tarihli ve 608 sayılı kararıyla 01.09.2021 tarihi itibarıyla Denizli Asliye Ticaret Mahkemesinin faaliyete geçirildiği, davanın 24.11.2010 tarihinde açıldığı, 07.07.2021 tarihli ve 608 sayılı kararda derdest dosyaların devredileceği yönünde bir ibare bulunmadığı anlaşıldığından, dosyanın Sarayköy Asliye Hukuk Mahkemesince (Asliye Ticaret Mahkemesi Sıfatıyla) görülerek sonuçlandırılması gerektiği anlaşılmakta ise de;
+HMK’nın 22/2. maddesinde “İki mahkemenin aynı dava hakkında göreve veya yetkiye ilişkin olarak verdikleri kararlar kanun yoluna başvurulmaksızın kesinleştiği takdirde, görevli veya yetkili mahkeme, ilgisine göre bölge adliye mahkemesince veya Yargıtayca belirlenir.” hükmüne yer verilmiştir.
+Somut olayda, iki mahkeme arasında gerçek anlamda karşılıklı olarak verilmiş bir görevsizlik veya yetkisizlik kararı bulunmamakta olup, Sarayköy Asliye Hukuk Mahkemesince (Asliye Ticaret Mahkemesi Sıfatıyla) verilen kararın devir karar niteliğinde olduğu anlaşıldığından yargı yeri belirlenme koşulları bulunmayan dosyanın mahalline iadesine karar vermek gerekmiştir.
+Yukarıda açıklanan nedenlerle dosyanın MAHALLİNE İADESİNE, 07.11.2022 tarihinde oy birliğiyle karar verildi.
