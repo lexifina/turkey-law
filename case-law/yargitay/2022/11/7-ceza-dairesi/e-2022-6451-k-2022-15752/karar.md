@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2022/6451 E. , 2022/15752 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 4733 sayılı Yasaya aykırılık
+HÜKÜM : Asıl kararla sanık hakkında hükümlülük; ek kararla ... vekilinin temyiz talebinin reddine
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8/1. maddesinin, "Bölge Adliye Mahkemelerinin, 26/09/2004 tarihli ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2. maddesi uyarınca Resmî Gazetede ilân edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanununun 322 nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326 ncı maddeleri uygulanır. (Ek cümle: 1/7/2016-6723/33 md.) Bu kararlara ilişkin dosyalar Bölge Adliye Mahkemelerine gönderilemez." şeklindeki düzenleme karşısında; inceleme konusu olan sanık hakkında 5607 sayılı Yasaya muhalefet suçundan asıl hükmün kurulduğu 21/10/2021 tarihinden sonra, ...’nın istinaf talebinin reddine ilişkin 20/01/2022 tarihli ek kararın, Bölge Adliye Mahkemelerinin göreve başlama tarihinden sonra verildiği ve istinaf yasa yoluna tabi olduğu anlaşılmakla, istinaf incelemesinin yapılması için dosyanın görevli ve yetkili Bölge Adliye Mahkemesi'nin ilgili dairesine gönderilmek üzere incelenmeksizin İADESİNE, 07/11/2022 tarihinde oy birliğiyle karar verildi.
