@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2022/5659 E. , 2022/7820 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 20. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Fethiye 3. Asliye Hukuk Mahkemesi’nce (Asliye Ticaret Mahkemesi Sıfatıyla) verilen 29.01.2019 tarih ve 2017/273 E. - 2019/36 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair İzmir Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nce verilen 25.05.2022 tarih ve 2020/1268 E. - 2022/837 K. sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın yapılan ilk incelemesinde; Bölge Adliye Mahkemesi kararını tebliğ alıp kararı temyiz eden davacı vekili Av. ...’in vekaletnamesinin 31.12.2019 tarihine kadar süreli olduğu, bu tarihten sonrası için vekaletin devam ettiğine dair dosyada bilgi bulunmadığı anlaşıldığından, davacıyı temsil eden avukata yeni vekaletname verilmiş ise temin edilmesi, temin edilememesi halinde karar tarihi itibarıyla davacı vekilinin vekalet ilişkisi bulunmadığından davacı asile kararın tebliğ edilmesi, temyiz süresinin beklenilmesi, kararın temyiz edilmesi halinde dosyanın temyiz incelemesinin yapılması amacıyla Dairemize gönderilmesi için Bölge Adliye Mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE, 07/11/2022 tarihinde oybirliğiyle karar verildi.
