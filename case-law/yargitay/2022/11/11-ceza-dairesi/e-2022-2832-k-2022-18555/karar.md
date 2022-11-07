@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2022/2832 E. , 2022/18555 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+...
+...
+
+5271 sayılı CMK’nin 231/8-son cümlesi uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 07.05.2013 tarihinden, denetim süresi içinde ikinci suçun işlendiği 25.05.2013 tarihine kadar dava zamanaşımının durduğu gözetilerek ve gerekçeli karar başlığında 2010 şeklinde eksik gösterilen suç tarihinin, suça konu sözleşmelerden en sonuncusunun tarihi olan 12.03.2010 olduğu belirlenerek yapılan incelemede;
+Sanığın üzerine atılı şikayetçi adına sahte GSM abonelik sözleşmeleri düzenlemekten ibaret eyleminin, hüküm tarihinden önce, 19.02.2014 tarih ve 28918 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanun'un 104 ve 105 maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz veya yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz" ve 5. fıkrasındaki "gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükümleri karşısında, sanığın eyleminin özel hüküm niteliğinde bulunan ve lehe olan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki suçu oluşturduğu belirlenerek yapılan incelemede;
+Sanığın eylemine uyan 5809 sayılı Kanun'a aykırılık suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık ile Cumhuriyet savcısının temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 07.11.2022 tarihinde oy birliğiyle karar verildi.
+
+...
