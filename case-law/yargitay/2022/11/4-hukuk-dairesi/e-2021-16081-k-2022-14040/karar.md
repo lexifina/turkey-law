@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/16081 E. , 2022/14040 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki destekten yoksun kalma tazminatı davasının Uyuşmazlık Hakem Heyetince yapılan yargılaması sonucunda; davacının davasının reddine dair verilen karara davacı vekilinin itirazı üzerine, İtiraz Hakem Heyetince, itirazın reddine dair verilen 26/10/2020 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle, temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+K A R A R
+Davacı vekili; 08/09/2010 tarihinde, davalı ... şirketine ... poliçesi ile sigortalı ... plakalı aracın karıştığı trafik kazasında yaya konumunda bulunan ...'in vefat ettiğini, davacının müteveffa ...'in eşi olarak desteğinden yoksun kaldığını, destekten yoksun kalma tazminatının sigorta şirketi tarafından ödenmediğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL destekten yoksun kalma tazminatının 19/07/2019 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı ... şirketinden tahsilini talep etmiş; ıslah ile talebini 178.962,75 TL’ye yükseltmiştir.
+Davalı vekili; zamanaşımı itirazında bulunarak davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince; müteveffa ...’in %100 kusurlu olduğu tespit edildiğinden, talebin reddine karar verilmiş; Uyuşmazlık Hakem Heyeti kararına davacı vekilince itiraz edilmesi üzerine, İtiraz Hakem Heyetince; itirazın reddine karar verilmiş; İtiraz Hakem Heyeti kararı, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan İtiraz Hakem Heyeti kararının ONANMASINA ve aşağıda dökümü yazılı 26,30 TL kalan onama harcının temyiz eden davacıdan alınmasına 07/11/2022 gününde oybirliğiyle karar verildi.
