@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2022/6634 E. , 2022/7829 K.
+
+"İçtihat Metni"MAHKEMESİ :TÜKETİCİ MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı İstanbul 3. Tüketici Mahkemesi’nce verilen 07.06.2022 gün ve 2016/419 E. - 2022/224 K. sayılı hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın incelenmesinde; davanın 27/02/2015 tarihinde İstanbul 3. Tüketici Mahkemesi'nde 2015/394 E. sayılı dosya üzerinden açıldığı, mahkemece 25/03/2015 tarihinde görevsizlik kararı verildiği, dosyanın kaydının yapıldığı İstanbul 25. Asliye Hukuk Mahkemesi'nin 2015/250 E. sayılı dosyasından 23/06/2015 tarihinde karşı görevsizlik kararı verildiği, dosyanın yargı yerinin belirlenmesi için gönderildiği Yargıtay 20. Hukuk Dairesince 25/01/2016 tarihinde İstanbul 3. Tüketici Mahkemesi'nin yargı yeri olarak belirlendiği, İstanbul 3. Tüketici Mahkemesi'nce yapılan yargılama sonucunda nihai kararın 07/06/2022 tarihinde verildiği anlaşılmıştır.
+5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkındaki Kanun'un 25 ve geçici 2'nci maddeleri uyarınca kurulan ve yargı çevreleri belirlenen Bölge Adliye Mahkemeleri, 20/07/2016 tarihinde göreve başlamış olup, İlk Derece Mahkemesince verilen nihai nitelikteki kararın, Bölge Adliye Mahkemelerinin faaliyete geçtiği tarihten sonra verildiği açıktır. Yargıtay 20. Hukuk Dairesi'nce verilen merci tayini kararı, kanun yolu incelemesi bakımından herhangi bir etkiye sahip değildir.
+Bu nedenle, mahkemece verilen kararın kanun yolu incelemesi Bölge Adliye Mahkemesine ait olup, yasa gereğinin takdir ve ifası bakımından dava dosyasının mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın mahkemesine TETKİKSİZ İADESİNE, 07/11/2022 tarihinde oybirliğiyle karar verildi.
