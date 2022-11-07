@@ -1,0 +1,18 @@
+4. Hukuk Dairesi 2021/9793 E. , 2022/13904 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+İLK DERECE MAHKEMESİ :Adana 1. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan istinaf incelemesi sonunda; kararda yazılı nedenlerden dolayı istinaf başvurusunun esastan reddine dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Davacılar vekili, 10/10/2015 tarihinde meydana gelen çift taraflı trafik kazasında davacılar desteğinin vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 400,00 TL destekten yoksun kalma tazminatının davalıdan tahsilini talep etmiş, talebini davacı ... yönünden 127.678,70 TL, davacı ... yönünden 27.396,93 TL, davacı ... yönünden 25.632,07 TL olarak ıslah etmiştir.
+Davalı vekili ; davanın reddi gerektiğini savunmuşlardır.
+İlk Derece Mahkemesince; davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından istinaf edilmiştir.
+Bölge Adliye Mahkemesince; davacılar vekilinin istinaf isteminin HMK 353/1-b.1 madde gereğince esastan reddine karar verilmiş; karar, davacılar vekilince temyiz edilmiştir.
+1-İhtiyari dava arkadaşı olan davacılar bakımından temyiz sınırı her bir davacı yönünden ayrı ayrı belirlenecektir.
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 362/1-a maddesinde öngörülen kesinlik sınırı, 6763 sayılı Kanunun 44. maddesiyle HMK’ya eklenen Ek-Madde 1’de öngörülen yeniden değerleme oranı dikkate alındığında 2020 yılı için 72.070,00 TL’dir
+HMK 362/1-a ve 362/2. maddeleri gereğince temyiz edenin sıfatına göre hükmedilen ya da mahkemece kabul edilmeyen bölümün miktar veya değeri 72.070,00 TL’yi geçmeyen davalara ilişkin Bölge Adliye Mahkemesi kararlarının temyizi kabil değildir. Kesin olan kararların temyizinin istenilmesi halinde Bölge Adliye Mahkemesi Hukuk Dairesi tarafından bu konuda temyiz dilekçesinin reddine karar verilebileceği gibi, verilmemiş olması halinde Yargıtayca da temyiz isteminin reddine karar verilebilecektir.
+Davacılar Ulaş ve Ömer için ıslahla artırılan destekten yoksun kalma tazminatı yukarıda belirtilen temyiz kesinlik sınırının altında kalmaktadır. O halde Bölge Adliye Mahkemesi kararının davacılar Ulaş ve Ömer bakımından temyiz kabiliyeti olmayıp bu davacıların temyiz dilekçelerinin HMK’nın 362/1-a maddesi gereğince reddine karar vermek gerekmiştir.
+2-Davacı ...'ın temyiz itirazlarının incelenmesinde;
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan sebeplerle davacılar vekilinin davacılar ... ve ... yönünden temyiz dilekçesinin hükmün miktar yönünden kesin olması nedeniyle REDDİNE, (2) nolu bentte açıklanan nedenlerle davacı Aliye Kılınç yönünden davacılar vekilinin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK’nun 370/1. maddesi gereğince ONANMASINA, HMK’nın 373. maddesi uyarınca dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesi Hukuk Dairesine gönderilmesine, aşağıda dökümü yazılı 26,30 TL kalan onama harcının temyiz eden davacılardan alınmasına, 07/11/2022 gününde oybirliğiyle karar verildi.
