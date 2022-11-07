@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2021/14586 E. , 2022/13119 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+SUÇ : Kamu görevlisinin resmi belgede zincirleme sahteciliği, ikna suretiyle irtikap, 213 sayılı Vergi Usul Kanunu'na muhalefet
+HÜKÜM : 1-... Ağır Ceza Mahkemesinin 18/04/2019 tarihli ve 2016/44 Esas, 2019/244 sayılı Kararı ile; sanık ... hakkında kamu görevlisinin resmi belgede zincirleme sahteciliği, sanıklar ..., ... ve ... haklarında 213 sayılı Vergi Usul Kanunu'na muhalefet suçundan mahkumiyet, sanıklar ... ve ... haklarında ikna suretiyle irtikap, sanık ... hakkında ise 213 sayılı Vergi Usul Kanunu'na muhalefet suçlarından beraat,
+2-... Bölge Adliye Mahkemesi 3. Ceza Dairesinin 21/10/2020 tarihli ve 2019/4555 Esas, 2020/1387 sayılı Kararı ile; ... Ağır Ceza Mahkemesince ..., ... ve ... haklarındaki beraat ve mahkumiyet hükümlerine yönelik istinaf başvurusunun esastan reddine, sanıklar ..., ... ve ... haklarındaki mahkumiyet hükümlerinin kaldırılarak kamu davalarının zamanaşımı nedeniyle düşürülmesine ve istinaf başvurusunun düzeltilerek esastan reddine.
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+İddianame içeriğine, sevklere, mahkeme hükmündeki nitelenen suçlara, temyizin kapsamına, yaptırımı en ağır suçun kamu görevlisinin resmi belgede zincirleme sahteciliği olmasına, 2797 sayılı Yargıtay Kanunu’na 6572 sayılı Kanun’un 27. maddesi ile eklenen geçici 14. madde uyarınca oluşturulan Yargıtay Birinci Başkanlık Kurulu tarafından hazırlanan ve Resmi Gazete'de yayımlanarak yürürlüğe girip 09/07/2021 tarihi itibarıyla uygulanmaya başlanan 02/07/2021 tarihli ve 211 sayılı ... bölümü kararına, tebliğname tarihine ve Yargıtay Kanunu’nun 14. maddesine göre; temyiz incelemesi yapma görevinin Yüksek 11. Ceza Dairesine ait bulunduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın ilgili Daireye GÖNDERİLMESİNE 07/11/2022 tarihinde oy birliğiyle karar verildi.
