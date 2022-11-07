@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/3636 E. , 2022/14026 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Uyuşmazlık Hakem Heyeti'nce davanın kabulüne dair verilen karara davalı vekilince itiraz edilmesi üzerine, İtiraz Hakem Heyeti tarafından verilen 15/02/2022 tarih 2022/İHK-5832 sayılı itirazın kısmen kabulü ile vekalet ücretinin düzeltilmesine dair kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi gereği düşünüldü:
+K A R A R
+Davacı vekili; davacı yayaya davalı nezdinde zorunlu mali mesuliyet sigorta poliçesi olan aracın çarpması sonucu oluşan trafik kazasında davacının yaralanarak malul kaldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik belirsiz alacak olarak 5.000,00 TL ömür boyu sürekli bakıcı gideri tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiş; talep artırım dilekçesi ile talebini 360.000,00 TL’ye yükseltmiştir.
+Davalı vekili; davanın reddi gerektiğini savunmuştur.
+Uyuşmazlık Hakem Heyetince, iddia, savunma ve toplanan kanıtlara göre; davanın kabulü ile 360.000,00 TL sürekli bakıcı gideri tazminatının 20/08/2020 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiştir. Anılan karara davalı vekili tarafından itiraz edilmesi üzerine, İtiraz Hakem Heyetince davalı vekilinin vekalet ücretine ilişkin itirazının kabulüne, diğer itirazlarının reddine, kararın vekalet ücreti ile ilgili kısmının düzeltilmesine karar verilmiştir. Karar, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA ve aşağıda dökümü yazılı 18.444,10 TL kalan onama harcının temyiz eden davalıdan alınmasına 07/11/2022 gününde oybirliğiyle karar verildi.
