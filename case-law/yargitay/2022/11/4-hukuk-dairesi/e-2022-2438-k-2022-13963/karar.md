@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2022/2438 E. , 2022/13963 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı Buse Sivilizan tarafından, davalı Güneş Sigorta Anonim Şirketi aleyhine 30.11.2018 gününde verilen dilekçe ile tazminat istenmesi üzerine Mahkemece yapılan yargılama sonucunda; davanın kısmen kabulüne ilişkin 28.01.2021 günlü karara yönelik olarak Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğü tarafından kanun yararına bozma talep edilmesi üzerine, dosya içerisindeki kağıtlar incelenerek gereği görüşüldü:
+
+K A R A R
+Davacı vekili, 07.09.2018 tarihinde meydana gelen çift taraflı trafik kazasında, davalı tarafından Karayolları Zorunlu Mali Sorumluluk Sigortası ile sigortalı araçta yolcu olarak bulunan davacının yaralanarak malül kaldığını belirterek, belirsiz alacak davası olarak, 500,00 TL sürekli ve 500,00 TL geçici iş göremezlik tazminatı olmak üzere 1.000,00 TL maddi tazminatın davalıdan tahsilini talep etmiş, 27.07.2020 tarihli belirli hale getirme dilekçesi ile talebini 4.809,36 TL’ye artırmıştır.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulü ile 4.809,36 TL’nin davalıdan tahsiline kesin olarak karar verilmiş, davacı vekilinin talebi üzerine, hükmün Adalet Bakanlığı tarafından kanun yararına bozulması talep edilmiştir.
+6100 sayılı HMK'nın 363. maddesi “İlk Derece Mahkemelerinin kesin olarak verdikleri kararlar ile istinaf incelemesinden geçmeden kesinleşmiş bulunan kararlarına ve Bölge Adliye Mahkemesi Hukuk Dairelerinin İlk Derece Mahkemesi sıfatıyla kesin olarak verdikleri kararlar ile yine bu sıfatla verdikleri ve temyiz incelemesinden geçmeden kesinleşmiş bulunan kararlarına karşı, yürürlükteki hukuka aykırı bulunduğu ileri sürülerek Adalet Bakanlığı veya Yargıtay Cumhuriyet Başsavcılığı tarafından kanun yararına temyiz yoluna başvurulabilir. Temyiz talebi Yargıtayca yerinde görüldüğü takdirde, karar kanun yararına bozulur. Bu bozma, kararın hukuki sonuçlarını ortadan kaldırmaz. Bozma kararının bir örneği Adalet Bakanlığı'na gönderilir ve Bakanlıkça Resmî Gazete'de yayımlanır.” hükmünü haiz olup kanun maddesinde kanun yararına temyiz yoluna başvurulabilecek kararlar sayılmıştır.
+Dosya kapsamından, mahkemece gerekçeli kararın taraf vekillerine tebliğ edilmediği, dolayısıyla hükmün kesinleşmediği anlaşılmakla, davaya konu olayda kanun yararına temyiz başvuru şartları oluşmadığından, Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğü’nün kanun yararına bozma isteğinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda gösterilen nedenlerle, Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğü'nün kanun yararına bozma isteminin REDDİNE, dosyanın Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğü’ne GÖNDERİLMESİNE 07.11.2022 gününde oybirliğiyle karar verildi.
