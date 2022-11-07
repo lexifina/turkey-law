@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/9766 E. , 2022/13925 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+BİRLEŞEN DAVA : Ankara 1. Tüketici Mahkemesi 2017/113 esas sayılı dosyası
+
+Asıl ve birleşen davada davacı .. vekili Av. ... tarafından, asıl ve birleşen davada davalı ... aleyhine 28/10/2015 ve 14/11/2014 gününde verilen dilekçeler ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonucunda; asıl ve birleşen davanın reddine dair verilen 25/05/2017 günlü kararın Yargıtayca incelenmesi asıl ve birleşen davada davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hâkimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+KARAR
+Asıl ve birleşen davada davacı vekili; 19/05/2014 tarihinde davalının maliki, müvekkili sigorta şirketine trafik sigortalı aracın dava dışı alkollü sürücünün idaresindeyken karıştığı kaza sonucu karşı araçta meydana gelen hasar ve değer kaybı için ödeme yaptıklarını belirterek, asıl davada 5.273,24 TL'nin ve birleşen davada 17.563,23 TL'nin ödeme tarihlerinden itibaren işleyecek ticari faiziyle birlikte davalı işletenden rücuen tahsiline karar verilmesini talep etmiştir.
+Davalı vekili; karşı aracın kusurlu olduğunu, talep edilen tazminatın fahiş olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece; davalının maliki olduğu ve davacıya trafik sigortalı araç sürücüsünün 1,44 promil alkollü olduğu, ancak kazanın oluşumunda her iki sürücünün de kural ihlallerinin bulunduğu, kazanın münhasıran alkolün etkisi altında meydana gelmediği ve davacının kendi sigortalısı olan davalıya rücu koşullarının oluşmadığı gerekçesiyle, asıl ve birleşen davanın reddine karar verilmiş; hüküm, asıl ve birleşen davada davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre asıl ve birleşen davada davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda dökümü yazılı 52,60 TL kalan onama harcının temyiz eden asıl ve birleşen davada davacıdan alınmasına 07/11/2022 gününde oybirliğiyle karar verildi.
